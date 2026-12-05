@@ -92,5 +92,7 @@ def write_review_queue(path: Path, records: list[dict[str, Any]], *, discarded: 
         "discarded_count": discarded,
     }
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    temporary = path.parent / f"{path.name}.tmp"
+    temporary.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    temporary.replace(path)
     return payload

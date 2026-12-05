@@ -91,8 +91,8 @@ def build_parser() -> argparse.ArgumentParser:
     intake = sub.add_parser(
         "intake",
         help=(
-            "Collect official sources and GNews into a Signals review queue. "
-            "Does not edit regulations or market scores."
+            "Collect official sources and GNews search results, then classify with xAI "
+            "into a Signals review queue. Does not edit regulations or market scores."
         ),
     )
     intake.add_argument(
@@ -108,7 +108,11 @@ def build_parser() -> argparse.ArgumentParser:
     intake.add_argument("--file", type=Path, default=None, help="Classify this JSON file instead of fetching.")
     intake.add_argument("--skip-official", action="store_true", help="Do not poll the official-source inventory.")
     intake.add_argument("--skip-gnews", action="store_true", help="Do not call GNews.")
-    intake.add_argument("--skip-classify", action="store_true", help="Fetch only. Do not call the xAI classifier.")
+    intake.add_argument(
+        "--skip-classify",
+        action="store_true",
+        help="Collect articles only. Do not call the xAI classifier. GNews search still runs unless --skip-gnews is set.",
+    )
 
     return parser
 

@@ -14,6 +14,7 @@ from __future__ import annotations
 import os
 import sys
 from dataclasses import dataclass
+from datetime import datetime, timezone
 from html.parser import HTMLParser
 from http.client import InvalidURL
 from typing import Any, Callable
@@ -247,13 +248,19 @@ def _exception_detail(exc: BaseException) -> str:
 
 def _write_stderr(message: str) -> None:
     try:
-        print(message, file=sys.stderr)
+        print(message, file=sys.stderr, flush=True)
     except UnicodeError:
         safe = message.encode("ascii", errors="backslashreplace").decode("ascii")
         try:
-            print(safe, file=sys.stderr)
+            print(safe, file=sys.stderr, flush=True)
         except UnicodeError:
             return
+
+
+def log_progress(message: str) -> None:
+    """Write one timestamped progress line. The message must not include secrets."""
+    stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    _write_stderr(f"{stamp} {message}")
 
 
 def _fetch_failure(url: str, exc: BaseException, kind: str) -> PageFetch:
@@ -436,95 +443,131 @@ def _candidate_urls(page_url: str, parser: _LinkParser) -> list[str]:
     return [url for _score, url in scored[:CANDIDATE_LINKS_PER_SOURCE]]
 
 
+def _source_error_label(source_url: str, new_errors: list[dict[str, Any]]) -> str:
+    if not source_url:
+        return "missing_url"
+    if not new_errors:
+        return "-"
+    if len(new_errors) == 1:
+        return str(new_errors[0].get("error") or "error")
+    return str(len(new_errors))
+
+
 def collect_official(
     rows: list[dict[str, Any]],
     fetch: Callable[[str], PageFetch] | None = None,
+    on_source: Callable[[dict[str, Any]], None] | None = None,
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
-    """Fetch every supplied row. Blocked URLs are attempted and then recorded."""
+    """Fetch every supplied row, one at a time. Blocked URLs are attempted once and then recorded.
+
+    There is no retry and no worker pool. A timestamped line is written for every row.
+    ``on_source`` runs after that row so the caller can store articles and errors already in hand.
+    """
     getter = fetch or _default_fetch
     articles: list[dict[str, Any]] = []
     errors: list[dict[str, Any]] = []
+    total = len(rows)
 
-    for row in rows:
+    for index, row in enumerate(rows, start=1):
         source_url = str(row.get("url") or "").strip()
         source_name = str(row.get("source_name") or row.get("source_id") or source_url)
-        if not source_url:
-            continue
-        page = _fetch_page(getter, source_url)
-        if page.blocked or page.error or (page.status is not None and page.status >= 400):
-            errors.append(
-                {
-                    "source_id": row.get("source_id"),
-                    "url": source_url,
-                    "status": page.status,
-                    "error": page.error or f"http_{page.status}",
-                    "verification_status": row.get("verification_status") or "",
-                    "dead": False,
-                }
-            )
-            continue
-        feed_body = looks_like_feed(page.final_url or page.url, page.content_type, page.body)
-        if feed_body or prefers_feed(row):
-            parsed = parse_feed_items(page.body, source_name, source_url) if page.body else []
-            if parsed:
-                articles.extend(parsed)
+        article_mark = len(articles)
+        error_mark = len(errors)
+        try:
+            if not source_url:
                 continue
-            errors.append(
-                {
-                    "source_id": row.get("source_id"),
-                    "url": source_url,
-                    "status": page.status,
-                    "error": "feed_not_parsed",
-                    "verification_status": row.get("verification_status") or "",
-                    "dead": False,
-                }
-            )
-            if prefers_feed(row):
-                continue
-        parser = _LinkParser()
-        parser.feed(page.body or "")
-        loaded_feed = False
-        for href in parser.feed_links[:1]:
-            feed_url = urljoin(page.final_url or source_url, href)
-            feed_page = _fetch_page(getter, feed_url)
-            parsed = parse_feed_items(feed_page.body, source_name, source_url) if feed_page.body else []
-            if parsed:
-                articles.extend(parsed)
-                loaded_feed = True
-                break
-        if loaded_feed:
-            continue
-        for candidate in _candidate_urls(page.final_url or source_url, parser):
-            candidate_page = _fetch_page(getter, candidate)
-            if candidate_page.blocked or candidate_page.error or not candidate_page.body:
+            page = _fetch_page(getter, source_url)
+            if page.blocked or page.error or (page.status is not None and page.status >= 400):
                 errors.append(
                     {
                         "source_id": row.get("source_id"),
-                        "url": candidate,
-                        "status": candidate_page.status,
-                        "error": candidate_page.error or "empty",
+                        "url": source_url,
+                        "status": page.status,
+                        "error": page.error or f"http_{page.status}",
                         "verification_status": row.get("verification_status") or "",
                         "dead": False,
                     }
                 )
                 continue
-            title = source_name
-            if "<title>" in candidate_page.body.lower():
-                start = candidate_page.body.lower().find("<title>")
-                end = candidate_page.body.lower().find("</title>", start)
-                if start >= 0 and end > start:
-                    title = candidate_page.body[start + 7 : end].strip() or title
-            description = title
-            articles.append(
-                {
-                    "title": " ".join(title.split()),
-                    "url": candidate_page.final_url or candidate,
-                    "description": description,
-                    "content": description,
-                    "publishedAt": "",
-                    "source": {"name": source_name, "kind": "official_page"},
-                    "monitoring_origin": "official_page",
-                    "inventory_url": source_url,
-                }
+            feed_body = looks_like_feed(page.final_url or page.url, page.content_type, page.body)
+            if feed_body or prefers_feed(row):
+                parsed = parse_feed_items(page.body, source_name, source_url) if page.body else []
+                if parsed:
+                    articles.extend(parsed)
+                    continue
+                errors.append(
+                    {
+                        "source_id": row.get("source_id"),
+                        "url": source_url,
+                        "status": page.status,
+                        "error": "feed_not_parsed",
+                        "verification_status": row.get("verification_status") or "",
+                        "dead": False,
+                    }
+                )
+                if prefers_feed(row):
+                    continue
+            parser = _LinkParser()
+            parser.feed(page.body or "")
+            loaded_feed = False
+            for href in parser.feed_links[:1]:
+                feed_url = urljoin(page.final_url or source_url, href)
+                feed_page = _fetch_page(getter, feed_url)
+                parsed = parse_feed_items(feed_page.body, source_name, source_url) if feed_page.body else []
+                if parsed:
+                    articles.extend(parsed)
+                    loaded_feed = True
+                    break
+            if loaded_feed:
+                continue
+            for candidate in _candidate_urls(page.final_url or source_url, parser):
+                candidate_page = _fetch_page(getter, candidate)
+                if candidate_page.blocked or candidate_page.error or not candidate_page.body:
+                    errors.append(
+                        {
+                            "source_id": row.get("source_id"),
+                            "url": candidate,
+                            "status": candidate_page.status,
+                            "error": candidate_page.error or "empty",
+                            "verification_status": row.get("verification_status") or "",
+                            "dead": False,
+                        }
+                    )
+                    continue
+                title = source_name
+                if "<title>" in candidate_page.body.lower():
+                    start = candidate_page.body.lower().find("<title>")
+                    end = candidate_page.body.lower().find("</title>", start)
+                    if start >= 0 and end > start:
+                        title = candidate_page.body[start + 7 : end].strip() or title
+                description = title
+                articles.append(
+                    {
+                        "title": " ".join(title.split()),
+                        "url": candidate_page.final_url or candidate,
+                        "description": description,
+                        "content": description,
+                        "publishedAt": "",
+                        "source": {"name": source_name, "kind": "official_page"},
+                        "monitoring_origin": "official_page",
+                        "inventory_url": source_url,
+                    }
+                )
+        finally:
+            added = articles[article_mark:]
+            new_errors = errors[error_mark:]
+            log_progress(
+                f"official source {index}/{total} {_url_for_log(source_url) or '(no url)'} "
+                f"articles={len(added)} error={_source_error_label(source_url, new_errors)}"
             )
+            if on_source is not None:
+                on_source(
+                    {
+                        "index": index,
+                        "total": total,
+                        "url": source_url,
+                        "articles_so_far": list(articles),
+                        "errors_so_far": list(errors),
+                    }
+                )
     return articles, errors
