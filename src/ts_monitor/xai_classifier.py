@@ -9,7 +9,11 @@ from __future__ import annotations
 
 import json
 import os
+import sys
+import time
+from datetime import datetime, timezone
 from typing import Any, Callable
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 from pydantic import BaseModel, Field
@@ -21,6 +25,8 @@ XAI_BASE_URL = "https://api.x.ai/v1"
 XAI_CHAT_URL = f"{XAI_BASE_URL}/chat/completions"
 DEFAULT_XAI_MODEL = "grok-4.7"
 XAI_TEMPERATURE = 0.1
+# Back off only when the xAI API returns HTTP 429. Official fetches do not use this.
+XAI_RATE_LIMIT_BACKOFF_SECONDS = (2, 4, 8)
 
 STATUS_ALIASES = {
     "breach identified": "under_review",
@@ -253,6 +259,11 @@ def compact_regulations(path: str | os.PathLike[str] | None, limit: int = 400) -
     return "\n".join(lines) if lines else "No existing regulations in database."
 
 
+def _log_line(message: str) -> None:
+    stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    print(f"{stamp} {message}", file=sys.stderr, flush=True)
+
+
 def _default_transport(payload: dict[str, Any], api_key: str, timeout: int = 60) -> dict[str, Any]:
     request = Request(
         XAI_CHAT_URL,
@@ -289,10 +300,12 @@ class XaiClassifier:
         *,
         model: str | None = None,
         transport: Transport | None = None,
+        sleeper: Callable[[float], None] | None = None,
     ):
         self.api_key = (api_key if api_key is not None else os.environ.get("XAI_API_KEY", "")).strip()
         self.model = model or os.environ.get("XAI_MODEL", DEFAULT_XAI_MODEL)
         self._transport = transport
+        self._sleep = sleeper or time.sleep
 
     def available(self) -> bool:
         return bool(self.api_key)
@@ -309,11 +322,26 @@ class XaiClassifier:
                 "json_schema": {"name": schema_name, "strict": True, "schema": schema},
             },
         }
-        if self._transport is not None:
-            completion = self._transport(payload)
-        else:
-            completion = _default_transport(payload, self.api_key)
-        return _message_json(completion)
+        delays = XAI_RATE_LIMIT_BACKOFF_SECONDS
+        for attempt in range(len(delays) + 1):
+            try:
+                if self._transport is not None:
+                    completion = self._transport(payload)
+                else:
+                    completion = _default_transport(payload, self.api_key)
+                return _message_json(completion)
+            except HTTPError as exc:
+                # Retry only this API's rate limit. Do not log the request, the payload or the key.
+                if exc.code != 429 or attempt >= len(delays):
+                    raise
+                wait = delays[attempt]
+                try:
+                    exc.close()
+                except Exception:
+                    pass
+                _log_line(f"xai classifier backoff http_429 attempt={attempt + 1} wait_seconds={wait}")
+                self._sleep(wait)
+        raise RuntimeError("xAI classification did not return a response")  # pragma: no cover
 
     def classify(self, article: dict[str, Any], regulations_context: str) -> dict[str, Any] | None:
         title = str(article.get("title") or "")

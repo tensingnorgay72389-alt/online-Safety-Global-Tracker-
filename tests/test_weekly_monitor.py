@@ -226,16 +226,80 @@ def test_schedule_is_monday_morning_hong_kong_with_a_seven_day_lookback():
     assert "1-5" not in text
     assert "yesterday" not in text
 
-    monitor = text.split("name: Run the monitor", 1)[1].split("name: Upload monitor artefacts", 1)[0]
-    assert 'SINCE="$(ts-monitor weekly-since)"' in monitor
-    assert 'ts-monitor run --since "${SINCE}"' in monitor
-    assert 'ts-monitor intake --since "${SINCE}"' in monitor
-    assert "--include-official-inventory" not in monitor
-    live, offline = monitor.split("\n          else\n", 1)
-    assert "ts-monitor intake" in live
-    assert "ts-monitor intake" not in offline
-    assert "--offline" in offline
-    assert "tests/fixtures/inbox/all_required.json" in offline
+    jobs = loaded["jobs"]
+    assert set(jobs) == {"test", "catalogue", "collect", "classify"}
+    assert "needs" not in jobs["test"]
+    assert "needs" not in jobs["catalogue"]
+    assert jobs["collect"]["needs"] == ["catalogue"]
+    assert jobs["classify"]["needs"] == ["collect"]
+    for name in ("catalogue", "collect", "classify"):
+        needs = jobs[name].get("needs") or []
+        assert "test" not in needs
+        for step in jobs[name]["steps"]:
+            assert "setup-node" not in (step.get("uses") or "")
+            assert "cache" not in (step.get("with") or {})
+    for job in jobs.values():
+        for step in job["steps"]:
+            assert "timeout-minutes" not in step
+            assert "cache" not in (step.get("with") or {})
+    assert "timeout-minutes" not in jobs["test"]
+    assert jobs["catalogue"]["timeout-minutes"] == 60
+    assert jobs["collect"]["timeout-minutes"] == 90
+    assert jobs["classify"]["timeout-minutes"] == 300
+    assert "push" in jobs["test"]["if"] and "pull_request" in jobs["test"]["if"]
+    assert "schedule" not in jobs["test"]["if"]
+    assert jobs["catalogue"]["if"] == "github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'"
+    assert "needs.catalogue.result == 'success'" in jobs["collect"]["if"]
+    assert "needs.collect.result == 'success'" in jobs["classify"]["if"]
+    for name in ("catalogue", "collect", "classify"):
+        assert "schedule" in jobs[name]["if"]
+        assert "workflow_dispatch" in jobs[name]["if"]
+
+    def runs(job: dict) -> str:
+        return "\n".join(step.get("run") or "" for step in job["steps"])
+
+    test_runs = runs(jobs["test"])
+    assert "pytest" in test_runs
+    assert "--offline" in test_runs
+    assert "tests/fixtures/inbox/all_required.json" in test_runs
+    assert "ts-monitor intake" not in test_runs
+    assert any("setup-node" in (step.get("uses") or "") for step in jobs["test"]["steps"])
+
+    catalogue_runs = runs(jobs["catalogue"])
+    assert 'SINCE="$(ts-monitor weekly-since)"' in catalogue_runs
+    assert 'ts-monitor run --since "${SINCE}"' in catalogue_runs
+    assert "ts-monitor intake" not in catalogue_runs
+    assert "--include-official-inventory" not in catalogue_runs
+
+    collect_runs = runs(jobs["collect"])
+    assert "ts-monitor intake" in collect_runs
+    assert "--skip-classify" in collect_runs
+    assert "weekly-since" in collect_runs
+    collect_env = next(step.get("env") or {} for step in jobs["collect"]["steps"] if step.get("env"))
+    assert "GNEWS_API_KEY" in collect_env
+    assert "XAI_API_KEY" not in collect_env
+
+    classify_runs = runs(jobs["classify"])
+    assert "--file out/signals/articles.json" in classify_runs
+    assert "--skip-classify" not in classify_runs
+    classify_env = next(step.get("env") or {} for step in jobs["classify"]["steps"] if step.get("env"))
+    assert "XAI_API_KEY" in classify_env
+    assert "GNEWS_API_KEY" not in classify_env
+
+    uploads = {
+        "test": "monitor-offline",
+        "catalogue": "monitor-catalogue",
+        "collect": "monitor-intake",
+        "classify": "monitor-signals",
+    }
+    for job_name, artifact in uploads.items():
+        upload = next(
+            step
+            for step in jobs[job_name]["steps"]
+            if str(step.get("uses") or "").startswith("actions/upload-artifact")
+        )
+        assert upload["if"] == "always()"
+        assert upload["with"]["name"] == artifact
 
 
 def test_weekly_since_command_uses_the_seven_day_window(capsys, monkeypatch):

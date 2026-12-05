@@ -247,4 +247,5 @@ def test_intake_file_does_not_change_live_scores(tmp_path: Path, monkeypatch: py
     queue = json.loads((tmp_path / "out" / "signals" / "review_queue.json").read_text(encoding="utf-8"))
     assert queue["signals"] == []
     assert "regulations" in queue["note"]
+    assert not (tmp_path / "seen.json").exists()
     write_review_queue(tmp_path / "signal_review.json", [], discarded=1)
