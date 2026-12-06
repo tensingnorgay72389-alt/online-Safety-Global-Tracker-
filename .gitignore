@@ -17,4 +17,10 @@ out/significant/*
 !out/inbox/.gitkeep
 !out/proposals/.gitkeep
 !out/significant/.gitkeep
+
+# Private reviewer files. Do not commit decision logs or disagreement reports.
+review-decision-log.json
+review-approvals.json
+disagreement-report.json
+out/private/
 .pytest_cache/

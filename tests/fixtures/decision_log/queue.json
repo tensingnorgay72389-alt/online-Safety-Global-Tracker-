@@ -1,0 +1,74 @@
+{
+  "note": "Fixture queue only. These rows are not a real review and are not written into regulations, market scores or the heatmap and database data.",
+  "signals": [
+    {
+      "title": "High confidence bill",
+      "url": "https://example.test/high",
+      "action_type": "new_regulation_proposed",
+      "confidence": 0.91,
+      "urgent": true,
+      "destination": "signals",
+      "needs_match": false,
+      "is_signal": true,
+      "status_change": "proposed",
+      "jurisdiction": "GB",
+      "market_id": "GB",
+      "auto_applied": false,
+      "written_to_register": false
+    },
+    {
+      "title": "Ordinary signal",
+      "url": "https://example.test/signal",
+      "action_type": "signal",
+      "confidence": 0.74,
+      "urgent": false,
+      "destination": "signals",
+      "needs_match": false,
+      "is_signal": true,
+      "auto_applied": false,
+      "written_to_register": false
+    },
+    {
+      "title": "Undecided signal",
+      "url": "https://example.test/open",
+      "action_type": "signal",
+      "confidence": 0.8,
+      "urgent": false,
+      "destination": "signals",
+      "needs_match": false,
+      "is_signal": true,
+      "auto_applied": false,
+      "written_to_register": false
+    }
+  ],
+  "review": [
+    {
+      "title": "Closer look item",
+      "url": "https://example.test/closer",
+      "action_type": "existing_regulation_development",
+      "confidence": 0.62,
+      "urgent": false,
+      "destination": "review",
+      "needs_match": false,
+      "is_signal": false,
+      "status_change": "under_review",
+      "matched_regulation_id": "GB-EXAMPLE",
+      "auto_applied": false,
+      "written_to_register": false
+    },
+    {
+      "title": "Urgent review item",
+      "url": "https://example.test/urgent-review",
+      "action_type": "existing_regulation_development",
+      "confidence": 0.88,
+      "urgent": true,
+      "destination": "review",
+      "needs_match": true,
+      "is_signal": false,
+      "auto_applied": false,
+      "written_to_register": false
+    }
+  ],
+  "urgent_count": 2,
+  "discarded_count": 1
+}

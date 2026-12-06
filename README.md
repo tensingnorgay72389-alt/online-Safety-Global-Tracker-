@@ -14,7 +14,7 @@ https://tensingnorgay72389-alt.github.io/online-Safety-Global-Tracker-/
 
 The first deploy creates the Pages site with GitHub Actions as the source. GitHub Pages on the free plan is available only for a public repository. A private repository needs GitHub Pro, GitHub Team or Enterprise before that URL can be published. In Settings → Pages, the source must be GitHub Actions.
 
-The weekly official monitor does not write market scores or regulation records into that site. After classification succeeds it publishes only `dashboard/data/review_queue.json`, and the existing Pages workflow deploys it. Approving an item in the browser does not write back to the repository. The Signals page lists sourced regulatory signals and is separate from the heatmap and the market database. Python files under `src/` and `tests/` classify new items into a review queue. They do not overwrite `dashboard/data/markets.json` or `dashboard/data/regulations.json`.
+The weekly official monitor does not write market scores or regulation records into that site. After classification succeeds it publishes only `dashboard/data/review_queue.json`, and the existing Pages workflow deploys it. Accepting or rejecting an item in the browser does not write back to the repository. The Signals page lists sourced regulatory signals and is separate from the heatmap and the market database. Python files under `src/` and `tests/` classify new items into a review queue. They do not overwrite `dashboard/data/markets.json` or `dashboard/data/regulations.json`.
 
 ## Live tracker
 
@@ -69,6 +69,27 @@ ts-monitor run --since 2026-11-24 \
 `ts-monitor run` also fetches the official newsroom, media-release, bill and consultation pages listed in `config/regulators.yaml`, unless `--skip-regulators` is set. Pass `--regulators PATH` to use another map file.
 
 Useful flags are `--register`, `--sources`, `--regulators`, `--skip-regulators` and `--out`.
+
+`ts-monitor disagreement-report --queue PATH --log PATH` reads a downloaded decision log and a review queue, then prints a weekly disagreement report. Add `--out out/private/disagreement-report.json` to write that file instead. The command does not commit the log and it does not change regulations or market scores. `out/private/` is listed in `.gitignore`.
+
+## Private review decisions
+
+On the Review page, accept or reject a queued item. A reason is optional. The decision log stays in this browser. Download it if you want a file. The page also shows a weekly disagreement report for the current queue and can download that report. Neither file is uploaded. They are not committed and they are not published to GitHub Pages.
+
+An accepted item can still appear under Approved on the Signals page in the same browser. Accepting an item does not change a market score and does not add it to the instrument list. The confidence gate is unchanged. This stage does not train a model and it does not apply the queue to the register.
+
+The optional reasons are:
+
+- Wrong jurisdiction
+- Already on the register
+- Not a legal or regulatory change
+- Confidence too high
+- Confidence too low
+- Wrong instrument type or status
+- Duplicate or not new
+- Other, with a short note if you want one
+
+A saved log can be compared later with the command above. Use a log someone has shared privately. Do not commit it.
 
 ## Regulator and ministry map
 

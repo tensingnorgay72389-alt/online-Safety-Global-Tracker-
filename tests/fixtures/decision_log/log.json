@@ -1,0 +1,74 @@
+{
+  "schema": "global-trust-and-safety-dashboard.decision-log",
+  "schema_version": 1,
+  "exported_at": "2026-12-06T12:00:00Z",
+  "note": "Fixture only. Not a real reviewer decision. Not written into regulations, market scores or the public site.",
+  "decisions": [
+    {
+      "decided_at": "2026-12-06T08:00:00Z",
+      "item_id": "https://example.test/high",
+      "model_route": "signals",
+      "confidence": 0.1,
+      "urgent": false,
+      "title": "Stale accept that should lose",
+      "decision": "accept",
+      "reason_code": "duplicate_or_not_new",
+      "reason_text": null
+    },
+    {
+      "decided_at": "2026-12-06T10:01:00Z",
+      "item_id": "https://example.test/high",
+      "model_route": "review",
+      "confidence": 0.1,
+      "urgent": false,
+      "title": "Stale title that must not be used",
+      "decision": "reject",
+      "reason_code": "confidence_too_high",
+      "reason_text": "This text is ignored unless the reason is other."
+    },
+    {
+      "decided_at": "2026-12-06T10:00:00Z",
+      "item_id": "https://example.test/signal",
+      "model_route": "review",
+      "confidence": 0.11,
+      "urgent": true,
+      "title": "Stale signal title",
+      "decision": "accept",
+      "reason_code": null,
+      "reason_text": null
+    },
+    {
+      "decided_at": "2026-12-06T10:02:00Z",
+      "item_id": "https://example.test/closer",
+      "model_route": "signals",
+      "confidence": 0.99,
+      "urgent": true,
+      "title": "Stale closer title",
+      "decision": "accept",
+      "reason_code": "already_on_the_register",
+      "reason_text": null
+    },
+    {
+      "decided_at": "2026-12-06T10:03:00Z",
+      "item_id": "https://example.test/urgent-review",
+      "model_route": "signals",
+      "confidence": 0.2,
+      "urgent": false,
+      "title": "Stale urgent title",
+      "decision": "reject",
+      "reason_code": "not_a_legal_or_regulatory_change",
+      "reason_text": null
+    },
+    {
+      "decided_at": "2026-12-06T09:00:00Z",
+      "item_id": "https://example.test/not-in-this-queue",
+      "model_route": "signals",
+      "confidence": 0.99,
+      "urgent": true,
+      "title": "Not in the queue",
+      "decision": "reject",
+      "reason_code": "wrong_jurisdiction",
+      "reason_text": null
+    }
+  ]
+}
