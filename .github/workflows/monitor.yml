@@ -6,6 +6,9 @@ on:
     - cron: "0 1 * * 1"
   workflow_dispatch:
   push:
+    # A commit that only updates the review queue must not start a live crawl.
+    paths-ignore:
+      - dashboard/data/review_queue.json
   pull_request:
 
 permissions:
@@ -42,6 +45,11 @@ jobs:
             --register tests/fixtures/register_pre_ddoc_passage.json \
             --offline \
             --out out
+
+      - name: Check the dashboard review queue page
+        run: |
+          node --experimental-strip-types dashboard/scripts/signal-view.test.ts
+          node --experimental-strip-types dashboard/scripts/review-queue.test.ts
 
       - name: Upload offline artefacts
         if: always()
@@ -160,3 +168,76 @@ jobs:
           name: monitor-signals
           path: out/signals/
           if-no-files-found: warn
+
+  publish-review-queue:
+    needs: [classify]
+    if: "(github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && needs.classify.result == 'success'"
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # contents: write cannot be limited to one path. This job is the only one
+    # that has it, and the commit step stages dashboard/data/review_queue.json only.
+    # The workflow token push does not start another monitor run. Pages is
+    # started afterwards with the existing deploy workflow.
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install the package
+        run: pip install -e ".[dev]"
+
+      - name: Download classification artefacts
+        uses: actions/download-artifact@v4
+        with:
+          name: monitor-signals
+          path: ${{ runner.temp }}/monitor-signals
+
+      - name: Publish the review queue into dashboard data
+        run: |
+          test -f "${RUNNER_TEMP}/monitor-signals/review_queue.json"
+          ts-monitor publish-review-queue \
+            --source "${RUNNER_TEMP}/monitor-signals/review_queue.json" \
+            --dest dashboard/data/review_queue.json
+
+      - name: Commit the review queue only
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- dashboard/data/review_queue.json
+          staged="$(git diff --cached --name-only)"
+          if [ -z "$staged" ]; then
+            echo "published=false" >> "$GITHUB_OUTPUT"
+            echo "Review queue already matches dashboard data."
+            exit 0
+          fi
+          test "$staged" = "dashboard/data/review_queue.json"
+          status="$(git status --porcelain)"
+          for name in regulations.json markets.json merged.json news_items.json jurisdictions.json service_types.json register_meta.json register_snapshot.json; do
+            if printf '%s\n' "$status" | grep -F "$name"; then
+              echo "Refusing to publish because a protected file changed."
+              exit 1
+            fi
+          done
+          git commit -m "Publish the weekly review queue into dashboard data."
+          if ! git push origin HEAD:main; then
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          echo "published=true" >> "$GITHUB_OUTPUT"
+
+      - name: Start the existing Pages deploy
+        if: steps.commit.outputs.published == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy-pages.yml --ref main
