@@ -16,6 +16,7 @@ import {
   type CountrySection,
   type PlacedSignal,
 } from '../data/signalView'
+import ApprovedInBrowser from '../components/signals/ApprovedInBrowser'
 
 type Placed = PlacedSignal<RegulatorySignal>
 type Section = CountrySection<RegulatorySignal>
@@ -160,6 +161,8 @@ export default function SignalsPage() {
           </p>
         )}
       </div>
+
+      <ApprovedInBrowser />
 
       <div className="space-y-3" id="market-index" data-testid="market-index">
         <label className="block text-sm font-medium text-slate-700" htmlFor="signal-search">

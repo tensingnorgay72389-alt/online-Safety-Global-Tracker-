@@ -1,12 +1,14 @@
 import { Suspense, lazy } from 'react'
 import { BrowserRouter, Routes, Route, NavLink } from 'react-router-dom'
 import { DataProvider, useData } from './context/DataContext'
+import { ReviewProvider, useReview } from './context/ReviewContext'
 import { FilterProvider } from './context/FilterContext'
 import './styles/index.css'
 
 const HeatmapPage = lazy(() => import('./pages/HeatmapPage'))
 const DatabasePage = lazy(() => import('./pages/DatabasePage'))
 const SignalsPage = lazy(() => import('./pages/SignalsPage'))
+const ReviewPage = lazy(() => import('./pages/ReviewPage'))
 const RegisterPage = lazy(() => import('./pages/RegisterPage'))
 const EditorPage = lazy(() => import('./pages/EditorPage'))
 
@@ -29,11 +31,13 @@ function formatDate(iso: string | null) {
 
 function Header() {
   const { lastUpdated, editedCount } = useData()
+  const { decisionCount } = useReview()
 
   const navItems = [
     { to: '/', label: 'Heatmap', icon: '🗺️' },
     { to: '/database', label: 'Database', icon: '📋' },
     { to: '/signals', label: 'Signals', icon: '📣' },
+    { to: '/review', label: 'Review', icon: '✅' },
     { to: '/register', label: 'Register', icon: '📚' },
     { to: '/editor', label: 'Edit Scores & Wording', icon: '✏️' },
   ]
@@ -82,6 +86,11 @@ function Header() {
               {editedCount} local {editedCount === 1 ? 'edit' : 'edits'} in this browser
             </span>
           )}
+          {decisionCount > 0 && (
+            <span className="text-amber-700">
+              {decisionCount} review {decisionCount === 1 ? 'decision' : 'decisions'} in this browser
+            </span>
+          )}
         </div>
       </div>
     </header>
@@ -119,6 +128,7 @@ function AppContent() {
             <Route path="/" element={<HeatmapPage />} />
             <Route path="/database" element={<DatabasePage />} />
             <Route path="/signals" element={<SignalsPage />} />
+            <Route path="/review" element={<ReviewPage />} />
             <Route path="/register" element={<RegisterPage />} />
             <Route path="/editor" element={<EditorPage />} />
           </Routes>
@@ -134,11 +144,13 @@ const routerBasename = import.meta.env.BASE_URL.replace(/\/$/, '')
 export default function App() {
   return (
     <DataProvider>
-      <FilterProvider>
-        <BrowserRouter basename={routerBasename || undefined}>
-          <AppContent />
-        </BrowserRouter>
-      </FilterProvider>
+      <ReviewProvider>
+        <FilterProvider>
+          <BrowserRouter basename={routerBasename || undefined}>
+            <AppContent />
+          </BrowserRouter>
+        </FilterProvider>
+      </ReviewProvider>
     </DataProvider>
   )
 }

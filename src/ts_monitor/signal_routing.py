@@ -27,6 +27,26 @@ PROTECTED_OUTPUT_NAMES = frozenset(
     }
 )
 
+DASHBOARD_REVIEW_QUEUE_NAME = "review_queue.json"
+
+REVIEW_QUEUE_NOTE = (
+    "Review queue only. These rows are not written into regulations, "
+    "market scores or the heatmap and database data."
+)
+
+# A publishable queue is the review file only. These keys belong to heatmap
+# and database data, so a file that carries them is refused.
+PUBLISH_FORBIDDEN_KEYS = frozenset(
+    {
+        "markets",
+        "regulations",
+        "news_items",
+        "jurisdictions",
+        "service_types",
+        "merged",
+    }
+)
+
 
 def assert_review_output(path: Path) -> None:
     if path.name in PROTECTED_OUTPUT_NAMES:
@@ -82,10 +102,7 @@ def write_review_queue(path: Path, records: list[dict[str, Any]], *, discarded: 
     signals = [row for row in records if row.get("destination") == "signals"]
     review = [row for row in records if row.get("destination") == "review"]
     payload = {
-        "note": (
-            "Review queue only. These rows are not written into regulations, "
-            "market scores or the heatmap and database data."
-        ),
+        "note": REVIEW_QUEUE_NOTE,
         "signals": signals,
         "review": review,
         "urgent_count": sum(1 for row in records if row.get("urgent")),
@@ -96,3 +113,81 @@ def write_review_queue(path: Path, records: list[dict[str, Any]], *, discarded: 
     temporary.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     temporary.replace(path)
     return payload
+
+
+def _require_queue_rows(rows: Any, destination: str) -> list[dict[str, Any]]:
+    if not isinstance(rows, list):
+        raise RuntimeError("Review queue must contain signals and review arrays.")
+    checked: list[dict[str, Any]] = []
+    for row in rows:
+        if not isinstance(row, dict):
+            raise RuntimeError("Review queue rows must be objects.")
+        if row.get("destination") != destination:
+            raise RuntimeError(f"A review queue row is not marked for {destination}.")
+        if not isinstance(row.get("urgent"), bool):
+            raise RuntimeError("Each review queue row must include an urgent flag.")
+        if row.get("auto_applied") is not False or row.get("written_to_register") is not False:
+            raise RuntimeError(
+                "Refusing to publish a row marked as applied to regulations or the register."
+            )
+        checked.append(row)
+    return checked
+
+
+def _require_count(value: Any, *, label: str) -> int:
+    if isinstance(value, bool) or not isinstance(value, int) or value < 0:
+        raise RuntimeError(f"Review queue {label} must be a non-negative integer.")
+    return value
+
+
+def publish_review_queue(source: Path, dest: Path) -> dict[str, Any]:
+    """Copy a classifier review queue into dashboard data.
+
+    The destination file name must be ``review_queue.json``. Protected heatmap
+    and database files are refused. Rows are copied and are not applied.
+    """
+    destination = Path(dest)
+    assert_review_output(destination)
+    if destination.name != DASHBOARD_REVIEW_QUEUE_NAME:
+        raise RuntimeError(
+            f"Refusing to publish classifier output to {destination.name}. "
+            "Only review_queue.json may be published into dashboard data."
+        )
+    if destination.is_symlink():
+        raise RuntimeError(f"Refusing to publish through a symlink at {destination}.")
+    origin = Path(source)
+    if not origin.is_file():
+        raise RuntimeError(f"Review queue not found at {origin}.")
+    payload = json.loads(origin.read_text(encoding="utf-8"))
+    if not isinstance(payload, dict):
+        raise RuntimeError("Review queue must be a JSON object.")
+    forbidden = sorted(PUBLISH_FORBIDDEN_KEYS.intersection(payload))
+    if forbidden:
+        raise RuntimeError(
+            "Refusing to publish a file that contains " + ", ".join(forbidden) + "."
+        )
+    signals = _require_queue_rows(payload.get("signals"), "signals")
+    review = _require_queue_rows(payload.get("review"), "review")
+    urgent = sum(1 for row in signals + review if row.get("urgent") is True)
+    if "urgent_count" in payload:
+        stated = _require_count(payload.get("urgent_count"), label="urgent_count")
+        if stated != urgent:
+            raise RuntimeError("urgent_count does not match the queued rows.")
+    discarded = 0
+    if "discarded_count" in payload:
+        discarded = _require_count(payload.get("discarded_count"), label="discarded_count")
+    note = payload.get("note")
+    if not isinstance(note, str) or "not written into regulations" not in note:
+        note = REVIEW_QUEUE_NOTE
+    published = {
+        "note": note,
+        "signals": signals,
+        "review": review,
+        "urgent_count": urgent,
+        "discarded_count": discarded,
+    }
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    temporary = destination.parent / f"{destination.name}.tmp"
+    temporary.write_text(json.dumps(published, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    temporary.replace(destination)
+    return published

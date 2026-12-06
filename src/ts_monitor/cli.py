@@ -8,6 +8,7 @@ import sys
 from pathlib import Path
 
 from ts_monitor.intake import run_intake
+from ts_monitor.signal_routing import publish_review_queue
 from ts_monitor.paths import (
     default_official_inventory_path,
     default_out_dir,
@@ -114,6 +115,21 @@ def build_parser() -> argparse.ArgumentParser:
         help="Collect articles only. Do not call the xAI classifier. GNews search still runs unless --skip-gnews is set.",
     )
 
+    publish = sub.add_parser(
+        "publish-review-queue",
+        help=(
+            "Copy a review queue into dashboard data. "
+            "Does not edit regulations, market scores or other heatmap and database files."
+        ),
+    )
+    publish.add_argument("--source", type=Path, required=True, help="Classifier review_queue.json.")
+    publish.add_argument(
+        "--dest",
+        type=Path,
+        required=True,
+        help="Dashboard data path. The file name must be review_queue.json.",
+    )
+
     return parser
 
 
@@ -127,6 +143,8 @@ def main(argv: list[str] | None = None) -> int:
         return _inventory_command(args)
     if args.command == "intake":
         return _intake_command(args)
+    if args.command == "publish-review-queue":
+        return _publish_review_queue_command(args)
     out_dir = _out_dir(str(args.out) if args.out else None)
     register_path = Path(args.register) if args.register else default_register_path()
     sources_path = Path(args.sources) if args.sources else default_sources_path()
@@ -237,6 +255,20 @@ def main(argv: list[str] | None = None) -> int:
 
     parser.error(f"unknown command {args.command}")
     return 2
+
+
+def _publish_review_queue_command(args) -> int:
+    try:
+        payload = publish_review_queue(Path(args.source), Path(args.dest))
+    except (OSError, RuntimeError, json.JSONDecodeError, UnicodeError) as exc:
+        print(str(exc), file=sys.stderr)
+        return 1
+    print(
+        f"Published {len(payload['signals'])} queued signal(s) and "
+        f"{len(payload['review'])} review item(s) to {args.dest}. "
+        "Regulations and market scores were not changed."
+    )
+    return 0
 
 
 def _intake_command(args) -> int:

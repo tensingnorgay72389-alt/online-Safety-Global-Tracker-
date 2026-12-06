@@ -227,7 +227,7 @@ def test_schedule_is_monday_morning_hong_kong_with_a_seven_day_lookback():
     assert "yesterday" not in text
 
     jobs = loaded["jobs"]
-    assert set(jobs) == {"test", "catalogue", "collect", "classify"}
+    assert set(jobs) == {"test", "catalogue", "collect", "classify", "publish-review-queue"}
     assert "needs" not in jobs["test"]
     assert "needs" not in jobs["catalogue"]
     assert jobs["collect"]["needs"] == ["catalogue"]
@@ -300,6 +300,45 @@ def test_schedule_is_monday_morning_hong_kong_with_a_seven_day_lookback():
         )
         assert upload["if"] == "always()"
         assert upload["with"]["name"] == artifact
+
+
+def test_publish_job_writes_only_the_review_queue():
+    from ts_monitor.signal_routing import PROTECTED_OUTPUT_NAMES
+
+    loaded = yaml.safe_load(WORKFLOW.read_text(encoding="utf-8"))
+    trigger = loaded.get(True, loaded.get("on"))
+    assert trigger["push"]["paths-ignore"] == ["dashboard/data/review_queue.json"]
+    assert loaded["permissions"] == {"contents": "read"}
+
+    jobs = loaded["jobs"]
+    for name in ("test", "catalogue", "collect", "classify"):
+        assert "permissions" not in jobs[name]
+        assert "github.event_name == 'push'" not in jobs[name].get("if", "") or name == "test"
+    assert "schedule" not in jobs["test"]["if"]
+    assert "pull_request" in jobs["test"]["if"]
+
+    publish = jobs["publish-review-queue"]
+    assert publish["needs"] == ["classify"]
+    assert publish["permissions"] == {"contents": "write", "actions": "write"}
+    assert "schedule" in publish["if"]
+    assert "workflow_dispatch" in publish["if"]
+    assert "needs.classify.result == 'success'" in publish["if"]
+    assert "github.event_name == 'push'" not in publish["if"]
+    assert "pull_request" not in publish["if"]
+    assert publish["timeout-minutes"] == 15
+
+    script = "\n".join(step.get("run") or "" for step in publish["steps"])
+    assert "ts-monitor publish-review-queue" in script
+    assert "--dest dashboard/data/review_queue.json" in script
+    assert "git add -- dashboard/data/review_queue.json" in script
+    assert 'test "$staged" = "dashboard/data/review_queue.json"' in script
+    assert "git add ." not in script
+    assert "git add -A" not in script
+    assert "gh workflow run deploy-pages.yml --ref main" in script
+    for name in PROTECTED_OUTPUT_NAMES:
+        assert name in script
+    assert "GNEWS_API_KEY" not in script
+    assert "XAI_API_KEY" not in script
 
 
 def test_weekly_since_command_uses_the_seven_day_window(capsys, monkeypatch):
