@@ -46,11 +46,30 @@ export interface JurisdictionName {
 }
 
 export type ReviewBucket = 'signals' | 'review'
-export type ReviewDecisionName = 'approved' | 'rejected'
+export type ReviewDecisionName = 'accept' | 'reject'
+export type IncomingReviewDecisionName = ReviewDecisionName | 'approved' | 'rejected'
+
+export const REASON_OPTIONS = [
+  { code: 'wrong_jurisdiction', label: 'Wrong jurisdiction' },
+  { code: 'already_on_the_register', label: 'Already on the register' },
+  { code: 'not_a_legal_or_regulatory_change', label: 'Not a legal or regulatory change' },
+  { code: 'confidence_too_high', label: 'Confidence too high' },
+  { code: 'confidence_too_low', label: 'Confidence too low' },
+  { code: 'wrong_instrument_type_or_status', label: 'Wrong instrument type or status' },
+  { code: 'duplicate_or_not_new', label: 'Duplicate or not new' },
+  { code: 'other', label: 'Other' },
+] as const
+
+export type ReasonCode = (typeof REASON_OPTIONS)[number]['code']
+
+const REASON_CODES = new Set<string>(REASON_OPTIONS.map((option) => option.code))
+const REASON_TEXT_LIMIT = 500
 
 export interface StoredReviewDecision {
   decision: ReviewDecisionName
   decided_at: string
+  reason_code: ReasonCode | null
+  reason_text: string | null
 }
 
 export type ReviewDecisionMap = Record<string, StoredReviewDecision>
@@ -265,16 +284,56 @@ export function approvedItemToSignal(
   }
 }
 
+export function canonicalDecision(value: unknown): ReviewDecisionName | null {
+  if (value === 'accept' || value === 'approved') return 'accept'
+  if (value === 'reject' || value === 'rejected') return 'reject'
+  return null
+}
+
+function cleanReasonText(value: string): string {
+  return value
+    .replaceAll('\u2014', ' - ')
+    .replaceAll('\u2013', ' - ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .slice(0, REASON_TEXT_LIMIT)
+}
+
+export function cleanReason(value: { reason_code?: unknown, reason_text?: unknown } | null | undefined): {
+  reason_code: ReasonCode | null
+  reason_text: string | null
+} {
+  const code = value?.reason_code
+  if (typeof code !== 'string' || !REASON_CODES.has(code)) {
+    return { reason_code: null, reason_text: null }
+  }
+  const reasonCode = code as ReasonCode
+  if (reasonCode !== 'other') return { reason_code: reasonCode, reason_text: null }
+  const text = typeof value?.reason_text === 'string' ? cleanReasonText(value.reason_text) : ''
+  return { reason_code: 'other', reason_text: text || null }
+}
+
+export function reasonLabel(code: ReasonCode | null | undefined): string {
+  if (!code) return 'No reason given'
+  return REASON_OPTIONS.find((option) => option.code === code)?.label ?? 'No reason given'
+}
+
 export function normaliseDecisions(value: unknown): ReviewDecisionMap {
-  if (!value || typeof value !== 'object') return {}
+  if (!value || typeof value !== 'object' || Array.isArray(value)) return {}
   const next: ReviewDecisionMap = {}
   for (const [key, row] of Object.entries(value as Record<string, unknown>)) {
     if (!key || !row || typeof row !== 'object') continue
-    const decision = (row as { decision?: unknown }).decision
-    const decidedAt = (row as { decided_at?: unknown }).decided_at
-    if (decision !== 'approved' && decision !== 'rejected') continue
-    if (typeof decidedAt !== 'string' || !decidedAt.trim()) continue
-    next[key] = { decision, decided_at: decidedAt }
+    const record = row as { decision?: unknown, decided_at?: unknown }
+    const decision = canonicalDecision(record.decision)
+    if (!decision) continue
+    if (typeof record.decided_at !== 'string' || !record.decided_at.trim()) continue
+    const reason = cleanReason(record as { reason_code?: unknown, reason_text?: unknown })
+    next[key] = {
+      decision,
+      decided_at: record.decided_at,
+      reason_code: reason.reason_code,
+      reason_text: reason.reason_text,
+    }
   }
   return next
 }
@@ -282,10 +341,25 @@ export function normaliseDecisions(value: unknown): ReviewDecisionMap {
 export function withDecision(
   current: ReviewDecisionMap,
   id: string,
-  decision: ReviewDecisionName,
+  decision: IncomingReviewDecisionName,
   decidedAt: string,
+  reason?: { reason_code?: ReasonCode | null, reason_text?: string | null },
 ): ReviewDecisionMap {
-  return { ...current, [id]: { decision, decided_at: decidedAt } }
+  const canonical = canonicalDecision(decision)
+  if (!canonical || !id) return current
+  const previous = current[id]
+  const nextReason = reason
+    ? cleanReason(reason)
+    : { reason_code: previous?.reason_code ?? null, reason_text: previous?.reason_text ?? null }
+  return {
+    ...current,
+    [id]: {
+      decision: canonical,
+      decided_at: decidedAt,
+      reason_code: nextReason.reason_code,
+      reason_text: nextReason.reason_text,
+    },
+  }
 }
 
 export function withoutDecision(current: ReviewDecisionMap, id: string): ReviewDecisionMap {
@@ -301,53 +375,11 @@ export function approvedSignals(
   jurisdictions: readonly JurisdictionName[],
 ): ApprovedSignalRecord[] {
   return listReviewItems(queue)
-    .filter((row) => decisions[row.id]?.decision === 'approved')
+    .filter((row) => decisions[row.id]?.decision === 'accept')
     .map((row) => approvedItemToSignal(row, jurisdictions))
     .sort((left, right) => (
       Number(right.urgent) - Number(left.urgent)
       || (right.confidence ?? -1) - (left.confidence ?? -1)
       || left.article_title.localeCompare(right.article_title, 'en-GB')
     ))
-}
-
-export function exportApprovals(
-  queue: ReviewQueueFile,
-  decisions: ReviewDecisionMap,
-  exportedAt: string,
-): string {
-  const rows = listReviewItems(queue).flatMap((row) => {
-    const decision = decisions[row.id]
-    if (!decision) return []
-    return [{
-      id: row.id,
-      decision: decision.decision,
-      decided_at: decision.decided_at,
-      bucket: row.bucket,
-      title: plainText(row.item.title || ''),
-      url: (row.item.url || '').trim(),
-      destination: row.item.destination || row.bucket,
-      urgent: row.item.urgent === true,
-      needs_match: row.item.needs_match === true,
-      action_type: row.item.action_type || '',
-      confidence: typeof row.item.confidence === 'number' ? row.item.confidence : null,
-      market_id: row.item.market_id || '',
-      jurisdiction: row.item.jurisdiction || '',
-      summary: plainText(row.item.summary || ''),
-    }]
-  })
-  return JSON.stringify({
-    schema: 'global-trust-and-safety-dashboard.review-approvals',
-    exported_at: exportedAt,
-    note: 'Decisions from this browser. They are not written into regulations, market scores or the instrument list.',
-    queue: {
-      signals: queue.signals.length,
-      review: queue.review.length,
-      urgent_count: queue.urgent_count,
-      discarded_count: queue.discarded_count,
-    },
-    decision_count: rows.length,
-    approved_count: rows.filter((row) => row.decision === 'approved').length,
-    rejected_count: rows.filter((row) => row.decision === 'rejected').length,
-    decisions: rows,
-  }, null, 2)
 }

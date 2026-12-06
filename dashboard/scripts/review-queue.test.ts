@@ -6,7 +6,6 @@ import {
   actionLabel,
   approvedItemToSignal,
   approvedSignals,
-  exportApprovals,
   formatCalendarDate,
   listReviewItems,
   normaliseDecisions,
@@ -18,6 +17,7 @@ import {
   withoutDecision,
   type ReviewQueueFile,
 } from '../src/data/reviewQueue.ts'
+import { exportDecisionLog } from '../src/data/decisionLog.ts'
 
 const root = dirname(fileURLToPath(import.meta.url))
 const queue = JSON.parse(readFileSync(resolve(root, '../data/review_queue.json'), 'utf8')) as ReviewQueueFile
@@ -37,9 +37,13 @@ assertPlainCopy(approvedSource, 'ApprovedInBrowser')
 assert.match(appSource, /to: '\/review'/)
 assert.match(appSource, /path="\/review"/)
 assert.ok(appSource.indexOf("to: '/review'") > appSource.indexOf("to: '/signals'"))
-assert.match(pageSource, /Approve/)
+assert.match(pageSource, /Accept/)
 assert.match(pageSource, /Reject/)
-assert.match(pageSource, /Download approvals JSON/)
+assert.match(pageSource, /Approved/)
+assert.match(pageSource, /Download decision log/)
+assert.match(pageSource, /Download disagreement report/)
+assert.match(pageSource, /Reason \(optional\)/)
+assert.equal(pageSource.includes('Download approvals JSON'), false)
 assert.match(pageSource, /does not change a market score/)
 assert.match(signalsSource, /ApprovedInBrowser/)
 assert.match(approvedSource, /Approved in this browser/)
@@ -98,16 +102,26 @@ assert.equal(projected.source_file, 'Weekly review queue')
 
 decisions = withoutDecision(decisions, approvedId)
 assert.equal(approvedSignals(queue, decisions, []).length, 0)
-assert.deepEqual(normaliseDecisions({ bad: { decision: 'maybe', decided_at: '2026-12-06' }, kept: { decision: 'approved', decided_at: '2026-12-06T00:00:00Z' } }), {
+assert.deepEqual(normaliseDecisions({
+  bad: { decision: 'maybe', decided_at: '2026-12-06' },
   kept: { decision: 'approved', decided_at: '2026-12-06T00:00:00Z' },
+  noted: { decision: 'rejected', decided_at: '2026-12-06T00:02:00Z', reason_code: 'other', reason_text: '  Already listed.  ' },
+}), {
+  kept: { decision: 'accept', decided_at: '2026-12-06T00:00:00Z', reason_code: null, reason_text: null },
+  noted: { decision: 'reject', decided_at: '2026-12-06T00:02:00Z', reason_code: 'other', reason_text: 'Already listed.' },
 })
 
-const exported = JSON.parse(exportApprovals(queue, withDecision({}, approvedId, 'approved', '2026-12-06T04:00:00Z'), '2026-12-06T05:00:00Z'))
-assert.equal(exported.schema, 'global-trust-and-safety-dashboard.review-approvals')
-assert.equal(exported.approved_count, 1)
+const exported = JSON.parse(exportDecisionLog(queue, withDecision({}, approvedId, 'approved', '2026-12-06T04:00:00Z'), '2026-12-06T05:00:00Z'))
+assert.equal(exported.schema, 'global-trust-and-safety-dashboard.decision-log')
+assert.equal(exported.schema_version, 1)
+assert.equal(exported.accept_count, 1)
+assert.equal(exported.decisions[0].decision, 'accept')
+assert.equal(exported.decisions[0].model_route, 'signals')
+assert.equal(exported.decisions[0].in_current_queue, true)
 assert.equal(exported.decisions[0].url, known.item.url)
 assert.match(exported.note, /not written into regulations/)
 assert.equal('regulatory_severity' in exported.decisions[0], false)
+assert.equal('china_sentiment' in exported, false)
 
 console.log(JSON.stringify({
   signals: queue.signals.length,

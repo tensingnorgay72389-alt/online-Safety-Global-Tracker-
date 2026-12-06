@@ -5,8 +5,10 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
+from ts_monitor.decision_log import write_disagreement_report
 from ts_monitor.intake import run_intake
 from ts_monitor.signal_routing import publish_review_queue
 from ts_monitor.paths import (
@@ -130,6 +132,27 @@ def build_parser() -> argparse.ArgumentParser:
         help="Dashboard data path. The file name must be review_queue.json.",
     )
 
+    report = sub.add_parser(
+        "disagreement-report",
+        help=(
+            "Build a private weekly disagreement report from a decision log and a review queue. "
+            "Does not commit or publish the log."
+        ),
+    )
+    report.add_argument("--queue", type=Path, required=True, help="Path to review_queue.json.")
+    report.add_argument("--log", type=Path, required=True, help="Path to a downloaded decision log.")
+    report.add_argument(
+        "--out",
+        type=Path,
+        default=None,
+        help="Where to write the report. Omit this to print the report. A path under dashboard data is refused.",
+    )
+    report.add_argument(
+        "--generated-at",
+        default=None,
+        help="ISO timestamp to record on the report. Defaults to the current UTC time.",
+    )
+
     return parser
 
 
@@ -145,6 +168,8 @@ def main(argv: list[str] | None = None) -> int:
         return _intake_command(args)
     if args.command == "publish-review-queue":
         return _publish_review_queue_command(args)
+    if args.command == "disagreement-report":
+        return _disagreement_report_command(args)
     out_dir = _out_dir(str(args.out) if args.out else None)
     register_path = Path(args.register) if args.register else default_register_path()
     sources_path = Path(args.sources) if args.sources else default_sources_path()
@@ -255,6 +280,30 @@ def main(argv: list[str] | None = None) -> int:
 
     parser.error(f"unknown command {args.command}")
     return 2
+
+
+def _disagreement_report_command(args) -> int:
+    stamp = args.generated_at
+    if stamp is None:
+        stamp = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+    elif not isinstance(stamp, str) or not stamp.strip() or "\n" in stamp or "\r" in stamp:
+        print("generated-at must be a single timestamp.", file=sys.stderr)
+        return 1
+    else:
+        stamp = stamp.strip()
+    try:
+        report = write_disagreement_report(Path(args.queue), Path(args.log), Path(args.out) if args.out else None, stamp)
+    except (OSError, RuntimeError, json.JSONDecodeError, UnicodeError) as exc:
+        print(str(exc), file=sys.stderr)
+        return 1
+    if args.out:
+        print(
+            f"Wrote a private disagreement report to {args.out}. "
+            "The decision log was not published."
+        )
+        return 0
+    print(json.dumps(report, indent=2, ensure_ascii=False))
+    return 0
 
 
 def _publish_review_queue_command(args) -> int:

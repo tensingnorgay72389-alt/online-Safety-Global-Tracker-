@@ -8,7 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "test:signals": "node --experimental-strip-types scripts/signal-view.test.ts",
-    "test:review": "node --experimental-strip-types scripts/review-queue.test.ts",
+    "test:review": "node --experimental-strip-types scripts/review-queue.test.ts && node --experimental-strip-types scripts/decision-log.test.ts",
     "test": "npm run test:signals && npm run test:review",
     "preview": "vite preview"
   },

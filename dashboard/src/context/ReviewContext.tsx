@@ -4,16 +4,22 @@ import {
   normaliseDecisions,
   withDecision,
   withoutDecision,
+  type ReasonCode,
   type ReviewDecisionMap,
   type ReviewDecisionName,
 } from '../data/reviewQueue.ts'
 
 const STORAGE_KEY = 'gts-dashboard-review-decisions-v1'
 
+interface DecisionReason {
+  reason_code: ReasonCode | null
+  reason_text: string | null
+}
+
 interface ReviewContextValue {
   decisions: ReviewDecisionMap
   decisionCount: number
-  setDecision: (id: string, decision: ReviewDecisionName) => void
+  setDecision: (id: string, decision: ReviewDecisionName, reason?: DecisionReason) => void
   resetDecision: (id: string) => void
   resetAll: () => void
 }
@@ -42,8 +48,8 @@ export function ReviewProvider({ children }: { children: ReactNode }) {
     return next
   }, [])
 
-  const setDecision = useCallback((id: string, decision: ReviewDecisionName) => {
-    setDecisions((current) => write(withDecision(current, id, decision, new Date().toISOString())))
+  const setDecision = useCallback((id: string, decision: ReviewDecisionName, reason?: DecisionReason) => {
+    setDecisions((current) => write(withDecision(current, id, decision, new Date().toISOString(), reason)))
   }, [write])
 
   const resetDecision = useCallback((id: string) => {
