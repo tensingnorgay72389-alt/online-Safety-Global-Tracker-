@@ -209,3 +209,63 @@ ca	debates	House of Commons latest sitting	https://www.ourcommons.ca/DocumentVie
 us	rss	FTC consumer protection releases	https://www.ftc.gov/feeds/press-release-consumer-protection.xml
 us	rss	FTC press releases	https://www.ftc.gov/feeds/press-release.xml
 us	rss	White House presidential actions feed	https://www.whitehouse.gov/presidential-actions/feed/
+gb	news	DCMS news and communications	https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=department-for-digital-culture-media-and-sport
+gb	consultation	DCMS policy papers and consultations	https://www.gov.uk/search/policy-papers-and-consultations.atom?organisations%5B%5D=department-for-digital-culture-media-and-sport
+gb	guidance	DCMS guidance and regulation	https://www.gov.uk/search/guidance-and-regulation.atom?organisations%5B%5D=department-for-digital-culture-media-and-sport
+gb	news	BIST news and communications	https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=department-for-business-innovation-science-and-trade
+gb	consultation	BIST policy papers and consultations	https://www.gov.uk/search/policy-papers-and-consultations.atom?organisations%5B%5D=department-for-business-innovation-science-and-trade
+gb	guidance	BIST guidance and regulation	https://www.gov.uk/search/guidance-and-regulation.atom?organisations%5B%5D=department-for-business-innovation-science-and-trade
+gb	news	Home Office news and communications	https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=home-office
+gb	consultation	Home Office policy papers and consultations	https://www.gov.uk/search/policy-papers-and-consultations.atom?organisations%5B%5D=home-office
+gb	guidance	Home Office guidance and regulation	https://www.gov.uk/search/guidance-and-regulation.atom?organisations%5B%5D=home-office
+gb	news	CMA news and communications	https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=competition-and-markets-authority
+gb	consultation	CMA policy papers and consultations	https://www.gov.uk/search/policy-papers-and-consultations.atom?organisations%5B%5D=competition-and-markets-authority
+gb	guidance	CMA guidance and regulation	https://www.gov.uk/search/guidance-and-regulation.atom?organisations%5B%5D=competition-and-markets-authority
+gb	news	Department for Education news and communications	https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=department-for-education
+gb	consultation	Department for Education policy papers and consultations	https://www.gov.uk/search/policy-papers-and-consultations.atom?organisations%5B%5D=department-for-education
+gb	guidance	Department for Education guidance and regulation	https://www.gov.uk/search/guidance-and-regulation.atom?organisations%5B%5D=department-for-education
+gb	news	Ministry of Justice news and communications	https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=ministry-of-justice
+gb	consultation	Ministry of Justice policy papers and consultations	https://www.gov.uk/search/policy-papers-and-consultations.atom?organisations%5B%5D=ministry-of-justice
+gb	guidance	Ministry of Justice guidance and regulation	https://www.gov.uk/search/guidance-and-regulation.atom?organisations%5B%5D=ministry-of-justice
+gb	news	Cabinet Office news and communications	https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=cabinet-office
+gb	consultation	Cabinet Office policy papers and consultations	https://www.gov.uk/search/policy-papers-and-consultations.atom?organisations%5B%5D=cabinet-office
+gb	guidance	Cabinet Office guidance and regulation	https://www.gov.uk/search/guidance-and-regulation.atom?organisations%5B%5D=cabinet-office
+gb	ministry	Department for Digital, Culture, Media and Sport (DCMS)	https://www.gov.uk/government/organisations/department-for-digital-culture-media-and-sport
+gb	statements	DCMS online safety minister	https://www.gov.uk/government/ministers/minister-of-state--222
+gb	guidance	Ofcom protecting children	https://www.ofcom.org.uk/online-safety/protecting-children
+gb	enforcement	Ofcom enforcement	https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content
+gb	enforcement	ICO enforcement decisions	https://ico.org.uk/action-weve-taken/enforcement/
+gb	regulator	Digital Regulation Cooperation Forum	https://www.drcf.org.uk/
+gb	regulator	Advertising Standards Authority rulings	https://www.asa.org.uk/codes-and-rulings/rulings.html
+gb	regulator	Gambling Commission public statements	https://www.gamblingcommission.gov.uk/news
+eu	regulator	European Board for Digital Services	https://digital-strategy.ec.europa.eu/en/policies/dsa-board
+eu	regulator	Digital Services Coordinators	https://digital-strategy.ec.europa.eu/en/policies/dsa-dscs
+jp	regulator	AI Safety Institute Japan	https://aisi.go.jp/
+kr	regulator	Korea Internet and Security Agency	https://www.kisa.or.kr/
+sg	research	AI Verify Foundation	https://aiverifyfoundation.sg/
+my	regulator	Personal Data Protection Commissioner	https://www.pdp.gov.my/
+my	regulator	Communications and Multimedia Content Forum	https://contentforum.my/
+vn	regulator	National Competition Commission	https://vcc.gov.vn/
+ph	guidance	National Privacy Commission advisories	https://privacy.gov.ph/advisories/
+in	regulator	Central Consumer Protection Authority	https://consumeraffairs.gov.in/
+in	consultation	Innovate India MyGov consultations	https://innovateindia.mygov.in/
+br	regulator	National Council for the Rights of Children and Adolescents	https://www.gov.br/participamaisbrasil/conanda
+mx	regulator	Comisión Reguladora de Telecomunicaciones	https://www.gob.mx/crt
+mx	ministry	Secretaría Anticorrupción y Buen Gobierno	https://www.gob.mx/buengobierno
+mx	regulator	SIPINNA child protection	https://www.gob.mx/sipinna
+id	regulator	Ministry of Communication and Digital Affairs newsroom	https://www.komdigi.go.id/berita
+ae	regulator	Dubai Data and Statistics Establishment and Digital Dubai	https://www.digitaldubai.ae/
+ae	regulator	DIFC data protection	https://www.difc.com/business/registrars-and-commissioners/commissioner-of-data-protection
+sa	regulator	National Data Governance Platform	https://dgp.sdaia.gov.sa/
+th	regulator	AI Governance Center ETDA	https://www.etda.or.th/th/Our-Service/AIGC.aspx
+pk	regulator	Pakistan Digital Authority	https://pda.gov.pk/
+kh	ministry	Ministry of Social Affairs Veterans and Youth Rehabilitation	https://mosvy.gov.kh/
+la	ministry	Government news and decisions	https://www.laogov.gov.la/
+us-ca	regulator	California Privacy Protection Agency rulemaking	https://cppa.ca.gov/regulations/
+us-ca	regulator	California Privacy Protection Agency	https://cppa.ca.gov/announcements/
+us-co	regulator	Colorado Attorney General AI rulemaking	https://coag.gov/ai/
+us-ny	regulator	New York Attorney General press releases	https://ag.ny.gov/press-releases
+us	regulator	Consumer Financial Protection Bureau rules	https://www.consumerfinance.gov/rules-policy/final-rules/
+ca	ministry	Treasury Board responsible AI	https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai.html
+ca	regulator	Privacy Commissioner findings	https://www.priv.gc.ca/en/opc-actions-and-decisions/
+ca	regulator	Canadian Radio-television and Telecommunications Commission decisions	https://crtc.gc.ca/eng/8045/d.htm
