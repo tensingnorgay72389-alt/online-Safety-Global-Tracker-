@@ -144,3 +144,12 @@ def test_weekly_since_command_uses_the_seven_day_window(capsys, monkeypatch):
     monkeypatch.setattr(weekly_markets, "datetime", Clock)
     assert main(["weekly-since"]) == 0
     assert capsys.readouterr().out.strip() == "2026-11-23"
+
+
+def test_dcms_weekly_channels():
+    from ts_monitor.evidence_sources import registry
+
+    feeds = [s for s in registry() if s.market == "gb" and
+             s.url.startswith("https://www.gov.uk/search/") and
+             s.url.endswith(".atom?organisations%5B%5D=department-for-digital-culture-media-and-sport")]
+    assert {s.kind for s in feeds} == {"news", "consultation", "guidance"}
