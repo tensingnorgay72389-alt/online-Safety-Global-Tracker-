@@ -96,7 +96,7 @@ def test_blocked_official_urls_are_attempted_and_not_marked_dead():
     plan = sources_to_collect(load_official_inventory())
     assert len(plan) > 20
     assert any(row["market_id"] == "mx" for row in plan)
-    assert any(row["market_id"] == "tr" for row in plan)
+    assert not any(row["market_id"] == "tr" for row in plan)
     assert any(row["verification_status"] == "unverified-blocked" for row in plan)
 
 

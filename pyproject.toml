@@ -12,6 +12,9 @@ authors = [
     { name = "ts-regulatory-monitor contributors" },
 ]
 dependencies = [
+    "pypdf>=6.0",
+    "cryptography>=44",
+    "python-dateutil>=2.9",
     "PyYAML>=6.0",
     "beautifulsoup4>=4.12",
     "pydantic>=2.0",

@@ -64,8 +64,8 @@ def _payload(*rows: dict, discarded: int = 0) -> dict:
     }
 
 
-def test_committed_queue_is_the_6_december_classify_run():
-    payload = json.loads(QUEUE.read_text(encoding="utf-8"))
+def test_6_december_classify_fixture():
+    payload = json.loads((ROOT / "tests/fixtures/december_queue.json").read_text(encoding="utf-8"))
     assert set(payload) == {"note", "signals", "review", "urgent_count", "discarded_count"}
     assert payload["note"] == REVIEW_QUEUE_NOTE
     assert len(payload["signals"]) == 116

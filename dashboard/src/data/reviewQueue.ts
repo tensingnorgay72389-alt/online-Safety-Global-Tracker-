@@ -4,6 +4,7 @@
 import { calendarIso } from './signalView.ts'
 
 export interface ReviewQueueItem {
+  evidence_id?: string
   title?: string
   url?: string
   source?: string
@@ -157,9 +158,10 @@ export function plainText(value: string | null | undefined): string {
 }
 
 export function reviewItemKey(
-  item: Pick<ReviewQueueItem, 'url' | 'title' | 'action_type' | 'destination'>,
+  item: Pick<ReviewQueueItem, 'url' | 'title' | 'action_type' | 'destination' | 'evidence_id'>,
   index: number,
 ): string {
+  if (item.evidence_id) return item.evidence_id
   const url = (item.url || '').trim()
   if (url) return url
   return ['missing-url', item.destination || 'item', String(index), item.title || '', item.action_type || ''].join('|')

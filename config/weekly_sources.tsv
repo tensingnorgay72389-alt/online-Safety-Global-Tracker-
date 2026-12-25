@@ -1,0 +1,211 @@
+market	kind	institution	url
+jp	debates	National Diet Library meeting records	https://kokkai.ndl.go.jp/api/meeting
+jp	consultation	e-Gov public comments	https://public-comment.e-gov.go.jp/pcm/list
+jp	ai	Ministry of Economy, Trade and Industry	https://www.meti.go.jp/press/
+jp	ai	Cabinet Office AI policy	https://www8.cao.go.jp/cstp/ai/
+jp	committee	House of Representatives proceedings	https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/menu.htm
+kr	committee	National Assembly committees	https://committee.na.go.kr/
+kr	consultation	Legislative notice portal	https://opinion.lawmaking.go.kr/
+kr	ministry	Ministry of Education	https://www.moe.go.kr/
+kr	ai	Ministry of Science and ICT	https://www.msit.go.kr/
+kr	ministry	Ministry of Justice	https://www.moj.go.kr/
+sg	debates	Parliament reports search	https://sprs.parl.gov.sg/search/
+sg	committee	Parliament select committees	https://www.parliament.gov.sg/parliamentary-business/select-committees
+sg	consultation	REACH	https://www.reach.gov.sg/
+sg	ministry	Ministry of Home Affairs	https://www.mha.gov.sg/mediaroom/
+sg	ministry	Ministry of Law	https://www.mlaw.gov.sg/newsroom/news/
+sg	ai	Smart Nation	https://www.smartnation.gov.sg/
+my	ai	National AI Office	https://ai.gov.my/
+my	ministry	Ministry of Digital	https://www.digital.gov.my/
+my	ministry	Ministry of Education	https://www.moe.gov.my/
+my	ministry	Ministry of Science Technology and Innovation	https://www.mosti.gov.my/
+my	consultation	Unified Public Consultation	https://upc.mpc.gov.my/
+my	committee	Parliament committees	https://www.parlimen.gov.my/
+vn	debates	National Assembly session reporting	https://quochoi.vn/hoatdongcuaquochoi/Pages/default.aspx
+vn	committee	National Assembly newspaper	https://daibieunhandan.vn/
+vn	ministry	Ministry of Justice	https://moj.gov.vn/
+vn	ministry	Ministry of Education and Training	https://moet.gov.vn/
+vn	ministry	Ministry of Culture Sports and Tourism	https://bvhttdl.gov.vn/
+vn	gazette	Official Gazette	https://congbao.chinhphu.vn/
+vn	consultation	Draft legal documents	https://duthaoonline.quochoi.vn/
+ph	debates	House proceedings	https://www.congress.gov.ph/legisdocs/
+ph	committee	Senate committee hearings	https://legacy.senate.gov.ph/committee/ctte_sched.asp
+ph	debates	Senate session records	https://legacy.senate.gov.ph/lis/leg_sys.aspx
+ph	gazette	Official Gazette	https://www.officialgazette.gov.ph/
+ph	ai	Department of Science and Technology	https://www.dost.gov.ph/
+ph	ministry	Department of Trade and Industry	https://www.dti.gov.ph/
+in	consultation	MyGov discussions	https://www.mygov.in/
+in	ai	IndiaAI	https://indiaai.gov.in/
+in	committee	Lok Sabha committees	https://sansad.in/ls/committees
+in	committee	Rajya Sabha committees	https://sansad.in/rs/committees
+in	questions	Lok Sabha questions	https://sansad.in/ls/questions/questions-and-answers
+in	questions	Rajya Sabha questions	https://sansad.in/rs/questions/questions-and-answers
+in	ministry	Department of Telecommunications	https://dot.gov.in/
+in	ministry	Ministry of Law and Justice	https://lawmin.gov.in/
+br	debates	Câmara plenary speeches	https://www.camara.leg.br/internet/sitaqweb/
+br	committee	Câmara events API	https://dadosabertos.camara.leg.br/api/v2/eventos
+br	committee	Senado committees	https://legis.senado.leg.br/comissoes/
+br	ai	Ministério da Ciência Tecnologia e Inovação	https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias
+br	consultation	Brasil Participativo	https://brasilparticipativo.presidencia.gov.br/
+br	enforcement	Senacon	https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor
+mx	debates	Senado Diario de los Debates	https://www.senado.gob.mx/66/diario_de_los_debates
+mx	gazette	Gaceta Parlamentaria	https://gaceta.diputados.gob.mx/
+mx	committee	Cámara commissions	https://www.diputados.gob.mx/
+mx	ai	Secretaría de Ciencia Humanidades Tecnología e Innovación	https://secihti.mx/
+mx	consultation	CONAMER regulatory proposals	https://www.cofemersimir.gob.mx/
+mx	ministry	Secretaría de Seguridad y Protección Ciudadana	https://www.gob.mx/sspc
+eu	committee	Parliament ITRE	https://www.europarl.europa.eu/committees/en/itre/home/highlights
+eu	committee	Parliament JURI	https://www.europarl.europa.eu/committees/en/juri/home/highlights
+eu	committee	Parliament CULT	https://www.europarl.europa.eu/committees/en/cult/home/highlights
+eu	bills	Legislative Observatory	https://oeil.secure.europarl.europa.eu/oeil/en
+eu	consultation	Have your say	https://ec.europa.eu/info/law/better-regulation/have-your-say_en
+eu	ai	AI Act Service Desk	https://ai-act-service-desk.ec.europa.eu/
+eu	ministry	Justice and Consumers	https://commission.europa.eu/about/departments-and-executive-agencies/justice-and-consumers_en
+gb	debates	Commons Hansard	https://hansard.parliament.uk/Commons
+gb	debates	Lords Hansard	https://hansard.parliament.uk/Lords
+gb	questions	Parliament written answers	https://questions-statements.parliament.uk/written-questions
+gb	statements	Parliament ministerial statements	https://questions-statements.parliament.uk/written-statements
+gb	consultation	UK consultations	https://www.gov.uk/search/policy-papers-and-consultations.atom
+gb	ministry	Government ministers	https://www.gov.uk/government/ministers
+gb	debates	Scottish Parliament Official Report	https://www.parliament.scot/chamber-and-committees/official-report
+gb	debates	Senedd proceedings	https://record.senedd.wales/
+gb	debates	Northern Ireland Assembly Hansard	https://aims.niassembly.gov.uk/officialreport/officialreport.aspx
+id	debates	DPR parliamentary reporting	https://emedia.dpr.go.id/
+id	committee	DPD	https://www.dpd.go.id/
+id	legislature	People's Consultative Assembly	https://www.mpr.go.id/
+id	consultation	Legislation participation	https://partisipasiku.bphn.go.id/
+id	ministry	Ministry of Law	https://www.kemenkum.go.id/
+id	ministry	Ministry of Primary and Secondary Education	https://kemendikdasmen.go.id/
+id	ai	National Research and Innovation Agency	https://brin.go.id/
+ae	ai	Artificial Intelligence Office	https://ai.gov.ae/
+ae	debates	Federal National Council session reporting	https://www.almajles.gov.ae/
+ae	consultation	Sharik	https://sharik.ae/
+ae	ministry	Cabinet	https://uaecabinet.ae/
+ae	ministry	Ministry of Education	https://www.moe.gov.ae/
+ae	ministry	Ministry of Interior	https://moi.gov.ae/
+ae	ministry	Ministry of Justice	https://www.moj.gov.ae/
+ae	statements	Government news agency	https://www.wam.ae/
+sa	debates	Shura session reporting	https://www.shura.gov.sa/
+sa	consultation	Istitlaa	https://istitlaa.ncc.gov.sa/
+sa	ai	Ministry of Communications and IT	https://www.mcit.gov.sa/
+sa	ministry	Ministry of Media	https://media.gov.sa/
+sa	ministry	Ministry of Education	https://www.moe.gov.sa/
+sa	ministry	Ministry of Justice	https://www.moj.gov.sa/
+th	debates	Parliament digital library	https://dl.parliament.go.th/
+th	legislature	Senate	https://www.senate.go.th/
+th	consultation	Central law portal	https://www.law.go.th/
+th	ministry	Ministry of Education	https://www.moe.go.th/
+th	ai	Digital Economy Promotion Agency	https://www.depa.or.th/
+th	ministry	Ministry of Justice	https://www.moj.go.th/
+pk	debates	National Assembly debates	https://na.gov.pk/en/debates.php
+pk	debates	Senate debates	https://senate.gov.pk/en/debates.php
+pk	committee	National Assembly committees	https://na.gov.pk/en/committees.php
+pk	ministry	Ministry of Law and Justice	https://molaw.gov.pk/
+pk	ministry	Ministry of Information and Broadcasting	https://moib.gov.pk/
+pk	ministry	Ministry of Federal Education	https://www.mofept.gov.pk/
+kh	debates	National Assembly reporting	https://nac.org.kh/
+kh	statements	Agence Kampuchea Presse	https://www.akp.gov.kh/
+kh	ministry	Ministry of Information	https://www.information.gov.kh/
+kh	ministry	Ministry of Education Youth and Sport	https://moeys.gov.kh/
+kh	ministry	Ministry of Justice	https://www.moj.gov.kh/
+kh	ai	Digital Government Committee	https://dgc.gov.kh/
+la	debates	National Assembly proceedings and news	https://na.gov.la/
+la	statements	Lao News Agency	https://kpl.gov.la/
+la	gazette	Lao Official Gazette	https://laoofficialgazette.gov.la/
+la	ministry	Ministry of Justice	https://www.moj.gov.la/
+la	ministry	Ministry of Education and Sports	https://moes.edu.la/
+us	debates	GovInfo Congressional Record	https://www.govinfo.gov/rss/crec.xml
+us	committee	House committee repository	https://docs.house.gov/
+us	committee	Senate hearing schedule	https://www.senate.gov/committees/hearings_meetings.htm
+us	consultation	Federal Register proposals	https://www.federalregister.gov/documents/search.rss?conditions%5Btype%5D%5B%5D=PRORULE
+us	ai	White House AI policy	https://www.ai.gov/
+us	ministry	Department of Commerce	https://www.commerce.gov/news
+us	ministry	Department of Homeland Security	https://www.dhs.gov/news
+us	statements	Congressional Biographical Directory	https://bioguide.congress.gov/
+us-ny	legislature	Assembly	https://nyassembly.gov/
+us-mo	legislature	Senate	https://www.senate.mo.gov/
+us-fl	legislature	House	https://www.flhouse.gov/
+us-mn	legislature	House	https://www.house.mn.gov/
+us-mn	legislature	Senate	https://www.senate.mn/
+us-ca	legislature	Assembly	https://www.assembly.ca.gov/
+us-ca	legislature	Senate	https://www.senate.ca.gov/
+us-tx	legislature	House	https://house.texas.gov/
+us-tx	legislature	Senate	https://senate.texas.gov/
+us-wa	legislature	Legislature proceedings	https://leg.wa.gov/
+us-va	legislature	General Assembly	https://virginiageneralassembly.gov/
+us-vt	legislature	General Assembly	https://legislature.vermont.gov/
+us-dc	bills	Council legislation	https://lims.dccouncil.gov/
+ca	committee	Senate committees	https://sencanada.ca/en/committees/
+ca	gazette	Canada Gazette	https://gazette.gc.ca/
+ca	consultation	Open consultations	https://www.canada.ca/en/government/system/consultations/consultingcanadians.html
+ca	ai	Canadian AI Safety Institute	https://ised-isde.canada.ca/site/ised/en/canadian-artificial-intelligence-safety-institute
+ca	ministry	Public Safety Canada	https://www.publicsafety.gc.ca/
+ca	ministry	Cabinet ministers	https://www.canada.ca/en/government/ministers.html
+us	bills	GovInfo Congressional Bills	https://www.govinfo.gov/rss/bills.xml
+us	bills	House floor schedule and legislative text	https://docs.house.gov/floor/
+us	debates	House Clerk floor summary	https://clerk.house.gov/FloorSummary
+us	debates	Senate floor activity	https://www.senate.gov/legislative/floor_activity_pail.htm
+us	enforcement	FTC legal library case index	https://www.ftc.gov/legal-library/browse/cases-proceedings?page=0&sort_by=field_date
+us	enforcement	FTC enforcement actions	https://www.ftc.gov/enforcement
+us	consultation	FTC public comments	https://www.ftc.gov/policy/public-comments
+us	statements	FTC commission statements	https://www.ftc.gov/legal-library/browse/commission-statements
+us	statements	FTC speeches	https://www.ftc.gov/news-events/news/speeches
+us	guidance	FTC business guidance	https://www.ftc.gov/business-guidance/blog
+us	rules	FTC rules	https://www.ftc.gov/legal-library/browse/rules
+us	statements	White House briefings and statements	https://www.whitehouse.gov/briefings-statements/
+us	statements	White House fact sheets	https://www.whitehouse.gov/fact-sheets/
+us	news	White House newsroom	https://www.whitehouse.gov/news/
+us	presidential-actions	White House executive orders	https://www.whitehouse.gov/presidential-actions/executive-orders/
+us	ai	Office of Science and Technology Policy	https://www.whitehouse.gov/ostp/
+us	guidance	Office of Management and Budget memoranda	https://www.whitehouse.gov/omb/information-for-agencies/memoranda/
+us	enforcement	Department of Justice antitrust	https://www.justice.gov/atr/press-releases
+us	enforcement	Department of Justice child exploitation section	https://www.justice.gov/criminal/criminal-ceos
+us	enforcement	FCC Enforcement Bureau	https://www.fcc.gov/enforcement
+us	guidance	NIST AI Risk Management Framework	https://www.nist.gov/itl/ai-risk-management-framework
+us	rules	Federal Register rulemaking API	https://www.federalregister.gov/api/v1/documents.json
+us	ai	NTIA artificial intelligence	https://www.ntia.gov/issues/artificial-intelligence
+us	statements	FTC leadership	https://www.ftc.gov/about-ftc/commissioners
+jp	bills	House of Representatives current bills	https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/menu.htm
+jp	bills	House of Councillors legislation	https://www.sangiin.go.jp/japanese/joho1/kousei/gian/current/gian.htm
+gb	bills	Parliament bills API	https://bills-api.parliament.uk/api/v1/Bills
+gb	debates	Hansard search API	https://hansard-api.parliament.uk/search/debates.json
+ca	bills	LEGISinfo latest activity	https://www.parl.ca/LegisInfo/en/bills?sortby=latestactivity-desc
+br	bills	Câmara proposals API	https://dadosabertos.camara.leg.br/api/v2/proposicoes
+ph	bills	House legislation	https://www.congress.gov.ph/legis
+in	debates	Sansad digital library	https://elibrary.sansad.in/
+my	bills	Dewan Negara bills	https://www.parlimen.gov.my/bills-dewan-negara.html?uweb=dn&lang=en
+my	debates	Dewan Negara official reports	https://parlimen.gov.my/hansard-dewan-negara.html?uweb=dn
+my	debates	Dewan Rakyat official reports	https://parlimen.gov.my/hansard-dewan-rakyat.html?lang=en&uweb=dr
+us-tx	journal	Journals	https://house.texas.gov/journals
+us-tx	bills	Bill Search	https://capitol.texas.gov/Search/BillSearch.aspx
+us-al	bills	Bills	https://alaleg.gov/legislation?session=current
+us-al	bills	Bills	https://alaleg.gov/legislation
+us-ar	bills	Bills	https://www.arkleg.state.ar.us/Bills
+us-ct	journal	Journals	https://www.cga.ct.gov/asp/menu/clerkdoclist.asp?house=H&doc_type=jnl
+us-ct	journal	Journals	https://www.cga.ct.gov/asp/menu/clerkdoclist.asp?house=S&doc_type=jnl
+us-fl	journal	Journals	https://www.flsenate.gov/Session/Journals
+us-mn	journal	Senate Journal	https://www.mnsenate.gov/journals/journal_list.php
+us-mn	bills	Bills	https://www.leg.mn.gov/leg/legis
+us-ut	journal	Journals	https://le.utah.gov/asp/schedule/journal.asp
+us-ut	journal	Past Floor Debates	https://le.utah.gov/asp/audio/index.asp?House=H
+us-ut	journal	Past Floor Debates	https://le.utah.gov/asp/audio/index.asp?House=S
+us-ut	bills	Bills	https://le.utah.gov/bills/bills_By_Session.jsp
+us-az	journal	Senate Journal	https://www.azsenate.gov/senate-journals/
+us-ca	journal	Daily Journals	https://clerk.assembly.ca.gov/legislative-publications/daily-journals
+us-de	journal	Journal	https://legis.delaware.gov/Chambers/Senate/Journal
+us-de	journal	Journal	https://legis.delaware.gov/Chambers/House/Journal
+us-fl	bills	Bills	https://www.flsenate.gov/Session/Bills
+us-fl	journal	Daily Journals	https://www.flsenate.gov/Session/Journals/DailyJournals
+us-me	bills	Bill Status	https://legislature.maine.gov/billtracker/
+us-mn	journal	House Journal	https://www.house.mn.gov/cco/journals/journl.htm
+us-mn	journal	Senate Journal	https://www.senate.mn/journals/journal_list.php
+us-pa	bills	Bills	https://www.palegis.us/legislation/bills
+us-wv	bills	BILL STATUS	https://www.wvlegislature.gov/Bill_Status/bill_status.cfm
+us-wv	bills	Bill Status	https://www.wvlegislature.gov/bill_status/bill_status.cfm
+us-ca	bills	Bill Search	https://leginfo.legislature.ca.gov/
+us-ca	journal	Daily Journal	https://www.senate.ca.gov/publications/senate-daily-journal
+us-tx	journal	Journal	https://journals.senate.texas.gov/sjrnl/home.htm
+ca	debates	House of Commons latest sitting	https://www.ourcommons.ca/DocumentViewer/en/house/latest/hansard
+us	rss	FTC consumer protection releases	https://www.ftc.gov/feeds/press-release-consumer-protection.xml
+us	rss	FTC press releases	https://www.ftc.gov/feeds/press-release.xml
+us	rss	White House presidential actions feed	https://www.whitehouse.gov/presidential-actions/feed/

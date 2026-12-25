@@ -1,17 +1,4 @@
-"""Approved markets for the weekly official monitor.
-
-``ts-monitor intake`` and the live ``ts-monitor run`` fetch official sources
-only for this set. Inventory rows, regulator-map bodies and catalogue entries
-outside the set stay on file. This module does not delete rows, invent URLs,
-or write market scores, regulations or legislation records.
-
-Timor-Leste is not an inventory market and is not a scored country. The
-regulator map already contains its parliament page, so the weekly run keeps
-that existing legislative source.
-
-GNews queries are global keyword searches. They are not filtered here.
-"""
-
+"""Weekly scope for the official inventory, regulator map and evidence feed."""
 from __future__ import annotations
 
 from datetime import date, datetime, timedelta, timezone
@@ -22,47 +9,16 @@ from ts_monitor.sources import Source, SourceCatalog
 # A Monday 01:00 UTC run therefore starts on the previous Monday.
 WEEKLY_LOOKBACK_DAYS = 7
 
-# official-inventory market_id values, lowercase.
-# United States means federal ``us`` rows only. ``us-*`` state and District of
-# Columbia ids are outside this set. Korea means South Korea (``kr``).
-# Austria and Pakistan are in this set. The regulator map and sources.yaml have
-# no official URLs for them, and none are added here.
-WEEKLY_OFFICIAL_MARKET_IDS = frozenset(
-    {
-        "eu",
-        "gb",
-        "au",
-        "de",
-        "us",
-        "br",
-        "fr",
-        "sg",
-        "ie",
-        "mm",
-        "nl",
-        "mx",
-        "tr",
-        "id",
-        "it",
-        "es",
-        "kr",
-        "in",
-        "my",
-        "at",
-        "vn",
-        "jp",
-        "ph",
-        "th",
-        "ca",
-        "kh",
-        "la",
-        "bn",
-        "pk",
-    }
-)
 
-# Existing regulator-map jurisdiction kept on the weekly run. Not an inventory id.
-WEEKLY_REGULATOR_EXTRA_JURISDICTIONS = frozenset({"tl"})
+MARKETS = frozenset("jp kr sg my vn ph in br mx eu gb id ae sa th pk kh la us ca".split())
+STATES = frozenset(
+    "us-" + code for code in (
+        "ak al ar az ca co ct dc de fl ga hi ia id il in ks ky la ma md me mi mn mo ms mt "
+        "nc nd ne nh nj nm nv ny oh ok or pa ri sc sd tn tx ut va vt wa wi wv wy"
+    ).split()
+)
+WEEKLY_OFFICIAL_MARKET_IDS = MARKETS | STATES
+WEEKLY_REGULATOR_EXTRA_JURISDICTIONS = frozenset()
 
 
 def jurisdiction_on_weekly_official_run(jurisdiction: str | None) -> bool:

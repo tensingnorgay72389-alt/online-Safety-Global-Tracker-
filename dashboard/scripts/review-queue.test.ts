@@ -20,7 +20,7 @@ import {
 import { exportDecisionLog } from '../src/data/decisionLog.ts'
 
 const root = dirname(fileURLToPath(import.meta.url))
-const queue = JSON.parse(readFileSync(resolve(root, '../data/review_queue.json'), 'utf8')) as ReviewQueueFile
+const queue = JSON.parse(readFileSync(resolve(root, '../../tests/fixtures/december_queue.json'), 'utf8')) as ReviewQueueFile
 const appSource = readFileSync(resolve(root, '../src/App.tsx'), 'utf8')
 const pageSource = readFileSync(resolve(root, '../src/pages/ReviewPage.tsx'), 'utf8')
 const signalsSource = readFileSync(resolve(root, '../src/pages/SignalsPage.tsx'), 'utf8')

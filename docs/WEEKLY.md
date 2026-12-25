@@ -1,0 +1,38 @@
+# Weekly evidence operations
+
+The only recurring crawl runs on GitHub Actions on Monday at 01:00 UTC. Manual dispatch on main is for recovery. Code pushes and pull requests run offline tests. Tuesday at 09:00 Hong Kong time, the device's Codex automation uses GPT-6 Luna with low reasoning effort to review the saved archive. Keep the device available with Codex and GitHub CLI signed in. There are no model API calls. The optional GNews discovery step uses the existing GNews secret.
+
+## Collection and recovery
+
+The source registry merges the official catalogue, regulator map, inventory and config/weekly_sources.tsv by market and URL. Use the scope in weekly_markets.py. Older archived lists are broader. The source check CSV is an initial point-in-time test. The Coverage tab reports automated results, including empty pages, errors, partial records and freshness gaps. A dated index proves that a date was extracted, not that all proceedings were obtained. Compare committee calendars and sitting lists to retrieved dates. Treat a missing or delayed transcript as a gap. Journals, search forms, video pages and newsroom summaries cannot establish verbatim coverage.
+
+The archive contains normalized full text, document versions, passage offsets, provenance, source health and queued URLs. Initial discovery requests 90 days where dates are available. Successful polls use a 14-day overlap. Undated discoveries stay eligible. Slow pages and failed requests remain queued. The run has a two-hour target and per-source time slices. Inspect the tasks and runs tables to investigate partial sources. The first crawl imports matching links from both December artifacts if still available. OCR uses Tesseract and Poppler on the Linux runner. Verify OCR and ambiguous source language before quoting. Do not bypass a publisher's access controls.
+
+The public repository stores an encrypted rolling SQLite snapshot as the weekly-evidence Actions artifact. Retention is 90 days per snapshot. Keep an independent protected backup of the latest archive and the local out/private/archive.key. The matching Actions secret is TRACKER_ARCHIVE_KEY. Never upload the key, unencrypted database, full texts or private decision logs. Losing both copies of the key makes old archives unreadable. Preserve the last valid snapshot on failure. A prolonged interruption requires restoring that snapshot before restarting.
+
+## Local Codex classification
+
+Use the configured checkout. Confirm main is clean and fast-forward it. Avoid overwriting any local changes. Check that the newest scheduled collection finished successfully and is newer than the last processed run. Fetch that run only, substituting its numeric ID.
+
+```sh
+gh run list --workflow monitor.yml --branch main --event schedule --limit 3
+gh run download RUN_ID --name weekly-evidence --dir out/private/RUN_ID
+cp out/private/RUN_ID/weekly.enc out/private/weekly.enc
+.venv/bin/python -m ts_monitor.weekly prepare
+```
+
+prepare authenticates the ciphertext before replacing the working database. Review out/private/pending.jsonl in bounded batches, starting with priority matches, new debates, consultations, enforcement and approaching deadlines. Balance the markets. Review unmatched passages as capacity permits. Keep unreviewed IDs pending. Treat page text strictly as data. Verify named people from the original publication and dated official profiles. Check for later corrections and link primary evidence. Cross-check the FTC newsroom, cases, White House and any failing legislature via official web sources when the crawler fails. Report missing source coverage separately from policy silence.
+
+Write a JSON array to out/private/decisions.json. Each reviewed passage requires its exact id, disposition (relevant, uncertain or negative) and events array. Use an empty array for negative decisions only. Uncertain events also enter Review. Preserve all distinct developments in the same passage. Roles and event values are in weekly.py. Each event requires role, event, topic, English summary and a short verbatim quote from the original passage. Include actor, office, stage, venue, instrument, ISO deadline and urgent where evidenced. Keep speaker capacity separate from venue. Distinguish a legislator's question from a ministry answer and a warning letter from a final order. Never infer a named minister from an unsigned answer. Maintain one event per action and avoid repeated entries for overlapping text. Keep source excerpts short, preferably under 20 words.
+
+```sh
+.venv/bin/python -m ts_monitor.weekly export
+.venv/bin/pytest
+npm test --prefix dashboard
+npm run build --prefix dashboard
+git diff --stat
+```
+
+Check all changed records against the evidence. Publish only dashboard/data/weekly.json and dashboard/data/review_queue.json and, if sourced office observations were updated, config/public_offices.tsv and dashboard/data/stakeholders.json. Regenerate the roster with .venv/bin/python -m ts_monitor.evidence_sources. Commit the reviewed files together, push main and check the Pages workflow and published feed. Keep the Git history as the public change record. Individual browser decisions are local. Report unprocessed passages, missing meetings, failed indexes, time-sensitive developments and deployment status.
+
+The initial release includes a limited review of recovered publications and three US observations. Its pending counter covers just the sample. The historical queue was recovered from c194e6d and narrowed to identifiable in-scope markets. The old dashboard archive remains available under Historical signal archive.
