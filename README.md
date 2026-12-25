@@ -14,7 +14,7 @@ https://tensingnorgay72389-alt.github.io/online-Safety-Global-Tracker-/
 
 The first deploy creates the Pages site with GitHub Actions as the source. GitHub Pages on the free plan is available only for a public repository. A private repository needs GitHub Pro, GitHub Team or Enterprise before that URL can be published. In Settings → Pages, the source must be GitHub Actions.
 
-The weekly official monitor does not write market scores or regulation records into that site. After classification succeeds it publishes only `dashboard/data/review_queue.json`, and the existing Pages workflow deploys it. Accepting or rejecting an item in the browser does not write back to the repository. The Signals page lists sourced regulatory signals and is separate from the heatmap and the market database. Python files under `src/` and `tests/` classify new items into a review queue. They do not overwrite `dashboard/data/markets.json` or `dashboard/data/regulations.json`.
+The weekly evidence feed, stakeholder directory and source checks appear on Signals. See [weekly operations](docs/WEEKLY.md) for the active pipeline. The browser review editor keeps individual decisions locally.
 
 ## Live tracker
 
@@ -27,7 +27,8 @@ The repository does not edit that Page automatically. It writes typed JSON patch
 
 ## What is in scope
 
-Priority markets are the United States (federal and notable states), the United Kingdom, the European Union and Australia, then Singapore, India, Malaysia, Japan, Korea, Indonesia, Brazil, Canada, Mexico and Turkey. The official map also covers all ASEAN member states and Timor-Leste where an official legislative source was retrieved. Additional EU institutions and sourced EU member-state bodies are included where official URLs were sourced. Official legislatures, bill trackers and parliamentary records are included so that proposed and drafting-stage bills and on-the-record political comments can be reviewed. Precedent-setting developments in other markets are also recorded. The weekly official monitor fetches the approved market list in the workflow section below. United States state pages and the other inventory markets stay on file.
+Active collection is restricted to the markets in `weekly_markets.py`. Older catalogue entries remain available for historical research.
+
 
 Out of scope are brand mention watching (including a dedicated Tencent Mentions scrape), general cybersecurity, data protection with no online-safety hook, AI industrial policy, election campaigning except where the item is about platform rules, AI content or enforcement, campaign websites and invented politician social accounts. Official legislative records of member or minister comments are collected but are never auto-applied. Political or company statements that do not change an instrument's legal status stay in the inbox.
 
@@ -133,9 +134,7 @@ If an official page returns 403 or times out, the failure is recorded in `out/in
 
 ## Weekly official monitor
 
-`.github/workflows/monitor.yml` runs pytest and the offline fixture on push and pull request. Those checks do not run on the Monday schedule or on manual dispatch, and a test failure cannot skip the live crawl. The live jobs are the catalogue crawl, then official and GNews collection, then xAI classification of the saved article list. The clock is 09:00 Hong Kong time (01:00 UTC, cron `0 1 * * 1`). `ts-monitor weekly-since` sets the inclusive start date to seven UTC days before the run, so the Monday job covers the period since the previous Monday.
-
-The weekly official inventory poll is 364 URLs for the European Union institutions, the United Kingdom, Australia, Germany, United States federal sources, Brazil, France, Singapore, Ireland, Myanmar, the Netherlands, Mexico, Türkiye, Indonesia, Italy, Spain, South Korea, India, Malaysia, Austria, Vietnam, Japan, the Philippines, Thailand, Canada, Cambodia, Laos, Brunei Darussalam and Pakistan. Other inventory rows stay in `data/official_sources.json`. The retired UK DSIT row stays unpolled. The run catalogue also keeps the existing Timor-Leste parliament source. Each live job uploads its own artefacts, so the catalogue result is kept before classification starts. Official fetching stays sequential. The xAI classifier uses a pool of at most four workers and writes the review queue as each article finishes. A later job copies that queue into `dashboard/data/review_queue.json` only, then starts the existing Pages deploy. It does not run on push or pull request. The workflow does not edit an external dashboard. If a Congress.gov API token is ever needed, set the repository secret `CONGRESS_GOV_API_KEY` and expose it as that environment variable. The Signals intake reads `XAI_API_KEY` for the xAI classifier and reads `NEWS_API_KEY_FREE`, then `GNEWS_API_KEY`, then `NEWS_API_KEY` for GNews only. Never commit tokens.
+GitHub Actions collects public evidence on Mondays. Codex reviews the encrypted archive on the configured device on Tuesdays. The active workflow uses no paid model API. See [weekly operations](docs/WEEKLY.md). Earlier CLI intake commands are legacy tools.
 
 ## Register snapshot
 

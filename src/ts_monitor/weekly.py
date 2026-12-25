@@ -1,0 +1,224 @@
+"""Weekly collection on Actions, local Codex review and validated dashboard export."""
+import argparse
+import json
+import os
+import re
+import zlib
+from collections import Counter
+from datetime import date, timedelta
+from pathlib import Path
+
+from cryptography.fernet import Fernet
+
+from .archive import DB, TODAY, collect, connect, restore_intake, save
+from .evidence_sources import ROOT, Source, identity, registry
+from .gnews import fetch_gnews
+from .official_records import day
+from .weekly_markets import MARKETS
+
+PRIVATE = DB.parent
+PUBLIC = ROOT / "dashboard/data"
+BUNDLE = PRIVATE / "weekly.enc"
+FEED = PUBLIC / "weekly.json"
+QUEUE = PUBLIC / "review_queue.json"
+ROLES = {"Minister", "Government official", "Legislator", "Regulator", "Institution",
+         "Head of government", "Witness", "Unknown"}
+EVENTS = {"Debate", "Question", "Statement", "Legislation", "Consultation", "Guidance",
+          "Enforcement", "Research", "Emerging policy", "Appointment", "Deadline"}
+PRIORITY = re.compile(
+    r"online safety|child.{0,30}(online|platform)|age.assur|age.verif|social media|chatbot|deepfake|"
+    r"artificial intelligence|\bAI\b|cyberbull|online harm|consultation|enforcement|"
+    r"人工知能|生成AI|青少年|인공지능|청소년|kecerdasan|anak|keselamatan dalam talian|"
+    r"trí tuệ nhân tạo|trẻ em|बुद्धिमत्ता|बच्चों|intelig[eê]ncia artificial|menores|redes sociais|"
+    r"redes sociales|intelligence artificielle|الذكاء الاصطناعي|الأطفال|ปัญญาประดิษฐ์|เด็ก|"
+    r"مصنوعی ذہانت|កុមារ|បញ្ញាសិប្បនិម្មិត|ເດັກ|ປັນຍາປະດິດ", re.I)
+
+
+def write(path, value):
+    temp = path.with_suffix(".tmp")
+    temp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n")
+    temp.replace(path)
+
+
+def cipher():
+    key = os.getenv("TRACKER_ARCHIVE_KEY") or (PRIVATE / "archive.key").read_bytes()
+    return Fernet(key)
+
+
+def unpack():
+    data = zlib.decompress(cipher().decrypt(BUNDLE.read_bytes()))
+    temp = DB.with_suffix(".tmp")
+    temp.write_bytes(data)
+    temp.replace(DB)
+
+
+def news(db):
+    markets = json.loads((ROOT / "data/official_sources.json").read_text())["sources"]
+    names = {r["market_id"]:r["market_name"] for r in markets if r["market_id"] in MARKETS}
+    names.update(gb="UK|Britain|United Kingdom", us="US|USA|United States", eu="EU|European Union",
+                 kr="Korea", ae="UAE|United Arab Emirates", vn="Vietnam|Viet Nam")
+    for item in fetch_gnews():
+        content = item["title"] + "\n" + item["description"]
+        for market, name in names.items():
+            if name and re.search(r"\b(?:" + name + r")\b", content, 0 if market == "us" else re.I):
+                source = Source(market,"news",item["source"]["name"],item["url"])
+                db.execute("INSERT OR IGNORE INTO sources(id,details,status) VALUES(?,?,'Secondary lead')",
+                           (source.id, json.dumps(vars(source))))
+                save(db, source, source.url, item["title"], day(item["publishedAt"]), content)
+    db.commit()
+
+
+def crawl():
+    if BUNDLE.exists():
+        unpack()
+    elif json.loads(FEED.read_text()).get("archive"):
+        raise RuntimeError("Previous encrypted evidence missing. Restore before continuing.")
+    cipher()
+    sources = registry()
+    db = connect()
+    restore_intake(db, sources, PRIVATE.glob("dec*/articles.json"))
+    news(db)
+    db.close()
+    try:
+        collect(sources)
+    finally:
+        temp = BUNDLE.with_suffix(".tmp")
+        temp.write_bytes(cipher().encrypt(zlib.compress(DB.read_bytes())))
+        temp.replace(BUNDLE)
+    db = connect()
+    count = db.execute("SELECT count(*) FROM sources WHERE checked=? AND documents>0", (TODAY,)).fetchone()[0]
+    print(f"{count}/{len(sources)} sources returned records")
+    if not count:
+        raise RuntimeError("No official records retrieved")
+
+
+def pending(db, reviewed):
+    for row in db.execute("""SELECT p.id,p.market,p.content,d.url,d.published,d.observed,d.title,
+                          s.details,e.position FROM passages p JOIN evidence e ON p.id=e.passage
+                          JOIN documents d ON e.document=d.id JOIN origins o ON o.document=d.id
+                          JOIN sources s ON s.id=o.source GROUP BY p.id"""):
+        if row["id"] in reviewed:
+            continue
+        item = dict(row)
+        details = json.loads(item.pop("details"))
+        item.update(kind=details["kind"], institution=details["institution"])
+        item["priority"] = 2 * bool(PRIORITY.search(item["title"])) + bool(PRIORITY.search(item["content"]))
+        yield item
+
+
+def prepare(db):
+    reviewed = set(json.loads(FEED.read_text())["reviewed"])
+    # Preserve a local copy of the source material behind the initial reviewed sample.
+    if (PRIVATE / "sample.db").exists():
+        sample = connect(PRIVATE / "sample.db")
+        for row in sample.execute("SELECT * FROM sources"):
+            db.execute("INSERT OR IGNORE INTO sources VALUES (?,?,?,?,?,?,?)",tuple(row))
+        for table, fields in (("documents",8),("origins",2),("passages",7),("evidence",3)):
+            placeholders = ",".join("?" for _ in range(fields))
+            db.executemany(f"INSERT OR IGNORE INTO {table} VALUES ({placeholders})",
+                           sample.execute(f"SELECT * FROM {table}"))
+        db.commit()
+        sample.close()
+    counts = Counter()
+    work = PRIVATE / "pending.jsonl"
+    with work.open("w") as out:
+        for item in pending(db, reviewed):
+            counts[item["market"]] += 1
+            out.write(json.dumps(item, ensure_ascii=False) + "\n")
+    print(sum(counts.values()), "pending", dict(counts))
+
+
+def validate(item, event):
+    if event["role"] not in ROLES or event["event"] not in EVENTS:
+        raise ValueError("Unknown role or event")
+    if not event["quote"].strip() or event["quote"] not in item["content"] or len(event["quote"]) > 240:
+        raise ValueError("Supply a short exact quote from the passage")
+    if not event["summary"].strip() or not event["topic"].strip():
+        raise ValueError("Missing topic or summary")
+    if event.get("deadline"):
+        date.fromisoformat(event["deadline"])
+    if not item["url"].startswith(("https://","http://")):
+        raise ValueError("Invalid evidence URL")
+    if event.get("actor") and event["role"] == "Institution":
+        raise ValueError("Use an individual role for named speakers")
+
+
+def export(db, decisions):
+    feed = json.loads(FEED.read_text())
+    queue = json.loads(QUEUE.read_text())
+    events = {r["id"]:r for r in feed["events"]}
+    reviewed = set(feed["reviewed"])
+    requested = {r["id"]:r for r in decisions}
+    if len(requested) != len(decisions):
+        raise ValueError("Duplicate passage decisions")
+    remaining = 0
+    for item in pending(db, reviewed):
+        pid = item["id"]
+        if pid not in requested:
+            remaining += 1
+            continue
+        decision = requested.pop(pid)
+        disposition = decision["disposition"]
+        if disposition not in {"relevant","negative","uncertain"} or (
+                bool(decision["events"]) != (disposition != "negative")):
+            raise ValueError("Invalid disposition")
+        for event in decision["events"]:
+            validate(item, event)
+            eid = identity(item["market"], item["url"], event["event"], event.get("actor"), event["quote"])
+            if eid in events:
+                continue
+            record = {k:event.get(k,"") for k in ("actor","office","role","event","topic","stage",
+                                                   "deadline","quote","summary","venue","instrument")}
+            record.update({k:item[k] for k in ("market","url","published","observed","title","institution","kind")})
+            record.update(id=eid, passage=pid, disposition=disposition,
+                          urgent=event.get("urgent") is True, reviewed_at=TODAY)
+            if record["actor"]:
+                record["person_id"] = identity(item["market"],record["actor"].casefold().strip())
+            events[eid] = record
+            if disposition == "uncertain":
+                queue["review"].append(dict(title=item["title"],url=item["url"],source=item["institution"],
+                    market_id=item["market"], published_at=item["published"], snippet=event["quote"],
+                    summary=event["summary"], actor_name=record["actor"], actor_class=event["role"],
+                    office=record["office"], action_type=event["event"], urgent=record["urgent"],
+                    destination="review", is_signal=True, evidence_id=eid, needs_match=False,
+                    auto_applied=False, written_to_register=False))
+        reviewed.add(pid)
+    if requested:
+        raise ValueError("Unknown or already reviewed passage")
+    status = {r["id"]:dict(r) for r in db.execute("SELECT * FROM sources")}
+    coverage = []
+    examples = {(r["market"], r["url"]):r for r in feed.get("coverage",[])}
+    for s in registry():
+        row = status.get(s.id, {})
+        before = examples.get((s.market,s.url),{})
+        latest = db.execute("""SELECT published,url FROM documents JOIN origins ON documents.id=origins.document
+                             WHERE source=? AND published<>'' AND published<=? ORDER BY published DESC LIMIT 1""",
+                             (s.id,TODAY)).fetchone()
+        coverage.append(dict(**vars(s),latest=latest[0] if latest else before.get("latest",""),
+                             example=latest[1] if latest else before.get("example",""),
+                             records=before.get("records",0), **{k:row.get(k) for k in
+                             ("checked","complete","status","documents","failures")}))
+    queue["urgent_count"] = sum(bool(r.get("urgent")) for r in queue["review"] + queue["signals"])
+    feed.update(archive=BUNDLE.exists() or feed.get("archive",False), as_of=TODAY, pending=remaining,
+                reviewed=sorted(reviewed), coverage=coverage,
+                events=sorted(events.values(),key=lambda r:r["published"] or r["observed"],reverse=True))
+    write(QUEUE, queue)
+    write(FEED, feed)
+    print(len(reviewed), "reviewed,", len(events), "events,", remaining, "pending")
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("command", choices=["crawl","prepare","export"])
+    args = parser.parse_args()
+    if args.command == "crawl":
+        crawl()
+    elif args.command == "prepare":
+        unpack()
+        prepare(connect())
+    else:
+        export(connect(), json.loads((PRIVATE / "decisions.json").read_text()))
+
+
+if __name__ == "__main__":
+    main()

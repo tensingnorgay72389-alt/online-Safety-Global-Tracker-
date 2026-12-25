@@ -1,3 +1,4 @@
+import Weekly from '../components/signals/Weekly'
 import { useEffect, useMemo, useState } from 'react'
 import {
   actorLabel,
@@ -136,6 +137,8 @@ export default function SignalsPage() {
 
   return (
     <div className="space-y-6" data-testid="signals-page">
+      <Weekly />
+      <details><summary className="cursor-pointer font-semibold">Historical signal archive</summary>
       <div className="max-w-3xl space-y-3">
         <h2 className="text-xl font-bold text-slate-900">Signals</h2>
         <p className="text-sm text-slate-600">
@@ -288,6 +291,7 @@ export default function SignalsPage() {
           </section>
         ))}
       </div>
+      </details>
     </div>
   )
 }

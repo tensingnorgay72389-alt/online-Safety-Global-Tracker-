@@ -1,3 +1,5 @@
+> Historical design. For current schedules, sources, classification and recovery see [weekly operations](WEEKLY.md).
+
 # Monitoring process
 
 This note is the operating process for a human operator or a companion routine. The backend discovers and classifies Trust and Safety regulatory items. It does not update market scores or regulation records. The static site in `dashboard/` is published by `.github/workflows/deploy-pages.yml`. After classification succeeds, the weekly monitor copies only `out/signals/review_queue.json` to `dashboard/data/review_queue.json` and starts that Pages deploy.

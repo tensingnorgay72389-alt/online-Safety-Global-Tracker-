@@ -1,0 +1,2472 @@
+[
+  {
+    "person_id": "1822dd8cdb7e5915ab6830d6bd64124c",
+    "market": "us",
+    "name": "Andrew N. Ferguson",
+    "office": "Chairman of the Federal Trade Commission",
+    "institution": "Federal Trade Commission",
+    "observed": "2026-11-27",
+    "url": "https://www.ftc.gov/about-ftc/commissioners",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "ef0191dd27162388cdfb5fa5de5c462c",
+    "market": "us",
+    "name": "Mark R. Meador",
+    "office": "Commissioner, Federal Trade Commission",
+    "institution": "Federal Trade Commission",
+    "observed": "2026-11-27",
+    "url": "https://www.ftc.gov/about-ftc/commissioners",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "f2760e4d230e13568a7cfd92f6d7752c",
+    "market": "gb",
+    "name": "Lisa Nandy",
+    "office": "Secretary of State for Digital, Culture, Media and Sport",
+    "institution": "Department for Culture, Media and Sport",
+    "observed": "2026-11-27",
+    "url": "https://www.gov.uk/government/people/lisa-nandy",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "9bd93ead9ea8320d793c7ea491ea106f",
+    "market": "eu",
+    "name": "Henna Virkkunen",
+    "office": "Executive Vice-President, Communications Networks, Content and Technology",
+    "institution": "European Commission, Directorate-General for Communications Networks, Content and Technology",
+    "observed": "2026-11-27",
+    "url": "https://commission.europa.eu/about/departments-and-executive-agencies/communications-networks-content-and-technology_en",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "4c70bd721cde906fd8dd522176e68ea7",
+    "market": "eu",
+    "name": "Roberto Viola",
+    "office": "Director-General, Communications Networks, Content and Technology",
+    "institution": "European Commission, Directorate-General for Communications Networks, Content and Technology",
+    "observed": "2026-11-27",
+    "url": "https://commission.europa.eu/about/departments-and-executive-agencies/communications-networks-content-and-technology_en",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "af004a62c21d3a8ed348c4c59b7b78b4",
+    "market": "eu",
+    "name": "Lucilla Sioli",
+    "office": "Director of the European AI Office, European Commission",
+    "institution": "European AI Office",
+    "observed": "2026-11-27",
+    "url": "https://digital-strategy.ec.europa.eu/en/miscellaneous/lucilla-sioli",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "f773c1a3ed28e14c1a0a685cdfd1442c",
+    "market": "eu",
+    "name": "Paula Pinho",
+    "office": "European Commission Chief Spokesperson",
+    "institution": "European Commission spokespersons' service",
+    "observed": "2026-11-27",
+    "url": "https://commission.europa.eu/about/contact/press-services/press-contacts/commissions-spokespersons-service_en",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "c0f5367786f82839ea5819a2f0203bd0",
+    "market": "eu",
+    "name": "Thomas Regnier",
+    "office": "Spokesperson (Tech Sovereignty, Defence, Space, Disinformation)",
+    "institution": "European Commission spokespersons' service",
+    "observed": "2026-11-27",
+    "url": "https://commission.europa.eu/about/contact/press-services/press-contacts/commissions-spokespersons-service_en",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "4be2df14e4e2990afc6fe84b07ae3490",
+    "market": "eu",
+    "name": "Nika Blazevic",
+    "office": "Press officer (Tech Sovereignty)",
+    "institution": "European Commission spokespersons' service",
+    "observed": "2026-11-27",
+    "url": "https://commission.europa.eu/about/contact/press-services/press-contacts/commissions-spokespersons-service_en",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "909aed8dfe8f09eefc2db6fbfa8028a0",
+    "market": "eu",
+    "name": "Patricia Poropat",
+    "office": "Press officer (Tech Sovereignty, Disinformation)",
+    "institution": "European Commission spokespersons' service",
+    "observed": "2026-11-27",
+    "url": "https://commission.europa.eu/about/contact/press-services/press-contacts/commissions-spokespersons-service_en",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "fc0a1e373f1b2143d643ff99fe3967aa",
+    "market": "sg",
+    "name": "Josephine Teo",
+    "office": "Minister for Digital Development and Information and Minister-in-charge of Cybersecurity and Smart Nation Group",
+    "institution": "Ministry of Digital Development and Information",
+    "observed": "2026-11-27",
+    "url": "https://www.mddi.gov.sg/who-we-are/political-office-holders/",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "ece0de70da3f0b6ba076c9a67d35308f",
+    "market": "sg",
+    "name": "Ng Cher Pong",
+    "office": "Chief Executive Officer, Infocomm Media Development Authority",
+    "institution": "Infocomm Media Development Authority",
+    "observed": "2026-11-27",
+    "url": "https://www.mddi.gov.sg/newsroom/new-chief-executive-appointments-in-the-infocomm-media-development--authority-and-the-national-library-and-archives-board/",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "271681d1a9a2ac7c10ef27908750c177",
+    "market": "my",
+    "name": "Tan Sri Mohamad Salim Bin Fateh Din",
+    "office": "Chairman of the Commission",
+    "institution": "Malaysian Communications and Multimedia Commission",
+    "observed": "2026-11-27",
+    "url": "https://www.mcmc.gov.my/en/about-us/commission-members",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "cf7327d574b0160fe2a2932433e6b1a0",
+    "market": "jp",
+    "name": "FURUKAWA Toshiharu",
+    "office": "Minister for Digital Transformation",
+    "institution": "Digital Agency",
+    "observed": "2026-11-27",
+    "url": "https://www.digital.go.jp/en/about/member/furukawatoshiharu",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "73e9c3e762501e3ab1fa393b242df0b6",
+    "market": "kr",
+    "name": "Jong-Cheol Kim",
+    "office": "Chair, Korea Media and Communications Commission",
+    "institution": "Korea Media and Communications Commission",
+    "observed": "2026-11-27",
+    "url": "https://www.kmcc.go.kr/user.do?dc=K04020102&page=A04020102",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "a93bc14e51fdd500f6d7c67e6112d13f",
+    "market": "br",
+    "name": "Waldemar Gonçalves Ortunho Junior",
+    "office": "Director-President, ANPD",
+    "institution": "National Data Protection Authority (ANPD)",
+    "observed": "2026-11-27",
+    "url": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/quem-e-quem/diretor-presidente-waldemar-goncalves-ortunho-junior",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "07e6ebfffa0d55866ef62e74a9d1fd92",
+    "market": "br",
+    "name": "Alexandre Freire",
+    "office": "Interim president of the Anatel Board of Directors",
+    "institution": "National Telecommunications Agency (Anatel)",
+    "observed": "2026-11-27",
+    "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/alexandre-freire-assumiu-nessa-quinta-feira-5-11-a-presidencia-da-anatel",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "e2bf17bb12167897d74ea411899ad29d",
+    "market": "ca",
+    "name": "Marc Miller",
+    "office": "Minister of Canadian Identity and Culture and Minister responsible for Official Languages",
+    "institution": "Canadian Heritage (Canadian Identity and Culture portfolio)",
+    "observed": "2026-11-27",
+    "url": "https://www.canada.ca/en/canadian-heritage.html",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "10d6410d9bdace311ace7a5f7bd72170",
+    "market": "ca",
+    "name": "Mélanie Joly",
+    "office": "Minister of Industry and Minister responsible for Canada Economic Development for Quebec Regions",
+    "institution": "Innovation, Science and Economic Development Canada",
+    "observed": "2026-11-27",
+    "url": "https://ised-isde.canada.ca/site/ised/en/our-ministers",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "8e71df452fb6dbf43263522b60a94fc7",
+    "market": "ca",
+    "name": "Evan Solomon",
+    "office": "Minister of Artificial Intelligence and Digital Innovation and Minister responsible for the Federal Economic Development Agency for Southern Ontario",
+    "institution": "Innovation, Science and Economic Development Canada",
+    "observed": "2026-11-27",
+    "url": "https://ised-isde.canada.ca/site/ised/en/our-ministers",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "832768c29493df79569ae86de768fd3f",
+    "market": "ae",
+    "name": "Omar bin Sultan Al Olama",
+    "office": "Minister of State for Artificial Intelligence, Digital Economy and Remote Work Applications",
+    "institution": "United Arab Emirates Cabinet",
+    "observed": "2026-11-27",
+    "url": "https://u.ae/en/about-the-uae/the-uae-government/the-uae-cabinet",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "c8e59d40fd1047a2e894f8091dc914b5",
+    "market": "us",
+    "name": "Arielle Roth",
+    "office": "Assistant Secretary, National Telecommunications and Information Administration",
+    "institution": "National Telecommunications and Information Administration",
+    "observed": "2026-11-27",
+    "url": "https://www.ntia.gov/",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "56049ad188b5bdacdf3efd28b51af476",
+    "market": "in",
+    "name": "Anil Kumar Lahoti",
+    "office": "Chairman, Telecom Regulatory Authority of India",
+    "institution": "Telecom Regulatory Authority of India",
+    "observed": "2026-11-27",
+    "url": "https://trai.gov.in/",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "63a149ef21a491bac10d325c6c585917",
+    "market": "in",
+    "name": "Ashwini Vaishnaw",
+    "office": "Cabinet Minister, Ministry of Information and Broadcasting",
+    "institution": "Ministry of Information and Broadcasting",
+    "observed": "2026-11-27",
+    "url": "https://mib.gov.in/en",
+    "basis": "Official profile"
+  },
+  {
+    "person_id": "e2bf17bb12167897d74ea411899ad29d",
+    "market": "ca",
+    "name": "Marc Miller",
+    "office": "Minister",
+    "institution": "",
+    "observed": "2026-01-26",
+    "url": "https://www.politico.com/news/2026/01/23/canada-teen-social-media-ban-00744939",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "70eb8ee178f5b703a816aaba794c5c79",
+    "market": "ca",
+    "name": "Mark Carney",
+    "office": "Prime Minister",
+    "institution": "",
+    "observed": "2026-04-24",
+    "url": "https://www.bloomberg.com/news/articles/2026-04-15/canada-is-mulling-age-restrictions-on-ai-chatbots-and-social-media",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "cb27c732fbe9dbec961bc4d0fa1e68ca",
+    "market": "ca",
+    "name": "Sean Fraser",
+    "office": "Minister of Justice of Canada",
+    "institution": "",
+    "observed": "2026-10-02",
+    "url": "https://www.ctvnews.ca/vancouver/article/parliament-to-address-ai-safety-carney-says-after-tumbler-ridge-chatgpt-reports/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "1c3fc5161f0ccb9ac2e81f11418cd5fd",
+    "market": "eu",
+    "name": "Dorothee Bär",
+    "office": "Minister",
+    "institution": "",
+    "observed": "2026-08-28",
+    "url": "https://www.brusselstimes.com/belgium/2288526/eu-pledges-digital-backing-for-gaming-sector-amid-consumer-and-safety-focus",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "49e8cbf7c9fa37dd64ce350feec4b4c6",
+    "market": "eu",
+    "name": "Hendrik Wüst",
+    "office": "Minister",
+    "institution": "",
+    "observed": "2026-08-28",
+    "url": "https://www.brusselstimes.com/belgium/2288526/eu-pledges-digital-backing-for-gaming-sector-amid-consumer-and-safety-focus",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "9bd93ead9ea8320d793c7ea491ea106f",
+    "market": "eu",
+    "name": "Henna Virkkunen",
+    "office": "Commissioner | Vice-President",
+    "institution": "",
+    "observed": "2026-08-28",
+    "url": "https://www.brusselstimes.com/belgium/2288526/eu-pledges-digital-backing-for-gaming-sector-amid-consumer-and-safety-focus",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "6b94322770260d42c77f17fdbeaeb39d",
+    "market": "eu",
+    "name": "Roberta Metsola",
+    "office": "President",
+    "institution": "",
+    "observed": "2026-10-09",
+    "url": "https://www.france24.com/en/live-news/20261006-apple-s-cook-praises-eu-over-efforts-to-protect-children-online",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "fa3c7b179c8c9cf2542dc5abcd74374e",
+    "market": "eu",
+    "name": "Teresa Ribera",
+    "office": "Vice-President",
+    "institution": "",
+    "observed": "2026-11-13",
+    "url": "https://www.reuters.com/legal/litigation/europe-must-rethink-security-big-tech-power-grows-eus-ribera-says-2026-11-09/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "ebf1138c05ee7cd8031a48e023f9d365",
+    "market": "gb",
+    "name": "Andy Burnham",
+    "office": "Prime Minister of the United Kingdom",
+    "institution": "",
+    "observed": "2026-07-24",
+    "url": "https://committees.parliament.uk/oralevidence/18002/default/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "e599f57865d6f75f129926d1a97e3de5",
+    "market": "gb",
+    "name": "Baroness Lloyd",
+    "office": "Technology Minister (Baroness Lloyd of Effra)",
+    "institution": "",
+    "observed": "2026-07-24",
+    "url": "https://www.parliament.uk/business/publications/written-questions-answers-statements/written-question/Commons/2026-07-13/18302#answer",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "942b9476398f2704f013478661268ece",
+    "market": "gb",
+    "name": "Baroness Smith",
+    "office": "Skills Minister (Baroness Smith of Malvern)",
+    "institution": "",
+    "observed": "2026-09-04",
+    "url": "https://www.forbes.com/sites/joemckendrick/2026/08/27/ai-brings-scamming-against-businesses-to-a-whole-new-level/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "f277e15df918a41f56bfaae876021020",
+    "market": "gb",
+    "name": "Baroness Twycross",
+    "office": "Gambling and Heritage Minister",
+    "institution": "",
+    "observed": "2026-10-16",
+    "url": "https://www.parliament.uk/business/publications/written-questions-answers-statements/written-question/Lords/2026-07-13/HL1948#answer",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "952524c4b577939a1a072dd8ffe00d8f",
+    "market": "gb",
+    "name": "Bridget Phillipson",
+    "office": "Education Secretary",
+    "institution": "",
+    "observed": "2026-05-01",
+    "url": "https://londondaily.com/uk-ministers-signal-flexibility-over-social-media-restrictions-as-child-safety-debate-intensifies",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "c9617f9cf83cb16914f2d67ecbfa248a",
+    "market": "gb",
+    "name": "Georgia Gould",
+    "office": "Education Minister, United Kingdom",
+    "institution": "",
+    "observed": "2026-06-12",
+    "url": "https://www.parliament.uk/business/publications/written-questions-answers-statements/written-question/Commons/2026-05-20/3500#answer",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "20d583a602de1861a23ef5d8fcd95cec",
+    "market": "gb",
+    "name": "Graeme Biggar",
+    "office": "Director General of the National Crime Agency",
+    "institution": "",
+    "observed": "2026-05-29",
+    "url": "https://www.independent.co.uk/news/uk/home-news/social-media-ban-national-crime-agency-b2981423.html",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "00ba826ff1d926edf5f4f7fc467e3ba9",
+    "market": "gb",
+    "name": "Ian Murray",
+    "office": "Online Safety Minister and Minister of State, United Kingdom",
+    "institution": "",
+    "observed": "2026-11-20",
+    "url": "https://www.parliament.uk/business/publications/written-questions-answers-statements/written-question/Commons/2026-11-10/41954#answer",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "d11189bcd3a8b64289c363ae86826fff",
+    "market": "gb",
+    "name": "John Swinney",
+    "office": "First Minister of Scotland",
+    "institution": "",
+    "observed": "2026-09-18",
+    "url": "https://www.parliament.uk/business/publications/written-questions-answers-statements/written-question/Commons/2026-08-28/22290#answer",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "7bf0cacaba6cf34ae02545c2d526482c",
+    "market": "gb",
+    "name": "Kanishka Narayan",
+    "office": "Online Safety Minister and later AI Minister, United Kingdom",
+    "institution": "",
+    "observed": "2026-05-01",
+    "url": "https://www.parliament.uk/business/publications/written-questions-answers-statements/written-question/Commons/2026-04-10/126354#answer",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "ca88b7c56e29b2f60d841f5f7bb40b9c",
+    "market": "gb",
+    "name": "Keir Starmer",
+    "office": "Prime Minister",
+    "institution": "",
+    "observed": "2026-03-13",
+    "url": "https://www.politico.eu/article/uk-eyes-sweeping-powers-to-regulate-tech-without-parliamentary-scrutiny/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "f2760e4d230e13568a7cfd92f6d7752c",
+    "market": "gb",
+    "name": "Lisa Nandy",
+    "office": "Culture Secretary",
+    "institution": "",
+    "observed": "2026-07-03",
+    "url": "https://www.reuters.com/world/uk-culture-minister-nandy-says-she-is-leaving-x-over-abuse-misinformation-2026-07-02/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "49a9990502ceb71b7956b648d07bd0d8",
+    "market": "gb",
+    "name": "Liz Kendall",
+    "office": "Technology Secretary",
+    "institution": "",
+    "observed": "2026-01-12",
+    "url": "https://www.bbc.com/news/articles/c99kn52nx9do",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "3945ea2ea590d789d53308ede80d475e",
+    "market": "gb",
+    "name": "Lord Hanson",
+    "office": "Minister",
+    "institution": "",
+    "observed": "2026-07-17",
+    "url": "https://www.gov.uk/government/publications/childrens-circumvention-behaviours-online/childrens-circumvention-behaviours-online#background--research-objectives",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "227abe398ed7d20a70550fbaea54f8a1",
+    "market": "gb",
+    "name": "Luke Pollard",
+    "office": "Defence Minister, United Kingdom",
+    "institution": "",
+    "observed": "2026-08-28",
+    "url": "https://www.bbc.com/news/articles/ce308l1w5q5o",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "700995116efa47d7652daa343d8e96b2",
+    "market": "gb",
+    "name": "Mairi McAllan",
+    "office": "Scottish Education Secretary",
+    "institution": "",
+    "observed": "2026-08-28",
+    "url": "https://www.gov.scot/news/views-sought-on-phone-restrictions-in-schools/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "181a3ac26903a54bdf640f578e063ffb",
+    "market": "gb",
+    "name": "Melanie Dawes",
+    "office": "Chief executive of Ofcom",
+    "institution": "",
+    "observed": "2026-03-13",
+    "url": "https://www.reuters.com/legal/litigation/uk-watchdogs-press-meta-tiktok-snap-youtube-block-children-2026-03-12/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "c2bf27975886d4204c2c7b4258eac921",
+    "market": "gb",
+    "name": "Natalie Fleet",
+    "office": "Minister",
+    "institution": "",
+    "observed": "2026-07-03",
+    "url": "https://committees.parliament.uk/oralevidence/17860/default/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "a7c7290e69b604f822a88d1bdaae0dc3",
+    "market": "gb",
+    "name": "Olivia Bailey",
+    "office": "Minister",
+    "institution": "",
+    "observed": "2026-05-01",
+    "url": "https://hansard.parliament.uk/Commons/2026-04-27/debates/09FEE6E7-FF12-45A0-A358-1E18BE4A44DF/details#contribution-79F70A16-8801-4D42-B001-795609BD298B",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "17339d3e5c783645e0d1cfe7977d7620",
+    "market": "gb",
+    "name": "Paul Waugh",
+    "office": "Education Minister, United Kingdom",
+    "institution": "",
+    "observed": "2026-11-13",
+    "url": "https://www.nytimes.com/2026/11/11/technology/jensen-huang-nvidia-affair.html",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "e18e60134006a1bc8f4dd6fa05a74810",
+    "market": "gb",
+    "name": "Peter Kyle",
+    "office": "Technology Secretary",
+    "institution": "",
+    "observed": "2026-07-10",
+    "url": "http://www.parliament.uk/business/publications/written-questions-answers-statements/written-statement/Commons/2026-07-07/HCWS194/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "7efa3489f2c79445f9dc6eedb35f457a",
+    "market": "gb",
+    "name": "Shabana Mahmood",
+    "office": "Home Secretary",
+    "institution": "",
+    "observed": "2026-05-22",
+    "url": "https://aims.niassembly.gov.uk/mlas/details.aspx?per=6464&cid=2458",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "112a2eb3ce95c589a1088e27ac26b641",
+    "market": "gb",
+    "name": "Sir Ian Cheshire",
+    "office": "Chair of Ofcom",
+    "institution": "",
+    "observed": "2026-08-14",
+    "url": "https://www.reuters.com/legal/litigation/chinese-startup-moonshots-ai-model-breaks-out-testing-environment-researchers-2026-08-07/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "2df1c2d090bcc0d80e50d51999fb077f",
+    "market": "id",
+    "name": "Angga Raka Prabowo",
+    "office": "Deputy Minister of Communications and Digital Affairs of Indonesia",
+    "institution": "",
+    "observed": "2026-08-28",
+    "url": "https://www.thejakartapost.com/indonesia/2025/08/27/govt-to-summon-social-media-platforms-over-disinformation-laden-protest",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "99fe208e28f9711f927e38d59fac97ec",
+    "market": "id",
+    "name": "Meutya Hafid",
+    "office": "Minister",
+    "institution": "",
+    "observed": "2026-03-13",
+    "url": "https://apnews.com/article/indonesia-social-media-children-854305eeb97b34157586b51ce5c6a5dc",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "eba5a699f628c80178f4013fbb21d07c",
+    "market": "id",
+    "name": "Prabowo Subianto",
+    "office": "President",
+    "institution": "",
+    "observed": "2026-11-20",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-18/google-removes-19-000-indonesia-pro-government-youtube-channels?srnd=phx-technology",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "63a149ef21a491bac10d325c6c585917",
+    "market": "in",
+    "name": "Ashwini Vaishnaw",
+    "office": "Union Minister, Government of India",
+    "institution": "",
+    "observed": "2026-07-24",
+    "url": "https://www.thehindu.com/news/national/50-ott-platforms-disabled-for-displaying-obscene-content-other-violations-govt/article71253704.ece",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "d69ca67a560f976f663e9949925e7b01",
+    "market": "in",
+    "name": "Narendra Modi",
+    "office": "Prime Minister",
+    "institution": "",
+    "observed": "2026-02-09",
+    "url": "https://www.bloomberg.com/news/articles/2026-02-05/debate-over-teen-social-media-use-grows-in-key-tech-market-india",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "ebf07a0315e542a069d53fa0f8d8fdac",
+    "market": "jp",
+    "name": "Hisayuki Fujii",
+    "office": "Minister",
+    "institution": "",
+    "observed": "2026-10-30",
+    "url": "https://japantoday.com/category/politics/japan-unveils-draft-social-media-guidelines-to-curb-election-misinformation",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "13b2cb9c42c1c28e8f9e3d377cf1bbfa",
+    "market": "jp",
+    "name": "Satsuki Katayama",
+    "office": "Minister",
+    "institution": "",
+    "observed": "2026-04-24",
+    "url": "https://www.reuters.com/world/asia-pacific/japan-finance-minister-meet-banks-discuss-mythos-ai-model-bloomberg-news-reports-2026-04-22/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "623ea88d6639f0a67daca37db2dc5cbf",
+    "market": "kh",
+    "name": "Hun Manet",
+    "office": "Prime Minister",
+    "institution": "",
+    "observed": "2026-09-25",
+    "url": "https://www.reuters.com/legal/government/cambodia-hosts-anti-scam-summit-seeking-showcase-crackdown-2026-09-23/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "d959473cfafd053196139f0772581886",
+    "market": "kr",
+    "name": "Kim Jong-cheol",
+    "office": "Chairperson of the Korea Media and Communications Commission (KMCC)",
+    "institution": "",
+    "observed": "2026-07-24",
+    "url": "https://www.chosun.com/english/industry-en/2026/07/17/72WHUA2OURAJPHUDLNEYX5GV4E/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "061e77c9c7a3c4daa1ee42c3d69d2c6d",
+    "market": "kr",
+    "name": "Lee Jae Myung",
+    "office": "President",
+    "institution": "",
+    "observed": "2026-07-24",
+    "url": "https://www.chosun.com/english/industry-en/2026/07/17/72WHUA2OURAJPHUDLNEYX5GV4E/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "8922847e2caf059b17bbef861a2482e6",
+    "market": "mx",
+    "name": "Claudia Sheinbaum",
+    "office": "President",
+    "institution": "",
+    "observed": "2026-08-21",
+    "url": "https://www.bloomberg.com/news/articles/2026-08-17/mexico-explores-ways-to-regulate-social-media-among-children",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "33a63902716a364c1de28a5aacb95b50",
+    "market": "mx",
+    "name": "Mario Delgado",
+    "office": "Minister",
+    "institution": "",
+    "observed": "2026-09-25",
+    "url": "https://www.reuters.com/world/americas/mexico-classrooms-go-phone-free-under-new-school-rules-2026-09-23/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "eb97b8b7ef6461bf11b3a6e4ccef21f8",
+    "market": "my",
+    "name": "Anwar Ibrahim",
+    "office": "Prime Minister",
+    "institution": "",
+    "observed": "2026-05-01",
+    "url": "https://theedgemalaysia.com/node/801932",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "8dc5a14e932d6c8c690db2dcdfbcefc1",
+    "market": "my",
+    "name": "Fahmi Fadzil",
+    "office": "Minister",
+    "institution": "",
+    "observed": "2026-05-01",
+    "url": "https://theedgemalaysia.com/node/801932",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "3cb995f84eb06270ee74a0dc190e6ac6",
+    "market": "my",
+    "name": "Teo Nie Ching",
+    "office": "Minister",
+    "institution": "",
+    "observed": "2026-07-24",
+    "url": "https://www.businesstoday.com.my/2026/07/22/google-launches-youtube-creators-for-impact-programme-in-malaysia/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "947a3fa8541a4578c4365c9b2717d51b",
+    "market": "ph",
+    "name": "Ferdinand Marcos Jr",
+    "office": "President",
+    "institution": "",
+    "observed": "2026-04-16",
+    "url": "https://www.bloomberg.com/news/articles/2026-04-12/philippines-asks-facebook-to-curb-fake-news-warns-of-legal-move?srnd=phx-technology",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "51ff455dfe18f570c76dbce9e189db72",
+    "market": "ph",
+    "name": "Henry Aguda",
+    "office": "Secretary of Information and Communications Technology of the Philippines",
+    "institution": "",
+    "observed": "2026-08-28",
+    "url": "https://asia.nikkei.com/business/technology/meta-roblox-to-enhance-child-safety-measures-in-philippines-minister-says",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "82e872c79107bf1744d1d4481b08f123",
+    "market": "ph",
+    "name": "Sonny Angara",
+    "office": "Education Secretary",
+    "institution": "",
+    "observed": "2026-08-21",
+    "url": "https://www.reuters.com/world/asia-pacific/after-philippines-school-shooting-debate-shifts-social-media-gun-safety-2026-08-19/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "70b021d94b39c538e5191c1f8bb13fdc",
+    "market": "sg",
+    "name": "Edwin Tong",
+    "office": "Minister",
+    "institution": "",
+    "observed": "2026-07-31",
+    "url": "https://www.straitstimes.com/tech/young-victims-of-doxxing-among-200-cases-spores-online-safety-commission-has-seen-in-first-month",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "4a77e39a0bf40d9ccf68d3c6b0fab97a",
+    "market": "sg",
+    "name": "Gan Kim Yong",
+    "office": "Deputy Prime Minister",
+    "institution": "",
+    "observed": "2026-11-20",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-18/singapore-to-deploy-ai-to-fight-scams-boost-business-lending?srnd=phx-technology",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "71ad6cfa0150aa73b22acc8dcb2e7542",
+    "market": "sg",
+    "name": "Jasmin Lau",
+    "office": "Minister of State",
+    "institution": "",
+    "observed": "2026-11-06",
+    "url": "https://www.straitstimes.com/singapore/politics/singapore-explores-adapting-web-domain-name-system-to-track-ai-agents-assesses-need-for-national",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "fc0a1e373f1b2143d643ff99fe3967aa",
+    "market": "sg",
+    "name": "Josephine Teo",
+    "office": "Minister for Digital Development and Information",
+    "institution": "",
+    "observed": "2026-07-31",
+    "url": "https://www.straitstimes.com/singapore/social-media-safeguards-should-address-childrens-access-to-content-josephine-teo",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "d2a6004bd755a8817d7f11cb3550b498",
+    "market": "sg",
+    "name": "Lawrence Wong",
+    "office": "Prime Minister",
+    "institution": "",
+    "observed": "2026-08-28",
+    "url": "https://www.straitstimes.com/singapore/politics/ndr-2026-govt-prepared-to-raise-minimum-age-beyond-13-for-social-media-platforms-with-weak",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "5f066ef2cfb748f77fa67ef6862f7ce2",
+    "market": "sg",
+    "name": "Vivian Balakrishnan",
+    "office": "Minister",
+    "institution": "",
+    "observed": "2026-10-23",
+    "url": "https://www.straitstimes.com/tech/rules-governing-tech-cant-be-monopolised-by-a-handful-of-powerful-states-big-tech-firms-vivian?ref=latest",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "9d740dddad6be1229dbd6c643b86c362",
+    "market": "th",
+    "name": "Chaichanok Chidchob",
+    "office": "Minister",
+    "institution": "",
+    "observed": "2026-08-14",
+    "url": "https://www.bangkokpost.com/thailand/general/3300692/pm-wants-default-child-safety-settings",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "fd0eb8c78ab15b3e9a9e663179639f94",
+    "market": "us",
+    "name": "Andrew Ferguson",
+    "office": "Chair of the US Federal Trade Commission",
+    "institution": "",
+    "observed": "2026-07-03",
+    "url": "https://www.reuters.com/legal/government/us-ftc-says-ai-bias-safeguards-may-run-afoul-consumer-law-2026-07-01/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "3f4d4cc9e2ef6f9753d3940833a10b71",
+    "market": "us",
+    "name": "Donald Trump",
+    "office": "President",
+    "institution": "",
+    "observed": "2026-11-20",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-19/trump-warns-against-regulations-that-would-stifle-ai-industry",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "84444df0d18ec00d4054ad70ce50f532",
+    "market": "us",
+    "name": "John King Jr",
+    "office": "Education Secretary (title as reported)",
+    "institution": "",
+    "observed": "2026-07-17",
+    "url": "https://www.bloomberg.com/news/articles/2026-07-15/google-search-ai-poses-unacceptable-risk-to-kids-report-finds",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "10cc0c5d7e26f26650f685b9ed1c9fb6",
+    "market": "gb",
+    "name": "Helen Hayes",
+    "office": "Chair",
+    "institution": "",
+    "observed": "2026-06-19",
+    "url": "https://www.gov.scot/news/phone-free-learning-in-scottish-schools/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "c89c95f38b5c596ba7ff3173bbcd5356",
+    "market": "gb",
+    "name": "Laura Trott",
+    "office": "Education Secretary",
+    "institution": "",
+    "observed": "2026-05-01",
+    "url": "https://hansard.parliament.uk/Commons/2026-04-27/debates/09FEE6E7-FF12-45A0-A358-1E18BE4A44DF/details#contribution-79F70A16-8801-4D42-B001-795609BD298B",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "adbd3c29955afc165c8c5c60a087af09",
+    "market": "gb",
+    "name": "Munira Wilson",
+    "office": "Liberal Democrat spokesperson",
+    "institution": "",
+    "observed": "2026-05-01",
+    "url": "https://hansard.parliament.uk/Commons/2026-04-27/debates/09FEE6E7-FF12-45A0-A358-1E18BE4A44DF/details#contribution-79F70A16-8801-4D42-B001-795609BD298B",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "2032534b4257a93e206398eb338a6f6d",
+    "market": "ph",
+    "name": "Sherwin Gatchalian",
+    "office": "Senate President of the Philippines",
+    "institution": "",
+    "observed": "2026-08-21",
+    "url": "https://www.reuters.com/world/asia-pacific/after-philippines-school-shooting-debate-shifts-social-media-gun-safety-2026-08-19/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "8f30fed9f82acf20c1494d8c9ebfe05e",
+    "market": "us-ut",
+    "name": "Calvin Musselman",
+    "office": "Senator",
+    "institution": "",
+    "observed": "2026-11-06",
+    "url": "https://www.biometricupdate.com/202611/utah-separates-adult-site-age-checks-from-blocked-vpn-provision",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "9fc09cd5764d7ee84f104d62bf2ff5f7",
+    "market": "us-ut",
+    "name": "Derek Brown",
+    "office": "Attorney General",
+    "institution": "",
+    "observed": "2026-04-09",
+    "url": "https://techcrunch.com/2026/04/08/openai-releases-a-new-safety-blueprint-to-address-the-rise-in-child-sexual-exploitation/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "af7c8f3f75e7cd23227f7dc8455092d6",
+    "market": "br",
+    "name": "Flávio Bolsonaro",
+    "office": "Senator",
+    "institution": "",
+    "observed": "2026-10-30",
+    "url": "https://www.bloomberg.com/news/articles/2026-10-24/meta-unseats-musk-as-tech-villain-for-lula-in-brazil-s-election",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "79d682b2c6da437f4c9f9454bc9875da",
+    "market": "eu",
+    "name": "Alexandra Geese",
+    "office": "MEP",
+    "institution": "",
+    "observed": "2026-07-24",
+    "url": "https://www.politico.eu/article/trump-administration-will-push-un-free-speech-declaration-that-takes-aim-at-european-tech-regulation/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "087554865ac4dbc475314f0c2b9a4090",
+    "market": "eu",
+    "name": "Bernie Sanders",
+    "office": "Senator",
+    "institution": "",
+    "observed": "2026-09-11",
+    "url": "https://www.politico.eu/article/anthropic-openai-researcher-jacob-coxon-warns-ai-could-kill-humans/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "9f0f15f61b96a30cd9ae30e77ce5436e",
+    "market": "eu",
+    "name": "Christel Schaldemose",
+    "office": "MEP",
+    "institution": "",
+    "observed": "2026-09-04",
+    "url": "https://www.politico.eu/article/new-eu-rules-for-chatgpt-dont-cover-chat/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "86e29fd24c13a0d1987b6da89492140c",
+    "market": "eu",
+    "name": "Margrethe Vestager",
+    "office": "former European Commissioner",
+    "institution": "",
+    "observed": "2026-05-15",
+    "url": "https://www.politico.eu/article/youth-ai-safety-institute-technology-health-minors/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "9e550d002076354561457227f0a9f17a",
+    "market": "eu",
+    "name": "Sandro Gozi",
+    "office": "MEP",
+    "institution": "",
+    "observed": "2026-07-24",
+    "url": "https://www.politico.eu/article/trump-administration-will-push-un-free-speech-declaration-that-takes-aim-at-european-tech-regulation/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "65e1dff8de63ce6e2361e5ed5367593e",
+    "market": "gb",
+    "name": "Andrew Bailey",
+    "office": "Governor",
+    "institution": "",
+    "observed": "2026-04-16",
+    "url": "https://www.bloomberg.com/news/articles/2026-04-14/boe-s-bailey-urges-regulators-to-assess-ai-cyber-risk-to-banks?srnd=phx-technology",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "24052925383e9597e7a9a4c675591612",
+    "market": "gb",
+    "name": "Baroness Kidron",
+    "office": "founder, 5Rights Foundation, and Crossbench member of the House of Lords",
+    "institution": "5Rights Foundation",
+    "observed": "2026-11-13",
+    "url": "https://www.nytimes.com/2026/11/11/technology/jensen-huang-nvidia-affair.html",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "6e02d30c5c450879abad878c2ca20bfc",
+    "market": "gb",
+    "name": "Cara Hunter",
+    "office": "Member of the Legislative Assembly of Northern Ireland",
+    "institution": "",
+    "observed": "2026-05-08",
+    "url": "http://aims.niassembly.gov.uk/questions/printquestionsummary.aspx?docid=480712",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "23684bc3c4d08ef08b2e1743884aba94",
+    "market": "gb",
+    "name": "England Governor Andrew Bailey",
+    "office": "",
+    "institution": "",
+    "observed": "2026-04-16",
+    "url": "https://www.bloomberg.com/news/articles/2026-04-14/boe-s-bailey-urges-regulators-to-assess-ai-cyber-risk-to-banks?srnd=phx-technology",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "d321dd94c0660ade0bd2d80e44dbd4f9",
+    "market": "gb",
+    "name": "Lord Hermer",
+    "office": "Attorney General",
+    "institution": "",
+    "observed": "2026-06-19",
+    "url": "https://www.theguardian.com/technology/2026/jun/18/uk-attorney-general-tells-staff-stop-using-x-disinformation-concerns",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "f8d71d981c646ab1b23343556fa3a5cd",
+    "market": "gb",
+    "name": "Niki Sharma",
+    "office": "Attorney General",
+    "institution": "",
+    "observed": "2026-10-02",
+    "url": "https://www.ctvnews.ca/vancouver/article/parliament-to-address-ai-safety-carney-says-after-tumbler-ridge-chatgpt-reports/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "9ae2b4d7f7761bc4a4362f2fcd8207d7",
+    "market": "in",
+    "name": "Jitin Prasada",
+    "office": "Minister of State",
+    "institution": "",
+    "observed": "2026-07-31",
+    "url": "https://www.igamingtoday.com/india-tightens-esports-registration-rules-under-online-gaming-authority/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "bc40d7fbeb95e264a736f86fe34cea5e",
+    "market": "in",
+    "name": "Lt Gen",
+    "office": "Governor",
+    "institution": "",
+    "observed": "2026-08-28",
+    "url": "https://www.indiatodayne.in/arunachal-pradesh/story/arunachal-governor-calls-for-preventive-child-protection-framework-1441487-2026-08-22",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "e2a2e340d3b4c572ab30eae726ff158a",
+    "market": "in",
+    "name": "Ratan Anya",
+    "office": "Chairperson",
+    "institution": "",
+    "observed": "2026-08-28",
+    "url": "https://www.indiatodayne.in/arunachal-pradesh/story/arunachal-governor-calls-for-preventive-child-protection-framework-1441487-2026-08-22",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "1a89e32ce7c4a54ac563b83deeae7ff6",
+    "market": "jp",
+    "name": "Baroness Keeley",
+    "office": "Chair",
+    "institution": "",
+    "observed": "2026-07-31",
+    "url": "https://www.japantimes.co.jp/news/2026/07/28/japan/justice-ministry-approval-ai-draft/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "fb217e805587ac073daaf6a898048cab",
+    "market": "sg",
+    "name": "Rahayu Mahzam",
+    "office": "Minister of State",
+    "institution": "",
+    "observed": "2026-10-30",
+    "url": "https://www.channelnewsasia.com/singapore/social-media-ban-teens-parents-access-6486036",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "6559bb9687b4ae184f3f9f63d0283c1e",
+    "market": "sg",
+    "name": "Tan Kiat How",
+    "office": "Minister of State",
+    "institution": "",
+    "observed": "2026-11-06",
+    "url": "https://www.straitstimes.com/singapore/politics/singapore-explores-adapting-web-domain-name-system-to-track-ai-agents-assesses-need-for-national",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "b99e8e296e148644e145f563d941af75",
+    "market": "sg",
+    "name": "Tin Pei Ling",
+    "office": "MP",
+    "institution": "",
+    "observed": "2026-11-06",
+    "url": "https://www.straitstimes.com/singapore/politics/singapore-explores-adapting-web-domain-name-system-to-track-ai-agents-assesses-need-for-national",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "e2cdf5c7e8fd88da18e979144cf89f17",
+    "market": "us",
+    "name": "Amy Klobuchar",
+    "office": "Senator",
+    "institution": "",
+    "observed": "2026-09-18",
+    "url": "https://www.reuters.com/world/us-senators-weigh-requiring-ai-giants-commit-preventing-catastrophe-2026-09-14/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "42f8fb63d73922e37e254f957f0634f6",
+    "market": "us",
+    "name": "Brett Guthrie",
+    "office": "Chair | Chairman",
+    "institution": "",
+    "observed": "2026-07-03",
+    "url": "https://www.politico.com/live-updates/2026/06/26/congress/coalition-urges-house-to-reject-kids-act-compromise-00977834",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "04c631a120822f429515af6925b93da6",
+    "market": "us",
+    "name": "Brian Mast",
+    "office": "Chairman",
+    "institution": "",
+    "observed": "2026-11-13",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-12/huang-agrees-to-testify-before-congress-soon-gop-lawmaker-says",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "5cdf898912275eee6d07e7bcfcf2eada",
+    "market": "us",
+    "name": "Governor Kathy Hochul",
+    "office": "",
+    "institution": "",
+    "observed": "2026-07-31",
+    "url": "https://gothamist.com/news/ny-social-media-users-face-age-authentication-requirement-starting-in-january",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "c7ff62a5b749c26546939373af990c8a",
+    "market": "us",
+    "name": "Kathy Hochul",
+    "office": "Governor",
+    "institution": "",
+    "observed": "2026-07-31",
+    "url": "https://gothamist.com/news/ny-social-media-users-face-age-authentication-requirement-starting-in-january",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "e8977db4e6ed011f81d0b6e95e50869a",
+    "market": "us",
+    "name": "Letitia James",
+    "office": "Attorney General",
+    "institution": "",
+    "observed": "2026-07-31",
+    "url": "https://gothamist.com/news/ny-social-media-users-face-age-authentication-requirement-starting-in-january",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "624bd9611cc290483890c9a9b544fc3f",
+    "market": "us",
+    "name": "Pam Bondi",
+    "office": "Attorney General",
+    "institution": "",
+    "observed": "2026-05-22",
+    "url": "https://www.technologyreview.com/2026/05/21/1137632/lawsuit-trump-administration-online-safety-coalition-for-independent-technology-research/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "436aa89e92091c37a6cbb97a3547e0ba",
+    "market": "us",
+    "name": "Peter Neronha",
+    "office": "Attorney General",
+    "institution": "",
+    "observed": "2026-10-30",
+    "url": "https://www.reuters.com/world/rhode-island-sues-meta-over-alleged-tolerance-scam-advertising-2026-10-22/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "786035665b2e41ad7a875b24025d5def",
+    "market": "us-al",
+    "name": "Steve Marshall",
+    "office": "Attorney General",
+    "institution": "",
+    "observed": "2026-10-02",
+    "url": "https://www.reuters.com/world/us/first-us-trial-against-tiktok-test-claims-platform-fueled-teen-mental-health-2026-09-25/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "eb033edb1158335e65ef861b5b57a998",
+    "market": "us-ca",
+    "name": "Carl De",
+    "office": "Assemblymember",
+    "institution": "",
+    "observed": "2026-09-04",
+    "url": "https://www.politico.com/news/2026/08/31/social-media-addictive-ban-newsom-01058241",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "ef0710d2bea7198350ac58ef41d4cbf3",
+    "market": "us-ca",
+    "name": "Courts Should Be Able",
+    "office": "Governor",
+    "institution": "",
+    "observed": "2026-10-30",
+    "url": "https://www.reuters.com/legal/government/anthropic-tells-california-governor-courts-should-be-able-block-risky-ai-models-2026-10-28/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "376dd4d20d993b85ad89cd0a018402dd",
+    "market": "us-ca",
+    "name": "Josh Lowenthal",
+    "office": "Assemblymember",
+    "institution": "",
+    "observed": "2026-09-04",
+    "url": "https://www.politico.com/news/2026/08/31/social-media-addictive-ban-newsom-01058241",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "dd0514e647136ad1a64a1d4d46fed533",
+    "market": "us-ca",
+    "name": "Newsom Announces Results",
+    "office": "Governor",
+    "institution": "",
+    "observed": "2026-10-16",
+    "url": "https://www.gov.ca.gov/2026/10/13/governor-newsom-announces-results-from-californias-first-in-the-nation-project-to-involve-californians-in-decisions-about-ai/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "42a2d172f95deeb29c7eaee2f9e475c3",
+    "market": "us-ca",
+    "name": "Rob Bonta",
+    "office": "Attorney General",
+    "institution": "",
+    "observed": "2026-11-20",
+    "url": "https://www.reuters.com/legal/transactional/arizona-says-it-is-investigating-openai-other-firms-over-possible-rogue-agents-2026-11-19/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "eec6a1e52cf20ba594e37855475c5ff6",
+    "market": "us-ct",
+    "name": "William Tong",
+    "office": "Attorney General",
+    "institution": "",
+    "observed": "2026-11-20",
+    "url": "https://www.politico.com/news/2026/11/14/connecticut-roblox-tiktok-snapchat-youtube-meta-01166611",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "3905a4b6f292aca4a7f4811590a96028",
+    "market": "us-fl",
+    "name": "James Uthmeier",
+    "office": "Attorney General",
+    "institution": "",
+    "observed": "2026-03-27",
+    "url": "https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-launches-investigation-discord-over-child-safety",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "43f43a724a071e3b4a246c88b2b72266",
+    "market": "us-il",
+    "name": "Erica Harriss",
+    "office": "Senator",
+    "institution": "",
+    "observed": "2026-09-11",
+    "url": "https://senatorericaharriss.com/protecting-kids-online-cannot-wait-for-the-next-lawsuit/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "8abbf905da1374d675ff82538551823c",
+    "market": "us-nj",
+    "name": "Mikie Sherrill",
+    "office": "Governor",
+    "institution": "",
+    "observed": "2026-08-14",
+    "url": "https://www.nj.gov/governor/news/2026/approved/20260811a.shtml",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "6c150be6e9c10c33054db70a7302e296",
+    "market": "us-nm",
+    "name": "Raúl Torrez",
+    "office": "Attorney General",
+    "institution": "",
+    "observed": "2026-03-27",
+    "url": "https://www.cnbc.com/2026/03/24/jury-reaches-verdict-in-meta-child-safety-trial-in-new-mexico.html",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "89421d9216f32bf499d488c2424a5f1b",
+    "market": "us-ny",
+    "name": "Julie Menin",
+    "office": "Speaker",
+    "institution": "",
+    "observed": "2026-10-09",
+    "url": "https://fortune.com/2026/10/05/new-york-city-council-hearing-openai-anthropic-ai-safety-google-meta/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "3d9313f22e3f71cd624388b6941dd0dd",
+    "market": "us-ny",
+    "name": "Letitia James'",
+    "office": "Attorney General",
+    "institution": "",
+    "observed": "2026-10-09",
+    "url": "https://www.reuters.com/world/china/tiktok-gave-teens-children-placebo-safety-feature-experiment-new-york-alleges-2026-10-07/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "9dff7607b4d9416715959081d66d48da",
+    "market": "us-oh",
+    "name": "Andy Wilson",
+    "office": "Attorney General",
+    "institution": "",
+    "observed": "2026-08-14",
+    "url": "https://uk.finance.yahoo.com/news/ohio-says-roblox-misled-investors-233927413.html",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "c13009614e6d45611aef258aab452dcd",
+    "market": "us-tn",
+    "name": "Jonathan Skrmetti",
+    "office": "Attorney General",
+    "institution": "",
+    "observed": "2026-07-24",
+    "url": "https://www.reuters.com/legal/litigation/meta-faces-tennessee-trial-over-allegations-instagram-was-designed-be-addictive-2026-07-20/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "a24352bb90372a89a343bc3b90bb003d",
+    "market": "us-wa",
+    "name": "Jacky Rosen",
+    "office": "Senator",
+    "institution": "",
+    "observed": "2026-09-18",
+    "url": "https://www.washingtonpost.com/technology/2026/09/14/anthropic-openai-google-discussed-creating-new-ai-safety-body/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "67a4228fa51f7fd5fe7b7ee1db7a8145",
+    "market": "gb",
+    "name": "Imran Ahmed",
+    "office": "CEO, Center for Countering Digital Hate",
+    "institution": "Center for Countering Digital Hate",
+    "observed": "2026-05-22",
+    "url": "https://www.politico.eu/article/x-commits-to-do-more-on-illegal-hate-and-terror-content-under-pressure-from-ofcom/?reg-wall=true",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "c2f7fe97686a402289ca81b958a620ae",
+    "market": "gb",
+    "name": "Rani Govender",
+    "office": "NSPCC",
+    "institution": "NSPCC",
+    "observed": "2026-10-30",
+    "url": "https://www.theguardian.com/society/2026/oct/23/uk-children-just-as-likely-to-have-suffered-harm-on-social-media-despite-crackdown-ofcom-online-safety-act",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "85d50399575235893bd0ca9e2a6b424c",
+    "market": "us",
+    "name": "Anna-Lena von Hodenberg",
+    "office": "co-CEO, HateAid",
+    "institution": "HateAid",
+    "observed": "2026-05-22",
+    "url": "https://www.technologyreview.com/2026/05/21/1137632/lawsuit-trump-administration-online-safety-coalition-for-independent-technology-research/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "da29ce5164e076e8078c152901c2bf04",
+    "market": "us",
+    "name": "Clare Melford",
+    "office": "Global Disinformation Index",
+    "institution": "Global Disinformation Index",
+    "observed": "2026-05-22",
+    "url": "https://www.technologyreview.com/2026/05/21/1137632/lawsuit-trump-administration-online-safety-coalition-for-independent-technology-research/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "78b198be921a05a14cb3363dd4dfb8ec",
+    "market": "us",
+    "name": "Josephine Ballon",
+    "office": "co-CEO, HateAid",
+    "institution": "HateAid",
+    "observed": "2026-05-22",
+    "url": "https://www.technologyreview.com/2026/05/21/1137632/lawsuit-trump-administration-online-safety-coalition-for-independent-technology-research/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "3ad762ff9b9bddb98f787450783e34ae",
+    "market": "ae",
+    "name": "Omar Sultan Al Olama",
+    "office": "Minister of State for Artificial Intelligence",
+    "institution": "UAE AI Office",
+    "observed": "2026-12-25",
+    "url": "https://ai.gov.ae/about_us/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "bf98f8953a71d97efdc9f2fd469de804",
+    "market": "sa",
+    "name": "Abdullah Alswaha",
+    "office": "Minister of Communications and Information Technology",
+    "institution": "MCIT",
+    "observed": "2026-12-25",
+    "url": "https://mcit.gov.sa/index.php/en/node/260839",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "45c818b35a9728c66fb37ddc1f6a43bc",
+    "market": "pk",
+    "name": "Shaza Fatima Khawaja",
+    "office": "Federal Minister for IT and Telecommunications",
+    "institution": "MoITT",
+    "observed": "2026-12-25",
+    "url": "https://www.moitt.gov.pk/ProfileDetail/NjkzMjQ2ODYtZDZmZS00ZTZmLTgyOTYtOTU1ODE0MDA2NTJi",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "98e2567c7fd85036df95db94eebc8ae2",
+    "market": "la",
+    "name": "Santisouk Simmalavong",
+    "office": "Minister of Technology and Communications",
+    "institution": "Ministry of Technology and Communications",
+    "observed": "2026-12-25",
+    "url": "https://kpl.gov.la/En/detail.aspx/detail.aspx?id=110296",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "fca2c0b45c4a5e90a7db40b975672a5a",
+    "market": "vn",
+    "name": "Le Minh Hung",
+    "office": "Prime Minister",
+    "institution": "Government of Viet Nam",
+    "observed": "2026-12-25",
+    "url": "https://en.baochinhphu.vn/science-and-technology-urged-to-focus-on-developing-strategic-technologies-111261222203702507.htm",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "8e71df452fb6dbf43263522b60a94fc7",
+    "market": "ca",
+    "name": "Evan Solomon",
+    "office": "Minister of Artificial Intelligence and Digital Innovation",
+    "institution": "Government of Canada",
+    "observed": "2026-12-25",
+    "url": "https://www.canada.ca/en/government/ministers/evan-solomon.html",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "00ba826ff1d926edf5f4f7fc467e3ba9",
+    "market": "gb",
+    "name": "Ian Murray",
+    "office": "Minister for Creative Industries, Media and Online Safety",
+    "institution": "DCMS",
+    "observed": "2026-12-25",
+    "url": "https://www.gov.uk/government/ministers/minister-of-state--222",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "b122483e31e9d698a25e9b4e7f510abc",
+    "market": "us",
+    "name": "Christopher Mufarrige",
+    "office": "Director of the Bureau of Consumer Protection",
+    "institution": "Federal Trade Commission",
+    "observed": "2026-12-25",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "d9635d13e5b20b0d4b580bc904000021",
+    "market": "us-al",
+    "name": "Kay Ivey",
+    "office": "Governor",
+    "institution": "Alabama",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "67391a62b9e683d9f4109998a62b9f6f",
+    "market": "us-ak",
+    "name": "Jonathan Kreiss-Tomkins",
+    "office": "Governor",
+    "institution": "Alaska",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "e177e00201a1ba690583438a106725ae",
+    "market": "us-az",
+    "name": "Katie Hobbs",
+    "office": "Governor",
+    "institution": "Arizona",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "8b8b70f365f4e43942b3aa85542b6f0d",
+    "market": "us-ar",
+    "name": "Sarah Huckabee Sanders",
+    "office": "Governor",
+    "institution": "Arkansas",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "2bfaf489dd4c40b0998100c7e4a39fd5",
+    "market": "us-ca",
+    "name": "Gavin Newsom",
+    "office": "Governor",
+    "institution": "California",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "5e81b893f440929e69418d0e889c0a8f",
+    "market": "us-co",
+    "name": "Jared Polis",
+    "office": "Governor",
+    "institution": "Colorado",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "f7b4cf6d08d0447104cc9a306cc250f1",
+    "market": "us-ct",
+    "name": "Ned Lamont",
+    "office": "Governor",
+    "institution": "Connecticut",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "0e8ac88f06dfcda0f8fbd3e64f2877d1",
+    "market": "us-de",
+    "name": "Matt Meyer",
+    "office": "Governor",
+    "institution": "Delaware",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "14588f6a7338660478dd2dbe3d339201",
+    "market": "us-fl",
+    "name": "Ron DeSantis",
+    "office": "Governor",
+    "institution": "Florida",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "a0f14832521e3df89db2a891c9000ba5",
+    "market": "us-ga",
+    "name": "Brian Kemp",
+    "office": "Governor",
+    "institution": "Georgia",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "1e525821e3c59b312609ce929a9cdbf2",
+    "market": "us-hi",
+    "name": "Josh Green",
+    "office": "Governor",
+    "institution": "Hawaii",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "a43365e8b6f3fe60aeacd157d6a30d0c",
+    "market": "us-id",
+    "name": "Brad Little",
+    "office": "Governor",
+    "institution": "Idaho",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "2de0e72194ce8480eb1dc3350e130616",
+    "market": "us-il",
+    "name": "JB Pritzker",
+    "office": "Governor",
+    "institution": "Illinois",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "87ab223a1e697dfd880c6b52966295e8",
+    "market": "us-in",
+    "name": "Mike Braun",
+    "office": "Governor",
+    "institution": "Indiana",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "1e88dbc142ce40fac7250ede1182a567",
+    "market": "us-ia",
+    "name": "Kim Reynolds",
+    "office": "Governor",
+    "institution": "Iowa",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "abc64a4aed206005d396228b41a901aa",
+    "market": "us-ks",
+    "name": "Laura Kelly",
+    "office": "Governor",
+    "institution": "Kansas",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "461e251fa7af956fa6b2ea3f038237e4",
+    "market": "us-ky",
+    "name": "Andy Beshear",
+    "office": "Governor",
+    "institution": "Kentucky",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "24c965dc81de5cb79bce5cd6a40b01c7",
+    "market": "us-la",
+    "name": "Jeff Landry",
+    "office": "Governor",
+    "institution": "Louisiana",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "55975316c9d017c1769d94a54ee9f474",
+    "market": "us-me",
+    "name": "Janet Mills",
+    "office": "Governor",
+    "institution": "Maine",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "20b48e9054fdd34750747c03b2a4af3d",
+    "market": "us-md",
+    "name": "Wes Moore",
+    "office": "Governor",
+    "institution": "Maryland",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "bef2d9b0ebb19a950363462ffb0ec552",
+    "market": "us-ma",
+    "name": "Maura Healey",
+    "office": "Governor",
+    "institution": "Massachusetts",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "90722fd9394bcec6ad12234d1eac4c78",
+    "market": "us-mi",
+    "name": "Gretchen Whitmer",
+    "office": "Governor",
+    "institution": "Michigan",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "0ad86b6fc6810c25eb96f3fe64e3cd4e",
+    "market": "us-mn",
+    "name": "Tim Walz",
+    "office": "Governor",
+    "institution": "Minnesota",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "4b2717b0e142828089797c752a6b3184",
+    "market": "us-ms",
+    "name": "Tate Reeves",
+    "office": "Governor",
+    "institution": "Mississippi",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "624246512413e00369e5943b7922b566",
+    "market": "us-mo",
+    "name": "Mike Kehoe",
+    "office": "Governor",
+    "institution": "Missouri",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "eabd389f113bf09cc45b12dbb6fed2ad",
+    "market": "us-mt",
+    "name": "Greg Gianforte",
+    "office": "Governor",
+    "institution": "Montana",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "e871a75e3db7447900970789da531104",
+    "market": "us-ne",
+    "name": "Jim Pillen",
+    "office": "Governor",
+    "institution": "Nebraska",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "dd61a92b7628f98f62dbe32b6a3d02f2",
+    "market": "us-nv",
+    "name": "Joe Lombardo",
+    "office": "Governor",
+    "institution": "Nevada",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "9523a2567f6640ed7f90d806e47639e6",
+    "market": "us-nh",
+    "name": "Kelly Ayotte",
+    "office": "Governor",
+    "institution": "New Hampshire",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "8abbf905da1374d675ff82538551823c",
+    "market": "us-nj",
+    "name": "Mikie Sherrill",
+    "office": "Governor",
+    "institution": "New Jersey",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "85443d55fb37d8e3e06e06cdd9259284",
+    "market": "us-nm",
+    "name": "Michelle Lujan Grisham",
+    "office": "Governor",
+    "institution": "New Mexico",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "0294ba9a8fd5414f2b61ccbe487b5995",
+    "market": "us-ny",
+    "name": "Kathy Hochul",
+    "office": "Governor",
+    "institution": "New York",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "e311999d730bf26fbd0252bf34a05258",
+    "market": "us-nc",
+    "name": "Josh Stein",
+    "office": "Governor",
+    "institution": "North Carolina",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "91f49ce0b219712c11f4f0cfbc9f82e7",
+    "market": "us-nd",
+    "name": "Kelly Armstrong",
+    "office": "Governor",
+    "institution": "North Dakota",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "85edf4cf42464d333a0c2887c9a3c9b2",
+    "market": "us-oh",
+    "name": "Mike DeWine",
+    "office": "Governor",
+    "institution": "Ohio",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "0a5d41903454b790bf41811e2b01649d",
+    "market": "us-ok",
+    "name": "Kevin Stitt",
+    "office": "Governor",
+    "institution": "Oklahoma",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "93f987b0d563e3a197d097a8aee42511",
+    "market": "us-or",
+    "name": "Tina Kotek",
+    "office": "Governor",
+    "institution": "Oregon",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "b9977bdf5a8fe482bb8963e5d03c71e1",
+    "market": "us-pa",
+    "name": "Josh Shapiro",
+    "office": "Governor",
+    "institution": "Pennsylvania",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "6b0cf65174e921d4c7a0fa76905019dd",
+    "market": "us-ri",
+    "name": "Dan McKee",
+    "office": "Governor",
+    "institution": "Rhode Island",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "5dff6b3a1ff9313c7c26cf8689c4b288",
+    "market": "us-sc",
+    "name": "Henry McMaster",
+    "office": "Governor",
+    "institution": "South Carolina",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "f980ee712d0e6564e127ac3f946527f1",
+    "market": "us-sd",
+    "name": "Larry Rhoden",
+    "office": "Governor",
+    "institution": "South Dakota",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "76422dfc56cc9e857d9362ab2a59e577",
+    "market": "us-tn",
+    "name": "Bill Lee",
+    "office": "Governor",
+    "institution": "Tennessee",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "2a4330de22570db807bb19bacfb9d3ba",
+    "market": "us-tx",
+    "name": "Greg Abbott",
+    "office": "Governor",
+    "institution": "Texas",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "47f5d1b62440eab6b1f77ff275e81bb9",
+    "market": "us-ut",
+    "name": "Spencer Cox",
+    "office": "Governor",
+    "institution": "Utah",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "a509ab9172612ebfc2ddc478118f4e59",
+    "market": "us-vt",
+    "name": "Phil Scott",
+    "office": "Governor",
+    "institution": "Vermont",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "7145060e2533804f6058611a9989669e",
+    "market": "us-va",
+    "name": "Abigail Spanberger",
+    "office": "Governor",
+    "institution": "Virginia",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "efa6ca360904d1a2f7e444357c6b8688",
+    "market": "us-wa",
+    "name": "Bob Ferguson",
+    "office": "Governor",
+    "institution": "Washington",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "54bbd013ef43e295189a90b7def120e1",
+    "market": "us-wv",
+    "name": "Patrick Morrisey",
+    "office": "Governor",
+    "institution": "West Virginia",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "1e423dab31fe8bb603c9abff524469c6",
+    "market": "us-wi",
+    "name": "Tony Evers",
+    "office": "Governor",
+    "institution": "Wisconsin",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "b52507c727c185145eb61ec6a92e324e",
+    "market": "us-wy",
+    "name": "Mark Gordon",
+    "office": "Governor",
+    "institution": "Wyoming",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "0a879f334bd8dacb4b3b17d3f95a0913",
+    "market": "us-dc",
+    "name": "Muriel Bowser",
+    "office": "Mayor",
+    "institution": "District of Columbia",
+    "observed": "2026-12-25",
+    "url": "https://mayor.dc.gov/release/modified-district-government-services-christmas-day-2026",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "786035665b2e41ad7a875b24025d5def",
+    "market": "us-al",
+    "name": "Steve Marshall",
+    "office": "Attorney General",
+    "institution": "Alabama",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "50ba4d2f5af69193e69958468ae2cf2b",
+    "market": "us-ak",
+    "name": "Angie Kemp",
+    "office": "Acting Attorney General",
+    "institution": "Alaska",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "9f0e89815486c09f4371739378b0c2d4",
+    "market": "us-az",
+    "name": "Kris Mayes",
+    "office": "Attorney General",
+    "institution": "Arizona",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "70215a2cbe197639075c7fc27b9e93f2",
+    "market": "us-ar",
+    "name": "Tim Griffin",
+    "office": "Attorney General",
+    "institution": "Arkansas",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "42a2d172f95deeb29c7eaee2f9e475c3",
+    "market": "us-ca",
+    "name": "Rob Bonta",
+    "office": "Attorney General",
+    "institution": "California",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "c20740ef8530e788864415679eaf952c",
+    "market": "us-co",
+    "name": "Phil Weiser",
+    "office": "Attorney General",
+    "institution": "Colorado",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "eec6a1e52cf20ba594e37855475c5ff6",
+    "market": "us-ct",
+    "name": "William Tong",
+    "office": "Attorney General",
+    "institution": "Connecticut",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "a07038f236ec4def1989ccc82eb0ed3f",
+    "market": "us-de",
+    "name": "Kathy Jennings",
+    "office": "Attorney General",
+    "institution": "Delaware",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "8dd1b867cc9a3e1d2e99858af71a049b",
+    "market": "us-dc",
+    "name": "Brian Schwalb",
+    "office": "Attorney General",
+    "institution": "District of Columbia",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "3905a4b6f292aca4a7f4811590a96028",
+    "market": "us-fl",
+    "name": "James Uthmeier",
+    "office": "Attorney General",
+    "institution": "Florida",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "c37f146c39003369e241572d93bc753a",
+    "market": "us-ga",
+    "name": "Chris Carr",
+    "office": "Attorney General",
+    "institution": "Georgia",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "d556139b8035171e0b36efb99d835126",
+    "market": "us-hi",
+    "name": "Matthew Dvonch",
+    "office": "Attorney General",
+    "institution": "Hawaii",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "22106aaa6ad48348d645c059d6df64a5",
+    "market": "us-id",
+    "name": "Raúl Labrador",
+    "office": "Attorney General",
+    "institution": "Idaho",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "a048655c77ffd172ba3073f76e511d24",
+    "market": "us-il",
+    "name": "Kwame Raoul",
+    "office": "Attorney General",
+    "institution": "Illinois",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "baf689cf6cb4563c86c7274291f924ef",
+    "market": "us-in",
+    "name": "Todd Rokita",
+    "office": "Attorney General",
+    "institution": "Indiana",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "7620c11dfa92f984db8aadb909604e49",
+    "market": "us-ia",
+    "name": "Brenna Bird",
+    "office": "Attorney General",
+    "institution": "Iowa",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "ec9f2859f6fb481783fc27d2547a9cd9",
+    "market": "us-ks",
+    "name": "Kris Kobach",
+    "office": "Attorney General",
+    "institution": "Kansas",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "d2a433da5157c92c661ad1a21d8d419e",
+    "market": "us-ky",
+    "name": "Russell Coleman",
+    "office": "Attorney General",
+    "institution": "Kentucky",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "0adf93d8f6a7b77660e81ac3f7529064",
+    "market": "us-la",
+    "name": "Liz Murrill",
+    "office": "Attorney General",
+    "institution": "Louisiana",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "f3dea0a1c2ffd43f4e73f39694554d60",
+    "market": "us-me",
+    "name": "Aaron Frey",
+    "office": "Attorney General",
+    "institution": "Maine",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "b7a916cc8366123fe43e258109ec1ad4",
+    "market": "us-md",
+    "name": "Anthony G. Brown",
+    "office": "Attorney General",
+    "institution": "Maryland",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "9add51ce3a4018fdd8ee614e0e55c12a",
+    "market": "us-ma",
+    "name": "Andrea Campbell",
+    "office": "Attorney General",
+    "institution": "Massachusetts",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "897aff5591d999547eb99beee5d1d976",
+    "market": "us-mi",
+    "name": "Dana Nessel",
+    "office": "Attorney General",
+    "institution": "Michigan",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "2bdf42a06bf2708fb24207b75c47b7c6",
+    "market": "us-mn",
+    "name": "Keith Ellison",
+    "office": "Attorney General",
+    "institution": "Minnesota",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "9347c48eab7d3978577c637112c3a25a",
+    "market": "us-ms",
+    "name": "Lynn Fitch",
+    "office": "Attorney General",
+    "institution": "Mississippi",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "e2390f075a07b2f0929bc850cb40b8ed",
+    "market": "us-mo",
+    "name": "Catherine Hanaway",
+    "office": "Attorney General",
+    "institution": "Missouri",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "64cf238b34c7b9f552a370bfb1917508",
+    "market": "us-mt",
+    "name": "Austin Knudsen",
+    "office": "Attorney General",
+    "institution": "Montana",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "d1ca1f0090e3e05f2ce7ccea6e49e567",
+    "market": "us-ne",
+    "name": "Mike Hilgers",
+    "office": "Attorney General",
+    "institution": "Nebraska",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "948e097339bd60965699cc97135c8494",
+    "market": "us-nv",
+    "name": "Aaron D. Ford",
+    "office": "Attorney General",
+    "institution": "Nevada",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "ab9c5fee525998908676c709fbd9ac57",
+    "market": "us-nh",
+    "name": "John Formella",
+    "office": "Attorney General",
+    "institution": "New Hampshire",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "17ac6f93592cc11dfe66f93693a523db",
+    "market": "us-nj",
+    "name": "Jennifer Davenport",
+    "office": "Attorney General",
+    "institution": "New Jersey",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "6c150be6e9c10c33054db70a7302e296",
+    "market": "us-nm",
+    "name": "Raúl Torrez",
+    "office": "Attorney General",
+    "institution": "New Mexico",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "c88e4c566c9b558846b3b57ecbfcd170",
+    "market": "us-ny",
+    "name": "Letitia A. James",
+    "office": "Attorney General",
+    "institution": "New York",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "24cf13f8a473baa7e8acf670ff987b70",
+    "market": "us-nc",
+    "name": "Jeff Jackson",
+    "office": "Attorney General",
+    "institution": "North Carolina",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "af17b119051c971e2c3ab91ef870d670",
+    "market": "us-nd",
+    "name": "Drew Wrigley",
+    "office": "Attorney General",
+    "institution": "North Dakota",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "9dff7607b4d9416715959081d66d48da",
+    "market": "us-oh",
+    "name": "Andy Wilson",
+    "office": "Attorney General",
+    "institution": "Ohio",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "a6b071a7228cb48b410516c660fbef0f",
+    "market": "us-ok",
+    "name": "Gentner Drummond",
+    "office": "Attorney General",
+    "institution": "Oklahoma",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "8d906c20c8c8abff02494f751cd48e87",
+    "market": "us-or",
+    "name": "Dan Rayfield",
+    "office": "Attorney General",
+    "institution": "Oregon",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "94ffae1f3c710d919a9df01729c67de2",
+    "market": "us-pa",
+    "name": "Dave Sunday",
+    "office": "Attorney General",
+    "institution": "Pennsylvania",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "7eafce053ea3f6f9295ec681a370ebe4",
+    "market": "us-ri",
+    "name": "Peter F. Neronha",
+    "office": "Attorney General",
+    "institution": "Rhode Island",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "d3480fc242a559bdeb231398bc3c1133",
+    "market": "us-sc",
+    "name": "Alan Wilson",
+    "office": "Attorney General",
+    "institution": "South Carolina",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "f07a21d91b3371990adc4524a4860007",
+    "market": "us-sd",
+    "name": "Marty Jackley",
+    "office": "Attorney General",
+    "institution": "South Dakota",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "c13009614e6d45611aef258aab452dcd",
+    "market": "us-tn",
+    "name": "Jonathan Skrmetti",
+    "office": "Attorney General",
+    "institution": "Tennessee",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "dae78f1b2e5c8c7dd64f8e24a17a5330",
+    "market": "us-tx",
+    "name": "Ken Paxton",
+    "office": "Attorney General",
+    "institution": "Texas",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "9fc09cd5764d7ee84f104d62bf2ff5f7",
+    "market": "us-ut",
+    "name": "Derek Brown",
+    "office": "Attorney General",
+    "institution": "Utah",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "7a37844e4b5ff26852c7f24ab213c3fd",
+    "market": "us-vt",
+    "name": "Charity R. Clark",
+    "office": "Attorney General",
+    "institution": "Vermont",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "23e60a4df36270a454cb57fbc73506a7",
+    "market": "us-va",
+    "name": "Jay Jones",
+    "office": "Attorney General",
+    "institution": "Virginia",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "a076ed55b6c7cb592665dceb549e333d",
+    "market": "us-wa",
+    "name": "Nick Brown",
+    "office": "Attorney General",
+    "institution": "Washington",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "4b3508b510e83edb8b30a6dc3c3abe80",
+    "market": "us-wv",
+    "name": "John B. McCuskey",
+    "office": "Attorney General",
+    "institution": "West Virginia",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "658e0877c0dc14b2651d546e3518326f",
+    "market": "us-wi",
+    "name": "Josh Kaul",
+    "office": "Attorney General",
+    "institution": "Wisconsin",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "67d554cd9cd78af95e6417120246821e",
+    "market": "us-wy",
+    "name": "Keith Kautz",
+    "office": "Attorney General",
+    "institution": "Wyoming",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  }
+]
