@@ -8,7 +8,7 @@ import pytest
 from ts_monitor.archive import collect_source, connect, save, chunks
 from ts_monitor.evidence_sources import Source, registry, people
 from ts_monitor.official_records import parse_page, day, index_url, api_records
-from ts_monitor.weekly_markets import WEEKLY_OFFICIAL_MARKET_IDS, MARKETS
+from ts_monitor.weekly_markets import WEEKLY_OFFICIAL_MARKET_IDS
 from ts_monitor import weekly
 
 SOURCE = Source("sg", "debates", "House", "https://example.org/index")
@@ -18,7 +18,7 @@ def test_live_scope_and_offices():
     sources = registry()
     assert {s.market for s in sources} == WEEKLY_OFFICIAL_MARKET_IDS
     assert len({s.id for s in sources}) == len(sources)
-    assert MARKETS <= {p["market"] for p in people()}
+    assert WEEKLY_OFFICIAL_MARKET_IDS == {p["market"] for p in people()}
     assert any("whitehouse.gov/briefings" in s.url for s in sources)
     assert any("ftc.gov/legal-library/browse/cases" in s.url for s in sources)
     assert all("api.congress.gov/" not in s.url for s in sources)

@@ -108,6 +108,17 @@ def pending(db, reviewed):
 
 def prepare(db):
     reviewed = set(json.loads(FEED.read_text())["reviewed"])
+    # Preserve a local copy of the source material behind the initial reviewed sample.
+    if (PRIVATE / "sample.db").exists():
+        sample = connect(PRIVATE / "sample.db")
+        for row in sample.execute("SELECT * FROM sources"):
+            db.execute("INSERT OR IGNORE INTO sources VALUES (?,?,?,?,?,?,?)",tuple(row))
+        for table, fields in (("documents",8),("origins",2),("passages",7),("evidence",3)):
+            placeholders = ",".join("?" for _ in range(fields))
+            db.executemany(f"INSERT OR IGNORE INTO {table} VALUES ({placeholders})",
+                           sample.execute(f"SELECT * FROM {table}"))
+        db.commit()
+        sample.close()
     counts = Counter()
     work = PRIVATE / "pending.jsonl"
     with work.open("w") as out:

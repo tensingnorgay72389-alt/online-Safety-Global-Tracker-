@@ -1448,5 +1448,1025 @@
     "observed": "2026-12-25",
     "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
     "basis": "Official publication"
+  },
+  {
+    "person_id": "d9635d13e5b20b0d4b580bc904000021",
+    "market": "us-al",
+    "name": "Kay Ivey",
+    "office": "Governor",
+    "institution": "Alabama",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "67391a62b9e683d9f4109998a62b9f6f",
+    "market": "us-ak",
+    "name": "Jonathan Kreiss-Tomkins",
+    "office": "Governor",
+    "institution": "Alaska",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "e177e00201a1ba690583438a106725ae",
+    "market": "us-az",
+    "name": "Katie Hobbs",
+    "office": "Governor",
+    "institution": "Arizona",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "8b8b70f365f4e43942b3aa85542b6f0d",
+    "market": "us-ar",
+    "name": "Sarah Huckabee Sanders",
+    "office": "Governor",
+    "institution": "Arkansas",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "2bfaf489dd4c40b0998100c7e4a39fd5",
+    "market": "us-ca",
+    "name": "Gavin Newsom",
+    "office": "Governor",
+    "institution": "California",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "5e81b893f440929e69418d0e889c0a8f",
+    "market": "us-co",
+    "name": "Jared Polis",
+    "office": "Governor",
+    "institution": "Colorado",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "f7b4cf6d08d0447104cc9a306cc250f1",
+    "market": "us-ct",
+    "name": "Ned Lamont",
+    "office": "Governor",
+    "institution": "Connecticut",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "0e8ac88f06dfcda0f8fbd3e64f2877d1",
+    "market": "us-de",
+    "name": "Matt Meyer",
+    "office": "Governor",
+    "institution": "Delaware",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "14588f6a7338660478dd2dbe3d339201",
+    "market": "us-fl",
+    "name": "Ron DeSantis",
+    "office": "Governor",
+    "institution": "Florida",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "a0f14832521e3df89db2a891c9000ba5",
+    "market": "us-ga",
+    "name": "Brian Kemp",
+    "office": "Governor",
+    "institution": "Georgia",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "1e525821e3c59b312609ce929a9cdbf2",
+    "market": "us-hi",
+    "name": "Josh Green",
+    "office": "Governor",
+    "institution": "Hawaii",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "a43365e8b6f3fe60aeacd157d6a30d0c",
+    "market": "us-id",
+    "name": "Brad Little",
+    "office": "Governor",
+    "institution": "Idaho",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "2de0e72194ce8480eb1dc3350e130616",
+    "market": "us-il",
+    "name": "JB Pritzker",
+    "office": "Governor",
+    "institution": "Illinois",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "87ab223a1e697dfd880c6b52966295e8",
+    "market": "us-in",
+    "name": "Mike Braun",
+    "office": "Governor",
+    "institution": "Indiana",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "1e88dbc142ce40fac7250ede1182a567",
+    "market": "us-ia",
+    "name": "Kim Reynolds",
+    "office": "Governor",
+    "institution": "Iowa",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "abc64a4aed206005d396228b41a901aa",
+    "market": "us-ks",
+    "name": "Laura Kelly",
+    "office": "Governor",
+    "institution": "Kansas",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "461e251fa7af956fa6b2ea3f038237e4",
+    "market": "us-ky",
+    "name": "Andy Beshear",
+    "office": "Governor",
+    "institution": "Kentucky",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "24c965dc81de5cb79bce5cd6a40b01c7",
+    "market": "us-la",
+    "name": "Jeff Landry",
+    "office": "Governor",
+    "institution": "Louisiana",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "55975316c9d017c1769d94a54ee9f474",
+    "market": "us-me",
+    "name": "Janet Mills",
+    "office": "Governor",
+    "institution": "Maine",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "20b48e9054fdd34750747c03b2a4af3d",
+    "market": "us-md",
+    "name": "Wes Moore",
+    "office": "Governor",
+    "institution": "Maryland",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "bef2d9b0ebb19a950363462ffb0ec552",
+    "market": "us-ma",
+    "name": "Maura Healey",
+    "office": "Governor",
+    "institution": "Massachusetts",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "90722fd9394bcec6ad12234d1eac4c78",
+    "market": "us-mi",
+    "name": "Gretchen Whitmer",
+    "office": "Governor",
+    "institution": "Michigan",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "0ad86b6fc6810c25eb96f3fe64e3cd4e",
+    "market": "us-mn",
+    "name": "Tim Walz",
+    "office": "Governor",
+    "institution": "Minnesota",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "4b2717b0e142828089797c752a6b3184",
+    "market": "us-ms",
+    "name": "Tate Reeves",
+    "office": "Governor",
+    "institution": "Mississippi",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "624246512413e00369e5943b7922b566",
+    "market": "us-mo",
+    "name": "Mike Kehoe",
+    "office": "Governor",
+    "institution": "Missouri",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "eabd389f113bf09cc45b12dbb6fed2ad",
+    "market": "us-mt",
+    "name": "Greg Gianforte",
+    "office": "Governor",
+    "institution": "Montana",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "e871a75e3db7447900970789da531104",
+    "market": "us-ne",
+    "name": "Jim Pillen",
+    "office": "Governor",
+    "institution": "Nebraska",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "dd61a92b7628f98f62dbe32b6a3d02f2",
+    "market": "us-nv",
+    "name": "Joe Lombardo",
+    "office": "Governor",
+    "institution": "Nevada",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "9523a2567f6640ed7f90d806e47639e6",
+    "market": "us-nh",
+    "name": "Kelly Ayotte",
+    "office": "Governor",
+    "institution": "New Hampshire",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "8abbf905da1374d675ff82538551823c",
+    "market": "us-nj",
+    "name": "Mikie Sherrill",
+    "office": "Governor",
+    "institution": "New Jersey",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "85443d55fb37d8e3e06e06cdd9259284",
+    "market": "us-nm",
+    "name": "Michelle Lujan Grisham",
+    "office": "Governor",
+    "institution": "New Mexico",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "0294ba9a8fd5414f2b61ccbe487b5995",
+    "market": "us-ny",
+    "name": "Kathy Hochul",
+    "office": "Governor",
+    "institution": "New York",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "e311999d730bf26fbd0252bf34a05258",
+    "market": "us-nc",
+    "name": "Josh Stein",
+    "office": "Governor",
+    "institution": "North Carolina",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "91f49ce0b219712c11f4f0cfbc9f82e7",
+    "market": "us-nd",
+    "name": "Kelly Armstrong",
+    "office": "Governor",
+    "institution": "North Dakota",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "85edf4cf42464d333a0c2887c9a3c9b2",
+    "market": "us-oh",
+    "name": "Mike DeWine",
+    "office": "Governor",
+    "institution": "Ohio",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "0a5d41903454b790bf41811e2b01649d",
+    "market": "us-ok",
+    "name": "Kevin Stitt",
+    "office": "Governor",
+    "institution": "Oklahoma",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "93f987b0d563e3a197d097a8aee42511",
+    "market": "us-or",
+    "name": "Tina Kotek",
+    "office": "Governor",
+    "institution": "Oregon",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "b9977bdf5a8fe482bb8963e5d03c71e1",
+    "market": "us-pa",
+    "name": "Josh Shapiro",
+    "office": "Governor",
+    "institution": "Pennsylvania",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "6b0cf65174e921d4c7a0fa76905019dd",
+    "market": "us-ri",
+    "name": "Dan McKee",
+    "office": "Governor",
+    "institution": "Rhode Island",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "5dff6b3a1ff9313c7c26cf8689c4b288",
+    "market": "us-sc",
+    "name": "Henry McMaster",
+    "office": "Governor",
+    "institution": "South Carolina",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "f980ee712d0e6564e127ac3f946527f1",
+    "market": "us-sd",
+    "name": "Larry Rhoden",
+    "office": "Governor",
+    "institution": "South Dakota",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "76422dfc56cc9e857d9362ab2a59e577",
+    "market": "us-tn",
+    "name": "Bill Lee",
+    "office": "Governor",
+    "institution": "Tennessee",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "2a4330de22570db807bb19bacfb9d3ba",
+    "market": "us-tx",
+    "name": "Greg Abbott",
+    "office": "Governor",
+    "institution": "Texas",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "47f5d1b62440eab6b1f77ff275e81bb9",
+    "market": "us-ut",
+    "name": "Spencer Cox",
+    "office": "Governor",
+    "institution": "Utah",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "a509ab9172612ebfc2ddc478118f4e59",
+    "market": "us-vt",
+    "name": "Phil Scott",
+    "office": "Governor",
+    "institution": "Vermont",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "7145060e2533804f6058611a9989669e",
+    "market": "us-va",
+    "name": "Abigail Spanberger",
+    "office": "Governor",
+    "institution": "Virginia",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "efa6ca360904d1a2f7e444357c6b8688",
+    "market": "us-wa",
+    "name": "Bob Ferguson",
+    "office": "Governor",
+    "institution": "Washington",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "54bbd013ef43e295189a90b7def120e1",
+    "market": "us-wv",
+    "name": "Patrick Morrisey",
+    "office": "Governor",
+    "institution": "West Virginia",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "1e423dab31fe8bb603c9abff524469c6",
+    "market": "us-wi",
+    "name": "Tony Evers",
+    "office": "Governor",
+    "institution": "Wisconsin",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "b52507c727c185145eb61ec6a92e324e",
+    "market": "us-wy",
+    "name": "Mark Gordon",
+    "office": "Governor",
+    "institution": "Wyoming",
+    "observed": "2026-12-25",
+    "url": "https://www.nga.org/governors/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "0a879f334bd8dacb4b3b17d3f95a0913",
+    "market": "us-dc",
+    "name": "Muriel Bowser",
+    "office": "Mayor",
+    "institution": "District of Columbia",
+    "observed": "2026-12-25",
+    "url": "https://mayor.dc.gov/release/modified-district-government-services-christmas-day-2026",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "786035665b2e41ad7a875b24025d5def",
+    "market": "us-al",
+    "name": "Steve Marshall",
+    "office": "Attorney General",
+    "institution": "Alabama",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "50ba4d2f5af69193e69958468ae2cf2b",
+    "market": "us-ak",
+    "name": "Angie Kemp",
+    "office": "Acting Attorney General",
+    "institution": "Alaska",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "9f0e89815486c09f4371739378b0c2d4",
+    "market": "us-az",
+    "name": "Kris Mayes",
+    "office": "Attorney General",
+    "institution": "Arizona",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "70215a2cbe197639075c7fc27b9e93f2",
+    "market": "us-ar",
+    "name": "Tim Griffin",
+    "office": "Attorney General",
+    "institution": "Arkansas",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "42a2d172f95deeb29c7eaee2f9e475c3",
+    "market": "us-ca",
+    "name": "Rob Bonta",
+    "office": "Attorney General",
+    "institution": "California",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "c20740ef8530e788864415679eaf952c",
+    "market": "us-co",
+    "name": "Phil Weiser",
+    "office": "Attorney General",
+    "institution": "Colorado",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "eec6a1e52cf20ba594e37855475c5ff6",
+    "market": "us-ct",
+    "name": "William Tong",
+    "office": "Attorney General",
+    "institution": "Connecticut",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "a07038f236ec4def1989ccc82eb0ed3f",
+    "market": "us-de",
+    "name": "Kathy Jennings",
+    "office": "Attorney General",
+    "institution": "Delaware",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "8dd1b867cc9a3e1d2e99858af71a049b",
+    "market": "us-dc",
+    "name": "Brian Schwalb",
+    "office": "Attorney General",
+    "institution": "District of Columbia",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "3905a4b6f292aca4a7f4811590a96028",
+    "market": "us-fl",
+    "name": "James Uthmeier",
+    "office": "Attorney General",
+    "institution": "Florida",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "c37f146c39003369e241572d93bc753a",
+    "market": "us-ga",
+    "name": "Chris Carr",
+    "office": "Attorney General",
+    "institution": "Georgia",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "d556139b8035171e0b36efb99d835126",
+    "market": "us-hi",
+    "name": "Matthew Dvonch",
+    "office": "Attorney General",
+    "institution": "Hawaii",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "22106aaa6ad48348d645c059d6df64a5",
+    "market": "us-id",
+    "name": "Raúl Labrador",
+    "office": "Attorney General",
+    "institution": "Idaho",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "a048655c77ffd172ba3073f76e511d24",
+    "market": "us-il",
+    "name": "Kwame Raoul",
+    "office": "Attorney General",
+    "institution": "Illinois",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "baf689cf6cb4563c86c7274291f924ef",
+    "market": "us-in",
+    "name": "Todd Rokita",
+    "office": "Attorney General",
+    "institution": "Indiana",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "7620c11dfa92f984db8aadb909604e49",
+    "market": "us-ia",
+    "name": "Brenna Bird",
+    "office": "Attorney General",
+    "institution": "Iowa",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "ec9f2859f6fb481783fc27d2547a9cd9",
+    "market": "us-ks",
+    "name": "Kris Kobach",
+    "office": "Attorney General",
+    "institution": "Kansas",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "d2a433da5157c92c661ad1a21d8d419e",
+    "market": "us-ky",
+    "name": "Russell Coleman",
+    "office": "Attorney General",
+    "institution": "Kentucky",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "0adf93d8f6a7b77660e81ac3f7529064",
+    "market": "us-la",
+    "name": "Liz Murrill",
+    "office": "Attorney General",
+    "institution": "Louisiana",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "f3dea0a1c2ffd43f4e73f39694554d60",
+    "market": "us-me",
+    "name": "Aaron Frey",
+    "office": "Attorney General",
+    "institution": "Maine",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "b7a916cc8366123fe43e258109ec1ad4",
+    "market": "us-md",
+    "name": "Anthony G. Brown",
+    "office": "Attorney General",
+    "institution": "Maryland",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "9add51ce3a4018fdd8ee614e0e55c12a",
+    "market": "us-ma",
+    "name": "Andrea Campbell",
+    "office": "Attorney General",
+    "institution": "Massachusetts",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "897aff5591d999547eb99beee5d1d976",
+    "market": "us-mi",
+    "name": "Dana Nessel",
+    "office": "Attorney General",
+    "institution": "Michigan",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "2bdf42a06bf2708fb24207b75c47b7c6",
+    "market": "us-mn",
+    "name": "Keith Ellison",
+    "office": "Attorney General",
+    "institution": "Minnesota",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "9347c48eab7d3978577c637112c3a25a",
+    "market": "us-ms",
+    "name": "Lynn Fitch",
+    "office": "Attorney General",
+    "institution": "Mississippi",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "e2390f075a07b2f0929bc850cb40b8ed",
+    "market": "us-mo",
+    "name": "Catherine Hanaway",
+    "office": "Attorney General",
+    "institution": "Missouri",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "64cf238b34c7b9f552a370bfb1917508",
+    "market": "us-mt",
+    "name": "Austin Knudsen",
+    "office": "Attorney General",
+    "institution": "Montana",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "d1ca1f0090e3e05f2ce7ccea6e49e567",
+    "market": "us-ne",
+    "name": "Mike Hilgers",
+    "office": "Attorney General",
+    "institution": "Nebraska",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "948e097339bd60965699cc97135c8494",
+    "market": "us-nv",
+    "name": "Aaron D. Ford",
+    "office": "Attorney General",
+    "institution": "Nevada",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "ab9c5fee525998908676c709fbd9ac57",
+    "market": "us-nh",
+    "name": "John Formella",
+    "office": "Attorney General",
+    "institution": "New Hampshire",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "17ac6f93592cc11dfe66f93693a523db",
+    "market": "us-nj",
+    "name": "Jennifer Davenport",
+    "office": "Attorney General",
+    "institution": "New Jersey",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "6c150be6e9c10c33054db70a7302e296",
+    "market": "us-nm",
+    "name": "Raúl Torrez",
+    "office": "Attorney General",
+    "institution": "New Mexico",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "c88e4c566c9b558846b3b57ecbfcd170",
+    "market": "us-ny",
+    "name": "Letitia A. James",
+    "office": "Attorney General",
+    "institution": "New York",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "24cf13f8a473baa7e8acf670ff987b70",
+    "market": "us-nc",
+    "name": "Jeff Jackson",
+    "office": "Attorney General",
+    "institution": "North Carolina",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "af17b119051c971e2c3ab91ef870d670",
+    "market": "us-nd",
+    "name": "Drew Wrigley",
+    "office": "Attorney General",
+    "institution": "North Dakota",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "9dff7607b4d9416715959081d66d48da",
+    "market": "us-oh",
+    "name": "Andy Wilson",
+    "office": "Attorney General",
+    "institution": "Ohio",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "a6b071a7228cb48b410516c660fbef0f",
+    "market": "us-ok",
+    "name": "Gentner Drummond",
+    "office": "Attorney General",
+    "institution": "Oklahoma",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "8d906c20c8c8abff02494f751cd48e87",
+    "market": "us-or",
+    "name": "Dan Rayfield",
+    "office": "Attorney General",
+    "institution": "Oregon",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "94ffae1f3c710d919a9df01729c67de2",
+    "market": "us-pa",
+    "name": "Dave Sunday",
+    "office": "Attorney General",
+    "institution": "Pennsylvania",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "7eafce053ea3f6f9295ec681a370ebe4",
+    "market": "us-ri",
+    "name": "Peter F. Neronha",
+    "office": "Attorney General",
+    "institution": "Rhode Island",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "d3480fc242a559bdeb231398bc3c1133",
+    "market": "us-sc",
+    "name": "Alan Wilson",
+    "office": "Attorney General",
+    "institution": "South Carolina",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "f07a21d91b3371990adc4524a4860007",
+    "market": "us-sd",
+    "name": "Marty Jackley",
+    "office": "Attorney General",
+    "institution": "South Dakota",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "c13009614e6d45611aef258aab452dcd",
+    "market": "us-tn",
+    "name": "Jonathan Skrmetti",
+    "office": "Attorney General",
+    "institution": "Tennessee",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "dae78f1b2e5c8c7dd64f8e24a17a5330",
+    "market": "us-tx",
+    "name": "Ken Paxton",
+    "office": "Attorney General",
+    "institution": "Texas",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "9fc09cd5764d7ee84f104d62bf2ff5f7",
+    "market": "us-ut",
+    "name": "Derek Brown",
+    "office": "Attorney General",
+    "institution": "Utah",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "7a37844e4b5ff26852c7f24ab213c3fd",
+    "market": "us-vt",
+    "name": "Charity R. Clark",
+    "office": "Attorney General",
+    "institution": "Vermont",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "23e60a4df36270a454cb57fbc73506a7",
+    "market": "us-va",
+    "name": "Jay Jones",
+    "office": "Attorney General",
+    "institution": "Virginia",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "a076ed55b6c7cb592665dceb549e333d",
+    "market": "us-wa",
+    "name": "Nick Brown",
+    "office": "Attorney General",
+    "institution": "Washington",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "4b3508b510e83edb8b30a6dc3c3abe80",
+    "market": "us-wv",
+    "name": "John B. McCuskey",
+    "office": "Attorney General",
+    "institution": "West Virginia",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "658e0877c0dc14b2651d546e3518326f",
+    "market": "us-wi",
+    "name": "Josh Kaul",
+    "office": "Attorney General",
+    "institution": "Wisconsin",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "67d554cd9cd78af95e6417120246821e",
+    "market": "us-wy",
+    "name": "Keith Kautz",
+    "office": "Attorney General",
+    "institution": "Wyoming",
+    "observed": "2026-12-25",
+    "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
   }
 ]
