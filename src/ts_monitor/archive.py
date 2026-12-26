@@ -142,6 +142,7 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
     visited = set()
     documents = set()
     errors = []
+    outside = empty = False
 
     def note(link, raw, reason):
         db.execute("INSERT OR REPLACE INTO date_checks VALUES(?,?,?,?,?)",
@@ -169,16 +170,22 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
         visited.add(url)
         try:
             final, data, mime = getter(url)
-            records = list(parse_page(final, data, mime, source, task["kind"] == "doc", today))
+            records = list(parse_page(final, data, mime, source, task["kind"] == "doc", today,
+                                      since=since, listing_title=task["title"]))
             if not records:
                 raise ValueError("empty_or_unparsed")
             with db:
                 db.execute("DELETE FROM tasks WHERE source=? AND url=?", (source.id, url))
                 for kind, link, title, published, body in records:
-                    if kind == "body":
+                    if kind == "empty":
+                        empty = True
+                    elif kind == "undated":
+                        note(link, "", "undated")
+                    elif kind == "body":
                         raw = published or task["published"]
                         timestamp, state = publication(raw, cutoff)
                         if state != "current":
+                            outside |= state == "older"
                             note(link, raw, state)
                             if state == "deferred" and task["kind"] == "doc":
                                 enqueue(db, source, url, "doc", task["title"], raw)
@@ -192,11 +199,19 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                         # Follow undated indexes/details to discover a verifiable date.
                         if kind == "page" or publication(published, cutoff)[1] != "older":
                             enqueue(db, source, link, kind, title, published)
+                        else:
+                            outside = True
+                if data.startswith(b"%PDF") and any("[OCR unresolved]" in row[4] for row in records):
+                    errors.append("partial_ocr")
+                    db.execute("INSERT OR REPLACE INTO tasks VALUES(?,?,?,?,?,?,?)",
+                               (source.id, url, task["kind"], task["title"], task["published"],
+                                "partial_ocr", run))
         except Exception as exc:
             code = getattr(exc, "code", None)
             label = f"HTTP {code}" if code else type(exc).__name__
             if type(exc) is ValueError and str(exc) in {"empty_or_unparsed","unreadable_page","large_file",
-                                                     "unsupported_api","interstitial"}:
+                                                     "unsupported_api","interstitial","index_layout_changed","javascript_required",
+                                                     "unmatched_consultation"}:
                 label = str(exc)
             errors.append(label)
             with db:
@@ -206,13 +221,21 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
     dated = db.execute("""SELECT max(d.published) FROM documents d JOIN origins o ON d.id=o.document
                        WHERE o.source=? AND d.published<=?""",(source.id,today)).fetchone()[0]
     status = "Collected" if documents else "Check empty source"
+    if not documents and (outside or empty):
+        status = "No records in window" if outside else "Confirmed empty result"
     if documents and (not dated or dated < since):
         status = "Check freshness"
     if remaining:
         status = f"Partial · {remaining} queued" + (f" · {errors[0]}" if errors else "")
+        untouched = db.execute("SELECT count(*) FROM tasks WHERE source=? AND attempted<>?",
+                               (source.id, run)).fetchone()[0]
+        if untouched:
+            status += f" · {untouched} unattempted"
     undated = db.execute("SELECT COUNT(*) FROM date_checks WHERE source=? AND checked=? AND reason='undated'",
                          (source.id, today)).fetchone()[0]
     if undated:
+        if not remaining and not documents:
+            status = "Check dates"
         status += f" · {undated} undated"
     with db:
         db.execute("""UPDATE sources SET checked=?,documents=?,failures=?,status=?,

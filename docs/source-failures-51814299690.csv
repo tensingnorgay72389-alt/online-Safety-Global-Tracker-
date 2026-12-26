@@ -1,0 +1,40 @@
+market,registered_index,run_documents,run_failures,run_queued,run_unattempted,run_error_counts,local_probe_or_replay
+gb,https://www.ofcom.org.uk/,0,1,1,0,HTTP 403=1,No endpoint replay
+gb,https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/intimate-image-abuse-takedown,0,1,1,0,HTTP 403=1,No endpoint replay
+us,https://www.ftc.gov/news-events,0,1,1,0,HTTP 404=1,No endpoint replay
+us,https://www.ftc.gov/,0,1,1,0,HTTP 404=1,No endpoint replay
+gb,https://www.ofcom.org.uk/news-and-updates,0,1,1,0,HTTP 403=1,No endpoint replay
+in,https://ncpcr.gov.in/,9,3,10,7,TimeoutExpired=1 | empty_or_unparsed=2,Landing page 200. Two new direct indexes tested separately
+us-oh,https://www.legislature.ohio.gov/legislation/search,0,1,1,0,empty_or_unparsed=1,No endpoint replay
+gb,https://www.ofcom.org.uk/online-safety,0,1,1,0,HTTP 403=1,No endpoint replay
+gb,https://www.ofcom.org.uk/consultations-and-statements,0,1,1,0,HTTP 403=1,"27 dated cards. Replay 1 saved, 2 uncached, 3 undated"
+gb,https://www.ofcom.org.uk/research-and-data,0,1,1,0,HTTP 403=1,No endpoint replay
+us,https://www.ftc.gov/news-events/news/press-releases,0,7,7,0,HTTP 404=7,HTTP 404
+us-ky,https://governor.ky.gov/,0,1,1,0,empty_or_unparsed=1,No endpoint replay
+us-ky,https://www.ag.ky.gov/,0,1,1,0,empty_or_unparsed=1,No endpoint replay
+us-ky,https://legislature.ky.gov/,0,1,1,0,empty_or_unparsed=1,No endpoint replay
+us-nh,https://www.governor.nh.gov/,0,1,1,0,HTTP 403=1,No endpoint replay
+us-nh,https://www.gencourt.state.nh.us/,0,3,3,0,empty_or_unparsed=3,No endpoint replay
+us-nh,https://www.doj.nh.gov/,0,1,1,0,HTTP 403=1,No endpoint replay
+us-oh,https://www.ohioattorneygeneral.gov/,0,1,1,0,empty_or_unparsed=1,No endpoint replay
+us-or,https://www.oregon.gov/gov,0,1,1,0,empty_or_unparsed=1,No endpoint replay
+us-or,https://www.doj.state.or.us/,0,1,1,0,empty_or_unparsed=1,Landing page 200. New release index tested separately
+us-or,https://www.oregonlegislature.gov/,0,1,1,0,empty_or_unparsed=1,No endpoint replay
+us-wi,https://evers.wi.gov/,0,1,1,0,URLError=1,No endpoint replay
+us-wi,https://www.doj.state.wi.us/,0,1,1,0,URLError=1,No endpoint replay
+us-wi,https://legis.wisconsin.gov/,0,1,1,0,URLError=1,No endpoint replay
+us-wy,https://governor.wyo.gov/,0,1,1,0,RemoteDisconnected=1,No endpoint replay
+us-wy,https://ag.wyo.gov/,0,1,1,0,empty_or_unparsed=1,"200. Meta release undated, held"
+us-wy,https://www.wyoleg.gov/,0,1,1,0,empty_or_unparsed=1,"200. JS shell, 0 saved, 1 javascript_required"
+us,https://www.ftc.gov/legal-library/browse/cases-proceedings?page=0&sort_by=field_date,0,1,1,0,HTTP 404=1,HTTP 404
+us,https://www.ftc.gov/enforcement,0,1,1,0,HTTP 404=1,No endpoint replay
+us,https://www.ftc.gov/policy/public-comments,0,1,1,0,HTTP 404=1,No endpoint replay
+us,https://www.ftc.gov/legal-library/browse/commission-statements,0,1,1,0,HTTP 404=1,No endpoint replay
+us,https://www.ftc.gov/news-events/news/speeches,0,1,1,0,HTTP 404=1,No endpoint replay
+us,https://www.ftc.gov/business-guidance/blog,0,1,1,0,HTTP 404=1,No endpoint replay
+us,https://www.ftc.gov/legal-library/browse/rules,0,1,1,0,HTTP 404=1,No endpoint replay
+us,https://www.ftc.gov/about-ftc/commissioners,0,1,1,0,HTTP 404=1,No endpoint replay
+us,https://www.ftc.gov/feeds/press-release-consumer-protection.xml,0,1,1,0,HTTP 404=1,No endpoint replay
+us,https://www.ftc.gov/feeds/press-release.xml,0,1,1,0,HTTP 404=1,HTTP 404
+gb,https://www.ofcom.org.uk/online-safety/protecting-children,0,1,1,0,HTTP 403=1,No endpoint replay
+gb,https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content,0,1,1,0,HTTP 403=1,No endpoint replay
