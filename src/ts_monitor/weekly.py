@@ -10,11 +10,10 @@ from pathlib import Path
 
 from cryptography.fernet import Fernet
 
-from .archive import DB, TODAY, collect, connect, restore_intake, save
+from .archive import DB, TODAY, RUN_AT, collect, connect, publication, save
 from .evidence_sources import ROOT, Source, identity, registry
 from .gnews import fetch_gnews
-from .official_records import day
-from .weekly_markets import MARKETS
+from .weekly_markets import MARKETS, WEEKLY_LOOKBACK_DAYS
 
 PRIVATE = DB.parent
 PUBLIC = ROOT / "dashboard/data"
@@ -57,14 +56,19 @@ def news(db):
     names = {r["market_id"]:r["market_name"] for r in markets if r["market_id"] in MARKETS}
     names.update(gb="UK|Britain|United Kingdom", us="US|USA|United States", eu="EU|European Union",
                  kr="Korea", ae="UAE|United Arab Emirates", vn="Vietnam|Viet Nam")
-    for item in fetch_gnews():
+    since = RUN_AT - timedelta(days=WEEKLY_LOOKBACK_DAYS)
+    fmt = "%Y-%m-%dT%H:%M:%SZ"
+    for item in fetch_gnews(since=since.strftime(fmt), until=RUN_AT.strftime(fmt)):
+        stamp, state = publication(item.get("publishedAt"), RUN_AT)
+        if state != "current":
+            continue
         content = item["title"] + "\n" + item["description"]
         for market, name in names.items():
             if name and re.search(r"\b(?:" + name + r")\b", content, 0 if market == "us" else re.I):
                 source = Source(market,"news",item["source"]["name"],item["url"])
                 db.execute("INSERT OR IGNORE INTO sources(id,details,status) VALUES(?,?,'Secondary lead')",
                            (source.id, json.dumps(vars(source))))
-                save(db, source, source.url, item["title"], day(item["publishedAt"]), content)
+                save(db, source, source.url, item["title"], stamp, content)
     db.commit()
 
 
@@ -76,7 +80,6 @@ def crawl():
     cipher()
     sources = registry()
     db = connect()
-    restore_intake(db, sources, PRIVATE.glob("dec*/articles.json"))
     news(db)
     db.close()
     try:

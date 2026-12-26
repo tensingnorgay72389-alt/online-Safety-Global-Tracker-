@@ -86,18 +86,19 @@ def _default_get(url: str, params: dict[str, str], timeout: int = 30) -> dict[st
 Transport = Callable[[str, dict[str, str]], dict[str, Any]]
 
 
-def fetch_gnews(transport: Transport | None = None) -> list[dict[str, Any]]:
+def fetch_gnews(transport: Transport | None = None, *, since=None, until=None) -> list[dict[str, Any]]:
     """Fetch trusted English articles. Failures are skipped so official intake can continue."""
     _name, key = resolve_gnews_key()
     if not key:
         return []
     get = transport or _default_get
+    bounds = {k: v for k, v in (("from", since), ("to", until)) if v}
     articles: list[dict[str, Any]] = []
     for query in GNEWS_KEYWORD_SETS:
         try:
             payload = get(
                 GNEWS_SEARCH_URL,
-                {"q": query, "lang": "en", "max": "10", "apikey": key},
+                {"q": query, "lang": "en", "max": "10", "apikey": key, **bounds},
             )
         except (HTTPError, URLError, TimeoutError, OSError, json.JSONDecodeError, RuntimeError):
             continue
