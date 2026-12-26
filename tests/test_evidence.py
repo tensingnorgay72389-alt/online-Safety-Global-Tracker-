@@ -1,4 +1,4 @@
-from datetime import date
+from datetime import timedelta
 import json
 import time
 
@@ -11,6 +11,7 @@ from ts_monitor.official_records import parse_page, day, index_url, api_records
 from ts_monitor.weekly_markets import WEEKLY_OFFICIAL_MARKET_IDS
 from ts_monitor import weekly
 
+STAMP = (weekly.RUN_AT.date() - timedelta(days=1)).isoformat()
 SOURCE = Source("sg", "debates", "House", "https://example.org/index")
 
 
@@ -32,7 +33,7 @@ def test_native_language_pagination_and_revisions(tmp_path):
     def get(url):
         calls.append(url)
         html = page if url == SOURCE.url else '<article>' + content + '</article>'
-        return url, ('<meta charset="UTF-8">' + html).encode(), "text/html"
+        return url, (f'<meta charset="UTF-8"><meta name="date" content="{STAMP}">' + html).encode(), "text/html"
     collect_source(SOURCE, time.monotonic()+5, tmp_path / "test.db", get)
     assert len(set(calls)) == 11
     # The older index has no link label, the nine detail pages share one title.
@@ -86,17 +87,35 @@ def test_hansard_and_govinfo():
     assert next(parse_page("https://www.govinfo.gov/rss/bills.xml",rss,"text/xml",SOURCE))[1].endswith("a.htm")
 
 
-def test_encrypted_checkpoint_roundtrip(tmp_path, monkeypatch):
-    monkeypatch.setattr(weekly,"DB",tmp_path/"state.db")
-    monkeypatch.setattr(weekly,"BUNDLE",tmp_path/"state.enc")
+@pytest.fixture
+def checkpoint_feed(tmp_path, monkeypatch):
+    feed = tmp_path / "weekly.json"
+    feed.write_text(json.dumps({"archive": False}))
+    monkeypatch.setattr(weekly, "FEED", feed)
+    monkeypatch.setattr(weekly, "BUNDLE", tmp_path / "state.enc")
+    monkeypatch.setattr(weekly, "DB", tmp_path / "state.db")
+    monkeypatch.setattr(weekly, "PRIVATE", tmp_path)
+    return feed
+
+
+def test_missing_expected_checkpoint_stops_before_collection(checkpoint_feed, monkeypatch):
+    checkpoint_feed.write_text(json.dumps({"archive": True}))
+    monkeypatch.setattr(weekly, "registry", lambda: pytest.fail("unexpected collection"))
+    with pytest.raises(RuntimeError, match="Previous encrypted evidence missing"):
+        weekly.crawl()
+    assert not weekly.DB.exists()
+    assert not weekly.BUNDLE.exists()
+    assert json.loads(checkpoint_feed.read_text()) == {"archive": True}
+
+
+def test_encrypted_checkpoint_roundtrip(tmp_path, monkeypatch, checkpoint_feed):
     monkeypatch.setenv("TRACKER_ARCHIVE_KEY",Fernet.generate_key().decode())
     monkeypatch.setattr(weekly,"registry",lambda:[SOURCE])
     monkeypatch.setattr(weekly,"news",lambda db:None)
     monkeypatch.setattr(weekly,"connect",lambda:connect(weekly.DB))
-    monkeypatch.setattr(weekly,"PRIVATE",tmp_path)
     def fake(sources):
         collect_source(SOURCE,time.monotonic()+2,weekly.DB,
-                       lambda url:(url,b"<article>"+b"private body "*30+b"</article>","text/html"))
+                       lambda url:(url,f'<meta name="date" content="{STAMP}"><article>'.encode()+b"private body "*30+b"</article>","text/html"))
     monkeypatch.setattr(weekly,"collect",fake)
     weekly.crawl()
     assert b"private body" not in weekly.BUNDLE.read_bytes()

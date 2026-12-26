@@ -57,7 +57,7 @@ jobs:
           for lang in jpn kor tha vie por spa ara lao khm urd msa ind fra hin; do
             sudo apt-get install -y "tesseract-ocr-$lang" || echo "::warning::Missing OCR language $lang"
           done
-      - name: Restore encrypted checkpoint or recover initial intake
+      - name: Restore encrypted checkpoint when available
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -66,9 +66,6 @@ jobs:
           if [ -n "$previous" ]; then
             gh run download "$previous" -n weekly-evidence -D out/private
             test -s out/private/weekly.enc
-          else
-            gh run download 50744213530 -n monitor-signals -D out/private/dec21 || echo "::warning::December 21 artifact unavailable"
-            gh run download 49315857586 -n monitor-signals -D out/private/dec14 || echo "::warning::December 14 artifact unavailable"
           fi
       - name: Enumerate, extract and archive records
         env:

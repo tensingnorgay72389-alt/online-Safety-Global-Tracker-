@@ -1,20 +1,51 @@
 """Resumable work queue and versioned source evidence. One writer per SQLite connection."""
 import json
+import re
 import sqlite3
 import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict
-from datetime import date, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from threading import Lock
 from urllib.parse import urlsplit
 
+from dateutil.parser import parse
+
 from .evidence_sources import identity
-from .official_records import day, fetch, index_url, parse_page
+from .official_records import fetch, index_url, parse_page
+from .weekly_markets import WEEKLY_LOOKBACK_DAYS
 
 
 DB = Path("out/private/evidence.db")
-TODAY = date.today().isoformat()
+# Freeze one UTC cutoff for the CLI invocation, including all worker threads.
+RUN_AT = datetime.now(timezone.utc)
+TODAY = RUN_AT.date().isoformat()
+
+
+def publication(value, cutoff):
+    """Return UTC day and disposition. Never substitute the fetch date."""
+    raw = str(value or "").strip()
+    if not raw or not re.search(r"(?<![0-9])[0-9]{4}(?![0-9])", raw):
+        return "", "undated"
+    try:
+        stamp = parse(raw, default=datetime(1900, 1, 1))
+        # Partial dates must not inherit an invented month or day.
+        if parse(raw, default=datetime(1901, 2, 2)) != stamp:
+            return "", "undated"
+        if stamp.year > 2400:
+            stamp = stamp.replace(year=stamp.year - 543)
+    except (ValueError, OverflowError):
+        return "", "undated"
+    start = cutoff - timedelta(days=WEEKLY_LOOKBACK_DAYS)
+    if stamp.tzinfo is not None:
+        stamp = stamp.astimezone(timezone.utc)
+        point, lo, hi = stamp, start, cutoff
+    else:
+        # Without a zone, apply only the publisher's calendar date.
+        point, lo, hi = stamp.date(), start.date(), cutoff.date()
+    status = "older" if point < lo else "deferred" if point >= hi else "current"
+    return stamp.date().isoformat(), status
 
 
 def connect(path=DB):
@@ -35,6 +66,8 @@ def connect(path=DB):
         PRIMARY KEY(document,position));
     CREATE INDEX IF NOT EXISTS passage_index ON evidence(passage);
     CREATE TABLE IF NOT EXISTS runs(day TEXT, source TEXT, status TEXT, documents INTEGER, failures INTEGER);
+    CREATE TABLE IF NOT EXISTS date_checks(source TEXT, url TEXT, published TEXT, reason TEXT,
+        checked TEXT, PRIMARY KEY(source,url));
     CREATE TABLE IF NOT EXISTS imports(name TEXT PRIMARY KEY);
     """)
     return db
@@ -71,21 +104,13 @@ def save(db, source, url, title, published, content):
 
 def enqueue(db, source, url, kind, title="", published=""):
     if urlsplit(url).scheme in ("https", "http"):
-        db.execute("INSERT OR IGNORE INTO tasks(source,url,kind,title,published) VALUES(?,?,?,?,?)",
-                   (source.id, url, kind, title, published))
-
-
-def restore_intake(db, sources, paths):
-    lookup = {s.url:s for s in sources}
-    for path in paths:
-        if db.execute("SELECT 1 FROM imports WHERE name=?", (str(path),)).fetchone():
-            continue
-        for row in json.loads(path.read_text())["articles"]:
-            source = lookup.get(row.get("inventory_url"))
-            if source and row.get("url"):
-                enqueue(db, source, row["url"], "doc", row["title"], row.get("publishedAt", ""))
-        db.execute("INSERT INTO imports VALUES (?)", (str(path),))
-        db.commit()
+        # A newly dated listing can supersede a stale retry for the same URL.
+        db.execute("""INSERT INTO tasks(source,url,kind,title,published) VALUES(?,?,?,?,?)
+                   ON CONFLICT(source,url) DO UPDATE SET title=excluded.title,
+                   published=excluded.published, attempted='', error=''
+                   WHERE tasks.kind='doc' AND excluded.published<>''
+                   AND tasks.published<>excluded.published""",
+                   (source.id, url, kind, title, published or ""))
 
 
 host_lock = Lock()
@@ -101,13 +126,12 @@ def polite_fetch(url):
     return fetch(url)
 
 
-def collect_source(source, deadline, path=DB, getter=polite_fetch):
+def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN_AT):
     db = sqlite3.connect(path, timeout=60)
     db.row_factory = sqlite3.Row
-    previous = db.execute("SELECT complete FROM sources WHERE id=?", (source.id,)).fetchone()
-    since = (date.fromisoformat(previous[0]) - timedelta(days=14) if previous and previous[0]
-             else date.today() - timedelta(days=90)).isoformat()
-    index = index_url(source, since)
+    today = cutoff.date().isoformat()
+    since = (cutoff.date() - timedelta(days=WEEKLY_LOOKBACK_DAYS)).isoformat()
+    index = index_url(source, since, today)
     run = str(time.time_ns())
     with db:
         db.execute("""INSERT INTO sources(id,details,status) VALUES(?,?,'Pending')
@@ -118,30 +142,56 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch):
     visited = set()
     documents = set()
     errors = []
+
+    def note(link, raw, reason):
+        db.execute("INSERT OR REPLACE INTO date_checks VALUES(?,?,?,?,?)",
+                   (source.id, link, raw or "", reason, today))
+
     while time.monotonic() < deadline:
         task = db.execute("""SELECT * FROM tasks WHERE source=? AND attempted<>?
-                          ORDER BY (url=?) DESC, (kind='page') DESC, attempted, rowid LIMIT 1""",
+                          ORDER BY (url=?) DESC, (kind='doc' AND published<>'') DESC,
+                          (kind='page') DESC, attempted, rowid LIMIT 1""",
                           (source.id, run, index)).fetchone()
         if not task:
             break
         url = task["url"]
+        if task["kind"] == "doc":
+            _, state = publication(task["published"], cutoff)
+            if state in {"older", "deferred"}:
+                with db:
+                    note(url, task["published"], state)
+                    if state == "deferred":
+                        db.execute("UPDATE tasks SET attempted=? WHERE source=? AND url=?",
+                                   (run, source.id, url))
+                    else:
+                        db.execute("DELETE FROM tasks WHERE source=? AND url=?", (source.id, url))
+                continue
         visited.add(url)
         try:
             final, data, mime = getter(url)
-            records = list(parse_page(final, data, mime, source, task["kind"] == "doc"))
+            records = list(parse_page(final, data, mime, source, task["kind"] == "doc", today))
             if not records:
                 raise ValueError("empty_or_unparsed")
             with db:
+                db.execute("DELETE FROM tasks WHERE source=? AND url=?", (source.id, url))
                 for kind, link, title, published, body in records:
                     if kind == "body":
-                        timestamp = day(published or task["published"])
-                        if timestamp and timestamp < since and task["kind"] == "page":
+                        raw = published or task["published"]
+                        timestamp, state = publication(raw, cutoff)
+                        if state != "current":
+                            note(link, raw, state)
+                            if state == "deferred" and task["kind"] == "doc":
+                                enqueue(db, source, url, "doc", task["title"], raw)
+                                db.execute("UPDATE tasks SET attempted=? WHERE source=? AND url=?",
+                                           (run, source.id, url))
                             continue
+                        db.execute("DELETE FROM date_checks WHERE source=? AND url=?", (source.id,link))
                         documents.add(save(db, source, link, title or task["title"] or source.institution,
                                            timestamp, body))
-                    elif link not in visited and (not day(published) or day(published) >= since):
-                        enqueue(db, source, link, kind, title, published)
-                db.execute("DELETE FROM tasks WHERE source=? AND url=?", (source.id, url))
+                    elif link not in visited:
+                        # Follow undated indexes/details to discover a verifiable date.
+                        if kind == "page" or publication(published, cutoff)[1] != "older":
+                            enqueue(db, source, link, kind, title, published)
         except Exception as exc:
             code = getattr(exc, "code", None)
             label = f"HTTP {code}" if code else type(exc).__name__
@@ -154,17 +204,21 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch):
                            (label, run, source.id, url))
     remaining = db.execute("SELECT count(*) FROM tasks WHERE source=?", (source.id,)).fetchone()[0]
     dated = db.execute("""SELECT max(d.published) FROM documents d JOIN origins o ON d.id=o.document
-                       WHERE o.source=? AND d.published<=?""",(source.id,TODAY)).fetchone()[0]
+                       WHERE o.source=? AND d.published<=?""",(source.id,today)).fetchone()[0]
     status = "Collected" if documents else "Check empty source"
     if documents and (not dated or dated < since):
         status = "Check freshness"
     if remaining:
         status = f"Partial · {remaining} queued" + (f" · {errors[0]}" if errors else "")
+    undated = db.execute("SELECT COUNT(*) FROM date_checks WHERE source=? AND checked=? AND reason='undated'",
+                         (source.id, today)).fetchone()[0]
+    if undated:
+        status += f" · {undated} undated"
     with db:
         db.execute("""UPDATE sources SET checked=?,documents=?,failures=?,status=?,
                    complete=CASE WHEN ? THEN ? ELSE complete END WHERE id=?""",
-                   (TODAY, len(documents), len(errors), status, status == "Collected", TODAY, source.id))
-        db.execute("INSERT INTO runs VALUES(?,?,?,?,?)", (TODAY, source.id, status, len(documents), len(errors)))
+                   (today, len(documents), len(errors), status, status == "Collected", today, source.id))
+        db.execute("INSERT INTO runs VALUES(?,?,?,?,?)", (today, source.id, status, len(documents), len(errors)))
     db.close()
 
 
