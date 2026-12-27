@@ -681,7 +681,7 @@ def regional_index(url, soup, since):
                 stamp = card.select_one(".post__meta .post__date")
                 if a:
                     record(a, a.get_text(" ",strip=True), ministry_date(stamp.get_text(" ",strip=True)) if stamp else "")
-    elif host == "www.mdes.go.th" and path in ("/news/119","/news/3"):
+    elif host in ("www.mdes.go.th","mdes.go.th") and path in ("/news/119","/news/3"):
         paginate = True
         for card in soup.select(".card-news"):
             a = card.select_one('.card-title-news a[href*="/news/detail/"]')

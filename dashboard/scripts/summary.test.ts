@@ -13,7 +13,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,122);assert.equal(events.length,1000)
+assert.equal(historical.length,126);assert.equal(events.length,1012)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,83)
@@ -139,3 +139,11 @@ assert.ok(historical.find(x=>x.id==='NP-PRESS-ORD-2083')?.status.includes('pendi
 assert.ok(detailedLaws['NP-PRESS-ORD-2083'].points.some(p=>p.text.includes('Personal opinion')))
 assert.ok(detailedLaws['NP-PRESS-CODE-2016'].scope.includes('not ordinary social-media hosts'))
 assert.equal(byID.get('NP-PRESS-ACT-2048')?.date,'1991-11-14')
+assert.ok(detailedLaws['TH-VIDEO-SHOP-2568'].scope.includes('Not a universal online gameplay time limit'))
+assert.ok(detailedLaws['TH-VIDEO-SHOP-2568'].tierNote.includes('14:00–20:00'))
+assert.ok(detailedLaws['TH-VIDEO-SHOP-2568'].tierNote.includes('15–18 inclusive'))
+assert.ok(detailedLaws['TH-VIDEO-FEES-2568'].points.some(p=>p.text.includes('THB4,000')))
+assert.ok(detailedLaws['TH-FILM-VIDEO-2551'].points.some(p=>p.text.includes('phinai fines')))
+assert.equal(byID.get('TH-FILM-VIDEO-2551-EFFECT')?.date,'2008-06-02')
+assert.equal(related(byID.get('TH-MDES-GAME-20261030')!).length,0)
+assert.ok(politics['TH-MDES-GAME-20241009'].text.includes('historical target'))

@@ -179,3 +179,13 @@ def test_digital_parliament_calendar_api_and_bill_separation():
         replay(2)
     bill = link.replace('baithak-detail','bills')
     assert listings(host+'/bills',f'<a class="bills-demo-card" href="{bill}">Bill २०८३ पुष ८</a>')[0][3]==''
+
+@pytest.mark.parametrize("category", ("119", "3"))
+def test_mdes_bare_domain_follows_current_news(category):
+    url=f"https://mdes.go.th/news/{category}"
+    rows=listings(url,'''<div class="card-news"><div class="card-title-news">
+    <a href="/news/detail/11774">เกม</a></div><div class="date-news">25/12/2569</div></div>
+    <a href="?page=2">2</a><a href="?page=115">115</a>''')
+    assert [r[0] for r in rows]==["doc", "page"]
+    assert rows[0][1]=="https://mdes.go.th/news/detail/11774"
+    assert rows[0][3]=="2026-12-25" and rows[1][1]==url+"?page=2"

@@ -244,12 +244,15 @@
         "https://www.prd.go.th/th/content/category/detail/id/33/iid/354330",
         "https://www.depa.or.th/cn/article-view/20261106_01",
         "https://www.depa.or.th/storage/app/media/file/o11-64.pdf/th/article-view/20250109_01",
-        "https://www.depa.or.th/storage/app/media/scan.pdf/th/article-view/20261106_01"
+        "https://www.depa.or.th/storage/app/media/scan.pdf/th/article-view/20261106_01",
+        "https://mdes.go.th/news/detail/8741",
+        "https://mdes.go.th/news/detail/11774"
       ],
       "points": [],
       "context": [
         "Government hearing was held on 9 January 2025, reported by PRD on 10 January. Not a verified consultation opening or closing date. The 6 November 2026 ministerial directions are not enacted provisions.",
-        "Drafting objectives: registration, industry oversight and incentives, privacy and safety. Precise age, paid random rewards, pricing, spending and in-game purchase clauses remain unverified."
+        "Drafting objectives: registration, industry oversight and incentives, privacy and safety. Precise age, paid random rewards, pricing, spending and in-game purchase clauses remain unverified.",
+        "MDES first reviewed announcement 9 October 2024 expected application in 2025; 30 October 2026 minister still described depa as advancing the draft. Neither statement establishes enactment."
       ],
       "evidence": "Government account dates the chaired session to 10 January and also refers to 9 January. Neither is treated as an opening or closing deadline. Scope includes industry development and youth protection.",
       "deadline": null
@@ -3072,6 +3075,97 @@
       ],
       "evidence": "Actual regulator-embedded original 6-page official copy retrieved and Nepali OCR reviewed. Draft formula states issuance but government-owned newspaper reports pending; no signed presidential/Gazette issuance established.",
       "deadline": null
+    },
+    {
+      "id": "TH-FILM-VIDEO-2551",
+      "market": "TH",
+      "title": "Film and Video Act, B.E. 2551 (2008) · game provisions",
+      "status": "Enacted · original statutory text; current consolidation not fully certified",
+      "lens": "Online safety",
+      "sector": "Video games",
+      "sources": [
+        "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER3/DRAWER067/GENERAL/DATA0000/00000070.PDF",
+        "https://comment.ocs.go.th/main/download/dlf/pdf/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%AA%E0%B8%A3%E0%B9%87%E0%B8%88%E0%B8%97%E0%B8%B5%E0%B9%88%20676-2551",
+        "https://ratchakitcha.soc.go.th/documents/13405.pdf",
+        "https://comment.ocs.go.th/main/download/1721879384/pdf/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%AA%E0%B8%A3%E0%B9%87%E0%B8%88%E0%B8%97%E0%B8%B5%E0%B9%88_844-2567",
+        "https://comment.ocs.go.th/main/download/dlf/pdf/0212_2555",
+        "https://www.kudmakfai.go.th/frubrih1nvO/news/29310354872922025.pdf"
+      ],
+      "points": [],
+      "context": [
+        "assent · 2008-02-27",
+        "Gazette · 2008-03-04",
+        "effective · 2008-06-02",
+        "Original text reviewed; 2012 opinion did not decide the internet-only cafe issue afresh. A 2008 Ministry letter discussed cafés providing internet access only. No general online-only game exemption inferred."
+      ],
+      "evidence": "Original Gazette vol.125 pt.42 ก pp.116–141 retrieved in full from government OIC; official subsequent opinions distinguish the dates and penalties. Current consolidation and online-only application not fully verified.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "TH-VIDEO-SHOP-2568",
+      "market": "TH",
+      "title": "Ministerial Regulation on Video Shop Businesses, B.E. 2568 (2025)",
+      "status": "Effective · 24 May 2025; replaces 2009 regulation",
+      "lens": "Online safety",
+      "sector": "Video games",
+      "sources": [
+        "https://www.kudmakfai.go.th/frubrih1nvO/news/29310354872922025.pdf#page=5",
+        "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER3/DRAWER067/GENERAL/DATA0000/00000070.PDF",
+        "https://www.kudmakfai.go.th/frubrih1nvO/news/29310354872922025.pdf#page=9"
+      ],
+      "points": [],
+      "context": [
+        "Gazette · 2025-05-23",
+        "effective · 2025-05-24",
+        "Physical premises age access constraints, not online-platform time limits."
+      ],
+      "evidence": "Official Gazette scan vol.142 pt.34 ก pp.24–30; age numerals visually inspected against the scanned original (OCR errors corrected).",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "TH-VIDEO-FEES-2568",
+      "market": "TH",
+      "title": "Ministerial Regulation on Film and Video Business Fees, B.E. 2568 (2025) · game fees",
+      "status": "Effective · 24 May 2025; replaces 2009 fees",
+      "lens": "Online safety",
+      "sector": "Video games",
+      "sources": [
+        "https://www.kudmakfai.go.th/frubrih1nvO/news/29310354872922025.pdf#page=1",
+        "https://www.kudmakfai.go.th/frubrih1nvO/news/29310354872922025.pdf#page=2",
+        "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER3/DRAWER067/GENERAL/DATA0000/00000070.PDF"
+      ],
+      "points": [],
+      "context": [
+        "Gazette · 2025-05-23",
+        "effective · 2025-05-24",
+        "These are licensing/review fees, not player purchases or loot-box fees."
+      ],
+      "evidence": "Official Gazette scan vol.142 pt.34 ก pp.31–34, numeric fees and bands visually checked against the actual scan rather than noisy OCR.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "TH-VIDEO-DISTRIBUTION-2568",
+      "market": "TH",
+      "title": "Ministerial Regulation on Film and Video Rental, Exchange or Distribution Businesses, B.E. 2568 (2025)",
+      "status": "Effective · 24 May 2025; replaces 2009 licensing rules",
+      "lens": "Online safety",
+      "sector": "Video games",
+      "sources": [
+        "https://www.kudmakfai.go.th/frubrih1nvO/news/29310354872922025.pdf#page=12",
+        "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER3/DRAWER067/GENERAL/DATA0000/00000070.PDF",
+        "https://www.kudmakfai.go.th/frubrih1nvO/news/29310354872922025.pdf#page=1"
+      ],
+      "points": [],
+      "context": [
+        "Gazette · 2025-05-23",
+        "effective · 2025-05-24"
+      ],
+      "evidence": "Official Gazette scan vol.142 pt.34 ก pp.19–23 retrieved from government source. Does not establish universal online game-platform regulation.",
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "items": [
@@ -15478,6 +15572,290 @@
       "office": "Federation of Nepali Journalists",
       "stance": "Urges legislators to defend free expression",
       "proposition": "Digital journalism oversight and Press Council independence"
+    },
+    {
+      "id": "TH-FILM-VIDEO-2551-ASSENT",
+      "market": "TH",
+      "instrument": "TH-FILM-VIDEO-2551",
+      "date": "2008-02-27",
+      "kind": "Legislation",
+      "stage": "Royal assent",
+      "title": "Film and Video Act · royal assent",
+      "summary": "Original Act signed on 27 February; game-video approval and licensing in Chapter IV.",
+      "url": "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER3/DRAWER067/GENERAL/DATA0000/00000070.PDF",
+      "citations": [
+        "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER3/DRAWER067/GENERAL/DATA0000/00000070.PDF"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Video games · Licensing and youth safety",
+      "priority": true,
+      "origin": "Historical preview · partial coverage",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-FILM-VIDEO-2551-GAZ",
+      "market": "TH",
+      "instrument": "TH-FILM-VIDEO-2551",
+      "date": "2008-03-04",
+      "kind": "Legislation",
+      "stage": "Published",
+      "title": "Film and Video Act · Gazette publication",
+      "summary": "Gazette vol.125 pt.42 ก pp.116–141. Defines video to include games and specifies approval and commercial site licensing.",
+      "url": "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER3/DRAWER067/GENERAL/DATA0000/00000070.PDF",
+      "citations": [
+        "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER3/DRAWER067/GENERAL/DATA0000/00000070.PDF"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Video games · Licensing and youth safety",
+      "priority": true,
+      "origin": "Historical preview · partial coverage",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-FILM-VIDEO-2551-EFFECT",
+      "market": "TH",
+      "instrument": "TH-FILM-VIDEO-2551",
+      "date": "2008-06-02",
+      "kind": "Legislation",
+      "stage": "Effective",
+      "title": "Film and Video Act · commencement",
+      "summary": "Official Council of State opinion 676/2551 confirms commencement on 2 June 2008.",
+      "url": "https://comment.ocs.go.th/main/download/dlf/pdf/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%AA%E0%B8%A3%E0%B9%87%E0%B8%88%E0%B8%97%E0%B8%B5%E0%B9%88%20676-2551",
+      "citations": [
+        "https://comment.ocs.go.th/main/download/dlf/pdf/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%AA%E0%B8%A3%E0%B9%87%E0%B8%88%E0%B8%97%E0%B8%B5%E0%B9%88%20676-2551",
+        "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER3/DRAWER067/GENERAL/DATA0000/00000070.PDF"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Video games · Licensing and youth safety",
+      "priority": true,
+      "origin": "Historical preview · partial coverage",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-FILM-VIDEO-2551-PHINAI-OFFICERS",
+      "market": "TH",
+      "instrument": "TH-FILM-VIDEO-2551",
+      "date": "2023-11-24",
+      "kind": "Implementation",
+      "stage": "Gazette publication",
+      "title": "Film and Video Act · phinai fine officer appointment",
+      "summary": "Officials appointed to impose phinai fines under specified converted provisions; appointment effective the next day. Not the commencement date of the conversion statute and not a case against a provider.",
+      "url": "https://ratchakitcha.soc.go.th/documents/13405.pdf",
+      "citations": [
+        "https://ratchakitcha.soc.go.th/documents/13405.pdf",
+        "https://comment.ocs.go.th/main/download/1721879384/pdf/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%AA%E0%B8%A3%E0%B9%87%E0%B8%88%E0%B8%97%E0%B8%B5%E0%B9%88_844-2567"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Video games · Licensing and youth safety",
+      "priority": true,
+      "origin": "Historical preview · partial coverage",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-VIDEO-SHOP-2568-GAZ",
+      "market": "TH",
+      "instrument": "TH-VIDEO-SHOP-2568",
+      "date": "2025-05-23",
+      "kind": "Legislation",
+      "stage": "Published",
+      "title": "Video shop licensing · 2025 regulation",
+      "summary": "New regulation in Gazette vol.142 pt.34 ก; replaces the separate 2009 regulation.",
+      "url": "https://www.kudmakfai.go.th/frubrih1nvO/news/29310354872922025.pdf#page=5",
+      "citations": [
+        "https://www.kudmakfai.go.th/frubrih1nvO/news/29310354872922025.pdf#page=5"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Video games · Licensing and youth safety",
+      "priority": true,
+      "origin": "Historical preview · partial coverage",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-VIDEO-SHOP-2568-EFFECT",
+      "market": "TH",
+      "instrument": "TH-VIDEO-SHOP-2568",
+      "date": "2025-05-24",
+      "kind": "Legislation",
+      "stage": "Effective",
+      "title": "Video shop licensing · new rules effective",
+      "summary": "Clause 1 makes the regulation effective the day following Gazette publication.",
+      "url": "https://www.kudmakfai.go.th/frubrih1nvO/news/29310354872922025.pdf#page=5",
+      "citations": [
+        "https://www.kudmakfai.go.th/frubrih1nvO/news/29310354872922025.pdf#page=5"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Video games · Licensing and youth safety",
+      "priority": true,
+      "origin": "Historical preview · partial coverage",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-VIDEO-FEES-2568-GAZ",
+      "market": "TH",
+      "instrument": "TH-VIDEO-FEES-2568",
+      "date": "2025-05-23",
+      "kind": "Legislation",
+      "stage": "Published",
+      "title": "Game-video review and business fees · 2025 regulation",
+      "summary": "New regulation in Gazette vol.142 pt.34 ก; replaces the separate 2009 regulation.",
+      "url": "https://www.kudmakfai.go.th/frubrih1nvO/news/29310354872922025.pdf#page=1",
+      "citations": [
+        "https://www.kudmakfai.go.th/frubrih1nvO/news/29310354872922025.pdf#page=1"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Video games · Licensing and youth safety",
+      "priority": true,
+      "origin": "Historical preview · partial coverage",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-VIDEO-FEES-2568-EFFECT",
+      "market": "TH",
+      "instrument": "TH-VIDEO-FEES-2568",
+      "date": "2025-05-24",
+      "kind": "Legislation",
+      "stage": "Effective",
+      "title": "Game-video review and business fees · new rules effective",
+      "summary": "Clause 1 makes the regulation effective the day following Gazette publication.",
+      "url": "https://www.kudmakfai.go.th/frubrih1nvO/news/29310354872922025.pdf#page=1",
+      "citations": [
+        "https://www.kudmakfai.go.th/frubrih1nvO/news/29310354872922025.pdf#page=1"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Video games · Licensing and youth safety",
+      "priority": true,
+      "origin": "Historical preview · partial coverage",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-VIDEO-DISTRIBUTION-2568-GAZ",
+      "market": "TH",
+      "instrument": "TH-VIDEO-DISTRIBUTION-2568",
+      "date": "2025-05-23",
+      "kind": "Legislation",
+      "stage": "Published",
+      "title": "Video rental, exchange and distribution licensing · 2025 regulation",
+      "summary": "New regulation in Gazette vol.142 pt.34 ก; replaces the separate 2009 regulation.",
+      "url": "https://www.kudmakfai.go.th/frubrih1nvO/news/29310354872922025.pdf#page=12",
+      "citations": [
+        "https://www.kudmakfai.go.th/frubrih1nvO/news/29310354872922025.pdf#page=12"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Video games · Licensing and youth safety",
+      "priority": true,
+      "origin": "Historical preview · partial coverage",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-VIDEO-DISTRIBUTION-2568-EFFECT",
+      "market": "TH",
+      "instrument": "TH-VIDEO-DISTRIBUTION-2568",
+      "date": "2025-05-24",
+      "kind": "Legislation",
+      "stage": "Effective",
+      "title": "Video rental, exchange and distribution licensing · new rules effective",
+      "summary": "Clause 1 makes the regulation effective the day following Gazette publication.",
+      "url": "https://www.kudmakfai.go.th/frubrih1nvO/news/29310354872922025.pdf#page=12",
+      "citations": [
+        "https://www.kudmakfai.go.th/frubrih1nvO/news/29310354872922025.pdf#page=12"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Video games · Licensing and youth safety",
+      "priority": true,
+      "origin": "Historical preview · partial coverage",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-MDES-GAME-20241009",
+      "market": "TH",
+      "instrument": "TH-GAMES-HEARING-2568",
+      "date": "2024-10-09",
+      "kind": "Statement",
+      "stage": "Ministerial statement",
+      "title": "Minister Prasert · esports and proposed game industry bill",
+      "summary": "Prasert and depa director Nuttapon announced a policy to strengthen Thai esports, games, animation and character industries through workforce development, industry ecosystem and updated regulation. The ministry expected the planned game industry promotion bill to apply in 2025. That was a historical target, not verified enactment.",
+      "url": "https://mdes.go.th/news/detail/8741",
+      "citations": [
+        "https://mdes.go.th/news/detail/8741"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Video games · Licensing and youth safety",
+      "priority": true,
+      "origin": "Historical preview · partial coverage",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "ประเสริฐ จันทรรวงทอง",
+      "role": "Minister of Digital Economy and Society",
+      "office": "Ministry of Digital Economy and Society"
+    },
+    {
+      "id": "TH-MDES-GAME-20261030",
+      "market": "TH",
+      "instrument": "TH-GAMES-HEARING-2568",
+      "date": "2026-10-30",
+      "kind": "Statement",
+      "stage": "Ministerial statement",
+      "title": "Minister Chidchob · game industry promotion and player trust",
+      "summary": "Chidchob said depa was advancing the Game Industry Promotion Bill to support the whole industry chain: technology, talent, Thai intellectual property, capital and market access. He stressed that growth must come with responsibility and confidence for businesses, players and families. No specific monetisation prohibition or enactment date was announced.",
+      "url": "https://mdes.go.th/news/detail/11774",
+      "citations": [
+        "https://mdes.go.th/news/detail/11774"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Video games · Licensing and youth safety",
+      "priority": true,
+      "origin": "Historical preview · partial coverage",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "ไชยชนก ชิดชอบ",
+      "role": "Minister of Digital Economy and Society",
+      "office": "Ministry of Digital Economy and Society"
     }
   ],
   "corrections": {
