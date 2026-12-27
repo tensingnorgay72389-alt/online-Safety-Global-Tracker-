@@ -13,7 +13,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,77);assert.equal(events.length,792)
+assert.equal(historical.length,80);assert.equal(events.length,803)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,53)
@@ -56,3 +56,7 @@ assert.ok(detailedLaws["ID-PERMEN-9-2026"].points.some(p=>p.text.includes("not u
 assert.ok(detailedLaws["PH-NPC-2024-03"].points.some(p=>p.text.includes("not a loot-box ban")))
 assert.ok(byID.get("ID-PSE-JUDGMENT-20230516")?.summary.includes("appeal status"))
 assert.ok(historical.find(x=>x.id==="PH-HBN-9461-2026")?.status.includes("enactment not verified"))
+
+assert.ok(historical.find(x=>x.id==="SA-SHURA-CHILD-ART12-2026")?.status.includes("enactment not verified"))
+assert.ok(byID.get("PK-TELCO-CHILD-BILL-2026-EXT")?.summary.includes("18 December"))
+assert.ok(detailedLaws["SA-SHURA-CHILD-ART12-2026"].points.some(p=>p.text.includes("no express universal")))

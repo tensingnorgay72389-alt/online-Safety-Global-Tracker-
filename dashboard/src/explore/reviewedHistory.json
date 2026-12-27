@@ -1812,6 +1812,85 @@
       "deadline": null,
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "SA-CHILD-M14-2014",
+      "market": "SA",
+      "title": "Child Protection Law · Royal Decree M/14 (as amended)",
+      "status": "Enacted statute · existing Art. 12 text, not the December 2026 proposal",
+      "sector": "Social media / Child-facing digital content",
+      "lens": "Online safety",
+      "sources": [
+        "https://www.hrsd.gov.sa/sites/default/files/2024-10/Child%20Protection%20Law.pdf",
+        "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2d3cb83a-0379-4cde-8e0b-a9a700f272bd/1"
+      ],
+      "points": [
+        "Protect children under 18 against abuse, neglect and age-inappropriate content. Existing Art. 12 prohibits qualifying harmful child-directed printed, visual or audio material.",
+        "Existing law is not a general platform age-verification mandate; the Shura’s December 2026 amendment relates to a new proposal."
+      ],
+      "context": [
+        "issued · 2014-11-25",
+        "published · 2014-12-26",
+        "effective · 90 days after publication under Art. 25 (derived 2015-03-26)",
+        "Art. 12 current text includes M/72 06/08/1443 AH amendment; separate from 2026 proposal."
+      ],
+      "evidence": "Actual HRSD official English translation PDF; official Bureau metadata indexed, direct delivery 503.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "SA-SHURA-CHILD-ART12-2026",
+      "market": "SA",
+      "title": "Proposed Child Protection Law Article 12 amendment · digital platform age controls",
+      "status": "Shura approved proposal · 21 December 2026; final enactment not verified",
+      "sector": "Social media / Video games / Interactive communication",
+      "lens": "Online safety",
+      "sources": [
+        "https://spa.gov.sa/N2761689",
+        "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/13-07-1448-01",
+        "https://www.hrsd.gov.sa/sites/default/files/2024-10/Child%20Protection%20Law.pdf"
+      ],
+      "points": [
+        "Proposed ban on children using, creating, managing or accessing digital platforms or communication channels connecting them with unknown social environments.",
+        "Operators would need effective mechanisms to verify age and stop underage access; competent government agencies would supervise compliance. Gaming applicability depends on interactive features and final scope."
+      ],
+      "context": [
+        "Shura approval · 2026-12-21 (SPA dateline)",
+        "Shura site publication · 2026-12-22",
+        "No royal decree or implementation deadline verified; no new binding age requirement. Existing law defines child under 18, but final operative scope and age threshold require verification."
+      ],
+      "evidence": "Actual full Saudi Press Agency article in embedded public newsDetails and official Shura article body retrieved; names and amendment text match.",
+      "deadline": null,
+      "historical_not_new": false,
+      "alert": false
+    },
+    {
+      "id": "PK-TELCO-CHILD-BILL-2026",
+      "market": "PK",
+      "title": "Pakistan Telecommunication (Re-organization) (Amendment) Bill 2026 · child safety",
+      "status": "Private member bill · pending committee report, extension carried 18 December",
+      "sector": "Telecommunications / Child online safety / Social media",
+      "lens": "Online safety",
+      "sources": [
+        "https://senate.gov.pk/uploads/documents/1792477216_478.pdf",
+        "https://senate.gov.pk/uploads/documents/debates/1797921000_860.pdf#page=31",
+        "https://senate.gov.pk/en/pbs.php?catid=1&cattitle=Bills&leftcatid=278&subcatid=276"
+      ],
+      "points": [
+        "Enable PTA standards and proportionate child-safe network services, parental controls and access restrictions for telecommunication licensees; define minor as under 18.",
+        "Persistent/material failure to comply with lawful child-safety obligations would constitute licence contravention. The bill does not enact a new blanket game or platform content-classification regime."
+      ],
+      "context": [
+        "introduced / referred · 2026-10-19",
+        "committee consideration scheduled · 2026-12-01",
+        "report deadline extended by 60 days effective 2026-12-18 (motion carried that day)",
+        "No passage or assent verified. Not the withdrawn government telecom bill with similar title."
+      ],
+      "evidence": "Official Senate scanned three-page bill retrieved and OCR reviewed; actual official Dec18 Hansard p.28 / PDF p.31 and private bill register.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "items": [
@@ -8589,6 +8668,307 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "SA-CHILD-M14-2014@2014-11-25",
+      "market": "SA",
+      "instrument": "SA-CHILD-M14-2014",
+      "date": "2014-11-25",
+      "kind": "Legislation",
+      "stage": "Royal decree issued",
+      "title": "Child Protection Law enacted",
+      "summary": "Child Protection Law issued by Royal Decree M/14. Gazette publication 26 December 2014; 90-day commencement provision.",
+      "url": "https://www.hrsd.gov.sa/sites/default/files/2024-10/Child%20Protection%20Law.pdf",
+      "citations": [
+        "https://www.hrsd.gov.sa/sites/default/files/2024-10/Child%20Protection%20Law.pdf",
+        "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2d3cb83a-0379-4cde-8e0b-a9a700f272bd/1"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child protection",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "SA-CHILD-M14-2014@2014-12-26",
+      "market": "SA",
+      "instrument": "SA-CHILD-M14-2014",
+      "date": "2014-12-26",
+      "kind": "Legislation",
+      "stage": "Promulgation",
+      "title": "Child Protection Law published",
+      "summary": "Official Bureau metadata records publication on 26 December 2014; commencement 90 days later under Article 25. Date distinct from issuance.",
+      "url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2d3cb83a-0379-4cde-8e0b-a9a700f272bd/1",
+      "citations": [
+        "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2d3cb83a-0379-4cde-8e0b-a9a700f272bd/1",
+        "https://www.hrsd.gov.sa/sites/default/files/2024-10/Child%20Protection%20Law.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child protection",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "SA-SHURA-CHILD-ART12-2026-APPROVAL",
+      "market": "SA",
+      "instrument": "SA-SHURA-CHILD-ART12-2026",
+      "date": "2026-12-21",
+      "kind": "Legislation",
+      "stage": "Shura proposal approved · not enacted",
+      "title": "Shura approves draft child digital-platform age control amendment",
+      "summary": "Three Shura members proposed amending Article 12; council approved the proposed text requiring effective age checks and blocking access for children to digital channels connecting them to unknown social environments. Final enactment and commencement unverified. Official SPA dateline 21 December; council website published 22 December.",
+      "url": "https://spa.gov.sa/N2761689",
+      "citations": [
+        "https://spa.gov.sa/N2761689",
+        "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/13-07-1448-01",
+        "https://www.hrsd.gov.sa/sites/default/files/2024-10/Child%20Protection%20Law.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Age assurance · child access",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "SA-CHILD-ART12-ALAWAD",
+      "market": "SA",
+      "instrument": "SA-SHURA-CHILD-ART12-2026",
+      "date": "2026-12-21",
+      "kind": "Statement",
+      "stage": "Sponsor position · no direct government response",
+      "title": "Proposed Child Protection Law Article 12 amendment · digital platform age controls · Sponsor position · no direct government response",
+      "summary": "Co-sponsored the Article 12 proposal to restrict children’s access to digital platforms or communication channels connecting them with unknown social environments and require effective age verification. Council approved proposal on 21 December. No individual speech or direct ministerial response supplied.",
+      "url": "https://spa.gov.sa/N2761689",
+      "citations": [
+        "https://spa.gov.sa/N2761689",
+        "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/13-07-1448-01"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child online safety · legislative trajectory",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Turki Al-Awad (تركي العواد)",
+      "role": "Shura Council member",
+      "office": "Shura Council",
+      "stance": "Supports proposed platform safeguards",
+      "proposition": "Proposed Child Protection Law Article 12 amendment · digital platform age controls"
+    },
+    {
+      "id": "SA-CHILD-ART12-ALJAWHARA",
+      "market": "SA",
+      "instrument": "SA-SHURA-CHILD-ART12-2026",
+      "date": "2026-12-21",
+      "kind": "Statement",
+      "stage": "Sponsor position · no direct government response",
+      "title": "Proposed Child Protection Law Article 12 amendment · digital platform age controls · Sponsor position · no direct government response",
+      "summary": "Co-sponsored the Article 12 proposal to restrict children’s access to digital platforms or communication channels connecting them with unknown social environments and require effective age verification. Council approved proposal on 21 December. No individual speech or direct ministerial response supplied.",
+      "url": "https://spa.gov.sa/N2761689",
+      "citations": [
+        "https://spa.gov.sa/N2761689",
+        "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/13-07-1448-01"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child online safety · legislative trajectory",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Princess Al-Jawhara bint Fahd Al Saud (الجوهرة بنت فهد آل سعود)",
+      "role": "Shura Council member",
+      "office": "Shura Council",
+      "stance": "Supports proposed platform safeguards",
+      "proposition": "Proposed Child Protection Law Article 12 amendment · digital platform age controls"
+    },
+    {
+      "id": "SA-CHILD-ART12-MADKHALI",
+      "market": "SA",
+      "instrument": "SA-SHURA-CHILD-ART12-2026",
+      "date": "2026-12-21",
+      "kind": "Statement",
+      "stage": "Sponsor position · no direct government response",
+      "title": "Proposed Child Protection Law Article 12 amendment · digital platform age controls · Sponsor position · no direct government response",
+      "summary": "Co-sponsored the Article 12 proposal to restrict children’s access to digital platforms or communication channels connecting them with unknown social environments and require effective age verification. Council approved proposal on 21 December. No individual speech or direct ministerial response supplied.",
+      "url": "https://spa.gov.sa/N2761689",
+      "citations": [
+        "https://spa.gov.sa/N2761689",
+        "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/13-07-1448-01"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child online safety · legislative trajectory",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Asim Madkhali (عاصم مدخلي)",
+      "role": "Shura Council member",
+      "office": "Shura Council",
+      "stance": "Supports proposed platform safeguards",
+      "proposition": "Proposed Child Protection Law Article 12 amendment · digital platform age controls"
+    },
+    {
+      "id": "SA-CHILD-ART12-ARWA",
+      "market": "SA",
+      "instrument": "SA-SHURA-CHILD-ART12-2026",
+      "date": "2026-12-21",
+      "kind": "Statement",
+      "stage": "Committee presentation · not government response",
+      "title": "Proposed Child Protection Law Article 12 amendment · digital platform age controls · Committee presentation · not government response",
+      "summary": "Presented the committee’s view on members’ comments about the Article 12 proposal before the council voted. The official report does not attribute a separate personal policy position or ministerial answer to her.",
+      "url": "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/13-07-1448-01",
+      "citations": [
+        "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/13-07-1448-01",
+        "https://spa.gov.sa/N2761689"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child online safety · legislative trajectory",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Arwa Al-Rashid (أروى الرشيد)",
+      "role": "Shura committee chair",
+      "office": "Human Resources and Social Development Committee",
+      "stance": "Procedural position",
+      "proposition": "Proposed Child Protection Law Article 12 amendment · digital platform age controls"
+    },
+    {
+      "id": "PK-TELCO-CHILD-BILL-2026-INTRO",
+      "market": "PK",
+      "instrument": "PK-TELCO-CHILD-BILL-2026",
+      "date": "2026-10-19",
+      "kind": "Legislation",
+      "stage": "Introduced/referred",
+      "title": "Pakistan child online safety telecom bill introduced",
+      "summary": "Private member Samina Mumtaz Zehri introduced draft setting child-safety authority and licensed telecom obligations. Not enacted.",
+      "url": "https://senate.gov.pk/uploads/documents/1792477216_478.pdf",
+      "citations": [
+        "https://senate.gov.pk/uploads/documents/1792477216_478.pdf",
+        "https://senate.gov.pk/en/pbs.php?catid=1&cattitle=Bills&leftcatid=278&subcatid=276"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Child online safety · telecommunications",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PK-TELCO-CHILD-BILL-2026-EXT",
+      "market": "PK",
+      "instrument": "PK-TELCO-CHILD-BILL-2026",
+      "date": "2026-12-18",
+      "kind": "Legislation",
+      "stage": "Committee report extension carried",
+      "title": "60-day committee report extension",
+      "summary": "Senate carried committee chair Palwasha Mohammad Zai Khan’s motion extending time to present the report 60 days from 18 December. The sitting date is 18 December, not the later PDF publication. No new introduction or passage.",
+      "url": "https://senate.gov.pk/uploads/documents/debates/1797921000_860.pdf#page=31",
+      "citations": [
+        "https://senate.gov.pk/uploads/documents/debates/1797921000_860.pdf#page=31",
+        "https://senate.gov.pk/uploads/documents/1792477216_478.pdf",
+        "https://senate.gov.pk/en/pbs.php?catid=1&cattitle=Bills&leftcatid=278&subcatid=276"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Child online safety · legislative procedure",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PK-TELCO-CHILD-ZEHRI",
+      "market": "PK",
+      "instrument": "PK-TELCO-CHILD-BILL-2026",
+      "date": "2026-10-19",
+      "kind": "Statement",
+      "stage": "Sponsor position · no direct government response",
+      "title": "Pakistan Telecommunication (Re-organization) (Amendment) Bill 2026 · child safety · Sponsor position · no direct government response",
+      "summary": "The sponsor’s explanatory memorandum argues that existing telecom licensing should explicitly support child online safety through parental controls, child-safe settings, consumer notices, compliance reporting and implementation of lawful protection directions. She distinguishes telecom-side compliance from a new content-classification regime. No primary direct government reply found.",
+      "url": "https://senate.gov.pk/uploads/documents/1792477216_478.pdf",
+      "citations": [
+        "https://senate.gov.pk/uploads/documents/1792477216_478.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child online safety · legislative trajectory",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Samina Mumtaz Zehri",
+      "role": "Senator",
+      "office": "Senate of Pakistan",
+      "stance": "Supports proposed platform safeguards",
+      "proposition": "Pakistan Telecommunication (Re-organization) (Amendment) Bill 2026 · child safety"
+    },
+    {
+      "id": "PK-TELCO-CHILD-PALWASHA",
+      "market": "PK",
+      "instrument": "PK-TELCO-CHILD-BILL-2026",
+      "date": "2026-12-18",
+      "kind": "Statement",
+      "stage": "Procedural motion · not government response",
+      "title": "Pakistan Telecommunication (Re-organization) (Amendment) Bill 2026 · child safety · Procedural motion · not government response",
+      "summary": "Moved to extend the committee’s report deadline by 60 days from 18 December; the Senate carried the motion. This is a procedural position, not a statement supporting or opposing the draft’s substance.",
+      "url": "https://senate.gov.pk/uploads/documents/debates/1797921000_860.pdf#page=31",
+      "citations": [
+        "https://senate.gov.pk/uploads/documents/debates/1797921000_860.pdf#page=31"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child online safety · legislative trajectory",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Palwasha Mohammad Zai Khan",
+      "role": "Senate committee chair",
+      "office": "Information Technology and Telecommunication Committee",
+      "stance": "Procedural position",
+      "proposition": "Pakistan Telecommunication (Re-organization) (Amendment) Bill 2026 · child safety"
     }
   ],
   "corrections": {

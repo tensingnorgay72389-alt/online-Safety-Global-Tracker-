@@ -825,6 +825,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             npc_title,npc_stamp=npc_pdf_header(url,body)
             if npc_stamp:
                 title,stamp=npc_title,npc_stamp
+        if not stamp:
+            from .sa_pk import pakistan_debate_header
+            pk_title,pk_stamp=pakistan_debate_header(url,body)
+            if pk_stamp:
+                title,stamp=pk_title,pk_stamp
         yield "body", url, title, stamp or govinfo_publication(url), body
         return
     if "json" in mime or data.lstrip().startswith(b"{"):
@@ -862,7 +867,10 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         from .vn_ph import listing,gazette_listing
         from .br_portals import listing as br_listing
         from .kr_bills import listing as kr_listing
-        rows = kr_listing(url,soup)
+        from .sa_pk import listing as sa_pk_listing
+        rows = sa_pk_listing(url,soup,since)
+        if rows is None:
+            rows = kr_listing(url,soup)
         if rows is None:
             rows = br_listing(url,soup,since)
         if rows is None:
@@ -885,6 +893,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
     if detail:
         from .br_portals import detail as br_detail
         from .kr_bills import detail as kr_detail
+        from .sa_pk import detail as sa_pk_detail
+        regional = sa_pk_detail(url,soup)
+        if regional is not None:
+            yield from regional
+            return
         korea = kr_detail(url,soup)
         if korea is not None:
             yield from korea

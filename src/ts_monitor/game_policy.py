@@ -2,7 +2,7 @@
 import re
 import unicodedata
 
-RANDOM = r'\b(?:loot ?box(?:es)?|gacha|beutekisten?|caixas? (?:de recompensas?|surpresas?)|coffres? à butin|paid random rewards?|randomi[sz]ed rewards?)\b|ガチャ|確率型アイテム|확률형\s*아이템'
+RANDOM = r'\b(?:loot ?box(?:es)?|gacha|beutekisten?|caixas? (?:de recompensas?|surpresas?)|coffres? à butin|paid random rewards?|randomi[sz]ed rewards?)\b|ガチャ|確率型アイテム|확률형\s*아이템|صناديق\s*(?:الغنائم|المكافآت|الحظ)|مكافآت\s*عشوائية'
 EXPLICIT = RANDOM + r'|\b(?:battle pass(?:es)?|skin betting|skin gambling)\b|游戏内购|遊戲內購'
 GAME = (r'\b(?:trò chơi điện tử|game trực tuyến|game online|game g[1-4]|ngành game|chơi một game|tựa game|cung cấp game|giấy phép g[1-4]|thể thao điện tử|vật phẩm ảo trong game|chơi game|larong bidyo|online na laro)\b|'
         r'\b(?:video games?|video gaming|videogames?|digital games?|console games?|online gaming|gaming (?:in schools|businesses|companies|communities|apps|services|startups|creators|hubs|skills|development|innovation|technology|safety|addiction)|games? (?:fund|developers?|programming|studies|tax relief|education|tech|technology|production|innovation)|computer games?|online games?|mobile games?|'
@@ -13,17 +13,17 @@ GAME = (r'\b(?:trò chơi điện tử|game trực tuyến|game online|game g[1-
         r'and messaging|messaging|and marketplaces|and other apps|is excluded)|e ?sports?|electronic sports|'
         r'jogos? eletrônicos?|jogos? digitais?|jeux? vidéo|videospiele?|computerspiele?|permainan video)\b|'
         r'วิดีโอเกม|วิดีโอเกมส์|เกมออนไลน์|เกมดิจิทัล|อุตสาหกรรมเกม|พัฒนาเกม|เกมมือถือ|ซื้อในเกม|สุ่มไอเทม|อีสปอร์ต|'
-        r'भिडियो गेम|भिडियोगेम|अनलाइन गेम|ई स्पोर्ट्स|ईस्पोर्ट्स|गेमिङ उद्योग|गेम विकास|ゲーム|ゲーム産業|게임|游戏|遊戲|电竞|電競|eスポーツ|이스포츠')
+        r'भिडियो गेम|भिडियोगेम|अनलाइन गेम|ई स्पोर्ट्स|ईस्पोर्ट्स|गेमिङ उद्योग|गेम विकास|ゲーム|ゲーム産業|게임|游戏|遊戲|电竞|電競|eスポーツ|이스포츠|ألعاب\s*(?:الفيديو|إلكترونية|الكترونية|رقمية|عبر الإنترنت)|الألعاب\s*(?:الإلكترونية|الالكترونية|الرقمية)|الرياضات\s*الإلكترونية')
 GAMBLING = r'cá cược|sòng bạc|cờ bạc|sugal|คาสิโน|การพนันออนไลน์|พนันกีฬา|จุดรับพนัน|क्यासिनो|सट्टेबाजी|जुवा|\b(?:casinos?|wagering|bookmakers?|lotteries|lottery|poker|roulette|sportsbook|horse racing|sports betting|football betting|bingo|jackpot)\b'
-POLICY = (r'\b(?:consult\w*|law|bill|court|fine[ds]?|regulat\w*|minister|legislat\w*|parliament|orders?|ban\w*|propos\w*|enforc\w*|authorit\w*|protect\w*|complaint|settlement|rules?|act|disclos\w*|prohibit\w*|require\w*|investigat\w*|duties|guid\w*|decreto|lei|projeto|fiscaliza\w*|interdit\w*|gesetz|verbot\w*)\b|กฎหมาย|ร่างพระราชบัญญัติ|มาตรการ|รัฐมนตรี|รับฟังความคิดเห็น|นโยบาย|กำกับดูแล|विधेयक|नियमन|नीति|मन्त्री|सूचना|義務|規制|表示|禁止|공개|규제|법률|监管|规定|未成年')
+POLICY = (r'\b(?:consult\w*|law|bill|court|fine[ds]?|regulat\w*|minister|legislat\w*|parliament|orders?|ban\w*|propos\w*|enforc\w*|authorit\w*|protect\w*|complaint|settlement|rules?|act|disclos\w*|prohibit\w*|require\w*|investigat\w*|duties|guid\w*|decreto|lei|projeto|fiscaliza\w*|interdit\w*|gesetz|verbot\w*)\b|กฎหมาย|ร่างพระราชบัญญัติ|มาตรการ|รัฐมนตรี|รับฟังความคิดเห็น|นโยบาย|กำกับดูแล|विधेयक|नियमन|नीति|मन्त्री|सूचना|義務|規制|表示|禁止|공개|규제|법률|监管|规定|未成年|نظام|لائحة|تنظيم|مشروع|مجلس الشورى|وزارة|حماية|ترخيص|التشريعات')
 TOPICS = {
     'industry and development':r'อุตสาหกรรมเกม|พัฒนาเกม|गेमिङ उद्योग|गेम विकास|games? (?:studios?|development|developers?|industry|sector|adaptations?)|gaming industr|creative industr|tax relief|production fund|economic growth|game exports?|ゲーム産業|游戏产业',
     'esports':r'thể thao điện tử|อีสปอร์ต|ई स्पोर्ट्स|ईस्पोर्ट्स|\be ?sports?\b|electronic sports|电竞|電競|eスポーツ|이스포츠',
     'paid random rewards':RANDOM+r'|vật phẩm ngẫu nhiên|hộp quà ngẫu nhiên|กล่องสุ่ม|สุ่มไอเทม|กาชา|लुट बक्स|抽卡|盲盒',
-    'probability disclosure':r'xác suất|อัตราการสุ่ม|ความน่าจะเป็น|odds|probabilit|drop rates?|chance of (?:winning|obtaining)|確率|확률|概率|机率',
+    'probability disclosure':r'xác suất|อัตราการสุ่ม|ความน่าจะเป็น|odds|probabilit|احتمالات|drop rates?|chance of (?:winning|obtaining)|確率|확률|概率|机率',
     'virtual currencies':r'vật phẩm ảo|đơn vị ảo|tiền ảo trong game|สกุลเงินในเกม|virtual currenc|in game (?:currenc|coins?|tokens?)|moedas? virtuais?|monnaies? virtuelles?',
     'pricing and transparency':r'pric(?:e|ing)|real (?:money|cost)|transparen|preço|prix|価格|가격',
-    'microtransactions and monetisation':r'nạp tiền|mua trong game|pagbili sa loob ng|ซื้อในเกม|เติมเงินในเกม|गेमभित्र खरिद|microtrans|moneti[sz]|in (?:game|app) purchases?|paid random|spending|内购|內購|課金|결제',
+    'microtransactions and monetisation':r'nạp tiền|mua trong game|pagbili sa loob ng|ซื้อในเกม|เติมเงินในเกม|गेमभित्र खरिद|microtrans|moneti[sz]|in (?:game|app) purchases?|مشتريات\s*(?:داخل|في)\s*(?:اللعبة|الألعاب)|الشراء داخل اللعبة|paid random|spending|内购|內購|課金|결제',
     'battle passes':r'battle pass|passe de batalha|バトルパス',
     'subscriptions':r'subscription|auto renew|assinatura|abonnement',
     'currency bundles':r'bundl|currency packs?|pacotes? de moedas',
@@ -34,9 +34,9 @@ TOPICS = {
     'simulated gambling':r'simulated gambling|gambling like|simulated casino|simula.{0,12}apostas',
     'skins and cash out':r'skin (?:betting|gambling|trading)|trade skins|cash out|convertible items',
     'licensing':r'cấp phép|giấy phép|cấp giấy phép|lisensya|ใบอนุญาต|इजाजतपत्र|\blicen[cs]\w*|\bpermits?\b|registration of (?:an )?(?:online )?game|版号',
-    'ratings and classification':r'จัดระดับ|वर्गीकरण|ratings?|classific|classificaç|pegi|altersfreigabe|등급',
+    'ratings and classification':r'จัดระดับ|वर्गीकरण|ratings?|تصنيف الألعاب|classific|classificaç|pegi|altersfreigabe|등급',
     'distribution':r'distribut|app stores?|marketplace|storefront|plataformas? de distribui',
-    'age assurance':r'xác thực độ tuổi|xác minh độ tuổi|ยืนยันอายุ|उमेर प्रमाणीकरण|age (?:assurance|verif|check|gate|restriction)|verificaç.{0,10}idade|aferição de idade|年齢確認|年龄验证',
+    'age assurance':r'xác thực độ tuổi|xác minh độ tuổi|ยืนยันอายุ|उमेर प्रमाणीकरण|age (?:assurance|verif|check|gate|restriction)|verificaç.{0,10}idade|aferição de idade|التحقق من العمر|التحقق من أعمار|年齢確認|年龄验证',
     'playtime and curfews':r'thời gian chơi|phút/ngày|play ?time|time limits?|curfews?|hours of play|防沉迷|限时|夜間|셧다운',
     'account restrictions':r'account (?:limits?|block|restrict|suspens)|blocking of .{0,20}account|账号限制',
     'manipulative design':r'dark patterns?|manipulat|addictive|deceptive design|deceptive practices?|design viciante',

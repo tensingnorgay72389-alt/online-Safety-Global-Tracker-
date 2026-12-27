@@ -33,7 +33,7 @@ PRIORITY = re.compile(
     r"สื่อสังคมออนไลน์|ความปลอดภัยออนไลน์|ยืนยันอายุ|รับฟังความคิดเห็น|"
     r"人工知能|生成AI|青少年|인공지능|청소년|kecerdasan|anak|keselamatan dalam talian|"
     r"trí tuệ nhân tạo|trẻ em|बुद्धिमत्ता|बच्चों|intelig[eê]ncia artificial|menores|redes sociais|"
-    r"\bECA Digital\b|Marco Civil da Internet|aferi[cç][aã]o (?:de idade|et[aá]ria)|prote[cç][aã]o (?:de|das) crian[cç]as|seguran[cç]a digital|ambiente digital seguro|companheiros? de IA|dever de preven[cç][aã]o|relat[oó]rios? de transpar[eê]ncia|redes sociales|intelligence artificielle|الذكاء الاصطناعي|الأطفال|ปัญญาประดิษฐ์|เด็ก|"
+    r"\bECA Digital\b|Marco Civil da Internet|aferi[cç][aã]o (?:de idade|et[aá]ria)|prote[cç][aã]o (?:de|das) crian[cç]as|seguran[cç]a digital|ambiente digital seguro|companheiros? de IA|dever de preven[cç][aã]o|relat[oó]rios? de transpar[eê]ncia|redes sociales|intelligence artificielle|الذكاء الاصطناعي|الأطفال|حماية الطفل|المنصات الرقمية|التحقق من (?:العمر|أعمار)|بيئات اجتماعية غير معروفة|السلامة الرقمية|شبكات التواصل الاجتماعي|ปัญญาประดิษฐ์|เด็ก|"
     r"مصنوعی ذہانت|កុមារ|បញ្ញាសិប្បនិម្មិត|ເດັກ|ປັນຍາປະດິດ", re.I)
 
 

@@ -1183,6 +1183,131 @@ export const detailedLaws: Record<string,DetailedLaw> = {
      }
    ]
  },
+ 'SA-CHILD-M14-2014':{
+   "source": "https://www.hrsd.gov.sa/sites/default/files/2024-10/Child%20Protection%20Law.pdf",
+   "scope": "General child protection legislation; relevant provisions for child-directed content, not dedicated gaming or social platform licensing.",
+   "authority": "Ministry of Human Resources and Social Development and competent authorities",
+   "tierNote": "Child under 18; general child protection law. The 2026 draft platform age controls are not part of this verified current text.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Arts. 1, 3(10)",
+       "text": "Protect children from abuse and neglect, including exposing them to indecent, criminal or age-inappropriate content."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Art. 12, M/72 amendment",
+       "text": "Prohibit producing, publishing, displaying, circulating or possessing qualifying child-directed printed, visual or audio material that promotes conduct contrary to specified legal/moral standards or encourages behavioral or ideological deviation."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 13, 22 (reporting)",
+       "text": "Do not involve children in recreational activities endangering safety or health; report known child abuse or neglect immediately. No specific video-game rating or monetisation requirement established by these provisions."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 23, 23 bis",
+       "text": "Competent authorities address violations; criminal abuse penalties are subject to statutory elements and aggravating circumstances, not a verified platform penalty."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Official issuing/publishing metadata",
+       "url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2d3cb83a-0379-4cde-8e0b-a9a700f272bd/1"
+     }
+   ]
+ },
+ 'SA-SHURA-CHILD-ART12-2026':{
+   "source": "https://spa.gov.sa/N2761689",
+   "scope": "Shura-approved Article 12 proposal; digital platforms/communications connecting children with unknown social environments.",
+   "authority": "Shura Council; competent government regulators if enacted",
+   "tierNote": "Pending proposal, not enacted. Existing Child Protection Law defines child under 18; the proposed paragraph uses the applicable legal age, with final implementation unverified. No formal platform tiers in approved proposal.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Proposed Art. 12(2)",
+       "text": "Prohibit allowing children to use, create, manage or access digital platforms or communication channels connecting them with unknown social environments."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Proposed Art. 12(2)",
+       "text": "Operators would implement effective access controls, verify age of prospective users/subscribers and prevent persons below the applicable legal age bypassing them."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Proposed Art. 12(2)",
+       "text": "Interactive game features connecting children to unknown social environments could be within the language; no express universal video-game ban or monetisation requirement in approved proposal."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Proposed Art. 12(1)",
+       "text": "Retain existing prohibition on qualifying harmful child-directed printed, visual or audio works as separate paragraph."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Proposed Art. 12(2)",
+       "text": "Relevant government agencies would supervise and monitor entities to implement the proposed restriction."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Official Shura session publication",
+       "url": "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/13-07-1448-01"
+     },
+     {
+       "title": "Current Child Protection Law",
+       "url": "https://www.hrsd.gov.sa/sites/default/files/2024-10/Child%20Protection%20Law.pdf"
+     }
+   ]
+ },
+ 'PK-TELCO-CHILD-BILL-2026':{
+   "source": "https://senate.gov.pk/uploads/documents/1792477216_478.pdf",
+   "scope": "Telecommunication licensees and prescribed child-safe services; proposed amendments to PTA framework.",
+   "authority": "Pakistan Telecommunication Authority; Federal Government and child protection bodies",
+   "tierNote": "Pending private member bill. Minor under 18; services/classes notified for child-safety measures. Distinct from PECA platform authority and other telecom bills.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Ss. 2, 4",
+       "text": "Define child online safety measure and prescribed child-safe service; empower PTA to issue standards, directions and codes covering minors’ privacy, safety and access."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Ss. 4–5",
+       "text": "Require telecom licensees to implement technically feasible proportionate lawful directions, parental controls, age-based access and safe-search defaults/warnings."
+     },
+     {
+       "sector": "General / other",
+       "provision": "S. 5",
+       "text": "Require prescribed consumer information on available child-safe options; maintain records, submit compliance reports, undergo audits and include safety duties in licences."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Ss. 4, 6",
+       "text": "Coordinate with the PECA authority and child protection bodies; safeguard minors’ interests, privacy, safety and development in the licensing framework."
+     },
+     {
+       "sector": "General / other",
+       "provision": "S. 23",
+       "text": "Treat persistent or material licensee noncompliance with lawful child safety obligations as a statutory contravention."
+     },
+     {
+       "sector": "General / other",
+       "provision": "S. 57",
+       "text": "Authorise rules for parental controls, notices, coordination, reporting, audits and enforcement. No new game content classification or loot-box obligation in draft."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Official 18 December Senate report",
+       "url": "https://senate.gov.pk/uploads/documents/debates/1797921000_860.pdf#page=31"
+     },
+     {
+       "title": "Official private members register",
+       "url": "https://senate.gov.pk/en/pbs.php?catid=1&cattitle=Bills&leftcatid=278&subcatid=276"
+     }
+   ]
+ },
 }
 export const wordCount=(s:string)=>s.trim().split(/\s+/).filter(Boolean).length
 export type PoliticalDigest={ text:string; source:string; basis:'Reviewed primary source' }
@@ -1214,6 +1339,13 @@ export const verifiedGovernmentLinks:Record<string,string[]>={
 const mddi='https://www.mddi.gov.sg/newsroom/'
 const sg=(slug:string)=>mddi+slug+'/'
 export const politics:Record<string,PoliticalDigest>={
+ "SA-CHILD-ART12-ALAWAD":{"text": "Co-sponsored the Article 12 proposal to restrict children’s access to digital platforms or communication channels connecting them with unknown social environments and require effective age verification. Council approved proposal on 21 December. No individual speech or direct ministerial response supplied.", "source": "https://spa.gov.sa/N2761689", "basis": "Reviewed primary source"},
+ "SA-CHILD-ART12-ALJAWHARA":{"text": "Co-sponsored the Article 12 proposal to restrict children’s access to digital platforms or communication channels connecting them with unknown social environments and require effective age verification. Council approved proposal on 21 December. No individual speech or direct ministerial response supplied.", "source": "https://spa.gov.sa/N2761689", "basis": "Reviewed primary source"},
+ "SA-CHILD-ART12-MADKHALI":{"text": "Co-sponsored the Article 12 proposal to restrict children’s access to digital platforms or communication channels connecting them with unknown social environments and require effective age verification. Council approved proposal on 21 December. No individual speech or direct ministerial response supplied.", "source": "https://spa.gov.sa/N2761689", "basis": "Reviewed primary source"},
+ "SA-CHILD-ART12-ARWA":{"text": "Presented the committee’s view on members’ comments about the Article 12 proposal before the council voted. The official report does not attribute a separate personal policy position or ministerial answer to her.", "source": "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/13-07-1448-01", "basis": "Reviewed primary source"},
+ "PK-TELCO-CHILD-ZEHRI":{"text": "The sponsor’s explanatory memorandum argues that existing telecom licensing should explicitly support child online safety through parental controls, child-safe settings, consumer notices, compliance reporting and implementation of lawful protection directions. She distinguishes telecom-side compliance from a new content-classification regime. No primary direct government reply found.", "source": "https://senate.gov.pk/uploads/documents/1792477216_478.pdf", "basis": "Reviewed primary source"},
+ "PK-TELCO-CHILD-PALWASHA":{"text": "Moved to extend the committee’s report deadline by 60 days from 18 December; the Senate carried the motion. This is a procedural position, not a statement supporting or opposing the draft’s substance.", "source": "https://senate.gov.pk/uploads/documents/debates/1797921000_860.pdf#page=31", "basis": "Reviewed primary source"},
+
  'ID-ASPHALT-20261203':{
    "text": "Sonny Hendra Sudaryana clarified that Asphalt Legends’ withdrawal was not attributed to Indonesian Game Rating System or PP Tunas requirements. Komdigi sought clarification from Gameloft and is evaluating IGRS. No enforcement decision was announced.",
    "source": "https://portal.komdigi.go.id/kanal-publik/berita-kini/komdigi-penarikan-layanan-gim-asphalt-legends-tidak-berhubungan-dengan-igrs-maupun-pp-tunas",
