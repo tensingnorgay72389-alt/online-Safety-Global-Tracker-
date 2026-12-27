@@ -413,16 +413,6 @@ export const detailedLaws: Record<string,DetailedLaw> = {
    p(G,'Content classification','Use the corresponding content descriptors alongside the age classification, as required by the guidelines.'),
   ],supplemental:[{title:'Official Gazette publication',url:'https://sidof.segob.gob.mx/notas/5606047'}]},
 
- 'PK-REVIEW-PECA-II-2025':{
-  source:'https://na.gov.pk/uploads/documents/679b243193585_457.pdf',
-  scope:'Prevention of Electronic Crimes (Amendment) Act II of 2025, amending PECA 2016. Focus is statutory platform obligations, not individual offences.',
-  authority:'Social Media Protection and Regulatory Authority',
-  tierNote:'Social media platform function and specific regulatory directions determine obligations; implementation and conditions may depend on prescriptions.',
-  points:[
-   p(S,'S. 2Q(1)','When required by the Authority, enlist the social media service in the prescribed form and manner and pay the prescribed fee.'),
-   p(S,'S. 2Q(2)','Comply with additional conditions imposed as part of platform enlistment.'),
-   p(S,'S. 2R(1)','Respond to lawful Authority directions to remove or block content on statutory grounds, including specified incitement, intimidation and interference with public order.'),
-  ],supplemental:[{title:'Gazette page covering enlistment and removal',url:'https://na.gov.pk/uploads/documents/679b243193585_457.pdf#page=10'}]},
  'KH-REVIEW-ECOM-2019':{
   source:'https://www.khmersme.gov.kh/wp-content/uploads/2022/06/Law-on-E-commerce-EN.pdf',
   scope:'Electronic Commerce Law, government-hosted English text. Providers of electronic communications or electronic commerce may fall within the intermediary definition.',
@@ -2078,7 +2068,392 @@ export const detailedLaws: Record<string,DetailedLaw> = {
      }
    ]
  },
+"PK-PECA-2016": {
+  "source": "https://moitt.gov.pk/SiteImage/Legislations/1472635250_246.pdf",
+  "scope": "Original cybercrime statute and amended consolidation; platform-specific powers and conditional liability, not an inventory of individual offences.",
+  "authority": "PTA historically; Social Media Protection and Regulatory Authority under 2025 amendment",
+  "tierNote": "No risk-tier scheme. Historical PTA powers and current statutory text distinguished; 2025 transition, rules and proceedings require separate review.",
+  "points": [
+   {
+    "sector": "Social media",
+    "provision": "S. 37(1)–(3)",
+    "text": "Competent Authority may direct removal or access-blocking on specified legal grounds, under statutory safeguards and rules."
+   },
+   {
+    "sector": "Social media",
+    "provision": "S. 37(4)–(5)",
+    "text": "Review a removal/blocking order within 30 days; subsequent appeal within 30 days. The 2024 tribunal amendment changed the appeal forum."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Ss. 37–38",
+    "text": "A game service may be subject to a lawful blocking order. W.P. 1788/2020 set aside the PUBG suspension for lack of lawful authority; no general game or loot-box ban."
+   },
+   {
+    "sector": "General / other",
+    "provision": "S. 38(1)–(2)",
+    "text": "Conditional provider liability requires specific actual knowledge and willful positive participation; absence of action alone is insufficient. Good-faith service provision protected."
+   },
+   {
+    "sector": "General / other",
+    "provision": "S. 38(3)–(4)",
+    "text": "May normally inform users of claims or notices; comply with a lawful non-disclosure notice up to 14 days, court extension possible. Disclosure only within lawful scope."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Ss. 31–32",
+    "text": "Preserve specified data on lawful request and retain required traffic data at least one year, subject to statutory conditions."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Supplementary evidence",
+    "url": "https://www.pakistancode.gov.pk/pdffiles/administrator6a061efe0ed5bd153fa8b79b8eb4cba7.pdf"
+   }
+  ]
+ },
+ "PK-BLOCKING-SRO1343-2021": {
+  "source": "https://moitt.gov.pk/SiteImage/Legislations/Removal%20Blocking%20of%20Unlawful%20Online%20Content%20Rules%202021.pdf",
+  "scope": "Gazetted rules under PECA section 37 and section 51; significant social media tier and covered licensees.",
+  "authority": "Pakistan Telecommunication Authority historically; 2025 statutory transition",
+  "tierNote": "Significant social media: more than 500,000 users in Pakistan or specifically listed. Rule 1 limits licensee scope to social-network services. Section 55(2) of 2025 Act saves prior rules only to the extent consistent.",
+  "points": [
+   {
+    "sector": "Social media",
+    "provision": "R. 6(2)–(3)",
+    "text": "Comply with a reasoned written removal or blocking order within 48 hours; 12 hours for documented emergency. Order identifies content and legal grounds."
+   },
+   {
+    "sector": "Social media",
+    "provision": "R. 6(4)",
+    "text": "Secure specified information and traffic data for evidentiary purposes for the directed period."
+   },
+   {
+    "sector": "Social media",
+    "provision": "R. 6(7)",
+    "text": "On intentional noncompliance, written notice and opportunity to be heard precede degradation, full blocking or penalty up to PKR500m."
+   },
+   {
+    "sector": "Social media",
+    "provision": "R. 7(1)–(3)",
+    "text": "Publish community standards, inform users of local legal prohibitions and do not knowingly host unlawful content; specified transient carriage exceptions."
+   },
+   {
+    "sector": "Social media",
+    "provision": "R. 7(4)–(5)",
+    "text": "Provide lawful requested data in readable form subject to technical limitations; deploy rapid live-stream blocking on authority notice for listed unlawful content."
+   },
+   {
+    "sector": "Social media",
+    "provision": "R. 7(6)(a)–(c)",
+    "text": "Significant companies register and appoint Pakistan-based compliance and grievance officers within three months; complaints within seven working days; publish contact mechanism."
+   },
+   {
+    "sector": "Social media",
+    "provision": "R. 7(6)(d)–(f)",
+    "text": "Upon authority direction establish local office when feasible; comply with applicable privacy/localization law; deploy suitable moderation including AI and local-law expertise."
+   },
+   {
+    "sector": "Video games",
+    "provision": "R. 1 and definitions",
+    "text": "Applies only if game service satisfies relevant social-media or service-provider legal scope; no general gaming age or monetisation rule."
+   },
+   {
+    "sector": "General / other",
+    "provision": "R. 8 and 14",
+    "text": "Review order within 30 days; repeals 2020 rules and saves compatible prior actions."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Supplementary evidence",
+    "url": "https://moitt.gov.pk/Legislations"
+   },
+   {
+    "title": "Supplementary evidence",
+    "url": "https://www.senate.gov.pk/uploads/documents/1738226500_897.pdf"
+   }
+  ]
+ },
+ "PK-PDP-DRAFT-2023": {
+  "source": "https://moitt.gov.pk/SiteImage/Legislations/Final%20Draft%20Personal%20Data%20Protection%20Bill%20May%202023%20%281%29.pdf",
+  "scope": "Proposed general data processing framework for controllers and processors; proposed under-18 safeguards.",
+  "authority": "Proposed National Commission for Personal Data Protection",
+  "tierNote": "Draft: child under 18. Sensitive and critical data have extra conditions. Proposed effective date to be notified within two years of promulgation, three months advance notice; no actual commencement.",
+  "points": [
+   {
+    "sector": "Social media",
+    "provision": "Ss. 2(d), 14(1)–(5)",
+    "text": "Protect child interests; verify age and guardian consent before processing, prohibit harmful processing, tracking, behavioural monitoring and targeted ads. Prescribed exemptions/rules contemplated."
+   },
+   {
+    "sector": "Video games",
+    "provision": "S. 14",
+    "text": "Game operators processing child data would face the same data safeguards. No separate loot-box prohibition in this draft."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "Ss. 14, 29",
+    "text": "AI services handling children’s data would have child safeguards and proposed data portability and automated-processing rights subject to statutory conditions."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Ss. 5–8",
+    "text": "Limit personal data processing to permitted grounds, obtain provable consent when required, provide notice and limit disclosures."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Ss. 10–13",
+    "text": "Implement security, retention and accuracy measures; notify Commission/data subject without undue delay for covered breaches, provide reasons if beyond 72 hours."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Ss. 16–29",
+    "text": "Enable access, correction, consent withdrawal, erasure, grievance and other prescribed rights."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Ss. 30–32",
+    "text": "Restrict cross-border transfers, apply prescribed safeguards and additional critical data rules."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Supplementary evidence",
+    "url": "https://moitt.gov.pk/Legislations"
+   }
+  ]
+ },
+ "PK-REVIEW-PECA-II-2025": {
+  "source": "https://www.senate.gov.pk/uploads/documents/1738226500_897.pdf",
+  "scope": "Amends PECA 2016. Platform enlistment, content controls and regulator architecture; excludes individual criminal liability from this digest.",
+  "authority": "Social Media Protection and Regulatory Authority; transitional PTA under s.50A",
+  "tierNote": "Function-based coverage, not user-count tiers. Existing 2021 significant-company tier is separate and its continuing compatibility must be verified.",
+  "points": [
+   {
+    "sector": "Social media",
+    "provision": "Ss. 2(1)(xxviiib), 2Q",
+    "text": "Function-based definition covers user account/profile content-sharing services; excludes PTA licensees in the specified definition. Enlist when required, pay prescribed fee and meet conditions."
+   },
+   {
+    "sector": "Social media",
+    "provision": "Ss. 2B(h), 2R(1)",
+    "text": "Comply with lawful removal or blocking directions on specified grounds, including unlawful incitement, prohibited sexual content, false information and violence. Authority may partially or fully block noncompliant platforms."
+   },
+   {
+    "sector": "Social media",
+    "provision": "S. 2R(2)–(3)",
+    "text": "Do not make expunged parliamentary proceedings or statements of prescribed organizations available in the manner prohibited."
+   },
+   {
+    "sector": "Social media",
+    "provision": "S. 2S",
+    "text": "Maintain transparent effective complaint handling; permanently available, direct and recognizable way to submit complaints."
+   },
+   {
+    "sector": "Social media",
+    "provision": "S. 2C",
+    "text": "False-information complaints must receive an Authority order within 24 hours; this is an Authority deadline, not an automatic platform deadline."
+   },
+   {
+    "sector": "Social media",
+    "provision": "Ss. 2T–2X",
+    "text": "Complaint Council and tribunal framework; Authority may seek tribunal action for failure to implement directions. Constitution and functioning of each body require confirmation."
+   },
+   {
+    "sector": "Video games",
+    "provision": "S. 2(1)(xxviiib)",
+    "text": "Games are not categorically included. Assess user-generated content-sharing functions under the definition; distinct from game-specific rules."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Ss. 50A, 55(2)–(3)",
+    "text": "PTA and prior investigation agency continue until new bodies are established; compatible prior instruments saved until altered or repealed."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Ss. 51, 51A",
+    "text": "Implementing rules, fines and regulations may be made by Gazette notice; no universal enlistment deadline in the Act itself."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official consolidated PECA",
+    "url": "https://www.pakistancode.gov.pk/pdffiles/administrator6a061efe0ed5bd153fa8b79b8eb4cba7.pdf"
+   },
+   {
+    "title": "Senate bill chronology",
+    "url": "https://www.senate.gov.pk/en/billsummary.php?bid=1601"
+   },
+   {
+    "title": "Previous National Assembly Gazette link (same instrument; direct delivery unavailable)",
+    "url": "https://na.gov.pk/uploads/documents/679b243193585_457.pdf"
+   }
+  ]
+ },
+ "SA-CST-DCP-2023": {
+  "source": "https://www.spa.gov.sa/en/N1990945",
+  "scope": "Domestic and foreign digital content platforms serving Saudi users; sectors have separate market-entry tools. Detailed clauses reviewed on a partial secondary text reproduction while official CST direct endpoint unavailable.",
+  "authority": "Communications, Space and Technology Commission",
+  "tierNote": "Art.5 reproduced: social media/video sharing notification (Appendix 3 exception not verified); esports notification; online games no CST tool but general duties remain. OTT/audio registration; TV excluded from this analysis.",
+  "points": [
+   {
+    "sector": "Social media",
+    "provision": "Art. 5",
+    "text": "Submit notification before offering social media/video sharing unless eligible for the prescribed exception. Multiple covered service categories require applicable tools."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Arts. 2.20, 5",
+    "text": "Monetised online gaming by user fees or other revenues has no CST licence/registration/notification under the reproduced text; comply with other provisions and separate media game classification. Esports participation requires notification."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Arts. 6.1–6.3",
+    "text": "Comply with applicable CST and other competent authority rules; cooperate with reasoned proportionate information requests on time or explain inability."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Art. 6.4",
+    "text": "For services subject to a market-entry tool, appoint a platform liaison officer to receive and answer CST communications."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Arts. 6.5, 7",
+    "text": "For applicable licences obtain other required approvals and launch within 12 months; pay applicable billed fees within 30 days."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Art. 8.1–8.2",
+    "text": "For applicable licence/registration renew at least 90 days before expiry; transfer requires approval. Notification has no renewal requirement."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Supplementary evidence",
+    "url": "https://www.spa.gov.sa/en/N2174479"
+   },
+   {
+    "title": "Supplementary evidence",
+    "url": "https://www.cst.gov.sa/en/regulations-and-licenses/decisions/approval-of-regulations-for-providing-digital-content-platform-services"
+   },
+   {
+    "title": "Supplementary evidence",
+    "url": "https://qanoniah.com/en/File/DgeA8p06zOoAaPRo49mr5VqBK"
+   }
+  ]
+ },
+ "SA-GAMR-GAME-RATING": {
+  "source": "https://www.spa.gov.sa/fa/N2383209",
+  "scope": "Video game publishers, developers, local agents and authorised distributors. Not a social-media access restriction.",
+  "authority": "General Authority of Media Regulation (GAMR)",
+  "tierNote": "Six content bands: 3+, 7+, 12+, 16+, 18+, 21+. Mandatory since August 2016; 21+ added in early 2025 per official retrospective. Exact dates of original and revised instruments unresolved.",
+  "points": [
+   {
+    "sector": "Video games",
+    "provision": "Classification service",
+    "text": "Before market release, submit game for rating through developer/publisher/local agent. Official service requests representative game content, including characters, levels and storyline."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Age 3+",
+    "text": "All-ages suitable material, including mild cartoon violence."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Age 7+",
+    "text": "Mild scary content or nonrealistic violence."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Age 12+",
+    "text": "Stronger scary effects and depicted injury."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Age 16+",
+    "text": "More realistic violence, potentially favourably portrayed crime and inappropriate language."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Age 18+",
+    "text": "Extreme violence and depictions of drugs, smoking or alcohol."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Age 21+",
+    "text": "Especially intense/frightening violence, drug effects and sensitive themes."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Cover clearance",
+    "text": "Authorized publishers/distributors seek cover clearance after classification is approved; no general loot-box restriction established by these materials."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Supplementary evidence",
+    "url": "https://gmedia.gov.sa/en/age-classification"
+   },
+   {
+    "title": "Supplementary evidence",
+    "url": "https://gmedia.gov.sa/en/services/age-rating-for-video-games"
+   },
+   {
+    "title": "Supplementary evidence",
+    "url": "https://gmedia.gov.sa/en/services/electronic-game-covers"
+   },
+   {
+    "title": "Supplementary evidence",
+    "url": "https://www.spa.gov.sa/ru/N2383226"
+   }
+  ]
+ },
+ "SA-CITC-COMPETITION-DRAFT-2022": {
+  "source": "https://istitlaa.scbc.gov.sa/en/transportation/citc/crdcp/documents/competition%20regulations%20for%20digital%20content%20platforms.pdf",
+  "scope": "Draft sector competition rules for designated platforms; digital games and esports participation explicitly included; not age-assurance regulation.",
+  "authority": "CITC (now CST)",
+  "tierNote": "Draft thresholds: 5m average monthly active Saudi users over last financial year triggers notification; below-threshold information can be requested. Covered status is separately designated based on market power.",
+  "points": [
+   {
+    "sector": "Social media",
+    "provision": "Art. 5",
+    "text": "Notify and provide local usage, business users, revenues and market information within three months of crossing proposed >5m threshold."
+   },
+   {
+    "sector": "Social media",
+    "provision": "Art. 5.4–5.7",
+    "text": "Potential covered designation based on entrenched market power; review no later than 24 months; proposed compliance within six months of designation."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Arts. 2.19–2.20, 4",
+    "text": "Online gaming and esports participation are explicitly included segments; gaming monetisation includes fees, ads and partnerships. No blanket loot-box law."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Art. 6",
+    "text": "For designated game or other covered services, avoid anticompetitive self-preference, tie-in purchase demands, unfair terms and unjustified discrimination against business users."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Arts. 7–9",
+    "text": "Regulator could investigate and require corrective/compensatory measures after notice and feedback; penalties under Telecom/IT Law. Proposed effective date within nine months after legislative approval/publication."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Supplementary evidence",
+    "url": "https://istitlaa.scbc.gov.sa/en/Transportation/citc/CRDCP/Pages/default.aspx"
+   },
+   {
+    "title": "Supplementary evidence",
+    "url": "https://www.cst.gov.sa/en/media-center/news/CITC-invites-the-public-to-submit-their-views-on-Competition-Regulations-for-Digital-Content-Platfor"
+   }
+  ]
+ }
 }
+
 export const wordCount=(s:string)=>s.trim().split(/\s+/).filter(Boolean).length
 export type PoliticalDigest={ text:string; source:string; basis:'Reviewed primary source' }
 const d=(text:string,source:string):PoliticalDigest=>({text,source,basis:'Reviewed primary source'})
@@ -2086,6 +2461,17 @@ const hansard='https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2
 const written=(q:string,date='2026-12-11')=>'https://questions-statements.parliament.uk/written-questions/detail/'+date+'/'+q
 // Explicit official cross-references and same-document government answers, preserving original event identities.
 export const verifiedGovernmentLinks:Record<string,string[]>={
+"IN-PQ-LS189-203-A": [
+  "IN-PQ-LS189-203-Q"
+ ],
+ "IN-PQ-LS189-486-A": [
+  "IN-PQ-LS189-486-Q"
+ ],
+ "IN-PQ-LS189-689-A": [
+  "IN-PQ-LS189-689-Q1",
+  "IN-PQ-LS189-689-Q2"
+ ],
+
  "CA-HOC152-C34-A1":["CA-HOC152-C34-Q1"],
  "CA-HOC152-C34-A2":["CA-HOC152-C34-Q2"],
 
@@ -2109,6 +2495,47 @@ export const verifiedGovernmentLinks:Record<string,string[]>={
 const mddi='https://www.mddi.gov.sg/newsroom/'
 const sg=(slug:string)=>mddi+slug+'/'
 export const politics:Record<string,PoliticalDigest>={
+"IN-PQ-LS189-203-Q": {
+  "text": "Asked whether AI threatens student privacy through access to personal and biometric information, what ethical safeguards are being implemented, and whether government has a policy to monitor AI use in educational institutions.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU203_x9FYLT.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-PQ-LS189-203-A": {
+  "text": "Cited the national education policy, AI Governance Guidelines and DPDP child safeguards including guardian consent and restrictions on tracking and ads. Referred to university development guidelines, plagiarism detection and ethical AI teacher training. Did not identify a standalone external education AI monitor.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU203_x9FYLT.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-PQ-LS189-486-Q": {
+  "text": "Asked whether government assessed child privacy safeguards, complaints and actions since 2021, whether independent oversight exists, and what steps it took over reports of targeted social-media advertisements linked to child sexual exploitation material.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU486_T8RZRd.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-PQ-LS189-486-A": {
+  "text": "Cited DPDP and IT Rules safeguards, complaint and reporting routes; confirmed ministry sought an intermediary report and NCPCR issued notices over reported advertisements. Recalled 18 December draft guidelines. Did not provide requested platform-specific case totals, names or dates; notices were previously reported.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU486_T8RZRd.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-PQ-LS189-689-Q1": {
+  "text": "Jointly asked about comprehensive AI regulation, deepfakes, misinformation, impersonation, labelling and traceability, algorithmic bias, cybersecurity, data privacy and institutional accountability. No distinct personal stance beyond co-signing this question is inferred.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU689_1GBUMO.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-PQ-LS189-689-Q2": {
+  "text": "Jointly asked about comprehensive AI regulation, deepfakes, misinformation, impersonation, labelling and traceability, algorithmic bias, cybersecurity, data privacy and institutional accountability. No distinct personal stance beyond co-signing this question is inferred.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU689_1GBUMO.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-PQ-LS189-689-A": {
+  "text": "Cited 2025 AI Governance Guidelines, coordinating bodies and AI Safety Institute; February 2026 synthetic-content rules require labelling/metadata, reasonable technical measures and shorter 3-hour valid-order removals and 2-hour sensitive grievances. Existing intermediary and criminal rules apply. No new comprehensive AI bill was announced in this answer.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU689_1GBUMO.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "KR-MCST-CULTURE-TECH-20261223": {
+  "text": "Emphasized grounding cultural technology research in what creators want to express and technical difficulties they encounter, and involving creators from planning onward. The ministry intends to use game and interactive-content technology proposals in future 2028 projects and its fifth basic plan.",
+  "source": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22923",
+  "basis": "Reviewed primary source"
+ },
+
  "KH-ASNARITH-AI-20261224":{"text": "Urged provincial information officials to use AI, strengthen digital skills and educational content to combat misinformation reaching young social media users. Continued the existing Say No to Fake News campaign. Reported 24 December; no new regulation announced.", "source": "https://akp.gov.kh/index.php/post/detail/390432", "basis": "Reviewed primary source"},
  "KH-ASNARITH-STUDENTS-20261222":{"text": "Encouraged students to use two-factor authentication on Facebook, TikTok and Telegram, strengthen password and personal-information safeguards, and verify official sources before sharing. Public education recommendation, not a platform mandate.", "source": "https://akp.gov.kh/index.php/post/detail/390335", "basis": "Reviewed primary source"},
  "KH-RITH-SCAMS-20261223":{"text": "Co-chaired judicial and enforcement coordination meeting and urged courts and prosecutors to keep online fraud cases a priority. Meeting was Wednesday afternoon; official report 24 December. Not a new statute or a named-platform sanction.", "source": "https://akp.gov.kh/index.php/post/detail/390450", "basis": "Reviewed primary source"},

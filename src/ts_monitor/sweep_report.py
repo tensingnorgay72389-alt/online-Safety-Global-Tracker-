@@ -30,7 +30,11 @@ def report(db, run=None):
             metrics["explicit_empty"] += 1
         groups[row["market"]][row["channel"]].update(metrics)
         totals.update(metrics)
+    leads = None
+    if db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='source_candidates'").fetchone():
+        leads = dict(db.execute("SELECT state,count(*) FROM source_candidates GROUP BY state").fetchall())
     return {
+        "candidate_inventory_all_dates": leads,
         "sweep": selected["id"], "cutoff": selected["cutoff"], "status": selected["status"],
         "certification": "not established by source counts; independent recall and legal review required",
         "totals": dict(totals), "markets": {m: {k: dict(v) for k, v in channels.items()} for m, channels in groups.items()}

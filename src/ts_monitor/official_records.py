@@ -47,6 +47,9 @@ def request_url(url):
 
 
 def fetch(url):
+    from .ca_questions import special_fetch as ca_fetch
+    canadian=ca_fetch(url)
+    if canadian is not None:return canadian
     from .ae_kh_la import uae_public_list
     special=uae_public_list(url)
     if special is not None:
@@ -108,6 +111,9 @@ def pdf_text(data, market, *, force_ocr=False):
 
 def index_url(source, since, until=None):
     url = source.url
+    from .india_korea import LS_UI, LS_SESSIONS
+    if url == LS_UI:
+        return LS_SESSIONS
     today = until or datetime.now(timezone.utc).date().isoformat()
     if "kokkai.ndl.go.jp/api/meeting" in url:
         params = {"from": since, "until": today, "maximumRecords": 10, "recordPacking": "json"}
@@ -157,6 +163,9 @@ def index_urls(source, since, until):
             result.append(u._replace(query=urlencode(dict(day=current.day,month=current.month,year=current.year,edicion=ed))).geturl())
             current-=timedelta(days=1)
         return result
+    from .ca_questions import windows as ca_windows
+    canadian=ca_windows(source.url,since,until)
+    if canadian is not None:return canadian
     from .ae_kh_la import uae_windows
     uae=uae_windows(source.url,since,until)
     if uae is not None:
@@ -321,8 +330,8 @@ def sansad_question_header(url, body):
         return "", ""
     heading=body.split("[page 2]",1)[0][:1600]
     house=re.search(r"\b(LOK\s+SABHA|RAJYA\s+SABHA)\b",heading,re.I)
-    question=re.search(r"\b(?:UNSTARRED|STARRED)\s+QUESTION\s*\.?\s*NO\.?\s*[-:]?\s*(\d+)\b",heading,re.I)
-    answers=re.findall(r"\b(?:TO\s+BE\s+ANSWERED|ANSWERED)\s+ON\s*[-:]?\s*(\d{1,2}[./-]\d{1,2}[./-]\d{4})\b",heading,re.I)
+    question=re.search(r"\b(?:UNSTARRED|STARRED)\s+QUESTION\s*\.?\s*NO\.?\s*[-:]?\s*\*?\s*(\d+)\b",heading,re.I)
+    answers=re.findall(r"\b(?:TO\s+BE\s+ANSWERED|ANSWERED)\s+ON\s*[.:-]?\s*(\d{1,2}[./-]\d{1,2}[./-]\d{4})\b",heading,re.I)
     if not house or not question or len(set(answers))!=1:
         return "", ""
     try:
@@ -840,7 +849,17 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
                 title,stamp=pk_title,pk_stamp
         yield "body", url, title, stamp or govinfo_publication(url), body
         return
-    if "json" in mime or data.lstrip().startswith(b"{"):
+    if "json" in mime or data.lstrip().startswith((b"{",b"[")):
+        from .ca_questions import response as ca_response
+        canadian=ca_response(url,data)
+        if canadian is not None:
+            yield from canadian
+            return
+        from .india_korea import ls_json
+        india = ls_json(url,data,since,until)
+        if india is not None:
+            yield from india
+            return
         from .ae_kh_la import uae_list_key,uae_public_records
         if uae_list_key(url):
             yield from uae_public_records(url,data)
@@ -881,7 +900,13 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         from .kr_bills import listing as kr_listing
         from .sa_pk import listing as sa_pk_listing
         from .ae_kh_la import listing as ae_kh_la_listing
-        rows = ae_kh_la_listing(url,soup,since)
+        from .ca_questions import listing as ca_listing
+        from .india_korea import mcst_listing
+        rows = ca_listing(url,soup)
+        if rows is None:
+            rows = mcst_listing(url,soup,since)
+        if rows is None:
+            rows = ae_kh_la_listing(url,soup,since)
         if rows is None:
             rows = sa_pk_listing(url,soup,since)
         if rows is None:
@@ -910,6 +935,16 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         from .kr_bills import detail as kr_detail
         from .sa_pk import detail as sa_pk_detail
         from .ae_kh_la import detail as ae_kh_la_detail
+        from .ca_questions import detail as ca_detail
+        canadian=ca_detail(url,soup)
+        if canadian is not None:
+            yield from canadian
+            return
+        from .india_korea import mcst_detail
+        mcst = mcst_detail(url,soup)
+        if mcst is not None:
+            yield from mcst
+            return
         regional = ae_kh_la_detail(url,soup,listing_title)
         if regional is not None:
             yield from regional

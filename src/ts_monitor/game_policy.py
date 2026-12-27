@@ -5,7 +5,7 @@ import unicodedata
 RANDOM = r'\b(?:loot ?box(?:es)?|gacha|beutekisten?|caixas? (?:de recompensas?|surpresas?)|coffres? à butin|paid random rewards?|randomi[sz]ed rewards?)\b|ガチャ|確率型アイテム|확률형\s*아이템|صناديق\s*(?:الغنائم|المكافآت|الحظ)|مكافآت\s*عشوائية'
 EXPLICIT = RANDOM + r'|\b(?:battle pass(?:es)?|skin betting|skin gambling)\b|游戏内购|遊戲內購'
 GAME = (r'\b(?:trò chơi điện tử|game trực tuyến|game online|game g[1-4]|ngành game|chơi một game|tựa game|cung cấp game|giấy phép g[1-4]|thể thao điện tử|vật phẩm ảo trong game|chơi game|larong bidyo|online na laro)\b|'
-        r'\b(?:video games?|video gaming|videogames?|digital games?|console games?|online gaming|gaming (?:in schools|businesses|companies|communities|apps|services|startups|creators|hubs|skills|development|innovation|technology|safety|addiction)|games? (?:fund|developers?|programming|studies|tax relief|education|tech|technology|production|innovation)|computer games?|online games?|mobile games?|'
+        r'\b(?:video games?|video gaming|videogames?|digital games?|console games?|online (?:real )?money gam(?:e(?:s)?|ing)|online gaming|gaming and moneti[sz]ation|gaming (?:in schools|businesses|companies|communities|apps|services|startups|creators|hubs|skills|development|innovation|technology|safety|addiction)|games? (?:fund|developers?|programming|studies|tax relief|education|tech|technology|production|innovation)|computer games?|online games?|mobile games?|'
         r'game(?:s)? (?:studios?|publishing|content|playtime|chat|platforms?|publishers?|distributors?|'
         r'develop\w*|licen[cs]\w*|classification|ratings?|moneti[sz]ation|purchases?|accounts?|products?|'
         r'regulation|industry|design|distribution|subscriptions?|sector|like)|in game|'
@@ -17,6 +17,7 @@ GAME = (r'\b(?:trò chơi điện tử|game trực tuyến|game online|game g[1-
 GAMBLING = r'cá cược|sòng bạc|cờ bạc|sugal|คาสิโน|การพนันออนไลน์|พนันกีฬา|จุดรับพนัน|क्यासिनो|सट्टेबाजी|जुवा|\b(?:casinos?|wagering|bookmakers?|lotteries|lottery|poker|roulette|sportsbook|horse racing|sports betting|football betting|bingo|jackpot)\b'
 POLICY = (r'\b(?:consult\w*|law|bill|court|fine[ds]?|regulat\w*|minister|legislat\w*|parliament|orders?|ban\w*|propos\w*|enforc\w*|authorit\w*|protect\w*|complaint|settlement|rules?|act|disclos\w*|prohibit\w*|require\w*|investigat\w*|duties|guid\w*|decreto|lei|projeto|fiscaliza\w*|interdit\w*|gesetz|verbot\w*)\b|กฎหมาย|ร่างพระราชบัญญัติ|มาตรการ|รัฐมนตรี|รับฟังความคิดเห็น|นโยบาย|กำกับดูแล|विधेयक|नियमन|नीति|मन्त्री|सूचना|義務|規制|表示|禁止|공개|규제|법률|监管|规定|未成年|نظام|لائحة|تنظيم|مشروع|مجلس الشورى|وزارة|حماية|ترخيص|التشريعات')
 TOPICS = {
+    'real-money games':r'\bonline (?:real )?money gam(?:e(?:s)?|ing)\b',
     'industry and development':r'อุตสาหกรรมเกม|พัฒนาเกม|गेमिङ उद्योग|गेम विकास|games? (?:studios?|development|developers?|industry|sector|adaptations?)|gaming industr|creative industr|tax relief|production fund|economic growth|game exports?|ゲーム産業|游戏产业',
     'esports':r'thể thao điện tử|อีสปอร์ต|ई स्पोर्ट्स|ईस्पोर्ट्स|\be ?sports?\b|electronic sports|电竞|電競|eスポーツ|이스포츠',
     'paid random rewards':RANDOM+r'|vật phẩm ngẫu nhiên|hộp quà ngẫu nhiên|กล่องสุ่ม|สุ่มไอเทม|กาชา|लुट बक्स|抽卡|盲盒',

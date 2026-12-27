@@ -35,10 +35,17 @@ def run(width,height):
                 page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
                 page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
                 assert page.locator('.expandedLaw li').count()==count
+            for id,count in [('PK-PECA-2016',6),('PK-REVIEW-PECA-II-2025',9),('PK-BLOCKING-SRO1343-2021',9),('SA-CST-DCP-2023',6),('SA-GAMR-GAME-RATING',8)]:
+                page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
+                page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
+                assert page.locator('.expandedLaw li').count()==count
             page.goto(base+'/explore/markets/KR',wait_until='domcontentloaded')
             page.get_by_role('link',name='Bill 2224274 · fast-track illegal narcotics-related online content',exact=True).first.wait_for(timeout=10000)
             page.goto(base+'/explore/people/'+urllib.parse.quote('KR~Person~김상훈'),wait_until='domcontentloaded')
-            page.get_by_text('Kim proposed faster administrative review',exact=False).first.wait_for(timeout=10000)
+            page.get_by_text('Kim proposed faster administrative review',exact=False).first.wait_for(timeout=20000)
+            for actor in ['IN~Person~avimanyu sethi','IN~Person~s jothimani']:
+                page.goto(base+'/explore/people/'+urllib.parse.quote(actor),wait_until='domcontentloaded')
+                page.get_by_text('Cited 2025 AI Governance Guidelines',exact=False).first.wait_for(timeout=20000)
             page.goto(base+'/explore/markets/BR',wait_until='domcontentloaded')
             page.get_by_role('link',name='ANPD · final age assurance mechanisms guide',exact=True).first.wait_for(timeout=10000)
             page.goto(base+'/explore/people/'+urllib.parse.quote('BR~Person~esperidião amin'),wait_until='domcontentloaded')

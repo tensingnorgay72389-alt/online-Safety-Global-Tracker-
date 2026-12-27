@@ -59,6 +59,9 @@ def connect(path=DB):
         complete TEXT, documents INTEGER DEFAULT 0, failures INTEGER DEFAULT 0, status TEXT);
     CREATE TABLE IF NOT EXISTS tasks(source TEXT, url TEXT, kind TEXT, title TEXT, published TEXT,
         error TEXT DEFAULT '', attempted TEXT DEFAULT '', PRIMARY KEY(source,url));
+    CREATE TABLE IF NOT EXISTS source_candidates(source TEXT, url TEXT, published TEXT, title TEXT,
+        first_seen TEXT, last_seen TEXT, state TEXT DEFAULT 'discovered',
+        PRIMARY KEY(source,url,published));
     CREATE TABLE IF NOT EXISTS documents(id TEXT PRIMARY KEY, market TEXT, url TEXT, title TEXT,
         published TEXT, observed TEXT, content TEXT, hash TEXT);
     CREATE TABLE IF NOT EXISTS origins(document TEXT, source TEXT, PRIMARY KEY(document,source));
@@ -112,6 +115,14 @@ def save(db, source, url, title, published, content):
 
 def enqueue(db, source, url, kind, title="", published=""):
     if urlsplit(url).scheme in ("https", "http"):
+        if kind == "doc":
+            # Preserve index evidence even after a deferred/expired task is
+            # removed. These are discovery leads, never full-text documents.
+            db.execute("""INSERT INTO source_candidates(source,url,published,title,first_seen,last_seen)
+                          VALUES(?,?,?,?,?,?)
+                          ON CONFLICT(source,url,published) DO UPDATE SET
+                          title=excluded.title,last_seen=excluded.last_seen""",
+                       (source.id,url,published or "",title,TODAY,TODAY))
         # A newly dated listing can supersede a stale retry for the same URL.
         db.execute("""INSERT INTO tasks(source,url,kind,title,published) VALUES(?,?,?,?,?)
                    ON CONFLICT(source,url) DO UPDATE SET title=excluded.title,
@@ -149,10 +160,25 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
         for page in indexes:
             enqueue(db, source, page, "page")
             db.execute("UPDATE tasks SET kind='page' WHERE source=? AND url=?", (source.id,page))
+    # High-priority title hints affect retrieval order only. All entries are
+    # queued, and lower-priority/unknown titles remain explicit pending work.
+    from .game_policy import classify as game_topics
+    def retrieval_priority(title):
+        title = title or ''
+        if game_topics(title,official_action=True):
+            return 2
+        if re.search(r"social media|digital platforms?|online safety|child(?:ren)?(?:'s)? (?:privacy|personal data|safety)|student privacy|data protection|deepfake|(?:artificial intelligence|ai[- ]generated|ai companion)|misinformation|cyber(?:security|crime| safety)|온라인|인공지능|딥페이크|청소년|디지털|아동",title,re.I):
+            return 1
+        return 0
+    db.create_function('retrieval_priority',1,retrieval_priority,deterministic=True)
     visited = set()
     documents = set()
     errors = []
     outside = empty = False
+
+    def candidate(url, published, state):
+        db.execute("UPDATE source_candidates SET state=?,last_seen=? WHERE source=? AND url=? AND published=?",
+                   (state,today,source.id,url,published or ""))
 
     def note(link, raw, reason):
         db.execute("INSERT OR REPLACE INTO date_checks VALUES(?,?,?,?,?)",
@@ -161,13 +187,14 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
     # A structured parliamentary list can enumerate hundreds of dates in one
     # page. Enumerate its pagination before draining truncated-detail tasks,
     # avoiding a single large first answer page starving the remaining indexes.
-    prefer_pages = "questions-statements-api.parliament.uk" in source.url or len(indexes)>1 or "congbao.chinhphu.vn/cong-bao.htm" in source.url
+    prefer_pages = "/written-questions/questions" in source.url or "/ls/questions/questions-and-answers" in source.url or "mcst.go.kr/site/s_notice/press/" in source.url or "questions-statements-api.parliament.uk" in source.url or len(indexes)>1 or "congbao.chinhphu.vn/cong-bao.htm" in source.url
     while time.monotonic() < deadline:
         task = db.execute("""SELECT * FROM tasks WHERE source=? AND attempted<>?
                           ORDER BY (url=?) DESC, CASE WHEN ? THEN (kind='page') ELSE 0 END DESC,
                           (kind='doc' AND published<>'') DESC, (kind='page') DESC,
+                          CASE WHEN ? AND kind='doc' THEN retrieval_priority(title) ELSE 0 END DESC,
                           attempted, rowid LIMIT 1""",
-                          (source.id, run, index, prefer_pages)).fetchone()
+                          (source.id, run, index, prefer_pages, '/written-questions/questions' in source.url or '/ls/questions/' in source.url or 'mcst.go.kr/site/s_notice/press/' in source.url)).fetchone()
         if not task:
             break
         url = task["url"]
@@ -176,6 +203,7 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
             if state in {"older", "deferred"}:
                 with db:
                     note(url, task["published"], state)
+                    candidate(url,task["published"],state)
                     if state == "deferred":
                         db.execute("UPDATE tasks SET attempted=? WHERE source=? AND url=?",
                                    (run, source.id, url))
@@ -216,8 +244,13 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                             enqueue(db, source, link, kind, title, published)
                         else:
                             outside = True
+                if task["kind"] == "doc":
+                    candidate(url,task["published"],"retrieved" if any(
+                        r[0]=="body" and publication(r[3] or task["published"],cutoff)[1]=="current"
+                        for r in records) else "attachment_or_date_pending")
                 if data.startswith(b"%PDF") and any("[OCR unresolved]" in row[4] for row in records):
                     errors.append("partial_ocr")
+                    candidate(url,task["published"],"partial_ocr")
                     db.execute("INSERT OR REPLACE INTO tasks VALUES(?,?,?,?,?,?,?)",
                                (source.id, url, task["kind"], task["title"], task["published"],
                                 "partial_ocr", run))
@@ -230,6 +263,8 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                 label = str(exc)
             errors.append(label)
             with db:
+                if task["kind"] == "doc":
+                    candidate(url,task["published"],"failed")
                 db.execute("UPDATE tasks SET error=?,attempted=? WHERE source=? AND url=?",
                            (label, run, source.id, url))
     remaining = db.execute("SELECT count(*) FROM tasks WHERE source=?", (source.id,)).fetchone()[0]

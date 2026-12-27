@@ -45,6 +45,41 @@ def listing(url,soup,since):
                 if target.scheme=="https" and target.hostname==host and target.path.rstrip("/").lower()==SHURA_ROOT:
                     rows.append(("page",target.geturl(),"","",""))
         return rows
+    if host in ("senate.gov.pk","www.senate.gov.pk") and path=="/en/gbna.php":
+        table=soup.select_one("table#example")
+        if not table:
+            raise ValueError("index_layout_changed")
+        rows=[]; historical=[]; missing=0
+        fields=["National Assembly passage","Receipt from National Assembly","Circulation",
+                "Senate introduction/referral","Committee report","Senate consideration/passage/rejection/withdrawal",
+                "Transmission to National Assembly","Presidential assent"]
+        headers=[text(x) for x in table.select("thead tr th")]
+        if len(headers)!=12 or "Date of assent" not in headers[9]:
+            raise ValueError("index_layout_changed")
+        for tr in table.select("tbody tr"):
+            cells=tr.select(":scope > td")
+            if len(cells)!=12:continue
+            title=text(cells[1])
+            if not title:continue
+            dates=[local_day(text(cells[i])) for i in range(2,10)]
+            remarks=text(cells[10])
+            a=cells[11].select_one("a[href]")
+            dest=urlsplit(urljoin(url,a["href"])) if a else None
+            pdf=dest.geturl() if dest and dest.scheme=="https" and dest.hostname in ("senate.gov.pk","www.senate.gov.pk") and re.fullmatch(r"/uploads/documents/\d+_\d+\.pdf",dest.path) else ""
+            if not any(dates):
+                missing+=1;continue
+            body=title+"\n"+"\n".join(f+": "+(d or "not stated") for f,d in zip(fields,dates))+"\nRemarks: "+remarks+"\nBill text: "+pdf
+            dated=sorted(set(d for d in dates if d))
+            selected=[d for d in dated if not since or d>=since]
+            if selected:
+                for d in selected:rows.append(("body",url,title,d,body))
+                if pdf and dates[0] and (not since or dates[0]>=since):
+                    rows.append(("doc",pdf,title+" · National Assembly passed text",dates[0],""))
+            else:historical.append(("body",url,title,dated[-1],body))
+        if missing:rows.append(("undated",url,f"{missing} government bill rows with unresolved action dates","",""))
+        if not rows and historical:rows.append(historical[0])
+        if not rows:raise ValueError("index_layout_changed")
+        return rows
     if host in ("senate.gov.pk","www.senate.gov.pk") and path=="/en/pbs.php":
         table=soup.select_one("table#example")
         if not table:

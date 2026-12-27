@@ -13,10 +13,10 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,100);assert.equal(events.length,842)
+assert.equal(historical.length,106);assert.equal(events.length,869)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
-assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,53)
+assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,55)
 assert.ok(politics['ece4f904827bfb72e9a0bee8d8e6e8ca'].text.includes('PEGI'))
 console.log('Expanded source-reviewed profiles:',Object.keys(detailedLaws).length,'political records:',Object.keys(politics).length)
 assert.ok(detailedLaws['MX-EDS-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('expressly')))
@@ -66,3 +66,10 @@ assert.ok(detailedLaws["AE-FD-26-2025"].tierNote.includes("1 Jan 2027"))
 assert.ok(byID.get("AE-NMA-EVENT-RULES-2026@2026-12-24")?.origin.includes("verified current sweep"))
 assert.ok(detailedLaws["LA-ECOM31-2022"].points.some(p=>p.text.includes("No general responsibility to monitor")))
 assert.ok(historical.find(x=>x.id==="LA-CYBER-AMEND-2026")?.status.includes("unresolved"))
+
+assert.ok(detailedLaws['PK-BLOCKING-SRO1343-2021'].tierNote.includes('500,000'))
+assert.ok(detailedLaws['PK-REVIEW-PECA-II-2025'].points.some(p=>p.text.includes('Authority deadline')))
+assert.ok(byID.get('PK-PUBG-IHC-20200724')?.summary.includes('set aside'))
+assert.ok(detailedLaws['SA-CST-DCP-2023'].tierNote.includes('online games no CST tool'))
+assert.equal(verifiedGovernmentLinks['IN-PQ-LS189-689-A'].length,2)
+for (const id of verifiedGovernmentLinks['IN-PQ-LS189-689-A']) assert.ok(related(byID.get(id)!).some(x=>x.id==='IN-PQ-LS189-689-A'))
