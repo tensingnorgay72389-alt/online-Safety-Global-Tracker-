@@ -1916,6 +1916,16 @@
       "market": "NP",
       "source": "https://www.nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=77",
       "result": "Original 86-page NTA report retrieved; manually inspected PDF pp77 and82. Telegram docket printed 082-WO-0182 (indexed OCR misread 0162); no interim order. PUBG two petitions dismissed with directive orders. Court dates/directive terms not verified. Prior first-25-page probe remains partial. This reinforces checking image-based source evidence, not trusting indexed OCR or native legacy text blindly. Subsequent single-download targeted replay forced Nepali OCR on exactly pp77 and82; both page-specific topical cues matched, no dates extracted, not a full report OCR result."
+    },
+    {
+      "market": "VN",
+      "source": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-330-2026-nd-cp-470339.htm",
+      "result": "Six scoped official gazette attachments recovered native full text: Children Decree 56 (54 pages), child sanctions Decree 98 (42), Cybersecurity Law 116 (37), Decrees 330 (104) and 333 (39), game sanctions Decree 174 (139). Original signed Decree 330 exceeded 24MB cap, other government signed PDFs scans; public gazette equivalents directly recovered without relaxing caps. Dates separately verified. Child Law 41-page December consolidation and 24-page omnibus amendment separately retrieved; future changes labelled."
+    },
+    {
+      "market": "VN",
+      "source": "https://game.gov.vn/tin-tuc",
+      "result": "Existing scoped game-news parser was not registered in the combined weekly catalogue. Registered actual regulator game portal news; current window replay 20–26 Dec: page1 24 story cards (1 in-window, 19 older, 4 undated) and next page; page2 24 cards (20 older, 4 undated). New descending regular-card boundary stopped further older pages; all eight undated featured cards plus one in-window detail retrieved (eight older dates recovered, 21 December 284-site advertising warning confirmed). No new legislation or consultation, no alert. Direct retrospective Tepaylink and app-store reports also retrieved with exact topical cues and 2 May 2026 publication dates, distinct historical enforcement dates."
     }
   ],
   "supplemental": {

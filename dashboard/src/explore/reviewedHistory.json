@@ -572,17 +572,19 @@
         "adoption · 2016-04-05",
         "effective · 2017-06-01",
         "Unverified or inapplicable · issued, published, action date, deadline, compliance",
-        "Consolidation 206/2026/VBHN-LQ-VPQH dated 22 December incorporates amendments with future commencement. Check provision-specific footnotes before applying revised language. No specific game cap or AI duty derived here."
+        "Consolidation 206/2026/VBHN-LQ-VPQH dated 22 December incorporates amendments with future commencement. Check provision-specific footnotes before applying revised language. No specific game cap or AI duty derived here.",
+        "Current Arts. 1, 6, 21, 46, 51(1), 54 reviewed against official 41-page December consolidation; Art. 54 unchanged by Law 54/2026. Child under 16, separate statutory consent starting age seven; distinguish Decree 56 implementing and Cybersecurity Law 116."
       ],
       "sources": [
         "https://vanban.chinhphu.vn/?docid=184566&pageid=27160",
         "https://vanban.chinhphu.vn/?pageid=27160&docid=220815",
-        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/206-vbhn-vpqh.signed.pdf#page=17"
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/206-vbhn-vpqh.signed.pdf#page=17",
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/206-vbhn-vpqh.signed.pdf"
       ],
-      "status": "Historical candidate · Enacted law · later consolidated text",
-      "sector": "Online services",
+      "status": "In force 1 June 2017 · later consolidation includes future amendments",
+      "sector": "Social media / Video games",
       "lens": "Online safety",
-      "evidence": "National Assembly",
+      "evidence": "Official primary legal text and government metadata retrieved; provision-specific effective dates distinguished.",
       "alert": false,
       "historical_not_new": true
     },
@@ -595,16 +597,18 @@
         "adoption · 2026-11-21",
         "effective · 2027-03-01",
         "Unverified or inapplicable · issued, published, action date, deadline, compliance",
-        "No new digital service obligation established in this check. Review the amendment schedule separately."
+        "No new digital service obligation established in this check. Review the amendment schedule separately.",
+        "Original official 24-page amendment reviewed, child-law Arts. 51, 58–59, 82, 86, 88 reallocate responsibilities from March 2027. No change to Art. 54 direct provider duty or new child account/game obligations."
       ],
       "sources": [
         "https://vanban.chinhphu.vn/?docid=220667&pageid=27160",
-        "https://vanban.chinhphu.vn/?pageid=27160&docid=220815"
+        "https://vanban.chinhphu.vn/?pageid=27160&docid=220815",
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luatso54luatsdbs6luatveyte_final.signed.pdf"
       ],
-      "status": "Historical candidate · Enacted amendment · future commencement",
+      "status": "Enacted 21 November 2026 · child-law changes effective 1 March 2027",
       "sector": "General child protection",
       "lens": "Online safety",
-      "evidence": "National Assembly",
+      "evidence": "Official primary legal text and government metadata retrieved; provision-specific effective dates distinguished.",
       "alert": false,
       "historical_not_new": true
     },
@@ -1245,6 +1249,153 @@
       ],
       "evidence": "Source-reviewed public instrument; scope and status differentiated.",
       "deadline": null
+    },
+    {
+      "id": "VN-DECREE-56-2017",
+      "market": "VN",
+      "title": "Decree 56/2017/NĐ-CP · Children Law implementation",
+      "status": "In force 2017-07-01",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "sources": [
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-56-2017-nd-cp-23704.htm",
+        "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2017/5/23704/17553-1-2017363-36456-2017-nd-cp.pdf",
+        "https://vanban.chinhphu.vn/?docid=184566&pageid=27160"
+      ],
+      "points": [
+        "Provider child safety, removal and privacy controls; online games must provide playtime-control tools. Child age seven consent for publishing private data."
+      ],
+      "context": [
+        "Issued or adopted 2017-05-09; gazette publication 2017-05-22; effective 2017-07-01.",
+        "Official full gazette text layer, reviewed relevant provisions; no platform enforcement case inferred from sanction power."
+      ],
+      "evidence": "Public primary legal text recovered via scoped official gazette attachment.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "VN-DECREE-98-2026",
+      "market": "VN",
+      "title": "Decree 98/2026/NĐ-CP · child-protection sanctions",
+      "status": "In force 2026-05-16",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "sources": [
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-98-2026-nd-cp-469274.htm",
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/15/469274-1776236237_v1_1776238127_signed.pdf",
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-56-2017-nd-cp-23704.htm"
+      ],
+      "points": [
+        "Platform fines for child safety failures, harmful content and privacy; game enterprises without time-control tools face VND20–30m. Separate G1 playtime sanctions. Replaces Decree 130/2021."
+      ],
+      "context": [
+        "Issued or adopted 2026-03-31; gazette publication 2026-04-15; effective 2026-05-16.",
+        "Official full gazette text layer, reviewed relevant provisions; no platform enforcement case inferred from sanction power.",
+        "Cross-reference: Decree 174/2026 Art. 99(2)(k), (3)(k) now sets game provider sanctions for under-18 playtime controls; separate from general child-protection tools."
+      ],
+      "evidence": "Public primary legal text recovered via scoped official gazette attachment.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "VN-CYBER-116-2025",
+      "market": "VN",
+      "title": "Cybersecurity Law 116/2025/QH15",
+      "status": "In force 2026-07-01",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "sources": [
+        "https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm",
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/23/116signed-1769163678477753319408.pdf",
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/201-vbhn-vpqh.signed.pdf",
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-333-2026-nd-cp-470335.htm"
+      ],
+      "points": [
+        "Child account registration by guardian, content control and technical safeguards; 24h information/removal requests, three/six-hour emergencies; replaces 2018 and 2015 statutes. Decree 333 sets implementation conditions."
+      ],
+      "context": [
+        "Issued or adopted 2025-12-10; gazette publication 2026-01-21; effective 2026-07-01.",
+        "Official full gazette text layer, reviewed relevant provisions; no platform enforcement case inferred from sanction power."
+      ],
+      "evidence": "Public primary legal text recovered via scoped official gazette attachment.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "VN-CYBER-333-2026",
+      "market": "VN",
+      "title": "Decree 333/2026/NĐ-CP · Cybersecurity Law implementation",
+      "status": "In force 2026-08-19",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "sources": [
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-333-2026-nd-cp-470335.htm",
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/9/4/470335-1787890927_v1_1788486330_signed.pdf",
+        "https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm"
+      ],
+      "points": [
+        "Verified accounts, graduated restriction thresholds, logs and conditional foreign localisation/branch requirements expressly including social networks and online games."
+      ],
+      "context": [
+        "Issued or adopted 2026-08-19; gazette publication 2026-09-04; effective 2026-08-19.",
+        "Official full gazette text layer, reviewed relevant provisions; no platform enforcement case inferred from sanction power."
+      ],
+      "evidence": "Public primary legal text recovered via scoped official gazette attachment.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "VN-CYBER-330-2026",
+      "market": "VN",
+      "title": "Decree 330/2026/NĐ-CP · cybersecurity and privacy sanctions",
+      "status": "In force 2026-08-19",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "sources": [
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-330-2026-nd-cp-470339.htm",
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/9/4/470339-1787824085_v1_1788483945_signed.pdf",
+        "https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm",
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-333-2026-nd-cp-470335.htm"
+      ],
+      "points": [
+        "Platform and provider sanctions for child-account safety, data protection, targeted advertising, content moderation and authorised orders; distinguish individual versus organisational fines."
+      ],
+      "context": [
+        "Issued or adopted 2026-08-19; gazette publication 2026-09-04; effective 2026-08-19.",
+        "Official full gazette text layer, reviewed relevant provisions; no platform enforcement case inferred from sanction power."
+      ],
+      "evidence": "Public primary legal text recovered via scoped official gazette attachment.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "VN-DECREE-174-2026",
+      "market": "VN",
+      "title": "Decree 174/2026/NĐ-CP · social media and online game sanctions",
+      "status": "In force · 1 July 2026",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "sources": [
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-174-2026-nd-cp-469616.htm",
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/6/5/469616-1780456267_v1_1780620736_signed.pdf",
+        "https://vanban.chinhphu.vn/?classid=1&docid=218185&orggroupid=2&pageid=27160"
+      ],
+      "points": [
+        "Organisational fines for social media licensing, content and cross-border duties; G1 vs G2–G4 game licence, age classification, under-18 playtime, permitted payment and content duties. In-game trading VND60–80m, external cash-out VND170–200m."
+      ],
+      "context": [
+        "Issued 15 May 2026; gazette issue 308 published 5 June; effective 1 July 2026.",
+        "Art. 4: listed Ch. II–VI fines generally organisational; individual half except Art. 101. Game providers no monetisation exchange to real-world value; not a blanket loot-box prohibition."
+      ],
+      "evidence": "Full official 139-page gazette edition retrieved; reviewed Arts. 4, 94, 97–99.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "items": [
@@ -2627,7 +2778,7 @@
       "stage": "Administrative penalty imposed",
       "url": "https://game.gov.vn/tin-tuc/quang-cao-tro-choi-dien-tu-g1-khi-chua-duoc-cap-phep-cong-ty-tepaylink-bi-phat-k8t4",
       "title": "Tepaylink · Kiếm Thiên Mobile",
-      "summary": "Decision 218/QĐ-XPVPHC imposed VND 50 million for advertising the G1 game before content and scenario approval.",
+      "summary": "Official game portal’s retrospective published 2 May 2026 confirms Decision 218/QĐ-XPVPHC on 4 November 2022 imposed VND50m on Tepaylink for advertising G1 game Kiếm Thiên Mobile before content/scenario approval. October 26 prior meeting; no later remediation or current case status inferred.",
       "topic": "G1 advertising before approval",
       "sectors": [
         "Video games"
@@ -2654,17 +2805,22 @@
       "stage": "Public warning only",
       "url": "https://game.gov.vn/tin-tuc/288-trang-thong-tin-dien-tu-co-dau-hieu-vi-pham-phap-luat-p3zi",
       "title": "284 websites flagged in an advertising warning",
-      "summary": "The agency cautioned advertising participants against placing ads on the listed sites. Count comes from the article body, not URL slug.",
-      "topic": "Advertising placement",
+      "summary": "Official agency warns advertising participants against placement on 284 sites suspected of violations, mainly unlicensed games/betting, unlawful game-account, top-up card, virtual-item and cheating-tool transactions. Count is article body (URL slug says 288). Allegations and advertising warning only, not proven violations or individual enforcement decisions.",
+      "topic": "Advertising placement · unlicensed gaming and monetisation",
       "sectors": [
+        "Video games",
         "General / other"
       ],
-      "cues": [],
+      "cues": [
+        "licensing",
+        "virtual currencies",
+        "microtransactions and monetisation"
+      ],
       "citations": [
         "https://game.gov.vn/tin-tuc/288-trang-thong-tin-dien-tu-co-dau-hieu-vi-pham-phap-luat-p3zi"
       ],
       "deadline": "",
-      "priority": false,
+      "priority": true,
       "origin": "Historical review · partial coverage",
       "historical_not_new": true,
       "alert": false
@@ -2788,9 +2944,11 @@
       "stage": "Adopted",
       "url": "https://vanban.chinhphu.vn/?docid=184566&pageid=27160",
       "title": "Law on Children 102/2016/QH13",
-      "summary": "Enacted law · later consolidated text",
+      "summary": "Child under 16; Articles 6, 21, 46, 51 and 54 protect private information, require safety for online service providers and age warnings for unsuitable games. Decree 56 details implementation.",
       "topic": "Child safety and privacy",
       "sectors": [
+        "Social media",
+        "Video games",
         "General / other"
       ],
       "cues": [],
@@ -2800,7 +2958,7 @@
         "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/206-vbhn-vpqh.signed.pdf#page=17"
       ],
       "deadline": "",
-      "priority": false,
+      "priority": true,
       "origin": "Historical review · partial coverage",
       "historical_not_new": true,
       "alert": false
@@ -2814,9 +2972,11 @@
       "stage": "Entry into force",
       "url": "https://vanban.chinhphu.vn/?docid=184566&pageid=27160",
       "title": "Law on Children 102/2016/QH13",
-      "summary": "Enacted law · later consolidated text",
+      "summary": "Child under 16; Articles 6, 21, 46, 51 and 54 protect private information, require safety for online service providers and age warnings for unsuitable games. Decree 56 details implementation.",
       "topic": "Child safety and privacy",
       "sectors": [
+        "Social media",
+        "Video games",
         "General / other"
       ],
       "cues": [],
@@ -2826,7 +2986,7 @@
         "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/206-vbhn-vpqh.signed.pdf#page=17"
       ],
       "deadline": "",
-      "priority": false,
+      "priority": true,
       "origin": "Historical review · partial coverage",
       "historical_not_new": true,
       "alert": false
@@ -2840,7 +3000,7 @@
       "stage": "Adopted",
       "url": "https://vanban.chinhphu.vn/?docid=220667&pageid=27160",
       "title": "Law 54/2026/QH16 · child and health statutes",
-      "summary": "Enacted amendment · future commencement",
+      "summary": "Enacted omnibus amendment reorganises child protection, report-handling and coordination from 1 March 2027; Art. 54 platform duty unchanged. No new game or direct online-provider obligation established.",
       "topic": "Child law amendment",
       "sectors": [
         "General / other"
@@ -2865,7 +3025,7 @@
       "stage": "Entry into force",
       "url": "https://vanban.chinhphu.vn/?docid=220667&pageid=27160",
       "title": "Law 54/2026/QH16 · child and health statutes",
-      "summary": "Enacted amendment · future commencement",
+      "summary": "Enacted omnibus amendment reorganises child protection, report-handling and coordination from 1 March 2027; Art. 54 platform duty unchanged. No new game or direct online-provider obligation established.",
       "topic": "Child law amendment",
       "sectors": [
         "General / other"
@@ -5795,6 +5955,539 @@
       "origin": "Historical review · official gazette issue date",
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "VN-DECREE-56-2017@2017-05-09-issued",
+      "market": "VN",
+      "instrument": "VN-DECREE-56-2017",
+      "date": "2017-05-09",
+      "kind": "Legislation",
+      "stage": "Issued",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-56-2017-nd-cp-23704.htm",
+      "title": "Decree 56/2017/NĐ-CP · Children Law implementation",
+      "summary": "Provider child safety, removal and privacy controls; online games must provide playtime-control tools. Child age seven consent for publishing private data.",
+      "topic": "Child safety · platform regulation and gaming",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-56-2017-nd-cp-23704.htm",
+        "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2017/5/23704/17553-1-2017363-36456-2017-nd-cp.pdf",
+        "https://vanban.chinhphu.vn/?docid=184566&pageid=27160"
+      ],
+      "deadline": ""
+    },
+    {
+      "id": "VN-DECREE-56-2017@2017-05-22-gazette-publication",
+      "market": "VN",
+      "instrument": "VN-DECREE-56-2017",
+      "date": "2017-05-22",
+      "kind": "Legislation",
+      "stage": "Gazette publication",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-56-2017-nd-cp-23704.htm",
+      "title": "Decree 56/2017/NĐ-CP · Children Law implementation",
+      "summary": "Provider child safety, removal and privacy controls; online games must provide playtime-control tools. Child age seven consent for publishing private data.",
+      "topic": "Child safety · platform regulation and gaming",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-56-2017-nd-cp-23704.htm",
+        "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2017/5/23704/17553-1-2017363-36456-2017-nd-cp.pdf",
+        "https://vanban.chinhphu.vn/?docid=184566&pageid=27160"
+      ],
+      "deadline": ""
+    },
+    {
+      "id": "VN-DECREE-56-2017@2017-07-01-entry-into-force",
+      "market": "VN",
+      "instrument": "VN-DECREE-56-2017",
+      "date": "2017-07-01",
+      "kind": "Legislation",
+      "stage": "Entry into force",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-56-2017-nd-cp-23704.htm",
+      "title": "Decree 56/2017/NĐ-CP · Children Law implementation",
+      "summary": "Provider child safety, removal and privacy controls; online games must provide playtime-control tools. Child age seven consent for publishing private data.",
+      "topic": "Child safety · platform regulation and gaming",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-56-2017-nd-cp-23704.htm",
+        "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2017/5/23704/17553-1-2017363-36456-2017-nd-cp.pdf",
+        "https://vanban.chinhphu.vn/?docid=184566&pageid=27160"
+      ],
+      "deadline": ""
+    },
+    {
+      "id": "VN-DECREE-98-2026@2026-03-31-issued",
+      "market": "VN",
+      "instrument": "VN-DECREE-98-2026",
+      "date": "2026-03-31",
+      "kind": "Legislation",
+      "stage": "Issued",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-98-2026-nd-cp-469274.htm",
+      "title": "Decree 98/2026/NĐ-CP · child-protection sanctions",
+      "summary": "Platform fines for child safety failures, harmful content and privacy; game enterprises without time-control tools face VND20–30m. Separate G1 playtime sanctions. Replaces Decree 130/2021.",
+      "topic": "Child safety · platform regulation and gaming",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-98-2026-nd-cp-469274.htm",
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/15/469274-1776236237_v1_1776238127_signed.pdf",
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-56-2017-nd-cp-23704.htm"
+      ],
+      "deadline": ""
+    },
+    {
+      "id": "VN-DECREE-98-2026@2026-04-15-gazette-publication",
+      "market": "VN",
+      "instrument": "VN-DECREE-98-2026",
+      "date": "2026-04-15",
+      "kind": "Legislation",
+      "stage": "Gazette publication",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-98-2026-nd-cp-469274.htm",
+      "title": "Decree 98/2026/NĐ-CP · child-protection sanctions",
+      "summary": "Platform fines for child safety failures, harmful content and privacy; game enterprises without time-control tools face VND20–30m. Separate G1 playtime sanctions. Replaces Decree 130/2021.",
+      "topic": "Child safety · platform regulation and gaming",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-98-2026-nd-cp-469274.htm",
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/15/469274-1776236237_v1_1776238127_signed.pdf",
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-56-2017-nd-cp-23704.htm"
+      ],
+      "deadline": ""
+    },
+    {
+      "id": "VN-DECREE-98-2026@2026-05-16-entry-into-force",
+      "market": "VN",
+      "instrument": "VN-DECREE-98-2026",
+      "date": "2026-05-16",
+      "kind": "Legislation",
+      "stage": "Entry into force",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-98-2026-nd-cp-469274.htm",
+      "title": "Decree 98/2026/NĐ-CP · child-protection sanctions",
+      "summary": "Platform fines for child safety failures, harmful content and privacy; game enterprises without time-control tools face VND20–30m. Separate G1 playtime sanctions. Replaces Decree 130/2021.",
+      "topic": "Child safety · platform regulation and gaming",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-98-2026-nd-cp-469274.htm",
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/15/469274-1776236237_v1_1776238127_signed.pdf",
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-56-2017-nd-cp-23704.htm"
+      ],
+      "deadline": ""
+    },
+    {
+      "id": "VN-CYBER-116-2025@2025-12-10-adopted",
+      "market": "VN",
+      "instrument": "VN-CYBER-116-2025",
+      "date": "2025-12-10",
+      "kind": "Legislation",
+      "stage": "Adopted",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm",
+      "title": "Cybersecurity Law 116/2025/QH15",
+      "summary": "Child account registration by guardian, content control and technical safeguards; 24h information/removal requests, three/six-hour emergencies; replaces 2018 and 2015 statutes. Decree 333 sets implementation conditions.",
+      "topic": "Child safety · platform regulation and gaming",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm",
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/23/116signed-1769163678477753319408.pdf",
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/201-vbhn-vpqh.signed.pdf",
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-333-2026-nd-cp-470335.htm"
+      ],
+      "deadline": ""
+    },
+    {
+      "id": "VN-CYBER-116-2025@2026-01-21-gazette-publication",
+      "market": "VN",
+      "instrument": "VN-CYBER-116-2025",
+      "date": "2026-01-21",
+      "kind": "Legislation",
+      "stage": "Gazette publication",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm",
+      "title": "Cybersecurity Law 116/2025/QH15",
+      "summary": "Child account registration by guardian, content control and technical safeguards; 24h information/removal requests, three/six-hour emergencies; replaces 2018 and 2015 statutes. Decree 333 sets implementation conditions.",
+      "topic": "Child safety · platform regulation and gaming",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm",
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/23/116signed-1769163678477753319408.pdf",
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/201-vbhn-vpqh.signed.pdf",
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-333-2026-nd-cp-470335.htm"
+      ],
+      "deadline": ""
+    },
+    {
+      "id": "VN-CYBER-116-2025@2026-07-01-entry-into-force",
+      "market": "VN",
+      "instrument": "VN-CYBER-116-2025",
+      "date": "2026-07-01",
+      "kind": "Legislation",
+      "stage": "Entry into force",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm",
+      "title": "Cybersecurity Law 116/2025/QH15",
+      "summary": "Child account registration by guardian, content control and technical safeguards; 24h information/removal requests, three/six-hour emergencies; replaces 2018 and 2015 statutes. Decree 333 sets implementation conditions.",
+      "topic": "Child safety · platform regulation and gaming",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm",
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/23/116signed-1769163678477753319408.pdf",
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/201-vbhn-vpqh.signed.pdf",
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-333-2026-nd-cp-470335.htm"
+      ],
+      "deadline": ""
+    },
+    {
+      "id": "VN-CYBER-333-2026@2026-08-19-issued",
+      "market": "VN",
+      "instrument": "VN-CYBER-333-2026",
+      "date": "2026-08-19",
+      "kind": "Legislation",
+      "stage": "Issued",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-333-2026-nd-cp-470335.htm",
+      "title": "Decree 333/2026/NĐ-CP · Cybersecurity Law implementation",
+      "summary": "Verified accounts, graduated restriction thresholds, logs and conditional foreign localisation/branch requirements expressly including social networks and online games.",
+      "topic": "Child safety · platform regulation and gaming",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-333-2026-nd-cp-470335.htm",
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/9/4/470335-1787890927_v1_1788486330_signed.pdf",
+        "https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm"
+      ],
+      "deadline": ""
+    },
+    {
+      "id": "VN-CYBER-333-2026@2026-09-04-gazette-publication",
+      "market": "VN",
+      "instrument": "VN-CYBER-333-2026",
+      "date": "2026-09-04",
+      "kind": "Legislation",
+      "stage": "Gazette publication",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-333-2026-nd-cp-470335.htm",
+      "title": "Decree 333/2026/NĐ-CP · Cybersecurity Law implementation",
+      "summary": "Verified accounts, graduated restriction thresholds, logs and conditional foreign localisation/branch requirements expressly including social networks and online games.",
+      "topic": "Child safety · platform regulation and gaming",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-333-2026-nd-cp-470335.htm",
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/9/4/470335-1787890927_v1_1788486330_signed.pdf",
+        "https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm"
+      ],
+      "deadline": ""
+    },
+    {
+      "id": "VN-CYBER-333-2026@2026-08-19-entry-into-force",
+      "market": "VN",
+      "instrument": "VN-CYBER-333-2026",
+      "date": "2026-08-19",
+      "kind": "Legislation",
+      "stage": "Entry into force",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-333-2026-nd-cp-470335.htm",
+      "title": "Decree 333/2026/NĐ-CP · Cybersecurity Law implementation",
+      "summary": "Verified accounts, graduated restriction thresholds, logs and conditional foreign localisation/branch requirements expressly including social networks and online games.",
+      "topic": "Child safety · platform regulation and gaming",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-333-2026-nd-cp-470335.htm",
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/9/4/470335-1787890927_v1_1788486330_signed.pdf",
+        "https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm"
+      ],
+      "deadline": ""
+    },
+    {
+      "id": "VN-CYBER-330-2026@2026-08-19-issued",
+      "market": "VN",
+      "instrument": "VN-CYBER-330-2026",
+      "date": "2026-08-19",
+      "kind": "Legislation",
+      "stage": "Issued",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-330-2026-nd-cp-470339.htm",
+      "title": "Decree 330/2026/NĐ-CP · cybersecurity and privacy sanctions",
+      "summary": "Platform and provider sanctions for child-account safety, data protection, targeted advertising, content moderation and authorised orders; distinguish individual versus organisational fines.",
+      "topic": "Child safety · platform regulation and gaming",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-330-2026-nd-cp-470339.htm",
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/9/4/470339-1787824085_v1_1788483945_signed.pdf",
+        "https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm",
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-333-2026-nd-cp-470335.htm"
+      ],
+      "deadline": ""
+    },
+    {
+      "id": "VN-CYBER-330-2026@2026-09-04-gazette-publication",
+      "market": "VN",
+      "instrument": "VN-CYBER-330-2026",
+      "date": "2026-09-04",
+      "kind": "Legislation",
+      "stage": "Gazette publication",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-330-2026-nd-cp-470339.htm",
+      "title": "Decree 330/2026/NĐ-CP · cybersecurity and privacy sanctions",
+      "summary": "Platform and provider sanctions for child-account safety, data protection, targeted advertising, content moderation and authorised orders; distinguish individual versus organisational fines.",
+      "topic": "Child safety · platform regulation and gaming",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-330-2026-nd-cp-470339.htm",
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/9/4/470339-1787824085_v1_1788483945_signed.pdf",
+        "https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm",
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-333-2026-nd-cp-470335.htm"
+      ],
+      "deadline": ""
+    },
+    {
+      "id": "VN-CYBER-330-2026@2026-08-19-entry-into-force",
+      "market": "VN",
+      "instrument": "VN-CYBER-330-2026",
+      "date": "2026-08-19",
+      "kind": "Legislation",
+      "stage": "Entry into force",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-330-2026-nd-cp-470339.htm",
+      "title": "Decree 330/2026/NĐ-CP · cybersecurity and privacy sanctions",
+      "summary": "Platform and provider sanctions for child-account safety, data protection, targeted advertising, content moderation and authorised orders; distinguish individual versus organisational fines.",
+      "topic": "Child safety · platform regulation and gaming",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-330-2026-nd-cp-470339.htm",
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/9/4/470339-1787824085_v1_1788483945_signed.pdf",
+        "https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm",
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-333-2026-nd-cp-470335.htm"
+      ],
+      "deadline": ""
+    },
+    {
+      "id": "VN-CYBER-116-2025-TRANSITION-20270701",
+      "market": "VN",
+      "instrument": "VN-CYBER-116-2025",
+      "date": "2027-07-01",
+      "kind": "Milestone",
+      "stage": "Derived transition deadline",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/23/116signed-1769163678477753319408.pdf",
+      "title": "Cybersecurity Law · pre-existing classified systems",
+      "summary": "Article 45: existing classified systems and pre-existing network security products/services must meet applicable new security requirements within 12 months of 1 July 2026; date derived, exact existing system scope matters.",
+      "topic": "Cybersecurity transition",
+      "sectors": [
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/23/116signed-1769163678477753319408.pdf"
+      ],
+      "deadline": "2027-07-01"
+    },
+    {
+      "id": "VN-DECREE-174-2026@2026-05-15",
+      "market": "VN",
+      "instrument": "VN-DECREE-174-2026",
+      "date": "2026-05-15",
+      "kind": "Legislation",
+      "stage": "Issued",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-174-2026-nd-cp-469616.htm",
+      "title": "Decree 174/2026/NĐ-CP · social media and online game sanctions",
+      "summary": "Organisational fines for social media licensing, content and cross-border duties; G1 vs G2–G4 game licence, age classification, under-18 playtime, permitted payment and content duties. In-game trading VND60–80m, external cash-out VND170–200m.",
+      "topic": "Game monetisation · platform sanctions",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-174-2026-nd-cp-469616.htm",
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/6/5/469616-1780456267_v1_1780620736_signed.pdf"
+      ],
+      "deadline": ""
+    },
+    {
+      "id": "VN-DECREE-174-2026@2026-06-05",
+      "market": "VN",
+      "instrument": "VN-DECREE-174-2026",
+      "date": "2026-06-05",
+      "kind": "Legislation",
+      "stage": "Gazette publication",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-174-2026-nd-cp-469616.htm",
+      "title": "Decree 174/2026/NĐ-CP · social media and online game sanctions",
+      "summary": "Organisational fines for social media licensing, content and cross-border duties; G1 vs G2–G4 game licence, age classification, under-18 playtime, permitted payment and content duties. In-game trading VND60–80m, external cash-out VND170–200m.",
+      "topic": "Game monetisation · platform sanctions",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-174-2026-nd-cp-469616.htm",
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/6/5/469616-1780456267_v1_1780620736_signed.pdf"
+      ],
+      "deadline": ""
+    },
+    {
+      "id": "VN-DECREE-174-2026@2026-07-01",
+      "market": "VN",
+      "instrument": "VN-DECREE-174-2026",
+      "date": "2026-07-01",
+      "kind": "Legislation",
+      "stage": "Entry into force",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-174-2026-nd-cp-469616.htm",
+      "title": "Decree 174/2026/NĐ-CP · social media and online game sanctions",
+      "summary": "Organisational fines for social media licensing, content and cross-border duties; G1 vs G2–G4 game licence, age classification, under-18 playtime, permitted payment and content duties. In-game trading VND60–80m, external cash-out VND170–200m.",
+      "topic": "Game monetisation · platform sanctions",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-174-2026-nd-cp-469616.htm",
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/6/5/469616-1780456267_v1_1780620736_signed.pdf"
+      ],
+      "deadline": ""
+    },
+    {
+      "id": "VN-APPSTORE-GAMING-2024-REPORTED-20260502",
+      "market": "VN",
+      "instrument": "",
+      "date": "2026-05-02",
+      "kind": "Enforcement",
+      "stage": "Retrospective regulator report (2024 actions)",
+      "url": "https://game.gov.vn/tin-tuc/apple-va-google-da-go-384-game-khong-phep-game-co-bac-phat-hanh-vao-viet-nam-b5dm",
+      "title": "Apple and Google · 384 unlicensed/gambling game removals",
+      "summary": "Official game portal’s 2 May 2026 retrospective reports that in 2024 Apple removed 90 and Google 294 unlicensed or gambling games following authority requests. Also 667 gambling/reward-game advertising fanpages on Facebook removed in campaign. Precise action dates, legal decisions and penalties not specified; this is a report date, not a 2026 takedown.",
+      "topic": "App-store compliance · illegal gambling games and cash-out",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://game.gov.vn/tin-tuc/apple-va-google-da-go-384-game-khong-phep-game-co-bac-phat-hanh-vao-viet-nam-b5dm"
+      ],
+      "deadline": ""
     }
   ],
   "corrections": {
@@ -7026,6 +7719,12 @@
       "decision": "include",
       "subject": "Cognosphere",
       "jurisdiction": "US"
+    },
+    "VN-APPSTORE-GAMING-2024-REPORTED-20260502": {
+      "decision": "include",
+      "subject": "Apple and Google app stores",
+      "jurisdiction": "VN",
+      "reason": "Official retrospective reports identifiable platforms acted on authority requests; aggregate 2024 takedowns, not a financial penalty or precise action date."
     }
   },
   "annotations": {

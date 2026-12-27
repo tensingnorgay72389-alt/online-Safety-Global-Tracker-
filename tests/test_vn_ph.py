@@ -100,3 +100,15 @@ def test_canada_archived_release_not_related_article():
     html="""<main><h1>Reporting</h1><div class="mwsbodytext text parbase section">News Release</div><aside><div class="mwsbodytext text parbase section"><p><strong>TORONTO, December 8, 2011</strong> – The minister confirmed that the legislation came into force, with reporting requirements on covered service providers.</p></div></aside><article>Related keyword widget</article></main>"""
     row,=parse(url,html,True)
     assert row[3]=="2011-12-08" and "came into force" in row[4] and "Related keyword" not in row[4]
+
+
+def test_game_portal_registered_and_undated_feature_preserved():
+    from ts_monitor.evidence_sources import registry
+    root='https://game.gov.vn/tin-tuc'
+    assert any(s.market=='vn' and s.url==root for s in registry())
+    fixture='<main><a href="/tin-tuc/feature"><h3>Undated feature</h3></a><a href="/tin-tuc/old" class="group py-5"><h3>Old news</h3><span>01/11/2026</span></a><a href="/tin-tuc?page=3">3</a><aside><a href="/tin-tuc/related"><h3>Related</h3></a></aside></main>'
+    rows=list(parse_page(root+'?page=2',fixture.encode(),'text/html',Source('vn','regulator','Game',root),False,since='2026-12-20'))
+    assert [(r[1].rsplit('/',1)[-1],r[3]) for r in rows]==[('feature',''),('old','2026-11-01')]
+    newer=fixture.replace('01/11/2026','21/12/2026')
+    rows=list(parse_page(root+'?page=2',newer.encode(),'text/html',Source('vn','regulator','Game',root),False,since='2026-12-20'))
+    assert rows[-1][0]=='page' and rows[-1][1].endswith('?page=3')

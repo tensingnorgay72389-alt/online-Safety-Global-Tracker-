@@ -41,7 +41,7 @@ const ai:Partial<Record<string,Review>> = {
   'US-CA':review('amber','e59bbf31477fc834e74ecdf4aada32bd','Frontier models · SB 53','Large frontier developers must disclose their safety frameworks and report specified risks.','Limited to this statute and the state Attorney General’s guidance.')
 }
 const safety:Partial<Record<string,Review>> = {
-  VN:review('purple','VN-DECREE-147-2024','Internet services · Decree 147','Decree 147 regulates online information, social networks and online games.','Separate implementing measures and enforcement actions need review.','https://vanban.chinhphu.vn/?classid=1&docid=211654&pageid=27160'),
+  VN:review('amber','VN-CYBER-116-2025','Internet services · current cyber law and Decree 147','Current domestic and foreign internet service duties include child account protection, safety and takedown requirements.','2022 game penalty and 2024 app-store removals shown separately; current cybersecurity-law enforcement remains unverified.','https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm'),
   PH:review('purple','RA 11930','Child safety · Online services','The Act places prevention and reporting duties on internet intermediaries.','Scope varies by intermediary. Enforcement has not been systematically reviewed.','https://lawphil.net/statutes/repacts/ra2022/ra_11930_2022.html'),
   NZ:review('purple','2015 No. 63','Digital communications · Hosts','The Harmful Digital Communications Act includes procedures for online content hosts.','Application to individual services and judicial decisions need review.','https://www.legislation.govt.nz/act/public/2015/0063/latest/DLM5711838.html'),
   ZA:review('purple','GN 2432 of 2022','Online distribution · Classification','The classification regulations address online distribution of content.','Current exemptions and enforcement practice remain uncertain.','https://www.gov.za/sites/default/files/gcis_document/202209/46839gon2432.pdf'),
@@ -82,7 +82,7 @@ const [social,games,companion,general]=sectors
 const bySector:Record<string,Sector[]>={
   'EU-DSA-2022':[social,general], 'UK-OSA-2023':[social,general], 'AU-OSA-2021':[social,general],
   'US-COPPA-RULE-2025':[general], 'BR-ECA-2025':[social,games,general], 'SG-OSO-2024':[social],
-  'VN-DECREE-147-2024':[social,games], 'ID-PERMEN-9-2026':[social,games],
+  'VN-DECREE-147-2024':[social,games], 'VN-CYBER-116-2025':[social,games], 'VN-218-QD-XPVPHC-2022':[games], 'ID-PERMEN-9-2026':[social,games],
   'MY-ONSA-2025':[social], 'MY-CPC-2026':[social], 'CA-PIPEDA-2000':[social,games,companion,general], 'CA-C36-2026':[social,games,companion,general], 'CA-INTERNET-REPORT-2011':[social,general], 'MX-EDS-2026':[social,games], 'TR-LAW-7578-2026':[social,games],
   'AE-FD-26-2025':[social,general], 'SCMR / NTRA':[social], 'CA-C34-2026':[social],
   'KR-YOUTH-2024':[social,general], 'KR-BILL-2221679-2026':[social],
@@ -97,6 +97,7 @@ const bySector:Record<string,Sector[]>={
 const additions: Record<Lens,Partial<Record<string,Review[]>>>={
   ai:{IN:[review('purple','IN-IT-RULES-2026','Sectoral · Synthetic content','The intermediary rules impose duties relating to synthetically generated information alongside the broader AI proposal.','The extent of intermediary enforcement requires review.','https://www.meity.gov.in/static/uploads/2026/02/f55fe52418b03f58b0669f6a8bc03b6d.pdf')]},
   safety:{
+    VN:[review('red','VN-218-QD-XPVPHC-2022','Gaming · G1 licensing enforcement','The regulator issued Decision 218 on 4 November 2022, fining a game provider VND50m for advertising before content approval.','Historic game-specific action, not enforcement of the 2026 Cybersecurity Law. Separate 2024 app-store removals reported in 2026.','https://game.gov.vn/tin-tuc/quang-cao-tro-choi-dien-tu-g1-khi-chua-duoc-cap-phep-cong-ty-tepaylink-bi-phat-k8t4')],
     IN:[review('purple','IN-IT-RULES-2026','Intermediary obligations','Existing intermediary duties cover synthetic content. The child safety proposal remains a separate draft.','The enforcement history of the amended rules needs verification.'),
         review('purple','IN-PROGA-2025','Online gaming','The online gaming statute establishes restrictions on online money games.','Implementation and court proceedings require review.')],
     KR:[review('purple','KR-YOUTH-2024','Youth protection · Harmful media','Existing age restrictions apply to media designated harmful to minors. The wider age verification bill is separate.','Enforcement by service type has not been established.','https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20261008&lsiSeq=289973&urlMode=lsInfoP')],
@@ -123,8 +124,9 @@ export function markets(area:Area|'inventory',lens:Lens,selected:Sector[]=[]) {
       const signal=weekly.events.find(x=>x.id===item.ref)
       const primary=refs.find(s=>s.status==='Assessed'&&item.ref===assessments[key]?.ref)
       const history=reviewedHistory.profiles.find(x=>x.id===item.ref)
-      const title=primary?.title||law?.name||signal?.title||history?.title||(item.ref==='KP'?'UN report on internet access':item.ref)
-      const url=item.evidence||primary?.url||law?.source_url||signal?.url||history?.sources[0]
+      const evidenceEvent=reviewedHistory.items.find(x=>x.id===item.ref)
+      const title=primary?.title||law?.name||signal?.title||history?.title||evidenceEvent?.title||(item.ref==='KP'?'UN report on internet access':item.ref)
+      const url=item.evidence||primary?.url||law?.source_url||signal?.url||history?.sources[0]||evidenceEvent?.url
       return {title,url}
     }
     const {title,url}=review?resolve(review):{}

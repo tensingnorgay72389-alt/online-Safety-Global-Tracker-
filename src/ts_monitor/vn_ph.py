@@ -140,7 +140,7 @@ def legal_attachments(url,soup,record):
     return list(rows.values())
 
 
-def listing(url,soup):
+def listing(url,soup,since=None):
     parsed=urlsplit(url)
     host,path=parsed.hostname,parsed.path.rstrip("/")
     rows={}
@@ -191,13 +191,26 @@ def listing(url,soup):
                 break
     elif host=="game.gov.vn" and path in ("/tin-tuc","/san-pham-game"):
         news=path=="/tin-tuc"
+        regular_dates=[]
         for a in soup.select('main a[href^="/tin-tuc/"]' if news else 'main a[href^="/bxh-game/"]'):
             if a.find_parent("aside"):
                 continue
             stamp=next((text(x) for x in a.select("span,div,time") if re.fullmatch(r"\d{2}/\d{2}/\d{4}",text(x))),"")
-            add(a,text(a.select_one("h2,h3")) or text(a),local_day(stamp) if news else "")
+            heading=a.select_one("h2,h3")
+            if not heading:
+                continue
+            published=local_day(stamp) if news else ""
+            add(a,text(heading),published)
+            if news and "py-5" in a.get("class",[]):
+                regular_dates.append(published)
         num=parse_qs(parsed.query).get("page",["1"])[0]
-        if num.isdecimal():
+        # Undated featured cards are still queued for detail. Only stop older
+        # pages when the dated regular chronological list is entirely older
+        # and the visible dated featured cards are also before the window.
+        crossed=bool(news and since and regular_dates and all(regular_dates)
+                     and regular_dates==sorted(regular_dates,reverse=True)
+                     and all(r[3]<since for r in rows.values() if r[3]))
+        if num.isdecimal() and not crossed:
             for a in soup.select('a[href*="page="]'):
                 link=urljoin(url,a["href"])
                 if link==f"https://game.gov.vn{path}?page={int(num)+1}":

@@ -13,10 +13,10 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,54);assert.equal(events.length,705)
+assert.equal(historical.length,60);assert.equal(events.length,725)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
-assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,45)
+assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,46)
 assert.ok(politics['ece4f904827bfb72e9a0bee8d8e6e8ca'].text.includes('PEGI'))
 console.log('Expanded source-reviewed profiles:',Object.keys(detailedLaws).length,'political records:',Object.keys(politics).length)
 assert.ok(detailedLaws['MX-EDS-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('expressly')))
@@ -30,3 +30,11 @@ assert.ok(related(byID.get('CA-HOC152-C34-Q1')!).some(x=>x.id==='CA-HOC152-C34-A
 assert.equal(related(byID.get('CA-HOC152-C34-GAMES')!).length,0)
 
 assert.ok(byID.get('NP-NTA-20820402')?.summary.includes('082-WO-0182'))
+
+assert.ok(detailedLaws['VN-DECREE-98-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('VND20–30m')))
+assert.ok(detailedLaws['VN-CYBER-333-2026'].tierNote.includes('not blanket immediate'))
+assert.ok(detailedLaws['VN-CYBER-330-2026'].points.some(p=>p.provision.includes('31')&&p.text.includes('VND50–100m')))
+assert.ok(detailedLaws['VN-54-2026-QH16'].tierNote.includes('does not amend'))
+assert.ok(detailedLaws['VN-CYBER-116-2025'].tierNote.includes('replaces 2018'))
+
+assert.ok(detailedLaws['VN-DECREE-174-2026'].points.some(p=>p.text.includes('VND170–200m')))

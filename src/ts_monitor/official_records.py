@@ -861,7 +861,7 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         if rows is None:
             rows = contentforum_consultations(url,soup)
         if rows is None:
-            rows = listing(url,soup)
+            rows = listing(url,soup,since)
         if rows is None:
             rows = regional_index(url, soup, since)
         if rows is None:
