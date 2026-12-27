@@ -37,6 +37,8 @@ PRIORITY = re.compile(
     r"مصنوعی ذہانت|កុមារ|បញ្ញាសិប្បនិម្មិត|ເດັກ|ປັນຍາປະດິດ", re.I)
 
 
+KR_ONLINE_PRIORITY = re.compile(r"사회관계망서비스|소셜미디어|개인맞춤형\s*(?:정보)?추천|청소년.{0,35}(?:온라인|플랫폼|알고리즘)|마약류.{0,35}(?:정보|게시물)|국내대리인.{0,45}시정")
+
 def write(path, value):
     temp = path.with_suffix(".tmp")
     temp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n")
@@ -116,7 +118,7 @@ def pending(db, reviewed):
         details = json.loads(item.pop("details"))
         item.update(kind=details["kind"], institution=details["institution"])
         item["priority"] = 2 * bool(PRIORITY.search(item["title"])) + bool(PRIORITY.search(item["content"]))
-        if game_topics(item["title"] + " " + item["content"], official_action=True):
+        if (item["market"]=="kr" and KR_ONLINE_PRIORITY.search(item["title"]+" "+item["content"])) or game_topics(item["title"] + " " + item["content"], official_action=True):
             item["priority"] = 3
         yield item
 

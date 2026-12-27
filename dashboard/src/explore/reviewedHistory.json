@@ -1590,6 +1590,79 @@
       "deadline": null,
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "KR-BILL-2221711-2026",
+      "market": "KR",
+      "title": "Bill 2221711 · youth personalised recommendation restrictions",
+      "status": "Pending committee · referred 2026-10-02; subcommittee referral after 2026-11-13 meeting",
+      "lens": "Online safety",
+      "sector": "Social media",
+      "sources": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221711/detailRP"
+      ],
+      "points": [
+        "Define social media services and personalised recommendation systems.",
+        "Require qualifying large social-media providers to verify age and prohibit personalised recommendations based on youth users’ behavioural data.",
+        "Provide administrative fines for breaches; amount and precise exceptions not established from official summary."
+      ],
+      "context": [
+        "Introduced 2026-10-01; referred 2026-10-02; committee meeting 2026-11-13.",
+        "Official mirror shows pending; linked original PDF returned zero bytes."
+      ],
+      "evidence": "Official government legislative mirror sponsor explanation and procedural status actually retrieved; not full bill text.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KR-BILL-2217734-2026",
+      "market": "KR",
+      "title": "Bill 2217734 · youth recommendation and engagement defaults",
+      "status": "Pending committee · referred 2026-03-26; subcommittee referral after 2026-04-28 meeting",
+      "lens": "Online safety",
+      "sector": "Social media",
+      "sources": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2217734/detailRP"
+      ],
+      "points": [
+        "Define social networking, algorithmic personalised recommendations and features designed to increase time spent; latter scopes to be prescribed.",
+        "Restrict personalised recommendations and engagement-driving features by default for minor accounts; permit exceptions prescribed by presidential decree.",
+        "Provide youth users overdependence and mental-health warnings and understandable information about protection settings, recommendation operation and disabling mechanisms.",
+        "Provide policy support for prevention of excessive youth social-network use.",
+        "Create administrative fines for breaches of youth-protection obligations; exact amounts not confirmed from official summary."
+      ],
+      "context": [
+        "Introduced 2026-03-25; referred 2026-03-26; committee meeting 2026-04-28.",
+        "Official mirror shows pending; linked original PDF returned zero bytes."
+      ],
+      "evidence": "Official government legislative mirror sponsor explanation and procedural status actually retrieved; not full bill text.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KR-BILL-2224274-2026",
+      "market": "KR",
+      "title": "Bill 2224274 · fast-track illegal narcotics-related online content",
+      "status": "Pending committee · referred 2026-12-24",
+      "lens": "Online safety",
+      "sector": "Social media",
+      "sources": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224274/detailRP"
+      ],
+      "points": [
+        "Add illegal narcotics-related online information to fast-track procedures. Within seven days of an eligible central authority request, review and issue a corrective demand; where not followed, the commission must order handling of the content.",
+        "Extend duties of foreign providers’ domestic agents to implement corrective orders, rather than only acting on document submission."
+      ],
+      "context": [
+        "Introduced 2026-12-23; referred 2026-12-24.",
+        "Official mirror shows pending; no attachment supplied."
+      ],
+      "evidence": "Official government legislative mirror sponsor explanation and procedural status actually retrieved; not full bill text.",
+      "deadline": null,
+      "historical_not_new": false,
+      "alert": false
     }
   ],
   "items": [
@@ -7637,6 +7710,348 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "KR-BILL-2221679-2026-REF",
+      "market": "KR",
+      "instrument": "KR-BILL-2221679-2026",
+      "date": "2026-10-01",
+      "kind": "Legislation",
+      "stage": "Committee referral",
+      "title": "Social network age verification and under-14 protection bill · Committee referral",
+      "summary": "Official government mirror records referral; no enacted law.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221679/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221679/detailRP"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Youth safety · social media design",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KR-BILL-2221679-2026-HEARING",
+      "market": "KR",
+      "instrument": "KR-BILL-2221679-2026",
+      "date": "2026-11-13",
+      "kind": "Milestone",
+      "stage": "Committee heard and referred to subcommittee",
+      "title": "Social network age verification and under-14 protection bill · Committee heard and referred to subcommittee",
+      "summary": "Official mirror: presented, proposal and review reports, discussion, subcommittee referral; not a vote passing the bill.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221679/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221679/detailRP"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Youth safety · social media design",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KR-BILL-2221679-2026-SPONSOR",
+      "market": "KR",
+      "instrument": "KR-BILL-2221679-2026",
+      "date": "2026-09-30",
+      "kind": "Statement",
+      "stage": "Sponsor position · no direct government response",
+      "title": "Social network age verification and under-14 protection bill · Sponsor position · no direct government response",
+      "summary": "Kim proposed age verification, guardian consent for under-14 accounts, a daily personalised-recommendation limit and protection against unapproved private contacts, citing excessive use and exposure to risks from unknown users. This is a sponsorship position; no linked government response identified.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221679/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221679/detailRP"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Youth safety · social media design",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "김남국",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "proposition": "Social network age verification and under-14 protection bill",
+      "stance": "Supports proposed platform safeguards"
+    },
+    {
+      "id": "KR-BILL-2221711-2026-INTRO",
+      "market": "KR",
+      "instrument": "KR-BILL-2221711-2026",
+      "date": "2026-10-01",
+      "kind": "Legislation",
+      "stage": "Introduced",
+      "title": "Bill 2221711 · youth personalised recommendation restrictions · Introduced",
+      "summary": "Define social media services and personalised recommendation systems.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221711/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221711/detailRP"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Youth safety · social media design",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KR-BILL-2221711-2026-REF",
+      "market": "KR",
+      "instrument": "KR-BILL-2221711-2026",
+      "date": "2026-10-02",
+      "kind": "Legislation",
+      "stage": "Committee referral",
+      "title": "Bill 2221711 · youth personalised recommendation restrictions · Committee referral",
+      "summary": "Official government mirror records referral; no enacted law.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221711/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221711/detailRP"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Youth safety · social media design",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KR-BILL-2221711-2026-HEARING",
+      "market": "KR",
+      "instrument": "KR-BILL-2221711-2026",
+      "date": "2026-11-13",
+      "kind": "Milestone",
+      "stage": "Committee heard and referred to subcommittee",
+      "title": "Bill 2221711 · youth personalised recommendation restrictions · Committee heard and referred to subcommittee",
+      "summary": "Official mirror: presented, proposal and review reports, discussion, subcommittee referral; not a vote passing the bill.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221711/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221711/detailRP"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Youth safety · social media design",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KR-BILL-2221711-2026-SPONSOR",
+      "market": "KR",
+      "instrument": "KR-BILL-2221711-2026",
+      "date": "2026-10-01",
+      "kind": "Statement",
+      "stage": "Sponsor position · no direct government response",
+      "title": "Bill 2221711 · youth personalised recommendation restrictions · Sponsor position · no direct government response",
+      "summary": "Baek proposed age checks for large social media providers and restrictions on personalised recommendations for youth accounts, citing excessive use, harms to learning and wellbeing, and exposure to harmful information. No direct government response identified.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221711/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221711/detailRP"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Youth safety · social media design",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "백승아",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "proposition": "Bill 2221711 · youth personalised recommendation restrictions",
+      "stance": "Supports proposed platform safeguards"
+    },
+    {
+      "id": "KR-BILL-2217734-2026-INTRO",
+      "market": "KR",
+      "instrument": "KR-BILL-2217734-2026",
+      "date": "2026-03-25",
+      "kind": "Legislation",
+      "stage": "Introduced",
+      "title": "Bill 2217734 · youth recommendation and engagement defaults · Introduced",
+      "summary": "Define social networking, algorithmic personalised recommendations and features designed to increase time spent; latter scopes to be prescribed.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2217734/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2217734/detailRP"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Youth safety · social media design",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KR-BILL-2217734-2026-REF",
+      "market": "KR",
+      "instrument": "KR-BILL-2217734-2026",
+      "date": "2026-03-26",
+      "kind": "Legislation",
+      "stage": "Committee referral",
+      "title": "Bill 2217734 · youth recommendation and engagement defaults · Committee referral",
+      "summary": "Official government mirror records referral; no enacted law.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2217734/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2217734/detailRP"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Youth safety · social media design",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KR-BILL-2217734-2026-HEARING",
+      "market": "KR",
+      "instrument": "KR-BILL-2217734-2026",
+      "date": "2026-04-28",
+      "kind": "Milestone",
+      "stage": "Committee heard and referred to subcommittee",
+      "title": "Bill 2217734 · youth recommendation and engagement defaults · Committee heard and referred to subcommittee",
+      "summary": "Official mirror: presented, proposal and review reports, discussion, subcommittee referral; not a vote passing the bill.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2217734/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2217734/detailRP"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Youth safety · social media design",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KR-BILL-2217734-2026-SPONSOR",
+      "market": "KR",
+      "instrument": "KR-BILL-2217734-2026",
+      "date": "2026-03-25",
+      "kind": "Statement",
+      "stage": "Sponsor position · no direct government response",
+      "title": "Bill 2217734 · youth recommendation and engagement defaults · Sponsor position · no direct government response",
+      "summary": "Hwang proposed default restrictions on algorithmic and engagement-driving features, understandable warnings and information about protections, arguing that platform responsibility should not fall solely on families and schools. No linked government response identified.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2217734/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2217734/detailRP"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Youth safety · social media design",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "황운하",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "proposition": "Bill 2217734 · youth recommendation and engagement defaults",
+      "stance": "Supports proposed platform safeguards"
+    },
+    {
+      "id": "KR-BILL-2224274-2026-INTRO",
+      "market": "KR",
+      "instrument": "KR-BILL-2224274-2026",
+      "date": "2026-12-23",
+      "kind": "Legislation",
+      "stage": "Introduced",
+      "title": "Bill 2224274 · fast-track illegal narcotics-related online content · Introduced",
+      "summary": "Add illegal narcotics-related online information to fast-track procedures. Within seven days of an eligible central authority request, review and issue a corrective demand; where not followed, the commission must order handling of the content.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224274/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224274/detailRP"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Illegal online content · platform accountability",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KR-BILL-2224274-2026-REF",
+      "market": "KR",
+      "instrument": "KR-BILL-2224274-2026",
+      "date": "2026-12-24",
+      "kind": "Legislation",
+      "stage": "Committee referral",
+      "title": "Bill 2224274 · fast-track illegal narcotics-related online content · Committee referral",
+      "summary": "Official government mirror records referral; no enacted law.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224274/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224274/detailRP"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Illegal online content · platform accountability",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KR-BILL-2224274-2026-SPONSOR",
+      "market": "KR",
+      "instrument": "KR-BILL-2224274-2026",
+      "date": "2026-12-23",
+      "kind": "Statement",
+      "stage": "Sponsor position · no direct government response",
+      "title": "Bill 2224274 · fast-track illegal narcotics-related online content · Sponsor position · no direct government response",
+      "summary": "Kim proposed faster administrative review of illegal narcotics-related online information and direct implementation of corrective orders by overseas providers’ Korean representatives, arguing current delays prolong exposure. No government response identified.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224274/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224274/detailRP"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Illegal online content · platform accountability",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "speaker": "김상훈",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "proposition": "Bill 2224274 · fast-track illegal narcotics-related online content",
+      "stance": "Supports proposed platform safeguards"
     }
   ],
   "corrections": {
@@ -8595,6 +9010,28 @@
       "evidence": "Official MCMC publication announcement reviewed via web source; full code direct retrieval unresolved.",
       "historical_not_new": true,
       "alert": false
+    },
+    "KR-BILL-2221679-2026": {
+      "id": "KR-BILL-2221679-2026",
+      "market": "KR",
+      "title": "Social network age verification and under-14 protection bill",
+      "points": [
+        "Define social network services and personalised recommendations.",
+        "Require qualifying providers to verify user age; check guardian consent before under-14 registration.",
+        "Limit daily personalised recommendations for under-14 users and stop recommendations once the limit is reached.",
+        "Restrict private direct contact from persons whom a youth has not permitted to contact them."
+      ],
+      "context": [
+        "Introduced 2026-09-30; referred 2026-10-01; committee presentation/review and subcommittee referral 2026-11-13.",
+        "No plenary enactment reported on official mirror on 27 December. Original PDF endpoint returned zero bytes; official proposal summary reviewed only."
+      ],
+      "sources": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221679/detailRP"
+      ],
+      "status": "Pending committee · referred 2026-10-01; subcommittee referral after 2026-11-13 meeting",
+      "evidence": "Actual official government legislative mirror retrieved. Summary-only; original PDF not recovered.",
+      "alert": false,
+      "historical_not_new": true
     }
   },
   "cases": {

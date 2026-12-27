@@ -17,11 +17,11 @@ from .evidence_sources import Source, identity, registry
 from .segments import parse
 from .game_policy import classify
 from .game_sources import sources as game_sources
-from .weekly import PRIORITY
+from .weekly import PRIORITY, KR_ONLINE_PRIORITY
 from .weekly_markets import WEEKLY_OFFICIAL_MARKET_IDS
 
 PATTERNS = {
-    'social media':r'สื่อสังคมออนไลน์|सामाजिक सञ्जाल|सामाजिक संजाल|social media|social network|redes? sociais?|réseaux sociaux|ソーシャル',
+    'social media':r'สื่อสังคมออนไลน์|सामाजिक सञ्जाल|सामाजिक संजाल|social media|social network|사회관계망서비스|소셜미디어|redes? sociais?|réseaux sociaux|ソーシャル',
     'video games':r'video game|online gam(?:e|ing)|gaming platform|jogos? eletr[oô]nicos?|jogos? digitais?|jeu vidéo',
     'AI companions':r'chatbot|AI companion|companheiros? de IA|IA conversacional|conversational (?:AI|artificial intelligence)',
     'general AI':r'ปัญญาประดิษฐ์|कृत्रिम बुद्धिमत्ता|आर्टिफिसियल ईन्टेलिजेन्स|artificial intelligence|\bAI\b|intelligence artificielle|intelig[eê]ncia artificial|人工知能',
@@ -209,6 +209,8 @@ def ingest(db,source,raw,adapter,meta,*,mode,cutoff,members=None,annotations=Non
             sectors=[k for k,pattern in PATTERNS.items() if re.search(pattern,text,re.I)]
             priority=2*bool(PRIORITY.search(topic))+bool(PRIORITY.search(body))
             prior=priority
+            if source.market=='kr' and KR_ONLINE_PRIORITY.search(text):
+                priority=3
             official=row['kind'] in {'bill','legislation','legislative_record','rules','amendment',
                 'consultation','enforcement','ministerial_statement','oral_question','written_question',
                 'answer','supplementary','guidance','contribution','testimony','regulator','ministry',

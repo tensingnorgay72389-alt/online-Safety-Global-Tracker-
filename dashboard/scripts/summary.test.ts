@@ -13,7 +13,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,68);assert.equal(events.length,762)
+assert.equal(historical.length,71);assert.equal(events.length,776)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,51)
@@ -47,3 +47,7 @@ assert.ok(byID.get('BR-ANPD-DISCORD-20261118')?.summary.includes('underlying inv
 assert.ok(detailedLaws['BR-PDL-470-2026'].tierNote.includes('Not enacted'))
 assert.ok(detailedLaws['BR-MCI-12975-2026'].points.some(p=>p.provision==='Art. 15-A'))
 assert.equal(related(byID.get('BR-PDL-470-AMIN')!).length,0)
+
+assert.ok(detailedLaws['KR-BILL-2221679-2026'].tierNote.includes('Pending proposal'))
+assert.ok(byID.get('KR-BILL-2224274-2026-INTRO')?.origin.includes('verified current sweep'))
+assert.ok(detailedLaws['KR-BILL-2224274-2026'].points.some(p=>p.text.includes('seven days')))

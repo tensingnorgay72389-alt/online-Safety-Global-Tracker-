@@ -153,7 +153,9 @@ def index_urls(source, since, until):
             result.append(u._replace(query=urlencode(dict(day=current.day,month=current.month,year=current.year,edicion=ed))).geturl())
             current-=timedelta(days=1)
         return result
-    return [index_url(source,since,until)]
+    from .kr_bills import windows as kr_windows
+    korea=kr_windows(source.url,since,until)
+    return korea if korea is not None else [index_url(source,since,until)]
 
 
 def dof_index(url,soup):
@@ -854,7 +856,10 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
     if not detail:
         from .vn_ph import listing,gazette_listing
         from .br_portals import listing as br_listing
-        rows = br_listing(url,soup,since)
+        from .kr_bills import listing as kr_listing
+        rows = kr_listing(url,soup)
+        if rows is None:
+            rows = br_listing(url,soup,since)
         if rows is None:
             rows = gazette_listing(url,soup,since)
         if rows is None:
@@ -874,6 +879,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             return
     if detail:
         from .br_portals import detail as br_detail
+        from .kr_bills import detail as kr_detail
+        korea = kr_detail(url,soup)
+        if korea is not None:
+            yield from korea
+            return
         brazil = br_detail(url,soup)
         if brazil is not None:
             yield from brazil
