@@ -47,6 +47,9 @@ def request_url(url):
 
 
 def fetch(url):
+    from .th_house import special_fetch as house_fetch
+    thai_house=house_fetch(url)
+    if thai_house is not None:return thai_house
     from .ca_questions import special_fetch as ca_fetch
     canadian=ca_fetch(url)
     if canadian is not None:return canadian
@@ -92,7 +95,11 @@ def pdf_text(data, market, *, force_ocr=False):
         path.write_bytes(data)
         for number, page in enumerate(PdfReader(io.BytesIO(data)).pages, 1):
             body = page.extract_text() or ""
-            if force_ocr or len(body.strip()) < 20:
+            # Thai legacy Gazette fonts can extract abundant control characters
+            # instead of readable text. Treat such pages as corrupt, not full text.
+            controls = len(re.findall(r"[\x00-\x08\x0b\x0e-\x1f]", body))
+            corrupt_thai = market=="th" and controls>=4 and controls>=len(body)*.02
+            if force_ocr or corrupt_thai or len(body.strip()) < 20:
                 try:
                     lang = LANG.get(market,"eng")
                     if available is None:
@@ -915,6 +922,13 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         press_legacy = (urlsplit(url).hostname=="www.presscouncilnepal.gov.np" and urlsplit(url).path.endswith(("/pcn-act-2048.pdf","/Online-Suchikaran-ko-Mapdanda-2078.pdf","/Press_Council_Monitoring_Report_2083_Final.pdf")))
         body=pdf_text(data, source.market, force_ocr=True) if press_legacy else pdf_text(data, source.market)
         title, stamp=sansad_question_header(url,body)
+        from .th_house import report_key, sitting_date
+        if report_key(url):
+            verified=sitting_date(body[:10000])
+            if verified and listing_published and verified!=listing_published:
+                raise ValueError("publication_date_conflict")
+            stamp=verified or listing_published
+            title=listing_title
         if not stamp:
             from .vn_ph import npc_pdf_header
             npc_title,npc_stamp=npc_pdf_header(url,body)
@@ -937,6 +951,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         yield "body", url, title, stamp or govinfo_publication(url), body
         return
     if "json" in mime or data.lstrip().startswith((b"{",b"[")):
+        from .th_house import response as th_response
+        th=th_response(url,data,since)
+        if th is not None:
+            yield from th
+            return
         from .np_broadcaster import content_rows as radio_rows
         radio=radio_rows(url,data)
         if radio is not None:
@@ -999,6 +1018,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
     if not detail and host in ("sansad.in","www.sansad.in") and urlsplit(url).path.rstrip("/") in ("/ls/questions/questions-and-answers","/rs/questions/questions-and-answers") and not soup.select('a[href*="/getFile/"]'):
         raise ValueError("javascript_required")
     if not detail:
+        from .th_house import listing as th_listing
+        th=th_listing(url,soup)
+        if th is not None:
+            yield from th
+            return
         from .vn_ph import listing,gazette_listing
         from .br_portals import listing as br_listing
         from .kr_bills import listing as kr_listing

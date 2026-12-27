@@ -216,7 +216,7 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
     # A structured parliamentary list can enumerate hundreds of dates in one
     # page. Enumerate its pagination before draining truncated-detail tasks,
     # avoiding a single large first answer page starving the remaining indexes.
-    prefer_pages = "/written-questions/questions" in source.url or "/ls/questions/questions-and-answers" in source.url or "/rs/questions/questions-and-answers" in source.url or "mcst.go.kr/site/s_notice/press/" in source.url or "pipc.go.kr/np/default/agenda.do" in source.url or "pipc.go.kr/np/cop/bbs/" in source.url or "korea.kr/briefing/pressReleaseList.do" in source.url or "questions-statements-api.parliament.uk" in source.url or len(indexes)>1 or "congbao.chinhphu.vn/cong-bao.htm" in source.url
+    prefer_pages = "/written-questions/questions" in source.url or "/ls/questions/questions-and-answers" in source.url or "/rs/questions/questions-and-answers" in source.url or "กระทู้ถามที่ตอบในราชกิจจานุเบกษา" in source.url or "mcst.go.kr/site/s_notice/press/" in source.url or "pipc.go.kr/np/default/agenda.do" in source.url or "pipc.go.kr/np/cop/bbs/" in source.url or "korea.kr/briefing/pressReleaseList.do" in source.url or "questions-statements-api.parliament.uk" in source.url or len(indexes)>1 or "congbao.chinhphu.vn/cong-bao.htm" in source.url
     while time.monotonic() < deadline:
         task = db.execute("""SELECT * FROM tasks WHERE source=? AND attempted<>?
                           ORDER BY (url=?) DESC, CASE WHEN ? THEN (kind='page') ELSE 0 END DESC,
@@ -329,6 +329,15 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                             enqueue(db, source, link, kind, title, published)
                         else:
                             progress.outside = True
+                            # Preserve the actual Thai House census in the durable
+                            # metadata ledger, even though older documents are not
+                            # part of the current seven-day download queue.
+                            from .th_house import urlbase, DEBATES, ANSWERS
+                            if kind=="doc" and urlbase(source.url) in (DEBATES, ANSWERS):
+                                db.execute("""INSERT INTO source_candidates(source,url,published,title,first_seen,last_seen,state)
+                                    VALUES(?,?,?,?,?,?,?) ON CONFLICT(source,url,published) DO UPDATE SET
+                                    title=excluded.title,last_seen=excluded.last_seen""",
+                                    (source.id,link,published or "",title,today,today,"older"))
                 if task["kind"] == "doc":
                     # Preserve the parent-to-file relationship; a vendor article
                     # may legitimately contain only a linked PDF. Once every
@@ -364,7 +373,7 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
             label = f"HTTP {code}" if code else type(exc).__name__
             if type(exc) is ValueError and str(exc) in {"empty_or_unparsed","unreadable_page","large_file",
                                                      "unsupported_api","interstitial","index_layout_changed","javascript_required",
-                                                     "unmatched_consultation","partial_question_answer"}:
+                                                     "unmatched_consultation","partial_question_answer","publication_date_conflict"}:
                 label = str(exc)
             errors.append(label)
             with db:

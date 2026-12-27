@@ -57,6 +57,10 @@ def run(width,height):
                 page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
                 assert page.locator('.expandedLaw li').count()==count
                 assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth+3'),(width,id)
+            page.goto(base+'/explore/people/'+urllib.parse.quote('TH~Person~ภูริวรรธก์ ใจสําราญ'),wait_until='domcontentloaded')
+            page.get_by_text('2–6% digital equalisation levy',exact=False).first.wait_for(timeout=20000)
+            page.goto(base+'/explore/people/'+urllib.parse.quote('TH~Person~บุญญาภา นาชัยเวียง ปุณณนิฏฐา'),wait_until='domcontentloaded')
+            page.get_by_text('HERO OBEC Care',exact=False).first.wait_for(timeout=20000)
             page.goto(base+'/explore/consultations?market=TH&open=1',wait_until='domcontentloaded')
             page.get_by_role('heading',name='Technology-crime framework statutory evaluation').first.wait_for(timeout=10000)
             for id,count in [('KR-PIPA-2011',10),('KR-ECOMMERCE-21312-2026',7),('KR-PIPC-DARK-PATTERNS-2026',5),('KR-PIPC-CHILD-PLAN-2026',7),('KR-KFTC-GAME-TERMS-2024',2)]:

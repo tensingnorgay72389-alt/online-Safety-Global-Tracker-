@@ -13,7 +13,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,126);assert.equal(events.length,1012)
+assert.equal(historical.length,126);assert.equal(events.length,1015)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,83)
@@ -147,3 +147,11 @@ assert.ok(detailedLaws['TH-FILM-VIDEO-2551'].points.some(p=>p.text.includes('phi
 assert.equal(byID.get('TH-FILM-VIDEO-2551-EFFECT')?.date,'2008-06-02')
 assert.equal(related(byID.get('TH-MDES-GAME-20261030')!).length,0)
 assert.ok(politics['TH-MDES-GAME-20241009'].text.includes('historical target'))
+
+assert.equal(byID.get("TH-HOUSE-Q223-20260408")?.date,"2026-04-08")
+assert.equal(related(byID.get("TH-HOUSE-Q223-20260408")!).find(x=>x.kind==="Response")?.id,"TH-HOUSE-Q223-20260921-A")
+assert.equal(byID.get("TH-HOUSE-Q223-20260921-A")?.date,"2026-09-21")
+assert.ok(politics["TH-HOUSE-Q223-20260921-A"].text.includes("not new game publisher duties"))
+
+assert.equal(related(byID.get("TH-HOUSE-27-18-20260529-GAME-TAX")!).length,0)
+assert.ok(politics["TH-HOUSE-27-18-20260529-GAME-TAX"].text.includes("2–6% digital equalisation levy"))
