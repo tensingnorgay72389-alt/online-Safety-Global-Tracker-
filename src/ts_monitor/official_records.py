@@ -498,6 +498,19 @@ def thai_date(text):
         return ""
 
 
+def etda_card_date(text):
+    """ETDA explicitly abbreviates Buddhist era dates (e.g. 22 ธ.ค. 69)."""
+    months = ("ม.ค.", "ก.พ.", "มี.ค.", "เม.ย.", "พ.ค.", "มิ.ย.",
+              "ก.ค.", "ส.ค.", "ก.ย.", "ต.ค.", "พ.ย.", "ธ.ค.")
+    m = re.fullmatch(r"(\d{1,2})\s+(\S+)\s+(\d{2})", text.strip())
+    if not m or m[2] not in months:
+        return ""
+    try:
+        return datetime(2500 + int(m[3]) - 543, months.index(m[2]) + 1, int(m[1])).date().isoformat()
+    except ValueError:
+        return ""
+
+
 def ministry_date(text):
     """B.S. 2082–83 subset. Verified against https://dor.gov.np/index.php/mabhpd/calendar/ad
     for Mar 2026 through Feb 2027. Never extrapolate to another year or month.
@@ -639,6 +652,20 @@ def regional_index(url, soup, since):
             date = card.select_one(".date-news")
             if a:
                 record(a, a.get_text(" ",strip=True), thai_date(date.get_text(strip=True)) if date else "")
+    elif host == "www.etda.or.th" and path in ("/th/newsevents/pr-news/Digital-Platform-Services.aspx", "/th/newsevents/pr-news/Digital-ID.aspx"):
+        paginate = True
+        for card in soup.select(".box-article-des2f"):
+            a = card.select_one(".title2f a[href]")
+            stamp = card.select_one("ul.list-inline > li") or card.parent.select_one("ul.list-inline > li")
+            if a and "/pr-news/" in urlsplit(urljoin(url,a["href"])).path:
+                record(a, a.get_text(" ",strip=True), etda_card_date(stamp.get_text(" ",strip=True)) if stamp else "")
+    elif host in ("www.mdes.go.th","mdes.go.th") and path == "/law":
+        # Actual statutory consultation panel; notices may have no listing date. Fetch the primary PDF.
+        panel = soup.select_one("#panel-118 .act5")
+        if not panel:
+            raise ValueError("index_layout_changed")
+        for a in panel.select('a[href*="/law/detail/"]'):
+            record(a,a.get_text(" ",strip=True))
     elif host == "www.parliament.go.th" and path == "/section77":
         for a in soup.select('a[href*="survey_detail.php?id="]'):
             title = a.select_one("h1")
@@ -847,6 +874,15 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             pk_title,pk_stamp=pakistan_debate_header(url,body)
             if pk_stamp:
                 title,stamp=pk_title,pk_stamp
+        # MDES consultation PDFs have a separate explicit opening and closing range;
+        # do not use the end date or a signature date to assign the opening.
+        if not stamp and urlsplit(url).hostname in ("mdes.go.th","www.mdes.go.th") and "/law/detail/" in urlsplit(url).path:
+            opened = re.search(r"ระยะเวลาการรับฟังความคิดเห็น\s*ตั้งแต่วันที่\s*(.*?)\s*ถึงวันที่",body)
+            if not opened:
+                # Formal draft consultation notice first-page submission instructions.
+                opened = re.search(r"แสดงความคิดเห็นผ่านระบบกลางทางกฎหมาย\s+https?://(?:www[.])?law[.]go[.]th\s+ตั้งแต่วันที่\s*([\s\S]{1,80}?)\s*(?:ถึงวันที่|[-–])",body[:4500])
+            if opened:
+                stamp = thai_date(opened[1])
         yield "body", url, title, stamp or govinfo_publication(url), body
         return
     if "json" in mime or data.lstrip().startswith((b"{",b"[")):
@@ -1016,6 +1052,19 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
                     published=stamp.get("content") or stamp.get("datetime") or ""
                 yield "body",url,heading,published,"\n".join([heading,*[x.get_text("\n",strip=True) for x in sections]])
                 return
+    if detail and host == "www.etda.or.th" and "/pr-news/" in urlsplit(url).path:
+        article = soup.select_one(".content-editor")
+        if not article:
+            raise ValueError("index_layout_changed")
+        title_node = article.select_one("h3")
+        field = article.select_one(".detail-asset .date")
+        if not title_node or not field:
+            raise ValueError("index_layout_changed")
+        for widget in article.select(".share-page, .social_wrap"):
+            widget.decompose()
+        yield ("body", url, title_node.get_text(" ",strip=True),
+               etda_card_date(field.get_text(" ",strip=True)),article.get_text("\n",strip=True))
+        return
     for block in soup.select("script,style,nav,footer,form,noscript,aside"):
         block.decompose()
     main = soup.select_one("main, [role=main]") or soup.body or soup

@@ -2451,11 +2451,335 @@ export const detailedLaws: Record<string,DetailedLaw> = {
     "url": "https://www.cst.gov.sa/en/media-center/news/CITC-invites-the-public-to-submit-their-views-on-Competition-Regulations-for-Digital-Content-Platfor"
    }
   ]
+ },
+"TH-PDPA-2562": {
+  "source": "https://www.mdes.go.th/law/detail/3541",
+  "scope": "Personal data controllers and processors; specified territorial reach and exemptions, including services offered to Thailand or monitoring behaviour there.",
+  "authority": "Personal Data Protection Committee and Office (PDPC)",
+  "tierNote": "No platform risk hierarchy. Child consent, sensitive data, high-risk breach notice and DPO criteria operate separately. Under 10: parental consent; older minors also need guardian consent where unable to act alone.",
+  "points": [
+   {
+    "sector": "Social media",
+    "provision": "Ss. 19–20",
+    "text": "Where relying on consent, use freely given, specific, informed and withdrawable consent. For children below ten, consent must be obtained from the holder of parental responsibility; other minors need additional guardian consent when not legally capable of acting alone."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Ss. 19–20, 22–24",
+    "text": "Game operators handling personal data must comply with the same consent, child safeguards, minimisation and legal-basis requirements. No general loot-box or age-gating rule in this Act."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "Ss. 24, 26",
+    "text": "AI companions processing personal or sensitive information must satisfy applicable legal grounds; sensitive data generally requires explicit consent unless a statutory exception applies."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Ss. 21–24, 27",
+    "text": "Limit collection, use and disclosure to notified lawful purposes, collect only necessary data and provide prescribed privacy information; statutory exceptions apply."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Ss. 28–29",
+    "text": "Cross-border transfers require an adequate destination or authorized safeguard, recognized group rules or statutory exception."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Ss. 30–36",
+    "text": "Enable access, portability, objection, erasure, restriction and correction under statutory conditions."
+   },
+   {
+    "sector": "General / other",
+    "provision": "S. 37(1)–(3)",
+    "text": "Maintain appropriate security, prevent unauthorized onward use, review safeguards and implement retention/erasure controls."
+   },
+   {
+    "sector": "General / other",
+    "provision": "S. 37(4)",
+    "text": "Notify the Office without delay and where feasible within 72 hours after awareness, unless unlikely to pose risk. Also notify affected individuals without delay for high-risk breaches."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Ss. 37(5), 39–41",
+    "text": "Appoint Thai representative where required; maintain prescribed processing records, impose processor safeguards, and appoint DPO where statutory criteria apply."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Supplementary evidence",
+    "url": "https://mdes.go.th/law/detail/1909-Personal-Data-Protection-Act--B-E--2562--2019-"
+   },
+   {
+    "title": "Supplementary evidence",
+    "url": "https://www.mdes.go.th/law/detail/3542"
+   },
+   {
+    "title": "Supplementary evidence",
+    "url": "https://www.mdes.go.th/law/detail/4729"
+   }
+  ]
+ },
+ "TH-TECHCRIME-2566": {
+  "source": "https://www.mdes.go.th/law/detail/9383",
+  "scope": "Technology-crime framework covering categories including social media, telecom, financial and related providers. Amendment sets shared liability and standards defence.",
+  "authority": "MDES, Electronic Transactions Commission (ETC), NBTC and relevant financial regulators",
+  "tierNote": "Provider-category-specific standards. Social-media operators may share liability unless they establish compliance with prescribed preventive standards. Not a blanket strict-liability or game-specific law.",
+  "points": [
+   {
+    "sector": "Social media",
+    "provision": "Ss. 4/1, 8/10 (amended)",
+    "text": "Social-media providers participate in liability for technology-crime damage unless they prove compliance with preventive standards or measures set by the competent authority."
+   },
+   {
+    "sector": "Social media",
+    "provision": "ETC notifications 2025 and 2026",
+    "text": "Respond to qualifying false-content notices within 24 hours and meet paid-advertiser verification and retention standards in separately gazetted notifications."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Ss. 4/1, 8/10",
+    "text": "Game services are not automatically social-media providers. Determine whether functions place the operator within a covered category; no game monetisation or loot-box prohibition established here."
+   },
+   {
+    "sector": "General / other",
+    "provision": "S. 4",
+    "text": "Covered financial, digital-asset and telecom actors disclose or exchange specified account, wallet, transaction and user data through authorized channels for prevention and investigation."
+   },
+   {
+    "sector": "General / other",
+    "provision": "S. 5",
+    "text": "Relevant providers must disclose necessary user-registration or computer-traffic data within the time specified by an authorized investigative body where grounds exist."
+   },
+   {
+    "sector": "General / other",
+    "provision": "S. 5 and following provisions",
+    "text": "Covered telecommunications services can be subject to authorized suspension directions and reinstatement procedures; scope depends on evidence and competent authority."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Ss. 8/1–8/2 and 8/10",
+    "text": "Statutory recovery and shared-liability regime; regulator-specific measures and claimant process determine application. Do not equate financial-sector duties with all platforms."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Supplementary evidence",
+    "url": "https://www.mdes.go.th/law/detail/6664"
+   },
+   {
+    "title": "Supplementary evidence",
+    "url": "https://www.mdes.go.th/law/detail/7455"
+   },
+   {
+    "title": "Supplementary evidence",
+    "url": "https://www.mdes.go.th/law/detail/11871"
+   },
+   {
+    "title": "Supplementary evidence",
+    "url": "https://ratchakitcha.soc.go.th/documents/75754.pdf"
+   },
+   {
+    "title": "Supplementary evidence",
+    "url": "https://ratchakitcha.soc.go.th/documents/113758.pdf"
+   }
+  ]
+ },
+ "TH-ETC-SOCIAL-FRAUD-2568": {
+  "source": "https://ratchakitcha.soc.go.th/documents/75754.pdf",
+  "scope": "Qualifying false-content notification from the MDES information technology crime prevention division.",
+  "authority": "Electronic Transactions Commission (ETC) and MDES",
+  "tierNote": "No risk tiers in the notified rule; liability defence is tied to prescribed measures. Paid-advertiser measures separately added in 2026.",
+  "points": [
+   {
+    "sector": "Social media",
+    "provision": "Cl. 3",
+    "text": "Upon notice from the identified MDES division that false or fabricated data could lead to technological crime, immediately suspend dissemination, no later than 24 hours from receipt."
+   },
+   {
+    "sector": "Social media",
+    "provision": "Cl. 3",
+    "text": "Promptly notify the division of results of action taken."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Supplementary evidence",
+    "url": "https://www.mdes.go.th/law/detail/9383"
+   }
+  ]
+ },
+ "TH-ETC-SOCIAL-ADS-2569": {
+  "source": "https://ratchakitcha.soc.go.th/documents/113758.pdf",
+  "scope": "Paid advertising displayed in Thailand through social media for which the provider receives a fee, whether paid by advertiser or another party.",
+  "authority": "Electronic Transactions Commission (ETC) and ETDA",
+  "tierNote": "No risk tiers stated in the final notification. Applies to paid ads within specified scope; proof of identity within past year is an exception to repeated verification.",
+  "points": [
+   {
+    "sector": "Social media",
+    "provision": "Cl. 2",
+    "text": "Verify advertiser identity before each qualifying paid advertisement, unless that advertiser was verified within the previous year."
+   },
+   {
+    "sector": "Social media",
+    "provision": "Cl. 2(1)",
+    "text": "Accept government-issued identity evidence that can be checked against a reliable source and confirm its linkage to the advertiser, e.g. facial comparison."
+   },
+   {
+    "sector": "Social media",
+    "provision": "Cl. 2(2)",
+    "text": "Alternatively use a digital identification and authentication system meeting the reliability level specified by the ETC."
+   },
+   {
+    "sector": "Social media",
+    "provision": "Cl. 3",
+    "text": "Retain necessary identifying information from start of advertising and for at least 90 days after the advertising service ends: name, identity or entity evidence, and contact information."
+   },
+   {
+    "sector": "Social media",
+    "provision": "Cl. 3",
+    "text": "Where a different person pays for the advertisement, also retain the same minimum information for that payer."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Cl. 2",
+    "text": "Applies to qualifying social-media advertising of games as to other qualifying advertisements. Game operators are not automatically regulated as social-media advertising providers."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Supplementary evidence",
+    "url": "https://www.etda.or.th/getattachment/Regulator/DigitalPlatform/law/FAQs-ETC_Notification_Social-Media_2.pdf.aspx?lang=th-TH"
+   },
+   {
+    "title": "Supplementary evidence",
+    "url": "https://www.mdes.go.th/law/detail/9383"
+   },
+   {
+    "title": "Supplementary evidence",
+    "url": "https://ratchakitcha.soc.go.th/documents/75754.pdf"
+   }
+  ]
+ },
+ "NP-MASS-13259": {
+  "source": "https://radionepalonline.com/wp-content/uploads/2026/12/%E0%A4%86%E0%A4%AE%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0-%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE-%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A5%80-%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A5%87%E0%A4%AF%E0%A4%95-%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9-%E0%A4%AA%E0%A5%81%E0%A4%B7-%E0%A5%AC_ielykvp.pdf",
+  "scope": "Proposed mass-media framework including online news and digital media. No blanket application to ordinary social-media intermediaries, game services or AI companion providers.",
+  "authority": "Department of Information and Broadcasting (proposed)",
+  "tierNote": "No formal risk hierarchy. Self-employed media with fewer than five working journalists are excepted from mandatory self-regulation committee; other provisions depend on media category.",
+  "points": [
+   {
+    "sector": "General / other",
+    "provision": "Ss. 2, 5–6",
+    "text": "Online mass-media operators within Nepal would register domain, language, publication location and editor/publisher details with the Department. Print/electronic media with online editions also register."
+   },
+   {
+    "sector": "General / other",
+    "provision": "S. 7",
+    "text": "Display registration number/date, domain, publisher/operator and editor names, addresses and contact details on the homepage."
+   },
+   {
+    "sector": "General / other",
+    "provision": "S. 8",
+    "text": "Department could restrict publication in Nepal of specific content published by foreign online news portals where confirmed to violate s.31. Not a general foreign social-platform blocking power."
+   },
+   {
+    "sector": "General / other",
+    "provision": "S. 22(1)–(5)",
+    "text": "Apply self-regulation; establish independent expert committee within one month of publication, notify Department and disclose members. Self-employed media operated by fewer than five working journalists exempt from mandatory committee."
+   },
+   {
+    "sector": "General / other",
+    "provision": "S. 22(6)",
+    "text": "Annually publish code of conduct, editorial policy and balance sheet."
+   },
+   {
+    "sector": "General / other",
+    "provision": "S. 31(1)",
+    "text": "Covered mass-media institutions must not publish specified prohibited material, including content adverse to child best interests/privacy/dignity, seriously harmful false or synthetic content, hate and incitement."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Ss. 33, 35–38",
+    "text": "Unregistered online media or missing homepage details face proposed fine up to NPR100,000 and registration order within 15 days. Further sanctions for disobedience; prior opportunity to be heard and appeal to High Court within 35 days."
+   },
+   {
+    "sector": "General / other",
+    "provision": "S. 1(2)",
+    "text": "Would commence on the 31st day after authentication, if enacted. No enactment or consultation deadline verified."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Supplementary evidence",
+    "url": "https://moic.gov.np/content/13258/notice-requesting-opinions-suggestions-on-the-draft-bill/"
+   },
+   {
+    "title": "Supplementary evidence",
+    "url": "https://radionepalonline.com/2026/12/23/758520.html"
+   },
+   {
+    "title": "Supplementary evidence",
+    "url": "https://moic.gov.np/category/243/"
+   }
+  ]
+ },
+"TH-DPE-DRAFT-2569": {
+  "source": "https://www.mdes.go.th/law/detail/11870",
+  "scope": "Proposed cross-sector framework for digital intermediaries and platform services, including foreign providers directed at Thai users. Actual ministry consultation paper summarises 91 draft sections; complete statutory text not retrieved.",
+  "authority": "Proposed Digital Platform Economy Committee and Office",
+  "tierNote": "Proposed tiers: intermediary safe harbours; registered digital platforms; additional reporting and duties for qualifying platforms; marketplaces; significant platforms with additional conduct restrictions. Exact significant-platform thresholds not specified in retrieved summary.",
+  "points": [
+   {
+    "sector": "Social media",
+    "provision": "Ss. 7–13",
+    "text": "Providers would appoint a contact; offshore intermediaries/platforms appoint authorized Thai representative unless below prescribed revenue/user thresholds."
+   },
+   {
+    "sector": "Social media",
+    "provision": "Ss. 14–23",
+    "text": "Conditional safe harbours for intermediaries, conduit, caching and hosting; assess and prevent risks. Failure to comply with remedial orders resulting in user harm can entail shared liability."
+   },
+   {
+    "sector": "Social media",
+    "provision": "Ss. 14–23",
+    "text": "Where inadequate preventive measures enable criminal use causing specified harm, proposed double applicable offence penalty unless provider establishes safe-harbour facts."
+   },
+   {
+    "sector": "Social media",
+    "provision": "Ss. 24–27",
+    "text": "Notify business operations, changes and cessation when required; failure to notify loses safe-harbour protection. Registration may be refused/revoked for unlawful business."
+   },
+   {
+    "sector": "Social media",
+    "provision": "Ss. 28–38",
+    "text": "Qualifying platforms report within 60 days of becoming eligible and annually report changes within 60 days of reporting-period end. Offshore targeting criteria apply; inconsistent terms may be invalid."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Ss. 4, 28–54",
+    "text": "Gaming service scope depends on actual platform/intermediary or marketplace functions and proposed thresholds. No specific loot-box or in-game currency rule evidenced in retrieved summary."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Ss. 39–44",
+    "text": "Proposed additional marketplace duties, including seller traceability and restrictions on unlawful goods/services, fake transactions, reviews or ratings."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Ss. 45–54",
+    "text": "Significant platforms face additional prohibitions and prescribed measures; exact criteria await full draft text."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Ss. 73–84",
+    "text": "Proposed sanctions including turnover-based administrative fines, daily penalties and up to THB500m where revenue unavailable; detailed applicable thresholds require full draft."
+   }
+  ],
+  "supplemental": []
  }
 }
 
 export const wordCount=(s:string)=>s.trim().split(/\s+/).filter(Boolean).length
-export type PoliticalDigest={ text:string; source:string; basis:'Reviewed primary source' }
+export type PoliticalDigest={ text:string; source:string; basis:'Reviewed primary source' | 'Government public broadcaster · unpaired House response' }
 const d=(text:string,source:string):PoliticalDigest=>({text,source,basis:'Reviewed primary source'})
 const hansard='https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess'
 const written=(q:string,date='2026-12-11')=>'https://questions-statements.parliament.uk/written-questions/detail/'+date+'/'+q
@@ -2495,6 +2819,32 @@ export const verifiedGovernmentLinks:Record<string,string[]>={
 const mddi='https://www.mddi.gov.sg/newsroom/'
 const sg=(slug:string)=>mddi+slug+'/'
 export const politics:Record<string,PoliticalDigest>={
+"TH-ETDA-TC-GUIDE-20261221": {
+  "text": "Emphasized that changes to terms affect income, costs and consumer rights. Guidance operationalizes transparent user participation before designated platform fee and terms changes, giving affected users information, alternatives and visibility into how input informed decisions. Scope is designated marketplaces and ride sharing, not every social service.",
+  "source": "https://www.etda.or.th/th/pr-news/DPS/etda-hearing-tc-guide-section-23.aspx",
+  "basis": "Reviewed primary source"
+ },
+ "TH-ETDA-FEES-20261222": {
+  "text": "Said marketplace fee structures are increasingly complex and ETDA aims to balance platform, seller and consumer interests. The three guides help sellers understand charges, assess full costs before using paid services and have a say in changes. They implement existing DPS requirements rather than enact additional statutory obligations.",
+  "source": "https://www.etda.or.th/th/pr-news/DPS/etda-3-guides-platform-fee-transparency.aspx",
+  "basis": "Reviewed primary source"
+ },
+ "TH-ETDA-ID-AI-20261225": {
+  "text": "Outlined verifiable digital credentials and wallets using selective disclosure, including proof of meeting an age threshold without revealing an entire identity document. Proposed interoperability work and responsible AI governance learning and trials. Minister chaired the townhall; these were the ETDA director’s reported remarks, not a new duty.",
+  "source": "https://www.etda.or.th/th/pr-news/Digital-ID/etda-de-internal-townhall-digital-id-ai-governance.aspx",
+  "basis": "Reviewed primary source"
+ },
+ "TH-MDES-LINKTREE-20261211": {
+  "text": "Clarified enforcement sought restriction of illegal URLs, not unrelated lawful activity. Ministry identified gambling-related content, was pursuing outstanding investigations and coordinating with the service to remove illegal items. Attributed broader access disruption to possible technical limitations in implementation; court orders and exact restriction dates need independent verification.",
+  "source": "https://www.mdes.go.th/news/detail/11911",
+  "basis": "Reviewed primary source"
+ },
+ "NP-MINISTER-SOCIAL-20260930": {
+  "text": "Told the House that legal reforms address fraud, harassment and misleading content; draft mass communication and media council bills were being prepared, alongside a distinct social-media regulatory mechanism. Reported coordination with multiple agencies and action against betting sites. Individual questions not identified in the broadcaster’s account.",
+  "source": "https://radionepalonline.com/en/2026/09/30/436990.html",
+  "basis": "Government public broadcaster · unpaired House response"
+ },
+
 "IN-PQ-LS189-203-Q": {
   "text": "Asked whether AI threatens student privacy through access to personal and biometric information, what ethical safeguards are being implemented, and whether government has a policy to monitor AI use in educational institutions.",
   "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU203_x9FYLT.pdf?source=lsapps",

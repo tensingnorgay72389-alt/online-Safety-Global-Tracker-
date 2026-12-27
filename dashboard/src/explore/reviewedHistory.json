@@ -4,19 +4,30 @@
       "id": "NP-MASS-13259",
       "market": "NP",
       "title": "Draft bill to amend and consolidate mass communication law",
-      "status": "Consultation notice and draft listed together. Current response status unknown.",
-      "lens": "Scope pending",
-      "sector": "Scope unverified",
+      "status": "Public consultation · actual draft text reviewed; deadline and response status unverified",
+      "lens": "Online safety",
+      "sector": "Digital mass media / Online news",
       "sources": [
+        "https://radionepalonline.com/wp-content/uploads/2026/12/%E0%A4%86%E0%A4%AE%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0-%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE-%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A5%80-%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A5%87%E0%A4%AF%E0%A4%95-%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9-%E0%A4%AA%E0%A5%81%E0%A4%B7-%E0%A5%AC_ielykvp.pdf",
         "https://moic.gov.np/content/13258/notice-requesting-opinions-suggestions-on-the-draft-bill/",
-        "https://moic.gov.np/content/13259/draft-bill-to-amend-and-consolidate-the/",
+        "https://radionepalonline.com/2026/12/23/758520.html",
         "https://moic.gov.np/category/243/"
       ],
-      "points": [],
-      "context": [
-        "Official indexed companion draft page has the same date (8 Poush 2083). Detailed page inaccessible in direct collector; exact obligations and deadline remain unverified."
+      "points": [
+        "Online mass-media operators within Nepal would register domain, language, publication location and editor/publisher details with the Department. Print/electronic media with online editions also register.",
+        "Display registration number/date, domain, publisher/operator and editor names, addresses and contact details on the homepage.",
+        "Department could restrict publication in Nepal of specific content published by foreign online news portals where confirmed to violate s.31. Not a general foreign social-platform blocking power.",
+        "Apply self-regulation; establish independent expert committee within one month of publication, notify Department and disclose members. Self-employed media operated by fewer than five working journalists exempt from mandatory committee.",
+        "Annually publish code of conduct, editorial policy and balance sheet.",
+        "Covered mass-media institutions must not publish specified prohibited material, including content adverse to child best interests/privacy/dignity, seriously harmful false or synthetic content, hate and incitement.",
+        "Unregistered online media or missing homepage details face proposed fine up to NPR100,000 and registration order within 15 days. Further sanctions for disobedience; prior opportunity to be heard and appeal to High Court within 35 days.",
+        "Would commence on the 31st day after authentication, if enacted. No enactment or consultation deadline verified."
       ],
-      "evidence": "Ministry listing cards 13258 and 13259. Date precision is day. No submission period assumed.",
+      "context": [
+        "Official ministry listing 23 December 2026 (8 Poush 2083); draft attachment on state broadcaster names Poush 6. The original ministry endpoints remain inaccessible.",
+        "Proposed commencement 31st day after authentication; no enacted law or submission deadline established."
+      ],
+      "evidence": "Actual 18-page draft PDF linked from Radio Nepal’s 23 December government public-service report and cross-checked with ministry notice index. Draft applies to mass media and online news, not general social-media platforms, games or AI companions.",
       "deadline": null
     },
     {
@@ -2593,29 +2604,185 @@
       "evidence": "Actual official 11-page consultation PDF; official public consultation full text and invitation indexed. Distinct from enacted 2023 service provision regulations.",
       "alert": false,
       "historical_not_new": true
+    },
+    {
+      "id": "TH-PDPA-2562",
+      "market": "TH",
+      "title": "Personal Data Protection Act, B.E. 2562 (2019)",
+      "status": "Binding statute · principal private-sector duties effective 1 June 2022",
+      "sector": "Social media / Video games / AI companions / General",
+      "lens": "Online safety",
+      "sources": [
+        "https://www.mdes.go.th/law/detail/3541",
+        "https://mdes.go.th/law/detail/1909-Personal-Data-Protection-Act--B-E--2562--2019-",
+        "https://www.mdes.go.th/law/detail/3542",
+        "https://www.mdes.go.th/law/detail/4729"
+      ],
+      "points": [
+        "Where relying on consent, use freely given, specific, informed and withdrawable consent. For children below ten, consent must be obtained from the holder of parental responsibility; other minors need additional guardian consent when not legally capable of acting alone.",
+        "Game operators handling personal data must comply with the same consent, child safeguards, minimisation and legal-basis requirements. No general loot-box or age-gating rule in this Act.",
+        "AI companions processing personal or sensitive information must satisfy applicable legal grounds; sensitive data generally requires explicit consent unless a statutory exception applies.",
+        "Limit collection, use and disclosure to notified lawful purposes, collect only necessary data and provide prescribed privacy information; statutory exceptions apply.",
+        "Cross-border transfers require an adequate destination or authorized safeguard, recognized group rules or statutory exception.",
+        "Enable access, portability, objection, erasure, restriction and correction under statutory conditions.",
+        "Maintain appropriate security, prevent unauthorized onward use, review safeguards and implement retention/erasure controls.",
+        "Notify the Office without delay and where feasible within 72 hours after awareness, unless unlikely to pose risk. Also notify affected individuals without delay for high-risk breaches.",
+        "Appoint Thai representative where required; maintain prescribed processing records, impose processor safeguards, and appoint DPO where statutory criteria apply."
+      ],
+      "context": [
+        "royal assent · 2019-05-24",
+        "Gazette · 2019-05-27",
+        "initial commencement · 2019-05-28; delayed chapters and exemptions",
+        "principal duties · 2022-06-01 after listed-sector exemption ended 31 May"
+      ],
+      "evidence": "Actual 37-page Thai Gazette, official-hosted 35-page English unofficial translation and both exemption decrees. Subsequent specific exemptions/implementing rules remain separate.",
+      "alert": false,
+      "historical_not_new": true
+    },
+    {
+      "id": "TH-TECHCRIME-2566",
+      "market": "TH",
+      "title": "Emergency Decree on Prevention and Suppression of Technological Crimes, B.E. 2566, as amended (No. 2)",
+      "status": "Binding 2023 decree · expanded 13 April 2025",
+      "sector": "Social media / Digital services",
+      "lens": "Online safety",
+      "sources": [
+        "https://www.mdes.go.th/law/detail/9383",
+        "https://www.mdes.go.th/law/detail/6664",
+        "https://www.mdes.go.th/law/detail/7455",
+        "https://www.mdes.go.th/law/detail/11871",
+        "https://ratchakitcha.soc.go.th/documents/75754.pdf",
+        "https://ratchakitcha.soc.go.th/documents/113758.pdf"
+      ],
+      "points": [
+        "Social-media providers participate in liability for technology-crime damage unless they prove compliance with preventive standards or measures set by the competent authority.",
+        "Respond to qualifying false-content notices within 24 hours and meet paid-advertiser verification and retention standards in separately gazetted notifications.",
+        "Game services are not automatically social-media providers. Determine whether functions place the operator within a covered category; no game monetisation or loot-box prohibition established here.",
+        "Covered financial, digital-asset and telecom actors disclose or exchange specified account, wallet, transaction and user data through authorized channels for prevention and investigation.",
+        "Relevant providers must disclose necessary user-registration or computer-traffic data within the time specified by an authorized investigative body where grounds exist.",
+        "Covered telecommunications services can be subject to authorized suspension directions and reinstatement procedures; scope depends on evidence and competent authority.",
+        "Statutory recovery and shared-liability regime; regulator-specific measures and claimant process determine application. Do not equate financial-sector duties with all platforms."
+      ],
+      "context": [
+        "base decree Gazetted · 2023-03-16; effective · 2023-03-17",
+        "amendment signed · 2025-04-11; Gazette · 2025-04-12; effective · 2025-04-13",
+        "statutory evaluation consultation · 2026-11-30 to 2026-12-29"
+      ],
+      "evidence": "Actual Thai Gazette originals 7 and 9 pages, amended Gazette OCR and cross-check with ministry statutory evaluation; official English translation of 2023 text only. Current specific standards separately verified.",
+      "alert": false,
+      "historical_not_new": true
+    },
+    {
+      "id": "TH-ETC-SOCIAL-FRAUD-2568",
+      "market": "TH",
+      "title": "Electronic Transactions Commission social-media technology-crime notification (2025)",
+      "status": "Binding notification · 5 July 2025",
+      "sector": "Social media",
+      "lens": "Online safety",
+      "sources": [
+        "https://ratchakitcha.soc.go.th/documents/75754.pdf",
+        "https://www.mdes.go.th/law/detail/9383"
+      ],
+      "points": [
+        "Upon notice from the identified MDES division that false or fabricated data could lead to technological crime, immediately suspend dissemination, no later than 24 hours from receipt.",
+        "Promptly notify the division of results of action taken."
+      ],
+      "context": [
+        "Gazette · 2025-07-04",
+        "effective following day · 2025-07-05"
+      ],
+      "evidence": "Actual one-page Royal Gazette; printed date and scanned text verified, statutory cross-reference checked against amended decree.",
+      "alert": false,
+      "historical_not_new": true
+    },
+    {
+      "id": "TH-ETC-SOCIAL-ADS-2569",
+      "market": "TH",
+      "title": "ETC social-media technology-crime notification (No. 2, 2026): advertiser verification",
+      "status": "Binding notification · effective 1 November 2026",
+      "sector": "Social media / Paid advertising",
+      "lens": "Online safety",
+      "sources": [
+        "https://ratchakitcha.soc.go.th/documents/113758.pdf",
+        "https://www.etda.or.th/getattachment/Regulator/DigitalPlatform/law/FAQs-ETC_Notification_Social-Media_2.pdf.aspx?lang=th-TH",
+        "https://www.mdes.go.th/law/detail/9383",
+        "https://ratchakitcha.soc.go.th/documents/75754.pdf"
+      ],
+      "points": [
+        "Verify advertiser identity before each qualifying paid advertisement, unless that advertiser was verified within the previous year.",
+        "Accept government-issued identity evidence that can be checked against a reliable source and confirm its linkage to the advertiser, e.g. facial comparison.",
+        "Alternatively use a digital identification and authentication system meeting the reliability level specified by the ETC.",
+        "Retain necessary identifying information from start of advertising and for at least 90 days after the advertising service ends: name, identity or entity evidence, and contact information.",
+        "Where a different person pays for the advertisement, also retain the same minimum information for that payer.",
+        "Applies to qualifying social-media advertising of games as to other qualifying advertisements. Game operators are not automatically regulated as social-media advertising providers."
+      ],
+      "context": [
+        "signed · 2026-04-23",
+        "Gazette · 2026-05-05",
+        "effective · 2026-11-01 per ETDA implementation FAQ"
+      ],
+      "evidence": "Actual two-page Royal Gazette; OCR and regulator FAQ verify identity/retention provisions and exact commencement. No assertion of universal account age checks.",
+      "alert": false,
+      "historical_not_new": true
+    },
+    {
+      "id": "TH-DPE-DRAFT-2569",
+      "market": "TH",
+      "title": "Digital Platform Economy Act · 2026 consultation draft",
+      "status": "Draft · consultation closed 16 December; no enactment verified",
+      "sector": "Social media / Video games / Digital platforms",
+      "lens": "Online safety",
+      "sources": [
+        "https://www.mdes.go.th/law/detail/11870"
+      ],
+      "points": [
+        "Providers would appoint a contact; offshore intermediaries/platforms appoint authorized Thai representative unless below prescribed revenue/user thresholds.",
+        "Conditional safe harbours for intermediaries, conduit, caching and hosting; assess and prevent risks. Failure to comply with remedial orders resulting in user harm can entail shared liability.",
+        "Where inadequate preventive measures enable criminal use causing specified harm, proposed double applicable offence penalty unless provider establishes safe-harbour facts.",
+        "Notify business operations, changes and cessation when required; failure to notify loses safe-harbour protection. Registration may be refused/revoked for unlawful business.",
+        "Qualifying platforms report within 60 days of becoming eligible and annually report changes within 60 days of reporting-period end. Offshore targeting criteria apply; inconsistent terms may be invalid.",
+        "Gaming service scope depends on actual platform/intermediary or marketplace functions and proposed thresholds. No specific loot-box or in-game currency rule evidenced in retrieved summary.",
+        "Proposed additional marketplace duties, including seller traceability and restrictions on unlawful goods/services, fake transactions, reviews or ratings.",
+        "Significant platforms face additional prohibitions and prescribed measures; exact criteria await full draft text.",
+        "Proposed sanctions including turnover-based administrative fines, daily penalties and up to THB500m where revenue unavailable; detailed applicable thresholds require full draft."
+      ],
+      "context": [
+        "notice signed · 2026-11-12",
+        "consultation · 2026-11-16 to 2026-12-16",
+        "proposal only · no enactment verified; proposed general commencement 240 days after Gazette, institutional chapters immediately"
+      ],
+      "evidence": "Actual 8-page MDES consultation and section-range impact summary; complete 91-section bill not yet retrieved. Do not infer specific duties or thresholds beyond the official synopsis.",
+      "alert": false,
+      "historical_not_new": true,
+      "deadline": "2026-12-16"
     }
   ],
   "items": [
     {
       "market": "NP",
       "instrument": "NP-MASS-13259",
-      "topic": "Scope pending · Scope unverified",
-      "sectors": [],
-      "priority": false,
+      "topic": "Digital mass media · draft registration and content controls",
+      "sectors": [
+        "General / other"
+      ],
+      "priority": true,
       "origin": "Historical preview · partial coverage",
       "id": "NP-MASS-13259",
       "date": "2026-12-23",
       "url": "https://moic.gov.np/content/13258/notice-requesting-opinions-suggestions-on-the-draft-bill/",
       "kind": "Consultation",
       "title": "Draft bill to amend and consolidate mass communication law",
-      "stage": "Publication",
+      "stage": "Public consultation notice · draft text recovered",
       "deadline": "",
-      "summary": "Consultation notice and draft listed together. Current response status unknown. · Ministry listing cards 13258 and 13259. Date precision is day. No submission period assumed.",
+      "summary": "Actual draft recovered from government public-service broadcaster. Sections 5–8 would register online mass media and permit targeted restriction of foreign news content; s.22 self-regulation and s.31 prohibited content. Consultation submission deadline remains unverified, no new alert (previously notified).",
       "citations": [
+        "https://radionepalonline.com/wp-content/uploads/2026/12/%E0%A4%86%E0%A4%AE%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0-%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE-%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A5%80-%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A5%87%E0%A4%AF%E0%A4%95-%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9-%E0%A4%AA%E0%A5%81%E0%A4%B7-%E0%A5%AC_ielykvp.pdf",
         "https://moic.gov.np/content/13258/notice-requesting-opinions-suggestions-on-the-draft-bill/",
-        "https://moic.gov.np/content/13259/draft-bill-to-amend-and-consolidate-the/",
+        "https://radionepalonline.com/2026/12/23/758520.html",
         "https://moic.gov.np/category/243/"
-      ]
+      ],
+      "alert": false,
+      "historical_not_new": true
     },
     {
       "market": "NP",
@@ -11375,6 +11542,626 @@
       "historical_not_new": false,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "TH-PDPA-2562-ASSENT",
+      "market": "TH",
+      "instrument": "TH-PDPA-2562",
+      "date": "2019-05-24",
+      "kind": "Legislation",
+      "stage": "Assent",
+      "title": "PDPA · royal assent",
+      "summary": "Original official Gazette front page records assent on 24 May 2019.",
+      "url": "https://www.mdes.go.th/law/detail/3541",
+      "citations": [
+        "https://www.mdes.go.th/law/detail/3541",
+        "https://mdes.go.th/law/detail/1909-Personal-Data-Protection-Act--B-E--2562--2019-"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Personal data and child consent",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-PDPA-2562-GAZ",
+      "market": "TH",
+      "instrument": "TH-PDPA-2562",
+      "date": "2019-05-27",
+      "kind": "Legislation",
+      "stage": "Publication",
+      "title": "PDPA · Gazette publication",
+      "summary": "Gazette published 27 May 2019; s.2 provides next-day initial commencement with deferred chapters.",
+      "url": "https://www.mdes.go.th/law/detail/3541",
+      "citations": [
+        "https://www.mdes.go.th/law/detail/3541",
+        "https://mdes.go.th/law/detail/1909-Personal-Data-Protection-Act--B-E--2562--2019-"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Personal data and child consent",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-PDPA-2562-DEFERRAL",
+      "market": "TH",
+      "instrument": "TH-PDPA-2562",
+      "date": "2021-05-08",
+      "kind": "Legislation",
+      "stage": "Gazette · exemption extended",
+      "title": "PDPA · second exemption decree",
+      "summary": "Second exemption decree published 8 May 2021 extends listed-sector exemption until 31 May 2022.",
+      "url": "https://www.mdes.go.th/law/detail/4729",
+      "citations": [
+        "https://www.mdes.go.th/law/detail/4729",
+        "https://www.mdes.go.th/law/detail/3542"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Personal data implementation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-PDPA-2562-EFFECT",
+      "market": "TH",
+      "instrument": "TH-PDPA-2562",
+      "date": "2022-06-01",
+      "kind": "Legislation",
+      "stage": "Principal duties effective",
+      "title": "PDPA · substantive compliance",
+      "summary": "Listed-sector exemption period ends 31 May 2022; principal obligations take effect from 1 June, subject to specific exclusions and later regulations.",
+      "url": "https://www.mdes.go.th/law/detail/4729",
+      "citations": [
+        "https://www.mdes.go.th/law/detail/4729",
+        "https://www.mdes.go.th/law/detail/3541",
+        "https://mdes.go.th/law/detail/1909-Personal-Data-Protection-Act--B-E--2562--2019-"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Personal data implementation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-TECHCRIME-2566-GAZ",
+      "market": "TH",
+      "instrument": "TH-TECHCRIME-2566",
+      "date": "2023-03-16",
+      "kind": "Legislation",
+      "stage": "Gazette publication",
+      "title": "Technology crime decree · original publication",
+      "summary": "Original decree published 16 March; s.2 provides commencement next day.",
+      "url": "https://www.mdes.go.th/law/detail/6664",
+      "citations": [
+        "https://www.mdes.go.th/law/detail/6664",
+        "https://www.mdes.go.th/law/detail/7455"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Technology-crime prevention",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-TECHCRIME-2566-EFFECT",
+      "market": "TH",
+      "instrument": "TH-TECHCRIME-2566",
+      "date": "2023-03-17",
+      "kind": "Legislation",
+      "stage": "Commencement",
+      "title": "Technology crime decree · original commencement",
+      "summary": "Original decree entered into force; social-media shared liability was added later in 2025.",
+      "url": "https://www.mdes.go.th/law/detail/6664",
+      "citations": [
+        "https://www.mdes.go.th/law/detail/6664",
+        "https://www.mdes.go.th/law/detail/7455"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Technology-crime prevention",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-TECHCRIME-2568-GAZ",
+      "market": "TH",
+      "instrument": "TH-TECHCRIME-2566",
+      "date": "2025-04-12",
+      "kind": "Legislation",
+      "stage": "Amendment · Gazette",
+      "title": "Technology crime decree amendment (No. 2)",
+      "summary": "Signed 11 April and published 12 April; adds platform shared liability and regulator-specific standards.",
+      "url": "https://www.mdes.go.th/law/detail/9383",
+      "citations": [
+        "https://www.mdes.go.th/law/detail/9383"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Platform shared liability",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-TECHCRIME-2568-EFFECT",
+      "market": "TH",
+      "instrument": "TH-TECHCRIME-2566",
+      "date": "2025-04-13",
+      "kind": "Legislation",
+      "stage": "Amendment · commencement",
+      "title": "Technology crime amendment enters force",
+      "summary": "Section 2 provides next-day commencement; social-media liability defense hinges on compliance with prescribed measures.",
+      "url": "https://www.mdes.go.th/law/detail/9383",
+      "citations": [
+        "https://www.mdes.go.th/law/detail/9383",
+        "https://www.mdes.go.th/law/detail/11871"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Platform shared liability",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-TECHCRIME-HOUSE-20250528",
+      "market": "TH",
+      "instrument": "TH-TECHCRIME-2566",
+      "date": "2025-05-28",
+      "kind": "Legislation",
+      "stage": "House approval",
+      "title": "House approves technology crime emergency decree",
+      "summary": "Official ministry and Senate minutes record House approval 28 May; this is parliamentary approval after emergency decree commencement, not initial effect. Final Senate approval separately unverified.",
+      "url": "https://www.mdes.go.th/news/detail/9550",
+      "citations": [
+        "https://www.mdes.go.th/news/detail/9550",
+        "https://ratchakitcha.soc.go.th/documents/75224.pdf",
+        "https://www.mdes.go.th/law/detail/9383"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Technology-crime legislative trajectory",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-ETC-SOCIAL-FRAUD-2568-GAZ",
+      "market": "TH",
+      "instrument": "TH-ETC-SOCIAL-FRAUD-2568",
+      "date": "2025-07-04",
+      "kind": "Legislation",
+      "stage": "Publication",
+      "title": "Social-media technology-crime notification",
+      "summary": "Gazette publishes targeted 24-hour suspension requirement for qualifying notified false data.",
+      "url": "https://ratchakitcha.soc.go.th/documents/75754.pdf",
+      "citations": [
+        "https://ratchakitcha.soc.go.th/documents/75754.pdf",
+        "https://www.mdes.go.th/law/detail/9383"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Fraud-related content moderation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-ETC-SOCIAL-FRAUD-2568-EFFECT",
+      "market": "TH",
+      "instrument": "TH-ETC-SOCIAL-FRAUD-2568",
+      "date": "2025-07-05",
+      "kind": "Legislation",
+      "stage": "Commencement",
+      "title": "Social-media technology-crime notification effective",
+      "summary": "Clause 2 commences on the day after publication.",
+      "url": "https://ratchakitcha.soc.go.th/documents/75754.pdf",
+      "citations": [
+        "https://ratchakitcha.soc.go.th/documents/75754.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Fraud-related content moderation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-ETC-SOCIAL-ADS-2569-GAZ",
+      "market": "TH",
+      "instrument": "TH-ETC-SOCIAL-ADS-2569",
+      "date": "2026-05-05",
+      "kind": "Legislation",
+      "stage": "Publication",
+      "title": "Paid social-media ads · advertiser identification notification",
+      "summary": "Published 5 May; identity evidence and 90-day retention obligations after commencement.",
+      "url": "https://ratchakitcha.soc.go.th/documents/113758.pdf",
+      "citations": [
+        "https://ratchakitcha.soc.go.th/documents/113758.pdf",
+        "https://www.etda.or.th/getattachment/Regulator/DigitalPlatform/law/FAQs-ETC_Notification_Social-Media_2.pdf.aspx?lang=th-TH"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Paid advertising identity verification",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-ETC-SOCIAL-ADS-2569-EFFECT",
+      "market": "TH",
+      "instrument": "TH-ETC-SOCIAL-ADS-2569",
+      "date": "2026-11-01",
+      "kind": "Legislation",
+      "stage": "Commencement",
+      "title": "Paid social-media ads · identity verification effective",
+      "summary": "ETDA FAQ confirms 1 November commencement following the notification’s 180-day period.",
+      "url": "https://www.etda.or.th/getattachment/Regulator/DigitalPlatform/law/FAQs-ETC_Notification_Social-Media_2.pdf.aspx?lang=th-TH",
+      "citations": [
+        "https://www.etda.or.th/getattachment/Regulator/DigitalPlatform/law/FAQs-ETC_Notification_Social-Media_2.pdf.aspx?lang=th-TH",
+        "https://ratchakitcha.soc.go.th/documents/113758.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Paid advertising identity verification",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-TECHCRIME-EVALUATION-20261130",
+      "market": "TH",
+      "instrument": "TH-TECHCRIME-2566",
+      "date": "2026-11-30",
+      "kind": "Consultation",
+      "stage": "Open consultation · statutory evaluation",
+      "title": "Technology-crime framework statutory evaluation",
+      "summary": "MDES asks if shared liability and standards defence under ss. 4/1 and 8/10 should be retained, revised or repealed; also reviews data sharing and digital-asset blocking. Notice specifies 30 November to 29 December 2026; its signature footer year differs. No new law enacted.",
+      "url": "https://www.mdes.go.th/law/detail/11871",
+      "citations": [
+        "https://www.mdes.go.th/law/detail/11871",
+        "https://www.mdes.go.th/law/detail/9383"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Shared liability, anti-fraud and regulatory effectiveness",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2026-12-29"
+    },
+    {
+      "id": "TH-ETDA-TC-GUIDE-20261221",
+      "market": "TH",
+      "instrument": "TH-DPS-2565",
+      "date": "2026-12-21",
+      "kind": "Statement",
+      "stage": "Regulator implementation guidance · not new law",
+      "title": "ETDA guidance on user input before changing platform terms",
+      "summary": "Guidance under DPS s.23: designated e-marketplaces and ride sharing services, including designated social commerce, consult users before covered terms/fee changes. No general gaming or social-media obligation inferred.",
+      "url": "https://www.etda.or.th/th/pr-news/DPS/etda-hearing-tc-guide-section-23.aspx",
+      "citations": [
+        "https://www.etda.or.th/th/pr-news/DPS/etda-hearing-tc-guide-section-23.aspx"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Platform consultation and terms/fees",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Chaichana Mitrpant",
+      "office": "ETDA",
+      "role": "Director",
+      "target": "",
+      "stance": "Supports transparent notice and participation",
+      "proposition": "Platform consultation and terms/fees"
+    },
+    {
+      "id": "TH-ETDA-FEES-20261222",
+      "market": "TH",
+      "instrument": "TH-DPS-2565",
+      "date": "2026-12-22",
+      "kind": "Statement",
+      "stage": "Regulator guidance · no new legislation",
+      "title": "ETDA three platform fee transparency guides",
+      "summary": "Three good-practice guides under DPS s.32 cover clear fee structures, total cost before joining campaigns or add-on services, and user participation on changes. Specific marketplace scope, not game monetisation regulation.",
+      "url": "https://www.etda.or.th/th/pr-news/DPS/etda-3-guides-platform-fee-transparency.aspx",
+      "citations": [
+        "https://www.etda.or.th/th/pr-news/DPS/etda-3-guides-platform-fee-transparency.aspx"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Marketplaces, fee transparency and terms",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Ploy Charoensom (พลอย เจริญสม)",
+      "office": "ETDA",
+      "role": "Assistant director",
+      "target": "",
+      "stance": "Supports balanced, transparent marketplace fees",
+      "proposition": "Marketplaces, fee transparency and terms"
+    },
+    {
+      "id": "TH-ETDA-ID-AI-20261225",
+      "market": "TH",
+      "instrument": "TH-AI-PRINCIPLES-2568",
+      "date": "2026-12-25",
+      "kind": "Statement",
+      "stage": "Policy direction · announcement of 24 December event",
+      "title": "ETDA digital identity and AI governance roadmap",
+      "summary": "ETDA director discussed verifiable credentials with selective disclosure (including proof of meeting an age threshold without disclosing full ID) and responsible AI governance trials. No age-assurance mandate or enacted AI law announced.",
+      "url": "https://www.etda.or.th/th/pr-news/Digital-ID/etda-de-internal-townhall-digital-id-ai-governance.aspx",
+      "citations": [
+        "https://www.etda.or.th/th/pr-news/Digital-ID/etda-de-internal-townhall-digital-id-ai-governance.aspx"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Age verification technology and AI governance",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Chaichana Mitrpant",
+      "office": "ETDA",
+      "role": "Director",
+      "target": "",
+      "stance": "Supports privacy-conscious identity and AI governance",
+      "proposition": "Age verification technology and AI governance"
+    },
+    {
+      "id": "TH-MDES-LINKTREE-20261211",
+      "market": "TH",
+      "instrument": "",
+      "date": "2026-12-11",
+      "kind": "Enforcement",
+      "stage": "Ministry clarification · underlying court orders",
+      "title": "Linktree · court-directed URL restrictions and reported whole-domain disruption",
+      "summary": "Ministry identified 18 URLs tied to gambling promotion, three court orders and 15 under investigation at report date. It directed targeted restrictions; reported broader domain access interruption may reflect ISP technical limitation. Original court order dates not verified.",
+      "url": "https://www.mdes.go.th/news/detail/11911",
+      "citations": [
+        "https://www.mdes.go.th/news/detail/11911"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Illegal gambling advertising · provider access restriction",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Boonthida Somchai",
+      "office": "Ministry of Digital Economy and Society",
+      "role": "Deputy minister",
+      "target": "",
+      "stance": "Supports targeted removal and minimising collateral blocking",
+      "proposition": "Illegal gambling advertising · provider access restriction"
+    },
+    {
+      "id": "TH-MDES-LINKTREE-20261222",
+      "market": "TH",
+      "instrument": "",
+      "date": "2026-12-22",
+      "kind": "Enforcement",
+      "stage": "Ministry reports restoration for general users",
+      "title": "Linktree · restricted items isolated, service restored",
+      "summary": "In the ResearchGate statement MDES reports Linktree coordinated to restrict only illegal items and service returned for general users and online shops. Exact restoration date not specified; no blanket game or gambling prohibition inferred.",
+      "url": "https://www.mdes.go.th/news/detail/11939",
+      "citations": [
+        "https://www.mdes.go.th/news/detail/11939",
+        "https://www.mdes.go.th/news/detail/11911"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Platform remediation and restoration",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-NTA-TIKTOK-20231113",
+      "market": "NP",
+      "instrument": "",
+      "date": "2023-11-13",
+      "kind": "Enforcement",
+      "stage": "Cabinet decision and same-day provider direction",
+      "title": "TikTok · Cabinet decision and NTA direction",
+      "summary": "NTA signed report records Cabinet order to stop TikTok access and same-day directions by email to mobile and internet service providers. Public notice on following day refers to Telecom Act ss.15 and 47; no fine or licence cancellation established.",
+      "url": "https://www.nta.gov.np/uploads/contents/Final%20Press%20Release%2028th%20Nov%202023.pdf",
+      "citations": [
+        "https://www.nta.gov.np/uploads/contents/Final%20Press%20Release%2028th%20Nov%202023.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media access restriction",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-NTA-TIKTOK-20231128",
+      "market": "NP",
+      "instrument": "",
+      "date": "2023-11-28",
+      "kind": "Enforcement",
+      "stage": "Regulator reports implementation and compliance inquiries",
+      "title": "TikTok · NTA implementation report",
+      "summary": "NTA reported 22 ISPs blocked access within 24 hours, covering approximately 80% of internet users by its estimate; 70 of 130 providers reported blocking as of report. Sample inspections found partial implementation; inquiries and license-action warnings, not final sanctions.",
+      "url": "https://www.nta.gov.np/uploads/contents/Final%20Press%20Release%2028th%20Nov%202023.pdf",
+      "citations": [
+        "https://www.nta.gov.np/uploads/contents/Final%20Press%20Release%2028th%20Nov%202023.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media blocking compliance",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-NTA-TIKTOK-20240822",
+      "market": "NP",
+      "instrument": "",
+      "date": "2024-08-22",
+      "kind": "Enforcement",
+      "stage": "Cabinet reversal · later NTA lifting direction, date unverified",
+      "title": "TikTok · Cabinet decision to lift restriction",
+      "summary": "Actual NTA notice visually reads 2081/05/06 (22 August 2024), conflicting with one indexed OCR reading. Cabinet reversed the ban; NTA directed mobile/Internet providers to lift it until further decision. Exact direction date and actual network restoration not established.",
+      "url": "https://www.nta.gov.np/uploads/contents/Notice%20for%20Opening%20up%20of%20Tiktok.pdf",
+      "citations": [
+        "https://www.nta.gov.np/uploads/contents/Notice%20for%20Opening%20up%20of%20Tiktok.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social platform access restoration",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-MINISTER-SOCIAL-20260930",
+      "market": "NP",
+      "instrument": "NP-MASS-13259",
+      "date": "2026-09-30",
+      "kind": "Statement",
+      "stage": "Minister answers House questions · specific question not identified",
+      "title": "Minister Timilsina · separate social-media mechanism and digital harms",
+      "summary": "Government public broadcaster reports ministerial reply in House, draft mass communication and media council bills, separate social-media legal mechanism, cross-agency action against fraud and online betting sites. Speaker names and actual question text unavailable; no fabricated linkage.",
+      "url": "https://radionepalonline.com/en/2026/09/30/436990.html",
+      "citations": [
+        "https://radionepalonline.com/en/2026/09/30/436990.html"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Social media regulation, fraud and online betting",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Bikram Timilsina",
+      "office": "Ministry of Information and Communications",
+      "role": "Minister",
+      "target": "",
+      "stance": "Supports legal reforms and separate social media framework",
+      "proposition": "Social media regulation, fraud and online betting"
+    },
+    {
+      "id": "TH-DPE-DRAFT-2569-20261116",
+      "market": "TH",
+      "instrument": "TH-DPE-DRAFT-2569",
+      "date": "2026-11-16",
+      "kind": "Consultation",
+      "stage": "Historical consultation · closed at published deadline",
+      "title": "Digital Platform Economy Act draft consultation",
+      "summary": "MDES 12 November notice sought feedback 16 November–16 December on 91-section proposed framework including intermediary safe harbour, Thai representatives, platform notification, designated significant services and sanctions. No later filing or enactment verified; full bill not yet retrieved.",
+      "url": "https://www.mdes.go.th/law/detail/11870",
+      "citations": [
+        "https://www.mdes.go.th/law/detail/11870"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Platform risk tiers and intermediary liability",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2026-12-16"
     }
   ],
   "corrections": {
@@ -12711,6 +13498,31 @@
       "subject": "PUBG Mobile / Proxima Beta",
       "jurisdiction": "PK",
       "reason": "Court judgment reviewing an identified platform suspension; actual restoration not established."
+    },
+    "TH-MDES-LINKTREE-20261211": {
+      "decision": "include",
+      "subject": "Linktree",
+      "jurisdiction": "TH"
+    },
+    "TH-MDES-LINKTREE-20261222": {
+      "decision": "include",
+      "subject": "Linktree",
+      "jurisdiction": "TH"
+    },
+    "NP-NTA-TIKTOK-20231113": {
+      "decision": "include",
+      "subject": "TikTok",
+      "jurisdiction": "NP"
+    },
+    "NP-NTA-TIKTOK-20231128": {
+      "decision": "include",
+      "subject": "TikTok",
+      "jurisdiction": "NP"
+    },
+    "NP-NTA-TIKTOK-20240822": {
+      "decision": "include",
+      "subject": "TikTok",
+      "jurisdiction": "NP"
     }
   },
   "annotations": {
@@ -12766,6 +13578,10 @@
       "points": [
         "Would establish federal commission oversight and registration and review procedures for general-purpose AI models, including systemic risk review before public access."
       ]
+    },
+    "TH-TECHCRIME-EVALUATION-20261130": {
+      "text": "Actual ministry 14-page notice: explicit submission range on page 2 and consultation question 3 on p. 12. Signature footer gives 21 November 2025, inconsistent with the explicit 2026 range; exact signature date not certified. Existing law evaluation, not a draft bill.",
+      "points": []
     }
   }
 }

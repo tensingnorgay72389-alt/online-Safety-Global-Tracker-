@@ -1926,6 +1926,21 @@
       "market": "VN",
       "source": "https://game.gov.vn/tin-tuc",
       "result": "Existing scoped game-news parser was not registered in the combined weekly catalogue. Registered actual regulator game portal news; current window replay 20–26 Dec: page1 24 story cards (1 in-window, 19 older, 4 undated) and next page; page2 24 cards (20 older, 4 undated). New descending regular-card boundary stopped further older pages; all eight undated featured cards plus one in-window detail retrieved (eight older dates recovered, 21 December 284-site advertising warning confirmed). No new legislation or consultation, no alert. Direct retrospective Tepaylink and app-store reports also retrieved with exact topical cues and 2 May 2026 publication dates, distinct historical enforcement dates."
+    },
+    {
+      "market": "TH",
+      "source": "https://www.etda.or.th/th/newsevents/pr-news/Digital-Platform-Services.aspx",
+      "result": "Actual category card layout and shortened Buddhist-era dates; two in-window detail bodies recovered (21 and 22 December), older pages stopped at dated boundary. New route registered. Fee and platform terms guidance, not new legislation."
+    },
+    {
+      "market": "TH",
+      "source": "https://www.mdes.go.th/law",
+      "result": "New statutory consultation panel enumerated ten linked notices/reports. First live replay one request failure and four undated exceptions; precision date follow-up correctly extracts explicit consultation openings 16 November (Digital Platform Economy Act draft) and 30 November (technology crime review), not legal years mentioned in reports. Both actual PDFs recovered; current dates outside rolling opening window; deadline 29 December tracked separately."
+    },
+    {
+      "market": "NP",
+      "source": "https://radionepalonline.com/2026/12/23/758520.html",
+      "result": "Actual government public broadcaster hosted the primary 18-page Mass Communication draft; direct Ministry routes remain inaccessible. Draft fields and section references verified via mirror. Not a broad social-media platform instrument; submission deadline remains unverified."
     }
   ],
   "supplemental": {
@@ -2015,5 +2030,25 @@
       }
     ],
     "notes": "One actual downloaded 86-page PDF, only pages 77 and 82 OCR-sampled for their independent topical cues (Telegram and PUBG); exact court docket digits require separate visual confirmation. Not counted as new cohort coverage or full-document extraction."
+  },
+  "fair_replays": {
+    "three_routes": {
+      "routes": 3,
+      "seconds": 225,
+      "discovery_requests": 31,
+      "drain_requests": 86,
+      "documents": 75,
+      "pdf_text": 73,
+      "partial_ocr": 2,
+      "unattempted": 939,
+      "explicit_empty_routes": 1
+    },
+    "thailand": {
+      "routes": 2,
+      "requests": 19,
+      "documents": 2,
+      "failed": 1,
+      "undated": 4
+    }
   }
 }

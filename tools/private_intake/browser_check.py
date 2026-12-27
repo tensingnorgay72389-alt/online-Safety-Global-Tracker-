@@ -39,6 +39,12 @@ def run(width,height):
                 page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
                 page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
                 assert page.locator('.expandedLaw li').count()==count
+            for id,count in [('TH-PDPA-2562',9),('TH-TECHCRIME-2566',7),('TH-ETC-SOCIAL-ADS-2569',6),('TH-DPE-DRAFT-2569',9),('NP-MASS-13259',8)]:
+                page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
+                page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
+                assert page.locator('.expandedLaw li').count()==count
+            page.goto(base+'/explore/consultations?market=TH&open=1',wait_until='domcontentloaded')
+            page.get_by_role('heading',name='Technology-crime framework statutory evaluation').first.wait_for(timeout=10000)
             page.goto(base+'/explore/markets/KR',wait_until='domcontentloaded')
             page.get_by_role('link',name='Bill 2224274 · fast-track illegal narcotics-related online content',exact=True).first.wait_for(timeout=10000)
             page.goto(base+'/explore/people/'+urllib.parse.quote('KR~Person~김상훈'),wait_until='domcontentloaded')

@@ -6,7 +6,7 @@ import time
 from collections import defaultdict, deque
 from uuid import uuid4
 from concurrent.futures import ThreadPoolExecutor
-from dataclasses import asdict
+from dataclasses import asdict, dataclass, field
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from threading import Lock
@@ -62,6 +62,9 @@ def connect(path=DB):
     CREATE TABLE IF NOT EXISTS source_candidates(source TEXT, url TEXT, published TEXT, title TEXT,
         first_seen TEXT, last_seen TEXT, state TEXT DEFAULT 'discovered',
         PRIMARY KEY(source,url,published));
+    CREATE TABLE IF NOT EXISTS source_candidate_edges(source TEXT, parent_url TEXT, parent_published TEXT,
+        child_url TEXT, child_published TEXT,
+        PRIMARY KEY(source,parent_url,parent_published,child_url,child_published));
     CREATE TABLE IF NOT EXISTS documents(id TEXT PRIMARY KEY, market TEXT, url TEXT, title TEXT,
         published TEXT, observed TEXT, content TEXT, hash TEXT);
     CREATE TABLE IF NOT EXISTS origins(document TEXT, source TEXT, PRIMARY KEY(document,source));
@@ -80,6 +83,12 @@ def connect(path=DB):
         state TEXT DEFAULT 'not_started', started TEXT, finished TEXT, attempted INTEGER DEFAULT 0,
         documents INTEGER DEFAULT 0, failures INTEGER DEFAULT 0, queued INTEGER DEFAULT 0,
         undated INTEGER DEFAULT 0, outcome TEXT, PRIMARY KEY(sweep,source));
+    CREATE TABLE IF NOT EXISTS sweep_slices(sweep TEXT, source TEXT, ordinal INTEGER,
+        phase TEXT, started TEXT, finished TEXT, attempted INTEGER, documents INTEGER,
+        failures INTEGER, actionable INTEGER, outcome TEXT,
+        PRIMARY KEY(sweep,source,ordinal));
+    CREATE TABLE IF NOT EXISTS sweep_source_forms(sweep TEXT, source TEXT, form TEXT, documents INTEGER,
+        PRIMARY KEY(sweep,source,form));
     """)
     return db
 
@@ -145,21 +154,42 @@ def polite_fetch(url):
     return fetch(url)
 
 
-def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN_AT):
+@dataclass
+class SourceProgress:
+    """One route's in-memory state for *one* sweep, across bounded slices.
+
+    Cumulative sets keep requests and document IDs distinct; an error or a
+    deferred item is attempted at most once in the same sweep. A fresh sweep
+    has a fresh key and can retry failed/deferred items.
+    """
+    run: str = field(default_factory=lambda: uuid4().hex)
+    seeded: bool = False
+    visited: set = field(default_factory=set)
+    documents: set = field(default_factory=set)
+    forms: dict = field(default_factory=dict)
+    errors: list = field(default_factory=list)
+    outside: bool = False
+    empty: bool = False
+
+
+def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN_AT, progress=None):
     db = sqlite3.connect(path, timeout=60)
     db.row_factory = sqlite3.Row
     today = cutoff.date().isoformat()
     since = (cutoff.date() - timedelta(days=WEEKLY_LOOKBACK_DAYS)).isoformat()
     indexes = index_urls(source, since, today)
     index = indexes[0]
-    run = str(time.time_ns())
-    with db:
-        db.execute("""INSERT INTO sources(id,details,status) VALUES(?,?,'Pending')
-                   ON CONFLICT(id) DO UPDATE SET details=excluded.details, status='Pending'""",
-                   (source.id, json.dumps(asdict(source))))
-        for page in indexes:
-            enqueue(db, source, page, "page")
-            db.execute("UPDATE tasks SET kind='page' WHERE source=? AND url=?", (source.id,page))
+    progress = progress if progress is not None else SourceProgress()
+    run = progress.run
+    if not progress.seeded:
+        with db:
+            db.execute("""INSERT INTO sources(id,details,status) VALUES(?,?,'Pending')
+                       ON CONFLICT(id) DO UPDATE SET details=excluded.details, status='Pending'""",
+                       (source.id, json.dumps(asdict(source))))
+            for page in indexes:
+                enqueue(db, source, page, "page")
+                db.execute("UPDATE tasks SET kind='page' WHERE source=? AND url=?", (source.id,page))
+        progress.seeded = True
     # High-priority title hints affect retrieval order only. All entries are
     # queued, and lower-priority/unknown titles remain explicit pending work.
     from .game_policy import classify as game_topics
@@ -171,10 +201,9 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
             return 1
         return 0
     db.create_function('retrieval_priority',1,retrieval_priority,deterministic=True)
-    visited = set()
-    documents = set()
-    errors = []
-    outside = empty = False
+    visited = progress.visited
+    documents = progress.documents
+    errors = progress.errors
 
     def candidate(url, published, state):
         db.execute("UPDATE source_candidates SET state=?,last_seen=? WHERE source=? AND url=? AND published=?",
@@ -221,14 +250,14 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                 db.execute("DELETE FROM tasks WHERE source=? AND url=?", (source.id, url))
                 for kind, link, title, published, body in records:
                     if kind == "empty":
-                        empty = True
+                        progress.empty = True
                     elif kind == "undated":
                         note(link, "", "undated")
                     elif kind == "body":
                         raw = published or task["published"]
                         timestamp, state = publication(raw, cutoff)
                         if state != "current":
-                            outside |= state == "older"
+                            progress.outside |= state == "older"
                             note(link, raw, state)
                             if state == "deferred" and task["kind"] == "doc":
                                 enqueue(db, source, url, "doc", task["title"], raw)
@@ -236,18 +265,47 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                                            (run, source.id, url))
                             continue
                         db.execute("DELETE FROM date_checks WHERE source=? AND url=?", (source.id,link))
-                        documents.add(save(db, source, link, title or task["title"] or source.institution,
-                                           timestamp, body))
+                        doc_id = save(db, source, link, title or task["title"] or source.institution,
+                                      timestamp, body)
+                        documents.add(doc_id)
+                        if data.startswith(b"%PDF") or mime == "application/pdf":
+                            form = 'pdf_partial' if '[OCR unresolved]' in body else 'pdf_text'
+                        else:
+                            form = 'detail_body' if task["kind"] == "doc" else 'listing_body'
+                        # Distinguish listing summaries from retrieved content. A
+                        # detail body can still be partial; this is not full-text certification.
+                        ranks = {'listing_body':0,'detail_body':1,'pdf_partial':2,'pdf_text':3}
+                        prior_form = progress.forms.get(doc_id)
+                        if prior_form is None or ranks[form] > ranks[prior_form]:
+                            progress.forms[doc_id] = form
                     elif link not in visited:
                         # Follow undated indexes/details to discover a verifiable date.
                         if kind == "page" or publication(published, cutoff)[1] != "older":
                             enqueue(db, source, link, kind, title, published)
                         else:
-                            outside = True
+                            progress.outside = True
                 if task["kind"] == "doc":
-                    candidate(url,task["published"],"retrieved" if any(
-                        r[0]=="body" and publication(r[3] or task["published"],cutoff)[1]=="current"
-                        for r in records) else "attachment_or_date_pending")
+                    # Preserve the parent-to-file relationship; a vendor article
+                    # may legitimately contain only a linked PDF. Once every
+                    # selected attachment is retrieved, the parent need not
+                    # appear as a false outstanding content gap.
+                    db.execute("DELETE FROM source_candidate_edges WHERE source=? AND parent_url=? AND parent_published=?",
+                               (source.id,url,task["published"] or ""))
+                    children = {(r[1],r[3] or "") for r in records
+                                if r[0]=="doc" and r[1]!=url and publication(r[3],cutoff)[1]!="older"}
+                    db.executemany("INSERT OR IGNORE INTO source_candidate_edges VALUES(?,?,?,?,?)",
+                        ((source.id,url,task["published"] or "",child,stamp) for child,stamp in children))
+                    body_states = {publication(r[3] or task["published"],cutoff)[1] for r in records if r[0]=="body"}
+                    current_body = "current" in body_states
+                    # An unknown attachment date without a link remains a gap.
+                    if current_body:
+                        candidate(url,task["published"],"retrieved")
+                    elif children and not any(r[0]=="undated" for r in records):
+                        candidate(url,task["published"],"attachment_pending")
+                    elif body_states in ({"older"}, {"deferred"}) and all(r[0]=="body" for r in records):
+                        candidate(url,task["published"],next(iter(body_states)))
+                    else:
+                        candidate(url,task["published"],"attachment_or_date_pending")
                 if data.startswith(b"%PDF") and any("[OCR unresolved]" in row[4] for row in records):
                     errors.append("partial_ocr")
                     candidate(url,task["published"],"partial_ocr")
@@ -267,18 +325,31 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                     candidate(url,task["published"],"failed")
                 db.execute("UPDATE tasks SET error=?,attempted=? WHERE source=? AND url=?",
                            (label, run, source.id, url))
+    with db:
+        # Resolve known attachment trees only when every linked child has been
+        # retrieved. Do not upgrade partial OCR, failed or unlinked leads.
+        while db.execute("""UPDATE source_candidates AS parent SET state='retrieved_via_attachment'
+             WHERE parent.source=? AND parent.state='attachment_pending'
+             AND EXISTS(SELECT 1 FROM source_candidate_edges e WHERE e.source=parent.source
+                        AND e.parent_url=parent.url AND e.parent_published=parent.published)
+             AND NOT EXISTS(SELECT 1 FROM source_candidate_edges e
+                  LEFT JOIN source_candidates c ON c.source=e.source AND c.url=e.child_url AND c.published=e.child_published
+                  WHERE e.source=parent.source AND e.parent_url=parent.url AND e.parent_published=parent.published
+                  AND (c.state IS NULL OR c.state NOT IN ('retrieved','retrieved_via_attachment')))""",
+             (source.id,)).rowcount:
+            pass
     remaining = db.execute("SELECT count(*) FROM tasks WHERE source=?", (source.id,)).fetchone()[0]
     dated = db.execute("""SELECT max(d.published) FROM documents d JOIN origins o ON d.id=o.document
                        WHERE o.source=? AND d.published<=?""",(source.id,today)).fetchone()[0]
     status = "Collected" if documents else "Check empty source"
-    if not documents and (outside or empty):
-        status = "No records in window" if outside else "Confirmed empty result"
+    if not documents and (progress.outside or progress.empty):
+        status = "No records in window" if progress.outside else "Confirmed empty result"
     if documents and (not dated or dated < since):
         status = "Check freshness"
+    untouched = db.execute("SELECT count(*) FROM tasks WHERE source=? AND attempted<>?",
+                           (source.id, run)).fetchone()[0]
     if remaining:
         status = f"Partial · {remaining} queued" + (f" · {errors[0]}" if errors else "")
-        untouched = db.execute("SELECT count(*) FROM tasks WHERE source=? AND attempted<>?",
-                               (source.id, run)).fetchone()[0]
         if untouched:
             status += f" · {untouched} unattempted"
     undated = db.execute("SELECT COUNT(*) FROM date_checks WHERE source=? AND checked=? AND reason='undated'",
@@ -294,7 +365,7 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
         db.execute("INSERT INTO runs VALUES(?,?,?,?,?)", (today, source.id, status, len(documents), len(errors)))
     db.close()
     return dict(attempted=len(visited), documents=len(documents), failures=len(errors),
-                queued=remaining, undated=undated, outcome=status)
+                queued=remaining, undated=undated, actionable=untouched, outcome=status)
 
 
 def round_robin_sources(sources):
@@ -316,14 +387,23 @@ def round_robin_sources(sources):
             markets.append(market)
 
 
-def collect(sources, seconds=7200, path=DB, *, cutoff=RUN_AT, collector=None):
-    """Record every configured source in an invocation ledger before attempting any.
+def collect(sources, seconds=7200, path=DB, *, cutoff=RUN_AT, collector=None,
+            workers=10, first_slice=45, continuation_slice=85, getter=None):
+    """Run a bounded fair discovery pass, then drain pending routes in rounds.
 
-    Historical successes never substitute for this run's observations; deadline
-    skips remain not_started, and an interrupted run cannot look complete.
+    Each native route receives a shorter first slice before any continuation,
+    so a high-volume parliament cannot monopolise other markets' discovery.
+    Follow-ups reuse its sweep state, never seed the index again and never
+    re-request failed/deferred/already seen links in this sweep. Each slice is
+    logged separately while sweep_sources stores cumulative distinct metrics.
+    The optional custom collector remains a one-pass test/extension interface.
     """
+    native = collector is None
     collector = collector or collect_source
+    if workers < 1 or first_slice <= 0 or continuation_slice <= 0:
+        raise ValueError("invalid_sweep_budget")
     sources = list({s.id: s for s in sources}.values())
+    ordered = list(round_robin_sources(sources))
     run = uuid4().hex
     now = lambda: datetime.now(timezone.utc).isoformat()
     deadline = time.monotonic() + seconds
@@ -333,35 +413,80 @@ def collect(sources, seconds=7200, path=DB, *, cutoff=RUN_AT, collector=None):
         db.executemany("INSERT INTO sweep_sources(sweep,source,market,channel) VALUES(?,?,?,?)",
                        ((run, s.id, s.market, s.kind) for s in sources))
     db.close()
+    progress = {s.id: SourceProgress() for s in sources} if native else {}
+    previous = {}
 
-    def work(source):
+    def work(source, ordinal, phase):
         if time.monotonic() >= deadline:
-            return
+            return source, None, False
         db = sqlite3.connect(path, timeout=60)
+        started = now()
+        prior = previous.get(source.id, {})
         try:
             with db:
-                db.execute("UPDATE sweep_sources SET state='started',started=? WHERE sweep=? AND source=?",
-                           (now(), run, source.id))
+                db.execute("UPDATE sweep_sources SET state='started',started=COALESCE(started,?) WHERE sweep=? AND source=?",
+                           (started, run, source.id))
             try:
-                result = collector(source, min(deadline, time.monotonic() + 85), path, cutoff=cutoff)
+                slot = first_slice if phase == 'discovery' else continuation_slice
+                kwargs = dict(cutoff=cutoff)
+                if native:
+                    kwargs['progress'] = progress[source.id]
+                    if getter is not None:kwargs['getter']=getter
+                result = collector(source, min(deadline, time.monotonic() + slot), path, **kwargs)
             except Exception as exc:
-                # Persist type only. Do not expose private request bodies or credentials.
+                # Persist type only. Prior completed slice metrics remain visible.
                 with db:
                     db.execute("UPDATE sweep_sources SET state='failed',finished=?,outcome=? WHERE sweep=? AND source=?",
                                (now(), type(exc).__name__, run, source.id))
-                return
+                    actionable = db.execute("SELECT count(*) FROM tasks WHERE source=? AND attempted<>?",
+                        (source.id,progress[source.id].run)).fetchone()[0] if native else None
+                    db.execute("INSERT INTO sweep_slices VALUES(?,?,?,?,?,?,?,?,?,?,?)",
+                               (run,source.id,ordinal,phase,started,now(),0,0,1,actionable,type(exc).__name__))
+                return source, None, False
             with db:
                 db.execute("""UPDATE sweep_sources SET state=?,finished=?,attempted=?,documents=?,
                               failures=?,queued=?,undated=?,outcome=? WHERE sweep=? AND source=?""",
                            ('observed' if result['attempted'] else 'no_request', now(),
                             result['attempted'], result['documents'], result['failures'],
                             result['queued'], result['undated'], result['outcome'], run, source.id))
+                db.execute("INSERT INTO sweep_slices VALUES(?,?,?,?,?,?,?,?,?,?,?)",
+                           (run,source.id,ordinal,phase,started,now(),
+                            result['attempted']-prior.get('attempted',0),
+                            result['documents']-prior.get('documents',0),
+                            result['failures']-prior.get('failures',0),
+                            result.get('actionable',0),result['outcome']))
+                if native:
+                    from collections import Counter
+                    db.execute("DELETE FROM sweep_source_forms WHERE sweep=? AND source=?",(run,source.id))
+                    db.executemany("INSERT INTO sweep_source_forms VALUES(?,?,?,?)",
+                        ((run,source.id,form,count) for form,count in Counter(progress[source.id].forms.values()).items()))
+            changed = (result['attempted'] > prior.get('attempted',0) or
+                       result['documents'] > prior.get('documents',0) or
+                       result['queued'] != prior.get('queued',-1))
+            return source, result, changed
         finally:
             db.close()
 
-    # Round-robin across markets, then channel kinds, with bounded source slots.
-    with ThreadPoolExecutor(max_workers=10) as pool:
-        list(pool.map(work, round_robin_sources(sources)))
+    # At most one slice per route in each round. All discovery slices finish
+    # before any repeat, including routes of lower-priority markets.
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        batch = ordered
+        ordinal = 1
+        while batch and time.monotonic() < deadline:
+            phase = 'discovery' if ordinal == 1 else 'drain'
+            results = list(pool.map(lambda s: work(s, ordinal, phase), batch))
+            pending = []
+            changed = False
+            for source, result, moved in results:
+                if result is None:continue
+                previous[source.id] = result
+                changed |= moved
+                if native and result.get('actionable',0)>0:
+                    pending.append(source)
+            if not native or not changed:break
+            # Preserve original market/channel rotation on each continuation.
+            batch = list(round_robin_sources(pending))
+            ordinal += 1
     with sqlite3.connect(path, timeout=60) as db:
         db.execute("UPDATE sweeps SET status='finished',finished=? WHERE id=?", (now(), run))
     db.close()

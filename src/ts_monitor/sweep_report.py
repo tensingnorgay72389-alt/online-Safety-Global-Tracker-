@@ -30,11 +30,30 @@ def report(db, run=None):
             metrics["explicit_empty"] += 1
         groups[row["market"]][row["channel"]].update(metrics)
         totals.update(metrics)
+    # Optional slice ledger exists on newer archives. Never infer a completed
+    # or fully drained source from the fact that the overall scheduler ended.
+    slices = None
+    if db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='sweep_slices'").fetchone():
+        slices = {}
+        for phase,count,requests,docs,failures in db.execute(
+                "SELECT phase,count(*),sum(attempted),sum(documents),sum(failures) FROM sweep_slices WHERE sweep=? GROUP BY phase",
+                (selected["id"],)):
+            slices[phase] = dict(slices=count,requests=requests,documents=docs,failures=failures)
+        pending = db.execute("""SELECT COALESCE(sum(s.actionable),0) FROM sweep_slices s
+            WHERE s.sweep=? AND s.ordinal=(SELECT max(t.ordinal) FROM sweep_slices t
+            WHERE t.sweep=s.sweep AND t.source=s.source)""",(selected["id"],)).fetchone()[0]
+        totals["actionable_queue"] = pending
+    forms = None
+    if db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='sweep_source_forms'").fetchone():
+        forms = dict(db.execute("SELECT form,sum(documents) FROM sweep_source_forms WHERE sweep=? GROUP BY form",
+                                (selected["id"],)).fetchall())
     leads = None
     if db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='source_candidates'").fetchone():
         leads = dict(db.execute("SELECT state,count(*) FROM source_candidates GROUP BY state").fetchall())
     return {
         "candidate_inventory_all_dates": leads,
+        "slice_metrics": slices,
+        "document_capture_forms": forms,
         "sweep": selected["id"], "cutoff": selected["cutoff"], "status": selected["status"],
         "certification": "not established by source counts; independent recall and legal review required",
         "totals": dict(totals), "markets": {m: {k: dict(v) for k, v in channels.items()} for m, channels in groups.items()}

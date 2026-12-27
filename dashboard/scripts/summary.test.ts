@@ -13,10 +13,10 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,106);assert.equal(events.length,869)
+assert.equal(historical.length,111);assert.equal(events.length,893)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
-assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,55)
+assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,60)
 assert.ok(politics['ece4f904827bfb72e9a0bee8d8e6e8ca'].text.includes('PEGI'))
 console.log('Expanded source-reviewed profiles:',Object.keys(detailedLaws).length,'political records:',Object.keys(politics).length)
 assert.ok(detailedLaws['MX-EDS-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('expressly')))
@@ -73,3 +73,12 @@ assert.ok(byID.get('PK-PUBG-IHC-20200724')?.summary.includes('set aside'))
 assert.ok(detailedLaws['SA-CST-DCP-2023'].tierNote.includes('online games no CST tool'))
 assert.equal(verifiedGovernmentLinks['IN-PQ-LS189-689-A'].length,2)
 for (const id of verifiedGovernmentLinks['IN-PQ-LS189-689-A']) assert.ok(related(byID.get(id)!).some(x=>x.id==='IN-PQ-LS189-689-A'))
+
+assert.ok(detailedLaws['TH-PDPA-2562'].tierNote.includes('Under 10'))
+assert.ok(detailedLaws['TH-ETC-SOCIAL-ADS-2569'].points.some(p=>p.text.includes('90 days')))
+assert.ok(byID.get('TH-TECHCRIME-EVALUATION-20261130')?.deadline==='2026-12-29')
+assert.ok(detailedLaws['NP-MASS-13259'].points.some(p=>p.provision==='S. 8'&&p.text.includes('foreign online news')))
+assert.equal(related(byID.get('NP-MINISTER-SOCIAL-20260930')!).length,0)
+assert.equal(reviewedCases['NP-NTA-TIKTOK-20240822'].subject,'TikTok')
+
+assert.ok(detailedLaws['TH-DPE-DRAFT-2569'].tierNote.includes('thresholds not specified'))
