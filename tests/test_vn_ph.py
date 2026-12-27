@@ -112,3 +112,48 @@ def test_game_portal_registered_and_undated_feature_preserved():
     newer=fixture.replace('01/11/2026','21/12/2026')
     rows=list(parse_page(root+'?page=2',newer.encode(),'text/html',Source('vn','regulator','Game',root),False,since='2026-12-20'))
     assert rows[-1][0]=='page' and rows[-1][1].endswith('?page=3')
+
+def test_npc_archive_and_publication_not_last_edit():
+    base='https://privacy.gov.ph/category/news-and-events/press-releases/'
+    html='''<div class="page-content"><ul class="list-unstyled"><li><h2><a rel="bookmark" href="/first/">Platform notice</a></h2><time datetime="2026-12-22" pubdate>December 22</time></li><li><h2><a rel="bookmark" href="/old/">Old</a></h2><time datetime="2026-12-10" pubdate>Dec 10</time></li></ul></div><a class="next page-numbers" href="/category/news-and-events/press-releases/page/2/">next</a>'''
+    rows=parse(base,html)
+    assert len(rows)==3 and rows[0][3]=='2026-12-22' and rows[-1][0]=='page'
+    rows=list(parse_page(base,html.encode(),'text/html',Source('ph','news','NPC',base),False,since='2026-12-19'))
+    assert len(rows)==2 and all(x[0]=='doc' for x in rows)
+    row,=parse('https://privacy.gov.ph/first/','''<div class="singlepage"><div class="content"><h2 class="heading">Notice</h2><p class="news_date"><time datetime="2026-Sep-Wed" pubdate>September 23, 2026 10:07 AM Last Edit: December 25th, 2026</time></p><p>Actual notice text.</p></div></div>''',True)
+    assert row[3]=='2026-09-23' and 'Actual notice text' in row[4] and 'Last Edit' not in row[4]
+
+
+def test_npc_issuances_scope_and_unknown_date():
+    root='https://privacy.gov.ph/pips-and-pics/advisories-circulars/'
+    docs='''<div class="elementor-widget-text-editor"><ul><li><p><strong>NPC Advisory No. 2024-03:</strong><a href="/wp-content/uploads/2025/02/child.pdf">Child transparency</a></p></li><li><p><strong>NPC Circular 2026-01:</strong><a href="https://elsewhere.test/file.pdf">Off-site</a></p></li></ul></div><nav><li>NPC Advisory No. 2026-02:<a href="/wp-content/uploads/a.pdf">Menu</a></li></nav>'''
+    row,=parse(root,docs)
+    assert row[1].endswith('/2025/02/child.pdf') and row[3]==''
+
+def test_komdigi_legal_upload_and_signed_record_separate():
+    root='https://jdih.komdigi.go.id/produk_hukum/kategori'
+    doc='https://jdih.komdigi.go.id/produk_hukum/view/id/985/t/law'
+    rows=parse(root,'''<div class="card-produk-hukum"><a href="/produk_hukum/view/id/985/t/law">Reg 15</a><p class="desc">Game standards</p><p class="date">Diunggah pada Kamis, 03 Desember 2026</p></div><ul class="pagination"><li><a aria-label="Next »" href="?page=2">next</a></li></ul>''')
+    assert rows[0][1]==doc and rows[0][3]=='2026-12-03' and 'uploaded' in rows[0][2]
+    assert rows[-1][0]=='page'
+    rows=parse(doc,'''<section class="detail-produk-hukum-v2"><div class="main-content"><div class="row align-items-start"><div>Judul<br/><span>Reg 15</span></div><div>Tanggal Penetapan<br/><span>20-10-2025</span></div><div>Tanggal Pengundangan<br/><span>22-10-2025</span></div></div><a href="/produk_hukum/unduh/id/999/t/other">Wrong file</a><a href="/produk_hukum/unduh/id/985/t/law">PDF</a></div></section>''',True)
+    assert rows[0][3]=='2025-10-22' and '20-10-2025' in rows[0][4]
+    assert rows[1][0]=='doc' and '/985/' in rows[1][1]
+
+
+def test_komdigi_annual_inventory_scope():
+    root='https://jdih.komdigi.go.id/produk_hukum/inventarisasi'
+    rows=list(parse_page(root,b'<a href="/produk_hukum/inventarisasi/2025">2025</a><a href="/produk_hukum/inventarisasi/2026">2026</a><a href="/produk_hukum/inventarisasi/2027">2027</a>','text/html',Source('id','gazette','JDIH',root),False,since='2026-12-19'))
+    assert [r[1].rsplit('/',1)[1] for r in rows]==['2026','2027'] and all(r[0]=='page' for r in rows)
+    row,=parse(root+'/2026','''<table class="table-bordered table-striped"><tbody><tr><td>1</td><td>Ministerial decision</td><td>140 Tahun 2026</td><td>17-03-2026</td><td></td><td>High-risk designations <a href="/produk_hukum/view/id/1008/t/law">Detail Produk</a></td></tr></tbody></table>''')
+    assert row[3]=='2026-03-17' and 'High-risk' in row[2]
+
+
+def test_npc_pdf_explicit_issuer_header_only():
+    from ts_monitor.vn_ph import npc_pdf_header
+    url='https://privacy.gov.ph/wp-content/uploads/2025/02/file.pdf'
+    body='Republic of the Philippines\nNATIONAL PRIVACY COMMISSION\nNPC Advisory No. 2024 – 03\nDATE : 17 December 2024\nSUBJECT : CHILD TRANSPARENCY\n\nWHEREAS...\n04 March 2024'
+    title,stamp=npc_pdf_header(url,body)
+    assert stamp=='2024-12-17' and 'CHILD TRANSPARENCY' in title
+    assert npc_pdf_header(url,body.replace('DATE : 17 December 2024','Other date'))==('','')
+    assert npc_pdf_header('https://elsewhere.test/file.pdf',body)==('','')

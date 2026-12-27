@@ -191,35 +191,6 @@ export const detailedLaws: Record<string,DetailedLaw> = {
    p(G,'Art. 16(VII–VIII)','Continuously improve contact-risk safeguards; allow disabling interactions and present reporting/appeal information in accessible Portuguese.'),
    p(G,'Art. 17','Restrict children’s in-game purchases and commercial transactions by default where applicable to ensure guardian consent.'),
   ]},
- 'ID-PP-17-2025':{
-  source:'https://jdih.bpkp.go.id/dokumen/data_dokumen/Salinan%20PP%20Nomor%2017%20Tahun%202025_compressed.pdf',
-  scope:'Electronic system operators supplying connected products, services and features designed for or likely accessed by children.',
-  authority:'Komdigi',tierNote:'High or low risk based on stranger contact, harmful content, exploitation as consumers, personal-data safety, addiction and psychological/physiological harm. Age bands and parental approval affect account eligibility; implementation under Regulation 9/2026.',
-  points:[
-   p(S,'Arts. 4–5','Assess products and features intended for or likely accessed by children, including evidence of child user composition, targeted marketing and child-attractive design.'),
-   p(S,'Arts. 5, 20–22','Assess high or low risk and apply age eligibility and appropriate age verification; obtain parental consent where required.'),
-   p(G,'Arts. 4–5, 20–22','Evaluate gaming features separately for stranger interaction, harmful content, consumer exploitation, addictive use and data risks, rather than assuming all games are one category.'),
-   p(O,'Arts. 20–22','Apply age suitability requirements to covered products and account eligibility; distinguish child-directed, low-risk provisions from high-risk restrictions.'),
-   p(O,'Arts. 49–50','Observe the transition for operators to adjust systems, up to two years from promulgation, subject to specific implementing requirements.'),
-  ],supplemental:[
-   {title:'Komdigi statutory risk-assessment text',url:'https://jdih.komdigi.go.id/produk_hukum/unduh/id/965/t/peraturan%2Bpemerintah%2Bnomor%2B17%2Btahun%2B2025#page=5'},
-   {title:'Ministry implementation announcement',url:'https://portal.komdigi.go.id/kanal-publik/berita-kini/permen-komdigi-terbit-pemerintah-mulai-implementasi-perlindungan-anak-di-platform-digital'}
-  ]},
- 'ID-PERMEN-9-2026':{
-  source:'https://peraturan.bpk.go.id/Details/346040/permenkomdigi-no-9-tahun-2026',
-  scope:'Implementing rules for PP Tunas; operators of child-directed or likely child-accessible products, services and features.',
-  authority:'Komdigi',tierNote:'High/low risk per Art. 8 and PP Tunas; networking and social media default high risk unless ministerial determination changes profile. Under 13 low-risk child-designed accounts only with parental consent; high-risk account minimum 16, under-18 safeguards remain.',
-  points:[
-   p(S,'Art. 30','Treat covered social networking and social media as high risk unless the documented assessment and ministerial determination establish otherwise.'),
-   p(S,'Art. 30(3)','Deactivate accounts of children under 16 on covered high-risk networking/social media services.'),
-   p(G,'Art. 8; Ministerial Decree 140/2026','Assess game features and services against the statutory child-risk criteria. The government expressly included Roblox in the initial high-risk group.'),
-   p(O,'Arts. 2, 8','Use defined age bands and assess child-designed/likely accessible products; check low-risk age/account conditions and guardian consent.'),
-   p(O,'Ch. III','Perform operator self-assessment and submit accurate, complete risk information for government verification and profile determination.'),
-   p(O,'Ch. II–III','Implement appropriate safety-by-design, privacy-by-design and age assurance measures and applicable follow-up reporting or reassessment.'),
-  ],supplemental:[
-   {title:'Komdigi implementation and initial high-risk designations',url:'https://portal.komdigi.go.id/kanal-publik/berita-kini/permen-komdigi-terbit-pemerintah-mulai-implementasi-perlindungan-anak-di-platform-digital'},
-   {title:'Government-hosted unofficial translation, age thresholds',url:'https://jdih.komdigi.go.id/index.php/produk_hukum/unduhTerjemahan/id/1007/t/peraturan%2Bmenteri%2Bkomunikasi%2Bdan%2Bdigital%2Bnomor%2B9%2Btahun%2B2026#page=14'}
-  ]},
  'KR-AI-FRAMEWORK-2025':{
   source:'https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&lsiSeq=282791',
   scope:'AI businesses supplying covered AI systems or products/services using them; obligations differentiate generative AI, high-impact AI and compute-threshold systems.',
@@ -737,6 +708,481 @@ export const detailedLaws: Record<string,DetailedLaw> = {
  "KR-BILL-2221711-2026":{"source": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221711/detailRP", "scope": "Proposed online service obligations described in official proposal summary; final scope and implementing rules not established.", "authority": "National Assembly; competent statutory regulator if enacted", "tierNote": "Pending proposal, not binding law. Qualifying providers; thresholds and exact draft text not verified.", "points": [{"sector": "Social media", "provision": "Proposed Art. 2(1)(3-4,3-5)", "text": "Define social media services and personalised recommendation systems."}, {"sector": "Social media", "provision": "Proposed Arts. 42-4–42-5", "text": "Require qualifying large social-media providers to verify age and prohibit personalised recommendations based on youth users’ behavioural data."}, {"sector": "Social media", "provision": "Proposed Art. 76(4)(3-2,3-3)", "text": "Provide administrative fines for breaches; amount and precise exceptions not established from official summary."}]},
  "KR-BILL-2217734-2026":{"source": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2217734/detailRP", "scope": "Proposed online service obligations described in official proposal summary; final scope and implementing rules not established.", "authority": "National Assembly; competent statutory regulator if enacted", "tierNote": "Pending proposal, not binding law. Exact coverage and exceptions require original bill text.", "points": [{"sector": "Social media", "provision": "Proposed Art. 2(1)(14–16)", "text": "Define social networking, algorithmic personalised recommendations and features designed to increase time spent; latter scopes to be prescribed."}, {"sector": "Social media", "provision": "Proposed Art. 42-4", "text": "Restrict personalised recommendations and engagement-driving features by default for minor accounts; permit exceptions prescribed by presidential decree."}, {"sector": "Social media", "provision": "Proposed Art. 42-5(1–2)", "text": "Provide youth users overdependence and mental-health warnings and understandable information about protection settings, recommendation operation and disabling mechanisms."}, {"sector": "Social media", "provision": "Proposed Art. 41(1)(4)", "text": "Provide policy support for prevention of excessive youth social-network use."}, {"sector": "Social media", "provision": "Proposed Art. 76(3)(3-2,3-3)", "text": "Create administrative fines for breaches of youth-protection obligations; exact amounts not confirmed from official summary."}]},
  "KR-BILL-2224274-2026":{"source": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224274/detailRP", "scope": "Proposed online service obligations described in official proposal summary; final scope and implementing rules not established.", "authority": "National Assembly; competent statutory regulator if enacted", "tierNote": "Pending proposal, not binding law. Exact coverage and exceptions require original bill text.", "points": [{"sector": "Social media", "provision": "Proposed Art. 44-7(4)", "text": "Add illegal narcotics-related online information to fast-track procedures. Within seven days of an eligible central authority request, review and issue a corrective demand; where not followed, the commission must order handling of the content."}, {"sector": "Social media", "provision": "Proposed Art. 32-5(1)(2)", "text": "Extend duties of foreign providers’ domestic agents to implement corrective orders, rather than only acting on document submission."}]},
+ 'ID-PSE-5-2020':{
+   "source": "https://jdih.komdigi.go.id/storage/files/1606874857-Salinan_PM_Kominfo_Nomor_5_Tahun_2020.pdf",
+   "scope": "Private electronic system operators serving Indonesia, including domestic and qualifying overseas services.",
+   "authority": "Komdigi",
+   "tierNote": "General PSE duties; additional user-generated content and specified cloud-provider exceptions. No blanket game prohibition.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Arts. 9–10",
+       "text": "Provide Indonesian-language usage instructions; prevent prohibited material and dissemination. User-generated content operators must establish governance and accessible public reporting."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Art. 10",
+       "text": "Respond to reports, investigate or seek verification, notify the uploader and reject unsupported prohibited-content reports."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Arts. 14–16",
+       "text": "Observe applicable takedown orders within 24 hours, or within four hours for urgent categories; noncompliance can result in warnings, fines under applicable rules or access blocking."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Arts. 2–5",
+       "text": "Online game and other covered content service operators register electronic systems before operating, including qualifying foreign operators serving Indonesia."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 6–8",
+       "text": "Maintain registration information and comply with administrative registration requirements; nonregistration can cause access blocking."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Art. 11",
+       "text": "UGC liability exception depends on governance, reporting and compliance with removal obligations; it is not blanket immunity."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Art. 47 as amended",
+       "text": "Registration transition runs six months from applicable OSS risk-based system commencement, not a new 2026 deadline."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "2021 amendment",
+       "url": "https://jdih.komdigi.go.id/storage/files/1622448768-Salinan_PM_Kominfo_Nomor_10_Tahun_2021_JDIH.pdf"
+     }
+   ]
+ },
+ 'ID-GAME-LICENSING-15-2025':{
+   "source": "https://jdih.komdigi.go.id/storage/files/1761214807-PM_KOMDIGI_15_TAHUN_2025_PENGUNDANGAN.pdf",
+   "scope": "Software publishing and game publishers within applicable risk-based business licensing and IGRS standards.",
+   "authority": "Komdigi",
+   "tierNote": "Annex I specifies business activity KBLI 58200; Annex II IGRS certification. Not an across-the-board monetisation ban.",
+   "points": [
+     {
+       "sector": "Video games",
+       "provision": "Annex I · KBLI 58200",
+       "text": "Meet applicable PSE private registration and game classification business-support licensing (PB UMKU) requirements."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Annex II · pp. 137–138",
+       "text": "Apply for Indonesian Game Rating System certification online with self-assessment."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Annex II",
+       "text": "Identify the publisher and contact details, game title, distribution, genre, release, version, game description and gameplay."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Annex II",
+       "text": "Provide required screenshots/content samples, access link and information about game monetisation for classification."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Annex II",
+       "text": "Undergo conformity verification by classification testers and obtain the Directorate-General certificate where requirements are met."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Annex I",
+       "text": "Comply with activity standards and applicable periodic reporting."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Official JDIH metadata",
+       "url": "https://jdih.komdigi.go.id/produk_hukum/view/id/985/t/peraturan%2Bmenteri%2Bkomunikasi%2Bdan%2Bdigital%2Bnomor%2B15%2Btahun%2B2025"
+     }
+   ]
+ },
+ 'ID-GAME-INDUSTRY-19-2024':{
+   "source": "https://peraturan.bpk.go.id/Download/336212/Salinan%20Perpres%20Nomor%2019%20Tahun%202024.pdf",
+   "scope": "Government, regions and stakeholders involved in national game industry development.",
+   "authority": "National coordination team and participating ministries",
+   "tierNote": "Government programme, not platform compliance tier or new game monetisation restriction.",
+   "points": [
+     {
+       "sector": "Video games",
+       "provision": "Arts. 2–3",
+       "text": "Use the national programme as guidance for sector policy, development planning and stakeholder implementation."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Art. 4",
+       "text": "Government and regions may collaborate with education, business, industry, communities and media."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Arts. 5–9",
+       "text": "Establish inter-ministerial coordination, planning, implementation and oversight of the game industry acceleration programme."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Annex",
+       "text": "Track programme measures and follow-up implementing instruments separately; no direct universal provider duty inferred from programme goals."
+     }
+   ],
+   "supplemental": []
+ },
+ 'ID-PP-17-2025':{
+   "source": "https://peraturan.bpk.go.id/Download/377994/PP%20Nomor%2017%20Tahun%202025.pdf",
+   "scope": "Electronic system operators whose connected products, services or features target or are likely accessed by children.",
+   "authority": "Komdigi",
+   "tierNote": "High risk if any statutory risk is high; low only if all are low. Age bands 3–5, 6–9, 10–12, 13–15 and 16–17. Under 13: eligible child-designed low-risk accounts; 13–15: low risk; 16–17: any risk, with applicable guardian consent.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Arts. 4–6, 20–21",
+       "text": "Assess child access and risk by feature; enforce age eligibility and parental supervision."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Arts. 7–9",
+       "text": "Obtain guardian consent before access. A 17-year-old may consent subject to notification seeking guardian confirmation; refusal invalidates consent and requires deletion."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Arts. 10–11",
+       "text": "Default to highest child privacy, provide accessible explanations and preserve protective settings on updates or reset to high."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Arts. 4–6, 17–19",
+       "text": "Assess game features for stranger contact, harmful content, consumer exploitation, data, addiction and health risks; prohibit manipulative designs causing harm or excessive data collection."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Arts. 20–22",
+       "text": "Apply risk-proportionate age verification and guardian controls; do not assume every game is high risk."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 12–16",
+       "text": "Provide education, annual reporting and age-appropriate choice; restrict third-party processing and protect connected-toy data."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 18–19",
+       "text": "Disable precise location by default except narrowly necessary uses; restrict profiling subject to statutory child-interest and integral-feature exceptions and safeguards."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Art. 22",
+       "text": "Limit verification data to age checks, delete afterwards unless legally retained, allow challenge/correction; apply child privacy protection to all users if age cannot be verified."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Art. 49",
+       "text": "Adjust within two years from promulgation, subject to earlier implementing deadlines."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Official promulgation metadata",
+       "url": "https://peraturan.bpk.go.id/Details/316698/pp-no-17-tahun-2025"
+     }
+   ]
+ },
+ 'ID-PERMEN-9-2026':{
+   "source": "https://jdih.komdigi.go.id/index.php/produk_hukum/unduh/id/1007/t/peraturan%2Bmenteri%2Bkomunikasi%2Bdan%2Bdigital%2Bnomor%2B9%2Btahun%2B2026",
+   "scope": "Operators of child-directed or likely child-accessible products, services and features.",
+   "authority": "Komdigi",
+   "tierNote": "High risk if any of seven statutory factors high; networking/social platforms default high unless ministry determines otherwise. Under-16 accounts in designated high-risk groups deactivate; low-risk age bands and guardian requirements remain.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Art. 30",
+       "text": "Treat social networking and social media as high risk unless documented assessment and ministerial determination establish otherwise; deactivate covered under-16 accounts."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Arts. 2–7",
+       "text": "Set and communicate minimum age, document assessment before availability, use safety and privacy design and age verification."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Arts. 14–15",
+       "text": "Assess targeting children with advertisements or paid content, one-time payments/subscriptions, purchase facilities and profit optimisation based on child profiling."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Art. 26",
+       "text": "On changed risk, evaluate relevant mitigations, potentially in-app purchases, spending controls, paid-content declarations and refunds; these examples are not universal mandates."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Art. 30; Decree 140",
+       "text": "Initial designation expressly includes Roblox; no blanket designation of every game."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 8–20",
+       "text": "Assess statutory risk indicators, including contact, harmful content, consumer exploitation, data, addiction and psychological/physiological harm."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 21–25, 62",
+       "text": "Submit accurate risk evidence and contact information for verification; first reports within three months of entry into force."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 26–29",
+       "text": "Reassess changed risk, submit new evidence; prior ministerial profile remains until official redetermination. Inform users of minimum-age changes and enable parental supervision."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Official gazette metadata",
+       "url": "https://peraturan.bpk.go.id/Details/346040/permenkomdigi-no-9-tahun-2026"
+     }
+   ]
+ },
+ 'ID-DECREE-140-2026':{
+   "source": "https://jdih.komdigi.go.id/index.php/produk_hukum/unduh/id/1008/t/keputusan%2Bmenteri%2Bkomunikasi%2Bdan%2Bdigital%2Bnomor%2B140%2Btahun%2B2026",
+   "scope": "Eight named initial high-risk services; subsequent classifications must be verified.",
+   "authority": "Komdigi",
+   "tierNote": "Designated high-risk services: Instagram, Facebook, Threads, TikTok, YouTube, Bigo Live, Roblox and X. Phased from 28 March 2026; not all gaming services.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Diktum I–II",
+       "text": "Update publicly available minimum-age guidelines and deactivate affected under-16 accounts."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Diktum II",
+       "text": "Provide guidance for affected accounts and handling disputes; report implementation periodically."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Annex; Diktum I–II",
+       "text": "Roblox is explicitly designated; apply the named-service requirements, not a universal gaming classification."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Diktum III–V",
+       "text": "Implement in phases, self-assess and follow the applicable ministerial process to change the risk classification."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Issuer record",
+       "url": "https://jdih.komdigi.go.id/produk_hukum/view/id/1008/t/keputusan-menteri-komunikasi-dan-digital-nomor-140-tahun-2026"
+     }
+   ]
+ },
+ 'PH-RA-10173':{
+   "source": "https://privacy.gov.ph/Data-Privacy-Act/",
+   "scope": "Personal information controllers and processors within statutory territorial scope; cross-sector including social platforms, games and AI.",
+   "authority": "National Privacy Commission",
+   "tierNote": "Personal vs sensitive personal information (including age); stricter statutory conditions for sensitive data. No general social media age ban.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Ss. 11–12",
+       "text": "Process personal data transparently, for legitimate specified purposes and proportionately; establish a lawful processing basis."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Ss. 3(l), 13",
+       "text": "Age is sensitive personal information; its processing is prohibited unless a specified exception applies, including appropriately specific consent."
+     },
+     {
+       "sector": "Social media",
+       "provision": "S. 16",
+       "text": "Inform users about processing, access, sources and recipients; enable correction, objection/blocking or removal as applicable and disclose automated processing information."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Ss. 11–13",
+       "text": "Apply lawful, proportionate collection to player data and age assurance; no automatic game classification or loot-box rule arises from this Act."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Ss. 14, 20–21",
+       "text": "Maintain appropriate organizational, physical and technical security; controllers remain accountable for subcontractors and personal data transfers."
+     },
+     {
+       "sector": "General / other",
+       "provision": "S. 20(f); IRR",
+       "text": "Notify NPC and affected people of qualifying breaches under statutory conditions; implementing rules prescribe 72 hours."
+     },
+     {
+       "sector": "General / other",
+       "provision": "S. 16; IRR",
+       "text": "Support applicable access, correction and other data subject rights; provide information on automated decisions/profiling where prescribed."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Implementing rules",
+       "url": "https://privacy.gov.ph/implementing-rules-regulations-data-privacy-act-2012/"
+     }
+   ]
+ },
+ 'PH-NPC-2024-03':{
+   "source": "https://privacy.gov.ph/wp-content/uploads/2024/12/Advisory-2024.12.17-Guidelines-on-Child-Oriented-Transparency-w-SGD.pdf",
+   "scope": "Controllers processing children’s personal data, including services not exclusively designed for children.",
+   "authority": "National Privacy Commission",
+   "tierNote": "Risk-based context-specific guidance under DPA; children are under 18 or older persons within the defined disability exception. No blanket age ban.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "S. 2",
+       "text": "Consider age assurance appropriate to processing risk; self-declared age may be inadequate for high-risk processing. Explain purpose and use a lawful basis."
+     },
+     {
+       "sector": "Social media",
+       "provision": "S. 2",
+       "text": "Default child accounts to highest privacy: disable geolocation, private profiles and minimize sharing; provide easily accessible protective controls."
+     },
+     {
+       "sector": "Social media",
+       "provision": "S. 3",
+       "text": "Provide simple child-friendly notices separate from adult versions, even where products also serve adults."
+     },
+     {
+       "sector": "Video games",
+       "provision": "S. 3(E)",
+       "text": "Do not use familiar trusted characters to induce unnecessary data disclosure or designs nudging children toward weaker privacy. This is not a loot-box ban."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Ss. 2–3",
+       "text": "Provide proportionate age assurance and understandable game-specific privacy choices and just-in-time notices."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Ss. 2, 5",
+       "text": "Assess risks and implement context-specific enhanced security and privacy controls with the child’s best interests primary."
+     },
+     {
+       "sector": "General / other",
+       "provision": "S. 3",
+       "text": "Explain specific processing, purposes, lawful basis, risks, settings, rights and updates; use layered and just-in-time notices."
+     },
+     {
+       "sector": "General / other",
+       "provision": "S. 4",
+       "text": "For mandatory breach notification, notify both affected children and guardians in language the children understand."
+     },
+     {
+       "sector": "General / other",
+       "provision": "S. 5",
+       "text": "Controller remains accountable for outsourced processing."
+     }
+   ],
+   "supplemental": []
+ },
+ 'PH-NPC-2022-04':{
+   "source": "https://privacy.gov.ph/wp-content/uploads/2023/05/Circular-2022-04.pdf",
+   "scope": "Controllers and processors meeting mandatory registration criteria or operating automated processing systems.",
+   "authority": "National Privacy Commission",
+   "tierNote": "≥250 employees, ≥1,000 sensitive-data subjects, or risk to rights/freedoms: register all systems. Systems involving processing personal data with automated decisions/profiling always register.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "S. 5",
+       "text": "Register qualifying social platform systems including systems involving automated decision-making or profiling."
+     },
+     {
+       "sector": "Video games",
+       "provision": "S. 5",
+       "text": "Register covered game data systems, including systems processing personal data for automated decisions/profiling; no universal game licence requirement."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Ss. 5–6",
+       "text": "Register own covered systems and identify service-provider systems; non-mandatory non-voluntary entities submit sworn declaration."
+     },
+     {
+       "sector": "General / other",
+       "provision": "S. 7",
+       "text": "Register new system or inaugural data protection officer within 20 days; update minor amendments or DPO changes within ten days."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Ss. 9–14",
+       "text": "Apply through NPC platform, submit required registration details and maintain valid registration certificate (one year)."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Ss. 26–27",
+       "text": "Identify automated decision-making or profiling in registration and notify applicable changes, including methods and logic."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Ss. 29–32",
+       "text": "Display valid NPC registration seal as prescribed, including main website requirements."
+     }
+   ],
+   "supplemental": []
+ },
+ 'PH-HBN-9461-2026':{
+   "source": "https://docs.congress.hrep.online/legisdocs/first_20/CR00348.pdf",
+   "scope": "House committee proposal, not a statement of final enrolled obligations.",
+   "authority": "Philippine Congress",
+   "tierNote": "Pending enactment. House committee version: baseline covered entities (s. 27); designated enhanced safeguarding entities (ss. 3(j), 28) by scale, reach, functionality, systemic impact or repeated reports. Not verified as the final enrolled text.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "S. 27(a)(1)–(2)",
+       "text": "Proposed reasonable, proportionate and technically feasible risk mitigation; enforce service terms prohibiting child exploitation and synthetic abuse material."
+     },
+     {
+       "sector": "Social media",
+       "provision": "S. 27(a)(3)–(5)",
+       "text": "Maintain accessible reporting and correction channels, public safety information and corporate child safeguarding standards."
+     },
+     {
+       "sector": "Social media",
+       "provision": "S. 27(b)(ii)–(iii)",
+       "text": "Proposed removal within 24 hours of specified authority notice, actual knowledge or apparent abuse-material notice; 48 hours for specified other abuse notices. Report resulting restrictions within three days."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Ss. 3(u), 27",
+       "text": "Where interactive game services meet the broad intermediary or technology-platform definition, apply relevant risk mitigation, reporting and product-use restrictions. Not a game monetisation ban."
+     },
+     {
+       "sector": "AI companions",
+       "provision": "Ss. 3(k), 27(a)(2)",
+       "text": "Synthetic content and AI-enabled services fall within relevant definitions and proposed service-use safeguards; not a general companion ban."
+     },
+     {
+       "sector": "General / other",
+       "provision": "S. 27(b)(i)",
+       "text": "Proposed one-year preservation of subscriber/registration information from transaction and content data after competent notice, extendible another year."
+     },
+     {
+       "sector": "General / other",
+       "provision": "S. 28(a)",
+       "text": "Designated enhanced entities conduct annual or more frequent documented risk assessments, and before material product changes."
+     },
+     {
+       "sector": "General / other",
+       "provision": "S. 28(b)–(d)",
+       "text": "Designated entities maintain secure authority portal, urgent escalation procedures and safeguarding officer."
+     },
+     {
+       "sector": "General / other",
+       "provision": "S. 28(e)–(f)",
+       "text": "Designated entities publish transparency reports every six months; covered foreign designated services appoint Philippine legal representative within six months of designation, subject to shorter justified periods."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Indexed Senate procedural record",
+       "url": "https://senate.gov.ph/legislative-documents/bills/629178?congress=20th+Congress"
+     }
+   ]
+ },
 }
 export const wordCount=(s:string)=>s.trim().split(/\s+/).filter(Boolean).length
 export type PoliticalDigest={ text:string; source:string; basis:'Reviewed primary source' }
@@ -768,6 +1214,11 @@ export const verifiedGovernmentLinks:Record<string,string[]>={
 const mddi='https://www.mddi.gov.sg/newsroom/'
 const sg=(slug:string)=>mddi+slug+'/'
 export const politics:Record<string,PoliticalDigest>={
+ 'ID-ASPHALT-20261203':{
+   "text": "Sonny Hendra Sudaryana clarified that Asphalt Legends’ withdrawal was not attributed to Indonesian Game Rating System or PP Tunas requirements. Komdigi sought clarification from Gameloft and is evaluating IGRS. No enforcement decision was announced.",
+   "source": "https://portal.komdigi.go.id/kanal-publik/berita-kini/komdigi-penarikan-layanan-gim-asphalt-legends-tidak-berhubungan-dengan-igrs-maupun-pp-tunas",
+   "basis": "Reviewed primary source"
+ },
  "KR-BILL-2221679-2026-SPONSOR":d("Kim proposed age verification, guardian consent for under-14 accounts, a daily personalised-recommendation limit and protection against unapproved private contacts, citing excessive use and exposure to risks from unknown users. This is a sponsorship position; no linked government response identified.","https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221679/detailRP"),
  "KR-BILL-2221711-2026-SPONSOR":d("Baek proposed age checks for large social media providers and restrictions on personalised recommendations for youth accounts, citing excessive use, harms to learning and wellbeing, and exposure to harmful information. No direct government response identified.","https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221711/detailRP"),
  "KR-BILL-2217734-2026-SPONSOR":d("Hwang proposed default restrictions on algorithmic and engagement-driving features, understandable warnings and information about protections, arguing that platform responsibility should not fall solely on families and schools. No linked government response identified.","https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2217734/detailRP"),

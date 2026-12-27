@@ -820,6 +820,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
     if mime == "application/pdf" or data.startswith(b"%PDF"):
         body=pdf_text(data, source.market)
         title, stamp=sansad_question_header(url,body)
+        if not stamp:
+            from .vn_ph import npc_pdf_header
+            npc_title,npc_stamp=npc_pdf_header(url,body)
+            if npc_stamp:
+                title,stamp=npc_title,npc_stamp
         yield "body", url, title, stamp or govinfo_publication(url), body
         return
     if "json" in mime or data.lstrip().startswith(b"{"):

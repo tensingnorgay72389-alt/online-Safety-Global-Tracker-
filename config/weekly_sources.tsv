@@ -252,7 +252,7 @@ my	regulator	Personal Data Protection Commissioner	https://www.pdp.gov.my/
 my	regulator	Communications and Multimedia Content Forum	https://contentforum.my/
 my	consultation	Communications and Multimedia Content Forum consultation papers and feedback reports	https://contentforum.my/content-code/
 vn	regulator	National Competition Commission	https://vcc.gov.vn/
-ph	guidance	National Privacy Commission advisories	https://privacy.gov.ph/advisories/
+ph	guidance	National Privacy Commission advisories	https://privacy.gov.ph/pips-and-pics/advisories-circulars/
 in	regulator	Central Consumer Protection Authority	https://consumeraffairs.gov.in/
 in	consultation	Innovate India MyGov consultations	https://innovateindia.mygov.in/
 br	regulator	National Council for the Rights of Children and Adolescents	https://www.gov.br/participamaisbrasil/conanda
@@ -326,3 +326,6 @@ br	regulator	ANPD regulatory acts	https://www.gov.br/anpd/pt-br/acesso-a-informa
 br	regulator	ANPD board deliberative circuits	https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuito-deliberativo
 br	consultation	ANPD public participation register	https://www.gov.br/anpd/pt-br/acesso-a-informacao/participacao-social/outras-acoes
 kr	bills	Korea legislative status mirror - introduction and progress	https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out
+ph	news	National Privacy Commission press releases	https://privacy.gov.ph/category/news-and-events/press-releases/
+id	gazette	Komdigi legal document upload index	https://jdih.komdigi.go.id/produk_hukum/kategori
+id	gazette	Komdigi annual legal inventory	https://jdih.komdigi.go.id/produk_hukum/inventarisasi

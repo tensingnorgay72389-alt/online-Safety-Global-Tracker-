@@ -13,10 +13,10 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,71);assert.equal(events.length,776)
+assert.equal(historical.length,77);assert.equal(events.length,792)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
-assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,51)
+assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,53)
 assert.ok(politics['ece4f904827bfb72e9a0bee8d8e6e8ca'].text.includes('PEGI'))
 console.log('Expanded source-reviewed profiles:',Object.keys(detailedLaws).length,'political records:',Object.keys(politics).length)
 assert.ok(detailedLaws['MX-EDS-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('expressly')))
@@ -51,3 +51,8 @@ assert.equal(related(byID.get('BR-PDL-470-AMIN')!).length,0)
 assert.ok(detailedLaws['KR-BILL-2221679-2026'].tierNote.includes('Pending proposal'))
 assert.ok(byID.get('KR-BILL-2224274-2026-INTRO')?.origin.includes('verified current sweep'))
 assert.ok(detailedLaws['KR-BILL-2224274-2026'].points.some(p=>p.text.includes('seven days')))
+
+assert.ok(detailedLaws["ID-PERMEN-9-2026"].points.some(p=>p.text.includes("not universal mandates")))
+assert.ok(detailedLaws["PH-NPC-2024-03"].points.some(p=>p.text.includes("not a loot-box ban")))
+assert.ok(byID.get("ID-PSE-JUDGMENT-20230516")?.summary.includes("appeal status"))
+assert.ok(historical.find(x=>x.id==="PH-HBN-9461-2026")?.status.includes("enactment not verified"))

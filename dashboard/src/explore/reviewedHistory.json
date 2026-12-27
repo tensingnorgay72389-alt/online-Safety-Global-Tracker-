@@ -1663,6 +1663,155 @@
       "deadline": null,
       "historical_not_new": false,
       "alert": false
+    },
+    {
+      "id": "ID-PSE-5-2020",
+      "market": "ID",
+      "title": "Kominfo Regulation 5/2020 · Private electronic system operators",
+      "status": "Binding regulation as issued · amended by 10/2021",
+      "sector": "Social media / Video games / Private electronic systems",
+      "lens": "Online safety",
+      "sources": [
+        "https://jdih.komdigi.go.id/storage/files/1606874857-Salinan_PM_Kominfo_Nomor_5_Tahun_2020.pdf",
+        "https://jdih.komdigi.go.id/storage/files/1622448768-Salinan_PM_Kominfo_Nomor_10_Tahun_2021_JDIH.pdf"
+      ],
+      "points": [
+        "Register covered private electronic systems; implement Indonesian-language instructions, prohibited-content governance and complaints handling.",
+        "Comply with applicable 24-hour standard and four-hour urgent takedown directions."
+      ],
+      "context": [
+        "adopted · 2020-11-16",
+        "promulgated / effective · 2020-11-24",
+        "Art. 47 amended 2021-05-21 with transition tied to OSS effective operation. Current consolidation must be monitored; revision evaluation is not enacted."
+      ],
+      "evidence": "Official 41-page regulation and 4-page amendment actually retrieved.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "ID-GAME-LICENSING-15-2025",
+      "market": "ID",
+      "title": "Komdigi Regulation 15/2025 · Risk-based business licensing and game classification",
+      "status": "Binding standards · official JDIH in force",
+      "sector": "Video games / Digital business licensing",
+      "lens": "Online safety",
+      "sources": [
+        "https://jdih.komdigi.go.id/storage/files/1761214807-PM_KOMDIGI_15_TAHUN_2025_PENGUNDANGAN.pdf",
+        "https://jdih.komdigi.go.id/produk_hukum/view/id/985/t/peraturan%2Bmenteri%2Bkomunikasi%2Bdan%2Bdigital%2Bnomor%2B15%2Btahun%2B2025"
+      ],
+      "points": [
+        "Software publishing must comply with applicable electronic-system registration and game classification licensing standards.",
+        "Game classification certification requires self-assessment, information on gameplay/content and monetisation, conformity testing and certificate issuance."
+      ],
+      "context": [
+        "adopted · 2025-10-20",
+        "promulgated / effective · 2025-10-22 (JDIH metadata)",
+        "Repeals 3/2021; separate from game classification Regulation 2/2024."
+      ],
+      "evidence": "Official 142-page signed-text PDF and issuer record; annexes I–II.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "ID-GAME-INDUSTRY-19-2024",
+      "market": "ID",
+      "title": "Presidential Regulation 19/2024 · National game industry acceleration",
+      "status": "Government programme · regulation in force as issued",
+      "sector": "Video games / Industry development",
+      "lens": "Online safety",
+      "sources": [
+        "https://peraturan.bpk.go.id/Download/336212/Salinan%20Perpres%20Nomor%2019%20Tahun%202024.pdf"
+      ],
+      "points": [
+        "Establishes government and regional policy coordination and a national game industry acceleration programme.",
+        "Provides direction for regulatory development, industry capability and collaboration, not immediate universal platform duties."
+      ],
+      "context": [
+        "adopted / promulgated / effective · 2024-02-12",
+        "Date in signed original; BPK catalogue year typo must not replace signed text."
+      ],
+      "evidence": "Official signed presidential regulation and annex, pp. 3–8.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "ID-DECREE-140-2026",
+      "market": "ID",
+      "title": "Komdigi Ministerial Decision 140/2026 · Initial high-risk services",
+      "status": "Binding ministerial designation · phased implementation",
+      "sector": "Social media / Video games",
+      "lens": "Online safety",
+      "sources": [
+        "https://jdih.komdigi.go.id/index.php/produk_hukum/unduh/id/1008/t/keputusan%2Bmenteri%2Bkomunikasi%2Bdan%2Bdigital%2Bnomor%2B140%2Btahun%2B2026",
+        "https://jdih.komdigi.go.id/produk_hukum/view/id/1008/t/keputusan-menteri-komunikasi-dan-digital-nomor-140-tahun-2026"
+      ],
+      "points": [
+        "Initial high-risk services: Instagram, Facebook, Threads, TikTok, YouTube, Bigo Live, Roblox and X.",
+        "Adjust minimum age, deactivate affected child accounts, guide resolution of affected accounts/disputes and report implementation."
+      ],
+      "context": [
+        "issued / effective · 2026-03-17 (issuer metadata)",
+        "phased implementation · 2026-03-28",
+        "PDF day is blank; issuer date used. Determination may change following statutory assessment."
+      ],
+      "evidence": "Official five-page decision and issuer index.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "PH-RA-10173",
+      "market": "PH",
+      "title": "Republic Act 10173 · Data Privacy Act of 2012",
+      "status": "Enacted statute · general privacy obligations",
+      "sector": "Social media / Video games / Personal data",
+      "lens": "Online safety",
+      "sources": [
+        "https://privacy.gov.ph/Data-Privacy-Act/",
+        "https://privacy.gov.ph/implementing-rules-regulations-data-privacy-act-2012/"
+      ],
+      "points": [
+        "Process personal data lawfully, fairly and proportionately, with rights and security safeguards.",
+        "Age is sensitive personal information and the special processing rules apply. Controllers remain accountable for outsourced and transferred data."
+      ],
+      "context": [
+        "approved · 2012-08-15",
+        "effective date depends on statutory publication; exact publication verification pending.",
+        "IRR provides conditions for 72-hour mandatory breach notification."
+      ],
+      "evidence": "Official NPC full Act and IRR HTML retrieved.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "PH-HBN-9461-2026",
+      "market": "PH",
+      "title": "House Bill 9461 · Proposed strengthening of online child exploitation law",
+      "status": "Enrolled bill sent to President · enactment not verified",
+      "sector": "Social media / Digital intermediaries",
+      "lens": "Online safety",
+      "sources": [
+        "https://docs.congress.hrep.online/legisdocs/first_20/CR00348.pdf",
+        "https://senate.gov.ph/legislative-documents/bills/629178?congress=20th+Congress"
+      ],
+      "points": [
+        "House committee version proposes proportionate risk mitigation, terms and reporting, preservation, removal within specified 24/48-hour periods, reporting within three days, and a designated enhanced-safeguarding tier.",
+        "Do not apply these proposed obligations as final or binding; enrolled version has not been retrieved."
+      ],
+      "context": [
+        "House committee version · 2026-05-26",
+        "reported conference ratification · 2026-09-30",
+        "enrolled sent to President · 2026-12-15 (indexed Senate docket)",
+        "Existing RA11930 remains separate."
+      ],
+      "evidence": "Official House committee report PDF actually retrieved; later status indexed official docket, enrolled full text not retrieved.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "items": [
@@ -8052,6 +8201,394 @@
       "office": "National Assembly",
       "proposition": "Bill 2224274 · fast-track illegal narcotics-related online content",
       "stance": "Supports proposed platform safeguards"
+    },
+    {
+      "id": "ID-PSE-5-2020@2020-11-24",
+      "market": "ID",
+      "instrument": "ID-PSE-5-2020",
+      "date": "2020-11-24",
+      "kind": "Legislation",
+      "stage": "Entry into force",
+      "title": "Kominfo Regulation 5/2020 · Private electronic system operators",
+      "summary": "Regulation published and effective; PSE registration and content moderation framework.",
+      "url": "https://jdih.komdigi.go.id/storage/files/1606874857-Salinan_PM_Kominfo_Nomor_5_Tahun_2020.pdf",
+      "citations": [
+        "https://jdih.komdigi.go.id/storage/files/1606874857-Salinan_PM_Kominfo_Nomor_5_Tahun_2020.pdf",
+        "https://jdih.komdigi.go.id/storage/files/1622448768-Salinan_PM_Kominfo_Nomor_10_Tahun_2021_JDIH.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Social media / Video games / Private electronic systems",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "ID-PSE-5-2020@2021-05-21",
+      "market": "ID",
+      "instrument": "ID-PSE-5-2020",
+      "date": "2021-05-21",
+      "kind": "Legislation",
+      "stage": "Amendment effective",
+      "title": "Kominfo Regulation 5/2020 · Private electronic system operators",
+      "summary": "Regulation 10/2021 amends Article 47 registration transition to six months from OSS risk-based system coming into effect.",
+      "url": "https://jdih.komdigi.go.id/storage/files/1606874857-Salinan_PM_Kominfo_Nomor_5_Tahun_2020.pdf",
+      "citations": [
+        "https://jdih.komdigi.go.id/storage/files/1606874857-Salinan_PM_Kominfo_Nomor_5_Tahun_2020.pdf",
+        "https://jdih.komdigi.go.id/storage/files/1622448768-Salinan_PM_Kominfo_Nomor_10_Tahun_2021_JDIH.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Social media / Video games / Private electronic systems",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "ID-GAME-LICENSING-15-2025@2025-10-22",
+      "market": "ID",
+      "instrument": "ID-GAME-LICENSING-15-2025",
+      "date": "2025-10-22",
+      "kind": "Legislation",
+      "stage": "Entry into force",
+      "title": "Komdigi Regulation 15/2025 · Risk-based business licensing and game classification",
+      "summary": "Risk-based business licensing standards include Indonesian game rating certification and software publishing.",
+      "url": "https://jdih.komdigi.go.id/storage/files/1761214807-PM_KOMDIGI_15_TAHUN_2025_PENGUNDANGAN.pdf",
+      "citations": [
+        "https://jdih.komdigi.go.id/storage/files/1761214807-PM_KOMDIGI_15_TAHUN_2025_PENGUNDANGAN.pdf",
+        "https://jdih.komdigi.go.id/produk_hukum/view/id/985/t/peraturan%2Bmenteri%2Bkomunikasi%2Bdan%2Bdigital%2Bnomor%2B15%2Btahun%2B2025"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Video games / Digital business licensing",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "ID-GAME-INDUSTRY-19-2024@2024-02-12",
+      "market": "ID",
+      "instrument": "ID-GAME-INDUSTRY-19-2024",
+      "date": "2024-02-12",
+      "kind": "Legislation",
+      "stage": "Entry into force",
+      "title": "Presidential Regulation 19/2024 · National game industry acceleration",
+      "summary": "National game industry acceleration programme established.",
+      "url": "https://peraturan.bpk.go.id/Download/336212/Salinan%20Perpres%20Nomor%2019%20Tahun%202024.pdf",
+      "citations": [
+        "https://peraturan.bpk.go.id/Download/336212/Salinan%20Perpres%20Nomor%2019%20Tahun%202024.pdf"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Video games / Industry development",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "ID-DECREE-140-2026@2026-03-17",
+      "market": "ID",
+      "instrument": "ID-DECREE-140-2026",
+      "date": "2026-03-17",
+      "kind": "Legislation",
+      "stage": "Issued",
+      "title": "Komdigi Ministerial Decision 140/2026 · Initial high-risk services",
+      "summary": "Initial eight high-risk services designated under Regulation 9/2026.",
+      "url": "https://jdih.komdigi.go.id/index.php/produk_hukum/unduh/id/1008/t/keputusan%2Bmenteri%2Bkomunikasi%2Bdan%2Bdigital%2Bnomor%2B140%2Btahun%2B2026",
+      "citations": [
+        "https://jdih.komdigi.go.id/index.php/produk_hukum/unduh/id/1008/t/keputusan%2Bmenteri%2Bkomunikasi%2Bdan%2Bdigital%2Bnomor%2B140%2Btahun%2B2026",
+        "https://jdih.komdigi.go.id/produk_hukum/view/id/1008/t/keputusan-menteri-komunikasi-dan-digital-nomor-140-tahun-2026"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Social media / Video games",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "ID-DECREE-140-2026@2026-03-28",
+      "market": "ID",
+      "instrument": "ID-DECREE-140-2026",
+      "date": "2026-03-28",
+      "kind": "Legislation",
+      "stage": "Phased implementation",
+      "title": "Komdigi Ministerial Decision 140/2026 · Initial high-risk services",
+      "summary": "Phased activation of initial designation, not a blanket game ban.",
+      "url": "https://jdih.komdigi.go.id/index.php/produk_hukum/unduh/id/1008/t/keputusan%2Bmenteri%2Bkomunikasi%2Bdan%2Bdigital%2Bnomor%2B140%2Btahun%2B2026",
+      "citations": [
+        "https://jdih.komdigi.go.id/index.php/produk_hukum/unduh/id/1008/t/keputusan%2Bmenteri%2Bkomunikasi%2Bdan%2Bdigital%2Bnomor%2B140%2Btahun%2B2026",
+        "https://jdih.komdigi.go.id/produk_hukum/view/id/1008/t/keputusan-menteri-komunikasi-dan-digital-nomor-140-tahun-2026"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Social media / Video games",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "ID-PSE-BLOCK-20220730",
+      "market": "ID",
+      "instrument": "ID-PSE-5-2020",
+      "date": "2022-07-30",
+      "kind": "Enforcement",
+      "stage": "Platform access blocking",
+      "title": "Platform access blocking · Indonesia PSE registration",
+      "summary": "Jakarta administrative court judgment documents the ministry’s temporary access blocking of unregistered platforms including Valve/Steam and Epic Games; not a game-content ban. Original judgment pp. 159–164.",
+      "url": "https://jdih-ujicoba.komdigi.go.id/storage/files/1701853177-salinan_putusan_424_G_TF_2022_PTUN_JKT.pdf",
+      "citations": [
+        "https://jdih-ujicoba.komdigi.go.id/storage/files/1701853177-salinan_putusan_424_G_TF_2022_PTUN_JKT.pdf"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Registration · platform access",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "ID-PSE-RESTORE-20220802",
+      "market": "ID",
+      "instrument": "ID-PSE-5-2020",
+      "date": "2022-08-02",
+      "kind": "Enforcement",
+      "stage": "Access restored",
+      "title": "Access restored · Indonesia PSE registration",
+      "summary": "Official ministry release quoted in the judgment reports normalization of access to Valve services Steam, CS:GO and Dota after registration compliance. Do not infer the same restoration date for other companies.",
+      "url": "https://www.komdigi.go.id/berita/siaran-pers/detail/siaran-pers-no-311-hm-kominfo-08-2022-tentang-paypal-steam-cs-go-dota-dan-yahoo-telah-dinormalisasi-dibuka-aksesnya",
+      "citations": [
+        "https://www.komdigi.go.id/berita/siaran-pers/detail/siaran-pers-no-311-hm-kominfo-08-2022-tentang-paypal-steam-cs-go-dota-dan-yahoo-telah-dinormalisasi-dibuka-aksesnya",
+        "https://jdih-ujicoba.komdigi.go.id/storage/files/1701853177-salinan_putusan_424_G_TF_2022_PTUN_JKT.pdf"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Registration · platform access",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "ID-PSE-JUDGMENT-20230516",
+      "market": "ID",
+      "instrument": "ID-PSE-5-2020",
+      "date": "2023-05-16",
+      "kind": "Enforcement",
+      "stage": "First-instance challenge dismissed",
+      "title": "First-instance challenge dismissed · Indonesia PSE registration",
+      "summary": "Judgment 424/G/TF/2022/PTUN.JKT dismissed the challenge by three plaintiffs and denied standing to the fourth; delivered May 16. It does not establish current appeal status or ongoing block.",
+      "url": "https://jdih-ujicoba.komdigi.go.id/storage/files/1701853177-salinan_putusan_424_G_TF_2022_PTUN_JKT.pdf",
+      "citations": [
+        "https://jdih-ujicoba.komdigi.go.id/storage/files/1701853177-salinan_putusan_424_G_TF_2022_PTUN_JKT.pdf"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Registration · platform access",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "ID-YOUTUBE-TUNAS-20260409",
+      "market": "ID",
+      "instrument": "ID-DECREE-140-2026",
+      "date": "2026-04-09",
+      "kind": "Enforcement",
+      "stage": "Written warning",
+      "title": "YouTube · PP Tunas written warning",
+      "summary": "Ministry release reports initial administrative written warning against Google/YouTube following April 7 noncompliance assessment. No fine established. Official indexed release, direct delivery blocked.",
+      "url": "https://eppid.komdigi.go.id/berita/detail/kemkomdigi-apresiasi-kepatuhan-meta-pemberian-sanksi-bagi-platform-digital-lain",
+      "citations": [
+        "https://eppid.komdigi.go.id/berita/detail/kemkomdigi-apresiasi-kepatuhan-meta-pemberian-sanksi-bagi-platform-digital-lain"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child account restrictions",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "ID-ROBLOX-TUNAS-20260430",
+      "market": "ID",
+      "instrument": "ID-DECREE-140-2026",
+      "date": "2026-04-30",
+      "kind": "Milestone",
+      "stage": "Compliance commitment",
+      "title": "Roblox · child safety implementation commitment",
+      "summary": "Official ministry release reports Roblox’s formal age verification, communication restrictions for unverified users, age-based catalogue and guardian screen-time tools. Commitment is not a financial penalty or evidence of a blanket game ban; direct release blocked, indexed primary text available.",
+      "url": "https://portal.komdigi.go.id/kanal-publik/berita-kini/pertama-kali-di-dunia-roblox-patuh-pada-aturan-perlindungan-anak-lewat-pp-tunas",
+      "citations": [
+        "https://portal.komdigi.go.id/kanal-publik/berita-kini/pertama-kali-di-dunia-roblox-patuh-pada-aturan-perlindungan-anak-lewat-pp-tunas"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Age assurance · parental controls",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "ID-ASPHALT-20261203",
+      "market": "ID",
+      "instrument": "ID-REVIEW-GAME-2-2024",
+      "date": "2026-12-03",
+      "kind": "Statement",
+      "stage": "Regulator clarification",
+      "title": "Asphalt Legends withdrawal not attributed to Indonesian rules",
+      "summary": "Sonny Hendra Sudaryana said withdrawal was not caused by IGRS or PP Tunas and requested clarification from Gameloft. The ministry is evaluating IGRS. Official indexed release; direct retrieval blocked. No government enforcement case.",
+      "url": "https://portal.komdigi.go.id/kanal-publik/berita-kini/komdigi-penarikan-layanan-gim-asphalt-legends-tidak-berhubungan-dengan-igrs-maupun-pp-tunas",
+      "citations": [
+        "https://portal.komdigi.go.id/kanal-publik/berita-kini/komdigi-penarikan-layanan-gim-asphalt-legends-tidak-berhubungan-dengan-igrs-maupun-pp-tunas"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game classification · regulation scope",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Sonny Hendra Sudaryana",
+      "role": "Government official",
+      "office": "Komdigi",
+      "stance": "Clarifies regulatory scope",
+      "proposition": "IGRS and PP Tunas application"
+    },
+    {
+      "id": "ID-TUNAS-FINES-20260914",
+      "market": "ID",
+      "instrument": "ID-PP-17-2025",
+      "date": "2026-09-14",
+      "kind": "Consultation",
+      "stage": "Proposed administrative fine · not binding",
+      "title": "Komdigi · proposed PP Tunas penalty amounts",
+      "summary": "Official indexed ministry article reports proposed global platform fine of 6% global revenue and domestic micro/small/medium amounts of IDR1bn/5bn/10bn; referenced consultation had closed and Finance submission was planned. Exact consultation dates and final regulation unverified; direct retrieval blocked.",
+      "url": "https://wasdig.komdigi.go.id/kemkomdigi-rumuskan-denda-6-persen-pendapatan-global-bagi-platform-pelanggar-pp-tunas",
+      "citations": [
+        "https://wasdig.komdigi.go.id/kemkomdigi-rumuskan-denda-6-persen-pendapatan-global-bagi-platform-pelanggar-pp-tunas"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Enforcement policy · proposed fines",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-RA-10173@2012-08-15",
+      "market": "PH",
+      "instrument": "PH-RA-10173",
+      "date": "2012-08-15",
+      "kind": "Legislation",
+      "stage": "Approved",
+      "title": "Republic Act 10173 · Data Privacy Act of 2012",
+      "summary": "Data Privacy Act approved; regulates personal data processing, rights and accountability.",
+      "url": "https://privacy.gov.ph/Data-Privacy-Act/",
+      "citations": [
+        "https://privacy.gov.ph/Data-Privacy-Act/",
+        "https://privacy.gov.ph/implementing-rules-regulations-data-privacy-act-2012/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Social media / Video games / Personal data",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HBN-9461-2026@2026-05-26",
+      "market": "PH",
+      "instrument": "PH-HBN-9461-2026",
+      "date": "2026-05-26",
+      "kind": "Legislation",
+      "stage": "House committee version",
+      "title": "House Bill 9461 · Proposed strengthening of online child exploitation law",
+      "summary": "Committee report proposes amendments to child exploitation and intermediary safeguards.",
+      "url": "https://docs.congress.hrep.online/legisdocs/first_20/CR00348.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/first_20/CR00348.pdf",
+        "https://senate.gov.ph/legislative-documents/bills/629178?congress=20th+Congress"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Social media / Digital intermediaries",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HBN-9461-2026@2026-12-15",
+      "market": "PH",
+      "instrument": "PH-HBN-9461-2026",
+      "date": "2026-12-15",
+      "kind": "Legislation",
+      "stage": "Enrolled sent to President",
+      "title": "House Bill 9461 · Proposed strengthening of online child exploitation law",
+      "summary": "Indexed Senate docket records enrolled bill transmitted; no verified enactment.",
+      "url": "https://docs.congress.hrep.online/legisdocs/first_20/CR00348.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/first_20/CR00348.pdf",
+        "https://senate.gov.ph/legislative-documents/bills/629178?congress=20th+Congress"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Social media / Digital intermediaries",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
     }
   ],
   "corrections": {
@@ -9345,6 +9882,29 @@
       "subject": "Meta / Instagram and Facebook",
       "jurisdiction": "BR",
       "reason": "Identifiable platform-level investigation, no merits decision."
+    },
+    "ID-PSE-BLOCK-20220730": {
+      "decision": "include",
+      "subject": "Valve / Steam and Epic Games",
+      "jurisdiction": "ID",
+      "reason": "Platform-level registration enforcement documented in official judgment."
+    },
+    "ID-PSE-RESTORE-20220802": {
+      "decision": "policy_only",
+      "subject": "Valve / Steam and Epic Games",
+      "jurisdiction": "ID",
+      "reason": "Linked milestone of same platform access case; count once."
+    },
+    "ID-PSE-JUDGMENT-20230516": {
+      "decision": "policy_only",
+      "subject": "Valve / Steam and Epic Games",
+      "jurisdiction": "ID",
+      "reason": "Linked milestone of same platform access case; count once."
+    },
+    "ID-YOUTUBE-TUNAS-20260409": {
+      "decision": "include",
+      "subject": "Google / YouTube",
+      "jurisdiction": "ID"
     }
   },
   "annotations": {
