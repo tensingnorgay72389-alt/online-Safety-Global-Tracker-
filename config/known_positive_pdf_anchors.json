@@ -1,0 +1,37 @@
+{
+  "cases": [
+    {
+      "id": "NP-NTA-20820402",
+      "market": "NP",
+      "channel": "regulator_report",
+      "title": "Telegram · Messaging service access restriction",
+      "urls": [
+        "https://www.nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=77"
+      ],
+      "event_date": "2025-07-18",
+      "event_type": "Enforcement",
+      "date_kind": "underlying_event",
+      "text_cues": [
+        "टेलिग्राम"
+      ],
+      "anchor_ocr": true
+    },
+    {
+      "id": "NP-NTA-GAME-2076-DISPOSITION",
+      "market": "NP",
+      "channel": "regulator_report",
+      "title": "PUBG petitions",
+      "urls": [
+        "https://www.nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=82"
+      ],
+      "event_date": "",
+      "event_type": "Enforcement",
+      "date_kind": "underlying_event",
+      "text_cues": [
+        "PUBG"
+      ],
+      "anchor_ocr": true
+    }
+  ],
+  "notes": "Separate targeted page-quality replay, not an additional frozen benchmark cohort. Nepal NTA source has legacy glyph errors; forced OCR checks short topical cues only, not exact docket numbers or dates."
+}

@@ -10,6 +10,7 @@ from datetime import datetime, timezone
 import argparse
 import io
 import json
+import re
 from pathlib import Path
 import subprocess
 import sys
@@ -29,6 +30,58 @@ KIND = {"parliament_question":"questions", "government_response":"questions",
         "regulator_guidance":"regulator", "regulator_report":"regulator"}
 
 
+def page_anchor(url):
+    """Only literal PDF page anchors; ignore ordinary web fragments."""
+    match = re.fullmatch(r"page=([0-9]{1,9})", urlsplit(url).fragment, re.I)
+    return int(match[1]) if match else None
+
+
+def pdf_subset(reader, indices):
+    from pypdf import PdfWriter
+    writer = PdfWriter()
+    for i in indices:
+        writer.add_page(reader.pages[i])
+    buf = io.BytesIO()
+    writer.write(buf)
+    return buf.getvalue()
+
+
+def anchored_samples(reader, cases, market):
+    """Bound distinct pages, evaluate each named page independently.
+
+    A corrupted native text layer can appear long and readable. Forced OCR is
+    opt-in per anchor, with failure retained and no native fallback counted.
+    """
+    anchors = sorted({page_anchor(c["urls"][0]) for c in cases
+                      if page_anchor(c["urls"][0]) is not None})
+    chosen = [n for n in anchors if 1 <= n <= len(reader.pages)][:PDF_PAGE_CAP]
+    force = {page_anchor(c["urls"][0]) for c in cases if c.get("anchor_ocr")}
+    index = {}
+    for n in chosen:
+        native = reader.pages[n-1].extract_text() or ""
+        body = native
+        mode = "native"
+        if n in force or len(native.strip()) < 20:
+            try:
+                body = pdf_text(pdf_subset(reader, [n-1]), market, force_ocr=n in force)
+                mode = "ocr_unresolved" if "[OCR unresolved]" in body else "ocr"
+                if mode == "ocr_unresolved":
+                    body = ""
+            except (ValueError, OSError):
+                body, mode = "", "ocr_unresolved"
+        index[n] = (body, mode)
+    rows = {}
+    for c in cases:
+        n = page_anchor(c["urls"][0])
+        if n is None:
+            continue
+        body, mode = index.get(n, ("", "out_of_range" if not 1 <= n <= len(reader.pages) else "sample_cap"))
+        rows[c["id"]] = (body, {"parser":"partial_pdf_anchor" if body.strip() else "anchor_unresolved",
+                               "anchor_page":n, "anchor_extraction":mode,
+                               "sample_pages":len(chosen), "sample_page_numbers":chosen})
+    return rows, chosen
+
+
 def child(cases):
     """One request for each distinct URL; all related expectations use that body."""
     first = cases[0]
@@ -36,6 +89,7 @@ def child(cases):
     result = {"url":url}
     content = ""
     dates = []
+    anchored = {}
     try:
         final, data, mime = fetch(url)
         result.update(transport="retrieved", mime=mime, bytes=len(data),
@@ -46,23 +100,23 @@ def child(cases):
             from pypdf import PdfReader
             reader=PdfReader(io.BytesIO(data))
             result["pdf_pages"]=len(reader.pages)
-            if len(reader.pages)>PDF_PAGE_CAP:
+            anchored, chosen = anchored_samples(reader, cases, src.market)
+            unanchored = any(page_anchor(c["urls"][0]) is None for c in cases)
+            if anchored and not unanchored:
+                # Only the cited pages were needed; never claim the rest read.
+                result["parser"] = "partial_pdf_anchor"
+            elif anchored or len(reader.pages)>PDF_PAGE_CAP:
                 # Explicitly partial: no claim that the whole PDF was parsed.
-                native=[reader.pages[i].extract_text() or "" for i in range(PDF_PAGE_CAP)]
+                indices = [i for i in range(len(reader.pages)) if i+1 not in chosen][:PDF_PAGE_CAP-len(chosen)]
+                native=[reader.pages[i].extract_text() or "" for i in indices]
                 result["parser"]="partial_pdf_sample"
-                result["sample_pages"]=PDF_PAGE_CAP
+                result["sample_pages"]=len(indices)
                 content="\n".join(native)
                 if any(len(x.strip())<20 for x in native):
                     # Bound OCR to the sampled pages; use the same language
                     # checks and parser as ordinary collection.
-                    from pypdf import PdfWriter
-                    writer=PdfWriter()
-                    for i in range(PDF_PAGE_CAP):
-                        writer.add_page(reader.pages[i])
-                    buf=io.BytesIO()
-                    writer.write(buf)
                     try:
-                        content=pdf_text(buf.getvalue(),src.market)
+                        content=pdf_text(pdf_subset(reader, indices),src.market)
                         result["sample_ocr_unresolved"]=content.count("[OCR unresolved]")
                     except ValueError:
                         result["sample_ocr_unresolved"]=sum(len(x.strip())<20 for x in native)
@@ -72,10 +126,14 @@ def child(cases):
                 dates=[day(row[3]) for row in rows if row[0]=="body" and day(row[3])]
                 result["parser"]="partial_ocr" if "[OCR unresolved]" in content else ("extracted" if content.strip() else "no_body")
         else:
-            rows=list(parse_page(final,data,mime,src,True,listing_title=first["title"]))
-            content="\n".join(row[4] for row in rows if row[0]=="body")
-            dates=[day(row[3]) for row in rows if row[0]=="body" and day(row[3])]
-            result["parser"]="extracted" if content.strip() else "no_body"
+            anchored = {c["id"]: ("", {"parser":"anchor_unresolved",
+                         "anchor_page":page_anchor(c["urls"][0]), "anchor_extraction":"not_pdf"})
+                        for c in cases if page_anchor(c["urls"][0]) is not None}
+            if len(anchored) != len(cases):
+                rows=list(parse_page(final,data,mime,src,True,listing_title=first["title"]))
+                content="\n".join(row[4] for row in rows if row[0]=="body")
+                dates=[day(row[3]) for row in rows if row[0]=="body" and day(row[3])]
+                result["parser"]="extracted" if content.strip() else "no_body"
     except Exception as exc:
         if "transport" not in result:
             code=getattr(exc,"code",None)
@@ -85,15 +143,19 @@ def child(cases):
             result["parser"]=type(exc).__name__
             if isinstance(exc,ValueError) and str(exc) in {"interstitial","unreadable_page","unsupported_api","javascript_required","empty_or_unparsed","index_layout_changed","large_file"}:
                 result["parser"]=str(exc)
-    clean=norm(content)
-    return [{**result,"id":c["id"],"market":c["market"],"channel":c["channel"],
-             "text_characters":len(content), "extracted_dates":sorted(set(dates)),
+    rows = []
+    for c in cases:
+        body, details = anchored.get(c["id"], (content, {}))
+        row_dates = [] if c["id"] in anchored else dates
+        clean = norm(body)
+        rows.append({**result, **details, "url":c["urls"][0], "id":c["id"],"market":c["market"],"channel":c["channel"],
+             "text_characters":len(body), "extracted_dates":sorted(set(row_dates)),
              "cue_status":("not_evaluated" if not clean else
                  "not_specified" if not c.get("text_cues") else
                  "all_match" if all(norm(x) in clean for x in c["text_cues"]) else "not_all_match"),
              "publication_date_status":("not_comparable" if c.get("date_kind")!="published" or not c.get("event_date") else
-                "match" if c["event_date"] in dates else "differs" if dates else "not_extracted")}
-            for c in cases]
+                "match" if c["event_date"] in row_dates else "differs" if row_dates else "not_extracted")})
+    return rows
 
 
 def run(manifest, *, workers=4, timeout=50):

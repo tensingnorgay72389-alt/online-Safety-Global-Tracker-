@@ -73,7 +73,7 @@ def ocr_languages():
     return {v.strip() for v in lines if re.fullmatch(r"[a-zA-Z0-9_/-]+",v.strip())}
 
 
-def pdf_text(data, market):
+def pdf_text(data, market, *, force_ocr=False):
     pages = []
     available=None
     with tempfile.TemporaryDirectory() as tmp:
@@ -81,7 +81,7 @@ def pdf_text(data, market):
         path.write_bytes(data)
         for number, page in enumerate(PdfReader(io.BytesIO(data)).pages, 1):
             body = page.extract_text() or ""
-            if len(body.strip()) < 20:
+            if force_ocr or len(body.strip()) < 20:
                 try:
                     lang = LANG.get(market,"eng")
                     if available is None:

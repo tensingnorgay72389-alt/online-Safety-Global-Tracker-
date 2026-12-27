@@ -1915,7 +1915,7 @@
     {
       "market": "NP",
       "source": "https://www.nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=77",
-      "result": "Original 86-page NTA report retrieved; manually inspected PDF pp77 and82. Telegram docket printed 082-WO-0182 (indexed OCR misread 0162); no interim order. PUBG two petitions dismissed with directive orders. Court dates/directive terms not verified. Prior first-25-page probe remains partial. This reinforces checking image-based source evidence, not trusting indexed OCR or native legacy text blindly."
+      "result": "Original 86-page NTA report retrieved; manually inspected PDF pp77 and82. Telegram docket printed 082-WO-0182 (indexed OCR misread 0162); no interim order. PUBG two petitions dismissed with directive orders. Court dates/directive terms not verified. Prior first-25-page probe remains partial. This reinforces checking image-based source evidence, not trusting indexed OCR or native legacy text blindly. Subsequent single-download targeted replay forced Nepali OCR on exactly pp77 and82; both page-specific topical cues matched, no dates extracted, not a full report OCR result."
     }
   ],
   "supplemental": {
@@ -1938,5 +1938,72 @@
     "not_retrieved": 2,
     "checked_at": "2026-12-27T17:59:05.340603+00:00",
     "notes": "Nine Canada cases across eight distinct sources, three Vietnamese instruments, two Malaysian publication/consultation checks sharing one official announcement. Canadian archival release recovered after extracting actual MWS content before navigation removal. The Malaysian MCMC announcement is independently indexed but direct HTTP403 remains. Vietnamese Decree 116 partial sample 25/27 pages used Vietnamese OCR, zero unresolved sample pages; full 27-page OCR separately read for law profile. Decree 142 partial 25/97 page native sample; full text layer separately reviewed."
+  },
+  "targeted_pdf_recheck": {
+    "checked_at": "2026-12-27T18:12:19.771106+00:00",
+    "mode": "Direct public benchmark retrieval with collector transport/parser; no index-discovery or live weekly sweep",
+    "unique_anchor_urls": 1,
+    "cases": 2,
+    "transport": {
+      "retrieved": 2
+    },
+    "parser": {
+      "partial_pdf_anchor": 2
+    },
+    "cue_status": {
+      "all_match": 2
+    },
+    "publication_dates": {
+      "not_comparable": 2
+    },
+    "results": [
+      {
+        "url": "https://www.nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=77",
+        "transport": "retrieved",
+        "mime": "application/pdf",
+        "bytes": 3381068,
+        "redirected": false,
+        "pdf_pages": 86,
+        "parser": "partial_pdf_anchor",
+        "anchor_page": 77,
+        "anchor_extraction": "ocr",
+        "sample_pages": 2,
+        "sample_page_numbers": [
+          77,
+          82
+        ],
+        "id": "NP-NTA-20820402",
+        "market": "NP",
+        "channel": "regulator_report",
+        "text_characters": 2178,
+        "extracted_dates": [],
+        "cue_status": "all_match",
+        "publication_date_status": "not_comparable"
+      },
+      {
+        "url": "https://www.nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=82",
+        "transport": "retrieved",
+        "mime": "application/pdf",
+        "bytes": 3381068,
+        "redirected": false,
+        "pdf_pages": 86,
+        "parser": "partial_pdf_anchor",
+        "anchor_page": 82,
+        "anchor_extraction": "ocr",
+        "sample_pages": 2,
+        "sample_page_numbers": [
+          77,
+          82
+        ],
+        "id": "NP-NTA-GAME-2076-DISPOSITION",
+        "market": "NP",
+        "channel": "regulator_report",
+        "text_characters": 1808,
+        "extracted_dates": [],
+        "cue_status": "all_match",
+        "publication_date_status": "not_comparable"
+      }
+    ],
+    "notes": "One actual downloaded 86-page PDF, only pages 77 and 82 OCR-sampled for their independent topical cues (Telegram and PUBG); exact court docket digits require separate visual confirmation. Not counted as new cohort coverage or full-document extraction."
   }
 }
