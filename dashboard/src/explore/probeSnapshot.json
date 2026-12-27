@@ -841,7 +841,8 @@
           "cue_status": "not_specified",
           "publication_date_status": "not_comparable"
         }
-      ]
+      ],
+      "manual_page_verification": "The 86-page original government report was retrieved again; PDF pages 77 and 82 visually reviewed. Telegram docket 082-WO-0182 corrects indexed OCR 082-WO-0162. PUBG cases 075-WO-1047 and 075-WO-1122 each dismissed with directive orders. Original bounded first-25-pages result remains partial and distinct; visual evidence does not verify court order dates or final status beyond report."
     },
     {
       "id": "PK-REVIEW-PECA-II-2025@2025-01-29",
@@ -1910,6 +1911,11 @@
       "market": "MY",
       "source": "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf",
       "result": "Official announcement independently indexed and reviewed, confirms publication 22 May and commencement 1 June, consultation 12 February–31 March. Direct official code, announcement and FAQ routes HTTP403; full operative clauses and grace periods not directly recovered."
+    },
+    {
+      "market": "NP",
+      "source": "https://www.nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=77",
+      "result": "Original 86-page NTA report retrieved; manually inspected PDF pp77 and82. Telegram docket printed 082-WO-0182 (indexed OCR misread 0162); no interim order. PUBG two petitions dismissed with directive orders. Court dates/directive terms not verified. Prior first-25-page probe remains partial. This reinforces checking image-based source evidence, not trusting indexed OCR or native legacy text blindly."
     }
   ],
   "supplemental": {

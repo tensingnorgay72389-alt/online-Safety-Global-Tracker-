@@ -28,3 +28,5 @@ assert.ok(detailedLaws['CA-C36-2026'].tierNote.includes('no blanket'))
 assert.ok(historical.find(x=>x.id==='CA-OPC-CHILD-CODE-2026')?.deadline==='2027-01-20')
 assert.ok(related(byID.get('CA-HOC152-C34-Q1')!).some(x=>x.id==='CA-HOC152-C34-A1'))
 assert.equal(related(byID.get('CA-HOC152-C34-GAMES')!).length,0)
+
+assert.ok(byID.get('NP-NTA-20820402')?.summary.includes('082-WO-0182'))
