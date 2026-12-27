@@ -13,8 +13,8 @@
     },
     "reviewed_events": {
       "dated_event": 58,
-      "no_matching_url": 14,
-      "source_url_only": 1
+      "no_matching_url": 13,
+      "source_url_only": 2
     },
     "dashboard_events": {
       "dated_event": 67,
@@ -59,7 +59,7 @@
         "no_matching_url": 1
       },
       "reviewed_events": {
-        "no_matching_url": 1
+        "source_url_only": 1
       },
       "dashboard_events": {
         "source_url_only": 1
@@ -556,7 +556,8 @@
       },
       "reviewed_events": {
         "dated_event": 20,
-        "no_matching_url": 5
+        "no_matching_url": 4,
+        "source_url_only": 1
       },
       "dashboard_events": {
         "dated_event": 24,
@@ -1115,7 +1116,7 @@
       "event_date": "",
       "date_kind": "event",
       "legacy_event": "no_matching_url",
-      "reviewed_event": "no_matching_url",
+      "reviewed_event": "source_url_only",
       "dashboard_event": "source_url_only",
       "inventory": [
         "canonical",

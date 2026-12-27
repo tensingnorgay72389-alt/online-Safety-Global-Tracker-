@@ -13,7 +13,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,80);assert.equal(events.length,803)
+assert.equal(historical.length,100);assert.equal(events.length,842)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,53)
@@ -60,3 +60,9 @@ assert.ok(historical.find(x=>x.id==="PH-HBN-9461-2026")?.status.includes("enactm
 assert.ok(historical.find(x=>x.id==="SA-SHURA-CHILD-ART12-2026")?.status.includes("enactment not verified"))
 assert.ok(byID.get("PK-TELCO-CHILD-BILL-2026-EXT")?.summary.includes("18 December"))
 assert.ok(detailedLaws["SA-SHURA-CHILD-ART12-2026"].points.some(p=>p.text.includes("no express universal")))
+
+assert.ok(detailedLaws["KH-PDP-DRAFT-2026"].points.some(p=>p.text.includes("under-16 consent-based")))
+assert.ok(detailedLaws["AE-FD-26-2025"].tierNote.includes("1 Jan 2027"))
+assert.ok(byID.get("AE-NMA-EVENT-RULES-2026@2026-12-24")?.origin.includes("verified current sweep"))
+assert.ok(detailedLaws["LA-ECOM31-2022"].points.some(p=>p.text.includes("No general responsibility to monitor")))
+assert.ok(historical.find(x=>x.id==="LA-CYBER-AMEND-2026")?.status.includes("unresolved"))

@@ -1891,6 +1891,517 @@
       "deadline": null,
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "AE-MEDIA55-2023",
+      "market": "AE",
+      "title": "Federal Decree-Law 55/2023 · Media Regulation",
+      "status": "Binding media regulation · effective 1 Dec 2023",
+      "sector": "Social media / Video games",
+      "lens": "Online safety",
+      "sources": [
+        "https://uaelegislation.gov.ae/en/legislations/2145/download",
+        "https://uaelegislation.gov.ae/en/legislations/2145",
+        "https://uaelegislation.gov.ae/en/legislations/3943/download"
+      ],
+      "points": [
+        "Media activity licensing/approval and content standards apply to covered digital media and trading/development of games within UAE; age rating criteria expressly cover video games.",
+        "Administrative warning, fine, closure or revocation powers; detailed penalty schedule separate. NMA succeeded Council on 1 Jan 2026."
+      ],
+      "context": [
+        "signed · 2023-10-02 (actual decree final page)",
+        "Gazette publication · 2023-10-31, No. 762",
+        "effective · 2023-12-01",
+        "Portal issued-date field incorrectly shows 02 Oct 2024, contradictory to signed text. Do not use it."
+      ],
+      "evidence": "Actual 15-page official English decree and Gazette metadata; authority updated per FD11/2025.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "AE-MEDIA68-2024",
+      "market": "AE",
+      "title": "Cabinet Resolution 68/2024 · Media Regulation executive rules",
+      "status": "Binding implementing resolution",
+      "sector": "Social media / Video games",
+      "lens": "Online safety",
+      "sources": [
+        "https://uaelegislation.gov.ae/en/legislations/2547/download",
+        "https://uaelegislation.gov.ae/en/legislations/2547",
+        "https://uaelegislation.gov.ae/en/legislations/3943/download"
+      ],
+      "points": [
+        "Express licensing for trading/selling video games; competent authorities require media regulator approval. Age-rating and child-rights content standards apply.",
+        "Licensing and media approvals are separate from the commercial-gaming prohibition under the 2025 child-safety decree."
+      ],
+      "context": [
+        "issued · 2024-06-10",
+        "published · 2024-07-31, Gazette 780",
+        "effective · 2024-10-31, three months after publication"
+      ],
+      "evidence": "Actual 20-page official PDF and metadata.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "AE-MEDIA42-2025",
+      "market": "AE",
+      "title": "Cabinet Resolution 42/2025 · administrative media violations and penalties",
+      "status": "Binding penalty schedule · not enforcement findings",
+      "sector": "Social media / Video games",
+      "lens": "Online safety",
+      "sources": [
+        "https://uaelegislation.gov.ae/en/legislations/2868/download",
+        "https://uaelegislation.gov.ae/en/legislations/2868"
+      ],
+      "points": [
+        "Fines apply to unlicensed regulated media activity, unapproved changes, content-standard and age-rating breaches. Categories distinguish severity and repeat violations.",
+        "No provider-specific penalty imposed by this schedule alone."
+      ],
+      "context": [
+        "issued · 2025-04-16",
+        "published · 2025-04-29, Gazette 798",
+        "effective · 2025-05-29"
+      ],
+      "evidence": "Actual 13-page official penalty schedule and Gazette metadata.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "AE-MEDIA41-2025",
+      "market": "AE",
+      "title": "Cabinet Resolution 41/2025 · Media Services Fees",
+      "status": "Binding fee schedule · not penalties",
+      "sector": "Video games / Digital distribution",
+      "lens": "Online safety",
+      "sources": [
+        "https://uaelegislation.gov.ae/en/legislations/2869/download",
+        "https://uaelegislation.gov.ae/en/legislations/2869"
+      ],
+      "points": [
+        "Game licence fees distinguish importing/distributing, sale, production and mobile sale/rental. Per-title physical/digital circulation and age rating permits or bundled package.",
+        "Free-zone fees governed separately by Regulation 39/2016; these are fees, not fines or monetisation levies."
+      ],
+      "context": [
+        "issued · 2025-04-16",
+        "published · 2025-04-29",
+        "effective · 2025-05-29"
+      ],
+      "evidence": "Actual 12-page official PDF; title is 41/2025, not 43.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "AE-NMA11-2025",
+      "market": "AE",
+      "title": "Federal Decree-Law 11/2025 · National Media Authority",
+      "status": "Binding institutional succession",
+      "sector": "Social media / Video games / Media regulation",
+      "lens": "Online safety",
+      "sources": [
+        "https://uaelegislation.gov.ae/en/legislations/3943/download",
+        "https://uaelegislation.gov.ae/en/legislations/3943"
+      ],
+      "points": [
+        "NMA replaces UAE Media Council and National Media Office and WAM competences; media regulatory authority transfers.",
+        "Existing compatible resolutions remain in force until superseded; not new blanket platform obligations."
+      ],
+      "context": [
+        "issued · 2025-09-30",
+        "published · 2025-09-30, Gazette 808",
+        "effective · 2026-01-01"
+      ],
+      "evidence": "Actual 11-page official full text and metadata.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "AE-CYBER34-2021",
+      "market": "AE",
+      "title": "Federal Decree-Law 34/2021 · Countering Rumors and Cybercrimes",
+      "status": "Binding · effective 2 Jan 2022",
+      "sector": "Social media / Video games / Digital services",
+      "lens": "Online safety",
+      "sources": [
+        "https://uaelegislation.gov.ae/en/legislations/1526/download",
+        "https://uaelegislation.gov.ae/en/legislations/1526"
+      ],
+      "points": [
+        "Illegal-content order compliance and access restriction powers, with grievance process. Unauthorised online gambling promotion is separately criminalised.",
+        "No automatic general game ban or provider sanction inferred from the statute."
+      ],
+      "context": [
+        "issued · 2021-09-20",
+        "published · 2021-09-26",
+        "effective · 2022-01-02"
+      ],
+      "evidence": "Actual 36-page official PDF and metadata.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "AE-CONSUMER15-2020",
+      "market": "AE",
+      "title": "Federal Law 15/2020 · Consumer Protection",
+      "status": "Binding general consumer law · amended by FD5/2023",
+      "sector": "Video games / Digital commerce",
+      "lens": "Online safety",
+      "sources": [
+        "https://www.moet.gov.ae/documents/20121/0/Law_15_2020_pdf.pdf/b676fd26-275c-3652-e949-8b3663e7bd79",
+        "https://uaelegislation.gov.ae/en/legislations/1455/download",
+        "https://uaelegislation.gov.ae/en/legislations/1455",
+        "https://www.moet.gov.ae/en/-/ministry-of-economy-reviews-the-new-consumer-protection-law-and-its-implementing-regulation"
+      ],
+      "points": [
+        "Goods and services including UAE-registered e-commerce providers: accurate prices/claims, invoices, service information, fair terms and remedies.",
+        "No game-specific monetisation/loot-box rule; assess scope for each product."
+      ],
+      "context": [
+        "issued · 2020-11-10",
+        "Gazette date · 2020-11-15",
+        "Art. 38 next-day effect; portal says 2020-11-11 conflicting with Gazette date. Exact commencement unresolved.",
+        "FD5/2023 amended committee, enforcement and grievance provisions; see official Ministry briefing.",
+        "FD5/2023 dated 2023-08-08 replaced Arts.5,16,22,35 in Ministry-hosted consolidation; actual amendment commencement remains unverified."
+      ],
+      "evidence": "Actual official original law and Ministry-hosted English consolidated version including FD5/2023; Gazette metadata checked.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "AE-CONSUMER66-2023",
+      "market": "AE",
+      "title": "Cabinet Resolution 66/2023 · Consumer Protection executive rules",
+      "status": "Binding general consumer implementation",
+      "sector": "Video games / Digital commerce",
+      "lens": "Online safety",
+      "sources": [
+        "https://uaelegislation.gov.ae/en/legislations/2157/download",
+        "https://uaelegislation.gov.ae/en/legislations/2157"
+      ],
+      "points": [
+        "Price disclosure/invoice, misleading ads, service warranty and refund/reperformance options, unfair terms and e-commerce information.",
+        "Service remedies conditional on failed or deficient performance; not automatic refund of every digital item."
+      ],
+      "context": [
+        "issued · 2023-07-03",
+        "published · 2023-07-14",
+        "effective · 2023-10-14"
+      ],
+      "evidence": "Actual full official executive regulation PDF and metadata.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "AE-NMA-EVENT-RULES-2026",
+      "market": "AE",
+      "title": "NMA media content regulations · social event coverage",
+      "status": "Issued rules announced 24 Dec 2026 · instrument number, separate commencement unverified",
+      "sector": "Social media / AI-generated content",
+      "lens": "Online safety",
+      "sources": [
+        "https://www.nma.gov.ae/en/media/news/24/12/2026/national-media-authority-issues-media-content-regulations-for-coverage-of-social-events",
+        "https://www.wam.ae/en/article/c3wvvby-national-media-authority-issues-media-content",
+        "https://uaelegislation.gov.ae/en/legislations/2868/download"
+      ],
+      "points": [
+        "Social-event coverage through accounts requires advertiser permit and local licences; child image coverage requires documented guardian consent.",
+        "Restrict misleading AI/deepfake and disclose significant modifications; publishers/re-publishers must respond to justified privacy removal and official directions. Not a general hosting platform rule."
+      ],
+      "context": [
+        "announced / issued · 2026-12-24",
+        "No separate commencement date or numbered instrument identified in regulator article."
+      ],
+      "evidence": "Actual full NMA primary article (6,976 chars) retrieved; state agency confirmation independently indexed; full regulations document not separately identified.",
+      "deadline": null,
+      "historical_not_new": false,
+      "alert": false
+    },
+    {
+      "id": "KH-PDP-DRAFT-2026",
+      "market": "KH",
+      "title": "Draft Law on Personal Data Protection · 31 July 2026 version",
+      "status": "Draft · validity workshop; submission planned, no passage verified",
+      "sector": "Social media / Video games / AI companions / Data protection",
+      "lens": "Online safety",
+      "sources": [
+        "https://data.opendevelopmentcambodia.net/en/dataset/07874915-c3ca-49fb-8c82-330007244f70/resource/86615fc7-8c2d-448b-a150-24d076875f1a/download/draft_law_on_personal_data_protection_eng__00.00.2026.pdf.pdf",
+        "https://data.opendevelopmentcambodia.net/en/dataset/07874915-c3ca-49fb-8c82-330007244f70/resource/2a33e91d-48f6-44ed-9a51-bd539da11c4b/download/draft_law_on_personal_data_protection_kh__00.00.2026.pdf.pdf",
+        "https://new.mptc.cloud/en/2026/08/ministry-of-post-and-telecommunications-holds-validation-workshop-on-the-draft-law-on-personal-data-protection/",
+        "https://www.eurocham-advocacy-compass.com/adoption-of-data-protection-and-privacy-laws/"
+      ],
+      "points": [
+        "Proposed under-16 consent of child and guardian, verification of age/identity/authority when consent legal basis; minors’ best interests for legitimate-interest assessment.",
+        "Controllers/processors must appoint overseas representative and protection officer; DPIA and security; 72-hour breach notification; rights including human intervention."
+      ],
+      "context": [
+        "draft version dated · 2026-07-31",
+        "ministry validation and feedback workshop · 2026-08-05",
+        "EuroCham 3 Dec reports ministry intended Council of Ministers submission by end Dec 2026, actual submission not verified."
+      ],
+      "evidence": "Actual full Khmer draft and unofficial English translation (version date explicit), plus actual official ministry workshop publication.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KH-IREPORTS-DRAFT-2026",
+      "market": "KH",
+      "title": "Draft iReports internet content reporting guidebook",
+      "status": "Draft operational guidance · not enacted law or launched service verified",
+      "sector": "Social media / Child online safety",
+      "lens": "Online safety",
+      "sources": [
+        "https://akp.gov.kh/index.php/post/detail/389271"
+      ],
+      "points": [
+        "Unified reporting for ten categories of illegal/harmful content; draft guidebook addresses interagency review, legality and harm assessment, complainant privacy and child protection.",
+        "TRC to finalize after workshop; no confirmed launch date or new platform-wide obligations."
+      ],
+      "context": [
+        "draft workshop · 2026-12-09",
+        "official state news report · 2026-12-10",
+        "Draft text/launch not established."
+      ],
+      "evidence": "Actual state agency AKP report retrieved, not guidebook text.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KH-PRAKAS170-2018",
+      "market": "KH",
+      "title": "Inter-ministerial Prakas 170/2018 · Website and Social Media Publication Controls",
+      "status": "Signed inter-ministerial regulation · current consolidated status requires recheck",
+      "sector": "Social media / ISPs",
+      "lens": "Online safety",
+      "sources": [
+        "https://data.opendevelopmentmekong.net/dataset/d3c74cc8-3aaa-4b5f-b0ca-3ede7aeb1b12/resource/112a2521-dde1-4079-9294-5786d3ffdaf9/download/prakas_no_170_en__28.05.2018.pdf",
+        "https://data.opendevelopmentmekong.net/dataset/d3c74cc8-3aaa-4b5f-b0ca-3ede7aeb1b12/resource/f0b70a96-757f-4478-bc35-4bdb746afded/download/prakas_no_170_kh__28.05.2018.pdf"
+      ],
+      "points": [
+        "Ministry of Information, Interior and MPTC establish joint monitoring units; require ISP filtering/blocking of illegal social media accounts/pages and action against unlicensed operators.",
+        "Not a general independent game classification or age assurance regime; no specific platform penalty verified."
+      ],
+      "context": [
+        "signed / effective under cl.10 · 2018-05-28",
+        "Original signed Khmer via ODC; unofficial English translation; later amendment/repeal not confirmed."
+      ],
+      "evidence": "Both Khmer and English legal copies actually retrieved, English text; primary ministry direct access remains limited.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KH-NIG23-2021",
+      "market": "KH",
+      "title": "Sub-Decree 23/2021 · National Internet Gateway",
+      "status": "Signed Sub-Decree · rollout/current implementation unresolved",
+      "sector": "Social media / Internet access providers",
+      "lens": "Online safety",
+      "sources": [
+        "https://data.opendevelopmentcambodia.net/km/dataset/7d273604-61a9-456e-b631-8f73dff13e9b/resource/53f407ed-d055-4d8b-9b2e-998d4fcbeba7/download/cambodia_nig_english.pdf",
+        "https://data.opendevelopmentcambodia.net/km/dataset/7d273604-61a9-456e-b631-8f73dff13e9b/resource/bfc522d6-9e02-4f5e-a63c-5daaf3181088/download/20210216_no_23-sub_degree.pdf",
+        "https://www.trc.gov.kh/en/laws-and-regulations/sub-decrees/"
+      ],
+      "points": [
+        "National gateway and ISP interconnection, traffic routing, blocking cooperation, customer identification and reporting.",
+        "12-month original rerouting deadline under Art.18; implementation was reportedly delayed; current operative technical rollout unresolved."
+      ],
+      "context": [
+        "signed · 2021-02-16",
+        "original transition · 12 months under Art.18",
+        "No claim gateway fully operational or confirmed new deadline."
+      ],
+      "evidence": "Signed Khmer and scanned unofficial English translation via ODC actually retrieved, English OCR reviewed; TRC index corroborated via web, direct response interstitial.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KH-SCAM6-2026",
+      "market": "KH",
+      "title": "Royal Kram NS/RKM/0426/006 · Combating Online Scams",
+      "status": "Enacted criminal law · not general hosting duties",
+      "sector": "Social media / Illegal online content / Fraud",
+      "lens": "Online safety",
+      "sources": [
+        "https://data.opendevelopmentcambodia.net/km/dataset/c1ae576a-7b40-4336-876f-35bf617a760a/resource/93c6e4d1-b7c0-4494-bd8c-a4c2fde57ce5/download/law_on_online_scams_khm__06.04.2026.pdf",
+        "https://data.opendevelopmentcambodia.net/km/dataset/c1ae576a-7b40-4336-876f-35bf617a760a/resource/cb7fef2d-d01f-46bf-9f19-43a99d6e12ee/download/law_on_online_scams_en__06.04.2026.pdf",
+        "https://www.akp.gov.kh/kh/post/detail/371041"
+      ],
+      "points": [
+        "Criminalises technology-enabled scams and malicious collection of identity documents/data for creating fraud accounts, with legal-entity liability where statutory elements proven.",
+        "Courts can close/delete scam accounts/websites under specified circumstances; no generic mandatory monitoring requirement in reviewed text."
+      ],
+      "context": [
+        "Assembly passed · 2026-03-30 (state news)",
+        "signed · 2026-04-06",
+        "effective · 2026-04-07 (state news report)"
+      ],
+      "evidence": "Actual signed Khmer law and scanned unofficial English translation via ODC; English translation bears March 2026 header; cross-check final signed text for application. State news agency confirms enactment and effect.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "LA-ECOM31-2022",
+      "market": "LA",
+      "title": "Law on Electronic Transactions 31/NA (amended 2022)",
+      "status": "Enacted amended law · intermediary obligations and safe-harbour limits",
+      "sector": "Social media / Video games / Electronic commerce",
+      "lens": "Online safety",
+      "sources": [
+        "https://www.laotradeportal.gov.la/upload/files/Legal_1679902214lo_LA.pdf",
+        "https://www.laotradeportal.gov.la/en-gb/site/display/2644"
+      ],
+      "points": [
+        "Intermediaries liable when aware of damaging data; remove and cease service, notify known originator, report to technology/communications or law enforcement.",
+        "Art.45 excludes responsibility for general monitoring, non-originated messages and genuinely unknown liability circumstances, subject to Art.44."
+      ],
+      "context": [
+        "adopted · 2022-12-29",
+        "promulgation decree date · 2023-02-10 (OCR, visually verify if precise)",
+        "trade registry created · 2023-03-27; not official Gazette publication or commencement. Exact effect remains unresolved."
+      ],
+      "evidence": "Actual signed Lao 29-page PDF from official trade registry, Lao-language OCR all pages; relevant arts.44–45 sampled.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "LA-CYBER61-2015",
+      "market": "LA",
+      "title": "Law 61/NA · Prevention and Combating Cyber Crime 2015",
+      "status": "Historical binding text · 2026 amendment approved, final effect uncertain",
+      "sector": "Social media / Internet access providers",
+      "lens": "Online safety",
+      "sources": [
+        "https://www.laotradeportal.gov.la/upload/files/Legal_1557473539lo_LA.pdf",
+        "https://database.cyberpolicyportal.org/api/files/1664278713423bwhuo38brgi.pdf",
+        "https://www.laotradeportal.gov.la/en-gb/site/display/1716"
+      ],
+      "points": [
+        "Service providers must issue warnings, limit access under prescribed conditions, notify cyber incidents and preserve traffic/user data as specified.",
+        "Prohibits harmful online social-media content and pornography; provider retention and investigatory orders; 2026 amendment passage separate and not assumed effective."
+      ],
+      "context": [
+        "Assembly adopted · 2015-07-15 (original Lao resolution and portal)",
+        "promulgation date difficult OCR; exact Gazette publication/effect unresolved",
+        "2026 amended bill separately approved Oct session; final signed text not retrieved."
+      ],
+      "evidence": "Actual 24-page Lao primary scan OCR all pages; English legal text mirror UNIDIR 20-page scan OCR (some repeated pages), selected articles validated.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "LA-CYBER87-2025",
+      "market": "LA",
+      "title": "Law 87/NA on Cybersecurity (2025; 2026 Gazette publication reported)",
+      "status": "Assembly approval verified · later publication reported; direct Gazette PDF blocked",
+      "sector": "Digital services / Cybersecurity",
+      "lens": "Online safety",
+      "sources": [
+        "https://kpl.gov.la/detail.aspx?id=92163",
+        "https://www.laoofficialgazette.gov.la/kcfinder/upload/files/87.25.6.2025_0001.pdf",
+        "https://www.asiaiplaw.com/sector/ip-management/laos-publishes-new-law-on-cybersecurity"
+      ],
+      "points": [
+        "Critical information infrastructure security and reporting; government cybersecurity registration/licensing framework.",
+        "Indexed official article 20 confirms immediate emergency reporting on threats to critical infrastructure. Direct full statutory text unavailable, no inferred blanket social/game registration duty."
+      ],
+      "context": [
+        "draft debate · 2025-06-23",
+        "Assembly approved · 2025-06-25",
+        "Gazette publication 2026-03-20 reported by legal analysis, original direct 503; exact effective date unresolved."
+      ],
+      "evidence": "Official KPL approval direct/public report, official indexed Gazette excerpts Article 20/53/61; full PDF direct 503; supplementary legal analysis explicitly distinguished.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "LA-CYBER-AMEND-2026",
+      "market": "LA",
+      "title": "Amended Law on Prevention and Combating Cybercrime · October 2026",
+      "status": "Assembly approved draft amendment · final promulgation/effect unresolved",
+      "sector": "Social media / AI / Digital services",
+      "lens": "Online safety",
+      "sources": [
+        "https://kpl.gov.la/en/detail.aspx?id=110247",
+        "https://kpl.gov.la/En/Detail.aspx?id=110307"
+      ],
+      "points": [
+        "Proposed update to 2015 crime law addressing AI-generated scams, deepfakes, disinformation and cross-platform threats.",
+        "Proposed 24-hour emergency response centre and coordination with banks/ISPs, including malicious data blocking. No verified final clause-level duties."
+      ],
+      "context": [
+        "presented · 2026-10-20",
+        "Assembly session closed 2026-10-21 after approval of eight laws including cybercrime amendment",
+        "No final signed law/royal promulgation or effective date verified."
+      ],
+      "evidence": "Actual two state news agency articles retrieved, no final instrument text.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "AE-TRADE14-2023",
+      "market": "AE",
+      "title": "Federal Decree-Law 14/2023 · Modern Technology-Based Trade",
+      "status": "Binding digital commerce law",
+      "sector": "Social media / Video games / Digital commerce",
+      "lens": "Online safety",
+      "sources": [
+        "https://uaelegislation.gov.ae/en/legislations/2150/download",
+        "https://uaelegislation.gov.ae/en/legislations/2150"
+      ],
+      "points": [
+        "Secure digital trading, applicable licences, transparent price/payment/terms, non-misleading description and invoices.",
+        "Conditional return/replacement rights for defective, late or nonconforming transactions, with explicit exceptions. Not a universal refund or loot-box ban."
+      ],
+      "context": [
+        "issued · 2023-09-04",
+        "published · 2023-09-15",
+        "effective · 2023-09-16"
+      ],
+      "evidence": "Actual official complete English legal instrument PDF and official Gazette metadata retrieved.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "AE-TRADE200-2025",
+      "market": "AE",
+      "title": "Cabinet Resolution 200/2025 · Modern Technology Trade administrative penalties",
+      "status": "Binding penalty schedule · not actual enforcement",
+      "sector": "Social media / Video games / Digital commerce",
+      "lens": "Online safety",
+      "sources": [
+        "https://uaelegislation.gov.ae/en/legislations/3989/download",
+        "https://uaelegislation.gov.ae/en/legislations/3989"
+      ],
+      "points": [
+        "Graduated warning/fines for covered digital trading violations including failure to specify payment terms and digital invoice, and additional payment fees contrary to disclosed terms.",
+        "Serious violations may attract higher penalties without graduation; existing consumer-protection administrative schedule excluded from double coverage here."
+      ],
+      "context": [
+        "issued · 2025-11-27",
+        "published · 2025-12-12",
+        "effective · 2025-12-13"
+      ],
+      "evidence": "Actual official complete English legal instrument PDF and official Gazette metadata retrieved.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "items": [
@@ -8969,6 +9480,1019 @@
       "office": "Information Technology and Telecommunication Committee",
       "stance": "Procedural position",
       "proposition": "Pakistan Telecommunication (Re-organization) (Amendment) Bill 2026 · child safety"
+    },
+    {
+      "id": "AE-FD-26-2025-GZ",
+      "market": "AE",
+      "instrument": "AE-FD-26-2025",
+      "date": "2025-10-14",
+      "kind": "Legislation",
+      "stage": "Gazette publication",
+      "title": "Federal Decree-Law 26 of 2025 on Child Digital Safety",
+      "summary": "Official Gazette publication separately verified; statutory effective date 2026-01-01.",
+      "url": "https://uaelegislation.gov.ae/en/legislations/3912",
+      "citations": [
+        "https://uaelegislation.gov.ae/en/legislations/3912",
+        "https://uaelegislation.gov.ae/en/legislations/3912/download"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child online safety",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AE-CR-106-2026-GZ",
+      "market": "AE",
+      "instrument": "AE-CR-106-2026",
+      "date": "2026-06-29",
+      "kind": "Legislation",
+      "stage": "Gazette publication",
+      "title": "Cabinet Resolution 106 of 2026 on children's access to social media platforms",
+      "summary": "Official Gazette publication separately verified; statutory effective date 2026-06-30.",
+      "url": "https://uaelegislation.gov.ae/en/legislations/4506",
+      "citations": [
+        "https://uaelegislation.gov.ae/en/legislations/4506",
+        "https://uaelegislation.gov.ae/en/legislations/4506/download"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child online safety",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AE-MEDIA55-2023@2023-12-01",
+      "market": "AE",
+      "instrument": "AE-MEDIA55-2023",
+      "date": "2023-12-01",
+      "kind": "Legislation",
+      "stage": "Entry into force",
+      "title": "Federal Decree-Law 55/2023 · Media Regulation",
+      "summary": "Media activity regulation took effect, including games developed and distributed within UAE and digital media.",
+      "url": "https://uaelegislation.gov.ae/en/legislations/2145/download",
+      "citations": [
+        "https://uaelegislation.gov.ae/en/legislations/2145/download",
+        "https://uaelegislation.gov.ae/en/legislations/2145",
+        "https://uaelegislation.gov.ae/en/legislations/3943/download"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Social media / Video games",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AE-MEDIA68-2024@2024-10-31",
+      "market": "AE",
+      "instrument": "AE-MEDIA68-2024",
+      "date": "2024-10-31",
+      "kind": "Legislation",
+      "stage": "Entry into force",
+      "title": "Cabinet Resolution 68/2024 · Media Regulation executive rules",
+      "summary": "Media licensing and content rules implemented; separate express trading and selling game licences.",
+      "url": "https://uaelegislation.gov.ae/en/legislations/2547/download",
+      "citations": [
+        "https://uaelegislation.gov.ae/en/legislations/2547/download",
+        "https://uaelegislation.gov.ae/en/legislations/2547",
+        "https://uaelegislation.gov.ae/en/legislations/3943/download"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Social media / Video games",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AE-MEDIA42-2025@2025-05-29",
+      "market": "AE",
+      "instrument": "AE-MEDIA42-2025",
+      "date": "2025-05-29",
+      "kind": "Legislation",
+      "stage": "Entry into force",
+      "title": "Cabinet Resolution 42/2025 · administrative media violations and penalties",
+      "summary": "Media penalty schedule entered force; distinguishes severity and repeat penalties.",
+      "url": "https://uaelegislation.gov.ae/en/legislations/2868/download",
+      "citations": [
+        "https://uaelegislation.gov.ae/en/legislations/2868/download",
+        "https://uaelegislation.gov.ae/en/legislations/2868"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Social media / Video games",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AE-MEDIA41-2025@2025-05-29",
+      "market": "AE",
+      "instrument": "AE-MEDIA41-2025",
+      "date": "2025-05-29",
+      "kind": "Legislation",
+      "stage": "Entry into force",
+      "title": "Cabinet Resolution 41/2025 · Media Services Fees",
+      "summary": "Official game licensing/permit fee schedule took effect.",
+      "url": "https://uaelegislation.gov.ae/en/legislations/2869/download",
+      "citations": [
+        "https://uaelegislation.gov.ae/en/legislations/2869/download",
+        "https://uaelegislation.gov.ae/en/legislations/2869"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Video games / Digital distribution",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AE-NMA11-2025@2026-01-01",
+      "market": "AE",
+      "instrument": "AE-NMA11-2025",
+      "date": "2026-01-01",
+      "kind": "Legislation",
+      "stage": "Institutional succession",
+      "title": "Federal Decree-Law 11/2025 · National Media Authority",
+      "summary": "National Media Authority replaces the UAE Media Council as regulator; compatible existing resolutions continue.",
+      "url": "https://uaelegislation.gov.ae/en/legislations/3943/download",
+      "citations": [
+        "https://uaelegislation.gov.ae/en/legislations/3943/download",
+        "https://uaelegislation.gov.ae/en/legislations/3943"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Social media / Video games / Media regulation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AE-CYBER34-2021@2022-01-02",
+      "market": "AE",
+      "instrument": "AE-CYBER34-2021",
+      "date": "2022-01-02",
+      "kind": "Legislation",
+      "stage": "Entry into force",
+      "title": "Federal Decree-Law 34/2021 · Countering Rumors and Cybercrimes",
+      "summary": "Cybercrime statute enters force, including illegal-content and online gambling promotion provisions.",
+      "url": "https://uaelegislation.gov.ae/en/legislations/1526/download",
+      "citations": [
+        "https://uaelegislation.gov.ae/en/legislations/1526/download",
+        "https://uaelegislation.gov.ae/en/legislations/1526"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Social media / Video games / Digital services",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AE-CONSUMER15-2020@2020-11-15",
+      "market": "AE",
+      "instrument": "AE-CONSUMER15-2020",
+      "date": "2020-11-15",
+      "kind": "Legislation",
+      "stage": "Gazette publication",
+      "title": "Federal Law 15/2020 · Consumer Protection",
+      "summary": "Consumer protection statute published. Commencement metadata conflicts with Art. 38, so exact day unresolved.",
+      "url": "https://uaelegislation.gov.ae/en/legislations/1455/download",
+      "citations": [
+        "https://uaelegislation.gov.ae/en/legislations/1455/download",
+        "https://uaelegislation.gov.ae/en/legislations/1455"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Video games / Digital commerce",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AE-CONSUMER66-2023@2023-10-14",
+      "market": "AE",
+      "instrument": "AE-CONSUMER66-2023",
+      "date": "2023-10-14",
+      "kind": "Legislation",
+      "stage": "Entry into force",
+      "title": "Cabinet Resolution 66/2023 · Consumer Protection executive rules",
+      "summary": "Implementation regulation took effect, relevant to covered game sales and monetisation consumer rights.",
+      "url": "https://uaelegislation.gov.ae/en/legislations/2157/download",
+      "citations": [
+        "https://uaelegislation.gov.ae/en/legislations/2157/download",
+        "https://uaelegislation.gov.ae/en/legislations/2157"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Video games / Digital commerce",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AE-NMA-EVENT-RULES-2026@2026-12-24",
+      "market": "AE",
+      "instrument": "AE-NMA-EVENT-RULES-2026",
+      "date": "2026-12-24",
+      "kind": "Legislation",
+      "stage": "Regulator issued rules",
+      "title": "NMA media content regulations · social event coverage",
+      "summary": "NMA issued social-event coverage regulations for media and social accounts: permits, three event privacy levels, child image consent, AI restrictions, publisher removal responsibilities. Already notified.",
+      "url": "https://www.nma.gov.ae/en/media/news/24/12/2026/national-media-authority-issues-media-content-regulations-for-coverage-of-social-events",
+      "citations": [
+        "https://www.nma.gov.ae/en/media/news/24/12/2026/national-media-authority-issues-media-content-regulations-for-coverage-of-social-events",
+        "https://www.wam.ae/en/article/c3wvvby-national-media-authority-issues-media-content",
+        "https://uaelegislation.gov.ae/en/legislations/2868/download"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media / AI-generated content",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AE-NMA-EVENT-ALHAMED",
+      "market": "AE",
+      "instrument": "AE-NMA-EVENT-RULES-2026",
+      "date": "2026-12-24",
+      "kind": "Statement",
+      "stage": "Attributed official position · no direct response",
+      "title": "NMA social event coverage rules",
+      "summary": "Argued that coverage of social occasions must preserve national identity and privacy, and that digital media development should respect cultural values and individuals’ rights. Announced regulatory standards for professional content creation and publishing; not a general host duty.",
+      "url": "https://www.nma.gov.ae/en/media/news/24/12/2026/national-media-authority-issues-media-content-regulations-for-coverage-of-social-events",
+      "citations": [
+        "https://www.nma.gov.ae/en/media/news/24/12/2026/national-media-authority-issues-media-content-regulations-for-coverage-of-social-events",
+        "https://www.wam.ae/en/article/c3wvvby-national-media-authority-issues-media-content"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Privacy, AI content, social media regulation",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Abdulla bin Mohammed bin Butti Al Hamed",
+      "role": "Regulator chair",
+      "office": "National Media Authority",
+      "stance": "Supports content/privacy controls",
+      "proposition": "NMA social event coverage rules"
+    },
+    {
+      "id": "KH-PDP-DRAFT-2026@2026-07-31",
+      "market": "KH",
+      "instrument": "KH-PDP-DRAFT-2026",
+      "date": "2026-07-31",
+      "kind": "Legislation",
+      "stage": "Draft version",
+      "title": "Draft Law on Personal Data Protection · 31 July 2026 version",
+      "summary": "Draft establishes data-protection obligations including under-16 dual consent and age assurance.",
+      "url": "https://data.opendevelopmentcambodia.net/en/dataset/07874915-c3ca-49fb-8c82-330007244f70/resource/86615fc7-8c2d-448b-a150-24d076875f1a/download/draft_law_on_personal_data_protection_eng__00.00.2026.pdf.pdf",
+      "citations": [
+        "https://data.opendevelopmentcambodia.net/en/dataset/07874915-c3ca-49fb-8c82-330007244f70/resource/86615fc7-8c2d-448b-a150-24d076875f1a/download/draft_law_on_personal_data_protection_eng__00.00.2026.pdf.pdf",
+        "https://data.opendevelopmentcambodia.net/en/dataset/07874915-c3ca-49fb-8c82-330007244f70/resource/2a33e91d-48f6-44ed-9a51-bd539da11c4b/download/draft_law_on_personal_data_protection_kh__00.00.2026.pdf.pdf",
+        "https://new.mptc.cloud/en/2026/08/ministry-of-post-and-telecommunications-holds-validation-workshop-on-the-draft-law-on-personal-data-protection/",
+        "https://www.eurocham-advocacy-compass.com/adoption-of-data-protection-and-privacy-laws/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Social media / Video games / AI companions / Data protection",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KH-PDP-DRAFT-2026@2026-08-05",
+      "market": "KH",
+      "instrument": "KH-PDP-DRAFT-2026",
+      "date": "2026-08-05",
+      "kind": "Consultation",
+      "stage": "Workshop",
+      "title": "Draft Law on Personal Data Protection · 31 July 2026 version",
+      "summary": "Official MPTC validation workshop gathers views before formal legislation.",
+      "url": "https://data.opendevelopmentcambodia.net/en/dataset/07874915-c3ca-49fb-8c82-330007244f70/resource/86615fc7-8c2d-448b-a150-24d076875f1a/download/draft_law_on_personal_data_protection_eng__00.00.2026.pdf.pdf",
+      "citations": [
+        "https://data.opendevelopmentcambodia.net/en/dataset/07874915-c3ca-49fb-8c82-330007244f70/resource/86615fc7-8c2d-448b-a150-24d076875f1a/download/draft_law_on_personal_data_protection_eng__00.00.2026.pdf.pdf",
+        "https://data.opendevelopmentcambodia.net/en/dataset/07874915-c3ca-49fb-8c82-330007244f70/resource/2a33e91d-48f6-44ed-9a51-bd539da11c4b/download/draft_law_on_personal_data_protection_kh__00.00.2026.pdf.pdf",
+        "https://new.mptc.cloud/en/2026/08/ministry-of-post-and-telecommunications-holds-validation-workshop-on-the-draft-law-on-personal-data-protection/",
+        "https://www.eurocham-advocacy-compass.com/adoption-of-data-protection-and-privacy-laws/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Social media / Video games / AI companions / Data protection",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KH-PDP-PHALLACK",
+      "market": "KH",
+      "instrument": "KH-PDP-DRAFT-2026",
+      "date": "2026-08-05",
+      "kind": "Statement",
+      "stage": "Attributed official position · no direct response",
+      "title": "Draft Law on Personal Data Protection",
+      "summary": "Presented personal data protection as essential for privacy, responsible AI, trust, innovation and investment; called for stakeholder feedback during the validation workshop before formal legislative proceedings.",
+      "url": "https://new.mptc.cloud/en/2026/08/ministry-of-post-and-telecommunications-holds-validation-workshop-on-the-draft-law-on-personal-data-protection/",
+      "citations": [
+        "https://new.mptc.cloud/en/2026/08/ministry-of-post-and-telecommunications-holds-validation-workshop-on-the-draft-law-on-personal-data-protection/",
+        "https://data.opendevelopmentcambodia.net/en/dataset/07874915-c3ca-49fb-8c82-330007244f70/resource/86615fc7-8c2d-448b-a150-24d076875f1a/download/draft_law_on_personal_data_protection_eng__00.00.2026.pdf.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Data protection / AI policy",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Kong Phallack",
+      "role": "Secretary of State",
+      "office": "MPTC",
+      "stance": "Supports proposed privacy rules",
+      "proposition": "Draft Law on Personal Data Protection"
+    },
+    {
+      "id": "KH-IREPORTS-DRAFT-2026@2026-12-09",
+      "market": "KH",
+      "instrument": "KH-IREPORTS-DRAFT-2026",
+      "date": "2026-12-09",
+      "kind": "Consultation",
+      "stage": "Workshop",
+      "title": "Draft iReports internet content reporting guidebook",
+      "summary": "MPTC review and validation workshop on draft internet content reporting guidebook; TRC will consolidate feedback and prepare system launch.",
+      "url": "https://akp.gov.kh/index.php/post/detail/389271",
+      "citations": [
+        "https://akp.gov.kh/index.php/post/detail/389271"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media / Child online safety",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KH-IREPORTS-VAT",
+      "market": "KH",
+      "instrument": "KH-IREPORTS-DRAFT-2026",
+      "date": "2026-12-09",
+      "kind": "Statement",
+      "stage": "Attributed official position · no direct response",
+      "title": "Draft iReports guidebook",
+      "summary": "Chaired the workshop reviewing the proposed national reporting and monitoring guidebook with agencies, civil society and technology operators. No individual remarks or direct government response were supplied in the official report.",
+      "url": "https://akp.gov.kh/index.php/post/detail/389271",
+      "citations": [
+        "https://akp.gov.kh/index.php/post/detail/389271"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Content reporting / child protection",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Chun Vat",
+      "role": "Secretary of State",
+      "office": "MPTC",
+      "stance": "Procedural workshop chair",
+      "proposition": "Draft iReports guidebook"
+    },
+    {
+      "id": "KH-PRAKAS170-2018@2018-05-28",
+      "market": "KH",
+      "instrument": "KH-PRAKAS170-2018",
+      "date": "2018-05-28",
+      "kind": "Legislation",
+      "stage": "Signed / effective",
+      "title": "Inter-ministerial Prakas 170/2018 · Website and Social Media Publication Controls",
+      "summary": "Joint ministerial controls over online publication and ISP filtering took effect on signature.",
+      "url": "https://data.opendevelopmentmekong.net/dataset/d3c74cc8-3aaa-4b5f-b0ca-3ede7aeb1b12/resource/112a2521-dde1-4079-9294-5786d3ffdaf9/download/prakas_no_170_en__28.05.2018.pdf",
+      "citations": [
+        "https://data.opendevelopmentmekong.net/dataset/d3c74cc8-3aaa-4b5f-b0ca-3ede7aeb1b12/resource/112a2521-dde1-4079-9294-5786d3ffdaf9/download/prakas_no_170_en__28.05.2018.pdf",
+        "https://data.opendevelopmentmekong.net/dataset/d3c74cc8-3aaa-4b5f-b0ca-3ede7aeb1b12/resource/f0b70a96-757f-4478-bc35-4bdb746afded/download/prakas_no_170_kh__28.05.2018.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media / ISPs",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KH-NIG23-2021@2021-02-16",
+      "market": "KH",
+      "instrument": "KH-NIG23-2021",
+      "date": "2021-02-16",
+      "kind": "Legislation",
+      "stage": "Signed",
+      "title": "Sub-Decree 23/2021 · National Internet Gateway",
+      "summary": "National internet gateway sub-decree sets routing and provider obligations; rollout status unresolved.",
+      "url": "https://data.opendevelopmentcambodia.net/km/dataset/7d273604-61a9-456e-b631-8f73dff13e9b/resource/53f407ed-d055-4d8b-9b2e-998d4fcbeba7/download/cambodia_nig_english.pdf",
+      "citations": [
+        "https://data.opendevelopmentcambodia.net/km/dataset/7d273604-61a9-456e-b631-8f73dff13e9b/resource/53f407ed-d055-4d8b-9b2e-998d4fcbeba7/download/cambodia_nig_english.pdf",
+        "https://data.opendevelopmentcambodia.net/km/dataset/7d273604-61a9-456e-b631-8f73dff13e9b/resource/bfc522d6-9e02-4f5e-a63c-5daaf3181088/download/20210216_no_23-sub_degree.pdf",
+        "https://www.trc.gov.kh/en/laws-and-regulations/sub-decrees/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media / Internet access providers",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KH-SCAM6-2026@2026-04-06",
+      "market": "KH",
+      "instrument": "KH-SCAM6-2026",
+      "date": "2026-04-06",
+      "kind": "Legislation",
+      "stage": "Promulgated",
+      "title": "Royal Kram NS/RKM/0426/006 · Combating Online Scams",
+      "summary": "Anti-scam criminal statute signed; 7 April commencement reported by official state news.",
+      "url": "https://data.opendevelopmentcambodia.net/km/dataset/c1ae576a-7b40-4336-876f-35bf617a760a/resource/93c6e4d1-b7c0-4494-bd8c-a4c2fde57ce5/download/law_on_online_scams_khm__06.04.2026.pdf",
+      "citations": [
+        "https://data.opendevelopmentcambodia.net/km/dataset/c1ae576a-7b40-4336-876f-35bf617a760a/resource/93c6e4d1-b7c0-4494-bd8c-a4c2fde57ce5/download/law_on_online_scams_khm__06.04.2026.pdf",
+        "https://data.opendevelopmentcambodia.net/km/dataset/c1ae576a-7b40-4336-876f-35bf617a760a/resource/cb7fef2d-d01f-46bf-9f19-43a99d6e12ee/download/law_on_online_scams_en__06.04.2026.pdf",
+        "https://www.akp.gov.kh/kh/post/detail/371041"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media / Illegal online content / Fraud",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-ECOM31-2022@2022-12-29",
+      "market": "LA",
+      "instrument": "LA-ECOM31-2022",
+      "date": "2022-12-29",
+      "kind": "Legislation",
+      "stage": "Assembly adopted",
+      "title": "Law on Electronic Transactions 31/NA (amended 2022)",
+      "summary": "Amended electronic transactions law sets intermediary liability and exclusions.",
+      "url": "https://www.laotradeportal.gov.la/upload/files/Legal_1679902214lo_LA.pdf",
+      "citations": [
+        "https://www.laotradeportal.gov.la/upload/files/Legal_1679902214lo_LA.pdf",
+        "https://www.laotradeportal.gov.la/en-gb/site/display/2644"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Social media / Video games / Electronic commerce",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-CYBER61-2015@2015-07-15",
+      "market": "LA",
+      "instrument": "LA-CYBER61-2015",
+      "date": "2015-07-15",
+      "kind": "Legislation",
+      "stage": "Assembly adopted",
+      "title": "Law 61/NA · Prevention and Combating Cyber Crime 2015",
+      "summary": "Cybercrime law adopted, including provider warning/retention/preservation requirements.",
+      "url": "https://www.laotradeportal.gov.la/upload/files/Legal_1557473539lo_LA.pdf",
+      "citations": [
+        "https://www.laotradeportal.gov.la/upload/files/Legal_1557473539lo_LA.pdf",
+        "https://database.cyberpolicyportal.org/api/files/1664278713423bwhuo38brgi.pdf",
+        "https://www.laotradeportal.gov.la/en-gb/site/display/1716"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media / Internet access providers",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-CYBER87-2025@2025-06-25",
+      "market": "LA",
+      "instrument": "LA-CYBER87-2025",
+      "date": "2025-06-25",
+      "kind": "Legislation",
+      "stage": "Assembly approval",
+      "title": "Law 87/NA on Cybersecurity (2025; 2026 Gazette publication reported)",
+      "summary": "National Assembly approved new cybersecurity law distinct from 2015 cybercrime statute.",
+      "url": "https://kpl.gov.la/detail.aspx?id=92163",
+      "citations": [
+        "https://kpl.gov.la/detail.aspx?id=92163",
+        "https://www.laoofficialgazette.gov.la/kcfinder/upload/files/87.25.6.2025_0001.pdf",
+        "https://www.asiaiplaw.com/sector/ip-management/laos-publishes-new-law-on-cybersecurity"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Digital services / Cybersecurity",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-CYBER-AMEND-2026@2026-10-20",
+      "market": "LA",
+      "instrument": "LA-CYBER-AMEND-2026",
+      "date": "2026-10-20",
+      "kind": "Legislation",
+      "stage": "Presented",
+      "title": "Amended Law on Prevention and Combating Cybercrime · October 2026",
+      "summary": "Minister presented amended cybercrime bill.",
+      "url": "https://kpl.gov.la/en/detail.aspx?id=110247",
+      "citations": [
+        "https://kpl.gov.la/en/detail.aspx?id=110247",
+        "https://kpl.gov.la/En/Detail.aspx?id=110307"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media / AI / Digital services",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-CYBER-AMEND-2026@2026-10-21",
+      "market": "LA",
+      "instrument": "LA-CYBER-AMEND-2026",
+      "date": "2026-10-21",
+      "kind": "Legislation",
+      "stage": "Assembly approval reported",
+      "title": "Amended Law on Prevention and Combating Cybercrime · October 2026",
+      "summary": "National Assembly closed session reporting adoption of revised cybercrime law; final formal promulgation not verified.",
+      "url": "https://kpl.gov.la/en/detail.aspx?id=110247",
+      "citations": [
+        "https://kpl.gov.la/en/detail.aspx?id=110247",
+        "https://kpl.gov.la/En/Detail.aspx?id=110307"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media / AI / Digital services",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-CYBER-AMEND-SANTISOUK",
+      "market": "LA",
+      "instrument": "LA-CYBER-AMEND-2026",
+      "date": "2026-10-20",
+      "kind": "Statement",
+      "stage": "Attributed official position · no direct response",
+      "title": "Amended Law on Prevention and Combating Cybercrime",
+      "summary": "Presented the revision as necessary to address AI-generated fraud and deepfakes, disinformation, data theft and new digital services. Proposed an emergency coordination mechanism involving banks, internet providers and law enforcement; final enacted provisions remain unverified.",
+      "url": "https://kpl.gov.la/en/detail.aspx?id=110247",
+      "citations": [
+        "https://kpl.gov.la/en/detail.aspx?id=110247",
+        "https://kpl.gov.la/En/Detail.aspx?id=110307"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Cybercrime / deepfakes / disinformation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Santisouk Simmalavong",
+      "role": "Minister",
+      "office": "MTC",
+      "stance": "Supports amendment",
+      "proposition": "Amended Law on Prevention and Combating Cybercrime"
+    },
+    {
+      "id": "AE-TRADE14-2023@2023-09-16",
+      "market": "AE",
+      "instrument": "AE-TRADE14-2023",
+      "date": "2023-09-16",
+      "kind": "Legislation",
+      "stage": "Entry into force",
+      "title": "Federal Decree-Law 14/2023 · Modern Technology-Based Trade",
+      "summary": "Secure digital trading, applicable licences, transparent price/payment/terms, non-misleading description and invoices.",
+      "url": "https://uaelegislation.gov.ae/en/legislations/2150/download",
+      "citations": [
+        "https://uaelegislation.gov.ae/en/legislations/2150/download",
+        "https://uaelegislation.gov.ae/en/legislations/2150"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Digital commerce / game monetisation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AE-TRADE200-2025@2025-12-13",
+      "market": "AE",
+      "instrument": "AE-TRADE200-2025",
+      "date": "2025-12-13",
+      "kind": "Legislation",
+      "stage": "Entry into force",
+      "title": "Cabinet Resolution 200/2025 · Modern Technology Trade administrative penalties",
+      "summary": "Graduated warning/fines for covered digital trading violations including failure to specify payment terms and digital invoice, and additional payment fees contrary to disclosed terms.",
+      "url": "https://uaelegislation.gov.ae/en/legislations/3989/download",
+      "citations": [
+        "https://uaelegislation.gov.ae/en/legislations/3989/download",
+        "https://uaelegislation.gov.ae/en/legislations/3989"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Digital commerce / game monetisation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-CYBER87-BOUNHOME",
+      "market": "LA",
+      "instrument": "LA-CYBER87-2025",
+      "date": "2025-06-23",
+      "kind": "Statement",
+      "stage": "Attributed position · no direct response",
+      "title": "Cybersecurity business licensing",
+      "summary": "Supported the cybersecurity draft for national security and social order but proposed renaming it in local terminology and adding cybersecurity licence conditions for infrastructure, maintenance, resilient power, equipment and qualified staff. KPL published 24 June; no direct ministerial response reported.",
+      "url": "https://kpl.gov.la/en/detail.aspx?id=92126",
+      "citations": [
+        "https://kpl.gov.la/en/detail.aspx?id=92126"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Cybersecurity business licensing",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Bounhome Thethany",
+      "role": "Legislator",
+      "office": "National Assembly, Xiengkhuang Constituency 9",
+      "stance": "Supports draft; proposes stronger licence requirements",
+      "proposition": "Cybersecurity business licensing"
+    },
+    {
+      "id": "LA-CYBER87-THANONGSIN",
+      "market": "LA",
+      "instrument": "LA-CYBER87-2025",
+      "date": "2025-06-23",
+      "kind": "Statement",
+      "stage": "Attributed position · no direct response",
+      "title": "Cybersecurity capacity and legislation",
+      "summary": "Called for stronger digital-system protection, investment in cyber-defence capacity and specialised training to address limited IT personnel. Identified cybersecurity as an ASEAN cooperation priority. KPL published 24 June; no direct ministerial answer reported.",
+      "url": "https://kpl.gov.la/en/detail.aspx?id=92126",
+      "citations": [
+        "https://kpl.gov.la/en/detail.aspx?id=92126"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Cybersecurity capacity and legislation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Thanongsin Kanlaya",
+      "role": "Legislator",
+      "office": "National Assembly, Khammouane Constituency 12",
+      "stance": "Supports stronger protection and capacity",
+      "proposition": "Cybersecurity capacity and legislation"
+    },
+    {
+      "id": "LA-CYBER87-SUVONE",
+      "market": "LA",
+      "instrument": "LA-CYBER87-2025",
+      "date": "2025-05-12",
+      "kind": "Statement",
+      "stage": "Attributed position · no direct response",
+      "title": "Cybersecurity draft consultation",
+      "summary": "Chaired a consultation to align the cybersecurity draft with national policy and existing law, supporting clearer and enforceable measures aligned with socio-economic development. Reported 12 May; workshop date not stated precisely.",
+      "url": "https://kpl.gov.la/EN/detail.aspx?id=91252",
+      "citations": [
+        "https://kpl.gov.la/EN/detail.aspx?id=91252"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Cybersecurity draft consultation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Suvone Luangboumy",
+      "role": "National Assembly Vice President",
+      "office": "National Assembly",
+      "stance": "Supports refinement",
+      "proposition": "Cybersecurity draft consultation"
+    },
+    {
+      "id": "LA-CYBER87-KEOVISOUK",
+      "market": "LA",
+      "instrument": "LA-CYBER87-2025",
+      "date": "2025-05-12",
+      "kind": "Statement",
+      "stage": "Attributed position · no direct response",
+      "title": "Cybersecurity draft consultation",
+      "summary": "Argued that the draft should protect information and user rights, address technical change and international commitments, and establish registration, provider and user responsibilities, incident response and recovery. Reported 12 May; not a direct answer to legislators’ June questions.",
+      "url": "https://kpl.gov.la/EN/detail.aspx?id=91252",
+      "citations": [
+        "https://kpl.gov.la/EN/detail.aspx?id=91252"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Cybersecurity draft consultation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Keovisouk Solaphom",
+      "role": "Deputy Minister",
+      "office": "MTC",
+      "stance": "Supports provider framework",
+      "proposition": "Cybersecurity draft consultation"
+    },
+    {
+      "id": "KH-PM-ONLINE-GAMBLING-20260916",
+      "market": "KH",
+      "instrument": "KH-SCAM6-2026",
+      "date": "2026-09-16",
+      "kind": "Statement",
+      "stage": "Attributed position · no direct response",
+      "title": "Online gambling / gaming scope distinction",
+      "summary": "Announced an early-October suspension of what the official English translation calls online games in a passage explicitly addressing online gambling and scam enforcement. No verified ordinary video-game ban or effect on non-wagering esports; scope warrants follow-up.",
+      "url": "https://pressocm.gov.kh/en/archives/126513",
+      "citations": [
+        "https://pressocm.gov.kh/en/archives/126513"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Online gambling / gaming scope distinction",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Hun Manet",
+      "role": "Prime Minister",
+      "office": "Royal Government of Cambodia",
+      "stance": "Supports action against online gambling and scam networks",
+      "proposition": "Online gambling / gaming scope distinction"
+    },
+    {
+      "id": "KH-ASNARITH-AI-20261224",
+      "market": "KH",
+      "instrument": "KH-PRAKAS170-2018",
+      "date": "2026-12-24",
+      "kind": "Statement",
+      "stage": "Official policy position · no new law or provider sanction",
+      "title": "AI-assisted public communication / misinformation",
+      "summary": "Urged provincial information officials to use AI, strengthen digital skills and educational content to combat misinformation reaching young social media users. Continued the existing Say No to Fake News campaign. Reported 24 December; no new regulation announced.",
+      "url": "https://akp.gov.kh/index.php/post/detail/390432",
+      "citations": [
+        "https://akp.gov.kh/index.php/post/detail/390432"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "AI-assisted public communication / misinformation",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Tep Asnarith",
+      "role": "Under Secretary of State",
+      "office": "Ministry of Information",
+      "stance": "Supports current policy priorities",
+      "proposition": "AI-assisted public communication / misinformation"
+    },
+    {
+      "id": "KH-ASNARITH-STUDENTS-20261222",
+      "market": "KH",
+      "instrument": "KH-IREPORTS-DRAFT-2026",
+      "date": "2026-12-22",
+      "kind": "Statement",
+      "stage": "Official policy position · no new law or provider sanction",
+      "title": "Youth digital literacy / misinformation",
+      "summary": "Encouraged students to use two-factor authentication on Facebook, TikTok and Telegram, strengthen password and personal-information safeguards, and verify official sources before sharing. Public education recommendation, not a platform mandate.",
+      "url": "https://akp.gov.kh/index.php/post/detail/390335",
+      "citations": [
+        "https://akp.gov.kh/index.php/post/detail/390335"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Youth digital literacy / misinformation",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Tep Asnarith",
+      "role": "Under Secretary of State",
+      "office": "Ministry of Information",
+      "stance": "Supports current policy priorities",
+      "proposition": "Youth digital literacy / misinformation"
+    },
+    {
+      "id": "KH-RITH-SCAMS-20261223",
+      "market": "KH",
+      "instrument": "KH-SCAM6-2026",
+      "date": "2026-12-23",
+      "kind": "Statement",
+      "stage": "Official policy position · no new law or provider sanction",
+      "title": "Cyber scam enforcement priorities",
+      "summary": "Co-chaired judicial and enforcement coordination meeting and urged courts and prosecutors to keep online fraud cases a priority. Meeting was Wednesday afternoon; official report 24 December. Not a new statute or a named-platform sanction.",
+      "url": "https://akp.gov.kh/index.php/post/detail/390450",
+      "citations": [
+        "https://akp.gov.kh/index.php/post/detail/390450"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Cyber scam enforcement priorities",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Koeut Rith",
+      "role": "Deputy Prime Minister / Justice Minister",
+      "office": "Ministry of Justice",
+      "stance": "Supports current policy priorities",
+      "proposition": "Cyber scam enforcement priorities"
+    },
+    {
+      "id": "AE-CONSUMER15-2020-FD5-AMEND",
+      "market": "AE",
+      "instrument": "AE-CONSUMER15-2020",
+      "date": "2023-08-08",
+      "kind": "Legislation",
+      "stage": "Amendment issued",
+      "title": "Federal Decree-Law 5/2023 amending consumer protection",
+      "summary": "Ministry-hosted consolidated text identifies replacement of Articles 5, 16, 22 and 35 by FD5/2023 dated 8 August, including local enforcement and grievance procedures. Amendment commencement not independently established.",
+      "url": "https://www.moet.gov.ae/documents/20121/0/Law_15_2020_pdf.pdf/b676fd26-275c-3652-e949-8b3663e7bd79",
+      "citations": [
+        "https://www.moet.gov.ae/documents/20121/0/Law_15_2020_pdf.pdf/b676fd26-275c-3652-e949-8b3663e7bd79",
+        "https://www.moet.gov.ae/en/-/ministry-of-economy-reviews-the-new-consumer-protection-law-and-its-implementing-regulation"
+      ],
+      "sectors": [
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Consumer protection / enforcement authority",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AE-FD-26-2025-REGULARIZATION-DERIVED",
+      "market": "AE",
+      "instrument": "AE-FD-26-2025",
+      "date": "2027-01-01",
+      "kind": "Deadline",
+      "stage": "Calculated from statutory transition · verify extension",
+      "title": "Derived regularization anniversary · child digital safety decree",
+      "summary": "Article 18 grants persons covered at issuance a period not exceeding one year from entry into force (1 January 2026); calculated 1 January 2027 anniversary, Cabinet may extend. No verified extension found; not a newly announced deadline.",
+      "url": "https://uaelegislation.gov.ae/en/legislations/3912/download",
+      "citations": [
+        "https://uaelegislation.gov.ae/en/legislations/3912/download",
+        "https://uaelegislation.gov.ae/en/legislations/3912"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Transition / compliance",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2027-01-01"
+    },
+    {
+      "id": "AE-CR-106-2026-REGULARIZATION-DERIVED",
+      "market": "AE",
+      "instrument": "AE-CR-106-2026",
+      "date": "2027-06-30",
+      "kind": "Deadline",
+      "stage": "Calculated from statutory transition · verify extension",
+      "title": "Derived regularization anniversary · social media access resolution",
+      "summary": "Article 8 grants social media platforms twelve months from entry into force (30 June 2026); calculated anniversary 30 June 2027. Distinct from general 2025 decree transition. No separate newly announced deadline.",
+      "url": "https://uaelegislation.gov.ae/en/legislations/4506/download",
+      "citations": [
+        "https://uaelegislation.gov.ae/en/legislations/4506/download",
+        "https://uaelegislation.gov.ae/en/legislations/4506"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Transition / compliance",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2027-06-30"
     }
   ],
   "corrections": {
@@ -9781,10 +11305,14 @@
       "context": [
         "issued · 2025-10-01",
         "effective · 2026-01-01",
-        "Unverified or inapplicable · published, confirmed compliance deadline",
-        "No blanket loot-box, paid game or microtransaction conclusion. Recheck implementation decisions, extensions and current consolidated text. No verified provider sanction or companion-specific obligation."
+        "No blanket loot-box, paid game or microtransaction conclusion. Recheck implementation decisions, extensions and current consolidated text. No verified provider sanction or companion-specific obligation.",
+        "published · 2025-10-14",
+        "Art. 18: one year maximum from commencement (derived 1 Jan 2027), subject to Cabinet extension; no extension verified.",
+        "Official legislation metadata and actual full official PDF agree on publication/commencement; exact implementing extensions not verified."
       ],
       "sources": [
+        "https://uaelegislation.gov.ae/en/legislations/3912/download",
+        "https://uaelegislation.gov.ae/en/legislations/3912",
         "https://uaelegislation.gov.ae/en/legislations/3912/download#page=10",
         "https://www.uaelegislation.gov.ae/en/legislations/3912/download#page=4",
         "https://www.uaelegislation.gov.ae/en/legislations/3912/download#page=16",
@@ -9793,7 +11321,7 @@
       "status": "Binding federal law effective 1 January 2026. Article 18 allows existing covered parties up to one year from commencement to regularize, subject to possible Cabinet extension.",
       "sector": "Video games / Social media",
       "lens": "Online safety",
-      "evidence": "Historical review · see source documents",
+      "evidence": "Actual official full English legal text and Gazette metadata retrieved; no operator sanction identified.",
       "alert": false,
       "historical_not_new": true
     },
@@ -9807,10 +11335,14 @@
       ],
       "context": [
         "issued · 2026-06-17",
-        "Unverified or inapplicable · published, effective, confirmed compliance deadline",
-        "Original effective milestone 2026-06-30 preserved pending independent Gazette verification. No automatic extension to gaming or AI companion services and no enforcement finding."
+        "published · 2026-06-29",
+        "effective · 2026-06-30",
+        "Art. 8: twelve months from entry into force (derived 30 June 2027); not new commencement date.",
+        "Official legislation metadata and actual full official PDF agree on publication/commencement; exact implementing extensions not verified."
       ],
       "sources": [
+        "https://uaelegislation.gov.ae/en/legislations/4506/download",
+        "https://uaelegislation.gov.ae/en/legislations/4506",
         "https://uaelegislation.gov.ae/en/legislations/4506/download#page=2",
         "https://uaelegislation.gov.ae/en/legislations/4506/download#page=3",
         "https://uaelegislation.gov.ae/en/legislations/4506/download#page=4",
@@ -9820,7 +11352,7 @@
       "status": "Issued binding resolution. Article 9 specifies commencement the day after Gazette publication. Article 8 gives platforms twelve months from commencement to regularize.",
       "sector": "Social media",
       "lens": "Online safety",
-      "evidence": "Historical review · see source documents",
+      "evidence": "Actual official full English legal text and Gazette metadata retrieved; no operator sanction identified.",
       "alert": false,
       "historical_not_new": true
     },

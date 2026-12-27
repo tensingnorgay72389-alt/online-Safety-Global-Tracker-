@@ -326,23 +326,9 @@ export const detailedLaws: Record<string,DetailedLaw> = {
    p(S,'S. 110(c), final proviso','A further single 24-hour extension may be requested in writing for incomplete identifying information or valid reasons such as high content volume or length. For incomplete notices, that period begins on receiving complete information.'),
    p(O,'S. 110(b)–(c)','Preserve specified evidence independently of blocking or removal; do not destroy it merely because access is disabled.'),
   ],supplemental:[{title:'Parent statute',url:'https://elibrary.judiciary.gov.ph//thebookshelf//showdocs/2/95572'}]},
- 'AE-FD-26-2025':{
-  source:'https://www.uaelegislation.gov.ae/en/legislations/3912/download',
-  scope:'Federal child digital safety decree, including digital platforms operating in or directed to UAE users. Exact transition and detailed classification requirements must be checked separately.',
-  authority:'Child Digital Safety Council / TDRA and competent entities',
-  tierNote:'Article 6 classification determines applicable controls; article 10 differentiates protections by age group. Detailed implementing classifications are not inferred from the decree alone.',
-  points:[
-   p(S,'Art. 10(1)(a)','Make high-privacy and protective settings the initial defaults for child accounts.'),
-   p(S,'Art. 10(1)(b)','Implement age-sensitive controls, access restrictions and suitable age verification.'),
-   p(S,'Art. 10(1)(c)','Operate content filters, age classification and targeted advertising controls; switch off excessive engagement features as appropriate to age.'),
-   p(G,'Arts. 1, 9(1)','Prevent children from accessing, participating in or opening accounts for defined online commercial gaming, directly or indirectly, including through promotion and data exploitation. Definition covers games primarily designed to generate financial return for operators, including wagering; not a blanket ban on every video game.'),
-   p(G,'Art. 9(2)','Platforms and internet access providers implement technical and organisational measures against children’s access to prohibited commercial games, including age checks, guardian tools and harmful-content blocking.'),
-   p(O,'Art. 10(1)(d)','Apply privacy and data protection measures suited to different child age groups.'),
-   p(O,'Art. 10(1)(e)','Provide parents guidance and controls, including limits on daily usage.'),
-  ],supplemental:[{title:'Official definition',url:'https://www.uaelegislation.gov.ae/en/legislations/3912/download#page=4'},{title:'Articles 9 and 10',url:'https://www.uaelegislation.gov.ae/en/legislations/3912/download#page=10'}]},
  'AE-CR-106-2026':{
   source:'https://uaelegislation.gov.ae/en/legislations/4506',
-  scope:'Cabinet resolution on children’s social-media access; detailed applicability/commencement must be checked against official transition provisions.',
+  scope:'Cabinet resolution on children’s social-media access, effective 30 June 2026; twelve-month regularization under Article 8 (derived 30 June 2027).',
   authority:'National Media Authority (content) / TDRA (technical); Child Digital Safety Council',
   tierNote:'Below 15: no personal accounts and restricted features. 15 to under 16: access conditional on enhanced safeguards. Do not extrapolate the same account ban to all games or standalone chatbots.',
   points:[
@@ -1308,6 +1294,790 @@ export const detailedLaws: Record<string,DetailedLaw> = {
      }
    ]
  },
+ 'AE-FD-26-2025':{
+   "source": "https://uaelegislation.gov.ae/en/legislations/3912/download",
+   "scope": "Platforms operating in or directed to UAE, including social media and games; internet service providers have distinct duties.",
+   "authority": "Child Digital Safety Council / NMA / TDRA and competent authorities",
+   "tierNote": "Art. 6: platform classifications by type, content, scale and impact to be prescribed by Cabinet; no generic risk tiers inferred. Art. 18 one-year maximum regularization from 1 Jan 2026, possible extension; derived 1 Jan 2027, not verified extension.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Arts. 7–8",
+       "text": "Under 13: personal data collection/processing/sharing prohibited unless explicit verifiable parental consent, clear purpose notice, easy withdrawal, minimum authorized access and no commercial targeting or excessive tracking. Age checks proportionate to prescribed platform classification."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Art. 10(1)(a–d)",
+       "text": "Highest privacy defaults for child accounts; age-based access, filtering, content rating and targeted-advertising controls; disable excessive-engagement features by age."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Art. 10(1)(e–f)",
+       "text": "Provide parental controls for daily limits and rest/disconnection periods, plus education on excessive use."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Arts. 1, 9(1)",
+       "text": "Prevent children accessing, participating or registering for online commercial gaming as defined (primarily designed for operator financial return, including gambling/wagering); indirect promotion and data exploitation also prohibited. Not an automatic paid-video-game ban."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Art. 9(2)",
+       "text": "Platforms and ISPs apply age checks, guardian tools and blocking to prevent access to prohibited commercial games."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Art. 10(1)(g–i)",
+       "text": "Accessible child-harm reporting; use technical capabilities for proactive detection/removal/reporting; immediately notify competent authorities, provide requested information and comply with removal/report orders."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 10(1)(j), 12",
+       "text": "Provide periodic compliance reports/statistics and disclose user/content-management policies according to classification."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Art. 7(2–3)",
+       "text": "Cabinet to specify permitted under-13 data and consent procedures; any education/health exception requires prescribed decision and privacy safeguards."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Official Gazette metadata",
+       "url": "https://uaelegislation.gov.ae/en/legislations/3912"
+     }
+   ]
+ },
+ 'AE-MEDIA55-2023':{
+   "source": "https://uaelegislation.gov.ae/en/legislations/2145/download",
+   "scope": "Media establishments and regulated activities, including digital media and interactive/noninteractive video and arcade games developed/distributed within UAE; not blanket intermediary licensing.",
+   "authority": "National Media Authority (successor to UAE Media Council) / competent local authorities",
+   "tierNote": "Sector and activity based; Art. 19 age-rating criteria apply to artistic works including games. General law does not set game-specific age tiers.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Arts. 8, 14, 17",
+       "text": "Obtain applicable media licences/permits for regulated digital-media activities; observe content standards including privacy, avoidance of misleading information and incitement."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Art. 20",
+       "text": "Clearly identify advertising; prohibit ads violating content standards or harming public interests."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Arts. 8(1)(B), 19",
+       "text": "Covered game and arcade activities are media activities; apply age-rating criteria approved by the regulator."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Arts. 17, 18, 21",
+       "text": "Comply with media content, applicable circulation/approval and intellectual-property rules."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 22–24",
+       "text": "Cooperate with inspection and licensing oversight; violations may attract warning, AED1,000–1m fine (repeat capped AED2m), closure or licence/approval cancellation. Detailed penalty tables separate."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Official text dates",
+       "url": "https://uaelegislation.gov.ae/en/legislations/2145"
+     },
+     {
+       "title": "Institutional succession",
+       "url": "https://uaelegislation.gov.ae/en/legislations/3943/download"
+     }
+   ]
+ },
+ 'AE-MEDIA68-2024':{
+   "source": "https://uaelegislation.gov.ae/en/legislations/2547/download",
+   "scope": "Licensable media activities; includes game trading/sales and applicable digital media activity.",
+   "authority": "NMA / competent local authorities",
+   "tierNote": "Activity-specific licences and official age rating; no universal platform age or loot-box prohibition.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Arts. 28, 33",
+       "text": "Respect children’s rights and applicable approved artistic-work age ratings; advertising content must respect UAE culture and values and comply with promotion requirements."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Art. 27(1)(e–f), (2)",
+       "text": "Obtain regulator licence for trading and selling video games. Other competent licensing authorities require prior media regulator approval."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Art. 28(4–5)",
+       "text": "Observe approved age-rating system and child-rights rules."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Art. 29",
+       "text": "Apply through approved methods for applicable media circulation/publication permits; provide copy of media content and required application information."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Official regulator FAQ on digital game distribution and production",
+       "url": "https://uaemc.gov.ae/en/faq/"
+     }
+   ]
+ },
+ 'AE-MEDIA42-2025':{
+   "source": "https://uaelegislation.gov.ae/en/legislations/2868/download",
+   "scope": "Violations of Media Regulation decree and implementing rules by covered media participants including free zones.",
+   "authority": "NMA / competent local authorities",
+   "tierNote": "Schedule 1 offence-specific and repeat amounts; schedule 2 content breaches have four severity levels. Not actual fines on named providers.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Arts. 2–4; table 2",
+       "text": "Comply with content standards; regulator determines severity and appropriate administrative penalty. Repeat within one year can double prescribed fine."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Table 1 items 14–15",
+       "text": "Advertising without requisite approvals may attract AED10,000; specified advertising-controls breaches AED20,000 first / AED50,000 second offence."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Table 1 items 1–2",
+       "text": "Unlicensed regulated media activity AED10,000 first / AED40,000 second; rectification within 30 days or closure until corrected."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Table 2 items 19–20",
+       "text": "Failure to observe official age-rating system or child rights: AED5,000 / 10,000 / 20,000 / 50,000 by severity."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Art. 5",
+       "text": "Reasoned grievance within 15 days of notice; decision within 15 days or deemed rejection."
+     }
+   ],
+   "supplemental": []
+ },
+ 'AE-MEDIA41-2025':{
+   "source": "https://uaelegislation.gov.ae/en/legislations/2869/download",
+   "scope": "Specified media service fees outside free zones; affected licenses and permits for video games.",
+   "authority": "NMA / competent local authorities",
+   "tierNote": "Separate annual licence and title permit fees; Schedule 1 first/renewal column, verify current fee and applicable jurisdiction. No levy on in-game purchases.",
+   "points": [
+     {
+       "sector": "Video games",
+       "provision": "Annex 1 Table 1 items 10–12",
+       "text": "Annual importing/distributing licence AED11,000 (renewal 5,500); selling AED10,000 (renewal 5,000); producing AED4,000 (renewal 2,000)."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Item 14",
+       "text": "Selling/renting video games via mobile devices licence AED5,000 annually, same renewal fee."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Items 42–45",
+       "text": "Game permit package AED2,000; circulation AED1,000 per game, digital circulation AED500 per game, age rating permit AED500."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 2, 8",
+       "text": "Free zone fees separately governed by Cabinet Resolution 39/2016; prior Resolution 62/2023 repealed."
+     }
+   ],
+   "supplemental": []
+ },
+ 'AE-NMA11-2025':{
+   "source": "https://uaelegislation.gov.ae/en/legislations/3943/download",
+   "scope": "Institutional governance and transfer of media regulatory functions; not itself a platform compliance code.",
+   "authority": "National Media Authority",
+   "tierNote": "All former UAE Media Council competences transfer as stipulated; no game/AI risk tiers.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Arts. 3–4, 13",
+       "text": "NMA takes over media regulation and standards, including digital media and publishing, in coordination with authorities."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Art. 13",
+       "text": "NMA replaces Council for Media Regulation FD55/2023, including applicable game licensing functions."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 16–17",
+       "text": "Existing compatible rules continue until superseded; prior institutional laws repealed. Effective 1 Jan 2026."
+     }
+   ],
+   "supplemental": []
+ },
+ 'AE-CYBER34-2021':{
+   "source": "https://uaelegislation.gov.ae/en/legislations/1526/download",
+   "scope": "Website and electronic account users, online network actors and persons receiving specified lawful orders.",
+   "authority": "Competent authorities / public prosecution and courts",
+   "tierNote": "Offence and order-specific; not a blanket proactive hosting liability.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Art. 53",
+       "text": "Comply with duly issued illegal-content removal/access prevention orders within time stated; failure without acceptable excuse may attract AED300,000–1m fine."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Arts. 62–64",
+       "text": "Competent authorities may issue correction, interruption, disabling and blocking orders for specified offences; grievance within three working days, authority decision within one week, then appeal within one week."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Art. 38",
+       "text": "Creating/managing websites or promoting gambling online outside authorised cases can lead to criminal penalties including AED250,000–500,000 fine. Distinguish regulated commercial wagering from ordinary games."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Art. 54",
+       "text": "Creating or modifying bots with intent to disseminate false information within UAE is separately penalised."
+     }
+   ],
+   "supplemental": []
+ },
+ 'AE-CONSUMER15-2020':{
+   "source": "https://www.moet.gov.ae/documents/20121/0/Law_15_2020_pdf.pdf/b676fd26-275c-3652-e949-8b3663e7bd79",
+   "scope": "Consumer goods/services in UAE including free zones and e-commerce by providers registered in UAE; Ministry-hosted text consolidated after FD5/2023.",
+   "authority": "Ministry of Economy / competent local authorities",
+   "tierNote": "General consumer rights, not explicit game monetisation tiers or universal offshore registration rule.",
+   "points": [
+     {
+       "sector": "Video games",
+       "provision": "Arts. 8, 17",
+       "text": "Provide accurate price/service information and detailed Arabic invoice; do not use false or misleading descriptions, advertisements or promotions."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Arts. 18–19",
+       "text": "Obtain applicable promotion/discount licence; do not charge above stated price or impose unrelated tied service terms contrary to law."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Arts. 21, 25–26",
+       "text": "Avoid harmful/exculpatory contract terms; UAE-registered e-commerce providers supply identity, licence and adequate Arabic service, price, payment, warranty and contracting information."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Art. 4",
+       "text": "Protect consumer privacy/data security and avoid marketing use; provide fair dispute resolution and compensation as prescribed."
+     }
+   ],
+   "supplemental": []
+ },
+ 'AE-CONSUMER66-2023':{
+   "source": "https://uaelegislation.gov.ae/en/legislations/2157/download",
+   "scope": "Covered consumer providers, including services and relevant e-commerce sale of goods.",
+   "authority": "Ministry of Economy / competent authorities",
+   "tierNote": "General service/consumer provisions; product scope matters. No explicit blanket loot-box, microtransaction or virtual currency restriction.",
+   "points": [
+     {
+       "sector": "Video games",
+       "provision": "Arts. 5–6",
+       "text": "Display clear prices, no additional credit-card charge; issue transaction invoice including description, local currency price and required provider information."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Art. 8",
+       "text": "Avoid misleading advertisements concerning product/service nature, essential characteristics, price, payment, warranty or prizes."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Art. 13",
+       "text": "Warrant services for reasonable/agreed period, whichever longer; failed performance can trigger full/partial refund or correct reperformance, as applicable."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Arts. 32, 34",
+       "text": "Avoid specified monopolistic practices, unrelated tied terms or prices higher than announced; do not exclude statutory responsibilities contractually."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 40–41",
+       "text": "Covered e-commerce goods providers meet applicable disclosure/conformity rules and third-party goods-defect responsibility; administrative schedule applies to violations."
+     }
+   ],
+   "supplemental": []
+ },
+ 'AE-NMA-EVENT-RULES-2026':{
+   "source": "https://www.nma.gov.ae/en/media/news/24/12/2026/national-media-authority-issues-media-content-regulations-for-coverage-of-social-events",
+   "scope": "Content creators/publishers, photographers, companies, and social-event organizers; not a general hosting-platform duty.",
+   "authority": "National Media Authority / local media authorities",
+   "tierNote": "Three event privacy levels: low, medium, high depending on event nature, invitations, privacy expectations. Different coverage/publishing permissions; detailed tier table not in announcement.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Official NMA announcement",
+       "text": "Content creators covering social events through accounts must obtain Advertiser Permit; providers meet competent local permit/licensing requirements."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Privacy tiers",
+       "text": "Obtain necessary filming and publishing approvals; respect attendees’ wishes not to appear; do not disclose personal data or private location details."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Child images",
+       "text": "Obtain documented guardian consent before capturing or publishing child images; explicit prior consent for advertising/promotional use of a person’s image."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Publishers",
+       "text": "Correct inaccurate content, respond to legitimate privacy/personality-rights removal requests and delete or cease publishing on official direction."
+     },
+     {
+       "sector": "General / other",
+       "provision": "AI content",
+       "text": "Do not generate/manipulate imagery, video or audio to misrepresent event reality, impersonate individuals or harm privacy/reputation. Disclose AI use or substantial modifications affecting public understanding."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Organizers",
+       "text": "Notify attendees of filming; inform contractors of requirements and incorporate publication/privacy obligations in contracts. Penalties via Resolution 42/2025; no new provider penalty identified."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "WAM official report",
+       "url": "https://www.wam.ae/en/article/c3wvvby-national-media-authority-issues-media-content"
+     }
+   ]
+ },
+ 'KH-PDP-DRAFT-2026':{
+   "source": "https://data.opendevelopmentcambodia.net/en/dataset/07874915-c3ca-49fb-8c82-330007244f70/resource/86615fc7-8c2d-448b-a150-24d076875f1a/download/draft_law_on_personal_data_protection_eng__00.00.2026.pdf.pdf",
+   "scope": "Draft applies domestic controllers/processors and offshore entities offering goods/services or monitoring people in Cambodia; public authority functions and household uses exempt.",
+   "authority": "Ministry of Post and Telecommunications (draft authority)",
+   "tierNote": "Proposed under-16 dual consent for consent-based processing; heightened impact/security and breach obligations by risk. Not enacted or universal age ban.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Arts. 16–17",
+       "text": "Assess legitimate interest and less intrusive alternatives, giving special weight to minors’ best interests. For under-16 consent-based processing, obtain child and parent/guardian consent and verify age, guardian identity and authority."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Arts. 7–11",
+       "text": "Lawful, fair, transparent processing; minimize data and purpose/storage, protect confidentiality and document legal basis; consent freely given and withdrawable."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Arts. 17–19",
+       "text": "Game providers within scope apply same consent/age safeguards; assess high-risk processing including sensitive data and profiling. No separate in-game purchase restriction."
+     },
+     {
+       "sector": "AI companions",
+       "provision": "Arts. 19, 22",
+       "text": "Assess qualifying high-risk evaluation/profiling; enable applicable data subject rights, including request for human intervention in automated decisions."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 8–9, 20, 25",
+       "text": "Overseas controllers/processors appoint representatives; written processor contract and instructions; appoint privacy officer, report within 30 working days (changes 15)."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 27–30",
+       "text": "Implement appropriate security; report risky breaches immediately and within 72 hours to MPTC, notify high-risk affected subjects immediately subject to specified exceptions."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 31–34",
+       "text": "Transfers abroad require equivalent/higher protection and continued accountability; authority may suspend serious-risk transfers; internal policies and forthcoming detailed rules."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Official workshop",
+       "url": "https://new.mptc.cloud/en/2026/08/ministry-of-post-and-telecommunications-holds-validation-workshop-on-the-draft-law-on-personal-data-protection/"
+     },
+     {
+       "title": "Khmer draft",
+       "url": "https://data.opendevelopmentcambodia.net/en/dataset/07874915-c3ca-49fb-8c82-330007244f70/resource/2a33e91d-48f6-44ed-9a51-bd539da11c4b/download/draft_law_on_personal_data_protection_kh__00.00.2026.pdf.pdf"
+     }
+   ]
+ },
+ 'KH-IREPORTS-DRAFT-2026':{
+   "source": "https://akp.gov.kh/index.php/post/detail/389271",
+   "scope": "Draft government workflow for handling internet content reports; text not available.",
+   "authority": "MPTC / Telecommunication Regulator of Cambodia",
+   "tierNote": "Ten categories of reported content; not platform risk tiers or enacted new obligations.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Official workshop report",
+       "text": "Proposed central reporting of illegal and harmful content, including child sexual abuse, harassment, harmful health promotions, scams and discriminatory content."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Draft safeguards summary",
+       "text": "Content-removal review should comply with law and respect users’ rights; privacy, Do-No-Harm and child protection safeguards."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Next steps",
+       "text": "TRC to consolidate comments, finalize guidebook and train ministry focal points before public opening; no verified deadline or launch."
+     }
+   ],
+   "supplemental": []
+ },
+ 'KH-PRAKAS170-2018':{
+   "source": "https://data.opendevelopmentmekong.net/dataset/d3c74cc8-3aaa-4b5f-b0ca-3ede7aeb1b12/resource/112a2521-dde1-4079-9294-5786d3ffdaf9/download/prakas_no_170_en__28.05.2018.pdf",
+   "scope": "Website publications and social media networks via internet; specific duties primarily ISP and ministry enforcement.",
+   "authority": "MPTC / Information / Interior / TRC",
+   "tierNote": "Broad content categories and licensing; no statutory child risk tier.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Cls. 1–4",
+       "text": "Regulate online publication; ministries establish specialized joint monitoring units to address illegal business/content."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Cl. 6",
+       "text": "Information ministry acts against illegal licensed electronic publications and notifies MPTC of websites/social pages for action."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Cl. 7",
+       "text": "MPTC requires ISPs to install filtering/blocking tools and coordinate closure of allegedly unlawful websites/accounts/pages; also acts against unlicensed ISPs."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Cl. 8",
+       "text": "Interior ministry investigates and coordinates action against illegal online businesses/publication. No general platform self-moderation regime specified in text."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Signed Khmer text",
+       "url": "https://data.opendevelopmentmekong.net/dataset/d3c74cc8-3aaa-4b5f-b0ca-3ede7aeb1b12/resource/f0b70a96-757f-4478-bc35-4bdb746afded/download/prakas_no_170_kh__28.05.2018.pdf"
+     }
+   ]
+ },
+ 'KH-NIG23-2021':{
+   "source": "https://data.opendevelopmentcambodia.net/km/dataset/7d273604-61a9-456e-b631-8f73dff13e9b/resource/53f407ed-d055-4d8b-9b2e-998d4fcbeba7/download/cambodia_nig_english.pdf",
+   "scope": "NIG operators, ISPs, telecom operators and other defined connected entities.",
+   "authority": "MPTC / TRC",
+   "tierNote": "Different NIG operator versus ISP/telecommunications obligations; original transition 12 months, rollout not verified. Not specific game/AI model regulation.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Art. 6",
+       "text": "NIG operators cooperate with MPTC/TRC in monitoring and blocking connections/content as legally directed."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Arts. 7–9",
+       "text": "ISPs/telecom/other connected entities route or peer through the NIG as prescribed; original 12-month transition separate."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 10–12",
+       "text": "Cooperate with ministry authorities and customer identification requirements; supply prescribed reporting and monitoring information."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 16–18",
+       "text": "TRC may direct correction and impose licence restriction, suspension/revocation, fines or other authorised measures for noncompliance; no actual provider decision verified."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Khmer text",
+       "url": "https://data.opendevelopmentcambodia.net/km/dataset/7d273604-61a9-456e-b631-8f73dff13e9b/resource/bfc522d6-9e02-4f5e-a63c-5daaf3181088/download/20210216_no_23-sub_degree.pdf"
+     }
+   ]
+ },
+ 'KH-SCAM6-2026':{
+   "source": "https://data.opendevelopmentcambodia.net/km/dataset/c1ae576a-7b40-4336-876f-35bf617a760a/resource/93c6e4d1-b7c0-4494-bd8c-a4c2fde57ce5/download/law_on_online_scams_khm__06.04.2026.pdf",
+   "scope": "Persons and legal entities committing specified technology-enabled fraud offences; not generic platform content liability.",
+   "authority": "Judicial police, prosecutor and courts",
+   "tierNote": "Offence-specific liability, including corporate liability where statutory elements met. Unofficial March 2026 translation and signed Khmer retrieved; verify final clauses.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Arts. 5, 8",
+       "text": "Prohibit technology-enabled deception and malicious collection of others’ identity data for fraud accounts/websites."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Art. 10",
+       "text": "Court may order closure/removal of qualifying scam accounts or websites created with others’ identity documents/data and used in offending."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Art. 11",
+       "text": "Legal entity liability applies under Criminal Code conditions for Arts. 5–9, not automatic liability for hosting misuse."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 3–4, 19",
+       "text": "Government mechanism and judicial powers to investigate, temporarily suspend or seek court freezing of related transactions/accounts; not general platform age-gating."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Unofficial English translation",
+       "url": "https://data.opendevelopmentcambodia.net/km/dataset/c1ae576a-7b40-4336-876f-35bf617a760a/resource/cb7fef2d-d01f-46bf-9f19-43a99d6e12ee/download/law_on_online_scams_en__06.04.2026.pdf"
+     },
+     {
+       "title": "State enactment report",
+       "url": "https://www.akp.gov.kh/kh/post/detail/371041"
+     }
+   ]
+ },
+ 'LA-ECOM31-2022':{
+   "source": "https://www.laotradeportal.gov.la/upload/files/Legal_1679902214lo_LA.pdf",
+   "scope": "Intermediaries handling electronic records/messages and providers of covered electronic transaction services.",
+   "authority": "Ministry of Technology and Communications",
+   "tierNote": "Intermediary knowledge-based duties and no general monitoring under Art.45; not blanket immunity or separate game licensing.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Art. 44",
+       "text": "Follow MTC rules and procedures; civil/criminal liability case by case where aware of harmful data messages; comply with contractual/additional legal duties."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Art. 44",
+       "text": "If aware of harmful or unlawful electronic messages/records, remove from systems under control and stop related service, notify known originator and report relevant facts to MTC/law enforcement."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Art. 45",
+       "text": "No general responsibility to monitor information, for messages not originated by intermediary or liability circumstances genuinely unknown; Art.44 knowledge duties remain."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Arts. 44–45",
+       "text": "Apply only if a game service falls within intermediary definition for electronic records/messages; no explicit virtual-currency/loot-box restriction."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 46–47",
+       "text": "Electronic transaction business categories have separate licensing requirements; verify precise category and current implementing conditions before application."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Official legal register",
+       "url": "https://www.laotradeportal.gov.la/en-gb/site/display/2644"
+     }
+   ]
+ },
+ 'LA-CYBER61-2015':{
+   "source": "https://www.laotradeportal.gov.la/upload/files/Legal_1557473539lo_LA.pdf",
+   "scope": "2015 cybercrime baseline; applies domestic/foreign computer-system users and defined service providers; 2026 amendment separately tracked.",
+   "authority": "Ministry of Post and Telecommunications (now MTC) and competent law enforcement",
+   "tierNote": "Provider-specific duties; no blanket child access, game monetisation or current 2026 obligation inferred.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Arts. 13–14",
+       "text": "Prohibit specified harmful social-media content including false/misleading material and dissemination of pornography; criminal offence scope distinct from intermediary duty."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Art. 20",
+       "text": "Computer-system service providers issue warning notices and access conditions to limit or disallow some user categories."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Art. 40",
+       "text": "Do not delete traffic data before 90 days for connected systems or 365 days for unconnected systems; retain data of harmful users at least 90 days; no unauthorized disclosure or facilitation of cybercrime."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 22–23",
+       "text": "Report emergency cybercrime incidents to competent sector; authority response within five official working days or immediately in urgent cases."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Art. 45",
+       "text": "Upon qualifying preservation order, service providers/data managers preserve data and traffic information in good condition until cybercrime proceedings conclude."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Actual English text mirror",
+       "url": "https://database.cyberpolicyportal.org/api/files/1664278713423bwhuo38brgi.pdf"
+     }
+   ]
+ },
+ 'LA-CYBER87-2025':{
+   "source": "https://www.laoofficialgazette.gov.la/kcfinder/upload/files/87.25.6.2025_0001.pdf",
+   "scope": "Cybersecurity law for national critical information infrastructure and cybersecurity-related services; detailed full scope needs original text.",
+   "authority": "Ministry of Technology and Communications",
+   "tierNote": "Critical national information infrastructure versus regulated cybersecurity services; full official PDF access failed, only indexed primary excerpts/official legislative reports.",
+   "points": [
+     {
+       "sector": "General / other",
+       "provision": "Indexed Art. 20",
+       "text": "Critical infrastructure cybersecurity reporting/alert systems and immediate emergency reporting to competent cybersecurity department on threats."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Indexed Art. 53",
+       "text": "Cybersecurity business license holders operate within authorised service scope and protect customer data confidentially for cybersecurity service purposes."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Indexed Art. 61 fragment",
+       "text": "Written notification to MTC of specified registered contract changes within 15 days; verify complete registration scope and procedure prior to compliance advice."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "KPL approval",
+       "url": "https://kpl.gov.la/detail.aspx?id=92163"
+     },
+     {
+       "title": "Publication date reported by legal analysis",
+       "url": "https://www.asiaiplaw.com/sector/ip-management/laos-publishes-new-law-on-cybersecurity"
+     }
+   ]
+ },
+ 'LA-CYBER-AMEND-2026':{
+   "source": "https://kpl.gov.la/en/detail.aspx?id=110247",
+   "scope": "Proposed 2026 amendment to 2015 cybercrime law, distinct from 87/NA cybersecurity law; official report only.",
+   "authority": "MTC / Ministry of Public Security and related agencies",
+   "tierNote": "Approved at Assembly stage. Not verified final operative clauses or risk tiers.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Official minister report",
+       "text": "Addresses new technology/social media risks, including AI scams, deepfakes and disinformation; final prohibited content scope unverified."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Official minister report",
+       "text": "Proposed 24-hour emergency response centre, coordination with law enforcement, banks and ISPs, freezing relevant accounts and blocking malicious data."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Official vote report",
+       "text": "Assembly approved revised law. Await verified promulgation, final signed text and actual commencement before treating proposed duties as binding."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Assembly closing report",
+       "url": "https://kpl.gov.la/En/Detail.aspx?id=110307"
+     }
+   ]
+ },
+ 'LA-REVIEW-25-NA-2017':{
+   "source": "https://www.laotradeportal.gov.la/upload/files/Legal_1557474430lo_LA.pdf",
+   "scope": "Electronic data collection, storage, use and transfer by covered domestic/foreign entities.",
+   "authority": "Technology and Communications sector",
+   "tierNote": "General versus specific data, confidentiality and government-data security levels; no platform child-age tier.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Arts. 12–16",
+       "text": "Inform owners of purpose, requested data, controller and rights; obtain permission without deception, verify and securely retain data, respect owner consent or lawful authority for use/disclosure."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Arts. 17–20",
+       "text": "Transfers, access, correction and deletion follow statutory procedures and owner rights; respect restrictions on unauthorized disclosure."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Arts. 16–17, 27–30",
+       "text": "Game data managers within scope must protect data and respect owner permissions; no game-specific payment or age controls."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 22–26",
+       "text": "Classify government data; maintain access safeguards, protective storage/backup and encryption for sensitive data in transmission; respond to intrusions."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 30–33, 52",
+       "text": "Data managers have security/privacy obligations; prescribed noncriminal violations of Arts.31–33 may attract LAK15m fine. No named enforcement outcome."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Official legal registry",
+       "url": "https://www.laotradeportal.gov.la/en-gb/site/display/1718"
+     }
+   ]
+ },
+ 'AE-TRADE14-2023':{
+   "source": "https://uaelegislation.gov.ae/en/legislations/2150/download",
+   "scope": "Digital traders and covered transactions using modern technology; potentially game digital sale/service depending on scope.",
+   "authority": "Ministry of Economy / competent local authorities",
+   "tierNote": "Scope-based digital traders, including social media and virtual stores; payment/trading digital currencies and regulated financial activities excluded in specified cases. No game-specific risk tier.",
+   "points": [
+     {
+       "sector": "Social media",
+       "provision": "Arts. 1–3, 5",
+       "text": "Social platform trade and virtual stores within scope; obtain required licensing and authorisations, provide secure browsing/payment, comply with marketing/data conditions."
+     },
+     {
+       "sector": "Social media",
+       "provision": "Art. 6(4–5)",
+       "text": "Enable customers to accept or refuse marketing campaigns, including social media, and provide transparent evaluation channel as prescribed."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Art. 5(5),(7–8)",
+       "text": "Publicly display terms, price and applicable fees; give accurate goods/service descriptions and detailed digital invoices."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Art. 7(1–2)",
+       "text": "Allow returns/replacement for illegal, defective, materially misdescribed, unusably late or nonconforming purchases, subject to use, deadlines and one-use program/other specified exceptions. Not universal refund of consumed game items."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Art. 5(2–4),(9–11)",
+       "text": "Maintain required licences/security, lawful authorised goods/services, competition compliance, crisis continuity and provide information on lawful request."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Official Gazette metadata",
+       "url": "https://uaelegislation.gov.ae/en/legislations/2150"
+     }
+   ]
+ },
+ 'AE-TRADE200-2025':{
+   "source": "https://uaelegislation.gov.ae/en/legislations/3989/download",
+   "scope": "Covered FD14/2023 digital trade violations; excludes consumer-protection annex offences under Art.2(3).",
+   "authority": "Ministry of Economy",
+   "tierNote": "Graduated warning/fines/closure per schedule and gravity; not a game-specific fee, fine actually imposed or automatic universal liability.",
+   "points": [
+     {
+       "sector": "Video games",
+       "provision": "Schedule items 2–3",
+       "text": "Specified digital contract/declared pricing and fee disclosure and detailed digital invoice breaches attract graduated administrative sanctions."
+     },
+     {
+       "sector": "Video games",
+       "provision": "Schedule item 5",
+       "text": "Additional digital-payment fees contrary to declared contract/terms attract warning (rectification ≤15 days), then AED500–5,000, AED5,000–20,000, AED10,000–20,000 and temporary 20-day closure at specified repeat levels."
+     },
+     {
+       "sector": "General / other",
+       "provision": "Arts. 2–3",
+       "text": "Consumer protection annex violations excluded; ministry may impose one or more proportionate penalties, dispense with graduation for serious violations and treat continued breach after warning/payment period as new violation."
+     }
+   ],
+   "supplemental": [
+     {
+       "title": "Official Gazette metadata",
+       "url": "https://uaelegislation.gov.ae/en/legislations/3989"
+     }
+   ]
+ },
 }
 export const wordCount=(s:string)=>s.trim().split(/\s+/).filter(Boolean).length
 export type PoliticalDigest={ text:string; source:string; basis:'Reviewed primary source' }
@@ -1339,6 +2109,21 @@ export const verifiedGovernmentLinks:Record<string,string[]>={
 const mddi='https://www.mddi.gov.sg/newsroom/'
 const sg=(slug:string)=>mddi+slug+'/'
 export const politics:Record<string,PoliticalDigest>={
+ "KH-ASNARITH-AI-20261224":{"text": "Urged provincial information officials to use AI, strengthen digital skills and educational content to combat misinformation reaching young social media users. Continued the existing Say No to Fake News campaign. Reported 24 December; no new regulation announced.", "source": "https://akp.gov.kh/index.php/post/detail/390432", "basis": "Reviewed primary source"},
+ "KH-ASNARITH-STUDENTS-20261222":{"text": "Encouraged students to use two-factor authentication on Facebook, TikTok and Telegram, strengthen password and personal-information safeguards, and verify official sources before sharing. Public education recommendation, not a platform mandate.", "source": "https://akp.gov.kh/index.php/post/detail/390335", "basis": "Reviewed primary source"},
+ "KH-RITH-SCAMS-20261223":{"text": "Co-chaired judicial and enforcement coordination meeting and urged courts and prosecutors to keep online fraud cases a priority. Meeting was Wednesday afternoon; official report 24 December. Not a new statute or a named-platform sanction.", "source": "https://akp.gov.kh/index.php/post/detail/390450", "basis": "Reviewed primary source"},
+
+ "LA-CYBER87-BOUNHOME":{"text": "Supported the cybersecurity draft for national security and social order but proposed renaming it in local terminology and adding cybersecurity licence conditions for infrastructure, maintenance, resilient power, equipment and qualified staff. KPL published 24 June; no direct ministerial response reported.", "source": "https://kpl.gov.la/en/detail.aspx?id=92126", "basis": "Reviewed primary source"},
+ "LA-CYBER87-THANONGSIN":{"text": "Called for stronger digital-system protection, investment in cyber-defence capacity and specialised training to address limited IT personnel. Identified cybersecurity as an ASEAN cooperation priority. KPL published 24 June; no direct ministerial answer reported.", "source": "https://kpl.gov.la/en/detail.aspx?id=92126", "basis": "Reviewed primary source"},
+ "LA-CYBER87-SUVONE":{"text": "Chaired a consultation to align the cybersecurity draft with national policy and existing law, supporting clearer and enforceable measures aligned with socio-economic development. Reported 12 May; workshop date not stated precisely.", "source": "https://kpl.gov.la/EN/detail.aspx?id=91252", "basis": "Reviewed primary source"},
+ "LA-CYBER87-KEOVISOUK":{"text": "Argued that the draft should protect information and user rights, address technical change and international commitments, and establish registration, provider and user responsibilities, incident response and recovery. Reported 12 May; not a direct answer to legislators’ June questions.", "source": "https://kpl.gov.la/EN/detail.aspx?id=91252", "basis": "Reviewed primary source"},
+ "KH-PM-ONLINE-GAMBLING-20260916":{"text": "Announced an early-October suspension of what the official English translation calls online games in a passage explicitly addressing online gambling and scam enforcement. No verified ordinary video-game ban or effect on non-wagering esports; scope warrants follow-up.", "source": "https://pressocm.gov.kh/en/archives/126513", "basis": "Reviewed primary source"},
+
+ "AE-NMA-EVENT-ALHAMED":{"text": "Argued that coverage of social occasions must preserve national identity and privacy, and that digital media development should respect cultural values and individuals’ rights. Announced regulatory standards for professional content creation and publishing; not a general host duty.", "source": "https://www.nma.gov.ae/en/media/news/24/12/2026/national-media-authority-issues-media-content-regulations-for-coverage-of-social-events", "basis": "Reviewed primary source"},
+ "KH-PDP-PHALLACK":{"text": "Presented personal data protection as essential for privacy, responsible AI, trust, innovation and investment; called for stakeholder feedback during the validation workshop before formal legislative proceedings.", "source": "https://new.mptc.cloud/en/2026/08/ministry-of-post-and-telecommunications-holds-validation-workshop-on-the-draft-law-on-personal-data-protection/", "basis": "Reviewed primary source"},
+ "KH-IREPORTS-VAT":{"text": "Chaired the workshop reviewing the proposed national reporting and monitoring guidebook with agencies, civil society and technology operators. No individual remarks or direct government response were supplied in the official report.", "source": "https://akp.gov.kh/index.php/post/detail/389271", "basis": "Reviewed primary source"},
+ "LA-CYBER-AMEND-SANTISOUK":{"text": "Presented the revision as necessary to address AI-generated fraud and deepfakes, disinformation, data theft and new digital services. Proposed an emergency coordination mechanism involving banks, internet providers and law enforcement; final enacted provisions remain unverified.", "source": "https://kpl.gov.la/en/detail.aspx?id=110247", "basis": "Reviewed primary source"},
+
  "SA-CHILD-ART12-ALAWAD":{"text": "Co-sponsored the Article 12 proposal to restrict children’s access to digital platforms or communication channels connecting them with unknown social environments and require effective age verification. Council approved proposal on 21 December. No individual speech or direct ministerial response supplied.", "source": "https://spa.gov.sa/N2761689", "basis": "Reviewed primary source"},
  "SA-CHILD-ART12-ALJAWHARA":{"text": "Co-sponsored the Article 12 proposal to restrict children’s access to digital platforms or communication channels connecting them with unknown social environments and require effective age verification. Council approved proposal on 21 December. No individual speech or direct ministerial response supplied.", "source": "https://spa.gov.sa/N2761689", "basis": "Reviewed primary source"},
  "SA-CHILD-ART12-MADKHALI":{"text": "Co-sponsored the Article 12 proposal to restrict children’s access to digital platforms or communication channels connecting them with unknown social environments and require effective age verification. Council approved proposal on 21 December. No individual speech or direct ministerial response supplied.", "source": "https://spa.gov.sa/N2761689", "basis": "Reviewed primary source"},

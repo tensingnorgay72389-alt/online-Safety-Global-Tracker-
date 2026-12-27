@@ -47,6 +47,10 @@ def request_url(url):
 
 
 def fetch(url):
+    from .ae_kh_la import uae_public_list
+    special=uae_public_list(url)
+    if special is not None:
+        return special
     for attempt in range(3):
         try:
             request = Request(request_url(url), headers={"User-Agent": "OnlineSafetyPolicyMonitor/1.0 (weekly research)"})
@@ -153,6 +157,10 @@ def index_urls(source, since, until):
             result.append(u._replace(query=urlencode(dict(day=current.day,month=current.month,year=current.year,edicion=ed))).geturl())
             current-=timedelta(days=1)
         return result
+    from .ae_kh_la import uae_windows
+    uae=uae_windows(source.url,since,until)
+    if uae is not None:
+        return uae
     from .kr_bills import windows as kr_windows
     korea=kr_windows(source.url,since,until)
     return korea if korea is not None else [index_url(source,since,until)]
@@ -833,6 +841,10 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         yield "body", url, title, stamp or govinfo_publication(url), body
         return
     if "json" in mime or data.lstrip().startswith(b"{"):
+        from .ae_kh_la import uae_list_key,uae_public_records
+        if uae_list_key(url):
+            yield from uae_public_records(url,data)
+            return
         if urlsplit(url).hostname=="digital.parliament.gov.np" and urlsplit(url).path=="/portal/baithak-meetings":
             payload=json.loads(data)
             if type(payload.get("hasMore")) is not bool or (payload["hasMore"] and type(payload.get("nextPage")) is not int):
@@ -868,7 +880,10 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         from .br_portals import listing as br_listing
         from .kr_bills import listing as kr_listing
         from .sa_pk import listing as sa_pk_listing
-        rows = sa_pk_listing(url,soup,since)
+        from .ae_kh_la import listing as ae_kh_la_listing
+        rows = ae_kh_la_listing(url,soup,since)
+        if rows is None:
+            rows = sa_pk_listing(url,soup,since)
         if rows is None:
             rows = kr_listing(url,soup)
         if rows is None:
@@ -894,6 +909,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         from .br_portals import detail as br_detail
         from .kr_bills import detail as kr_detail
         from .sa_pk import detail as sa_pk_detail
+        from .ae_kh_la import detail as ae_kh_la_detail
+        regional = ae_kh_la_detail(url,soup,listing_title)
+        if regional is not None:
+            yield from regional
+            return
         regional = sa_pk_detail(url,soup)
         if regional is not None:
             yield from regional
