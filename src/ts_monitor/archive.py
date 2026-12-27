@@ -156,11 +156,16 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
         db.execute("INSERT OR REPLACE INTO date_checks VALUES(?,?,?,?,?)",
                    (source.id, link, raw or "", reason, today))
 
+    # A structured parliamentary list can enumerate hundreds of dates in one
+    # page. Enumerate its pagination before draining truncated-detail tasks,
+    # avoiding a single large first answer page starving the remaining indexes.
+    prefer_pages = "questions-statements-api.parliament.uk" in source.url
     while time.monotonic() < deadline:
         task = db.execute("""SELECT * FROM tasks WHERE source=? AND attempted<>?
-                          ORDER BY (url=?) DESC, (kind='doc' AND published<>'') DESC,
-                          (kind='page') DESC, attempted, rowid LIMIT 1""",
-                          (source.id, run, index)).fetchone()
+                          ORDER BY (url=?) DESC, CASE WHEN ? THEN (kind='page') ELSE 0 END DESC,
+                          (kind='doc' AND published<>'') DESC, (kind='page') DESC,
+                          attempted, rowid LIMIT 1""",
+                          (source.id, run, index, prefer_pages)).fetchone()
         if not task:
             break
         url = task["url"]
@@ -219,7 +224,7 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
             label = f"HTTP {code}" if code else type(exc).__name__
             if type(exc) is ValueError and str(exc) in {"empty_or_unparsed","unreadable_page","large_file",
                                                      "unsupported_api","interstitial","index_layout_changed","javascript_required",
-                                                     "unmatched_consultation"}:
+                                                     "unmatched_consultation","partial_question_answer"}:
                 label = str(exc)
             errors.append(label)
             with db:

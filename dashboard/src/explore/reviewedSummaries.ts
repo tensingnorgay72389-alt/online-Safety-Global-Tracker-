@@ -340,7 +340,7 @@ export const detailedLaws: Record<string,DetailedLaw> = {
    p(G,'Ss. 3(p), 9(a)','Apply intermediary obligations to covered third-party content and interactive services in games where the provider meets the definition; this Act does not regulate loot-box purchases generally.'),
    p(O,'S. 9(b)','Internet access providers must report knowledge of suspected covered abuse activity occurring or likely through their servers to law enforcement within 48 hours.'),
    p(O,'S. 9(a)(3)','Removal does not erase the separate obligation to preserve evidence specified by competent authorities.'),
-  ],supplemental:[{title:'Implementing rules',url:'https://elibrary.judiciary.gov.ph//thebookshelf//showdocs/2/97582'}]},
+  ],supplemental:[{title:'Implementing rules',url:'https://elibrary.judiciary.gov.ph//thebookshelf//showdocs/2/97582'},{title:'Government-hosted alternative enacted text',url:'https://unifast.gov.ph/assets/pdf/gad/RA-11930.pdf'}]},
  'PH-RA-11930-IRR':{
   source:'https://elibrary.judiciary.gov.ph//thebookshelf//showdocs/2/97582',
   scope:'Implementing rules of RA 11930; read jointly with the statute, especially section 9.',
@@ -587,7 +587,7 @@ export const detailedLaws: Record<string,DetailedLaw> = {
    p(O,'Arts. 25–26','App stores/OS provide free privacy-preserving age signals and guardian authorisation for child downloads; covered services receive signals, apply the more protective result where inconsistent, remain responsible for effectiveness.'),
    p(O,'Art. 47','Assess safety/health impacts, likelihood and severity of identified risks, mitigate them and monitor effectiveness; publish accessible summary.'),
    p(O,'Arts. 49–50','ANPD sets age-assurance phases. Specified child-targeted internet-connected equipment packaging must carry parental supervision warning within 30 days, subject to exceptions and subsequent regulation.'),
-  ],supplemental:[{title:'ANPD implementation and guidance',url:'https://www.gov.br/anpd/pt-br/assuntos/eca-digital/'}]},
+  ],supplemental:[{title:'ANPD implementation and guidance',url:'https://www.gov.br/anpd/pt-br/assuntos/eca-digital/'},{title:'Official Senate alternative text',url:'https://legis.senado.gov.br/norma/42908005/publicacao/42908281'}]},
  'US-CA-SB243-2025':{
   source:'https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB243',
   scope:'California Chapter 677 (SB243), approved 13 October 2025, effective 1 January 2026. Original s22602 minor duties are removed by SB1119 from general 1 January 2027 commencement; core new child duties operate 1 July 2027. Distinguish the transition dates.',

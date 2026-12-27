@@ -1,0 +1,1373 @@
+{
+  "as_of": "2026-12-28",
+  "method": "Independent primary-source known positives curated during baseline review; deliberately nonrepresentative, not evidence of successful automated retrieval. Event dates are action dates unless explicitly published.",
+  "certification": "not established; nonrepresentative known-positive checks",
+  "source_corpus_evaluated": false,
+  "dashboard_model_evaluated": true,
+  "summary": {
+    "cases": 45,
+    "legacy_events": {
+      "no_matching_url": 42,
+      "dated_event": 1,
+      "url_date_missing": 2
+    },
+    "reviewed_events": {
+      "dated_event": 31,
+      "no_matching_url": 13,
+      "source_url_only": 1
+    },
+    "dashboard_events": {
+      "dated_event": 39,
+      "date_matches_type_differs": 1,
+      "no_matching_url": 2,
+      "source_url_only": 2,
+      "url_other_date": 1
+    },
+    "inventory_with_source": 27,
+    "any_dashboard_reference": 45,
+    "corpus": {
+      "not_evaluated": 45
+    }
+  },
+  "comparison_window": {
+    "from": "2026-12-18",
+    "through": "2026-12-24",
+    "basis": "Seven completed dates preceding archive snapshot on 25 December 2026. Event dates are not always publisher dates: this is not exact live collection recall.",
+    "cases": 8,
+    "legacy_events": {
+      "no_matching_url": 5,
+      "dated_event": 1,
+      "url_date_missing": 2
+    },
+    "reviewed_events": {
+      "dated_event": 4,
+      "no_matching_url": 4
+    },
+    "dashboard_events": {
+      "dated_event": 8
+    },
+    "inventory_with_source": 1,
+    "any_dashboard_reference": 8,
+    "corpus": {
+      "not_evaluated": 8
+    }
+  },
+  "markets": {
+    "AE": {
+      "cases": 1,
+      "legacy_events": {
+        "no_matching_url": 1
+      },
+      "reviewed_events": {
+        "no_matching_url": 1
+      },
+      "dashboard_events": {
+        "source_url_only": 1
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 1
+      }
+    },
+    "BR": {
+      "cases": 1,
+      "legacy_events": {
+        "no_matching_url": 1
+      },
+      "reviewed_events": {
+        "no_matching_url": 1
+      },
+      "dashboard_events": {
+        "dated_event": 1
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 1
+      }
+    },
+    "CA": {
+      "cases": 2,
+      "legacy_events": {
+        "no_matching_url": 2
+      },
+      "reviewed_events": {
+        "no_matching_url": 1,
+        "dated_event": 1
+      },
+      "dashboard_events": {
+        "no_matching_url": 1,
+        "dated_event": 1
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 2,
+      "corpus": {
+        "not_evaluated": 2
+      }
+    },
+    "EU": {
+      "cases": 1,
+      "legacy_events": {
+        "no_matching_url": 1
+      },
+      "reviewed_events": {
+        "no_matching_url": 1
+      },
+      "dashboard_events": {
+        "dated_event": 1
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 1
+      }
+    },
+    "GB": {
+      "cases": 3,
+      "legacy_events": {
+        "no_matching_url": 3
+      },
+      "reviewed_events": {
+        "dated_event": 1,
+        "no_matching_url": 2
+      },
+      "dashboard_events": {
+        "dated_event": 3
+      },
+      "inventory_with_source": 0,
+      "any_dashboard_reference": 3,
+      "corpus": {
+        "not_evaluated": 3
+      }
+    },
+    "ID": {
+      "cases": 1,
+      "legacy_events": {
+        "no_matching_url": 1
+      },
+      "reviewed_events": {
+        "dated_event": 1
+      },
+      "dashboard_events": {
+        "dated_event": 1
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 1
+      }
+    },
+    "IN": {
+      "cases": 4,
+      "legacy_events": {
+        "no_matching_url": 1,
+        "dated_event": 1,
+        "url_date_missing": 2
+      },
+      "reviewed_events": {
+        "no_matching_url": 4
+      },
+      "dashboard_events": {
+        "dated_event": 4
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 4,
+      "corpus": {
+        "not_evaluated": 4
+      }
+    },
+    "JP": {
+      "cases": 5,
+      "legacy_events": {
+        "no_matching_url": 5
+      },
+      "reviewed_events": {
+        "dated_event": 5
+      },
+      "dashboard_events": {
+        "dated_event": 5
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 5,
+      "corpus": {
+        "not_evaluated": 5
+      }
+    },
+    "KH": {
+      "cases": 1,
+      "legacy_events": {
+        "no_matching_url": 1
+      },
+      "reviewed_events": {
+        "dated_event": 1
+      },
+      "dashboard_events": {
+        "dated_event": 1
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 1
+      }
+    },
+    "KR": {
+      "cases": 1,
+      "legacy_events": {
+        "no_matching_url": 1
+      },
+      "reviewed_events": {
+        "dated_event": 1
+      },
+      "dashboard_events": {
+        "dated_event": 1
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 1
+      }
+    },
+    "LA": {
+      "cases": 1,
+      "legacy_events": {
+        "no_matching_url": 1
+      },
+      "reviewed_events": {
+        "dated_event": 1
+      },
+      "dashboard_events": {
+        "dated_event": 1
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 1
+      }
+    },
+    "MX": {
+      "cases": 1,
+      "legacy_events": {
+        "no_matching_url": 1
+      },
+      "reviewed_events": {
+        "dated_event": 1
+      },
+      "dashboard_events": {
+        "dated_event": 1
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 1
+      }
+    },
+    "MY": {
+      "cases": 1,
+      "legacy_events": {
+        "no_matching_url": 1
+      },
+      "reviewed_events": {
+        "no_matching_url": 1
+      },
+      "dashboard_events": {
+        "no_matching_url": 1
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 1
+      }
+    },
+    "NP": {
+      "cases": 5,
+      "legacy_events": {
+        "no_matching_url": 5
+      },
+      "reviewed_events": {
+        "dated_event": 5
+      },
+      "dashboard_events": {
+        "dated_event": 5
+      },
+      "inventory_with_source": 4,
+      "any_dashboard_reference": 5,
+      "corpus": {
+        "not_evaluated": 5
+      }
+    },
+    "PH": {
+      "cases": 2,
+      "legacy_events": {
+        "no_matching_url": 2
+      },
+      "reviewed_events": {
+        "dated_event": 2
+      },
+      "dashboard_events": {
+        "dated_event": 2
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 2,
+      "corpus": {
+        "not_evaluated": 2
+      }
+    },
+    "PK": {
+      "cases": 1,
+      "legacy_events": {
+        "no_matching_url": 1
+      },
+      "reviewed_events": {
+        "dated_event": 1
+      },
+      "dashboard_events": {
+        "dated_event": 1
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 1
+      }
+    },
+    "SA": {
+      "cases": 1,
+      "legacy_events": {
+        "no_matching_url": 1
+      },
+      "reviewed_events": {
+        "source_url_only": 1
+      },
+      "dashboard_events": {
+        "source_url_only": 1
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 1
+      }
+    },
+    "SG": {
+      "cases": 3,
+      "legacy_events": {
+        "no_matching_url": 3
+      },
+      "reviewed_events": {
+        "dated_event": 2,
+        "no_matching_url": 1
+      },
+      "dashboard_events": {
+        "dated_event": 2,
+        "date_matches_type_differs": 1
+      },
+      "inventory_with_source": 3,
+      "any_dashboard_reference": 3,
+      "corpus": {
+        "not_evaluated": 3
+      }
+    },
+    "TH": {
+      "cases": 3,
+      "legacy_events": {
+        "no_matching_url": 3
+      },
+      "reviewed_events": {
+        "dated_event": 3
+      },
+      "dashboard_events": {
+        "dated_event": 3
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 3,
+      "corpus": {
+        "not_evaluated": 3
+      }
+    },
+    "US": {
+      "cases": 1,
+      "legacy_events": {
+        "no_matching_url": 1
+      },
+      "reviewed_events": {
+        "no_matching_url": 1
+      },
+      "dashboard_events": {
+        "url_other_date": 1
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 1
+      }
+    },
+    "US-CA": {
+      "cases": 1,
+      "legacy_events": {
+        "no_matching_url": 1
+      },
+      "reviewed_events": {
+        "dated_event": 1
+      },
+      "dashboard_events": {
+        "dated_event": 1
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 1
+      }
+    },
+    "US-NY": {
+      "cases": 2,
+      "legacy_events": {
+        "no_matching_url": 2
+      },
+      "reviewed_events": {
+        "dated_event": 2
+      },
+      "dashboard_events": {
+        "dated_event": 2
+      },
+      "inventory_with_source": 2,
+      "any_dashboard_reference": 2,
+      "corpus": {
+        "not_evaluated": 2
+      }
+    },
+    "VN": {
+      "cases": 3,
+      "legacy_events": {
+        "no_matching_url": 3
+      },
+      "reviewed_events": {
+        "dated_event": 3
+      },
+      "dashboard_events": {
+        "dated_event": 3
+      },
+      "inventory_with_source": 0,
+      "any_dashboard_reference": 3,
+      "corpus": {
+        "not_evaluated": 3
+      }
+    }
+  },
+  "channels": {
+    "consultation": {
+      "cases": 6,
+      "legacy_events": {
+        "no_matching_url": 3,
+        "dated_event": 1,
+        "url_date_missing": 2
+      },
+      "reviewed_events": {
+        "no_matching_url": 4,
+        "dated_event": 2
+      },
+      "dashboard_events": {
+        "no_matching_url": 1,
+        "dated_event": 5
+      },
+      "inventory_with_source": 3,
+      "any_dashboard_reference": 6,
+      "corpus": {
+        "not_evaluated": 6
+      }
+    },
+    "enforcement": {
+      "cases": 6,
+      "legacy_events": {
+        "no_matching_url": 6
+      },
+      "reviewed_events": {
+        "dated_event": 6
+      },
+      "dashboard_events": {
+        "dated_event": 6
+      },
+      "inventory_with_source": 0,
+      "any_dashboard_reference": 6,
+      "corpus": {
+        "not_evaluated": 6
+      }
+    },
+    "government_response": {
+      "cases": 4,
+      "legacy_events": {
+        "no_matching_url": 4
+      },
+      "reviewed_events": {
+        "dated_event": 3,
+        "no_matching_url": 1
+      },
+      "dashboard_events": {
+        "dated_event": 4
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 4,
+      "corpus": {
+        "not_evaluated": 4
+      }
+    },
+    "guidance": {
+      "cases": 1,
+      "legacy_events": {
+        "no_matching_url": 1
+      },
+      "reviewed_events": {
+        "source_url_only": 1
+      },
+      "dashboard_events": {
+        "source_url_only": 1
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 1
+      }
+    },
+    "legislation": {
+      "cases": 17,
+      "legacy_events": {
+        "no_matching_url": 17
+      },
+      "reviewed_events": {
+        "dated_event": 13,
+        "no_matching_url": 4
+      },
+      "dashboard_events": {
+        "dated_event": 16,
+        "source_url_only": 1
+      },
+      "inventory_with_source": 16,
+      "any_dashboard_reference": 17,
+      "corpus": {
+        "not_evaluated": 17
+      }
+    },
+    "parliament_bill": {
+      "cases": 1,
+      "legacy_events": {
+        "no_matching_url": 1
+      },
+      "reviewed_events": {
+        "no_matching_url": 1
+      },
+      "dashboard_events": {
+        "no_matching_url": 1
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 1
+      }
+    },
+    "parliament_bill_status": {
+      "cases": 2,
+      "legacy_events": {
+        "no_matching_url": 2
+      },
+      "reviewed_events": {
+        "dated_event": 2
+      },
+      "dashboard_events": {
+        "dated_event": 2
+      },
+      "inventory_with_source": 2,
+      "any_dashboard_reference": 2,
+      "corpus": {
+        "not_evaluated": 2
+      }
+    },
+    "parliament_question": {
+      "cases": 4,
+      "legacy_events": {
+        "no_matching_url": 4
+      },
+      "reviewed_events": {
+        "dated_event": 3,
+        "no_matching_url": 1
+      },
+      "dashboard_events": {
+        "dated_event": 4
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 4,
+      "corpus": {
+        "not_evaluated": 4
+      }
+    },
+    "regulator_code": {
+      "cases": 1,
+      "legacy_events": {
+        "no_matching_url": 1
+      },
+      "reviewed_events": {
+        "no_matching_url": 1
+      },
+      "dashboard_events": {
+        "date_matches_type_differs": 1
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 1
+      }
+    },
+    "regulator_guidance": {
+      "cases": 1,
+      "legacy_events": {
+        "no_matching_url": 1
+      },
+      "reviewed_events": {
+        "dated_event": 1
+      },
+      "dashboard_events": {
+        "dated_event": 1
+      },
+      "inventory_with_source": 0,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 1
+      }
+    },
+    "regulator_report": {
+      "cases": 1,
+      "legacy_events": {
+        "no_matching_url": 1
+      },
+      "reviewed_events": {
+        "dated_event": 1
+      },
+      "dashboard_events": {
+        "dated_event": 1
+      },
+      "inventory_with_source": 0,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 1
+      }
+    },
+    "regulator_rule": {
+      "cases": 1,
+      "legacy_events": {
+        "no_matching_url": 1
+      },
+      "reviewed_events": {
+        "no_matching_url": 1
+      },
+      "dashboard_events": {
+        "url_other_date": 1
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 1
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "JP-ACT58-2026@2026-07-17",
+      "market": "JP",
+      "channel": "legislation",
+      "title": "Act 58/2026 · Election and Information Distribution Platform Act amendment",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717058.htm",
+      "event_date": "2026-07-17",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "JP-DIET-217-116-Q",
+      "market": "JP",
+      "channel": "parliament_question",
+      "title": "Deepfake misuse of Japanese games and creative content",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a217116.htm",
+      "event_date": "2025-03-18",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "JP-DIET-217-116-A",
+      "market": "JP",
+      "channel": "government_response",
+      "title": "Deepfake misuse of Japanese games and creative content",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/b217116.htm",
+      "event_date": "2025-03-28",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "JP-DIET-217-123-Q",
+      "market": "JP",
+      "channel": "parliament_question",
+      "title": "Due process for large-platform content restrictions",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a217123.htm",
+      "event_date": "2025-03-25",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "JP-DIET-217-123-A",
+      "market": "JP",
+      "channel": "government_response",
+      "title": "Due process for large-platform content restrictions",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/b217123.htm",
+      "event_date": "2025-04-04",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "KR-GAME-7941-2006@22085",
+      "market": "KR",
+      "channel": "legislation",
+      "title": "Game Industry Promotion Act · Act 7941 and amendments",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291207",
+      "event_date": "2026-10-20",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "SG-PQ-20260505-38-Q",
+      "market": "SG",
+      "channel": "parliament_question",
+      "title": "Gaming algorithmic design and duty of care",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-holding-gaming-platforms-accountable-for-addictive-algorithmic-design-targeting-minors-and-mandating-reporting-on-usage-data-and-duty-of-care-obligations/",
+      "event_date": "2026-05-05",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "SG-PQ-20260505-38-A",
+      "market": "SG",
+      "channel": "government_response",
+      "title": "Gaming algorithmic design and duty of care",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-holding-gaming-platforms-accountable-for-addictive-algorithmic-design-targeting-minors-and-mandating-reporting-on-usage-data-and-duty-of-care-obligations/",
+      "event_date": "2026-05-05",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "SG-APP-STORE-CODE",
+      "market": "SG",
+      "channel": "regulator_code",
+      "title": "App Distribution Services online safety code",
+      "url": "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/codes-of-practice/code-of-practice-app-distribution-services/code-of-practice-for-online-safety-app-distribution-services.pdf",
+      "event_date": "2025-03-31",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "no_matching_url",
+      "dashboard_event": "date_matches_type_differs",
+      "inventory": [
+        "canonical",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "MY-GAMING-DRAFT",
+      "market": "MY",
+      "channel": "consultation",
+      "title": "Proposed Gaming Sub-Code consultation paper",
+      "url": "https://contentforum.my/wp-content/uploads/2026/09/PC-Paper-Draft-Gaming-Subcode.pdf",
+      "event_date": "2026-09-09",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "no_matching_url",
+      "dashboard_event": "no_matching_url",
+      "inventory": [
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "VN-DECREE-147-2024@published",
+      "market": "VN",
+      "channel": "legislation",
+      "title": "Decree 147/2024/NĐ-CP",
+      "url": "https://vanban.chinhphu.vn/?classid=1&docid=211654&pageid=27160",
+      "event_date": "2024-11-20",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "VN-218-QD-XPVPHC-2022",
+      "market": "VN",
+      "channel": "enforcement",
+      "title": "Tepaylink · Kiếm Thiên Mobile",
+      "url": "https://game.gov.vn/tin-tuc/quang-cao-tro-choi-dien-tu-g1-khi-chua-duoc-cap-phep-cong-ty-tepaylink-bi-phat-k8t4",
+      "event_date": "2022-11-04",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "VN-GAME-284-20261221",
+      "market": "VN",
+      "channel": "regulator_guidance",
+      "title": "284 websites flagged in an advertising warning",
+      "url": "https://game.gov.vn/tin-tuc/288-trang-thong-tin-dien-tu-co-dau-hieu-vi-pham-phap-luat-p3zi",
+      "event_date": "2026-12-21",
+      "date_kind": "published",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "PH-RA-11930@2022-07-30",
+      "market": "PH",
+      "channel": "legislation",
+      "title": "Anti-OSAEC and Anti-CSAEM Act",
+      "url": "https://elibrary.judiciary.gov.ph//thebookshelf//showdocs/2/95572",
+      "event_date": "2022-07-30",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "PH-NPC-SCO-20260922",
+      "market": "PH",
+      "channel": "enforcement",
+      "title": "Registration show-cause orders",
+      "url": "https://privacy.gov.ph/statement-of-the-national-privacy-commission-on-intensified-oversight-of-digital-platforms-to-protect-childrens-privacy/",
+      "event_date": "2026-09-22",
+      "date_kind": "published",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "IN-PROG-ACT",
+      "market": "IN",
+      "channel": "legislation",
+      "title": "Promotion and Regulation of Online Gaming Act",
+      "url": "https://indiacode.gov.in/server/api/core/bitstreams/c39f46f8-689e-4de5-ab32-5f827499a04c/content",
+      "event_date": "2025-08-22",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "no_matching_url",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "canonical",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "IN-NCPCR-DRAFT",
+      "market": "IN",
+      "channel": "consultation",
+      "title": "NCPCR child social media/gaming draft guidelines",
+      "url": "https://ncpcr.gov.in/public/viewPdf/17975890186b25081ac891f_draft-guidelines-social-media-gaming.pdf",
+      "event_date": "2026-12-18",
+      "date_kind": "event",
+      "legacy_event": "dated_event",
+      "reviewed_event": "no_matching_url",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "IN-MEITY-OSA",
+      "market": "IN",
+      "channel": "consultation",
+      "title": "MeitY consultation on online safety",
+      "url": "https://innovateindia.mygov.in/online-safety/",
+      "event_date": "2026-12-24",
+      "date_kind": "event",
+      "legacy_event": "url_date_missing",
+      "reviewed_event": "no_matching_url",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "IN-MEITY-AI",
+      "market": "IN",
+      "channel": "consultation",
+      "title": "MeitY consultation on AI framework",
+      "url": "https://innovateindia.mygov.in/ai-consultation/",
+      "event_date": "2026-12-24",
+      "date_kind": "event",
+      "legacy_event": "url_date_missing",
+      "reviewed_event": "no_matching_url",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "BR-DEC12880-2026",
+      "market": "BR",
+      "channel": "legislation",
+      "title": "ECA Digital implementing decree",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm",
+      "event_date": "2026-03-18",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "no_matching_url",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "canonical",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "MX-IEPS-5772359@2025-12-31",
+      "market": "MX",
+      "channel": "legislation",
+      "title": "IEPS on qualifying games and linked fiscal credit",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5777650",
+      "event_date": "2025-12-31",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "EU-DSA-2065",
+      "market": "EU",
+      "channel": "legislation",
+      "title": "EU Digital Services Act",
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2065",
+      "event_date": "2022-10-19",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "no_matching_url",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "canonical",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "GB-CW-01315-07-25-confirmation_decision",
+      "market": "GB",
+      "channel": "enforcement",
+      "title": "Kick Online Entertainment S.A. · motherless.com · confirmation decision",
+      "url": "https://www.ofcom.org.uk/online-safety/protecting-children/investigation-into-kick-online-entertainment-s.as-compliance-with-the-duty-to-prevent-children-from-encountering-pornographic-content-through-the-use-of-age-assurance",
+      "event_date": "2026-02-11",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "GB-GAME-Q49320",
+      "market": "GB",
+      "channel": "parliament_question",
+      "title": "Scott Arthur question on in-game purchases",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49320",
+      "event_date": "2026-12-03",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "no_matching_url",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "GB-GAME-A49320",
+      "market": "GB",
+      "channel": "government_response",
+      "title": "Government answer on in-game purchases",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49320",
+      "event_date": "2026-12-22",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "no_matching_url",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "ID-REVIEW-GAME-2-2024@2024-01-24",
+      "market": "ID",
+      "channel": "legislation",
+      "title": "Kominfo Regulation 2/2024 · Klasifikasi Gim",
+      "url": "https://jdih.komdigi.go.id/produk_hukum/unduh/id/890/t/peraturan%2Bmenteri%2Bkomunikasi%2Bdan%2Binformatika%2Bnomor%2B2%2Btahun%2B2024",
+      "event_date": "2024-01-24",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "AE-CR106",
+      "market": "AE",
+      "channel": "legislation",
+      "title": "Cabinet Resolution 106/2026 social media access",
+      "url": "https://uaelegislation.gov.ae/en/legislations/4506",
+      "event_date": "",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "no_matching_url",
+      "dashboard_event": "source_url_only",
+      "inventory": [
+        "canonical",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "SA-AI-ETHICS",
+      "market": "SA",
+      "channel": "guidance",
+      "title": "SDAIA AI ethics principles",
+      "url": "https://dgp.sdaia.gov.sa/wps/wcm/connect/4c56ed1c-1b82-447d-ac29-638f5f99c12e/ai-principles-EN.pdf?MOD=AJPERES",
+      "event_date": "",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "source_url_only",
+      "dashboard_event": "source_url_only",
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "TH-GAMES-HEARING-2568",
+      "market": "TH",
+      "channel": "consultation",
+      "title": "Game Industry Promotion Bill principles",
+      "url": "https://www.prd.go.th/th/content/category/detail/id/33/iid/354330",
+      "event_date": "2025-01-10",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "TH-MDES-11939",
+      "market": "TH",
+      "channel": "enforcement",
+      "title": "ResearchGate · Thailand access restriction",
+      "url": "https://mdes.go.th/news/detail/11939-ดีอี-แจงกรณีปิดกั้น-ResearchGate-ย้ำดำเนินการตามคำสั่งศาล-เร่งประสานแพลตฟอร์มแก้ไข-ลดผลกระทบนักวิจัย",
+      "event_date": "2026-12-22",
+      "date_kind": "published",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "TH-MDES-11945",
+      "market": "TH",
+      "channel": "enforcement",
+      "title": "ResearchGate · Removal and lifting request",
+      "url": "https://www.mdes.go.th/news/detail/11945-ดีอี-เผย-ResearchGate-ถอดเนื้อหาผิดกฎหมายออกจากแพลตฟอร์ม-พร้อมประสาน-ISP-ยกเลิกระงับการเข้าถึงแล้ว",
+      "event_date": "2026-12-23",
+      "date_kind": "published",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "NP-MASS-13259",
+      "market": "NP",
+      "channel": "consultation",
+      "title": "Nepal draft Mass Communication Bill public comments",
+      "url": "https://moic.gov.np/content/13258/notice-requesting-opinions-suggestions-on-the-draft-bill/",
+      "event_date": "2026-12-23",
+      "date_kind": "published",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "NP-SOCIAL-2080@2023-11-27",
+      "market": "NP",
+      "channel": "legislation",
+      "title": "Directives for Managing the Use of Social Networks, 2023",
+      "url": "https://dop.gov.np/content/13752/2080-73-sankhya-39-2080-8-11-part-1/",
+      "event_date": "2023-11-27",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "NP-NA-JCC7TZJz",
+      "market": "NP",
+      "channel": "parliament_bill_status",
+      "title": "Social Media Bill, 2081",
+      "url": "https://na.parliament.gov.np/np/bills/JCC7TZJz",
+      "event_date": "2026-02-09",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "NP-HR-njBRB4qb",
+      "market": "NP",
+      "channel": "parliament_bill_status",
+      "title": "Information Technology and Cyber Security Bill, 2082",
+      "url": "https://hr.parliament.gov.np/np/bills/njBRB4qb",
+      "event_date": "2025-09-12",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "NP-NTA-20820402",
+      "market": "NP",
+      "channel": "regulator_report",
+      "title": "Telegram · Messaging service access restriction",
+      "url": "https://www.nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=77",
+      "event_date": "2025-07-18",
+      "date_kind": "underlying_event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "PK-REVIEW-PECA-II-2025@2025-01-29",
+      "market": "PK",
+      "channel": "legislation",
+      "title": "Prevention of Electronic Crimes (Amendment) Act 2025",
+      "url": "https://na.gov.pk/uploads/documents/679b243193585_457.pdf",
+      "event_date": "2025-01-29",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "KH-REVIEW-ECOM-2019@2019-11-02",
+      "market": "KH",
+      "channel": "legislation",
+      "title": "Law on Electronic Commerce",
+      "url": "https://www.khmersme.gov.kh/wp-content/uploads/2022/06/Law-on-E-commerce-EN.pdf",
+      "event_date": "2019-11-02",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "LA-DEC143-2017@2017-01-20",
+      "market": "LA",
+      "channel": "legislation",
+      "title": "Decision 143/MPT · Software and Internet Content Center operation",
+      "url": "https://www.laotradeportal.gov.la/en-gb/site/display/1159",
+      "event_date": "2017-01-20",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "US-COPPA-AMENDMENT",
+      "market": "US",
+      "channel": "regulator_rule",
+      "title": "FTC 2025 COPPA rule amendment",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-04-22/html/2025-05904.htm",
+      "event_date": "2025-04-22",
+      "date_kind": "published",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "no_matching_url",
+      "dashboard_event": "url_other_date",
+      "inventory": [
+        "canonical",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "CA-C34-FIRSTR",
+      "market": "CA",
+      "channel": "parliament_bill",
+      "title": "Canada Safe Social Media Act introduced",
+      "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-34/first-reading",
+      "event_date": "2026-06-10",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "no_matching_url",
+      "dashboard_event": "no_matching_url",
+      "inventory": [
+        "canonical",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "CA-OPC-2025-003",
+      "market": "CA",
+      "channel": "enforcement",
+      "title": "Joint privacy investigation of TikTok",
+      "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2025/pipeda-2025-003/",
+      "event_date": "2025-09-23",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "US-CA-SB1119-2026@2026-09-10",
+      "market": "US-CA",
+      "channel": "legislation",
+      "title": "California Adam’s Law · SB1119, Chapter 190 of 2026",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1119",
+      "event_date": "2026-09-10",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "US-NY-S9051B-2026@2026-10-28",
+      "market": "US-NY",
+      "channel": "legislation",
+      "title": "New York unsafe AI companion features for minors · S9051B, Chapter 368",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S9051",
+      "event_date": "2026-10-28",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "US-NY-S9408A-2026@2026-11-24",
+      "market": "US-NY",
+      "channel": "legislation",
+      "title": "New York chatbot toys moratorium · S9408A, Chapter 416",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S9408",
+      "event_date": "2026-11-24",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    }
+  ]
+}

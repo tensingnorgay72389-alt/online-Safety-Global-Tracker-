@@ -1,0 +1,719 @@
+{
+  "as_of": "2026-12-28",
+  "method": "Independent primary-source known positives curated during baseline review; deliberately nonrepresentative, not evidence of successful automated retrieval. Event dates are action dates unless explicitly published.",
+  "cases": [
+    {
+      "id": "JP-ACT58-2026@2026-07-17",
+      "market": "JP",
+      "channel": "legislation",
+      "title": "Act 58/2026 · Election and Information Distribution Platform Act amendment",
+      "urls": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717058.htm"
+      ],
+      "event_date": "2026-07-17",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "第二十七条の二"
+      ]
+    },
+    {
+      "id": "JP-DIET-217-116-Q",
+      "market": "JP",
+      "channel": "parliament_question",
+      "title": "Deepfake misuse of Japanese games and creative content",
+      "urls": [
+        "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a217116.htm"
+      ],
+      "event_date": "2025-03-18",
+      "event_type": "Question",
+      "date_kind": "event",
+      "text_cues": [
+        "八幡",
+        "ゲーム"
+      ]
+    },
+    {
+      "id": "JP-DIET-217-116-A",
+      "market": "JP",
+      "channel": "government_response",
+      "title": "Deepfake misuse of Japanese games and creative content",
+      "urls": [
+        "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/b217116.htm"
+      ],
+      "event_date": "2025-03-28",
+      "event_type": "Response",
+      "date_kind": "event",
+      "text_cues": [
+        "ゲーム",
+        "情報流通プラットフォーム"
+      ]
+    },
+    {
+      "id": "JP-DIET-217-123-Q",
+      "market": "JP",
+      "channel": "parliament_question",
+      "title": "Due process for large-platform content restrictions",
+      "urls": [
+        "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a217123.htm"
+      ],
+      "event_date": "2025-03-25",
+      "event_type": "Question",
+      "date_kind": "event",
+      "text_cues": [
+        "北野",
+        "削除"
+      ]
+    },
+    {
+      "id": "JP-DIET-217-123-A",
+      "market": "JP",
+      "channel": "government_response",
+      "title": "Due process for large-platform content restrictions",
+      "urls": [
+        "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/b217123.htm"
+      ],
+      "event_date": "2025-04-04",
+      "event_type": "Response",
+      "date_kind": "event",
+      "text_cues": [
+        "削除",
+        "裁判"
+      ]
+    },
+    {
+      "id": "KR-GAME-7941-2006@22085",
+      "market": "KR",
+      "channel": "legislation",
+      "title": "Game Industry Promotion Act · Act 7941 and amendments",
+      "urls": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291207"
+      ],
+      "event_date": "2026-10-20",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "게임"
+      ]
+    },
+    {
+      "id": "SG-PQ-20260505-38-Q",
+      "market": "SG",
+      "channel": "parliament_question",
+      "title": "Gaming algorithmic design and duty of care",
+      "urls": [
+        "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-holding-gaming-platforms-accountable-for-addictive-algorithmic-design-targeting-minors-and-mandating-reporting-on-usage-data-and-duty-of-care-obligations/"
+      ],
+      "event_date": "2026-05-05",
+      "event_type": "Question",
+      "date_kind": "event",
+      "text_cues": [
+        "gaming",
+        "addictive"
+      ]
+    },
+    {
+      "id": "SG-PQ-20260505-38-A",
+      "market": "SG",
+      "channel": "government_response",
+      "title": "Gaming algorithmic design and duty of care",
+      "urls": [
+        "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-holding-gaming-platforms-accountable-for-addictive-algorithmic-design-targeting-minors-and-mandating-reporting-on-usage-data-and-duty-of-care-obligations/"
+      ],
+      "event_date": "2026-05-05",
+      "event_type": "Response",
+      "date_kind": "event",
+      "text_cues": [
+        "gaming",
+        "App Distribution Services"
+      ]
+    },
+    {
+      "id": "SG-APP-STORE-CODE",
+      "market": "SG",
+      "channel": "regulator_code",
+      "title": "App Distribution Services online safety code",
+      "urls": [
+        "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/codes-of-practice/code-of-practice-app-distribution-services/code-of-practice-for-online-safety-app-distribution-services.pdf"
+      ],
+      "event_date": "2025-03-31",
+      "event_type": "Guidance",
+      "date_kind": "event",
+      "text_cues": [
+        "age assurance"
+      ]
+    },
+    {
+      "id": "MY-GAMING-DRAFT",
+      "market": "MY",
+      "channel": "consultation",
+      "title": "Proposed Gaming Sub-Code consultation paper",
+      "urls": [
+        "https://contentforum.my/wp-content/uploads/2026/09/PC-Paper-Draft-Gaming-Subcode.pdf"
+      ],
+      "event_date": "2026-09-09",
+      "event_type": "Consultation",
+      "date_kind": "event",
+      "text_cues": [
+        "randomised reward",
+        "9 September 2026"
+      ],
+      "event_aliases": [
+        "https://contentforum.my/content-code/"
+      ]
+    },
+    {
+      "id": "VN-DECREE-147-2024@published",
+      "market": "VN",
+      "channel": "legislation",
+      "title": "Decree 147/2024/NĐ-CP",
+      "urls": [
+        "https://vanban.chinhphu.vn/?classid=1&docid=211654&pageid=27160"
+      ],
+      "event_date": "2024-11-20",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "147/2024"
+      ]
+    },
+    {
+      "id": "VN-218-QD-XPVPHC-2022",
+      "market": "VN",
+      "channel": "enforcement",
+      "title": "Tepaylink · Kiếm Thiên Mobile",
+      "urls": [
+        "https://game.gov.vn/tin-tuc/quang-cao-tro-choi-dien-tu-g1-khi-chua-duoc-cap-phep-cong-ty-tepaylink-bi-phat-k8t4"
+      ],
+      "event_date": "2022-11-04",
+      "event_type": "Enforcement",
+      "date_kind": "event",
+      "text_cues": [
+        "Tepaylink"
+      ]
+    },
+    {
+      "id": "VN-GAME-284-20261221",
+      "market": "VN",
+      "channel": "regulator_guidance",
+      "title": "284 websites flagged in an advertising warning",
+      "urls": [
+        "https://game.gov.vn/tin-tuc/288-trang-thong-tin-dien-tu-co-dau-hieu-vi-pham-phap-luat-p3zi"
+      ],
+      "event_date": "2026-12-21",
+      "event_type": "Guidance",
+      "date_kind": "published",
+      "text_cues": [
+        "trò chơi"
+      ]
+    },
+    {
+      "id": "PH-RA-11930@2022-07-30",
+      "market": "PH",
+      "channel": "legislation",
+      "title": "Anti-OSAEC and Anti-CSAEM Act",
+      "urls": [
+        "https://elibrary.judiciary.gov.ph//thebookshelf//showdocs/2/95572",
+        "https://unifast.gov.ph/assets/pdf/gad/RA-11930.pdf"
+      ],
+      "event_date": "2022-07-30",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "11930",
+        "intermediaries"
+      ]
+    },
+    {
+      "id": "PH-NPC-SCO-20260922",
+      "market": "PH",
+      "channel": "enforcement",
+      "title": "Registration show-cause orders",
+      "urls": [
+        "https://privacy.gov.ph/statement-of-the-national-privacy-commission-on-intensified-oversight-of-digital-platforms-to-protect-childrens-privacy/"
+      ],
+      "event_date": "2026-09-22",
+      "event_type": "Enforcement",
+      "date_kind": "published",
+      "text_cues": [
+        "children",
+        "platforms"
+      ]
+    },
+    {
+      "id": "IN-PROG-ACT",
+      "market": "IN",
+      "channel": "legislation",
+      "title": "Promotion and Regulation of Online Gaming Act",
+      "urls": [
+        "https://indiacode.gov.in/server/api/core/bitstreams/c39f46f8-689e-4de5-ab32-5f827499a04c/content",
+        "https://www.meity.gov.in/static/uploads/2025/10/8a7f103cefc68ed8aaa2ebc9a2ed7c13.pdf"
+      ],
+      "event_date": "2025-08-22",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "online money game"
+      ]
+    },
+    {
+      "id": "IN-NCPCR-DRAFT",
+      "market": "IN",
+      "channel": "consultation",
+      "title": "NCPCR child social media/gaming draft guidelines",
+      "urls": [
+        "https://ncpcr.gov.in/public/viewPdf/17975890186b25081ac891f_draft-guidelines-social-media-gaming.pdf",
+        "https://www.ncpcr.gov.in/public/viewPdf/17975890186b25081ac891f_draft-guidelines-social-media-gaming.pdf"
+      ],
+      "event_date": "2026-12-18",
+      "event_type": "Consultation",
+      "date_kind": "event",
+      "text_cues": [
+        "gaming",
+        "draft"
+      ]
+    },
+    {
+      "id": "IN-MEITY-OSA",
+      "market": "IN",
+      "channel": "consultation",
+      "title": "MeitY consultation on online safety",
+      "urls": [
+        "https://innovateindia.mygov.in/online-safety/"
+      ],
+      "event_date": "2026-12-24",
+      "event_type": "Consultation",
+      "date_kind": "event",
+      "text_cues": [
+        "online safety"
+      ]
+    },
+    {
+      "id": "IN-MEITY-AI",
+      "market": "IN",
+      "channel": "consultation",
+      "title": "MeitY consultation on AI framework",
+      "urls": [
+        "https://innovateindia.mygov.in/ai-consultation/"
+      ],
+      "event_date": "2026-12-24",
+      "event_type": "Consultation",
+      "date_kind": "event",
+      "text_cues": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "id": "BR-DEC12880-2026",
+      "market": "BR",
+      "channel": "legislation",
+      "title": "ECA Digital implementing decree",
+      "urls": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm",
+        "https://legis.senado.gov.br/norma/42908005/publicacao/42908281"
+      ],
+      "event_date": "2026-03-18",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "caixas de recompensa",
+        "microtransações"
+      ]
+    },
+    {
+      "id": "MX-IEPS-5772359@2025-12-31",
+      "market": "MX",
+      "channel": "legislation",
+      "title": "IEPS on qualifying games and linked fiscal credit",
+      "urls": [
+        "https://sidof.segob.gob.mx/notas/docFuente/5777650",
+        "https://sidof.segob.gob.mx/notas/5777650"
+      ],
+      "event_date": "2025-12-31",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "videojuegos",
+        "estímulo fiscal"
+      ]
+    },
+    {
+      "id": "EU-DSA-2065",
+      "market": "EU",
+      "channel": "legislation",
+      "title": "EU Digital Services Act",
+      "urls": [
+        "https://eur-lex.europa.eu/eli/reg/2022/2065",
+        "https://eur-lex.europa.eu/eli/reg/2022/2065/oj"
+      ],
+      "event_date": "2022-10-19",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "very large online platforms"
+      ]
+    },
+    {
+      "id": "GB-CW-01315-07-25-confirmation_decision",
+      "market": "GB",
+      "channel": "enforcement",
+      "title": "Kick Online Entertainment S.A. · motherless.com · confirmation decision",
+      "urls": [
+        "https://www.ofcom.org.uk/online-safety/protecting-children/investigation-into-kick-online-entertainment-s.as-compliance-with-the-duty-to-prevent-children-from-encountering-pornographic-content-through-the-use-of-age-assurance"
+      ],
+      "event_date": "2026-02-11",
+      "event_type": "Enforcement",
+      "date_kind": "event",
+      "text_cues": [
+        "Kick",
+        "confirmation decision"
+      ]
+    },
+    {
+      "id": "GB-GAME-Q49320",
+      "market": "GB",
+      "channel": "parliament_question",
+      "title": "Scott Arthur question on in-game purchases",
+      "urls": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49320",
+        "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1968120?expandMember=true"
+      ],
+      "event_date": "2026-12-03",
+      "event_type": "Question",
+      "date_kind": "event",
+      "text_cues": [
+        "in-game",
+        "under 16"
+      ]
+    },
+    {
+      "id": "GB-GAME-A49320",
+      "market": "GB",
+      "channel": "government_response",
+      "title": "Government answer on in-game purchases",
+      "urls": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49320",
+        "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1968120?expandMember=true"
+      ],
+      "event_date": "2026-12-22",
+      "event_type": "Response",
+      "date_kind": "event",
+      "text_cues": [
+        "parent",
+        "spending"
+      ]
+    },
+    {
+      "id": "ID-REVIEW-GAME-2-2024@2024-01-24",
+      "market": "ID",
+      "channel": "legislation",
+      "title": "Kominfo Regulation 2/2024 · Klasifikasi Gim",
+      "urls": [
+        "https://jdih.komdigi.go.id/produk_hukum/unduh/id/890/t/peraturan%2Bmenteri%2Bkomunikasi%2Bdan%2Binformatika%2Bnomor%2B2%2Btahun%2B2024",
+        "https://jdih.komdigi.go.id/produk_hukum/view/id/890/t/peraturan%20menteri%20komunikasi%20dan%20informatika%20nomor%202%20tahun%202024"
+      ],
+      "event_date": "2024-01-24",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "klasifikasi gim",
+        "monetisasi"
+      ]
+    },
+    {
+      "id": "AE-CR106",
+      "market": "AE",
+      "channel": "legislation",
+      "title": "Cabinet Resolution 106/2026 social media access",
+      "urls": [
+        "https://uaelegislation.gov.ae/en/legislations/4506",
+        "https://uaelegislation.gov.ae/en/legislations/4506/download"
+      ],
+      "event_date": "",
+      "event_type": "",
+      "date_kind": "event",
+      "text_cues": [
+        "fifteen",
+        "sixteen"
+      ]
+    },
+    {
+      "id": "SA-AI-ETHICS",
+      "market": "SA",
+      "channel": "guidance",
+      "title": "SDAIA AI ethics principles",
+      "urls": [
+        "https://dgp.sdaia.gov.sa/wps/wcm/connect/4c56ed1c-1b82-447d-ac29-638f5f99c12e/ai-principles-EN.pdf?MOD=AJPERES"
+      ],
+      "event_date": "",
+      "event_type": "",
+      "date_kind": "event",
+      "text_cues": [
+        "fairness",
+        "transparency"
+      ]
+    },
+    {
+      "id": "TH-GAMES-HEARING-2568",
+      "market": "TH",
+      "channel": "consultation",
+      "title": "Game Industry Promotion Bill principles",
+      "urls": [
+        "https://www.prd.go.th/th/content/category/detail/id/33/iid/354330"
+      ],
+      "event_date": "2025-01-10",
+      "event_type": "Consultation",
+      "date_kind": "event",
+      "text_cues": [
+        "เกม"
+      ]
+    },
+    {
+      "id": "TH-MDES-11939",
+      "market": "TH",
+      "channel": "enforcement",
+      "title": "ResearchGate · Thailand access restriction",
+      "urls": [
+        "https://mdes.go.th/news/detail/11939-ดีอี-แจงกรณีปิดกั้น-ResearchGate-ย้ำดำเนินการตามคำสั่งศาล-เร่งประสานแพลตฟอร์มแก้ไข-ลดผลกระทบนักวิจัย"
+      ],
+      "event_date": "2026-12-22",
+      "event_type": "Enforcement",
+      "date_kind": "published",
+      "text_cues": [
+        "ResearchGate"
+      ]
+    },
+    {
+      "id": "TH-MDES-11945",
+      "market": "TH",
+      "channel": "enforcement",
+      "title": "ResearchGate · Removal and lifting request",
+      "urls": [
+        "https://www.mdes.go.th/news/detail/11945-ดีอี-เผย-ResearchGate-ถอดเนื้อหาผิดกฎหมายออกจากแพลตฟอร์ม-พร้อมประสาน-ISP-ยกเลิกระงับการเข้าถึงแล้ว"
+      ],
+      "event_date": "2026-12-23",
+      "event_type": "Enforcement",
+      "date_kind": "published",
+      "text_cues": [
+        "ResearchGate"
+      ]
+    },
+    {
+      "id": "NP-MASS-13259",
+      "market": "NP",
+      "channel": "consultation",
+      "title": "Nepal draft Mass Communication Bill public comments",
+      "urls": [
+        "https://moic.gov.np/content/13258/notice-requesting-opinions-suggestions-on-the-draft-bill/"
+      ],
+      "event_date": "2026-12-23",
+      "event_type": "Consultation",
+      "date_kind": "published",
+      "text_cues": []
+    },
+    {
+      "id": "NP-SOCIAL-2080@2023-11-27",
+      "market": "NP",
+      "channel": "legislation",
+      "title": "Directives for Managing the Use of Social Networks, 2023",
+      "urls": [
+        "https://dop.gov.np/content/13752/2080-73-sankhya-39-2080-8-11-part-1/",
+        "https://mocit.gov.np/content/8361/8361-directives-for-managing-the-us/"
+      ],
+      "event_date": "2023-11-27",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": []
+    },
+    {
+      "id": "NP-NA-JCC7TZJz",
+      "market": "NP",
+      "channel": "parliament_bill_status",
+      "title": "Social Media Bill, 2081",
+      "urls": [
+        "https://na.parliament.gov.np/np/bills/JCC7TZJz"
+      ],
+      "event_date": "2026-02-09",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": []
+    },
+    {
+      "id": "NP-HR-njBRB4qb",
+      "market": "NP",
+      "channel": "parliament_bill_status",
+      "title": "Information Technology and Cyber Security Bill, 2082",
+      "urls": [
+        "https://hr.parliament.gov.np/np/bills/njBRB4qb"
+      ],
+      "event_date": "2025-09-12",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": []
+    },
+    {
+      "id": "NP-NTA-20820402",
+      "market": "NP",
+      "channel": "regulator_report",
+      "title": "Telegram · Messaging service access restriction",
+      "urls": [
+        "https://www.nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=77"
+      ],
+      "event_date": "2025-07-18",
+      "event_type": "Enforcement",
+      "date_kind": "underlying_event",
+      "text_cues": []
+    },
+    {
+      "id": "PK-REVIEW-PECA-II-2025@2025-01-29",
+      "market": "PK",
+      "channel": "legislation",
+      "title": "Prevention of Electronic Crimes (Amendment) Act 2025",
+      "urls": [
+        "https://na.gov.pk/uploads/documents/679b243193585_457.pdf",
+        "https://library.lhc.gov.pk/pdf/WhatsNew/ThePreventionofElectonicCrimes%28Amendment%29Act%2C2025%28ActNo.IIof2025%29_compressed_2178.pdf"
+      ],
+      "event_date": "2025-01-29",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "2Q",
+        "2R"
+      ]
+    },
+    {
+      "id": "KH-REVIEW-ECOM-2019@2019-11-02",
+      "market": "KH",
+      "channel": "legislation",
+      "title": "Law on Electronic Commerce",
+      "urls": [
+        "https://www.khmersme.gov.kh/wp-content/uploads/2022/06/Law-on-E-commerce-EN.pdf"
+      ],
+      "event_date": "2019-11-02",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "intermediary",
+        "Article 25"
+      ]
+    },
+    {
+      "id": "LA-DEC143-2017@2017-01-20",
+      "market": "LA",
+      "channel": "legislation",
+      "title": "Decision 143/MPT · Software and Internet Content Center operation",
+      "urls": [
+        "https://www.laotradeportal.gov.la/en-gb/site/display/1159"
+      ],
+      "event_date": "2017-01-20",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "internet content center",
+        "license"
+      ]
+    },
+    {
+      "id": "US-COPPA-AMENDMENT",
+      "market": "US",
+      "channel": "regulator_rule",
+      "title": "FTC 2025 COPPA rule amendment",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/FR-2025-04-22/html/2025-05904.htm"
+      ],
+      "event_date": "2025-04-22",
+      "event_type": "Legislation",
+      "date_kind": "published",
+      "text_cues": [
+        "verifiable parental consent"
+      ]
+    },
+    {
+      "id": "CA-C34-FIRSTR",
+      "market": "CA",
+      "channel": "parliament_bill",
+      "title": "Canada Safe Social Media Act introduced",
+      "urls": [
+        "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-34/first-reading"
+      ],
+      "event_date": "2026-06-10",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "regulated chatbot service",
+        "under the age of 16"
+      ],
+      "event_aliases": [
+        "https://www.parl.ca/legisinfo/en/bill/45-1/c-34"
+      ]
+    },
+    {
+      "id": "CA-OPC-2025-003",
+      "market": "CA",
+      "channel": "enforcement",
+      "title": "Joint privacy investigation of TikTok",
+      "urls": [
+        "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2025/pipeda-2025-003/"
+      ],
+      "event_date": "2025-09-23",
+      "event_type": "Enforcement",
+      "date_kind": "event",
+      "text_cues": [
+        "investigation"
+      ]
+    },
+    {
+      "id": "US-CA-SB1119-2026@2026-09-10",
+      "market": "US-CA",
+      "channel": "legislation",
+      "title": "California Adam’s Law · SB1119, Chapter 190 of 2026",
+      "urls": [
+        "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1119"
+      ],
+      "event_date": "2026-09-10",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "21812",
+        "companion chatbot"
+      ]
+    },
+    {
+      "id": "US-NY-S9051B-2026@2026-10-28",
+      "market": "US-NY",
+      "channel": "legislation",
+      "title": "New York unsafe AI companion features for minors · S9051B, Chapter 368",
+      "urls": [
+        "https://www.nysenate.gov/legislation/bills/2025/S9051"
+      ],
+      "event_date": "2026-10-28",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "9051",
+        "signed chap.368"
+      ]
+    },
+    {
+      "id": "US-NY-S9408A-2026@2026-11-24",
+      "market": "US-NY",
+      "channel": "legislation",
+      "title": "New York chatbot toys moratorium · S9408A, Chapter 416",
+      "urls": [
+        "https://www.nysenate.gov/legislation/bills/2025/S9408"
+      ],
+      "event_date": "2026-11-24",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "9408",
+        "signed chap.416"
+      ]
+    }
+  ],
+  "comparison_window": {
+    "from": "2026-12-18",
+    "through": "2026-12-24",
+    "basis": "Seven completed dates preceding archive snapshot on 25 December 2026. Event dates are not always publisher dates: this is not exact live collection recall."
+  }
+}

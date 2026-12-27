@@ -1,8 +1,12 @@
 import {useState} from 'react'
 import {Link} from 'react-router-dom'
 import snapshot from './coverageSnapshot.json'
+import benchmark from './benchmarkSnapshot.json'
+import probe from './probeSnapshot.json'
 export default function Coverage(){
  const [query,setQuery]=useState('')
+ const b=benchmark.summary, w=benchmark.comparison_window
+ const label=(s:string)=>s.replaceAll('_',' ')
  const list=Object.entries(snapshot.markets).filter(([k,m])=> (k+' '+m.name).toLowerCase().includes(query.toLowerCase()))
  return <section>
   <div className="box"><h2>Coverage is not certification</h2>
@@ -11,11 +15,28 @@ export default function Coverage(){
    <p>158 original markets remain searchable. Only 61 exact original heat-map assignments were recoverable; remaining original assignments are unknown, not unregulated. AI regulation uses its own lens.</p>
    <label>Search coverage jurisdiction <input value={query} onChange={e=>setQuery(e.target.value)}/></label>
   </div>
+  <section className="box">
+   <h2>Independent known-positive checks</h2>
+   <p>{b.cases} independently sourced examples across {Object.keys(benchmark.markets).length} jurisdictions · reviewed {benchmark.as_of}. {b.any_dashboard_reference} have a source reference in the current dashboard; {(b.dashboard_events as Record<string,number>).dated_event||0} have matching jurisdiction, date and event type.</p>
+   <p><b>Previous seven-date comparison ({w.from} to {w.through}):</b> Of {w.cases} known examples, the original selected weekly archive had {(w.legacy_events as Record<string,number>).dated_event||0} dated event matches, {(w.legacy_events as Record<string,number>).url_date_missing||0} source links without the required date, and {(w.legacy_events as Record<string,number>).no_matching_url||0} without a matching source link. The reviewed dashboard has {(w.dashboard_events as Record<string,number>).dated_event||0} dated event matches. This is a selected-record comparison, not scraper recall.</p>
+   <p><b>Actual collector corpus:</b> {benchmark.source_corpus_evaluated?'Supplied corpus checked; see review report.':'Not evaluated in this snapshot. Primary source verification and dashboard presence do not prove automated collection.'} The hand-selected examples are not a representative population, and no market is certified.</p>
+  </section>
+  <section className="box">
+   <h2>Actual public-source retrieval tests</h2>
+   <p>Direct collector probes of the 45 known-positive examples returned 33 initially. After targeted parser repairs and independent official alternatives, 38 returned source material: {probe.outcomes['full extraction and cues match']} had full parser output and matching short evidence cues, {probe.outcomes['partial PDF sample']} were explicitly partial PDFs, and {probe.outcomes['not retrieved']} still failed. A direct known-source fetch is not discovery or exhaustive recall.</p>
+   <p>These checks ran on 28 December HKT. A successful transport or cue match is not a legal completeness statement. Failure is not an absence of regulation.</p>
+   <details><summary>Observed source repairs and remaining failures</summary>{probe.index_repairs.map(r=><p key={r.market}><b>{r.market}:</b> {r.result} <a href={r.source} target="_blank" rel="noreferrer">Official route</a></p>)}</details>
+  </section>
   {list.map(([code,m])=><details key={code} className="box"><summary>{m.name} · {code} · {m.gates} open gates</summary><p><Link to={'/explore/markets/'+code}>Open market profile</Link></p>
    <p>Recorded route conditions: {Object.entries(m.health).map(([k,v])=>k.replaceAll('_',' ')+': '+v).join(' · ') || 'No proof'}</p>
    <p>Restricted or throttled routes: {m.errorsAccess}. Attributed positions: {m.positions}.</p>
    <div style={{overflowX:'auto'}}><table><thead><tr><th>Channel</th><th>Configured</th><th>Attempted</th><th>Sampled</th><th>In-window sample</th></tr></thead><tbody>{Object.entries(m.channels).map(([name,c])=><tr key={name}><td>{name.replaceAll('_',' ')}</td><td>{c.configured}</td><td>{c.attempted}</td><td>{c.document_sample}</td><td>{c.window_sample}</td></tr>)}</tbody></table></div>
    <p>Recorded errors: {Object.entries(m.errors).map(([k,v])=>k+': '+v).join(' · ')||'No errors recorded; not proof of completeness'}</p>
+   {benchmark.cases.some(c=>c.market===code)&&<details><summary>Known-positive source checks</summary>
+    <div style={{overflowX:'auto'}}><table><thead><tr><th>Primary-source anchor</th><th>Original selected archive</th><th>Reviewed dashboard</th><th>Direct probe</th><th>Actual corpus</th></tr></thead><tbody>
+    {benchmark.cases.filter(c=>c.market===code).map(c=><tr key={c.id}><td><a href={c.url} target="_blank" rel="noreferrer">{c.title}</a><br/><small>{c.event_date||'Date unverified'} · {label(c.channel)}</small></td><td>{label(c.legacy_event)}</td><td>{label(c.dashboard_event)}{c.inventory.length>0&&<><br/><small>{c.inventory.map(label).join(', ')}</small></>}</td><td>{probe.cases.find(p=>p.id===c.id)?.status||'not evaluated'}</td><td>{label(c.corpus)}</td></tr>)}
+    </tbody></table></div></details>}
+
   </details>)}
  </section>
 }

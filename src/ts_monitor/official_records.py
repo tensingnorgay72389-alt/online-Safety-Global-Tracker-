@@ -97,6 +97,17 @@ def index_url(source, since, until=None):
                   "itens": 100, "ordem":"DESC", "ordenarPor":"id"}
     elif "hansard-api.parliament.uk/search/" in url:
         params = {"startDate": since, "endDate": today, "take":100, "skip":0}
+    elif "questions-statements-api.parliament.uk/api/writtenquestions/questions" in url:
+        parts = urlsplit(url)
+        selector = parse_qs(parts.query, keep_blank_values=True)
+        mode = next((x for x in ("tabledWhen", "answeredWhen", "correctedWhen") if x+"From" in selector), "tabledWhen")
+        params = {mode+"From":since, mode+"To":today, "take":100, "skip":0,
+                  "expandMember":"true", "includeWithdrawn":"true", "includeTotalResults":"true"}
+        return parts._replace(query=urlencode(params)).geturl()
+    elif "questions-statements-api.parliament.uk/api/writtenstatements/statements" in url:
+        parts=urlsplit(url)
+        params={"madeWhenFrom":since,"madeWhenTo":today,"take":100,"skip":0,"expandMember":"true","includeTotalResults":"true"}
+        return parts._replace(query=urlencode(params)).geturl()
     elif "bills-api.parliament.uk/api/" in url:
         params = {"SortOrder":"DateUpdatedDescending","Take":100,"Skip":0}
     elif url.endswith("federalregister.gov/api/v1/documents.json"):
@@ -117,9 +128,129 @@ def next_uk(url, rows, total):
             return url[:match.start(1)] + str(skip) + url[match.end(1):]
 
 
+def uk_written_question(row, *, listing=False, requested_url=""):
+    """Retain the dated question AND separately dated actual government answer.
+
+    The full answer body contains older question context so a late reply is
+    actionable in the seven-day window without redating the original question.
+    """
+    qid = str(row.get("id") or "")
+    uin = str(row.get("uin") or "")
+    tabled = day(row.get("dateTabled"))
+    if not qid.isdigit() or not uin or not tabled:
+        raise ValueError("index_layout_changed")
+    heading = str(row.get("heading") or "Written question")
+    canonical = "https://questions-statements.parliament.uk/written-questions/detail/" + tabled + "/" + quote(uin,safe="")
+    detail = "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/" + qid + "?expandMember=true"
+    def plain(value):
+        return BeautifulSoup(value or "", "html.parser").get_text(" ", strip=True)
+    def member(role):
+        value = row.get(role+"Member") or {}
+        mid = row.get(role+"MemberId")
+        return str(value.get("name") or ("Member ID "+str(mid) if mid else "Unresolved member"))
+    question=plain(row.get("questionText"))
+    answer=plain(row.get("answerText"))
+    answered=day(row.get("dateAnswered"))
+    corrected=day(row.get("dateAnswerCorrected"))
+    holding=day(row.get("dateHoldingAnswer")) if row.get("answerIsHolding") else ""
+    state="withdrawn" if row.get("isWithdrawn") else "holding reply" if row.get("answerIsHolding") else "answered" if answered else "unanswered"
+    label=f"{heading} · written question {uin}"
+    content=f"Written question {uin} | {member('asking')} | tabled {tabled} | {state}\n{question}"
+    question_partial=not question or question.endswith(("...", "…"))
+    answer_partial=bool(answered or corrected or holding) and (not answer or answer.endswith(("...", "…")))
+    if question_partial or answer_partial:
+        if listing:
+            # Only fetch a detail page if the listing does not contain full text.
+            mode = parse_qs(urlsplit(requested_url).query)
+            stamp = corrected if "correctedWhenFrom" in mode else (answered or holding) if "answeredWhenFrom" in mode else tabled
+            yield "doc",detail,label,stamp,""
+            return
+        raise ValueError("partial_question_answer")
+    yield "body",canonical+"#question",label,tabled,content
+    original=plain(row.get("originalAnswerText"))
+    if corrected and original and answered:
+        yield "body",canonical+"#original-answer",label+" · original government response",answered,(
+            content+f"\nOriginal government response | {member('answering')} | {row.get('answeringBodyName') or ''} | {answered}\n"+original)
+    if answer and (corrected or answered or holding):
+        stamp=corrected or answered or holding
+        kind="Correction" if corrected or row.get("answerIsCorrection") else "Holding reply" if row.get("answerIsHolding") else "Government response"
+        speaker=member("correcting") if corrected and row.get("correctingMemberId") else member("answering")
+        yield "body",canonical+"#answer",label+" · "+kind,stamp,(
+            content+f"\n{kind} | {speaker} | {row.get('answeringBodyName') or ''} | {stamp}\n"+answer)
+    elif answer:
+        yield "undated",canonical+"#answer",label+" · undated response","",""
+
+
+def uk_written_statement(row, *, listing=False):
+    sid=str(row.get("id") or "")
+    stamp=day(row.get("dateMade"))
+    uin=str(row.get("uin") or "")
+    if not sid.isdigit() or not stamp or not uin:
+        raise ValueError("index_layout_changed")
+    title=str(row.get("title") or "Written ministerial statement")
+    detail="https://questions-statements-api.parliament.uk/api/writtenstatements/statements/"+sid+"?expandMember=true"
+    text=BeautifulSoup(row.get("text") or "","html.parser").get_text(" ",strip=True)
+    if not text or text.endswith(("...","…")):
+        if listing:
+            yield "doc",detail,title,stamp,""
+            return
+        raise ValueError("partial_question_answer")
+    member=(row.get("member") or {}).get("name") or ("Member ID "+str(row["memberId"]) if row.get("memberId") else "Unresolved member")
+    canonical="https://questions-statements.parliament.uk/written-statements/detail/"+stamp+"/"+quote(uin,safe="")
+    yield "body",canonical,title,stamp,(f"Written ministerial statement {uin} | {member} | {row.get('memberRole') or ''} | {row.get('answeringBodyName') or ''}\n"+text)
+
+
+def govinfo_publication(url):
+    """Federal Register package ID encodes the official issue date."""
+    p=urlsplit(url)
+    if p.hostname not in ("govinfo.gov","www.govinfo.gov"):
+        return ""
+    m=re.match(r"/content/pkg/FR-(\d{4}-\d{2}-\d{2})(?:/|$)",p.path)
+    if m:
+        try:
+            return datetime.strptime(m.group(1),"%Y-%m-%d").date().isoformat()
+        except ValueError:
+            pass
+    return ""
+
+
 def api_records(url, data, until=None):
     payload = json.loads(data)
-    if "kokkai.ndl.go.jp/api/meeting" in url:
+    if "questions-statements-api.parliament.uk/api/writtenquestions/questions" in url:
+        if "results" in payload:
+            rows = payload["results"]
+            total = payload.get("totalResults")
+            if not isinstance(rows,list) or not isinstance(total,int):
+                raise ValueError("index_layout_changed")
+            if not rows and total == 0:
+                yield "empty",url,"","",""
+            for item in rows:
+                yield from uk_written_question(item["value"],listing=True,requested_url=url)
+            link=next_uk(url,rows,total)
+            if link:
+                yield "page",link,"","",""
+        elif "value" in payload:
+            yield from uk_written_question(payload["value"],requested_url=url)
+        else:
+            raise ValueError("unsupported_api")
+    elif "questions-statements-api.parliament.uk/api/writtenstatements/statements" in url:
+        if "results" in payload:
+            rows = payload["results"]
+            total = payload.get("totalResults")
+            if not isinstance(rows,list) or not isinstance(total,int):
+                raise ValueError("index_layout_changed")
+            if not rows and total == 0:
+                yield "empty",url,"","",""
+            for item in rows:
+                yield from uk_written_statement(item["value"],listing=True)
+            link=next_uk(url,rows,total)
+            if link:
+                yield "page",link,"","",""
+        elif "value" in payload:
+            yield from uk_written_statement(payload["value"])
+        else:
+            raise ValueError("unsupported_api")
+    elif "kokkai.ndl.go.jp/api/meeting" in url:
         for meeting in payload.get("meetingRecord") or []:
             for speech in meeting.get("speechRecord") or []:
                 yield "body", speech["speechURL"], meeting["nameOfMeeting"], meeting["date"], (
@@ -456,6 +587,52 @@ def official_index(url, soup, since):
     return rows
 
 
+def contentforum_consultations(url, soup):
+    """CMCF consultation paper and report have different publication semantics.
+
+    The opening date is stated by the consultation organiser. Never transfer
+    that date to the later feedback report, or infer a day from an upload path.
+    """
+    parts = urlsplit(url)
+    if parts.hostname not in ("contentforum.my", "www.contentforum.my") or parts.path.rstrip("/") != "/content-code":
+        return None
+    rows = []
+    for heading in soup.find_all("h2"):
+        title = heading.get_text(" ", strip=True)
+        if not re.search(r"Public (?:Consultation|Review):", title, re.I):
+            continue
+        wrapper = heading.parent
+        period = next((n.get_text(" ", strip=True) for n in wrapper.find_all(["h3","p"])
+                       if re.search(r"Public (?:consultation|review) period:",n.get_text(" ", strip=True),re.I)), "")
+        match = re.search(r"period:\s*(\d{1,2}\s+[A-Za-z]+(?:\s+\d{4})?)\s*[–—-]\s*(\d{1,2}\s+[A-Za-z]+\s+\d{4})",period,re.I)
+        opened = closed = ""
+        if match:
+            left,right=match.groups()
+            explicit = bool(re.search(r"\d{4}$",left))
+            opened=day(left if explicit else left+" "+right[-4:])
+            closed=day(right)
+            # Cross-year start without an explicit year is ambiguous; do not invent it.
+            if opened and closed and opened>closed:
+                opened=""
+        for anchor in wrapper.select("a[href]"):
+            label=anchor.get_text(" ",strip=True)
+            link=urldefrag(urljoin(url,anchor["href"]))[0]
+            dest=urlsplit(link)
+            if dest.scheme != "https" or dest.hostname not in ("contentforum.my","www.contentforum.my"):
+                continue
+            if not dest.path.lower().endswith(".pdf"):
+                continue
+            if re.search(r"Public (?:Consultation|Review) Paper",label,re.I):
+                desc=title + (f" · consultation opens {opened}, closes {closed}" if opened and closed else " · dates unresolved")
+                rows.append(("doc",link,desc,opened,""))
+            elif re.search(r"Public Consultation Report",label,re.I):
+                # Retrieve and verify report date independently; its opening/closing dates refer to the earlier process.
+                rows.append(("doc",link,title+" · feedback report (publication date unverified)","",""))
+    if not rows:
+        raise ValueError("index_layout_changed")
+    return rows
+
+
 def parse_page(url, data, mime, source, detail=False, until=None, *, since=None, listing_title=""):
     if data.startswith(b"\x1f\x8b"):
         import gzip
@@ -464,7 +641,7 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         if len(data)>24_000_000:
             raise ValueError("large_file")
     if mime == "application/pdf" or data.startswith(b"%PDF"):
-        yield "body", url, "", "", pdf_text(data, source.market)
+        yield "body", url, "", govinfo_publication(url), pdf_text(data, source.market)
         return
     if "json" in mime or data.lstrip().startswith(b"{"):
         if urlsplit(url).hostname=="digital.parliament.gov.np" and urlsplit(url).path=="/portal/baithak-meetings":
@@ -497,7 +674,9 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         raise ValueError("unmatched_consultation")
     if not detail:
         from .vn_ph import listing
-        rows = listing(url,soup)
+        rows = contentforum_consultations(url,soup)
+        if rows is None:
+            rows = listing(url,soup)
         if rows is None:
             rows = regional_index(url, soup, since)
         if rows is None:
@@ -547,6 +726,15 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
              or soup.select_one('meta[property="article:published_time"],meta[name="date"],meta[itemprop="datePublished"]')
              )
     published = (stamp.get("content") or stamp.get("datetime") or "") if stamp else ""
+    if detail and govinfo_publication(url):
+        published=govinfo_publication(url)
+    if detail and host in ("mddi.gov.sg","www.mddi.gov.sg") and urlsplit(url).path.startswith("/newsroom/"):
+        # Isomer newsroom date in the article header; do not borrow a date from the answer body.
+        dates={day(t.get_text(" ",strip=True)) for t in main.select("p.prose-label-sm-medium.text-base-content")
+               if re.fullmatch(r"\d{1,2} [A-Za-z]+ \d{4}",t.get_text(" ",strip=True))}
+        dates.discard("")
+        if len(dates)==1:
+            published=dates.pop()
     if detail and host in ("moic.gov.np","mocit.gov.np") and urlsplit(url).path.startswith("/content/"):
         main = main.select_one(".detail__page-inner") or main
         field = main.select_one(".post__meta .meta.date")

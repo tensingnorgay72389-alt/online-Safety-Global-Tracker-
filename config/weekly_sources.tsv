@@ -64,7 +64,11 @@ eu	ministry	Justice and Consumers	https://commission.europa.eu/about/departments
 gb	debates	Commons Hansard	https://hansard.parliament.uk/Commons
 gb	debates	Lords Hansard	https://hansard.parliament.uk/Lords
 gb	questions	Parliament written answers	https://questions-statements.parliament.uk/written-questions
+gb	questions	Parliament written questions tabled API	https://questions-statements-api.parliament.uk/api/writtenquestions/questions?tabledWhenFrom=
+gb	questions	Parliament written questions answered API	https://questions-statements-api.parliament.uk/api/writtenquestions/questions?answeredWhenFrom=
+gb	questions	Parliament written answer corrections API	https://questions-statements-api.parliament.uk/api/writtenquestions/questions?correctedWhenFrom=
 gb	statements	Parliament ministerial statements	https://questions-statements.parliament.uk/written-statements
+gb	statements	Parliament ministerial statements API	https://questions-statements-api.parliament.uk/api/writtenstatements/statements
 gb	consultation	UK consultations	https://www.gov.uk/search/policy-papers-and-consultations.atom
 gb	ministry	Government ministers	https://www.gov.uk/government/ministers
 gb	debates	Scottish Parliament Official Report	https://www.parliament.scot/chamber-and-committees/official-report
@@ -245,6 +249,7 @@ kr	regulator	Korea Internet and Security Agency	https://www.kisa.or.kr/
 sg	research	AI Verify Foundation	https://aiverifyfoundation.sg/
 my	regulator	Personal Data Protection Commissioner	https://www.pdp.gov.my/
 my	regulator	Communications and Multimedia Content Forum	https://contentforum.my/
+my	consultation	Communications and Multimedia Content Forum consultation papers and feedback reports	https://contentforum.my/content-code/
 vn	regulator	National Competition Commission	https://vcc.gov.vn/
 ph	guidance	National Privacy Commission advisories	https://privacy.gov.ph/advisories/
 in	regulator	Central Consumer Protection Authority	https://consumeraffairs.gov.in/
