@@ -2755,6 +2755,113 @@
       "alert": false,
       "historical_not_new": true,
       "deadline": "2026-12-16"
+    },
+    {
+      "id": "IN-NCPCR-DRAFT-2026",
+      "market": "IN",
+      "title": "NCPCR draft child-safe social media and gaming guidelines (2026)",
+      "status": "Draft for public consultation · opened 18 December 2026, submissions due 20 January 2027; not final or enacted",
+      "sector": "Social media / Video games / AI companions / Child safety",
+      "lens": "Online safety",
+      "sources": [
+        "https://ncpcr.gov.in/public/viewPdf/17975890186b25081ac891f_draft-guidelines-social-media-gaming.pdf",
+        "https://www.ncpcr.gov.in/public/guidelines",
+        "https://www.ncpcr.gov.in/suggestion/",
+        "https://sansad.in/getFile/annex/272/AU472_HljUyO.pdf?source=pqars"
+      ],
+      "points": [
+        "Multi-signal age checks; stronger verification/estimation for adult access/age changes. Uncertain child accounts Category A. Private defaults, restricted discoverability and stripped location data.",
+        "Restrict unknown adult contact, detect grooming, classify harmful content; algorithmic feeds/recommendations and autoplay off by default. Recommender testing ≥14 days annually/after significant changes.",
+        "No tracking or targeted child ads under DPDP rules; contextual ads only, excluding gambling, money games and other restricted categories.",
+        "Switch off pressure mechanics: reward streaks, daily login rewards, waiting timers, purchase prompts, countdowns, limited-time offers.",
+        "Purchases off for A; B off by default, adjustable with parent-set monthly limit. Show INR price alongside virtual currency; disclose every paid random item outcome and exact odds; these should not be offered below 16. No simulated gambling or prohibited money games.",
+        "No money/gifts/tips or monetised child livestream gifts. Spending complaints: acknowledge within 24 hours, decide within seven days; external payments covered.",
+        "Chatbots/companions off for A; B age-appropriate guardrails. Disclose AI; no romantic, sexual or self-harm-encouraging interactions; pre-test, label synthetic content, offer help.",
+        "Proactive exploitation-material detection/removal/reporting; reporting within two steps, 24/7 urgent-response specialists, human decisions and appeals.",
+        "Parental controls; impact assessments before significant changes and annually; child-safety policy and public report by 15 February.",
+        "From final issue: urgent safeguards/gap assessment within three months; first recommender/impact tests within six months. Annual NCPCR submission within three months of financial year end."
+      ],
+      "context": [
+        "Draft published · 2026-12-18 (official guideline index). Submission deadline · 2027-01-20 (official consultation page and parliamentary answer). Final issuance date not established.",
+        "Proposed commencement on final issuance; two phases within three and six months of issuance. No fixed phase dates without final issuance. §5.1(2) references 13 May 2027 for separate DPDP duties; not this draft’s commencement.",
+        "The draft’s §1.4(v) and Annexure A refer to a significant-provider third tier under §1.3(5), but the published §1.3 contains only three numbered clauses; thresholds and special tier obligations cannot be verified. §1.3 broad coverage and §1.4(i) primary-function limitation need clarification.",
+        "Public annual report for calendar year by 15 February (§§1.2, 3.13); separate annual submission to NCPCR within three months after financial year end (§5.2). No final enforcement decision or specific new sanctions established.",
+        "Rajya Sabha Q472, 23 Dec: stakeholder rounds included Google, Meta, Snapchat, X, Telegram, ShareChat, Reddit, EA Mobile, Krafton, Microsoft and Roblox, among others. The minister did not give individual recommendations or a final issue date."
+      ],
+      "evidence": "Actual official 33-page draft (one blank page; full substantive text read), dated NCPCR guidelines list, live consultation page and actual parliamentary Q472 answer. Scope, tier-reference and reporting distinctions preserved. Draft only; separate existing laws prevail.",
+      "alert": false,
+      "historical_not_new": true,
+      "deadline": "2027-01-20",
+      "archive_event_ids": [
+        "f11ce3e0727a3bdbce80cb72cdee4bff"
+      ]
+    },
+    {
+      "id": "CA-S252-2026",
+      "market": "CA",
+      "title": "Bill S-252 · Stopping Internet Sexual Exploitation Act (Protect Act)",
+      "status": "Proposed Senate bill · second reading completed and referred to Legal and Constitutional Affairs on 3 December 2026; not enacted",
+      "sector": "Online content platforms / Consent and removal",
+      "lens": "Online safety",
+      "sources": [
+        "https://www.parl.ca/DocumentViewer/en/45-1/bill/S-252/first-reading",
+        "https://www.parl.ca/legisinfo/en/bill/45-1/s-252",
+        "https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e",
+        "https://sencanada.ca/en/content/sen/chamber/451/journals/110jr_2026-12-03-e",
+        "https://sencanada.ca/en/content/sen/chamber/451/journals/093jr_2026-10-20-e"
+      ],
+      "points": [
+        "Commercial producers must first establish age 18+ and express consent of every depicted person. A mistaken-age defence requires documented examination of specified identification and reasonable belief in authenticity.",
+        "Commercial distributors/advertisers must obtain written confirmation from the maker of age at creation, express consent and absence of subsequent written withdrawal. Corporations presumed commercial unless rebutted.",
+        "Website operator commits an offence for knowingly failing to remove material on written request by a depicted person or maker. Republishing requires written agreement of maker and all depicted persons. No fixed removal time stated.",
+        "Commercial sites must remove pre-commencement material where they know or reasonably ought to know confirmation was not obtained, unless reasonable excuse.",
+        "Proposed fines up to CAD500,000 on indictment and CAD100,000 on summary conviction; aggravation for child or non-consenting person. Public-good defence subject to conditions. Statutory maxima, not actual enforcement.",
+        "Extends judicial forfeiture/deletion, internet removal orders and reasonable removal-cost restitution; court orders depend on prescribed findings and procedural protections.",
+        "Regulations may specify age/consent evidence, records, retention and written takedown requests. Coordination with Bill C-16; exact legal effect requires enacted text."
+      ],
+      "context": [
+        "Introduction and first reading · 2026-10-20 (Senate).",
+        "Second reading and referral · 2026-12-03 (both verified official LEGISinfo and Journals). Committee status confirmed 28 December HKT; no reported committee activity or House passage.",
+        "Not enacted; no operative date or fixed removal time in first-reading text. Proposed record requirements may be specified by future regulation."
+      ],
+      "evidence": "Actual full official first-reading bill text, current LEGISinfo docket and full debate/journals verified. Related Bill C-16 coordination is not a claim that S-252 is in force. Individual-level cases excluded.",
+      "alert": false,
+      "historical_not_new": true
+    },
+    {
+      "id": "CA-C22-2026",
+      "market": "CA",
+      "title": "Lawful Access Act, 2026 · Bill C-22 (S.C. 2026, c. 34)",
+      "status": "Enacted 16 December 2026 · principal Part 1 provisions scheduled 14 June 2027; Part 2 commencement requires order in council (date unverified)",
+      "sector": "Social media / Video games / AI and electronic services",
+      "lens": "Online safety",
+      "sources": [
+        "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/royal-assent",
+        "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+        "https://sencanada.ca/en/content/sen/chamber/451/journals/114jr_2026-12-14-e",
+        "https://sencanada.ca/en/content/sen/chamber/451/journals/116jr_2026-12-16-e"
+      ],
+      "points": [
+        "Canadian-facing social platforms may receive approved ministerial orders; no automatic core designation or blanket social-media activity retention.",
+        "Gaming services with covered electronic features may qualify; no specific gaming safety, monetisation or age-gating duty.",
+        "Telecom confirmation-of-service demands and judicial subscriber-information orders; judicial authorization permits specified requests to foreign providers, not automatic compulsory overseas disclosure.",
+        "Production-order review application before disclosure is due and within ten business days of receipt; give prior notice to named officer.",
+        "Core-provider capability and retention regulations may prescribe essential metadata for up to six months; exclude communications content, web-browsing history and social-media activities. No access authority itself created.",
+        "Individual necessary/proportionate ministerial orders valid up to two years, Intelligence Commissioner approval required; prior representations and compliance subject to systemic-vulnerability exception.",
+        "No compelled decryption unless provider supplied encryption and holds necessary information; no duty to introduce or prevent remediation of systemic vulnerabilities.",
+        "Provide reasonable assistance for authorized capability testing without granting personal-information access; confidentiality, internal audits and compliance orders subject to statutory conditions.",
+        "Specified violations may attract up to CAD250,000 per violation for a non-individual, with daily continuing violations and due-diligence defence; statutory ceiling, not an enforcement case."
+      ],
+      "context": [
+        "House introduction · 2026-03-12; House third reading · 2026-06-18.",
+        "Senate committee report with amendments · 2026-11-26; Senate third reading · 2026-12-03; House message on amendments · 2026-12-09; Senate agreed and did not insist on rejected amendments · 2026-12-14.",
+        "Royal assent · 2026-12-16 (S.C. 2026, c.34). Section 40: Part 1 except s.39 begins on 180th day after assent (calculated 2027-06-14). Section 47: Part 2 on day fixed by order in council; no commencement order verified.",
+        "Part 2’s schedule titled Core Providers contains no listed classes in assent version; classes, metadata requirements and technical duties depend on regulations or individual approved orders.",
+        "Part 3 s.48 parliamentary review in third year after all provisions in force; no fixed calendar date yet."
+      ],
+      "evidence": "Actual complete royal-assent Chapter 34 text and current official LEGISinfo; precise Part 1/Part 2 timing and contingent implementation. Official 14 December Journals contain actual House response to Senate amendments; no actual new platform enforcement inferred.",
+      "alert": false,
+      "historical_not_new": true
     }
   ],
   "items": [
@@ -12162,6 +12269,591 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": "2026-12-16"
+    },
+    {
+      "market": "IN",
+      "instrument": "IN-NCPCR-DRAFT-2026",
+      "date": "2026-12-23",
+      "url": "https://sansad.in/getFile/annex/272/AU472_HljUyO.pdf?source=pqars",
+      "citations": [
+        "https://sansad.in/getFile/annex/272/AU472_HljUyO.pdf?source=pqars",
+        "https://ncpcr.gov.in/public/viewPdf/17975890186b25081ac891f_draft-guidelines-social-media-gaming.pdf",
+        "https://www.ncpcr.gov.in/suggestion/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child online safety, game monetisation and age assurance",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "stance": "",
+      "id": "IN-PQ-RS272-472-Q",
+      "kind": "Question",
+      "stage": "Written question · answer date",
+      "title": "NCPCR consultation on online safety of children",
+      "summary": "Rajathi asked for the names and recommendations of stakeholders consulted on child-safe social media and gaming, details of identified harms and safeguards, and the timing of final guidelines, monitoring and enforcement mechanisms for platforms.",
+      "speaker": "Rajathi",
+      "office": "Rajya Sabha",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "market": "IN",
+      "instrument": "IN-NCPCR-DRAFT-2026",
+      "date": "2026-12-23",
+      "url": "https://sansad.in/getFile/annex/272/AU472_HljUyO.pdf?source=pqars",
+      "citations": [
+        "https://sansad.in/getFile/annex/272/AU472_HljUyO.pdf?source=pqars",
+        "https://ncpcr.gov.in/public/viewPdf/17975890186b25081ac891f_draft-guidelines-social-media-gaming.pdf",
+        "https://www.ncpcr.gov.in/suggestion/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child online safety, game monetisation and age assurance",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "stance": "",
+      "id": "IN-PQ-RS272-472-A",
+      "kind": "Response",
+      "stage": "Actual government written response",
+      "title": "NCPCR consultation on online safety of children · government response",
+      "summary": "Thakur confirmed multiple stakeholder rounds (including EA Mobile, Krafton, Microsoft and Roblox), outlined 13 safeguard areas including age assurance, anti-addictive mechanics, commercial protections and audits, and confirmed the 20 January 2027 deadline. No stakeholder-specific recommendations, final issue date or precise enforcement mechanism were given.",
+      "speaker": "Savitri Thakur",
+      "office": "Ministry of Women and Child Development",
+      "role": "Minister of State",
+      "target": "IN-PQ-RS272-472-Q"
+    },
+    {
+      "id": "CA-S252-20261020-FIRST",
+      "market": "CA",
+      "instrument": "CA-S252-2026",
+      "date": "2026-10-20",
+      "kind": "Legislation",
+      "stage": "Introduction and first reading",
+      "title": "Bill S-252 introduced",
+      "summary": "Senator Martin introduced the public bill on 20 October. Proposed commercial age/consent verification and website removal duties; no enactment.",
+      "url": "https://www.parl.ca/legisinfo/en/bill/45-1/s-252",
+      "citations": [
+        "https://www.parl.ca/legisinfo/en/bill/45-1/s-252",
+        "https://www.parl.ca/DocumentViewer/en/45-1/bill/S-252/first-reading",
+        "https://sencanada.ca/en/content/sen/chamber/451/journals/093jr_2026-10-20-e"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Online platform consent, content removal and record safeguards",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "CA-S252-20261203-SECOND",
+      "market": "CA",
+      "instrument": "CA-S252-2026",
+      "date": "2026-12-03",
+      "kind": "Legislation",
+      "stage": "Second reading completed",
+      "title": "Bill S-252 second reading",
+      "summary": "Senate completed second reading of the bill on 3 December; proposed duties remain unenacted.",
+      "url": "https://www.parl.ca/legisinfo/en/bill/45-1/s-252",
+      "citations": [
+        "https://www.parl.ca/legisinfo/en/bill/45-1/s-252",
+        "https://sencanada.ca/en/content/sen/chamber/451/journals/110jr_2026-12-03-e",
+        "https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Online platform consent, content removal and record safeguards",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "CA-S252-20261203-REFERRAL",
+      "market": "CA",
+      "instrument": "CA-S252-2026",
+      "date": "2026-12-03",
+      "kind": "Legislation",
+      "stage": "Referred to Senate committee",
+      "title": "Bill S-252 referred to Legal and Constitutional Affairs",
+      "summary": "Bill was referred on 3 December; current docket lists committee consideration, not Senate third reading, House passage or royal assent.",
+      "url": "https://www.parl.ca/legisinfo/en/bill/45-1/s-252",
+      "citations": [
+        "https://www.parl.ca/legisinfo/en/bill/45-1/s-252",
+        "https://sencanada.ca/en/content/sen/chamber/451/journals/110jr_2026-12-03-e"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Online platform consent, content removal and record safeguards",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "CA-S252-20261203-MARTIN",
+      "market": "CA",
+      "instrument": "CA-S252-2026",
+      "date": "2026-12-03",
+      "kind": "Statement",
+      "stage": "Sponsor’s second-reading speech",
+      "title": "Yonah Martin · consent and online platform accountability",
+      "summary": "Sponsor Martin argued that commercial producers and distributors should verify adulthood and consent before profiting, and website operators should remove material after written requests. She presented recordkeeping, accountability and removal orders as a way to shift responsibility from victims to businesses.",
+      "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e",
+      "citations": [
+        "https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e",
+        "https://www.parl.ca/DocumentViewer/en/45-1/bill/S-252/first-reading"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Online platform consent, content removal and record safeguards",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": "",
+      "speaker": "Yonah Martin",
+      "office": "Senate · Deputy Leader of the Opposition",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "CA-S252-20261203-MIVILLE",
+      "market": "CA",
+      "instrument": "CA-S252-2026",
+      "date": "2026-12-03",
+      "kind": "Statement",
+      "stage": "Critic’s second-reading speech",
+      "title": "Julie Miville-Dechêne · documentation and consent withdrawal",
+      "summary": "As bill critic, Miville-Dechêne supported stricter duties for commercial content platforms, emphasizing documented age and consent, meaningful withdrawal and removal rights, and government-specified record standards. She regarded the registry proposal as a step toward accountability, not a complete solution.",
+      "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e",
+      "citations": [
+        "https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e",
+        "https://www.parl.ca/DocumentViewer/en/45-1/bill/S-252/first-reading"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Online platform consent, content removal and record safeguards",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": "",
+      "speaker": "Julie Miville-Dechêne",
+      "office": "Senate",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "CA-RIDR-AI-20261201",
+      "market": "CA",
+      "instrument": "",
+      "date": "2026-12-01",
+      "kind": "Statement",
+      "stage": "Committee report tabled · recommendations only",
+      "title": "Human Rights Committee · AI and human rights report tabled",
+      "summary": "Senior tabled the Human Rights Committee report proposing stronger child privacy and online safety laws (Recommendation 1), future child/youth expert consultation on AI/chatbot mental health and possible age restrictions (Recommendation 4), and resourced oversight bodies to address algorithmic bias, discrimination and youth radicalization (Recommendation 8).",
+      "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/108db_2026-12-01-e",
+      "citations": [
+        "https://sencanada.ca/en/content/sen/chamber/451/debates/108db_2026-12-01-e",
+        "https://sencanada.ca/content/sen/committee/451/RIDR/reports/RIDR_SS-4_6Report_e.pdf",
+        "https://sencanada.ca/en/info-page/parl-45-1/ridr-ai-study/"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "AI human rights, child privacy, chatbots and age-based safeguards",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": "",
+      "speaker": "Paulette Senior",
+      "office": "Senate · Human Rights Committee",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "CA-RIDR-AI-20261208-REQUEST",
+      "market": "CA",
+      "instrument": "",
+      "date": "2026-12-08",
+      "kind": "Statement",
+      "stage": "Report adopted · government response requested (not received)",
+      "title": "Senate adopts AI and human rights report; requests government response",
+      "summary": "Senior moved adoption of the report and a detailed government response, naming the AI and Digital Innovation minister in consultation with Industry and Jobs and Families. Senate adopted the motion. Under rule 12-23, response or explanation is due within 150 days; no actual reply verified.",
+      "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/111db_2026-12-08-e",
+      "citations": [
+        "https://sencanada.ca/en/content/sen/chamber/451/debates/111db_2026-12-08-e",
+        "https://sencanada.ca/en/content/sen/chamber/451/journals/111jr_2026-12-08-e",
+        "https://sencanada.ca/content/sen/committee/451/RIDR/reports/RIDR_SS-4_6Report_e.pdf",
+        "https://sencanada.ca/en/about/procedural-references/rules/chapter-twelve-committees/"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "AI human rights, child privacy, chatbots and age-based safeguards",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2027-05-07",
+      "stance": "",
+      "speaker": "Paulette Senior",
+      "office": "Senate · Human Rights Committee",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "CA-C34-20261208-PETITCLERC",
+      "market": "CA",
+      "instrument": "CA-C34-2026",
+      "date": "2026-12-08",
+      "kind": "Statement",
+      "stage": "Senate inquiry speech · no direct government response",
+      "title": "Chantal Petitclerc · C-34 and precautionary AI regulation",
+      "summary": "Petitclerc said Bill C-34 advances labelling of some AI-manipulated content but lacks a consistent deepfake framework and specific democratic-process safeguards. She urged earlier precautionary regulation, transparency, accountability and risk assessment while maintaining innovation. This was a Senate inquiry speech, not a ministerial response.",
+      "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/111db_2026-12-08-e",
+      "citations": [
+        "https://sencanada.ca/en/content/sen/chamber/451/debates/111db_2026-12-08-e"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "AI transparency, deepfakes and democratic safeguards",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": "",
+      "speaker": "Chantal Petitclerc",
+      "office": "Senate",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "CA-C22-20260312-INTRO",
+      "market": "CA",
+      "instrument": "CA-C22-2026",
+      "date": "2026-03-12",
+      "kind": "Legislation",
+      "stage": "Introduction and first reading",
+      "title": "Bill C-22 · Lawful Access Act introduced",
+      "summary": "House government bill introduced 12 March. This is an introduction milestone, not commencement.",
+      "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+      "citations": [
+        "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+        "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/royal-assent"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "Lawful data access, privacy, provider capability and metadata retention",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "CA-C22-20260618-HOUSE",
+      "market": "CA",
+      "instrument": "CA-C22-2026",
+      "date": "2026-06-18",
+      "kind": "Legislation",
+      "stage": "House third reading completed",
+      "title": "Bill C-22 · House passed bill",
+      "summary": "House third reading completed; Senate first reading same day. Later amendments and final assent tracked separately.",
+      "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+      "citations": [
+        "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+        "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/royal-assent"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "Lawful data access, privacy, provider capability and metadata retention",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "CA-C22-20261126-REPORT",
+      "market": "CA",
+      "instrument": "CA-C22-2026",
+      "date": "2026-11-26",
+      "kind": "Legislation",
+      "stage": "Senate committee report with amendments",
+      "title": "Lawful Access Act · committee amendments reported",
+      "summary": "Senate National Security, Defence and Veterans Affairs committee presented amended report; final enacted provisions reflect later House and Senate consideration.",
+      "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+      "citations": [
+        "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+        "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/royal-assent"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "Lawful data access, privacy, provider capability and metadata retention",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "CA-C22-20261203-SENATE",
+      "market": "CA",
+      "instrument": "CA-C22-2026",
+      "date": "2026-12-03",
+      "kind": "Legislation",
+      "stage": "Senate third reading with amendments",
+      "title": "Lawful Access Act · Senate passed amended bill",
+      "summary": "Senate completed third reading and sent amendments to House on 3 December. Not yet royal assent.",
+      "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+      "citations": [
+        "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+        "https://sencanada.ca/en/content/sen/chamber/451/journals/110jr_2026-12-03-e"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "Lawful data access, privacy, provider capability and metadata retention",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "CA-C22-20261209-MESSAGE",
+      "market": "CA",
+      "instrument": "CA-C22-2026",
+      "date": "2026-12-09",
+      "kind": "Response",
+      "stage": "Actual House message responding to Senate amendments",
+      "title": "House response to Senate C-22 amendments",
+      "summary": "The House accepted specified Senate amendments but rejected data-collection and systemic-vulnerability language changes, citing data availability and undefined terms; rejected per-obligation analyses in favour of balancing factors together, and proposed necessary/proportionate wording for ministerial orders. This was an institutional response to amendments, not an individual reply.",
+      "url": "https://sencanada.ca/en/content/sen/chamber/451/journals/114jr_2026-12-14-e",
+      "citations": [
+        "https://sencanada.ca/en/content/sen/chamber/451/journals/114jr_2026-12-14-e",
+        "https://www.parl.ca/legisinfo/en/bill/45-1/c-22"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "Lawful data access, privacy, provider capability and metadata retention",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": "",
+      "speaker": "House of Commons",
+      "role": "Institution",
+      "office": "Parliament of Canada",
+      "target": ""
+    },
+    {
+      "id": "CA-C22-20261214-RESOLUTION",
+      "market": "CA",
+      "instrument": "CA-C22-2026",
+      "date": "2026-12-14",
+      "kind": "Legislation",
+      "stage": "Senate agreed to House amendment position",
+      "title": "Lawful Access Act · Senate did not insist on rejected amendments",
+      "summary": "Senate adopted the motion agreeing to House amendment wording and not insisting on amendments the House rejected (on division).",
+      "url": "https://sencanada.ca/en/content/sen/chamber/451/journals/114jr_2026-12-14-e",
+      "citations": [
+        "https://sencanada.ca/en/content/sen/chamber/451/journals/114jr_2026-12-14-e",
+        "https://www.parl.ca/legisinfo/en/bill/45-1/c-22"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "Lawful data access, privacy, provider capability and metadata retention",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "CA-C22-20261214-DEACON",
+      "market": "CA",
+      "instrument": "CA-C22-2026",
+      "date": "2026-12-14",
+      "kind": "Statement",
+      "stage": "Debate on House amendments · no direct government reply",
+      "title": "Colin Deacon · proportional limits on lawful access",
+      "summary": "Deacon supported judicially authorized access to metadata already collected but opposed broader ministerial powers that could require many electronic-service providers to build collection capabilities. He argued for narrower retention duties and stronger safeguards; his earlier amendment was defeated.",
+      "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e",
+      "citations": [
+        "https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e",
+        "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/royal-assent"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "Lawful data access, privacy, provider capability and metadata retention",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": "",
+      "speaker": "Colin Deacon",
+      "role": "Legislator",
+      "office": "Senate",
+      "target": ""
+    },
+    {
+      "id": "CA-C22-20261214-PATE",
+      "market": "CA",
+      "instrument": "CA-C22-2026",
+      "date": "2026-12-14",
+      "kind": "Statement",
+      "stage": "Debate on House amendments · institutional message predates speech",
+      "title": "Kim Pate · transparency and unequal impacts",
+      "summary": "Pate criticized the House rejection of her amendment requiring collection and publication of impacts of the new investigative powers on overrepresented groups. She argued that the government response did not make a concrete commitment to transparency about discriminatory impacts.",
+      "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e",
+      "citations": [
+        "https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e",
+        "https://sencanada.ca/en/content/sen/chamber/451/journals/114jr_2026-12-14-e"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "Lawful data access, privacy, provider capability and metadata retention",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": "",
+      "speaker": "Kim Pate",
+      "role": "Legislator",
+      "office": "Senate",
+      "target": ""
+    },
+    {
+      "id": "CA-C22-20261216-RA",
+      "market": "CA",
+      "instrument": "CA-C22-2026",
+      "date": "2026-12-16",
+      "kind": "Legislation",
+      "stage": "Royal assent · phased commencement",
+      "title": "Lawful Access Act received royal assent",
+      "summary": "Chapter 34 received assent December 16. Part 1 except s.39 commences 180 days later; Part 2 requires order in council, not immediate obligations.",
+      "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/royal-assent",
+      "citations": [
+        "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/royal-assent",
+        "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+        "https://sencanada.ca/en/content/sen/chamber/451/journals/116jr_2026-12-16-e"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "Lawful data access, privacy, provider capability and metadata retention",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "CA-C22-20270614-EFFECT",
+      "market": "CA",
+      "instrument": "CA-C22-2026",
+      "date": "2027-06-14",
+      "kind": "Legislation",
+      "stage": "Scheduled Part 1 commencement under s.40",
+      "title": "Lawful Access Act · scheduled principal Part 1 commencement",
+      "summary": "Calculated 180th day after 16 December 2026 royal assent: 14 June 2027. Applies to Part 1 other than coordinating s.39, not unresolved Part 2 commencement.",
+      "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/royal-assent",
+      "citations": [
+        "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/royal-assent"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "Lawful data access, privacy, provider capability and metadata retention",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
     }
   ],
   "corrections": {
@@ -13582,6 +14274,16 @@
     "TH-TECHCRIME-EVALUATION-20261130": {
       "text": "Actual ministry 14-page notice: explicit submission range on page 2 and consultation question 3 on p. 12. Signature footer gives 21 November 2025, inconsistent with the explicit 2026 range; exact signature date not certified. Existing law evaluation, not a draft bill.",
       "points": []
+    },
+    "f11ce3e0727a3bdbce80cb72cdee4bff": {
+      "text": "Full official consultation draft has been independently reviewed. The original archived consultation event remains unchanged. See linked NCPCR instrument for proposed age bands, game commercial safeguards, companion restrictions, phased implementation and unresolved provider-tier references. Final guidelines and commencement date unverified.",
+      "url": "https://ncpcr.gov.in/public/viewPdf/17975890186b25081ac891f_draft-guidelines-social-media-gaming.pdf",
+      "points": []
+    },
+    "CA-RIDR-AI-20261208-REQUEST": {
+      "text": "The official Senate Journals record adoption and request under Rule 12-23(1). Rule 12-23(3) requires response or explanation no later than 150 calendar days: 7 May 2027 is calculated from 8 December 2026, subject to prorogation/dissolution or earlier response. No actual response verified, and recommendation to consult on child AI/chatbots is not a consultation opening.",
+      "points": [],
+      "url": "https://sencanada.ca/en/about/procedural-references/rules/chapter-twelve-committees/"
     }
   }
 }

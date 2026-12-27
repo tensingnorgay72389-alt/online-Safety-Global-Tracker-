@@ -111,9 +111,11 @@ def pdf_text(data, market, *, force_ocr=False):
 
 def index_url(source, since, until=None):
     url = source.url
-    from .india_korea import LS_UI, LS_SESSIONS
+    from .india_korea import LS_UI, LS_SESSIONS, RS_UI, RS_SESSIONS
     if url == LS_UI:
         return LS_SESSIONS
+    if url == RS_UI:
+        return RS_SESSIONS
     today = until or datetime.now(timezone.utc).date().isoformat()
     if "kokkai.ndl.go.jp/api/meeting" in url:
         params = {"from": since, "until": today, "maximumRecords": 10, "recordPacking": "json"}
@@ -329,16 +331,33 @@ def sansad_question_header(url, body):
     if u.hostname not in ("sansad.in","www.sansad.in") or not re.match(r"/getFile/(?:lsapps/)?(?:loksabhaquestions/annex/|annex/)\d+/",u.path,re.I):
         return "", ""
     heading=body.split("[page 2]",1)[0][:1600]
-    house=re.search(r"\b(LOK\s+SABHA|RAJYA\s+SABHA)\b",heading,re.I)
-    question=re.search(r"\b(?:UNSTARRED|STARRED)\s+QUESTION\s*\.?\s*NO\.?\s*[-:]?\s*\*?\s*(\d+)\b",heading,re.I)
-    answers=re.findall(r"\b(?:TO\s+BE\s+ANSWERED|ANSWERED)\s+ON\s*[.:-]?\s*(\d{1,2}[./-]\d{1,2}[./-]\d{4})\b",heading,re.I)
-    if not house or not question or len(set(answers))!=1:
+    house=re.search(r"\b(LOK\s+SABHA|RAJYA\s*SABHA)\b",heading,re.I)
+    question=re.search(r"\b(?:UNSTARRED|STARRED)\s+QUESTION\s*\.?\s*(?:NO\.?|NUMBER)\s*[-:]?\s*\*?\s*(\d+)\b",heading,re.I)
+    months=r"(?:January|February|March|April|May|June|July|August|September|October|November|December)"
+    numeric=r"\d{1,2}[./-]\d{1,2}[./-]\d{4}"
+    dmy=r"\d{1,2}(?:ST|ND|RD|TH)?\s+"+months+r",?\s+\d{4}"
+    mdy=months+r"\s+\d{1,2}(?:ST|ND|RD|TH)?,?\s+\d{4}"
+    answers=re.findall(r"\b(?:TO\s+BE\s+ANSWERED|ANSWERED)\s+ON\s*[.:-]?\s*(?:THE\s+)?(?:MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY)?\s*,?\s*("+
+                       numeric+"|"+dmy+"|"+mdy+r")\b",heading,re.I)
+    if not house or not question or not answers:
         return "", ""
+    stamps=set()
     try:
-        stamp=datetime.strptime(re.sub(r"[./-]","/",answers[0]),"%d/%m/%Y").date().isoformat()
+        for value in answers:
+            if re.fullmatch(numeric,value):
+                stamp=datetime.strptime(re.sub(r"[./-]","/",value),"%d/%m/%Y").date().isoformat()
+            else:
+                value=re.sub(r"(\d)(?:ST|ND|RD|TH)\b",r"\1",value,re.I).replace(",","")
+                value=" ".join(value.split())
+                stamp=datetime.strptime(value,"%d %B %Y" if value[0].isdigit() else "%B %d %Y").date().isoformat()
+            stamps.add(stamp)
     except ValueError:
         return "", ""
-    return f"{house[1].title()} · question {question[1]} · answer date {stamp}", stamp
+    if len(stamps)!=1:
+        return "", ""
+    stamp=next(iter(stamps))
+    name="Rajya Sabha" if house[1].upper().startswith("RAJYA") else "Lok Sabha"
+    return f"{name} · question {question[1]} · answer date {stamp}", stamp
 
 
 def dof_publication(url, soup):
@@ -891,8 +910,10 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         if canadian is not None:
             yield from canadian
             return
-        from .india_korea import ls_json
+        from .india_korea import ls_json, rs_json
         india = ls_json(url,data,since,until)
+        if india is None:
+            india = rs_json(url,data,since,until)
         if india is not None:
             yield from india
             return
@@ -937,8 +958,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         from .sa_pk import listing as sa_pk_listing
         from .ae_kh_la import listing as ae_kh_la_listing
         from .ca_questions import listing as ca_listing
+        from .ca_senate import listing as senate_listing
         from .india_korea import mcst_listing
-        rows = ca_listing(url,soup)
+        rows = senate_listing(url,soup,since,until)
+        if rows is None:
+            rows = ca_listing(url,soup)
         if rows is None:
             rows = mcst_listing(url,soup,since)
         if rows is None:
@@ -972,7 +996,10 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         from .sa_pk import detail as sa_pk_detail
         from .ae_kh_la import detail as ae_kh_la_detail
         from .ca_questions import detail as ca_detail
-        canadian=ca_detail(url,soup)
+        from .ca_senate import detail as senate_detail
+        canadian=senate_detail(url,soup)
+        if canadian is None:
+            canadian=ca_detail(url,soup)
         if canadian is not None:
             yield from canadian
             return

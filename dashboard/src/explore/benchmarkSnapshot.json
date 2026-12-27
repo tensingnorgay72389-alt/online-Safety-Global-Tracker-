@@ -23,7 +23,7 @@
       "source_url_only": 2,
       "url_other_date": 1
     },
-    "inventory_with_source": 40,
+    "inventory_with_source": 41,
     "any_dashboard_reference": 73,
     "corpus": {
       "not_evaluated": 73
@@ -46,7 +46,7 @@
     "dashboard_events": {
       "dated_event": 8
     },
-    "inventory_with_source": 1,
+    "inventory_with_source": 2,
     "any_dashboard_reference": 8,
     "corpus": {
       "not_evaluated": 8
@@ -172,7 +172,7 @@
       "dashboard_events": {
         "dated_event": 16
       },
-      "inventory_with_source": 1,
+      "inventory_with_source": 2,
       "any_dashboard_reference": 16,
       "corpus": {
         "not_evaluated": 16
@@ -472,7 +472,7 @@
         "no_matching_url": 1,
         "dated_event": 7
       },
-      "inventory_with_source": 5,
+      "inventory_with_source": 6,
       "any_dashboard_reference": 8,
       "corpus": {
         "not_evaluated": 8
@@ -966,7 +966,10 @@
       "legacy_event": "dated_event",
       "reviewed_event": "no_matching_url",
       "dashboard_event": "dated_event",
-      "inventory": [],
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
       "corpus": "not_evaluated"
     },
     {
@@ -1197,7 +1200,8 @@
       "reviewed_event": "dated_event",
       "dashboard_event": "dated_event",
       "inventory": [
-        "historical_candidate"
+        "historical_candidate",
+        "expanded_review"
       ],
       "corpus": "not_evaluated"
     },

@@ -5,6 +5,194 @@ export type DetailedLaw = { source: string; scope: string; authority: string; ti
 const p = (sector: DutyPoint['sector'], provision: string, text: string): DutyPoint => ({sector, provision, text})
 const S='Social media', G='Video games', A='AI companions', O='General / other'
 export const detailedLaws: Record<string,DetailedLaw> = {
+"CA-C22-2026": {
+  "source": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/royal-assent",
+  "authority": "Public Safety Minister, authorized officers, courts and Intelligence Commissioner",
+  "scope": "Electronic services offered to people in Canada or businesses operating wholly/partly in Canada; social-media, game and AI services potentially in scope by functionality. Part 1 applies distinct procedural authorities.",
+  "tierNote": "Core-provider classes require schedule designation by regulation; enacted schedule contains no listed classes. Other electronic service providers may receive individual approved orders. No automatic core classification or universal metadata-retention requirement.",
+  "points": [
+   {
+    "sector": "Social media",
+    "provision": "Part 2 Act ss.2, 5(1), 7",
+    "text": "Canadian-facing social platforms may receive approved ministerial orders; no automatic core designation or blanket social-media activity retention."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Part 2 Act ss.2, 7, 48",
+    "text": "Gaming services with covered electronic features may qualify; no specific gaming safety, monetisation or age-gating duty."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Part 1 cls.5–7",
+    "text": "Telecom confirmation-of-service demands and judicial subscriber-information orders; judicial authorization permits specified requests to foreign providers, not automatic compulsory overseas disclosure."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Part 1 cl.10",
+    "text": "Production-order review application before disclosure is due and within ten business days of receipt; give prior notice to named officer."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Part 2 Act s.5",
+    "text": "Core-provider capability and retention regulations may prescribe essential metadata for up to six months; exclude communications content, web-browsing history and social-media activities. No access authority itself created."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Part 2 Act ss.7–12",
+    "text": "Individual necessary/proportionate ministerial orders valid up to two years, Intelligence Commissioner approval required; prior representations and compliance subject to systemic-vulnerability exception."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Part 2 Act ss.2(4), 5(5), 7(5)",
+    "text": "No compelled decryption unless provider supplied encryption and holds necessary information; no duty to introduce or prevent remediation of systemic vulnerabilities."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Part 2 Act ss.13–14, 23–25",
+    "text": "Provide reasonable assistance for authorized capability testing without granting personal-information access; confidentiality, internal audits and compliance orders subject to statutory conditions."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Part 2 Act s.29",
+    "text": "Specified violations may attract up to CAD250,000 per violation for a non-individual, with daily continuing violations and due-diligence defence; statutory ceiling, not an enforcement case."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official bill status and assent",
+    "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22"
+   },
+   {
+    "title": "Senate Journals: House amendment response",
+    "url": "https://sencanada.ca/en/content/sen/chamber/451/journals/114jr_2026-12-14-e"
+   }
+  ]
+ },
+"CA-S252-2026": {
+  "source": "https://www.parl.ca/DocumentViewer/en/45-1/bill/S-252/first-reading",
+  "scope": "Commercial production/distribution/advertising of defined pornographic material and website operators; not all online platforms or games.",
+  "authority": "Proposed Criminal Code offences · courts; Governor in Council regulations",
+  "tierNote": "Function-specific offences and proposed website duties, not a general platform risk-tier law or general user age-verification mandate.",
+  "points": [
+   {
+    "sector": "General / other",
+    "provision": "Proposed s.172.12(1), (7)",
+    "text": "Commercial producers must first establish age 18+ and express consent of every depicted person. A mistaken-age defence requires documented examination of specified identification and reasonable belief in authenticity."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Proposed s.172.12(2), (6)",
+    "text": "Commercial distributors/advertisers must obtain written confirmation from the maker of age at creation, express consent and absence of subsequent written withdrawal. Corporations presumed commercial unless rebutted."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Proposed s.172.12(3), (9)",
+    "text": "Website operator commits an offence for knowingly failing to remove material on written request by a depicted person or maker. Republishing requires written agreement of maker and all depicted persons. No fixed removal time stated."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Proposed s.172.12(4)",
+    "text": "Commercial sites must remove pre-commencement material where they know or reasonably ought to know confirmation was not obtained, unless reasonable excuse."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Proposed s.172.12(5), (8), (10)",
+    "text": "Proposed fines up to CAD500,000 on indictment and CAD100,000 on summary conviction; aggravation for child or non-consenting person. Public-good defence subject to conditions. Statutory maxima, not actual enforcement."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Cls. 3–4, 9; proposed s.172.13",
+    "text": "Extends judicial forfeiture/deletion, internet removal orders and reasonable removal-cost restitution; court orders depend on prescribed findings and procedural protections."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Proposed s.172.14; cl.10",
+    "text": "Regulations may specify age/consent evidence, records, retention and written takedown requests. Coordination with Bill C-16; exact legal effect requires enacted text."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Current official bill status",
+    "url": "https://www.parl.ca/legisinfo/en/bill/45-1/s-252"
+   },
+   {
+    "title": "Second-reading debate",
+    "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e"
+   }
+  ]
+ },
+"IN-NCPCR-DRAFT-2026": {
+  "source": "https://ncpcr.gov.in/public/viewPdf/17975890186b25081ac891f_draft-guidelines-social-media-gaming.pdf",
+  "scope": "Proposed India-facing social media, games, messaging, AI and education services accessed by children; primary-function definition §1.4(i) limits ancillary-feature coverage.",
+  "authority": "National Commission for Protection of Child Rights",
+  "tierNote": "Below 13 where offered: verifiable parental consent/control. A: 13–15 stricter defaults; B: 16–17 limited adjustments with parental approval. Core safeguards fixed. Third provider tier referenced but §1.3(5) absent; thresholds unverified.",
+  "points": [
+   {
+    "sector": "Social media",
+    "provision": "§§2.1, 3.2–3.3",
+    "text": "Multi-signal age checks; stronger verification/estimation for adult access/age changes. Uncertain child accounts Category A. Private defaults, restricted discoverability and stripped location data."
+   },
+   {
+    "sector": "Social media",
+    "provision": "§§2.1, 3.4–3.5",
+    "text": "Restrict unknown adult contact, detect grooming, classify harmful content; algorithmic feeds/recommendations and autoplay off by default. Recommender testing ≥14 days annually/after significant changes."
+   },
+   {
+    "sector": "Social media",
+    "provision": "§3.7(1–6)",
+    "text": "No tracking or targeted child ads under DPDP rules; contextual ads only, excluding gambling, money games and other restricted categories."
+   },
+   {
+    "sector": "Video games",
+    "provision": "§3.6(5)",
+    "text": "Switch off pressure mechanics: reward streaks, daily login rewards, waiting timers, purchase prompts, countdowns, limited-time offers."
+   },
+   {
+    "sector": "Video games",
+    "provision": "§§2.1, 3.7(7–10)",
+    "text": "Purchases off for A; B off by default, adjustable with parent-set monthly limit. Show INR price alongside virtual currency; disclose every paid random item outcome and exact odds; these should not be offered below 16. No simulated gambling or prohibited money games."
+   },
+   {
+    "sector": "Video games",
+    "provision": "§3.7(11–13)",
+    "text": "No money/gifts/tips or monetised child livestream gifts. Spending complaints: acknowledge within 24 hours, decide within seven days; external payments covered."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§§2.1, 3.5(7–8)",
+    "text": "Chatbots/companions off for A; B age-appropriate guardrails. Disclose AI; no romantic, sexual or self-harm-encouraging interactions; pre-test, label synthetic content, offer help."
+   },
+   {
+    "sector": "General / other",
+    "provision": "§§3.8, 3.11",
+    "text": "Proactive exploitation-material detection/removal/reporting; reporting within two steps, 24/7 urgent-response specialists, human decisions and appeals."
+   },
+   {
+    "sector": "General / other",
+    "provision": "§§3.1, 3.12–13",
+    "text": "Parental controls; impact assessments before significant changes and annually; child-safety policy and public report by 15 February."
+   },
+   {
+    "sector": "General / other",
+    "provision": "§§5.1–5.2",
+    "text": "From final issue: urgent safeguards/gap assessment within three months; first recommender/impact tests within six months. Annual NCPCR submission within three months of financial year end."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official dated guidelines list",
+    "url": "https://www.ncpcr.gov.in/public/guidelines"
+   },
+   {
+    "title": "Consultation notice and deadline",
+    "url": "https://www.ncpcr.gov.in/suggestion/"
+   },
+   {
+    "title": "Ministerial reply to Rajya Sabha Q472",
+    "url": "https://sansad.in/getFile/annex/272/AU472_HljUyO.pdf?source=pqars"
+   }
+  ]
+ },
  'BR-ECA-2025': {
   source:'https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm',
   scope:'Digital products and services directed at or likely accessed by children and adolescents; specific duties vary by product.',
@@ -2785,6 +2973,9 @@ const hansard='https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2
 const written=(q:string,date='2026-12-11')=>'https://questions-statements.parliament.uk/written-questions/detail/'+date+'/'+q
 // Explicit official cross-references and same-document government answers, preserving original event identities.
 export const verifiedGovernmentLinks:Record<string,string[]>={
+"IN-PQ-RS272-472-A": [
+  "IN-PQ-RS272-472-Q"
+ ],
 "IN-PQ-LS189-203-A": [
   "IN-PQ-LS189-203-Q"
  ],
@@ -2819,6 +3010,51 @@ export const verifiedGovernmentLinks:Record<string,string[]>={
 const mddi='https://www.mddi.gov.sg/newsroom/'
 const sg=(slug:string)=>mddi+slug+'/'
 export const politics:Record<string,PoliticalDigest>={
+"CA-C22-20261214-DEACON": {
+  "text": "Deacon supported judicially authorized access to metadata already collected but opposed broader ministerial powers that could require many electronic-service providers to build collection capabilities. He argued for narrower retention duties and stronger safeguards; his earlier amendment was defeated.",
+  "source": "https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e",
+  "basis": "Reviewed primary source"
+ },
+ "CA-C22-20261214-PATE": {
+  "text": "Pate criticized the House rejection of her amendment requiring collection and publication of impacts of the new investigative powers on overrepresented groups. She argued that the government response did not make a concrete commitment to transparency about discriminatory impacts.",
+  "source": "https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e",
+  "basis": "Reviewed primary source"
+ },
+"CA-S252-20261203-MARTIN": {
+  "text": "Sponsor Martin argued that commercial producers and distributors should verify adulthood and consent before profiting, and website operators should remove material after written requests. She presented recordkeeping, accountability and removal orders as a way to shift responsibility from victims to businesses.",
+  "source": "https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e",
+  "basis": "Reviewed primary source"
+ },
+ "CA-S252-20261203-MIVILLE": {
+  "text": "As bill critic, Miville-Dechêne supported stricter duties for commercial content platforms, emphasizing documented age and consent, meaningful withdrawal and removal rights, and government-specified record standards. She regarded the registry proposal as a step toward accountability, not a complete solution.",
+  "source": "https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e",
+  "basis": "Reviewed primary source"
+ },
+ "CA-RIDR-AI-20261201": {
+  "text": "Senior tabled the Human Rights Committee report proposing stronger child privacy and online safety laws (Recommendation 1), future child/youth expert consultation on AI/chatbot mental health and possible age restrictions (Recommendation 4), and resourced oversight bodies to address algorithmic bias, discrimination and youth radicalization (Recommendation 8).",
+  "source": "https://sencanada.ca/content/sen/committee/451/RIDR/reports/RIDR_SS-4_6Report_e.pdf",
+  "basis": "Reviewed primary source"
+ },
+ "CA-RIDR-AI-20261208-REQUEST": {
+  "text": "Senior moved adoption of the report and a detailed government response, naming the AI and Digital Innovation minister in consultation with Industry and Jobs and Families. Senate adopted the motion. Under rule 12-23, response or explanation is due within 150 days; no actual reply verified.",
+  "source": "https://sencanada.ca/en/content/sen/chamber/451/debates/111db_2026-12-08-e",
+  "basis": "Reviewed primary source"
+ },
+ "CA-C34-20261208-PETITCLERC": {
+  "text": "Petitclerc said Bill C-34 advances labelling of some AI-manipulated content but lacks a consistent deepfake framework and specific democratic-process safeguards. She urged earlier precautionary regulation, transparency, accountability and risk assessment while maintaining innovation. This was a Senate inquiry speech, not a ministerial response.",
+  "source": "https://sencanada.ca/en/content/sen/chamber/451/debates/111db_2026-12-08-e",
+  "basis": "Reviewed primary source"
+ },
+"IN-PQ-RS272-472-Q": {
+  "text": "Rajathi asked for the names and recommendations of stakeholders consulted on child-safe social media and gaming, details of identified harms and safeguards, and the timing of final guidelines, monitoring and enforcement mechanisms for platforms.",
+  "source": "https://sansad.in/getFile/annex/272/AU472_HljUyO.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-PQ-RS272-472-A": {
+  "text": "Thakur confirmed multiple stakeholder rounds (including EA Mobile, Krafton, Microsoft and Roblox), outlined 13 safeguard areas including age assurance, anti-addictive mechanics, commercial protections and audits, and confirmed the 20 January 2027 deadline. No stakeholder-specific recommendations, final issue date or precise enforcement mechanism were given.",
+  "source": "https://sansad.in/getFile/annex/272/AU472_HljUyO.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
 "TH-ETDA-TC-GUIDE-20261221": {
   "text": "Emphasized that changes to terms affect income, costs and consumer rights. Guidance operationalizes transparent user participation before designated platform fee and terms changes, giving affected users information, alternatives and visibility into how input informed decisions. Scope is designated marketplaces and ride sharing, not every social service.",
   "source": "https://www.etda.or.th/th/pr-news/DPS/etda-hearing-tc-guide-section-23.aspx",

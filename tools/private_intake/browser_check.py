@@ -43,6 +43,15 @@ def run(width,height):
                 page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
                 page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
                 assert page.locator('.expandedLaw li').count()==count
+            for id,count in [('IN-NCPCR-DRAFT-2026',10),('CA-S252-2026',7),('CA-C22-2026',9)]:
+                page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
+                page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
+                assert page.locator('.expandedLaw li').count()==count
+                assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth+3'),(width,id)
+            page.goto(base+'/explore/people/'+urllib.parse.quote('IN~Person~rajathi'),wait_until='domcontentloaded')
+            page.get_by_text('Thakur confirmed multiple stakeholder rounds',exact=False).first.wait_for(timeout=20000)
+            page.goto(base+'/explore/consultations?market=IN&open=1',wait_until='domcontentloaded')
+            page.get_by_role('link',name='Instrument · NCPCR draft child-safe social media and gaming guidelines (2026)',exact=True).first.wait_for(timeout=10000)
             page.goto(base+'/explore/consultations?market=TH&open=1',wait_until='domcontentloaded')
             page.get_by_role('heading',name='Technology-crime framework statutory evaluation').first.wait_for(timeout=10000)
             page.goto(base+'/explore/markets/KR',wait_until='domcontentloaded')

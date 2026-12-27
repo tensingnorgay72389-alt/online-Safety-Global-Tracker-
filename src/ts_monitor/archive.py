@@ -216,14 +216,14 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
     # A structured parliamentary list can enumerate hundreds of dates in one
     # page. Enumerate its pagination before draining truncated-detail tasks,
     # avoiding a single large first answer page starving the remaining indexes.
-    prefer_pages = "/written-questions/questions" in source.url or "/ls/questions/questions-and-answers" in source.url or "mcst.go.kr/site/s_notice/press/" in source.url or "questions-statements-api.parliament.uk" in source.url or len(indexes)>1 or "congbao.chinhphu.vn/cong-bao.htm" in source.url
+    prefer_pages = "/written-questions/questions" in source.url or "/ls/questions/questions-and-answers" in source.url or "/rs/questions/questions-and-answers" in source.url or "mcst.go.kr/site/s_notice/press/" in source.url or "questions-statements-api.parliament.uk" in source.url or len(indexes)>1 or "congbao.chinhphu.vn/cong-bao.htm" in source.url
     while time.monotonic() < deadline:
         task = db.execute("""SELECT * FROM tasks WHERE source=? AND attempted<>?
                           ORDER BY (url=?) DESC, CASE WHEN ? THEN (kind='page') ELSE 0 END DESC,
                           (kind='doc' AND published<>'') DESC, (kind='page') DESC,
                           CASE WHEN ? AND kind='doc' THEN retrieval_priority(title) ELSE 0 END DESC,
                           attempted, rowid LIMIT 1""",
-                          (source.id, run, index, prefer_pages, '/written-questions/questions' in source.url or '/ls/questions/' in source.url or 'mcst.go.kr/site/s_notice/press/' in source.url)).fetchone()
+                          (source.id, run, index, prefer_pages, '/written-questions/questions' in source.url or '/ls/questions/' in source.url or '/rs/questions/' in source.url or 'mcst.go.kr/site/s_notice/press/' in source.url)).fetchone()
         if not task:
             break
         url = task["url"]
@@ -246,6 +246,25 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                                       since=since, listing_title=task["title"]))
             if not records:
                 raise ValueError("empty_or_unparsed")
+            # Indian question indexes and official answer headers both purport
+            # to date the same sitting. A conflicting printed year/date is
+            # not a verified current or historical development. Keep the lead
+            # and exact conflicting date for manual review; never silently
+            # resolve the discrepancy by preferring the convenient date.
+            if (task["kind"]=="doc" and "/questions/questions-and-answers" in source.url
+                and urlsplit(source.url).hostname=="sansad.in" and urlsplit(final).hostname=="sansad.in"
+                and re.match(r"/getFile/(?:lsapps/)?(?:loksabhaquestions/annex/|annex/)\d+/",urlsplit(final).path,re.I)):
+                listed, listed_state = publication(task["published"],cutoff)
+                printed = {publication(r[3],cutoff)[0] for r in records if r[0]=="body" and r[3]}
+                printed.discard("")
+                if listed and printed and printed!={listed}:
+                    errors.append("publication_date_conflict")
+                    with db:
+                        note(url,"; ".join(sorted(printed)),"publication_date_conflict")
+                        candidate(url,task["published"],"date_conflict")
+                        db.execute("UPDATE tasks SET error=?,attempted=? WHERE source=? AND url=?",
+                                   ("publication_date_conflict",run,source.id,url))
+                    continue
             with db:
                 db.execute("DELETE FROM tasks WHERE source=? AND url=?", (source.id, url))
                 for kind, link, title, published, body in records:
@@ -253,6 +272,23 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                         progress.empty = True
                     elif kind == "undated":
                         note(link, "", "undated")
+                    elif kind in {"missing","scope_gap"}:
+                        _, state = publication(published, cutoff)
+                        if state == "older":
+                            progress.outside = True
+                        else:
+                            # A dated index lead with no trustworthy attachment
+                            # is unresolved evidence, not a missing date or a
+                            # fetched document. Never request its marker URL.
+                            reason = "missing_attachment" if kind=="missing" else "scope_gap"
+                            status = reason if state=="current" else state
+                            db.execute("""INSERT INTO source_candidates(source,url,published,title,first_seen,last_seen,state)
+                              VALUES(?,?,?,?,?,?,?) ON CONFLICT(source,url,published) DO UPDATE SET
+                              title=excluded.title,last_seen=excluded.last_seen,state=excluded.state""",
+                              (source.id,link,published or "",title,today,today,status))
+                            note(link,published,status)
+                            if state=="current":
+                                errors.append(reason)
                     elif kind == "body":
                         raw = published or task["published"]
                         timestamp, state = publication(raw, cutoff)
@@ -300,7 +336,7 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                     # An unknown attachment date without a link remains a gap.
                     if current_body:
                         candidate(url,task["published"],"retrieved")
-                    elif children and not any(r[0]=="undated" for r in records):
+                    elif children and not any(r[0] in {"undated","missing","scope_gap"} for r in records):
                         candidate(url,task["published"],"attachment_pending")
                     elif body_states in ({"older"}, {"deferred"}) and all(r[0]=="body" for r in records):
                         candidate(url,task["published"],next(iter(body_states)))
@@ -354,6 +390,18 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
             status += f" · {untouched} unattempted"
     undated = db.execute("SELECT COUNT(*) FROM date_checks WHERE source=? AND checked=? AND reason='undated'",
                          (source.id, today)).fetchone()[0]
+    missing = db.execute("SELECT COUNT(*) FROM date_checks WHERE source=? AND checked=? AND reason='missing_attachment'",
+                         (source.id, today)).fetchone()[0]
+    if missing:
+        if not remaining:
+            status = "Partial"
+        status += f" · {missing} missing attachments"
+    gaps = db.execute("SELECT COUNT(*) FROM date_checks WHERE source=? AND checked=? AND reason='scope_gap'",
+                      (source.id, today)).fetchone()[0]
+    if gaps:
+        if not remaining and not missing:
+            status = "Partial"
+        status += f" · {gaps} source scope gaps"
     if undated:
         if not remaining and not documents:
             status = "Check dates"

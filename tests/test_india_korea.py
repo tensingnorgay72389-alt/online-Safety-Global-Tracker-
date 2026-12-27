@@ -88,3 +88,120 @@ def test_online_money_gaming_title_is_priority_not_general_sport():
     assert 'real-money games' in classify('Online Money Gaming',official_action=True)
     assert classify('Gaming and monetisation',official_action=True)
     assert not classify('Commonwealth Games',official_action=True)
+
+
+def test_rajya_sabha_latest_and_previous_unfiltered_public_queries():
+    from ts_monitor.india_korea import RS_UI, RS_SESSIONS, RS_API, rs_query, rs_json
+    source=Source('in','questions','Rajya Sabha',RS_UI)
+    assert index_urls(source,'2026-12-20','2026-12-27') == [RS_SESSIONS]
+    records=[{'ssn_no':n,'sessiondate':None} for n in [270,272,271]]
+    rows=rs_json(RS_SESSIONS,json.dumps(records).encode(),'2026-12-20','2026-12-27')
+    assert rows==[('page',rs_query(n,'2026-12-20','2026-12-27'),'','','') for n in [272,271]]
+    q=parse_qs(urlsplit(rows[0][1]).query)
+    assert q=={'whereclause':["ses_no=272 and (CONVERT(datetime, adate, 103) <= CONVERT(datetime, '27/12/2026', 103)) and (CONVERT(datetime, adate, 103) >= CONVERT(datetime, '20/12/2026', 103))"]}
+    assert rows[0][1].startswith(RS_API+'?')
+    for invalid in ('272 OR 1=1',True,1):
+        with pytest.raises(ValueError,match='index_layout_changed'):rs_query(invalid,'2026-12-20','2026-12-27')
+    with pytest.raises(ValueError,match='index_layout_changed'):rs_query(272,'2026-12-01','2026-12-27')
+
+
+def make_rs(n=472, ident=329190, *, session=272):
+    return {'qslno':ident,'qno':float(n),'qtype':'UNSTARRED   ','qtitle':'NCPCR consultation on online safety of children',
+            'ses_no':session,'ans_date':'23.12.2026','adate':'2026-12-23T00:00:00','status':'Answered  ',
+            'files':f'https://sansad.in/getFile/annex/{session}/AU{n}_HljUyO.pdf?source=pqars'}
+
+
+def test_rajya_sabha_all_records_and_missing_pdf_distinct_from_known_date():
+    from ts_monitor.india_korea import RS_UI, rs_query
+    source=Source('in','questions','Rajya Sabha',RS_UI)
+    url=rs_query(272,'2026-12-20','2026-12-27')
+    def parse(values):
+        return list(parse_page(url,json.dumps(values).encode(),'application/json',source,since='2026-12-20',until='2026-12-27'))
+    q=make_rs()
+    unrelated=make_rs(333,329191);unrelated['qtitle']='Non-technology question'
+    missing=make_rs(444,329192);missing['files']='https://untrusted.example/a.pdf'
+    rows=parse([q,unrelated,missing])
+    assert [x[0] for x in rows]==['doc','doc','missing']
+    assert all(x[3]=='2026-12-23' for x in rows)
+    assert rows[2][1].endswith('#question-329192')
+    assert parse([])==[('empty',url,'','','')]
+    assert len(parse([q,q]))==1
+    bad=make_rs(session=271)
+    with pytest.raises(ValueError,match='index_layout_changed'):parse([bad])
+    bad=make_rs();bad['adate']='2026-12-24T00:00:00'
+    with pytest.raises(ValueError,match='index_layout_changed'):parse([bad])
+    bad=make_rs();bad['qtitle']='conflicting repeated identity'
+    with pytest.raises(ValueError,match='index_layout_changed'):parse([q,bad])
+    bad=make_rs();bad['files']='https://sansad.in/getFile/annex/272/AU473_HljUyO.pdf?source=pqars'
+    assert parse([bad])[0][0]=='missing'
+    with pytest.raises(ValueError,match='index_layout_changed'):
+        list(parse_page(url+'&irrelevant=true',json.dumps([q]).encode(),'application/json',source,
+                       since='2026-12-20',until='2026-12-27'))
+
+
+def test_rajya_sabha_pdf_heading_spacing_and_ordinal_date():
+    url=make_rs()['files']
+    for date in ('23.12.2026','23RD DECEMBER, 2026','23 December 2026'):
+        title,stamp=sansad_question_header(url,f'[page 1]\nRAJYASABHA\nUNSTARRED QUESTION NO 472\nTO BE ANSWERED ON {date}')
+        assert stamp=='2026-12-23' and title.startswith('Rajya Sabha · question 472')
+
+
+def test_rajya_sabha_missing_attachment_is_durable_and_never_fetched(tmp_path):
+    from ts_monitor.archive import collect_source,connect
+    from ts_monitor.india_korea import RS_UI,RS_SESSIONS,rs_query
+    from datetime import datetime,timezone
+    import time
+    source=Source('in','questions','Rajya Sabha',RS_UI)
+    def getter(url):
+        if url==RS_SESSIONS:
+            value=[{'ssn_no':272,'sessiondate':None}]
+        else:
+            assert url==rs_query(272,'2026-12-20','2026-12-27')
+            row=make_rs();row['files']=None;value=[row]
+        return url,json.dumps(value).encode(),'application/json'
+    p=tmp_path/'archive.db'
+    connect(p).close()
+    result=collect_source(source,time.monotonic()+10,p,getter=getter,cutoff=datetime(2026,12,27,tzinfo=timezone.utc))
+    assert result['attempted']==2 and result['documents']==0 and result['failures']==1
+    assert result['undated']==0 and result['queued']==0 and 'missing attachments' in result['outcome']
+    with connect(p) as db:
+        assert tuple(db.execute('select published,state from source_candidates').fetchone())==('2026-12-23','missing_attachment')
+
+
+def test_rajya_sabha_printed_date_conflict_not_ingested_from_listing(monkeypatch,tmp_path):
+    from ts_monitor.archive import collect_source,connect
+    from ts_monitor.india_korea import RS_UI,RS_SESSIONS,rs_query
+    import ts_monitor.archive as archive
+    from datetime import datetime,timezone
+    import time
+    source=Source('in','questions','Rajya Sabha',RS_UI)
+    q=make_rs(224)
+    printed='RAJYA SABHA\nUNSTARRED QUESTION NO. 224\nANSWERED ON TUESDAY, DECEMBER 22, 2025/ PAUSHA 01, 1948 (SAKA)'
+    assert sansad_question_header(q['files'],printed)[1]=='2025-12-22'
+    q['ans_date']='22.12.2026';q['adate']='2026-12-22T00:00:00'
+    orig=archive.parse_page
+    def parser(url,*args,**kwargs):
+        if url==q['files']:
+            return [('body',url,'Actual answer','2025-12-22',printed)]
+        return orig(url,*args,**kwargs)
+    monkeypatch.setattr(archive,'parse_page',parser)
+    def getter(url):
+        if url==RS_SESSIONS:
+            return url,json.dumps([{'ssn_no':272}]).encode(),'application/json'
+        if url==rs_query(272,'2026-12-20','2026-12-27'):
+            return url,json.dumps([q]).encode(),'application/json'
+        assert url==q['files']
+        return url,b'%PDF','application/pdf'
+    p=tmp_path/'archive.db';connect(p).close()
+    result=collect_source(source,time.monotonic()+10,p,getter=getter,cutoff=datetime(2026,12,27,tzinfo=timezone.utc))
+    assert result['documents']==0 and result['queued']==1 and result['failures']==1
+    with connect(p) as db:
+        assert tuple(db.execute('select published,state from source_candidates').fetchone())==('2026-12-22','date_conflict')
+        assert tuple(db.execute('select published,reason from date_checks').fetchone())==('2025-12-22','publication_date_conflict')
+        assert not db.execute('select * from documents').fetchone()
+
+
+def test_sansad_heading_the_and_number_variants():
+    url=make_rs(390)['files']
+    assert sansad_question_header(url,'RAJYA SABHA\nUNSTARRED QUESTION NO. 390\nTO BE ANSWERED ON THE 23RD DECEMBER, 2026/ PAUSHA 2, 1948 (SAKA)')[1]=='2026-12-23'
+    assert sansad_question_header(url,'RAJYA SABHA\nUNSTARRED QUESTION NUMBER: 390\nTO BE ANSWERED ON 23.12.2026')[1]=='2026-12-23'

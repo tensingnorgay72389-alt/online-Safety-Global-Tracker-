@@ -1941,6 +1941,21 @@
       "market": "NP",
       "source": "https://radionepalonline.com/2026/12/23/758520.html",
       "result": "Actual government public broadcaster hosted the primary 18-page Mass Communication draft; direct Ministry routes remain inaccessible. Draft fields and section references verified via mirror. Not a broad social-media platform instrument; submission deadline remains unverified."
+    },
+    {
+      "market": "IN",
+      "source": "https://sansad.in/rs/questions/questions-and-answers",
+      "result": "Actual anonymous official modern-session date search; 91 listed sessions, newest two searched: session 272 returned 700 distinct question and PDF references, 175 each 21–24 Dec; session 271 explicit empty. 180-second native replay recovered 77 actual PDFs (76 text, one partial OCR), 623 unattempted and one partial OCR retry. Q472 retrieved. Session date-helper 401; earlier sessions not certified. Actual Q224 PDF printed 22 Dec 2025 vs official 22 Dec 2026 listing: date-conflict control prevents current ingestion; source remains unresolved."
+    },
+    {
+      "market": "IN",
+      "source": "https://ncpcr.gov.in/public/viewPdf/17975890186b25081ac891f_draft-guidelines-social-media-gaming.pdf",
+      "result": "Actual full 33-page consultation PDF, one blank page, all substantive text reviewed; originally benchmarked as partial sample only. Original 18 Dec consultation date and 20 Jan deadline preserved, not a new opening. Full draft safeguards added; undefined third-tier reference and no final issue date explicitly flagged. Q472 confirms consultation and stakeholder categories."
+    },
+    {
+      "market": "CA",
+      "source": "https://sencanada.ca/en/in-the-chamber/debates/",
+      "result": "Registered actual Senate debate, journals and order-paper calendars; date titles and backslash-link normalization validated. 20–26 Dec live replay three scoped empty calendars, three requests, zero failures; Dec16 actual journal/debate confirms adjournment to Feb2 2027. 10–16 Dec historical replay all 12 complete official detail documents from four sitting dates, 15 requests, zero failures. No claim about committee or unofficial activity."
     }
   ],
   "supplemental": {
@@ -2050,5 +2065,37 @@
       "failed": 1,
       "undated": 4
     }
+  },
+  "rajya_sabha": {
+    "session_listed": 91,
+    "session": 272,
+    "previous_session": 271,
+    "indexed_questions": 700,
+    "answer_dates": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24"
+    ],
+    "per_date": 175,
+    "bounded_seconds": 180,
+    "requests": 80,
+    "documents": 77,
+    "pdf_text": 76,
+    "partial_ocr": 1,
+    "unattempted": 623,
+    "q472_recovered": true,
+    "date_conflict_q224": true
+  },
+  "canada_senate": {
+    "routes": 3,
+    "current_requests": 3,
+    "current_documents": 0,
+    "explicit_empty": 3,
+    "historic_requests": 15,
+    "historic_documents": 12,
+    "failures": 0,
+    "last_sitting": "2026-12-16",
+    "next_scheduled": "2027-02-02"
   }
 }

@@ -563,6 +563,7 @@ type HistoryProfile = {
   context: string[]
   evidence: string
   deadline?: string
+  archive_event_ids?: string[]
 }
 declare const __HISTORY_PREVIEW__: {
   profiles: HistoryProfile[]
@@ -578,6 +579,19 @@ export const reviewedNotes = reviewedHistory.annotations as Record<string, {text
 for (const p of historical) {
   if (instruments.has(p.id)) throw Error('Instrument collision')
   instruments.set(p.id, { market: p.market, name: p.title })
+  // Explicitly connect a primary-source expanded profile to an existing
+  // archived event without creating a duplicate consultation or changing
+  // the original archive ID, source, date, summary or version.
+  for (const id of p.archive_event_ids || []) {
+    const e = events.find(x => x.id === id)
+    if (!e || e.market !== p.market || !e.origin.startsWith('Archive') ||
+        !p.sources.some(u => canonical(u) === canonical(e.url)) ||
+        laws.some(l => l.id === e.instrument)) throw Error('Invalid archive profile link')
+    const prior = e.instrument
+    e.instrument = p.id
+    if (prior && prior !== p.id && !events.some(x => x.instrument === prior) &&
+        !historical.some(x => x.id === prior)) instruments.delete(prior)
+  }
 }
 for (const { speaker, office, ...entry } of overlay?.items ?? []) {
   if (events.some((e) => e.id === entry.id))

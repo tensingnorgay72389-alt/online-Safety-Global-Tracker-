@@ -1,4 +1,4 @@
-"""Public Lok Sabha daily answer lists and Korean culture-ministry releases.
+"""Public Indian parliamentary answer lists and Korean culture-ministry releases.
 
 Enumerate without a topic filter. The Lok Sabha UI exposes anonymous JSON
 queries, with DD.MM.YYYY answer-date and one-based pagination. MCST uses
@@ -12,6 +12,9 @@ from urllib.parse import parse_qs, urlencode, urljoin, urlsplit, unquote_plus
 
 LS_UI = 'https://sansad.in/ls/questions/questions-and-answers'
 LS_SESSIONS = 'https://sansad.in/api_ls/business/getAllLoksabhaAndSession'
+RS_UI = "https://sansad.in/rs/questions/questions-and-answers"
+RS_SESSIONS = "https://rsdoc.nic.in/question/Get_sessionforQuestionSearch"
+RS_API = "https://rsdoc.nic.in/Question/Search_Questions"
 LS_API = 'https://sansad.in/api_ls/question/qetFilteredQuestionsAns'
 MCST = 'https://www.mcst.go.kr/site/s_notice/press/pressList.jsp'
 MCST_DOWNLOAD = 'https://www.mcst.go.kr/servlets/eduport/front/upload/UplDownloadFile'
@@ -100,6 +103,105 @@ def ls_json(url, data, since, until):
     if page * size < total:
         q['pageNo'] = [str(page+1)]
         rows.append(('page',LS_API+'?'+urlencode(q,doseq=True),'','',''))
+    return rows
+
+
+def rs_query(session, since, until):
+    """Reproduce the public modern-session UI search, not an arbitrary expression.
+
+    Only validated integer session and canonical date inputs are allowed. The
+    publisher expects these literal date predicates; no user/title text is sent.
+    """
+    if type(session) is not int or not 174 <= session <= 999:
+        raise ValueError('index_layout_changed')
+    try:
+        start, end = date.fromisoformat(since), date.fromisoformat(until)
+        if start.isoformat() != since or end.isoformat() != until or not 0 <= (end-start).days <= 7:
+            raise ValueError
+    except (ValueError, TypeError):
+        raise ValueError('index_layout_changed') from None
+    where = (f"ses_no={session} and (CONVERT(datetime, adate, 103) <= CONVERT(datetime, '{end:%d/%m/%Y}', 103))"
+             f" and (CONVERT(datetime, adate, 103) >= CONVERT(datetime, '{start:%d/%m/%Y}', 103))")
+    return RS_API + '?' + urlencode({'whereclause':where})
+
+
+def rs_json(url, data, since, until):
+    base = url.split('?', 1)[0]
+    if base not in (RS_SESSIONS, RS_API):
+        return None
+    payload = json.loads(data)
+    if not isinstance(payload, list):
+        raise ValueError('index_layout_changed')
+    if base == RS_SESSIONS:
+        # The anonymous session catalogue has no reliable session dates. We
+        # search the two newest listed sessions for a rolling-week crossing;
+        # this is a scoped search, not assurance about all earlier sessions.
+        if not payload:
+            raise ValueError('index_layout_changed')
+        sessions = []
+        for row in payload:
+            session = row.get('ssn_no') if isinstance(row,dict) else None
+            if type(session) is not int or not 174 <= session <= 999 or session in sessions:
+                raise ValueError('index_layout_changed')
+            sessions.append(session)
+        return [('page',rs_query(session,since,until),'','','') for session in sorted(sessions,reverse=True)[:2]]
+
+    # Confirm a documented, locally generated exact query before trusting any
+    # returned dates/identities. Reject additional predicates and redirects.
+    query = parse_qs(urlsplit(url).query,keep_blank_values=True)
+    clauses = query.get('whereclause',[])
+    found = re.match(r'ses_no=(\d+) ',clauses[0]) if len(clauses)==1 else None
+    if not found or set(query)!={'whereclause'}:
+        raise ValueError('index_layout_changed')
+    session = int(found[1])
+    expected = parse_qs(urlsplit(rs_query(session,since,until)).query)
+    if query != expected:
+        raise ValueError('index_layout_changed')
+    if not payload:
+        return [('empty',url,'','','')]
+    rows=[]; identities={}; links=set()
+    for item in payload:
+        if not isinstance(item,dict):
+            raise ValueError('index_layout_changed')
+        no=item.get('qno'); ident=item.get('qslno')
+        typ=str(item.get('qtype') or '').strip()
+        stamp=day(item.get('ans_date',''),'%d.%m.%Y')
+        adate=item.get('adate')
+        title=item.get('qtitle')
+        if (type(no) not in (int,float) or not 1<=no<=99999 or int(no)!=no
+            or type(ident) is not int or ident<=0 or typ not in ('STARRED','UNSTARRED')
+            or item.get('ses_no')!=session or not stamp or not since<=stamp<=until
+            or not isinstance(adate,str) or adate!=stamp+'T00:00:00'
+            or not isinstance(title,str) or not title.strip()):
+            raise ValueError('index_layout_changed')
+        no=int(no)
+        # Retain every indexed question regardless of relevance or ministry.
+        # A repeated identical identity can represent multiple co-sponsors;
+        # the official answer PDF preserves their full names.
+        link=item.get('files') or ''
+        if not isinstance(link,str):
+            raise ValueError('index_layout_changed')
+        identity=(no,typ,stamp,link,title)
+        if ident in identities:
+            if identities[ident]!=identity:
+                raise ValueError('index_layout_changed')
+            continue
+        identities[ident]=identity
+        label=f"Rajya Sabha · {typ} {no} · {' '.join(title.split())}"
+        parts=urlsplit(link)
+        expected_prefix='AS' if typ=='STARRED' else 'AU'
+        match=re.fullmatch(r'/getFile/annex/'+str(session)+r'/'+expected_prefix+r'(\d+)_[A-Za-z0-9_.-]+\.pdf',parts.path)
+        if (parts.scheme=='https' and parts.netloc=='sansad.in' and not parts.fragment
+            and match and int(match[1])==no and parse_qs(parts.query)=={'source':['pqars']}
+            and parts.query=='source=pqars'):
+            if link in links:
+                raise ValueError('index_layout_changed')
+            links.add(link)
+            rows.append(('doc',link,label,stamp,''))
+        else:
+            # Known indexed question without a validated source document. Do
+            # not manufacture a PDF URL or mislabel the known date as unknown.
+            rows.append(('missing',url+'#question-'+str(ident),label,stamp,''))
     return rows
 
 

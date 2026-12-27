@@ -13,7 +13,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,111);assert.equal(events.length,893)
+assert.equal(historical.length,114);assert.equal(events.length,913)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,60)
@@ -82,3 +82,20 @@ assert.equal(related(byID.get('NP-MINISTER-SOCIAL-20260930')!).length,0)
 assert.equal(reviewedCases['NP-NTA-TIKTOK-20240822'].subject,'TikTok')
 
 assert.ok(detailedLaws['TH-DPE-DRAFT-2569'].tierNote.includes('thresholds not specified'))
+
+assert.equal(byID.get('f11ce3e0727a3bdbce80cb72cdee4bff')?.instrument,'IN-NCPCR-DRAFT-2026')
+assert.equal(events.filter(e=>e.kind==='Consultation'&&e.instrument==='IN-NCPCR-DRAFT-2026').length,1)
+assert.ok(detailedLaws['IN-NCPCR-DRAFT-2026'].points.find(p=>p.sector==='Video games'&&p.text.includes('exact odds')&&p.text.includes('below 16')))
+assert.ok(detailedLaws['IN-NCPCR-DRAFT-2026'].tierNote.includes('thresholds unverified'))
+assert.equal(related(byID.get('IN-PQ-RS272-472-Q')!).find(e=>e.kind==='Response')?.id,'IN-PQ-RS272-472-A')
+
+assert.ok(historical.find(x=>x.id==='CA-S252-2026')?.status.includes('not enacted'))
+assert.ok(detailedLaws['CA-S252-2026'].points.some(p=>p.text.includes('No fixed removal time')))
+assert.equal(byID.get('CA-RIDR-AI-20261208-REQUEST')?.deadline,'2027-05-07')
+assert.equal(related(byID.get('CA-RIDR-AI-20261208-REQUEST')!).length,0)
+assert.equal(related(byID.get('CA-C34-20261208-PETITCLERC')!).length,0)
+
+assert.ok(historical.find(x=>x.id==='CA-C22-2026')?.status.includes('Enacted 16 December'))
+assert.ok(detailedLaws['CA-C22-2026'].tierNote.includes('no listed classes'))
+assert.ok(byID.get('CA-C22-20270614-EFFECT')?.summary.includes('Part 2'))
+assert.equal(byID.get('CA-C22-20261209-MESSAGE')?.target,'')

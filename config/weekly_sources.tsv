@@ -344,3 +344,6 @@ pk	bills	Senate government bills procedural register	https://www.senate.gov.pk/e
 ca	questions	House of Commons written questions and tabled government responses	https://www.ourcommons.ca/written-questions/questions
 th	consultation	MDES statutory consultation notices	https://www.mdes.go.th/law
 th	regulator	ETDA digital platform services newsroom	https://www.etda.or.th/th/newsevents/pr-news/Digital-Platform-Services.aspx
+ca	debates	Senate complete sitting debates calendar	https://sencanada.ca/en/in-the-chamber/debates/
+ca	legislature	Senate procedural journals calendar	https://sencanada.ca/en/in-the-chamber/journals/
+ca	questions	Senate order and notice papers (written questions and pending agenda)	https://sencanada.ca/en/in-the-chamber/order-papers-notice-papers/
