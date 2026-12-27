@@ -213,9 +213,7 @@ function Instrument({ id, rows }: { id: string; rows: Item[] }) {
         </>}
         <ul>{h.context.map(t=><li key={t}>{t}</li>)}</ul>
         <p>{h.evidence}</p>
-        {rows.some((e) => e.kind === 'Consultation') && (
-          <p>Consultation deadline · {h.deadline || 'Unknown'}</p>
-        )}
+        {h.deadline && <p>Recorded profile deadline · {h.deadline}</p>}
         <div className="pills">
           {h.sources.map((url, i) => (
             <Source
@@ -505,6 +503,7 @@ export default function Explorer() {
     for (const e of base)
       if (
         e.deadline &&
+        !base.some(x=>x.kind==='Deadline' && x.instrument && x.instrument===e.instrument && x.date===e.deadline) &&
         matches({ ...e, date: e.deadline }, f) &&
         (!f.high || e.priority)
       )
@@ -831,9 +830,9 @@ export default function Explorer() {
               {previewRegs.length > 0 && (
                 <>
                   <p>
-                    Partial historical coverage · Current legal force and AI
-                    companion applicability unverified. Map assessments
-                    unchanged.
+                    Partial historical coverage · Each profile identifies its
+                    reviewed status, scope and unresolved evidence. Reviewed map
+                    assessments remain separate from the original baseline.
                   </p>
                   {previewRegs.map((h) => (
                     <p key={h.id}>

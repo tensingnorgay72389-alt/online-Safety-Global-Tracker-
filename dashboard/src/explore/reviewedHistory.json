@@ -1396,6 +1396,200 @@
       "deadline": null,
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "BR-MJSP-1048-2025",
+      "market": "BR",
+      "title": "MJSP Ordinance 1.048/2025 · age classification and interactive risks",
+      "status": "In force · phased 17 November 2025 / 17 March 2026",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "sources": [
+        "https://bibliotecadigital.mj.gov.br/bitstream/1/15993/2/PRT_GM_2025_1048.pdf",
+        "https://bibliotecadigital.mj.gov.br/handle/1/15993?locale=pt_BR",
+        "https://legis.senado.gov.br/norma/42908005/publicacao/42908281"
+      ],
+      "points": [
+        "Apps in participating digital stores, including social media and messaging, use IARC/self-rating or prior classification; show Brazilian age rating/descriptors at installation, login or launch and in terms. Third-party posts inform the service rating, not individual dynamic labels."
+      ],
+      "context": [
+        "Signed 15 October 2025; DOU 16 October 2025.",
+        "Article 95: general commencement 17 November 2025; Arts. 48–57 effective 17 March 2026.",
+        "No TV broadcast duties included."
+      ],
+      "evidence": "Original 9-page official DOU PDF actually retrieved and relevant provisions reviewed.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "BR-MCI-12975-2026",
+      "market": "BR",
+      "title": "Decree 12.975/2026 · Marco Civil platform responsibility",
+      "status": "In force · 20 July 2026; suspension proposals pending",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "sources": [
+        "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12975-20-maio-2026-799136-publicacaooriginal-179396-pe.html",
+        "https://legis.senado.gov.br/norma/43306825/publicacao/43309287",
+        "https://www.gov.br/anpd/pt-br/assuntos/marco-civil-da-internet",
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/174299"
+      ],
+      "points": [
+        "Maintain Brazilian seat and legal representative with authority to respond to regulators/courts and penalties; publicly accessible complaint channel, terms and procedural rules. Prevent artificial networks distributing unlawful content."
+      ],
+      "context": [
+        "Signed 20 May; DOU 21 May 2026; effective 20 July (Art. 2; ANPD confirms).",
+        "PDL 470 and related proposals seek suspension; Senate shows pending, not a suspension in force."
+      ],
+      "evidence": "Complete official Câmara reproduction actually retrieved; official Senate duplicate confirms.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "BR-WOMEN-12976-2026",
+      "market": "BR",
+      "title": "Decree 12.976/2026 · protection of women online and AI-generated intimate content",
+      "status": "In force · 20 July 2026; suspension proposal pending",
+      "lens": "Online safety",
+      "sector": "Social media / Video games / AI companions",
+      "sources": [
+        "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12976-20-maio-2026-799137-publicacaooriginal-179397-pe.html",
+        "https://www.gov.br/anpd/pt-br/assuntos/marco-civil-da-internet",
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/174291"
+      ],
+      "points": [
+        "Public content intermediaries must adopt appropriate preventative and removal systems against enumerated violence against women; systemic failures can trigger liability, unlike an isolated item alone. Supply evidence of measures to authorities."
+      ],
+      "context": [
+        "Signed 20 May; DOU 21 May 2026; effective 20 July (Art. 15, sixty days after publication).",
+        "PDL 466 awaits dispatch; does not suspend operative decree."
+      ],
+      "evidence": "Complete official Câmara reproduction actually retrieved.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "BR-ANPD-SCOPE-2026",
+      "market": "BR",
+      "title": "ANPD · ECA Digital provider scope and general duties guide",
+      "status": "Published guidance · 28 October 2026",
+      "lens": "Online safety",
+      "sector": "Social media / Video games / AI companions",
+      "sources": [
+        "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-fornecedores-de-produtos-ou-servicos-de-tecnologia-da-informacao.pdf/@@display-file/file",
+        "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-que-esclarece-quem-deve-cumprir-e-quais-sao-as-responsabilidades-das-plataformas-na-protecao-de-criancas-e-adolescentes",
+        "https://www.gov.br/anpd/pt-br/assuntos/eca-digital"
+      ],
+      "points": [
+        "Social networks are generally presumed likely accessed by minors, subject to case facts. An adult-only declaration or age check alone does not automatically remove coverage."
+      ],
+      "context": [
+        "Published 28 October 2026; draft contributions April–June closed.",
+        "General interpretation of ECA Digital; specific duties continue under law, decree and separate age guide."
+      ],
+      "evidence": "Official 70-page guide actually retrieved with native text, release date from ANPD.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "BR-ANPD-AGE-2026",
+      "market": "BR",
+      "title": "ANPD · final age assurance mechanisms guide",
+      "status": "Published guidance · adaptation until 17 March 2027",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "sources": [
+        "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-mecanismos-de-afericao-de-idade.pdf/@@download/file",
+        "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem/",
+        "https://www.gov.br/anpd/pt-br/assuntos/eca-digital",
+        "https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2026/cd-38-2026-votos.pdf/@@display-file/file"
+      ],
+      "points": [
+        "Downstream social services use age signals to link under-16 accounts to guardians and offer parental supervision through minority; supplement where risk or unreliable signal requires. Certain low-risk/small providers may be exempt from signal receipt."
+      ],
+      "context": [
+        "Final published 9 December 2026; earlier call for input ran 22 May–9 July 2026 (closed).",
+        "Official updated timetable: adapt until 17 March 2027; targeted age-assurance inspection from 18 March. Existing monitoring and other ECA duties continue."
+      ],
+      "evidence": "Actual 109-page official native PDF and Federal Secom announcement received; ANPD article itself 404 on direct probe, official alternate confirms dates.",
+      "deadline": "2027-03-17",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "BR-ANPD-226-2026",
+      "market": "BR",
+      "title": "ANPD Decision 226/2026 · MCI and ECA transparency reporting",
+      "status": "Approved 15 December · published 16 December 2026",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "sources": [
+        "https://www.gov.br/anpd/pt-br/assuntos/relatorios-transparencia/sei_0384262_despacho_decisorio_cd_anpd_226.pdf/@@display-file/file",
+        "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-orientacoes-sobre-relatorios-de-transparencia-do-mci-e-atualiza-cronograma-dos-relatorios-do-eca-digital",
+        "https://www.gov.br/anpd/pt-br/assuntos/relatorios-transparencia"
+      ],
+      "points": [
+        "Publish first annual MCI report by 1 March 2027 for 20 July–31 December 2026; include earlier 2026 data if systematised. Later reports by 1 March for calendar year."
+      ],
+      "context": [
+        "Signed by council members 15 December 2026; ANPD publication notice 16 December.",
+        "First MCI report and ECA second-half 2026 report both due 1 March 2027.",
+        "ANPD technical analysis of 19 reports is guidance, not finding of infringement."
+      ],
+      "evidence": "Official 9-page signed decision actually retrieved and read.",
+      "deadline": "2027-03-01",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "BR-PDL-470-2026",
+      "market": "BR",
+      "title": "PDL 470/2026 · proposed suspension of Decree 12.975",
+      "status": "Pending proposal · Pending CCJ rapporteur since 28 May 2026",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "sources": [
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/174299",
+        "https://legis.senado.leg.br/sdleg-getter/documento/download/97af63cd-9eb6-45c4-98f9-88dd279ee73f?ts=1797969449164&disposition=inline"
+      ],
+      "points": [
+        "Would suspend Decree 12.975/2026; no alternative operative platform duties in this proposal."
+      ],
+      "context": [
+        "Introduced 25 May 2026.",
+        "Pending CCJ rapporteur since 28 May 2026; Senate status checked 27 December."
+      ],
+      "evidence": "Official Senate current status page and initial bill text actually retrieved.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "BR-PDL-466-2026",
+      "market": "BR",
+      "title": "PDL 466/2026 · proposed suspension of Decree 12.976",
+      "status": "Pending proposal · Awaiting dispatch since 25 May 2026",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "sources": [
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/174291",
+        "https://legis.senado.leg.br/sdleg-getter/documento/download/93418bad-f8c0-4bc8-9f14-850cdf0bdc0f?disposition=inline"
+      ],
+      "points": [
+        "Would suspend Decree 12.976/2026; no alternative operative platform duties in this proposal."
+      ],
+      "context": [
+        "Introduced 25 May 2026.",
+        "Awaiting dispatch since 25 May 2026; Senate status checked 27 December."
+      ],
+      "evidence": "Official Senate current status page and initial bill text actually retrieved.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "items": [
@@ -6488,6 +6682,961 @@
         "https://game.gov.vn/tin-tuc/apple-va-google-da-go-384-game-khong-phep-game-co-bac-phat-hanh-vao-viet-nam-b5dm"
       ],
       "deadline": ""
+    },
+    {
+      "id": "BR-MJSP-1048-SIGNED",
+      "market": "BR",
+      "instrument": "BR-MJSP-1048-2025",
+      "date": "2025-10-15",
+      "kind": "Legislation",
+      "stage": "Signed",
+      "title": "Age classification ordinance signed",
+      "summary": "Introduces the interactivity axis and age-six classification.",
+      "url": "https://bibliotecadigital.mj.gov.br/bitstream/1/15993/2/PRT_GM_2025_1048.pdf",
+      "citations": [
+        "https://bibliotecadigital.mj.gov.br/bitstream/1/15993/2/PRT_GM_2025_1048.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Age classification · monetisation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-MJSP-1048-GENERAL",
+      "market": "BR",
+      "instrument": "BR-MJSP-1048-2025",
+      "date": "2025-11-17",
+      "kind": "Legislation",
+      "stage": "In force",
+      "title": "Age classification ordinance · first commencement",
+      "summary": "General provisions take effect; Arts. 48–57 commence separately in March.",
+      "url": "https://bibliotecadigital.mj.gov.br/bitstream/1/15993/2/PRT_GM_2025_1048.pdf",
+      "citations": [
+        "https://bibliotecadigital.mj.gov.br/bitstream/1/15993/2/PRT_GM_2025_1048.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Age classification",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-MJSP-1048-DIGITAL",
+      "market": "BR",
+      "instrument": "BR-MJSP-1048-2025",
+      "date": "2026-03-17",
+      "kind": "Legislation",
+      "stage": "In force",
+      "title": "Age classification ordinance · digital application provisions",
+      "summary": "Articles 48–57 commence for covered internet applications and digital services.",
+      "url": "https://bibliotecadigital.mj.gov.br/bitstream/1/15993/2/PRT_GM_2025_1048.pdf",
+      "citations": [
+        "https://bibliotecadigital.mj.gov.br/bitstream/1/15993/2/PRT_GM_2025_1048.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Interactive risk · games",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-MCI-12975-SIGNED",
+      "market": "BR",
+      "instrument": "BR-MCI-12975-2026",
+      "date": "2026-05-20",
+      "kind": "Legislation",
+      "stage": "Signed",
+      "title": "Marco Civil amendment decree signed",
+      "summary": "Adds systemic safety, notice, advertising and accountability duties.",
+      "url": "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12975-20-maio-2026-799136-publicacaooriginal-179396-pe.html",
+      "citations": [
+        "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12975-20-maio-2026-799136-publicacaooriginal-179396-pe.html"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Platform liability · systemic risks",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-MCI-12975-EFFECTIVE",
+      "market": "BR",
+      "instrument": "BR-MCI-12975-2026",
+      "date": "2026-07-20",
+      "kind": "Legislation",
+      "stage": "In force",
+      "title": "Marco Civil amendment decree takes effect",
+      "summary": "New internet provider obligations; separate reporting decision later establishes first reporting window.",
+      "url": "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12975-20-maio-2026-799136-publicacaooriginal-179396-pe.html",
+      "citations": [
+        "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12975-20-maio-2026-799136-publicacaooriginal-179396-pe.html"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Platform liability · enforcement",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-WOMEN-12976-SIGNED",
+      "market": "BR",
+      "instrument": "BR-WOMEN-12976-2026",
+      "date": "2026-05-20",
+      "kind": "Legislation",
+      "stage": "Signed",
+      "title": "Digital violence against women decree signed",
+      "summary": "Adds targeted protection duties and AI intimate-content safeguards.",
+      "url": "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12976-20-maio-2026-799137-publicacaooriginal-179397-pe.html",
+      "citations": [
+        "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12976-20-maio-2026-799137-publicacaooriginal-179397-pe.html"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Digital violence · AI intimate content",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-WOMEN-12976-EFFECTIVE",
+      "market": "BR",
+      "instrument": "BR-WOMEN-12976-2026",
+      "date": "2026-07-20",
+      "kind": "Legislation",
+      "stage": "In force",
+      "title": "Digital violence against women decree takes effect",
+      "summary": "Two-hour intimate-content deadline and differentiated notice deadlines, AI restrictions and risk-based safeguards.",
+      "url": "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12976-20-maio-2026-799137-publicacaooriginal-179397-pe.html",
+      "citations": [
+        "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12976-20-maio-2026-799137-publicacaooriginal-179397-pe.html"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions",
+        "Video games"
+      ],
+      "topic": "Takedown deadlines · AI safeguards",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-ANPD-SCOPE-GUIDE",
+      "market": "BR",
+      "instrument": "BR-ANPD-SCOPE-2026",
+      "date": "2026-10-28",
+      "kind": "Guidance",
+      "stage": "Published nonbinding guidance",
+      "title": "ECA Digital scope and provider duties guide",
+      "summary": "Broad functional and cumulative likely-access analysis. Size, reach, moderation influence and risk modulate duties without excluding responsibility.",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-que-esclarece-quem-deve-cumprir-e-quais-sao-as-responsabilidades-das-plataformas-na-protecao-de-criancas-e-adolescentes",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-fornecedores-de-produtos-ou-servicos-de-tecnologia-da-informacao.pdf/@@display-file/file",
+        "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-que-esclarece-quem-deve-cumprir-e-quais-sao-as-responsabilidades-das-plataformas-na-protecao-de-criancas-e-adolescentes"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Likely access · prevention",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-ANPD-AGE-GUIDE",
+      "market": "BR",
+      "instrument": "BR-ANPD-AGE-2026",
+      "date": "2026-12-09",
+      "kind": "Guidance",
+      "stage": "Published guidance",
+      "title": "Final age assurance guide",
+      "summary": "Three risk levels and layered assurance. High-risk features including paid loot boxes require reliable age verification; adaptation window announced.",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-mecanismos-de-afericao-de-idade.pdf/@@download/file",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-mecanismos-de-afericao-de-idade.pdf/@@download/file",
+        "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Age assurance · loot boxes",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2027-03-17"
+    },
+    {
+      "id": "BR-ANPD-AGE-TRANSITION",
+      "market": "BR",
+      "instrument": "BR-ANPD-AGE-2026",
+      "date": "2027-03-17",
+      "kind": "Deadline",
+      "stage": "Scheduled deadline",
+      "title": "Age assurance adaptation window ends",
+      "summary": "Regulator’s updated adaptation deadline; existing ECA monitoring remains active.",
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem/",
+      "citations": [
+        "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Age assurance · compliance",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2027-03-17"
+    },
+    {
+      "id": "BR-ANPD-AGE-INSPECTION",
+      "market": "BR",
+      "instrument": "BR-ANPD-AGE-2026",
+      "date": "2027-03-18",
+      "kind": "Milestone",
+      "stage": "Scheduled inspection stage",
+      "title": "Age assurance enforcement stage scheduled",
+      "summary": "ANPD schedule states inspections of age-assurance mechanisms against final guide begin on this date. Not an already completed enforcement action.",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/eca-digital",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/assuntos/eca-digital"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Age assurance · enforcement",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-ANPD-226-APPROVED",
+      "market": "BR",
+      "instrument": "BR-ANPD-226-2026",
+      "date": "2026-12-15",
+      "kind": "Guidance",
+      "stage": "Approved",
+      "title": "Decision 226 · new reporting timetable approved",
+      "summary": "Council approves preliminary MCI reporting parameters and updates ECA semiannual schedule.",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/relatorios-transparencia/sei_0384262_despacho_decisorio_cd_anpd_226.pdf/@@display-file/file",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/assuntos/relatorios-transparencia/sei_0384262_despacho_decisorio_cd_anpd_226.pdf/@@display-file/file"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Transparency · reporting",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-ANPD-226-PUBLIC",
+      "market": "BR",
+      "instrument": "BR-ANPD-226-2026",
+      "date": "2026-12-16",
+      "kind": "Guidance",
+      "stage": "Published",
+      "title": "ANPD publishes Decision 226 and reporting analysis",
+      "summary": "First MCI annual and ECA H2 report due March 1 2027; separate thresholds. 19 ECA reports analysed, no compliance finding.",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-orientacoes-sobre-relatorios-de-transparencia-do-mci-e-atualiza-cronograma-dos-relatorios-do-eca-digital",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/assuntos/relatorios-transparencia/sei_0384262_despacho_decisorio_cd_anpd_226.pdf/@@display-file/file",
+        "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-orientacoes-sobre-relatorios-de-transparencia-do-mci-e-atualiza-cronograma-dos-relatorios-do-eca-digital"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Transparency · reporting",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2027-03-01"
+    },
+    {
+      "id": "BR-ANPD-226-FIRST",
+      "market": "BR",
+      "instrument": "BR-ANPD-226-2026",
+      "date": "2027-03-01",
+      "kind": "Deadline",
+      "stage": "Scheduled deadline",
+      "title": "First MCI and ECA second-half report deadlines",
+      "summary": "MCI report covers 20 July–31 December; ECA semiannual report covers H2 2026. May publish together with distinct regimes.",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/relatorios-transparencia/sei_0384262_despacho_decisorio_cd_anpd_226.pdf/@@display-file/file",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/assuntos/relatorios-transparencia/sei_0384262_despacho_decisorio_cd_anpd_226.pdf/@@display-file/file"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Transparency · compliance",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2027-03-01"
+    },
+    {
+      "id": "BR-PDL-470-2026-INTRO",
+      "market": "BR",
+      "instrument": "BR-PDL-470-2026",
+      "date": "2026-05-25",
+      "kind": "Legislation",
+      "stage": "Introduced · pending",
+      "title": "PDL 470/2026 · proposed suspension of Decree 12.975",
+      "summary": "Esperidião Amin proposed suspending Decree 12.975/2026. Not approved.",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174299",
+      "citations": [
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/174299",
+        "https://legis.senado.leg.br/sdleg-getter/documento/download/97af63cd-9eb6-45c4-98f9-88dd279ee73f?ts=1797969449164&disposition=inline"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Platform liability · legislative challenge",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-PDL-470-2026-CCJ",
+      "market": "BR",
+      "instrument": "BR-PDL-470-2026",
+      "date": "2026-05-28",
+      "kind": "Milestone",
+      "stage": "Committee · awaiting rapporteur",
+      "title": "PDL 470 referred to Constitution, Justice and Citizenship Committee",
+      "summary": "Senate grouped PDLs 398, 460, 467 and 470; not a vote or legal suspension.",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174299",
+      "citations": [
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/174299"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Legislative challenge",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-PDL-466-2026-INTRO",
+      "market": "BR",
+      "instrument": "BR-PDL-466-2026",
+      "date": "2026-05-25",
+      "kind": "Legislation",
+      "stage": "Introduced · pending",
+      "title": "PDL 466/2026 · proposed suspension of Decree 12.976",
+      "summary": "Magno Malta proposed suspending Decree 12.976/2026. Not approved.",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174291",
+      "citations": [
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/174291",
+        "https://legis.senado.leg.br/sdleg-getter/documento/download/93418bad-f8c0-4bc8-9f14-850cdf0bdc0f?disposition=inline"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Platform liability · legislative challenge",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-ANPD-AGENDA-37-2026",
+      "market": "BR",
+      "instrument": "BR-ECA-2025",
+      "date": "2026-12-22",
+      "kind": "Policy",
+      "stage": "Adopted regulatory planning agenda",
+      "title": "ANPD Resolution 37/2026 · Regulatory Agenda 2027–28",
+      "summary": "Signed Dec 21 after unanimous three-member board approval; gazette Dec 22. Eleven safe-digital/child and ten privacy actions. Children’s generative AI/chatbot/companion interactions are integrated into safe-design action per vote, not separate normative text. Parental controls, risk reporting, notices, advertising and intimate content are further priorities. Consultation closed Oct 16.",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/ia-e-ambiente-digital-seguro-estao-entre-as-prioridades-da-agenda-regulatoria-da-anpd-para-2027-2028",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/assuntos/noticias/ia-e-ambiente-digital-seguro-estao-entre-as-prioridades-da-agenda-regulatoria-da-anpd-para-2027-2028",
+        "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/",
+        "https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2026/cd-44-2026-ata-1.pdf/@@display-file/file",
+        "https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2026/cd-44-2026-votos.pdf/@@display-file/file"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Legislative trajectory · AI companions · safe design",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-ANPD-LOOTBOX-NT55",
+      "market": "BR",
+      "instrument": "BR-DEC-12880-2026",
+      "date": "2026-10-15",
+      "kind": "Policy",
+      "stage": "Monitoring recommendation · not sanction",
+      "title": "MJSP Technical Note 55 · loot-box monitoring referral",
+      "summary": "Justice ministry reviewed 15 game titles/franchises and asked ANPD to prioritise verification where paid random rewards remain available. Referred research question to Health Ministry. No individual infringement determination or ANPD enforcement order established by the note.",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-pede-a-anpd-que-monitore-jogos-eletronicos-com-caixas-de-recompensa-que-nao-implementaram-verificacao-de-idade/",
+      "citations": [
+        "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-pede-a-anpd-que-monitore-jogos-eletronicos-com-caixas-de-recompensa-que-nao-implementaram-verificacao-de-idade/",
+        "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-pede-a-anpd-que-monitore-jogos-eletronicos-com-caixas-de-recompensa-que-nao-implementaram-verificacao-de-idade/NotaTcnican55.pdf/@@download/file"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Loot boxes · age verification · enforcement priorities",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-ANPD-SANDBOX-GAMES-2026",
+      "market": "BR",
+      "instrument": "BR-ECA-2025",
+      "date": "2026-12-10",
+      "kind": "Policy",
+      "stage": "Research partner call · not legislation consultation",
+      "title": "ANPD gaming safety sandbox · partner selection",
+      "summary": "ANPD and UNDP invite qualified public research institutions to propose consulting work through Jan 18, 2027. Rewards, notifications and content releases are design research themes. Game project selection will be later; no immediate game-provider duty.",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-selecao-sandbox-jogos-digitais",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-selecao-sandbox-jogos-digitais"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Games · safe design · rewards",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2027-01-18"
+    },
+    {
+      "id": "BR-ANPD-DISCORD-20260812",
+      "market": "BR",
+      "instrument": "BR-ECA-2025",
+      "date": "2026-08-12",
+      "kind": "Enforcement",
+      "stage": "Interim preventive order · investigation",
+      "title": "Discord · preventive suspension of live-stream features",
+      "summary": "ANPD Decision 3/2026/SFI ordered Discord to suspend Go Live and equivalent video-sharing functionality in Brazil within three working days pending proof of adequate child protections and authorisation to restart. Other platform functionality was not blocked. Investigation opened August 7; no final merits finding or fine.",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/em-medida-preventiva-anpd-determina-que-discord-suspenda-transmissoes-ao-vivo-no-brasil",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/assuntos/noticias/em-medida-preventiva-anpd-determina-que-discord-suspenda-transmissoes-ao-vivo-no-brasil"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform oversight · child safety / content governance",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-ANPD-DISCORD-20261118",
+      "market": "BR",
+      "instrument": "BR-ECA-2025",
+      "date": "2026-11-18",
+      "kind": "Enforcement",
+      "stage": "Council decision · preventive order maintained",
+      "title": "Discord · administrative appeal rejected",
+      "summary": "Council unanimously rejected Discord’s appeal on Nov 18 (announced Nov 19), maintaining restriction on live-stream functions pending adequate safeguards. Underlying investigation ongoing; subsequent variation and final merits unknown.",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/conselho-diretor-da-anpd-rejeita-recurso-do-discord-e-mantem-interrupcao-das-transmissoes-ao-vivo-no-brasil",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/assuntos/noticias/conselho-diretor-da-anpd-rejeita-recurso-do-discord-e-mantem-interrupcao-das-transmissoes-ao-vivo-no-brasil"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform oversight · child safety / content governance",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-ANPD-APPSTORE-20260610",
+      "market": "BR",
+      "instrument": "BR-ECA-2025",
+      "date": "2026-06-10",
+      "kind": "Enforcement",
+      "stage": "Formal monitoring · information request",
+      "title": "Apple, Google, Microsoft · age-signal monitoring",
+      "summary": "ANPD notified Apple App Store, Google Play Store and Microsoft Windows, requiring system architecture, data flows, age checks and policies within 15 working days of notification. Preventive monitoring, not a finding of non-compliance.",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-monitoramento-lojas-de-aplicativos-sistemas-operacionais",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-monitoramento-lojas-de-aplicativos-sistemas-operacionais"
+      ],
+      "sectors": [
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Platform oversight · child safety / content governance",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-ANPD-MCI-MONITOR-20260821",
+      "market": "BR",
+      "instrument": "BR-MCI-12975-2026",
+      "date": "2026-08-21",
+      "kind": "Enforcement",
+      "stage": "Formal monitoring · information request",
+      "title": "ANPD · 22 platforms, app stores and AI services monitored",
+      "summary": "Processes 00261.005031/2026-23 and 00261.005032/2026-78 cover 13 social/public messaging services and nine app stores/AI tools. Ten working days from notification to respond; governance, risk, notice, moderation and AI intimate-content safeguards. Private conversations excluded, no infringement finding.",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-avalia-como-plataformas-digitais-atuam-para-prevenir-conteudos-criminosos-e-proteger-criancas-e-mulheres-na-internet",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-avalia-como-plataformas-digitais-atuam-para-prevenir-conteudos-criminosos-e-proteger-criancas-e-mulheres-na-internet"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Platform oversight · child safety / content governance",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-ANPD-META-20261019",
+      "market": "BR",
+      "instrument": "BR-MCI-12975-2026",
+      "date": "2026-10-19",
+      "kind": "Enforcement",
+      "stage": "Information request · investigation",
+      "title": "Meta · notices, moderation and account suspension",
+      "summary": "ANPD opened procedure Oct 16 after reported procedural irregularities; notified Meta Oct 19 seeking explanations within five working days, including reasons for suspensions/removals and review of automated decisions. Electoral matters referred to electoral court; no violation finding or fine established.",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-pede-explicacoes-a-meta-sobre-denuncias-de-violacoes-na-suspensao-de-contas-e-remocao-de-conteudos",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-pede-explicacoes-a-meta-sobre-denuncias-de-violacoes-na-suspensao-de-contas-e-remocao-de-conteudos"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform oversight · child safety / content governance",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-ANPD-WIMMER-AGE",
+      "market": "BR",
+      "instrument": "BR-ANPD-AGE-2026",
+      "date": "2026-12-09",
+      "kind": "Statement",
+      "stage": "Public position · not a parliamentary answer",
+      "title": "Miriam Wimmer · age assurance purpose",
+      "summary": "Wimmer described age assurance as enabling age-appropriate experiences, restriction of prohibited features, parental controls, prevention of excessive use and prohibition of commercial advertising profiling of minors. She emphasised progressive autonomy and the child’s best interests rather than identity collection.",
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem/",
+      "citations": [
+        "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Age assurance · child safety",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Miriam Wimmer",
+      "role": "ANPD director and rapporteur",
+      "office": "ANPD",
+      "stance": "Supports risk-proportionate assurance",
+      "proposition": "age assurance purpose"
+    },
+    {
+      "id": "BR-ANPD-COUTINHO-AGENDA",
+      "market": "BR",
+      "instrument": "BR-ECA-2025",
+      "date": "2026-12-22",
+      "kind": "Statement",
+      "stage": "Public position · not a parliamentary answer",
+      "title": "Lorena Giuberti Coutinho · regulatory agenda priorities",
+      "summary": "Coutinho argued that the integrated agenda harmonises obligations across the data protection, ECA and Marco Civil regimes. She prioritised children’s interactions with chatbots and AI companions, manipulative platform design and AI-generated intimate imagery.",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/ia-e-ambiente-digital-seguro-estao-entre-as-prioridades-da-agenda-regulatoria-da-anpd-para-2027-2028",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/assuntos/noticias/ia-e-ambiente-digital-seguro-estao-entre-as-prioridades-da-agenda-regulatoria-da-anpd-para-2027-2028"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "AI companions · safe design · regulatory harmonisation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Lorena Giuberti Coutinho",
+      "role": "ANPD director and rapporteur",
+      "office": "ANPD",
+      "stance": "Supports integrated risk regulation",
+      "proposition": "regulatory agenda priorities"
+    },
+    {
+      "id": "BR-ANPD-COUTINHO-SCOPE",
+      "market": "BR",
+      "instrument": "BR-ANPD-SCOPE-2026",
+      "date": "2026-10-28",
+      "kind": "Statement",
+      "stage": "Public position · not a parliamentary answer",
+      "title": "Lorena Giuberti Coutinho · likely child access",
+      "summary": "Coutinho said service features such as games, rewards and interaction may appeal to adolescents despite adult-only marketing. Actual product functioning, accessibility and significant child risks should determine coverage. She stressed proactive company prevention based on consultation feedback.",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-que-esclarece-quem-deve-cumprir-e-quais-sao-as-responsabilidades-das-plataformas-na-protecao-de-criancas-e-adolescentes",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-que-esclarece-quem-deve-cumprir-e-quais-sao-as-responsabilidades-das-plataformas-na-protecao-de-criancas-e-adolescentes"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Likely access · prevention",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Lorena Giuberti Coutinho",
+      "role": "ANPD director and rapporteur",
+      "office": "ANPD",
+      "stance": "Supports functional scope, proactive prevention",
+      "proposition": "likely child access"
+    },
+    {
+      "id": "BR-ANPD-MIOLA-REPORT",
+      "market": "BR",
+      "instrument": "BR-ANPD-226-2026",
+      "date": "2026-12-16",
+      "kind": "Statement",
+      "stage": "Public position · not a parliamentary answer",
+      "title": "Iagê Miola · transparency accountability",
+      "summary": "Miola said reporting should enable the public to compare platforms’ treatment of illegal content and fraudulent advertising. The decision clarifies which providers report, what information is expected and publication dates, pending more specific rules.",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-orientacoes-sobre-relatorios-de-transparencia-do-mci-e-atualiza-cronograma-dos-relatorios-do-eca-digital",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-orientacoes-sobre-relatorios-de-transparencia-do-mci-e-atualiza-cronograma-dos-relatorios-do-eca-digital"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Transparency · reporting",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Iagê Miola",
+      "role": "Acting ANPD director-president",
+      "office": "ANPD",
+      "stance": "Supports comparable platform accountability",
+      "proposition": "transparency accountability"
+    },
+    {
+      "id": "BR-PDL-470-AMIN",
+      "market": "BR",
+      "instrument": "BR-PDL-470-2026",
+      "date": "2026-05-25",
+      "kind": "Statement",
+      "stage": "Public position · not a parliamentary answer",
+      "title": "Esperidião Amin · seeks suspension of MCI decree",
+      "summary": "Amin sponsored PDL 470 to suspend Decree 12.975, arguing that proactive moderation, notice channels, one-year advertiser-data retention and expanded ANPD powers exceed executive authority and violate proportionality or legal reservation. No direct government response was identified.",
+      "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/97af63cd-9eb6-45c4-98f9-88dd279ee73f?ts=1797969449164&disposition=inline",
+      "citations": [
+        "https://legis.senado.leg.br/sdleg-getter/documento/download/97af63cd-9eb6-45c4-98f9-88dd279ee73f?ts=1797969449164&disposition=inline",
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/174299"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform liability · legislative competence",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Esperidião Amin",
+      "role": "Senator · PP/SC",
+      "office": "Federal Senate",
+      "stance": "Opposes decree",
+      "proposition": "seeks suspension of MCI decree"
+    },
+    {
+      "id": "BR-PDL-466-MALTA",
+      "market": "BR",
+      "instrument": "BR-PDL-466-2026",
+      "date": "2026-05-25",
+      "kind": "Statement",
+      "stage": "Public position · not a parliamentary answer",
+      "title": "Magno Malta · seeks suspension of digital violence decree",
+      "summary": "Malta sponsored PDL 466 to suspend Decree 12.976. His justification argues that executive rulemaking exceeded statutory authority and encroached on congressional competence and legal reservation. This is an asserted legal position, not a ruling; no direct government response was identified.",
+      "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/93418bad-f8c0-4bc8-9f14-850cdf0bdc0f?disposition=inline",
+      "citations": [
+        "https://legis.senado.leg.br/sdleg-getter/documento/download/93418bad-f8c0-4bc8-9f14-850cdf0bdc0f?disposition=inline",
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/174291"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Platform liability · legislative competence",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Magno Malta",
+      "role": "Senator · PL/ES",
+      "office": "Federal Senate",
+      "stance": "Opposes decree",
+      "proposition": "seeks suspension of digital violence decree"
+    },
+    {
+      "id": "BR-ANPD-TS-01-2026",
+      "market": "BR",
+      "instrument": "BR-ANPD-SCOPE-2026",
+      "date": "2026-04-30",
+      "kind": "Consultation",
+      "stage": "Closed · public call for evidence",
+      "title": "ANPD public input 01/2026 · ECA provider scope",
+      "summary": "Call for evidence on likely child access, scope and duties of prevention, protection, information and security. Closed June 15; final guidance issued October 28.",
+      "url": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/participacao-social/outras-acoes",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/acesso-a-informacao/participacao-social/outras-acoes",
+        "https://brasilparticipativo.presidencia.gov.br/processes/Guia-orientativo-fonecedores-eca-digital"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Public consultation · ECA and platform regulation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2026-06-15"
+    },
+    {
+      "id": "BR-ANPD-TS-02-2026",
+      "market": "BR",
+      "instrument": "BR-ANPD-AGE-2026",
+      "date": "2026-05-22",
+      "kind": "Consultation",
+      "stage": "Closed · public call for evidence",
+      "title": "ANPD public input 02/2026 · age assurance",
+      "summary": "Call for evidence on age-assurance mechanisms under ECA Digital. Closed July 9; final guidance December 9. Not currently open.",
+      "url": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/participacao-social/outras-acoes",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/acesso-a-informacao/participacao-social/outras-acoes",
+        "https://brasilparticipativo.presidencia.gov.br/processes/Guia-orientativo-mecanismos-de-afericao-de-idade"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Public consultation · ECA and platform regulation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2026-07-09"
+    },
+    {
+      "id": "BR-ANPD-TS-03-2026",
+      "market": "BR",
+      "instrument": "BR-MCI-12975-2026",
+      "date": "2026-06-30",
+      "kind": "Consultation",
+      "stage": "Closed · public call for evidence",
+      "title": "ANPD public input 03/2026 · Marco Civil implementing rules",
+      "summary": "Exploratory stakeholders' input on decrees 12.975 and 12.976: duty of care, systemic risk, transparency, notices and AI intimate-content safeguards. Closed August 17.",
+      "url": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/participacao-social/outras-acoes",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/acesso-a-informacao/participacao-social/outras-acoes",
+        "https://brasilparticipativo.presidencia.gov.br/processes/Tomada-Subsidios-Marco-Civil-da-Internet"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Public consultation · ECA and platform regulation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2026-08-17"
+    },
+    {
+      "id": "BR-ANPD-TS-04-2026",
+      "market": "BR",
+      "instrument": "BR-ECA-2025",
+      "date": "2026-09-01",
+      "kind": "Consultation",
+      "stage": "Closed · public call for evidence",
+      "title": "ANPD public input 04/2026 · regulatory agenda 2027–28",
+      "summary": "Call for input on proposed regulatory priorities including digital child protection, service design and AI; closed October 16, agenda adopted December 21 and published December 22.",
+      "url": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/participacao-social/outras-acoes",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/acesso-a-informacao/participacao-social/outras-acoes",
+        "https://brasilparticipativo.presidencia.gov.br/processes/agenda-regulatoria-2027-2028"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Public consultation · ECA and platform regulation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2026-10-16"
+    },
+    {
+      "id": "BR-ANPD-TS-05-2026",
+      "market": "BR",
+      "instrument": "BR-ANPD-AGE-2026",
+      "date": "2026-09-01",
+      "kind": "Consultation",
+      "stage": "Closed · public call for evidence",
+      "title": "ANPD public input 05/2026 · regulatory outcome assessment agenda",
+      "summary": "Call for evidence on review priorities including effectiveness of age assurance. Closed October 16, assessment agenda adopted December 21 and published December 22.",
+      "url": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/participacao-social/outras-acoes",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/acesso-a-informacao/participacao-social/outras-acoes",
+        "https://brasilparticipativo.presidencia.gov.br/processes/agenda-de-avaliacao-de-resultado-regulatorio-2027-2030"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Public consultation · ECA and platform regulation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2026-10-16"
+    },
+    {
+      "id": "BR-ANPD-ARR-38-2026",
+      "market": "BR",
+      "instrument": "BR-ANPD-AGE-2026",
+      "date": "2026-12-22",
+      "kind": "Policy",
+      "stage": "Adopted regulatory assessment agenda",
+      "title": "ANPD Resolution 38/2026 · 2027–30 outcome assessment agenda",
+      "summary": "Unanimous board approval in Circuit 42 on December 21; gazette December 22. Planned evaluation of age-assurance guidance with final report targeted December 2030; international data transfer regulation assessment targeted March 2030. Not new platform duties or currently open consultation.",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2026/cd-42-2026-ata.pdf/@@display-file/file",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2026/cd-42-2026-ata.pdf/@@display-file/file",
+        "https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2026/cd-42-2026-votos.pdf/@@display-file/file",
+        "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Regulatory evaluation · age assurance",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
     }
   ],
   "corrections": {
@@ -6879,16 +8028,19 @@
       "points": [
         "Articles 2(IV) and 20 prohibit paid loot boxes in games directed at or likely to be accessed by children or adolescents, according to the age rating. The definition concerns paid virtual consumables or random advantages with unknown contents or uncertain utility.",
         "Article 21 extends Law 14.852 Article 16 safeguards to covered interactive games. Limit interactions by default to secure parental or guardian consent.",
-        "Article 22 prohibits profiling to target commercial advertising at minors. Article 24 requires covered social services to link accounts of users aged 16 or younger to a legal guardian’s account."
+        "Article 22 prohibits profiling to target commercial advertising at minors. Article 24 requires covered social accounts linked to a legal guardian until the adolescent turns 16, as clarified by ANPD’s December 2026 guidance."
       ],
       "context": [
         "signed · 2025-09-17",
         "published · 2025-09-17",
         "effective · 2026-03-17",
-        "No universal adult loot-box ban or gambling classification inferred. Existing enforced label requires separate case evidence."
+        "No universal adult loot-box ban or gambling classification inferred. ANPD Discord preventive order is separately documented; no finding of final infringement inferred."
       ],
       "sources": [
-        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm"
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm",
+        "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-mecanismos-de-afericao-de-idade.pdf/@@download/file",
+        "https://www.gov.br/anpd/pt-br/assuntos/noticias/em-medida-preventiva-anpd-determina-que-discord-suspenda-transmissoes-ao-vivo-no-brasil",
+        "https://www.gov.br/anpd/pt-br/assuntos/noticias/conselho-diretor-da-anpd-rejeita-recurso-do-discord-e-mantem-interrupcao-das-transmissoes-ao-vivo-no-brasil"
       ],
       "status": "Binding statute",
       "evidence": "Article 41-A as amended by Law 15.352/2026 and extraordinary gazette publication.",
@@ -6924,7 +8076,8 @@
         "signed · 2026-03-18",
         "published · 2026-03-18",
         "effective · 2026-03-18",
-        "ANPD implementation dates below concern age-assurance assessment. They do not postpone commencement or establish an individual sanction."
+        "ANPD implementation dates below concern age-assurance assessment. They do not postpone commencement or establish an individual sanction.",
+        "ANPD December guide specifies adaptation until 17 March 2027 and age-assurance inspections from 18 March; other ECA duties remain in force."
       ],
       "sources": [
         "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm"
@@ -7725,6 +8878,36 @@
       "subject": "Apple and Google app stores",
       "jurisdiction": "VN",
       "reason": "Official retrospective reports identifiable platforms acted on authority requests; aggregate 2024 takedowns, not a financial penalty or precise action date."
+    },
+    "BR-ANPD-DISCORD-20260812": {
+      "decision": "include",
+      "subject": "Discord",
+      "jurisdiction": "BR",
+      "reason": "Identifiable platform-specific preventive order; not a TV broadcast case."
+    },
+    "BR-ANPD-DISCORD-20261118": {
+      "decision": "include",
+      "subject": "Discord",
+      "jurisdiction": "BR",
+      "reason": "Appeal development in same preventive platform case; not a second fine."
+    },
+    "BR-ANPD-APPSTORE-20260610": {
+      "decision": "include",
+      "subject": "Apple, Google, Microsoft",
+      "jurisdiction": "BR",
+      "reason": "Identifiable provider-level oversight; no penalty established."
+    },
+    "BR-ANPD-MCI-MONITOR-20260821": {
+      "decision": "include",
+      "subject": "22 named public platforms, app stores and AI providers",
+      "jurisdiction": "BR",
+      "reason": "Formal named provider groups and documented information requests."
+    },
+    "BR-ANPD-META-20261019": {
+      "decision": "include",
+      "subject": "Meta / Instagram and Facebook",
+      "jurisdiction": "BR",
+      "reason": "Identifiable platform-level investigation, no merits decision."
     }
   },
   "annotations": {

@@ -21,10 +21,10 @@ from .weekly import PRIORITY
 from .weekly_markets import WEEKLY_OFFICIAL_MARKET_IDS
 
 PATTERNS = {
-    'social media':r'สื่อสังคมออนไลน์|सामाजिक सञ्जाल|सामाजिक संजाल|social media|social network|réseaux sociaux|ソーシャル',
-    'video games':r'video game|online gam(?:e|ing)|gaming platform|jeu vidéo',
-    'AI companions':r'chatbot|AI companion|conversational (?:AI|artificial intelligence)',
-    'general AI':r'ปัญญาประดิษฐ์|कृत्रिम बुद्धिमत्ता|आर्टिफिसियल ईन्टेलिजेन्स|artificial intelligence|\bAI\b|intelligence artificielle|人工知能',
+    'social media':r'สื่อสังคมออนไลน์|सामाजिक सञ्जाल|सामाजिक संजाल|social media|social network|redes? sociais?|réseaux sociaux|ソーシャル',
+    'video games':r'video game|online gam(?:e|ing)|gaming platform|jogos? eletr[oô]nicos?|jogos? digitais?|jeu vidéo',
+    'AI companions':r'chatbot|AI companion|companheiros? de IA|IA conversacional|conversational (?:AI|artificial intelligence)',
+    'general AI':r'ปัญญาประดิษฐ์|कृत्रिम बुद्धिमत्ता|आर्टिफिसियल ईन्टेलिजेन्स|artificial intelligence|\bAI\b|intelligence artificielle|intelig[eê]ncia artificial|人工知能',
 }
 ROUTES = {'external_comment':'context','press_release':'policy','research':'research','regulator':'policy','ministry':'policy','legislative_record':'legislation','bills':'legislation','legislature-bills':'legislation',
           'consultations':'consultations','ministerial_statement':'political intelligence','bill':'legislation','amendment':'legislation','legislation':'legislation',

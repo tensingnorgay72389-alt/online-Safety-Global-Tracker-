@@ -31,10 +31,14 @@ def run(width,height):
             page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
             assert page.locator('.expandedLaw li').count()==6
             page.locator('.expandedLaw').get_by_text('Future version, effective 21 April 2027',exact=False).wait_for(timeout=10000)
-            for id,count in [('NP-SOCIAL-2080',9),('TH-DPS-2565',10),('PH-RA-11930',6),('US-COPPA-RULE-2025',8),('CA-C34-2026',8),('AE-CR-106-2026',9),('JP-ACT58-2026',4),('LA-DEC143-2017',6),('MY-GAMING-SUBCODE-2026',9),('ID-REVIEW-GAME-2-2024',9),('MX-IEPS-5772359',6),('BR-DEC-12880-2026',10),('US-CA-SB1119-2026',10),('US-NY-S9051B-2026',5),('US-CA-SB867-2026',3),('MX-EDS-2026',10),('KR-YOUTH-2024',7),('TH-GAMES-HEARING-2568',5),('VN-AI-134-2025',9),('VN-AI-142-2026',9),('VN-DECREE-116-2026',7),('VN-DECREE-174-2026',8),('VN-CYBER-330-2026',6),('VN-CYBER-333-2026',8),('VN-CYBER-116-2025',7),('VN-DECREE-98-2026',5),('VN-DECREE-56-2017',7),('CA-PIPEDA-2000',9),('CA-QC-PRIVATE-1993',9),('CA-C36-2026',9),('CA-OPC-CHILD-CODE-2026',8),('MY-CPC-2026',4),('MY-RMC-2026',3)]:
+            for id,count in [('NP-SOCIAL-2080',9),('TH-DPS-2565',10),('PH-RA-11930',6),('US-COPPA-RULE-2025',8),('CA-C34-2026',8),('AE-CR-106-2026',9),('JP-ACT58-2026',4),('LA-DEC143-2017',6),('MY-GAMING-SUBCODE-2026',9),('ID-REVIEW-GAME-2-2024',9),('MX-IEPS-5772359',6),('BR-DEC-12880-2026',10),('US-CA-SB1119-2026',10),('US-NY-S9051B-2026',5),('US-CA-SB867-2026',3),('MX-EDS-2026',10),('KR-YOUTH-2024',7),('TH-GAMES-HEARING-2568',5),('VN-AI-134-2025',9),('VN-AI-142-2026',9),('VN-DECREE-116-2026',7),('VN-DECREE-174-2026',8),('VN-CYBER-330-2026',6),('VN-CYBER-333-2026',8),('VN-CYBER-116-2025',7),('VN-DECREE-98-2026',5),('VN-DECREE-56-2017',7),('CA-PIPEDA-2000',9),('CA-QC-PRIVATE-1993',9),('CA-C36-2026',9),('CA-OPC-CHILD-CODE-2026',8),('MY-CPC-2026',4),('MY-RMC-2026',3),('BR-MJSP-1048-2025',7),('BR-MCI-12975-2026',8),('BR-WOMEN-12976-2026',8),('BR-ANPD-SCOPE-2026',7),('BR-ANPD-AGE-2026',6),('BR-ANPD-226-2026',5)]:
                 page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
                 page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
                 assert page.locator('.expandedLaw li').count()==count
+            page.goto(base+'/explore/markets/BR',wait_until='domcontentloaded')
+            page.get_by_role('link',name='ANPD · final age assurance mechanisms guide',exact=True).first.wait_for(timeout=10000)
+            page.goto(base+'/explore/people/'+urllib.parse.quote('BR~Person~esperidião amin'),wait_until='domcontentloaded')
+            page.get_by_text('Amin sponsored PDL 470',exact=False).first.wait_for(timeout=10000)
             page.goto(base+'/explore/markets/VN',wait_until='domcontentloaded')
             page.get_by_role('heading',name='Decree 174/2026/NĐ-CP · social media and online game sanctions',exact=True).first.wait_for(timeout=10000)
             page.goto(base+'/explore/markets/US-CA',wait_until='domcontentloaded')

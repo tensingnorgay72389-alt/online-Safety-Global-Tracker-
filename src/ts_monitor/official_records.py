@@ -853,7 +853,10 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         raise ValueError("javascript_required")
     if not detail:
         from .vn_ph import listing,gazette_listing
-        rows = gazette_listing(url,soup,since)
+        from .br_portals import listing as br_listing
+        rows = br_listing(url,soup,since)
+        if rows is None:
+            rows = gazette_listing(url,soup,since)
         if rows is None:
             rows = dof_index(url,soup)
         if rows is None:
@@ -870,6 +873,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             yield from rows
             return
     if detail:
+        from .br_portals import detail as br_detail
+        brazil = br_detail(url,soup)
+        if brazil is not None:
+            yield from brazil
+            return
         from .vn_ph import detail_record,gazette_detail,legal_attachments
         gazette=gazette_detail(url,soup)
         if gazette is not None:

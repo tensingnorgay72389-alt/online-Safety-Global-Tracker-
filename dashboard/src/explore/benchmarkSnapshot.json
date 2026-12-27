@@ -1009,6 +1009,7 @@
       "dashboard_event": "dated_event",
       "inventory": [
         "canonical",
+        "historical_candidate",
         "expanded_review"
       ],
       "corpus": "not_evaluated"

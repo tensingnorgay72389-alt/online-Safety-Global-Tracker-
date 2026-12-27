@@ -11,7 +11,7 @@ const shapes = new Set(world.features.map((f) => f.properties.name))
 const expected = {
   world: [
     [0, 5, 4, 3, 0, 127],
-    [6, 3, 10, 0, 1, 119],
+    [7, 3, 9, 0, 1, 119],
   ],
   us: [
     [0, 1, 0, 0, 0, 50],
@@ -139,3 +139,6 @@ assert.equal(markets('world','safety').find(x=>x.id==='MY')?.band,'amber')
 
 assert.equal(markets('world','safety',['Video games']).find(r=>r.id==='VN')?.band,'red')
 assert.equal(markets('world','safety',['Social media']).find(r=>r.id==='VN')?.band,'amber')
+
+assert.equal(markets('world','safety',['Social media']).find(r=>r.id==='BR')?.band,'red')
+assert.equal(markets('world','safety',['Video games']).find(r=>r.id==='BR')?.band,'amber')

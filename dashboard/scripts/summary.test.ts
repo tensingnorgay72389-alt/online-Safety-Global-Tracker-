@@ -13,10 +13,10 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,60);assert.equal(events.length,725)
+assert.equal(historical.length,68);assert.equal(events.length,762)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
-assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,46)
+assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,51)
 assert.ok(politics['ece4f904827bfb72e9a0bee8d8e6e8ca'].text.includes('PEGI'))
 console.log('Expanded source-reviewed profiles:',Object.keys(detailedLaws).length,'political records:',Object.keys(politics).length)
 assert.ok(detailedLaws['MX-EDS-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('expressly')))
@@ -38,3 +38,12 @@ assert.ok(detailedLaws['VN-54-2026-QH16'].tierNote.includes('does not amend'))
 assert.ok(detailedLaws['VN-CYBER-116-2025'].tierNote.includes('replaces 2018'))
 
 assert.ok(detailedLaws['VN-DECREE-174-2026'].points.some(p=>p.text.includes('VND170–200m')))
+
+assert.ok(detailedLaws['BR-ANPD-AGE-2026'].tierNote.includes('High'))
+assert.ok(detailedLaws['BR-ANPD-AGE-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('fully blocked')))
+assert.equal(historical.find(x=>x.id==='BR-ANPD-AGE-2026')?.deadline,'2027-03-17')
+assert.ok(detailedLaws['BR-ANPD-226-2026'].tierNote.includes('>5m')&&detailedLaws['BR-ANPD-226-2026'].tierNote.includes('>1m'))
+assert.ok(byID.get('BR-ANPD-DISCORD-20261118')?.summary.includes('underlying investigation')||byID.get('BR-ANPD-DISCORD-20261118')?.summary.includes('Underlying investigation'))
+assert.ok(detailedLaws['BR-PDL-470-2026'].tierNote.includes('Not enacted'))
+assert.ok(detailedLaws['BR-MCI-12975-2026'].points.some(p=>p.provision==='Art. 15-A'))
+assert.equal(related(byID.get('BR-PDL-470-AMIN')!).length,0)
