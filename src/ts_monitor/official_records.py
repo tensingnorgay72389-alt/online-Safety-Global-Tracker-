@@ -57,13 +57,23 @@ def fetch(url):
     special=uae_public_list(url)
     if special is not None:
         return special
+    from .th_senate import sanitize as senate_sanitize, key as senate_key, PERIODS as senate_periods
+    th_senate_index=url==senate_periods or senate_key(url) is not None
+    headers={"User-Agent": "OnlineSafetyPolicyMonitor/1.0 (weekly research)"}
+    if th_senate_index:
+        headers.update({"Accept":"application/json","Referer":"https://lis.senate.go.th/dashboards/internet2s"})
+    elif urlsplit(url).netloc=="lis.senate.go.th" and urlsplit(url).path.startswith(("/api/download/2/","/api/download-int-followup/")):
+        headers.update({"Referer":"https://lis.senate.go.th/dashboards/internet2s"})
     for attempt in range(3):
         try:
-            request = Request(request_url(url), headers={"User-Agent": "OnlineSafetyPolicyMonitor/1.0 (weekly research)"})
+            request = Request(request_url(url), headers=headers)
             with urlopen(request, timeout=18) as response:
                 data = response.read(24_000_001)
                 if len(data) > 24_000_000:
                     raise ValueError("large_file")
+                if th_senate_index:
+                    if response.geturl()!=url:raise ValueError("index_layout_changed")
+                    return url,senate_sanitize(url,data),"application/json"
                 from .np_broadcaster import key as radio_key, envelope as radio_envelope
                 if radio_key(url) is not None:
                     if radio_key(response.geturl())!=radio_key(url):raise ValueError("index_layout_changed")
@@ -176,6 +186,9 @@ def index_urls(source, since, until):
             result.append(u._replace(query=urlencode(dict(day=current.day,month=current.month,year=current.year,edicion=ed))).geturl())
             current-=timedelta(days=1)
         return result
+    from .th_senate import windows as senate_windows
+    senate=senate_windows(source.url,since,until)
+    if senate is not None:return senate
     from .np_press import windows as press_windows
     press=press_windows(source.url,since,until)
     if press is not None:return press
@@ -951,6 +964,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         yield "body", url, title, stamp or govinfo_publication(url), body
         return
     if "json" in mime or data.lstrip().startswith((b"{",b"[")):
+        from .th_senate import response as senate_response
+        thai_senate=senate_response(url,data,since,until)
+        if thai_senate is not None:
+            yield from thai_senate
+            return
         from .th_house import response as th_response
         th=th_response(url,data,since)
         if th is not None:

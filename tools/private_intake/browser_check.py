@@ -52,7 +52,7 @@ def run(width,height):
             page.get_by_text('Thakur confirmed multiple stakeholder rounds',exact=False).first.wait_for(timeout=20000)
             page.goto(base+'/explore/consultations?market=IN&open=1',wait_until='domcontentloaded')
             page.get_by_role('link',name='Instrument · NCPCR draft child-safe social media and gaming guidelines (2026)',exact=True).first.wait_for(timeout=10000)
-            for id,count in [('TH-FILM-VIDEO-2551',9),('TH-VIDEO-SHOP-2568',10),('TH-VIDEO-FEES-2568',6),('TH-VIDEO-DISTRIBUTION-2568',5)]:
+            for id,count in [('TH-FILM-VIDEO-2551',9),('TH-VIDEO-SHOP-2568',10),('TH-VIDEO-FEES-2568',6),('TH-VIDEO-DISTRIBUTION-2568',5),('TH-PDPC-AI-GUIDELINES-2569',10)]:
                 page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
                 page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
                 assert page.locator('.expandedLaw li').count()==count
@@ -61,6 +61,8 @@ def run(width,height):
             page.get_by_text('2–6% digital equalisation levy',exact=False).first.wait_for(timeout=20000)
             page.goto(base+'/explore/people/'+urllib.parse.quote('TH~Person~บุญญาภา นาชัยเวียง ปุณณนิฏฐา'),wait_until='domcontentloaded')
             page.get_by_text('HERO OBEC Care',exact=False).first.wait_for(timeout=20000)
+            page.goto(base+'/explore/people/'+urllib.parse.quote('TH~Person~จุฑารัตน์ นิลเปรม'),wait_until='domcontentloaded')
+            page.get_by_text('no direct common factual-information',exact=False).first.wait_for(timeout=20000)
             page.goto(base+'/explore/consultations?market=TH&open=1',wait_until='domcontentloaded')
             page.get_by_role('heading',name='Technology-crime framework statutory evaluation').first.wait_for(timeout=10000)
             for id,count in [('KR-PIPA-2011',10),('KR-ECOMMERCE-21312-2026',7),('KR-PIPC-DARK-PATTERNS-2026',5),('KR-PIPC-CHILD-PLAN-2026',7),('KR-KFTC-GAME-TERMS-2024',2)]:

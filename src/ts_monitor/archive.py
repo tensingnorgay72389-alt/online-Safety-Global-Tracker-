@@ -216,14 +216,14 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
     # A structured parliamentary list can enumerate hundreds of dates in one
     # page. Enumerate its pagination before draining truncated-detail tasks,
     # avoiding a single large first answer page starving the remaining indexes.
-    prefer_pages = "/written-questions/questions" in source.url or "/ls/questions/questions-and-answers" in source.url or "/rs/questions/questions-and-answers" in source.url or "กระทู้ถามที่ตอบในราชกิจจานุเบกษา" in source.url or "mcst.go.kr/site/s_notice/press/" in source.url or "pipc.go.kr/np/default/agenda.do" in source.url or "pipc.go.kr/np/cop/bbs/" in source.url or "korea.kr/briefing/pressReleaseList.do" in source.url or "questions-statements-api.parliament.uk" in source.url or len(indexes)>1 or "congbao.chinhphu.vn/cong-bao.htm" in source.url
+    prefer_pages = "lis.senate.go.th/link_menu051.php" in source.url or "/written-questions/questions" in source.url or "/ls/questions/questions-and-answers" in source.url or "/rs/questions/questions-and-answers" in source.url or "กระทู้ถามที่ตอบในราชกิจจานุเบกษา" in source.url or "mcst.go.kr/site/s_notice/press/" in source.url or "pipc.go.kr/np/default/agenda.do" in source.url or "pipc.go.kr/np/cop/bbs/" in source.url or "korea.kr/briefing/pressReleaseList.do" in source.url or "questions-statements-api.parliament.uk" in source.url or len(indexes)>1 or "congbao.chinhphu.vn/cong-bao.htm" in source.url
     while time.monotonic() < deadline:
         task = db.execute("""SELECT * FROM tasks WHERE source=? AND attempted<>?
                           ORDER BY (url=?) DESC, CASE WHEN ? THEN (kind='page') ELSE 0 END DESC,
                           (kind='doc' AND published<>'') DESC, (kind='page') DESC,
                           CASE WHEN ? AND kind='doc' THEN retrieval_priority(title) ELSE 0 END DESC,
                           attempted, rowid LIMIT 1""",
-                          (source.id, run, index, prefer_pages, '/written-questions/questions' in source.url or '/ls/questions/' in source.url or '/rs/questions/' in source.url or 'mcst.go.kr/site/s_notice/press/' in source.url or 'pipc.go.kr/np/cop/bbs/' in source.url or 'korea.kr/briefing/pressReleaseList.do' in source.url)).fetchone()
+                          (source.id, run, index, prefer_pages, 'lis.senate.go.th/link_menu051.php' in source.url or '/written-questions/questions' in source.url or '/ls/questions/' in source.url or '/rs/questions/' in source.url or 'mcst.go.kr/site/s_notice/press/' in source.url or 'pipc.go.kr/np/cop/bbs/' in source.url or 'korea.kr/briefing/pressReleaseList.do' in source.url)).fetchone()
         if not task:
             break
         url = task["url"]
@@ -276,6 +276,13 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                 for kind, link, title, published, body in records:
                     if kind == "empty":
                         progress.empty = True
+                    elif kind == "metadata":
+                        _, state = publication(published, cutoff)
+                        db.execute("""INSERT INTO source_candidates(source,url,published,title,first_seen,last_seen,state)
+                            VALUES(?,?,?,?,?,?,?) ON CONFLICT(source,url,published) DO UPDATE SET
+                            title=excluded.title,last_seen=excluded.last_seen,state=excluded.state""",
+                            (source.id,link,published or "",title,today,today,"metadata_"+state))
+                        progress.outside |= state=="older"
                     elif kind == "undated":
                         note(link, "", "undated")
                     elif kind in {"missing","scope_gap"}:
@@ -333,7 +340,8 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                             # metadata ledger, even though older documents are not
                             # part of the current seven-day download queue.
                             from .th_house import urlbase, DEBATES, ANSWERS
-                            if kind=="doc" and urlbase(source.url) in (DEBATES, ANSWERS):
+                            from .th_senate import is_source as thai_senate_source
+                            if kind=="doc" and (urlbase(source.url) in (DEBATES, ANSWERS) or thai_senate_source(source.url)):
                                 db.execute("""INSERT INTO source_candidates(source,url,published,title,first_seen,last_seen,state)
                                     VALUES(?,?,?,?,?,?,?) ON CONFLICT(source,url,published) DO UPDATE SET
                                     title=excluded.title,last_seen=excluded.last_seen""",

@@ -13,7 +13,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,126);assert.equal(events.length,1015)
+assert.equal(historical.length,127);assert.equal(events.length,1023)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,83)
@@ -74,7 +74,7 @@ assert.ok(detailedLaws['SA-CST-DCP-2023'].tierNote.includes('online games no CST
 assert.equal(verifiedGovernmentLinks['IN-PQ-LS189-689-A'].length,2)
 for (const id of verifiedGovernmentLinks['IN-PQ-LS189-689-A']) assert.ok(related(byID.get(id)!).some(x=>x.id==='IN-PQ-LS189-689-A'))
 
-assert.ok(detailedLaws['TH-PDPA-2562'].tierNote.includes('Under 10'))
+assert.ok(detailedLaws['TH-PDPA-2562'].tierNote.includes('Age 10 or younger'))
 assert.ok(detailedLaws['TH-ETC-SOCIAL-ADS-2569'].points.some(p=>p.text.includes('90 days')))
 assert.ok(byID.get('TH-TECHCRIME-EVALUATION-20261130')?.deadline==='2026-12-29')
 assert.ok(detailedLaws['NP-MASS-13259'].points.some(p=>p.provision==='S. 8'&&p.text.includes('foreign online news')))
@@ -155,3 +155,9 @@ assert.ok(politics["TH-HOUSE-Q223-20260921-A"].text.includes("not new game publi
 
 assert.equal(related(byID.get("TH-HOUSE-27-18-20260529-GAME-TAX")!).length,0)
 assert.ok(politics["TH-HOUSE-27-18-20260529-GAME-TAX"].text.includes("2–6% digital equalisation levy"))
+assert.ok(detailedLaws['TH-PDPC-AI-GUIDELINES-2569'].points.some(p=>p.text.includes('aged ten or younger')))
+assert.ok(detailedLaws['TH-PDPA-2562'].tierNote.includes('Age 10 or younger'))
+assert.equal(related(byID.get('TH-SENATE-2059-Q')!).find(x=>x.kind==='Response')?.date,'2026-07-22')
+assert.equal(related(byID.get('TH-SENATE-2091-Q')!).find(x=>x.kind==='Response')?.date,'2026-06-08')
+assert.ok(!related(byID.get('TH-SENATE-2212-Q')!).some(x=>x.kind==='Response'))
+assert.ok(!related(byID.get('TH-SENATE-25691102-3.2.3')!).some(x=>x.kind==='Response'))

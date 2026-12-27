@@ -2638,10 +2638,11 @@
         "https://www.mdes.go.th/law/detail/3541",
         "https://mdes.go.th/law/detail/1909-Personal-Data-Protection-Act--B-E--2562--2019-",
         "https://www.mdes.go.th/law/detail/3542",
-        "https://www.mdes.go.th/law/detail/4729"
+        "https://www.mdes.go.th/law/detail/4729",
+        "https://ratchakitcha.soc.go.th/documents/136419.pdf"
       ],
       "points": [
-        "Where relying on consent, use freely given, specific, informed and withdrawable consent. For children below ten, consent must be obtained from the holder of parental responsibility; other minors need additional guardian consent when not legally capable of acting alone.",
+        "Where relying on consent, use freely given, specific, informed and withdrawable consent. For children aged ten or younger, consent must be obtained from the holder of parental responsibility; other minors need additional guardian consent when not legally capable of acting alone.",
         "Game operators handling personal data must comply with the same consent, child safeguards, minimisation and legal-basis requirements. No general loot-box or age-gating rule in this Act.",
         "AI companions processing personal or sensitive information must satisfy applicable legal grounds; sensitive data generally requires explicit consent unless a statutory exception applies.",
         "Limit collection, use and disclosure to notified lawful purposes, collect only necessary data and provide prescribed privacy information; statutory exceptions apply.",
@@ -2655,7 +2656,8 @@
         "royal assent · 2019-05-24",
         "Gazette · 2019-05-27",
         "initial commencement · 2019-05-28; delayed chapters and exemptions",
-        "principal duties · 2022-06-01 after listed-sector exemption ended 31 May"
+        "principal duties · 2022-06-01 after listed-sector exemption ended 31 May",
+        "PDPC 2026 AI guidance ch.4.6 explicitly confirms the s.20 rule is aged ten or younger, not below ten; other minors’ consent depends on civil-law capacity."
       ],
       "evidence": "Actual 37-page Thai Gazette, official-hosted 35-page English unofficial translation and both exemption decrees. Subsequent specific exemptions/implementing rules remain separate.",
       "alert": false,
@@ -3164,6 +3166,27 @@
         "effective · 2025-05-24"
       ],
       "evidence": "Official Gazette scan vol.142 pt.34 ก pp.19–23 retrieved from government source. Does not establish universal online game-platform regulation.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "TH-PDPC-AI-GUIDELINES-2569",
+      "market": "TH",
+      "title": "PDPC Guidelines on Personal Data Protection in the Development and Use of Artificial Intelligence, B.E. 2569 (2026)",
+      "status": "Published technology-specific PDPA guidance · 2 November 2026; not a separate AI statute",
+      "lens": "AI",
+      "sector": "General AI",
+      "sources": [
+        "https://ratchakitcha.soc.go.th/documents/136419.pdf",
+        "https://www.mdes.go.th/law/detail/3541"
+      ],
+      "points": [],
+      "context": [
+        "Signed 22 October 2026 · Gazette 2 November 2026 (vol.143 special part 261 ง, p.24).",
+        "Authority: PDPA s.16(3), with committee resolutions 8/2569 (26 August) and 9/2569 (24 September).",
+        "Technology-specific PDPA implementation guidance, not a separate AI Act or independent enforcement tier. No standalone commencement date specified."
+      ],
+      "evidence": "Original official 81-page PDF retrieved and whole-document Thai/English OCR produced and targeted chapters verified; signature, publication date, Gazette issue and authority visually checked. Executive summary, chs. 2–9 and appendices. No new law or consultation opening.",
       "historical_not_new": true,
       "alert": false
     }
@@ -3826,18 +3849,25 @@
       "sectors": [
         "General / other"
       ],
-      "priority": false,
-      "origin": "Historical preview · partial coverage",
+      "priority": true,
+      "origin": "Actual signed question and minister-office postponement letter, 2 November 2026; register ID2289 records lapsed. No substantive response or bill introduction verified.",
       "id": "TH-SENATE-25691102-3.2.3",
       "date": "2026-11-02",
       "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=FLiC196-DdvCHekFC-4",
       "kind": "Question",
       "title": "Draft principles for an artificial intelligence law",
-      "stage": "Oral question on agenda",
+      "stage": "Filed oral question 081 W. · postponement requested; register lapsed",
       "speaker": "กรพด รุ่งหิรัญวัฒน์",
       "role": "Questioner",
       "office": "Senate of Thailand",
-      "summary": "Sitting 18, second ordinary session, item 3.2.3 asks about progress on AI legislation. · Minister of Digital Economy and Society · Delivery and response unverified"
+      "summary": "Senator Koraphot filed a question on progress of the AI law for the 2 November sitting, reserving detail for oral delivery. The minister’s office requested postponement because of a prior commitment; the register records the question as lapsed. No substantive answer or legislative progress is established.",
+      "citations": [
+        "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=FLiC196-DdvCHekFC-4",
+        "https://lis.senate.go.th/api/download/2/9419/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%A7%E0%B8%B2%E0%B8%88%E0%B8%B2%20081%20%E0%B8%A7..pdf",
+        "https://lis.senate.go.th/api/download/2/9410/%E0%B8%94%E0%B8%A8%201501.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false
     },
     {
       "market": "TH",
@@ -15941,6 +15971,228 @@
       "target": "",
       "stance": "Supports publisher registration and game-industry-specific taxation and incentives",
       "proposition": "Suggested foreign publishers register, digital equalisation levy and domestic developer incentives; not an adopted tax. No specific government response verified in the reviewed record."
+    },
+    {
+      "id": "TH-SENATE-2059-Q",
+      "market": "TH",
+      "instrument": "",
+      "date": "2026-04-27",
+      "kind": "Question",
+      "stage": "Signed written question 026 R.",
+      "title": "Senate question · platform accountability for disinformation",
+      "summary": "Senator Jutharat asked for accountability for algorithmic amplification of misinformation, factual-information standards, detection of coordinated manipulation, ad-funding and sponsor transparency, a national information-integrity centre, enforceable removal deadlines, transparency reports and public performance measures, plus monitoring of previously debunked content and cooperation with foreign platforms.",
+      "url": "https://lis.senate.go.th/api/download/2/7025/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%20026%20%E0%B8%A3.%20%201.pdf",
+      "citations": [
+        "https://lis.senate.go.th/api/download/2/7025/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%20026%20%E0%B8%A3.%20%201.pdf",
+        "https://lis.senate.go.th/dashboards/internet2s"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform accountability · misinformation",
+      "priority": true,
+      "origin": "Actual signed question dated 27 April 2026; registry date 26 April differs. Historical review.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "จุฑารัตน์ นิลเปรม",
+      "office": "Senate of Thailand",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "TH-SENATE-2059-A",
+      "market": "TH",
+      "instrument": "",
+      "date": "2026-07-22",
+      "kind": "Response",
+      "stage": "Written government reply · Gazette publication",
+      "title": "Ministerial reply · digital-platform accountability",
+      "summary": "Minister Chaiyanok cited the digital-platform decree’s algorithm disclosure obligations, Computer Crime Act notice-and-takedown and Anti-Fake News Center. He said no direct common factual-information or ad-funding disclosure rule existed, described court and platform-cooperation removal routes, and reported existing performance indicators. No new bill was announced.",
+      "url": "https://lis.senate.go.th/api/download/2/8041/%E0%B8%84%E0%B8%B3%E0%B8%95%E0%B8%AD%E0%B8%9A%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%97%E0%B8%B5%E0%B9%88%20026%20%E0%B8%A3.pdf",
+      "citations": [
+        "https://lis.senate.go.th/api/download/2/8041/%E0%B8%84%E0%B8%B3%E0%B8%95%E0%B8%AD%E0%B8%9A%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%97%E0%B8%B5%E0%B9%88%20026%20%E0%B8%A3.pdf",
+        "https://lis.senate.go.th/api/download/2/7025/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%20026%20%E0%B8%A3.%20%201.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform accountability · misinformation",
+      "priority": true,
+      "origin": "Actual 9-page Gazette question and answer, vol.143 special part 179 ง, dated 22 July 2026; OCR reviewed, header date verified. Registry lacks answer date.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "ไชยชนก ชิดชอบ",
+      "office": "Ministry of Digital Economy and Society",
+      "role": "Minister",
+      "target": "TH-SENATE-2059-Q"
+    },
+    {
+      "id": "TH-SENATE-2091-Q",
+      "market": "TH",
+      "instrument": "",
+      "date": "2026-06-08",
+      "kind": "Question",
+      "stage": "Oral question 020 W. · actual sitting",
+      "title": "Senate question · social-media pornography and foreign-platform liability",
+      "summary": "Senator Wuttipong asked how authorities would accelerate blocking of illegal sexual content and commercial secret groups, sanction foreign platforms hosting such content, update OTT regulation and expedite the return of frozen scam proceeds to victims. He pressed for stronger cross-border accountability and quicker enforcement.",
+      "url": "https://lis.senate.go.th/api/download/2/7443/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%A7%E0%B8%B2%E0%B8%88%E0%B8%B2%20020%20%E0%B8%A7%2008%2006%2069%282%29.pdf",
+      "citations": [
+        "https://lis.senate.go.th/api/download/2/7443/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%A7%E0%B8%B2%E0%B8%88%E0%B8%B2%20020%20%E0%B8%A7%2008%2006%2069%282%29.pdf",
+        "https://lis.senate.go.th/api/download/2/9292/%E0%B8%AA%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C%20%28%E0%B8%97%20%E0%B8%A7%E0%B8%B8%E0%B8%92%E0%B8%B4%E0%B8%9E%E0%B8%87%E0%B8%A8%E0%B9%8C%29.pdf",
+        "https://lis.senate.go.th/api/download/2/7449/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%A7%E0%B8%B2%E0%B8%88%E0%B8%B2%203.2.2%28%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%208%20%E0%B8%A1%E0%B8%B4%E0%B8%A2.69%29.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Content moderation · foreign platforms",
+      "priority": true,
+      "origin": "Signed question and official complete 8 June 2026 sitting extract; registry question date 25 May differs.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "วุฒิพงศ์ พงศ์สุวรรณ",
+      "office": "Senate of Thailand",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "TH-SENATE-2091-A",
+      "market": "TH",
+      "instrument": "",
+      "date": "2026-06-08",
+      "kind": "Response",
+      "stage": "Oral ministerial reply · sitting 19",
+      "title": "Deputy minister reply · social-platform enforcement",
+      "summary": "Deputy Minister Nan cited court-authorised website blocking, directly requesting action from foreign platforms, closer monitoring and notice-and-removal liability safeguards. She reported over 20,000 website blocks in two years, coordination with NBTC on updating OTT rules, and plans to expedite return of seized scam proceeds. No new enacted measure was identified.",
+      "url": "https://lis.senate.go.th/api/download/2/9292/%E0%B8%AA%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C%20%28%E0%B8%97%20%E0%B8%A7%E0%B8%B8%E0%B8%92%E0%B8%B4%E0%B8%9E%E0%B8%87%E0%B8%A8%E0%B9%8C%29.pdf",
+      "citations": [
+        "https://lis.senate.go.th/api/download/2/9292/%E0%B8%AA%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C%20%28%E0%B8%97%20%E0%B8%A7%E0%B8%B8%E0%B8%92%E0%B8%B4%E0%B8%9E%E0%B8%87%E0%B8%A8%E0%B9%8C%29.pdf",
+        "https://lis.senate.go.th/api/download/2/7449/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%A7%E0%B8%B2%E0%B8%88%E0%B8%B2%203.2.2%28%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%208%20%E0%B8%A1%E0%B8%B4%E0%B8%A2.69%29.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Content moderation · foreign platforms",
+      "priority": true,
+      "origin": "Actual sitting 19 report excerpt, printed pp.23–29, plus official meeting summary. Website total is attributed ministerial claim, not named provider cases.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "แนน บุณย์ธิดา สมชัย",
+      "office": "Ministry of Digital Economy and Society",
+      "role": "Deputy Minister",
+      "target": "TH-SENATE-2091-Q"
+    },
+    {
+      "id": "TH-SENATE-2212-Q",
+      "market": "TH",
+      "instrument": "TH-AI-PRINCIPLES-2568",
+      "date": "2026-08-27",
+      "kind": "Question",
+      "stage": "Written question 083 · listed answered; source reply unavailable",
+      "title": "Senate question · AI and algorithmic platform oversight",
+      "summary": "Senator Suthon asked for an effectiveness review of the digital-platform decree and risk-based oversight of generative AI, deepfakes and recommender algorithms. He sought better foreign-platform enforcement and local representation, integrated complaints and data sharing, and a roadmap and timetable for AI and algorithm accountability.",
+      "url": "https://lis.senate.go.th/api/download/2/8658/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%20083.pdf",
+      "citations": [
+        "https://lis.senate.go.th/api/download/2/8658/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%20083.pdf",
+        "https://lis.senate.go.th/dashboards/internet2s"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "AI and algorithmic accountability",
+      "priority": true,
+      "origin": "Actual signed 2-page question 27 August; public register marks answered, but no answer document/date. No reply inferred.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "สุทนต์ กล้าการขาย",
+      "office": "Senate of Thailand",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "TH-SENATE-2175-Q",
+      "market": "TH",
+      "instrument": "",
+      "date": "2026-05-18",
+      "kind": "Question",
+      "stage": "Written question 004 R. · pending in public register",
+      "title": "Senate question · platform commissions and overseas provider responsibilities",
+      "summary": "Senator Parinya asked whether high platform commissions exploit small merchants or consumers and constitute unfair competition. He sought local representatives for overseas platforms to ensure complaints and redress, and asked about equal regulatory, competition, consumer-protection and tax obligations for international and domestic providers.",
+      "url": "https://lis.senate.go.th/api/download/2/7945/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%20004%20%28%E0%B8%A3.%29.pdf",
+      "citations": [
+        "https://lis.senate.go.th/api/download/2/7945/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%20004%20%28%E0%B8%A3.%29.pdf",
+        "https://lis.senate.go.th/dashboards/internet2s"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Platform fees · foreign provider accountability",
+      "priority": true,
+      "origin": "Actual 18 May 2026 signed/received scanned question visually verified (registry 16 July differs); no answer retrieved. Not a specific game levy proposal.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "ปริญญา วงษ์เชิดขวัญ",
+      "office": "Senate of Thailand",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "TH-PDPC-AI-GUIDELINES-2569-SIGN",
+      "market": "TH",
+      "instrument": "TH-PDPC-AI-GUIDELINES-2569",
+      "date": "2026-10-22",
+      "kind": "Legislation",
+      "stage": "Signed guidance",
+      "title": "PDPC · AI personal-data guidance",
+      "summary": "PDPC signed the technology-specific compliance guidance under s.16(3); not a standalone AI Act.",
+      "url": "https://ratchakitcha.soc.go.th/documents/136419.pdf",
+      "citations": [
+        "https://ratchakitcha.soc.go.th/documents/136419.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "AI privacy and lifecycle risk management",
+      "priority": true,
+      "origin": "Historical review · actual Gazette document",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-PDPC-AI-GUIDELINES-2569-GAZ",
+      "market": "TH",
+      "instrument": "TH-PDPC-AI-GUIDELINES-2569",
+      "date": "2026-11-02",
+      "kind": "Legislation",
+      "stage": "Gazette publication",
+      "title": "PDPC · AI personal-data guidance",
+      "summary": "Gazette published the 81-page AI and personal-data guidelines; underlying PDPA obligations and risk-based recommendations remain distinct.",
+      "url": "https://ratchakitcha.soc.go.th/documents/136419.pdf",
+      "citations": [
+        "https://ratchakitcha.soc.go.th/documents/136419.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "AI privacy and lifecycle risk management",
+      "priority": true,
+      "origin": "Historical review · actual Gazette document",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
     }
   ],
   "corrections": {
