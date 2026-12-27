@@ -2143,5 +2143,20 @@
     "initial_unreadable_pdf": 1,
     "ocr_recheck_recovered": 1,
     "public_court_dockets": 4
+  },
+  "nepal_press": {
+    "routes": 1,
+    "initial_requests": 4,
+    "initial_pdf_text": 1,
+    "initial_image_gap": 1,
+    "requests": 5,
+    "documents": 2,
+    "pdf_text": 1,
+    "image_ocr": 1,
+    "failures": 0,
+    "queued": 0,
+    "undated": 0,
+    "month_refs": 7,
+    "historical_pagination_refs": 17
   }
 }

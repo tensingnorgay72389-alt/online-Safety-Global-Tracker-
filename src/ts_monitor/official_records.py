@@ -169,6 +169,9 @@ def index_urls(source, since, until):
             result.append(u._replace(query=urlencode(dict(day=current.day,month=current.month,year=current.year,edicion=ed))).geturl())
             current-=timedelta(days=1)
         return result
+    from .np_press import windows as press_windows
+    press=press_windows(source.url,since,until)
+    if press is not None:return press
     from .np_broadcaster import windows as radio_windows
     radio=radio_windows(source.url,since,until)
     if radio is not None:return radio
@@ -894,8 +897,23 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             data=stream.read(24_000_001)
         if len(data)>24_000_000:
             raise ValueError("large_file")
+    from .np_press import image_notice as press_image
+    if detail and source.market=="np" and press_image(url) and mime in {"image/jpeg","image/png"}:
+        # Use only the observed primary image attached to a public notice.
+        # Reject missing language and empty OCR instead of treating as text.
+        if not listing_published or "nep" not in ocr_languages() or "eng" not in ocr_languages():
+            raise ValueError("unreadable_page")
+        try:
+            text=subprocess.check_output(["tesseract","stdin","stdout","-l","nep+eng"],input=data,
+                                  timeout=60,stderr=subprocess.DEVNULL,env=dict(os.environ,OMP_THREAD_LIMIT="1")).decode().strip()
+        except (OSError,subprocess.SubprocessError,UnicodeError):
+            raise ValueError("unreadable_page") from None
+        if len(text)<30:raise ValueError("unreadable_page")
+        yield "body",url,listing_title,listing_published,"[OCR image] "+text
+        return
     if mime == "application/pdf" or data.startswith(b"%PDF"):
-        body=pdf_text(data, source.market)
+        press_legacy = (urlsplit(url).hostname=="www.presscouncilnepal.gov.np" and urlsplit(url).path.endswith(("/pcn-act-2048.pdf","/Online-Suchikaran-ko-Mapdanda-2078.pdf","/Press_Council_Monitoring_Report_2083_Final.pdf")))
+        body=pdf_text(data, source.market, force_ocr=True) if press_legacy else pdf_text(data, source.market)
         title, stamp=sansad_question_header(url,body)
         if not stamp:
             from .vn_ph import npc_pdf_header
@@ -965,6 +983,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         return
     soup = BeautifulSoup(data, "html.parser")
     host = urlsplit(url).hostname
+    from .np_press import listing as press_listing, detail as press_detail
+    press=press_detail(url,soup) if detail else press_listing(url,soup)
+    if press is not None:
+        yield from press
+        return
     if host == "ncpcr.gov.in" and urlsplit(url).path.rstrip("/") == "/suggestion":
         # The portal is reused. Only bind a listing date to the corresponding card.
         for card in soup.select(".sop-card"):

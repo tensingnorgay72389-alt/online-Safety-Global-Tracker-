@@ -312,12 +312,14 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                         documents.add(doc_id)
                         if data.startswith(b"%PDF") or mime == "application/pdf":
                             form = 'pdf_partial' if '[OCR unresolved]' in body else 'pdf_text'
+                        elif body.startswith('[OCR image] '):
+                            form = 'image_ocr'
                         else:
                             from .np_broadcaster import key as radio_bulk_key
                             form = 'detail_body' if task["kind"] == "doc" or radio_bulk_key(final) is not None else 'listing_body'
                         # Distinguish listing summaries from retrieved content. A
                         # detail body can still be partial; this is not full-text certification.
-                        ranks = {'listing_body':0,'detail_body':1,'pdf_partial':2,'pdf_text':3}
+                        ranks = {'listing_body':0,'detail_body':1,'image_ocr':2,'pdf_partial':2,'pdf_text':3}
                         prior_form = progress.forms.get(doc_id)
                         if prior_form is None or ranks[form] > ranks[prior_form]:
                             progress.forms[doc_id] = form

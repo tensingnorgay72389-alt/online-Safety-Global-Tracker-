@@ -39,7 +39,7 @@ def run(width,height):
                 page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
                 page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
                 assert page.locator('.expandedLaw li').count()==count
-            for id,count in [('TH-PDPA-2562',9),('TH-TECHCRIME-2566',7),('TH-ETC-SOCIAL-ADS-2569',6),('TH-DPE-DRAFT-2569',9),('NP-MASS-13259',8),('NP-NA-JCC7TZJz',8)]:
+            for id,count in [('TH-PDPA-2562',9),('TH-TECHCRIME-2566',7),('TH-ETC-SOCIAL-ADS-2569',6),('TH-DPE-DRAFT-2569',9),('NP-MASS-13259',8),('NP-NA-JCC7TZJz',8),('NP-PRESS-ACT-2048',4),('NP-PRESS-CODE-2016',8),('NP-PRESS-ORD-2083',8)]:
                 page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
                 page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
                 assert page.locator('.expandedLaw li').count()==count

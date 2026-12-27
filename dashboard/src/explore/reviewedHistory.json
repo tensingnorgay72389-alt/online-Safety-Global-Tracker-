@@ -3010,6 +3010,68 @@
       "alert": false,
       "historical_not_new": false,
       "context": []
+    },
+    {
+      "id": "NP-PRESS-ACT-2048",
+      "market": "NP",
+      "title": "Press Council Act, 2048",
+      "status": "Binding underlying statute · original publication 14 November 1991; consolidation reviewed",
+      "lens": "Online safety",
+      "sector": "Digital media / Online news",
+      "sources": [
+        "https://www.presscouncilnepal.gov.np/np/wp-content/uploads/2020/12/pcn-act-2048.pdf",
+        "https://www.presscouncilnepal.gov.np/np/2016/07/07/636/",
+        "https://lawcommission.gov.np/content/13392/press-council-act--2048/",
+        "https://www.englishtonepali.com/date-bs/2048-7-28"
+      ],
+      "points": [],
+      "context": [
+        "Formal enactment from seal/publication date in original Act, not 2016 website date. Original statute does not expressly impose social-network platform duties."
+      ],
+      "evidence": "Actual seven-page regulator-hosted Law Commission consolidation; legacy font required force OCR. Later proposed ordinance has a wider express scope.",
+      "deadline": null
+    },
+    {
+      "id": "NP-PRESS-CODE-2016",
+      "market": "NP",
+      "title": "Journalist Code of Conduct, 2016 (first amendment 2019)",
+      "status": "Regulator-issued code under Press Council Act s.7(b) · amended text reviewed",
+      "lens": "Online safety",
+      "sector": "Social media journalism / Online news",
+      "sources": [
+        "https://www.presscouncilnepal.gov.np/np/wp-content/uploads/2021/02/Code-of-Conduct-for-Journalist-and-Media-Houses-Nepal.pdf",
+        "https://www.presscouncilnepal.gov.np/np/2019/09/24/2476/",
+        "https://www.presscouncilnepal.gov.np/en/journalist-code-of-conduct-2073/",
+        "https://www.presscouncilnepal.gov.np/np/2017/03/22/1050/"
+      ],
+      "points": [],
+      "context": [
+        "Original code applies to journalistic acts and media organisations; do not apply automatically to social-media users or game providers."
+      ],
+      "evidence": "Actual 16-page amended English regulator PDF with section-level text; original annual calendar year and 2019 posting distinguished.",
+      "deadline": null
+    },
+    {
+      "id": "NP-PRESS-ORD-2083",
+      "market": "NP",
+      "title": "Press Council (First Amendment) Ordinance, 2083",
+      "status": "Proposed ordinance recommended November 2026 · official draft obtained; reported pending presidential issuance",
+      "lens": "Online safety",
+      "sector": "Social media journalism / Online news",
+      "sources": [
+        "https://www.presscouncilnepal.gov.np/np/wp-content/uploads/2026/12/press-council-ordinance-2083.pdf",
+        "https://www.presscouncilnepal.gov.np/np/2026/12/10/12476/",
+        "https://www.presscouncilnepal.gov.np/np/2026/12/09/12470/",
+        "https://www.risingnepaldaily.com/news/89037",
+        "https://kathmandupost.com/politics/2026/12/03/president-issues-ordinance-on-tourism-civil-aviation-laws",
+        "https://radionepalonline.com/wp-content/uploads/2026/12/xcf5fx4fifaeo2iq.pdf"
+      ],
+      "points": [],
+      "context": [
+        "3 November Cabinet recommendation is reported by state-owned newspaper and independent media. Dec9 Council requested exact text; Dec10 official copy posted. December 23 proposed House agenda does not list this ordinance among 11 to be presented, not conclusive proof of status. Latest issuer promulgation not located."
+      ],
+      "evidence": "Actual regulator-embedded original 6-page official copy retrieved and Nepali OCR reviewed. Draft formula states issuance but government-owned newspaper reports pending; no signed presidential/Gazette issuance established.",
+      "deadline": null
     }
   ],
   "items": [
@@ -14890,7 +14952,7 @@
     {
       "id": "NP-PC-REVIEW-20261222-ARYAL",
       "market": "NP",
-      "instrument": "",
+      "instrument": "NP-PRESS-ORD-2083",
       "date": "2026-12-22",
       "kind": "Statement",
       "stage": "Study submitted · published account, underlying study not retrieved",
@@ -14920,7 +14982,7 @@
     {
       "id": "NP-PC-REVIEW-20261222-TIMILSINA",
       "market": "NP",
-      "instrument": "",
+      "instrument": "NP-PRESS-ORD-2083",
       "date": "2026-12-22",
       "kind": "Response",
       "stage": "Government response to submitted study · no new bill",
@@ -15172,6 +15234,250 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "NP-PRESS-ACT-2048",
+      "market": "NP",
+      "instrument": "NP-PRESS-ACT-2048",
+      "date": "1991-11-14",
+      "kind": "Legislation",
+      "stage": "Authenticated and immediately commenced",
+      "title": "Press Council Act, 2048 · royal seal and publication",
+      "summary": "Original Act No.25 records 2048/07/28 date and immediate commencement. Current publicly retrieved consolidation includes amendments through 2075. Law Commission title year differs. Existing newspaper-oriented complaint powers are separate from proposed digital journalism amendments.",
+      "url": "https://www.presscouncilnepal.gov.np/np/wp-content/uploads/2020/12/pcn-act-2048.pdf",
+      "citations": [
+        "https://www.presscouncilnepal.gov.np/np/wp-content/uploads/2020/12/pcn-act-2048.pdf",
+        "https://www.presscouncilnepal.gov.np/np/2016/07/07/636/",
+        "https://lawcommission.gov.np/content/13392/press-council-act--2048/"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Digital journalism, online media and platform-adjacent accountability",
+      "priority": true,
+      "origin": "Historical review · issuer evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-PRESS-CODE-2016-2019",
+      "market": "NP",
+      "instrument": "NP-PRESS-CODE-2016",
+      "date": "2019-09-24",
+      "kind": "Legislation",
+      "stage": "First amendment posted by regulator",
+      "title": "Journalist Code of Conduct · amended Nepali text published",
+      "summary": "Regulatory code under s.7(b) covers media and journalism, including social-network content by covered actors and online-news safeguards. 2019 posting date is publication evidence, not independently confirmed legal commencement.",
+      "url": "https://www.presscouncilnepal.gov.np/np/2019/09/24/2476/",
+      "citations": [
+        "https://www.presscouncilnepal.gov.np/np/2019/09/24/2476/",
+        "https://www.presscouncilnepal.gov.np/np/wp-content/uploads/2021/02/Code-of-Conduct-for-Journalist-and-Media-Houses-Nepal.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Digital journalism, online media and platform-adjacent accountability",
+      "priority": true,
+      "origin": "Historical review · issuer evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-PRESS-ORD-2083-20261103",
+      "market": "NP",
+      "instrument": "NP-PRESS-ORD-2083",
+      "date": "2026-11-03",
+      "kind": "Legislation",
+      "stage": "Proposed ordinance recommended · no promulgation verified",
+      "title": "Press Council ordinance · Cabinet recommendation reported",
+      "summary": "State-owned newspaper and independent reports identify Cabinet recommendation for presidential issuance, extending code to digital journalism rather than general social media. Direct Cabinet recommendation minute remains unverified.",
+      "url": "https://www.risingnepaldaily.com/news/89037",
+      "citations": [
+        "https://www.risingnepaldaily.com/news/89037",
+        "https://kathmandupost.com/politics/2026/12/03/president-issues-ordinance-on-tourism-civil-aviation-laws",
+        "https://www.presscouncilnepal.gov.np/np/wp-content/uploads/2026/12/press-council-ordinance-2083.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Digital journalism, online media and platform-adjacent accountability",
+      "priority": true,
+      "origin": "Historical review · issuer evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-PRESS-ORD-2083-20261209",
+      "market": "NP",
+      "instrument": "NP-PRESS-ORD-2083",
+      "date": "2026-12-09",
+      "kind": "Legislation",
+      "stage": "Regulator correspondence · proposal under review",
+      "title": "Press Council · request for official ordinance copy",
+      "summary": "Council reports writing to President and Prime Minister’s office following emergency meeting to establish whether proposed terms reflect its institutional suggestions. Official text and final status then outstanding.",
+      "url": "https://www.presscouncilnepal.gov.np/np/2026/12/09/12470/",
+      "citations": [
+        "https://www.presscouncilnepal.gov.np/np/2026/12/09/12470/"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Digital journalism, online media and platform-adjacent accountability",
+      "priority": true,
+      "origin": "Historical review · issuer evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-PRESS-ORD-2083-20261210",
+      "market": "NP",
+      "instrument": "NP-PRESS-ORD-2083",
+      "date": "2026-12-10",
+      "kind": "Legislation",
+      "stage": "Official proposed text publicly shared · not verified promulgation",
+      "title": "Press Council ordinance · official draft copy recovered",
+      "summary": "Regulator confirms receipt of official government copy sent to President. Six-page original document recovered from official embedded public viewer; proposed digital journalism scope and remedies are distinct from existing rules. No final presidential signature or effective date verified.",
+      "url": "https://www.presscouncilnepal.gov.np/np/2026/12/10/12476/",
+      "citations": [
+        "https://www.presscouncilnepal.gov.np/np/2026/12/10/12476/",
+        "https://www.presscouncilnepal.gov.np/np/wp-content/uploads/2026/12/press-council-ordinance-2083.pdf",
+        "https://www.risingnepaldaily.com/news/89037"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Digital journalism, online media and platform-adjacent accountability",
+      "priority": true,
+      "origin": "Historical review · issuer evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-FNJ-SHARMA-20261106",
+      "market": "NP",
+      "instrument": "NP-PRESS-ORD-2083",
+      "date": "2026-11-06",
+      "kind": "Statement",
+      "stage": "Attributed stakeholder position · not a government reply",
+      "title": "FNJ president · urges President not to issue ordinance",
+      "summary": "Led delegation urging the President not to promulgate the amendment ordinance, citing risks to press and expression rights. Federation maintained the process lacked stakeholder participation and sought constitutional discretion. No individual presidential reply identified in the Federation’s official account.",
+      "url": "https://fnjnepal.org/en/news/321",
+      "citations": [
+        "https://fnjnepal.org/en/news/321",
+        "https://www.fnjnepal.org/en/press/1027"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Digital journalism oversight and Press Council independence",
+      "priority": true,
+      "origin": "Historical review · attributed public statement",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Nirmala Sharma",
+      "role": "Civil society leader",
+      "office": "Federation of Nepali Journalists",
+      "stance": "Opposes proposed ordinance; seeks stakeholder consultation",
+      "proposition": "Digital journalism oversight and Press Council independence"
+    },
+    {
+      "id": "NP-PC-SHRESTHA-20261207",
+      "market": "NP",
+      "instrument": "NP-PRESS-ORD-2083",
+      "date": "2026-12-07",
+      "kind": "Statement",
+      "stage": "Attributed stakeholder position · not a government reply",
+      "title": "Press Council chair Shrestha · supports tailored digital journalism mandate",
+      "summary": "In a direct interview, the chair supported extending legal authority to online journalism, arguing it formalized existing practice and did not penalize personal opinions or satire. Stressed there were no fines or imprisonment under the proposed ordinance and rejected the characterization of blanket social-media monitoring.",
+      "url": "https://kathmandupost.com/interviews/2026/12/07/press-council-chair-umesh-shrestha-on-the-ordinance-online-media-and-the-line-between-journalism-and-opinion",
+      "citations": [
+        "https://kathmandupost.com/interviews/2026/12/07/press-council-chair-umesh-shrestha-on-the-ordinance-online-media-and-the-line-between-journalism-and-opinion"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Digital journalism oversight and Press Council independence",
+      "priority": true,
+      "origin": "Historical review · attributed public statement",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Umesh Shrestha",
+      "role": "Regulator chair",
+      "office": "Press Council Nepal",
+      "stance": "Supports ordinance with nonjournalistic expression exemptions",
+      "proposition": "Digital journalism oversight and Press Council independence"
+    },
+    {
+      "id": "NP-FNJ-DAHAL-20261221",
+      "market": "NP",
+      "instrument": "NP-PRESS-ORD-2083",
+      "date": "2026-12-21",
+      "kind": "Statement",
+      "stage": "Attributed stakeholder position · not a government reply",
+      "title": "FNJ general secretary · opposes ordinance and seeks legislators’ commitments",
+      "summary": "Signed the Federation’s third-phase announcement opposing the proposed ordinance and criticizing ministerial conduct and inadequate stakeholder engagement. Planned to seek commitments from national and provincial legislators and chamber leaders on press freedom. Reported no government dialogue resolving its demands.",
+      "url": "https://fnjnepal.org/en/press/1044",
+      "citations": [
+        "https://fnjnepal.org/en/press/1044"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Digital journalism oversight and Press Council independence",
+      "priority": true,
+      "origin": "Historical review · attributed public statement",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Ram Prasad Dahal",
+      "role": "Civil society leader",
+      "office": "Federation of Nepali Journalists",
+      "stance": "Opposes unilateral ordinance; seeks press protections",
+      "proposition": "Digital journalism oversight and Press Council independence"
+    },
+    {
+      "id": "NP-FNJ-DAHAL-20261223",
+      "market": "NP",
+      "instrument": "NP-PRESS-ORD-2083",
+      "date": "2026-12-23",
+      "kind": "Statement",
+      "stage": "Attributed stakeholder position · not a government reply",
+      "title": "FNJ general secretary · nine-point appeal to lawmakers",
+      "summary": "Reported that the Federation sought to distribute a nine-point appeal to lawmakers in the House premises and would continue delivery to legislative mailboxes. Requested protection of expression and peaceful civic engagement. No individual legislator commitment or formal government response was documented.",
+      "url": "https://fnjnepal.org/en/press/1045",
+      "citations": [
+        "https://fnjnepal.org/en/press/1045",
+        "https://fnjnepal.org/en/press/1044"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Digital journalism oversight and Press Council independence",
+      "priority": true,
+      "origin": "Historical review · attributed public statement",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Ram Prasad Dahal",
+      "role": "Civil society leader",
+      "office": "Federation of Nepali Journalists",
+      "stance": "Urges legislators to defend free expression",
+      "proposition": "Digital journalism oversight and Press Council independence"
     }
   ],
   "corrections": {

@@ -5,6 +5,181 @@ export type DetailedLaw = { source: string; scope: string; authority: string; ti
 const p = (sector: DutyPoint['sector'], provision: string, text: string): DutyPoint => ({sector, provision, text})
 const S='Social media', G='Video games', A='AI companions', O='General / other'
 export const detailedLaws: Record<string,DetailedLaw> = {
+ "NP-PRESS-ACT-2048":{
+  "source": "https://www.presscouncilnepal.gov.np/np/wp-content/uploads/2020/12/pcn-act-2048.pdf",
+  "scope": "Traditional press governance; Council code-making and complaint/remedial powers. Separate media code and proposed digital ordinance; not general platform regulation.",
+  "authority": "Press Council Nepal",
+  "tierNote": "No provider risk tiers. Original Act No.25, seal and publication 2048/07/28 (14 November 1991), immediate commencement. Council’s law index labels the title 1992. The actual copy includes amendments through 2075; later consolidation status not fully certified.",
+  "points": [
+    {
+      "sector": "General / other",
+      "provision": "S. 5(b), 7(b)",
+      "text": "Council establishes and implements journalism code of conduct; safeguards professional standards and press freedom."
+    },
+    {
+      "sector": "General / other",
+      "provision": "S. 7(e)–(g)",
+      "text": "Council handles complaints relating to newspaper news, annual reporting and inquiries into objectionable newspaper material. Distinguish actual statutory language from later online guidance."
+    },
+    {
+      "sector": "General / other",
+      "provision": "S. 12(1)–(2)",
+      "text": "Anyone may complain about a journalist’s professional code breach; Council may require affected party’s account, apology, comment or article to be published."
+    },
+    {
+      "sector": "General / other",
+      "provision": "S. 12(2)(d), (3)–(4)",
+      "text": "Recommend partial or total withdrawal of government benefits for repeat breaches; noncompliance may lead to public censure. Provide opportunity for explanation before deciding."
+    }
+  ],
+  "supplemental": [
+    {
+      "title": "Official regulator publication",
+      "url": "https://www.presscouncilnepal.gov.np/np/2016/07/07/636/"
+    },
+    {
+      "title": "Law Commission index",
+      "url": "https://lawcommission.gov.np/content/13392/press-council-act--2048/"
+    },
+    {
+      "title": "Bikram Sambat date conversion",
+      "url": "https://www.englishtonepali.com/date-bs/2048-7-28"
+    }
+  ]
+},
+ "NP-PRESS-CODE-2016":{
+  "source": "https://www.presscouncilnepal.gov.np/np/wp-content/uploads/2021/02/Code-of-Conduct-for-Journalist-and-Media-Houses-Nepal.pdf",
+  "scope": "All covered journalists and mass-media entities, including online news; social-network use by newsrooms and journalists, not ordinary social-media hosts.",
+  "authority": "Press Council Nepal",
+  "tierNote": "No platform size or risk tiers. Code states immediate commencement, original 2016 and first amendment 2019. Regulator posted the amended Nepali version on 24 September 2019; exact original formal issue date not independently established.",
+  "points": [
+    {
+      "sector": "Social media",
+      "provision": "Cl. 4(6)",
+      "text": "For journalists and media, social-network news and posts must be factual, balanced and decent. Verify third-party posts before sharing or retweeting."
+    },
+    {
+      "sector": "Social media",
+      "provision": "Cl. 13",
+      "text": "Check authenticity of online news, materials and external links; retain online content, subject to Council removal directions for specified national, public-health, security and social harmony harms."
+    },
+    {
+      "sector": "Social media",
+      "provision": "Cl. 14",
+      "text": "Council may study material disseminated through social media by non-enlisted media, journalists or online outlets; publish study reports. Not a general host monitoring duty."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Cl. 4(5), (7)",
+      "text": "Protect editorial independence; clearly distinguish news, opinion and advertising and confirm advertising authenticity."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Cl. 4(8)–(9)",
+      "text": "Protect confidential sources and individual privacy subject to public-interest context; credit reused media and seek permission where required."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Cl. 5(4)",
+      "text": "Avoid harmful child-related news and unlawful disclosure of child identity/privacy; special safeguards for interviewing or photographing children."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Cl. 6–7",
+      "text": "Provide complaints, denial and correction/redress mechanisms; Council may direct refutation, correction or apology and recommend withdrawal of facilities for continued noncompliance."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Cl. 9",
+      "text": "Adopt internal ethics code and independent-expert self-regulation and self-evaluation committee; annual report to Council."
+    }
+  ],
+  "supplemental": [
+    {
+      "title": "Official 2019 amendment publication",
+      "url": "https://www.presscouncilnepal.gov.np/np/2019/09/24/2476/"
+    },
+    {
+      "title": "Regulator English code",
+      "url": "https://www.presscouncilnepal.gov.np/en/journalist-code-of-conduct-2073/"
+    },
+    {
+      "title": "Original 2016 text",
+      "url": "https://www.presscouncilnepal.gov.np/np/2017/03/22/1050/"
+    }
+  ]
+},
+ "NP-PRESS-ORD-2083":{
+  "source": "https://www.presscouncilnepal.gov.np/np/wp-content/uploads/2026/12/press-council-ordinance-2083.pdf",
+  "scope": "Would expressly extend journalistic code, complaints and remedies to digital news pages, online/mobile app journalism and influencers doing journalism. Personal views, experiences, satire and entertainment exempt. Not a blanket social-platform law.",
+  "authority": "Press Council Nepal",
+  "tierNote": "Pending proposal, not established as enacted. Draft states immediate commencement if issued under Constitution Art.114; no risk tiers. Official Council received government copy in December. Its draft preamble is not a signed promulgation notice.",
+  "points": [
+    {
+      "sector": "Social media",
+      "provision": "Cl. 2; proposed s. 8A",
+      "text": "Apply code to public journalistic content across online and social media, including news-focused pages and channels, app journalism and influencers when doing journalism. Personal opinion, experience, satire and entertainment exempt."
+    },
+    {
+      "sector": "Social media",
+      "provision": "Cl. 6; proposed s. 8B",
+      "text": "Editorially controlled social-account news, headlines, images, videos, thumbnails, captions and livestreams are the media organisation’s editorial responsibility."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Cl. 6; proposed s. 8A(3)",
+      "text": "Apply code to domestic or foreign journalists doing journalistic work in Nepal, including for foreign news agencies/media."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Cl. 6; proposed s. 8B(2)–(4)",
+      "text": "News agencies and publishers bear duties within their editorial role; immediately correct errors, notify recipient outlets, and publish correction if material already disseminated."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Cls. 3, 5; proposed ss. 3, 7",
+      "text": "Council may establish provincial complaint/monitoring units and inquire on complaint or its own information; annual report through Ministry."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Cl. 7; proposed s. 12",
+      "text": "Require affected party statement, apology, correction or publication; specify location, format, size and time according to seriousness and impact; correct original online material and channels as needed."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Cl. 7; proposed s. 12(2), (5)–(6)",
+      "text": "Recommend withdrawal of government benefits for repeat breaches and publish violator list. Public censure for noncompliance; provide notice and reasonable chance to explain and submit evidence."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Cl. 8; proposed ss. 12A–B",
+      "text": "Publish complaint/action summaries while preserving legally confidential details; permit secure electronic collection, examination, hearings and notices with confirmed receipt."
+    }
+  ],
+  "supplemental": [
+    {
+      "title": "Council official copy publication",
+      "url": "https://www.presscouncilnepal.gov.np/np/2026/12/10/12476/"
+    },
+    {
+      "title": "Council request for text",
+      "url": "https://www.presscouncilnepal.gov.np/np/2026/12/09/12470/"
+    },
+    {
+      "title": "State-owned newspaper reports pending",
+      "url": "https://www.risingnepaldaily.com/news/89037"
+    },
+    {
+      "title": "Independent December status",
+      "url": "https://kathmandupost.com/politics/2026/12/03/president-issues-ordinance-on-tourism-civil-aviation-laws"
+    },
+    {
+      "title": "Special House sitting agenda",
+      "url": "https://radionepalonline.com/wp-content/uploads/2026/12/xcf5fx4fifaeo2iq.pdf"
+    }
+  ]
+},
+
  "NP-NA-JCC7TZJz": {
   "source": "https://na.parliament.gov.np/uploads/attachments/0qbicazidgmddi9n.pdf",
   "scope": "Original, subsequently withdrawn proposal for public social-network platforms, including publicly available AI tools providing social interaction. No express gaming- or companion-specific obligation established.",
@@ -3320,6 +3495,11 @@ export const verifiedGovernmentLinks:Record<string,string[]>={
 const mddi='https://www.mddi.gov.sg/newsroom/'
 const sg=(slug:string)=>mddi+slug+'/'
 export const politics:Record<string,PoliticalDigest>={
+ "NP-FNJ-SHARMA-20261106":{"text": "Led delegation urging the President not to promulgate the amendment ordinance, citing risks to press and expression rights. Federation maintained the process lacked stakeholder participation and sought constitutional discretion. No individual presidential reply identified in the Federation’s official account.", "source": "https://fnjnepal.org/en/news/321", "basis": "Reviewed primary source"},
+ "NP-PC-SHRESTHA-20261207":{"text": "In a direct interview, the chair supported extending legal authority to online journalism, arguing it formalized existing practice and did not penalize personal opinions or satire. Stressed there were no fines or imprisonment under the proposed ordinance and rejected the characterization of blanket social-media monitoring.", "source": "https://kathmandupost.com/interviews/2026/12/07/press-council-chair-umesh-shrestha-on-the-ordinance-online-media-and-the-line-between-journalism-and-opinion", "basis": "Reviewed primary source"},
+ "NP-FNJ-DAHAL-20261221":{"text": "Signed the Federation’s third-phase announcement opposing the proposed ordinance and criticizing ministerial conduct and inadequate stakeholder engagement. Planned to seek commitments from national and provincial legislators and chamber leaders on press freedom. Reported no government dialogue resolving its demands.", "source": "https://fnjnepal.org/en/press/1044", "basis": "Reviewed primary source"},
+ "NP-FNJ-DAHAL-20261223":{"text": "Reported that the Federation sought to distribute a nine-point appeal to lawmakers in the House premises and would continue delivery to legislative mailboxes. Requested protection of expression and peaceful civic engagement. No individual legislator commitment or formal government response was documented.", "source": "https://fnjnepal.org/en/press/1045", "basis": "Reviewed primary source"},
+
  "NP-UN-RAPPORTEUR-20260309":{"text": "The published country-visit report describes nationwide restrictions affecting several social platforms before the September 2025 protests, in the context of wider civic and socioeconomic issues. The government had disputed the corresponding observation in its separate comments published in February. Neither is a substitute for the actual provider order.", "source": "https://digitallibrary.un.org/record/4111831/files/A_HRC_61_41_Add.1-EN.pdf#page=3", "basis": "Reviewed primary source"},
  "NP-UN-GOV-20260218":{"text": "The government contested the characterization of a nationwide social-media ban, saying it had requested registration under existing law and disputing that the protests were centered on such a ban. This later official position contrasts with its own September 2025 statements confirming restrictions on unregistered services.", "source": "https://digitallibrary.un.org/record/4102837/files/A_HRC_61_41_Add.2-EN.pdf#page=3", "basis": "Reviewed primary source"},
 

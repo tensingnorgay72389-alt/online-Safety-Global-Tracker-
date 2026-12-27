@@ -13,7 +13,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,119);assert.equal(events.length,991)
+assert.equal(historical.length,122);assert.equal(events.length,1000)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,83)
@@ -135,3 +135,7 @@ assert.ok(byID.get('NP-MASS-13259')?.stage.includes('reported deadline'))
 assert.ok(byID.get('NP-SOCIAL-RESTORATION-20250908')?.stage.includes('original lifting order not recovered'))
 assert.ok(!byID.get('NP-NTA-BETTING-20260930')?.sectors.includes('Video games'))
 assert.equal(related(byID.get('NP-UN-RAPPORTEUR-20260309')!).find(x=>x.kind==='Response')?.id,'NP-UN-GOV-20260218')
+assert.ok(historical.find(x=>x.id==='NP-PRESS-ORD-2083')?.status.includes('pending presidential issuance'))
+assert.ok(detailedLaws['NP-PRESS-ORD-2083'].points.some(p=>p.text.includes('Personal opinion')))
+assert.ok(detailedLaws['NP-PRESS-CODE-2016'].scope.includes('not ordinary social-media hosts'))
+assert.equal(byID.get('NP-PRESS-ACT-2048')?.date,'1991-11-14')
