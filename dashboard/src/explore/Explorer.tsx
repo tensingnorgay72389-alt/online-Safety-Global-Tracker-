@@ -31,7 +31,7 @@ import {
 } from './model'
 import Inbox from './Inbox'
 import Coverage from './Coverage'
-import { detailedLaws, politics, wordCount } from './reviewedSummaries'
+import { detailedLaws, politics, verifiedGovernmentLinks, wordCount } from './reviewedSummaries'
 import './explore.css'
 
 const titles: Record<string, string> = {
@@ -208,12 +208,10 @@ function Instrument({ id, rows }: { id: string; rows: Item[] }) {
           Current force and AI companion applicability unknown. Unlisted dates
           are unknown.
         </p>
-        <h3>
-          {h.points.length
-            ? 'Selected requirements · further provision review needed'
-            : 'Scope and evidence'}
-        </h3>
-        <ol>{h.points.slice(0,10).map(t=><li key={t}>{t}</li>)}</ol>
+        {detailedLaws[id] ? <ExpandedLaw id={id}/> : <>
+          <h3>{h.points.length ? 'Selected requirements · further provision review needed' : 'Scope and evidence'}</h3>
+          <ol>{h.points.slice(0,10).map(t=><li key={t}>{t}</li>)}</ol>
+        </>}
         <ul>{h.context.map(t=><li key={t}>{t}</li>)}</ul>
         <p>{h.evidence}</p>
         {rows.some((e) => e.kind === 'Consultation') && (
@@ -326,9 +324,9 @@ function Instrument({ id, rows }: { id: string; rows: Item[] }) {
 function Entry({ e, deadline = false }: { e: Item; deadline?: boolean }) {
   const links = related(e)
   const digest = politics[e.id]
-  const political = ['Question','Statement','Response','Committee','Debate'].includes(e.kind) && !!e.actor
   const note = reviewedNotes[e.id]
-  const isGovResponse = (x:Item) => x.kind === 'Response' && /government respondent|minister|secretary of state|government|parliamentary secretary/i.test(x.role) && !/witness/i.test(x.role)
+  const isGovResponse = (x:Item) => !!verifiedGovernmentLinks[x.id]?.length || (x.kind === 'Response' && /government respondent|minister|secretary of state|government|parliamentary secretary/i.test(x.role) && !/witness/i.test(x.role))
+  const political = (['Question','Statement','Response','Committee','Debate'].includes(e.kind) && !!e.actor) || isGovResponse(e)
   return (
     <article className="entry">
       <div className="when">
@@ -393,7 +391,7 @@ function Entry({ e, deadline = false }: { e: Item; deadline?: boolean }) {
         {links.map((x) => (
           <div className="reply" key={x.id}>
             <small>
-              {x.kind === 'Committee'
+              {isGovResponse(x) ? 'Government response' : x.kind === 'Committee'
                 ? x.target
                   ? 'Witness reply'
                   : 'Committee question'

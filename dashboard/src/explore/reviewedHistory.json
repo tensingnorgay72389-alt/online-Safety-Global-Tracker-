@@ -928,6 +928,34 @@
       "evidence": "Historical review · see source documents",
       "alert": false,
       "historical_not_new": true
+    },
+    {
+      "id": "KR-GAME-7941-2006",
+      "market": "KR",
+      "title": "Game Industry Promotion Act · Act 7941 and amendments",
+      "status": "Historical reviewed candidate · enacted; amended, provision-level commencement varies",
+      "lens": "Online safety",
+      "sector": "Video games",
+      "points": [
+        "Art. 33 requires labels including chances of probability-based items in games, websites and advertising.",
+        "Art. 33-2 creates compensation liability for harm caused by missing/false probability information."
+      ],
+      "context": [
+        "Original Act 7941 promulgated 28 April 2006; took effect 29 October 2006.",
+        "Act 20485 amended 22 October 2024; official version effective 23 October 2025.",
+        "Enforcement Decree Art. 19-2 version effective 24 March 2026.",
+        "Act 22085 promulgated 20 October 2026; future version effective 21 April 2027, not yet operative."
+      ],
+      "sources": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20061029&lsiSeq=73800",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsId=010196",
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1025570491",
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lspttninfSeq=56614",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291207"
+      ],
+      "evidence": "Official Korean Law Information Centre · original and version-specific statutory references. Full amendment history not yet certified.",
+      "alert": false,
+      "historical_not_new": true
     }
   ],
   "items": [
@@ -3334,6 +3362,430 @@
       "deadline": "",
       "priority": true,
       "origin": "Historical review · partial coverage",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "SG-PQ-20260505-38-Q",
+      "market": "SG",
+      "instrument": "",
+      "date": "2026-05-05",
+      "kind": "Question",
+      "stage": "Question",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-holding-gaming-platforms-accountable-for-addictive-algorithmic-design-targeting-minors-and-mandating-reporting-on-usage-data-and-duty-of-care-obligations/",
+      "title": "Gaming algorithmic design and duty of care",
+      "summary": "Gabriel Lam asks about duty of care for addictive gaming design, reporting under-18 usage and platform accountability.",
+      "topic": "Gaming monetisation and addictive design",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "game regulation"
+      ],
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-holding-gaming-platforms-accountable-for-addictive-algorithmic-design-targeting-minors-and-mandating-reporting-on-usage-data-and-duty-of-care-obligations/"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Gabriel Lam",
+      "office": "Parliament",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "SG-PQ-20260505-38-A",
+      "market": "SG",
+      "instrument": "",
+      "date": "2026-05-05",
+      "kind": "Response",
+      "stage": "Government response",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-holding-gaming-platforms-accountable-for-addictive-algorithmic-design-targeting-minors-and-mandating-reporting-on-usage-data-and-duty-of-care-obligations/",
+      "title": "Gaming algorithmic design and duty of care",
+      "summary": "MDDI refers to app-store age assurance and statutory redress for specified harms; no specific gaming usage-reporting duty announced.",
+      "topic": "Gaming monetisation and addictive design",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "game regulation"
+      ],
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-holding-gaming-platforms-accountable-for-addictive-algorithmic-design-targeting-minors-and-mandating-reporting-on-usage-data-and-duty-of-care-obligations/"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ministry of Digital Development and Information",
+      "office": "MDDI",
+      "role": "Institution",
+      "target": "SG-PQ-20260505-38-Q"
+    },
+    {
+      "id": "SG-PQ-20260506-27-Q",
+      "market": "SG",
+      "instrument": "",
+      "date": "2026-05-06",
+      "kind": "Question",
+      "stage": "Question",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-assessment-of-age-based-restrictions-for-addictive-design-features-on-social-media-and-gaming-platforms/",
+      "title": "Age-based restrictions on social and gaming services",
+      "summary": "Chua Kheng Wee Louis asks about under-16 content and communications controls on designated and non-designated services.",
+      "topic": "Gaming and social media safeguards",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "cues": [
+        "game regulation"
+      ],
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-assessment-of-age-based-restrictions-for-addictive-design-features-on-social-media-and-gaming-platforms/"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Chua Kheng Wee Louis",
+      "office": "Parliament",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "SG-PQ-20260506-28-Q",
+      "market": "SG",
+      "instrument": "",
+      "date": "2026-05-06",
+      "kind": "Question",
+      "stage": "Question",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-assessment-of-age-based-restrictions-for-addictive-design-features-on-social-media-and-gaming-platforms/",
+      "title": "Age-based restrictions on addictive features",
+      "summary": "Elysa Chen asks whether social media safety codes will restrict infinite scrolling, autoplay and push notifications for under-18s.",
+      "topic": "Gaming and social media safeguards",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-assessment-of-age-based-restrictions-for-addictive-design-features-on-social-media-and-gaming-platforms/"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Elysa Chen",
+      "office": "Parliament",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "SG-PQ-20260506-27-28-A",
+      "market": "SG",
+      "instrument": "",
+      "date": "2026-05-06",
+      "kind": "Response",
+      "stage": "Government response",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-assessment-of-age-based-restrictions-for-addictive-design-features-on-social-media-and-gaming-platforms/",
+      "title": "Shared response: age-based design restrictions",
+      "summary": "MDDI proposes age assurance for social media, studies similar game safeguards and will consult on harmful contact and excessive-use features.",
+      "topic": "Gaming and social media safeguards",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "cues": [
+        "game regulation"
+      ],
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-assessment-of-age-based-restrictions-for-addictive-design-features-on-social-media-and-gaming-platforms/"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ministry of Digital Development and Information",
+      "office": "MDDI",
+      "role": "Institution",
+      "target": "SG-PQ-20260506-27-Q"
+    },
+    {
+      "id": "SG-PQ-20260908-41-Q",
+      "market": "SG",
+      "instrument": "",
+      "date": "2026-09-08",
+      "kind": "Question",
+      "stage": "Question",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-strengthening-child-social-media-safeguards-against-online-grooming-of-minors-and-measures-restricting-harmful-accounts/",
+      "title": "Stronger child social media safeguards",
+      "summary": "Sharael Taha asks about review timetable, unsolicited adult contact and restricting harmful accounts.",
+      "topic": "Social media age assurance and grooming",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-strengthening-child-social-media-safeguards-against-online-grooming-of-minors-and-measures-restricting-harmful-accounts/"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sharael Taha",
+      "office": "Parliament",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "SG-PQ-20260908-41-A",
+      "market": "SG",
+      "instrument": "",
+      "date": "2026-09-08",
+      "kind": "Response",
+      "stage": "Government response",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-strengthening-child-social-media-safeguards-against-online-grooming-of-minors-and-measures-restricting-harmful-accounts/",
+      "title": "Shared response: proposed tiered social media access",
+      "summary": "MDDI proposes blocking under-13 accounts and stronger protections for 13–17; amendments planned for 2027, not enacted.",
+      "topic": "Social media age assurance and grooming",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-strengthening-child-social-media-safeguards-against-online-grooming-of-minors-and-measures-restricting-harmful-accounts/"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ministry of Digital Development and Information",
+      "office": "MDDI",
+      "role": "Institution",
+      "target": "SG-PQ-20260908-41-Q"
+    },
+    {
+      "id": "SG-PQ-20260908-40-Q",
+      "market": "SG",
+      "instrument": "",
+      "date": "2026-09-08",
+      "kind": "Question",
+      "stage": "Question",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-evaluating-effectiveness-of-online-child-protection-measures-and-key-outcome-indicators-used/",
+      "title": "Outcomes of online child protections",
+      "summary": "Choo Pei Ling asks how effectiveness is measured and which outcomes inform future policy.",
+      "topic": "Platform accountability and child safety",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-evaluating-effectiveness-of-online-child-protection-measures-and-key-outcome-indicators-used/"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Choo Pei Ling",
+      "office": "Parliament",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "SG-PQ-20260908-40-A",
+      "market": "SG",
+      "instrument": "",
+      "date": "2026-09-08",
+      "kind": "Response",
+      "stage": "Government response",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-evaluating-effectiveness-of-online-child-protection-measures-and-key-outcome-indicators-used/",
+      "title": "Outcomes of online child protections",
+      "summary": "MDDI cites annual assessment and corrective supervision; describes outcome indicators for digital parenting.",
+      "topic": "Platform accountability and child safety",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-evaluating-effectiveness-of-online-child-protection-measures-and-key-outcome-indicators-used/"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ministry of Digital Development and Information",
+      "office": "MDDI",
+      "role": "Institution",
+      "target": "SG-PQ-20260908-40-Q"
+    },
+    {
+      "id": "KR-GAME-7941-2006@enacted",
+      "market": "KR",
+      "instrument": "KR-GAME-7941-2006",
+      "date": "2006-04-28",
+      "kind": "Legislation",
+      "stage": "Promulgated",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20061029&lsiSeq=73800",
+      "title": "Game Industry Promotion Act · Act 7941 and amendments",
+      "summary": "Act 7941 original statute.",
+      "topic": "Gaming regulation and chance-based item disclosure",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "paid random rewards",
+        "game regulation"
+      ],
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20061029&lsiSeq=73800"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official statute",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KR-GAME-7941-2006@effective",
+      "market": "KR",
+      "instrument": "KR-GAME-7941-2006",
+      "date": "2006-10-29",
+      "kind": "Legislation",
+      "stage": "Entry into force",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20061029&lsiSeq=73800",
+      "title": "Game Industry Promotion Act · Act 7941 and amendments",
+      "summary": "Original version effective.",
+      "topic": "Gaming regulation and chance-based item disclosure",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "paid random rewards",
+        "game regulation"
+      ],
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20061029&lsiSeq=73800"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official statute",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KR-GAME-7941-2006@20485",
+      "market": "KR",
+      "instrument": "KR-GAME-7941-2006",
+      "date": "2024-10-22",
+      "kind": "Legislation",
+      "stage": "Amendment promulgated",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsId=010196",
+      "title": "Game Industry Promotion Act · Act 7941 and amendments",
+      "summary": "Act 20485 amendment; later applicable version.",
+      "topic": "Gaming regulation and chance-based item disclosure",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "paid random rewards",
+        "game regulation"
+      ],
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsId=010196"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official statute",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KR-GAME-7941-2006@20485-effective",
+      "market": "KR",
+      "instrument": "KR-GAME-7941-2006",
+      "date": "2025-10-23",
+      "kind": "Legislation",
+      "stage": "Amended version effective",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsId=010196",
+      "title": "Game Industry Promotion Act · Act 7941 and amendments",
+      "summary": "Effective date shown in official version, not a universal commencement date of every provision.",
+      "topic": "Gaming regulation and chance-based item disclosure",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "paid random rewards",
+        "game regulation"
+      ],
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsId=010196"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official statute",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KR-GAME-7941-2006@22085",
+      "market": "KR",
+      "instrument": "KR-GAME-7941-2006",
+      "date": "2026-10-20",
+      "kind": "Legislation",
+      "stage": "Amendment promulgated",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291207",
+      "title": "Game Industry Promotion Act · Act 7941 and amendments",
+      "summary": "Act 22085; future effective date.",
+      "topic": "Gaming regulation and chance-based item disclosure",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "paid random rewards",
+        "game regulation"
+      ],
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291207"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official statute",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KR-GAME-7941-2006@22085-effective",
+      "market": "KR",
+      "instrument": "KR-GAME-7941-2006",
+      "date": "2027-04-21",
+      "kind": "Legislation",
+      "stage": "Future amended version",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291207",
+      "title": "Game Industry Promotion Act · Act 7941 and amendments",
+      "summary": "Future version effective 21 April 2027; not yet operative.",
+      "topic": "Gaming regulation and chance-based item disclosure",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "paid random rewards",
+        "game regulation"
+      ],
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291207"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official statute",
       "historical_not_new": true,
       "alert": false
     }

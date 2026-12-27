@@ -2,6 +2,7 @@ import register from '../../data/regulations.json' with { type: 'json' }
 import archive from '../../data/weekly.json' with { type: 'json' }
 import roster from '../../data/stakeholders.json' with { type: 'json' }
 import pilot from './preview.json' with { type: 'json' }
+import {verifiedGovernmentLinks,politics} from './reviewedSummaries.ts'
 import reviewedHistory from './reviewedHistory.json' with { type: 'json' }
 import { markets, sectors, members } from '../overview/assessments.ts'
 
@@ -617,7 +618,7 @@ export function acceptsActor(a: Actor, f: Filters) {
 }
 export const byID = new Map(events.map((e) => [e.id, e]))
 export function related(e: Item) {
-  return events.filter((x) => x.target === e.id || x.id === e.target)
+  return events.filter((x) => x.target === e.id || x.id === e.target || verifiedGovernmentLinks[x.id]?.includes(e.id) || verifiedGovernmentLinks[e.id]?.includes(x.id))
 }
 export const active = (e: Item) =>
   e.kind === 'Consultation' &&
@@ -646,7 +647,7 @@ export function matches(e: Item, f: Filters) {
     (!f.stance || e.stance === f.stance) &&
     (!f.topic ||
       norm(
-        e.topic + ' ' + e.summary + ' ' + e.title + ' ' + e.cues.join(' '),
+        e.topic + ' ' + e.summary + ' ' + (politics[e.id]?.text || '') + ' ' + e.title + ' ' + e.cues.join(' '),
       ).includes(norm(f.topic))) &&
     (!f.sectors || f.sectors.split(',').some((s) => e.sectors.includes(s))) &&
     (!f.from || e.date >= f.from) &&

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
-import { detailedLaws, politics, wordCount } from '../src/explore/reviewedSummaries.ts'
-import { events, historical, laws, byID, reviewedCases, weekly } from '../src/explore/model.ts'
+import { detailedLaws, politics, wordCount, verifiedGovernmentLinks } from '../src/explore/reviewedSummaries.ts'
+import { events, historical, laws, byID, reviewedCases, weekly, related } from '../src/explore/model.ts'
 const order=['Social media','Video games','AI companions','General / other']
 for(const [id,x] of Object.entries(detailedLaws)){
  assert.ok(laws.some(r=>r.id===id)||historical.some(r=>r.id===id))
@@ -13,8 +13,9 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,40);assert.equal(events.length,629)
+assert.equal(historical.length,41);assert.equal(events.length,644)
 assert.equal(events.filter(weekly).length,14)
+for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,45)
 assert.ok(politics['ece4f904827bfb72e9a0bee8d8e6e8ca'].text.includes('PEGI'))
 console.log('Expanded source-reviewed profiles:',Object.keys(detailedLaws).length,'political records:',Object.keys(politics).length)

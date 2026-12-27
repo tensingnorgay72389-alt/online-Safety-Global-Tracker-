@@ -27,12 +27,23 @@ def run(width,height):
                 assert page.locator('.expandedLaw li').count()==10
                 assert page.locator('.expandedLaw').inner_text().find('Risk tiers')>=0
                 assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth+3'),(width,id)
+            page.goto(base+'/explore/law/KR-GAME-7941-2006',wait_until='domcontentloaded')
+            page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
+            assert page.locator('.expandedLaw li').count()==6
+            page.locator('.expandedLaw').get_by_text('Future version, effective 21 April 2027',exact=False).wait_for(timeout=10000)
+            for id,count in [('NP-SOCIAL-2080',9),('TH-DPS-2565',10)]:
+                page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
+                page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
+                assert page.locator('.expandedLaw li').count()==count
             page.goto(base+'/explore/coverage',wait_until='domcontentloaded')
             page.get_by_role('heading',name='Coverage is not certification').wait_for(timeout=10000)
             page.goto(base+'/explore/markets/NP',wait_until='domcontentloaded')
             page.get_by_role('heading',name='Nepal',exact=True).wait_for(timeout=10000)
             page.goto(base+'/explore/people/'+urllib.parse.quote('GB~Person~dr scott arthur'),wait_until='domcontentloaded')
             page.get_by_text('Ian Murray said parents should retain',exact=False).first.wait_for(timeout=10000)
+            page.goto(base+'/explore/people/'+urllib.parse.quote('SG~Person~gabriel lam'),wait_until='domcontentloaded')
+            page.get_by_text('MDDI said age-assurance methods',exact=False).first.wait_for(timeout=10000)
+            page.get_by_text('MDDI cited designated app-store age assurance',exact=False).first.wait_for(timeout=10000)
             page.goto(base+'/explore/inbox',wait_until='domcontentloaded')
             page.get_by_role('heading',name='Submit a source or short update').wait_for(timeout=10000)
             page.get_by_label('Public source URL').fill('https://example.org/fixture')
