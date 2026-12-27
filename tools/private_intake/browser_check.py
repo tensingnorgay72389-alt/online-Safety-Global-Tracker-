@@ -44,6 +44,8 @@ def run(width,height):
             page.goto(base+'/explore/people/'+urllib.parse.quote('SG~Person~gabriel lam'),wait_until='domcontentloaded')
             page.get_by_text('MDDI said age-assurance methods',exact=False).first.wait_for(timeout=10000)
             page.get_by_text('MDDI cited designated app-store age assurance',exact=False).first.wait_for(timeout=10000)
+            page.goto(base+'/explore/people/'+urllib.parse.quote('JP~Person~八幡 愛'),wait_until='domcontentloaded')
+            page.get_by_text('The Cabinet said existing laws may apply',exact=False).first.wait_for(timeout=10000)
             page.goto(base+'/explore/inbox',wait_until='domcontentloaded')
             page.get_by_role('heading',name='Submit a source or short update').wait_for(timeout=10000)
             page.get_by_label('Public source URL').fill('https://example.org/fixture')

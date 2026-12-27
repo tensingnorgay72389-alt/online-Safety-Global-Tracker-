@@ -3910,6 +3910,130 @@
       "origin": "Historical review · official instrument",
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "JP-DIET-217-116-Q",
+      "market": "JP",
+      "instrument": "JP-REVIEW-ACT25-2024",
+      "date": "2025-03-18",
+      "kind": "Question",
+      "stage": "Written question",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a217116.htm",
+      "title": "Deepfake misuse of Japanese games and creative content",
+      "summary": "Yahata asked whether existing copyright and competition laws adequately address unauthorized AI alteration of Japanese games, anime and other creative works. She sought dedicated regulation, stronger platform removal obligations and remedies for creators and brands, as well as measures against harmful cross-border misinformation.",
+      "topic": "AI-generated deceptive content and game intellectual property",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "cues": [
+        "game regulation",
+        "deepfake"
+      ],
+      "citations": [
+        "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a217116.htm",
+        "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/217116.htm"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "八幡 愛",
+      "office": "House of Representatives",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "JP-DIET-217-116-A",
+      "market": "JP",
+      "instrument": "JP-REVIEW-ACT25-2024",
+      "date": "2025-03-28",
+      "kind": "Response",
+      "stage": "Government response",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/b217116.htm",
+      "title": "Deepfake misuse of Japanese games and creative content",
+      "summary": "The Cabinet said existing laws may apply case by case and favoured combining law with voluntary guidance, reserving regulation for risks industry cannot address. It cited the platform law’s complaint-response obligations and existing IP support. It did not commit to separate deepfake legislation or a compensation scheme.",
+      "topic": "AI-generated deceptive content and game intellectual property",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "cues": [
+        "game regulation",
+        "deepfake"
+      ],
+      "citations": [
+        "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/b217116.htm",
+        "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/217116.htm"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Cabinet of Japan",
+      "office": "Cabinet · formally transmitted by Prime Minister Ishiba",
+      "role": "Institution",
+      "target": "JP-DIET-217-116-Q"
+    },
+    {
+      "id": "JP-DIET-217-123-Q",
+      "market": "JP",
+      "instrument": "JP-REVIEW-ACT25-2024",
+      "date": "2025-03-25",
+      "kind": "Question",
+      "stage": "Written question",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a217123.htm",
+      "title": "Due process for large-platform content restrictions",
+      "summary": "Kitano argued that the revised platform law did not protect users against arbitrary moderation. She asked about appeal mechanisms, government review or corrective authority, an independent out-of-court dispute process and whether authorities had investigated unjustified removal decisions or platform rules.",
+      "topic": "Content removal and appeals",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a217123.htm",
+        "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/217123.htm"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "北野 裕子",
+      "office": "House of Representatives",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "JP-DIET-217-123-A",
+      "market": "JP",
+      "instrument": "JP-REVIEW-ACT25-2024",
+      "date": "2025-04-04",
+      "kind": "Response",
+      "stage": "Government response",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/b217123.htm",
+      "title": "Due process for large-platform content restrictions",
+      "summary": "The Cabinet said users could object directly or bring civil proceedings, but the law had no dedicated appeal mechanism. Government lacked authority to adjudicate platform decisions under their published standards and had not investigated them. It was cautious about establishing statutory alternative dispute resolution, citing effectiveness concerns.",
+      "topic": "Content removal and appeals",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/b217123.htm",
+        "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/217123.htm"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Cabinet of Japan",
+      "office": "Cabinet · formally transmitted by Prime Minister Ishiba",
+      "role": "Institution",
+      "target": "JP-DIET-217-123-Q"
     }
   ],
   "corrections": {

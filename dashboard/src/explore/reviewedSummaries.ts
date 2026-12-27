@@ -522,6 +522,9 @@ const hansard='https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2
 const written=(q:string,date='2026-12-11')=>'https://questions-statements.parliament.uk/written-questions/detail/'+date+'/'+q
 // Explicit official cross-references and same-document government answers, preserving original event identities.
 export const verifiedGovernmentLinks:Record<string,string[]>={
+ 'JP-DIET-217-116-A':['JP-DIET-217-116-Q'],
+ 'JP-DIET-217-123-A':['JP-DIET-217-123-Q'],
+
  'a43c34e1fde8e10a3e577d75bab907c3':['01589a67c2724a08bcbcdfd530fbdbd4'],
  'efa5e4a42979535022887cc1eaaa98f3':['4dd41ae769a8ed8fb8060fc0369d834c'],
  'SG-PQ-20260505-38-A':['SG-PQ-20260505-38-Q'],
@@ -532,6 +535,11 @@ export const verifiedGovernmentLinks:Record<string,string[]>={
 const mddi='https://www.mddi.gov.sg/newsroom/'
 const sg=(slug:string)=>mddi+slug+'/'
 export const politics:Record<string,PoliticalDigest>={
+ 'JP-DIET-217-116-Q':d("Yahata asked whether existing copyright and competition laws adequately address unauthorized AI alteration of Japanese games, anime and other creative works. She sought dedicated regulation, stronger platform removal obligations and remedies for creators and brands, as well as measures against harmful cross-border misinformation.","https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a217116.htm"),
+ 'JP-DIET-217-116-A':d("The Cabinet said existing laws may apply case by case and favoured combining law with voluntary guidance, reserving regulation for risks industry cannot address. It cited the platform law’s complaint-response obligations and existing IP support. It did not commit to separate deepfake legislation or a compensation scheme.","https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/b217116.htm"),
+ 'JP-DIET-217-123-Q':d("Kitano argued that the revised platform law did not protect users against arbitrary moderation. She asked about appeal mechanisms, government review or corrective authority, an independent out-of-court dispute process and whether authorities had investigated unjustified removal decisions or platform rules.","https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a217123.htm"),
+ 'JP-DIET-217-123-A':d("The Cabinet said users could object directly or bring civil proceedings, but the law had no dedicated appeal mechanism. Government lacked authority to adjudicate platform decisions under their published standards and had not investigated them. It was cautious about establishing statutory alternative dispute resolution, citing effectiveness concerns.","https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/b217123.htm"),
+
  '7e02f82138475e3b643b2cde10ee0a8f':d('Scott Arthur asked the department to assess the risks that in-game gifts and expenditure pose to children. He specifically asked whether those features should be restricted for people below 16, rather than asking solely about loot boxes or the four-point industry plan.',written('49320','2026-12-03')),
  'ece4f904827bfb72e9a0bee8d8e6e8ca':d('Ian Murray said parents should retain the choice over spending by under-16s. He cited PEGI age and purchase descriptors and parental tools for disabling purchases or setting spending limits, and said the department would continue working with industry, the Games Rating Authority and PEGI to strengthen protection.',written('49320','2026-12-03')),
  '5bbbdcb604e43ed9b3b0292094a1b3f3':d('James McMurdock asked what enforcement would be available if publishers failed to comply with monitoring and reporting commitments in the government’s 4 December loot-box protection plan. His question tests whether the industry-led approach has credible consequences if voluntary implementation falls short.',written('52245')),
