@@ -13,10 +13,10 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,114);assert.equal(events.length,913)
+assert.equal(historical.length,119);assert.equal(events.length,953)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
-assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,60)
+assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,77)
 assert.ok(politics['ece4f904827bfb72e9a0bee8d8e6e8ca'].text.includes('PEGI'))
 console.log('Expanded source-reviewed profiles:',Object.keys(detailedLaws).length,'political records:',Object.keys(politics).length)
 assert.ok(detailedLaws['MX-EDS-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('expressly')))
@@ -99,3 +99,20 @@ assert.ok(historical.find(x=>x.id==='CA-C22-2026')?.status.includes('Enacted 16 
 assert.ok(detailedLaws['CA-C22-2026'].tierNote.includes('no listed classes'))
 assert.ok(byID.get('CA-C22-20270614-EFFECT')?.summary.includes('Part 2'))
 assert.equal(byID.get('CA-C22-20261209-MESSAGE')?.target,'')
+
+assert.ok(detailedLaws['KR-PIPA-2011'].tierNote.includes('KRW180bn'))
+assert.ok(detailedLaws['KR-PIPA-2011'].points.some(p=>p.text.includes('up to 10%')))
+assert.ok(detailedLaws['KR-ECOMMERCE-21312-2026'].tierNote.includes('deferred through 20 January 2027'))
+assert.equal(byID.get('KR-PIPC-DARK-PATTERNS-OPEN')?.deadline,'2027-01-08')
+assert.equal(events.filter(e=>e.kind==='Consultation'&&e.instrument==='KR-PIPC-DARK-PATTERNS-2026').length,1)
+assert.ok(byID.get('KR-PIPC-DARK-PATTERNS-OPEN')?.origin.includes('verified current sweep'))
+assert.ok(byID.get('KR-PIPC-CHILD-PLAN-ANNOUNCEMENT')?.stage.includes('no formal bill'))
+assert.ok(detailedLaws['KR-PIPC-CHILD-PLAN-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('priority')))
+assert.ok(byID.get('KR-PIPC-2K-20251210')?.summary.includes('KRW194.51m'))
+assert.ok(byID.get('KR-PIPC-QOOKKA-20250723')?.summary.includes('60 days'))
+assert.ok(byID.get('KR-KFTC-NEXON-20261223-LITIGATION')?.origin.includes('secondary discovery'))
+assert.equal(related(byID.get('KR-KFTC-CONSUMER-PLAN-20261221')!).length,0)
+
+assert.equal(byID.get('KR-GAME-19242-20240322')?.date,'2024-03-22')
+assert.equal(byID.get('KR-GAME-20738-20250801')?.date,'2025-08-01')
+assert.ok(detailedLaws['KR-ECOMMERCE-21312-2026'].tierNote.includes('monthly domestic consumers'))

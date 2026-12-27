@@ -2097,5 +2097,37 @@
     "failures": 0,
     "last_sitting": "2026-12-16",
     "next_scheduled": "2027-02-02"
+  },
+  "korea_regulators": {
+    "routes": 8,
+    "requests": 54,
+    "discovery_requests": 49,
+    "drain_requests": 5,
+    "documents": 30,
+    "pdf_text": 19,
+    "detail_body": 10,
+    "partial_ocr": 1,
+    "failures": 1,
+    "queued": 1,
+    "press_releases": 7,
+    "kftc_releases": 9,
+    "explicit_older_routes": 3,
+    "grac_routes": 2,
+    "grac_current_requests": 3,
+    "grac_current_documents": 0,
+    "grac_historic_requests": 6,
+    "grac_historic_documents": 3,
+    "dark_patterns_consultation": true,
+    "decision_register": {
+      "metadata_refs": 36,
+      "pages": 4,
+      "requests": 48,
+      "documents": 11,
+      "detail_body": 3,
+      "pdf_text": 8,
+      "initial_failed_details": 2,
+      "older_rechecked": 2,
+      "decision_lookback_days": 45
+    }
   }
 }

@@ -969,14 +969,20 @@
         "Original Act 7941 promulgated 28 April 2006; took effect 29 October 2006.",
         "Act 20485 amended 22 October 2024; official version effective 23 October 2025.",
         "Enforcement Decree Art. 19-2 version effective 24 March 2026.",
-        "Act 22085 promulgated 20 October 2026; future version effective 21 April 2027, not yet operative."
+        "Act 22085 promulgated 20 October 2026; future version effective 21 April 2027, not yet operative.",
+        "Act 19242 promulgated 21 March 2023, odds disclosure effective 22 March 2024.",
+        "Act 20738 promulgated 31 January 2025, civil remedies effective 1 August 2025.",
+        "GRAC chance-item redress centre public site opened 31 August 2026."
       ],
       "sources": [
         "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20061029&lsiSeq=73800",
         "https://www.law.go.kr/LSW/lsInfoP.do?lsId=010196",
         "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1025570491",
         "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lspttninfSeq=56614",
-        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291207"
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291207",
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20240322&lsiSeq=248887",
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20250801&lsiSeq=268737",
+        "https://item.grac.or.kr/notice/952D5053A4FF11F1884EF220EFB54FAE"
       ],
       "evidence": "Official Korean Law Information Centre · original and version-specific statutory references. Full amendment history not yet certified.",
       "alert": false,
@@ -2862,6 +2868,135 @@
       "evidence": "Actual complete royal-assent Chapter 34 text and current official LEGISinfo; precise Part 1/Part 2 timing and contingent implementation. Official 14 December Journals contain actual House response to Senate amendments; no actual new platform enforcement inferred.",
       "alert": false,
       "historical_not_new": true
+    },
+    {
+      "id": "KR-PIPA-2011",
+      "market": "KR",
+      "title": "Personal Information Protection Act (PIPA) · Acts 10465 and 21445",
+      "status": "Original promulgated 29 March 2011; effective 30 September 2011. Act 21445 promulgated 10 March 2026, principal amendments effective 11 September 2026; selected certification/fine provisions 1 July 2027.",
+      "sector": "Social media / Video games / AI companions / General / other",
+      "lens": "Online safety",
+      "sources": [
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260911&lsiSeq=283839",
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20110930&lsiSeq=111327",
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261110&lsiSeq=291731",
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?ancYnChk=&chrClsCd=010202&lsJoLnkSeq=1029334873"
+      ],
+      "points": [
+        "When consent required for under-14s, obtain and verify legal guardian consent; minimal guardian-contact data exception. Child notices clear and understandable. Distinguish optional consent.",
+        "Separate consent or statutory basis for sensitive data; enable access, correction/deletion and processing suspension subject to statutory exceptions.",
+        "Do not collect Korean resident registration numbers for game events absent specific statutory or permitted exceptional basis; encrypt lawful records and provide non-ID account registration.",
+        "Notify breach within 72 hours, report qualifying breaches (≥1,000, sensitive/unique IDs or unlawful external access); specified suspected-breach notices also within 72 hours; exceptions apply.",
+        "For significant fully automated decisions, applicable rights to refusal or explanation, review and meaningful information; statutory exceptions.",
+        "Lawful basis, purpose limitation and minimum collection; separate disclosures/consent where required; promptly destroy unnecessary data unless retention law applies.",
+        "Cross-border transfers require a permitted basis and safeguards; implement technical, administrative and physical protection.",
+        "Management accountability, CPO independence; enhanced-tier appointment/change/removal reports within six months, subject to extension.",
+        "Offshore controllers designate local agent if total revenue ≥KRW1tn, daily average ≥1m domestic data subjects or PIPC designation; supervise and train annually.",
+        "Specified breaches up to 3% turnover; up to 10% for qualifying repeat, ≥10m impacted or disobeyed order cases. Exclude unrelated turnover; applicable conditions and transitions."
+      ],
+      "evidence": "Review · official primary sources, provision-level summary; legal status and coverage separately assessed.",
+      "alert": false,
+      "historical_not_new": true,
+      "context": []
+    },
+    {
+      "id": "KR-ECOMMERCE-21312-2026",
+      "market": "KR",
+      "title": "Act on Consumer Protection in Electronic Commerce · Act 6687 and 2026 amendment 21312",
+      "status": "Original Act 6687 promulgated 30 March 2002, effective 1 July 2002. Act 21312 promulgated 20 January 2026; principal amendments effective 21 July. Domestic representative duties commence 21 January 2027; procedural change 7 February 2027.",
+      "sector": "Social media / Video games / General / other",
+      "lens": "Online safety",
+      "sources": [
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260721&lsiSeq=282793",
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261201&lsiSeq=292285",
+        "https://www.korea.kr/news/policyNewsView.do?newsId=148924372",
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20020701&lsiSeq=47581",
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20270121&lsiSeq=288143"
+      ],
+      "points": [
+        "Intermediaries identify seller status, disclose seller details, address disputes and may bear joint liability; specified duties for consumer-to-consumer transactions.",
+        "Prohibit deceptive or misleading information and practices influencing purchase decisions or obstructing cancellation, including materially misleading chance-based item information.",
+        "Provide material price, terms, cancellation and refund information and fulfil withdrawal/refund duties; digital content exceptions depend on prescribed safeguards.",
+        "Prohibit specified online-interface dark patterns: hidden total mandatory price, preselected additional purchases, misleading choice presentation, unjustified cancellation obstacles and repeated requests to change choice. Exception if users can suppress repeat requests for at least seven days.",
+        "If publishing consumer reviews, disclose duration, ratings/removal criteria and appeal procedures in the prescribed accessible screen.",
+        "From 21 January 2027, offshore online traders/intermediaries meeting thresholds designate local representatives in writing, submit/publicly disclose details, and perform specified remediation and regulatory cooperation.",
+        "KFTC may issue corrective/relief/publication orders; qualifying suspension alternatives include penalties based on relevant revenue, up to KRW50m when unquantifiable."
+      ],
+      "evidence": "Review · official primary sources, provision-level summary; legal status and coverage separately assessed.",
+      "alert": false,
+      "historical_not_new": true,
+      "context": [
+        "Original Act 6687 actual official version retrieved. Do not apply current text retrospectively."
+      ]
+    },
+    {
+      "id": "KR-KFTC-GAME-TERMS-2024",
+      "market": "KR",
+      "title": "Online and mobile game standard terms · KFTC 2024 revision",
+      "status": "Model contract terms revised 26 February 2024; standard terms, not a blanket statute.",
+      "sector": "Video games",
+      "lens": "Online safety",
+      "sources": [
+        "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156617123",
+        "https://www.korea.kr/news/policyNewsView.do?newsId=148927317"
+      ],
+      "points": [
+        "Specify disclosure of item types and supply probabilities in line with Game Industry Promotion Act; distinguish statutory duty from voluntary model terms.",
+        "Maintain a dedicated paid-item refund contact channel for at least 30 days after service closure; facilitate already existing refund entitlement for unused/unexpired paid items."
+      ],
+      "evidence": "Review · official primary sources, provision-level summary; legal status and coverage separately assessed.",
+      "alert": false,
+      "historical_not_new": true,
+      "context": []
+    },
+    {
+      "id": "KR-PIPC-DARK-PATTERNS-2026",
+      "market": "KR",
+      "title": "PIPC draft privacy dark-pattern casebook · public feedback",
+      "status": "Draft guidance consultation opened 24 December 2026; closes 8 January 2027; not binding new law.",
+      "sector": "Social media / Video games / General / other",
+      "lens": "Online safety",
+      "sources": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12758",
+        "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561870&fileSn=0&fileExtsn=pdf&cnvCnt="
+      ],
+      "points": [
+        "Avoid unclear consent notices, hidden optional clauses in agree-all, and treating general service use or social login as consent to optional processing.",
+        "Keep optional consent separate and visibly distinguish choices; do not preselect agreement or make withdrawal harder than consent.",
+        "Avoid inappropriate privacy defaults, hidden controls, repeated consent prompts and barriers to account deletion including social-login cancellation.",
+        "Game account and app interfaces are potential cross-sector use cases; avoid forcing optional fields, obstructing refusal or deletion. No separate paid-item or loot-box rule in this draft.",
+        "Casebook references lawful processing, minimal collection and clear separate consent; contractual necessity can justify processing without consent. Illustrations do not require consent for every data use."
+      ],
+      "evidence": "Review · official primary sources, provision-level summary; legal status and coverage separately assessed.",
+      "alert": false,
+      "historical_not_new": false,
+      "deadline": "2027-01-08",
+      "context": []
+    },
+    {
+      "id": "KR-PIPC-CHILD-PLAN-2026",
+      "market": "KR",
+      "title": "Child and youth personal-data protection reform roadmap · PIPC",
+      "status": "Reported at 23 December 2026 Commission meeting, published 24 December; proposed policy agenda, not an introduced bill or launched consultation.",
+      "sector": "Social media / Video games / AI companions / General / other",
+      "lens": "Online safety",
+      "sources": [
+        "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561872&fileSn=2&fileExtsn=pdf&cnvCnt=",
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12760"
+      ],
+      "points": [
+        "Age assurance proportionate to service risks, minimum necessary data and restricted secondary use; separate age-verification obligations would be defined by relevant laws.",
+        "Private defaults, optional collection and sharing off; strict change limits below 14; youth 14–18 informed choices. Child-friendly notices and visual explanations.",
+        "High-child-use large services with public/recommendation features, including games, are a priority for design review; no blanket game age ban or loot-box restriction proposed here.",
+        "Extend guardian consent to under-14 contractual-basis processing; allow defined adult carers/relatives or institutions to act where guardian unavailable. Proposed change to current PIPA.",
+        "Codify child-specific privacy principle and deletion right for self-authored personal-data posts made before age 19; statutory basis for Eraser service.",
+        "Pilot support for third-party reshares/parental sharenting; guardians consider child best interests and age/maturity. No universal mandatory third-party removal established. Re-notify on reaching age 14.",
+        "2027 stakeholder discussions/age-assurance guidance and expanded Eraser pilot; third-party deletion legal basis planned first half 2027 after consensus. Formal filing/consultation not verified."
+      ],
+      "evidence": "Review · official primary sources, provision-level summary; legal status and coverage separately assessed.",
+      "alert": false,
+      "historical_not_new": false,
+      "context": []
     }
   ],
   "items": [
@@ -12854,6 +12989,1037 @@
       "alert": false,
       "deadline": "",
       "stance": ""
+    },
+    {
+      "id": "KR-PIPA-ENACT",
+      "market": "KR",
+      "instrument": "KR-PIPA-2011",
+      "date": "2011-03-29",
+      "kind": "Legislation",
+      "stage": "Promulgated",
+      "title": "PIPA · original Act 10465",
+      "summary": "Original national data-protection statute enacted.",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20110930&lsiSeq=111327",
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20110930&lsiSeq=111327"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "Privacy · child data, security and regulatory accountability",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-PIPA-EFFECT",
+      "market": "KR",
+      "instrument": "KR-PIPA-2011",
+      "date": "2011-09-30",
+      "kind": "Legislation",
+      "stage": "Original entry into force",
+      "title": "PIPA · original commencement",
+      "summary": "Original statute commenced on 30 September 2011.",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20110930&lsiSeq=111327",
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20110930&lsiSeq=111327"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "Privacy · child data, security and regulatory accountability",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-PIPA-2026-AMEND",
+      "market": "KR",
+      "instrument": "KR-PIPA-2011",
+      "date": "2026-03-10",
+      "kind": "Legislation",
+      "stage": "Amendment promulgated",
+      "title": "PIPA · Act 21445",
+      "summary": "Amended management accountability, CPO independence, suspected breach notifications and enhanced sanction tiers; phased commencement.",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260911&lsiSeq=283839",
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260911&lsiSeq=283839"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "Privacy · child data, security and regulatory accountability",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-PIPA-2026-EFFECT",
+      "market": "KR",
+      "instrument": "KR-PIPA-2011",
+      "date": "2026-09-11",
+      "kind": "Legislation",
+      "stage": "Principal amendment in force",
+      "title": "PIPA · principal 2026 amendments commence",
+      "summary": "Principal changes effective; certification and related fine provisions deferred until July 2027. Decree provides 72-hour breach/suspected breach notifications.",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260911&lsiSeq=283839",
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260911&lsiSeq=283839"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "Privacy · child data, security and regulatory accountability",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-PIPA-2027-EFFECT",
+      "market": "KR",
+      "instrument": "KR-PIPA-2011",
+      "date": "2027-07-01",
+      "kind": "Legislation",
+      "stage": "Scheduled specific provisions",
+      "title": "PIPA · deferred certification and fine provisions",
+      "summary": "Addendum Article 1 defers Article 32-2(1) proviso and Article 75(2)(15) until 1 July 2027. No extension inferred.",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260911&lsiSeq=283839",
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260911&lsiSeq=283839"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "Privacy · child data, security and regulatory accountability",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-ECOMMERCE-AMEND",
+      "market": "KR",
+      "instrument": "KR-ECOMMERCE-21312-2026",
+      "date": "2026-01-20",
+      "kind": "Legislation",
+      "stage": "Promulgated amendment",
+      "title": "Electronic Commerce Consumer Protection Act · Promulgated amendment",
+      "summary": "Act 21312 promulgated; principal and deferred provisions distinguished.",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260721&lsiSeq=282793",
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260721&lsiSeq=282793"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Digital consumer protection, commercial games and interface design",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-ECOMMERCE-EFFECT",
+      "market": "KR",
+      "instrument": "KR-ECOMMERCE-21312-2026",
+      "date": "2026-07-21",
+      "kind": "Legislation",
+      "stage": "Principal amendment effective",
+      "title": "Electronic Commerce Consumer Protection Act · Principal amendment effective",
+      "summary": "Review-transparency and other principal amendments effective; local agent mandate not yet in force.",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260721&lsiSeq=282793",
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260721&lsiSeq=282793"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Digital consumer protection, commercial games and interface design",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-ECOMMERCE-AGENT",
+      "market": "KR",
+      "instrument": "KR-ECOMMERCE-21312-2026",
+      "date": "2027-01-21",
+      "kind": "Legislation",
+      "stage": "Scheduled domestic representative duties",
+      "title": "Electronic Commerce Consumer Protection Act · Scheduled domestic representative duties",
+      "summary": "Addendum delays Art. 20-5 and associated corrective/fine provisions until one year after promulgation (21 January 2027).",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260721&lsiSeq=282793",
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260721&lsiSeq=282793"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Digital consumer protection, commercial games and interface design",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-ECOMMERCE-PROCEDURE",
+      "market": "KR",
+      "instrument": "KR-ECOMMERCE-21312-2026",
+      "date": "2027-02-07",
+      "kind": "Legislation",
+      "stage": "Scheduled procedure amendment",
+      "title": "Electronic Commerce Consumer Protection Act · Scheduled procedure amendment",
+      "summary": "Addendum separately fixes procedural cross-reference changes under Article 39(3) for 7 February 2027.",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260721&lsiSeq=282793",
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260721&lsiSeq=282793"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Digital consumer protection, commercial games and interface design",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-KFTC-TERMS-20240226",
+      "market": "KR",
+      "instrument": "KR-KFTC-GAME-TERMS-2024",
+      "date": "2024-02-26",
+      "kind": "Milestone",
+      "stage": "Model terms revised",
+      "title": "KFTC game standard terms revised",
+      "summary": "KFTC revised online/mobile game model terms to expressly reference probability disclosure and require a refund channel for at least 30 days after service closure. Not a general statutory refund extension.",
+      "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156617123",
+      "citations": [
+        "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156617123"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game monetisation, odds and service closure",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-PIPC-DARK-PATTERNS-OPEN",
+      "market": "KR",
+      "instrument": "KR-PIPC-DARK-PATTERNS-2026",
+      "date": "2026-12-24",
+      "kind": "Consultation",
+      "stage": "Open · draft guidance feedback",
+      "title": "Privacy dark-pattern casebook · consultation open",
+      "summary": "PIPC seeks comments on draft casebook from 24 December to 8 January. It reports examining 300 websites/apps June–October and finding about 140 suspected dark-pattern examples. Four categories and ten subtypes; not a new statute or definitive infringement finding.",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12758",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12758",
+        "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561870&fileSn=0&fileExtsn=pdf&cnvCnt="
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Privacy dark patterns · consent, default settings and account deletion",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "2027-01-08",
+      "stance": ""
+    },
+    {
+      "id": "KR-PIPC-DARK-PATTERNS-DEADLINE",
+      "market": "KR",
+      "instrument": "KR-PIPC-DARK-PATTERNS-2026",
+      "date": "2027-01-08",
+      "kind": "Deadline",
+      "stage": "Public feedback closes",
+      "title": "PIPC privacy dark-pattern casebook · comments close",
+      "summary": "Official notice requests stakeholder feedback until 8 January 2027. Draft may change; final issuance not established.",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12758",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12758"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Consultation deadline",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "2027-01-08",
+      "stance": ""
+    },
+    {
+      "id": "KR-PIPC-CHILD-PLAN-ANNOUNCEMENT",
+      "market": "KR",
+      "instrument": "KR-PIPC-CHILD-PLAN-2026",
+      "date": "2026-12-24",
+      "kind": "Statement",
+      "stage": "Reform roadmap published · no formal bill filing yet",
+      "title": "PIPC child privacy reform roadmap",
+      "summary": "Proposes under-14 consent expansion, under-14 versus 14–18 privacy settings, age-assurance guidance, erasure and sharenting safeguards. Large child-heavy SNS/video/game services prioritized; 2027 consultation and expanded pilot planned but not launched.",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12760",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12760",
+        "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561872&fileSn=2&fileExtsn=pdf&cnvCnt="
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "Child privacy · age-appropriate design, guardian consent and deletion",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "stance": "Supports proactive age-differentiated privacy safeguards",
+      "speaker": "Song Kyung-hee (송경희)",
+      "office": "Personal Information Protection Commission",
+      "role": "Chair",
+      "target": "",
+      "proposition": "Child privacy · age-appropriate design, guardian consent and deletion"
+    },
+    {
+      "id": "KR-PIPC-APEC-20261222",
+      "market": "KR",
+      "instrument": "KR-PIPC-CHILD-PLAN-2026",
+      "date": "2026-12-22",
+      "kind": "Statement",
+      "stage": "Comparative study released · nonbinding policy recommendations",
+      "title": "PIPC APEC comparative child-privacy study",
+      "summary": "PIPC published comparative research on eight areas, including age assurance, privacy by design, profiling and child-friendly notices, and 14 recommendations for interoperable safeguards. Research intended to inform domestic reform, not formal new law.",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12746",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12746"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "International policy · child privacy and regulatory interoperability",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "stance": "Supports shared child-privacy principles and regulatory interoperability",
+      "speaker": "Lee Jung-ryul (이정렬)",
+      "office": "Personal Information Protection Commission",
+      "role": "Vice chair",
+      "target": "",
+      "proposition": "International policy · child privacy and regulatory interoperability"
+    },
+    {
+      "id": "KR-KFTC-CONSUMER-PLAN-20261221",
+      "market": "KR",
+      "instrument": "KR-ECOMMERCE-21312-2026",
+      "date": "2026-12-21",
+      "kind": "Statement",
+      "stage": "2027 policy plan approved · proposed statutory directions",
+      "title": "Consumer Policy Committee approves 2027 plan",
+      "summary": "The agency’s 12-page release records 152 approved tasks; KFTC dark-pattern investigations and improvement plans, proposed network-law algorithm disclosure/T&C/transparency reports, electronic-commerce reforms for harmful illegal goods/services, and exploration of group litigation. No new specific bill or consultation opened in this report.",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794739",
+      "citations": [
+        "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794739",
+        "https://www.korea.kr/common/download.do?fileId=198615433&tblKey=GMN"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Platform accountability · dark patterns, algorithm transparency and collective redress",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "stance": "Supports strengthened platform consumer duties and collective redress",
+      "speaker": "Joo Byung-ki (주병기)",
+      "office": "Korea Fair Trade Commission",
+      "role": "Chair",
+      "target": "",
+      "proposition": "Platform accountability · dark patterns, algorithm transparency and collective redress"
+    },
+    {
+      "id": "KR-PIPC-FACEBOOK-20201125",
+      "market": "KR",
+      "instrument": "KR-PIPA-2011",
+      "date": "2020-11-25",
+      "kind": "Enforcement",
+      "stage": "Administrative sanction and referral",
+      "title": "Facebook · third-party data sharing",
+      "summary": "PIPC imposed approximately KRW6.7bn and referred the company to investigators for unauthorized sharing with app operators; later judicial decision is separate. No criminal disposition inferred.",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=6954",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=6954",
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11061"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Third-party data sharing and consent",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-PIPC-FACEBOOK-20250313",
+      "market": "KR",
+      "instrument": "KR-PIPA-2011",
+      "date": "2025-03-13",
+      "kind": "Enforcement",
+      "stage": "Supreme Court dismissal reported · final administrative challenge",
+      "title": "Facebook / Meta · 2020 data-sharing order upheld",
+      "summary": "PIPC confirms Supreme Court dismissed Meta’s challenge after first and second instance defeats. Suspended administrative measures resumed; no confirmation penalty paid or criminal case resolved.",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11061",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11061",
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=6954"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Third-party data sharing · judicial review",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-PIPC-GOOGLE-META-20220914",
+      "market": "KR",
+      "instrument": "KR-PIPA-2011",
+      "date": "2022-09-14",
+      "kind": "Enforcement",
+      "stage": "Administrative sanctions and correction orders",
+      "title": "Google and Meta · behavioural advertising consent",
+      "summary": "PIPC ordered correction and imposed approx. KRW69.2bn Google and KRW30.8bn Meta for collecting third-party activity data without appropriate consent for advertising. Subsequent judicial outcome distinct.",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=8221",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=8221"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Behavioural advertising consent",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-PIPC-GOOGLE-META-20250123",
+      "market": "KR",
+      "instrument": "KR-PIPA-2011",
+      "date": "2025-01-23",
+      "kind": "Enforcement",
+      "stage": "First-instance dismissal reported",
+      "title": "Google and Meta · targeted advertising appeals",
+      "summary": "Seoul Administrative Court dismissed claims to annul the 2022 orders and penalties, per actual PIPC release. Later appeal or final payment not independently verified.",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=10960",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=10960",
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=8221"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Behavioural advertising · judicial review",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-PIPC-META-IRELAND-IG-20230726",
+      "market": "KR",
+      "instrument": "KR-PIPA-2011",
+      "date": "2023-07-26",
+      "kind": "Enforcement",
+      "stage": "Administrative penalties under historic network law",
+      "title": "Meta Ireland and Instagram · behavioural advertising",
+      "summary": "PIPC imposed KRW6.517bn and KRW886m respectively for unlawful third-party behavioural data consent under former Network Act Art. 22(1). Additional hidden social-login tracking assessment deferred for voluntary rectification, not a final finding on that issue.",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=9054",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=9054"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Behavioural advertising and social login",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-PIPC-META-20241104",
+      "market": "KR",
+      "instrument": "KR-PIPA-2011",
+      "date": "2024-11-04",
+      "kind": "Enforcement",
+      "stage": "Combined penalties and corrective orders",
+      "title": "Meta · sensitive-data advertising and access rights",
+      "summary": "PIPC imposed KRW21.6232bn combined penalties and fines after finding unlawful sensitive-data advertising processing, unjustified access refusal and security failures. Ordered lawful basis, safeguards and meaningful access responses. This is separate from 2022 behavioural data case.",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=10726",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=10726"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Sensitive data, advertising and access rights",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-PIPC-META-20251210",
+      "market": "KR",
+      "instrument": "KR-PIPA-2011",
+      "date": "2025-12-10",
+      "kind": "Enforcement",
+      "stage": "Implementation check · corrective steps confirmed",
+      "title": "Meta · sensitive targeting options removed",
+      "summary": "Commission’s 2025 first-half remediation review confirmed Meta removed sensitive-data targeting options in response to November 2024 order. Do not count as a new sanction or assert full payment.",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11670",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11670",
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=10726"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Sensitive data enforcement follow-up",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-PIPC-QOOKKA-20250723",
+      "market": "KR",
+      "instrument": "KR-PIPA-2011",
+      "date": "2025-07-23",
+      "kind": "Enforcement",
+      "stage": "Administrative penalty and correction order · 2025-016-233",
+      "title": "Qookka Entertainment · national ID collection",
+      "summary": "Formal public decision 2025-016-233 confirms KRW93.7m penalty; stop collecting Korean resident registration numbers without lawful basis for mobile game events, and submit implementation results within 60 days of service of order. 41 records collected. PIPA Art. 24-2(1).",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11381",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11381",
+        "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=CYLFILE_000000018449&fileSn=2&fileExtsn=pdf&cnvCnt=2"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game event monetisation and data minimisation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-PIPC-QOOKKA-20260513",
+      "market": "KR",
+      "instrument": "KR-PIPA-2011",
+      "date": "2026-05-13",
+      "kind": "Enforcement",
+      "stage": "Regulator implementation review",
+      "title": "Qookka Entertainment · corrective steps checked",
+      "summary": "PIPC confirms overseas provider implemented resident-ID collection limits and prohibition checklist in internal management planning and employee training. Not another penalty or proof of payment.",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12067",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12067",
+        "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=CYLFILE_000000018449&fileSn=2&fileExtsn=pdf&cnvCnt=2"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming provider data protection follow-up",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-PIPC-2K-20251210",
+      "market": "KR",
+      "instrument": "KR-PIPA-2011",
+      "date": "2025-12-10",
+      "kind": "Enforcement",
+      "stage": "Administrative penalty, fine and publication",
+      "title": "2K Games · helpdesk data breach",
+      "summary": "Regulator imposed KRW194.51m penalty and KRW7.2m fine (KRW201.71m total); 2022 helpdesk incident affected approximately 12,906 Korean data subjects. Found insufficient safe authentication and delayed notice/report under former Arts. 29, 39-4(1), then 24-hour rule. Current rule differs.",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11672",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11672",
+        "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000560260&fileSn=1&fileExtsn=pdf&cnvCnt="
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming provider data security and breach notice",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-KFTC-LOOTBOX-20180330",
+      "market": "KR",
+      "instrument": "KR-ECOMMERCE-21312-2026",
+      "date": "2018-03-30",
+      "kind": "Enforcement",
+      "stage": "Regulator announces corrective orders and penalties",
+      "title": "Nexon, Netmarble and NextFloor · loot-box deception",
+      "summary": "KFTC briefing announces corrective measures and fines for three providers; approx. KRW984m provisional penalties across Nexon/Netmarble. Misleading acquisition chances/duration for random items; exact subsequent individual penalty outcomes must be checked. Historical e-commerce law.",
+      "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156261741",
+      "citations": [
+        "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156261741"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Paid random items · deceptive acquisition probabilities",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-KFTC-NEXON-20240103",
+      "market": "KR",
+      "instrument": "KR-ECOMMERCE-21312-2026",
+      "date": "2024-01-03",
+      "kind": "Enforcement",
+      "stage": "Corrective order and initial provisional penalty · contested",
+      "title": "Nexon · MapleStory and Bubble Fighter odds",
+      "summary": "KFTC announced correction and approximately KRW11.6bn provisional penalty for unfavorable probability changes without notice or with misleading notices; included zero-probability options. Enforcement under then-applicable e-commerce deceptive practice law, not later odds-disclosure rule. Appeal status update pending official docket.",
+      "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156609050",
+      "citations": [
+        "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156609050",
+        "https://www.korea.kr/news/policyNewsView.do?newsId=148924372"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Loot-box transparency, deception and monetisation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-KFTC-NEXON-20240925",
+      "market": "KR",
+      "instrument": "KR-ECOMMERCE-21312-2026",
+      "date": "2024-09-25",
+      "kind": "Enforcement",
+      "stage": "Collective consumer remedy · government public notice",
+      "title": "Nexon · MapleStory collective compensation",
+      "summary": "Official government announcement confirms separately agreed approximately KRW21.9bn compensation for about 800,000 eligible players, following Korea Consumer Agency group dispute mediation. This is compensation, not additional administrative fine; actual individual payments not tracked.",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148934365",
+      "citations": [
+        "https://www.korea.kr/news/policyNewsView.do?newsId=148934365",
+        "https://www.korea.kr/news/policyNewsView.do?newsId=148934362"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Loot-box consumer redress",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-KFTC-NEXON-20261223-LITIGATION",
+      "market": "KR",
+      "instrument": "KR-ECOMMERCE-21312-2026",
+      "date": "2026-12-23",
+      "kind": "Milestone",
+      "stage": "Reported final hearing / revised penalty · primary docket unresolved",
+      "title": "Nexon · reported hearing in loot-box penalty challenge",
+      "summary": "Two Korean business/industry reports describe a 23 December final hearing, revised KFTC penalty calculation reducing earlier assessment (revised amount undisclosed) and scheduled Seoul High Court decision 17 February 2027. Primary revised decision or docket not retrieved; not a judgment or confirmed final penalty.",
+      "url": "https://view.asiae.co.kr/article/IT/2026122410262532700",
+      "citations": [
+        "https://view.asiae.co.kr/article/IT/2026122410262532700",
+        "https://www.gamey.kr/news/articleView.html?idxno=3020531",
+        "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156609050"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Loot-box enforcement appeal · pending primary evidence",
+      "priority": true,
+      "origin": "Review · secondary discovery pending primary verification",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-PIPC-OPENAI-20230726",
+      "market": "KR",
+      "instrument": "KR-PIPA-2011",
+      "date": "2023-07-26",
+      "kind": "Enforcement",
+      "stage": "Administrative fine and improvement recommendation",
+      "title": "OpenAI · ChatGPT breach reporting",
+      "summary": "PIPC imposed KRW3.6m fine for failure to report a breach within then-applicable 24 hours; 687 Korean users identified. Technical security duty violation not established. Recurrence prevention and regulatory cooperation recommended; general AI service, not companion-specific.",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=9055",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=9055"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI provider personal-data breach",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-PIPC-DEEPSEEK-20250215",
+      "market": "KR",
+      "instrument": "KR-PIPA-2011",
+      "date": "2025-02-15",
+      "kind": "Enforcement",
+      "stage": "Recommended temporary restriction accepted",
+      "title": "DeepSeek · new app downloads paused",
+      "summary": "Provider accepted regulator recommendation to pause new app-market downloads in Korea while privacy review proceeded; existing app/web use not blocked. Voluntary remedial arrangement, not fine or judicial ban.",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11007",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11007"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Generative AI provider privacy and access",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-PIPC-DEEPSEEK-20250423",
+      "market": "KR",
+      "instrument": "KR-PIPA-2011",
+      "date": "2025-04-23",
+      "kind": "Enforcement",
+      "stage": "Inspection findings and corrective recommendations",
+      "title": "DeepSeek · privacy inspection and transfers",
+      "summary": "PIPC recommended lawful overseas-transfer basis, immediate destruction of previously improperly transferred data, Korean-language policy and service transparency; prior cessation of prompt transfer reported 10 April. No fine here; current app-market status unverified.",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11145",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11145",
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11007"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Generative AI privacy · cross-border transfers",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-PIPC-AI-POLICY-20260909",
+      "market": "KR",
+      "instrument": "KR-PIPA-2011",
+      "date": "2026-09-09",
+      "kind": "Enforcement",
+      "stage": "Improvement recommendations following review",
+      "title": "Wrtn, DeepSeek and OpenAI · privacy rights and local agents",
+      "summary": "PIPC recommended rights-handling improvements to Wrtn/DeepSeek and local-agent grievance management for OpenAI as part of five-provider response. Not a merit fine; other unrelated provider cases not included; no companion-specific liability found.",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12499",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12499"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI provider privacy controls and local representation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-ECOMMERCE-ORIGINAL",
+      "market": "KR",
+      "instrument": "KR-ECOMMERCE-21312-2026",
+      "date": "2002-03-30",
+      "kind": "Legislation",
+      "stage": "Original statute promulgated",
+      "title": "Electronic Commerce Act · Act 6687",
+      "summary": "Original Act 6687 enacted, not the later 2026 amendment.",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20020701&lsiSeq=47581",
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20020701&lsiSeq=47581"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Digital consumer protection and gaming monetisation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-ECOMMERCE-ORIGINAL-EFFECT",
+      "market": "KR",
+      "instrument": "KR-ECOMMERCE-21312-2026",
+      "date": "2002-07-01",
+      "kind": "Legislation",
+      "stage": "Original statute effective",
+      "title": "Electronic Commerce Act · original commencement",
+      "summary": "Official addendum Article 1: the 2002 Act commences 1 July 2002.",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20020701&lsiSeq=47581",
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20020701&lsiSeq=47581"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Digital consumer protection and gaming monetisation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-GAME-19242-20230321",
+      "market": "KR",
+      "instrument": "KR-GAME-7941-2006",
+      "date": "2023-03-21",
+      "kind": "Legislation",
+      "stage": "Amendment promulgated",
+      "title": "Game Industry Act · Act 19242",
+      "summary": "Amendment creates statutory probability disclosure and corrective action provisions, effective 22 March 2024.",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20240322&lsiSeq=248887",
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20240322&lsiSeq=248887"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Digital consumer protection and gaming monetisation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-GAME-19242-20240322",
+      "market": "KR",
+      "instrument": "KR-GAME-7941-2006",
+      "date": "2024-03-22",
+      "kind": "Legislation",
+      "stage": "Loot-box disclosure effective",
+      "title": "Game Industry Act · chance-based item disclosure commences",
+      "summary": "Article 33(2) mandatory probability information and Article 38(9)–(10) corrective action take effect. Different from earlier KFTC deceptive practice enforcement.",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20240322&lsiSeq=248887",
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20240322&lsiSeq=248887"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Digital consumer protection and gaming monetisation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-GAME-20738-20250131",
+      "market": "KR",
+      "instrument": "KR-GAME-7941-2006",
+      "date": "2025-01-31",
+      "kind": "Legislation",
+      "stage": "Amendment promulgated",
+      "title": "Game Industry Act · Act 20738",
+      "summary": "Article 33-2 establishes civil compensation, enhanced damages and redress centre. Effective August 2025.",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20250801&lsiSeq=268737",
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20250801&lsiSeq=268737"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Digital consumer protection and gaming monetisation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-GAME-20738-20250801",
+      "market": "KR",
+      "instrument": "KR-GAME-7941-2006",
+      "date": "2025-08-01",
+      "kind": "Legislation",
+      "stage": "Civil remedies effective",
+      "title": "Game Industry Act · chance-based item civil remedies",
+      "summary": "Article 33-2 applies to breaches after commencement: no liability if provider proves absence of negligence or intent; deliberate breach can attract up to triple proven damage; court may estimate difficult loss.",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20250801&lsiSeq=268737",
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20250801&lsiSeq=268737"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Digital consumer protection and gaming monetisation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "KR-GRAC-RECOURSE-20260831",
+      "market": "KR",
+      "instrument": "KR-GAME-7941-2006",
+      "date": "2026-08-31",
+      "kind": "Milestone",
+      "stage": "Official public redress website launched",
+      "title": "GRAC · chance-item redress centre",
+      "summary": "Actual notice confirms site launch for prompt, systematic remedies for probability-disclosure violations; counseling, applications, relief and follow-up. No individual claims collected.",
+      "url": "https://item.grac.or.kr/notice/952D5053A4FF11F1884EF220EFB54FAE",
+      "citations": [
+        "https://item.grac.or.kr/notice/952D5053A4FF11F1884EF220EFB54FAE"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Digital consumer protection and gaming monetisation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
     }
   ],
   "corrections": {
@@ -14215,6 +15381,108 @@
       "decision": "include",
       "subject": "TikTok",
       "jurisdiction": "NP"
+    },
+    "KR-PIPC-FACEBOOK-20201125": {
+      "decision": "include",
+      "subject": "Facebook / Meta",
+      "jurisdiction": "KR",
+      "reason": "Verified provider-level regulatory development; not an individual case."
+    },
+    "KR-PIPC-FACEBOOK-20250313": {
+      "decision": "include",
+      "subject": "Facebook / Meta",
+      "jurisdiction": "KR",
+      "reason": "Verified provider-level regulatory development; not an individual case."
+    },
+    "KR-PIPC-GOOGLE-META-20220914": {
+      "decision": "include",
+      "subject": "Google and Meta",
+      "jurisdiction": "KR",
+      "reason": "Verified provider-level regulatory development; not an individual case."
+    },
+    "KR-PIPC-GOOGLE-META-20250123": {
+      "decision": "include",
+      "subject": "Google and Meta",
+      "jurisdiction": "KR",
+      "reason": "Verified provider-level regulatory development; not an individual case."
+    },
+    "KR-PIPC-META-IRELAND-IG-20230726": {
+      "decision": "include",
+      "subject": "Meta Ireland and Instagram",
+      "jurisdiction": "KR",
+      "reason": "Verified provider-level regulatory development; not an individual case."
+    },
+    "KR-PIPC-META-20241104": {
+      "decision": "include",
+      "subject": "Meta",
+      "jurisdiction": "KR",
+      "reason": "Verified provider-level regulatory development; not an individual case."
+    },
+    "KR-PIPC-META-20251210": {
+      "decision": "include",
+      "subject": "Meta",
+      "jurisdiction": "KR",
+      "reason": "Verified provider-level regulatory development; not an individual case."
+    },
+    "KR-PIPC-QOOKKA-20250723": {
+      "decision": "include",
+      "subject": "Qookka Entertainment",
+      "jurisdiction": "KR",
+      "reason": "Verified provider-level regulatory development; not an individual case."
+    },
+    "KR-PIPC-QOOKKA-20260513": {
+      "decision": "include",
+      "subject": "Qookka Entertainment",
+      "jurisdiction": "KR",
+      "reason": "Verified provider-level regulatory development; not an individual case."
+    },
+    "KR-PIPC-2K-20251210": {
+      "decision": "include",
+      "subject": "2K Games",
+      "jurisdiction": "KR",
+      "reason": "Verified provider-level regulatory development; not an individual case."
+    },
+    "KR-KFTC-LOOTBOX-20180330": {
+      "decision": "include",
+      "subject": "Nexon, Netmarble and NextFloor",
+      "jurisdiction": "KR",
+      "reason": "Verified provider-level regulatory development; not an individual case."
+    },
+    "KR-KFTC-NEXON-20240103": {
+      "decision": "include",
+      "subject": "Nexon",
+      "jurisdiction": "KR",
+      "reason": "Verified provider-level regulatory development; not an individual case."
+    },
+    "KR-KFTC-NEXON-20240925": {
+      "decision": "include",
+      "subject": "Nexon",
+      "jurisdiction": "KR",
+      "reason": "Verified provider-level regulatory development; not an individual case."
+    },
+    "KR-PIPC-OPENAI-20230726": {
+      "decision": "include",
+      "subject": "OpenAI",
+      "jurisdiction": "KR",
+      "reason": "Verified provider-level regulatory development; not an individual case."
+    },
+    "KR-PIPC-DEEPSEEK-20250215": {
+      "decision": "include",
+      "subject": "DeepSeek",
+      "jurisdiction": "KR",
+      "reason": "Verified provider-level regulatory development; not an individual case."
+    },
+    "KR-PIPC-DEEPSEEK-20250423": {
+      "decision": "include",
+      "subject": "DeepSeek",
+      "jurisdiction": "KR",
+      "reason": "Verified provider-level regulatory development; not an individual case."
+    },
+    "KR-PIPC-AI-POLICY-20260909": {
+      "decision": "include",
+      "subject": "Wrtn, DeepSeek and OpenAI",
+      "jurisdiction": "KR",
+      "reason": "Verified provider-level regulatory development; not an individual case."
     }
   },
   "annotations": {

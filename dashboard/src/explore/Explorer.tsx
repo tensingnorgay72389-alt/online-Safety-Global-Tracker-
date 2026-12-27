@@ -211,7 +211,7 @@ function Instrument({ id, rows }: { id: string; rows: Item[] }) {
           <h3>{h.points.length ? 'Selected requirements · further provision review needed' : 'Scope and evidence'}</h3>
           <ol>{h.points.slice(0,10).map(t=><li key={t}>{t}</li>)}</ol>
         </>}
-        <ul>{h.context.map(t=><li key={t}>{t}</li>)}</ul>
+        <ul>{(h.context||[]).map(t=><li key={t}>{t}</li>)}</ul>
         <p>{h.evidence}</p>
         {h.deadline && <p>Recorded profile deadline · {h.deadline}</p>}
         <div className="pills">

@@ -216,14 +216,14 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
     # A structured parliamentary list can enumerate hundreds of dates in one
     # page. Enumerate its pagination before draining truncated-detail tasks,
     # avoiding a single large first answer page starving the remaining indexes.
-    prefer_pages = "/written-questions/questions" in source.url or "/ls/questions/questions-and-answers" in source.url or "/rs/questions/questions-and-answers" in source.url or "mcst.go.kr/site/s_notice/press/" in source.url or "questions-statements-api.parliament.uk" in source.url or len(indexes)>1 or "congbao.chinhphu.vn/cong-bao.htm" in source.url
+    prefer_pages = "/written-questions/questions" in source.url or "/ls/questions/questions-and-answers" in source.url or "/rs/questions/questions-and-answers" in source.url or "mcst.go.kr/site/s_notice/press/" in source.url or "pipc.go.kr/np/default/agenda.do" in source.url or "pipc.go.kr/np/cop/bbs/" in source.url or "korea.kr/briefing/pressReleaseList.do" in source.url or "questions-statements-api.parliament.uk" in source.url or len(indexes)>1 or "congbao.chinhphu.vn/cong-bao.htm" in source.url
     while time.monotonic() < deadline:
         task = db.execute("""SELECT * FROM tasks WHERE source=? AND attempted<>?
                           ORDER BY (url=?) DESC, CASE WHEN ? THEN (kind='page') ELSE 0 END DESC,
                           (kind='doc' AND published<>'') DESC, (kind='page') DESC,
                           CASE WHEN ? AND kind='doc' THEN retrieval_priority(title) ELSE 0 END DESC,
                           attempted, rowid LIMIT 1""",
-                          (source.id, run, index, prefer_pages, '/written-questions/questions' in source.url or '/ls/questions/' in source.url or '/rs/questions/' in source.url or 'mcst.go.kr/site/s_notice/press/' in source.url)).fetchone()
+                          (source.id, run, index, prefer_pages, '/written-questions/questions' in source.url or '/ls/questions/' in source.url or '/rs/questions/' in source.url or 'mcst.go.kr/site/s_notice/press/' in source.url or 'pipc.go.kr/np/cop/bbs/' in source.url or 'korea.kr/briefing/pressReleaseList.do' in source.url)).fetchone()
         if not task:
             break
         url = task["url"]
@@ -243,7 +243,7 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
         try:
             final, data, mime = getter(url)
             records = list(parse_page(final, data, mime, source, task["kind"] == "doc", today,
-                                      since=since, listing_title=task["title"]))
+                                      since=since, listing_title=task["title"], listing_published=task["published"]))
             if not records:
                 raise ValueError("empty_or_unparsed")
             # Indian question indexes and official answer headers both purport
@@ -251,11 +251,17 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
             # not a verified current or historical development. Keep the lead
             # and exact conflicting date for manual review; never silently
             # resolve the discrepancy by preferring the convenient date.
-            if (task["kind"]=="doc" and "/questions/questions-and-answers" in source.url
-                and urlsplit(source.url).hostname=="sansad.in" and urlsplit(final).hostname=="sansad.in"
-                and re.match(r"/getFile/(?:lsapps/)?(?:loksabhaquestions/annex/|annex/)\d+/",urlsplit(final).path,re.I)):
+            final_url=urlsplit(final)
+            indian_answer=("/questions/questions-and-answers" in source.url
+                and urlsplit(source.url).hostname=="sansad.in" and final_url.hostname=="sansad.in"
+                and re.match(r"/getFile/(?:lsapps/)?(?:loksabhaquestions/annex/|annex/)\d+/",final_url.path,re.I))
+            korean_detail=((final_url.hostname=="pipc.go.kr" and final_url.path=="/np/cop/bbs/selectBoardArticle.do")
+                or (source.url.startswith("https://www.korea.kr/briefing/pressReleaseList.do") and final_url.hostname=="www.korea.kr" and final_url.path=="/briefing/pressReleaseView.do")
+                or (final_url.hostname=="item.grac.or.kr" and re.fullmatch(r"/api/public/bord/[12]/contents/[0-9A-Fa-f]{32}",final_url.path)))
+            if task["kind"]=="doc" and (indian_answer or korean_detail):
                 listed, listed_state = publication(task["published"],cutoff)
-                printed = {publication(r[3],cutoff)[0] for r in records if r[0]=="body" and r[3]}
+                comparable={"body","doc","missing"} if korean_detail else {"body"}
+                printed = {publication(r[3],cutoff)[0] for r in records if r[0] in comparable and r[3]}
                 printed.discard("")
                 if listed and printed and printed!={listed}:
                     errors.append("publication_date_conflict")
@@ -338,7 +344,9 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                         candidate(url,task["published"],"retrieved")
                     elif children and not any(r[0] in {"undated","missing","scope_gap"} for r in records):
                         candidate(url,task["published"],"attachment_pending")
-                    elif body_states in ({"older"}, {"deferred"}) and all(r[0]=="body" for r in records):
+                    elif body_states in ({"older"}, {"deferred"}) and all(
+                        r[0] in {"body","doc","missing"} and publication(r[3] or task["published"],cutoff)[1] in body_states
+                        for r in records):
                         candidate(url,task["published"],next(iter(body_states)))
                     else:
                         candidate(url,task["published"],"attachment_or_date_pending")

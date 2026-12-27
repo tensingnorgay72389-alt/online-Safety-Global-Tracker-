@@ -172,6 +172,13 @@ def index_urls(source, since, until):
     uae=uae_windows(source.url,since,until)
     if uae is not None:
         return uae
+    from .kr_regulators import kftc_windows,grac_windows,agenda_windows
+    agenda=agenda_windows(source.url,since,until)
+    if agenda is not None:return agenda
+    grac=grac_windows(source.url)
+    if grac is not None:return grac
+    kftc=kftc_windows(source.url,since,until)
+    if kftc is not None:return kftc
     from .kr_bills import windows as kr_windows
     korea=kr_windows(source.url,since,until)
     return korea if korea is not None else [index_url(source,since,until)]
@@ -873,7 +880,7 @@ def feed_publication(value):
     return value
 
 
-def parse_page(url, data, mime, source, detail=False, until=None, *, since=None, listing_title=""):
+def parse_page(url, data, mime, source, detail=False, until=None, *, since=None, listing_title="", listing_published=""):
     if data.startswith(b"\x1f\x8b"):
         import gzip
         with gzip.GzipFile(fileobj=io.BytesIO(data)) as stream:
@@ -909,6 +916,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         canadian=ca_response(url,data)
         if canadian is not None:
             yield from canadian
+            return
+        from .kr_regulators import grac_json
+        grac=grac_json(url,data,since,listing_title,listing_published)
+        if grac is not None:
+            yield from grac
             return
         from .india_korea import ls_json, rs_json
         india = ls_json(url,data,since,until)
@@ -960,7 +972,14 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         from .ca_questions import listing as ca_listing
         from .ca_senate import listing as senate_listing
         from .india_korea import mcst_listing
-        rows = senate_listing(url,soup,since,until)
+        from .kr_regulators import pipc_listing,kftc_listing,agenda_listing
+        rows = pipc_listing(url,soup,since)
+        if rows is None:
+            rows = agenda_listing(url,soup,since,until)
+        if rows is None:
+            rows = kftc_listing(url,soup,since,until)
+        if rows is None:
+            rows = senate_listing(url,soup,since,until)
         if rows is None:
             rows = ca_listing(url,soup)
         if rows is None:
@@ -997,6 +1016,13 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         from .ae_kh_la import detail as ae_kh_la_detail
         from .ca_questions import detail as ca_detail
         from .ca_senate import detail as senate_detail
+        from .kr_regulators import pipc_detail,kftc_detail,agenda_detail
+        korean=pipc_detail(url,soup)
+        if korean is None:korean=agenda_detail(url,soup)
+        if korean is None:korean=kftc_detail(url,soup)
+        if korean is not None:
+            yield from korean
+            return
         canadian=senate_detail(url,soup)
         if canadian is None:
             canadian=ca_detail(url,soup)

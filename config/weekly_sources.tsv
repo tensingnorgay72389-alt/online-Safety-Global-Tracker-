@@ -347,3 +347,14 @@ th	regulator	ETDA digital platform services newsroom	https://www.etda.or.th/th/n
 ca	debates	Senate complete sitting debates calendar	https://sencanada.ca/en/in-the-chamber/debates/
 ca	legislature	Senate procedural journals calendar	https://sencanada.ca/en/in-the-chamber/journals/
 ca	questions	Senate order and notice papers (written questions and pending agenda)	https://sencanada.ca/en/in-the-chamber/order-papers-notice-papers/
+kr	regulator	PIPC full press releases and PDF attachments	https://pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS074&mCode=C020010000
+kr	regulator	PIPC public announcements	https://pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS061&mCode=C010010000
+kr	regulator	PIPC directives rules and formal notices	https://pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS216&mCode=D010020010
+kr	regulator	PIPC issued guidance and manuals	https://pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS217&mCode=D010030000
+kr	enforcement	PIPC published sanction outcomes	https://pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS258&mCode=C010040000
+kr	regulator	PIPC official media clarifications	https://pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS210&mCode=C020020000
+kr	committee	PIPC National Assembly audit responses	https://pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS261&mCode=D080020000
+kr	regulator	KFTC complete official government press release mirror	https://www.korea.kr/briefing/pressReleaseList.do?repCode=C00001&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98
+kr	regulator	GRAC chance-based item redress centre public notices	https://item.grac.or.kr/notice
+kr	regulator	GRAC chance-based item redress centre public archive	https://item.grac.or.kr/archive
+kr	enforcement	PIPC public Commission decisions - decision-date lookback and actual publication dates	https://pipc.go.kr/np/default/agenda.do?mCode=E030010000

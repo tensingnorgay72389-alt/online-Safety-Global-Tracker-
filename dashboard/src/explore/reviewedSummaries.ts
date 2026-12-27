@@ -5,6 +5,251 @@ export type DetailedLaw = { source: string; scope: string; authority: string; ti
 const p = (sector: DutyPoint['sector'], provision: string, text: string): DutyPoint => ({sector, provision, text})
 const S='Social media', G='Video games', A='AI companions', O='General / other'
 export const detailedLaws: Record<string,DetailedLaw> = {
+ "KR-PIPA-2011": {
+  "source": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260911&lsiSeq=283839",
+  "scope": "Cross-sector personal-information controllers, including social, games and AI services with Korean users; not platform-specific age prohibition.",
+  "authority": "Personal Information Protection Commission (PIPC)",
+  "tierNote": "Under 14: guardian consent where consent required. CPO enhanced governance: >KRW180bn annual revenue AND ≥50,000 sensitive/unique-ID subjects or ≥1m personal-data subjects. Other prescribed institutions. Overseas representative thresholds separate; no general platform risk tiers.",
+  "points": [
+   {
+    "sector": "Social media",
+    "provision": "Arts. 22, 22-2",
+    "text": "When consent required for under-14s, obtain and verify legal guardian consent; minimal guardian-contact data exception. Child notices clear and understandable. Distinguish optional consent."
+   },
+   {
+    "sector": "Social media",
+    "provision": "Arts. 23, 35–37",
+    "text": "Separate consent or statutory basis for sensitive data; enable access, correction/deletion and processing suspension subject to statutory exceptions."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Art. 24-2",
+    "text": "Do not collect Korean resident registration numbers for game events absent specific statutory or permitted exceptional basis; encrypt lawful records and provide non-ID account registration."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Art. 34; Decree Arts. 39–40",
+    "text": "Notify breach within 72 hours, report qualifying breaches (≥1,000, sensitive/unique IDs or unlawful external access); specified suspected-breach notices also within 72 hours; exceptions apply."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "Art. 37-2",
+    "text": "For significant fully automated decisions, applicable rights to refusal or explanation, review and meaningful information; statutory exceptions."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Arts. 15–18, 21",
+    "text": "Lawful basis, purpose limitation and minimum collection; separate disclosures/consent where required; promptly destroy unnecessary data unless retention law applies."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Arts. 28-8, 29",
+    "text": "Cross-border transfers require a permitted basis and safeguards; implement technical, administrative and physical protection."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Arts. 30-3, 31; Decree Art. 32",
+    "text": "Management accountability, CPO independence; enhanced-tier appointment/change/removal reports within six months, subject to extension."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Art. 31-2; Decree Art. 32-3",
+    "text": "Offshore controllers designate local agent if total revenue ≥KRW1tn, daily average ≥1m domestic data subjects or PIPC designation; supervise and train annually."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Art. 64-2",
+    "text": "Specified breaches up to 3% turnover; up to 10% for qualifying repeat, ≥10m impacted or disobeyed order cases. Exclude unrelated turnover; applicable conditions and transitions."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Original enacted version",
+    "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20110930&lsiSeq=111327"
+   },
+   {
+    "title": "Current implementing decree No. 36804",
+    "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261110&lsiSeq=291731"
+   },
+   {
+    "title": "Child-protection Article 22-2",
+    "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?ancYnChk=&chrClsCd=010202&lsJoLnkSeq=1029334873"
+   }
+  ]
+ },
+ "KR-ECOMMERCE-21312-2026": {
+  "source": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260721&lsiSeq=282793",
+  "scope": "Online commercial sellers, mail-order sellers and intermediaries; social commerce or game purchases when functions fall in scope.",
+  "authority": "Korea Fair Trade Commission (KFTC)",
+  "tierNote": "Functional categories, not general platform risk tiers. Domestic representative obligations deferred through 20 January 2027: ≥KRW1tn total revenue, ≥1m monthly domestic consumers (last three months of preceding year), or qualifying material consumer-harm investigation order.",
+  "points": [
+   {
+    "sector": "Social media",
+    "provision": "Arts. 20, 20-2–4",
+    "text": "Intermediaries identify seller status, disclose seller details, address disputes and may bear joint liability; specified duties for consumer-to-consumer transactions."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Art. 21(1)",
+    "text": "Prohibit deceptive or misleading information and practices influencing purchase decisions or obstructing cancellation, including materially misleading chance-based item information."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Arts. 13–18",
+    "text": "Provide material price, terms, cancellation and refund information and fulfil withdrawal/refund duties; digital content exceptions depend on prescribed safeguards."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Art. 21-2",
+    "text": "Prohibit specified online-interface dark patterns: hidden total mandatory price, preselected additional purchases, misleading choice presentation, unjustified cancellation obstacles and repeated requests to change choice. Exception if users can suppress repeat requests for at least seven days."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Art. 21-4; Decree Art. 27-3",
+    "text": "If publishing consumer reviews, disclose duration, ratings/removal criteria and appeal procedures in the prescribed accessible screen."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Art. 20-5; future Decree Art. 25-4",
+    "text": "From 21 January 2027, qualifying offshore traders/intermediaries designate local representatives in writing, submit details to KFTC, disclose on first screen and perform prescribed redress/regulatory cooperation."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Arts. 32, 34",
+    "text": "KFTC may issue corrective/relief/publication orders; qualifying suspension alternatives include penalties based on relevant revenue, up to KRW50m when unquantifiable."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Current consolidated decree No. 36900, effective 1 Dec 2026",
+    "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261201&lsiSeq=292285"
+   },
+   {
+    "title": "Original Act 6687",
+   "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20020701&lsiSeq=47581"
+  },
+  {
+   "title": "Future domestic representative rules effective 21 Jan 2027",
+   "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20270121&lsiSeq=288143"
+  },
+  {
+   "title": "KFTC original clarification on game odds and deceptive practice",
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148924372"
+   }
+  ]
+ },
+ "KR-KFTC-GAME-TERMS-2024": {
+  "source": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156617123",
+  "scope": "Model online/mobile game consumer contracts; separately applicable statutory rules continue.",
+  "authority": "KFTC",
+  "tierNote": "Model terms revised following consumer-protection policy; not a universal age or risk tier.",
+  "points": [
+   {
+    "sector": "Video games",
+    "provision": "Revision · probability-based items",
+    "text": "Specify disclosure of item types and supply probabilities in line with Game Industry Promotion Act; distinguish statutory duty from voluntary model terms."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Revision · game service closure",
+    "text": "Maintain a dedicated paid-item refund contact channel for at least 30 days after service closure; facilitate already existing refund entitlement for unused/unexpired paid items."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Statutory loot-box disclosure implementation",
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148927317"
+   }
+  ]
+ },
+ "KR-PIPC-DARK-PATTERNS-2026": {
+  "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12758",
+  "scope": "Privacy interface design for data controllers operating websites and apps; draft illustrative examples generalized from inspections. Not a new game-specific monetisation prohibition.",
+  "authority": "PIPC",
+  "tierNote": "Four categories, ten subtypes: information distortion, choice manipulation, psychological pressure, and obstruction of rights. Illustrative guidance on existing PIPA; application depends on facts.",
+  "points": [
+   {
+    "sector": "Social media",
+    "provision": "Draft pp. 10–11 · 1–3",
+    "text": "Avoid unclear consent notices, hidden optional clauses in agree-all, and treating general service use or social login as consent to optional processing."
+   },
+   {
+    "sector": "Social media",
+    "provision": "Draft pp. 10–11 · 4–6",
+    "text": "Keep optional consent separate and visibly distinguish choices; do not preselect agreement or make withdrawal harder than consent."
+   },
+   {
+    "sector": "Social media",
+    "provision": "Draft pp. 10–11 · 8–10",
+    "text": "Avoid inappropriate privacy defaults, hidden controls, repeated consent prompts and barriers to account deletion including social-login cancellation."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Draft pp. 10–11 · 7–10",
+    "text": "Game account and app interfaces are potential cross-sector use cases; avoid forcing optional fields, obstructing refusal or deletion. No separate paid-item or loot-box rule in this draft."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Draft pp. 5–9 · PIPA Arts. 15, 16, 22",
+    "text": "Casebook references lawful processing, minimal collection and clear separate consent; contractual necessity can justify processing without consent. Illustrations do not require consent for every data use."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Actual public 50-page draft (native text; opening graphic pages need OCR review)",
+    "url": "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561870&fileSn=0&fileExtsn=pdf&cnvCnt="
+   }
+  ]
+ },
+ "KR-PIPC-CHILD-PLAN-2026": {
+  "source": "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561872&fileSn=2&fileExtsn=pdf&cnvCnt=",
+  "scope": "Regulator roadmap exploring privacy protections across digital services. Priority examination of large, child-heavy services with public/recommendation functions explicitly includes SNS, video platforms and games.",
+  "authority": "PIPC",
+  "tierNote": "Proposed tiers: under 14 vs 14 to under 19. Private defaults for both; younger users face stricter restrictions on changes and optional collection/sharing. Exact coverage thresholds and statutory language remain to be developed.",
+  "points": [
+   {
+    "sector": "Social media",
+    "provision": "Roadmap pp. 7–8",
+    "text": "Age assurance proportionate to service risks, minimum necessary data and restricted secondary use; separate age-verification obligations would be defined by relevant laws."
+   },
+   {
+    "sector": "Social media",
+    "provision": "Roadmap p. 8",
+    "text": "Private defaults, optional collection and sharing off; strict change limits below 14; youth 14–18 informed choices. Child-friendly notices and visual explanations."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Roadmap p. 8",
+    "text": "High-child-use large services with public/recommendation features, including games, are a priority for design review; no blanket game age ban or loot-box restriction proposed here."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Roadmap pp. 8–9",
+    "text": "Extend guardian consent to under-14 contractual-basis processing; allow defined adult carers/relatives or institutions to act where guardian unavailable. Proposed change to current PIPA."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Roadmap pp. 9–11",
+    "text": "Codify child-specific privacy principle and deletion right for self-authored personal-data posts made before age 19; statutory basis for Eraser service."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Roadmap pp. 10–11",
+    "text": "Pilot support for third-party reshares/parental sharenting; guardians consider child best interests and age/maturity. No universal mandatory third-party removal established. Re-notify on reaching age 14."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Roadmap p. 11",
+    "text": "2027 stakeholder discussions/age-assurance guidance and expanded Eraser pilot; third-party deletion legal basis planned first half 2027 after consensus. Formal filing/consultation not verified."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official dated release",
+    "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12760"
+   }
+  ]
+ },
 "CA-C22-2026": {
   "source": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/royal-assent",
   "authority": "Public Safety Minister, authorized officers, courts and Intelligence Commissioner",
@@ -420,13 +665,17 @@ export const detailedLaws: Record<string,DetailedLaw> = {
   points:[
    p(G,'Art. 33(1)','Display producer or publisher business name, game rating and content information on distributed games.'),
    p(G,'Art. 33(2)','Disclose chance-based item types and supply probabilities for each type in the game, its website and relevant advertising/promotional material.'),
-   p(G,'Enforcement Decree Art. 19-2','Disclose total quantity or supply period where limited, and additional notified information material to purchasing decisions. Observe prescribed display formats and exceptions.'),
-   p(G,'Art. 33-2','Compensate users harmed by omitted or false probability disclosures; intentional breaches can attract enhanced damages up to three times the recognised loss.'),
+   p(G,'Enforcement Decree Art. 19-2, App. 3-2','Display limited quantity/period and other notified material information. Exceptions: specified arcade/nonclassified games and where every maker/publisher/provider is a qualifying ICT SME with average annual sales ≤KRW100m over three years.'),
+   p(G,'Art. 38(9)–(11)','GRAC can request correction; MCST may recommend then order correction. Recipients must complete and report within seven days; prior opportunity to comment subject to exceptions.'),
+   p(G,'Art. 33-2','Compensate harm from omitted/false odds unless provider proves absence of intent or negligence; deliberate breach may incur up to triple recognised loss. Applies to breaches after 1 August 2025.'),
    p(G,'Art. 31-2','Qualifying offshore distributors/providers without a Korean place of business appoint a domestic representative and include prescribed information in terms.'),
    p(G,'Art. 33(3)–(4)','Attach game-operating information devices when prescribed and follow decree display methods and scope.'),
   ],supplemental:[
    {title:'Art. 33 official provision',url:'https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1025570491'},
    {title:'Enforcement Decree Art. 19-2',url:'https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lspttninfSeq=56614'},
+   {title:'2024 disclosure amendment',url:'https://www.law.go.kr/LSW/lsInfoR.do?efYd=20240322&lsiSeq=248887'},
+   {title:'2025 civil damages amendment',url:'https://www.law.go.kr/LSW/lsInfoR.do?efYd=20250801&lsiSeq=268737'},
+   {title:'GRAC official launch of redress centre',url:'https://item.grac.or.kr/notice/952D5053A4FF11F1884EF220EFB54FAE'},
    {title:'2025 consolidated version with civil remedies',url:'https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20251023&lsiSeq=265811&urlMode=lsInfoP'},
    {title:'Future version, effective 21 April 2027',url:'https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291207'}
   ]},
@@ -3010,6 +3259,21 @@ export const verifiedGovernmentLinks:Record<string,string[]>={
 const mddi='https://www.mddi.gov.sg/newsroom/'
 const sg=(slug:string)=>mddi+slug+'/'
 export const politics:Record<string,PoliticalDigest>={
+ "KR-PIPC-CHILD-PLAN-ANNOUNCEMENT": {
+  "text": "Song highlighted special privacy protections for digital-native children and youth, and said the commission would proactively improve protections so they can use new technology without fearing privacy violations. The roadmap sets proposed age-differentiated defaults, guardian-consent reform and rights to remove childhood posts; not yet enacted.",
+  "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12760",
+  "basis": "Reviewed primary source"
+ },
+ "KR-PIPC-APEC-20261222": {
+  "text": "Lee welcomed the Korea-led APEC study as a basis for common regional child-privacy policy and international cooperation. He committed to sharing domestic experience and advancing joint responses so children and youth can use digital environments safely. The study offers nonbinding recommendations, not enacted national obligations.",
+  "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12746",
+  "basis": "Reviewed primary source"
+ },
+ "KR-KFTC-CONSUMER-PLAN-20261221": {
+  "text": "Joo said consumer protection would prioritise AI-generated advertising scrutiny, harmful distribution, unfair practices, platform responsibility and collective litigation. The committee approved the 2027 implementation plan; government responses to consumer-group proposals discuss future algorithm transparency and e-commerce amendments, but do not establish a specific new legislative filing.",
+  "source": "https://www.korea.kr/common/download.do?fileId=198615433&tblKey=GMN",
+  "basis": "Reviewed primary source"
+ },
 "CA-C22-20261214-DEACON": {
   "text": "Deacon supported judicially authorized access to metadata already collected but opposed broader ministerial powers that could require many electronic-service providers to build collection capabilities. He argued for narrower retention duties and stronger safeguards; his earlier amendment was defeated.",
   "source": "https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e",
