@@ -24,3 +24,7 @@ review-approvals.json
 disagreement-report.json
 out/private/
 .pytest_cache/
+
+.private-intake/
+.synthetic-weekly/
+.provider-state/

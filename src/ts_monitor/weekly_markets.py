@@ -10,7 +10,7 @@ from ts_monitor.sources import Source, SourceCatalog
 WEEKLY_LOOKBACK_DAYS = 7
 
 
-MARKETS = frozenset("jp kr sg my vn ph in br mx eu gb id ae sa th pk kh la us ca".split())
+MARKETS = frozenset("jp kr sg my vn ph in br mx eu gb id ae sa th np pk kh la us ca".split())
 STATES = frozenset(
     "us-" + code for code in (
         "ak al ar az ca co ct dc de fl ga hi ia id il in ks ky la ma md me mi mn mo ms mt "

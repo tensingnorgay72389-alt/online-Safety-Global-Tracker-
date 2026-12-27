@@ -5,6 +5,8 @@ import { ReviewProvider, useReview } from './context/ReviewContext'
 import { FilterProvider } from './context/FilterContext'
 import './styles/index.css'
 
+const Explorer = lazy(() => import('./explore/Explorer'))
+const Overview = lazy(() => import('./overview/Overview'))
 const HeatmapPage = lazy(() => import('./pages/HeatmapPage'))
 const DatabasePage = lazy(() => import('./pages/DatabasePage'))
 const SignalsPage = lazy(() => import('./pages/SignalsPage'))
@@ -15,15 +17,17 @@ const EditorPage = lazy(() => import('./pages/EditorPage'))
 function formatDate(iso: string | null) {
   if (!iso) return ''
   try {
-    return new Date(iso).toLocaleString('en-GB', {
-      day: 'numeric',
-      month: 'long',
-      year: 'numeric',
-      hour: '2-digit',
-      minute: '2-digit',
-      timeZone: 'UTC',
-      hourCycle: 'h23',
-    }) + ' UTC'
+    return (
+      new Date(iso).toLocaleString('en-GB', {
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit',
+        timeZone: 'UTC',
+        hourCycle: 'h23',
+      }) + ' UTC'
+    )
   } catch {
     return iso
   }
@@ -33,65 +37,83 @@ function Header() {
   const { lastUpdated, editedCount } = useData()
   const { decisionCount } = useReview()
 
-  const navItems = [
-    { to: '/', label: 'Heatmap', icon: '🗺️' },
-    { to: '/database', label: 'Database', icon: '📋' },
-    { to: '/signals', label: 'Signals', icon: '📣' },
-    { to: '/review', label: 'Review', icon: '✅' },
-    { to: '/register', label: 'Register', icon: '📚' },
-    { to: '/editor', label: 'Edit Scores & Wording', icon: '✏️' },
+  const links = [
+    { to: '/', label: 'Overview' },
+    ...[
+      'Markets',
+      'Consultations',
+      'Legislation',
+      'Enforcement',
+      'Political intelligence',
+      'Timeline',
+      'Add signal',
+    ].map((label, i) => ({
+      label,
+      to:
+        '/explore/' +
+        [
+          'markets',
+          'consultations',
+          'legislation',
+          'enforcement',
+          'people',
+          'timeline',
+          'inbox',
+        ][i],
+    })),
+    { to: '/database', label: 'Database' },
+    { to: '/signals', label: 'Signals' },
+    { to: '/review', label: 'Review' },
+    { to: '/register', label: 'Register' },
+    { to: '/heatmap', label: 'Legacy map' },
+    { to: '/editor', label: 'Edit scores' },
   ]
-
   return (
-    <header className="bg-white border-b border-slate-200 sticky top-0 z-50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-wrap items-center justify-between gap-3 min-h-16 py-3">
-          <div className="flex items-center gap-3">
-            <span className="text-2xl" aria-hidden="true">🛡️</span>
-            <div>
-              <h1 className="text-lg font-bold text-slate-900 leading-tight">
-                Global Trust and Safety Dashboard
-              </h1>
-              <p className="text-xs text-slate-500 leading-tight">
-                Regulatory severity, China sentiment and key obligations across 158 markets
-              </p>
-            </div>
-          </div>
-
-          <nav className="flex flex-wrap items-center gap-1">
-            {navItems.map((item) => (
+    <header className="mast">
+      <div>
+        <div className="brand">
+          <img
+            src={import.meta.env.BASE_URL + 'favicon.svg'}
+            alt=""
+            width="34"
+            height="34"
+          />
+          Global Trust &amp; Safety Dashboard
+        </div>
+        <details className="classic">
+          <summary>Legacy tools</summary>
+          <div>
+            {links.slice(8).map(({ to, label }) => (
               <NavLink
-                key={item.to}
-                to={item.to}
-                end={item.to === '/'}
-                className={({ isActive }) =>
-                  `px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
-                    isActive
-                      ? 'bg-blue-50 text-blue-700'
-                      : 'text-slate-600 hover:bg-slate-100'
-                  }`
+                key={to}
+                to={to}
+                onClick={(e) =>
+                  e.currentTarget.closest('details')?.removeAttribute('open')
                 }
               >
-                <span className="mr-1.5" aria-hidden="true">{item.icon}</span>
-                {item.label}
+                {label}
               </NavLink>
             ))}
-          </nav>
-        </div>
-
-        <div className="flex flex-wrap items-center gap-4 pb-2 text-xs text-slate-400">
-          {lastUpdated && <span>Register refreshed {formatDate(lastUpdated)}</span>}
-          {editedCount > 0 && (
-            <span className="text-amber-700">
-              {editedCount} local {editedCount === 1 ? 'edit' : 'edits'} in this browser
-            </span>
-          )}
-          {decisionCount > 0 && (
-            <span className="text-amber-700">
-              {decisionCount} review {decisionCount === 1 ? 'decision' : 'decisions'} in this browser
-            </span>
-          )}
-        </div>
+          </div>
+        </details>
+        <nav aria-label="Main">
+          {links.slice(0, 8).map(({ to, label }) => (
+            <NavLink key={to} to={to} end={to === '/'}>
+              {label}
+            </NavLink>
+          ))}
+          <NavLink to="/explore/coverage">Coverage audit</NavLink>
+        </nav>
+        {(editedCount > 0 || decisionCount > 0) && (
+          <small>
+            {editedCount} local edits · {decisionCount} decisions
+          </small>
+        )}
+        {lastUpdated && (
+          <span className="sr-only">
+            Register refreshed {formatDate(lastUpdated)}
+          </span>
+        )}
       </div>
     </header>
   )
@@ -102,8 +124,10 @@ function Footer() {
     <footer className="bg-white border-t border-slate-200 mt-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
         <div className="flex flex-col sm:flex-row items-center justify-between gap-2 text-sm text-slate-500">
-          <p>Global Trust and Safety Dashboard</p>
-          <p>158 markets · regulatory severity, China sentiment and key obligations</p>
+          <p>Global Trust &amp; Safety Dashboard</p>
+          <p>
+            158 baseline markets · Historical scores available in Legacy map
+          </p>
         </div>
       </div>
     </footer>
@@ -125,7 +149,9 @@ function AppContent() {
       <main className="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6">
         <Suspense fallback={<PageFallback />}>
           <Routes>
-            <Route path="/" element={<HeatmapPage />} />
+            <Route path="/" element={<Overview />} />
+            <Route path="/explore/:view/:id?" element={<Explorer />} />
+            <Route path="/heatmap" element={<HeatmapPage />} />
             <Route path="/database" element={<DatabasePage />} />
             <Route path="/signals" element={<SignalsPage />} />
             <Route path="/review" element={<ReviewPage />} />

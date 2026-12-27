@@ -46,3 +46,21 @@ body {
   width: 100% !important;
   height: 100% !important;
 }
+
+.mast{background:white;border-bottom:1px solid #e5e5e5;position:sticky;top:0;z-index:50;color:#00225a}
+.mast>div{max-width:1280px;margin:auto;padding:14px 32px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:space-between}
+.brand,.mast nav{display:flex;align-items:center}
+.brand{font-size:18px;letter-spacing:-.55px;font-weight:700;gap:11px}
+.mast nav{gap:2px;overflow:auto;scrollbar-width:thin}
+.mast a{white-space:nowrap;font-size:14px;font-weight:550;padding:9px 12px;border-radius:9px}
+.mast a:hover,.mast a.active{background:#e0ecff;color:#004abb}
+@media(max-width:1080px){.mast>div{padding:10px 16px;gap:8px}.mast nav{width:100%}.brand{font-size:16px}.brand img{width:29px}}
+.mast nav{width:100%}
+.mast .classic{position:relative;font-size:14px;cursor:pointer;color:#0052b9}
+.classic>div{position:absolute;right:0;top:32px;background:white;border-radius:12px;border:1px solid #e5e5e5;padding:8px;box-shadow:0 12px 30px #00225a16;z-index:3}
+.classic a{display:block}
+@media(max-width:550px){.mast .brand{font-size:14px;gap:6px;max-width:68%}.mast .classic{font-size:12px}.mast a{padding:9px;font-size:13px}}
+.comparison{margin:12px 0;border-block:1px solid #ceddeb;padding:4px 0;font-size:14px}
+.comparison>small{display:block;color:#475d77;margin:8px 0 3px}
+.comparison>div{font-weight:650;color:#00225a}
+.comparison i,.reference i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:7px;border:1px solid #00225a26}

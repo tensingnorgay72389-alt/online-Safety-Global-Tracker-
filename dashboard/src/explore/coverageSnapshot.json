@@ -1,0 +1,3516 @@
+{
+  "asOf": "2026-12-27",
+  "runDate": "2026-12-25",
+  "priorityMarkets": [
+    "AE",
+    "BR",
+    "CA",
+    "EU",
+    "GB",
+    "ID",
+    "IN",
+    "JP",
+    "KH",
+    "KR",
+    "LA",
+    "MX",
+    "MY",
+    "NP",
+    "PH",
+    "PK",
+    "SA",
+    "SG",
+    "TH",
+    "US",
+    "US-AK",
+    "US-AL",
+    "US-AR",
+    "US-AZ",
+    "US-CA",
+    "US-CO",
+    "US-CT",
+    "US-DC",
+    "US-DE",
+    "US-FL",
+    "US-GA",
+    "US-HI",
+    "US-IA",
+    "US-ID",
+    "US-IL",
+    "US-IN",
+    "US-KS",
+    "US-KY",
+    "US-LA",
+    "US-MA",
+    "US-MD",
+    "US-ME",
+    "US-MI",
+    "US-MN",
+    "US-MO",
+    "US-MS",
+    "US-MT",
+    "US-NC",
+    "US-ND",
+    "US-NE",
+    "US-NH",
+    "US-NJ",
+    "US-NM",
+    "US-NV",
+    "US-NY",
+    "US-OH",
+    "US-OK",
+    "US-OR",
+    "US-PA",
+    "US-RI",
+    "US-SC",
+    "US-SD",
+    "US-TN",
+    "US-TX",
+    "US-UT",
+    "US-VA",
+    "US-VT",
+    "US-WA",
+    "US-WI",
+    "US-WV",
+    "US-WY",
+    "VN"
+  ],
+  "markets": {
+    "AE": {
+      "name": "United Arab Emirates",
+      "gates": 22,
+      "health": {
+        "failed": 15,
+        "no_current_proof": 2
+      },
+      "channels": {
+        "consultations": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "ministries": {
+          "attempted": 5,
+          "configured": 5,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "other": {
+          "attempted": 4,
+          "configured": 4,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "regulators": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 4,
+        "HTTP 429": 1,
+        "TimeoutError": 4,
+        "URLError": 6,
+        "empty_or_unparsed": 3
+      },
+      "positions": 0,
+      "errorsAccess": 5
+    },
+    "AT": {
+      "name": "Austria",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "BE": {
+      "name": "Belgium",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "BG": {
+      "name": "Bulgaria",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "BR": {
+      "name": "Brazil",
+      "gates": 22,
+      "health": {
+        "failed": 8,
+        "no_current_proof": 3,
+        "no_run_match": 4,
+        "partial": 21
+      },
+      "channels": {
+        "bills": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 1
+        },
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "committees": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "consultations": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "enforcement": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 3,
+          "configured": 5,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "ministries": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 11,
+          "configured": 11,
+          "document_sample": 11,
+          "window_sample": 2
+        },
+        "other": {
+          "attempted": 5,
+          "configured": 6,
+          "document_sample": 4,
+          "window_sample": 0
+        },
+        "regulators": {
+          "attempted": 3,
+          "configured": 4,
+          "document_sample": 2,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 1,
+        "HTTP 404": 12,
+        "HTTP 429": 11,
+        "InvalidURL": 15,
+        "RemoteDisconnected": 2,
+        "TimeoutError": 4,
+        "URLError": 1,
+        "UnicodeEncodeError": 6,
+        "empty_or_unparsed": 42,
+        "unreadable_page": 4
+      },
+      "positions": 0,
+      "errorsAccess": 2
+    },
+    "CA": {
+      "name": "Canada",
+      "gates": 22,
+      "health": {
+        "failed": 15,
+        "no_current_proof": 6,
+        "partial": 15
+      },
+      "channels": {
+        "bills": {
+          "attempted": 3,
+          "configured": 3,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "chamber_index": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "committees": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "consultations": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 3,
+          "configured": 3,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 6,
+          "configured": 6,
+          "document_sample": 3,
+          "window_sample": 0
+        },
+        "ministries": {
+          "attempted": 6,
+          "configured": 6,
+          "document_sample": 3,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 8,
+          "configured": 8,
+          "document_sample": 3,
+          "window_sample": 0
+        },
+        "other": {
+          "attempted": 3,
+          "configured": 3,
+          "document_sample": 3,
+          "window_sample": 1
+        },
+        "regulators": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 12,
+        "HTTP 404": 64,
+        "TimeoutError": 13,
+        "empty_or_unparsed": 16,
+        "unreadable_page": 8,
+        "unsupported_api": 3
+      },
+      "positions": 0,
+      "errorsAccess": 5
+    },
+    "CY": {
+      "name": "Cyprus",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "CZ": {
+      "name": "Czechia",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "DE": {
+      "name": "Germany",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "DK": {
+      "name": "Denmark",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "EE": {
+      "name": "Estonia",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "ES": {
+      "name": "Spain",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "EU": {
+      "name": "European Union",
+      "gates": 22,
+      "health": {
+        "failed": 19,
+        "no_current_proof": 12,
+        "no_run_match": 2,
+        "partial": 21,
+        "sample_only": 2
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "committees": {
+          "attempted": 5,
+          "configured": 5,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "consultations": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "courts": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "enforcement": {
+          "attempted": 1,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 4,
+          "configured": 4,
+          "document_sample": 3,
+          "window_sample": 0
+        },
+        "ministries": {
+          "attempted": 4,
+          "configured": 4,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 14,
+          "configured": 14,
+          "document_sample": 9,
+          "window_sample": 4
+        },
+        "other": {
+          "attempted": 13,
+          "configured": 14,
+          "document_sample": 9,
+          "window_sample": 1
+        },
+        "regulators": {
+          "attempted": 8,
+          "configured": 8,
+          "document_sample": 8,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 64,
+        "HTTP 404": 6,
+        "HTTP 429": 51,
+        "empty_or_unparsed": 24,
+        "unreadable_page": 6
+      },
+      "positions": 0,
+      "errorsAccess": 23
+    },
+    "FI": {
+      "name": "Finland",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "FR": {
+      "name": "France",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "GB": {
+      "name": "United Kingdom",
+      "gates": 22,
+      "health": {
+        "failed": 26,
+        "no_current_proof": 6,
+        "no_run_match": 7,
+        "partial": 35,
+        "sample_only": 5
+      },
+      "channels": {
+        "bills": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 1
+        },
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "committees": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "consultations": {
+          "attempted": 9,
+          "configured": 10,
+          "document_sample": 8,
+          "window_sample": 3
+        },
+        "debates": {
+          "attempted": 7,
+          "configured": 7,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "enforcement": {
+          "attempted": 2,
+          "configured": 3,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 3,
+          "configured": 3,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "ministries": {
+          "attempted": 2,
+          "configured": 3,
+          "document_sample": 2,
+          "window_sample": 1
+        },
+        "official_news": {
+          "attempted": 21,
+          "configured": 22,
+          "document_sample": 19,
+          "window_sample": 13
+        },
+        "other": {
+          "attempted": 18,
+          "configured": 20,
+          "document_sample": 12,
+          "window_sample": 9
+        },
+        "questions": {
+          "attempted": 1,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "regulators": {
+          "attempted": 5,
+          "configured": 5,
+          "document_sample": 1,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 52,
+        "empty_or_unparsed": 43
+      },
+      "positions": 8,
+      "errorsAccess": 25
+    },
+    "GR": {
+      "name": "Greece",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "HR": {
+      "name": "Croatia",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "HU": {
+      "name": "Hungary",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "ID": {
+      "name": "Indonesia",
+      "gates": 22,
+      "health": {
+        "failed": 12,
+        "partial": 7
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "chamber_index": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "committees": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "consultations": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 3,
+          "configured": 3,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "ministries": {
+          "attempted": 3,
+          "configured": 3,
+          "document_sample": 1,
+          "window_sample": 1
+        },
+        "official_news": {
+          "attempted": 4,
+          "configured": 4,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "other": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "regulators": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 12,
+        "URLError": 1,
+        "empty_or_unparsed": 64,
+        "large_file": 6,
+        "unreadable_page": 3
+      },
+      "positions": 0,
+      "errorsAccess": 10
+    },
+    "IE": {
+      "name": "Ireland",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "IN": {
+      "name": "India",
+      "gates": 22,
+      "health": {
+        "failed": 27,
+        "no_current_proof": 4,
+        "no_run_match": 2,
+        "partial": 7
+      },
+      "channels": {
+        "bills": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "committees": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "consultations": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 3,
+          "configured": 3,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "enforcement": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 3,
+          "configured": 3,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "ministries": {
+          "attempted": 6,
+          "configured": 6,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 7,
+          "configured": 8,
+          "document_sample": 3,
+          "window_sample": 1
+        },
+        "other": {
+          "attempted": 5,
+          "configured": 6,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "questions": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "regulators": {
+          "attempted": 5,
+          "configured": 5,
+          "document_sample": 2,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 1,
+        "HTTP 404": 2,
+        "PdfStreamError": 1,
+        "TimeoutError": 1,
+        "TimeoutExpired": 4,
+        "URLError": 4,
+        "empty_or_unparsed": 37,
+        "unreadable_page": 4
+      },
+      "positions": 0,
+      "errorsAccess": 1
+    },
+    "IT": {
+      "name": "Italy",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "JP": {
+      "name": "Japan",
+      "gates": 22,
+      "health": {
+        "failed": 6,
+        "no_current_proof": 5,
+        "no_run_match": 2,
+        "partial": 14
+      },
+      "channels": {
+        "bills": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "chamber_index": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "committees": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "consultations": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "ministries": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 1
+        },
+        "official_news": {
+          "attempted": 8,
+          "configured": 9,
+          "document_sample": 7,
+          "window_sample": 3
+        },
+        "other": {
+          "attempted": 5,
+          "configured": 6,
+          "document_sample": 4,
+          "window_sample": 0
+        },
+        "regulators": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 2,
+        "HTTP 404": 1,
+        "TimeoutExpired": 1,
+        "empty_or_unparsed": 9,
+        "unreadable_page": 7
+      },
+      "positions": 0,
+      "errorsAccess": 2
+    },
+    "KH": {
+      "name": "Cambodia",
+      "gates": 22,
+      "health": {
+        "failed": 10,
+        "no_current_proof": 2,
+        "partial": 1
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "ministries": {
+          "attempted": 5,
+          "configured": 5,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "other": {
+          "attempted": 5,
+          "configured": 5,
+          "document_sample": 2,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 1,
+        "HTTP 500": 3,
+        "empty_or_unparsed": 15
+      },
+      "positions": 0,
+      "errorsAccess": 1
+    },
+    "KR": {
+      "name": "South Korea",
+      "gates": 22,
+      "health": {
+        "failed": 20,
+        "no_current_proof": 1,
+        "no_run_match": 2,
+        "partial": 1
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "committees": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "consultations": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "ministries": {
+          "attempted": 3,
+          "configured": 4,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 4,
+          "configured": 5,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "other": {
+          "attempted": 7,
+          "configured": 7,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "regulators": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "URLError": 36,
+        "empty_or_unparsed": 16
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "LA": {
+      "name": "Laos",
+      "gates": 22,
+      "health": {
+        "failed": 5,
+        "no_current_proof": 1,
+        "partial": 2
+      },
+      "channels": {
+        "debates": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 1
+        },
+        "law": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "ministries": {
+          "attempted": 3,
+          "configured": 3,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "other": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "TimeoutExpired": 1,
+        "URLError": 2,
+        "empty_or_unparsed": 3,
+        "large_file": 1
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "LT": {
+      "name": "Lithuania",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "LU": {
+      "name": "Luxembourg",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "LV": {
+      "name": "Latvia",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "MT": {
+      "name": "Malta",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "MX": {
+      "name": "Mexico",
+      "gates": 22,
+      "health": {
+        "failed": 11,
+        "no_current_proof": 5,
+        "partial": 4,
+        "sample_only": 2
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "committees": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "consultations": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 3,
+          "configured": 3,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "ministries": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 1
+        },
+        "official_news": {
+          "attempted": 9,
+          "configured": 9,
+          "document_sample": 7,
+          "window_sample": 2
+        },
+        "other": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "regulators": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 3,
+        "HTTP 404": 3,
+        "URLError": 2,
+        "empty_or_unparsed": 13,
+        "unreadable_page": 3
+      },
+      "positions": 0,
+      "errorsAccess": 3
+    },
+    "MY": {
+      "name": "Malaysia",
+      "gates": 22,
+      "health": {
+        "failed": 22,
+        "no_current_proof": 5,
+        "partial": 8
+      },
+      "channels": {
+        "bills": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "committees": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "consultations": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 4,
+          "configured": 4,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 5,
+          "configured": 5,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "ministries": {
+          "attempted": 6,
+          "configured": 6,
+          "document_sample": 4,
+          "window_sample": 2
+        },
+        "official_news": {
+          "attempted": 6,
+          "configured": 6,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "other": {
+          "attempted": 4,
+          "configured": 4,
+          "document_sample": 3,
+          "window_sample": 1
+        },
+        "regulators": {
+          "attempted": 5,
+          "configured": 5,
+          "document_sample": 2,
+          "window_sample": 1
+        }
+      },
+      "errors": {
+        "HTTP 403": 9,
+        "TimeoutError": 1,
+        "URLError": 10,
+        "empty_or_unparsed": 47,
+        "unreadable_page": 3
+      },
+      "positions": 0,
+      "errorsAccess": 8
+    },
+    "NL": {
+      "name": "Netherlands",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "NP": {
+      "name": "Nepal",
+      "gates": 22,
+      "health": {
+        "no_run_match": 23
+      },
+      "channels": {
+        "bills": {
+          "attempted": 0,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "chamber_index": {
+          "attempted": 0,
+          "configured": 3,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "committees": {
+          "attempted": 0,
+          "configured": 4,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "consultations": {
+          "attempted": 0,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 0,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 0,
+          "configured": 3,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "ministries": {
+          "attempted": 0,
+          "configured": 3,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "other": {
+          "attempted": 0,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "questions": {
+          "attempted": 0,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "regulators": {
+          "attempted": 0,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        }
+      },
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "PH": {
+      "name": "Philippines",
+      "gates": 22,
+      "health": {
+        "failed": 22,
+        "partial": 6,
+        "sample_only": 1
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "committees": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 3,
+          "configured": 3,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "ministries": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 7,
+          "configured": 7,
+          "document_sample": 2,
+          "window_sample": 1
+        },
+        "other": {
+          "attempted": 13,
+          "configured": 13,
+          "document_sample": 4,
+          "window_sample": 0
+        },
+        "regulators": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 20,
+        "HTTP 404": 1,
+        "TimeoutExpired": 2,
+        "URLError": 1,
+        "empty_or_unparsed": 6
+      },
+      "positions": 0,
+      "errorsAccess": 20
+    },
+    "PK": {
+      "name": "Pakistan",
+      "gates": 22,
+      "health": {
+        "failed": 6,
+        "no_current_proof": 2,
+        "partial": 6
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "committees": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "ministries": {
+          "attempted": 3,
+          "configured": 3,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "other": {
+          "attempted": 5,
+          "configured": 5,
+          "document_sample": 3,
+          "window_sample": 0
+        },
+        "regulators": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 1,
+        "HTTP 500": 6,
+        "InvalidURL": 11,
+        "TimeoutExpired": 1,
+        "URLError": 4,
+        "empty_or_unparsed": 4,
+        "unreadable_page": 5
+      },
+      "positions": 0,
+      "errorsAccess": 1
+    },
+    "PL": {
+      "name": "Poland",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "PT": {
+      "name": "Portugal",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "RO": {
+      "name": "Romania",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "SA": {
+      "name": "Saudi Arabia",
+      "gates": 22,
+      "health": {
+        "failed": 10,
+        "no_current_proof": 2,
+        "partial": 1,
+        "sample_only": 1
+      },
+      "channels": {
+        "consultations": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 1
+        },
+        "ministries": {
+          "attempted": 3,
+          "configured": 3,
+          "document_sample": 1,
+          "window_sample": 1
+        },
+        "official_news": {
+          "attempted": 3,
+          "configured": 3,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "other": {
+          "attempted": 3,
+          "configured": 3,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "regulators": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "InvalidURL": 2,
+        "URLError": 6,
+        "UnicodeEncodeError": 4,
+        "empty_or_unparsed": 4
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "SE": {
+      "name": "Sweden",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "SG": {
+      "name": "Singapore",
+      "gates": 22,
+      "health": {
+        "failed": 8,
+        "no_current_proof": 5,
+        "no_run_match": 1,
+        "partial": 13
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "committees": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "consultations": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "ministries": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 1
+        },
+        "official_news": {
+          "attempted": 10,
+          "configured": 10,
+          "document_sample": 9,
+          "window_sample": 1
+        },
+        "other": {
+          "attempted": 5,
+          "configured": 6,
+          "document_sample": 5,
+          "window_sample": 0
+        },
+        "regulators": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 2,
+        "HTTP 404": 1,
+        "UnicodeEncodeError": 6,
+        "empty_or_unparsed": 16,
+        "unreadable_page": 3
+      },
+      "positions": 0,
+      "errorsAccess": 2
+    },
+    "SI": {
+      "name": "Slovenia",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "SK": {
+      "name": "Slovakia",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "TH": {
+      "name": "Thailand",
+      "gates": 22,
+      "health": {
+        "empty_unproven": 1,
+        "failed": 11,
+        "no_current_proof": 1,
+        "no_run_match": 14,
+        "partial": 3
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 2,
+          "configured": 4,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "committees": {
+          "attempted": 0,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "consultations": {
+          "attempted": 1,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 1,
+          "configured": 3,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "ministries": {
+          "attempted": 3,
+          "configured": 5,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 3,
+          "configured": 3,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "other": {
+          "attempted": 3,
+          "configured": 3,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "questions": {
+          "attempted": 0,
+          "configured": 4,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "regulators": {
+          "attempted": 2,
+          "configured": 3,
+          "document_sample": 0,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 6,
+        "HTTP 404": 1,
+        "HTTP 418": 1,
+        "HTTP 500": 6,
+        "TimeoutExpired": 1,
+        "URLError": 3,
+        "UnicodeEncodeError": 119,
+        "empty_or_unparsed": 4
+      },
+      "positions": 0,
+      "errorsAccess": 6
+    },
+    "US": {
+      "name": "United States \u00b7 Federal",
+      "gates": 22,
+      "health": {
+        "failed": 35,
+        "no_current_proof": 4,
+        "no_run_match": 2,
+        "partial": 15,
+        "sample_only": 6
+      },
+      "channels": {
+        "bills": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 1
+        },
+        "committees": {
+          "attempted": 6,
+          "configured": 6,
+          "document_sample": 4,
+          "window_sample": 0
+        },
+        "consultations": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 4,
+          "configured": 4,
+          "document_sample": 3,
+          "window_sample": 0
+        },
+        "enforcement": {
+          "attempted": 5,
+          "configured": 7,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 1
+        },
+        "ministries": {
+          "attempted": 3,
+          "configured": 3,
+          "document_sample": 1,
+          "window_sample": 1
+        },
+        "official_news": {
+          "attempted": 18,
+          "configured": 18,
+          "document_sample": 7,
+          "window_sample": 6
+        },
+        "other": {
+          "attempted": 11,
+          "configured": 11,
+          "document_sample": 7,
+          "window_sample": 0
+        },
+        "regulators": {
+          "attempted": 7,
+          "configured": 7,
+          "document_sample": 0,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 18,
+        "HTTP 404": 22,
+        "TimeoutExpired": 4,
+        "empty_or_unparsed": 14,
+        "unreadable_page": 9
+      },
+      "positions": 0,
+      "errorsAccess": 17
+    },
+    "US-AK": {
+      "name": "Alaska",
+      "gates": 22,
+      "health": {
+        "failed": 1,
+        "partial": 2
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 1
+        }
+      },
+      "errors": {
+        "HTTP 403": 1,
+        "TimeoutExpired": 1,
+        "empty_or_unparsed": 1
+      },
+      "positions": 0,
+      "errorsAccess": 1
+    },
+    "US-AL": {
+      "name": "Alabama",
+      "gates": 22,
+      "health": {
+        "no_current_proof": 2,
+        "partial": 2,
+        "sample_only": 1
+      },
+      "channels": {
+        "bills": {
+          "attempted": 3,
+          "configured": 3,
+          "document_sample": 3,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 2
+        }
+      },
+      "errors": {
+        "InvalidURL": 2,
+        "TimeoutExpired": 1,
+        "empty_or_unparsed": 7
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-AR": {
+      "name": "Arkansas",
+      "gates": 22,
+      "health": {
+        "no_current_proof": 2,
+        "partial": 2
+      },
+      "channels": {
+        "bills": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 404": 1,
+        "empty_or_unparsed": 1
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-AZ": {
+      "name": "Arizona",
+      "gates": 22,
+      "health": {
+        "partial": 3,
+        "sample_only": 1
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 2
+        }
+      },
+      "errors": {
+        "HTTP 404": 3,
+        "InvalidURL": 19,
+        "TimeoutExpired": 1,
+        "empty_or_unparsed": 21
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-CA": {
+      "name": "California",
+      "gates": 22,
+      "health": {
+        "failed": 3,
+        "partial": 6,
+        "sample_only": 1
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "chamber_index": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 1
+        },
+        "regulators": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 3,
+        "HTTP 404": 1,
+        "empty_or_unparsed": 10,
+        "large_file": 1,
+        "unreadable_page": 27
+      },
+      "positions": 0,
+      "errorsAccess": 3
+    },
+    "US-CO": {
+      "name": "Colorado",
+      "gates": 22,
+      "health": {
+        "failed": 3,
+        "partial": 1
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "regulators": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 1,
+        "empty_or_unparsed": 36
+      },
+      "positions": 0,
+      "errorsAccess": 1
+    },
+    "US-CT": {
+      "name": "Connecticut",
+      "gates": 22,
+      "health": {
+        "partial": 5
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 404": 1,
+        "empty_or_unparsed": 10,
+        "large_file": 2,
+        "unreadable_page": 1
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-DC": {
+      "name": "District of Columbia",
+      "gates": 22,
+      "health": {
+        "failed": 2,
+        "no_current_proof": 1,
+        "partial": 1
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 1
+        }
+      },
+      "errors": {
+        "empty_or_unparsed": 7
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-DE": {
+      "name": "Delaware",
+      "gates": 22,
+      "health": {
+        "failed": 3,
+        "no_current_proof": 2
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "empty_or_unparsed": 3
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-FL": {
+      "name": "Florida",
+      "gates": 22,
+      "health": {
+        "failed": 5,
+        "partial": 1
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 1,
+        "HTTP 429": 21,
+        "empty_or_unparsed": 4
+      },
+      "positions": 0,
+      "errorsAccess": 2
+    },
+    "US-GA": {
+      "name": "Georgia",
+      "gates": 22,
+      "health": {
+        "failed": 1,
+        "partial": 2
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 404": 1,
+        "empty_or_unparsed": 3
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-HI": {
+      "name": "Hawaii",
+      "gates": 22,
+      "health": {
+        "failed": 1,
+        "no_current_proof": 1,
+        "partial": 1
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 1,
+        "HTTP 404": 1
+      },
+      "positions": 0,
+      "errorsAccess": 1
+    },
+    "US-IA": {
+      "name": "Iowa",
+      "gates": 22,
+      "health": {
+        "no_current_proof": 2,
+        "partial": 1
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        }
+      },
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-ID": {
+      "name": "Idaho",
+      "gates": 22,
+      "health": {
+        "partial": 3
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 1
+        }
+      },
+      "errors": {
+        "HTTP 404": 1,
+        "empty_or_unparsed": 2
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-IL": {
+      "name": "Illinois",
+      "gates": 22,
+      "health": {
+        "failed": 2,
+        "no_current_proof": 1,
+        "partial": 1
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "InvalidURL": 1,
+        "URLError": 2
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-IN": {
+      "name": "Indiana",
+      "gates": 22,
+      "health": {
+        "failed": 1,
+        "partial": 1,
+        "sample_only": 1
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 1
+        }
+      },
+      "errors": {
+        "TimeoutExpired": 1,
+        "empty_or_unparsed": 1
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-KS": {
+      "name": "Kansas",
+      "gates": 22,
+      "health": {
+        "failed": 2,
+        "partial": 1
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 2,
+        "unreadable_page": 1
+      },
+      "positions": 0,
+      "errorsAccess": 2
+    },
+    "US-KY": {
+      "name": "Kentucky",
+      "gates": 22,
+      "health": {
+        "failed": 3,
+        "no_run_match": 1
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 3,
+          "document_sample": 0,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "empty_or_unparsed": 3
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-LA": {
+      "name": "Louisiana",
+      "gates": 22,
+      "health": {
+        "failed": 1,
+        "partial": 2
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "TimeoutExpired": 1,
+        "empty_or_unparsed": 1,
+        "unreadable_page": 2
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-MA": {
+      "name": "Massachusetts",
+      "gates": 22,
+      "health": {
+        "failed": 2,
+        "partial": 2
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 2,
+        "empty_or_unparsed": 1
+      },
+      "positions": 0,
+      "errorsAccess": 2
+    },
+    "US-MD": {
+      "name": "Maryland",
+      "gates": 22,
+      "health": {
+        "failed": 1,
+        "no_current_proof": 1,
+        "sample_only": 1
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 1
+        }
+      },
+      "errors": {
+        "TimeoutError": 1
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-ME": {
+      "name": "Maine",
+      "gates": 22,
+      "health": {
+        "failed": 3,
+        "no_current_proof": 1
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 2,
+        "empty_or_unparsed": 1
+      },
+      "positions": 0,
+      "errorsAccess": 2
+    },
+    "US-MI": {
+      "name": "Michigan",
+      "gates": 22,
+      "health": {
+        "partial": 3
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "empty_or_unparsed": 1
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-MN": {
+      "name": "Minnesota",
+      "gates": 22,
+      "health": {
+        "failed": 3,
+        "no_current_proof": 2,
+        "partial": 6
+      },
+      "channels": {
+        "bills": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "chamber_index": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 4,
+          "configured": 4,
+          "document_sample": 4,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "TimeoutExpired": 1,
+        "empty_or_unparsed": 2,
+        "large_file": 2,
+        "unreadable_page": 4
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-MO": {
+      "name": "Missouri",
+      "gates": 22,
+      "health": {
+        "failed": 1,
+        "no_current_proof": 3
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 1
+      },
+      "positions": 0,
+      "errorsAccess": 1
+    },
+    "US-MS": {
+      "name": "Mississippi",
+      "gates": 22,
+      "health": {
+        "failed": 2,
+        "partial": 1
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "URLError": 1,
+        "UnicodeEncodeError": 1,
+        "empty_or_unparsed": 1,
+        "unreadable_page": 1
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-MT": {
+      "name": "Montana",
+      "gates": 22,
+      "health": {
+        "failed": 2,
+        "partial": 1
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 1
+        }
+      },
+      "errors": {
+        "URLError": 2,
+        "empty_or_unparsed": 1
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-NC": {
+      "name": "North Carolina",
+      "gates": 22,
+      "health": {
+        "failed": 1,
+        "no_current_proof": 1,
+        "partial": 1
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "InvalidURL": 1,
+        "TimeoutExpired": 1,
+        "empty_or_unparsed": 1
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-ND": {
+      "name": "North Dakota",
+      "gates": 22,
+      "health": {
+        "partial": 2,
+        "sample_only": 1
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 1
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 2
+        }
+      },
+      "errors": {
+        "TimeoutExpired": 2,
+        "empty_or_unparsed": 2
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-NE": {
+      "name": "Nebraska",
+      "gates": 22,
+      "health": {
+        "partial": 2,
+        "sample_only": 1
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 1
+        }
+      },
+      "errors": {
+        "empty_or_unparsed": 1,
+        "unreadable_page": 1
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-NH": {
+      "name": "New Hampshire",
+      "gates": 22,
+      "health": {
+        "failed": 3
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 2,
+        "empty_or_unparsed": 3
+      },
+      "positions": 0,
+      "errorsAccess": 2
+    },
+    "US-NJ": {
+      "name": "New Jersey",
+      "gates": 22,
+      "health": {
+        "no_current_proof": 2,
+        "partial": 1
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 1
+        }
+      },
+      "errors": {
+        "empty_or_unparsed": 3
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-NM": {
+      "name": "New Mexico",
+      "gates": 22,
+      "health": {
+        "failed": 1,
+        "partial": 2
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "TimeoutExpired": 1,
+        "empty_or_unparsed": 3
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-NV": {
+      "name": "Nevada",
+      "gates": 22,
+      "health": {
+        "partial": 3
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 1
+        }
+      },
+      "errors": {
+        "InvalidURL": 64,
+        "empty_or_unparsed": 1
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-NY": {
+      "name": "New York",
+      "gates": 22,
+      "health": {
+        "failed": 2,
+        "partial": 4
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 1
+        },
+        "regulators": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 1
+        }
+      },
+      "errors": {
+        "HTTP 403": 2,
+        "TimeoutExpired": 1,
+        "empty_or_unparsed": 2,
+        "unreadable_page": 1
+      },
+      "positions": 0,
+      "errorsAccess": 2
+    },
+    "US-OH": {
+      "name": "Ohio",
+      "gates": 22,
+      "health": {
+        "failed": 2
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "empty_or_unparsed": 2
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-OK": {
+      "name": "Oklahoma",
+      "gates": 22,
+      "health": {
+        "failed": 1,
+        "no_current_proof": 1,
+        "partial": 1
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "URLError": 1
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-OR": {
+      "name": "Oregon",
+      "gates": 22,
+      "health": {
+        "failed": 3,
+        "no_run_match": 1
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "enforcement": {
+          "attempted": 0,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "empty_or_unparsed": 3
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-PA": {
+      "name": "Pennsylvania",
+      "gates": 22,
+      "health": {
+        "partial": 5
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 1
+        }
+      },
+      "errors": {
+        "empty_or_unparsed": 1,
+        "large_file": 1
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-RI": {
+      "name": "Rhode Island",
+      "gates": 22,
+      "health": {
+        "failed": 1,
+        "no_current_proof": 1,
+        "partial": 1
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 1
+        }
+      },
+      "errors": {
+        "empty_or_unparsed": 2
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-SC": {
+      "name": "South Carolina",
+      "gates": 22,
+      "health": {
+        "no_current_proof": 1,
+        "no_run_match": 1,
+        "partial": 2
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 0,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "TimeoutExpired": 1,
+        "empty_or_unparsed": 1,
+        "unreadable_page": 1
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-SD": {
+      "name": "South Dakota",
+      "gates": 22,
+      "health": {
+        "failed": 2,
+        "partial": 1
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "empty_or_unparsed": 4
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-TN": {
+      "name": "Tennessee",
+      "gates": 22,
+      "health": {
+        "failed": 2,
+        "partial": 1
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "URLError": 2,
+        "empty_or_unparsed": 1
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-TX": {
+      "name": "Texas",
+      "gates": 22,
+      "health": {
+        "failed": 6,
+        "no_current_proof": 1,
+        "partial": 2
+      },
+      "channels": {
+        "bills": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "chamber_index": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "URLError": 6,
+        "empty_or_unparsed": 6
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-UT": {
+      "name": "Utah",
+      "gates": 22,
+      "health": {
+        "no_current_proof": 2,
+        "partial": 5
+      },
+      "channels": {
+        "bills": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 3,
+          "configured": 3,
+          "document_sample": 3,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 1
+        }
+      },
+      "errors": {
+        "HTTP 404": 10,
+        "TimeoutExpired": 1,
+        "empty_or_unparsed": 11,
+        "unreadable_page": 1
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-VA": {
+      "name": "Virginia",
+      "gates": 22,
+      "health": {
+        "failed": 1,
+        "no_current_proof": 2,
+        "partial": 2
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "HTTP 403": 2,
+        "empty_or_unparsed": 3
+      },
+      "positions": 0,
+      "errorsAccess": 1
+    },
+    "US-VT": {
+      "name": "Vermont",
+      "gates": 22,
+      "health": {
+        "partial": 3
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "TimeoutExpired": 1,
+        "empty_or_unparsed": 1,
+        "unreadable_page": 2
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-WA": {
+      "name": "Washington",
+      "gates": 22,
+      "health": {
+        "failed": 1,
+        "partial": 3
+      },
+      "channels": {
+        "bills": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 1,
+          "window_sample": 1
+        }
+      },
+      "errors": {
+        "PdfReadError": 1,
+        "empty_or_unparsed": 4,
+        "unreadable_page": 1
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-WI": {
+      "name": "Wisconsin",
+      "gates": 22,
+      "health": {
+        "failed": 3
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "URLError": 3
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-WV": {
+      "name": "West Virginia",
+      "gates": 22,
+      "health": {
+        "no_current_proof": 1,
+        "partial": 3,
+        "sample_only": 1
+      },
+      "channels": {
+        "bills": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 2,
+          "window_sample": 1
+        }
+      },
+      "errors": {
+        "UnicodeEncodeError": 2,
+        "empty_or_unparsed": 1
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "US-WY": {
+      "name": "Wyoming",
+      "gates": 22,
+      "health": {
+        "failed": 3
+      },
+      "channels": {
+        "chamber_index": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "official_news": {
+          "attempted": 2,
+          "configured": 2,
+          "document_sample": 0,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "RemoteDisconnected": 1,
+        "empty_or_unparsed": 2
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "VN": {
+      "name": "Vietnam",
+      "gates": 22,
+      "health": {
+        "failed": 13,
+        "no_current_proof": 2,
+        "partial": 6
+      },
+      "channels": {
+        "committees": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 1
+        },
+        "consultations": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "debates": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        },
+        "law": {
+          "attempted": 3,
+          "configured": 3,
+          "document_sample": 2,
+          "window_sample": 0
+        },
+        "ministries": {
+          "attempted": 4,
+          "configured": 4,
+          "document_sample": 1,
+          "window_sample": 1
+        },
+        "official_news": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 1,
+          "window_sample": 0
+        },
+        "other": {
+          "attempted": 9,
+          "configured": 9,
+          "document_sample": 3,
+          "window_sample": 1
+        },
+        "regulators": {
+          "attempted": 1,
+          "configured": 1,
+          "document_sample": 0,
+          "window_sample": 0
+        }
+      },
+      "errors": {
+        "URLError": 5,
+        "empty_or_unparsed": 17,
+        "unsupported_api": 4
+      },
+      "positions": 0,
+      "errorsAccess": 0
+    }
+  }
+}

@@ -7,7 +7,7 @@ import tempfile
 import time
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import quote, urlencode, urljoin, urlsplit, urldefrag
+from urllib.parse import parse_qs, quote, urlencode, urljoin, urlsplit, urldefrag
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 
@@ -17,10 +17,10 @@ from pypdf import PdfReader
 
 from .official_intake import parse_feed_items
 
-NEXT = re.compile(r"^(next( page)?|older|suivant|siguiente|próxim[oa]|seguinte|weiter|次へ|次|다음|ถัดไป|tiếp|berikutnya|seterusnya|التالي|›|»|→)$", re.I)
-RECORD = re.compile(r"20[12]\d|[?&](id|no|seq|doc|bill)=|\.pdf\b|news|press|release|speech|debate|question|statement|consult|draft|regulat|bill|meeting|committee|hearing|議事|会議|報道|회의|ข่าว|berita|tin-tuc|noticias|notícias|جلسة|أخبار", re.I)
+NEXT = re.compile(r"^(next( page)?|older|suivant|siguiente|próxim[oa]|seguinte|weiter|次へ|次|다음|ถัดไป|अर्को|tiếp|berikutnya|seterusnya|التالي|›|»|→)$", re.I)
+RECORD = re.compile(r"20[12]\d|[?&](id|no|seq|doc|bill)=|\.pdf\b|news|press|release|speech|debate|question|statement|consult|draft|regulat|bill|meeting|committee|hearing|議事|会議|報道|회의|ข่าว|ประชุม|กระทู้ถาม|รับฟัง|ร่างกฎหมาย|กฎหมาย|विधेयक|समिति|बैठक|प्रश्न|सूचना|मस्यौदा|berita|tin-tuc|noticias|notícias|جلسة|أخبار", re.I)
 SKIP = re.compile(r"\.(?:mp[34]|zip|jpe?g|gif|png|svg|css|js|xlsx?|webp|woff2?)(?:\?|$)", re.I)
-LANG = dict(jp="jpn", kr="kor", th="tha", vn="vie", br="por", mx="spa", ae="ara", sa="ara",
+LANG = dict(jp="jpn", kr="kor", th="tha", np="nep", vn="vie", br="por", mx="spa", ae="ara", sa="ara",
             la="lao", kh="khm", pk="urd", my="msa", id="ind", ca="fra", **{"in":"hin"})
 
 
@@ -207,6 +207,192 @@ def publication_time(container):
     return stamp.get("datetime", "")
 
 
+
+def thai_date(text):
+    """Only full, labelled Thai Buddhist calendar dates. Never assume a document year."""
+    months = "มกราคม กุมภาพันธ์ มีนาคม เมษายน พฤษภาคม มิถุนายน กรกฎาคม สิงหาคม กันยายน ตุลาคม พฤศจิกายน ธันวาคม".split()
+    m = re.search(r"(\d{1,2})(?:/|\s+)(\d{1,2}|[ก-๎]+)(?:/|\s+)(\d{4})(?!\d)", text)
+    if not m:
+        return ""
+    try:
+        month = months.index(m[2]) + 1 if m[2] in months else int(m[2])
+        year = int(m[3])
+        return datetime(year - 543, month, int(m[1])).date().isoformat() if 2500 <= year < 2600 else ""
+    except ValueError:
+        return ""
+
+
+def ministry_date(text):
+    """B.S. 2082–83 subset. Verified against https://dor.gov.np/index.php/mabhpd/calendar/ad
+    for Mar 2026 through Feb 2027. Never extrapolate to another year or month.
+    """
+    periods = {
+        "बैशाख": (1, 31, "2026-04-14"), "जेठ": (1, 31, "2026-05-15"),
+        "असार": (1, 32, "2026-06-15"), "साउन": (1, 31, "2026-07-17"), "भदौ": (1, 31, "2026-08-17"),
+        "असोज": (1, 31, "2026-09-17"), "कार्तिक": (1, 30, "2026-10-18"),
+        "मंसिर": (1, 29, "2026-11-17"), "पुष": (1, 30, "2026-12-16"),
+        "माघ": (1, 29, "2027-01-15"), "फागुन": (1, 16, "2027-02-13")
+    }
+    text = text.replace("आश्विन","असोज").replace("भाद्र","भदौ").replace("श्रावण","साउन")
+    match = re.fullmatch(r"(\d{1,2})\s+(\S+?),?\s+(\d{4})", text.strip())
+    if match and int(match[3]) == 2082:
+        periods = {"फागुन": (17,30,"2026-03-01"), "चैत": (1,30,"2026-03-15")}
+    if not match or int(match[3]) not in (2082,2083) or match[2] not in periods:
+        return ""
+    from datetime import date, timedelta
+    first, last, anchor = periods[match[2]]
+    n = int(match[1])
+    return (date.fromisoformat(anchor) + timedelta(days=n-first)).isoformat() if first <= n <= last else ""
+
+
+def ministry_attachment(soup):
+    """Return an evidence lead only. Require separate host policy check before retrieval."""
+    for script in soup.select("script:not([src])"):
+        match = re.search(r"""\bvar\s+pdf\s*=\s*['"](https://giwmscdnone\.gov\.np/media/pdf_upload/[a-zA-Z0-9_%.-]+\.pdf)['"]""", script.get_text())
+        if match and not re.search(r"%(?:2f|5c|2e|00)",match[1],re.I):
+            return match[1]
+    return ""
+
+
+def senate_committee(url, soup):
+    """Read only validated literal story links. Do not run click/analytics handlers."""
+    parsed = urlsplit(url)
+    fragment = "/news_module/loaddata/42/419/1"
+    first = parsed.path.rstrip("/") == "/view/419/commission-news/TH-TH"
+    page = "1" if first else parse_qs(parsed.query).get("page42", [""])[0]
+    if not page.isdecimal() or int(page) < 1:
+        raise ValueError("index_layout_changed")
+    items = {}
+    listing = soup.select_one("#myDataContent42") if first else soup
+    if listing:
+        for row in listing.select("li.list-news"):
+            a = row.select_one("a[onclick]")
+            field = row.select_one("p .fa-calendar")
+            if not a:
+                continue
+            m = re.match(r"^(?:javascript:)?addclick_new\('(https://www\.senate\.go\.th/view/419/news-details/(?:[ก-๎]+/)?([0-9]+)/TH-TH)','\2',", a["onclick"])
+            if m:
+                items[m[2]] = ("doc", m[1], a.get_text(" ",strip=True),
+                               thai_date(field.parent.get_text(" ",strip=True)) if field else "", "")
+    if not items:
+        raise ValueError("index_layout_changed")
+    upcoming = str(int(page)+1)
+    if any(parse_qs(urlsplit(a["href"]).query) == {"page42":[upcoming]}
+           for a in soup.select('a[href*="page42="]')):
+        link = urljoin(url, fragment + "?catid=2&page42=" + upcoming)
+        items["next"] = ("page",link,"","","")
+    return list(items.values())
+
+
+def digital_parliament(url, soup, next_page=None):
+    """Explicit month groups only. A bill registration cannot date subsequent amendments."""
+    rows = {}
+    base = "https://digital.parliament.gov.np"
+    bills = urlsplit(url).path.rstrip("/") == "/bills"
+    prefix = base + ("/bills/" if bills else "/baithak-detail/")
+    period = ""
+    for node in soup.select("a.bills-demo-card[href]" if bills else ".cal-sep-v2, a.cal-row-v2[href]"):
+        if node.name != "a":
+            period = node.get_text(" ",strip=True)
+            continue
+        link = urljoin(base,node["href"])
+        if not link.startswith(prefix) or not re.fullmatch("[0-9a-f-]{36}",link[len(prefix):]):
+            continue
+        title = node.select_one(".bills-demo-card-title" if bills else ".cal-row-v2__name")
+        field = node.select_one(".cal-row-v2__badge-day")
+        stamp = ministry_date(field.get_text(strip=True)+" "+period) if field else ""
+        rows[link] = ("doc",link,(title or node).get_text(" ",strip=True),stamp,"")
+    if not rows:
+        raise ValueError("index_layout_changed")
+    button = soup.select_one("#baithakLoadMoreBtn[data-next-page]")
+    if button:
+        next_page = int(button["data-next-page"])
+    if next_page is not None:
+        page = int(parse_qs(urlsplit(url).query).get("page",["1"])[0])
+        if next_page != page + 1:
+            raise ValueError("index_layout_changed")
+        link = base + "/portal/baithak-meetings?page=" + str(next_page)
+        rows[link] = ("page",link,"","","")
+    return list(rows.values())
+
+
+def regional_index(url, soup, since):
+    """Explicit listing layouts. Never promote navigation or response deadlines to events."""
+    parsed = urlsplit(url)
+    host, path = parsed.hostname, parsed.path.rstrip("/")
+    rows = {}
+    def record(anchor, title, stamp=""):
+        if not anchor:
+            return
+        link = urljoin(url, anchor["href"].strip())
+        target = urlsplit(link)
+        if target.scheme == "https" and target.hostname == host and link != url:
+            rows[link] = ("doc", link, title, stamp, "")
+
+    paginate = False
+    if host == "digital.parliament.gov.np" and path in ("/baithak","/bills"):
+        return digital_parliament(url,soup)
+    if host == "nta.gov.np" and path in ("/page/consultations", "/page/directives", "/page/acts", "/page/regulation"):
+        for tr in soup.select("tr"):
+            cells = [cell.get_text(" ", strip=True) for cell in tr.select("td")]
+            consult = path.endswith("consultations")
+            if len(cells) < (6 if consult else 4):
+                continue
+            # Fiscal year, consultation deadline and directive enforcement are not publication dates.
+            stamp = day(cells[3]) if consult and re.fullmatch(r"20[0-9]{2}-[0-9]{2}-[0-9]{2}", cells[3]) else ""
+            record(tr.select_one('a[href]'), cells[2 if consult else 1], stamp)
+    elif host in ("moic.gov.np","mocit.gov.np") and path in ("/category/239","/category/240","/category/243","/category/242"):
+        # Scope to the category itself. Related cards can recur on every page.
+        paginate = True
+        for tr in soup.select("tr"):
+            cells = tr.select("td")
+            if len(cells) >= 2:
+                record(tr.select_one('a[href*="/content/"]'), cells[1].get_text(" ",strip=True))
+        if not rows and path != "/category/239":
+            for card in soup.select(".grid__card"):
+                if card.find_parent(class_="detail__related-news"):
+                    continue
+                a = card.select_one('.card__title a[href*="/content/"]')
+                stamp = card.select_one(".post__meta .post__date")
+                if a:
+                    record(a, a.get_text(" ",strip=True), ministry_date(stamp.get_text(" ",strip=True)) if stamp else "")
+    elif host == "www.mdes.go.th" and path in ("/news/119","/news/3"):
+        paginate = True
+        for card in soup.select(".card-news"):
+            a = card.select_one('.card-title-news a[href*="/news/detail/"]')
+            date = card.select_one(".date-news")
+            if a:
+                record(a, a.get_text(" ",strip=True), thai_date(date.get_text(strip=True)) if date else "")
+    elif host == "www.parliament.go.th" and path == "/section77":
+        for a in soup.select('a[href*="survey_detail.php?id="]'):
+            title = a.select_one("h1")
+            text = a.get_text(" ",strip=True)
+            # Start is a dated consultation development. Closing date must never re-date it.
+            opening = re.search(r"รับฟังตั้งแต่\s*วันที่\s*(.*?)\s*ถึงวันที่",text)
+            record(a, title.get_text(" ",strip=True) if title else text, thai_date(opening[1]) if opening else "")
+    elif host=="www.parliament.go.th" and path.startswith("/view/") and soup.select_one(".tabnewsdata .imageload"):
+        raise ValueError("javascript_required")
+    elif host == "www.senate.go.th" and path in ("/view/419/commission-news/TH-TH", "/news_module/loaddata/42/419/1"):
+        return senate_committee(url, soup)
+    elif host=="www.senate.go.th" and path.startswith("/view/419/") and soup.select_one("#loading, .contentnews"):
+        raise ValueError("javascript_required")
+    else:
+        return None
+    if not rows:
+        raise ValueError("index_layout_changed")
+    if paginate:
+        page = parse_qs(parsed.query).get("page", ["1"])[0]
+        # Stop only a descending dated index entirely before the window.
+        old = since and all(r[3] and r[3] < since for r in rows.values())
+        for a in soup.select('a[href*="page="]'):
+            link = urljoin(url,a["href"].strip())
+            target = urlsplit(link)
+            if not old and page.isdecimal() and target.scheme=="https" and target.netloc==parsed.netloc and target.path==parsed.path and parse_qs(target.query)=={"page":[str(int(page)+1)]}:
+                rows[link] = ("page",link,"","","")
+                break
+    return list(rows.values())
+
+
 def official_index(url, soup, since):
     """Return None for ordinary pages. Fail closed if an expected layout changes."""
     host, path = urlsplit(url).hostname, urlsplit(url).path.rstrip("/")
@@ -271,10 +457,23 @@ def official_index(url, soup, since):
 
 
 def parse_page(url, data, mime, source, detail=False, until=None, *, since=None, listing_title=""):
+    if data.startswith(b"\x1f\x8b"):
+        import gzip
+        with gzip.GzipFile(fileobj=io.BytesIO(data)) as stream:
+            data=stream.read(24_000_001)
+        if len(data)>24_000_000:
+            raise ValueError("large_file")
     if mime == "application/pdf" or data.startswith(b"%PDF"):
         yield "body", url, "", "", pdf_text(data, source.market)
         return
     if "json" in mime or data.lstrip().startswith(b"{"):
+        if urlsplit(url).hostname=="digital.parliament.gov.np" and urlsplit(url).path=="/portal/baithak-meetings":
+            payload=json.loads(data)
+            if type(payload.get("hasMore")) is not bool or (payload["hasMore"] and type(payload.get("nextPage")) is not int):
+                raise ValueError("index_layout_changed")
+            yield from digital_parliament(url,BeautifulSoup(payload["html"],"html.parser"),
+                                          payload["nextPage"] if payload["hasMore"] else None)
+            return
         yield from api_records(url, data, until)
         return
     if b"<rss" in data[:1500].lower() or b"<feed" in data[:1500].lower() or "rss" in mime:
@@ -297,10 +496,42 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
                 return
         raise ValueError("unmatched_consultation")
     if not detail:
-        rows = official_index(url, soup, since)
+        from .vn_ph import listing
+        rows = listing(url,soup)
+        if rows is None:
+            rows = regional_index(url, soup, since)
+        if rows is None:
+            rows = official_index(url, soup, since)
         if rows is not None:
             yield from rows
             return
+    if detail:
+        from .vn_ph import detail_record
+        scoped=detail_record(url,soup)
+        if scoped is not None:
+            yield scoped
+            return
+    if detail and host=="digital.parliament.gov.np" and urlsplit(url).path.startswith("/baithak-detail/"):
+        hero = soup.select_one(".meeting-hero")
+        main = soup.select_one(".meeting-body .main-col")
+        if not hero or not main or not hero.select_one("h1"):
+            raise ValueError("index_layout_changed")
+        field = re.search(r"(\d{4})\s+(\S+)\s+(\d{1,2})\s+बैठक मिति",hero.get_text(" ",strip=True))
+        stamp = ministry_date(f"{field[3]} {field[2]} {field[1]}") if field else ""
+        # Attendance and a video link do not establish an attributed speech.
+        for card in main.select(".pcard"):
+            if card.get_text(" ",strip=True).startswith("उपस्थिति रजिष्टर"):
+                card.decompose()
+        recordings = []
+        for frame in main.select("iframe[src]"):
+            video = re.fullmatch(r"https://www[.]youtube[.]com/embed/([a-zA-Z0-9_-]{11})", frame["src"])
+            if video:
+                recordings.append("Recording https://www.youtube.com/watch?v=" + video[1])
+        for tag in main.select("script,style,form"):
+            tag.decompose()
+        yield ("body",url,hero.select_one("h1").get_text(" ",strip=True),stamp,
+               "\n".join([main.get_text("\n",strip=True), *dict.fromkeys(recordings)]))
+        return
     if soup.select_one("app-root:empty") and not soup.get_text(strip=True).replace(
             soup.title.get_text(strip=True) if soup.title else " ", "").strip():
         raise ValueError("javascript_required")
@@ -316,6 +547,41 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
              or soup.select_one('meta[property="article:published_time"],meta[name="date"],meta[itemprop="datePublished"]')
              )
     published = (stamp.get("content") or stamp.get("datetime") or "") if stamp else ""
+    if detail and host in ("moic.gov.np","mocit.gov.np") and urlsplit(url).path.startswith("/content/"):
+        main = main.select_one(".detail__page-inner") or main
+        field = main.select_one(".post__meta .meta.date")
+        published = ministry_date(field.get_text(" ",strip=True)) if field else ""
+        for related in main.select(".detail__related-news, .share__widget, .fontsize__toggler"):
+            related.decompose()
+    if detail and host == "www.senate.go.th" and urlsplit(url).path.startswith("/view/419/news-details/"):
+        article = main.select_one(".blog_wrap.single_wrap")
+        if not article:
+            raise ValueError("index_layout_changed")
+        for widget in article.select(".tts-player"):
+            widget.decompose()
+        title_node = article.select_one(".title h3")
+        field = article.select_one(".post_meta .fa-calendar")
+        if not title_node or not article.get_text(" ",strip=True):
+            raise ValueError("index_layout_changed")
+        yield ("body", url, title_node.get_text(" ",strip=True),
+               thai_date(field.parent.get_text(" ",strip=True)) if field else "",
+               article.get_text("\n",strip=True))
+        return
+    if detail and host in ("mdes.go.th","www.mdes.go.th") and urlsplit(url).path.startswith("/news/detail/"):
+        main = main.select_one(".wrap-content .container") or main
+        title_node = main.select_one(".title-page")
+        if title_node:
+            heading = title_node.get_text(" ",strip=True)
+        field = main.select_one(".text-date")
+        if field and not published:
+            published = thai_date(field.get_text(" ",strip=True))
+    if detail and host == "www.parliament.go.th" and urlsplit(url).path == "/section77/survey_detail.php":
+        title_node = main.select_one(".title")
+        if title_node:
+            heading = title_node.get_text(" ",strip=True)
+        opening = re.search(r"รับฟังตั้งแต่\s*วันที่\s*(.*?)\s*ถึงวันที่",main.get_text(" ",strip=True))
+        if opening:
+            published = thai_date(opening[1])
     if detail and host == "www.ofcom.org.uk":
         # Ofcom exposes a separate update date even when metadata only dates the original.
         for field in main.select("div.col-12"):

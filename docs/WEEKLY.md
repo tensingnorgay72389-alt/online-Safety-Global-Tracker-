@@ -48,3 +48,9 @@ git diff --stat
 Check all changed records against the evidence. Publish only dashboard/data/weekly.json and dashboard/data/review_queue.json and, if sourced office observations were updated, config/public_offices.tsv and dashboard/data/stakeholders.json. Regenerate the roster with .venv/bin/python -m ts_monitor.evidence_sources. Commit the reviewed files together, push main and check the Pages workflow and published feed. Keep the Git history as the public change record. Individual browser decisions are local. Report unprocessed passages, missing meetings, failed indexes, time-sensitive developments and deployment status.
 
 The initial release includes a limited review of recovered publications and three US observations. Its pending counter covers just the sample. The historical queue was recovered from c194e6d and narrowed to identifiable in-scope markets. The old dashboard archive remains available under Historical signal archive.
+
+### Local Phase 3 scope update
+
+Nepal and Thailand are both weekly priority markets. The configured set contains 21 national or regional entries plus 50 US states and DC. The profile preview reads the same scope from weekly_markets.py through profile_preview.py. Regenerate the local preview after a scope change. Keep the entire historical directory available for manual submissions.
+
+Nepal telecommunications consultation listings use the published date column only. Undated and unconverted Bikram Sambat dates require independent review. Thai ministry dates use the labelled Buddhist-calendar field and Section 77 listing dates use consultation opening, never the closing deadline. Dynamic parliamentary shells indicate incomplete access. A linked video does not establish a transcript or attributed ministerial answer. Gaming-related parliamentary or ministerial content is prioritized after capture, including industry and consumer topics in Nepali and Thai.

@@ -30,6 +30,6 @@ ts-monitor = "ts_monitor.cli:main"
 where = ["src"]
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["tests", "tools/private_intake"]
 pythonpath = ["."]
 addopts = "-q"

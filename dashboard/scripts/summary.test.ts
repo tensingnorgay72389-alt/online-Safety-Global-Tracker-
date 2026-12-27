@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict'
+import { detailedLaws, politics, wordCount } from '../src/explore/reviewedSummaries.ts'
+import { events, historical, laws, byID, reviewedCases, weekly } from '../src/explore/model.ts'
+const order=['Social media','Video games','AI companions','General / other']
+for(const [id,x] of Object.entries(detailedLaws)){
+ assert.ok(laws.some(r=>r.id===id)||historical.some(r=>r.id===id))
+ assert.ok(x.points.length>0&&x.points.length<=10)
+ assert.ok(x.source.startsWith('https://')&&x.tierNote)
+ assert.ok(wordCount(x.tierNote+' '+x.points.map(p=>p.provision+' '+p.text).join(' '))<=300)
+ assert.ok(x.points.every((p,i)=>!i||order.indexOf(x.points[i-1].sector)<=order.indexOf(p.sector)))
+}
+for(const [id,d] of Object.entries(politics)){
+ assert.ok(byID.has(id))
+ assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
+}
+assert.equal(historical.length,40);assert.equal(events.length,629)
+assert.equal(events.filter(weekly).length,14)
+assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,45)
+assert.ok(politics['ece4f904827bfb72e9a0bee8d8e6e8ca'].text.includes('PEGI'))
+console.log('Expanded source-reviewed profiles:',Object.keys(detailedLaws).length,'political records:',Object.keys(politics).length)

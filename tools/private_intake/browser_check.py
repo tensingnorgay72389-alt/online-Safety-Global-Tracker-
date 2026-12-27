@@ -1,0 +1,53 @@
+"""Optional offline desktop/mobile browser checks. Playwright + Chromium required."""
+import os,subprocess,time,urllib.request,urllib.parse
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+ROOT=Path(__file__).resolve().parents[2]
+base='http://127.0.0.1:5191'
+opener=urllib.request.build_opener(urllib.request.ProxyHandler({}))
+def run(width,height):
+    server=subprocess.Popen(['node','tools/private_intake/start.mjs','--fixture'],cwd=ROOT,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+    try:
+        for _ in range(40):
+            if server.poll() is not None:raise RuntimeError('Fixture server failed')
+            try:
+                opener.open(base,timeout=1).close();break
+            except Exception:time.sleep(.5)
+        else:raise RuntimeError('Fixture server unavailable')
+        with sync_playwright() as p:
+            args=['--no-sandbox','--disable-dev-shm-usage','--no-proxy-server']
+            options={'executable_path':os.environ['CHROMIUM_EXECUTABLE']} if os.environ.get('CHROMIUM_EXECUTABLE') else {}
+            browser=p.chromium.launch(headless=True,args=args,**options)
+            page=browser.new_page(viewport={'width':width,'height':height})
+            errs=[]
+            page.on('pageerror',lambda e:errs.append(str(e)))
+            for id in ['EU-AIA-2024','BR-ECA-2025','UK-OSA-2023','IN-PROG-RULES-2026']:
+                page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
+                page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
+                assert page.locator('.expandedLaw li').count()==10
+                assert page.locator('.expandedLaw').inner_text().find('Risk tiers')>=0
+                assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth+3'),(width,id)
+            page.goto(base+'/explore/coverage',wait_until='domcontentloaded')
+            page.get_by_role('heading',name='Coverage is not certification').wait_for(timeout=10000)
+            page.goto(base+'/explore/markets/NP',wait_until='domcontentloaded')
+            page.get_by_role('heading',name='Nepal',exact=True).wait_for(timeout=10000)
+            page.goto(base+'/explore/people/'+urllib.parse.quote('GB~Person~dr scott arthur'),wait_until='domcontentloaded')
+            page.get_by_text('Ian Murray said parents should retain',exact=False).first.wait_for(timeout=10000)
+            page.goto(base+'/explore/inbox',wait_until='domcontentloaded')
+            page.get_by_role('heading',name='Submit a source or short update').wait_for(timeout=10000)
+            page.get_by_label('Public source URL').fill('https://example.org/fixture')
+            page.get_by_label('Market',exact=True).select_option('NZ')
+            page.get_by_role('button',name='Save to private inbox').click()
+            page.get_by_text('Source · retrieved',exact=True).wait_for(timeout=20000)
+            page.get_by_label('Stakeholder commentary (up to 50 words)').fill('Reviewed fixture comment only.')
+            page.get_by_label('I checked the primary source',exact=False).check()
+            page.get_by_role('button',name='Approve locally').click()
+            page.get_by_role('button',name='Export staged JSON').wait_for(timeout=10000)
+            print(width,'law summaries, coverage, market, political pair and intake approved; JS errors:',errs,flush=True)
+            assert not errs
+            browser.close()
+    finally:
+        server.terminate()
+        server.wait(timeout=10)
+if __name__=='__main__':
+    for width,height in [(1440,900),(390,844)]:run(width,height)
