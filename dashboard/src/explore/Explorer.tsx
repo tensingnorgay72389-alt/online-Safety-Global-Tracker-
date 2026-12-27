@@ -219,7 +219,7 @@ function Instrument({ id, rows }: { id: string; rows: Item[] }) {
             <Source
               key={url}
               url={url}
-              label={'Official reference ' + (i + 1)}
+              label={'Evidence reference ' + (i + 1)}
             />
           ))}
         </div>
@@ -324,6 +324,8 @@ function Entry({ e, deadline = false }: { e: Item; deadline?: boolean }) {
   const note = reviewedNotes[e.id]
   const isGovResponse = (x:Item) => !!verifiedGovernmentLinks[x.id]?.length || (x.kind === 'Response' && /government respondent|minister|secretary of state|government|parliamentary secretary/i.test(x.role) && !/witness/i.test(x.role))
   const political = (['Question','Statement','Response','Committee','Debate'].includes(e.kind) && !!e.actor) || isGovResponse(e)
+  const groupItems = e.group ? events.filter(x => x.group === e.group) : []
+  const debateGroup=groupItems.some(x=>x.kind==='Statement'||x.kind==='Debate')
   return (
     <article className="entry">
       <div className="when">
@@ -344,14 +346,14 @@ function Entry({ e, deadline = false }: { e: Item; deadline?: boolean }) {
             <Go view="people" id={e.actor} /> · {e.role}
           </p>
         )}
-        {political ? <section className="politicalDigest"><small>{isGovResponse(e)?'Government response':'Stakeholder commentary'} · {digest?'Primary-source reviewed':'Initial summary · expansion pending'}</small><p>{digest?.text || e.summary || 'No verified description yet.'}</p>{digest && <Source url={digest.source} label="Verified source"/>}</section> : e.summary && !note?.points?.length && <p>{e.summary}</p>}
+        {political ? <section className="politicalDigest"><small>{isGovResponse(e)?'Government response':'Stakeholder commentary'} · {digest?digest.basis:'Initial summary · expansion pending'}</small><p>{digest?.text || e.summary || 'No verified description yet.'}</p>{digest && <Source url={digest.source} label="Reviewed source"/>}</section> : e.summary && !note?.points?.length && <p>{e.summary}</p>}
         {note && <section className="reply"><p>{note.text}</p>{note.url&&<Source url={note.url}/>}<ul>{note.points?.map(t=><li key={t}>{t}</li>)}</ul></section>}
         {e.citations && (
           <details>
             <summary>Historical evidence · {e.topic}</summary>
             {e.citations.map((url, i) => (
               <p key={url}>
-                <Source url={url} label={'Official reference ' + (i + 1)} />
+                <Source url={url} label={'Evidence reference ' + (i + 1)} />
               </p>
             ))}
           </details>
@@ -369,10 +371,9 @@ function Entry({ e, deadline = false }: { e: Item; deadline?: boolean }) {
         {e.actor && people.get(e.actor)?.type === 'Person' && !e.stance && (
           <small>Position unclassified</small>
         )}
-        {e.group && events.filter((x) => x.group === e.group).length > 1 && (
+        {groupItems.length > 1 && (
           <p>
-            Shared reply text ·{' '}
-            {events.filter((x) => x.group === e.group).length} questions
+            {debateGroup ? 'Debate contributions · collective reply where verified' : 'Shared reply text · '+groupItems.filter(x=>x.kind==='Question').length+' questions'}
           </p>
         )}
         {e.cues.length > 0 && (
@@ -394,7 +395,7 @@ function Entry({ e, deadline = false }: { e: Item; deadline?: boolean }) {
                   : 'Committee question'
                 : x.target
                   ? (isGovResponse(x) ? 'Government response' : 'Linked reply · respondent role unverified')
-                  : 'Original question'}{' '}
+                  : x.kind==='Statement'||x.kind==='Debate' ? 'Related debate contribution' : 'Original question'}{' '}
               · {x.date} {x.delay}
             </small>
             <br />

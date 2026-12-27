@@ -29,7 +29,7 @@ EVENTS = {"Debate", "Question", "Statement", "Legislation", "Consultation", "Gui
 PRIORITY = re.compile(
     r"online safety|child.{0,30}(online|platform)|age.assur|age.verif|social media|chatbot|deepfake|"
     r"artificial intelligence|\bAI\b|cyberbull|online harm|consultation|enforcement|"
-    r"सामाजिक सञ्जाल|सामाजिक संजाल|बालबालिका|अनलाइन सुरक्षा|कृत्रिम बुद्धिमत्ता|आर्टिफिसियल ईन्टेलिजेन्स|"
+    r"सामाजिक सञ्जाल|सामाजिक संजाल|सामाजिक नेटवर्क|बालबालिका|अनलाइन सुरक्षा|डिजिटल सुरक्षा|साइबर सुरक्षा|डिपफेक|कृत्रिम बुद्धिमत्ता|आर्टिफिसियल ईन्टेलिजेन्स|कृत्रिम बौद्धिकता|एआई|आमसञ्चार विधेयक|डिजिटल प्लेटफर्म|मिडिया काउन्सिल|"
     r"สื่อสังคมออนไลน์|ความปลอดภัยออนไลน์|ยืนยันอายุ|รับฟังความคิดเห็น|"
     r"人工知能|生成AI|青少年|인공지능|청소년|kecerdasan|anak|keselamatan dalam talian|"
     r"trí tuệ nhân tạo|trẻ em|बुद्धिमत्ता|बच्चों|intelig[eê]ncia artificial|menores|redes sociais|"

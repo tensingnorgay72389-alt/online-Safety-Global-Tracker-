@@ -291,6 +291,8 @@ np	legislation	Ministry of Communication and Information Technology acts and law
 np	ministry	Ministry of Communication and Information Technology policies	https://moic.gov.np/category/240
 np	consultation	Ministry of Communication and Information Technology notices and draft calls	https://moic.gov.np/category/243
 np	ministerial_release	Ministry of Communication and Information Technology press releases	https://moic.gov.np/category/242
+np	public_broadcaster	Radio Nepal full publication archive (Nepali)	https://radionepalonline.com/wp-json/wp/v2/posts
+np	public_broadcaster	Radio Nepal full publication archive (English)	https://radionepalonline.com/en/wp-json/wp/v2/posts
 np	regulator	Nepal Telecommunications Authority directives	https://nta.gov.np/page/directives
 np	consultation	Nepal Telecommunications Authority consultation papers	https://nta.gov.np/page/consultations
 np	ministry	Ministry of Youth and Sports policies and rules	https://moys.gov.np/pages/rules-policy/

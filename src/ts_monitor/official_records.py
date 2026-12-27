@@ -61,6 +61,10 @@ def fetch(url):
                 data = response.read(24_000_001)
                 if len(data) > 24_000_000:
                     raise ValueError("large_file")
+                from .np_broadcaster import key as radio_key, envelope as radio_envelope
+                if radio_key(url) is not None:
+                    if radio_key(response.geturl())!=radio_key(url):raise ValueError("index_layout_changed")
+                    return response.geturl(), radio_envelope(url,data,response.headers), "application/json"
                 return response.geturl(), data, response.headers.get_content_type()
         except HTTPError as exc:
             if exc.code not in (429, 500, 502, 503, 504) or attempt == 2:
@@ -165,6 +169,9 @@ def index_urls(source, since, until):
             result.append(u._replace(query=urlencode(dict(day=current.day,month=current.month,year=current.year,edicion=ed))).geturl())
             current-=timedelta(days=1)
         return result
+    from .np_broadcaster import windows as radio_windows
+    radio=radio_windows(source.url,since,until)
+    if radio is not None:return radio
     from .ca_questions import windows as ca_windows
     canadian=ca_windows(source.url,since,until)
     if canadian is not None:return canadian
@@ -912,6 +919,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         yield "body", url, title, stamp or govinfo_publication(url), body
         return
     if "json" in mime or data.lstrip().startswith((b"{",b"[")):
+        from .np_broadcaster import content_rows as radio_rows
+        radio=radio_rows(url,data)
+        if radio is not None:
+            yield from radio
+            return
         from .ca_questions import response as ca_response
         canadian=ca_response(url,data)
         if canadian is not None:

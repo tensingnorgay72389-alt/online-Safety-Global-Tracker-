@@ -5,6 +5,64 @@ export type DetailedLaw = { source: string; scope: string; authority: string; ti
 const p = (sector: DutyPoint['sector'], provision: string, text: string): DutyPoint => ({sector, provision, text})
 const S='Social media', G='Video games', A='AI companions', O='General / other'
 export const detailedLaws: Record<string,DetailedLaw> = {
+ "NP-NA-JCC7TZJz": {
+  "source": "https://na.parliament.gov.np/uploads/attachments/0qbicazidgmddi9n.pdf",
+  "scope": "Original, subsequently withdrawn proposal for public social-network platforms, including publicly available AI tools providing social interaction. No express gaming- or companion-specific obligation established.",
+  "authority": "Proposed Department of Information Technology, Ministry and NTA",
+  "tierNote": "Withdrawn 9 February 2026; no legal force. Licensing model, not size/risk tiers; proposed commencement 31 days after authentication (never occurred). Previously registered platforms would have six months to apply.",
+  "points": [
+    {
+      "sector": "Social media",
+      "provision": "Ss. 3–7",
+      "text": "Require provider licence, supporting corporate and privacy/security documents, potential security and risk review; two-year licence, renewal application at least 15 days before expiry."
+    },
+    {
+      "sector": "Social media",
+      "provision": "Ss. 8–9, 17",
+      "text": "Permit cancellation following 15-day representation opportunity, seven-day notice and 35-day ministry appeal; block unlicensed or noncompliant services through NTA. Proposed unlicensed operation fine up to NPR2.5m."
+    },
+    {
+      "sector": "Social media",
+      "provision": "S. 12(1)(a)–(c)",
+      "text": "Prevent unlawful content using technical or other measures, including serious reputational harm, hatred, incitement and threats to national or communal interests."
+    },
+    {
+      "sector": "Social media",
+      "provision": "S. 12(1)(d)–(g)",
+      "text": "Safeguard privacy and intellectual property subject to law, continuously provide safety education, offer grievance management and check facts in platform content."
+    },
+    {
+      "sector": "Social media",
+      "provision": "S. 12(1)(h)–(j)",
+      "text": "Require genuine user identity, conduct financial transactions through banking system, and provide user details to competent authorities for investigation."
+    },
+    {
+      "sector": "Social media",
+      "provision": "Ss. 12–13, 35",
+      "text": "Proposed provider fine NPR2.5m–10m for licence-condition breaches; remove directed content immediately, with NPR500k–5m per failure, hearing and 35-day court appeal."
+    },
+    {
+      "sector": "Social media",
+      "provision": "S. 14",
+      "text": "Offshore licensees establish Nepali-speaking local contact; existing licensees without Nepal office would have three months to establish or appoint it."
+    },
+    {
+      "sector": "Social media",
+      "provision": "S. 15",
+      "text": "Maintain effective complaint mechanism and rapid response team, with round-the-clock grievance and self-regulation officers; notify and publish changes."
+    }
+  ],
+  "supplemental": [
+    {
+      "title": "Official bill status",
+      "url": "https://na.parliament.gov.np/np/bills/JCC7TZJz"
+    },
+    {
+      "title": "National Assembly discussion and decision",
+      "url": "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3"
+    }
+  ]
+},
  "KR-PIPA-2011": {
   "source": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260911&lsiSeq=283839",
   "scope": "Cross-sector personal-information controllers, including social, games and AI services with Korean users; not platform-specific age prohibition.",
@@ -3216,12 +3274,15 @@ export const detailedLaws: Record<string,DetailedLaw> = {
 }
 
 export const wordCount=(s:string)=>s.trim().split(/\s+/).filter(Boolean).length
-export type PoliticalDigest={ text:string; source:string; basis:'Reviewed primary source' | 'Government public broadcaster · unpaired House response' }
+export type PoliticalDigest={ text:string; source:string; basis:'Reviewed primary source' | 'Government public broadcaster · unpaired House response' | 'Government public broadcaster · attributed statement' | 'Government public broadcaster · attributed debate account; official minutes confirm participation' | 'Government public broadcaster · collective ministerial answer confirmed by official minutes' }
 const d=(text:string,source:string):PoliticalDigest=>({text,source,basis:'Reviewed primary source'})
 const hansard='https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess'
 const written=(q:string,date='2026-12-11')=>'https://questions-statements.parliament.uk/written-questions/detail/'+date+'/'+q
 // Explicit official cross-references and same-document government answers, preserving original event identities.
 export const verifiedGovernmentLinks:Record<string,string[]>={
+ "NP-UN-GOV-20260218":["NP-UN-RAPPORTEUR-20260309"],
+ "NP-PC-REVIEW-20261222-TIMILSINA":["NP-PC-REVIEW-20261222-ARYAL"],
+ "NP-NA-DEBATE-20250819-GURUNG":["NP-NA-DEBATE-20250819-SHAKYA", "NP-NA-DEBATE-20250819-RIJAL", "NP-NA-DEBATE-20250819-ALEMAGAR", "NP-NA-DEBATE-20250819-SHRESTHA", "NP-NA-DEBATE-20250819-BHUSAL", "NP-NA-DEBATE-20250819-SWAR", "NP-NA-DEBATE-20250819-BHATTARAI", "NP-NA-DEBATE-20250819-MISHRA", "NP-NA-DEBATE-20250819-BELBASE", "NP-NA-DEBATE-20250819-SAH", "NP-NA-DEBATE-20250819-DAHAL", "NP-NA-DEBATE-20250819-SHARMA", "NP-NA-DEBATE-20250819-ADHIKARI", "NP-NA-DEBATE-20250819-BC", "NP-NA-DEBATE-20250819-BISHWOKARMA"],
 "IN-PQ-RS272-472-A": [
   "IN-PQ-RS272-472-Q"
  ],
@@ -3259,6 +3320,35 @@ export const verifiedGovernmentLinks:Record<string,string[]>={
 const mddi='https://www.mddi.gov.sg/newsroom/'
 const sg=(slug:string)=>mddi+slug+'/'
 export const politics:Record<string,PoliticalDigest>={
+ "NP-UN-RAPPORTEUR-20260309":{"text": "The published country-visit report describes nationwide restrictions affecting several social platforms before the September 2025 protests, in the context of wider civic and socioeconomic issues. The government had disputed the corresponding observation in its separate comments published in February. Neither is a substitute for the actual provider order.", "source": "https://digitallibrary.un.org/record/4111831/files/A_HRC_61_41_Add.1-EN.pdf#page=3", "basis": "Reviewed primary source"},
+ "NP-UN-GOV-20260218":{"text": "The government contested the characterization of a nationwide social-media ban, saying it had requested registration under existing law and disputing that the protests were centered on such a ban. This later official position contrasts with its own September 2025 statements confirming restrictions on unregistered services.", "source": "https://digitallibrary.un.org/record/4102837/files/A_HRC_61_41_Add.2-EN.pdf#page=3", "basis": "Reviewed primary source"},
+
+ "NP-PC-REVIEW-20261222-ARYAL":{"text": "His department submitted a study proposing financially and technologically independent oversight, expanded digital-media jurisdiction, platform accountability and assessment of algorithmic influence. It advocates safeguards for free expression and multi-stakeholder responses to deepfakes, misinformation and AI content. Full report not retrieved.", "source": "https://radionepalonline.com/2026/12/22/758288.html", "basis": "Government public broadcaster · attributed statement"},
+ "NP-PC-REVIEW-20261222-TIMILSINA":{"text": "Receiving the university study, the minister committed to adapting media regulation to the digital era and prioritizing workable recommendations. He called for accountability and modernization of traditional regulatory practice. No specific bill introduction, binding decision, implementation deadline or commitment to every recommendation was announced.", "source": "https://radionepalonline.com/2026/12/22/758288.html", "basis": "Government public broadcaster · attributed statement"},
+ "NP-NHRC-MAGAR-20261220":{"text": "The chair said the commission prioritized monitoring emerging technology-related rights issues, including AI, privacy, misinformation and deepfakes. Urged human rights defenders to monitor abuses, raise awareness and support access to justice. No new instrument, mandated provider action or specific enforcement case identified.", "source": "https://radionepalonline.com/en/2026/12/20/440292.html", "basis": "Government public broadcaster · attributed statement"},
+ "NP-CHILD-GAMES-20261223-GHIMIRE":{"text": "Advocated open conversations about what children view, who they contact online and which games they play, alongside safe technology use and privacy literacy. Urged nonpunitive reporting to parents after negative experiences. No platform-specific obligation or government response was reported.", "source": "https://radionepalonline.com/2026/12/23/758606.html", "basis": "Government public broadcaster · attributed statement"},
+ "NP-TIMILSINA-20261226":{"text": "Said protecting expression and human rights is a basic government responsibility, while wrongdoing under the guise of press freedom should be addressed. Confirmed the mass communication draft had been released for public feedback. Did not personally identify a submission deadline or announce a separate social-media law.", "source": "https://radionepalonline.com/2026/12/26/759209.html", "basis": "Government public broadcaster · attributed statement"},
+
+ "NP-PM-OLI-20250815":{"text": "Called for social media companies operating in Nepal to register, pay tax and comply with domestic law. Said the communications ministry had been directed to enforce those requirements; framed the approach alongside support for local and foreign digital investment.", "source": "https://radionepalonline.com/en/2025/08/15/414933.html", "basis": "Government public broadcaster · attributed statement"},
+ "NP-GURUNG-20250904":{"text": "Said unregistered platforms would be deactivated after the seven-day registration deadline and that NTA had been instructed accordingly. Described restoration as following registration and the measure as a response to repeated notices, rather than permanent closure.", "source": "https://radionepalonline.com/en/2025/09/04/416176.html", "basis": "Government public broadcaster · attributed statement"},
+ "NP-THAKUR-20250907":{"text": "Reported access to unlisted social networks had been restricted through NTA and network providers. Reiterated the call for registration, Nepal-based contact, grievance and self-regulation officers; framed this as accountable online activity while respecting constitutional expression. Registration was described as free.", "source": "https://radionepalonline.com/en/2025/09/07/416338.html", "basis": "Government public broadcaster · attributed statement"},
+ "NP-NA-DEBATE-20250819-SHAKYA":{"text": "Compared international approaches to social-media governance and hoped the bill would address online harms. Distinguished legitimate regulation from overly restrictive control; no specific amendment wording attributed in the published report.", "source": "https://radionepalonline.com/en/2025/08/20/415232.html", "basis": "Government public broadcaster · attributed debate account; official minutes confirm participation"},
+ "NP-NA-DEBATE-20250819-RIJAL":{"text": "Warned that certain clauses were oriented towards control rather than responsible regulation, and could interfere with freedom of expression and opinion. The report did not identify every disputed provision or proposed amendment.", "source": "https://radionepalonline.com/en/2025/08/20/415232.html", "basis": "Government public broadcaster · attributed debate account; official minutes confirm participation"},
+ "NP-NA-DEBATE-20250819-ALEMAGAR":{"text": "Recognized the need for social-network regulation but opposed using it as a vehicle for control. The available account did not identify detailed amendments or requirements aimed specifically at games.", "source": "https://radionepalonline.com/en/2025/08/20/415232.html", "basis": "Government public broadcaster · attributed debate account; official minutes confirm participation"},
+ "NP-NA-DEBATE-20250819-SHRESTHA":{"text": "Argued that the new framework must not infringe freedom of expression. No specific clause or alternative licensing mechanism was attributed by the available government public broadcaster report.", "source": "https://radionepalonline.com/en/2025/08/20/415232.html", "basis": "Government public broadcaster · attributed debate account; official minutes confirm participation"},
+ "NP-NA-DEBATE-20250819-BHUSAL":{"text": "Echoed concerns about protecting expression under the bill. The broadcaster provides only a brief attribution, so detailed positions on particular provisions or amendments remain unverified.", "source": "https://radionepalonline.com/en/2025/08/20/415232.html", "basis": "Government public broadcaster · attributed debate account; official minutes confirm participation"},
+ "NP-NA-DEBATE-20250819-SWAR":{"text": "Called for changes to provisions that conflict with other existing laws. The published account did not identify the affected statutes or proposed amendment language.", "source": "https://radionepalonline.com/en/2025/08/20/415232.html", "basis": "Government public broadcaster · attributed debate account; official minutes confirm participation"},
+ "NP-NA-DEBATE-20250819-BHATTARAI":{"text": "Argued that proposed provisions interfering with free speech needed correction. No clause-specific alternative or ministerial response directed exclusively to him was identified in the accessible account.", "source": "https://radionepalonline.com/en/2025/08/20/415232.html", "basis": "Government public broadcaster · attributed debate account; official minutes confirm participation"},
+ "NP-NA-DEBATE-20250819-MISHRA":{"text": "Suggested authentic account identity could reduce fake accounts on social networks. The report provides no detailed method, verification standard, or position on mandatory identity disclosure beyond this observation.", "source": "https://radionepalonline.com/en/2025/08/20/415232.html", "basis": "Government public broadcaster · attributed debate account; official minutes confirm participation"},
+ "NP-NA-DEBATE-20250819-BELBASE":{"text": "Emphasized education and digital literacy rather than control of social platforms. The report records this general policy preference, but not a specific education or enforcement programme.", "source": "https://radionepalonline.com/en/2025/08/20/415232.html", "basis": "Government public broadcaster · attributed debate account; official minutes confirm participation"},
+ "NP-NA-DEBATE-20250819-SAH":{"text": "Called for thorough legislative deliberation and criticized absence of a mediation provision. The published account did not specify whether she supported the remaining substantive licensing or content obligations.", "source": "https://radionepalonline.com/en/2025/08/20/415232.html", "basis": "Government public broadcaster · attributed debate account; official minutes confirm participation"},
+ "NP-NA-DEBATE-20250819-DAHAL":{"text": "Said the parliamentary bill could move forward with corrections. The accessible account identifies this procedural and amendment-oriented position without listing the specific corrections she sought.", "source": "https://radionepalonline.com/en/2025/08/20/415232.html", "basis": "Government public broadcaster · attributed debate account; official minutes confirm participation"},
+ "NP-NA-DEBATE-20250819-SHARMA":{"text": "Named among four members advocating that the bill respect human rights. This is the broadcaster’s collective attribution; his separate detailed argument or proposed amendments are not available.", "source": "https://radionepalonline.com/en/2025/08/20/415232.html", "basis": "Government public broadcaster · attributed debate account; official minutes confirm participation"},
+ "NP-NA-DEBATE-20250819-ADHIKARI":{"text": "Named among four members advocating that the bill respect human rights. This is a collective attribution in the accessible report; his detailed individual argument is not verified.", "source": "https://radionepalonline.com/en/2025/08/20/415232.html", "basis": "Government public broadcaster · attributed debate account; official minutes confirm participation"},
+ "NP-NA-DEBATE-20250819-BC":{"text": "Named among four members advocating that the bill respect human rights. The report does not separate her precise proposals from the broader concern shared by the group.", "source": "https://radionepalonline.com/en/2025/08/20/415232.html", "basis": "Government public broadcaster · attributed debate account; official minutes confirm participation"},
+ "NP-NA-DEBATE-20250819-BISHWOKARMA":{"text": "Named among four members advocating that the bill respect human rights. The available account does not identify a distinct amendment or individual position on particular provisions.", "source": "https://radionepalonline.com/en/2025/08/20/415232.html", "basis": "Government public broadcaster · attributed debate account; official minutes confirm participation"},
+ "NP-NA-DEBATE-20250819-GURUNG":{"text": "Answered the debate collectively: maintained the draft contained no ambiguity but accepted corrections if needed. Said rising cybercrime justified action and cited the separate Media Council Bill and social tolerance; acknowledged new issues required sufficient deliberation. No speaker-specific reply is documented.", "source": "https://radionepalonline.com/en/2025/08/20/415232.html", "basis": "Government public broadcaster · collective ministerial answer confirmed by official minutes"},
+
  "KR-PIPC-CHILD-PLAN-ANNOUNCEMENT": {
   "text": "Song highlighted special privacy protections for digital-native children and youth, and said the commission would proactively improve protections so they can use new technology without fearing privacy violations. The roadmap sets proposed age-differentiated defaults, guardian-consent reform and rights to remove childhood posts; not yet enacted.",
   "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12760",
@@ -3340,10 +3430,10 @@ export const politics:Record<string,PoliticalDigest>={
   "basis": "Reviewed primary source"
  },
  "NP-MINISTER-SOCIAL-20260930": {
-  "text": "Told the House that legal reforms address fraud, harassment and misleading content; draft mass communication and media council bills were being prepared, alongside a distinct social-media regulatory mechanism. Reported coordination with multiple agencies and action against betting sites. Individual questions not identified in the broadcaster’s account.",
-  "source": "https://radionepalonline.com/en/2026/09/30/436990.html",
+  "text": "Told the House that separate social-media legal measures and digital media bills were being prepared. Said ministry would study other countries’ child social-media age restrictions and standards to adapt them to Nepal; cited cross-agency fraud measures and betting-site controls. Individual questions or binding new age requirements not verified.",
+  "source": "https://radionepalonline.com/2026/09/30/739417.html",
   "basis": "Government public broadcaster · unpaired House response"
- },
+},
 
 "IN-PQ-LS189-203-Q": {
   "text": "Asked whether AI threatens student privacy through access to personal and biometric information, what ethical safeguards are being implemented, and whether government has a policy to monitor AI use in educational institutions.",

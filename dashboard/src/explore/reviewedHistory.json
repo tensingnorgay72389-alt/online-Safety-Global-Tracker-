@@ -4,14 +4,16 @@
       "id": "NP-MASS-13259",
       "market": "NP",
       "title": "Draft bill to amend and consolidate mass communication law",
-      "status": "Public consultation · actual draft text reviewed; deadline and response status unverified",
+      "status": "Public consultation · draft reviewed; reported 29 December deadline (issuer notice unavailable)",
       "lens": "Online safety",
       "sector": "Digital mass media / Online news",
       "sources": [
         "https://radionepalonline.com/wp-content/uploads/2026/12/%E0%A4%86%E0%A4%AE%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0-%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE-%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A5%80-%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A5%87%E0%A4%AF%E0%A4%95-%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9-%E0%A4%AA%E0%A5%81%E0%A4%B7-%E0%A5%AC_ielykvp.pdf",
         "https://moic.gov.np/content/13258/notice-requesting-opinions-suggestions-on-the-draft-bill/",
         "https://radionepalonline.com/2026/12/23/758520.html",
-        "https://moic.gov.np/category/243/"
+        "https://moic.gov.np/category/243/",
+        "https://gorkhapatraonline.com/index.php/news/233769",
+        "https://www.onlinekhabar.com/2026/12/2083165/new-mass-media-bill-with-investment-restrictions"
       ],
       "points": [
         "Online mass-media operators within Nepal would register domain, language, publication location and editor/publisher details with the Department. Print/electronic media with online editions also register.",
@@ -21,14 +23,14 @@
         "Annually publish code of conduct, editorial policy and balance sheet.",
         "Covered mass-media institutions must not publish specified prohibited material, including content adverse to child best interests/privacy/dignity, seriously harmful false or synthetic content, hate and incitement.",
         "Unregistered online media or missing homepage details face proposed fine up to NPR100,000 and registration order within 15 days. Further sanctions for disobedience; prior opportunity to be heard and appeal to High Court within 35 days.",
-        "Would commence on the 31st day after authentication, if enacted. No enactment or consultation deadline verified."
+        "Would commence on the 31st day after authentication, if enacted. No enactment; public feedback deadline reported by government newspaper, not independently verified against the issuer notice."
       ],
       "context": [
         "Official ministry listing 23 December 2026 (8 Poush 2083); draft attachment on state broadcaster names Poush 6. The original ministry endpoints remain inaccessible.",
-        "Proposed commencement 31st day after authentication; no enacted law or submission deadline established."
+        "State-owned Gorkhapatra and Online Khabar both report Poush 14 (Tuesday, 29 December 2026) deadline. Original ministry notice body remains inaccessible; exact closing time, changes and final status not verified."
       ],
-      "evidence": "Actual 18-page draft PDF linked from Radio Nepal’s 23 December government public-service report and cross-checked with ministry notice index. Draft applies to mass media and online news, not general social-media platforms, games or AI companions.",
-      "deadline": null
+      "evidence": "Actual 18-page draft PDF linked from Radio Nepal’s 23 December government public-service report and cross-checked with ministry notice index. Draft applies to mass media and online news, not general social-media platforms, games or AI companions. State-owned newspaper and local media corroborate the reported deadline; primary issuer notice still unavailable.",
+      "deadline": "2026-12-29"
     },
     {
       "id": "NP-ETA-2063-27",
@@ -59,7 +61,11 @@
       "sources": [
         "https://dop.gov.np/content/13752/2080-73-sankhya-39-2080-8-11-part-1/",
         "https://giwmscdnone.gov.np/media/app/public/22/posts/1701416487_66.pdf#page=1",
-        "https://moic.gov.np/content/8361/8361-directives-for-managing-the-us/"
+        "https://moic.gov.np/content/8361/8361-directives-for-managing-the-us/",
+        "https://giwmscdnone.gov.np/media/pdf_upload/en_ynregh7.pdf",
+        "https://moic.gov.np/content/13000/notice-from-the-ministry-of-communication-and/",
+        "https://moic.gov.np/content/12999/information-and-information-notice-of-the-family/",
+        "https://risingnepaldaily.com/news/56541"
       ],
       "points": [
         "Covered platform operators must apply to the communications ministry for enlistment with the Schedule 1 documentation and update listed details every three years (§3(4), (8)).",
@@ -67,7 +73,8 @@
         "Prioritize grievances relating to women, children and sexual minorities (§14)."
       ],
       "context": [
-        "Immediate under section 1(2). Exact operative day pending reconciliation of approval and gazette publication."
+        "Immediate under section 1(2). Exact operative day pending reconciliation of approval and gazette publication.",
+        "Separate 3 February 2025 ministry notice adds Cabinet-assigned national-language moderation and responsibilities for tourism, cyber-security/digital literacy and education-sector digitization; distinct from the original directive."
       ],
       "evidence": "Government notice confirms cabinet approval and publication. Printing department confirms the day but the issue numbers differ (39 versus 31). Held stamped translation §§1, 3, 14. Ministry directive page returned 503. The 2025 notice is a separate event.",
       "deadline": null
@@ -76,16 +83,22 @@
       "id": "NP-NA-JCC7TZJz",
       "market": "NP",
       "title": "Social Media Bill, 2081",
-      "status": "Withdrawn",
+      "status": "Withdrawn 9 February 2026 · original proposal, not binding",
       "lens": "Online safety",
       "sector": "Social media",
       "sources": [
         "https://na.parliament.gov.np/np/bills/JCC7TZJz",
-        "https://na.parliament.gov.np/uploads/attachments/tvxlqngsitqbh4ut.pdf#page=26"
+        "https://na.parliament.gov.np/uploads/attachments/tvxlqngsitqbh4ut.pdf#page=26",
+        "https://na.parliament.gov.np/uploads/attachments/0qbicazidgmddi9n.pdf",
+        "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
+        "https://na.parliament.gov.np/uploads/attachments/i0mqs2rannkfb69d.pdf#page=3",
+        "https://na.parliament.gov.np/np/videos/--1755595844"
       ],
       "points": [],
-      "context": [],
-      "evidence": "National Assembly register confirms withdrawal. Committee report distinguishes earlier cabinet authorization on 2082/10/20 from final withdrawal. No duties arose from this proposal.",
+      "context": [
+        "Original draft introduced 28 January 2025; tabled 9 February 2025. Consideration approved 19 August; referred to committee 29 August 2025 (official minutes; committee report contains conflicting metadata table). No enactment."
+      ],
+      "evidence": "Original parliamentary document reviewed through its indexed bill text; direct PDF and parliamentary site return 503. Official indexed sitting minutes identify 16 speakers and government reply. Government public broadcaster independently reports attributed debate positions. Final bill withdrawal verified in official register; no enacted duties.",
       "deadline": null
     },
     {
@@ -3014,14 +3027,16 @@
       "url": "https://moic.gov.np/content/13258/notice-requesting-opinions-suggestions-on-the-draft-bill/",
       "kind": "Consultation",
       "title": "Draft bill to amend and consolidate mass communication law",
-      "stage": "Public consultation notice · draft text recovered",
-      "deadline": "",
-      "summary": "Actual draft recovered from government public-service broadcaster. Sections 5–8 would register online mass media and permit targeted restriction of foreign news content; s.22 self-regulation and s.31 prohibited content. Consultation submission deadline remains unverified, no new alert (previously notified).",
+      "stage": "Public consultation open · reported deadline, issuer notice unavailable",
+      "deadline": "2026-12-29",
+      "summary": "Actual draft recovered from government public-service broadcaster. Sections 5–8 would register online mass media and permit targeted restriction of foreign news content; s.22 self-regulation and s.31 prohibited content. State-owned Gorkhapatra and Online Khabar report Poush 14 (29 December) deadline; original ministry notice body remains inaccessible, so deadline time and any changes are unconfirmed. Existing consultation was previously notified. Ministry told the public broadcaster it aimed for parliamentary registration within the current fiscal year; this is an objective, not an introduction or deadline.",
       "citations": [
         "https://radionepalonline.com/wp-content/uploads/2026/12/%E0%A4%86%E0%A4%AE%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0-%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE-%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A5%80-%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A5%87%E0%A4%AF%E0%A4%95-%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9-%E0%A4%AA%E0%A5%81%E0%A4%B7-%E0%A5%AC_ielykvp.pdf",
         "https://moic.gov.np/content/13258/notice-requesting-opinions-suggestions-on-the-draft-bill/",
         "https://radionepalonline.com/2026/12/23/758520.html",
-        "https://moic.gov.np/category/243/"
+        "https://moic.gov.np/category/243/",
+        "https://gorkhapatraonline.com/index.php/news/233769",
+        "https://www.onlinekhabar.com/2026/12/2083165/new-mass-media-bill-with-investment-restrictions"
       ],
       "alert": false,
       "historical_not_new": true
@@ -3102,17 +3117,22 @@
       "priority": false,
       "origin": "Historical preview · partial coverage",
       "id": "NP-SOCIAL-ORDER-20250828",
-      "date": "2025-08-26",
-      "url": "https://giwmscdnone.gov.np/media/pdf_upload/123_z1yiuqb.pdf",
+      "date": "2025-08-25",
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/BHADRA%20CABINET%202082_uk0h2ym.pdf#page=4",
       "kind": "Enforcement",
       "title": "Social network registration and conditional deactivation notice",
-      "stage": "Adoption",
+      "stage": "Cabinet decision · date conflict with later ministry notice",
       "deadline": "",
-      "summary": "Administrative direction issued · Ministry of Communication and Information Technology · Ministry notice p. 1 §§1–3 confirms directions to NTA. It cites case 080-CF-0012. Parliamentary remarks corroborate a restriction retrospectively but do not establish specific NTA execution dates, affected services or restoration. · Seven days from publication. Notice date recorded separately. · Unregistered operating platforms were directed to register within seven days of publication and designate a Nepal contact, resident grievance officer and self-regulation monitor. · The notice directs progressive deactivation for non-registration or failure to make registration contact and immediate reactivation upon registration. This conditional remedy does not establish a blanket reversal. · Current effect and companion applicability unknown.",
+      "summary": "Actual Cabinet monthly decisions pp.3–4 item 13, meeting Bhadra 9 (25 August 2025), directs seven-day public registration call and conditional blocking/reactivation through NTA. Ministry’s subsequent notice cites 26 August as Cabinet decision date; the public broadcaster separately reported 25 August. Record uses Cabinet heading and flags conflict. No blanket current restriction inferred.",
       "citations": [
         "https://giwmscdnone.gov.np/media/pdf_upload/123_z1yiuqb.pdf",
         "https://giwmscdnone.gov.np/media/pdf_upload/BHADRA%20CABINET%202082_uk0h2ym.pdf#page=4",
-        "https://na.parliament.gov.np/uploads/attachments/ktdyjoobt1zprjlp.pdf#page=14"
+        "https://na.parliament.gov.np/uploads/attachments/ktdyjoobt1zprjlp.pdf#page=14",
+        "https://supremecourt.gov.np/lic/sys.php?d=reports&f=case_details&num=1&mode=view&caseno=303821",
+        "https://radionepalonline.com/en/2025/08/28/415736.html",
+        "https://giwmscdnone.gov.np/media/pdf_upload/BHADRA%20CABINET%202082_uk0h2ym.pdf#page=3",
+        "https://opmcm.gov.np/content/472/decisions-of-the-council-of-ministers-in-bhadra/",
+        "https://radionepalonline.com/en/2025/08/27/415698.html"
       ]
     },
     {
@@ -3131,11 +3151,13 @@
       "title": "Social network registration and conditional deactivation notice",
       "stage": "Administrative direction issued",
       "deadline": "",
-      "summary": "Administrative direction issued · Ministry of Communication and Information Technology · Ministry notice p. 1 §§1–3 confirms directions to NTA. It cites case 080-CF-0012. Parliamentary remarks corroborate a restriction retrospectively but do not establish specific NTA execution dates, affected services or restoration. · Seven days from publication. Notice date recorded separately. · Unregistered operating platforms were directed to register within seven days of publication and designate a Nepal contact, resident grievance officer and self-regulation monitor. · The notice directs progressive deactivation for non-registration or failure to make registration contact and immediate reactivation upon registration. This conditional remedy does not establish a blanket reversal. · Current effect and companion applicability unknown.",
+      "summary": "Administrative direction issued · Ministry of Communication and Information Technology · Ministry notice p. 1 §§1–3 confirms directions to NTA. It cites case 080-CF-0012. The Supreme Court procedural docket confirms the cited case, not the operative registration terms. Subsequent ministry statements separately establish the September 4 provider direction and access restrictions by September 7. · Seven days from publication. Notice date recorded separately. · Unregistered operating platforms were directed to register within seven days of publication and designate a Nepal contact, resident grievance officer and self-regulation monitor. · The notice directs progressive deactivation for non-registration or failure to make registration contact and immediate reactivation upon registration. This conditional remedy does not establish a blanket reversal. · Current effect and companion applicability unknown. The Ministry notice cites 26 August Cabinet decision, whereas Cabinet monthly report pp.3–4 explicitly places decision under 25 August; this record remains the 28 August notice.",
       "citations": [
         "https://giwmscdnone.gov.np/media/pdf_upload/123_z1yiuqb.pdf",
         "https://giwmscdnone.gov.np/media/pdf_upload/BHADRA%20CABINET%202082_uk0h2ym.pdf#page=4",
-        "https://na.parliament.gov.np/uploads/attachments/ktdyjoobt1zprjlp.pdf#page=14"
+        "https://na.parliament.gov.np/uploads/attachments/ktdyjoobt1zprjlp.pdf#page=14",
+        "https://supremecourt.gov.np/lic/sys.php?d=reports&f=case_details&num=1&mode=view&caseno=303821",
+        "https://radionepalonline.com/en/2025/08/28/415736.html"
       ]
     },
     {
@@ -3195,10 +3217,11 @@
       "title": "Telegram · Messaging service access restriction",
       "stage": "Provider direction issued",
       "deadline": "",
-      "summary": "Nepal Telecommunications Authority annual report FY2082/83, PDF page 77 (printed 74), records a ministry-directed instruction to telecom and internet providers on 2082/04/02 (18 July 2025) to block Telegram. Visual inspection confirms Supreme Court case 082-WO-0182 and no interim order; indexed text misread the docket. Exact original provider direction, final disposition and current effect remain unverified. No general messaging ban inferred.",
+      "summary": "NTA annual report FY2082/83, PDF p.77, records a ministry-directed 18 July 2025 instruction to telecom and internet providers to block Telegram. Official Supreme Court docket independently confirms 082-WO-0182, pending, and a separate 20 January 2026 judicial order declining interim relief. Exact original provider direction and present access status remain unverified; no general messaging ban inferred.",
       "citations": [
         "https://www.nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=77",
-        "https://nta.gov.np/content/telegram-app-l-b-b-a"
+        "https://nta.gov.np/content/telegram-app-l-b-b-a",
+        "https://supremecourt.gov.np/lic/sys.php?d=reports&f=case_details&num=1&mode=view&caseno=344407"
       ]
     },
     {
@@ -3217,9 +3240,11 @@
       "title": "PUBG · Online battle royale game restriction",
       "stage": "enforcement order",
       "deadline": "",
-      "summary": "Historical restriction identified in litigation · Nepal Telecommunications Authority · NTA 2080/81 report p. 87 identifies the game-specific restriction challenged in two petitions. Direct provider circular, underlying district court order and precise implementation date unavailable. · Current effect and companion applicability unknown. · 075-WO-1047 · 075-WO-1122",
+      "summary": "Historical restriction identified in litigation · Nepal Telecommunications Authority · NTA 2080/81 report p. 87 identifies the game-specific restriction challenged in two petitions. Direct provider circular, underlying district court order and precise implementation date unavailable. · Current effect and companion applicability unknown. · 075-WO-1047 · 075-WO-1122 Official court dockets verify the separate procedural orders and 28 November 2024 final dispositions; original restriction date remains unknown.",
       "citations": [
-        "https://www.nta.gov.np/uploads/contents/%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8-2080-81.pdf#page=87"
+        "https://www.nta.gov.np/uploads/contents/%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8-2080-81.pdf#page=87",
+        "https://supremecourt.gov.np/lic/sys.php?d=reports&f=case_details&num=1&mode=view&caseno=200575",
+        "https://supremecourt.gov.np/lic/sys.php?d=reports&f=case_details&num=1&mode=view&caseno=201649"
       ]
     },
     {
@@ -3232,15 +3257,18 @@
       "priority": true,
       "origin": "Historical preview · partial coverage",
       "id": "NP-NTA-GAME-2076-INTERIM",
-      "date": "",
-      "url": "https://www.nta.gov.np/uploads/contents/%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8-2080-81.pdf#page=87",
+      "date": "2019-04-19",
+      "url": "https://supremecourt.gov.np/lic/sys.php?d=reports&f=case_details&num=1&mode=view&caseno=200575",
       "kind": "Enforcement",
       "title": "PUBG · Game restriction challenge",
-      "stage": "interim judicial relief",
+      "stage": "Interim judicial order and show-cause direction",
       "deadline": "",
-      "summary": "Interim order issued while petitions pending · Supreme Court of Nepal · NTA 2080/81 p. 87 groups both petitions and records interim relief. The register does not allocate a separate order to each petition or reproduce its scope. · Current effect and companion applicability unknown. · 075-WO-1047 · 075-WO-1122",
+      "summary": "Supreme Court docket 075-WO-1047 records a show-cause and interim order on 2076/01/06 (19 April 2019). Linked provider petition 075-WO-1122, by Proxima Beta, separately records a status-quo/show-cause order in Baisakh 2076. Exact operative terms are not available in the procedural dockets; current access status is not inferred.",
       "citations": [
-        "https://www.nta.gov.np/uploads/contents/%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8-2080-81.pdf#page=87"
+        "https://www.nta.gov.np/uploads/contents/%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8-2080-81.pdf#page=87",
+        "https://supremecourt.gov.np/lic/sys.php?d=reports&f=case_details&num=1&mode=view&caseno=200575",
+        "https://supremecourt.gov.np/lic/sys.php?d=reports&f=case_details&num=1&mode=view&caseno=201649",
+        "https://www.calendaw.com/ad/2019-04-19"
       ]
     },
     {
@@ -3253,15 +3281,19 @@
       "priority": true,
       "origin": "Historical review · original report page visually verified",
       "id": "NP-NTA-GAME-2076-DISPOSITION",
-      "date": "",
-      "url": "https://www.nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=82",
+      "date": "2024-11-28",
+      "url": "https://supremecourt.gov.np/lic/sys.php?d=reports&f=case_details&num=1&mode=view&caseno=201649",
       "kind": "Enforcement",
       "title": "PUBG · Game restriction litigation outcome",
-      "stage": "judicial disposition",
+      "stage": "Judgment · both writ petitions dismissed with directive orders",
       "deadline": "",
-      "summary": "NTA annual report FY2082/83, PDF page 82 (printed 79), Schedule 5 visually confirms both PUBG petitions (075-WO-1047 and 075-WO-1122) were dismissed with directive orders during the reporting fiscal year. Judgment dates, terms of orders and whether the restriction was reinstated remain unverified.",
+      "summary": "Both linked Supreme Court dockets (075-WO-1047 and Proxima Beta 075-WO-1122) record dismissal and issuance of a directive order on 2081/08/13 (28 November 2024), by the same two judges. This independently confirms the NTA annual report. July 2025 media coverage reports release of the written judgment and a study recommendation; full operative text is not retrieved, and the current restriction is not established.",
       "citations": [
-        "https://www.nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=82"
+        "https://www.nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=82",
+        "https://supremecourt.gov.np/lic/sys.php?d=reports&f=case_details&num=1&mode=view&caseno=200575",
+        "https://supremecourt.gov.np/lic/sys.php?d=reports&f=case_details&num=1&mode=view&caseno=201649",
+        "https://nepalipatro.com.np/en/calendar/bs/2081-08-13",
+        "https://techpana.com/supreme-court-wave-green-flag-to-ban-pubg/"
       ]
     },
     {
@@ -12312,10 +12344,11 @@
       "kind": "Enforcement",
       "stage": "Regulator reports implementation and compliance inquiries",
       "title": "TikTok · NTA implementation report",
-      "summary": "NTA reported 22 ISPs blocked access within 24 hours, covering approximately 80% of internet users by its estimate; 70 of 130 providers reported blocking as of report. Sample inspections found partial implementation; inquiries and license-action warnings, not final sanctions.",
+      "summary": "NTA reported 22 ISPs blocked access within 24 hours, covering approximately 80% of internet users by its estimate; 70 of 130 providers reported blocking as of report. Sample inspections found partial implementation; inquiries and license-action warnings, not final sanctions. Separate urgent notice dated 2080/08/12 directs nonresponding providers to reply within 24 hours; threatened licence cancellation is not an actual cancellation.",
       "url": "https://www.nta.gov.np/uploads/contents/Final%20Press%20Release%2028th%20Nov%202023.pdf",
       "citations": [
-        "https://www.nta.gov.np/uploads/contents/Final%20Press%20Release%2028th%20Nov%202023.pdf"
+        "https://www.nta.gov.np/uploads/contents/Final%20Press%20Release%2028th%20Nov%202023.pdf",
+        "https://nta.gov.np/content/-95"
       ],
       "sectors": [
         "Social media"
@@ -12333,12 +12366,13 @@
       "instrument": "",
       "date": "2024-08-22",
       "kind": "Enforcement",
-      "stage": "Cabinet reversal · later NTA lifting direction, date unverified",
+      "stage": "Cabinet reversal · subsequent provider lifting direction 6 September",
       "title": "TikTok · Cabinet decision to lift restriction",
-      "summary": "Actual NTA notice visually reads 2081/05/06 (22 August 2024), conflicting with one indexed OCR reading. Cabinet reversed the ban; NTA directed mobile/Internet providers to lift it until further decision. Exact direction date and actual network restoration not established.",
+      "summary": "The original NTA notice visually records Cabinet decision 2081/05/06 (22 August 2024). State broadcaster subsequently reported the regulator’s 6 September lifting notice and restored mobile access. Exact all-network restoration time is not verified.",
       "url": "https://www.nta.gov.np/uploads/contents/Notice%20for%20Opening%20up%20of%20Tiktok.pdf",
       "citations": [
-        "https://www.nta.gov.np/uploads/contents/Notice%20for%20Opening%20up%20of%20Tiktok.pdf"
+        "https://www.nta.gov.np/uploads/contents/Notice%20for%20Opening%20up%20of%20Tiktok.pdf",
+        "https://radionepalonline.com/en/2024/09/06/388455.html"
       ],
       "sectors": [
         "Social media"
@@ -12358,10 +12392,11 @@
       "kind": "Statement",
       "stage": "Minister answers House questions · specific question not identified",
       "title": "Minister Timilsina · separate social-media mechanism and digital harms",
-      "summary": "Government public broadcaster reports ministerial reply in House, draft mass communication and media council bills, separate social-media legal mechanism, cross-agency action against fraud and online betting sites. Speaker names and actual question text unavailable; no fabricated linkage.",
+      "summary": "Minister told House that separate social-media regulation and digital media bills were being prepared; cross-agency coordination addresses fraud and harmful content. Explicitly said ministry would study other countries’ youth social-media age restrictions and regulatory standards to develop appropriate Nepal policy. Specific question/speaker not identified in available broadcaster account.",
       "url": "https://radionepalonline.com/en/2026/09/30/436990.html",
       "citations": [
-        "https://radionepalonline.com/en/2026/09/30/436990.html"
+        "https://radionepalonline.com/en/2026/09/30/436990.html",
+        "https://radionepalonline.com/2026/09/30/739417.html"
       ],
       "sectors": [
         "Social media",
@@ -14020,6 +14055,1123 @@
       "alert": false,
       "deadline": "",
       "stance": ""
+    },
+    {
+      "id": "NP-NTA-TELEGRAM-20260120",
+      "market": "NP",
+      "instrument": "",
+      "date": "2026-01-20",
+      "kind": "Enforcement",
+      "stage": "Interim relief declined · underlying case pending",
+      "title": "Telegram · Supreme Court declines interim relief",
+      "summary": "Official public docket 082-WO-0182: on 2082/10/06 (20 January 2026), the court did not issue an interim order. The docket lists later procedural hearings and remains without a final judgment. This is not a final decision validating the restriction or proof that Telegram remains blocked.",
+      "url": "https://supremecourt.gov.np/lic/sys.php?d=reports&f=case_details&num=1&mode=view&caseno=344407",
+      "citations": [
+        "https://supremecourt.gov.np/lic/sys.php?d=reports&f=case_details&num=1&mode=view&caseno=344407",
+        "https://nepalipatro.com.np/en/calendar/bs/2082-10-06"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Messaging platform access restriction · litigation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-NTA-TIKTOK-20240906",
+      "market": "NP",
+      "instrument": "",
+      "date": "2024-09-06",
+      "kind": "Enforcement",
+      "stage": "Provider lifting direction · mobile access reported",
+      "title": "TikTok · NTA lifting notice and reported mobile access",
+      "summary": "Government public broadcaster reported on 6 September that NTA had issued its lifting direction to internet and mobile providers that day, and mobile users could access TikTok. Separate from Cabinet reversal on 22 August; all-network restoration time and conditions beyond original notice unverified.",
+      "url": "https://radionepalonline.com/en/2024/09/06/388455.html",
+      "citations": [
+        "https://radionepalonline.com/en/2024/09/06/388455.html",
+        "https://www.nta.gov.np/uploads/contents/Notice%20for%20Opening%20up%20of%20Tiktok.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social platform access restoration",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-SOCIAL-DEACTIVATE-20250904",
+      "market": "NP",
+      "instrument": "NP-SOCIAL-2080",
+      "date": "2025-09-04",
+      "kind": "Enforcement",
+      "stage": "Ministerial decision and NTA provider direction",
+      "title": "Unregistered social networks · immediate deactivation direction",
+      "summary": "Ministerial meeting decided immediate deactivation of unregistered social platforms and directed NTA. Ministry listed TikTok, Viber, Wetalk, Nimbuzz and Poppo Live as registered; identified Telegram and Global Diary as in registration process. Exact number and service list affected were not established.",
+      "url": "https://radionepalonline.com/en/2025/09/04/416161.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/09/04/416161.html",
+        "https://radionepalonline.com/en/2025/09/04/416176.html",
+        "https://giwmscdnone.gov.np/media/pdf_upload/123_z1yiuqb.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media registration and platform accountability",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-SOCIAL-BLOCK-20250907",
+      "market": "NP",
+      "instrument": "NP-SOCIAL-2080",
+      "date": "2025-09-07",
+      "kind": "Enforcement",
+      "stage": "Government reports access restrictions implemented",
+      "title": "Unregistered social networks · ministry confirms implementation",
+      "summary": "Ministry statement says NTA and telecom/internet providers had restricted access to unlisted social networks; urges registration and local compliance contacts. Registry status and exact affected-provider list remain unverified. No inference of ongoing blanket block or reversal date.",
+      "url": "https://radionepalonline.com/en/2025/09/07/416338.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/09/07/416338.html",
+        "https://radionepalonline.com/en/2025/09/04/416161.html"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media registration and platform accountability",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-PM-OLI-20250815",
+      "market": "NP",
+      "instrument": "NP-SOCIAL-2080",
+      "date": "2025-08-15",
+      "kind": "Statement",
+      "stage": "Public statement",
+      "title": "Prime Minister Oli · registration, taxes and legal duties",
+      "summary": "Called for social media companies operating in Nepal to register, pay tax and comply with domestic law. Said the communications ministry had been directed to enforce those requirements; framed the approach alongside support for local and foreign digital investment.",
+      "url": "https://radionepalonline.com/en/2025/08/15/414933.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/08/15/414933.html"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media registration and platform accountability",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "K. P. Sharma Oli",
+      "role": "Prime Minister",
+      "office": "Government of Nepal",
+      "stance": "Supports registration and legal compliance",
+      "proposition": "Social media registration and platform accountability",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "NP-GURUNG-20250904",
+      "market": "NP",
+      "instrument": "NP-SOCIAL-2080",
+      "date": "2025-09-04",
+      "kind": "Statement",
+      "stage": "Public statement",
+      "title": "Minister Gurung · deactivation and reinstatement on registration",
+      "summary": "Said unregistered platforms would be deactivated after the seven-day registration deadline and that NTA had been instructed accordingly. Described restoration as following registration and the measure as a response to repeated notices, rather than permanent closure.",
+      "url": "https://radionepalonline.com/en/2025/09/04/416176.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/09/04/416176.html",
+        "https://radionepalonline.com/en/2025/09/04/416161.html"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media registration and platform accountability",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Prithvi Subba Gurung",
+      "role": "Minister",
+      "office": "Ministry of Communication and Information Technology",
+      "stance": "Supports platform registration and conditional blocking",
+      "proposition": "Social media registration and platform accountability",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "NP-THAKUR-20250907",
+      "market": "NP",
+      "instrument": "NP-SOCIAL-2080",
+      "date": "2025-09-07",
+      "kind": "Statement",
+      "stage": "Public statement",
+      "title": "Ministry spokesperson Thakur · registration and implemented restriction",
+      "summary": "Reported access to unlisted social networks had been restricted through NTA and network providers. Reiterated the call for registration, Nepal-based contact, grievance and self-regulation officers; framed this as accountable online activity while respecting constitutional expression. Registration was described as free.",
+      "url": "https://radionepalonline.com/en/2025/09/07/416338.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/09/07/416338.html"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media registration and platform accountability",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Gajendra Kumar Thakur",
+      "role": "Government spokesperson / Joint Secretary",
+      "office": "Ministry of Communication and Information Technology",
+      "stance": "Supports registration and accountability",
+      "proposition": "Social media registration and platform accountability",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "NP-SOCIAL-BILL-20250128",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-01-28",
+      "kind": "Legislation",
+      "stage": "Bill registered",
+      "title": "Social Media Bill 2081 · registered",
+      "summary": "Government registered proposed regulation of publicly available social platforms, including certain AI tools; no law enacted.",
+      "url": "https://na.parliament.gov.np/np/bills/JCC7TZJz",
+      "citations": [
+        "https://na.parliament.gov.np/np/bills/JCC7TZJz",
+        "https://na.parliament.gov.np/uploads/attachments/0qbicazidgmddi9n.pdf",
+        "https://radionepalonline.com/en/2025/02/09/401583.html"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed platform licensing and content regulation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-SOCIAL-BILL-20250209",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-02-09",
+      "kind": "Legislation",
+      "stage": "Presented to National Assembly",
+      "title": "Social Media Bill 2081 · presented",
+      "summary": "Minister presented proposed platform accountability and safe use framework. No binding obligation created.",
+      "url": "https://radionepalonline.com/en/2025/02/09/401583.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/02/09/401583.html",
+        "https://na.parliament.gov.np/np/bills/JCC7TZJz",
+        "https://na.parliament.gov.np/uploads/attachments/0qbicazidgmddi9n.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed platform licensing and content regulation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-SOCIAL-BILL-20250819",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-08-19",
+      "kind": "Legislation",
+      "stage": "National Assembly agrees to consider bill",
+      "title": "Social Media Bill 2081 · consideration approved",
+      "summary": "Official minutes record discussion by 16 National Assembly members, government reply and unanimous approval of the motion to consider the bill. This was not passage of legislation.",
+      "url": "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
+      "citations": [
+        "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
+        "https://radionepalonline.com/en/2025/08/20/415232.html",
+        "https://na.parliament.gov.np/np/videos/--1755595844"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed platform licensing and content regulation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-SOCIAL-BILL-20250829",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-08-29",
+      "kind": "Legislation",
+      "stage": "National Assembly refers for clause-by-clause review",
+      "title": "Social Media Bill 2081 · committee referral",
+      "summary": "Official sitting proceedings record referral motion for clause-by-clause review; committee report p.144 corroborates Bhadra 13. A different table in the report gives inconsistent referral metadata; no enactment.",
+      "url": "https://na.parliament.gov.np/uploads/attachments/i0mqs2rannkfb69d.pdf#page=3",
+      "citations": [
+        "https://na.parliament.gov.np/uploads/attachments/i0mqs2rannkfb69d.pdf#page=3",
+        "https://na.parliament.gov.np/uploads/attachments/tvxlqngsitqbh4ut.pdf#page=144",
+        "https://na.parliament.gov.np/np/bills/JCC7TZJz"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed platform licensing and content regulation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-NA-DEBATE-20250819-SHAKYA",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-08-19",
+      "kind": "Statement",
+      "stage": "Parliamentary contribution · attributed report",
+      "title": "Anjan Shakya · Social Media Bill debate",
+      "summary": "Compared international approaches to social-media governance and hoped the bill would address online harms. Distinguished legitimate regulation from overly restrictive control; no specific amendment wording attributed in the published report.",
+      "url": "https://radionepalonline.com/en/2025/08/20/415232.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/08/20/415232.html",
+        "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
+        "https://na.parliament.gov.np/np/videos/--1755595844"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed platform licensing, speech and content regulation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Anjan Shakya",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Supports regulation, opposes control",
+      "proposition": "Proposed platform licensing, speech and content regulation",
+      "target": "",
+      "group": "NP-NA-DEBATE-20250819"
+    },
+    {
+      "id": "NP-NA-DEBATE-20250819-RIJAL",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-08-19",
+      "kind": "Statement",
+      "stage": "Parliamentary contribution · attributed report",
+      "title": "Ghanashyam Rijal · Social Media Bill debate",
+      "summary": "Warned that certain clauses were oriented towards control rather than responsible regulation, and could interfere with freedom of expression and opinion. The report did not identify every disputed provision or proposed amendment.",
+      "url": "https://radionepalonline.com/en/2025/08/20/415232.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/08/20/415232.html",
+        "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
+        "https://na.parliament.gov.np/np/videos/--1755595844"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed platform licensing, speech and content regulation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Ghanashyam Rijal",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Concerned about speech restrictions",
+      "proposition": "Proposed platform licensing, speech and content regulation",
+      "target": "",
+      "group": "NP-NA-DEBATE-20250819"
+    },
+    {
+      "id": "NP-NA-DEBATE-20250819-ALEMAGAR",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-08-19",
+      "kind": "Statement",
+      "stage": "Parliamentary contribution · attributed report",
+      "title": "Suresh Kumar Alemagar · Social Media Bill debate",
+      "summary": "Recognized the need for social-network regulation but opposed using it as a vehicle for control. The available account did not identify detailed amendments or requirements aimed specifically at games.",
+      "url": "https://radionepalonline.com/en/2025/08/20/415232.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/08/20/415232.html",
+        "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
+        "https://na.parliament.gov.np/np/videos/--1755595844"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed platform licensing, speech and content regulation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Suresh Kumar Alemagar",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Supports regulation, opposes control",
+      "proposition": "Proposed platform licensing, speech and content regulation",
+      "target": "",
+      "group": "NP-NA-DEBATE-20250819"
+    },
+    {
+      "id": "NP-NA-DEBATE-20250819-GAUTAM",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-08-19",
+      "kind": "Statement",
+      "stage": "Parliamentary participation · position unverified",
+      "title": "Indira Devi Gautam · participated in Social Media Bill debate",
+      "summary": "Official sitting minutes identify Gautam among the sixteen contributing members. The accessible public broadcaster account contains no attributed substantive position; individual video or full transcript still requires retrieval.",
+      "url": "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
+      "citations": [
+        "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
+        "https://na.parliament.gov.np/np/videos/--1755595844"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed platform licensing, speech and content regulation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Indira Devi Gautam",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Position not verified",
+      "proposition": "Proposed platform licensing, speech and content regulation",
+      "target": "",
+      "group": "NP-NA-DEBATE-20250819"
+    },
+    {
+      "id": "NP-NA-DEBATE-20250819-SHRESTHA",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-08-19",
+      "kind": "Statement",
+      "stage": "Parliamentary contribution · attributed report",
+      "title": "Kiran Babu Shrestha · Social Media Bill debate",
+      "summary": "Argued that the new framework must not infringe freedom of expression. No specific clause or alternative licensing mechanism was attributed by the available government public broadcaster report.",
+      "url": "https://radionepalonline.com/en/2025/08/20/415232.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/08/20/415232.html",
+        "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
+        "https://na.parliament.gov.np/np/videos/--1755595844"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed platform licensing, speech and content regulation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Kiran Babu Shrestha",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Defends freedom of expression",
+      "proposition": "Proposed platform licensing, speech and content regulation",
+      "target": "",
+      "group": "NP-NA-DEBATE-20250819"
+    },
+    {
+      "id": "NP-NA-DEBATE-20250819-BHUSAL",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-08-19",
+      "kind": "Statement",
+      "stage": "Parliamentary contribution · attributed report",
+      "title": "Beduram Bhusal · Social Media Bill debate",
+      "summary": "Echoed concerns about protecting expression under the bill. The broadcaster provides only a brief attribution, so detailed positions on particular provisions or amendments remain unverified.",
+      "url": "https://radionepalonline.com/en/2025/08/20/415232.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/08/20/415232.html",
+        "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
+        "https://na.parliament.gov.np/np/videos/--1755595844"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed platform licensing, speech and content regulation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Beduram Bhusal",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Defends freedom of expression",
+      "proposition": "Proposed platform licensing, speech and content regulation",
+      "target": "",
+      "group": "NP-NA-DEBATE-20250819"
+    },
+    {
+      "id": "NP-NA-DEBATE-20250819-SWAR",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-08-19",
+      "kind": "Statement",
+      "stage": "Parliamentary contribution · attributed report",
+      "title": "Taraman Swar · Social Media Bill debate",
+      "summary": "Called for changes to provisions that conflict with other existing laws. The published account did not identify the affected statutes or proposed amendment language.",
+      "url": "https://radionepalonline.com/en/2025/08/20/415232.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/08/20/415232.html",
+        "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
+        "https://na.parliament.gov.np/np/videos/--1755595844"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed platform licensing, speech and content regulation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Taraman Swar",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Seeks legal consistency",
+      "proposition": "Proposed platform licensing, speech and content regulation",
+      "target": "",
+      "group": "NP-NA-DEBATE-20250819"
+    },
+    {
+      "id": "NP-NA-DEBATE-20250819-BHATTARAI",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-08-19",
+      "kind": "Statement",
+      "stage": "Parliamentary contribution · attributed report",
+      "title": "Gopal Bhattarai · Social Media Bill debate",
+      "summary": "Argued that proposed provisions interfering with free speech needed correction. No clause-specific alternative or ministerial response directed exclusively to him was identified in the accessible account.",
+      "url": "https://radionepalonline.com/en/2025/08/20/415232.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/08/20/415232.html",
+        "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
+        "https://na.parliament.gov.np/np/videos/--1755595844"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed platform licensing, speech and content regulation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Gopal Bhattarai",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Seeks speech-protecting amendments",
+      "proposition": "Proposed platform licensing, speech and content regulation",
+      "target": "",
+      "group": "NP-NA-DEBATE-20250819"
+    },
+    {
+      "id": "NP-NA-DEBATE-20250819-MISHRA",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-08-19",
+      "kind": "Statement",
+      "stage": "Parliamentary contribution · attributed report",
+      "title": "Narayan Dutta Mishra · Social Media Bill debate",
+      "summary": "Suggested authentic account identity could reduce fake accounts on social networks. The report provides no detailed method, verification standard, or position on mandatory identity disclosure beyond this observation.",
+      "url": "https://radionepalonline.com/en/2025/08/20/415232.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/08/20/415232.html",
+        "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
+        "https://na.parliament.gov.np/np/videos/--1755595844"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed platform licensing, speech and content regulation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Narayan Dutta Mishra",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Supports authentic account identity",
+      "proposition": "Proposed platform licensing, speech and content regulation",
+      "target": "",
+      "group": "NP-NA-DEBATE-20250819"
+    },
+    {
+      "id": "NP-NA-DEBATE-20250819-BELBASE",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-08-19",
+      "kind": "Statement",
+      "stage": "Parliamentary contribution · attributed report",
+      "title": "Ganga Kumari Belbase · Social Media Bill debate",
+      "summary": "Emphasized education and digital literacy rather than control of social platforms. The report records this general policy preference, but not a specific education or enforcement programme.",
+      "url": "https://radionepalonline.com/en/2025/08/20/415232.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/08/20/415232.html",
+        "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
+        "https://na.parliament.gov.np/np/videos/--1755595844"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed platform licensing, speech and content regulation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Ganga Kumari Belbase",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Prioritizes literacy over control",
+      "proposition": "Proposed platform licensing, speech and content regulation",
+      "target": "",
+      "group": "NP-NA-DEBATE-20250819"
+    },
+    {
+      "id": "NP-NA-DEBATE-20250819-SAH",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-08-19",
+      "kind": "Statement",
+      "stage": "Parliamentary contribution · attributed report",
+      "title": "Madan Kumari Sah (Garima) · Social Media Bill debate",
+      "summary": "Called for thorough legislative deliberation and criticized absence of a mediation provision. The published account did not specify whether she supported the remaining substantive licensing or content obligations.",
+      "url": "https://radionepalonline.com/en/2025/08/20/415232.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/08/20/415232.html",
+        "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
+        "https://na.parliament.gov.np/np/videos/--1755595844"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed platform licensing, speech and content regulation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Madan Kumari Sah (Garima)",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Seeks further debate and mediation",
+      "proposition": "Proposed platform licensing, speech and content regulation",
+      "target": "",
+      "group": "NP-NA-DEBATE-20250819"
+    },
+    {
+      "id": "NP-NA-DEBATE-20250819-DAHAL",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-08-19",
+      "kind": "Statement",
+      "stage": "Parliamentary contribution · attributed report",
+      "title": "Tulasa Kumari Dahal · Social Media Bill debate",
+      "summary": "Said the parliamentary bill could move forward with corrections. The accessible account identifies this procedural and amendment-oriented position without listing the specific corrections she sought.",
+      "url": "https://radionepalonline.com/en/2025/08/20/415232.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/08/20/415232.html",
+        "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
+        "https://na.parliament.gov.np/np/videos/--1755595844"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed platform licensing, speech and content regulation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Tulasa Kumari Dahal",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Supports review with corrections",
+      "proposition": "Proposed platform licensing, speech and content regulation",
+      "target": "",
+      "group": "NP-NA-DEBATE-20250819"
+    },
+    {
+      "id": "NP-NA-DEBATE-20250819-SHARMA",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-08-19",
+      "kind": "Statement",
+      "stage": "Parliamentary contribution · attributed report",
+      "title": "Yubraj Sharma · Social Media Bill debate",
+      "summary": "Named among four members advocating that the bill respect human rights. This is the broadcaster’s collective attribution; his separate detailed argument or proposed amendments are not available.",
+      "url": "https://radionepalonline.com/en/2025/08/20/415232.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/08/20/415232.html",
+        "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
+        "https://na.parliament.gov.np/np/videos/--1755595844"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed platform licensing, speech and content regulation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Yubraj Sharma",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Human-rights safeguards · collective attribution",
+      "proposition": "Proposed platform licensing, speech and content regulation",
+      "target": "",
+      "group": "NP-NA-DEBATE-20250819"
+    },
+    {
+      "id": "NP-NA-DEBATE-20250819-ADHIKARI",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-08-19",
+      "kind": "Statement",
+      "stage": "Parliamentary contribution · attributed report",
+      "title": "Shree Krishna Prasad Adhikari · Social Media Bill debate",
+      "summary": "Named among four members advocating that the bill respect human rights. This is a collective attribution in the accessible report; his detailed individual argument is not verified.",
+      "url": "https://radionepalonline.com/en/2025/08/20/415232.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/08/20/415232.html",
+        "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
+        "https://na.parliament.gov.np/np/videos/--1755595844"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed platform licensing, speech and content regulation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Shree Krishna Prasad Adhikari",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Human-rights safeguards · collective attribution",
+      "proposition": "Proposed platform licensing, speech and content regulation",
+      "target": "",
+      "group": "NP-NA-DEBATE-20250819"
+    },
+    {
+      "id": "NP-NA-DEBATE-20250819-BC",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-08-19",
+      "kind": "Statement",
+      "stage": "Parliamentary contribution · attributed report",
+      "title": "Sumitra B.C. · Social Media Bill debate",
+      "summary": "Named among four members advocating that the bill respect human rights. The report does not separate her precise proposals from the broader concern shared by the group.",
+      "url": "https://radionepalonline.com/en/2025/08/20/415232.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/08/20/415232.html",
+        "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
+        "https://na.parliament.gov.np/np/videos/--1755595844"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed platform licensing, speech and content regulation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Sumitra B.C.",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Human-rights safeguards · collective attribution",
+      "proposition": "Proposed platform licensing, speech and content regulation",
+      "target": "",
+      "group": "NP-NA-DEBATE-20250819"
+    },
+    {
+      "id": "NP-NA-DEBATE-20250819-BISHWOKARMA",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-08-19",
+      "kind": "Statement",
+      "stage": "Parliamentary contribution · attributed report",
+      "title": "Bishnu Bahadur Bishwokarma · Social Media Bill debate",
+      "summary": "Named among four members advocating that the bill respect human rights. The available account does not identify a distinct amendment or individual position on particular provisions.",
+      "url": "https://radionepalonline.com/en/2025/08/20/415232.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/08/20/415232.html",
+        "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
+        "https://na.parliament.gov.np/np/videos/--1755595844"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed platform licensing, speech and content regulation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Bishnu Bahadur Bishwokarma",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Human-rights safeguards · collective attribution",
+      "proposition": "Proposed platform licensing, speech and content regulation",
+      "target": "",
+      "group": "NP-NA-DEBATE-20250819"
+    },
+    {
+      "id": "NP-NA-DEBATE-20250819-GURUNG",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-08-19",
+      "kind": "Response",
+      "stage": "Collective ministerial reply · not individual answer",
+      "title": "Minister Gurung · collective reply to Social Media Bill debate",
+      "summary": "Answered the debate collectively: maintained the draft contained no ambiguity but accepted corrections if needed. Said rising cybercrime justified action and cited the separate Media Council Bill and social tolerance; acknowledged new issues required sufficient deliberation. No speaker-specific reply is documented.",
+      "url": "https://radionepalonline.com/en/2025/08/20/415232.html",
+      "citations": [
+        "https://radionepalonline.com/en/2025/08/20/415232.html",
+        "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
+        "https://na.parliament.gov.np/np/videos/--1755595844"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed platform licensing, speech and content regulation",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Prithvi Subba Gurung",
+      "role": "Minister / Government respondent",
+      "office": "National Assembly",
+      "stance": "Supports regulation; open to clarifying wording",
+      "proposition": "Proposed platform licensing, speech and content regulation",
+      "target": "",
+      "group": "NP-NA-DEBATE-20250819"
+    },
+    {
+      "id": "NP-PC-REVIEW-20261222-ARYAL",
+      "market": "NP",
+      "instrument": "",
+      "date": "2026-12-22",
+      "kind": "Statement",
+      "stage": "Study submitted · published account, underlying study not retrieved",
+      "title": "Kundan Aryal · Press Council reform and digital platform accountability",
+      "summary": "His department submitted a study proposing financially and technologically independent oversight, expanded digital-media jurisdiction, platform accountability and assessment of algorithmic influence. It advocates safeguards for free expression and multi-stakeholder responses to deepfakes, misinformation and AI content. Full report not retrieved.",
+      "url": "https://radionepalonline.com/2026/12/22/758288.html",
+      "citations": [
+        "https://radionepalonline.com/2026/12/22/758288.html"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Press Council reform and digital platform accountability",
+      "priority": true,
+      "origin": "Historical review · verified current sweep (not an archive alert)",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Kundan Aryal",
+      "role": "Academic stakeholder",
+      "office": "Tribhuvan University, Journalism and Mass Communication",
+      "stance": "Supports independent, modern digital media regulation",
+      "proposition": "Press Council reform and digital platform accountability",
+      "target": ""
+    },
+    {
+      "id": "NP-PC-REVIEW-20261222-TIMILSINA",
+      "market": "NP",
+      "instrument": "",
+      "date": "2026-12-22",
+      "kind": "Response",
+      "stage": "Government response to submitted study · no new bill",
+      "title": "Bikram Timilsina · Press Council reform and digital platform accountability",
+      "summary": "Receiving the university study, the minister committed to adapting media regulation to the digital era and prioritizing workable recommendations. He called for accountability and modernization of traditional regulatory practice. No specific bill introduction, binding decision, implementation deadline or commitment to every recommendation was announced.",
+      "url": "https://radionepalonline.com/2026/12/22/758288.html",
+      "citations": [
+        "https://radionepalonline.com/2026/12/22/758288.html"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Press Council reform and digital platform accountability",
+      "priority": true,
+      "origin": "Historical review · verified current sweep (not an archive alert)",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Bikram Timilsina",
+      "role": "Minister / Government respondent",
+      "office": "Ministry of Information and Communications",
+      "stance": "Supports modernizing media oversight",
+      "proposition": "Press Council reform and digital platform accountability",
+      "target": "NP-PC-REVIEW-20261222-ARYAL"
+    },
+    {
+      "id": "NP-NHRC-MAGAR-20261220",
+      "market": "NP",
+      "instrument": "",
+      "date": "2026-12-20",
+      "kind": "Statement",
+      "stage": "Public statement · oversight priority",
+      "title": "Top Bahadur Magar · AI, misinformation, privacy and deepfake oversight",
+      "summary": "The chair said the commission prioritized monitoring emerging technology-related rights issues, including AI, privacy, misinformation and deepfakes. Urged human rights defenders to monitor abuses, raise awareness and support access to justice. No new instrument, mandated provider action or specific enforcement case identified.",
+      "url": "https://radionepalonline.com/en/2026/12/20/440292.html",
+      "citations": [
+        "https://radionepalonline.com/en/2026/12/20/440292.html"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI, misinformation, privacy and deepfake oversight",
+      "priority": true,
+      "origin": "Historical review · verified current sweep (not an archive alert)",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Top Bahadur Magar",
+      "role": "Regulator / Commission chair",
+      "office": "National Human Rights Commission",
+      "stance": "Prioritizes emerging technology human rights",
+      "proposition": "AI, misinformation, privacy and deepfake oversight",
+      "target": ""
+    },
+    {
+      "id": "NP-CHILD-GAMES-20261223-GHIMIRE",
+      "market": "NP",
+      "instrument": "",
+      "date": "2026-12-23",
+      "kind": "Statement",
+      "stage": "Public forum · advocacy, not law",
+      "title": "Raju Ghimire · Child safety, social media and games",
+      "summary": "Advocated open conversations about what children view, who they contact online and which games they play, alongside safe technology use and privacy literacy. Urged nonpunitive reporting to parents after negative experiences. No platform-specific obligation or government response was reported.",
+      "url": "https://radionepalonline.com/2026/12/23/758606.html",
+      "citations": [
+        "https://radionepalonline.com/2026/12/23/758606.html"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child safety, social media and games",
+      "priority": true,
+      "origin": "Historical review · verified current sweep (not an archive alert)",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Raju Ghimire",
+      "role": "Civil society stakeholder",
+      "office": "Voice of Children",
+      "stance": "Supports digital literacy and parental engagement",
+      "proposition": "Child safety, social media and games",
+      "target": ""
+    },
+    {
+      "id": "NP-TIMILSINA-20261226",
+      "market": "NP",
+      "instrument": "NP-MASS-13259",
+      "date": "2026-12-26",
+      "kind": "Statement",
+      "stage": "Public comments · existing draft feedback",
+      "title": "Bikram Timilsina · Draft mass communication bill and expression rights",
+      "summary": "Said protecting expression and human rights is a basic government responsibility, while wrongdoing under the guise of press freedom should be addressed. Confirmed the mass communication draft had been released for public feedback. Did not personally identify a submission deadline or announce a separate social-media law.",
+      "url": "https://radionepalonline.com/2026/12/26/759209.html",
+      "citations": [
+        "https://radionepalonline.com/2026/12/26/759209.html"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Draft mass communication bill and expression rights",
+      "priority": true,
+      "origin": "Historical review · verified current sweep (not an archive alert)",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Bikram Timilsina",
+      "role": "Minister",
+      "office": "Ministry of Information and Communications",
+      "stance": "Supports press freedom alongside accountability",
+      "proposition": "Draft mass communication bill and expression rights",
+      "target": ""
+    },
+    {
+      "id": "NP-SOCIAL-NOTICE-20250203",
+      "market": "NP",
+      "instrument": "NP-SOCIAL-2080",
+      "date": "2025-02-03",
+      "kind": "Legislation",
+      "stage": "Ministry compliance notice · not enactment of Social Media Bill",
+      "title": "Social network platforms · additional Cabinet-assigned responsibilities",
+      "summary": "Actual stamped English notice directs registration and local contact, and adds Cabinet-assigned responsibilities: appropriate Nepali and other national-language filtering and moderation technology and cooperation on unlawful content, tourism promotion, digital literacy/cybersecurity support and education digitisation. No quantified standards, commencement change or game-specific duty established.",
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/en_ynregh7.pdf",
+      "citations": [
+        "https://giwmscdnone.gov.np/media/pdf_upload/en_ynregh7.pdf",
+        "https://moic.gov.np/content/13000/notice-from-the-ministry-of-communication-and/",
+        "https://moic.gov.np/content/12999/information-and-information-notice-of-the-family/",
+        "https://risingnepaldaily.com/news/56541",
+        "https://nepalipatro.com.np/en/calendar/ad/2025-02-03"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media registration and platform accountability",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-SOCIAL-RESTORATION-20250908",
+      "market": "NP",
+      "instrument": "NP-SOCIAL-2080",
+      "date": "2025-09-08",
+      "kind": "Enforcement",
+      "stage": "Minister-reported reversal · original lifting order not recovered",
+      "title": "Unregistered social networks · reported Cabinet reversal",
+      "summary": "Local media quotes Communications Minister Gurung announcing the 8 September Cabinet reopening decision; Reuters corroborates his statement on 9 September. Ministry secretary and ISP association separately reported removal by 10 September. Actual public Cabinet September 8 summary does not list the reversal and direct NTA order remains unretrieved; exact provider restoration timing not established.",
+      "url": "https://www.onlinekhabar.com/2025/09/1759944/government-backtracks-on-social-media-shutdown-after-19-deaths",
+      "citations": [
+        "https://www.onlinekhabar.com/2025/09/1759944/government-backtracks-on-social-media-shutdown-after-19-deaths",
+        "https://www.reuters.com/world/asia-pacific/nepal-lifts-social-media-ban-after-protests-leave-19-dead-minister-says-2025-09-09/",
+        "https://kathmandupost.com/money/2025/09/10/nepal-lifts-social-media-ban-in-wake-of-deadly-crackdown-that-killed-19-protesters",
+        "https://giwmscdnone.gov.np/media/pdf_upload/BHADRA%20CABINET%202082_uk0h2ym.pdf#page=7"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media registration and platform accountability",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-UN-RAPPORTEUR-20260309",
+      "market": "NP",
+      "instrument": "NP-SOCIAL-2080",
+      "date": "2026-03-09",
+      "kind": "Statement",
+      "stage": "Final UN country-visit report · scope disputed by government",
+      "title": "UN Special Rapporteur · social platform restrictions and civic space",
+      "summary": "The published country-visit report describes nationwide restrictions affecting several social platforms before the September 2025 protests, in the context of wider civic and socioeconomic issues. The government had disputed the corresponding observation in its separate comments published in February. Neither is a substitute for the actual provider order.",
+      "url": "https://digitallibrary.un.org/record/4111831/files/A_HRC_61_41_Add.1-EN.pdf#page=3",
+      "citations": [
+        "https://digitallibrary.un.org/record/4111831/files/A_HRC_61_41_Add.1-EN.pdf#page=3",
+        "https://digitallibrary.un.org/record/4102837/files/A_HRC_61_41_Add.2-EN.pdf#page=3"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social platform restrictions and freedom of expression",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Nicolas Levrat",
+      "role": "UN Special Rapporteur",
+      "office": "UN Human Rights Council",
+      "stance": "Concerned about civic-space implications",
+      "proposition": "Social platform restrictions and freedom of expression",
+      "target": ""
+    },
+    {
+      "id": "NP-UN-GOV-20260218",
+      "market": "NP",
+      "instrument": "NP-SOCIAL-2080",
+      "date": "2026-02-18",
+      "kind": "Response",
+      "stage": "Official written state comments on draft report · scope disputed",
+      "title": "Government of Nepal · response to draft UN country report",
+      "summary": "The government contested the characterization of a nationwide social-media ban, saying it had requested registration under existing law and disputing that the protests were centered on such a ban. This later official position contrasts with its own September 2025 statements confirming restrictions on unregistered services.",
+      "url": "https://digitallibrary.un.org/record/4102837/files/A_HRC_61_41_Add.2-EN.pdf#page=3",
+      "citations": [
+        "https://digitallibrary.un.org/record/4102837/files/A_HRC_61_41_Add.2-EN.pdf#page=3",
+        "https://digitallibrary.un.org/record/4111831/files/A_HRC_61_41_Add.1-EN.pdf#page=3",
+        "https://radionepalonline.com/en/2025/09/07/416338.html"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social platform restrictions and freedom of expression",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Government of Nepal",
+      "role": "Government respondent",
+      "office": "Government of Nepal",
+      "stance": "Disputes characterization of blanket ban",
+      "proposition": "Social platform restrictions and freedom of expression",
+      "target": "NP-UN-RAPPORTEUR-20260309"
+    },
+    {
+      "id": "NP-NTA-BETTING-20260930",
+      "market": "NP",
+      "instrument": "",
+      "date": "2026-09-30",
+      "kind": "Enforcement",
+      "stage": "Government-reported aggregate platform restrictions · underlying orders not retrieved",
+      "title": "Online betting services · minister reports aggregate blocking",
+      "summary": "Minister told the House that NTA had identified and blocked more than 305,000 unique betting sites and new betting apps. This is the government’s cumulative reported figure, not an independently verified count of providers; no individual offenders or game-specific loot-box restrictions inferred. Exact dates, underlying lists and appeal outcomes unknown.",
+      "url": "https://radionepalonline.com/2026/09/30/739417.html",
+      "citations": [
+        "https://radionepalonline.com/2026/09/30/739417.html",
+        "https://radionepalonline.com/en/2026/09/30/436990.html"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Online gambling and betting apps · adjacent to game monetisation, not video games generally",
+      "priority": true,
+      "origin": "Historical review · public-source evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
     }
   ],
   "corrections": {
@@ -15483,6 +16635,36 @@
       "subject": "Wrtn, DeepSeek and OpenAI",
       "jurisdiction": "KR",
       "reason": "Verified provider-level regulatory development; not an individual case."
+    },
+    "NP-NTA-TELEGRAM-20260120": {
+      "decision": "include",
+      "subject": "Telegram",
+      "jurisdiction": "NP"
+    },
+    "NP-NTA-TIKTOK-20240906": {
+      "decision": "include",
+      "subject": "TikTok",
+      "jurisdiction": "NP"
+    },
+    "NP-SOCIAL-DEACTIVATE-20250904": {
+      "decision": "include",
+      "subject": "Unregistered social network operators",
+      "jurisdiction": "NP"
+    },
+    "NP-SOCIAL-BLOCK-20250907": {
+      "decision": "include",
+      "subject": "Unregistered social network operators",
+      "jurisdiction": "NP"
+    },
+    "NP-SOCIAL-RESTORATION-20250908": {
+      "decision": "include",
+      "subject": "Previously restricted social network operators",
+      "jurisdiction": "NP"
+    },
+    "NP-NTA-BETTING-20260930": {
+      "decision": "include",
+      "subject": "Online betting site and app operators (aggregate claim)",
+      "jurisdiction": "NP"
     }
   },
   "annotations": {

@@ -22,11 +22,11 @@ from .weekly_markets import WEEKLY_OFFICIAL_MARKET_IDS
 
 PATTERNS = {
     'social media':r'สื่อสังคมออนไลน์|सामाजिक सञ्जाल|सामाजिक संजाल|social media|social network|사회관계망서비스|소셜미디어|redes? sociais?|réseaux sociaux|ソーシャル',
-    'video games':r'video game|online gam(?:e|ing)|gaming platform|jogos? eletr[oô]nicos?|jogos? digitais?|jeu vidéo',
+    'video games':r'भिडियो गेम|अनलाइन गेम|मोबाइल गेम|डिजिटल गेम|गेम\s*खेल|video game|online gam(?:e|ing)|gaming platform|jogos? eletr[oô]nicos?|jogos? digitais?|jeu vidéo',
     'AI companions':r'chatbot|AI companion|companheiros? de IA|IA conversacional|conversational (?:AI|artificial intelligence)',
-    'general AI':r'ปัญญาประดิษฐ์|कृत्रिम बुद्धिमत्ता|आर्टिफिसियल ईन्टेलिजेन्स|artificial intelligence|\bAI\b|intelligence artificielle|intelig[eê]ncia artificial|人工知能',
+    'general AI':r'एआई|कृत्रिम बौद्धिकता|ปัญญาประดิษฐ์|कृत्रिम बुद्धिमत्ता|आर्टिफिसियल ईन्टेलिजेन्स|artificial intelligence|\bAI\b|intelligence artificielle|intelig[eê]ncia artificial|人工知能',
 }
-ROUTES = {'external_comment':'context','press_release':'policy','research':'research','regulator':'policy','ministry':'policy','legislative_record':'legislation','bills':'legislation','legislature-bills':'legislation',
+ROUTES = {'public_broadcaster':'context','external_comment':'context','press_release':'policy','research':'research','regulator':'policy','ministry':'policy','legislative_record':'legislation','bills':'legislation','legislature-bills':'legislation',
           'consultations':'consultations','ministerial_statement':'political intelligence','bill':'legislation','amendment':'legislation','legislation':'legislation',
           'enforcement':'enforcement','consultation':'consultations','guidance':'policy',
           'instrument':'legislation','rules':'legislation','news':'policy'}
@@ -216,10 +216,10 @@ def ingest(db,source,raw,adapter,meta,*,mode,cutoff,members=None,annotations=Non
                 'answer','supplementary','guidance','contribution','testimony','regulator','ministry',
                 'witness_reply','holding_reply','correction','oral_answer','statement','statements','news',
                 'press','press_release','ministerial_release','regulator_newsroom','newsroom','speech','speeches','debates','committee',
-                'questions','legislature','bills','legislature-bills','consultations','instrument'}
+                'questions','legislature','bills','legislature-bills','consultations','instrument','public_broadcaster'}
             topics=classify(text,official_action=official)
             if not topics and 'video games' in sectors:
-                if re.search(r'casino|sports betting|lottery|gaming the system',text,re.I):
+                if re.search(r'casino|sports betting|lottery|gaming the system|क्यासिनो|सट्टेबाजी|जुवा|बेटिङ',text,re.I):
                     sectors.remove('video games')
             if body.strip() in {'','[OCR unresolved]'}:
                 topics=[]

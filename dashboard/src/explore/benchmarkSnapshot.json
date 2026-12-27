@@ -1233,7 +1233,8 @@
       "reviewed_event": "dated_event",
       "dashboard_event": "dated_event",
       "inventory": [
-        "historical_candidate"
+        "historical_candidate",
+        "expanded_review"
       ],
       "corpus": "not_evaluated"
     },

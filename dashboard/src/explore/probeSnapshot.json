@@ -2129,5 +2129,19 @@
       "older_rechecked": 2,
       "decision_lookback_days": 45
     }
+  },
+  "nepal_broadcaster": {
+    "routes": 2,
+    "requests": 19,
+    "date_start": "2026-12-20",
+    "date_end": "2026-12-26",
+    "full_articles": 554,
+    "pdf_text": 3,
+    "documents": 557,
+    "scope_gaps": 1,
+    "queued": 0,
+    "initial_unreadable_pdf": 1,
+    "ocr_recheck_recovered": 1,
+    "public_court_dockets": 4
   }
 }

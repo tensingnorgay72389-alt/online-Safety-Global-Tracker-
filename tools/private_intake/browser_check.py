@@ -39,7 +39,7 @@ def run(width,height):
                 page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
                 page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
                 assert page.locator('.expandedLaw li').count()==count
-            for id,count in [('TH-PDPA-2562',9),('TH-TECHCRIME-2566',7),('TH-ETC-SOCIAL-ADS-2569',6),('TH-DPE-DRAFT-2569',9),('NP-MASS-13259',8)]:
+            for id,count in [('TH-PDPA-2562',9),('TH-TECHCRIME-2566',7),('TH-ETC-SOCIAL-ADS-2569',6),('TH-DPE-DRAFT-2569',9),('NP-MASS-13259',8),('NP-NA-JCC7TZJz',8)]:
                 page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
                 page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
                 assert page.locator('.expandedLaw li').count()==count
@@ -84,6 +84,12 @@ def run(width,height):
             page.get_by_text('38 returned source material',exact=False).wait_for(timeout=10000)
             page.goto(base+'/explore/markets/NP',wait_until='domcontentloaded')
             page.get_by_role('heading',name='Nepal',exact=True).wait_for(timeout=10000)
+            page.goto(base+'/explore/people/'+urllib.parse.quote('NP~Person~ghanashyam rijal'),wait_until='domcontentloaded')
+            page.get_by_text('Answered the debate collectively',exact=False).first.wait_for(timeout=10000)
+            page.get_by_text('Debate contributions · collective reply where verified',exact=True).first.wait_for(timeout=10000)
+            page.goto(base+'/explore/consultations?market=NP&open=1',wait_until='domcontentloaded')
+            page.get_by_role('heading',name='Draft bill to amend and consolidate mass communication law',exact=True).first.wait_for(timeout=10000)
+            page.locator('article.entry').filter(has=page.get_by_role('heading',name='Draft bill to amend and consolidate mass communication law',exact=True)).get_by_text('reported deadline, issuer notice unavailable',exact=False).first.wait_for(timeout=10000)
             page.goto(base+'/explore/people/'+urllib.parse.quote('GB~Person~dr scott arthur'),wait_until='domcontentloaded')
             page.get_by_text('Ian Murray said parents should retain',exact=False).first.wait_for(timeout=10000)
             page.goto(base+'/explore/people/'+urllib.parse.quote('SG~Person~gabriel lam'),wait_until='domcontentloaded')
