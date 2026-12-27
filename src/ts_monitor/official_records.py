@@ -1,11 +1,13 @@
 """Public index enumeration and full-text retrieval for the weekly archive."""
 import io
+import os
 import json
 import re
 import subprocess
 import tempfile
 import time
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import parse_qs, quote, urlencode, urljoin, urlsplit, urldefrag
 from urllib.request import Request, urlopen
@@ -62,8 +64,18 @@ def fetch(url):
             time.sleep(int(delay) if delay else 2 ** (attempt + 1))
 
 
+def ocr_languages():
+    """Do not treat Tesseract's silent fallback to English as local OCR success."""
+    try:
+        lines=subprocess.check_output(["tesseract","--list-langs"],timeout=10,stderr=subprocess.DEVNULL).decode().splitlines()
+    except (OSError,subprocess.SubprocessError,UnicodeError):
+        return set()
+    return {v.strip() for v in lines if re.fullmatch(r"[a-zA-Z0-9_/-]+",v.strip())}
+
+
 def pdf_text(data, market):
     pages = []
+    available=None
     with tempfile.TemporaryDirectory() as tmp:
         path = Path(tmp) / "source.pdf"
         path.write_bytes(data)
@@ -71,11 +83,16 @@ def pdf_text(data, market):
             body = page.extract_text() or ""
             if len(body.strip()) < 20:
                 try:
+                    lang = LANG.get(market,"eng")
+                    if available is None:
+                        available=ocr_languages()
+                    if lang not in available or "eng" not in available:
+                        raise OSError("OCR language unavailable")
                     image = subprocess.check_output(["pdftoppm", "-f", str(number), "-l", str(number),
                                                      "-singlefile", "-r", "160", "-png", str(path)], timeout=45)
-                    lang = LANG.get(market, "eng")
-                    text = subprocess.check_output(["tesseract", "stdin", "stdout", "-l", lang + "+eng"],
-                                                   input=image, timeout=90).decode().strip()
+                    text = subprocess.check_output(["tesseract", "stdin", "stdout", "-l", lang + "+eng" if lang!="eng" else "eng"],
+                                                   input=image, timeout=90, stderr=subprocess.DEVNULL,
+                                                   env=dict(os.environ,OMP_THREAD_LIMIT="1")).decode().strip()
                     body = "[OCR] " + text if text else "[OCR unresolved] " + body
                 except (OSError, subprocess.SubprocessError, UnicodeError):
                     body = "[OCR unresolved] " + body
@@ -777,6 +794,20 @@ def contentforum_consultations(url, soup):
     return rows
 
 
+def feed_publication(value):
+    """Normalize explicitly formatted RFC 822/2822 dates, including 2-digit
+    years used by the Canadian OPC feed. Preserve offset and never assume one."""
+    value=str(value or "").strip()
+    if re.fullmatch(r"(?:[A-Za-z]{3},\s*)?\d{1,2}\s+[A-Za-z]{3}\s+(?:\d{2}|\d{4})\s+\d{2}:\d{2}(?::\d{2})?\s+(?:[+-]\d{4}|UT|UTC|GMT|EST|EDT|CST|CDT|MST|MDT|PST|PDT)",value,re.I):
+        try:
+            stamp=parsedate_to_datetime(value)
+            if stamp.tzinfo is not None:
+                return stamp.isoformat()
+        except (ValueError,TypeError,OverflowError):
+            return ""
+    return value
+
+
 def parse_page(url, data, mime, source, detail=False, until=None, *, since=None, listing_title=""):
     if data.startswith(b"\x1f\x8b"):
         import gzip
@@ -806,7 +837,7 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
                 anchors = BeautifulSoup(row["description"], "html.parser").select("a[href]")
                 files = {a.get_text(strip=True):a["href"] for a in anchors}
                 link = files.get("TEXT") or files.get("PDF") or link
-            yield "doc", link, row["title"], row.get("publishedAt", ""), ""
+            yield "doc", link, row["title"], feed_publication(row.get("publishedAt", "")), ""
         return
     soup = BeautifulSoup(data, "html.parser")
     host = urlsplit(url).hostname
@@ -821,8 +852,10 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
     if not detail and host in ("sansad.in","www.sansad.in") and urlsplit(url).path.rstrip("/") in ("/ls/questions/questions-and-answers","/rs/questions/questions-and-answers") and not soup.select('a[href*="/getFile/"]'):
         raise ValueError("javascript_required")
     if not detail:
-        from .vn_ph import listing
-        rows = dof_index(url,soup)
+        from .vn_ph import listing,gazette_listing
+        rows = gazette_listing(url,soup,since)
+        if rows is None:
+            rows = dof_index(url,soup)
         if rows is None:
             rows = depa_news(url,soup,since)
         if rows is None:
@@ -837,10 +870,15 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             yield from rows
             return
     if detail:
-        from .vn_ph import detail_record
+        from .vn_ph import detail_record,gazette_detail,legal_attachments
+        gazette=gazette_detail(url,soup)
+        if gazette is not None:
+            yield from gazette
+            return
         scoped=detail_record(url,soup)
         if scoped is not None:
             yield scoped
+            yield from legal_attachments(url,soup,scoped)
             return
     if detail and host=="digital.parliament.gov.np" and urlsplit(url).path.startswith("/baithak-detail/"):
         hero = soup.select_one(".meeting-hero")
@@ -866,6 +904,27 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
     if soup.select_one("app-root:empty") and not soup.get_text(strip=True).replace(
             soup.title.get_text(strip=True) if soup.title else " ", "").strip():
         raise ValueError("javascript_required")
+    if detail and host in ("canada.ca","www.canada.ca") and "/news/" in urlsplit(url).path:
+        # Archived Canada.ca releases wrap the actual MWS article in an
+        # <aside>. The first <article> is only a keyword widget. Extract
+        # scoped substantive sections before generic navigation removal.
+        main=soup.select_one("main")
+        if main:
+            sections=[x for x in main.select("div.mwsbodytext.text.parbase.section") if len(x.get_text(" ",strip=True))>=80]
+            if sections:
+                heading_node=main.select_one("h1")
+                heading=heading_node.get_text(" ",strip=True) if heading_node else listing_title
+                first=sections[0].select_one("p")
+                published=""
+                if first:
+                    match=re.match(r"(?:[A-ZÀ-Ž][A-ZÀ-Ž .'-]+,\s*)?([A-Za-z]+ \d{1,2}, \d{4})\s*(?:–|—|-)",first.get_text(" ",strip=True))
+                    if match:
+                        published=day(match[1])
+                stamp=soup.select_one('meta[property="article:published_time"],meta[name="date"],meta[itemprop="datePublished"]')
+                if not published and stamp:
+                    published=stamp.get("content") or stamp.get("datetime") or ""
+                yield "body",url,heading,published,"\n".join([heading,*[x.get_text("\n",strip=True) for x in sections]])
+                return
     for block in soup.select("script,style,nav,footer,form,noscript,aside"):
         block.decompose()
     main = soup.select_one("main, [role=main]") or soup.body or soup
@@ -882,6 +941,14 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         published=govinfo_publication(url)
     if detail and dof_publication(url,soup):
         published=dof_publication(url,soup)
+    if detail and host in ("priv.gc.ca","www.priv.gc.ca") and urlsplit(url).path.startswith("/en/opc-news/news-and-announcements/"):
+        first=main.select_one("p")
+        if first:
+            match=re.match(r"([A-Za-z]+ \d{1,2}, \d{4})\s*(?:–|—|-)",first.get_text(" ",strip=True))
+            if match:
+                published=day(match[1])
+        # A modified footer, not a publication date; leave undated if no
+        # explicit dateline and let the dated RSS listing provide evidence.
     if detail and host in ("mddi.gov.sg","www.mddi.gov.sg") and urlsplit(url).path.startswith("/newsroom/"):
         # Isomer newsroom date in the article header; do not borrow a date from the answer body.
         dates={day(t.get_text(" ",strip=True)) for t in main.select("p.prose-label-sm-medium.text-base-content")

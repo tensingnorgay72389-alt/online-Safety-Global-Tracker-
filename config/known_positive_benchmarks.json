@@ -938,6 +938,237 @@
         "Publisher",
         "Developer"
       ]
+    },
+    {
+      "id": "CA-PIPEDA-2000@2000-04-13",
+      "market": "CA",
+      "channel": "legislation",
+      "title": "Personal Information Protection and Electronic Documents Act",
+      "urls": [
+        "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/pipeda_r/pipeda_r_201305/"
+      ],
+      "event_date": "2000-04-13",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "Royal Assent",
+        "April 13, 2000"
+      ]
+    },
+    {
+      "id": "CA-QC-PRIVATE-1993@2023-09-22",
+      "market": "CA",
+      "channel": "legislation",
+      "title": "Québec Law 25 amendments",
+      "urls": [
+        "https://www.cai.gouv.qc.ca/actualites/dispositions-loi-25-entrent-en-vigueur-aujourdhui"
+      ],
+      "event_date": "2023-09-22",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "22 septembre 2023",
+        "Loi 25"
+      ]
+    },
+    {
+      "id": "CA-OPC-CHILD-CODE-2026@2026-10-20",
+      "market": "CA",
+      "channel": "consultation",
+      "title": "Children’s Privacy Code · feedback on published guidance",
+      "urls": [
+        "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261020/"
+      ],
+      "event_date": "2026-10-20",
+      "event_type": "Consultation",
+      "date_kind": "published",
+      "text_cues": [
+        "January 20, 2027",
+        "parental consent"
+      ]
+    },
+    {
+      "id": "CA-OPC-AA-2026@2026-05-04",
+      "market": "CA",
+      "channel": "guidance",
+      "title": "Privacy-preserving age assurance guidance",
+      "urls": [
+        "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260504"
+      ],
+      "event_date": "2026-05-04",
+      "event_type": "Milestone",
+      "date_kind": "published",
+      "text_cues": [
+        "age assurance",
+        "Privacy Awareness Week"
+      ]
+    },
+    {
+      "id": "CA-C36-2026@2026-06-15",
+      "market": "CA",
+      "channel": "legislation",
+      "title": "Bill C-36 · Protecting Privacy and Consumer Data Act",
+      "urls": [
+        "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-36/first-reading",
+        "https://www.parl.ca/legisinfo/en/bill/45-1/c-36"
+      ],
+      "event_date": "2026-06-15",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "FIRST READING",
+        "Protecting Privacy and Consumer Data Act"
+      ]
+    },
+    {
+      "id": "CA-HOC152-C34-Q1",
+      "market": "CA",
+      "channel": "parliament_question",
+      "title": "Bill C-34 · Under-16 exemptions and regulator discretion",
+      "urls": [
+        "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard"
+      ],
+      "event_date": "2026-10-21",
+      "event_type": "Question",
+      "date_kind": "event",
+      "text_cues": [
+        "Rachael Thomas",
+        "guidelines"
+      ]
+    },
+    {
+      "id": "CA-HOC152-C34-A1",
+      "market": "CA",
+      "channel": "government_response",
+      "title": "Bill C-34 · Under-16 exemptions and regulator discretion",
+      "urls": [
+        "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard"
+      ],
+      "event_date": "2026-10-21",
+      "event_type": "Response",
+      "date_kind": "event",
+      "text_cues": [
+        "Marc Miller",
+        "bar would be quite high"
+      ]
+    },
+    {
+      "id": "CA-INTERNET-REPORT-2011@2011-12-08",
+      "market": "CA",
+      "channel": "legislation",
+      "title": "Mandatory Internet reporting Act",
+      "urls": [
+        "https://www.canada.ca/en/news/archive/2011/12/legislation-protecting-children-line-sexual-exploitation-comes-into-force.html"
+      ],
+      "event_date": "2011-12-08",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "December 8, 2011",
+        "came into force"
+      ]
+    },
+    {
+      "id": "VN-AI-134-2025@2026-01-22",
+      "market": "VN",
+      "channel": "legislation",
+      "title": "AI Law 134/2025/QH15",
+      "urls": [
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/26/l134signed-176941401701024378539.pdf",
+        "https://congbao.chinhphu.vn/van-ban/luat-so-134-2025-qh15-468694.htm"
+      ],
+      "event_date": "2026-01-22",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "134/2025/QH15",
+        "trí tuệ nhân tạo",
+        "rủi ro trung bình"
+      ]
+    },
+    {
+      "id": "VN-DECREE-116-2026@2026-04-08",
+      "market": "VN",
+      "channel": "legislation",
+      "title": "Decree 116/2026 · administrative amendments",
+      "urls": [
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/116-ndcp.signed.pdf",
+        "https://vanban.chinhphu.vn/?docid=217549&orggroupid=2&pageid=27160"
+      ],
+      "event_date": "2026-04-08",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "147/2024/NĐ-CP",
+        "trò chơi điện tử",
+        "05 năm"
+      ]
+    },
+    {
+      "id": "VN-AI-142-2026@2026-05-18",
+      "market": "VN",
+      "channel": "legislation",
+      "title": "Decree 142/2026/NĐ-CP",
+      "urls": [
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/5/18/469480-1778814202_v1_1779067280_signed.pdf",
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-142-2026-nd-cp-469480.htm"
+      ],
+      "event_date": "2026-05-18",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "trò chơi điện tử",
+        "rủi ro trung bình",
+        "72 giờ"
+      ]
+    },
+    {
+      "id": "MY-RMC-2026-PUBLISHED",
+      "market": "MY",
+      "channel": "regulator_code",
+      "title": "Risk Mitigation Code",
+      "urls": [
+        "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf"
+      ],
+      "event_date": "2026-05-22",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "Risk Mitigation Code",
+        "1 June 2026"
+      ]
+    },
+    {
+      "id": "MY-CODES-2026-CONSULT",
+      "market": "MY",
+      "channel": "consultation",
+      "title": "MCMC consultation on Child Protection and Risk Mitigation Codes",
+      "urls": [
+        "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf"
+      ],
+      "event_date": "2026-02-12",
+      "event_type": "Consultation",
+      "date_kind": "event",
+      "text_cues": [
+        "12 February 2026",
+        "31 March 2026"
+      ]
+    },
+    {
+      "id": "CA-OPC-C34-20261208",
+      "market": "CA",
+      "channel": "parliament_statement",
+      "title": "Bill C-34 · Privacy safeguards in proposed C-34",
+      "urls": [
+        "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261208/"
+      ],
+      "event_date": "2026-12-08",
+      "event_type": "Committee",
+      "date_kind": "event",
+      "text_cues": [
+        "Bill C-34",
+        "synthetic content"
+      ]
     }
   ],
   "comparison_window": {

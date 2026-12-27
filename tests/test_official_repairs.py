@@ -56,6 +56,7 @@ def test_partial_pdf_replayed_then_aged_out(tmp_path, monkeypatch):
              SimpleNamespace(extract_text=lambda: ""),
              SimpleNamespace(extract_text=lambda: "Proposed safety protections for children")]
     monkeypatch.setattr(records, "PdfReader", lambda _: SimpleNamespace(pages=pages))
+    monkeypatch.setattr(records,"ocr_languages",lambda: {"hin","eng"})
     def timeout(*args, **kwargs):
         raise records.subprocess.TimeoutExpired("ocr", 90)
     monkeypatch.setattr(records.subprocess, "check_output", timeout)

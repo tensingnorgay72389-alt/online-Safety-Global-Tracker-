@@ -11,7 +11,7 @@ const shapes = new Set(world.features.map((f) => f.properties.name))
 const expected = {
   world: [
     [0, 5, 4, 3, 0, 127],
-    [4, 2, 13, 0, 1, 119],
+    [5, 3, 11, 0, 1, 119],
   ],
   us: [
     [0, 1, 0, 0, 0, 50],
@@ -133,3 +133,6 @@ assert.match(comparison('IN', 'purple'), /amended/)
 console.log('Reference reconciliation passed')
 assert.equal(markets('world','safety').find(x=>x.id==='MX')?.band,'amber')
 assert.equal(starting('MX'),'amber')
+assert.equal(markets('world','safety').find(x=>x.id==='CA')?.band,'red')
+assert.equal(starting('CA'),'teal')
+assert.equal(markets('world','safety').find(x=>x.id==='MY')?.band,'amber')

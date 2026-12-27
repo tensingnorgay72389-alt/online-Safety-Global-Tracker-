@@ -263,7 +263,7 @@ function Instrument({ id, rows }: { id: string; rows: Item[] }) {
   return (
     <section className="box">
       <Go view="markets" id={instruments.get(id)!.market} /> ·{' '}
-      {law?.status.replaceAll('_', ' ') ||
+      {correction?.status || law?.status.replaceAll('_', ' ') ||
         'Linked reference · status requires review'}{' '}
       {!law && rows[0] && <Source url={rows[0].url} />}{' '}
       {law && (
@@ -462,6 +462,7 @@ export default function Explorer() {
   const market = place ? id : actor?.market || law?.market || f.market
   const title = place || actor?.name || law?.name || titles[view]
   const base = events.flatMap((e):Item[]=>{
+    if(e.id==='MY-SOCIAL-2026-MS-2')return [{...e,kind:'Milestone',stage:'General implementation · effective',summary:'Both CPC and RMC came into force on 1 June 2026. This is general implementation, not a platform-specific enforcement decision.',url:'https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf'}]
     if(e.kind==='Enforcement') {
       const c=reviewedCases[e.id]
       if(c?.decision==='policy_only') return [{...e,kind:'Milestone',stage:'General implementation · '+(c.reason||''),summary:c.reason||e.summary}]
@@ -471,6 +472,7 @@ export default function Explorer() {
     if(e.id==='MS-46340330')return []
     if(e.id==='CA-C34-2026-MS-2')return [{...e,title:'Predecessor bill C-63 · lapsed',stage:'Prior session'}]
     if(e.id==='375f267ebdb5647ea93fc8811cd10695'&&!f.week)return [{...e,date:'2026-12-16',stage:'Introduced · House'}]
+    if(e.id==='MY-CPC-2026-MS-1')return [{...e,stage:'Published code',url:'https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf',origin:'Register · official publication confirmed'}]
     if(e.id==='AE-CR-106-2026-MS-1')return [{...e,stage:'Legacy date · requires confirmation',origin:'Original register · recheck publication and transition'}]
     if(e.instrument==='MX-EDS-2026')return [{...e,stage:e.id.endsWith('MS-1')?'Signed and published':e.id.endsWith('MS-2')?'Effective':'Compliance reporting deadline (derived)',url:'https://dof.gob.mx/nota_detalle.php?codigo=5801237&fecha=14%2F10%2F2026',origin:'Register · dates verified against DOF'}]
     if(e.id==='AE-FD-26-2025-MS-1')return [{...e,summary:'Regularization period of up to one year, subject to extension. Enforcement date unverified.'}]

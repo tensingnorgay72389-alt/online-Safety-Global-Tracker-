@@ -5,28 +5,28 @@
   "source_corpus_evaluated": false,
   "dashboard_model_evaluated": true,
   "summary": {
-    "cases": 59,
+    "cases": 73,
     "legacy_events": {
-      "no_matching_url": 56,
+      "no_matching_url": 70,
       "dated_event": 1,
       "url_date_missing": 2
     },
     "reviewed_events": {
-      "dated_event": 44,
+      "dated_event": 58,
       "no_matching_url": 14,
       "source_url_only": 1
     },
     "dashboard_events": {
-      "dated_event": 53,
+      "dated_event": 67,
       "date_matches_type_differs": 1,
       "no_matching_url": 2,
       "source_url_only": 2,
       "url_other_date": 1
     },
-    "inventory_with_source": 29,
-    "any_dashboard_reference": 59,
+    "inventory_with_source": 40,
+    "any_dashboard_reference": 73,
     "corpus": {
-      "not_evaluated": 59
+      "not_evaluated": 73
     }
   },
   "comparison_window": {
@@ -88,22 +88,22 @@
       }
     },
     "CA": {
-      "cases": 2,
+      "cases": 11,
       "legacy_events": {
-        "no_matching_url": 2
+        "no_matching_url": 11
       },
       "reviewed_events": {
         "no_matching_url": 1,
-        "dated_event": 1
+        "dated_event": 10
       },
       "dashboard_events": {
         "no_matching_url": 1,
-        "dated_event": 1
+        "dated_event": 10
       },
-      "inventory_with_source": 1,
-      "any_dashboard_reference": 2,
+      "inventory_with_source": 7,
+      "any_dashboard_reference": 11,
       "corpus": {
-        "not_evaluated": 2
+        "not_evaluated": 11
       }
     },
     "EU": {
@@ -265,20 +265,22 @@
       }
     },
     "MY": {
-      "cases": 1,
+      "cases": 3,
       "legacy_events": {
-        "no_matching_url": 1
+        "no_matching_url": 3
       },
       "reviewed_events": {
-        "no_matching_url": 1
+        "no_matching_url": 1,
+        "dated_event": 2
       },
       "dashboard_events": {
-        "no_matching_url": 1
+        "no_matching_url": 1,
+        "dated_event": 2
       },
-      "inventory_with_source": 1,
-      "any_dashboard_reference": 1,
+      "inventory_with_source": 3,
+      "any_dashboard_reference": 3,
       "corpus": {
-        "not_evaluated": 1
+        "not_evaluated": 3
       }
     },
     "NP": {
@@ -437,43 +439,43 @@
       }
     },
     "VN": {
-      "cases": 3,
-      "legacy_events": {
-        "no_matching_url": 3
-      },
-      "reviewed_events": {
-        "dated_event": 3
-      },
-      "dashboard_events": {
-        "dated_event": 3
-      },
-      "inventory_with_source": 0,
-      "any_dashboard_reference": 3,
-      "corpus": {
-        "not_evaluated": 3
-      }
-    }
-  },
-  "channels": {
-    "consultation": {
       "cases": 6,
       "legacy_events": {
-        "no_matching_url": 3,
-        "dated_event": 1,
-        "url_date_missing": 2
+        "no_matching_url": 6
       },
       "reviewed_events": {
-        "no_matching_url": 4,
-        "dated_event": 2
+        "dated_event": 6
       },
       "dashboard_events": {
-        "no_matching_url": 1,
-        "dated_event": 5
+        "dated_event": 6
       },
       "inventory_with_source": 3,
       "any_dashboard_reference": 6,
       "corpus": {
         "not_evaluated": 6
+      }
+    }
+  },
+  "channels": {
+    "consultation": {
+      "cases": 8,
+      "legacy_events": {
+        "no_matching_url": 5,
+        "dated_event": 1,
+        "url_date_missing": 2
+      },
+      "reviewed_events": {
+        "no_matching_url": 4,
+        "dated_event": 4
+      },
+      "dashboard_events": {
+        "no_matching_url": 1,
+        "dated_event": 7
+      },
+      "inventory_with_source": 5,
+      "any_dashboard_reference": 8,
+      "corpus": {
+        "not_evaluated": 8
       }
     },
     "enforcement": {
@@ -494,21 +496,21 @@
       }
     },
     "government_response": {
-      "cases": 10,
+      "cases": 11,
       "legacy_events": {
-        "no_matching_url": 10
+        "no_matching_url": 11
       },
       "reviewed_events": {
-        "dated_event": 9,
+        "dated_event": 10,
         "no_matching_url": 1
       },
       "dashboard_events": {
-        "dated_event": 10
+        "dated_event": 11
       },
       "inventory_with_source": 1,
-      "any_dashboard_reference": 10,
+      "any_dashboard_reference": 11,
       "corpus": {
-        "not_evaluated": 10
+        "not_evaluated": 11
       }
     },
     "government_statement": {
@@ -529,39 +531,41 @@
       }
     },
     "guidance": {
-      "cases": 1,
+      "cases": 2,
       "legacy_events": {
-        "no_matching_url": 1
+        "no_matching_url": 2
       },
       "reviewed_events": {
-        "source_url_only": 1
+        "source_url_only": 1,
+        "dated_event": 1
       },
       "dashboard_events": {
-        "source_url_only": 1
+        "source_url_only": 1,
+        "dated_event": 1
       },
-      "inventory_with_source": 1,
-      "any_dashboard_reference": 1,
+      "inventory_with_source": 2,
+      "any_dashboard_reference": 2,
       "corpus": {
-        "not_evaluated": 1
+        "not_evaluated": 2
       }
     },
     "legislation": {
-      "cases": 18,
+      "cases": 25,
       "legacy_events": {
-        "no_matching_url": 18
+        "no_matching_url": 25
       },
       "reviewed_events": {
-        "dated_event": 13,
+        "dated_event": 20,
         "no_matching_url": 5
       },
       "dashboard_events": {
-        "dated_event": 17,
+        "dated_event": 24,
         "source_url_only": 1
       },
-      "inventory_with_source": 17,
-      "any_dashboard_reference": 18,
+      "inventory_with_source": 24,
+      "any_dashboard_reference": 25,
       "corpus": {
-        "not_evaluated": 18
+        "not_evaluated": 25
       }
     },
     "parliament_bill": {
@@ -599,38 +603,57 @@
       }
     },
     "parliament_question": {
-      "cases": 10,
+      "cases": 11,
       "legacy_events": {
-        "no_matching_url": 10
+        "no_matching_url": 11
       },
       "reviewed_events": {
-        "dated_event": 9,
+        "dated_event": 10,
         "no_matching_url": 1
       },
       "dashboard_events": {
-        "dated_event": 10
+        "dated_event": 11
       },
       "inventory_with_source": 1,
-      "any_dashboard_reference": 10,
+      "any_dashboard_reference": 11,
       "corpus": {
-        "not_evaluated": 10
+        "not_evaluated": 11
       }
     },
-    "regulator_code": {
+    "parliament_statement": {
       "cases": 1,
       "legacy_events": {
         "no_matching_url": 1
       },
       "reviewed_events": {
-        "no_matching_url": 1
+        "dated_event": 1
       },
       "dashboard_events": {
-        "date_matches_type_differs": 1
+        "dated_event": 1
       },
-      "inventory_with_source": 1,
+      "inventory_with_source": 0,
       "any_dashboard_reference": 1,
       "corpus": {
         "not_evaluated": 1
+      }
+    },
+    "regulator_code": {
+      "cases": 2,
+      "legacy_events": {
+        "no_matching_url": 2
+      },
+      "reviewed_events": {
+        "no_matching_url": 1,
+        "dated_event": 1
+      },
+      "dashboard_events": {
+        "date_matches_type_differs": 1,
+        "dated_event": 1
+      },
+      "inventory_with_source": 2,
+      "any_dashboard_reference": 2,
+      "corpus": {
+        "not_evaluated": 2
       }
     },
     "regulator_guidance": {
@@ -1588,6 +1611,234 @@
         "historical_candidate",
         "expanded_review"
       ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "CA-PIPEDA-2000@2000-04-13",
+      "market": "CA",
+      "channel": "legislation",
+      "title": "Personal Information Protection and Electronic Documents Act",
+      "url": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/pipeda_r/pipeda_r_201305/",
+      "event_date": "2000-04-13",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "CA-QC-PRIVATE-1993@2023-09-22",
+      "market": "CA",
+      "channel": "legislation",
+      "title": "Québec Law 25 amendments",
+      "url": "https://www.cai.gouv.qc.ca/actualites/dispositions-loi-25-entrent-en-vigueur-aujourdhui",
+      "event_date": "2023-09-22",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "CA-OPC-CHILD-CODE-2026@2026-10-20",
+      "market": "CA",
+      "channel": "consultation",
+      "title": "Children’s Privacy Code · feedback on published guidance",
+      "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261020/",
+      "event_date": "2026-10-20",
+      "date_kind": "published",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "CA-OPC-AA-2026@2026-05-04",
+      "market": "CA",
+      "channel": "guidance",
+      "title": "Privacy-preserving age assurance guidance",
+      "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260504",
+      "event_date": "2026-05-04",
+      "date_kind": "published",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "CA-C36-2026@2026-06-15",
+      "market": "CA",
+      "channel": "legislation",
+      "title": "Bill C-36 · Protecting Privacy and Consumer Data Act",
+      "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-36/first-reading",
+      "event_date": "2026-06-15",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "CA-HOC152-C34-Q1",
+      "market": "CA",
+      "channel": "parliament_question",
+      "title": "Bill C-34 · Under-16 exemptions and regulator discretion",
+      "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard",
+      "event_date": "2026-10-21",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "CA-HOC152-C34-A1",
+      "market": "CA",
+      "channel": "government_response",
+      "title": "Bill C-34 · Under-16 exemptions and regulator discretion",
+      "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard",
+      "event_date": "2026-10-21",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "CA-INTERNET-REPORT-2011@2011-12-08",
+      "market": "CA",
+      "channel": "legislation",
+      "title": "Mandatory Internet reporting Act",
+      "url": "https://www.canada.ca/en/news/archive/2011/12/legislation-protecting-children-line-sexual-exploitation-comes-into-force.html",
+      "event_date": "2011-12-08",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "VN-AI-134-2025@2026-01-22",
+      "market": "VN",
+      "channel": "legislation",
+      "title": "AI Law 134/2025/QH15",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/26/l134signed-176941401701024378539.pdf",
+      "event_date": "2026-01-22",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "VN-DECREE-116-2026@2026-04-08",
+      "market": "VN",
+      "channel": "legislation",
+      "title": "Decree 116/2026 · administrative amendments",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/116-ndcp.signed.pdf",
+      "event_date": "2026-04-08",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "VN-AI-142-2026@2026-05-18",
+      "market": "VN",
+      "channel": "legislation",
+      "title": "Decree 142/2026/NĐ-CP",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/5/18/469480-1778814202_v1_1779067280_signed.pdf",
+      "event_date": "2026-05-18",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "MY-RMC-2026-PUBLISHED",
+      "market": "MY",
+      "channel": "regulator_code",
+      "title": "Risk Mitigation Code",
+      "url": "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf",
+      "event_date": "2026-05-22",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "canonical",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "MY-CODES-2026-CONSULT",
+      "market": "MY",
+      "channel": "consultation",
+      "title": "MCMC consultation on Child Protection and Risk Mitigation Codes",
+      "url": "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf",
+      "event_date": "2026-02-12",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "canonical",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "CA-OPC-C34-20261208",
+      "market": "CA",
+      "channel": "parliament_statement",
+      "title": "Bill C-34 · Privacy safeguards in proposed C-34",
+      "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261208/",
+      "event_date": "2026-12-08",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
       "corpus": "not_evaluated"
     }
   ]

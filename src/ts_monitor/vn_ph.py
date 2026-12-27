@@ -44,6 +44,102 @@ def consultations(url,soup):
         yield dict(url=target,title=label,start=start,end=end,kind=kind)
 
 
+def gazette_issue_date(label):
+    match=re.search(r"Công báo số\s+[^\n]+?\s+ngày\s+(\d{4}-\d{2}-\d{2}|\d{1,2}/\d{1,2}/\d{4})", label)
+    if not match:
+        return ""
+    try:
+        return datetime.strptime(match[1],"%Y-%m-%d" if "-" in match[1] else "%d/%m/%Y").date().isoformat()
+    except ValueError:
+        return ""
+
+
+def gazette_listing(url,soup,since):
+    """Enumerate issues by PUBLICATION date, not by the adoption date of a law."""
+    p=urlsplit(url)
+    if p.hostname!="congbao.chinhphu.vn":
+        return None
+    path=p.path.rstrip("/")
+    if path=="/cong-bao.htm" or re.fullmatch(r"/cong-bao/trang-\d+\.htm",path):
+        rows={}
+        for anchor in soup.select('a[href^="/cong-bao/cong-bao-"]'):
+            label=text(anchor)
+            stamp=gazette_issue_date(label)
+            if not stamp:
+                continue
+            target=urljoin(url,anchor["href"])
+            rows[target]=("page",target,label,stamp,"")
+        if not rows:
+            raise ValueError("index_layout_changed")
+        dates=[x[3] for x in rows.values()]
+        page=int(re.search(r"trang-(\d+)",path)[1]) if "trang-" in path else 1
+        pager=soup.select_one('.page__pagination[data-pagging="/cong-bao/trang-{0}.htm"]')
+        # A publication date range can stop a descending issue list, not a
+        # list ordered by law signing date.
+        crossed=bool(since and dates==sorted(dates,reverse=True) and any(x<since for x in dates))
+        scoped=[x for x in rows.values() if not since or x[3]>=since]
+        if not crossed and pager:
+            scoped.append(("page",urljoin(url,f"/cong-bao/trang-{page+1}.htm"),"","",""))
+        elif not crossed and since:
+            scoped.append(("undated",url,"Issue pagination not verified","",""))
+        if not scoped:
+            # All visible issues are before the requested window. Preserve
+            # a verifiable dated row for the archive's explicit outside flag.
+            scoped=[("doc",x[1],x[2],x[3],"") for x in rows.values()]
+        return scoped
+    if path.startswith("/cong-bao/cong-bao-") and path.endswith(".htm"):
+        stamp=gazette_issue_date(soup.title.get_text(" ",strip=True) if soup.title else "")
+        if not stamp:
+            raise ValueError("index_layout_changed")
+        rows={}
+        for a in soup.select('a.linkvb[href^="/van-ban/"]'):
+            link=urljoin(url,a["href"])
+            if re.match(r"^https://congbao\.chinhphu\.vn/van-ban/[^/?#]+/\d+\.htm$",link) and text(a):
+                rows[link]=("doc",link,text(a),stamp,"")
+        if not rows:
+            raise ValueError("index_layout_changed")
+        return list(rows.values())
+    return None
+
+
+def gazette_detail(url,soup):
+    p=urlsplit(url)
+    if p.hostname!="congbao.chinhphu.vn" or not p.path.startswith("/van-ban/"):
+        return None
+    block=soup.select_one(".box-section--main")
+    if not block or not block.select_one("h1.title"):
+        raise ValueError("index_layout_changed")
+    title=text(block.select_one("h1.title"))
+    heading=text(block.select_one(":scope > span.text"))
+    candidates=block.select("a.itemtep[data-href][data-tepid]")
+    exact=re.search(r"/(\d+)\.htm$",p.path)
+    selected=[a for a in candidates if a["data-tepid"]==exact[1]] if exact else [a for a in candidates if "active" in a.get("class",[])]
+    if len(selected)!=1:
+        raise ValueError("index_layout_changed")
+    a=selected[0]
+    issue=a.get("title","")
+    stamp=gazette_issue_date(issue)
+    target=urlsplit(a["data-href"])
+    if not stamp or target.scheme!="https" or target.hostname!="congbaocdn.chinhphu.vn" or not target.path.lower().endswith(".pdf") or target.username or target.password:
+        raise ValueError("index_layout_changed")
+    # Printed issue date is separate from adoption/effective dates in heading.
+    return ("body",url,title,stamp,f"{title}\n{heading}\n{issue}"),("doc",target.geturl(),title+" · gazette PDF · "+issue,stamp,"")
+
+
+def legal_attachments(url,soup,record):
+    """Only attachment links within the official legal document's detail block."""
+    p=urlsplit(url)
+    if p.hostname!="vanban.chinhphu.vn" or "docid" not in parse_qs(p.query):
+        return []
+    block=soup.select_one(".Detail")
+    rows={}
+    for a in block.select("a[href]") if block else []:
+        link=urlsplit(urljoin(url,a["href"].strip()))
+        if link.scheme=="https" and link.hostname in ("datafiles.chinhphu.vn","vanban.chinhphu.vn") and link.path.lower().endswith(".pdf") and not link.username and not link.password:
+            rows[link.geturl()]=("doc",link.geturl(),record[2]+" · official PDF",record[3],"")
+    return list(rows.values())
+
+
 def listing(url,soup):
     parsed=urlsplit(url)
     host,path=parsed.hostname,parsed.path.rstrip("/")

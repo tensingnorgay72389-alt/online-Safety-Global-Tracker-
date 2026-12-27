@@ -3,6 +3,7 @@ import baseline from '../../data/markets.json' with {type:'json'}
 import instruments from '../../data/regulations.json' with {type:'json'}
 import weekly from '../../data/weekly.json' with {type:'json'}
 import states from './states.json' with {type:'json'}
+import reviewedHistory from '../explore/reviewedHistory.json' with {type:'json'}
 
 export const lenses = {safety:'Online Safety + AI Companion Regulation', ai:'AI Regulation'}
 export const areas = {world:'World', eu:'EU members', us:'US states + DC'}
@@ -28,7 +29,7 @@ const ai:Partial<Record<string,Review>> = {
   PE:review('amber','Decree 115-2025-PCM','Horizontal · AI governance','The government approved implementing regulations for Law 31814 on AI.','Application by sector and enforcement notices require further review.','https://cdn.www.gob.pe/uploads/document/file/8619777/7133522-decreto-supremo-n-115-2025-pcm.PDF?v=1757422328'),
   KZ:review('amber','AI law','Horizontal · AI law','The government confirms commencement of its AI law.','Only the commencement announcement was reviewed.','https://www.gov.kz/org/zhetysu-karatal-aitu-bi/press/news/details/1143945?lang=ru'),
   BR:review('teal','PL 2338/2023','Horizontal · National AI bill','The federal chamber records the proposed national AI framework.','Latest procedural status and separate sectoral requirements need verification.','https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262'),
-  VN:review('amber','134/2025/QH15','Horizontal · AI law','The national AI law took effect on 1 March 2026. It sets duties according to risk and requires incident management.','The review covers the statute and its official translation only.','https://en.baochinhphu.vn/viet-nams-law-on-artificial-intelligence-111260715113551787.htm'),
+  VN:review('amber','VN-AI-134-2025','Horizontal · AI law','The national AI law took effect on 1 March 2026, supplemented by Decree 142 from 1 May. Three risk tiers, synthetic-content labelling and serious-incident reporting verified.','Existing systems have transitional periods. Enforcement and the later high-risk list need further review.','https://congbao.chinhphu.vn/van-ban/luat-so-134-2025-qh15-468694.htm'),
   MX:review('teal','Senate · 11 Feb 2026','Horizontal · National AI initiative','The Senate published a proposal for a national AI framework in February 2026.','Historical proposal. Its later legislative progress needs verification.'),
   KR:review('amber','AI Basic Act · Art. 31','Horizontal · AI transparency','The ministry issued guidance on the transparency duties in Article 31 of the AI Basic Act.','This assessment excludes later provisions of Act 22076 scheduled for 2027.'),
   EU:review('amber','EU-AIA-2024','Horizontal · EU AI Act','The Act sets risk-based duties for AI providers and deployers. Prohibited practices already apply.','Phased application. National enforcement files have not been systematically checked.','https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai'),
@@ -58,7 +59,7 @@ const safety:Partial<Record<string,Review>> = {
   SG:review('amber','SG-OSO-2024','Designated social media services','The safety code requires systems to reduce exposure to harmful content, particularly for children.','Reviewed the code and assessment report only. A compliance assessment alone is not a sanction.','https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/online-safety/online-safety-assessment-report-2024-designated-social-media-services.pdf'),
   BR:review('purple','BR-ECA-2025','Digital child protection','The digital child protection statute assigns oversight to the data protection authority.','Specific enforcement measures and implementing rules need separate verification.','https://www.gov.br/anpd/pt-br/assuntos/eca-digital'),
   AE:review('purple','AE-FD-26-2025','Child digital safety','The decree introduces duties for services used by children with a transition period.','The end of the grace period and enforcement practice require confirmation.'),
-  MY:review('purple','MY-ONSA-2025','Online Safety Act · Licensed services','The Act sets child protection and risk management duties for licensed services.','Exact commencement and action under each implementing code are unresolved.'),
+  MY:review('amber','MY-CPC-2026','Online Safety Act · Licensed services','MCMC confirms Child Protection and Risk Mitigation Codes effective 1 June 2026, with under-16 safeguards and systemic risk mitigation.','Full operative code text, transition mechanics and individual platform enforcement remain unverified.','https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf'),
   MX:review('amber','MX-EDS-2026','Children’s digital environments','The 14 October decree imposes binding age assurance, design, moderation and reporting duties on digital platforms, explicitly including video games.','Effective 14 October 2026; compliance reporting within 30 days. Platform enforcement remains unverified.','https://dof.gob.mx/nota_detalle.php?codigo=5801237&fecha=14%2F10%2F2026'),
   TR:review('purple','TR-LAW-7578-2026','Youth access · Social networks','The amendment addresses access by younger users on social networks.','Implementation dates and litigation require a fresh check.'),
   KP:review('grey','KP','State-controlled access','The UN reports that public internet access is almost entirely unavailable and the national intranet is tightly controlled.','This describes access conditions. It does not imply few restrictions.','https://seoul.ohchr.org/sites/default/files/2025-12/g2512795_0.pdf#page=4'),
@@ -82,7 +83,7 @@ const bySector:Record<string,Sector[]>={
   'EU-DSA-2022':[social,general], 'UK-OSA-2023':[social,general], 'AU-OSA-2021':[social,general],
   'US-COPPA-RULE-2025':[general], 'BR-ECA-2025':[social,games,general], 'SG-OSO-2024':[social],
   'VN-DECREE-147-2024':[social,games], 'ID-PERMEN-9-2026':[social,games],
-  'MY-ONSA-2025':[social], 'MX-EDS-2026':[social,games], 'TR-LAW-7578-2026':[social,games],
+  'MY-ONSA-2025':[social], 'MY-CPC-2026':[social], 'CA-PIPEDA-2000':[social,games,companion,general], 'CA-C36-2026':[social,games,companion,general], 'CA-INTERNET-REPORT-2011':[social,general], 'MX-EDS-2026':[social,games], 'TR-LAW-7578-2026':[social,games],
   'AE-FD-26-2025':[social,general], 'SCMR / NTRA':[social], 'CA-C34-2026':[social],
   'KR-YOUTH-2024':[social,general], 'KR-BILL-2221679-2026':[social],
   'IN-IT-RULES-2026':[social,general], 'IN-PROGA-2025':[games],
@@ -99,7 +100,7 @@ const additions: Record<Lens,Partial<Record<string,Review[]>>>={
     IN:[review('purple','IN-IT-RULES-2026','Intermediary obligations','Existing intermediary duties cover synthetic content. The child safety proposal remains a separate draft.','The enforcement history of the amended rules needs verification.'),
         review('purple','IN-PROGA-2025','Online gaming','The online gaming statute establishes restrictions on online money games.','Implementation and court proceedings require review.')],
     KR:[review('purple','KR-YOUTH-2024','Youth protection · Harmful media','Existing age restrictions apply to media designated harmful to minors. The wider age verification bill is separate.','Enforcement by service type has not been established.','https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20261008&lsiSeq=289973&urlMode=lsInfoP')],
-    CA:[review('purple','2011 c. 4','Mandatory reporting','Canada brought mandatory reporting obligations for Internet services into force in 2011. Bill C-34 is separate.','Current scope and enforcement of reporting duties need review.','https://www.canada.ca/en/news/archive/2011/12/legislation-protecting-children-line-sexual-exploitation-comes-into-force.html')],
+    CA:[review('red','CA-PIPEDA-2000','Existing privacy law · platform child privacy','The 2025 joint federal/provincial TikTok investigation found age-assurance and consent deficiencies and secured commitments.','Privacy enforcement only; findings conditionally resolved, not a fine or proof C-34 passed.','https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2025/pipeda-2025-003/'),review('teal','CA-C36-2026','Proposed privacy reform','Bill C-36 would replace Part 1 of PIPEDA and strengthen data rights.','At second reading, no binding new duties.','https://www.parl.ca/legisinfo/en/bill/45-1/c-36'),review('purple','CA-INTERNET-REPORT-2011','Mandatory reporting','Canada brought mandatory reporting obligations for Internet services into force in 2011. Bill C-34 is separate.','Current scope and enforcement of reporting duties need review.','https://www.canada.ca/en/news/archive/2011/12/legislation-protecting-children-line-sexual-exploitation-comes-into-force.html')],
     GB:[review('teal','CP 1706','Chatbot safety · Consultation','Proposals would address gaps in illegal content duties for chatbots.','Only the extension is proposed. Existing online safety duties are separate.','https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties')]
   }
 }
@@ -121,8 +122,9 @@ export function markets(area:Area|'inventory',lens:Lens,selected:Sector[]=[]) {
       const law=instruments.regulations.find(x=>x.id===item.ref)
       const signal=weekly.events.find(x=>x.id===item.ref)
       const primary=refs.find(s=>s.status==='Assessed'&&item.ref===assessments[key]?.ref)
-      const title=primary?.title||law?.name||signal?.title||(item.ref==='KP'?'UN report on internet access':item.ref)
-      const url=primary?.url||law?.source_url||signal?.url||item.evidence
+      const history=reviewedHistory.profiles.find(x=>x.id===item.ref)
+      const title=primary?.title||law?.name||signal?.title||history?.title||(item.ref==='KP'?'UN report on internet access':item.ref)
+      const url=item.evidence||primary?.url||law?.source_url||signal?.url||history?.sources[0]
       return {title,url}
     }
     const {title,url}=review?resolve(review):{}

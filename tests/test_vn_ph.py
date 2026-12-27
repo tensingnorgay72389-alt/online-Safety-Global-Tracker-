@@ -47,3 +47,56 @@ def test_priority(text,topic):
 @pytest.mark.parametrize('text',['Kết quả bóng đá','Cá cược bóng đá','Sòng bạc trực tuyến','Sugal sa casino','Resulta ng laro ng basketball'])
 def test_noise(text):
     assert not classify(text,official_action=True)
+
+def test_gazette_uses_publication_date_and_official_file():
+    root='https://congbao.chinhphu.vn/cong-bao.htm'
+    index='''<a href="/cong-bao/cong-bao-x.htm">Công báo số 661 ngày 26/12/2026</a>
+       <a href="/cong-bao/cong-bao-y.htm">Công báo số 659-VBHN ngày 25/12/2026</a>
+       <div class="page__pagination" data-pagging="/cong-bao/trang-{0}.htm"></div>'''
+    rows=list(parse_page(root,index.encode(),'text/html',Source('vn','gazette','Gazette',root),False,since='2026-12-19'))
+    assert [(x[0],x[3]) for x in rows]==[("page","2026-12-26"),("page","2026-12-25"),("page","")]
+    assert rows[-1][1].endswith('/cong-bao/trang-2.htm')
+    issue=rows[0][1]
+    row,=parse(issue,'''<title>Công báo số 661 ngày 26/12/2026</title>
+       <a class="linkvb" href="/van-ban/law/72075.htm">Law</a>
+       <a href="/van-ban/unrelated/999.htm">Navigation</a>''')
+    assert row[1].endswith('/law/72075.htm') and row[3]=='2026-12-26'
+    body='''<div class="box-section--main"><span class="text">Ban hành: 01/12/2026 <span>- Hiệu lực: 01/03/2027</span></span>
+       <h1 class="title">Law</h1><a class="itemtep active" data-href="https://congbaocdn.chinhphu.vn/a.pdf" data-tepid="72075" title="Công báo số 661 ngày 2026-12-26">661</a></div>'''
+    rows=parse(row[1],body,True)
+    assert [(x[0],x[3]) for x in rows]==[("body","2026-12-26"),("doc","2026-12-26")]
+    assert rows[1][1]=='https://congbaocdn.chinhphu.vn/a.pdf'
+    assert '01/03/2027' in rows[0][4]
+    with pytest.raises(ValueError,match='index_layout_changed'):
+        parse(row[1],body.replace('congbaocdn.chinhphu.vn','evil.test'),True)
+
+def test_vanban_legal_pdf_from_scoped_detail():
+    url='https://vanban.chinhphu.vn/?docid=217549&orggroupid=2&pageid=27160'
+    rows=parse(url,'''<div class="Detail"><div class="Title">Decree</div><table><tr><td>Ngày ban hành</td><td>02-04-2026</td></tr></table><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/116-ndcp.signed.pdf">PDF</a></div><a href="https://datafiles.chinhphu.vn/unrelated.pdf">Related</a>''',True)
+    assert len(rows)==2 and rows[1][0]=='doc' and rows[1][3]=='2026-04-02'
+    assert '116-ndcp.signed.pdf' in rows[1][1]
+
+def test_missing_ocr_language_not_silent_english(monkeypatch):
+    from types import SimpleNamespace
+    from ts_monitor import official_records as r
+    monkeypatch.setattr(r,'ocr_languages',lambda: {'eng'})
+    monkeypatch.setattr(r,'PdfReader',lambda _:SimpleNamespace(pages=[SimpleNamespace(extract_text=lambda:'')] ))
+    def no_call(*a,**k):raise AssertionError('must not silently OCR in English')
+    monkeypatch.setattr(r.subprocess,'check_output',no_call)
+    with pytest.raises(ValueError,match='unreadable_page'):
+        r.pdf_text(b'%PDF','vn')
+
+def test_opc_two_digit_rfc_date_becomes_exact_date():
+    from datetime import datetime,timezone
+    from ts_monitor.official_records import feed_publication
+    from ts_monitor.archive import publication
+    value=feed_publication('Wed, 09 Dec 26 00:00:00 -0500')
+    assert value=='2026-12-09T00:00:00-05:00'
+    assert publication(value,datetime(2026,12,12,tzinfo=timezone.utc))==('2026-12-09','current')
+    assert feed_publication('Dec 2026')=='Dec 2026'
+
+def test_canada_archived_release_not_related_article():
+    url="https://www.canada.ca/en/news/archive/2011/12/sample.html"
+    html="""<main><h1>Reporting</h1><div class="mwsbodytext text parbase section">News Release</div><aside><div class="mwsbodytext text parbase section"><p><strong>TORONTO, December 8, 2011</strong> – The minister confirmed that the legislation came into force, with reporting requirements on covered service providers.</p></div></aside><article>Related keyword widget</article></main>"""
+    row,=parse(url,html,True)
+    assert row[3]=="2011-12-08" and "came into force" in row[4] and "Related keyword" not in row[4]

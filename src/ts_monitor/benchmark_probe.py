@@ -17,7 +17,7 @@ import time
 from urllib.parse import urlsplit
 
 from .evidence_sources import Source
-from .official_records import fetch, parse_page, day
+from .official_records import fetch, parse_page, day, pdf_text
 from .recall_benchmark import norm, url_key
 from .paths import repo_root
 
@@ -48,8 +48,24 @@ def child(cases):
             result["pdf_pages"]=len(reader.pages)
             if len(reader.pages)>PDF_PAGE_CAP:
                 # Explicitly partial: no claim that the whole PDF was parsed.
-                content="\n".join(reader.pages[i].extract_text() or "" for i in range(PDF_PAGE_CAP))
+                native=[reader.pages[i].extract_text() or "" for i in range(PDF_PAGE_CAP)]
                 result["parser"]="partial_pdf_sample"
+                result["sample_pages"]=PDF_PAGE_CAP
+                content="\n".join(native)
+                if any(len(x.strip())<20 for x in native):
+                    # Bound OCR to the sampled pages; use the same language
+                    # checks and parser as ordinary collection.
+                    from pypdf import PdfWriter
+                    writer=PdfWriter()
+                    for i in range(PDF_PAGE_CAP):
+                        writer.add_page(reader.pages[i])
+                    buf=io.BytesIO()
+                    writer.write(buf)
+                    try:
+                        content=pdf_text(buf.getvalue(),src.market)
+                        result["sample_ocr_unresolved"]=content.count("[OCR unresolved]")
+                    except ValueError:
+                        result["sample_ocr_unresolved"]=sum(len(x.strip())<20 for x in native)
             else:
                 rows=list(parse_page(final,data,mime,src,True,listing_title=first["title"]))
                 content="\n".join(row[4] for row in rows if row[0]=="body")

@@ -25,3 +25,20 @@ def test_http_error_not_misclassified_empty(monkeypatch):
     row=bp.child([C])[0]
     assert row["transport"]=="HTTP 403" and row["cue_status"]=="not_evaluated"
     assert "parser" not in row
+
+def test_sample_ocr_is_bounded_and_partial(monkeypatch):
+    from pypdf import PdfWriter, PdfReader
+    import io
+    w=PdfWriter()
+    for i in range(3):w.add_blank_page(100,100)
+    b=io.BytesIO();w.write(b)
+    monkeypatch.setattr(bp,"PDF_PAGE_CAP",2)
+    monkeypatch.setattr(bp,"fetch",lambda u:(u,b.getvalue(),"application/pdf"))
+    def sample(data,market):
+        assert len(PdfReader(io.BytesIO(data)).pages)==2
+        assert market=="my"
+        return "[OCR] games spending"
+    monkeypatch.setattr(bp,"pdf_text",sample)
+    row,=bp.child([C])
+    assert row["pdf_pages"]==3 and row["sample_pages"]==2
+    assert row["parser"]=="partial_pdf_sample" and row["cue_status"]=="all_match"

@@ -1542,6 +1542,302 @@
           "publication_date_status": "not_comparable"
         }
       ]
+    },
+    {
+      "id": "CA-PIPEDA-2000@2000-04-13",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/pipeda_r/pipeda_r_201305/",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 88036,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 49295,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "CA-OPC-CHILD-CODE-2026@2026-10-20",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261020/",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 23128,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 4084,
+          "extracted_dates": [
+            "2026-10-20"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "match"
+        }
+      ]
+    },
+    {
+      "id": "CA-OPC-AA-2026@2026-05-04",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260504",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 23907,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 5410,
+          "extracted_dates": [
+            "2026-05-04"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "match"
+        }
+      ]
+    },
+    {
+      "id": "CA-OPC-C34-20261208",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261208/",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 21064,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 4094,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "CA-QC-PRIVATE-1993@2023-09-22",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.cai.gouv.qc.ca/actualites/dispositions-loi-25-entrent-en-vigueur-aujourdhui",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 103701,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 862,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "CA-C36-2026@2026-06-15",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-36/first-reading",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 785127,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 188222,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "CA-HOC152-C34-Q1",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 854377,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 287248,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "CA-HOC152-C34-A1",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 854377,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 287248,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "CA-INTERNET-REPORT-2011@2011-12-08",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.canada.ca/en/news/archive/2011/12/legislation-protecting-children-line-sexual-exploitation-comes-into-force.html",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 26491,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 179,
+          "extracted_dates": [],
+          "cue_status": "not_all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "scoped archive extraction attempt",
+          "url": "https://www.canada.ca/en/news/archive/2011/12/legislation-protecting-children-line-sexual-exploitation-comes-into-force.html",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 26491,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 179,
+          "extracted_dates": [],
+          "cue_status": "not_all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "pre-navigation archived article extraction repair",
+          "url": "https://www.canada.ca/en/news/archive/2011/12/legislation-protecting-children-line-sexual-exploitation-comes-into-force.html",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 26491,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 3375,
+          "extracted_dates": [
+            "2011-12-08"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "VN-AI-134-2025@2026-01-22",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/26/l134signed-176941401701024378539.pdf",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 502586,
+          "redirected": false,
+          "pdf_pages": 20,
+          "parser": "extracted",
+          "text_characters": 50565,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "VN-AI-142-2026@2026-05-18",
+      "status": "partial PDF sample",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/5/18/469480-1778814202_v1_1779067280_signed.pdf",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 1827087,
+          "redirected": false,
+          "pdf_pages": 97,
+          "parser": "partial_pdf_sample",
+          "sample_pages": 25,
+          "text_characters": 68341,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "VN-DECREE-116-2026@2026-04-08",
+      "status": "partial PDF sample",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/116-ndcp.signed.pdf",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 1060256,
+          "redirected": false,
+          "pdf_pages": 27,
+          "parser": "partial_pdf_sample",
+          "sample_pages": 25,
+          "sample_ocr_unresolved": 0,
+          "text_characters": 47453,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "MY-RMC-2026-PUBLISHED",
+      "status": "not retrieved",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf",
+          "transport": "HTTP 403",
+          "text_characters": 0,
+          "extracted_dates": [],
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "MY-CODES-2026-CONSULT",
+      "status": "not retrieved",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf",
+          "transport": "HTTP 403",
+          "text_characters": 0,
+          "extracted_dates": [],
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_comparable"
+        }
+      ]
     }
   ],
   "index_repairs": [
@@ -1589,6 +1885,31 @@
       "market": "PK",
       "source": "https://pakistancode.gov.pk/pdffiles/administrator6a061efe0ed5bd153fa8b79b8eb4cba7.pdf",
       "result": "Pakistan Code consolidated 2016 PECA as amended retrieved as 25-page partial sample, both short cues matched. Corroborating consolidated source only; original 2025 amendment document/date anchor still unretrieved, excluded from exact retrieval count."
+    },
+    {
+      "market": "VN",
+      "source": "https://congbao.chinhphu.vn/cong-bao.htm",
+      "result": "Official gazette issue index returned 17 dated issues from 19–26 December HKT; issue 661 on 26 December enumerated six law links, not navigation. Issue-specific detail selects printed gazette publication date and official PDF data-href, separately preserving adoption and effective dates. The 20-page AI Law gazette PDF retrieved native text (50,374 characters); independently recovered signed scan with 20/20 page Vietnamese OCR."
+    },
+    {
+      "market": "VN",
+      "source": "https://vanban.chinhphu.vn/?docid=217549&orggroupid=2&pageid=27160",
+      "result": "Previously official legal metadata returned without linked PDF. New scoped detail attachment adapter recovered signed Decree 116, all 27 scanned pages OCR locally with Vietnamese model; separate bounded probe checked 25/27 pages with matching cues. Decree 142 full 97-page legal PDF native text retrieved; benchmark still labelled partial sample."
+    },
+    {
+      "market": "CA",
+      "source": "https://www.priv.gc.ca/en/rss/news/",
+      "result": "Official public RSS news/advice/findings/business guidance/submissions links validated: 680/242/175/44/50 records respectively, all with feed dates. Two-digit RFC feed years previously rejected; normalized with timezone. Bounded historical Oct21 replay collected known Oct20 code consultation in two network requests; one in-window, 658 older, 21 newer deferred; no request failures. Current Dec27 news feed entries all older than seven-day window."
+    },
+    {
+      "market": "CA",
+      "source": "https://www.canada.ca/en/news/archive/2011/12/legislation-protecting-children-line-sexual-exploitation-comes-into-force.html",
+      "result": "Initial generic detail returned only 179 characters of generic title/related keyword widget; actual archived release content was in scoped MWS sections within an aside. New extractor returned 3,375 characters, both expected cues and 8 December 2011 dateline."
+    },
+    {
+      "market": "MY",
+      "source": "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf",
+      "result": "Official announcement independently indexed and reviewed, confirms publication 22 May and commencement 1 June, consultation 12 February–31 March. Direct official code, announcement and FAQ routes HTTP403; full operative clauses and grace periods not directly recovered."
     }
   ],
   "supplemental": {
@@ -1601,5 +1922,15 @@
     "dated_official_index_match": 1,
     "checked_at": "2026-12-27T17:21:34.797499+00:00",
     "notes": "Six distinct India question/answer PDFs, one Mexican gazette decree and one Thailand government statement. Two India PDFs had unresolved OCR pages despite matching both question and answer cues. India dates are answer/sitting dates, not question-filing dates. Thai date verified on official newsroom card."
+  },
+  "third": {
+    "cases": 14,
+    "unique_primary_documents": 12,
+    "retrieved": 12,
+    "full_extraction": 10,
+    "partial_pdf_sample": 2,
+    "not_retrieved": 2,
+    "checked_at": "2026-12-27T17:59:05.340603+00:00",
+    "notes": "Nine Canada cases across eight distinct sources, three Vietnamese instruments, two Malaysian publication/consultation checks sharing one official announcement. Canadian archival release recovered after extracting actual MWS content before navigation removal. The Malaysian MCMC announcement is independently indexed but direct HTTP403 remains. Vietnamese Decree 116 partial sample 25/27 pages used Vietnamese OCR, zero unresolved sample pages; full 27-page OCR separately read for law profile. Decree 142 partial 25/97 page native sample; full text layer separately reviewed."
   }
 }

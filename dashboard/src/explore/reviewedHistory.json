@@ -520,20 +520,19 @@
         "Article 35 allows pre-existing systems 18 months from commencement in health, education and finance and 12 months in other sectors. Do not apply this transition automatically to new deployments."
       ],
       "context": [
-        "adoption · 2025-12-10",
-        "effective · 2026-03-01",
-        "Unverified or inapplicable · issued, published, action date, deadline, compliance",
-        "General interaction duties may matter to chat products. No dedicated companion rule identified here. Verify product-specific exceptions and transitional orders."
+        "Article 35: existing systems deployed before commencement have 12 months generally, or 18 months in healthcare, education and finance, to meet compliance duties; regulators may suspend activities presenting serious risk. Dates derived as 1 March and 1 September 2027.",
+        "Article 33 repeals the AI chapter and specified provisions of Law 71/2025/QH15; implementing Decree 142 effective 1 May 2026."
       ],
       "sources": [
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/26/l134signed-176941401701024378539.pdf",
         "https://congbao.chinhphu.vn/van-ban/luat-so-134-2025-qh15-468694.htm",
         "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/134-luat-qh.pdf",
         "https://pbgdpl.quangninh.gov.vn/wp-content/uploads/2026/03/luat134.signed.pdf#page=19"
       ],
-      "status": "Historical candidate · Enacted statute · phased transition",
+      "status": "In force 1 March 2026 · transitional periods for existing systems",
       "sector": "General AI / Human-facing AI",
       "lens": "AI governance",
-      "evidence": "National Assembly",
+      "evidence": "Official 20-page signed government PDF recovered via Vietnamese OCR, then independently corroborated with full official gazette edition text layer; dates verified.",
       "alert": false,
       "historical_not_new": true
     },
@@ -547,20 +546,17 @@
         "Make the disclosure understandable and conspicuous before or at access. Check article 18 exceptions, including technical quality improvements that leave meaning and context unchanged."
       ],
       "context": [
-        "issued · 2026-04-30",
-        "published · 2026-05-18",
-        "effective · 2026-05-01",
-        "Unverified or inapplicable · adoption, action date, deadline, compliance",
-        "Articles 16–18 only. Do not extend visible labelling to every chat message. No companion-specific classification."
+        "Official gazette issue 278 published 18 May 2026, separately from 30 April issue and 1 May commencement.",
+        "Clearly fictional artistic/gaming contexts are excluded from medium-risk classification under Article 9(3)(d); this is NOT an exemption from all AI law or the high-risk list."
       ],
       "sources": [
         "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-142-2026-nd-cp-469480.htm",
         "https://congbaocdn.chinhphu.vn/180507251028987904/2026/5/18/469480-1778814202_v1_1779067280_signed.pdf"
       ],
-      "status": "Historical candidate · Implementing decree",
+      "status": "In force 1 May 2026 · implementing decree",
       "sector": "General AI / Synthetic media",
       "lens": "AI governance",
-      "evidence": "Government of Vietnam",
+      "evidence": "Official 97-page gazette PDF retrieved and text layer reviewed; explicit sector/threshold distinctions.",
       "alert": false,
       "historical_not_new": true
     },
@@ -1109,6 +1105,146 @@
       "evidence": "Official chaptered bill and legislative calendar.",
       "alert": false,
       "historical_not_new": true
+    },
+    {
+      "id": "CA-PIPEDA-2000",
+      "market": "CA",
+      "title": "Personal Information Protection and Electronic Documents Act (PIPEDA)",
+      "status": "In force · commercial privacy law",
+      "lens": "Online safety",
+      "sector": "General / other",
+      "sources": [
+        "https://www.laws-lois.justice.gc.ca/eng/acts/P-8.6/FullText.html",
+        "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/pipeda_r/pipeda_r_201305/",
+        "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/r_o_p/legislation/02_06_02a/",
+        "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/r_o_p/02_05_d_63_s4/",
+        "https://www.priv.gc.ca/en/privacy-topics/privacy-for-businesses/appropriate-handling-of-personal-information/collecting-personal-information-and-consent/consent/gl_omc_201805/"
+      ],
+      "points": [],
+      "context": [
+        "Royal assent 13 April 2000; phased from 1 January 2001, general commercial reach 1 January 2004 subject to provincial exemptions; breach duties 1 November 2018.",
+        "Bill C-36 proposes replacement of Part 1; not enacted. Child consent under 13 is OPC interpretation, not a statutory account ban."
+      ],
+      "evidence": "Source-reviewed public instrument; scope and status differentiated.",
+      "deadline": null
+    },
+    {
+      "id": "CA-QC-PRIVATE-1993",
+      "market": "CA",
+      "title": "Québec private-sector privacy Act, CQLR P-39.1 (Law 25 amendments)",
+      "status": "In force · Québec only",
+      "lens": "Online safety",
+      "sector": "General / other",
+      "sources": [
+        "https://www.legisquebec.gouv.qc.ca/en/pdf/cs/P-39.1.pdf",
+        "https://www.cai.gouv.qc.ca/actualites/dispositions-loi-25-entrent-en-vigueur-aujourdhui",
+        "https://www.quebec.ca/nouvelles/actualites/details/loi-25-sur-la-protection-des-renseignements-personnels-des-citoyens-du-quebec-entree-en-vigueur-de-nouvelles-dispositions-qui-font-du-quebec-un-chef-de-file-mondial-50726"
+      ],
+      "points": [],
+      "context": [
+        "Original Act generally in force 1 January 1994. Modernisation phased in from 22 September 2022 through 2024; major new duties 22 September 2023.",
+        "Provincial law is not a Canada-wide statute. The 2025 consolidated text and joint TikTok findings confirm the relevant child and settings clauses."
+      ],
+      "evidence": "Source-reviewed public instrument; scope and status differentiated.",
+      "deadline": null
+    },
+    {
+      "id": "CA-OPC-CHILD-CODE-2026",
+      "market": "CA",
+      "title": "Children’s Privacy Code · Office of the Privacy Commissioner",
+      "status": "Published guidance · feedback open until 20 January 2027",
+      "lens": "Online safety",
+      "sector": "Social media",
+      "sources": [
+        "https://www.priv.gc.ca/en/privacy-topics/privacy-for-businesses/protection-of-children-for-businesses/childrens-privacy-code/children-code-final-report-2026/",
+        "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261020/"
+      ],
+      "points": [],
+      "context": [
+        "Published 20 October 2026; regulator interpretation and guidance under PIPEDA, not separate enacted law.",
+        "Further comments accepted until 20 January 2027 and code may be updated."
+      ],
+      "evidence": "Source-reviewed public instrument; scope and status differentiated.",
+      "deadline": "2027-01-20"
+    },
+    {
+      "id": "CA-OPC-AA-2026",
+      "market": "CA",
+      "title": "Privacy-preserving age assurance · OPC guidance for services and developers",
+      "status": "Published regulator guidance · 4 May 2026",
+      "lens": "Online safety",
+      "sector": "Social media",
+      "sources": [
+        "https://www.priv.gc.ca/en/privacy-topics/age-assurance/aa-gd-web/",
+        "https://www.priv.gc.ca/en/privacy-topics/age-assurance/aa-gd-developers/",
+        "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260504"
+      ],
+      "points": [],
+      "context": [
+        "Pair of guidance documents launched 4 May 2026. Consultation closed; guidance interprets existing privacy requirements and recommends implementation safeguards.",
+        "No independent general age-gating duty imposed by these guidance documents."
+      ],
+      "evidence": "Source-reviewed public instrument; scope and status differentiated.",
+      "deadline": null
+    },
+    {
+      "id": "CA-C36-2026",
+      "market": "CA",
+      "title": "Bill C-36 · Protecting Privacy and Consumer Data Act",
+      "status": "Proposed · at second reading, 30 November 2026 debate",
+      "lens": "Online safety",
+      "sector": "General / other",
+      "sources": [
+        "https://www.parl.ca/legisinfo/en/bill/45-1/c-36",
+        "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-36/first-reading"
+      ],
+      "points": [],
+      "context": [
+        "Introduced 15 June 2026. At second reading (latest debate 30 November 2026), no Royal assent or fixed commencement.",
+        "Proposes replacing PIPEDA Part 1 and coordinating separate C-34 digital safety commission."
+      ],
+      "evidence": "Source-reviewed public instrument; scope and status differentiated.",
+      "deadline": null
+    },
+    {
+      "id": "CA-INTERNET-REPORT-2011",
+      "market": "CA",
+      "title": "Mandatory reporting of Internet child sexual abuse and exploitation material Act, S.C. 2011 c.4",
+      "status": "In force · consolidated current reporting provisions",
+      "lens": "Online safety",
+      "sector": "Social media",
+      "sources": [
+        "https://laws-lois.justice.gc.ca/eng/acts/I-20.7/FullText.html",
+        "https://www.canada.ca/en/news/archive/2011/12/legislation-protecting-children-line-sexual-exploitation-comes-into-force.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/I-20.7/section-4.html?txthl=document"
+      ],
+      "points": [],
+      "context": [
+        "Royal assent 23 March 2011; commenced 8 December 2011; terminology updated 10 October 2025. Current sections 2–9 reviewed.",
+        "Related prospective amendment text in consolidation is not current law; no additional platform-specific enforcement verified."
+      ],
+      "evidence": "Source-reviewed public instrument; scope and status differentiated.",
+      "deadline": null
+    },
+    {
+      "id": "VN-DECREE-116-2026",
+      "market": "VN",
+      "title": "Decree 116/2026/NĐ-CP · administrative amendments to Decree 147",
+      "status": "In force · 8 April 2026",
+      "lens": "Online safety",
+      "sector": "Video games",
+      "sources": [
+        "https://vanban.chinhphu.vn/?docid=217549&orggroupid=2&pageid=27160",
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/116-ndcp.signed.pdf",
+        "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-116-2026-nd-cp-469315.htm"
+      ],
+      "points": [],
+      "context": [
+        "Arts. 17–26 amend administrative licensing and notification rules in Decree 147; issued 2 April and effective 8 April 2026.",
+        "Original child account, playtime and virtual asset rules are not replaced by these particular licence-duration amendments. Later decentralisation and further amendments need independent consolidation."
+      ],
+      "evidence": "Source-reviewed public instrument; scope and status differentiated.",
+      "deadline": null
     }
   ],
   "items": [
@@ -2436,6 +2572,9 @@
       "summary": "Enacted statute · phased transition",
       "topic": "Transparency and synthetic content",
       "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
         "General / other"
       ],
       "cues": [],
@@ -2445,7 +2584,7 @@
         "https://pbgdpl.quangninh.gov.vn/wp-content/uploads/2026/03/luat134.signed.pdf#page=19"
       ],
       "deadline": "",
-      "priority": false,
+      "priority": true,
       "origin": "Historical review · partial coverage",
       "historical_not_new": true,
       "alert": false
@@ -2462,6 +2601,9 @@
       "summary": "Enacted statute · phased transition",
       "topic": "Transparency and synthetic content",
       "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
         "General / other"
       ],
       "cues": [],
@@ -2471,7 +2613,7 @@
         "https://pbgdpl.quangninh.gov.vn/wp-content/uploads/2026/03/luat134.signed.pdf#page=19"
       ],
       "deadline": "",
-      "priority": false,
+      "priority": true,
       "origin": "Historical review · partial coverage",
       "historical_not_new": true,
       "alert": false
@@ -2539,6 +2681,9 @@
       "summary": "Implementing decree",
       "topic": "Risk, transparency and visible marking",
       "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
         "General / other"
       ],
       "cues": [],
@@ -2547,7 +2692,7 @@
         "https://congbaocdn.chinhphu.vn/180507251028987904/2026/5/18/469480-1778814202_v1_1779067280_signed.pdf"
       ],
       "deadline": "",
-      "priority": false,
+      "priority": true,
       "origin": "Historical review · partial coverage",
       "historical_not_new": true,
       "alert": false
@@ -2564,6 +2709,9 @@
       "summary": "Implementing decree",
       "topic": "Risk, transparency and visible marking",
       "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
         "General / other"
       ],
       "cues": [],
@@ -2572,7 +2720,7 @@
         "https://congbaocdn.chinhphu.vn/180507251028987904/2026/5/18/469480-1778814202_v1_1779067280_signed.pdf"
       ],
       "deadline": "",
-      "priority": false,
+      "priority": true,
       "origin": "Historical review · partial coverage",
       "historical_not_new": true,
       "alert": false
@@ -2589,6 +2737,9 @@
       "summary": "Implementing decree",
       "topic": "Risk, transparency and visible marking",
       "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
         "General / other"
       ],
       "cues": [],
@@ -2597,7 +2748,7 @@
         "https://congbaocdn.chinhphu.vn/180507251028987904/2026/5/18/469480-1778814202_v1_1779067280_signed.pdf"
       ],
       "deadline": "",
-      "priority": false,
+      "priority": true,
       "origin": "Historical review · partial coverage",
       "historical_not_new": true,
       "alert": false
@@ -2991,13 +3142,13 @@
     {
       "id": "CA-OPC-2025-003",
       "market": "CA",
-      "instrument": "",
+      "instrument": "CA-PIPEDA-2000",
       "date": "2025-09-23",
       "kind": "Enforcement",
       "stage": "Well-founded and conditionally resolved",
       "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2025/pipeda-2025-003/",
       "title": "Joint privacy investigation of TikTok",
-      "summary": "TikTok agreed to enhance age assurance and simplify teen privacy information. The commitments restrict targeting of under-18s to generic categories such as language and approximate location.",
+      "summary": "Joint federal/Québec/BC/Alberta investigation found deficient age assurance and inadequate meaningful consent for profiling. TikTok committed to stronger age checks, privacy information and limiting under-18 ad targeting; findings well-founded and conditionally resolved, not a fine or verified final remediation.",
       "topic": "child privacy · age assurance · advertising",
       "sectors": [
         "Social media"
@@ -4845,6 +4996,805 @@
       "office": "Minister of Youth Affairs and Sports",
       "role": "Minister",
       "target": "IN-PQ-RS269-633-Q"
+    },
+    {
+      "id": "CA-PIPEDA-2000@2000-04-13",
+      "market": "CA",
+      "instrument": "CA-PIPEDA-2000",
+      "date": "2000-04-13",
+      "kind": "Legislation",
+      "stage": "Royal assent",
+      "url": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/pipeda_r/pipeda_r_201305/",
+      "title": "Personal Information Protection and Electronic Documents Act",
+      "summary": "PIPEDA received Royal assent.",
+      "topic": "Personal Information Protection and Electronic Documents Act",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/pipeda_r/pipeda_r_201305/"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "CA-PIPEDA-2000@2001-01-01",
+      "market": "CA",
+      "instrument": "CA-PIPEDA-2000",
+      "date": "2001-01-01",
+      "kind": "Legislation",
+      "stage": "Initial commencement",
+      "url": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/r_o_p/legislation/02_06_02a/",
+      "title": "Personal Information Protection and Electronic Documents Act",
+      "summary": "First phase for federally regulated private sector and specified data transactions.",
+      "topic": "Personal Information Protection and Electronic Documents Act",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/r_o_p/legislation/02_06_02a/"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "CA-PIPEDA-2000@2004-01-01",
+      "market": "CA",
+      "instrument": "CA-PIPEDA-2000",
+      "date": "2004-01-01",
+      "kind": "Legislation",
+      "stage": "Expanded application",
+      "url": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/r_o_p/legislation/02_06_02a/",
+      "title": "Personal Information Protection and Electronic Documents Act",
+      "summary": "Commercial activities generally covered, subject to substantially similar provincial exemptions.",
+      "topic": "Personal Information Protection and Electronic Documents Act",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/r_o_p/legislation/02_06_02a/"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "CA-PIPEDA-2000@2018-11-01",
+      "market": "CA",
+      "instrument": "CA-PIPEDA-2000",
+      "date": "2018-11-01",
+      "kind": "Legislation",
+      "stage": "Breach provisions operative",
+      "url": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/r_o_p/02_05_d_63_s4/",
+      "title": "Personal Information Protection and Electronic Documents Act",
+      "summary": "Breach notification and records requirements and regulations came into force.",
+      "topic": "Personal Information Protection and Electronic Documents Act",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/r_o_p/02_05_d_63_s4/"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "CA-QC-PRIVATE-1993@1994-01-01",
+      "market": "CA",
+      "instrument": "CA-QC-PRIVATE-1993",
+      "date": "1994-01-01",
+      "kind": "Legislation",
+      "stage": "Initial commencement",
+      "url": "https://www.priv.gc.ca/media/1482/2004_pipeda_e.pdf",
+      "title": "Québec private-sector privacy law",
+      "summary": "Original private-sector law generally came into force; primary provincial consolidated text separately reviewed.",
+      "topic": "Québec private-sector privacy law",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.priv.gc.ca/media/1482/2004_pipeda_e.pdf"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "CA-QC-PRIVATE-1993@2022-09-22",
+      "market": "CA",
+      "instrument": "CA-QC-PRIVATE-1993",
+      "date": "2022-09-22",
+      "kind": "Legislation",
+      "stage": "Phased commencement",
+      "url": "https://www.quebec.ca/nouvelles/actualites/details/loi-25-sur-la-protection-des-renseignements-personnels-des-citoyens-du-quebec-entree-en-vigueur-de-nouvelles-dispositions-qui-font-du-quebec-un-chef-de-file-mondial-50726",
+      "title": "Québec Law 25 amendments",
+      "summary": "First group of Law 25 modernisation provisions commenced.",
+      "topic": "Québec Law 25 amendments",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.quebec.ca/nouvelles/actualites/details/loi-25-sur-la-protection-des-renseignements-personnels-des-citoyens-du-quebec-entree-en-vigueur-de-nouvelles-dispositions-qui-font-du-quebec-un-chef-de-file-mondial-50726"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "CA-QC-PRIVATE-1993@2023-09-22",
+      "market": "CA",
+      "instrument": "CA-QC-PRIVATE-1993",
+      "date": "2023-09-22",
+      "kind": "Legislation",
+      "stage": "Major provisions commenced",
+      "url": "https://www.cai.gouv.qc.ca/actualites/dispositions-loi-25-entrent-en-vigueur-aujourdhui",
+      "title": "Québec Law 25 amendments",
+      "summary": "Regulator confirmed additional privacy governance, consent, default settings and other rules commenced; phased through 2024.",
+      "topic": "Québec Law 25 amendments",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.cai.gouv.qc.ca/actualites/dispositions-loi-25-entrent-en-vigueur-aujourdhui"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "CA-OPC-CHILD-CODE-2026@2026-10-20",
+      "market": "CA",
+      "instrument": "CA-OPC-CHILD-CODE-2026",
+      "date": "2026-10-20",
+      "kind": "Consultation",
+      "stage": "Published guidance · feedback open",
+      "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261020/",
+      "title": "Children’s Privacy Code · feedback on published guidance",
+      "summary": "OPC published the Children’s Privacy Code and invited comments until 20 January 2027. This is guidance interpreting PIPEDA, not a standalone enacted statute.",
+      "topic": "Children’s Privacy Code · feedback on published guidance",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "cues": [
+        "age assurance",
+        "parental approval",
+        "manipulative design",
+        "advertising to children"
+      ],
+      "citations": [
+        "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261020/",
+        "https://www.priv.gc.ca/en/privacy-topics/privacy-for-businesses/protection-of-children-for-businesses/childrens-privacy-code/children-code-final-report-2026/"
+      ],
+      "deadline": "2027-01-20",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "CA-OPC-CHILD-CODE-2026@2027-01-20",
+      "market": "CA",
+      "instrument": "CA-OPC-CHILD-CODE-2026",
+      "date": "2027-01-20",
+      "kind": "Deadline",
+      "stage": "Future consultation deadline",
+      "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261020/",
+      "title": "Children’s Privacy Code · public feedback deadline",
+      "summary": "Published guidance may be updated following the feedback period.",
+      "topic": "Children’s Privacy Code · public feedback deadline",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "cues": [
+        "age assurance",
+        "parental approval",
+        "manipulative design",
+        "advertising to children"
+      ],
+      "citations": [
+        "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261020/"
+      ],
+      "deadline": "2027-01-20",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "CA-OPC-AA-2026@2026-05-04",
+      "market": "CA",
+      "instrument": "CA-OPC-AA-2026",
+      "date": "2026-05-04",
+      "kind": "Milestone",
+      "stage": "Published guidance",
+      "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260504",
+      "title": "Privacy-preserving age assurance guidance",
+      "summary": "Two complementary guidance documents for relying websites and age assurance developers were launched, following consultation.",
+      "topic": "Privacy-preserving age assurance guidance",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "cues": [
+        "age assurance"
+      ],
+      "citations": [
+        "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260504",
+        "https://www.priv.gc.ca/en/privacy-topics/age-assurance/aa-gd-web/",
+        "https://www.priv.gc.ca/en/privacy-topics/age-assurance/aa-gd-developers/"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "CA-C36-2026@2026-06-15",
+      "market": "CA",
+      "instrument": "CA-C36-2026",
+      "date": "2026-06-15",
+      "kind": "Legislation",
+      "stage": "First reading",
+      "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-36",
+      "title": "Bill C-36 · Protecting Privacy and Consumer Data Act",
+      "summary": "Government bill proposes replacing Part 1 of PIPEDA.",
+      "topic": "Bill C-36 · Protecting Privacy and Consumer Data Act",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.parl.ca/legisinfo/en/bill/45-1/c-36"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "CA-C36-2026@2026-11-30",
+      "market": "CA",
+      "instrument": "CA-C36-2026",
+      "date": "2026-11-30",
+      "kind": "Legislation",
+      "stage": "Second reading debate",
+      "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-36",
+      "title": "Bill C-36 · Protecting Privacy and Consumer Data Act",
+      "summary": "Second reading in progress, not enacted.",
+      "topic": "Bill C-36 · Protecting Privacy and Consumer Data Act",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.parl.ca/legisinfo/en/bill/45-1/c-36"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "CA-INTERNET-REPORT-2011@2011-03-23",
+      "market": "CA",
+      "instrument": "CA-INTERNET-REPORT-2011",
+      "date": "2011-03-23",
+      "kind": "Legislation",
+      "stage": "Royal assent",
+      "url": "https://laws-lois.justice.gc.ca/eng/annualstatutes/2011_4/page-1.html?wbdisable=true",
+      "title": "Mandatory Internet reporting Act",
+      "summary": "Royal assent to S.C. 2011 c.4.",
+      "topic": "Mandatory Internet reporting Act",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "cues": [],
+      "citations": [
+        "https://laws-lois.justice.gc.ca/eng/annualstatutes/2011_4/page-1.html?wbdisable=true"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "CA-INTERNET-REPORT-2011@2011-12-08",
+      "market": "CA",
+      "instrument": "CA-INTERNET-REPORT-2011",
+      "date": "2011-12-08",
+      "kind": "Legislation",
+      "stage": "Commencement",
+      "url": "https://www.canada.ca/en/news/archive/2011/12/legislation-protecting-children-line-sexual-exploitation-comes-into-force.html",
+      "title": "Mandatory Internet reporting Act",
+      "summary": "Act came into force; covered public internet services.",
+      "topic": "Mandatory Internet reporting Act",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.canada.ca/en/news/archive/2011/12/legislation-protecting-children-line-sexual-exploitation-comes-into-force.html"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "CA-INTERNET-REPORT-2011@2025-10-10",
+      "market": "CA",
+      "instrument": "CA-INTERNET-REPORT-2011",
+      "date": "2025-10-10",
+      "kind": "Legislation",
+      "stage": "Terminology amendment operative",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-20.7/section-2.html?wbdisable=true",
+      "title": "Mandatory Internet reporting Act",
+      "summary": "Current consolidated reporting provisions use child sexual abuse and exploitation material terminology.",
+      "topic": "Mandatory Internet reporting Act",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "cues": [],
+      "citations": [
+        "https://laws-lois.justice.gc.ca/eng/acts/I-20.7/section-2.html?wbdisable=true"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "VN-DECREE-116-2026@2026-04-02",
+      "market": "VN",
+      "instrument": "VN-DECREE-116-2026",
+      "date": "2026-04-02",
+      "kind": "Legislation",
+      "stage": "Issued",
+      "url": "https://vanban.chinhphu.vn/?docid=217549&orggroupid=2&pageid=27160",
+      "title": "Decree 116/2026 · administrative amendments",
+      "summary": "Government issued administrative amendments including Decree 147 social network licensing and G1–G4 game approvals.",
+      "topic": "Decree 116/2026 · administrative amendments",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "cues": [
+        "licensing",
+        "distribution",
+        "ratings and classification"
+      ],
+      "citations": [
+        "https://vanban.chinhphu.vn/?docid=217549&orggroupid=2&pageid=27160"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "VN-DECREE-116-2026@2026-04-08",
+      "market": "VN",
+      "instrument": "VN-DECREE-116-2026",
+      "date": "2026-04-08",
+      "kind": "Legislation",
+      "stage": "Effective",
+      "url": "https://vanban.chinhphu.vn/?docid=217549&orggroupid=2&pageid=27160",
+      "title": "Decree 116/2026 · administrative amendments",
+      "summary": "Decree effective; applications already accepted handled under prior law, subject to transitional clauses.",
+      "topic": "Decree 116/2026 · administrative amendments",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "cues": [
+        "licensing",
+        "distribution",
+        "ratings and classification"
+      ],
+      "citations": [
+        "https://vanban.chinhphu.vn/?docid=217549&orggroupid=2&pageid=27160"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "VN-AI-134-2025@2027-03-01",
+      "market": "VN",
+      "instrument": "VN-AI-134-2025",
+      "date": "2027-03-01",
+      "kind": "Legislation",
+      "stage": "Future transition deadline (derived)",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/134-luat-qh.pdf",
+      "title": "AI Law 134/2025 · existing systems",
+      "summary": "Article 35 12-month transition for pre-existing AI systems outside healthcare, education and finance.",
+      "topic": "AI Law 134/2025 · existing systems",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "cues": [],
+      "citations": [
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/134-luat-qh.pdf"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "VN-AI-134-2025@2027-09-01",
+      "market": "VN",
+      "instrument": "VN-AI-134-2025",
+      "date": "2027-09-01",
+      "kind": "Legislation",
+      "stage": "Future transition deadline (derived)",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/134-luat-qh.pdf",
+      "title": "AI Law 134/2025 · pre-existing essential-sector systems",
+      "summary": "Article 35 18-month transition for pre-existing healthcare, education and finance AI systems.",
+      "topic": "AI Law 134/2025 · pre-existing essential-sector systems",
+      "sectors": [
+        "General / other"
+      ],
+      "cues": [],
+      "citations": [
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/134-luat-qh.pdf"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MY-CODES-2026-CONSULT",
+      "market": "MY",
+      "instrument": "MY-CPC-2026",
+      "date": "2026-02-12",
+      "kind": "Consultation",
+      "stage": "Closed consultation",
+      "url": "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf",
+      "title": "MCMC consultation on Child Protection and Risk Mitigation Codes",
+      "summary": "MCMC confirms joint consultation ran 12 February to 31 March 2026 and preceded publication of both codes.",
+      "topic": "MCMC consultation on Child Protection and Risk Mitigation Codes",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf"
+      ],
+      "deadline": "2026-03-31",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MY-RMC-2026-PUBLISHED",
+      "market": "MY",
+      "instrument": "MY-RMC-2026",
+      "date": "2026-05-22",
+      "kind": "Legislation",
+      "stage": "Published code",
+      "url": "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf",
+      "title": "Risk Mitigation Code",
+      "summary": "Official regulator announcement confirms publication and 1 June commencement.",
+      "topic": "Risk Mitigation Code",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "CA-HOC152-C34-Q1",
+      "market": "CA",
+      "instrument": "CA-C34-2026",
+      "date": "2026-10-21",
+      "kind": "Question",
+      "stage": "Debate question",
+      "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard",
+      "title": "Bill C-34 · Under-16 exemptions and regulator discretion",
+      "summary": "Thomas questioned the proposed under-16 account restriction’s exemption mechanism. She sought clarity about the yet-to-be-defined requirements platforms would need to satisfy before younger children could return, to reassure parents that those accounts would be safe.",
+      "topic": "Under-16 exemptions and regulator discretion",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Rachael Thomas",
+      "office": "MP · Lethbridge · Conservative",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "CA-HOC152-C34-A1",
+      "market": "CA",
+      "instrument": "CA-C34-2026",
+      "date": "2026-10-21",
+      "kind": "Response",
+      "stage": "Government minister response",
+      "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard",
+      "title": "Bill C-34 · Under-16 exemptions and regulator discretion",
+      "summary": "Miller said a regulator should formulate the safeguards, setting a demanding threshold. He acknowledged legitimate committee debate over the precise requirements and who should determine them. He did not identify definitive exemption criteria during the exchange.",
+      "topic": "Under-16 exemptions and regulator discretion",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Marc Miller",
+      "office": "Minister of Canadian Identity and Culture",
+      "role": "Minister",
+      "target": "CA-HOC152-C34-Q1"
+    },
+    {
+      "id": "CA-HOC152-C34-Q2",
+      "market": "CA",
+      "instrument": "CA-C34-2026",
+      "date": "2026-10-21",
+      "kind": "Question",
+      "stage": "Debate question",
+      "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard",
+      "title": "Bill C-34 · Fraudulent content and platform accountability",
+      "summary": "Ste-Marie cited testimony about delayed removal of fraudulent advertisements and impersonation on Meta. He asked how government would ensure large platforms complied with the proposed law and cooperated rather than claiming they could do no more.",
+      "topic": "Fraudulent content and platform accountability",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Gabriel Ste-Marie",
+      "office": "MP · Joliette—Manawan · Bloc Québécois",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "CA-HOC152-C34-A2",
+      "market": "CA",
+      "instrument": "CA-C34-2026",
+      "date": "2026-10-21",
+      "kind": "Response",
+      "stage": "Government minister response",
+      "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard",
+      "title": "Bill C-34 · Fraudulent content and platform accountability",
+      "summary": "Miller said platform responsibility was an important first step. The bill might address some online fraud, but its targeted scope did not resolve the entire issue; he suggested Parliament might consider broader legislation separately. No specific fraud removal deadline was promised.",
+      "topic": "Fraudulent content and platform accountability",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Marc Miller",
+      "office": "Minister of Canadian Identity and Culture",
+      "role": "Minister",
+      "target": "CA-HOC152-C34-Q2"
+    },
+    {
+      "id": "CA-HOC152-C34-GAMES",
+      "market": "CA",
+      "instrument": "CA-C34-2026",
+      "date": "2026-10-21",
+      "kind": "Debate",
+      "stage": "Opposition speech · no direct government reply verified",
+      "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard",
+      "title": "Bill C-34 · Gaming platform scope and chatbots",
+      "summary": "Thomas argued that children could circumvent age restrictions and questioned privacy safeguards for age verification. She specifically highlighted grooming risks on Roblox and Minecraft and asked why major gaming environments were excluded. She also sought consistent duties wherever youth interact with AI chatbots.",
+      "topic": "Gaming platform scope and chatbots",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "cues": [
+        "communications and moderation",
+        "age assurance",
+        "account restrictions"
+      ],
+      "citations": [
+        "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Rachael Thomas",
+      "office": "MP · Lethbridge · Conservative",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "CA-HOC152-C34-MILLER",
+      "market": "CA",
+      "instrument": "CA-C34-2026",
+      "date": "2026-10-21",
+      "kind": "Statement",
+      "stage": "Sponsor second-reading speech",
+      "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard",
+      "title": "Bill C-34 · Platform duties and proposed protections",
+      "summary": "Miller presented the bill as a preventive platform-accountability framework covering harmful content risk mitigation, severe-content removal, age-appropriate safety design, under-16 accounts with safeguards-based exemptions, and chatbot intervention during crises. He cited C-36 as a complementary privacy proposal, not an enacted law.",
+      "topic": "Platform duties and proposed protections",
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Marc Miller",
+      "office": "Minister of Canadian Identity and Culture",
+      "role": "Minister",
+      "target": ""
+    },
+    {
+      "id": "CA-OPC-C34-20261208",
+      "market": "CA",
+      "instrument": "CA-C34-2026",
+      "date": "2026-12-08",
+      "kind": "Committee",
+      "stage": "Regulator testimony · not a ministerial answer",
+      "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261208/",
+      "title": "Bill C-34 · Privacy safeguards in proposed C-34",
+      "summary": "Dufresne recommended data minimisation and privacy best practices for age assurance, revising non-consensual intimate content definitions, requiring safety plans to address consent, and considering privacy, impersonation and fraud risks when assessing synthetic-content labels. These were recommendations to strengthen the bill.",
+      "topic": "Privacy safeguards in proposed C-34",
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261208/"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Philippe Dufresne",
+      "office": "Privacy Commissioner of Canada · independent regulator",
+      "role": "Official",
+      "target": ""
+    },
+    {
+      "id": "VN-AI-134-2025@2026-01-22",
+      "market": "VN",
+      "instrument": "VN-AI-134-2025",
+      "date": "2026-01-22",
+      "kind": "Legislation",
+      "stage": "Gazette publication",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-134-2025-qh15-468694.htm",
+      "title": "AI Law 134/2025/QH15",
+      "summary": "Official Gazette issue 40 published 22 January 2026, separately from 10 December adoption and 1 March commencement.",
+      "topic": "AI law and risk tiers",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "cues": [],
+      "citations": [
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/26/l134signed-176941401701024378539.pdf"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official gazette issue date",
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "corrections": {
@@ -5742,6 +6692,63 @@
       "evidence": "Historical review · see source documents",
       "alert": false,
       "historical_not_new": true
+    },
+    "MY-CPC-2026": {
+      "id": "MY-CPC-2026",
+      "market": "MY",
+      "title": "Child Protection Code",
+      "status": "In force 1 June 2026 · official MCMC summary verified; full code pending",
+      "points": [
+        "MCMC published CPC on 22 May; effective 1 June. Child safety by design, under-16 account safeguards and age-appropriate high-risk feature restrictions."
+      ],
+      "context": [
+        "Consultation 12 February–31 March 2026. Publication 22 May; commencement 1 June. MCMC stated reasonable verification grace period but exact duration and transitional mechanics not verified from current full text.",
+        "No specific platform enforcement decision established by this general implementation announcement."
+      ],
+      "sources": [
+        "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf",
+        "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/ONSA-Child-Protection-Code_1.pdf"
+      ],
+      "evidence": "Official MCMC publication announcement accessible via public web index; direct collector and complete code access remain restricted.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "MY-RMC-2026": {
+      "id": "MY-RMC-2026",
+      "market": "MY",
+      "title": "Risk Mitigation Code",
+      "status": "In force 1 June 2026 · official MCMC summary verified; full code pending",
+      "points": [
+        "MCMC published RMC on 22 May; effective 1 June. Risk assessments, content governance, reporting, advertiser verification and manipulated-content labelling."
+      ],
+      "context": [
+        "Consultation 12 February–31 March 2026. Publication 22 May; commencement 1 June. MCMC stated reasonable verification grace period but exact duration and transitional mechanics not verified from current full text.",
+        "No specific platform enforcement decision established by this general implementation announcement."
+      ],
+      "sources": [
+        "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf"
+      ],
+      "evidence": "Official MCMC publication announcement accessible via public web index; direct collector and complete code access remain restricted.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "MY-SOCIAL-2026": {
+      "id": "MY-SOCIAL-2026",
+      "market": "MY",
+      "title": "Under-16 account safeguards · Child Protection Code",
+      "status": "Effective 1 June 2026 · general implementation; not separate statute or platform sanction",
+      "points": [
+        "Account restrictions are part of the CPC under ONSA; exact transitional verification details to be checked in full code."
+      ],
+      "context": [
+        "MCMC official May22 announcement confirms publication of both codes, 1 June effective date, reasonable grace period. No particular platform enforcement decision verified in this source."
+      ],
+      "sources": [
+        "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf"
+      ],
+      "evidence": "Official MCMC publication announcement reviewed via web source; full code direct retrieval unresolved.",
+      "historical_not_new": true,
+      "alert": false
     }
   },
   "cases": {
