@@ -31,10 +31,12 @@ def run(width,height):
             page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
             assert page.locator('.expandedLaw li').count()==6
             page.locator('.expandedLaw').get_by_text('Future version, effective 21 April 2027',exact=False).wait_for(timeout=10000)
-            for id,count in [('NP-SOCIAL-2080',9),('TH-DPS-2565',10),('PH-RA-11930',6),('US-COPPA-RULE-2025',8),('CA-C34-2026',8),('AE-CR-106-2026',9),('JP-ACT58-2026',4),('LA-DEC143-2017',6)]:
+            for id,count in [('NP-SOCIAL-2080',9),('TH-DPS-2565',10),('PH-RA-11930',6),('US-COPPA-RULE-2025',8),('CA-C34-2026',8),('AE-CR-106-2026',9),('JP-ACT58-2026',4),('LA-DEC143-2017',6),('MY-GAMING-SUBCODE-2026',9),('ID-REVIEW-GAME-2-2024',9),('MX-IEPS-5772359',6),('BR-DEC-12880-2026',10),('US-CA-SB1119-2026',10),('US-NY-S9051B-2026',5),('US-CA-SB867-2026',3)]:
                 page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
                 page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
                 assert page.locator('.expandedLaw li').count()==count
+            page.goto(base+'/explore/markets/US-CA',wait_until='domcontentloaded')
+            page.get_by_role('heading',name='California Adam’s Law · SB1119, Chapter 190 of 2026').first.wait_for(timeout=10000)
             page.goto(base+'/explore/coverage',wait_until='domcontentloaded')
             page.get_by_role('heading',name='Coverage is not certification').wait_for(timeout=10000)
             page.goto(base+'/explore/markets/NP',wait_until='domcontentloaded')

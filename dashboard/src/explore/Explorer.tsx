@@ -187,7 +187,7 @@ function ExpandedLaw({ id }: {id:string}) {
     <h2>Key obligations</h2><p><b>Scope:</b> {d.scope}</p>
     <p><b>Risk tiers / differentiated applicability:</b> {d.tierNote}</p>
     <ol>{d.points.map((p,i)=><li key={i}><b>{p.sector} · {p.provision}</b><br/>{p.text}</li>)}</ol>
-    <p><b>Authority:</b> {d.authority}</p><Source url={d.source} label="Primary legal text"/>
+    <p><b>Authority:</b> {d.authority}</p><Source url={d.source} label="Reviewed primary source"/>
     {d.supplemental?.map(x=><p key={x.url}><Source url={x.url} label={x.title}/></p>)}
     <small>Concise paraphrase, not a substitute for the official instrument. Dates and commencement are shown separately.</small>
   </section>
@@ -205,8 +205,7 @@ function Instrument({ id, rows }: { id: string; rows: Item[] }) {
         </h2>
         <p>{h.status}</p>
         <p>
-          Current force and AI companion applicability unknown. Unlisted dates
-          are unknown.
+          Status, dates and service applicability are limited to the cited evidence. Unlisted dates and unresolved amendments remain unknown.
         </p>
         {detailedLaws[id] ? <ExpandedLaw id={id}/> : <>
           <h3>{h.points.length ? 'Selected requirements · further provision review needed' : 'Scope and evidence'}</h3>

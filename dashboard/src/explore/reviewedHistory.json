@@ -1004,6 +1004,106 @@
       "evidence": "Government trade portal, Lao original and unofficial English translation. Current consolidated position remains pending.",
       "alert": false,
       "historical_not_new": true
+    },
+    {
+      "id": "US-CA-SB1119-2026",
+      "market": "US-CA",
+      "title": "California Adam’s Law · SB1119, Chapter 190 of 2026",
+      "status": "Historical reviewed candidate · enacted 10 September 2026; core child safeguards operative 1 July 2027",
+      "lens": "Online safety",
+      "sector": "AI companions",
+      "points": [
+        "Child-accessible companion AI safeguards include age assurance, safety defaults, risk assessment, privacy and independent audit.",
+        "S22602 as amended no longer includes the 2025 known-minor clause; the new chapter includes separately staged provisions."
+      ],
+      "context": [
+        "Approved/filed 10 September 2026.",
+        "General non-urgency commencement 1 January 2027, including amendment deleting old known-minor duties from s22602. Core provisions operative 1 July separately.",
+        "Sections 21812, 21812.5, 21813 become operative 1 July 2027.",
+        "Independent audit by 1 January 2029 or first public availability, whichever is later, and biennially thereafter; revenue exception before 2032.",
+        "Chaptered AB1405 means the linked auditor variant should apply if effective by January 2027; confirm commencement and implementation before legal advice."
+      ],
+      "sources": [
+        "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1119",
+        "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1405",
+        "https://www.senate.ca.gov/legislative-deadlines"
+      ],
+      "evidence": "Official enacted statute with separate future operative dates and conditional audit variant.",
+      "alert": false,
+      "historical_not_new": true
+    },
+    {
+      "id": "US-NY-S9051B-2026",
+      "market": "US-NY",
+      "title": "New York unsafe AI companion features for minors · S9051B, Chapter 368",
+      "status": "Historical reviewed candidate · signed 28 October 2026; future commencement conflict unresolved",
+      "lens": "Online safety",
+      "sector": "AI companions",
+      "points": [
+        "Prohibits specified unsafe AI companion features for minors and requires permissible age assurance for adult access.",
+        "The printed Act and Senate statute note say 1 January 2027; sponsor release states 1 June 2027. Do not publish either as unconditionally definitive."
+      ],
+      "context": [
+        "Senate passed 4 June 2026; Assembly passed 5 June 2026.",
+        "Signed as Chapter 368 on 28 October 2026, approval memo 6.",
+        "Printed section 3 and GBL section 1801 show 1 January 2027; sponsor report 1 June 2027. Obtain approval memo and check chapter amendments before determining compliance date.",
+        "Chapter 416 separately adds Article 48 numbering; cite chapter-specific sections, not ambiguous Article 48 alone."
+      ],
+      "sources": [
+        "https://www.nysenate.gov/legislation/bills/2025/S9051",
+        "https://www.nysenate.gov/legislation/laws/GBS/1801",
+        "https://www.nysenate.gov/newsroom/press-releases/2026/kristen-gonzalez/senator-kristen-gonzalez-bans-unsafe-chatbot-feature"
+      ],
+      "evidence": "Official legislative docket and enacted text, conflicting official commencement descriptions retained explicitly.",
+      "alert": false,
+      "historical_not_new": true
+    },
+    {
+      "id": "US-NY-S9408A-2026",
+      "market": "US-NY",
+      "title": "New York chatbot toys moratorium · S9408A, Chapter 416",
+      "status": "Historical reviewed candidate · signed 24 November 2026; future effective 90 days later",
+      "lens": "Online safety",
+      "sector": "AI companions",
+      "points": [
+        "Five-year moratorium on commercial manufacture, exchange, holding for sale, distribution and sale of chatbot toys.",
+        "Definition uses AI companion in a children’s toy; Attorney General enforcement."
+      ],
+      "context": [
+        "Signed 24 November 2026 as Chapter 416, approval memo 14.",
+        "Section 2: 90 days after enactment (derived 22 February 2027), expires five years after that date.",
+        "Separate from Chapter 368, which also uses Article 48; numbering needs reconciliation."
+      ],
+      "sources": [
+        "https://www.nysenate.gov/legislation/bills/2025/S9408"
+      ],
+      "evidence": "Official bill action and final A-text; derived date labelled.",
+      "alert": false,
+      "historical_not_new": true
+    },
+    {
+      "id": "US-CA-SB867-2026",
+      "market": "US-CA",
+      "title": "California companion chatbot toy moratorium · SB867, Chapter189",
+      "status": "Historical reviewed candidate · signed 10 September 2026; future general commencement 1 January 2027",
+      "lens": "Online safety",
+      "sector": "AI companions",
+      "points": [
+        "Four-year prohibition on covered physical toys for play by under-16 children that include companion chatbots.",
+        "Chapter-level civil liability; statutory narrow game-only bot exclusion still relevant."
+      ],
+      "context": [
+        "Signed and filed 10 September 2026.",
+        "General non-urgency statute commencement 1 January 2027 per Senate calendar.",
+        "Section 22604.5 repealed 1 January 2031."
+      ],
+      "sources": [
+        "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB867",
+        "https://www.senate.ca.gov/legislative-deadlines"
+      ],
+      "evidence": "Official chaptered bill and legislative calendar.",
+      "alert": false,
+      "historical_not_new": true
     }
   ],
   "items": [
@@ -4034,6 +4134,255 @@
       "office": "Cabinet · formally transmitted by Prime Minister Ishiba",
       "role": "Institution",
       "target": "JP-DIET-217-123-Q"
+    },
+    {
+      "id": "US-CA-SB1119-2026@2026-09-10",
+      "market": "US-CA",
+      "instrument": "US-CA-SB1119-2026",
+      "date": "2026-09-10",
+      "kind": "Legislation",
+      "stage": "Signed",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1119",
+      "title": "California Adam’s Law · SB1119, Chapter 190 of 2026",
+      "summary": "Signed and filed Chapter 190; core child safeguards future-operative.",
+      "topic": "Child safety and AI companion safeguards",
+      "sectors": [
+        "AI companions"
+      ],
+      "cues": [],
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1119",
+        "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1405"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official chapter text",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "US-CA-SB1119-2026@2027-07-01",
+      "market": "US-CA",
+      "instrument": "US-CA-SB1119-2026",
+      "date": "2027-07-01",
+      "kind": "Legislation",
+      "stage": "Future operative provisions",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1119",
+      "title": "California Adam’s Law · SB1119, Chapter 190 of 2026",
+      "summary": "Sections 21812, 21812.5 and 21813 operative; distinct from earlier age assurance provisions.",
+      "topic": "Child safety and AI companion safeguards",
+      "sectors": [
+        "AI companions"
+      ],
+      "cues": [],
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1119",
+        "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1405"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official chapter text",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "US-CA-SB1119-2026@2029-01-01",
+      "market": "US-CA",
+      "instrument": "US-CA-SB1119-2026",
+      "date": "2029-01-01",
+      "kind": "Legislation",
+      "stage": "Initial audit threshold date",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1119",
+      "title": "California Adam’s Law · SB1119, Chapter 190 of 2026",
+      "summary": "Initial audit by this date or later first public availability, subject to revenue exemption and AB1405 variant.",
+      "topic": "Child safety and AI companion safeguards",
+      "sectors": [
+        "AI companions"
+      ],
+      "cues": [],
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1119",
+        "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1405"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official chapter text",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "US-NY-S9051B-2026@2026-10-28",
+      "market": "US-NY",
+      "instrument": "US-NY-S9051B-2026",
+      "date": "2026-10-28",
+      "kind": "Legislation",
+      "stage": "Signed",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S9051",
+      "title": "New York unsafe AI companion features for minors · S9051B, Chapter 368",
+      "summary": "Chapter 368 signed; printed January 2027 vs sponsor June 2027 commencement unresolved.",
+      "topic": "Child safety and AI companion safeguards",
+      "sectors": [
+        "AI companions"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.nysenate.gov/legislation/bills/2025/S9051",
+        "https://www.nysenate.gov/legislation/laws/GBS/1801",
+        "https://www.nysenate.gov/newsroom/press-releases/2026/kristen-gonzalez/senator-kristen-gonzalez-bans-unsafe-chatbot-feature"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official chapter text",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "US-NY-S9408A-2026@2026-11-24",
+      "market": "US-NY",
+      "instrument": "US-NY-S9408A-2026",
+      "date": "2026-11-24",
+      "kind": "Legislation",
+      "stage": "Signed",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S9408",
+      "title": "New York chatbot toys moratorium · S9408A, Chapter 416",
+      "summary": "Chapter 416 signed; statutory 90 day future commencement.",
+      "topic": "Child safety and AI companion safeguards",
+      "sectors": [
+        "AI companions"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.nysenate.gov/legislation/bills/2025/S9408"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official chapter text",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "US-NY-S9408A-2026@2027-02-22",
+      "market": "US-NY",
+      "instrument": "US-NY-S9408A-2026",
+      "date": "2027-02-22",
+      "kind": "Legislation",
+      "stage": "Derived future commencement",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S9408",
+      "title": "New York chatbot toys moratorium · S9408A, Chapter 416",
+      "summary": "Derived 90th day after signing under section 2; five-year moratorium.",
+      "topic": "Child safety and AI companion safeguards",
+      "sectors": [
+        "AI companions"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.nysenate.gov/legislation/bills/2025/S9408"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official chapter text",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "US-CA-SB867-2026@2026-09-10",
+      "market": "US-CA",
+      "instrument": "US-CA-SB867-2026",
+      "date": "2026-09-10",
+      "kind": "Legislation",
+      "stage": "Signed",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB867",
+      "title": "California companion chatbot toy moratorium · SB867, Chapter189",
+      "summary": "Chapter189 signed and filed.",
+      "topic": "Child safety and AI companion toys",
+      "sectors": [
+        "AI companions"
+      ],
+      "cues": [],
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB867",
+        "https://www.senate.ca.gov/legislative-deadlines"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official chapter text",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "US-CA-SB867-2026@2027-01-01",
+      "market": "US-CA",
+      "instrument": "US-CA-SB867-2026",
+      "date": "2027-01-01",
+      "kind": "Legislation",
+      "stage": "Future general commencement",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB867",
+      "title": "California companion chatbot toy moratorium · SB867, Chapter189",
+      "summary": "Non-urgency statute general commencement per legislative calendar.",
+      "topic": "Child safety and AI companion toys",
+      "sectors": [
+        "AI companions"
+      ],
+      "cues": [],
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB867",
+        "https://www.senate.ca.gov/legislative-deadlines"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official chapter text",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "US-CA-SB867-2026@2031-01-01",
+      "market": "US-CA",
+      "instrument": "US-CA-SB867-2026",
+      "date": "2031-01-01",
+      "kind": "Legislation",
+      "stage": "Statutory sunset",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB867",
+      "title": "California companion chatbot toy moratorium · SB867, Chapter189",
+      "summary": "Section 22604.5 repealed on this date.",
+      "topic": "Child safety and AI companion toys",
+      "sectors": [
+        "AI companions"
+      ],
+      "cues": [],
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB867",
+        "https://www.senate.ca.gov/legislative-deadlines"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official chapter text",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "US-CA-SB1119-2026@2027-01-01",
+      "market": "US-CA",
+      "instrument": "US-CA-SB1119-2026",
+      "date": "2027-01-01",
+      "kind": "Legislation",
+      "stage": "Future general commencement",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1119",
+      "title": "California Adam’s Law · SB1119, Chapter 190 of 2026",
+      "summary": "General non-urgency commencement, including amended s22602; core ss21812, 21812.5 and 21813 operative from July 1.",
+      "topic": "Child safety and AI companion safeguards",
+      "sectors": [
+        "AI companions"
+      ],
+      "cues": [],
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1119",
+        "https://www.senate.ca.gov/legislative-deadlines"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official chapter and calendar",
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "corrections": {
