@@ -956,6 +956,54 @@
       "evidence": "Official Korean Law Information Centre · original and version-specific statutory references. Full amendment history not yet certified.",
       "alert": false,
       "historical_not_new": true
+    },
+    {
+      "id": "JP-ACT58-2026",
+      "market": "JP",
+      "title": "Act 58/2026 · Election and Information Distribution Platform Act amendment",
+      "status": "Historical reviewed candidate · promulgated; substantive obligations effective 1 March 2027",
+      "lens": "Online safety",
+      "sector": "Social media",
+      "points": [
+        "Designated large-scale services must mitigate harms to election fairness, tailored to service characteristics.",
+        "Include implementation measures in annual transparency disclosures."
+      ],
+      "context": [
+        "Promulgated 17 July 2026.",
+        "Supplementary Art. 1: substantive commencement 1 March 2027; limited transitional provisions apply from promulgation.",
+        "MIC may publish guidelines in advance; existing designated providers carry over."
+      ],
+      "sources": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717058.htm"
+      ],
+      "evidence": "Official enacted text, House of Representatives. Future duties separate from draft guidelines and existing 2024 Act.",
+      "alert": false,
+      "historical_not_new": true
+    },
+    {
+      "id": "LA-DEC143-2017",
+      "market": "LA",
+      "title": "Decision 143/MPT · Software and Internet Content Center operation",
+      "status": "Historical candidate · signed 20 January 2017; current force and official Gazette publication date unverified",
+      "lens": "Online safety",
+      "sector": "General / other",
+      "points": [
+        "Licensing, service scope, quality and data protection obligations for covered operators.",
+        "Cooperate with authorities on monitoring and preventing specified harms."
+      ],
+      "context": [
+        "Signed 20 January 2017. Article 27 links effectiveness to signing and 15 days after Gazette publication; exact Gazette date unresolved.",
+        "Government-hosted unofficial English translation, linked original Lao text.",
+        "Later instruments and cross-border application not confirmed; not a standalone gaming or AI companion regulation."
+      ],
+      "sources": [
+        "https://www.laotradeportal.gov.la/en-gb/site/display/1159",
+        "https://www.laotradeportal.gov.la/upload/files/MPT_Decision-143_20012017-LA.pdf",
+        "https://www.laotradeportal.gov.la/upload/files/MPT_Decision-143_20012017-EN.pdf"
+      ],
+      "evidence": "Government trade portal, Lao original and unofficial English translation. Current consolidated position remains pending.",
+      "alert": false,
+      "historical_not_new": true
     }
   ],
   "items": [
@@ -3786,6 +3834,80 @@
       "deadline": "",
       "priority": true,
       "origin": "Historical review · official statute",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "JP-ACT58-2026@2026-07-17",
+      "market": "JP",
+      "instrument": "JP-ACT58-2026",
+      "date": "2026-07-17",
+      "kind": "Legislation",
+      "stage": "Promulgated",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717058.htm",
+      "title": "Act 58/2026 · Election and Information Distribution Platform Act amendment",
+      "summary": "Act 58/2026 enacted amendment; substantive duties not yet effective.",
+      "topic": "Election integrity and platform transparency",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717058.htm"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official instrument",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "JP-ACT58-2026@2027-03-01",
+      "market": "JP",
+      "instrument": "JP-ACT58-2026",
+      "date": "2027-03-01",
+      "kind": "Legislation",
+      "stage": "Future commencement",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717058.htm",
+      "title": "Act 58/2026 · Election and Information Distribution Platform Act amendment",
+      "summary": "Substantive amendments take effect on this date; transitional provisions commenced at promulgation.",
+      "topic": "Election integrity and platform transparency",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717058.htm"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official instrument",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "LA-DEC143-2017@2017-01-20",
+      "market": "LA",
+      "instrument": "LA-DEC143-2017",
+      "date": "2017-01-20",
+      "kind": "Legislation",
+      "stage": "Decision signed",
+      "url": "https://www.laotradeportal.gov.la/en-gb/site/display/1159",
+      "title": "Decision 143/MPT · Software and Internet Content Center operation",
+      "summary": "Government-hosted instrument; Gazette publication and current validity pending.",
+      "topic": "Software and internet content service regulation",
+      "sectors": [
+        "General / other"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.laotradeportal.gov.la/en-gb/site/display/1159",
+        "https://www.laotradeportal.gov.la/upload/files/MPT_Decision-143_20012017-LA.pdf",
+        "https://www.laotradeportal.gov.la/upload/files/MPT_Decision-143_20012017-EN.pdf"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official instrument",
       "historical_not_new": true,
       "alert": false
     }

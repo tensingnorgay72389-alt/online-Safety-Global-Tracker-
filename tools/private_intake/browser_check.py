@@ -31,7 +31,7 @@ def run(width,height):
             page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
             assert page.locator('.expandedLaw li').count()==6
             page.locator('.expandedLaw').get_by_text('Future version, effective 21 April 2027',exact=False).wait_for(timeout=10000)
-            for id,count in [('NP-SOCIAL-2080',9),('TH-DPS-2565',10)]:
+            for id,count in [('NP-SOCIAL-2080',9),('TH-DPS-2565',10),('PH-RA-11930',6),('US-COPPA-RULE-2025',8),('CA-C34-2026',8),('AE-CR-106-2026',9),('JP-ACT58-2026',4),('LA-DEC143-2017',6)]:
                 page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
                 page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
                 assert page.locator('.expandedLaw li').count()==count
