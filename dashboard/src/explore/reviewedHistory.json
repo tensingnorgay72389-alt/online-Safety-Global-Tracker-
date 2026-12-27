@@ -3212,6 +3212,30 @@
       "evidence": "Full actual final, draft and consultation report PDFs retrieved from CMCF. Final cover, subsections 1.3, 2.1, 4, 6, 7, 16.5 and FAQ checked. No independently enforceable new code; existing statutory platform duties preserved.",
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "MY-CONTENT-CODE-4-2026",
+      "market": "MY",
+      "title": "Malaysian Communications and Multimedia Content Code · Fourth Edition",
+      "status": "Registered and effective 29 October 2026 · voluntary industry code subject to CMA s.99",
+      "lens": "Online safety",
+      "sector": "Social media / Video games / General AI",
+      "sources": [
+        "https://contentforum.my/wp-content/uploads/2026/12/Content-Code-4th-Edition.pdf",
+        "https://contentforum.my/wp-content/uploads/2025/09/Public-Consultation-Paper-on-Content-Code-Review-2025.pdf",
+        "https://contentforum.my/wp-content/uploads/2025/11/Public-Consultation-Report-CCR-2025.pdf",
+        "https://contentforum.my/resource-hub/",
+        "https://contentforum.my/content-code/"
+      ],
+      "points": [],
+      "context": [
+        "Public consultation 17 September–7 November 2025.",
+        "Official final cover identifies registration on 29 October 2026. Part 1 cl.6.1 makes registration the commencement event. Copyright imprint December 2025 and stale website prose stating 2022 are not the registration date.",
+        "AI use, child safety, content intermediary roles and ads. No blanket game-access rule or separate AI companion licensing."
+      ],
+      "evidence": "Actual complete 96-page primary final PDF obtained through issuer’s image-only link; printed pp.4, 11, 19–25, 32, 36–39, 54–62. Official consultation index and cover dates distinguish draft and registered final. Exact release/publication day separately unverified.",
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "items": [
@@ -16566,6 +16590,84 @@
       "topic": "Influencer marketing · sponsorship · child protection · game creator promotions",
       "priority": true,
       "origin": "Historical review · actual official Content Forum PDFs",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "MY-CONTENT-CODE-4-2026-OPEN",
+      "market": "MY",
+      "instrument": "MY-CONTENT-CODE-4-2026",
+      "date": "2025-09-17",
+      "kind": "Consultation",
+      "stage": "Historical consultation · closed 7 November 2025",
+      "title": "Content Code Review 2025 consultation opened",
+      "summary": "CMCF proposed revisions on AI-generated content, child safeguards, online platform responsibility and advertising. The 2025 consultation predates registration of the final fourth edition.",
+      "url": "https://contentforum.my/wp-content/uploads/2025/09/Public-Consultation-Paper-on-Content-Code-Review-2025.pdf",
+      "citations": [
+        "https://contentforum.my/wp-content/uploads/2025/09/Public-Consultation-Paper-on-Content-Code-Review-2025.pdf",
+        "https://contentforum.my/wp-content/uploads/2026/12/Content-Code-4th-Edition.pdf",
+        "https://contentforum.my/content-code/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Platform accountability · AI content · child safety · advertising",
+      "priority": true,
+      "origin": "Historical review · actual issuer final PDF and consultation index",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2025-11-07"
+    },
+    {
+      "id": "MY-CONTENT-CODE-4-2026-CLOSE",
+      "market": "MY",
+      "instrument": "MY-CONTENT-CODE-4-2026",
+      "date": "2025-11-07",
+      "kind": "Deadline",
+      "stage": "Consultation closed",
+      "title": "Content Code Review 2025 consultation closed",
+      "summary": "The consultation closed 7 November 2025; the feedback report is available from CMCF. Draft provisions should not be represented as the final code.",
+      "url": "https://contentforum.my/wp-content/uploads/2025/11/Public-Consultation-Report-CCR-2025.pdf",
+      "citations": [
+        "https://contentforum.my/wp-content/uploads/2025/11/Public-Consultation-Report-CCR-2025.pdf",
+        "https://contentforum.my/wp-content/uploads/2026/12/Content-Code-4th-Edition.pdf",
+        "https://contentforum.my/content-code/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Platform accountability · AI content · child safety · advertising",
+      "priority": true,
+      "origin": "Historical review · actual issuer final PDF and consultation index",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "MY-CONTENT-CODE-4-2026-REGISTER",
+      "market": "MY",
+      "instrument": "MY-CONTENT-CODE-4-2026",
+      "date": "2026-10-29",
+      "kind": "Implementation",
+      "stage": "Registered fourth edition · effective on registration",
+      "title": "Fourth edition Content Code registered",
+      "summary": "The actual final Code cover states 29 October 2026; Part 1 makes registration the commencement event. Proportionate online safeguards, profiling consent, AI labels, truthful endorsements and paid creator disclosures; voluntary subject to CMA s.99 and separate statutory obligations.",
+      "url": "https://contentforum.my/wp-content/uploads/2026/12/Content-Code-4th-Edition.pdf",
+      "citations": [
+        "https://contentforum.my/wp-content/uploads/2026/12/Content-Code-4th-Edition.pdf",
+        "https://contentforum.my/wp-content/uploads/2026/12/Content-Code-4th-Edition.pdf",
+        "https://contentforum.my/content-code/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Platform accountability · AI content · child safety · advertising",
+      "priority": true,
+      "origin": "Historical review · actual issuer final PDF and consultation index",
       "historical_not_new": true,
       "alert": false,
       "deadline": ""

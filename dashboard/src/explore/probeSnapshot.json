@@ -2221,5 +2221,16 @@
     "cpc_pages": 9,
     "rmc_pages": 12,
     "archive_date": "2026-07-21"
+  },
+  "my_cmcf": {
+    "routes": 2,
+    "index_refs": 15,
+    "hub_refs": 29,
+    "index_dated": 6,
+    "index_undated": 9,
+    "hub_undated": 29,
+    "targeted_primary_pdfs": 2,
+    "code_registration": "2026-10-29",
+    "influencer_release": "2026-12-01"
   }
 }

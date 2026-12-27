@@ -857,7 +857,7 @@ def contentforum_consultations(url, soup):
     that date to the later feedback report, or infer a day from an upload path.
     """
     parts = urlsplit(url)
-    if parts.hostname not in ("contentforum.my", "www.contentforum.my") or parts.path.rstrip("/") != "/content-code":
+    if parts.hostname not in ("contentforum.my", "www.contentforum.my") or parts.path.rstrip("/") not in ("/content-code", "/resource-hub"):
         return None
     rows = []
     for heading in soup.find_all("h2"):
@@ -891,9 +891,42 @@ def contentforum_consultations(url, soup):
             elif re.search(r"Public Consultation Report",label,re.I):
                 # Retrieve and verify report date independently; its opening/closing dates refer to the earlier process.
                 rows.append(("doc",link,title+" · feedback report (publication date unverified)","",""))
+    # Final codes and guidance are image-only links on the official index;
+    # the resource hub has additional report PDFs. A filename or upload month
+    # is discovery evidence, never an asserted publication date.
+    seen={row[1] for row in rows}
+    for anchor in soup.select("a[href]"):
+        link=urldefrag(urljoin(url,anchor["href"]))[0]
+        dest=urlsplit(link)
+        if (link in seen or dest.scheme!="https" or dest.hostname not in ("contentforum.my","www.contentforum.my")
+            or not dest.path.startswith("/wp-content/uploads/") or not dest.path.lower().endswith(".pdf")):
+            continue
+        label=anchor.get_text(" ",strip=True)
+        if not label or label.lower() in ("download here","english","bahasa melayu","mandarin"):
+            label=dest.path.rsplit("/",1)[-1].removesuffix(".pdf").replace("-"," ").replace("_"," ")
+        rows.append(("doc",link,label+" · publication date unverified","",""))
+        seen.add(link)
     if not rows:
         raise ValueError("index_layout_changed")
     return rows
+
+
+def contentforum_pdf_date(url, body):
+    """Read an explicit signed/registered or release date on final covers only."""
+    parts=urlsplit(url)
+    if parts.hostname not in ("contentforum.my","www.contentforum.my"):
+        return "", ""
+    header=body[:1800]
+    name=parts.path.rsplit("/",1)[-1]
+    if re.fullmatch(r"Content-Code-[0-9]+(?:st|nd|rd|th)-Edition[.]pdf",name,re.I):
+        found=re.search(r"Registered on\s+(\d{1,2}\s+[A-Za-z]+\s+20\d{2})",header,re.I)
+        if found:
+            return "Content Code · registered "+found[1],day(found[1])
+    if re.fullmatch(r"Influencer-Guidelines[.]pdf",name,re.I):
+        found=re.search(r"Release date\s*:\s*(\d{1,2}\s+[A-Za-z]+\s+20\d{2})",header,re.I)
+        if found:
+            return "Influencer Guidelines · released "+found[1],day(found[1])
+    return "", ""
 
 
 def feed_publication(value):
@@ -942,6 +975,10 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
                 raise ValueError("publication_date_conflict")
             stamp=verified or listing_published
             title=listing_title
+        if not stamp:
+            cmcf_title,cmcf_stamp=contentforum_pdf_date(url,body)
+            if cmcf_stamp:
+                title,stamp=cmcf_title,cmcf_stamp
         if not stamp:
             from .vn_ph import npc_pdf_header
             npc_title,npc_stamp=npc_pdf_header(url,body)
