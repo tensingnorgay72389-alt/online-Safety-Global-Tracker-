@@ -31,7 +31,7 @@ def run(width,height):
             page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
             assert page.locator('.expandedLaw li').count()==6
             page.locator('.expandedLaw').get_by_text('Future version, effective 21 April 2027',exact=False).wait_for(timeout=10000)
-            for id,count in [('NP-SOCIAL-2080',9),('TH-DPS-2565',10),('PH-RA-11930',6),('US-COPPA-RULE-2025',8),('CA-C34-2026',8),('AE-CR-106-2026',9),('JP-ACT58-2026',4),('LA-DEC143-2017',6),('MY-GAMING-SUBCODE-2026',9),('ID-REVIEW-GAME-2-2024',9),('MX-IEPS-5772359',6),('BR-DEC-12880-2026',10),('US-CA-SB1119-2026',10),('US-NY-S9051B-2026',5),('US-CA-SB867-2026',3)]:
+            for id,count in [('NP-SOCIAL-2080',9),('TH-DPS-2565',10),('PH-RA-11930',6),('US-COPPA-RULE-2025',8),('CA-C34-2026',8),('AE-CR-106-2026',9),('JP-ACT58-2026',4),('LA-DEC143-2017',6),('MY-GAMING-SUBCODE-2026',9),('ID-REVIEW-GAME-2-2024',9),('MX-IEPS-5772359',6),('BR-DEC-12880-2026',10),('US-CA-SB1119-2026',10),('US-NY-S9051B-2026',5),('US-CA-SB867-2026',3),('MX-EDS-2026',10),('KR-YOUTH-2024',7),('TH-GAMES-HEARING-2568',5)]:
                 page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
                 page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
                 assert page.locator('.expandedLaw li').count()==count
@@ -40,7 +40,7 @@ def run(width,height):
             page.goto(base+'/explore/coverage',wait_until='domcontentloaded')
             page.get_by_role('heading',name='Coverage is not certification').wait_for(timeout=10000)
             page.get_by_role('heading',name='Independent known-positive checks').wait_for(timeout=10000)
-            page.get_by_text('45 independently sourced examples',exact=False).wait_for(timeout=10000)
+            page.get_by_text('59 independently sourced examples',exact=False).wait_for(timeout=10000)
             page.get_by_role('heading',name='Actual public-source retrieval tests').wait_for(timeout=10000)
             page.get_by_text('38 returned source material',exact=False).wait_for(timeout=10000)
             page.goto(base+'/explore/markets/NP',wait_until='domcontentloaded')
@@ -52,6 +52,9 @@ def run(width,height):
             page.get_by_text('MDDI cited designated app-store age assurance',exact=False).first.wait_for(timeout=10000)
             page.goto(base+'/explore/people/'+urllib.parse.quote('JP~Person~八幡 愛'),wait_until='domcontentloaded')
             page.get_by_text('The Cabinet said existing laws may apply',exact=False).first.wait_for(timeout=10000)
+            for person in ['IN~Person~rao rajendra singh','IN~Person~putta mahesh kumar']:
+                page.goto(base+'/explore/people/'+urllib.parse.quote(person),wait_until='domcontentloaded')
+                page.get_by_text('Murugan described prohibitions' if 'singh' in person else 'Thakur cited intermediary duties',exact=False).first.wait_for(timeout=10000)
             page.goto(base+'/explore/inbox',wait_until='domcontentloaded')
             page.get_by_role('heading',name='Submit a source or short update').wait_for(timeout=10000)
             page.get_by_label('Public source URL').fill('https://example.org/fixture')

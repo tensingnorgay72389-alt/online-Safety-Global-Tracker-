@@ -15,7 +15,7 @@ from urllib.parse import urlsplit
 from dateutil.parser import parse
 
 from .evidence_sources import identity
-from .official_records import fetch, index_url, parse_page
+from .official_records import fetch, index_urls, parse_page
 from .weekly_markets import WEEKLY_LOOKBACK_DAYS
 
 
@@ -139,14 +139,16 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
     db.row_factory = sqlite3.Row
     today = cutoff.date().isoformat()
     since = (cutoff.date() - timedelta(days=WEEKLY_LOOKBACK_DAYS)).isoformat()
-    index = index_url(source, since, today)
+    indexes = index_urls(source, since, today)
+    index = indexes[0]
     run = str(time.time_ns())
     with db:
         db.execute("""INSERT INTO sources(id,details,status) VALUES(?,?,'Pending')
                    ON CONFLICT(id) DO UPDATE SET details=excluded.details, status='Pending'""",
                    (source.id, json.dumps(asdict(source))))
-        enqueue(db, source, index, "page")
-        db.execute("UPDATE tasks SET kind='page' WHERE source=? AND url=?", (source.id,index))
+        for page in indexes:
+            enqueue(db, source, page, "page")
+            db.execute("UPDATE tasks SET kind='page' WHERE source=? AND url=?", (source.id,page))
     visited = set()
     documents = set()
     errors = []
@@ -159,7 +161,7 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
     # A structured parliamentary list can enumerate hundreds of dates in one
     # page. Enumerate its pagination before draining truncated-detail tasks,
     # avoiding a single large first answer page starving the remaining indexes.
-    prefer_pages = "questions-statements-api.parliament.uk" in source.url
+    prefer_pages = "questions-statements-api.parliament.uk" in source.url or len(indexes)>1
     while time.monotonic() < deadline:
         task = db.execute("""SELECT * FROM tasks WHERE source=? AND attempted<>?
                           ORDER BY (url=?) DESC, CASE WHEN ? THEN (kind='page') ELSE 0 END DESC,

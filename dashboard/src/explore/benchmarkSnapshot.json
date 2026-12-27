@@ -5,28 +5,28 @@
   "source_corpus_evaluated": false,
   "dashboard_model_evaluated": true,
   "summary": {
-    "cases": 45,
+    "cases": 59,
     "legacy_events": {
-      "no_matching_url": 42,
+      "no_matching_url": 56,
       "dated_event": 1,
       "url_date_missing": 2
     },
     "reviewed_events": {
-      "dated_event": 31,
-      "no_matching_url": 13,
+      "dated_event": 44,
+      "no_matching_url": 14,
       "source_url_only": 1
     },
     "dashboard_events": {
-      "dated_event": 39,
+      "dated_event": 53,
       "date_matches_type_differs": 1,
       "no_matching_url": 2,
       "source_url_only": 2,
       "url_other_date": 1
     },
-    "inventory_with_source": 27,
-    "any_dashboard_reference": 45,
+    "inventory_with_source": 29,
+    "any_dashboard_reference": 59,
     "corpus": {
-      "not_evaluated": 45
+      "not_evaluated": 59
     }
   },
   "comparison_window": {
@@ -159,22 +159,23 @@
       }
     },
     "IN": {
-      "cases": 4,
+      "cases": 16,
       "legacy_events": {
-        "no_matching_url": 1,
+        "no_matching_url": 13,
         "dated_event": 1,
         "url_date_missing": 2
       },
       "reviewed_events": {
-        "no_matching_url": 4
+        "no_matching_url": 4,
+        "dated_event": 12
       },
       "dashboard_events": {
-        "dated_event": 4
+        "dated_event": 16
       },
       "inventory_with_source": 1,
-      "any_dashboard_reference": 4,
+      "any_dashboard_reference": 16,
       "corpus": {
-        "not_evaluated": 4
+        "not_evaluated": 16
       }
     },
     "JP": {
@@ -246,20 +247,21 @@
       }
     },
     "MX": {
-      "cases": 1,
+      "cases": 2,
       "legacy_events": {
-        "no_matching_url": 1
+        "no_matching_url": 2
       },
       "reviewed_events": {
-        "dated_event": 1
+        "dated_event": 1,
+        "no_matching_url": 1
       },
       "dashboard_events": {
-        "dated_event": 1
+        "dated_event": 2
       },
-      "inventory_with_source": 1,
-      "any_dashboard_reference": 1,
+      "inventory_with_source": 2,
+      "any_dashboard_reference": 2,
       "corpus": {
-        "not_evaluated": 1
+        "not_evaluated": 2
       }
     },
     "MY": {
@@ -367,20 +369,20 @@
       }
     },
     "TH": {
-      "cases": 3,
+      "cases": 4,
       "legacy_events": {
-        "no_matching_url": 3
+        "no_matching_url": 4
       },
       "reviewed_events": {
-        "dated_event": 3
+        "dated_event": 4
       },
       "dashboard_events": {
-        "dated_event": 3
+        "dated_event": 4
       },
-      "inventory_with_source": 1,
-      "any_dashboard_reference": 3,
+      "inventory_with_source": 2,
+      "any_dashboard_reference": 4,
       "corpus": {
-        "not_evaluated": 3
+        "not_evaluated": 4
       }
     },
     "US": {
@@ -492,21 +494,38 @@
       }
     },
     "government_response": {
-      "cases": 4,
+      "cases": 10,
       "legacy_events": {
-        "no_matching_url": 4
+        "no_matching_url": 10
       },
       "reviewed_events": {
-        "dated_event": 3,
+        "dated_event": 9,
         "no_matching_url": 1
       },
       "dashboard_events": {
-        "dated_event": 4
+        "dated_event": 10
       },
       "inventory_with_source": 1,
-      "any_dashboard_reference": 4,
+      "any_dashboard_reference": 10,
       "corpus": {
-        "not_evaluated": 4
+        "not_evaluated": 10
+      }
+    },
+    "government_statement": {
+      "cases": 1,
+      "legacy_events": {
+        "no_matching_url": 1
+      },
+      "reviewed_events": {
+        "dated_event": 1
+      },
+      "dashboard_events": {
+        "dated_event": 1
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 1
       }
     },
     "guidance": {
@@ -527,22 +546,22 @@
       }
     },
     "legislation": {
-      "cases": 17,
+      "cases": 18,
       "legacy_events": {
-        "no_matching_url": 17
+        "no_matching_url": 18
       },
       "reviewed_events": {
         "dated_event": 13,
-        "no_matching_url": 4
+        "no_matching_url": 5
       },
       "dashboard_events": {
-        "dated_event": 16,
+        "dated_event": 17,
         "source_url_only": 1
       },
-      "inventory_with_source": 16,
-      "any_dashboard_reference": 17,
+      "inventory_with_source": 17,
+      "any_dashboard_reference": 18,
       "corpus": {
-        "not_evaluated": 17
+        "not_evaluated": 18
       }
     },
     "parliament_bill": {
@@ -580,21 +599,21 @@
       }
     },
     "parliament_question": {
-      "cases": 4,
+      "cases": 10,
       "legacy_events": {
-        "no_matching_url": 4
+        "no_matching_url": 10
       },
       "reviewed_events": {
-        "dated_event": 3,
+        "dated_event": 9,
         "no_matching_url": 1
       },
       "dashboard_events": {
-        "dated_event": 4
+        "dated_event": 10
       },
       "inventory_with_source": 1,
-      "any_dashboard_reference": 4,
+      "any_dashboard_reference": 10,
       "corpus": {
-        "not_evaluated": 4
+        "not_evaluated": 10
       }
     },
     "regulator_code": {
@@ -1359,6 +1378,208 @@
       "title": "New York chatbot toys moratorium · S9408A, Chapter 416",
       "url": "https://www.nysenate.gov/legislation/bills/2025/S9408",
       "event_date": "2026-11-24",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "IN-PQ-LS187-4191-Q",
+      "market": "IN",
+      "channel": "parliament_question",
+      "title": "Online money game prohibition and social game categorisation · question",
+      "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals",
+      "event_date": "2026-03-18",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "IN-PQ-LS187-4191-A",
+      "market": "IN",
+      "channel": "government_response",
+      "title": "Online money game prohibition and social game categorisation · response",
+      "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals",
+      "event_date": "2026-03-18",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "IN-PQ-LS187-5615-Q1",
+      "market": "IN",
+      "channel": "parliament_question",
+      "title": "Impact of online gaming on children · question",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps",
+      "event_date": "2026-03-27",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "IN-PQ-LS187-5615-A",
+      "market": "IN",
+      "channel": "government_response",
+      "title": "Impact of online gaming on children · response",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps",
+      "event_date": "2026-03-27",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "IN-PQ-RS267-2466-Q",
+      "market": "IN",
+      "channel": "parliament_question",
+      "title": "Data protection in online gaming platforms · question",
+      "url": "https://sansad.in/getFile/annex/267/AU2466_iYL0Rc.pdf?source=pqars",
+      "event_date": "2025-03-21",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "IN-PQ-RS267-2466-A",
+      "market": "IN",
+      "channel": "government_response",
+      "title": "Data protection in online gaming platforms · response",
+      "url": "https://sansad.in/getFile/annex/267/AU2466_iYL0Rc.pdf?source=pqars",
+      "event_date": "2025-03-21",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "IN-PQ-RS269-2227-Q",
+      "market": "IN",
+      "channel": "parliament_question",
+      "title": "Integration of esports in National Games · question",
+      "url": "https://sansad.in/getFile/annex/269/AU2227_m880Zr.pdf?source=pqars",
+      "event_date": "2025-12-18",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "IN-PQ-RS269-2227-A",
+      "market": "IN",
+      "channel": "government_response",
+      "title": "Integration of esports in National Games · response",
+      "url": "https://sansad.in/getFile/annex/269/AU2227_m880Zr.pdf?source=pqars",
+      "event_date": "2025-12-18",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "IN-PQ-RS265-1334-Q",
+      "market": "IN",
+      "channel": "parliament_question",
+      "title": "Online gaming and gambling rules · question",
+      "url": "https://sansad.in/getFile/annex/265/AU1334_haTq4V.pdf?source=pqars",
+      "event_date": "2024-08-02",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "IN-PQ-RS265-1334-A",
+      "market": "IN",
+      "channel": "government_response",
+      "title": "Online gaming and gambling rules · response",
+      "url": "https://sansad.in/getFile/annex/265/AU1334_haTq4V.pdf?source=pqars",
+      "event_date": "2024-08-02",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "IN-PQ-RS269-633-Q",
+      "market": "IN",
+      "channel": "parliament_question",
+      "title": "Expansion of esports · question",
+      "url": "https://sansad.in/getFile/annex/269/AU633_FvlEPu.pdf?source=pqars",
+      "event_date": "2025-12-04",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "IN-PQ-RS269-633-A",
+      "market": "IN",
+      "channel": "government_response",
+      "title": "Expansion of esports · response",
+      "url": "https://sansad.in/getFile/annex/269/AU633_FvlEPu.pdf?source=pqars",
+      "event_date": "2025-12-04",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "MX-EDS-2026-MS-1",
+      "market": "MX",
+      "channel": "legislation",
+      "title": "Decree on safe digital environments for children and adolescents",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5801237&fecha=14%2F10%2F2026",
+      "event_date": "2026-10-14",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "no_matching_url",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "canonical",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "TH-GAMES-WG-25691106",
+      "market": "TH",
+      "channel": "government_statement",
+      "title": "Game Industry Promotion Bill · ministerial drafting meeting",
+      "url": "https://depa.or.th/th/article-view/20261106_01",
+      "event_date": "2026-11-06",
       "date_kind": "event",
       "legacy_event": "no_matching_url",
       "reviewed_event": "dated_event",

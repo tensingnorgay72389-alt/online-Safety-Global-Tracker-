@@ -471,7 +471,8 @@ export default function Explorer() {
     if(e.id==='MS-46340330')return []
     if(e.id==='CA-C34-2026-MS-2')return [{...e,title:'Predecessor bill C-63 · lapsed',stage:'Prior session'}]
     if(e.id==='375f267ebdb5647ea93fc8811cd10695'&&!f.week)return [{...e,date:'2026-12-16',stage:'Introduced · House'}]
-    if(e.id==='AE-CR-106-2026-MS-1'||e.instrument==='MX-EDS-2026')return [{...e,stage:'Legacy date · requires confirmation',origin:'Original register · recheck publication and transition'}]
+    if(e.id==='AE-CR-106-2026-MS-1')return [{...e,stage:'Legacy date · requires confirmation',origin:'Original register · recheck publication and transition'}]
+    if(e.instrument==='MX-EDS-2026')return [{...e,stage:e.id.endsWith('MS-1')?'Signed and published':e.id.endsWith('MS-2')?'Effective':'Compliance reporting deadline (derived)',url:'https://dof.gob.mx/nota_detalle.php?codigo=5801237&fecha=14%2F10%2F2026',origin:'Register · dates verified against DOF'}]
     if(e.id==='AE-FD-26-2025-MS-1')return [{...e,summary:'Regularization period of up to one year, subject to extension. Enforcement date unverified.'}]
     return [e]
   }).filter(

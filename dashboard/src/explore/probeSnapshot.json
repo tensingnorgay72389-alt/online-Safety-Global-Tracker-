@@ -1034,6 +1034,514 @@
           "publication_date_status": "not_comparable"
         }
       ]
+    },
+    {
+      "id": "IN-PQ-LS187-4191-Q",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 263288,
+          "redirected": false,
+          "pdf_pages": 2,
+          "parser": "extracted",
+          "text_characters": 3977,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals",
+          "transport": "timeout",
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_evaluated"
+        },
+        {
+          "mode": "date retry",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 263288,
+          "redirected": false,
+          "pdf_pages": 2,
+          "parser": "extracted",
+          "text_characters": 3977,
+          "extracted_dates": [
+            "2026-03-18"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-LS187-4191-A",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 263288,
+          "redirected": false,
+          "pdf_pages": 2,
+          "parser": "extracted",
+          "text_characters": 3977,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals",
+          "transport": "timeout",
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_evaluated"
+        },
+        {
+          "mode": "date retry",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 263288,
+          "redirected": false,
+          "pdf_pages": 2,
+          "parser": "extracted",
+          "text_characters": 3977,
+          "extracted_dates": [
+            "2026-03-18"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-LS187-5615-Q1",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 112159,
+          "redirected": false,
+          "pdf_pages": 3,
+          "parser": "extracted",
+          "text_characters": 7508,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 112159,
+          "redirected": false,
+          "pdf_pages": 3,
+          "parser": "extracted",
+          "text_characters": 7508,
+          "extracted_dates": [
+            "2026-03-27"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-LS187-5615-A",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 112159,
+          "redirected": false,
+          "pdf_pages": 3,
+          "parser": "extracted",
+          "text_characters": 7508,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 112159,
+          "redirected": false,
+          "pdf_pages": 3,
+          "parser": "extracted",
+          "text_characters": 7508,
+          "extracted_dates": [
+            "2026-03-27"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-RS267-2466-Q",
+      "status": "partial OCR · matching cues",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/annex/267/AU2466_iYL0Rc.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 290839,
+          "redirected": false,
+          "pdf_pages": 3,
+          "parser": "partial_ocr",
+          "text_characters": 4890,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/annex/267/AU2466_iYL0Rc.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 290839,
+          "redirected": false,
+          "pdf_pages": 3,
+          "parser": "partial_ocr",
+          "text_characters": 4890,
+          "extracted_dates": [
+            "2025-03-21"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-RS267-2466-A",
+      "status": "partial OCR · matching cues",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/annex/267/AU2466_iYL0Rc.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 290839,
+          "redirected": false,
+          "pdf_pages": 3,
+          "parser": "partial_ocr",
+          "text_characters": 4890,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/annex/267/AU2466_iYL0Rc.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 290839,
+          "redirected": false,
+          "pdf_pages": 3,
+          "parser": "partial_ocr",
+          "text_characters": 4890,
+          "extracted_dates": [
+            "2025-03-21"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-RS269-2227-Q",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/annex/269/AU2227_m880Zr.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 361903,
+          "redirected": false,
+          "pdf_pages": 1,
+          "parser": "extracted",
+          "text_characters": 1352,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/annex/269/AU2227_m880Zr.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 361903,
+          "redirected": false,
+          "pdf_pages": 1,
+          "parser": "extracted",
+          "text_characters": 1352,
+          "extracted_dates": [
+            "2025-12-18"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-RS269-2227-A",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/annex/269/AU2227_m880Zr.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 361903,
+          "redirected": false,
+          "pdf_pages": 1,
+          "parser": "extracted",
+          "text_characters": 1352,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/annex/269/AU2227_m880Zr.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 361903,
+          "redirected": false,
+          "pdf_pages": 1,
+          "parser": "extracted",
+          "text_characters": 1352,
+          "extracted_dates": [
+            "2025-12-18"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-RS265-1334-Q",
+      "status": "partial OCR · matching cues",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/annex/265/AU1334_haTq4V.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 280971,
+          "redirected": false,
+          "pdf_pages": 2,
+          "parser": "partial_ocr",
+          "text_characters": 2161,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/annex/265/AU1334_haTq4V.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 280971,
+          "redirected": false,
+          "pdf_pages": 2,
+          "parser": "partial_ocr",
+          "text_characters": 2161,
+          "extracted_dates": [
+            "2024-08-02"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-RS265-1334-A",
+      "status": "partial OCR · matching cues",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/annex/265/AU1334_haTq4V.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 280971,
+          "redirected": false,
+          "pdf_pages": 2,
+          "parser": "partial_ocr",
+          "text_characters": 2161,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/annex/265/AU1334_haTq4V.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 280971,
+          "redirected": false,
+          "pdf_pages": 2,
+          "parser": "partial_ocr",
+          "text_characters": 2161,
+          "extracted_dates": [
+            "2024-08-02"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-RS269-633-Q",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/annex/269/AU633_FvlEPu.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 62680,
+          "redirected": false,
+          "pdf_pages": 1,
+          "parser": "extracted",
+          "text_characters": 1525,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/annex/269/AU633_FvlEPu.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 62680,
+          "redirected": false,
+          "pdf_pages": 1,
+          "parser": "extracted",
+          "text_characters": 1525,
+          "extracted_dates": [
+            "2025-12-04"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-RS269-633-A",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/annex/269/AU633_FvlEPu.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 62680,
+          "redirected": false,
+          "pdf_pages": 1,
+          "parser": "extracted",
+          "text_characters": 1525,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/annex/269/AU633_FvlEPu.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 62680,
+          "redirected": false,
+          "pdf_pages": 1,
+          "parser": "extracted",
+          "text_characters": 1525,
+          "extracted_dates": [
+            "2025-12-04"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "MX-EDS-2026-MS-1",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5801237&fecha=14%2F10%2F2026",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 93828,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 16281,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5801237&fecha=14%2F10%2F2026",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 93828,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 16281,
+          "extracted_dates": [
+            "2026-10-14"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "TH-GAMES-WG-25691106",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://www.depa.or.th/storage/app/media/scan.pdf/th/article-view/20261106_01",
+          "transport": "HTTP 403",
+          "text_characters": 0,
+          "extracted_dates": [],
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "official newsroom card destination",
+          "url": "https://depa.or.th/th/article-view/20261106_01",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 204269,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 7516,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
     }
   ],
   "index_repairs": [
@@ -1061,6 +1569,37 @@
       "market": "NP",
       "source": "https://moic.gov.np/category/243",
       "result": "Exact configured index and notice detail returned HTTP 503; indexed official notice/draft remains independently known, but source recovery incomplete. Do not infer absence or date the consultation report from the crawl date."
+    },
+    {
+      "market": "IN",
+      "source": "https://sansad.in/ls/questions/questions-and-answers",
+      "result": "Both chambers’ generic pages yielded two navigation links and no parliamentary records; now marked JavaScript required rather than successfully empty. Six public question/answer PDFs retrieved; explicit header answer dates recovered for all six (two PDFs have unresolved OCR pages). Broad current index discovery remains unverified."
+    },
+    {
+      "market": "MX",
+      "source": "https://dof.gob.mx/index.php?edicion=VES",
+      "result": "Generic old index returned 40 links including navigation. Official date/edition index yielded all three 14 October evening documents, including decree 5801237; morning edition has 15 documents. A 20 December morning issue explicitly reported no data. Pre-queue both editions for every date; exact DOF issue date recovered from decree header."
+    },
+    {
+      "market": "TH",
+      "source": "https://depa.or.th/th/all-news/news",
+      "result": "Generic parser missed click-card destinations; new adapter returned 12 dated cards. Official canonical link to 6 November drafting meeting retrieved all required short cues after prior alternate URL HTTP 403. Older unseen pages remain a coverage gate if the index has not crossed the date window."
+    },
+    {
+      "market": "PK",
+      "source": "https://pakistancode.gov.pk/pdffiles/administrator6a061efe0ed5bd153fa8b79b8eb4cba7.pdf",
+      "result": "Pakistan Code consolidated 2016 PECA as amended retrieved as 25-page partial sample, both short cues matched. Corroborating consolidated source only; original 2025 amendment document/date anchor still unretrieved, excluded from exact retrieval count."
     }
-  ]
+  ],
+  "supplemental": {
+    "cases": 14,
+    "unique_primary_documents": 8,
+    "retrieved": 14,
+    "full_extraction": 10,
+    "partial_ocr": 4,
+    "answer_or_issue_dates_recovered": 13,
+    "dated_official_index_match": 1,
+    "checked_at": "2026-12-27T17:21:34.797499+00:00",
+    "notes": "Six distinct India question/answer PDFs, one Mexican gazette decree and one Thailand government statement. Two India PDFs had unresolved OCR pages despite matching both question and answer cues. India dates are answer/sitting dates, not question-filing dates. Thai date verified on official newsroom card."
+  }
 }

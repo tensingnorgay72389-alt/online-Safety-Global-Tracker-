@@ -216,13 +216,16 @@
       "lens": "Online safety",
       "sector": "Video games",
       "sources": [
+        "https://depa.or.th/th/article-view/20261106_01",
         "https://www.prd.go.th/th/content/category/detail/id/33/iid/354330",
-        "https://www.depa.or.th/cn/article-view/20261106_01"
+        "https://www.depa.or.th/cn/article-view/20261106_01",
+        "https://www.depa.or.th/storage/app/media/file/o11-64.pdf/th/article-view/20250109_01",
+        "https://www.depa.or.th/storage/app/media/scan.pdf/th/article-view/20261106_01"
       ],
       "points": [],
       "context": [
-        "Current official clause text and legislative docket not verified. Youth protection was a policy objective. Random rewards, pricing, player spending, in-game purchases and age controls remain unverified.",
-        "Officials described registration for developers, producers, distributors and distribution platforms, oversight and a promotion fund."
+        "Government hearing was held on 9 January 2025, reported by PRD on 10 January. Not a verified consultation opening or closing date. The 6 November 2026 ministerial directions are not enacted provisions.",
+        "Drafting objectives: registration, industry oversight and incentives, privacy and safety. Precise age, paid random rewards, pricing, spending and in-game purchase clauses remain unverified."
       ],
       "evidence": "Government account dates the chaired session to 10 January and also refers to 9 January. Neither is treated as an opening or closing deadline. Scope includes industry development and youth protection.",
       "deadline": null
@@ -1679,10 +1682,12 @@
       "title": "Game Industry Promotion Bill principles",
       "stage": "Publication · Hearing",
       "deadline": "",
-      "summary": "Draft principles discussed at public hearing · Government account dates the chaired session to 10 January and also refers to 9 January. Neither is treated as an opening or closing deadline. Scope includes industry development and youth protection.",
+      "summary": "Agency account identifies hearing on 9 January 2025, with separate 10 January government reporting. No opening/closing deadline established. Industry promotion, oversight and registration were proposed.",
       "citations": [
         "https://www.prd.go.th/th/content/category/detail/id/33/iid/354330",
-        "https://www.depa.or.th/cn/article-view/20261106_01"
+        "https://www.depa.or.th/cn/article-view/20261106_01",
+        "https://www.depa.or.th/storage/app/media/file/o11-64.pdf/th/article-view/20250109_01",
+        "https://www.depa.or.th/storage/app/media/scan.pdf/th/article-view/20261106_01"
       ]
     },
     {
@@ -1703,7 +1708,12 @@
       "speaker": "ไชยชนก ชิดชอบ",
       "role": "Minister of Digital Economy and Society",
       "office": "Digital Economy Promotion Agency",
-      "summary": "The minister supported publisher registration and discussed developer registration and wider industry incentives. The agency was to revise the draft and consult stakeholders. These are drafting directions."
+      "summary": "Chidchob supported publisher registration, consideration of developer registration, proportionate fines, varied incentives and study of physical/card games. He emphasised economic growth alongside user safety and personal-data protection. Depa would revise the draft and consult stakeholders.",
+      "citations": [
+        "https://depa.or.th/th/article-view/20261106_01",
+        "https://www.depa.or.th/cn/article-view/20261106_01",
+        "https://www.depa.or.th/storage/app/media/scan.pdf/th/article-view/20261106_01"
+      ]
     },
     {
       "market": "TH",
@@ -4385,6 +4395,456 @@
       "origin": "Historical review · official chapter and calendar",
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "market": "IN",
+      "instrument": "IN-PROGA-2025",
+      "date": "2026-03-18",
+      "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals",
+      "title": "Online money game prohibition and social game categorisation",
+      "topic": "Gaming regulation and monetisation",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "gaming policy"
+      ],
+      "citations": [
+        "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official parliamentary answer date (question filing date not established)",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "IN-PQ-LS187-4191-Q",
+      "kind": "Question",
+      "stage": "Written question · answer date",
+      "summary": "Singh sought the mechanisms for enforcing the money-game prohibition, criteria for registering social and educational games, the timetable for training academies and research infrastructure, and details of incentives for indigenous sports training.",
+      "speaker": "Rao Rajendra Singh",
+      "office": "Lok Sabha",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "market": "IN",
+      "instrument": "IN-PROGA-2025",
+      "date": "2026-03-18",
+      "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals",
+      "title": "Online money game prohibition and social game categorisation",
+      "topic": "Gaming regulation and monetisation",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "gaming policy"
+      ],
+      "citations": [
+        "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official parliamentary answer date (question filing date not established)",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "IN-PQ-LS187-4191-A",
+      "kind": "Response",
+      "stage": "Government response",
+      "summary": "Murugan described prohibitions on money games, promotion and payments, blocking powers and criminal penalties. He cited the planned authority for classification, registration, codes and grievances, and the October 2025 draft rules consultation. He did not specify academy timelines or distinct categorisation criteria.",
+      "speaker": "L. Murugan",
+      "office": "Minister of State for Information and Broadcasting; Parliamentary Affairs",
+      "role": "Minister",
+      "target": "IN-PQ-LS187-4191-Q"
+    },
+    {
+      "market": "IN",
+      "instrument": "",
+      "date": "2026-03-27",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps",
+      "title": "Impact of online gaming on children",
+      "topic": "Gaming addiction and child safety",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "gaming policy"
+      ],
+      "citations": [
+        "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official parliamentary answer date (question filing date not established)",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "IN-PQ-LS187-5615-Q1",
+      "kind": "Question",
+      "stage": "Written question · answer date",
+      "summary": "The four co-signatories sought research on gaming impacts, particularly for children under 13, addiction-prevention measures, deaddiction centres and funding by state, including Andhra Pradesh, and awareness campaigns. This is a joint question; no separate personal policy positions are inferred.",
+      "speaker": "Prabhakar Reddy Vemireddy",
+      "office": "Lok Sabha",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "market": "IN",
+      "instrument": "",
+      "date": "2026-03-27",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps",
+      "title": "Impact of online gaming on children",
+      "topic": "Gaming addiction and child safety",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "gaming policy"
+      ],
+      "citations": [
+        "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official parliamentary answer date (question filing date not established)",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "IN-PQ-LS187-5615-Q2",
+      "kind": "Question",
+      "stage": "Written question · answer date",
+      "summary": "The four co-signatories sought research on gaming impacts, particularly for children under 13, addiction-prevention measures, deaddiction centres and funding by state, including Andhra Pradesh, and awareness campaigns. This is a joint question; no separate personal policy positions are inferred.",
+      "speaker": "Magunta Sreenivasulu Reddy",
+      "office": "Lok Sabha",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "market": "IN",
+      "instrument": "",
+      "date": "2026-03-27",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps",
+      "title": "Impact of online gaming on children",
+      "topic": "Gaming addiction and child safety",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "gaming policy"
+      ],
+      "citations": [
+        "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official parliamentary answer date (question filing date not established)",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "IN-PQ-LS187-5615-Q3",
+      "kind": "Question",
+      "stage": "Written question · answer date",
+      "summary": "The four co-signatories sought research on gaming impacts, particularly for children under 13, addiction-prevention measures, deaddiction centres and funding by state, including Andhra Pradesh, and awareness campaigns. This is a joint question; no separate personal policy positions are inferred.",
+      "speaker": "Putta Mahesh Kumar",
+      "office": "Lok Sabha",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "market": "IN",
+      "instrument": "",
+      "date": "2026-03-27",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps",
+      "title": "Impact of online gaming on children",
+      "topic": "Gaming addiction and child safety",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "gaming policy"
+      ],
+      "citations": [
+        "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official parliamentary answer date (question filing date not established)",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "IN-PQ-LS187-5615-Q4",
+      "kind": "Question",
+      "stage": "Written question · answer date",
+      "summary": "The four co-signatories sought research on gaming impacts, particularly for children under 13, addiction-prevention measures, deaddiction centres and funding by state, including Andhra Pradesh, and awareness campaigns. This is a joint question; no separate personal policy positions are inferred.",
+      "speaker": "G. M. Harish Balayogi",
+      "office": "Lok Sabha",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "market": "IN",
+      "instrument": "",
+      "date": "2026-03-27",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps",
+      "title": "Impact of online gaming on children",
+      "topic": "Gaming addiction and child safety",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "gaming policy"
+      ],
+      "citations": [
+        "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official parliamentary answer date (question filing date not established)",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "IN-PQ-LS187-5615-A",
+      "kind": "Response",
+      "stage": "Government response",
+      "summary": "Thakur cited intermediary duties, tax-related offshore blocking, 1,410 blocking directions covering betting/gambling/gaming websites and apps through February 2025, parental and teacher advisories, and state enforcement responsibilities. The answer did not provide an under-13 impact study or deaddiction centre funding data.",
+      "speaker": "Savitri Thakur",
+      "office": "Minister of State for Women and Child Development",
+      "role": "Minister",
+      "target": "IN-PQ-LS187-5615-Q1"
+    },
+    {
+      "market": "IN",
+      "instrument": "IN-DPDP-2023",
+      "date": "2025-03-21",
+      "url": "https://sansad.in/getFile/annex/267/AU2466_iYL0Rc.pdf?source=pqars",
+      "title": "Data protection in online gaming platforms",
+      "topic": "Gaming data protection, fraud and financial regulation",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "gaming policy"
+      ],
+      "citations": [
+        "https://sansad.in/getFile/annex/267/AU2466_iYL0Rc.pdf?source=pqars"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official parliamentary answer date (question filing date not established)",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "IN-PQ-RS267-2466-Q",
+      "kind": "Question",
+      "stage": "Written question · answer date",
+      "summary": "Beeran asked how government regulates gaming payment transactions and personal data, whether it had issued measures against gaming fraud and addiction, and how many financial malpractice and data breach cases had been reported by state during the previous three years.",
+      "speaker": "Haris Beeran",
+      "office": "Rajya Sabha",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "market": "IN",
+      "instrument": "IN-DPDP-2023",
+      "date": "2025-03-21",
+      "url": "https://sansad.in/getFile/annex/267/AU2466_iYL0Rc.pdf?source=pqars",
+      "title": "Data protection in online gaming platforms",
+      "topic": "Gaming data protection, fraud and financial regulation",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "gaming policy"
+      ],
+      "citations": [
+        "https://sansad.in/getFile/annex/267/AU2466_iYL0Rc.pdf?source=pqars"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official parliamentary answer date (question filing date not established)",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "IN-PQ-RS267-2466-A",
+      "kind": "Response",
+      "stage": "Government response",
+      "summary": "Prasada cited 30% income tax on net online-game winnings, 28% GST, data-security duties and cybercrime reporting, plus addiction advisories. NCRB collected no gaming-specific financial malpractice statistics and CERT-In had received no reported gaming-sector breach. This reflects the March 2025 position before the Gaming Act.",
+      "speaker": "Jitin Prasada",
+      "office": "Minister of State for Electronics and Information Technology",
+      "role": "Minister",
+      "target": "IN-PQ-RS267-2466-Q"
+    },
+    {
+      "market": "IN",
+      "instrument": "IN-PROGA-2025",
+      "date": "2025-12-18",
+      "url": "https://sansad.in/getFile/annex/269/AU2227_m880Zr.pdf?source=pqars",
+      "title": "Integration of esports in National Games",
+      "topic": "Esports industry promotion",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "gaming policy"
+      ],
+      "citations": [
+        "https://sansad.in/getFile/annex/269/AU2227_m880Zr.pdf?source=pqars"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official parliamentary answer date (question filing date not established)",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "IN-PQ-RS269-2227-Q",
+      "kind": "Question",
+      "stage": "Written question · answer date",
+      "summary": "Gupta sought inclusion of esports in the National Games to engage digitally oriented young people, details of anticipated benefits and challenges, and government measures promoting esports through youth training academies and collaboration with gaming platforms.",
+      "speaker": "Rajinder Gupta",
+      "office": "Rajya Sabha",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "market": "IN",
+      "instrument": "IN-PROGA-2025",
+      "date": "2025-12-18",
+      "url": "https://sansad.in/getFile/annex/269/AU2227_m880Zr.pdf?source=pqars",
+      "title": "Integration of esports in National Games",
+      "topic": "Esports industry promotion",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "gaming policy"
+      ],
+      "citations": [
+        "https://sansad.in/getFile/annex/269/AU2227_m880Zr.pdf?source=pqars"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official parliamentary answer date (question filing date not established)",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "IN-PQ-RS269-2227-A",
+      "kind": "Response",
+      "stage": "Government response",
+      "summary": "Mandaviya said decisions on National Games disciplines rest with the Indian Olympic Association, which had no proposal to include esports. He cited the 2025 Gaming Act’s promotion of esports and social gaming but provided no specific academy or partnership programme in this answer.",
+      "speaker": "Mansukh Mandaviya",
+      "office": "Minister of Youth Affairs and Sports",
+      "role": "Minister",
+      "target": "IN-PQ-RS269-2227-Q"
+    },
+    {
+      "market": "IN",
+      "instrument": "",
+      "date": "2024-08-02",
+      "url": "https://sansad.in/getFile/annex/265/AU1334_haTq4V.pdf?source=pqars",
+      "title": "Online gaming and gambling rules",
+      "topic": "Gaming regulation and skill/chance distinction",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "gaming policy"
+      ],
+      "citations": [
+        "https://sansad.in/getFile/annex/265/AU1334_haTq4V.pdf?source=pqars"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official parliamentary answer date (question filing date not established)",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "IN-PQ-RS265-1334-Q",
+      "kind": "Question",
+      "stage": "Written question · answer date",
+      "summary": "Patra asked for the legal framework and steps to regulate online games, how government would distinguish online gaming from gambling, and whether relevant regulations had been enacted or when implementation would take place.",
+      "speaker": "Sasmit Patra",
+      "office": "Rajya Sabha",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "market": "IN",
+      "instrument": "",
+      "date": "2024-08-02",
+      "url": "https://sansad.in/getFile/annex/265/AU1334_haTq4V.pdf?source=pqars",
+      "title": "Online gaming and gambling rules",
+      "topic": "Gaming regulation and skill/chance distinction",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "gaming policy"
+      ],
+      "citations": [
+        "https://sansad.in/getFile/annex/265/AU1334_haTq4V.pdf?source=pqars"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official parliamentary answer date (question filing date not established)",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "IN-PQ-RS265-1334-A",
+      "kind": "Response",
+      "stage": "Government response",
+      "summary": "Prasada pointed to April 2023 intermediary amendments, whose gaming obligations were tied to designation of three self-regulatory bodies followed by three months. Betting and gambling were state matters; unauthorised betting could constitute an offence. This was the historical pre-Gaming Act framework, not present commencement advice.",
+      "speaker": "Jitin Prasada",
+      "office": "Minister of State for Electronics and Information Technology",
+      "role": "Minister",
+      "target": "IN-PQ-RS265-1334-Q"
+    },
+    {
+      "market": "IN",
+      "instrument": "IN-PROGA-2025",
+      "date": "2025-12-04",
+      "url": "https://sansad.in/getFile/annex/269/AU633_FvlEPu.pdf?source=pqars",
+      "title": "Expansion of esports",
+      "topic": "Esports, startups and Indian game content",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "gaming policy"
+      ],
+      "citations": [
+        "https://sansad.in/getFile/annex/269/AU633_FvlEPu.pdf?source=pqars"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official parliamentary answer date (question filing date not established)",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "IN-PQ-RS269-633-Q",
+      "kind": "Question",
+      "stage": "Written question · answer date",
+      "summary": "Singh asked about developing esports, promoting Indian content and employment, encouraging sector startups, and creating Olympic-like esports competitions to nurture talent. She highlighted the industry’s scale relative to other creative sectors.",
+      "speaker": "Darshana Singh",
+      "office": "Rajya Sabha",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "market": "IN",
+      "instrument": "IN-PROGA-2025",
+      "date": "2025-12-04",
+      "url": "https://sansad.in/getFile/annex/269/AU633_FvlEPu.pdf?source=pqars",
+      "title": "Expansion of esports",
+      "topic": "Esports, startups and Indian game content",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "gaming policy"
+      ],
+      "citations": [
+        "https://sansad.in/getFile/annex/269/AU633_FvlEPu.pdf?source=pqars"
+      ],
+      "deadline": "",
+      "priority": true,
+      "origin": "Historical review · official parliamentary answer date (question filing date not established)",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "IN-PQ-RS269-633-A",
+      "kind": "Response",
+      "stage": "Government response",
+      "summary": "Mandaviya cited the 2025 Gaming Act’s esports and social gaming promotion objective. International sports bodies, including the IOC and relevant federations, were responsible for international competitions. The ministry disclaimed a role in organising Olympic-like competitions and gave no specific startup incentive details.",
+      "speaker": "Mansukh Mandaviya",
+      "office": "Minister of Youth Affairs and Sports",
+      "role": "Minister",
+      "target": "IN-PQ-RS269-633-Q"
     }
   ],
   "corrections": {
@@ -4647,7 +5107,8 @@
       "status": "binding statute",
       "points": [
         "Article 16(1) requires age and identity checks and withholding prescribed youth-harmful media from young people.",
-        "Article 24 requires covered real-time internet game providers within the statutory telecom notification scope to obtain parental authority consent when registering users under 16."
+        "Article 24 requires covered real-time internet game providers within the statutory telecom notification scope to obtain parental authority consent when registering users under 16.",
+        "Article 25 requires covered game providers to inform guardians of under-16 registered players about prescribed game characteristics, rating and monetisation policy."
       ],
       "context": [
         "original enactment · unknown",
@@ -4657,6 +5118,7 @@
         "Version dates do not establish first application of these duties. No universal social network requirement inferred. Enforcement unverified. Keep KR-BILL-2221679-2026 separate."
       ],
       "sources": [
+        "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20261008&lsiSeq=285397",
         "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026189719",
         "https://www.law.go.kr/LSW/lbook/lbFileDownload.do?flExt=pdf&lbookConflSeq=40499&lbookSeq=48171#page=52"
       ],
@@ -5157,22 +5619,24 @@
       "market": "MX",
       "title": "Entornos digitales seguros para niñas, niños y adolescentes",
       "points": [
-        "The Presidency describes design restrictions on minors’ exposure to violent, harassing or sexually abusive content and immediate removal of at-risk material from minors’ profiles."
+        "Articles 3–5 impose direct platform duties, explicitly including games and app stores.",
+        "Transitory Article 4 requires documentation and reporting of compliance measures within 30 calendar days."
       ],
       "context": [
-        "published · 2026-10-14",
-        "Unverified or inapplicable · signed, effective, compliance",
-        "Full gazette clauses, commencement, implementing deadlines and product-specific scope not independently rechecked. Keep original dates separate."
+        "Signed, published and effective · 2026-10-14",
+        "Compliance reporting deadline · 2026-11-13 (derived from 30 calendar days)",
+        "No nationwide minimum social-media age or specific loot-box rule established by this decree. Platform enforcement and later implementing proposals remain unverified."
       ],
       "sources": [
+        "https://dof.gob.mx/nota_detalle.php?codigo=5801237&fecha=14%2F10%2F2026",
         "https://sidof.segob.gob.mx/notas/docFuente/5801237",
         "https://sidof.segob.gob.mx/notas/5801237",
         "https://www.gob.mx/presidencia/prensa/presidenta-claudia-sheinbaum-firma-decreto-de-entornos-digitales-seguros-para-ninas-ninos-y-adolescentes"
       ],
-      "status": "Gazette publication confirmed · substantive review partial",
-      "sector": "General / other",
+      "status": "Binding decree · effective 14 October 2026",
+      "sector": "Social media",
       "lens": "Online safety",
-      "evidence": "high on publication, provisional on scope",
+      "evidence": "Reviewed full official DOF text and transitional clauses; no platform enforcement verified.",
       "alert": false,
       "historical_not_new": true
     },

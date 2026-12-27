@@ -709,6 +709,235 @@
         "9408",
         "signed chap.416"
       ]
+    },
+    {
+      "id": "IN-PQ-LS187-4191-Q",
+      "market": "IN",
+      "channel": "parliament_question",
+      "title": "Online money game prohibition and social game categorisation · question",
+      "urls": [
+        "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals"
+      ],
+      "event_date": "2026-03-18",
+      "event_type": "Question",
+      "date_kind": "event",
+      "text_cues": [
+        "RAO RAJENDRA SINGH",
+        "social and educational games"
+      ]
+    },
+    {
+      "id": "IN-PQ-LS187-4191-A",
+      "market": "IN",
+      "channel": "government_response",
+      "title": "Online money game prohibition and social game categorisation · response",
+      "urls": [
+        "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals"
+      ],
+      "event_date": "2026-03-18",
+      "event_type": "Response",
+      "date_kind": "event",
+      "text_cues": [
+        "DR. L. MURUGAN",
+        "Online Gaming Authority"
+      ]
+    },
+    {
+      "id": "IN-PQ-LS187-5615-Q1",
+      "market": "IN",
+      "channel": "parliament_question",
+      "title": "Impact of online gaming on children · question",
+      "urls": [
+        "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps"
+      ],
+      "event_date": "2026-03-27",
+      "event_type": "Question",
+      "date_kind": "event",
+      "text_cues": [
+        "PRABHAKAR REDDY VEMIREDDY",
+        "impact of online gaming on children"
+      ]
+    },
+    {
+      "id": "IN-PQ-LS187-5615-A",
+      "market": "IN",
+      "channel": "government_response",
+      "title": "Impact of online gaming on children · response",
+      "urls": [
+        "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps"
+      ],
+      "event_date": "2026-03-27",
+      "event_type": "Response",
+      "date_kind": "event",
+      "text_cues": [
+        "SAVITRI THAKUR",
+        "1410 blocking directions"
+      ]
+    },
+    {
+      "id": "IN-PQ-RS267-2466-Q",
+      "market": "IN",
+      "channel": "parliament_question",
+      "title": "Data protection in online gaming platforms · question",
+      "urls": [
+        "https://sansad.in/getFile/annex/267/AU2466_iYL0Rc.pdf?source=pqars"
+      ],
+      "event_date": "2025-03-21",
+      "event_type": "Question",
+      "date_kind": "event",
+      "text_cues": [
+        "HARIS BEERAN",
+        "financial malpractice"
+      ]
+    },
+    {
+      "id": "IN-PQ-RS267-2466-A",
+      "market": "IN",
+      "channel": "government_response",
+      "title": "Data protection in online gaming platforms · response",
+      "urls": [
+        "https://sansad.in/getFile/annex/267/AU2466_iYL0Rc.pdf?source=pqars"
+      ],
+      "event_date": "2025-03-21",
+      "event_type": "Response",
+      "date_kind": "event",
+      "text_cues": [
+        "JITIN PRASADA",
+        "CERT-In"
+      ]
+    },
+    {
+      "id": "IN-PQ-RS269-2227-Q",
+      "market": "IN",
+      "channel": "parliament_question",
+      "title": "Integration of esports in National Games · question",
+      "urls": [
+        "https://sansad.in/getFile/annex/269/AU2227_m880Zr.pdf?source=pqars"
+      ],
+      "event_date": "2025-12-18",
+      "event_type": "Question",
+      "date_kind": "event",
+      "text_cues": [
+        "RAJINDER GUPTA",
+        "National Games"
+      ]
+    },
+    {
+      "id": "IN-PQ-RS269-2227-A",
+      "market": "IN",
+      "channel": "government_response",
+      "title": "Integration of esports in National Games · response",
+      "urls": [
+        "https://sansad.in/getFile/annex/269/AU2227_m880Zr.pdf?source=pqars"
+      ],
+      "event_date": "2025-12-18",
+      "event_type": "Response",
+      "date_kind": "event",
+      "text_cues": [
+        "MANSUKH MANDAVIYA",
+        "Indian Olympic Association"
+      ]
+    },
+    {
+      "id": "IN-PQ-RS265-1334-Q",
+      "market": "IN",
+      "channel": "parliament_question",
+      "title": "Online gaming and gambling rules · question",
+      "urls": [
+        "https://sansad.in/getFile/annex/265/AU1334_haTq4V.pdf?source=pqars"
+      ],
+      "event_date": "2024-08-02",
+      "event_type": "Question",
+      "date_kind": "event",
+      "text_cues": [
+        "SASMIT PATRA",
+        "online gambling"
+      ]
+    },
+    {
+      "id": "IN-PQ-RS265-1334-A",
+      "market": "IN",
+      "channel": "government_response",
+      "title": "Online gaming and gambling rules · response",
+      "urls": [
+        "https://sansad.in/getFile/annex/265/AU1334_haTq4V.pdf?source=pqars"
+      ],
+      "event_date": "2024-08-02",
+      "event_type": "Response",
+      "date_kind": "event",
+      "text_cues": [
+        "JITIN PRASADA",
+        "self-regulatory"
+      ]
+    },
+    {
+      "id": "IN-PQ-RS269-633-Q",
+      "market": "IN",
+      "channel": "parliament_question",
+      "title": "Expansion of esports · question",
+      "urls": [
+        "https://sansad.in/getFile/annex/269/AU633_FvlEPu.pdf?source=pqars"
+      ],
+      "event_date": "2025-12-04",
+      "event_type": "Question",
+      "date_kind": "event",
+      "text_cues": [
+        "DARSHANA SINGH",
+        "e-sports"
+      ]
+    },
+    {
+      "id": "IN-PQ-RS269-633-A",
+      "market": "IN",
+      "channel": "government_response",
+      "title": "Expansion of esports · response",
+      "urls": [
+        "https://sansad.in/getFile/annex/269/AU633_FvlEPu.pdf?source=pqars"
+      ],
+      "event_date": "2025-12-04",
+      "event_type": "Response",
+      "date_kind": "event",
+      "text_cues": [
+        "MANSUKH MANDAVIYA",
+        "international sports bodies"
+      ]
+    },
+    {
+      "id": "MX-EDS-2026-MS-1",
+      "market": "MX",
+      "channel": "legislation",
+      "title": "Decree on safe digital environments for children and adolescents",
+      "urls": [
+        "https://dof.gob.mx/nota_detalle.php?codigo=5801237&fecha=14%2F10%2F2026",
+        "https://sidof.segob.gob.mx/notas/docFuente/5801237"
+      ],
+      "event_date": "2026-10-14",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "mecanismos confiables",
+        "videojuegos",
+        "90 días hábiles"
+      ]
+    },
+    {
+      "id": "TH-GAMES-WG-25691106",
+      "market": "TH",
+      "channel": "government_statement",
+      "title": "Game Industry Promotion Bill · ministerial drafting meeting",
+      "urls": [
+        "https://depa.or.th/th/article-view/20261106_01",
+        "https://www.depa.or.th/storage/app/media/scan.pdf/th/article-view/20261106_01",
+        "https://www.depa.or.th/cn/article-view/20261106_01"
+      ],
+      "event_date": "2026-11-06",
+      "event_type": "Statement",
+      "date_kind": "event",
+      "text_cues": [
+        "ไชยชนก",
+        "Publisher",
+        "Developer"
+      ]
     }
   ],
   "comparison_window": {

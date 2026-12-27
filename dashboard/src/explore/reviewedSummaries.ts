@@ -663,6 +663,44 @@ export const detailedLaws: Record<string,DetailedLaw> = {
    p(A,'BPC ss22604.5, 22605','The new provision sunsets January 2031; chapter-level civil liability applies under the enacted bill’s digest.'),
   ],supplemental:[{title:'General statutory commencement calendar',url:'https://www.senate.ca.gov/legislative-deadlines'}]},
 
+ 'MX-EDS-2026':{
+  source:'https://dof.gob.mx/nota_detalle.php?codigo=5801237&fecha=14%2F10%2F2026',scope:'Digital intermediary services enabling user interaction, communication or sharing, explicitly social networks, games and app stores.',authority:'Federal executive and competent national authorities',
+  tierNote:'Children and adolescents are the protected group; no separate risk tiers or universal minimum account age. Effective 14 October 2026; compliance actions due within 30 calendar days (13 November, derived).',
+  points:[
+   p(S,'Art. 3','Prevent minor access, exposure or recommendation of specified harmful categories, including harassment, sexual abuse, hateful or violent incitement and self-harm content.'),
+   p(S,'Art. 4(I)','Implement trustworthy age identification beyond self-declaration.'),
+   p(S,'Art. 4(II–IV)','Publish age classification, moderation and removal criteria; enable technical implementation and immediately remove covered accounts or content.'),
+   p(S,'Art. 4(V–VI)','Provide continuously available accessible reporting tools and mechanisms for parents or guardians to supervise minor accounts.'),
+   p(S,'Art. 4(VII–VIII)','Ensure safety by design and activate the strongest available privacy and safety defaults for new accounts.'),
+   p(G,'Art. 2, Arts. 3–4','Interactive video games and app stores expressly fall within platform scope. Apply the same age, moderation, reporting and parental safeguards; no specific loot-box or spending rule in this decree.'),
+   p(O,'Art. 4(IX)','Periodically assess design, functionality, recommender and interaction risks, implement reasonable mitigation and share statistical patterns with authorities.'),
+   p(O,'Art. 5(I–II)','Maintain a specialised 24/7 justice-authority contact with immediate technical capacity; retain removed digital evidence for at least 90 working days.'),
+   p(O,'Art. 5(III)','Immediately alert competent national authorities about accounts or content threatening children’s life, dignity, safety, integrity or privacy.'),
+   p(O,'Transitory Art. 4','Document and report implemented compliance actions within 30 calendar days of commencement.'),
+  ]},
+ 'KR-YOUTH-2024':{
+  source:'https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20261008&lsiSeq=285397',scope:'Youth-harmful media and specified real-time internet game providers; consolidated text version effective October 2026.',authority:'Ministry of Gender Equality and Family and competent review bodies',
+  tierNote:'General youth threshold under 19, excluding persons from 1 January of the year they turn 19; separate under-16 consent and guardian information for covered internet games.',
+  points:[
+   p(S,'Arts. 2, 7, 11','Identify media formally determined or notified as harmful to youth; rules concern designated media, not every social network.'),
+   p(S,'Arts. 13–14','Apply required harmful-media labelling and, where required, protect electronic previews from exposure before age/identity checks.'),
+   p(S,'Art. 16(1)','Verify age and identity and withhold prescribed youth-harmful media from minors.'),
+   p(G,'Art. 13(1)','Producers, importers, duplicators or providers of game products designated youth-harmful must display the prescribed warning.'),
+   p(G,'Art. 24(1)','Covered real-time internet game providers must obtain guardian consent to registration of users under 16.'),
+   p(G,'Art. 25(1)','Inform guardians of registered under-16 users about prescribed game information, including characteristics, classification and monetisation policy.'),
+   p(O,'Art. 23','Qualifying online youth-harmful media violations may result in public disclosure of provider identity and conduct.'),
+  ],supplemental:[{title:'Enforcement decree version from October 2026',url:'https://www.law.go.kr/lsInfoP.do?efYd=20261008&lsiSeq=289973'}]},
+ 'TH-GAMES-HEARING-2568':{
+  source:'https://depa.or.th/th/article-view/20261106_01',scope:'Proposal for the games industry; principles and subsequent ministerial drafting directions, not verified enacted clauses.',authority:'Digital Economy and Society Ministry / depa',
+  tierNote:'Draft under revision as of 6 November 2026. No verified final text, age/risk tiers, monetary thresholds or commencement date.',
+  points:[
+   p(G,'January 2025 hearing','Proposed registration for game businesses, developers, distributors and distribution platforms, plus oversight standards and industry promotion.'),
+   p(G,'November 2026 drafting','Minister supported publisher registration and consideration of developer registration as an industry data and support mechanism.'),
+   p(G,'November 2026 drafting','Proposed proportionate fines and review of incentives beyond the promotion fund; develop links to other creative industries and Thai intellectual property.'),
+   p(G,'November 2026 drafting','Study the treatment of physical and card games; these are not yet verified additions to the bill’s legal scope.'),
+   p(G,'November 2026 drafting','Maintain user safety, personal data protection and controls against inappropriate collection of user information alongside economic promotion. No definitive loot-box, spending or age-control clauses available.'),
+  ],supplemental:[{title:'Official January 2025 hearing account',url:'https://www.depa.or.th/storage/app/media/file/o11-64.pdf/th/article-view/20250109_01'}]},
+
 }
 export const wordCount=(s:string)=>s.trim().split(/\s+/).filter(Boolean).length
 export type PoliticalDigest={ text:string; source:string; basis:'Reviewed primary source' }
@@ -671,6 +709,13 @@ const hansard='https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2
 const written=(q:string,date='2026-12-11')=>'https://questions-statements.parliament.uk/written-questions/detail/'+date+'/'+q
 // Explicit official cross-references and same-document government answers, preserving original event identities.
 export const verifiedGovernmentLinks:Record<string,string[]>={
+ "IN-PQ-LS187-4191-A":["IN-PQ-LS187-4191-Q"],
+ "IN-PQ-LS187-5615-A":["IN-PQ-LS187-5615-Q1", "IN-PQ-LS187-5615-Q2", "IN-PQ-LS187-5615-Q3", "IN-PQ-LS187-5615-Q4"],
+ "IN-PQ-RS267-2466-A":["IN-PQ-RS267-2466-Q"],
+ "IN-PQ-RS269-2227-A":["IN-PQ-RS269-2227-Q"],
+ "IN-PQ-RS265-1334-A":["IN-PQ-RS265-1334-Q"],
+ "IN-PQ-RS269-633-A":["IN-PQ-RS269-633-Q"],
+
  'JP-DIET-217-116-A':['JP-DIET-217-116-Q'],
  'JP-DIET-217-123-A':['JP-DIET-217-123-Q'],
 
@@ -684,6 +729,23 @@ export const verifiedGovernmentLinks:Record<string,string[]>={
 const mddi='https://www.mddi.gov.sg/newsroom/'
 const sg=(slug:string)=>mddi+slug+'/'
 export const politics:Record<string,PoliticalDigest>={
+ "IN-PQ-LS187-4191-Q":d("Singh sought the mechanisms for enforcing the money-game prohibition, criteria for registering social and educational games, the timetable for training academies and research infrastructure, and details of incentives for indigenous sports training.","https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals"),
+ "IN-PQ-LS187-4191-A":d("Murugan described prohibitions on money games, promotion and payments, blocking powers and criminal penalties. He cited the planned authority for classification, registration, codes and grievances, and the October 2025 draft rules consultation. He did not specify academy timelines or distinct categorisation criteria.","https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals"),
+ "IN-PQ-LS187-5615-Q1":d("The four co-signatories sought research on gaming impacts, particularly for children under 13, addiction-prevention measures, deaddiction centres and funding by state, including Andhra Pradesh, and awareness campaigns. This is a joint question; no separate personal policy positions are inferred.","https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps"),
+ "IN-PQ-LS187-5615-Q2":d("The four co-signatories sought research on gaming impacts, particularly for children under 13, addiction-prevention measures, deaddiction centres and funding by state, including Andhra Pradesh, and awareness campaigns. This is a joint question; no separate personal policy positions are inferred.","https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps"),
+ "IN-PQ-LS187-5615-Q3":d("The four co-signatories sought research on gaming impacts, particularly for children under 13, addiction-prevention measures, deaddiction centres and funding by state, including Andhra Pradesh, and awareness campaigns. This is a joint question; no separate personal policy positions are inferred.","https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps"),
+ "IN-PQ-LS187-5615-Q4":d("The four co-signatories sought research on gaming impacts, particularly for children under 13, addiction-prevention measures, deaddiction centres and funding by state, including Andhra Pradesh, and awareness campaigns. This is a joint question; no separate personal policy positions are inferred.","https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps"),
+ "IN-PQ-LS187-5615-A":d("Thakur cited intermediary duties, tax-related offshore blocking, 1,410 blocking directions covering betting/gambling/gaming websites and apps through February 2025, parental and teacher advisories, and state enforcement responsibilities. The answer did not provide an under-13 impact study or deaddiction centre funding data.","https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps"),
+ "IN-PQ-RS267-2466-Q":d("Beeran asked how government regulates gaming payment transactions and personal data, whether it had issued measures against gaming fraud and addiction, and how many financial malpractice and data breach cases had been reported by state during the previous three years.","https://sansad.in/getFile/annex/267/AU2466_iYL0Rc.pdf?source=pqars"),
+ "IN-PQ-RS267-2466-A":d("Prasada cited 30% income tax on net online-game winnings, 28% GST, data-security duties and cybercrime reporting, plus addiction advisories. NCRB collected no gaming-specific financial malpractice statistics and CERT-In had received no reported gaming-sector breach. This reflects the March 2025 position before the Gaming Act.","https://sansad.in/getFile/annex/267/AU2466_iYL0Rc.pdf?source=pqars"),
+ "IN-PQ-RS269-2227-Q":d("Gupta sought inclusion of esports in the National Games to engage digitally oriented young people, details of anticipated benefits and challenges, and government measures promoting esports through youth training academies and collaboration with gaming platforms.","https://sansad.in/getFile/annex/269/AU2227_m880Zr.pdf?source=pqars"),
+ "IN-PQ-RS269-2227-A":d("Mandaviya said decisions on National Games disciplines rest with the Indian Olympic Association, which had no proposal to include esports. He cited the 2025 Gaming Act’s promotion of esports and social gaming but provided no specific academy or partnership programme in this answer.","https://sansad.in/getFile/annex/269/AU2227_m880Zr.pdf?source=pqars"),
+ "IN-PQ-RS265-1334-Q":d("Patra asked for the legal framework and steps to regulate online games, how government would distinguish online gaming from gambling, and whether relevant regulations had been enacted or when implementation would take place.","https://sansad.in/getFile/annex/265/AU1334_haTq4V.pdf?source=pqars"),
+ "IN-PQ-RS265-1334-A":d("Prasada pointed to April 2023 intermediary amendments, whose gaming obligations were tied to designation of three self-regulatory bodies followed by three months. Betting and gambling were state matters; unauthorised betting could constitute an offence. This was the historical pre-Gaming Act framework, not present commencement advice.","https://sansad.in/getFile/annex/265/AU1334_haTq4V.pdf?source=pqars"),
+ "IN-PQ-RS269-633-Q":d("Singh asked about developing esports, promoting Indian content and employment, encouraging sector startups, and creating Olympic-like esports competitions to nurture talent. She highlighted the industry’s scale relative to other creative sectors.","https://sansad.in/getFile/annex/269/AU633_FvlEPu.pdf?source=pqars"),
+ "IN-PQ-RS269-633-A":d("Mandaviya cited the 2025 Gaming Act’s esports and social gaming promotion objective. International sports bodies, including the IOC and relevant federations, were responsible for international competitions. The ministry disclaimed a role in organising Olympic-like competitions and gave no specific startup incentive details.","https://sansad.in/getFile/annex/269/AU633_FvlEPu.pdf?source=pqars"),
+ "TH-GAMES-WG-25691106":d("Chidchob supported publisher registration, consideration of developer registration, proportionate fines, varied incentives and study of physical/card games. He emphasised economic growth alongside user safety and personal-data protection. Depa would revise the draft and consult stakeholders.","https://depa.or.th/th/article-view/20261106_01"),
+
  'JP-DIET-217-116-Q':d("Yahata asked whether existing copyright and competition laws adequately address unauthorized AI alteration of Japanese games, anime and other creative works. She sought dedicated regulation, stronger platform removal obligations and remedies for creators and brands, as well as measures against harmful cross-border misinformation.","https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a217116.htm"),
  'JP-DIET-217-116-A':d("The Cabinet said existing laws may apply case by case and favoured combining law with voluntary guidance, reserving regulation for risks industry cannot address. It cited the platform law’s complaint-response obligations and existing IP support. It did not commit to separate deepfake legislation or a compensation scheme.","https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/b217116.htm"),
  'JP-DIET-217-123-Q':d("Kitano argued that the revised platform law did not protect users against arbitrary moderation. She asked about appeal mechanisms, government review or corrective authority, an independent out-of-court dispute process and whether authorities had investigated unjustified removal decisions or platform rules.","https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a217123.htm"),

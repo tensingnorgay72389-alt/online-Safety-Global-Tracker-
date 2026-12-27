@@ -5,7 +5,7 @@ import re
 import subprocess
 import tempfile
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import parse_qs, quote, urlencode, urljoin, urlsplit, urldefrag
 from urllib.request import Request, urlopen
@@ -120,6 +120,75 @@ def index_url(source, since, until=None):
     return url + "?" + urlencode(params, doseq=True)
 
 
+def index_urls(source, since, until):
+    """Pre-queue every independently addressed gazette issue.
+
+    A failed day or edition must not stop discovery of the next day. The
+    archive applies the exact rolling cutoff to the resulting documents.
+    """
+    u=urlsplit(source.url)
+    ed=parse_qs(u.query).get("edicion",[""])[0]
+    if u.hostname in ("dof.gob.mx","www.dof.gob.mx") and u.path=="/index.php" and ed in ("MAT","VES"):
+        start=datetime.strptime(since,"%Y-%m-%d").date()
+        current=datetime.strptime(until,"%Y-%m-%d").date()
+        result=[]
+        while current>=start:
+            result.append(u._replace(query=urlencode(dict(day=current.day,month=current.month,year=current.year,edicion=ed))).geturl())
+            current-=timedelta(days=1)
+        return result
+    return [index_url(source,since,until)]
+
+
+def dof_index(url,soup):
+    """Official date- and edition-addressed Mexican gazette, no topic filter."""
+    u=urlsplit(url)
+    if u.hostname not in ("dof.gob.mx","www.dof.gob.mx") or u.path!="/index.php":
+        return None
+    params=parse_qs(u.query)
+    ed=params.get("edicion",[""])[0]
+    if ed not in ("MAT","VES") or not all(k in params for k in ("day","month","year")):
+        return None
+    try:
+        stamp=datetime(int(params["year"][0]),int(params["month"][0]),int(params["day"][0])).date().isoformat()
+    except (ValueError,TypeError):
+        raise ValueError("index_layout_changed")
+    # The official page explicitly reports no issue for selected dates. An
+    # absent list, HTTP error, or a layout change is not an empty edition.
+    text=soup.get_text(" ",strip=True)
+    if "No hay datos para la fecha seleccionada" in text:
+        if soup.select('a[href*="/nota_detalle.php?codigo="]'):
+            raise ValueError("index_layout_changed")
+        return [("empty",url,"","","")]
+    edition="Matutina" if ed=="MAT" else "Vespertina"
+    headers=[]
+    for field in soup.select("span"):
+        match=re.fullmatch(r"Fecha:\s*(\d{1,2}/\d{1,2}/\d{4})\s*-\s*Edición\s+(Matutina|Vespertina)",field.get_text(" ",strip=True))
+        if match:
+            try:
+                headers.append((datetime.strptime(match[1],"%d/%m/%Y").date().isoformat(),match[2]))
+            except ValueError:
+                continue
+    if set(headers)!={(stamp,edition)}:
+        raise ValueError("index_layout_changed")
+    rows={}
+    for anchor in soup.select('a[href*="nota_detalle.php?codigo="]'):
+        target=urlsplit(urljoin(url,anchor["href"]))
+        q=parse_qs(target.query)
+        if target.hostname!=u.hostname or target.path!="/nota_detalle.php" or not q.get("codigo",[""])[0].isdigit():
+            continue
+        try:
+            date=datetime.strptime(q.get("fecha",[""])[0],"%d/%m/%Y").date().isoformat()
+        except ValueError:
+            continue
+        title=anchor.get_text(" ",strip=True)
+        if date==stamp and title:
+            link=target._replace(query=urlencode({"codigo":q["codigo"][0],"fecha":q["fecha"][0]}),fragment="").geturl()
+            rows[link]=("doc",link,title,stamp,"")
+    if not rows:
+        raise ValueError("index_layout_changed")
+    return list(rows.values())
+
+
 def next_uk(url, rows, total):
     match = re.search(r"[?&]skip=(\d+)", url, re.I)
     if match and rows:
@@ -212,6 +281,46 @@ def govinfo_publication(url):
         except ValueError:
             pass
     return ""
+
+
+def sansad_question_header(url, body):
+    """The official PDF heading dates the answer/sitting, not the filing date.
+
+    Preserve the complete question and answer in one source document. Never
+    take a date from a cited law or later answer paragraph.
+    """
+    u=urlsplit(url)
+    if u.hostname not in ("sansad.in","www.sansad.in") or not re.match(r"/getFile/(?:lsapps/)?(?:loksabhaquestions/annex/|annex/)\d+/",u.path,re.I):
+        return "", ""
+    heading=body.split("[page 2]",1)[0][:1600]
+    house=re.search(r"\b(LOK\s+SABHA|RAJYA\s+SABHA)\b",heading,re.I)
+    question=re.search(r"\b(?:UNSTARRED|STARRED)\s+QUESTION\s*\.?\s*NO\.?\s*[-:]?\s*(\d+)\b",heading,re.I)
+    answers=re.findall(r"\b(?:TO\s+BE\s+ANSWERED|ANSWERED)\s+ON\s*[-:]?\s*(\d{1,2}[./-]\d{1,2}[./-]\d{4})\b",heading,re.I)
+    if not house or not question or len(set(answers))!=1:
+        return "", ""
+    try:
+        stamp=datetime.strptime(re.sub(r"[./-]","/",answers[0]),"%d/%m/%Y").date().isoformat()
+    except ValueError:
+        return "", ""
+    return f"{house[1].title()} · question {question[1]} · answer date {stamp}", stamp
+
+
+def dof_publication(url, soup):
+    """Read the document's printed DOF date, not an arbitrary body date."""
+    u=urlsplit(url)
+    if u.hostname not in ("dof.gob.mx","www.dof.gob.mx") or u.path!="/nota_detalle.php":
+        return ""
+    dates=set()
+    for field in soup.select("b,strong"):
+        match=re.fullmatch(r"DOF:\s*(\d{1,2}/\d{1,2}/\d{4})",field.get_text(" ",strip=True))
+        if match:
+            try:
+                dates.add(datetime.strptime(match[1],"%d/%m/%Y").date().isoformat())
+            except ValueError:
+                continue
+    if len(dates)!=1:
+        return ""
+    return dates.pop()
 
 
 def api_records(url, data, until=None):
@@ -587,6 +696,41 @@ def official_index(url, soup, since):
     return rows
 
 
+def depa_news(url,soup,since=None):
+    """Public Thai depa cards use literal click destinations, not anchor hrefs."""
+    u=urlsplit(url)
+    if u.hostname not in ("depa.or.th","www.depa.or.th") or u.path.rstrip("/")!="/th/all-news/news":
+        return None
+    abbreviations="ม.ค. ก.พ. มี.ค. เม.ย. พ.ค. มิ.ย. ก.ค. ส.ค. ก.ย. ต.ค. พ.ย. ธ.ค.".split()
+    rows=[]
+    for card in soup.select(".card-block[onclick]"):
+        link=re.fullmatch(r"window\.location\.href=['\"](https://(?:www\.)?depa\.or\.th/th/article-view/\d{8}_\d+)['\"];?",card.get("onclick","").strip())
+        title=card.select_one(".card-content")
+        icon=card.select_one('img[alt="icon calendar"]')
+        if not link or not title or not icon:
+            raise ValueError("index_layout_changed")
+        date=re.fullmatch(r"(\d{1,2})\s+(\S+)\s+(\d{4})",icon.parent.get_text(" ",strip=True))
+        if not date or date[2] not in abbreviations:
+            stamp=""
+        else:
+            try:
+                year=int(date[3])
+                if 2500<=year<2600:
+                    year-=543
+                stamp=datetime(year,abbreviations.index(date[2])+1,int(date[1])).date().isoformat() if 2000<=year<2100 else ""
+            except ValueError:
+                stamp=""
+        rows.append(("doc",link[1],title.get_text(" ",strip=True),stamp,""))
+    if not rows:
+        raise ValueError("index_layout_changed")
+    # The visible first page is not proof of completeness. If it has not
+    # crossed the cutoff and old-page controls are not enumerated, retain a
+    # visible audit gap instead of a false complete result.
+    if since and not any(x[3] and x[3]<since for x in rows):
+        rows.append(("undated",url,"Additional news pages not verified","",""))
+    return rows
+
+
 def contentforum_consultations(url, soup):
     """CMCF consultation paper and report have different publication semantics.
 
@@ -641,7 +785,9 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         if len(data)>24_000_000:
             raise ValueError("large_file")
     if mime == "application/pdf" or data.startswith(b"%PDF"):
-        yield "body", url, "", govinfo_publication(url), pdf_text(data, source.market)
+        body=pdf_text(data, source.market)
+        title, stamp=sansad_question_header(url,body)
+        yield "body", url, title, stamp or govinfo_publication(url), body
         return
     if "json" in mime or data.lstrip().startswith(b"{"):
         if urlsplit(url).hostname=="digital.parliament.gov.np" and urlsplit(url).path=="/portal/baithak-meetings":
@@ -672,9 +818,15 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
                 yield "body", url, listing_title, "", card.get_text("\n", strip=True)
                 return
         raise ValueError("unmatched_consultation")
+    if not detail and host in ("sansad.in","www.sansad.in") and urlsplit(url).path.rstrip("/") in ("/ls/questions/questions-and-answers","/rs/questions/questions-and-answers") and not soup.select('a[href*="/getFile/"]'):
+        raise ValueError("javascript_required")
     if not detail:
         from .vn_ph import listing
-        rows = contentforum_consultations(url,soup)
+        rows = dof_index(url,soup)
+        if rows is None:
+            rows = depa_news(url,soup,since)
+        if rows is None:
+            rows = contentforum_consultations(url,soup)
         if rows is None:
             rows = listing(url,soup)
         if rows is None:
@@ -728,6 +880,8 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
     published = (stamp.get("content") or stamp.get("datetime") or "") if stamp else ""
     if detail and govinfo_publication(url):
         published=govinfo_publication(url)
+    if detail and dof_publication(url,soup):
+        published=dof_publication(url,soup)
     if detail and host in ("mddi.gov.sg","www.mddi.gov.sg") and urlsplit(url).path.startswith("/newsroom/"):
         # Isomer newsroom date in the article header; do not borrow a date from the answer body.
         dates={day(t.get_text(" ",strip=True)) for t in main.select("p.prose-label-sm-medium.text-base-content")
