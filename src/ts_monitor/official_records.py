@@ -1035,6 +1035,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         raise ValueError("unmatched_consultation")
     if not detail and host in ("sansad.in","www.sansad.in") and urlsplit(url).path.rstrip("/") in ("/ls/questions/questions-and-answers","/rs/questions/questions-and-answers") and not soup.select('a[href*="/getFile/"]'):
         raise ValueError("javascript_required")
+    from .my_hansard import catalogue as my_hansard_catalogue,detail as my_hansard_detail
+    malaysia_hansard=my_hansard_detail(url,soup) if detail else my_hansard_catalogue(url,soup,since,until)
+    if malaysia_hansard is not None:
+        yield from malaysia_hansard
+        return
     if not detail:
         from .th_house import listing as th_listing
         th=th_listing(url,soup)

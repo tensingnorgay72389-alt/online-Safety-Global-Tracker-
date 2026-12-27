@@ -3189,6 +3189,29 @@
       "evidence": "Original official 81-page PDF retrieved and whole-document Thai/English OCR produced and targeted chapters verified; signature, publication date, Gazette issue and authority visually checked. Executive summary, chs. 2–9 and appendices. No new law or consultation opening.",
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "MY-CMCF-INFLUENCER-2026",
+      "market": "MY",
+      "title": "Content Forum Influencer Guidelines · responsible influencer marketing and brand collaborations",
+      "status": "Final guidance published · 1 December 2026 · not a registered code or new law",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "sources": [
+        "https://contentforum.my/wp-content/uploads/2026/12/Influencer-Guidelines.pdf",
+        "https://contentforum.my/wp-content/uploads/2026/08/Public-Consultation-Paper-Influencer-Guidelines-2026.pdf",
+        "https://contentforum.my/wp-content/uploads/2026/11/Influencer-Guidelines-PC-Report.pdf",
+        "https://contentforum.my/content-code/"
+      ],
+      "points": [],
+      "context": [
+        "Consultation opened 17 August 2026; closed 24 October 2026.",
+        "Final guideline cover: release date 1 December 2026.",
+        "Applies to influencer-brand collaborations, including livestreams and affiliate content; game creator promotions are included where they meet that commercial scope. Not a game-specific monetisation law."
+      ],
+      "evidence": "Full actual final, draft and consultation report PDFs retrieved from CMCF. Final cover, subsections 1.3, 2.1, 4, 6, 7, 16.5 and FAQ checked. No independently enforceable new code; existing statutory platform duties preserved.",
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "items": [
@@ -16193,6 +16216,359 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "MY-DR-20261126-GAME-LEE-Q",
+      "market": "MY",
+      "instrument": "MY-GAMING-SUBCODE-2026",
+      "date": "2026-11-26",
+      "kind": "Question",
+      "stage": "Oral question 3 and supplementary",
+      "title": "MP asks whether social-media age limits should extend to games",
+      "summary": "Lee welcomed the proposed gaming subcode but asked whether the social-media age limit should extend to gaming platforms with many young users. Citing child-safety incidents and overseas approaches, he urged equivalent treatment where risks are equivalent, while supporting development of esports.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-26",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-26"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming age assurance · online safety",
+      "priority": true,
+      "origin": "Actual official Digital Hansard · record marked provisional · printed pp.21–23, turns 108,112,114,116; historical review",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Lee Chuan How",
+      "office": "Dewan Rakyat · Ipoh Timor",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "MY-DR-20261126-GAME-FAHMI-A",
+      "market": "MY",
+      "instrument": "MY-GAMING-SUBCODE-2026",
+      "date": "2026-11-26",
+      "kind": "Response",
+      "stage": "Ministerial oral reply and follow-up",
+      "title": "Fahmi says no special game licensing planned at present",
+      "summary": "Fahmi said no special gaming licensing was currently intended. MCMC’s child-safety, interaction and content risk study and CMCF’s 9 September–24 October subcode consultation would guide possible age limits or verification. He deferred a decision pending the work; his personal parental Roblox restriction was not national policy.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-26",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-26"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming age assurance · online safety",
+      "priority": true,
+      "origin": "Actual official Digital Hansard · record marked provisional · printed pp.21–23, turns 109–110,117; historical review",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Fahmi Fadzil",
+      "office": "Ministry of Communications",
+      "role": "Minister",
+      "target": "MY-DR-20261126-GAME-LEE-Q"
+    },
+    {
+      "id": "MY-DR-20261126-FOREIGN-WAN-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-11-26",
+      "kind": "Question",
+      "stage": "Supplementary oral question",
+      "title": "MP asks about equal treatment of foreign online platforms",
+      "summary": "Wan Saifulruddin supported stronger protection for vulnerable Internet users, but asked how authorities would regulate providers without Malaysian operations and prevent international firms from evading obligations imposed on locally based companies.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-26",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-26"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Foreign platform accountability",
+      "priority": true,
+      "origin": "Actual official Digital Hansard · record marked provisional · printed pp.23–24, turns 119–121; historical review",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Wan Saifulruddin Wan Jan",
+      "office": "Dewan Rakyat · Tasek Gelugor",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "MY-DR-20261126-FOREIGN-FAHMI-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-11-26",
+      "kind": "Response",
+      "stage": "Ministerial supplementary reply",
+      "title": "Minister discusses local presence and cross-border engagement",
+      "summary": "Fahmi said licensing frameworks seek local offices, but regulators can also engage offshore providers. He cited earlier Telegram engagement and contacts with X and Grok in Singapore on AI misuse, and hoped for a clear licensing process for licensable services. No new universal local-office duty was announced.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-26",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-26"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Foreign platform accountability",
+      "priority": true,
+      "origin": "Actual official Digital Hansard · record marked provisional · printed pp.24–25, turns 122–123; historical review",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Fahmi Fadzil",
+      "office": "Ministry of Communications",
+      "role": "Minister",
+      "target": "MY-DR-20261126-FOREIGN-WAN-Q"
+    },
+    {
+      "id": "MY-DR-20261203-IP-BANGI-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-12-03",
+      "kind": "Question",
+      "stage": "Supplementary question",
+      "title": "MP asks how gaming-sector grants measure IP and export outcomes",
+      "summary": "Syahredzan praised a Malaysian game featured internationally and asked how MDEC evaluates support beyond grant totals, including locally owned intellectual property, export revenues and actual sales. He sought commercially and critically successful local games, not merely international showcase exposure.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-12-03",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-12-03"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game industry · funding and exports",
+      "priority": true,
+      "origin": "Actual official Digital Hansard · record marked provisional · printed pp.25–26, turns 100–101; historical review",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Syahredzan Johan",
+      "office": "Dewan Rakyat · Bangi",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "MY-DR-20261203-IP-GOBIND-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-12-03",
+      "kind": "Response",
+      "stage": "Ministerial supplementary reply",
+      "title": "Digital minister outlines game industry funding and outcomes",
+      "summary": "Gobind said MDEC evaluates local IP development and ownership, sales, exports and access to international publishers, investors and markets. He reported 65 funded digital-game projects during 2016–2025, RM36.7 million in financing, over 900 jobs and over RM50 million in sales and exports.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-12-03",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-12-03"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game industry · funding and exports",
+      "priority": true,
+      "origin": "Actual official Digital Hansard · record marked provisional · printed pp.26–27, turns 103–104; historical review",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Gobind Singh Deo",
+      "office": "Ministry of Digital",
+      "role": "Minister",
+      "target": "MY-DR-20261203-IP-BANGI-Q"
+    },
+    {
+      "id": "MY-DR-20261203-SAFETY-SETIU-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-12-03",
+      "kind": "Question",
+      "stage": "Supplementary question",
+      "title": "MP asks whether publicly funded games must protect children",
+      "summary": "Shaharizukirnain raised concerns about violent game content and real-money spending by children using parents’ accounts. He asked whether government gaming grants impose age-appropriate safeguards and parental controls, and requested figures for locally owned games rather than contract work for foreign firms.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-12-03",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-12-03"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "In-game spending · parental controls · public funding",
+      "priority": true,
+      "origin": "Actual official Digital Hansard · record marked provisional · printed pp.27–28, turns 110–112; historical review",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Shaharizukirnain Abd Kadir",
+      "office": "Dewan Rakyat · Setiu",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "MY-DR-20261203-SAFETY-GOBIND-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-12-03",
+      "kind": "Response",
+      "stage": "Ministerial supplementary reply",
+      "title": "Digital minister acknowledges gaming safety concerns",
+      "summary": "Gobind agreed that game-content safety deserves careful attention and that local-development funds should reach Malaysian talent. He referred existing safety laws to Communications Ministry and MCMC oversight, and promised specific data in writing. He did not confirm mandatory new grant conditions or a new spending restriction.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-12-03",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-12-03"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "In-game spending · parental controls · public funding",
+      "priority": true,
+      "origin": "Actual official Digital Hansard · record marked provisional · printed p.28, turns 114–119; historical review",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Gobind Singh Deo",
+      "office": "Ministry of Digital",
+      "role": "Minister",
+      "target": "MY-DR-20261203-SAFETY-SETIU-Q"
+    },
+    {
+      "id": "MY-DR-20261202-YEO-COMMITTEE",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-12-02",
+      "kind": "Statement",
+      "stage": "Select committee presentation",
+      "title": "Committee chair calls for stronger online child-safety monitoring",
+      "summary": "Yeo Bee Yin, presenting the women, children and community development select committee’s recommendations, criticised children’s exposure to harmful online material and age-inappropriate gaming. She urged immediate doubling of MCMC’s monitoring budget, specialist staffing and technology, alongside greater digital-forensics and child-protection capacity.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-12-02",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-12-02"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child safety · gaming monitoring",
+      "priority": true,
+      "origin": "Actual official Digital Hansard · record marked provisional · printed pp.39–40, turns 173–174; historical review",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Yeo Bee Yin",
+      "office": "Dewan Rakyat · Puchong",
+      "role": "Committee Chair",
+      "target": ""
+    },
+    {
+      "id": "MY-DR-20261029-FAHMI-GAMES",
+      "market": "MY",
+      "instrument": "MY-GAMING-SUBCODE-2026",
+      "date": "2026-10-29",
+      "kind": "Statement",
+      "stage": "Supply Bill policy-stage ministerial winding-up",
+      "title": "Communications minister explains gaming risk study and autoplay discussion",
+      "summary": "Fahmi said MCMC and CMCF were reviewing game risks, including Roblox, child safety and user interactions, with international comparisons and stakeholder input for a gaming subcode. He also described regional discussions with platforms about default viewing breaks for children. These were ongoing work, not enacted age or time limits.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-10-29",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-10-29"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Gaming risk study · child safety · autoplay",
+      "priority": true,
+      "origin": "Actual official Digital Hansard · record marked provisional · printed pp.79–82, turns 359–365; historical review",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Fahmi Fadzil",
+      "office": "Ministry of Communications",
+      "role": "Minister",
+      "target": ""
+    },
+    {
+      "id": "MY-CMCF-INFLUENCER-2026-OPEN",
+      "market": "MY",
+      "instrument": "MY-CMCF-INFLUENCER-2026",
+      "date": "2026-08-17",
+      "kind": "Consultation",
+      "stage": "Historical consultation · closed 24 October",
+      "title": "Influencer guidelines consultation opened",
+      "summary": "Content Forum sought feedback on responsible influencer marketing and commercial content, including disclosure, AI personas and safeguards for children.",
+      "url": "https://contentforum.my/wp-content/uploads/2026/08/Public-Consultation-Paper-Influencer-Guidelines-2026.pdf",
+      "citations": [
+        "https://contentforum.my/wp-content/uploads/2026/08/Public-Consultation-Paper-Influencer-Guidelines-2026.pdf",
+        "https://contentforum.my/wp-content/uploads/2026/12/Influencer-Guidelines.pdf",
+        "https://contentforum.my/content-code/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Influencer marketing · sponsorship · child protection · game creator promotions",
+      "priority": true,
+      "origin": "Historical review · actual official Content Forum PDFs",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2026-10-24"
+    },
+    {
+      "id": "MY-CMCF-INFLUENCER-2026-CLOSE",
+      "market": "MY",
+      "instrument": "MY-CMCF-INFLUENCER-2026",
+      "date": "2026-10-24",
+      "kind": "Deadline",
+      "stage": "Consultation closed",
+      "title": "Influencer guidelines consultation closed",
+      "summary": "The consultation closed on 24 October. CMCF subsequently published feedback and issued final voluntary guidance on 1 December.",
+      "url": "https://contentforum.my/wp-content/uploads/2026/11/Influencer-Guidelines-PC-Report.pdf",
+      "citations": [
+        "https://contentforum.my/wp-content/uploads/2026/11/Influencer-Guidelines-PC-Report.pdf",
+        "https://contentforum.my/wp-content/uploads/2026/12/Influencer-Guidelines.pdf",
+        "https://contentforum.my/content-code/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Influencer marketing · sponsorship · child protection · game creator promotions",
+      "priority": true,
+      "origin": "Historical review · actual official Content Forum PDFs",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "MY-CMCF-INFLUENCER-2026-FINAL",
+      "market": "MY",
+      "instrument": "MY-CMCF-INFLUENCER-2026",
+      "date": "2026-12-01",
+      "kind": "Guidance",
+      "stage": "Final guidance · nonbinding",
+      "title": "Content Forum releases final influencer guidelines",
+      "summary": "Final guidance clarifies disclosure for sponsorship, affiliated promotions, live streams and synthetic personas; enhanced child protections, truthful claims and platform reporting tools. Not itself the registered Content Code or an additional statutory platform duty.",
+      "url": "https://contentforum.my/wp-content/uploads/2026/12/Influencer-Guidelines.pdf",
+      "citations": [
+        "https://contentforum.my/wp-content/uploads/2026/12/Influencer-Guidelines.pdf",
+        "https://contentforum.my/wp-content/uploads/2026/12/Influencer-Guidelines.pdf",
+        "https://contentforum.my/content-code/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Influencer marketing · sponsorship · child protection · game creator promotions",
+      "priority": true,
+      "origin": "Historical review · actual official Content Forum PDFs",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
     }
   ],
   "corrections": {
@@ -17107,19 +17483,31 @@
       "id": "MY-CPC-2026",
       "market": "MY",
       "title": "Child Protection Code",
-      "status": "In force 1 June 2026 · official MCMC summary verified; full code pending",
+      "status": "In force 1 June 2026 · full original issued code recovered from 21 July public archive",
       "points": [
-        "MCMC published CPC on 22 May; effective 1 June. Child safety by design, under-16 account safeguards and age-appropriate high-risk feature restrictions."
+        "Verify age against Malaysian government-issued or equivalent recognised foreign records. Covered social media likely accessed by children must permit registration and age-appropriate features only for verified users aged 16 or above.",
+        "Protect privacy; minimise verification data and retain it only as long as necessary, complying with PDPA.",
+        "Detect and remove harmful content accessible to children; offer understandable, accessible reporting for children and parents, prevent repeated exposure proportionately and respond promptly to enforcement requests.",
+        "Provide user-friendly parental controls to monitor and manage activities, including age-appropriate settings and limits; review and enhance effectiveness.",
+        "Set age-appropriate and/or strongest default privacy settings; provide visibility controls and restrict or prohibit direct communication by unknown or unconnected adults.",
+        "Prevent manipulative features encouraging compulsive or prolonged use or manipulating child decisions; review settings at risk-based intervals and offer accessible guidance.",
+        "Default to safe search and filter harmful results; design recommendations and algorithms to avoid exposing children to harmful content; provide accessible controls.",
+        "Duties apply to covered licensed communications/content services. Do not treat the social-media-specific age-16 registration clause as a general gaming ban. Check whether a particular gaming service is licensed and in scope.",
+        "Implement safe design for likely child-accessed covered services; alternative measures require proof to MCMC satisfaction that they better ensure safety. Child means under 18.",
+        "Prepare the prescribed Online Safety Plan demonstrating code compliance or justification that alternative measures better ensure child safety."
       ],
       "context": [
-        "Consultation 12 February–31 March 2026. Publication 22 May; commencement 1 June. MCMC stated reasonable verification grace period but exact duration and transitional mechanics not verified from current full text.",
-        "No specific platform enforcement decision established by this general implementation announcement."
+        "Publication 22 May; effective 1 June 2026; joint consultation 12 February–31 March 2026.",
+        "CPC FAQ confirms reasonable verification grace period with licensed social media providers to be notified of relevant timelines; no universal fixed duration established.",
+        "No specific platform enforcement decision inferred."
       ],
       "sources": [
         "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf",
-        "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/ONSA-Child-Protection-Code_1.pdf"
+        "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/ONSA-Child-Protection-Code_1.pdf",
+        "https://web.archive.org/web/20260721134958id_/https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/ONSA-Child-Protection-Code_1.pdf",
+        "https://web.archive.org/web/20260721133801id_/https://mcmc.gov.my/skmmgovmy/media/General/pdf2/FAQ-CHILD-PROTECTION-CODE-UNDER-THE-ONLINE-SAFETY-ACT-2025.pdf"
       ],
-      "evidence": "Official MCMC publication announcement accessible via public web index; direct collector and complete code access remain restricted.",
+      "evidence": "Original official MCMC PDF reproduced in public archive on 21 July 2026; actual full PDF text recovered, direct official endpoint continues to return HTTP 403. Later amendments not certified.",
       "historical_not_new": true,
       "alert": false
     },
@@ -17127,18 +17515,30 @@
       "id": "MY-RMC-2026",
       "market": "MY",
       "title": "Risk Mitigation Code",
-      "status": "In force 1 June 2026 · official MCMC summary verified; full code pending",
+      "status": "In force 1 June 2026 · full original issued code recovered from 21 July public archive",
       "points": [
-        "MCMC published RMC on 22 May; effective 1 June. Risk assessments, content governance, reporting, advertiser verification and manipulated-content labelling."
+        "Implement reporting and removal systems with timelines, account measures for repeated harmful content, accessible safety controls, reporting confidentiality and risk-based effectiveness reviews.",
+        "Allow content communication only by registered users. Paid goods/services advertisements only from advertisers verified against government-issued records, or equivalent recognised foreign records if domestic verification is infeasible; compliant third-party solutions permitted.",
+        "Test and adapt recommendation algorithms, prominently label manipulated/generated audio, images or video likely to appear falsely authentic, and assess and mitigate harmful-content risks before deploying new features.",
+        "Develop, implement and consistently enforce accessible user-safety policies; proactively notify users of updates and maintain procedures for reports to relevant enforcement agencies.",
+        "Apply the risk and child-safety duties only where the gaming service is a covered licensed provider; no separate game licence or age-16 registration requirement is established by this code.",
+        "Assess harmful-content risks based on Malaysian user demographics, features, emerging threats and heightened-risk situations; assess child demographics and developmental vulnerabilities where likely accessible.",
+        "Use qualified risk teams, child online-safety expertise where relevant, annual review, written methods/findings and privacy-compliant processing.",
+        "Implement effective proportionate mitigation based on risks. Better alternatives permitted if proved to MCMC satisfaction; preserve expression against unreasonable or disproportionate restrictions.",
+        "Collaborate with agencies, civil society and relevant experts; establish an internal assurance function and regular audit committee/governing-body reporting.",
+        "Prepare prescribed Online Safety Plan demonstrating mitigation or justifying better alternative measures to MCMC."
       ],
       "context": [
-        "Consultation 12 February–31 March 2026. Publication 22 May; commencement 1 June. MCMC stated reasonable verification grace period but exact duration and transitional mechanics not verified from current full text.",
-        "No specific platform enforcement decision established by this general implementation announcement."
+        "Publication 22 May; effective 1 June 2026; joint consultation 12 February–31 March 2026.",
+        "Annual assessment and risk-based performance review; no new separate game licence or age ban in this code.",
+        "No specific platform enforcement decision inferred."
       ],
       "sources": [
-        "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf"
+        "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf",
+        "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/ONSA-Risk-Mitigation-Code_1.pdf",
+        "https://web.archive.org/web/20260721201935id_/https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/ONSA-Risk-Mitigation-Code_1.pdf"
       ],
-      "evidence": "Official MCMC publication announcement accessible via public web index; direct collector and complete code access remain restricted.",
+      "evidence": "Original official MCMC PDF reproduced in public archive on 21 July 2026; actual full PDF text recovered, direct official endpoint continues to return HTTP 403. Later amendments not certified.",
       "historical_not_new": true,
       "alert": false
     },

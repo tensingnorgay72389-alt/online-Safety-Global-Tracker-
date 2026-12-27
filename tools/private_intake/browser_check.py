@@ -31,7 +31,7 @@ def run(width,height):
             page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
             assert page.locator('.expandedLaw li').count()==7
             page.locator('.expandedLaw').get_by_text('Future version, effective 21 April 2027',exact=False).wait_for(timeout=10000)
-            for id,count in [('NP-SOCIAL-2080',9),('TH-DPS-2565',10),('PH-RA-11930',6),('US-COPPA-RULE-2025',8),('CA-C34-2026',8),('AE-CR-106-2026',9),('JP-ACT58-2026',4),('LA-DEC143-2017',6),('MY-GAMING-SUBCODE-2026',9),('ID-REVIEW-GAME-2-2024',9),('MX-IEPS-5772359',6),('BR-DEC-12880-2026',10),('US-CA-SB1119-2026',10),('US-NY-S9051B-2026',5),('US-CA-SB867-2026',3),('MX-EDS-2026',10),('KR-YOUTH-2024',7),('TH-GAMES-HEARING-2568',5),('VN-AI-134-2025',9),('VN-AI-142-2026',9),('VN-DECREE-116-2026',7),('VN-DECREE-174-2026',8),('VN-CYBER-330-2026',6),('VN-CYBER-333-2026',8),('VN-CYBER-116-2025',7),('VN-DECREE-98-2026',5),('VN-DECREE-56-2017',7),('CA-PIPEDA-2000',9),('CA-QC-PRIVATE-1993',9),('CA-C36-2026',9),('CA-OPC-CHILD-CODE-2026',8),('MY-CPC-2026',4),('MY-RMC-2026',3),('BR-MJSP-1048-2025',7),('BR-MCI-12975-2026',8),('BR-WOMEN-12976-2026',8),('BR-ANPD-SCOPE-2026',7),('BR-ANPD-AGE-2026',6),('BR-ANPD-226-2026',5),('KR-BILL-2221679-2026',4),('KR-BILL-2221711-2026',3),('KR-BILL-2217734-2026',5),('KR-BILL-2224274-2026',2)]:
+            for id,count in [('NP-SOCIAL-2080',9),('TH-DPS-2565',10),('PH-RA-11930',6),('US-COPPA-RULE-2025',8),('CA-C34-2026',8),('AE-CR-106-2026',9),('JP-ACT58-2026',4),('LA-DEC143-2017',6),('MY-GAMING-SUBCODE-2026',9),('ID-REVIEW-GAME-2-2024',9),('MX-IEPS-5772359',6),('BR-DEC-12880-2026',10),('US-CA-SB1119-2026',10),('US-NY-S9051B-2026',5),('US-CA-SB867-2026',3),('MX-EDS-2026',10),('KR-YOUTH-2024',7),('TH-GAMES-HEARING-2568',5),('VN-AI-134-2025',9),('VN-AI-142-2026',9),('VN-DECREE-116-2026',7),('VN-DECREE-174-2026',8),('VN-CYBER-330-2026',6),('VN-CYBER-333-2026',8),('VN-CYBER-116-2025',7),('VN-DECREE-98-2026',5),('VN-DECREE-56-2017',7),('CA-PIPEDA-2000',9),('CA-QC-PRIVATE-1993',9),('CA-C36-2026',9),('CA-OPC-CHILD-CODE-2026',8),('MY-CPC-2026',10),('MY-RMC-2026',10),('MY-CMCF-INFLUENCER-2026',9),('BR-MJSP-1048-2025',7),('BR-MCI-12975-2026',8),('BR-WOMEN-12976-2026',8),('BR-ANPD-SCOPE-2026',7),('BR-ANPD-AGE-2026',6),('BR-ANPD-226-2026',5),('KR-BILL-2221679-2026',4),('KR-BILL-2221711-2026',3),('KR-BILL-2217734-2026',5),('KR-BILL-2224274-2026',2)]:
                 page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
                 page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
                 assert page.locator('.expandedLaw li').count()==count
@@ -63,6 +63,13 @@ def run(width,height):
             page.get_by_text('HERO OBEC Care',exact=False).first.wait_for(timeout=20000)
             page.goto(base+'/explore/people/'+urllib.parse.quote('TH~Person~จุฑารัตน์ นิลเปรม'),wait_until='domcontentloaded')
             page.get_by_text('no direct common factual-information',exact=False).first.wait_for(timeout=20000)
+            for id in ['MY-CPC-2026','MY-RMC-2026']:
+                page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
+                page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
+                assert page.locator('.expandedLaw li').count()==10
+                assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth+3'),(width,id)
+            page.goto(base+'/explore/people/'+urllib.parse.quote('MY~Person~lee chuan how'),wait_until='domcontentloaded')
+            page.get_by_text('no special gaming licensing',exact=False).first.wait_for(timeout=20000)
             page.goto(base+'/explore/consultations?market=TH&open=1',wait_until='domcontentloaded')
             page.get_by_role('heading',name='Technology-crime framework statutory evaluation').first.wait_for(timeout=10000)
             for id,count in [('KR-PIPA-2011',10),('KR-ECOMMERCE-21312-2026',7),('KR-PIPC-DARK-PATTERNS-2026',5),('KR-PIPC-CHILD-PLAN-2026',7),('KR-KFTC-GAME-TERMS-2024',2)]:

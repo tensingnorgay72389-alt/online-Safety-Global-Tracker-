@@ -168,6 +168,8 @@ def parse(source, raw, adapter, meta, members):
                     if closing:
                         fields['deadline']=thai_date(closing[1])
                 doc.add(identity(url,body),source.kind,body,stamp,citation=url,topic=title,**fields)
+            elif kind=='metadata':
+                doc.sections.append({'kind':kind,'url':url,'title':title,'published':stamp})
             elif kind in {'scope_gap','missing'}:
                 doc.status='partial'
                 doc.sections.append({'kind':kind,'url':url,'title':title,'published':stamp})

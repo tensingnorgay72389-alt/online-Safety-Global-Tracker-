@@ -1956,6 +1956,21 @@
       "market": "CA",
       "source": "https://sencanada.ca/en/in-the-chamber/debates/",
       "result": "Registered actual Senate debate, journals and order-paper calendars; date titles and backslash-link normalization validated. 20–26 Dec live replay three scoped empty calendars, three requests, zero failures; Dec16 actual journal/debate confirms adjournment to Feb2 2027. 10–16 Dec historical replay all 12 complete official detail documents from four sitting dates, 15 requests, zero failures. No claim about committee or unofficial activity."
+    },
+    {
+      "market": "TH",
+      "source": "https://lis.senate.go.th/dashboards/internet2s",
+      "result": "Native live replay 303 current-period question references, 34 dated answer references; 4 current PDFs, 3 associated undated documents, 7 missing attachment leads and one prior-period scope gap. Actual source dates and current-period publication limits are not complete recall."
+    },
+    {
+      "market": "MY",
+      "source": "https://hansard.parlimen.gov.my/katalog/dewan-rakyat",
+      "result": "Official server-rendered catalogue and complete speech-turn transcript recovered. House catalogue latest 8 Dec; 23–26 Nov historical window native replay retrieved all four full provisional sitting transcripts. Senate catalogue stops 4 Aug; official December calendar indicates sittings through 22 Dec, so current scope is not certified."
+    },
+    {
+      "market": "MY",
+      "source": "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/ONSA-Child-Protection-Code_1.pdf",
+      "result": "Direct MCMC source remains HTTP 403. Public archive of original regulator PDF dated 21 July recovered and fully extracted; same-day archive of Risk Mitigation Code and CPC FAQ also recovered. No inference about subsequent amendments."
     }
   ],
   "supplemental": {
@@ -2158,5 +2173,53 @@
     "undated": 0,
     "month_refs": 7,
     "historical_pagination_refs": 17
+  },
+  "th_house": {
+    "answer_metadata": 235,
+    "current_posted": 19,
+    "requests": 26,
+    "pdf_text": 19,
+    "older_metadata": 216,
+    "queued": 0,
+    "failed": 0,
+    "sitting_metadata": 18,
+    "sitting_requests": 2,
+    "sitting_scope_gaps": 1
+  },
+  "th_senate": {
+    "question_metadata": 303,
+    "answer_date_metadata": 34,
+    "current_date_records": 10,
+    "requests": 24,
+    "pdf_text": 4,
+    "undated_attachments": 3,
+    "missing_attachment": 7,
+    "prior_period_scope_gap": 1,
+    "queued": 0
+  },
+  "my_hansard": {
+    "routes": 2,
+    "current_requests": 2,
+    "historical_metadata": 430,
+    "scope_gaps": 3,
+    "house_latest": "2026-12-08",
+    "senate_latest": "2026-08-04",
+    "historic_requests": 5,
+    "historic_documents": 4,
+    "historic_failures": 0,
+    "historical_turn_counts": {
+      "2026-10-29": 937,
+      "2026-11-26": 809,
+      "2026-12-02": 499,
+      "2026-12-03": 564
+    }
+  },
+  "my_codes": {
+    "direct_403": 2,
+    "archived_full_codes": 2,
+    "archived_faq": 1,
+    "cpc_pages": 9,
+    "rmc_pages": 12,
+    "archive_date": "2026-07-21"
   }
 }

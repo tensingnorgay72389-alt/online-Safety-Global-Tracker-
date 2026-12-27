@@ -13,7 +13,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,127);assert.equal(events.length,1023)
+assert.equal(historical.length,128);assert.equal(events.length,1036)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,83)
@@ -161,3 +161,11 @@ assert.equal(related(byID.get('TH-SENATE-2059-Q')!).find(x=>x.kind==='Response')
 assert.equal(related(byID.get('TH-SENATE-2091-Q')!).find(x=>x.kind==='Response')?.date,'2026-06-08')
 assert.ok(!related(byID.get('TH-SENATE-2212-Q')!).some(x=>x.kind==='Response'))
 assert.ok(!related(byID.get('TH-SENATE-25691102-3.2.3')!).some(x=>x.kind==='Response'))
+assert.ok(detailedLaws['MY-CPC-2026'].source.includes('web.archive.org'))
+assert.equal(detailedLaws['MY-CPC-2026'].points.length,10)
+assert.equal(detailedLaws['MY-RMC-2026'].points.length,10)
+assert.ok(related(byID.get('MY-DR-20261126-GAME-LEE-Q')!).find(x=>x.kind==='Response')?.summary.includes('no special gaming licensing'))
+assert.ok(related(byID.get('MY-DR-20261203-SAFETY-SETIU-Q')!).find(x=>x.kind==='Response')?.summary.includes('did not confirm'))
+
+assert.equal(detailedLaws["MY-CMCF-INFLUENCER-2026"].points.length,9)
+assert.ok(byID.get("MY-CMCF-INFLUENCER-2026-FINAL")?.summary.includes("Not itself"))
