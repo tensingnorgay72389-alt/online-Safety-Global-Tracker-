@@ -1,0 +1,55 @@
+"""Invocation-specific source coverage metrics. Private offline report, never certification."""
+from collections import Counter, defaultdict
+from pathlib import Path
+import argparse
+import json
+import sqlite3
+
+
+def report(db, run=None):
+    db.row_factory = sqlite3.Row
+    selected = db.execute("SELECT * FROM sweeps WHERE id=?", (run,)).fetchone() if run else db.execute(
+        "SELECT * FROM sweeps ORDER BY started DESC LIMIT 1").fetchone()
+    if selected is None:
+        return {"status": "no recorded sweep", "certification": "not established", "markets": {}}
+    groups = defaultdict(lambda: defaultdict(Counter))
+    totals = Counter()
+    for row in db.execute("SELECT * FROM sweep_sources WHERE sweep=?", (selected["id"],)):
+        metrics = Counter(configured=1)
+        state = row["state"]
+        metrics[state] += 1
+        metrics["attempted_routes"] += int(row["attempted"] > 0)
+        metrics["routes_with_documents"] += int(row["documents"] > 0)
+        metrics["routes_with_failures"] += int(row["failures"] > 0 or state == "failed")
+        metrics["routes_with_pending"] += int(row["queued"] > 0 or row["undated"] > 0)
+        metrics["requests"] += row["attempted"]
+        metrics["documents"] += row["documents"]
+        metrics["queued"] += row["queued"]
+        metrics["undated"] += row["undated"]
+        if row["outcome"] == "Confirmed empty result" and state == "observed":
+            metrics["explicit_empty"] += 1
+        groups[row["market"]][row["channel"]].update(metrics)
+        totals.update(metrics)
+    return {
+        "sweep": selected["id"], "cutoff": selected["cutoff"], "status": selected["status"],
+        "certification": "not established by source counts; independent recall and legal review required",
+        "totals": dict(totals), "markets": {m: {k: dict(v) for k, v in channels.items()} for m, channels in groups.items()}
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("database", type=Path)
+    parser.add_argument("--run")
+    args = parser.parse_args()
+    # Analytics is read-only; no collection, publication or mutation.
+    uri = args.database.resolve().as_uri() + "?mode=ro"
+    with sqlite3.connect(uri, uri=True) as db:
+        if not db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='sweeps'").fetchone():
+            print(json.dumps({"status": "legacy archive; no invocation ledger", "certification": "not established"}))
+            return
+        print(json.dumps(report(db, args.run), ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()

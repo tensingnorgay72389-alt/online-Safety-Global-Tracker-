@@ -142,7 +142,7 @@ def test_weekly_commands_isolated(tmp_path, monkeypatch):
 
     monkeypatch.setattr(records, "pdf_text", lambda data, market: "[page 1] DRAFT FOR PUBLIC CONSULTATION")
     monkeypatch.setattr(archive.collect_source, "__defaults__", (archive.DB, cached))
-    monkeypatch.setattr(archive.collect_source, "__kwdefaults__", {"cutoff": STAMP})
+    monkeypatch.setattr(weekly, "collect", lambda sources: archive.collect(sources, cutoff=STAMP))
     for command in ("crawl", "prepare", "export"):
         monkeypatch.setattr(sys, "argv", ["weekly", command])
         weekly.main()

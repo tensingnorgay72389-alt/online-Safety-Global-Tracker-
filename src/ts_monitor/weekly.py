@@ -15,6 +15,7 @@ from .evidence_sources import ROOT, Source, identity, registry
 from .gnews import fetch_gnews
 from .game_policy import classify as game_topics
 from .weekly_markets import MARKETS, WEEKLY_LOOKBACK_DAYS
+from .sweep_report import report as source_sweep_report
 
 PRIVATE = DB.parent
 PUBLIC = ROOT / "dashboard/data"
@@ -87,14 +88,19 @@ def crawl():
     news(db)
     db.close()
     try:
-        collect(sources)
+        sweep = collect(sources)
     finally:
         temp = BUNDLE.with_suffix(".tmp")
         temp.write_bytes(cipher().encrypt(zlib.compress(DB.read_bytes())))
         temp.replace(BUNDLE)
     db = connect()
-    count = db.execute("SELECT count(*) FROM sources WHERE checked=? AND documents>0", (TODAY,)).fetchone()[0]
-    print(f"{count}/{len(sources)} sources returned records")
+    health = source_sweep_report(db, sweep)
+    db.close()
+    metrics = health["totals"]
+    count = metrics.get("routes_with_documents", 0)
+    print(f"{count}/{len(sources)} sources returned records in this invocation")
+    print("Source sweep coverage:", json.dumps(metrics, sort_keys=True))
+    print("Source counts are not certification.")
     if not count:
         raise RuntimeError("No official records retrieved")
 

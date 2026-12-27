@@ -5,7 +5,7 @@ import time
 from cryptography.fernet import Fernet
 import pytest
 
-from ts_monitor.archive import collect_source, connect, save, chunks
+from ts_monitor.archive import collect, collect_source, connect, save, chunks
 from ts_monitor.evidence_sources import Source, registry, people
 from ts_monitor.official_records import parse_page, day, index_url, api_records
 from ts_monitor.weekly_markets import WEEKLY_OFFICIAL_MARKET_IDS
@@ -114,8 +114,10 @@ def test_encrypted_checkpoint_roundtrip(tmp_path, monkeypatch, checkpoint_feed):
     monkeypatch.setattr(weekly,"news",lambda db:None)
     monkeypatch.setattr(weekly,"connect",lambda:connect(weekly.DB))
     def fake(sources):
-        collect_source(SOURCE,time.monotonic()+2,weekly.DB,
-                       lambda url:(url,f'<meta name="date" content="{STAMP}"><article>'.encode()+b"private body "*30+b"</article>","text/html"))
+        def collector(source, deadline, path, *, cutoff):
+            return collect_source(source, deadline, path,
+                       lambda url:(url,f'<meta name="date" content="{STAMP}"><article>'.encode()+b"private body "*30+b"</article>","text/html"), cutoff=cutoff)
+        return collect(sources, seconds=5, path=weekly.DB, collector=collector)
     monkeypatch.setattr(weekly,"collect",fake)
     weekly.crawl()
     assert b"private body" not in weekly.BUNDLE.read_bytes()

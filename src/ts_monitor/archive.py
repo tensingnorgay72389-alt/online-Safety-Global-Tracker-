@@ -3,6 +3,8 @@ import json
 import re
 import sqlite3
 import time
+from collections import defaultdict, deque
+from uuid import uuid4
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict
 from datetime import datetime, timedelta, timezone
@@ -69,6 +71,12 @@ def connect(path=DB):
     CREATE TABLE IF NOT EXISTS date_checks(source TEXT, url TEXT, published TEXT, reason TEXT,
         checked TEXT, PRIMARY KEY(source,url));
     CREATE TABLE IF NOT EXISTS imports(name TEXT PRIMARY KEY);
+    CREATE TABLE IF NOT EXISTS sweeps(id TEXT PRIMARY KEY, cutoff TEXT, started TEXT,
+        finished TEXT, status TEXT);
+    CREATE TABLE IF NOT EXISTS sweep_sources(sweep TEXT, source TEXT, market TEXT, channel TEXT,
+        state TEXT DEFAULT 'not_started', started TEXT, finished TEXT, attempted INTEGER DEFAULT 0,
+        documents INTEGER DEFAULT 0, failures INTEGER DEFAULT 0, queued INTEGER DEFAULT 0,
+        undated INTEGER DEFAULT 0, outcome TEXT, PRIMARY KEY(sweep,source));
     """)
     return db
 
@@ -243,13 +251,76 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                    (today, len(documents), len(errors), status, status == "Collected", today, source.id))
         db.execute("INSERT INTO runs VALUES(?,?,?,?,?)", (today, source.id, status, len(documents), len(errors)))
     db.close()
+    return dict(attempted=len(visited), documents=len(documents), failures=len(errors),
+                queued=remaining, undated=undated, outcome=status)
 
 
-def collect(sources, seconds=7200, path=DB):
+def round_robin_sources(sources):
+    """Interleave markets and channels: a huge jurisdiction must not consume the first pass."""
+    groups = defaultdict(lambda: defaultdict(deque))
+    for source in sources:
+        groups[source.market][source.kind].append(source)
+    # Rotate within each market rather than grouping all legislative indexes first.
+    markets = deque(groups)
+    channels = {market: deque(by_kind) for market, by_kind in groups.items()}
+    while markets:
+        market = markets.popleft()
+        channel = channels[market].popleft()
+        rows = groups[market][channel]
+        yield rows.popleft()
+        if rows:
+            channels[market].append(channel)
+        if channels[market]:
+            markets.append(market)
+
+
+def collect(sources, seconds=7200, path=DB, *, cutoff=RUN_AT, collector=None):
+    """Record every configured source in an invocation ledger before attempting any.
+
+    Historical successes never substitute for this run's observations; deadline
+    skips remain not_started, and an interrupted run cannot look complete.
+    """
+    collector = collector or collect_source
+    sources = list({s.id: s for s in sources}.values())
+    run = uuid4().hex
+    now = lambda: datetime.now(timezone.utc).isoformat()
     deadline = time.monotonic() + seconds
-    # Round-robin time slices prevent one large index from starving the rest.
+    with connect(path) as db:
+        db.execute("INSERT INTO sweeps VALUES(?,?,?,NULL,'running')",
+                   (run, cutoff.isoformat(), now()))
+        db.executemany("INSERT INTO sweep_sources(sweep,source,market,channel) VALUES(?,?,?,?)",
+                       ((run, s.id, s.market, s.kind) for s in sources))
+    db.close()
+
+    def work(source):
+        if time.monotonic() >= deadline:
+            return
+        db = sqlite3.connect(path, timeout=60)
+        try:
+            with db:
+                db.execute("UPDATE sweep_sources SET state='started',started=? WHERE sweep=? AND source=?",
+                           (now(), run, source.id))
+            try:
+                result = collector(source, min(deadline, time.monotonic() + 85), path, cutoff=cutoff)
+            except Exception as exc:
+                # Persist type only. Do not expose private request bodies or credentials.
+                with db:
+                    db.execute("UPDATE sweep_sources SET state='failed',finished=?,outcome=? WHERE sweep=? AND source=?",
+                               (now(), type(exc).__name__, run, source.id))
+                return
+            with db:
+                db.execute("""UPDATE sweep_sources SET state=?,finished=?,attempted=?,documents=?,
+                              failures=?,queued=?,undated=?,outcome=? WHERE sweep=? AND source=?""",
+                           ('observed' if result['attempted'] else 'no_request', now(),
+                            result['attempted'], result['documents'], result['failures'],
+                            result['queued'], result['undated'], result['outcome'], run, source.id))
+        finally:
+            db.close()
+
+    # Round-robin across markets, then channel kinds, with bounded source slots.
     with ThreadPoolExecutor(max_workers=10) as pool:
-        def work(source):
-            if time.monotonic() < deadline:
-                collect_source(source, min(deadline, time.monotonic() + 85), path)
-        list(pool.map(work, sources))
+        list(pool.map(work, round_robin_sources(sources)))
+    with sqlite3.connect(path, timeout=60) as db:
+        db.execute("UPDATE sweeps SET status='finished',finished=? WHERE id=?", (now(), run))
+    db.close()
+    return run
