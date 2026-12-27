@@ -177,6 +177,10 @@ gb	debates	Hansard search API	https://hansard-api.parliament.uk/search/debates.j
 ca	bills	LEGISinfo latest activity	https://www.parl.ca/LegisInfo/en/bills?sortby=latestactivity-desc
 br	bills	Câmara proposals API	https://dadosabertos.camara.leg.br/api/v2/proposicoes
 ph	bills	House legislation	https://www.congress.gov.ph/legis
+ph	bills	House current legislative documents	https://www.congress.gov.ph/legislative-documents?congress=20
+ph	bills	Senate current bill docket	https://senate.gov.ph/legislative-documents/bills?congress=20th+Congress
+ph	debates	Senate current journal docket	https://senate.gov.ph/legislative-documents/journals?congress=20th+Congress
+ph	research	Philippine Institute for Development Studies press releases	https://pids.gov.ph/content/public/search-contenttype?contenttype=news&category=press-releases
 in	debates	Sansad digital library	https://elibrary.sansad.in/
 my	bills	Dewan Negara bills	https://www.parlimen.gov.my/bills-dewan-negara.html?uweb=dn&lang=en
 my	debates	Dewan Negara official reports	https://parlimen.gov.my/hansard-dewan-negara.html?uweb=dn

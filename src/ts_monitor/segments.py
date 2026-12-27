@@ -177,8 +177,12 @@ def parse(source, raw, adapter, meta, members):
                 doc.links.append(url)
     elif adapter=='pdf':
         body=next(parse_page(source.url,raw,'application/pdf',source))[4]
+        from .ph_sources import journal_page_dates
+        journal_dates=journal_page_dates(source.url,body)
         for num,part in re.findall(r'\[page (\d+)\]\n(.*?)(?=\[page \d+\]|\Z)',body,re.S):
-            doc.add(num,source.kind,part,meta.get('date',''),anchor='page='+num)
+            fields={'citation':source.url+'#page='+num, 'record_form':'official journal summary'} if journal_dates is not None else {}
+            stamp=journal_dates.get(num,'') if journal_dates is not None else meta.get('date','')
+            doc.add(num,source.kind,part,stamp,anchor='page='+num,**fields)
         if '[OCR unresolved]' in body:
             doc.status='partial'
     else:

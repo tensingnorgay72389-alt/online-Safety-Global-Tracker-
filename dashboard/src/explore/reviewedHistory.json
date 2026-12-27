@@ -750,17 +750,20 @@
         "The proposal would establish a minimum age for social media use and impose access-related obligations on platforms."
       ],
       "context": [
-        "action date · 2026-11-09",
-        "Unverified or inapplicable · adoption, issued, published, effective, deadline, compliance",
-        "Indexed Senate docket. Verify consolidated text and later status. No enacted age limit assumed."
+        "Filed 25 August 2026; official journal records September 7 committee-report interpellations on proposed under-16 age threshold and chat-enabled games.",
+        "Official indexed Senate docket lists third-reading copy filed 13 October and pending conference 9 November. National news agency reported Senate-approved below-18 restriction and gaming exemption for games not chiefly social networking, but final original text not recovered.",
+        "House HB11566 third-reading version independently verified under-13 / 13–17 tier; not identical. Final reconciled law not verified."
       ],
       "sources": [
-        "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill"
+        "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill",
+        "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+        "https://www.pna.gov.ph/article/anti-scam-group-pushes-platform-fixes-over-social-media-ban-for-minors",
+        "https://docs.congress.hrep.online/legisdocs/third_20/HBT11566.pdf"
       ],
-      "status": "Historical candidate · Pending conference committee on recorded docket date",
-      "sector": "Social media",
+      "status": "Senate version · conference pending 9 November 2026; full third-reading text not recovered",
+      "sector": "Social media / Video games",
       "lens": "Online safety",
-      "evidence": "Senate of the Philippines",
+      "evidence": "Actual 74-page official Senate journal retrieved; committee-stage debate pp.28–33 reviewed. Senate third-reading attachment and full status page direct access blocked; indexed metadata and public broadcaster report are distinct evidence.",
       "alert": false,
       "historical_not_new": true
     },
@@ -3236,6 +3239,135 @@
       "evidence": "Actual complete 96-page primary final PDF obtained through issuer’s image-only link; printed pp.4, 11, 19–25, 32, 36–39, 54–62. Official consultation index and cover dates distinguish draft and registered final. Exact release/publication day separately unverified.",
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "MY-CMCF-OCC-2-2026",
+      "market": "MY",
+      "title": "Content Forum Online Curated Content Guidelines · second edition",
+      "status": "Published best-practice recommendations · 1 September 2026; not a new law",
+      "lens": "Online safety",
+      "sector": "Online curated content / streaming",
+      "sources": [
+        "https://contentforum.my/wp-content/uploads/2026/09/2nd-Edition-OCC-Guidelines.pdf",
+        "https://contentforum.my/resource-hub/"
+      ],
+      "points": [],
+      "context": [
+        "Official cover release date 1 September 2026.",
+        "Online on-demand professionally curated services, including foreign providers targeting Malaysian audiences; not linear television, pure UGC or access-only intermediary unless operating a curated environment.",
+        "No independent enforceable responsibilities; emerging recommender practices are not core expectations."
+      ],
+      "evidence": "Actual complete 17-page issuer PDF retrieved. Scope/legal status pp.2–3, five ratings and platform controls pp.4–5, complaints and emerging guidance pp.8–9 and Annex A. No inferred September date from path or later press date.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "PH-HB11566-2026",
+      "market": "PH",
+      "title": "SAFE Kids Act · House Bill 11566 (third reading version)",
+      "status": "Passed House 12 October 2026 · Senate conference agreed 9 November · not enacted",
+      "lens": "Online safety",
+      "sector": "Social media / Video games / AI companions",
+      "sources": [
+        "https://docs.congress.hrep.online/legisdocs/third_20/HBT11566.pdf",
+        "https://www.congress.gov.ph/house-members/view/L106",
+        "https://congress.gov.ph/index.php/media/press-releases/10318",
+        "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill",
+        "https://congress.gov.ph/committees/committee/view/F501"
+      ],
+      "points": [],
+      "context": [
+        "Filed 30 September; second reading 5 October, House third reading 12 October; Senate agreement to conference 9 November.",
+        "House approved text uses SAFE Kids short title, distinct from Senate SMART Kids SBN 2424.",
+        "42 constituent bills at committee stage, including HB9964 and HB10486; separate later HB11464 and HB12020 not established as consolidated."
+      ],
+      "evidence": "Full actual 22-page House third-reading scan retrieved and English OCR-reviewed; direct official member docket blocked, indexed official status and House press report corroborate. Senate conference agreement is procedural; final reconciled text or enactment not verified.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "PH-HB12020-2026",
+      "market": "PH",
+      "title": "Balik-Bayad Act · House Bill 12020",
+      "status": "Filed 23 November 2026 · referred 25 November to Trade and Industry · proposed",
+      "lens": "Online safety",
+      "sector": "Video games",
+      "sources": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB12020.pdf",
+        "https://www.congress.gov.ph/index.php/committees/committee/view/0539?page=2",
+        "https://docs.congress.hrep.online/legisdocs/journals_20/J14-2RS-20261123.pdf"
+      ],
+      "points": [],
+      "context": [
+        "Sponsor Elmer V. Catulpos; filed 23 November, first reading/referral 25 November.",
+        "Proposed protection for unauthorised minor purchases, not existing refund law."
+      ],
+      "evidence": "Actual 11-page as-filed primary scan retrieved and OCR reviewed. Referral recorded in official House journal 14, printed pp.55–56 and official indexed committee docket.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "PH-HB11464-2026",
+      "market": "PH",
+      "title": "Bantay-Laro Act · House Bill 11464",
+      "status": "Filed 23 September 2026 · pending Welfare of Children since 25 September · proposed",
+      "lens": "Online safety",
+      "sector": "Video games / Social media",
+      "sources": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB11464.pdf",
+        "https://congress.gov.ph/committees/committee/view/F501",
+        "https://www.congress.gov.ph/house-members/view/L107"
+      ],
+      "points": [],
+      "context": [
+        "Filed 23 September; referred to Welfare of Children 25 September.",
+        "Separate game-specific proposal, no verified substitution or enacted status."
+      ],
+      "evidence": "Actual 19-page as-filed scan retrieved and OCR reviewed; indexed official member/committee docket corroborates dates and current pending status.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "PH-HB09964-2026",
+      "market": "PH",
+      "title": "Video Game Minor Communications Safety Act · House Bill 9964",
+      "status": "Filed 29 June 2026 · substituted by HB11566 · historical proposed text",
+      "lens": "Online safety",
+      "sector": "Video games",
+      "sources": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB09964.pdf",
+        "https://congress.gov.ph/committees/committee/view/F501",
+        "https://docs.congress.hrep.online/legisdocs/third_20/HBT11566.pdf"
+      ],
+      "points": [],
+      "context": [
+        "Filed 29 June by Ziaur-Rahman Alonto Adiong; read 28 July.",
+        "Official indexed committee docket records substituted by HB11566; do not treat as separate pending legislation."
+      ],
+      "evidence": "Actual 10-page as-filed primary scan retrieved and OCR reviewed. Official indexed House committee confirms substitution.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "PH-HB10486-2026",
+      "market": "PH",
+      "title": "Digital Platforms Accountability Act · House Bill 10486",
+      "status": "Filed 3 August 2026 · substituted by HB11566 · historical proposed text",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "sources": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB10486.pdf",
+        "https://congress.gov.ph/committees/committee/view/F501",
+        "https://docs.congress.hrep.online/legisdocs/third_20/HBT11566.pdf"
+      ],
+      "points": [],
+      "context": [
+        "Filed 3 August by Joel R. Chua; read 4 August.",
+        "Official House committee docket shows substituted by HB11566; predecessor not law."
+      ],
+      "evidence": "Actual original six-page as-filed PDF retrieved and full text extracted; official indexed committee records substitution.",
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "items": [
@@ -5124,18 +5256,19 @@
       "stage": "Docket update",
       "url": "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill",
       "title": "SMART Kids Act · Senate Bill 2424",
-      "summary": "Pending conference committee on recorded docket date",
+      "summary": "Pending conference committee as of 9 November; separate House HB11566 third-reading text, final reconciliation not established.",
       "topic": "Minimum age and child access",
       "sectors": [
-        "Social media"
+        "Social media",
+        "Video games"
       ],
       "cues": [],
       "citations": [
         "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill"
       ],
       "deadline": "",
-      "priority": false,
-      "origin": "Historical review · partial coverage",
+      "priority": true,
+      "origin": "Historical review · indexed official Senate docket",
       "historical_not_new": true,
       "alert": false
     },
@@ -16671,6 +16804,682 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "MY-CMCF-OCC-2-2026-RELEASE",
+      "market": "MY",
+      "instrument": "MY-CMCF-OCC-2-2026",
+      "date": "2026-09-01",
+      "kind": "Guidance",
+      "stage": "Published voluntary best practice",
+      "title": "Content Forum second-edition online curated content guidance released",
+      "summary": "Official cover dated 1 September 2026. Recommends age ratings, parental controls, accessible warnings, complaints and progressively safer recommendations, thumbnails and previews for curated online services; not pure UGC, general gaming or television enforcement.",
+      "url": "https://contentforum.my/wp-content/uploads/2026/09/2nd-Edition-OCC-Guidelines.pdf",
+      "citations": [
+        "https://contentforum.my/wp-content/uploads/2026/09/2nd-Edition-OCC-Guidelines.pdf",
+        "https://contentforum.my/resource-hub/"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Online streaming · age ratings · child safety · online platform design",
+      "priority": true,
+      "origin": "Historical review · actual issuer PDF",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB11566-2026-FILED",
+      "market": "PH",
+      "instrument": "PH-HB11566-2026",
+      "date": "2026-09-30",
+      "kind": "Legislation",
+      "stage": "Consolidated House bill filed",
+      "title": "SAFE Kids Act consolidated House proposal filed",
+      "summary": "House Bill 11566 consolidates earlier child social media and gaming proposals; the third-reading text has separate provisions for interactive gaming, purchases, AI and platform accountability.",
+      "url": "https://docs.congress.hrep.online/legisdocs/third_20/HBT11566.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/third_20/HBT11566.pdf",
+        "https://congress.gov.ph/committees/committee/view/F501",
+        "https://www.congress.gov.ph/house-members/view/L106"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child online safety · platform accountability",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB11566-2026-SECOND",
+      "market": "PH",
+      "instrument": "PH-HB11566-2026",
+      "date": "2026-10-05",
+      "kind": "Legislation",
+      "stage": "Approved on second reading",
+      "title": "House approves SAFE Kids Bill on second reading",
+      "summary": "Official House member docket records second reading on 5 October; this was a legislative stage, not enactment.",
+      "url": "https://www.congress.gov.ph/house-members/view/L106",
+      "citations": [
+        "https://www.congress.gov.ph/house-members/view/L106",
+        "https://docs.congress.hrep.online/legisdocs/third_20/HBT11566.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child online safety · platform accountability",
+      "priority": true,
+      "origin": "Historical review · official indexed member docket; direct HTML blocked",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB11566-2026-THIRD",
+      "market": "PH",
+      "instrument": "PH-HB11566-2026",
+      "date": "2026-10-12",
+      "kind": "Legislation",
+      "stage": "Passed House third reading",
+      "title": "House passes SAFE Kids Bill on third and final reading",
+      "summary": "House passage verified against actual third-reading text and official House report. House version proposes under-13 access limits, 13–17 parental consent, platform controls and explicit interactive gaming duties; reconciliation with Senate is pending.",
+      "url": "https://docs.congress.hrep.online/legisdocs/third_20/HBT11566.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/third_20/HBT11566.pdf",
+        "https://congress.gov.ph/index.php/media/press-releases/10318",
+        "https://www.congress.gov.ph/house-members/view/L106"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child online safety · platform accountability",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB11566-2026-CONF",
+      "market": "PH",
+      "instrument": "PH-HB11566-2026",
+      "date": "2026-11-09",
+      "kind": "Legislation",
+      "stage": "Pending bicameral conference",
+      "title": "Senate agrees to House conference request",
+      "summary": "Indexed House and Senate dockets record conference progression on 9 November; neither establishes final agreed provisions or enacted law.",
+      "url": "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill",
+      "citations": [
+        "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill",
+        "https://www.congress.gov.ph/house-members/view/L106",
+        "https://docs.congress.hrep.online/legisdocs/third_20/HBT11566.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child online safety · platform accountability",
+      "priority": true,
+      "origin": "Historical review · indexed official House/Senate statuses",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB12020-2026-FILED",
+      "market": "PH",
+      "instrument": "PH-HB12020-2026",
+      "date": "2026-11-23",
+      "kind": "Legislation",
+      "stage": "Bill filed",
+      "title": "Balik-Bayad digital purchase refund bill introduced",
+      "summary": "Catulpos proposes default purchase authentication, peso-equivalent pricing, refund rights and payment-provider controls for unauthorised purchases by minors, including virtual items and randomized rewards.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB12020.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB12020.pdf",
+        "https://www.congress.gov.ph/index.php/committees/committee/view/0539?page=2"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Child online safety · platform accountability",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB12020-2026-REF",
+      "market": "PH",
+      "instrument": "PH-HB12020-2026",
+      "date": "2026-11-25",
+      "kind": "Legislation",
+      "stage": "First reading and referral",
+      "title": "Refund bill referred to Trade and Industry",
+      "summary": "Actual House Journal No.14 records the bill by Rep. Catulpos and referral to Trade and Industry on 25 November. No subsequent approval established.",
+      "url": "https://docs.congress.hrep.online/legisdocs/journals_20/J14-2RS-20261123.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/journals_20/J14-2RS-20261123.pdf",
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB12020.pdf",
+        "https://www.congress.gov.ph/index.php/committees/committee/view/0539?page=2"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Child online safety · platform accountability",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB12020-2026-CATULPOS",
+      "market": "PH",
+      "instrument": "PH-HB12020-2026",
+      "date": "2026-11-23",
+      "kind": "Statement",
+      "stage": "Sponsor explanatory memorandum",
+      "title": "Catulpos advocates refund and purchase controls",
+      "summary": "Catulpos argued that shared devices and linked payment accounts leave families exposed to unauthorized in-game charges, with refunds dependent on merchant rules. Proposed per-purchase consent, a clear local remedy, app-store accountability and spending controls without eliminating lawful digital purchases.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB12020.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB12020.pdf",
+        "https://www.congress.gov.ph/index.php/committees/committee/view/0539?page=2"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming monetisation · unauthorised purchases",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Elmer Catulpos",
+      "office": "House of Representatives · 1Tahanan party-list",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-HB11464-2026-FILED",
+      "market": "PH",
+      "instrument": "PH-HB11464-2026",
+      "date": "2026-09-23",
+      "kind": "Legislation",
+      "stage": "Bill filed",
+      "title": "Bantay-Laro online gaming safety bill introduced",
+      "summary": "Game-specific child contact default, guardian-console and certification bill; proposes tiered voice restrictions and differentiated platform coverage without banning ordinary gameplay.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB11464.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB11464.pdf",
+        "https://congress.gov.ph/committees/committee/view/F501"
+      ],
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "topic": "Child online safety · platform accountability",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB11464-2026-REF",
+      "market": "PH",
+      "instrument": "PH-HB11464-2026",
+      "date": "2026-09-25",
+      "kind": "Legislation",
+      "stage": "Pending committee",
+      "title": "Bantay-Laro Bill referred to Welfare of Children",
+      "summary": "Official indexed House docket records committee referral on 25 September. No subsequent approval or merger into another bill established.",
+      "url": "https://congress.gov.ph/committees/committee/view/F501",
+      "citations": [
+        "https://congress.gov.ph/committees/committee/view/F501",
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB11464.pdf"
+      ],
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "topic": "Child online safety · platform accountability",
+      "priority": true,
+      "origin": "Historical review · official indexed House docket; direct HTML blocked",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB11464-2026-CATULPOS",
+      "market": "PH",
+      "instrument": "PH-HB11464-2026",
+      "date": "2026-09-23",
+      "kind": "Statement",
+      "stage": "Sponsor explanatory memorandum",
+      "title": "Catulpos advocates default protection from unsolicited game contact",
+      "summary": "Catulpos argued that platform terms alone leave children vulnerable to unwanted contact and commercial inducements. His proposal protects ordinary gameplay while closing communication and discovery by default, requiring accountable safeguards and guardian-linked approval rather than relying on parental vigilance alone.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB11464.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB11464.pdf",
+        "https://congress.gov.ph/committees/committee/view/F501"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game communications · child safeguards",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Elmer Catulpos",
+      "office": "House of Representatives · 1Tahanan party-list",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-HB09964-2026-FILED",
+      "market": "PH",
+      "instrument": "PH-HB09964-2026",
+      "date": "2026-06-29",
+      "kind": "Legislation",
+      "stage": "Historical predecessor · subsequently substituted",
+      "title": "Video game minor communication safety bill filed",
+      "summary": "Original HB9964 would disable minor-account chat/audio and adult contact while preserving ordinary gameplay. Official docket marks it substituted by HB11566.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09964.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB09964.pdf",
+        "https://congress.gov.ph/committees/committee/view/F501",
+        "https://docs.congress.hrep.online/legisdocs/third_20/HBT11566.pdf"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Child online safety · platform accountability",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB09964-2026-ADIONG",
+      "market": "PH",
+      "instrument": "PH-HB09964-2026",
+      "date": "2026-06-29",
+      "kind": "Statement",
+      "stage": "Sponsor explanatory memorandum",
+      "title": "Adiong proposes game communication restrictions rather than gameplay ban",
+      "summary": "Adiong argued that existing abuse and privacy laws respond largely after harm, while game communication tools require affirmative safety-by-design duties. Proposed automatic disabling of risky minor chat/audio and adult-to-minor contact while allowing age-appropriate ordinary gameplay.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09964.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB09964.pdf",
+        "https://congress.gov.ph/committees/committee/view/F501"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Video game chat · child safety",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Ziaur-Rahman Alonto Adiong",
+      "office": "House of Representatives",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-HB10486-2026-FILED",
+      "market": "PH",
+      "instrument": "PH-HB10486-2026",
+      "date": "2026-08-03",
+      "kind": "Legislation",
+      "stage": "Historical predecessor · subsequently substituted",
+      "title": "MTRCB digital platform accountability proposal filed",
+      "summary": "Original bill proposed MTRCB certification and age classification including games’ interactive features, gambling-like mechanics and monetisation. Official indexed House docket records substitution by HB11566.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB10486.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB10486.pdf",
+        "https://congress.gov.ph/committees/committee/view/F501",
+        "https://docs.congress.hrep.online/legisdocs/third_20/HBT11566.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child online safety · platform accountability",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB10486-2026-CHUA",
+      "market": "PH",
+      "instrument": "PH-HB10486-2026",
+      "date": "2026-08-03",
+      "kind": "Statement",
+      "stage": "Sponsor explanatory memorandum",
+      "title": "Chua calls for digital platform risk classification and age assurance",
+      "summary": "Chua argued that self-declared ages do not reliably protect children and proposed extending MTRCB classification and child-safety certification to digital platforms, including games, while preserving privacy, due process, expression and parental responsibility.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB10486.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB10486.pdf",
+        "https://congress.gov.ph/committees/committee/view/F501"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Risk classification · online gaming",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Joel Chua",
+      "office": "House of Representatives · Manila 3rd district",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-SBN-20-2424-FILED",
+      "market": "PH",
+      "instrument": "PH-SBN-20-2424",
+      "date": "2026-08-25",
+      "kind": "Legislation",
+      "stage": "Committee report filed",
+      "title": "SMART Kids Senate Bill 2424 introduced in consolidated report",
+      "summary": "Committee Report 81 filed 25 August, replacing ten specified earlier Senate proposals. Full filed/third-reading text not retrieved.",
+      "url": "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill",
+      "citations": [
+        "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill",
+        "https://senate.gov.ph/legislative-documents/committee-reports/636263?congress=20th+Congress"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child online safety · platform accountability",
+      "priority": true,
+      "origin": "Historical review · official indexed Senate docket",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-SBN-20-2424-THIRD-COPY",
+      "market": "PH",
+      "instrument": "PH-SBN-20-2424",
+      "date": "2026-10-13",
+      "kind": "Legislation",
+      "stage": "Third-reading copy filing · indexed",
+      "title": "Senate third-reading copy of SMART Kids Act listed",
+      "summary": "Official indexed docket lists 13 October filing of third-reading copy. National news agency reported a below-18 restriction with games not chiefly designed for social networking exempt; original text still inaccessible. Not enactment.",
+      "url": "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill",
+      "citations": [
+        "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill",
+        "https://www.pna.gov.ph/article/anti-scam-group-pushes-platform-fixes-over-social-media-ban-for-minors"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child online safety · platform accountability",
+      "priority": true,
+      "origin": "Historical review · official indexed metadata and separate news-agency report",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-SBN-20-2424-SOTTO-Q",
+      "market": "PH",
+      "instrument": "PH-SBN-20-2424",
+      "date": "2026-09-07",
+      "kind": "Question",
+      "stage": "Senate interpellation · committee-stage bill",
+      "title": "Vicente Sotto III · SMART Kids debate",
+      "summary": "Asked for a transition before disabling under-16 accounts, whether chat-enabled games and monetised child content should be covered, and faster DICT enforcement and reporting. Sought clearer disabling-order procedures and family-court jurisdiction; these were proposals during second reading.",
+      "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+      "citations": [
+        "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+        "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Gaming communications · child access · platform accountability",
+      "priority": true,
+      "origin": "Historical review · actual official Senate Journal, printed pp.28–31",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Vicente Sotto III",
+      "office": "Senate of the Philippines",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-SBN-20-2424-PADILLA-A",
+      "market": "PH",
+      "instrument": "PH-SBN-20-2424",
+      "date": "2026-09-07",
+      "kind": "Response",
+      "stage": "Bill sponsor legislative reply · not government response",
+      "title": "Robinhood Padilla · SMART Kids debate",
+      "summary": "Said the committee-stage intent was to include games with chat features and preserve educational and family messaging exceptions. Open to a transition from two weeks to 60 days and more direct DICT powers; these are sponsor explanations, not executive commitments or final law.",
+      "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+      "citations": [
+        "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+        "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Gaming communications · child access · platform accountability",
+      "priority": true,
+      "origin": "Historical review · actual official Senate Journal, printed pp.28–31",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Robinhood Padilla",
+      "office": "Senate of the Philippines",
+      "role": "Legislator",
+      "target": "PH-SBN-20-2424-SOTTO-Q"
+    },
+    {
+      "id": "PH-SBN-20-2424-GATCHALIAN",
+      "market": "PH",
+      "instrument": "PH-SBN-20-2424",
+      "date": "2026-09-07",
+      "kind": "Statement",
+      "stage": "Senate manifestation · committee-stage bill",
+      "title": "Sherwin Gatchalian · SMART Kids debate",
+      "summary": "Expressed concern about interactive games such as Roblox and stated that he would recommend amendments ensuring such games could not evade the proposed measure. Also argued that a PHP1 million proposed penalty offered weak deterrence compared with larger overseas penalties.",
+      "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+      "citations": [
+        "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+        "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill"
+      ],
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "topic": "Gaming communications · child access · platform accountability",
+      "priority": true,
+      "origin": "Historical review · actual official Senate Journal, printed pp.28–31",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Sherwin Gatchalian",
+      "office": "Senate of the Philippines",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-SBN-20-2424-HONTIVEROS",
+      "market": "PH",
+      "instrument": "PH-SBN-20-2424",
+      "date": "2026-09-07",
+      "kind": "Statement",
+      "stage": "Senate manifestation · committee-stage bill",
+      "title": "Risa Hontiveros · SMART Kids debate",
+      "summary": "Urged action on online threats affecting children and said proposed amendments should cover online game chat features. Cited her office’s participation in executive-led discussions with Meta on imminent-threat data sharing; this was a reported meeting commitment, not a new statutory duty.",
+      "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+      "citations": [
+        "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+        "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill"
+      ],
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "topic": "Gaming communications · child access · platform accountability",
+      "priority": true,
+      "origin": "Historical review · actual official Senate Journal, printed pp.28–31",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Risa Hontiveros",
+      "office": "Senate of the Philippines",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-SBN-20-2424-TULFO-Q",
+      "market": "PH",
+      "instrument": "PH-SBN-20-2424",
+      "date": "2026-09-07",
+      "kind": "Question",
+      "stage": "Senate interpellation · committee-stage bill",
+      "title": "Erwin Tulfo · SMART Kids debate",
+      "summary": "Asked how age misrepresentation would be addressed, whether platforms would be liable for threats and harmful material and whether Philippine fines should increase. Urged meaningful accountability given the scale of large platform businesses.",
+      "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+      "citations": [
+        "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+        "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Gaming communications · child access · platform accountability",
+      "priority": true,
+      "origin": "Historical review · actual official Senate Journal, printed pp.28–31",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Erwin Tulfo",
+      "office": "Senate of the Philippines",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-SBN-20-2424-PADILLA-TULFO",
+      "market": "PH",
+      "instrument": "PH-SBN-20-2424",
+      "date": "2026-09-07",
+      "kind": "Response",
+      "stage": "Bill sponsor legislative reply · not government response",
+      "title": "Robinhood Padilla · SMART Kids debate",
+      "summary": "Explained that the proposal required stricter age verification subject to data privacy laws, supported direct DICT enforcement powers and was open to increasing platform fines. He spoke as sponsoring senator, not as government respondent.",
+      "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+      "citations": [
+        "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+        "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Gaming communications · child access · platform accountability",
+      "priority": true,
+      "origin": "Historical review · actual official Senate Journal, printed pp.28–31",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Robinhood Padilla",
+      "office": "Senate of the Philippines",
+      "role": "Legislator",
+      "target": "PH-SBN-20-2424-TULFO-Q"
+    },
+    {
+      "id": "PH-PIDS-20261124-TUANO",
+      "market": "PH",
+      "instrument": "",
+      "date": "2026-11-24",
+      "kind": "Statement",
+      "stage": "Public research webinar · official account published 1 December",
+      "title": "PIDS president calls for evidence-based children’s online safety",
+      "summary": "Tuaño called for protections grounded in evidence rather than simply restricting children’s access to platforms. He urged distinguishing ordinary gaming from problematic gaming and exposure to harmful content from actual radicalisation, researching effective safeguards while preserving children’s rights to learn, play and participate.",
+      "url": "https://pids.gov.ph/details/news/press-releases/pids-partners-call-for-evidence-based-policies-to-address-children-s-online-risks",
+      "citations": [
+        "https://pids.gov.ph/details/news/press-releases/pids-partners-call-for-evidence-based-policies-to-address-children-s-online-risks",
+        "https://pids.gov.ph/details/event/laro-o-bitag-game-or-trap-pag-unawa-sa-banta-ng-gaming-addiction-digital-radicalization-at-nihi"
+      ],
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "topic": "Child online safety · evidence-based gaming policy",
+      "priority": true,
+      "origin": "Historical review · actual PIDS primary event and official account",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Philip Arnold P. Tuaño",
+      "office": "PIDS President",
+      "role": "Government research official",
+      "target": ""
+    },
+    {
+      "id": "PH-PIDS-20261124-DATILES",
+      "market": "PH",
+      "instrument": "",
+      "date": "2026-11-24",
+      "kind": "Statement",
+      "stage": "Public research webinar · official account published 1 December",
+      "title": "Police official calls for verified risk assessment",
+      "summary": "Datiles-Caraan cautioned against treating reports or school incidents as automatic proof of radicalisation. She called for individual assessment, early reporting and coordination in protecting children. Her remarks concern prevention and investigative standards, not a platform enforcement order.",
+      "url": "https://pids.gov.ph/details/news/press-releases/pids-partners-call-for-evidence-based-policies-to-address-children-s-online-risks",
+      "citations": [
+        "https://pids.gov.ph/details/news/press-releases/pids-partners-call-for-evidence-based-policies-to-address-children-s-online-risks",
+        "https://pids.gov.ph/details/event/laro-o-bitag-game-or-trap-pag-unawa-sa-banta-ng-gaming-addiction-digital-radicalization-at-nihi"
+      ],
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "topic": "Child online safety · evidence-based gaming policy",
+      "priority": true,
+      "origin": "Historical review · actual PIDS primary event and official account",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Mariz Roxanne Datiles-Caraan",
+      "office": "Philippine National Police Anti-Cybercrime Group",
+      "role": "Government official",
+      "target": ""
     }
   ],
   "corrections": {

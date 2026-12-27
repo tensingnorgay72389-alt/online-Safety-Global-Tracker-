@@ -105,11 +105,12 @@ def pdf_text(data, market, *, force_ocr=False):
         path.write_bytes(data)
         for number, page in enumerate(PdfReader(io.BytesIO(data)).pages, 1):
             body = page.extract_text() or ""
-            # Thai legacy Gazette fonts can extract abundant control characters
-            # instead of readable text. Treat such pages as corrupt, not full text.
+            # Thai Gazette and Philippine House journal legacy fonts can
+            # extract control characters and corrupt English. OCR those pages.
             controls = len(re.findall(r"[\x00-\x08\x0b\x0e-\x1f]", body))
-            corrupt_thai = market=="th" and controls>=4 and controls>=len(body)*.02
-            if force_ocr or corrupt_thai or len(body.strip()) < 20:
+            corrupt_legacy = (market=="th" and controls>=4 and controls>=len(body)*.02
+                              or market=="ph" and controls>=4)
+            if force_ocr or corrupt_legacy or len(body.strip()) < 20:
                 try:
                     lang = LANG.get(market,"eng")
                     if available is None:
@@ -922,10 +923,10 @@ def contentforum_pdf_date(url, body):
         found=re.search(r"Registered on\s+(\d{1,2}\s+[A-Za-z]+\s+20\d{2})",header,re.I)
         if found:
             return "Content Code · registered "+found[1],day(found[1])
-    if re.fullmatch(r"Influencer-Guidelines[.]pdf",name,re.I):
+    if re.fullmatch(r"(?:Influencer-Guidelines|[0-9]+(?:st|nd|rd|th)-Edition-OCC-Guidelines)[.]pdf",name,re.I):
         found=re.search(r"Release date\s*:\s*(\d{1,2}\s+[A-Za-z]+\s+20\d{2})",header,re.I)
         if found:
-            return "Influencer Guidelines · released "+found[1],day(found[1])
+            return ("Online Curated Content Guidelines" if "OCC" in name.upper() else "Influencer Guidelines")+" · released "+found[1],day(found[1])
     return "", ""
 
 
@@ -975,6 +976,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
                 raise ValueError("publication_date_conflict")
             stamp=verified or listing_published
             title=listing_title
+        if not stamp:
+            from .ph_sources import journal_header
+            ph_title,ph_stamp=journal_header(url,body)
+            if ph_stamp:
+                title,stamp=ph_title,ph_stamp
         if not stamp:
             cmcf_title,cmcf_stamp=contentforum_pdf_date(url,body)
             if cmcf_stamp:
@@ -1072,6 +1078,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         raise ValueError("unmatched_consultation")
     if not detail and host in ("sansad.in","www.sansad.in") and urlsplit(url).path.rstrip("/") in ("/ls/questions/questions-and-answers","/rs/questions/questions-and-answers") and not soup.select('a[href*="/getFile/"]'):
         raise ValueError("javascript_required")
+    from .ph_sources import pids_list,pids_detail
+    pids=pids_detail(url,soup) if detail else pids_list(url,soup,since)
+    if pids is not None:
+        yield from pids
+        return
     from .my_hansard import catalogue as my_hansard_catalogue,detail as my_hansard_detail
     malaysia_hansard=my_hansard_detail(url,soup) if detail else my_hansard_catalogue(url,soup,since,until)
     if malaysia_hansard is not None:

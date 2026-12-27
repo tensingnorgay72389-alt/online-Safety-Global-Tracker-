@@ -38,3 +38,5 @@ def test_final_pdf_image_link_and_header_not_upload_date():
     assert contentforum_pdf_date(rows[0][1],"CONTENT CODE FOURTH EDITION\nRegistered on 29 October 2026\nCopyright 2025")[1]=="2026-10-29"
     assert contentforum_pdf_date(rows[0][1],"Copyright 2025")[1]==""
     assert contentforum_pdf_date("https://contentforum.my/wp-content/uploads/2026/12/Influencer-Guidelines.pdf","Release date : 1 December 2026")[1]=="2026-12-01"
+
+    assert contentforum_pdf_date("https://contentforum.my/wp-content/uploads/2026/09/2nd-Edition-OCC-Guidelines.pdf","Release date : 1 September 2026")[1]=="2026-09-01"

@@ -258,7 +258,8 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
             korean_detail=((final_url.hostname=="pipc.go.kr" and final_url.path=="/np/cop/bbs/selectBoardArticle.do")
                 or (source.url.startswith("https://www.korea.kr/briefing/pressReleaseList.do") and final_url.hostname=="www.korea.kr" and final_url.path=="/briefing/pressReleaseView.do")
                 or (final_url.hostname=="item.grac.or.kr" and re.fullmatch(r"/api/public/bord/[12]/contents/[0-9A-Fa-f]{32}",final_url.path)))
-            if task["kind"]=="doc" and (indian_answer or korean_detail):
+            pids_detail=(final_url.hostname in ("pids.gov.ph","www.pids.gov.ph") and final_url.path.startswith("/details/news/press-releases/"))
+            if task["kind"]=="doc" and (indian_answer or korean_detail or pids_detail):
                 listed, listed_state = publication(task["published"],cutoff)
                 comparable={"body","doc","missing"} if korean_detail else {"body"}
                 printed = {publication(r[3],cutoff)[0] for r in records if r[0] in comparable and r[3]}

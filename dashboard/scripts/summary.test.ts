@@ -13,7 +13,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,129);assert.equal(events.length,1039)
+assert.equal(historical.length,135);assert.equal(events.length,1064)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,83)
@@ -172,3 +172,14 @@ assert.ok(byID.get("MY-CMCF-INFLUENCER-2026-FINAL")?.summary.includes("Not itsel
 
 assert.equal(detailedLaws["MY-CONTENT-CODE-4-2026"].points.length,10)
 assert.equal(byID.get("MY-CONTENT-CODE-4-2026-REGISTER")?.date,"2026-10-29")
+
+assert.equal(detailedLaws["MY-CMCF-OCC-2-2026"].points.length,8)
+assert.equal(detailedLaws["PH-HB11566-2026"].points.length,10)
+assert.ok(detailedLaws["PH-HB11566-2026"].tierNote.includes("under 13") && detailedLaws["PH-HB11566-2026"].scope.includes("core gameplay"))
+assert.ok(detailedLaws["PH-HB12020-2026"].points.some(p=>p.text.includes("PHP1,000")))
+assert.ok(detailedLaws["PH-HB11464-2026"].tierNote.includes("30%"))
+assert.ok(historical.find(p=>p.id==="PH-HB09964-2026")?.status.includes("substituted"))
+assert.equal(byID.get("PH-HB11566-2026-THIRD")?.date,"2026-10-12")
+assert.equal(related(byID.get("PH-SBN-20-2424-SOTTO-Q")!).find(x=>x.id==="PH-SBN-20-2424-PADILLA-A")?.role,"Legislator")
+assert.ok(!verifiedGovernmentLinks["PH-SBN-20-2424-PADILLA-A"])
+assert.equal(byID.get("PH-PIDS-20261124-TUANO")?.date,"2026-11-24")

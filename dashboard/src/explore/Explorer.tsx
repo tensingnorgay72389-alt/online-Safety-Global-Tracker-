@@ -394,7 +394,7 @@ function Entry({ e, deadline = false }: { e: Item; deadline?: boolean }) {
                   ? 'Witness reply'
                   : 'Committee question'
                 : x.target
-                  ? (isGovResponse(x) ? 'Government response' : 'Linked reply · respondent role unverified')
+                  ? (isGovResponse(x) ? 'Government response' : x.kind==='Response' && /legislator/i.test(x.role) ? 'Legislative reply · not a government response' : 'Linked reply · respondent role unverified')
                   : x.kind==='Statement'||x.kind==='Debate' ? 'Related debate contribution' : 'Original question'}{' '}
               · {x.date} {x.delay}
             </small>
