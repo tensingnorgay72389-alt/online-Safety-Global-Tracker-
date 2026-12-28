@@ -2337,6 +2337,8 @@
       "sector": "Social media / Internet access providers",
       "lens": "Online safety",
       "sources": [
+        "https://na.gov.la/wp-content/uploads/2021/11/53.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%95%E0%BB%89%E0%BA%B2%E0%BA%99-%E0%BB%81%E0%BA%A5%E0%BA%B0-%E0%BA%AA%E0%BA%B0%E0%BA%81%E0%BA%B1%E0%BA%94%E0%BA%81%E0%BA%B1%E0%BB%89%E0%BA%99%E0%BA%AD%E0%BA%B2%E0%BA%8A%E0%BA%B0%E0%BA%8D%E0%BA%B2%E0%BA%81%E0%BA%B3%E0%BA%97%E0%BA%B2%E0%BA%87%E0%BA%A5%E0%BA%B0%E0%BA%9A%E0%BA%BB%E0%BA%9A%E0%BA%84%E0%BA%AD%E0%BA%A1%E0%BA%9E%E0%BA%B4%E0%BA%A7%E0%BB%80%E0%BA%95%E0%BA%B5.pdf",
+        "https://laoofficialgazette.gov.la/index.php?id=861&r=site%2Fdisplay",
         "https://www.laotradeportal.gov.la/upload/files/Legal_1557473539lo_LA.pdf",
         "https://database.cyberpolicyportal.org/api/files/1664278713423bwhuo38brgi.pdf",
         "https://www.laotradeportal.gov.la/en-gb/site/display/1716"
@@ -2346,11 +2348,12 @@
         "Prohibits harmful online social-media content and pornography; provider retention and investigatory orders; 2026 amendment passage separate and not assumed effective."
       ],
       "context": [
-        "Assembly adopted · July 15, 2015 (original Lao resolution and portal)",
-        "promulgation date difficult OCR; exact Gazette publication/effect unresolved",
-        "2026 amended bill separately approved Oct session; final signed text not retrieved."
+        "Assembly adoption July 15, 2015.",
+        "Presidential Decree 135, August 28, 2015.",
+        "Official Gazette publication November 17, 2015; Art. 64 specifies commencement 15 days after publication.",
+        "2026 bill separately approved; final signed text unresolved."
       ],
-      "evidence": "Actual 24-page Lao primary scan OCR all pages; English legal text mirror UNIDIR 20-page scan OCR (some repeated pages), selected articles validated.",
+      "evidence": "Original 24-page signed Lao National Assembly scan, official Gazette publication record, and corroborating Lao Trade Portal plus English legal text mirror. Visual check of presidential decree confirms August 28, 2015.",
       "deadline": null,
       "historical_not_new": true,
       "alert": false
@@ -2358,25 +2361,29 @@
     {
       "id": "LA-CYBER87-2025",
       "market": "LA",
-      "title": "Law 87/NA on Cybersecurity (2025; 2026 Gazette publication reported)",
-      "status": "Assembly approval verified · later publication reported; direct Gazette PDF blocked",
+      "title": "Law No. 87/NA on Cybersecurity (2025)",
+      "status": "Promulgated August 6, 2025; Gazette lists current with publication March 20, 2026. Art. 79 states September 1, 2025 subject to promulgation and publication; publication timing requires reconciliation.",
       "sector": "Digital services / Cybersecurity",
       "lens": "Online safety",
       "sources": [
+        "https://na.gov.la/wp-content/uploads/2021/11/79.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%84%E0%BA%A7%E0%BA%B2%E0%BA%A1%E0%BA%9B%E0%BA%AD%E0%BA%94%E0%BB%84%E0%BA%9E%E0%BB%84%E0%BA%8A%E0%BB%80%E0%BA%9A%E0%BA%B5-2025.pdf",
+        "https://laoofficialgazette.gov.la/index.php?id=2537&r=site%2Fdisplay",
         "https://kpl.gov.la/detail.aspx?id=92163",
         "https://www.laoofficialgazette.gov.la/kcfinder/upload/files/87.25.6.2025_0001.pdf",
         "https://www.asiaiplaw.com/sector/ip-management/laos-publishes-new-law-on-cybersecurity"
       ],
       "points": [
-        "Critical information infrastructure security and reporting; government cybersecurity registration/licensing framework.",
-        "Indexed official article 20 confirms immediate emergency reporting on threats to critical infrastructure. Direct full statutory text unavailable, no inferred blanket social/game registration duty."
+        "Critical infrastructure entities must maintain cybersecurity reporting and alert mechanisms, immediately notify competent authorities of emergencies.",
+        "Articles 59 to 62 establish cybersecurity registration for specified service and information providers, including noncommercial data services, web hosting, digital payments and telecommunications.",
+        "Registration requires operator and security-contact details, information on storage, processing and service types. Registered information changes must be reported within 15 days."
       ],
       "context": [
-        "draft debate · June 23, 2025",
-        "Assembly approved · June 25, 2025",
-        "Gazette publication March 20, 2026 reported by legal analysis, original direct 503; exact effective date unresolved."
+        "Assembly approval June 25, 2025.",
+        "Presidential Decree 144, August 6, 2025.",
+        "Signed Art. 79 states September 1, 2025 following promulgation and Gazette publication. Official Gazette records publication March 20, 2026 and current listing; the dates require reconciliation.",
+        "No blanket social media, game or AI companion registration mandate inferred from Art. 60."
       ],
-      "evidence": "Official KPL approval direct/public report, official indexed Gazette excerpts Article 20/53/61; full PDF direct 503; supplementary legal analysis explicitly distinguished.",
+      "evidence": "Original 26-page signed National Assembly PDF, locally OCRed and visually checked on decree, Arts. 59 to 62 and Art. 79; official Gazette catalogue corroborates publication and current listing.",
       "deadline": null,
       "historical_not_new": true,
       "alert": false
@@ -10378,6 +10385,92 @@
       ],
       "evidence": "Official register and complete original 43-page registered bill retrieved, with amendment provisions reviewed against the National Assembly committee report and passage corroborated by local reporting. House committee process independently reported by Radio Nepal. No final authenticated text or operative duty.",
       "deadline": null
+    },
+    {
+      "id": "LA-ICT02-2016",
+      "market": "LA",
+      "title": "Law No. 02/NA on Information and Communications Technology (2016)",
+      "status": "Adopted November 7, 2016; presidential promulgation December 8, 2016; Gazette publication February 21, 2017. Art. 71 sets commencement 15 days after Gazette publication.",
+      "sector": "Social media / ICT services",
+      "lens": "Online safety",
+      "sources": [
+        "https://na.gov.la/wp-content/uploads/2021/11/55.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BB%80%E0%BA%95%E0%BA%B1%E0%BA%81%E0%BB%82%E0%BA%99%E0%BB%82%E0%BA%A5%E0%BA%8A%E0%BA%B5-%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%AA%E0%BA%B7%E0%BB%88%E0%BA%AA%E0%BA%B2%E0%BA%99-%E0%BA%82%E0%BB%8D%E0%BB%89%E0%BA%A1%E0%BA%B9%E0%BA%99%E0%BA%82%E0%BB%88%E0%BA%B2%E0%BA%A7%E0%BA%AA%E0%BA%B2%E0%BA%99-2016.pdf",
+        "https://laoofficialgazette.gov.la/index.php?id=1136&r=site%2Fdisplay"
+      ],
+      "points": [
+        "Website operators manage content and must ensure information accuracy, user safety and convenient access in accordance with law.",
+        "Covered ICT providers may suspend service for unlawful use; they must cooperate in monitoring, inspecting and preventing activity that harms national security, public order or social culture.",
+        "Provide quality, fair and accessible services; maintain a recovery plan, report urgent disasters or emergencies, and maintain plans to prevent, report and respond to ICT attacks.",
+        "Commencement follows presidential promulgation and 15 days after official Gazette publication. The Gazette confirms February 21, 2017 publication."
+      ],
+      "context": [
+        "Adopted November 7, 2016 (Law 02/NA).",
+        "Presidential Decree 199, December 8, 2016.",
+        "Published February 21, 2017. Article 71 provides for commencement 15 days after publication.",
+        "No dedicated age-verification, game monetization or companion-specific requirement established."
+      ],
+      "evidence": "Complete original signed Lao National Assembly law and presidential decree, with page-level OCR and visual verification of material provisions; official Gazette record corroborates publication.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "LA-TELECOM05-2021",
+      "market": "LA",
+      "title": "Law No. 05/NA on Telecommunications (amended 2021)",
+      "status": "Adopted November 16, 2021; promulgated December 29, 2021; Gazette publication March 23, 2022. Art. 89 sets commencement 15 days after publication.",
+      "sector": "General / other",
+      "lens": "Online safety",
+      "sources": [
+        "https://na.gov.la/wp-content/uploads/2021/11/22.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BB%82%E0%BA%97%E0%BA%A5%E0%BA%B0%E0%BA%84%E0%BA%BB%E0%BA%A1%E0%BA%A1%E0%BA%B0%E0%BA%99%E0%BA%B2%E0%BA%84%E0%BA%BB%E0%BA%A1-2021.pdf",
+        "https://laoofficialgazette.gov.la/index.php?id=1852&r=site%2Fdisplay"
+      ],
+      "points": [
+        "Telecommunications businesses require authorization; the law sets application, license duration, suspension and cancellation mechanisms.",
+        "Covered providers ensure interoperability and continuous service, maintain recovery plans, cooperate with competent authorities and receive and resolve service-user complaints.",
+        "Provide services in Lao and other languages, accessible 24 hours a day, and maintain quality, transparency and accuracy.",
+        "Replaces Law 09/NA of December 21, 2011. The signed statute specifies commencement 15 days after Gazette publication."
+      ],
+      "context": [
+        "Assembly adoption November 16, 2021.",
+        "Presidential Decree 236 dated December 29, 2021.",
+        "Published March 23, 2022; Article 89 governs commencement.",
+        "Network-level rules should not be read as a universal content-moderation duty for digital platforms."
+      ],
+      "evidence": "Complete original signed Lao National Assembly law and presidential decree, with page-level OCR and visual verification of material provisions; official Gazette record corroborates publication.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "LA-CHILD43-2023",
+      "market": "LA",
+      "title": "Law No. 43/NA on the Protection of the Rights and Interests of Children (amended 2023)",
+      "status": "Adopted July 17, 2023; promulgated August 30, 2023; Gazette October 24, 2023. Signed Art. 82 states December 27, 2023; UNICEF reports December 4.",
+      "sector": "General / other",
+      "lens": "Online safety",
+      "sources": [
+        "https://na.gov.la/wp-content/uploads/2021/11/22.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%9B%E0%BA%BB%E0%BA%81%E0%BA%9B%E0%BB%89%E0%BA%AD%E0%BA%87%E0%BA%AA%E0%BA%B4%E0%BA%94-%E0%BB%81%E0%BA%A5%E0%BA%B0-%E0%BA%9C%E0%BA%BB%E0%BA%99%E0%BA%9B%E0%BA%B0%E0%BB%82%E0%BA%AB%E0%BA%8D%E0%BA%94%E0%BA%82%E0%BA%AD%E0%BA%87%E0%BB%80%E0%BA%94%E0%BA%B1%E0%BA%81-2023.pdf",
+        "https://laoofficialgazette.gov.la/index.php?id=2138&r=site%2Fdisplay",
+        "https://www.unicef.org/laos/press-releases/amended-law-marks-breakthrough-stronger-protection-childrens-rights-lao-pdr"
+      ],
+      "points": [
+        "Village child protection networks conduct public education on online sexual exploitation and abuse, alongside other forms of violence and neglect. This is a public-authority duty, not a platform reporting mandate.",
+        "Children must not play games outside school curriculum during school attendance or engage in gambling. The text does not impose general game publisher age assurance, spending limits or loot-box rules.",
+        "Prohibitions address specified exploitation, harmful conduct and access to certain physical entertainment and gambling venues.",
+        "Establishes child protection committees at national, provincial and district levels and village networks.",
+        "States December 27, 2023 commencement following promulgation and Gazette publication; replaces the December 27, 2006 law. UNICEF gives a different date."
+      ],
+      "context": [
+        "Assembly adoption July 17, 2023.",
+        "Presidential Decree 099, August 30, 2023.",
+        "Gazette publication October 24, 2023.",
+        "Signed Article 82 states December 27, 2023; UNICEF reports December 4, 2023."
+      ],
+      "evidence": "Complete original signed Lao National Assembly law and presidential decree, with page-level OCR and visual verification of material provisions; official Gazette record corroborates publication.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "items": [
@@ -18071,10 +18164,12 @@
       "date": "2025-06-25",
       "kind": "Legislation",
       "stage": "Assembly approval",
-      "title": "Law 87/NA on Cybersecurity (2025; 2026 Gazette publication reported)",
-      "summary": "National Assembly approved new cybersecurity law distinct from 2015 cybercrime statute.",
-      "url": "https://kpl.gov.la/detail.aspx?id=92163",
+      "title": "Law No. 87/NA on Cybersecurity (2025)",
+      "summary": "The Assembly adopted Law 87/NA, distinct from the 2015 cybercrime law. The original signed law is verified.",
+      "url": "https://na.gov.la/wp-content/uploads/2021/11/79.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%84%E0%BA%A7%E0%BA%B2%E0%BA%A1%E0%BA%9B%E0%BA%AD%E0%BA%94%E0%BB%84%E0%BA%9E%E0%BB%84%E0%BA%8A%E0%BB%80%E0%BA%9A%E0%BA%B5-2025.pdf#page=3",
       "citations": [
+        "https://na.gov.la/wp-content/uploads/2021/11/79.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%84%E0%BA%A7%E0%BA%B2%E0%BA%A1%E0%BA%9B%E0%BA%AD%E0%BA%94%E0%BB%84%E0%BA%9E%E0%BB%84%E0%BA%8A%E0%BB%80%E0%BA%9A%E0%BA%B5-2025.pdf#page=3",
+        "https://laoofficialgazette.gov.la/index.php?id=2537&r=site%2Fdisplay",
         "https://kpl.gov.la/detail.aspx?id=92163",
         "https://www.laoofficialgazette.gov.la/kcfinder/upload/files/87.25.6.2025_0001.pdf",
         "https://www.asiaiplaw.com/sector/ip-management/laos-publishes-new-law-on-cybersecurity"
@@ -71662,6 +71757,352 @@
       "span": "",
       "target": "",
       "group": ""
+    },
+    {
+      "id": "LA-ICT02-2016@2016-11-07",
+      "market": "LA",
+      "instrument": "LA-ICT02-2016",
+      "date": "2016-11-07",
+      "kind": "Legislation",
+      "stage": "Assembly adoption",
+      "title": "Law No. 02/NA on Information and Communications Technology (2016)",
+      "summary": "National Assembly adopted the general ICT law, including website content accuracy and user safety.",
+      "url": "https://na.gov.la/wp-content/uploads/2021/11/55.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BB%80%E0%BA%95%E0%BA%B1%E0%BA%81%E0%BB%82%E0%BA%99%E0%BB%82%E0%BA%A5%E0%BA%8A%E0%BA%B5-%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%AA%E0%BA%B7%E0%BB%88%E0%BA%AA%E0%BA%B2%E0%BA%99-%E0%BA%82%E0%BB%8D%E0%BB%89%E0%BA%A1%E0%BA%B9%E0%BA%99%E0%BA%82%E0%BB%88%E0%BA%B2%E0%BA%A7%E0%BA%AA%E0%BA%B2%E0%BA%99-2016.pdf#page=3",
+      "citations": [
+        "https://na.gov.la/wp-content/uploads/2021/11/55.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BB%80%E0%BA%95%E0%BA%B1%E0%BA%81%E0%BB%82%E0%BA%99%E0%BB%82%E0%BA%A5%E0%BA%8A%E0%BA%B5-%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%AA%E0%BA%B7%E0%BB%88%E0%BA%AA%E0%BA%B2%E0%BA%99-%E0%BA%82%E0%BB%8D%E0%BB%89%E0%BA%A1%E0%BA%B9%E0%BA%99%E0%BA%82%E0%BB%88%E0%BA%B2%E0%BA%A7%E0%BA%AA%E0%BA%B2%E0%BA%99-2016.pdf#page=3",
+        "https://na.gov.la/wp-content/uploads/2021/11/55.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BB%80%E0%BA%95%E0%BA%B1%E0%BA%81%E0%BB%82%E0%BA%99%E0%BB%82%E0%BA%A5%E0%BA%8A%E0%BA%B5-%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%AA%E0%BA%B7%E0%BB%88%E0%BA%AA%E0%BA%B2%E0%BA%99-%E0%BA%82%E0%BB%8D%E0%BB%89%E0%BA%A1%E0%BA%B9%E0%BA%99%E0%BA%82%E0%BB%88%E0%BA%B2%E0%BA%A7%E0%BA%AA%E0%BA%B2%E0%BA%99-2016.pdf",
+        "https://laoofficialgazette.gov.la/index.php?id=1136&r=site%2Fdisplay"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media / ICT services",
+      "priority": true,
+      "origin": "Historical review · signed primary law and official Gazette",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-ICT02-2016@2016-12-08",
+      "market": "LA",
+      "instrument": "LA-ICT02-2016",
+      "date": "2016-12-08",
+      "kind": "Legislation",
+      "stage": "Promulgation",
+      "title": "Law No. 02/NA on Information and Communications Technology (2016)",
+      "summary": "Presidential Decree 199 promulgated Law 02/NA.",
+      "url": "https://na.gov.la/wp-content/uploads/2021/11/55.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BB%80%E0%BA%95%E0%BA%B1%E0%BA%81%E0%BB%82%E0%BA%99%E0%BB%82%E0%BA%A5%E0%BA%8A%E0%BA%B5-%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%AA%E0%BA%B7%E0%BB%88%E0%BA%AA%E0%BA%B2%E0%BA%99-%E0%BA%82%E0%BB%8D%E0%BB%89%E0%BA%A1%E0%BA%B9%E0%BA%99%E0%BA%82%E0%BB%88%E0%BA%B2%E0%BA%A7%E0%BA%AA%E0%BA%B2%E0%BA%99-2016.pdf#page=1",
+      "citations": [
+        "https://na.gov.la/wp-content/uploads/2021/11/55.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BB%80%E0%BA%95%E0%BA%B1%E0%BA%81%E0%BB%82%E0%BA%99%E0%BB%82%E0%BA%A5%E0%BA%8A%E0%BA%B5-%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%AA%E0%BA%B7%E0%BB%88%E0%BA%AA%E0%BA%B2%E0%BA%99-%E0%BA%82%E0%BB%8D%E0%BB%89%E0%BA%A1%E0%BA%B9%E0%BA%99%E0%BA%82%E0%BB%88%E0%BA%B2%E0%BA%A7%E0%BA%AA%E0%BA%B2%E0%BA%99-2016.pdf#page=1",
+        "https://na.gov.la/wp-content/uploads/2021/11/55.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BB%80%E0%BA%95%E0%BA%B1%E0%BA%81%E0%BB%82%E0%BA%99%E0%BB%82%E0%BA%A5%E0%BA%8A%E0%BA%B5-%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%AA%E0%BA%B7%E0%BB%88%E0%BA%AA%E0%BA%B2%E0%BA%99-%E0%BA%82%E0%BB%8D%E0%BB%89%E0%BA%A1%E0%BA%B9%E0%BA%99%E0%BA%82%E0%BB%88%E0%BA%B2%E0%BA%A7%E0%BA%AA%E0%BA%B2%E0%BA%99-2016.pdf",
+        "https://laoofficialgazette.gov.la/index.php?id=1136&r=site%2Fdisplay"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media / ICT services",
+      "priority": true,
+      "origin": "Historical review · signed primary law and official Gazette",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-ICT02-2016@2017-02-21",
+      "market": "LA",
+      "instrument": "LA-ICT02-2016",
+      "date": "2017-02-21",
+      "kind": "Legislation",
+      "stage": "Gazette publication",
+      "title": "Law No. 02/NA on Information and Communications Technology (2016)",
+      "summary": "Official Gazette publication; Article 71 sets commencement 15 days after publication.",
+      "url": "https://laoofficialgazette.gov.la/index.php?id=1136&r=site%2Fdisplay",
+      "citations": [
+        "https://laoofficialgazette.gov.la/index.php?id=1136&r=site%2Fdisplay",
+        "https://na.gov.la/wp-content/uploads/2021/11/55.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BB%80%E0%BA%95%E0%BA%B1%E0%BA%81%E0%BB%82%E0%BA%99%E0%BB%82%E0%BA%A5%E0%BA%8A%E0%BA%B5-%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%AA%E0%BA%B7%E0%BB%88%E0%BA%AA%E0%BA%B2%E0%BA%99-%E0%BA%82%E0%BB%8D%E0%BB%89%E0%BA%A1%E0%BA%B9%E0%BA%99%E0%BA%82%E0%BB%88%E0%BA%B2%E0%BA%A7%E0%BA%AA%E0%BA%B2%E0%BA%99-2016.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media / ICT services",
+      "priority": true,
+      "origin": "Historical review · signed primary law and official Gazette",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-TELECOM05-2021@2021-11-16",
+      "market": "LA",
+      "instrument": "LA-TELECOM05-2021",
+      "date": "2021-11-16",
+      "kind": "Legislation",
+      "stage": "Assembly adoption",
+      "title": "Law No. 05/NA on Telecommunications (amended 2021)",
+      "summary": "National Assembly adopted amended telecommunications law 05/NA.",
+      "url": "https://na.gov.la/wp-content/uploads/2021/11/22.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BB%82%E0%BA%97%E0%BA%A5%E0%BA%B0%E0%BA%84%E0%BA%BB%E0%BA%A1%E0%BA%A1%E0%BA%B0%E0%BA%99%E0%BA%B2%E0%BA%84%E0%BA%BB%E0%BA%A1-2021.pdf#page=3",
+      "citations": [
+        "https://na.gov.la/wp-content/uploads/2021/11/22.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BB%82%E0%BA%97%E0%BA%A5%E0%BA%B0%E0%BA%84%E0%BA%BB%E0%BA%A1%E0%BA%A1%E0%BA%B0%E0%BA%99%E0%BA%B2%E0%BA%84%E0%BA%BB%E0%BA%A1-2021.pdf#page=3",
+        "https://na.gov.la/wp-content/uploads/2021/11/22.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BB%82%E0%BA%97%E0%BA%A5%E0%BA%B0%E0%BA%84%E0%BA%BB%E0%BA%A1%E0%BA%A1%E0%BA%B0%E0%BA%99%E0%BA%B2%E0%BA%84%E0%BA%BB%E0%BA%A1-2021.pdf",
+        "https://laoofficialgazette.gov.la/index.php?id=1852&r=site%2Fdisplay"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "General / other",
+      "priority": true,
+      "origin": "Historical review · signed primary law and official Gazette",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-TELECOM05-2021@2021-12-29",
+      "market": "LA",
+      "instrument": "LA-TELECOM05-2021",
+      "date": "2021-12-29",
+      "kind": "Legislation",
+      "stage": "Promulgation",
+      "title": "Law No. 05/NA on Telecommunications (amended 2021)",
+      "summary": "Presidential Decree 236 promulgated the amended law.",
+      "url": "https://na.gov.la/wp-content/uploads/2021/11/22.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BB%82%E0%BA%97%E0%BA%A5%E0%BA%B0%E0%BA%84%E0%BA%BB%E0%BA%A1%E0%BA%A1%E0%BA%B0%E0%BA%99%E0%BA%B2%E0%BA%84%E0%BA%BB%E0%BA%A1-2021.pdf#page=1",
+      "citations": [
+        "https://na.gov.la/wp-content/uploads/2021/11/22.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BB%82%E0%BA%97%E0%BA%A5%E0%BA%B0%E0%BA%84%E0%BA%BB%E0%BA%A1%E0%BA%A1%E0%BA%B0%E0%BA%99%E0%BA%B2%E0%BA%84%E0%BA%BB%E0%BA%A1-2021.pdf#page=1",
+        "https://na.gov.la/wp-content/uploads/2021/11/22.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BB%82%E0%BA%97%E0%BA%A5%E0%BA%B0%E0%BA%84%E0%BA%BB%E0%BA%A1%E0%BA%A1%E0%BA%B0%E0%BA%99%E0%BA%B2%E0%BA%84%E0%BA%BB%E0%BA%A1-2021.pdf",
+        "https://laoofficialgazette.gov.la/index.php?id=1852&r=site%2Fdisplay"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "General / other",
+      "priority": true,
+      "origin": "Historical review · signed primary law and official Gazette",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-TELECOM05-2021@2022-03-23",
+      "market": "LA",
+      "instrument": "LA-TELECOM05-2021",
+      "date": "2022-03-23",
+      "kind": "Legislation",
+      "stage": "Gazette publication",
+      "title": "Law No. 05/NA on Telecommunications (amended 2021)",
+      "summary": "Official Gazette posted the law. Article 89 specifies commencement 15 days after publication.",
+      "url": "https://laoofficialgazette.gov.la/index.php?id=1852&r=site%2Fdisplay",
+      "citations": [
+        "https://laoofficialgazette.gov.la/index.php?id=1852&r=site%2Fdisplay",
+        "https://na.gov.la/wp-content/uploads/2021/11/22.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BB%82%E0%BA%97%E0%BA%A5%E0%BA%B0%E0%BA%84%E0%BA%BB%E0%BA%A1%E0%BA%A1%E0%BA%B0%E0%BA%99%E0%BA%B2%E0%BA%84%E0%BA%BB%E0%BA%A1-2021.pdf"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "General / other",
+      "priority": true,
+      "origin": "Historical review · signed primary law and official Gazette",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-CHILD43-2023@2023-07-17",
+      "market": "LA",
+      "instrument": "LA-CHILD43-2023",
+      "date": "2023-07-17",
+      "kind": "Legislation",
+      "stage": "Assembly adoption",
+      "title": "Law No. 43/NA on the Protection of the Rights and Interests of Children (amended 2023)",
+      "summary": "National Assembly adopted amended child protection law.",
+      "url": "https://na.gov.la/wp-content/uploads/2021/11/22.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%9B%E0%BA%BB%E0%BA%81%E0%BA%9B%E0%BB%89%E0%BA%AD%E0%BA%87%E0%BA%AA%E0%BA%B4%E0%BA%94-%E0%BB%81%E0%BA%A5%E0%BA%B0-%E0%BA%9C%E0%BA%BB%E0%BA%99%E0%BA%9B%E0%BA%B0%E0%BB%82%E0%BA%AB%E0%BA%8D%E0%BA%94%E0%BA%82%E0%BA%AD%E0%BA%87%E0%BB%80%E0%BA%94%E0%BA%B1%E0%BA%81-2023.pdf#page=3",
+      "citations": [
+        "https://na.gov.la/wp-content/uploads/2021/11/22.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%9B%E0%BA%BB%E0%BA%81%E0%BA%9B%E0%BB%89%E0%BA%AD%E0%BA%87%E0%BA%AA%E0%BA%B4%E0%BA%94-%E0%BB%81%E0%BA%A5%E0%BA%B0-%E0%BA%9C%E0%BA%BB%E0%BA%99%E0%BA%9B%E0%BA%B0%E0%BB%82%E0%BA%AB%E0%BA%8D%E0%BA%94%E0%BA%82%E0%BA%AD%E0%BA%87%E0%BB%80%E0%BA%94%E0%BA%B1%E0%BA%81-2023.pdf#page=3",
+        "https://na.gov.la/wp-content/uploads/2021/11/22.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%9B%E0%BA%BB%E0%BA%81%E0%BA%9B%E0%BB%89%E0%BA%AD%E0%BA%87%E0%BA%AA%E0%BA%B4%E0%BA%94-%E0%BB%81%E0%BA%A5%E0%BA%B0-%E0%BA%9C%E0%BA%BB%E0%BA%99%E0%BA%9B%E0%BA%B0%E0%BB%82%E0%BA%AB%E0%BA%8D%E0%BA%94%E0%BA%82%E0%BA%AD%E0%BA%87%E0%BB%80%E0%BA%94%E0%BA%B1%E0%BA%81-2023.pdf",
+        "https://laoofficialgazette.gov.la/index.php?id=2138&r=site%2Fdisplay"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "General / other",
+      "priority": true,
+      "origin": "Historical review · signed primary law and official Gazette",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-CHILD43-2023@2023-08-30",
+      "market": "LA",
+      "instrument": "LA-CHILD43-2023",
+      "date": "2023-08-30",
+      "kind": "Legislation",
+      "stage": "Promulgation",
+      "title": "Law No. 43/NA on the Protection of the Rights and Interests of Children (amended 2023)",
+      "summary": "Presidential Decree 099 promulgated the law.",
+      "url": "https://na.gov.la/wp-content/uploads/2021/11/22.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%9B%E0%BA%BB%E0%BA%81%E0%BA%9B%E0%BB%89%E0%BA%AD%E0%BA%87%E0%BA%AA%E0%BA%B4%E0%BA%94-%E0%BB%81%E0%BA%A5%E0%BA%B0-%E0%BA%9C%E0%BA%BB%E0%BA%99%E0%BA%9B%E0%BA%B0%E0%BB%82%E0%BA%AB%E0%BA%8D%E0%BA%94%E0%BA%82%E0%BA%AD%E0%BA%87%E0%BB%80%E0%BA%94%E0%BA%B1%E0%BA%81-2023.pdf#page=1",
+      "citations": [
+        "https://na.gov.la/wp-content/uploads/2021/11/22.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%9B%E0%BA%BB%E0%BA%81%E0%BA%9B%E0%BB%89%E0%BA%AD%E0%BA%87%E0%BA%AA%E0%BA%B4%E0%BA%94-%E0%BB%81%E0%BA%A5%E0%BA%B0-%E0%BA%9C%E0%BA%BB%E0%BA%99%E0%BA%9B%E0%BA%B0%E0%BB%82%E0%BA%AB%E0%BA%8D%E0%BA%94%E0%BA%82%E0%BA%AD%E0%BA%87%E0%BB%80%E0%BA%94%E0%BA%B1%E0%BA%81-2023.pdf#page=1",
+        "https://na.gov.la/wp-content/uploads/2021/11/22.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%9B%E0%BA%BB%E0%BA%81%E0%BA%9B%E0%BB%89%E0%BA%AD%E0%BA%87%E0%BA%AA%E0%BA%B4%E0%BA%94-%E0%BB%81%E0%BA%A5%E0%BA%B0-%E0%BA%9C%E0%BA%BB%E0%BA%99%E0%BA%9B%E0%BA%B0%E0%BB%82%E0%BA%AB%E0%BA%8D%E0%BA%94%E0%BA%82%E0%BA%AD%E0%BA%87%E0%BB%80%E0%BA%94%E0%BA%B1%E0%BA%81-2023.pdf",
+        "https://laoofficialgazette.gov.la/index.php?id=2138&r=site%2Fdisplay"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "General / other",
+      "priority": true,
+      "origin": "Historical review · signed primary law and official Gazette",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-CHILD43-2023@2023-10-24",
+      "market": "LA",
+      "instrument": "LA-CHILD43-2023",
+      "date": "2023-10-24",
+      "kind": "Legislation",
+      "stage": "Gazette publication",
+      "title": "Law No. 43/NA on the Protection of the Rights and Interests of Children (amended 2023)",
+      "summary": "Official Gazette publication confirmed.",
+      "url": "https://laoofficialgazette.gov.la/index.php?id=2138&r=site%2Fdisplay",
+      "citations": [
+        "https://laoofficialgazette.gov.la/index.php?id=2138&r=site%2Fdisplay",
+        "https://na.gov.la/wp-content/uploads/2021/11/22.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%9B%E0%BA%BB%E0%BA%81%E0%BA%9B%E0%BB%89%E0%BA%AD%E0%BA%87%E0%BA%AA%E0%BA%B4%E0%BA%94-%E0%BB%81%E0%BA%A5%E0%BA%B0-%E0%BA%9C%E0%BA%BB%E0%BA%99%E0%BA%9B%E0%BA%B0%E0%BB%82%E0%BA%AB%E0%BA%8D%E0%BA%94%E0%BA%82%E0%BA%AD%E0%BA%87%E0%BB%80%E0%BA%94%E0%BA%B1%E0%BA%81-2023.pdf"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "General / other",
+      "priority": true,
+      "origin": "Historical review · signed primary law and official Gazette",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-CHILD43-2023@2023-12-27",
+      "market": "LA",
+      "instrument": "LA-CHILD43-2023",
+      "date": "2023-12-27",
+      "kind": "Legislation",
+      "stage": "Statutory commencement date",
+      "title": "Law No. 43/NA on the Protection of the Rights and Interests of Children (amended 2023)",
+      "summary": "Signed Article 82 states December 27, 2023; UNICEF gives December 4. The official signed text is the primary evidence, and the date discrepancy is retained.",
+      "url": "https://na.gov.la/wp-content/uploads/2021/11/22.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%9B%E0%BA%BB%E0%BA%81%E0%BA%9B%E0%BB%89%E0%BA%AD%E0%BA%87%E0%BA%AA%E0%BA%B4%E0%BA%94-%E0%BB%81%E0%BA%A5%E0%BA%B0-%E0%BA%9C%E0%BA%BB%E0%BA%99%E0%BA%9B%E0%BA%B0%E0%BB%82%E0%BA%AB%E0%BA%8D%E0%BA%94%E0%BA%82%E0%BA%AD%E0%BA%87%E0%BB%80%E0%BA%94%E0%BA%B1%E0%BA%81-2023.pdf#page=30",
+      "citations": [
+        "https://na.gov.la/wp-content/uploads/2021/11/22.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%9B%E0%BA%BB%E0%BA%81%E0%BA%9B%E0%BB%89%E0%BA%AD%E0%BA%87%E0%BA%AA%E0%BA%B4%E0%BA%94-%E0%BB%81%E0%BA%A5%E0%BA%B0-%E0%BA%9C%E0%BA%BB%E0%BA%99%E0%BA%9B%E0%BA%B0%E0%BB%82%E0%BA%AB%E0%BA%8D%E0%BA%94%E0%BA%82%E0%BA%AD%E0%BA%87%E0%BB%80%E0%BA%94%E0%BA%B1%E0%BA%81-2023.pdf#page=30",
+        "https://na.gov.la/wp-content/uploads/2021/11/22.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%9B%E0%BA%BB%E0%BA%81%E0%BA%9B%E0%BB%89%E0%BA%AD%E0%BA%87%E0%BA%AA%E0%BA%B4%E0%BA%94-%E0%BB%81%E0%BA%A5%E0%BA%B0-%E0%BA%9C%E0%BA%BB%E0%BA%99%E0%BA%9B%E0%BA%B0%E0%BB%82%E0%BA%AB%E0%BA%8D%E0%BA%94%E0%BA%82%E0%BA%AD%E0%BA%87%E0%BB%80%E0%BA%94%E0%BA%B1%E0%BA%81-2023.pdf",
+        "https://laoofficialgazette.gov.la/index.php?id=2138&r=site%2Fdisplay"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "General / other",
+      "priority": true,
+      "origin": "Historical review · signed primary law and official Gazette",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-CYBER87-2025@2025-08-06",
+      "market": "LA",
+      "instrument": "LA-CYBER87-2025",
+      "date": "2025-08-06",
+      "kind": "Legislation",
+      "stage": "Promulgation",
+      "title": "Law No. 87/NA on Cybersecurity (2025)",
+      "summary": "Signed Presidential Decree 144 promulgated the cybersecurity law.",
+      "url": "https://na.gov.la/wp-content/uploads/2021/11/79.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%84%E0%BA%A7%E0%BA%B2%E0%BA%A1%E0%BA%9B%E0%BA%AD%E0%BA%94%E0%BB%84%E0%BA%9E%E0%BB%84%E0%BA%8A%E0%BB%80%E0%BA%9A%E0%BA%B5-2025.pdf#page=1",
+      "citations": [
+        "https://na.gov.la/wp-content/uploads/2021/11/79.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%84%E0%BA%A7%E0%BA%B2%E0%BA%A1%E0%BA%9B%E0%BA%AD%E0%BA%94%E0%BB%84%E0%BA%9E%E0%BB%84%E0%BA%8A%E0%BB%80%E0%BA%9A%E0%BA%B5-2025.pdf#page=1",
+        "https://na.gov.la/wp-content/uploads/2021/11/79.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%84%E0%BA%A7%E0%BA%B2%E0%BA%A1%E0%BA%9B%E0%BA%AD%E0%BA%94%E0%BB%84%E0%BA%9E%E0%BB%84%E0%BA%8A%E0%BB%80%E0%BA%9A%E0%BA%B5-2025.pdf",
+        "https://laoofficialgazette.gov.la/index.php?id=2537&r=site%2Fdisplay"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Digital services / Cybersecurity",
+      "priority": true,
+      "origin": "Historical review · signed primary law and official Gazette",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-CYBER87-2025@2026-03-20",
+      "market": "LA",
+      "instrument": "LA-CYBER87-2025",
+      "date": "2026-03-20",
+      "kind": "Legislation",
+      "stage": "Gazette publication",
+      "title": "Law No. 87/NA on Cybersecurity (2025)",
+      "summary": "The official Gazette lists the law current with March 20, 2026 publication. Article 79 states September 1, 2025 after promulgation and publication; earlier legal effect remains uncertain.",
+      "url": "https://laoofficialgazette.gov.la/index.php?id=2537&r=site%2Fdisplay",
+      "citations": [
+        "https://laoofficialgazette.gov.la/index.php?id=2537&r=site%2Fdisplay",
+        "https://na.gov.la/wp-content/uploads/2021/11/79.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%84%E0%BA%A7%E0%BA%B2%E0%BA%A1%E0%BA%9B%E0%BA%AD%E0%BA%94%E0%BB%84%E0%BA%9E%E0%BB%84%E0%BA%8A%E0%BB%80%E0%BA%9A%E0%BA%B5-2025.pdf"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Digital services / Cybersecurity",
+      "priority": true,
+      "origin": "Historical review · signed primary law and official Gazette",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-CYBER61-2015@2015-08-28",
+      "market": "LA",
+      "instrument": "LA-CYBER61-2015",
+      "date": "2015-08-28",
+      "kind": "Legislation",
+      "stage": "Promulgation",
+      "title": "Law 61/NA · Prevention and Combating Cyber Crime 2015",
+      "summary": "Presidential Decree 135 promulgated Law 61/NA.",
+      "url": "https://na.gov.la/wp-content/uploads/2021/11/53.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%95%E0%BB%89%E0%BA%B2%E0%BA%99-%E0%BB%81%E0%BA%A5%E0%BA%B0-%E0%BA%AA%E0%BA%B0%E0%BA%81%E0%BA%B1%E0%BA%94%E0%BA%81%E0%BA%B1%E0%BB%89%E0%BA%99%E0%BA%AD%E0%BA%B2%E0%BA%8A%E0%BA%B0%E0%BA%8D%E0%BA%B2%E0%BA%81%E0%BA%B3%E0%BA%97%E0%BA%B2%E0%BA%87%E0%BA%A5%E0%BA%B0%E0%BA%9A%E0%BA%BB%E0%BA%9A%E0%BA%84%E0%BA%AD%E0%BA%A1%E0%BA%9E%E0%BA%B4%E0%BA%A7%E0%BB%80%E0%BA%95%E0%BA%B5.pdf#page=1",
+      "citations": [
+        "https://na.gov.la/wp-content/uploads/2021/11/53.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%95%E0%BB%89%E0%BA%B2%E0%BA%99-%E0%BB%81%E0%BA%A5%E0%BA%B0-%E0%BA%AA%E0%BA%B0%E0%BA%81%E0%BA%B1%E0%BA%94%E0%BA%81%E0%BA%B1%E0%BB%89%E0%BA%99%E0%BA%AD%E0%BA%B2%E0%BA%8A%E0%BA%B0%E0%BA%8D%E0%BA%B2%E0%BA%81%E0%BA%B3%E0%BA%97%E0%BA%B2%E0%BA%87%E0%BA%A5%E0%BA%B0%E0%BA%9A%E0%BA%BB%E0%BA%9A%E0%BA%84%E0%BA%AD%E0%BA%A1%E0%BA%9E%E0%BA%B4%E0%BA%A7%E0%BB%80%E0%BA%95%E0%BA%B5.pdf#page=1",
+        "https://na.gov.la/wp-content/uploads/2021/11/53.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%95%E0%BB%89%E0%BA%B2%E0%BA%99-%E0%BB%81%E0%BA%A5%E0%BA%B0-%E0%BA%AA%E0%BA%B0%E0%BA%81%E0%BA%B1%E0%BA%94%E0%BA%81%E0%BA%B1%E0%BB%89%E0%BA%99%E0%BA%AD%E0%BA%B2%E0%BA%8A%E0%BA%B0%E0%BA%8D%E0%BA%B2%E0%BA%81%E0%BA%B3%E0%BA%97%E0%BA%B2%E0%BA%87%E0%BA%A5%E0%BA%B0%E0%BA%9A%E0%BA%BB%E0%BA%9A%E0%BA%84%E0%BA%AD%E0%BA%A1%E0%BA%9E%E0%BA%B4%E0%BA%A7%E0%BB%80%E0%BA%95%E0%BA%B5.pdf",
+        "https://laoofficialgazette.gov.la/index.php?id=861&r=site%2Fdisplay"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media / Internet access providers",
+      "priority": true,
+      "origin": "Historical review · signed primary law and official Gazette",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-CYBER61-2015@2015-11-17",
+      "market": "LA",
+      "instrument": "LA-CYBER61-2015",
+      "date": "2015-11-17",
+      "kind": "Legislation",
+      "stage": "Gazette publication",
+      "title": "Law 61/NA · Prevention and Combating Cyber Crime 2015",
+      "summary": "Official Gazette lists publication November 17, 2015. Article 64 specifies commencement 15 days after publication.",
+      "url": "https://laoofficialgazette.gov.la/index.php?id=861&r=site%2Fdisplay",
+      "citations": [
+        "https://laoofficialgazette.gov.la/index.php?id=861&r=site%2Fdisplay",
+        "https://na.gov.la/wp-content/uploads/2021/11/53.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%95%E0%BB%89%E0%BA%B2%E0%BA%99-%E0%BB%81%E0%BA%A5%E0%BA%B0-%E0%BA%AA%E0%BA%B0%E0%BA%81%E0%BA%B1%E0%BA%94%E0%BA%81%E0%BA%B1%E0%BB%89%E0%BA%99%E0%BA%AD%E0%BA%B2%E0%BA%8A%E0%BA%B0%E0%BA%8D%E0%BA%B2%E0%BA%81%E0%BA%B3%E0%BA%97%E0%BA%B2%E0%BA%87%E0%BA%A5%E0%BA%B0%E0%BA%9A%E0%BA%BB%E0%BA%9A%E0%BA%84%E0%BA%AD%E0%BA%A1%E0%BA%9E%E0%BA%B4%E0%BA%A7%E0%BB%80%E0%BA%95%E0%BA%B5.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media / Internet access providers",
+      "priority": true,
+      "origin": "Historical review · signed primary law and official Gazette",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
     }
   ],
   "corrections": {
