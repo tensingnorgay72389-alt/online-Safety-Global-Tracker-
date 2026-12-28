@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,436);assert.equal(events.length,3079+positionEvidence.length)
+assert.equal(historical.length,437);assert.equal(events.length,3085+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,145)
@@ -527,3 +527,7 @@ assert.equal(sgOvernight.filter(e=>e.kind==="Response"&&e.target&&related(byID.g
 assert.ok(sgOvernight.every(e=>politics[e.id]&&e.url.startsWith("https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=")))
 assert.ok(related(byID.get("SG-OVN-XIE")!).some(r=>r.id==="SG-OVN-REPLY-CAPACITY"))
 assert.ok(related(byID.get("SG-OVN-CHEN-20260909-SUP")!).some(r=>r.id==="SG-OVN-CHEN-20260909-SUP-A"))
+
+assert.ok(historical.some(p=>p.id==="ID-CHILD-PROTECTION-3-2026"&&p.status.startsWith("Proposed")) )
+assert.ok(byID.get("ID-CHILD-PROTECTION-3-2026@2026-12-08")?.stage.includes("initiative"))
+assert.ok(detailedLaws["ID-CHILD-PROTECTION-3-2026"].tierNote.includes("article text has not been located"))
