@@ -13,10 +13,10 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,318);assert.equal(events.length,2175)
+assert.equal(historical.length,372);assert.equal(events.length,2275)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
-assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,115)
+assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,120)
 assert.ok(politics['ece4f904827bfb72e9a0bee8d8e6e8ca'].text.includes('PEGI'))
 console.log('Expanded source-reviewed profiles:',Object.keys(detailedLaws).length,'political records:',Object.keys(politics).length)
 assert.ok(detailedLaws['MX-EDS-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('expressly')))
@@ -271,3 +271,18 @@ assert.equal(detailedLaws['UK-OSA-CHATBOT-CP1706-2026'].points.length,10)
 assert.ok(detailedLaws['UK-OSA-CHATBOT-CP1706-2026'].tierNote.includes('26 January 2027'))
 assert.ok(historical.find(x=>x.id==='US-HR6265-2025')?.status.includes('not enacted'))
 assert.ok(historical.find(x=>x.id==='US-HR6489-2025')?.context.some(s=>s.includes('H.R.7757')))
+
+// Historical global baseline: actual scope is deliberately not certification.
+import baselineSnapshot from '../src/explore/globalBaselineSnapshot.json' with {type:'json'}
+import baselineReview from '../src/explore/globalBaselineReview.json' with {type:'json'}
+assert.equal(baselineSnapshot.market_count,138)
+assert.equal(Object.keys(baselineReview).length,138)
+assert.equal(baselineSnapshot.certified_markets,0)
+assert.equal(baselineSnapshot.market_routes_missing.length,0)
+assert.ok(Object.values(baselineSnapshot.markets).every(m=>('attempted' in m)&&m.attempted>0))
+for(const id of ['VE-TSJ-TIKTOK-20241230','TR-ROBLOX-BLOCK-20240807','SS-NCA-FB-TIKTOK-BLOCK-20250122','GA-HAC-SOCIAL-SUSPENSION@2026-02-17','DE-VG32-L25-L26-20250424']){
+ assert.equal(reviewedCases[id]?.decision,'include',id)
+ assert.ok(byID.has(id),id)
+}
+assert.ok(detailedLaws['IQ-GAME-REG-2025'].points.some(p=>p.text.toLowerCase().includes('loot')))
+assert.ok(detailedLaws['ZW-COP-POLICY-2026-2030'].tierNote.includes('policy'))

@@ -1,16 +1,17 @@
 {
   "market_count": 138,
-  "configured_routes": 691,
+  "configured_routes": 756,
   "market_routes_missing": [],
-  "attempted_routes": 691,
+  "attempted_routes": 756,
   "acquisition_status": {
-    "html_retrieved": 396,
-    "empty_or_interstitial": 47,
-    "http_error": 180,
-    "pdf_text": 51,
-    "failed": 11,
-    "pdf_scanned_or_unparsed": 4,
-    "interstitial": 2
+    "html_retrieved": 414,
+    "empty_or_interstitial": 48,
+    "http_error": 193,
+    "pdf_text": 73,
+    "failed": 12,
+    "pdf_scanned_or_unparsed": 11,
+    "interstitial": 2,
+    "oversize": 3
   },
   "markets": {
     "AU": {
@@ -22,11 +23,11 @@
       "empty_or_interstitial": 1
     },
     "DE": {
-      "configured": 22,
-      "attempted": 22,
+      "configured": 24,
+      "attempted": 24,
       "empty_or_interstitial": 3,
       "http_error": 3,
-      "html_retrieved": 15,
+      "html_retrieved": 17,
       "pdf_text": 1
     },
     "FR": {
@@ -198,10 +199,10 @@
       "failed": 1
     },
     "NG": {
-      "configured": 4,
-      "attempted": 4,
+      "configured": 5,
+      "attempted": 5,
       "http_error": 1,
-      "html_retrieved": 3
+      "html_retrieved": 4
     },
     "EG": {
       "configured": 2,
@@ -293,9 +294,9 @@
       "http_error": 1
     },
     "DZ": {
-      "configured": 1,
-      "attempted": 1,
-      "pdf_text": 1
+      "configured": 2,
+      "attempted": 2,
+      "pdf_text": 2
     },
     "TN": {
       "configured": 1,
@@ -310,9 +311,9 @@
       "pdf_text": 1
     },
     "BY": {
-      "configured": 6,
-      "attempted": 6,
-      "html_retrieved": 4,
+      "configured": 9,
+      "attempted": 9,
+      "html_retrieved": 7,
       "http_error": 1,
       "failed": 1
     },
@@ -335,9 +336,10 @@
       "http_error": 1
     },
     "AO": {
-      "configured": 1,
-      "attempted": 1,
-      "html_retrieved": 1
+      "configured": 3,
+      "attempted": 3,
+      "html_retrieved": 2,
+      "pdf_text": 1
     },
     "KZ": {
       "configured": 3,
@@ -350,9 +352,10 @@
       "html_retrieved": 4
     },
     "MG": {
-      "configured": 1,
-      "attempted": 1,
-      "http_error": 1
+      "configured": 2,
+      "attempted": 2,
+      "http_error": 1,
+      "pdf_text": 1
     },
     "KP": {
       "configured": 1,
@@ -424,15 +427,18 @@
       "pdf_text": 1
     },
     "UG": {
-      "configured": 2,
-      "attempted": 2,
-      "html_retrieved": 1,
-      "pdf_scanned_or_unparsed": 1
+      "configured": 4,
+      "attempted": 4,
+      "html_retrieved": 2,
+      "pdf_scanned_or_unparsed": 1,
+      "pdf_text": 1
     },
     "ZW": {
-      "configured": 1,
-      "attempted": 1,
-      "html_retrieved": 1
+      "configured": 5,
+      "attempted": 5,
+      "html_retrieved": 1,
+      "pdf_text": 3,
+      "oversize": 1
     },
     "TZ": {
       "configured": 6,
@@ -446,19 +452,22 @@
       "pdf_text": 1
     },
     "CM": {
-      "configured": 1,
-      "attempted": 1,
-      "html_retrieved": 1
+      "configured": 3,
+      "attempted": 3,
+      "html_retrieved": 2,
+      "pdf_text": 1
     },
     "MA": {
-      "configured": 1,
-      "attempted": 1,
-      "http_error": 1
+      "configured": 3,
+      "attempted": 3,
+      "http_error": 1,
+      "html_retrieved": 1,
+      "pdf_text": 1
     },
     "SN": {
-      "configured": 2,
-      "attempted": 2,
-      "html_retrieved": 1,
+      "configured": 3,
+      "attempted": 3,
+      "html_retrieved": 2,
       "http_error": 1
     },
     "BW": {
@@ -467,19 +476,23 @@
       "html_retrieved": 2
     },
     "CI": {
-      "configured": 1,
-      "attempted": 1,
-      "http_error": 1
+      "configured": 5,
+      "attempted": 5,
+      "http_error": 2,
+      "pdf_scanned_or_unparsed": 2,
+      "html_retrieved": 1
     },
     "CD": {
-      "configured": 1,
-      "attempted": 1,
-      "pdf_text": 1
+      "configured": 2,
+      "attempted": 2,
+      "pdf_text": 1,
+      "html_retrieved": 1
     },
     "NA": {
-      "configured": 1,
-      "attempted": 1,
-      "html_retrieved": 1
+      "configured": 2,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "pdf_text": 1
     },
     "ML": {
       "configured": 1,
@@ -487,24 +500,30 @@
       "pdf_text": 1
     },
     "BF": {
-      "configured": 1,
-      "attempted": 1,
-      "html_retrieved": 1
-    },
-    "NE": {
-      "configured": 1,
-      "attempted": 1,
-      "pdf_text": 1
-    },
-    "TD": {
-      "configured": 1,
-      "attempted": 1,
-      "http_error": 1
-    },
-    "GA": {
       "configured": 2,
       "attempted": 2,
-      "http_error": 2
+      "html_retrieved": 1,
+      "pdf_text": 1
+    },
+    "NE": {
+      "configured": 5,
+      "attempted": 5,
+      "pdf_text": 2,
+      "html_retrieved": 1,
+      "pdf_scanned_or_unparsed": 1,
+      "http_error": 1
+    },
+    "TD": {
+      "configured": 3,
+      "attempted": 3,
+      "http_error": 1,
+      "pdf_scanned_or_unparsed": 1,
+      "html_retrieved": 1
+    },
+    "GA": {
+      "configured": 4,
+      "attempted": 4,
+      "http_error": 4
     },
     "CG": {
       "configured": 1,
@@ -512,14 +531,17 @@
       "pdf_text": 1
     },
     "MZ": {
-      "configured": 1,
-      "attempted": 1,
-      "html_retrieved": 1
+      "configured": 6,
+      "attempted": 6,
+      "html_retrieved": 2,
+      "failed": 1,
+      "pdf_text": 3
     },
     "ZM": {
-      "configured": 3,
-      "attempted": 3,
-      "http_error": 3
+      "configured": 6,
+      "attempted": 6,
+      "http_error": 5,
+      "pdf_text": 1
     },
     "MW": {
       "configured": 3,
@@ -528,14 +550,16 @@
       "http_error": 2
     },
     "LS": {
-      "configured": 1,
-      "attempted": 1,
-      "html_retrieved": 1
+      "configured": 2,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "pdf_text": 1
     },
     "SZ": {
-      "configured": 1,
-      "attempted": 1,
-      "html_retrieved": 1
+      "configured": 2,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "http_error": 1
     },
     "MU": {
       "configured": 1,
@@ -543,34 +567,41 @@
       "pdf_text": 1
     },
     "GN": {
-      "configured": 1,
-      "attempted": 1,
-      "html_retrieved": 1
-    },
-    "SL": {
-      "configured": 1,
-      "attempted": 1,
+      "configured": 3,
+      "attempted": 3,
+      "html_retrieved": 1,
+      "pdf_scanned_or_unparsed": 1,
       "empty_or_interstitial": 1
     },
+    "SL": {
+      "configured": 3,
+      "attempted": 3,
+      "empty_or_interstitial": 1,
+      "pdf_text": 1,
+      "http_error": 1
+    },
     "LR": {
-      "configured": 1,
-      "attempted": 1,
-      "pdf_text": 1
+      "configured": 2,
+      "attempted": 2,
+      "pdf_text": 2
     },
     "TG": {
-      "configured": 1,
-      "attempted": 1,
-      "html_retrieved": 1
+      "configured": 3,
+      "attempted": 3,
+      "html_retrieved": 1,
+      "oversize": 1,
+      "pdf_scanned_or_unparsed": 1
     },
     "BJ": {
-      "configured": 1,
-      "attempted": 1,
-      "html_retrieved": 1
+      "configured": 2,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "oversize": 1
     },
     "MR": {
-      "configured": 1,
-      "attempted": 1,
-      "http_error": 1
+      "configured": 2,
+      "attempted": 2,
+      "http_error": 2
     },
     "ER": {
       "configured": 1,
@@ -578,15 +609,16 @@
       "empty_or_interstitial": 1
     },
     "DJ": {
-      "configured": 2,
-      "attempted": 2,
-      "html_retrieved": 1,
+      "configured": 3,
+      "attempted": 3,
+      "html_retrieved": 2,
       "pdf_text": 1
     },
     "CF": {
-      "configured": 1,
-      "attempted": 1,
-      "html_retrieved": 1
+      "configured": 2,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "pdf_scanned_or_unparsed": 1
     },
     "GQ": {
       "configured": 1,
@@ -594,14 +626,16 @@
       "html_retrieved": 1
     },
     "SO": {
-      "configured": 2,
-      "attempted": 2,
-      "html_retrieved": 2
+      "configured": 3,
+      "attempted": 3,
+      "html_retrieved": 2,
+      "pdf_text": 1
     },
     "SD": {
-      "configured": 1,
-      "attempted": 1,
-      "html_retrieved": 1
+      "configured": 3,
+      "attempted": 3,
+      "html_retrieved": 2,
+      "http_error": 1
     },
     "SS": {
       "configured": 1,
@@ -768,10 +802,10 @@
       "html_retrieved": 2
     },
     "GT": {
-      "configured": 3,
-      "attempted": 3,
+      "configured": 4,
+      "attempted": 4,
       "html_retrieved": 1,
-      "http_error": 2
+      "http_error": 3
     },
     "PA": {
       "configured": 7,
@@ -781,10 +815,11 @@
       "html_retrieved": 4
     },
     "HN": {
-      "configured": 3,
-      "attempted": 3,
+      "configured": 4,
+      "attempted": 4,
       "http_error": 2,
-      "html_retrieved": 1
+      "html_retrieved": 1,
+      "pdf_text": 1
     },
     "NI": {
       "configured": 3,
@@ -792,15 +827,17 @@
       "html_retrieved": 3
     },
     "JM": {
-      "configured": 5,
-      "attempted": 5,
-      "html_retrieved": 5
+      "configured": 7,
+      "attempted": 7,
+      "html_retrieved": 5,
+      "pdf_text": 1,
+      "http_error": 1
     },
     "TT": {
-      "configured": 3,
-      "attempted": 3,
+      "configured": 4,
+      "attempted": 4,
       "html_retrieved": 1,
-      "http_error": 2
+      "http_error": 3
     },
     "BZ": {
       "configured": 2,

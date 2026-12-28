@@ -6,10 +6,15 @@ import probe from './probeSnapshot.json'
 import globalBaseline from './globalBaselineSnapshot.json'
 import globalReview from './globalBaselineReview.json'
 import inventory from '../../data/markets.json'
+import reviewedHistory from './reviewedHistory.json'
+import registry from '../../data/regulations.json'
 export default function Coverage(){
  const [query,setQuery]=useState('')
  const b=benchmark.summary, w=benchmark.comparison_window
  const label=(s:string)=>s.replaceAll('_',' ')
+ const profileCounts=new Map<string,number>()
+ for(const r of reviewedHistory.profiles){if(r.market in globalBaseline.markets)profileCounts.set(r.market,(profileCounts.get(r.market)||0)+1)}
+ for(const r of registry.regulations){if(r.jurisdiction_id in globalBaseline.markets)profileCounts.set(r.jurisdiction_id,(profileCounts.get(r.jurisdiction_id)||0)+1)}
  const list=Object.entries(snapshot.markets).filter(([k,m])=> (k+' '+m.name).toLowerCase().includes(query.toLowerCase()))
  return <section>
   <div className="box"><h2>Collection &amp; intake workflow</h2><p>See how official sources, private structured submissions, coverage checks, deduplication and verified review feed the dashboard.</p><a href={import.meta.env.BASE_URL+'diagrams/intake-flow.pdf'} target="_blank" rel="noreferrer">Open workflow flowchart (PDF) ↗</a> · <a href={import.meta.env.BASE_URL+'diagrams/intake-flow.svg'} target="_blank" rel="noreferrer">Scalable diagram ↗</a></div>
@@ -23,7 +28,7 @@ export default function Coverage(){
    <h2>Global regulatory baseline · remaining markets</h2>
    <p>{globalBaseline.market_count} nonpriority country markets; {globalBaseline.attempted_routes}/{globalBaseline.configured_routes} configured public routes attempted in the first baseline batches. {globalBaseline.market_routes_missing.length} countries still lack configured routes. This is separate from the weekly political sweep; historic and draft instruments do not change the starter heat map automatically.</p>
    <p>Acquisition outcomes: {Object.entries(globalBaseline.acquisition_status).map(([k,v])=>label(k)+': '+v).join(' · ')}. Actual retrieved HTML or PDFs require provision-level review. No market certified.</p>
-   <p>Market-level review entries: {Object.keys(globalReview).length}, including explicit leads and gaps; not all represent retrieved statutory bodies.</p>
+   <p>Market-level evidence reviews or gap notes: {Object.keys(globalReview).length}/{globalBaseline.market_count}. Source-linked instrument profiles in {profileCounts.size} of these markets (including draft, contextual and partial-text records). A note or profile does not certify complete legal coverage.</p>
    <div style={{overflowX:'auto'}}><table><thead><tr><th>Market</th><th>Configured</th><th>Attempted</th><th>Acquisition and review</th></tr></thead><tbody>{Object.entries(globalBaseline.markets).filter(([id])=> (id+' '+(inventory.markets.find(m=>m.id===id)?.country||'')).toLowerCase().includes(query.toLowerCase())).map(([id,v])=>{
     const counts=v as Record<string,number>;
     const review=(globalReview as Record<string,unknown>)[id];
