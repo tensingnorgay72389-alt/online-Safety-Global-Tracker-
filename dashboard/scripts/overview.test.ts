@@ -90,22 +90,22 @@ import {
 } from '../src/overview/baseline.ts'
 const initial = displayMarkets('inventory', 'safety', [], true)
 assert.equal(initial.length, 158)
-assert.equal(recovered, 61)
+assert.equal(recovered, 158)
 assert.deepEqual(
   totals.map((x) => x.reference),
   [35, 38, 15, 7, 63],
 )
 assert.deepEqual(
   totals.map((x) => x.missing),
-  [4, 25, 5, 0, 63],
+  [0, 0, 0, 0, 0],
 )
 assert.deepEqual(
   counts(initial).map((x) => x.count),
-  [31, 13, 10, 7, 0, 97],
+  [35, 38, 15, 7, 63, 0],
 )
 assert.deepEqual(
   counts(displayMarkets('world', 'safety', [], true)).map((x) => x.count),
-  [12, 13, 10, 7, 0, 97],
+  [16, 38, 15, 7, 63, 0],
 )
 assert.equal(displayMarkets('eu', 'safety', [], true).length, 27)
 assert.equal(displayMarkets('eu', 'safety', [], false).length, 27)
@@ -132,7 +132,7 @@ assert.deepEqual(
 assert.equal(starting('IN'), 'red')
 assert.equal(starting('CA'), 'teal')
 assert.equal(starting('US-CA'), 'none')
-assert.equal(starting('KP'), 'none')
+assert.equal(starting('KP'), 'grey')
 assert.equal(starting('JP'), 'amber')
 assert.equal(starting('KH'), 'purple')
 assert.match(comparison('CA', 'purple'), /reporting/)
@@ -250,3 +250,46 @@ assert.equal(unknown.band,'purple')
 assert.equal(unknown.review,undefined)
 assert.equal(unknown.baselineEvidence?.source,undefined)
 console.log('Global reviewed and uncertainty classifications passed')
+
+// The reference view preserves its original aggregate counts independently
+// of actual country-level assignments. Sector filters and the US drill-down
+// always switch to the current assessment rather than inventing a reference
+// sector classification.
+import { useStartingView, mapColor, targets, activeMapped, activeReferenceTotal, verifiedReference, provisionalReference, origin } from '../src/overview/baseline.ts'
+assert.deepEqual(Object.values(targets), [35,38,15,7,63])
+assert.equal(Object.values(targets).reduce((n,x)=>n+x,0),158)
+assert(useStartingView('safety','world',[],true))
+assert(!useStartingView('safety','world',['Video games'],true))
+assert(!useStartingView('ai','world',[],true))
+assert(!useStartingView('safety','us',[],true))
+assert.notEqual(mapColor('none',true),mapColor('none',false))
+assert.equal(mapColor('none',true),mapColor('grey',true))
+console.log('Reference and current assessment use separate color and sector contracts')
+
+assert.equal(activeMapped,95)
+assert.equal(activeReferenceTotal,95)
+assert.equal(verifiedReference,86)
+assert.equal(provisionalReference,9)
+assert.equal(starting('RU'),'red')
+assert.equal(starting('UG'),'red')
+assert.equal(starting('ZW'),'red')
+assert.match(origin('AL'),/Provisional/)
+for (const id of ['IL','KW','RW','SV','BH','DJ','FJ','LB']) assert.match(origin(id),/Provisional/,id)
+assert.match(origin('RU'),/Visually reconstructed/)
+assert.match(origin('GB'),/Named/)
+assert.equal(starting('AD'),'grey')
+assert.equal(starting('LI'),'grey')
+assert.equal(starting('CN'),'none')
+assert.equal(recovered,158)
+assert.equal(activeReferenceTotal-activeMapped,0)
+assert.equal(initial.filter(r=>r.band!=='none' && r.band!=='grey').length,95)
+assert.equal(initial.filter(r=>r.band==='none').length,0)
+assert.equal(initial.filter(r=>r.band==='grey').length,63)
+console.log('Reference reconstruction and provisional provenance passed')
+
+assert.equal(starting('BH'),'amber')
+assert.equal(starting('DJ'),'amber')
+assert.equal(starting('FJ'),'amber')
+assert.equal(starting('LB'),'purple')
+assert.equal(new Set(initial.map(r=>r.id)).size,158)
+for(const [band, target] of Object.entries(targets)) assert.equal(initial.filter(row=>row.band===band).length,target,band)

@@ -1,3 +1,4 @@
+import inventory from '../../data/markets.json' with {type:'json'}
 import {
   bands,
   markets,
@@ -21,30 +22,63 @@ const named = {
   teal: 'CA NZ PH CO CH PE DO'.split(' '),
   grey: [] as string[],
 }
+// Countries visibly reconstructed from the supplied map, rather than listed
+// by name in the legend. Small or mixed raster matches are tracked separately.
+const reconstructed = {
+  red: 'RU UG ZW'.split(' '),
+  amber: 'NG KE AZ VE KZ UZ GE OM ET TZ CM SD KG IQ IS RS MD NI GL'.split(' '),
+  purple: 'DZ GH CR'.split(' '),
+  teal: [] as string[],
+  grey: [] as string[],
+}
+const provisional = {
+  red: ['AL'],
+  amber: 'IL KW RW BH DJ FJ'.split(' '),
+  purple: ['SV','LB'],
+  teal: [] as string[],
+  grey: [] as string[],
+}
+const activeAssignments = (band: keyof typeof targets) => [...named[band], ...reconstructed[band], ...provisional[band]]
+const activeIds = new Set((['red','amber','purple','teal'] as const).flatMap(activeAssignments))
+// The remaining inventory is intentionally N.A.; this is a dashboard scope
+// designation, not a verified finding of minimal or state-controlled regulation.
+const notApplicable = inventory.markets.map(r=>r.id).filter(id=>!activeIds.has(id))
+const assignments = (band: keyof typeof targets) => band==='grey'?notApplicable:activeAssignments(band)
 export const totals = (Object.keys(targets) as (keyof typeof targets)[]).map(
   (band) => ({
     band,
     reference: targets[band],
-    assigned: named[band].length,
-    missing: targets[band] - named[band].length,
+    named: named[band].length,
+    reconstructed: reconstructed[band].length,
+    provisional: provisional[band].length,
+    assigned: assignments(band).length,
+    missing: targets[band] - assignments(band).length,
   }),
 )
 export const recovered = totals.reduce((n, x) => n + x.assigned, 0)
+export const verifiedReference = totals.reduce((n,x)=>n+x.named+x.reconstructed,0)
+export const provisionalReference = totals.reduce((n,x)=>n+x.provisional,0)
+export const activeReferenceTotal = targets.red+targets.amber+targets.purple+targets.teal
+export const activeMapped = totals.filter(x=>x.band!=='grey').reduce((n,x)=>n+x.assigned,0)
 export const provenance = 'User-supplied 2026 baseline'
 export function starting(id: string): Band {
   if (id === 'EU') return 'red' // display group only, never an extra country
-  return totals.find((x) => named[x.band].includes(id))?.band ?? 'none'
+  return totals.find((x) => assignments(x.band).includes(id))?.band ?? 'none'
 }
 export function origin(id: string) {
   if (id === 'EU' || eu20.includes(id)) return 'EU group · 20 reference members'
   if (excluded.includes(id) || id.startsWith('US-') || id === 'CN')
     return 'Outside the 158-market reference'
-  return starting(id) === 'none'
-    ? 'Baseline not established'
-    : 'Named in the reference'
+  if (totals.some(x=>named[x.band].includes(id))) return 'Named in the reference'
+  if (totals.some(x=>reconstructed[x.band].includes(id))) return 'Visually reconstructed from reference map'
+  if (totals.some(x=>provisional[x.band].includes(id))) return 'Provisional reconstruction; small or mixed map pixels'
+  return notApplicable.includes(id) ? 'N.A. for active market categorization; no legal conclusion inferred.' : 'Outside the market inventory'
 }
 export function label(band: Band, seed: boolean) {
-  return seed && band === 'none' ? 'Baseline not established' : bands[band][0]
+  return seed && (band === 'none'||band === 'grey') ? 'N.A.' : bands[band][0]
+}
+export function mapColor(band: Band, seed: boolean) {
+  return seed && band === 'none' ? bands.grey[1] : bands[band][1]
 }
 export function comparison(id: string, reviewed: Band) {
   if (starting(id) === 'none') return origin(id)
@@ -81,5 +115,5 @@ export function displayMarkets(
   )
     return rows
   return rows
-    .map((r) => ({ ...r, band: starting(r.id) }))
+    .map((r) => ({ ...r, band: excluded.includes(r.id)?'grey':starting(r.id) }))
 }

@@ -100,3 +100,9 @@
 .legend button{align-content:start}
 .directory .bandlabel{white-space:normal;max-width:265px}
 @media(max-width:650px){.reference table{font-size:11px}.reference th,.reference td{padding:4px 2px}.legend button{font-size:11px;padding:7px;overflow-wrap:anywhere}.baseline-switch .regions button{font-size:13px}}
+.legend-reference{grid-template-columns:repeat(5,minmax(0,1fr))}
+.reference-mapped{display:block;margin-top:6px;font-size:11px;font-weight:500;color:var(--muted)}
+.reference-coverage{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 20px;background:#f5f6f8;color:var(--muted);font-size:12px}
+.reference-coverage button{color:var(--blue);font-weight:600;flex-shrink:0}
+.current-evidence-label{margin:12px 0 5px}
+@media(max-width:850px){.legend-reference{grid-template-columns:repeat(3,minmax(0,1fr))}.reference-coverage{align-items:flex-start;flex-direction:column;padding:8px 12px}}
