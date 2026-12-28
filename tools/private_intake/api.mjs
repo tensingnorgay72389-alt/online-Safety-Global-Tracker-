@@ -11,16 +11,16 @@ const worker=join(here,'worker.py')
 function catalog(m){
  const hosts=new Map()
  const records=[]
- function add(id,market,url,title,date='',instrument='',stage=''){
-   records.push([id,market,url||'',title||'',date,instrument,stage])
+ function add(id,market,url,title,date='',instrument='',stage='',deadline='',actor='',actorName='',kind=''){
+   records.push([id,market,url||'',title||'',date,instrument,stage,deadline,actor,actorName,kind])
    if(!url?.startsWith('https://'))return
    const host=new URL(url).hostname
    if(hosts.has(host)&&hosts.get(host)!==market)hosts.set(host,'')
    else hosts.set(host,market)
  }
  for(const e of m.events){
-   add(e.id,e.market,e.url,e.title,e.date,e.instrument,e.stage)
-   for(const link of e.citations||[])if(link!==e.url)add(e.id,e.market,link,e.title,e.date,e.instrument,e.stage)
+   add(e.id,e.market,e.url,e.title,e.date,e.instrument,e.stage,e.deadline,e.actor,m.people.get(e.actor)?.name||'',e.kind)
+   for(const link of e.citations||[])if(link!==e.url)add(e.id,e.market,link,e.title,e.date,e.instrument,e.stage,e.deadline,e.actor,m.people.get(e.actor)?.name||'',e.kind)
  }
  for(const law of m.laws)add(law.id,law.jurisdiction_id,law.source_url,law.name)
  const alertURLs=JSON.parse(readFileSync(join(here,'alert_aliases.json'),'utf8'))
@@ -57,7 +57,7 @@ export function inbox(m,port,test=false){
   if(req.url!=='/private-intake'||req.method!=='POST'||req.headers.origin!==origin||
       req.headers['x-review-client']!=='local-v1'||req.headers['content-type']!=='application/json'||
       (req.headers['sec-fetch-site']&&req.headers['sec-fetch-site']!=='same-origin'))return deny(403,'Same-origin requests only')
-  if(!Number(req.headers['content-length'])||Number(req.headers['content-length'])>32768)return deny(413,'Request size limit')
+  if(!Number(req.headers['content-length'])||Number(req.headers['content-length'])>262144)return deny(413,'Request size limit')
   let command
   try{
     const chunks=[]

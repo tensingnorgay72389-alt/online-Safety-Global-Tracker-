@@ -3736,6 +3736,118 @@
       ],
       "evidence": "Official dated e-Gov notice and original two-page consultation instructions retrieved. Prior plan full PDF link returned 404; government indexed remarks and Culture Agency proceedings corroborate broad AI and game industry context.",
       "deadline": "2027-01-25"
+    },
+    {
+      "id": "MX-LFDA-2020-2026",
+      "market": "MX",
+      "title": "Federal Copyright Law · Internet-provider safe harbours (2020) and secondary liability amendment (2026)",
+      "status": "Enacted 18 December 2026 amendment · effective 16 June 2027; 2020 safe harbours already in force",
+      "lens": "Online safety",
+      "sector": "Social media / Video games / Internet providers",
+      "sources": [
+        "https://sidof.segob.gob.mx/notas/docFuente/5808217",
+        "https://sidof.segob.gob.mx/notas/docFuente/5596012"
+      ],
+      "points": [
+        "Online services seeking safe-harbour protection remove or disable infringing hosted content promptly upon valid rights-holder notice or competent authority order; take reasonable measures against reupload of that identified content.",
+        "Notify affected users reasonably for good-faith unilateral removal, maintain publicly known repeat-infringer account policy, accommodate qualifying standard technical measures; specified hosting/linking services must not benefit financially where they control infringement.",
+        "User-content games and other covered online services use the copyright notice/counter-notice process. Restore after valid counter-notice unless claimant initiates proceedings within 15 business days of being informed; no general copyright monitoring duty.",
+        "Access providers must not initiate transmission or select content/recipients; accommodate qualifying technical measures and permanently publish repeat-infringer service termination policy in terms, with minimum notification mechanisms.",
+        "Secondary liability requires failure to comply with Art.114 Octies plus either knowledge and contribution/inducement/causation, or control capability and directly attributable financial benefit. Noncompliance alone is insufficient.",
+        "IMPI fines 5,000–40,000, 1,000–5,000 or 500–1,000 UMA depending on Art.231 infringement category; additional 100–500 UMA for persistence."
+      ],
+      "context": [
+        "2020 gazette establishes notice, counter-notice and no-general-monitoring rules. New decree does not take effect at publication."
+      ],
+      "evidence": "Official gazette text reviewed; any later consolidated amendment or implementing measure not established in this bounded review.",
+      "deadline": null
+    },
+    {
+      "id": "MX-LFPDPPP-2025",
+      "market": "MX",
+      "title": "Federal Law on Protection of Personal Data Held by Private Parties (2025)",
+      "status": "Enacted 20 March 2025 · effective 21 March 2025",
+      "lens": "Online safety",
+      "sector": "Cross-sector privacy / Social media / Video games / AI companions",
+      "sources": [
+        "https://sidof.segob.gob.mx/notas/docFuente/5752569"
+      ],
+      "points": [
+        "Process data lawfully, fairly, for specified purposes, with consent, quality, proportionality, information and accountability; no deceptive or fraudulent collection.",
+        "Obtain consent unless statutory exception; tacit consent normally valid after notice. Financial/property data requires express consent; sensitive data requires express written consent/authentication and legitimate specified purpose.",
+        "Keep data accurate and relevant; delete after applicable retention when no longer necessary. Obtain new consent for a changed purpose; minimize sensitive-data processing period and ensure compliance by related third parties.",
+        "Provide privacy notice identifying controller, data, purposes, choices, rights mechanisms and notice-update procedure.",
+        "Maintain administrative, technical and physical security; notify affected individuals immediately of breaches significantly affecting economic or moral rights; enforce continuing confidentiality.",
+        "Enable access, rectification, cancellation and opposition (ARCO). Communicate decision within 20 days, implement approved action within 15 further days; one justified equal extension. Explain refusals; rights free except reproduction/delivery costs.",
+        "Communicate notice and permitted purposes to third-party recipient and comply with transfer consent rules and statutory exceptions."
+      ],
+      "context": [
+        "Replaces the 2010 private-sector law; original government gazette read directly. Chamber current consolidated PDF inaccessible in this probe."
+      ],
+      "evidence": "Official gazette text reviewed; any later consolidated amendment or implementing measure not established in this bounded review.",
+      "deadline": null
+    },
+    {
+      "id": "MX-LFPC-76BIS",
+      "market": "MX",
+      "title": "Federal Consumer Protection Law · electronic commerce and recurring subscriptions",
+      "status": "Enacted 12 December 2025 amendment · effective 13 December 2025",
+      "lens": "Online safety",
+      "sector": "Digital consumer / Social media / Video games",
+      "sources": [
+        "https://sidof.segob.gob.mx/notas/docFuente/5775999",
+        "https://sidof.segob.gob.mx/notas/docFuente/2055516"
+      ],
+      "points": [
+        "Avoid sales or advertising strategies that fail to provide clear sufficient information, particularly marketing to vulnerable consumers including children; warn when information is unsuitable.",
+        "Clearly and prominently disclose recurring automatic charge frequency, amount and date; obtain express informed consent to charges. Notify at least five calendar days before automatic renewal, offering cancellation without penalty.",
+        "Provide mechanisms for immediate cancellation of the service, subscription or membership, without contravening contractual provisions.",
+        "Protect confidential consumer information and transaction security, disclose supplier contact and complaint information, avoid deceptive commercial practices, disclose terms/costs/payment and respect consumer choices including opting out of commercial messages."
+      ],
+      "context": [
+        "Original 2000 electronic-commerce reform and 2025 recurring-billing amendment, not a new blanket regulation of in-game purchases."
+      ],
+      "evidence": "Official gazette text reviewed; any later consolidated amendment or implementing measure not established in this bounded review.",
+      "deadline": null
+    },
+    {
+      "id": "MX-LGDNNA-101BIS3",
+      "market": "MX",
+      "title": "General Law on Rights of Children and Adolescents · safe internet (Article 101 Bis 3)",
+      "status": "Enacted 24 December 2024 · effective 25 December 2024",
+      "lens": "Online safety",
+      "sector": "Child online safety / cross-sector",
+      "sources": [
+        "https://sidof.segob.gob.mx/notas/docFuente/5746125"
+      ],
+      "points": [
+        "State guarantees safe internet access and use through policies to prevent, protect against, address and sanction cyberbullying and other ICT-related violence harming children’s privacy, intimacy, security or dignity, while preserving statutory rights."
+      ],
+      "context": [
+        "The provision directs government policy, not an inferred blanket obligation on game or social-media providers."
+      ],
+      "evidence": "Official gazette text reviewed; any later consolidated amendment or implementing measure not established in this bounded review.",
+      "deadline": null
+    },
+    {
+      "id": "MX-LMTR-232-2025",
+      "market": "MX",
+      "title": "Telecommunications and Broadcasting Law · digital-platform foreign-government advertising (2025)",
+      "status": "Enacted 16 July 2025 · general commencement 17 July 2025",
+      "lens": "Online safety",
+      "sector": "Social media / Digital platforms",
+      "sources": [
+        "https://sidof.segob.gob.mx/notas/docFuente/5763167"
+      ],
+      "points": [
+        "Digital platforms with content available in Mexico may not sell advertising spaces for foreign-government advertising, propaganda or information, except cultural, tourist or sporting purposes.",
+        "Violation of Art.232 prohibition exposes platforms to fines of 2–5% of revenues under the statutory sanction provisions."
+      ],
+      "context": [
+        "General commencement next day, subject to transitional institutional provisions. No broadcast-only cases included."
+      ],
+      "evidence": "Official gazette text reviewed; any later consolidated amendment or implementing measure not established in this bounded review.",
+      "deadline": null
     }
   ],
   "items": [
@@ -19650,6 +19762,337 @@
       "priority": true,
       "origin": "Verified public consultation · user notified 28 Dec",
       "historical_not_new": false,
+      "alert": false
+    },
+    {
+      "id": "MX-LFDA-2020-2026-2020",
+      "market": "MX",
+      "instrument": "MX-LFDA-2020-2026",
+      "date": "2020-07-01",
+      "kind": "Milestone",
+      "stage": "Original reform published",
+      "title": "Copyright safe-harbour reform published",
+      "summary": "Introduces conditions for protection from user copyright infringement liability for internet access and online services, with notice and counter-notice mechanism.",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5596012",
+      "citations": [
+        "https://sidof.segob.gob.mx/notas/docFuente/5596012"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Copyright · platform responsibility",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MX-LFDA-2020-2026-2026",
+      "market": "MX",
+      "instrument": "MX-LFDA-2020-2026",
+      "date": "2026-12-18",
+      "kind": "Milestone",
+      "stage": "Enacted · not yet effective",
+      "title": "Secondary internet-provider copyright liability amendment published",
+      "summary": "New repeat-infringer policy condition for access providers, conditional secondary liability and IMPI sanctions; takes effect 180 calendar days after publication (16 June 2027).",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5808217",
+      "citations": [
+        "https://sidof.segob.gob.mx/notas/docFuente/5808217"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Copyright · secondary liability",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MX-LFDA-2020-2026-EFFECT",
+      "market": "MX",
+      "instrument": "MX-LFDA-2020-2026",
+      "date": "2027-06-16",
+      "kind": "Milestone",
+      "stage": "Scheduled commencement",
+      "title": "2026 secondary liability provisions commence",
+      "summary": "Scheduled commencement calculated from the original gazette transitory provision; not an observed event yet.",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5808217",
+      "citations": [
+        "https://sidof.segob.gob.mx/notas/docFuente/5808217"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Copyright · compliance date",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MX-CD-20261007-HERRERA",
+      "market": "MX",
+      "instrument": "MX-LFDA-2020-2026",
+      "date": "2026-10-07",
+      "kind": "Debate",
+      "stage": "Parliamentary floor debate · official indexed summary",
+      "title": "Gilberto Herrera Solórzano · secondary copyright liability",
+      "summary": "Herrera defended the presidential initiative as an attempt to make internet-service providers responsible for the proper use of their services by users under the US–Mexico–Canada trade agreement’s copyright provisions. The official intervention summary frames his support around copyright protection and provider responsibility.",
+      "url": "https://sil.gobernacion.gob.mx/Librerias/pp_Intervenciones.php?Asunto=5156358",
+      "citations": [
+        "https://sil.gobernacion.gob.mx/Librerias/pp_Intervenciones.php?Asunto=5156358",
+        "https://sil.gobernacion.gob.mx/ModulosSIL/index.php?CveSesion=5155057"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Copyright · platform liability and free expression",
+      "priority": true,
+      "origin": "Historical review · official SIL indexed intervention; direct body unavailable (HTTP 503)",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Gilberto Herrera Solórzano",
+      "office": "Deputy · Morena",
+      "role": "Legislator"
+    },
+    {
+      "id": "MX-CD-20261007-VIDALES",
+      "market": "MX",
+      "instrument": "MX-LFDA-2020-2026",
+      "date": "2026-10-07",
+      "kind": "Debate",
+      "stage": "Parliamentary floor debate · official indexed summary",
+      "title": "Alfonso Armando Vidales Vargas Ochoa · secondary copyright liability",
+      "summary": "Vidales questioned the proposed sanctions on internet providers and digital platforms, focusing on measures that would lead them to impose consequences on users, including internet-service suspension. The official legislative chronicle records this criticism, not a government response or a finding about the final statute.",
+      "url": "https://sil.gobernacion.gob.mx/ModulosSIL/index.php?CveSesion=5155057",
+      "citations": [
+        "https://sil.gobernacion.gob.mx/ModulosSIL/index.php?CveSesion=5155057"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Copyright · platform liability and free expression",
+      "priority": true,
+      "origin": "Historical review · official SIL indexed intervention; direct body unavailable (HTTP 503)",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Alfonso Armando Vidales Vargas Ochoa",
+      "office": "Deputy · MC",
+      "role": "Legislator"
+    },
+    {
+      "id": "MX-CD-20261007-KALIONCHIZ",
+      "market": "MX",
+      "instrument": "MX-LFDA-2020-2026",
+      "date": "2026-10-07",
+      "kind": "Debate",
+      "stage": "Parliamentary floor debate · official indexed summary",
+      "title": "Theodoros Kalionchiz De la Fuente · secondary copyright liability",
+      "summary": "Kalionchiz opposed the draft, arguing that copyright liability could prevent people sharing critical political information on social media, including reused audio, political cartoons, memes and opinion texts about government officials. This was his stated concern during debate, not a confirmed legal effect.",
+      "url": "https://sil.gobernacion.gob.mx/ModulosSIL/index.php?CveSesion=5155057",
+      "citations": [
+        "https://sil.gobernacion.gob.mx/ModulosSIL/index.php?CveSesion=5155057"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Copyright · platform liability and free expression",
+      "priority": true,
+      "origin": "Historical review · official SIL indexed intervention; direct body unavailable (HTTP 503)",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Theodoros Kalionchiz De la Fuente",
+      "office": "Deputy · PRI",
+      "role": "Legislator"
+    },
+    {
+      "id": "MX-LFPDPPP-2025-PUB",
+      "market": "MX",
+      "instrument": "MX-LFPDPPP-2025",
+      "date": "2025-03-20",
+      "kind": "Milestone",
+      "stage": "Published",
+      "title": "Private-sector personal data law published",
+      "summary": "New private-sector personal data law with controller obligations, regulator transfer and ARCO procedures; effective next day.",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5752569",
+      "citations": [
+        "https://sidof.segob.gob.mx/notas/docFuente/5752569"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Privacy · data protection",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MX-LFPDPPP-2025-EFFECT",
+      "market": "MX",
+      "instrument": "MX-LFPDPPP-2025",
+      "date": "2025-03-21",
+      "kind": "Milestone",
+      "stage": "Effective",
+      "title": "Private-sector personal data law takes effect",
+      "summary": "Original decree commences on the day following publication.",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5752569",
+      "citations": [
+        "https://sidof.segob.gob.mx/notas/docFuente/5752569"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Privacy · data protection",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MX-LFPC-76BIS-PUB",
+      "market": "MX",
+      "instrument": "MX-LFPC-76BIS",
+      "date": "2025-12-12",
+      "kind": "Milestone",
+      "stage": "Amendment published",
+      "title": "Recurring subscription cancellation reform published",
+      "summary": "Clear auto-charge disclosures, express informed consent, five-calendar-day automatic-renewal notice and immediate cancellation mechanism.",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5775999",
+      "citations": [
+        "https://sidof.segob.gob.mx/notas/docFuente/5775999"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Gaming monetisation · consumer subscriptions",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MX-LFPC-76BIS-EFFECT",
+      "market": "MX",
+      "instrument": "MX-LFPC-76BIS",
+      "date": "2025-12-13",
+      "kind": "Milestone",
+      "stage": "Effective",
+      "title": "Subscription cancellation amendment takes effect",
+      "summary": "Original decree commences following publication.",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5775999",
+      "citations": [
+        "https://sidof.segob.gob.mx/notas/docFuente/5775999"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Gaming monetisation · consumer subscriptions",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MX-LGDNNA-101BIS3-PUB",
+      "market": "MX",
+      "instrument": "MX-LGDNNA-101BIS3",
+      "date": "2024-12-24",
+      "kind": "Milestone",
+      "stage": "Published",
+      "title": "Child safe-internet article published",
+      "summary": "State policy duty to address cyberbullying and ICT-related violence against children.",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5746125",
+      "citations": [
+        "https://sidof.segob.gob.mx/notas/docFuente/5746125"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child safety · cyberbullying",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MX-LGDNNA-101BIS3-EFFECT",
+      "market": "MX",
+      "instrument": "MX-LGDNNA-101BIS3",
+      "date": "2024-12-25",
+      "kind": "Milestone",
+      "stage": "Effective",
+      "title": "Child safe-internet article takes effect",
+      "summary": "Statutory commencement following publication.",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5746125",
+      "citations": [
+        "https://sidof.segob.gob.mx/notas/docFuente/5746125"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child safety · cyberbullying",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MX-LMTR-232-2025-PUB",
+      "market": "MX",
+      "instrument": "MX-LMTR-232-2025",
+      "date": "2025-07-16",
+      "kind": "Milestone",
+      "stage": "Published",
+      "title": "Telecom law · digital-platform foreign-government ad rule",
+      "summary": "Digital platform-specific foreign-government advertising prohibition and revenue-based sanction; distinguish broadcast rules.",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5763167",
+      "citations": [
+        "https://sidof.segob.gob.mx/notas/docFuente/5763167"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Political advertising · platforms",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MX-LMTR-232-2025-EFFECT",
+      "market": "MX",
+      "instrument": "MX-LMTR-232-2025",
+      "date": "2025-07-17",
+      "kind": "Milestone",
+      "stage": "General commencement",
+      "title": "Telecom law general commencement",
+      "summary": "Commencement the day after publication, without prejudice to subsequent transitional provisions.",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5763167",
+      "citations": [
+        "https://sidof.segob.gob.mx/notas/docFuente/5763167"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Political advertising · platforms",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
       "alert": false
     }
   ],

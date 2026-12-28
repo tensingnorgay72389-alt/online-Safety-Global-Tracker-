@@ -15,6 +15,7 @@ function Market({value,onChange}){
 }
 export default function Inbox(){
  const [queue,setQueue]=useState([]),[row,setRow]=useState(null),[draft,setDraft]=useState({})
+ const [batch,setBatch]=useState(''),[receipts,setReceipts]=useState([]),[materialVerified,confirmMaterial]=useState(false),[responseVerified,confirmResponse]=useState(false)
  const [busy,setBusy]=useState(false),[message,say]=useState(''),[verified,verify]=useState(false)
  const [url,setURL]=useState(''),[note,setNote]=useState(''),[market,setMarket]=useState(''),[retry,setRetry]=useState('')
  const [query,search]=useState(''),[status,filter]=useState('')
@@ -23,21 +24,28 @@ export default function Inbox(){
  const suggest=row?.suggestion,source=row?.source
  const available=source?.status==='retrieved'
  const matches=Object.entries(row?.matches||{})
- const fresh=()=>{setURL('');setNote('');setMarket('');setRetry('');setRow(null);setDraft({});verify(false);say('')}
- const change=(k,v)=>{setDraft(prev=>({...prev,[k]:v,...(k==='market'?{instrument:'',person:''}:{})}));verify(false)}
+ const agent=row?.agent,material=agent?.material
+ const fresh=()=>{setURL('');setNote('');setMarket('');setRetry('');setRow(null);setDraft({});verify(false);confirmMaterial(false);confirmResponse(false);say('')}
+ const change=(k,v)=>{setDraft(prev=>({...prev,[k]:v,...(k==='market'?{instrument:'',person:''}:{})}));verify(false);confirmMaterial(false);confirmResponse(false)}
  async function refresh(){setQueue(await call({action:'list'}))}
  useEffect(()=>{refresh().catch(e=>say(e.message))},[])
+ async function importBatch(){
+  if(busy)return
+  setBusy(true);say('Validating agent proposals…');setReceipts([])
+  try{const v=await call({action:'import_batch',batch:JSON.parse(batch)});setReceipts(v.receipts);setBatch('');await refresh();say('Batch processed locally. No automatic publishing, retrieval or alerts.')}
+  catch(e){say(e.message||'Invalid batch')}finally{setBusy(false)}
+ }
  async function act(action,id=row?.id){
   if(busy)return
   setBusy(true);say(action==='add'||action==='retry'?'Checking the source and matching existing records…':'')
   try{
-   const v=await call({action,id,revision:row?.revision,fields:draft,verified,...(action==='add'?{market,url,note}:action==='retry'?{url:retry}:{})})
+   const v=await call({action,id,revision:row?.revision,fields:draft,verified,materialVerified,responseVerified,...(action==='add'?{market,url,note}:action==='retry'?{url:retry}:{})})
    if(action==='export'){
     const blob=URL.createObjectURL(new Blob([JSON.stringify(v,null,2)],{type:'application/json'}))
     const link=document.createElement('a');link.href=blob;link.download='staged-signal-'+v.id+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(blob),2000)
     say('Staged JSON exported without private notes or source text.');return
    }
-   setRow(v);setDraft(v.fields);setRetry(v.url);verify(false)
+   setRow(v);setDraft(v.fields);setRetry(v.url);verify(false);confirmMaterial(false);confirmResponse(false)
    if(action==='add'){setURL('');setNote('');setMarket('')}
    say(v.reused?'Already queued. Existing record opened. New input was not saved.':action==='get'?'':v.status==='duplicate'?'Duplicate match · approval blocked.':'Saved locally · '+v.status)
    await refresh()
@@ -70,10 +78,10 @@ export default function Inbox(){
   .privateQueue details{margin:12px 0}
   @media(max-width:790px){.privateQueue .splitInbox,.privateQueue .reviewFields{grid-template-columns:minmax(0,1fr)}.privateQueue .box{padding:16px}}
   `}</style>
-  <p>Private queue on this Mac · No automatic publishing or alerts. Records are stored in a restricted, unencrypted local database. Avoid confidential data and signed links.</p>
+  <p>Private queue on this computer · No automatic publishing or alerts. Records are stored in a restricted, unencrypted local database. Avoid confidential data and signed links.</p>
   <div className="feedback" role="status">{message}</div>
   <div className="splitInbox">
-  {!row?<form autoComplete="off" className="box" onSubmit={e=>{e.preventDefault();act('add')}}>
+  {!row?<div><form autoComplete="off" className="box" onSubmit={e=>{e.preventDefault();act('add')}}>
     <span className="overline">New candidate</span><h2>Submit a source or short update</h2>
     <label>Public source URL<input value={url} maxLength={2048} placeholder="https://" inputMode="url" onChange={e=>setURL(e.target.value)}/></label>
     <small>Submitting a URL requests the public page and its access rules. HTML, plain text and bounded text PDFs are supported. Scans and oversized PDFs require manual review. Notes stay local.</small>
@@ -81,12 +89,19 @@ export default function Inbox(){
     <Market value={market} onChange={setMarket}/>
     <p>Any market is welcome. A note can be saved without a URL. Approval requires a checked primary source.</p>
     <button className="primary" disabled={busy||!(url.trim()||note.trim())}>{busy?'Working…':'Save to private inbox'}</button>
-  </form>:<article className="box">
+  </form><section className="box" style={{marginTop:16}}>
+    <span className="overline">AI / structured intake</span><h2>Import agent-proposed signals</h2>
+    <p>Paste a policy-signal-batch-v1 JSON batch from Helios, Hermes or another assistant (up to 20 public-source signals). Fields are suggestions only; no network request or model billing occurs on import.</p>
+    <label>Signal batch JSON<textarea value={batch} onChange={e=>setBatch(e.target.value)} spellCheck={false} maxLength={240000} placeholder='{"schema":"policy-signal-batch-v1","producer":"Hermes","signals":[...]}'/></label>
+    <button className="primary" disabled={busy||!batch.trim()} onClick={importBatch}>Import proposals</button>
+    {receipts.length>0&&<div className="evidence"><strong>Import results · {receipts.length}</strong>{receipts.map((r,i)=><div key={i}><p>{r.disposition} · {r.title}</p>{Object.entries(r.matches||{}).map(([id,why])=><small key={id} style={{display:'block'}}>{why} · {id}</small>)}{r.id&&<button disabled={busy} onClick={()=>act('get',r.id)}>Open candidate</button>}</div>)}</div>}
+  </section></div>:<article className="box">
     <span className="overline">{current} · revision {row.revision}</span>
     <h2>{row.fields.title||'Review candidate'}</h2>
     <div className="choices"><button disabled={busy} onClick={fresh}>New submission</button>{current==='approved'&&<button className="primary" disabled={busy} onClick={()=>act('export')}>Export staged JSON</button>}</div>
     <small>Observed {row.observed} · {row.window}</small>
     {matches.length>0&&<div className="evidence warn"><strong>Duplicate review</strong>{matches.map(([id,label])=><p key={id}>{label} · {id}</p>)}<small>Existing records are preserved. No new alert.</small></div>}
+    {agent&&<div className="evidence"><strong>Agent proposal · {agent.producer}</strong><p>Public evidence locator: {agent.citationLocator||'not supplied'}</p>{agent.actorName&&<p>Proposed actor · {agent.actorName}{agent.actorRole?' · '+agent.actorRole:''}</p>}{agent.legalRef&&<p>Legal reference · {agent.legalRef}</p>}{agent.responseURL&&<p>Government response source · <a href={agent.responseURL} target="_blank" rel="noopener noreferrer">Review public response</a>{agent.responseLocator?' · '+agent.responseLocator:''}</p>}{material&&<><p><strong>Proposed material change · {material.dimension}</strong></p><p>Previous: {material.before}</p><p>Proposed: {material.after}</p><p>Predecessor: {material.prior} · <a href={material.priorURL} target="_blank" rel="noopener noreferrer">Review prior source</a></p><small>{row.lineage?'Predecessor matched; verify both sources and the actual change.':'Prior lineage unresolved; approval blocked.'}</small></>}</div>}
     {row.note&&<details><summary>Private note</summary><p>{row.note}</p></details>}
     <div className={'evidence '+(available?'':'warn')}>
       <strong>Source · {source.status}</strong>
@@ -98,7 +113,7 @@ export default function Inbox(){
       <small>{suggest.dateBasis} · Market suggestion {suggest.marketHint||'unknown'} · {suggest.highPriority?'High priority gaming lead':'Review required'}</small>
       <details><summary>Original suggestions</summary>{Object.entries(suggest.fields).filter(([,v])=>v).map(([k,v])=><p key={k}>{fields[k]||k} · {v}</p>)}{suggest.stages.length>1&&<p>Mixed stage cues · {suggest.stages.join(', ')}</p>}</details>
     </div>
-    {!closed&&source.status!=='suppressed'&&<details><summary>Attach or retry a public source</summary><label>Evidence URL<input value={retry} onChange={e=>setRetry(e.target.value)} maxLength={2048}/></label><small>Retrieval replaces the suggested fields. Saved revisions remain local.</small><div className="choices"><button disabled={busy||!retry} onClick={()=>act('retry')}>Retrieve evidence</button></div></details>}
+    {!closed&&source.status!=='suppressed'&&<details><summary>Attach or retry a public source</summary><label>Evidence URL<input value={retry} onChange={e=>setRetry(e.target.value)} maxLength={2048}/></label><small>Retrieval replaces automatic suggestions; imported agent fields remain for comparison. Saved revisions remain local.</small><div className="choices"><button disabled={busy||!retry} onClick={()=>act('retry')}>Retrieve evidence</button></div></details>}
     <fieldset disabled={busy||closed} style={{border:0,padding:0,minWidth:0}}>
     <div className="reviewFields">
       <Market value={draft.market} onChange={v=>change('market',v)}/>
@@ -118,9 +133,11 @@ export default function Inbox(){
     </div>
     {!closed&&<>
       {available&&!matches.length&&<label className="affirm"><input type="checkbox" checked={verified} onChange={e=>verify(e.target.checked)}/>I checked the primary source, original date and status. No position or duty is inferred.</label>}
+      {available&&material&&row.lineage&&<label className="affirm"><input type="checkbox" checked={materialVerified} onChange={e=>confirmMaterial(e.target.checked)}/>I verified both sources and confirmed a material change, not a restatement.</label>}
+      {available&&agent&&draft.governmentResponse&&<label className="affirm"><input type="checkbox" checked={responseVerified} onChange={e=>confirmResponse(e.target.checked)}/>I checked the separate linked government response; this is an actual reply.</label>}
       <div className="choices">
       <button disabled={source.status==='suppressed'} onClick={()=>act('edit')}>Save review</button>
-      <button className="primary" disabled={!verified||!available||matches.length>0} onClick={()=>act('approve')}>Approve locally</button>
+      <button className="primary" disabled={!verified||!available||matches.length>0||(material&&(!row.lineage||!materialVerified))||(agent&&draft.governmentResponse&&!responseVerified)} onClick={()=>act('approve')}>Approve locally</button>
       <button onClick={()=>act('reject')}>Reject</button>
       </div>
     </>}

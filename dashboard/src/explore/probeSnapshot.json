@@ -2300,12 +2300,26 @@
     "egov_results_unique": 98,
     "egov_open_current": 52,
     "egov_results_current": 78,
-    "egov_native_requests": 93,
-    "egov_native_detail_bodies": 91,
-    "egov_queue": 293,
-    "egov_unattempted": 287,
+    "egov_native_requests": 177,
+    "egov_native_detail_bodies": 130,
+    "egov_queue": 266,
+    "egov_unattempted": 266,
     "egov_prior_full_pdfs": 12,
     "egov_prior_pdf_pages": 216,
-    "configured_routes": 884
+    "configured_routes": 885,
+    "egov_native_pdfs": 45
+  },
+  "mx_audit": {
+    "window": "20–26 December 2026",
+    "day_indexes": 7,
+    "editions": 5,
+    "note_codes": 439,
+    "titled": 363,
+    "titleless": 76,
+    "native_documents": 93,
+    "native_metadata_only": 15,
+    "native_pending": 331,
+    "native_failures": 0,
+    "legislative_body_gap": "Direct SIL and chamber PDFs returned 503; indexed official floor debate summaries provide attributed positions, not full debate transcripts."
   }
 }

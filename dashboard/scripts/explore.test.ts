@@ -234,3 +234,30 @@ assert.ok(
     (p) => p.market === 'NP' && p.name === 'Arjun Ghimire',
   ),
 )
+
+// Named stakeholders versus institutional event provenance.
+const { namedStakeholders, actorCategories, actorCategory, isNamedStakeholder } =
+  await import('../src/explore/model.ts')
+const named = namedStakeholders()
+assert.ok(named.length < people.size)
+assert.ok(named.every(a => a.type === 'Person' && actorCategories.includes(actorCategory(a))))
+assert.ok(!named.some(a => /^(government of |cabinet of |ministry of |house of )|general assembly|south carolina senate/i.test(a.name)))
+assert.ok(!named.some(a => a.name === 'Newsom Announces Results'))
+const namedRole = (market: string, name: string) => actorCategory(named.find(a => a.market === market && a.name === name)!)
+assert.equal(namedRole('GB', 'Lizzi Collinge'), 'Politicians / legislators')
+assert.equal(namedRole('GB', 'Lisa Nandy'), 'Government ministers / equivalents')
+assert.equal(namedRole('SG', 'Lawrence Wong'), 'President / prime minister')
+assert.equal(namedRole('NP', 'Arjun Ghimire'), 'Regulators')
+assert.equal(namedRole('JP', '渋谷闘志彦'), 'Other named government officials')
+assert.ok(acceptsActor(people.get(q.actor)!, { type: 'Politicians / legislators' }))
+assert.ok(!acceptsActor(people.get(q.actor)!, { type: 'Regulators' }))
+const cabinetAnswer = byID.get('JP-DIET-217-116-A')!
+assert.equal(people.get(cabinetAnswer.actor)?.name, 'Cabinet of Japan')
+assert.ok(!isNamedStakeholder(people.get(cabinetAnswer.actor)))
+assert.match(cabinetAnswer.venue, /Cabinet/)
+assert.equal(related(cabinetAnswer)[0].id, 'JP-DIET-217-116-Q')
+const unnamedGovReply = events.find(e => people.get(e.actor)?.name === 'Government of Nepal')!
+assert.ok(unnamedGovReply)
+assert.ok(!isNamedStakeholder(people.get(unnamedGovReply.actor)))
+assert.ok(unnamedGovReply.venue)
+console.log('Named stakeholder checks passed', named.length, 'named people in', actorCategories.length, 'role groups')

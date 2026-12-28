@@ -6,6 +6,7 @@ import { FilterProvider } from './context/FilterContext'
 import './styles/index.css'
 
 const Explorer = lazy(() => import('./explore/Explorer'))
+const Developments = lazy(() => import('./explore/Developments'))
 const Overview = lazy(() => import('./overview/Overview'))
 const HeatmapPage = lazy(() => import('./pages/HeatmapPage'))
 const DatabasePage = lazy(() => import('./pages/DatabasePage'))
@@ -41,6 +42,7 @@ function Header() {
     { to: '/', label: 'Overview' },
     ...[
       'Markets',
+      'Developments',
       'Consultations',
       'Legislation',
       'Enforcement',
@@ -53,6 +55,7 @@ function Header() {
         '/explore/' +
         [
           'markets',
+          'developments',
           'consultations',
           'legislation',
           'enforcement',
@@ -83,7 +86,7 @@ function Header() {
         <details className="classic">
           <summary>Legacy tools</summary>
           <div>
-            {links.slice(8).map(({ to, label }) => (
+            {links.slice(9).map(({ to, label }) => (
               <NavLink
                 key={to}
                 to={to}
@@ -97,7 +100,7 @@ function Header() {
           </div>
         </details>
         <nav aria-label="Main">
-          {links.slice(0, 8).map(({ to, label }) => (
+          {links.slice(0, 9).map(({ to, label }) => (
             <NavLink key={to} to={to} end={to === '/'}>
               {label}
             </NavLink>
@@ -150,6 +153,7 @@ function AppContent() {
         <Suspense fallback={<PageFallback />}>
           <Routes>
             <Route path="/" element={<Overview />} />
+            <Route path="/explore/developments" element={<Developments />} />
             <Route path="/explore/:view/:id?" element={<Explorer />} />
             <Route path="/heatmap" element={<HeatmapPage />} />
             <Route path="/database" element={<DatabasePage />} />

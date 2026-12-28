@@ -2,11 +2,12 @@
 from pathlib import Path
 from datetime import date,datetime,timezone,timedelta
 import sys,os,re,json,hashlib,subprocess,uuid,stat,unicodedata
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit,parse_qsl
 D=Path(__file__).resolve().parent
 sys.path.insert(0,str(D.parents[1]/'src'))
 from ts_monitor import structural_intake as intake
 from transport import validate,normal,Blocked
+import agent_batch
 
 class Invalid(Exception):pass
 def require(ok,msg):
@@ -61,7 +62,20 @@ def identities(text,market):
     for ref in re.findall(r'\bCW/\d+/\d+/\d+\b',text,re.I):out.add('GB:'+ref.upper())
     return out
 def keyurl(s):
-    try:return normal(s)
+    try:
+        url=normal(s)
+        p=urlsplit(url)
+        # Publisher-specific document identifiers. Only recognized official hosts,
+        # paths and query parameters; never collapse arbitrary numeric URLs.
+        query={k.lower():v for k,v in parse_qsl(p.query)}
+        m=re.fullmatch(r'/notas/(?:docFuente/)?([0-9]+)',p.path)
+        if p.hostname=='sidof.segob.gob.mx' and m:
+            return 'https://sidof.segob.gob.mx/notas/'+m[1]
+        if p.hostname in ('dof.gob.mx','www.dof.gob.mx') and p.path=='/nota_detalle.php' and re.fullmatch(r'[0-9]+',query.get('codigo','')):
+            return 'https://sidof.segob.gob.mx/notas/'+query['codigo']
+        if p.hostname=='public-comment.e-gov.go.jp' and p.path in ('/servlet/Public','/pcm/detail') and query.get('classname','').upper()=='PCMMSTDETAIL' and re.fullmatch(r'[0-9]{9}',query.get('id','')):
+            return 'https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&id='+query['id']
+        return url
     except (ValueError,TypeError):return ''
 def suggest(data,idx):
     source=data['source']
@@ -109,24 +123,56 @@ def identify(data,idx,others):
     f=data['fields'];source=data['source']
     text=' '.join([data['url'],source.get('final',''),source.get('title',''),data['note'],f['title']])
     keys=identities(text,f['market'])
+    agent=data.get('agent',{})
+    if agent.get('legalRef'):keys.add(norm(agent['legalRef']))
     urls={keyurl(x) for x in (data['url'],source.get('final',''))}-{''}
     matches={}
     def match(k,v):matches.setdefault(k,v)
     for key in keys:
         if key in idx['alerts']:match(key,'Previously alerted')
+    for prior,links in idx['alertURLs'].items():
+        if norm(prior) in keys or urls & {keyurl(x) for x in links}:match(prior,'Previously alerted')
     for ref,m,link,title,day,*legal in idx['records']:
-        if legal and f['instrument'] and f['date'] and [f['instrument'],norm(f['stage'])]==[legal[0],norm(legal[1])] and day==f['date']:
+        if m==f['market'] and len(legal)>=6 and agent_batch.political(data):
+            actor,actor_name,kind=legal[3:6]
+            if agent_batch.different_actor(data,actor,actor_name,norm) or (not actor and kind in ('Legislation','Consultation','Guidance','Enforcement')):
+                continue
+        if legal and f['instrument'] and f['date'] and [f['instrument'],agent_batch.stage(f['stage'],norm)]==[legal[0],agent_batch.stage(legal[1],norm)] and day==f['date']:
             match(ref,'Existing legal milestone')
+        if agent and legal and f['instrument'] and legal[0]==f['instrument'] and agent_batch.stage(f['stage'],norm)==agent_batch.stage(legal[1],norm) and agent_batch.stage(f['stage'],norm) in agent_batch.LEGAL_MILESTONES and (len(legal)<3 or legal[2]==f['deadline'] or not f['deadline']):
+            match(ref,'Existing legal stage; verify a material revision')
         if link and keyurl(link) in urls:match(ref,'Existing source URL')
         elif keys and keys & identities(title+' '+link,m):match(ref,'Existing docket')
+        elif m==f['market'] and agent.get('legalRef') and norm(agent['legalRef']) in {norm(ref),norm(legal[0]) if legal else ''}:match(ref,'Existing legal identity')
         elif m==f['market'] and len(title)>10 and norm(title)==norm(f['title']):match(ref,'Existing title')
     for r in others:
         if r['id']==data['id']:continue
+        if agent_batch.distinct_queued_statement(data,r,norm):continue
         if urls & set(r['urls']):match(r['id'],'Queued URL')
-        if keys & set(r['keys']):match(r['id'],'Queued docket')
+        if keys & set(r['keys']) and f['market']==r['fields']['market']:match(r['id'],'Queued docket')
         if source.get('digest') and source['digest']==r['source'].get('digest'):match(r['id'],'Identical document')
         if data['note'] and norm(data['note'])==norm(r['note']) and f['market']==r['fields']['market']:match(r['id'],'Identical note')
         if f['instrument'] and f['date'] and all(f[k]==r['fields'][k] for k in ('instrument','date','stage')):match(r['id'],'Same legal milestone')
+        if agent and f['instrument'] and f['instrument']==r['fields']['instrument'] and agent_batch.stage(f['stage'],norm)==agent_batch.stage(r['fields']['stage'],norm) and agent_batch.stage(f['stage'],norm) in agent_batch.LEGAL_MILESTONES and (not f['deadline'] or f['deadline']==r['fields']['deadline']):match(r['id'],'Same legal stage; verify a material revision')
+        if agent and r.get('agent') and agent_batch.fingerprint(data,norm,keyurl)==agent_batch.fingerprint(r,norm,keyurl):match(r['id'],'Same proposed milestone')
+    data.pop('lineage',None)
+    material=agent.get('material')
+    if material:
+        prior=agent_batch.linked_prior(data,idx,others,keyurl,norm)
+        if not prior:match(material['prior'],'Material change requires a matching prior record, identity and value')
+        else:
+            # Only known same-instrument lineage can be reclassified. Never suppress a
+            # second record documenting the exact proposed milestone.
+            data['lineage']=dict(prior=prior[0],dimension=material['dimension'],before=material['before'],after=material['after'])
+            for ref in list(matches):
+                if ref==prior[0]:matches.pop(ref);continue
+                refs=[p for p in idx['records'] if p[0]==ref and p[1]==f['market']]
+                if not refs or not f['instrument'] or any(len(p)<7 or p[5]!=f['instrument'] for p in refs):continue
+                if material['dimension']=='stage' and all(agent_batch.stage(p[6],norm)!=agent_batch.stage(f['stage'],norm) for p in refs):matches.pop(ref)
+                elif material['dimension']=='deadline' and all(len(p)>7 and p[7]!=f['deadline'] for p in refs):matches.pop(ref)
+            # An alert alias may name the predecessor; remove only when its URL explicitly agrees.
+            for alias,links in idx['alertURLs'].items():
+                if alias in matches and keyurl(material['priorURL']) in {keyurl(x) for x in links}:matches.pop(alias)
     data.update(keys=sorted(keys),urls=sorted(urls),matches=matches,noteHash=digest(data['note']) if data['note'] else '')
 def save(db,row,rev):
     row['revision']=rev+1
@@ -143,19 +189,55 @@ def staged_event(row):
     f=row['fields']
     src=row['source']
     terms=norm(f['stage'])
-    kind=next((k for k,rx in [('Consultation','consultation|call for evidence'),('Legislation','legislation|bill|act passed|final rule|enacted|proposal|amendment'),('Guidance','guidance|advisory'),('Statement','statement|speech') ] if re.search(rx,terms)),'Review')
+    kind=next((k for k,rx in [('Consultation','consultation|call for evidence'),('Legislation','legislation|bill|act passed|final rule|enacted|proposal|amendment'),('Guidance','guidance|advisory'),('Enforcement','enforcement|investigation|penalty|sanction|fine|blocking order'),('Statement','statement|speech|question|reply|answer|debate|testimony|commentary') ] if re.search(rx,terms)),'Review')
+    if agent_batch.political(row):kind='Statement'
     sectors={'social media':'Social media','video games':'Video games','ai companions':'AI companions','general ai':'General / other','general / other':'General / other'}
     selected=sorted({sectors[x.strip()] for x in norm(f['sector']).split(',') if x.strip() in sectors})
     return dict(id='manual-'+row['id'],market=f['market'],date=f['date'],deadline=f['deadline'],observed=row['observed'],
         source=normal(src['final']),url=src['final'],title=f['title'],issuer=f['issuer'],topic=f['issue'],stage=f['stage'],
-        kind=kind,lens=f['lens'],instrument=f['instrument'],related_actor=f['person'],stance='',sectors=selected,
-        obligations=f.get('obligations',''),risk_tiers=f.get('riskTiers',''),stakeholder_summary=f.get('stakeholderSummary',''),government_response=f.get('governmentResponse',''),version=src['digest'],origin='Manual · local approval only',priority='Video games' in selected,alert=False,publish=False)
+        kind=kind,lens=f['lens'],instrument=f['instrument'],related_actor=f['person'],actor_name=row.get('agent',{}).get('actorName',''),actor_role=row.get('agent',{}).get('actorRole',''),stance='',sectors=selected,
+        obligations=f.get('obligations',''),risk_tiers=f.get('riskTiers',''),stakeholder_summary=f.get('stakeholderSummary',''),government_response=f.get('governmentResponse',''),version=src['digest'],origin='Agent proposal · local approval only' if row.get('agent') else 'Manual · local approval only',priority='Video games' in selected,alert=False,publish=False)
 
 def process(db,req,idx,retrieve=fetch):
     action=req.get('action')
     rows=[json.loads(x[0]) for x in db.execute('SELECT data FROM candidates ORDER BY rowid DESC')]
     if action=='list':
         return [dict(id=x['id'],status=x['status'],title=x['fields']['title'] or x['url'] or 'Private note',market=x['fields']['market'],revision=x['revision']) for x in rows]
+    if action=='import_batch':
+        # Validate the full envelope before mutating the queue. Imported text is never
+        # trusted as retrieved evidence; no network access or model call occurs here.
+        proposals=agent_batch.parse(req,idx,field,require,iso,validate,norm)
+        receipts=[]
+        for proposal in proposals:
+            f=proposal['fields']
+            row=dict(id=uuid.uuid4().hex,revision=0,created=now().isoformat(),observed=now().isoformat(),
+                     alert=False,publish=False,note='',submittedMarket=f['market'],**proposal)
+            row['source']=dict(status='proposed',reason='Agent supplied a public URL and unverified fields. Retrieve the primary source before approval.')
+            row['suggestion']=suggest(row,idx)
+            row['suggestion']['fields']=dict(f)
+            row['suggestion']['basis']='Unverified agent proposal'
+            row['suggestion']['confidence']='Not evidence; check the cited source'
+            row['suggestion']['highPriority']=bool(intake.classify(' '.join(f.values()),official_action=True)) or 'video games' in norm(f['sector'])
+            identify(row,idx,rows)
+            # Avoid generating a new row for an unchanged re-submission. Preserve
+            # duplicate reports against a public archive as receipts rather than copies.
+            exact=next((r for r in rows if (r.get('agent') and agent_batch.fingerprint(row,norm,keyurl)==agent_batch.fingerprint(r,norm,keyurl))
+                or (not row['agent'].get('material') and keyurl(row['url']) in r['urls'] and any(x==r['id'] for x in row['matches']))),None)
+            if exact:
+                receipts.append(dict(id=exact['id'],title=f['title'],disposition='reused',matches={exact['id']:'Already queued'}))
+                continue
+            if row['matches'] and not row['agent'].get('material'):
+                receipts.append(dict(id=None,title=f['title'],disposition='duplicate',matches=row['matches']))
+                continue
+            row['status']='duplicate' if row['matches'] else 'pending'
+            row['window']=window(f['date'])
+            row['document']=intake.manual(db,f['market'],row['url'],'')
+            row['queuedMarket']=f['market']
+            row['lead']=intake.identity(row['document'],'')
+            row=save(db,row,0)
+            rows.insert(0,row)
+            receipts.append(dict(id=row['id'],title=f['title'],disposition=row['status'],matches=row['matches'],lineage=row.get('lineage')))
+        return dict(schema=agent_batch.SCHEMA,receipts=receipts,publish=False,alert=False)
     market=field(req,'market',12)
     require(not market or market in idx['markets'],'Unknown market')
     row=None
@@ -168,7 +250,7 @@ def process(db,req,idx,retrieve=fetch):
         require(req.get('revision')==row['revision'],'Record changed. Reload the queue.')
         if action=='export':
             require(row['status']=='approved','Only approved records can be exported')
-            return dict(schema='local-staged-signal-v1',event=staged_event(row),id=row['id'],fields=row['fields'],citation=row['source']['final'],observed=row['observed'],
+            return dict(schema='local-staged-signal-v1',event=staged_event(row), provenance=({'producer':row['agent']['producer'],'legalRef':row['agent']['legalRef'],'citationLocator':row['agent']['citationLocator'],'responseURL':row['agent']['responseURL'],'responseLocator':row['agent'].get('responseLocator',''),'actorName':row['agent'].get('actorName',''),'actorRole':row['agent'].get('actorRole',''),'material':row['agent']['material']} if row.get('agent') else None),id=row['id'],fields=row['fields'],citation=row['source']['final'],observed=row['observed'],
                         reviewed=row['updated'],digest=row['source']['digest'],keys=row['keys'],revision=row['revision'],publish=False,alert=False)
         if action=='reject':
             require(row['status'] not in ('rejected','approved'),'Closed record')
@@ -192,13 +274,14 @@ def process(db,req,idx,retrieve=fetch):
         row.update(url=url,note=note,submittedMarket=market,observed=now().isoformat())
         known=identities(url+' '+note,market)&set(idx['alerts'])
         if not known and url:known={k for k,v in idx['alertURLs'].items() if keyurl(url) in [keyurl(x) for x in v]}
-        if known:
+        if known and not row.get('agent'):
             row['source']=dict(status='suppressed',reason='Previously alerted. No new retrieval.')
         else:row['source']=retrieve(url) if url else dict(status='note')
         row['suggestion']=suggest(row,idx)
-        row['fields']=dict(row['suggestion']['fields'])
+        if not row.get('agent'):row['fields']=dict(row['suggestion']['fields'])
         identify(row,idx,rows)
-        for k in known:row['matches'][k]='Previously alerted'
+        if not row.get('agent'):
+            for k in known:row['matches'][k]='Previously alerted'
         row['status']='duplicate' if row['matches'] else 'pending'
 
     elif action in ('edit','approve'):
@@ -221,6 +304,9 @@ def process(db,req,idx,retrieve=fetch):
             require(not row['matches'],'Resolve duplicate before approval')
             require(row['source']['status']=='retrieved' and req.get('verified') is True,'Check a primary source before approval')
             require(all(f[k] for k in ('market','title','issuer','date','stage')),'Title, market, issuer, original date and stage required')
+            if row.get('agent'):
+                require(not row['agent'].get('material') or (row.get('lineage') and req.get('materialVerified') is True),'Verify the prior evidence and material change')
+                require(not f['governmentResponse'] or (row['agent']['responseURL'] and req.get('responseVerified') is True),'Check the separate government response source')
             row['status']='approved'
     else:raise Invalid('Unknown operation')
     row['window']=window(row['fields']['date'])
