@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,427);assert.equal(events.length,2855+positionEvidence.length)
+assert.equal(historical.length,436);assert.equal(events.length,2886+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,145)
@@ -485,3 +485,8 @@ assert.ok(historical.find(x=>x.id==='TR-AI-BILL-2-4182')?.status.includes('Propo
 assert.equal(byID.get('TR-AI-4182-REFERRAL')?.date,'2026-12-24')
 assert.ok(related(byID.get('TR-Q-40220')!).some(x=>x.id==='TR-A-40220'))
 assert.ok(related(byID.get('TR-Q-40044')!).some(x=>x.id==='TR-A-40044'))
+
+assert.ok(detailedLaws["TR-CHILD-DIGITAL-3913-2026"].points.some(p=>p.sector==="Video games"&&p.text.includes("chance-based reward")) )
+assert.ok(historical.find(x=>x.id==="TR-CHILD-DIGITAL-3913-2026")?.status.includes("Proposed"))
+assert.ok(related(byID.get("TR-COM-20260604-SUNAT")!).some(x=>x.id==="TR-COM-20260604-GUN-SUNAT"))
+assert.equal(byID.get("TR-Q-55063")?.stance,"")

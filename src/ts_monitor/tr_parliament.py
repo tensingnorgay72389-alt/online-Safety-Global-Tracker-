@@ -238,18 +238,27 @@ def legislative_detail(url,soup):
             else:rows.append(("undated",target,base+" · response date unresolved","",""))
     if not rows:raise ValueError("index_layout_changed")
     if is_bill:
-        referrals={}
+        referrals={}; decisions={}
         for tr in soup.select("table tr"):
             c=[txt(td) for td in tr.select(":scope > td")]
             if len(c)!=6 or c[0] not in ("Esas Komisyon","Tali Komisyon"):
                 continue
             stamp=day(c[2])
             if stamp:
-                referrals.setdefault(stamp,[]).append(" | ".join(c[:5]))
+                referrals.setdefault(stamp,[]).append(" | ".join(c[:3]))
+            # Use only explicit exit or decision dates from the docket. A status
+            # label without such a date cannot create a new action event.
+            for action_date,label in ((day(c[3]),"Committee exit"),(day(c[5]),"Committee decision")):
+                if action_date:
+                    decisions.setdefault(action_date,[]).append(" | ".join((label,c[0],c[1],c[4])))
         for stamp,committee_rows in sorted(referrals.items()):
             rows.append(("body",url,base+" · committee referral",stamp,
                          "Official TBMM bill docket; committee entry metadata (not debate or enacted law).\n"+
                          "\n".join((base,"Filed: "+filing,*committee_rows))))
+        for stamp,committee_rows in sorted(decisions.items()):
+            rows.append(("body",url,base+" · recorded committee action",stamp,
+                         "Official TBMM bill docket; recorded committee action, not proof of enactment.\n"+
+                         "\n".join((base,*committee_rows))))
     return rows
 
 def gazette_windows(url,since,until):

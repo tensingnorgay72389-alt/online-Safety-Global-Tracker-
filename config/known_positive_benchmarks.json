@@ -1264,6 +1264,54 @@
         "Göktaş",
         "oyun"
       ]
+    },
+    {
+      "id": "TR-CHILD-DIGITAL-3913-REFILED",
+      "market": "TR",
+      "channel": "legislation",
+      "title": "Child digital protection proposal refiled (2/3913)",
+      "urls": [
+        "https://www.tbmm.gov.tr/Yasama/KanunTeklifi/aa23a9dc-8a3b-499d-b090-01a0fc6bb5ad"
+      ],
+      "event_date": "2026-10-02",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "oyun",
+        "55"
+      ]
+    },
+    {
+      "id": "TR-Q-55063",
+      "market": "TR",
+      "channel": "parliament_question",
+      "title": "Uğur Bayraktutan: Child safety on game platforms",
+      "urls": [
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/d2b84afc-59e3-4feb-b5e0-bbb8bdce1e60.pdf"
+      ],
+      "event_date": "2026-12-04",
+      "event_type": "Question",
+      "date_kind": "event",
+      "text_cues": [
+        "oyun",
+        "çocuk"
+      ]
+    },
+    {
+      "id": "TR-COM-20260701-HALICI",
+      "market": "TR",
+      "channel": "parliament_debate",
+      "title": "Hikmet Yalım Halıcı: Restrictions on paid and timed game mechanics",
+      "urls": [
+        "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5427#page=27"
+      ],
+      "event_date": "2026-07-01",
+      "event_type": "Question",
+      "date_kind": "event",
+      "text_cues": [
+        "loot box",
+        "gacha"
+      ]
     }
   ],
   "comparison_window": {

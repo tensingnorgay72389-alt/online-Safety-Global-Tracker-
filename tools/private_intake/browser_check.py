@@ -113,7 +113,7 @@ def run(width,height):
             page.goto(base+'/explore/coverage',wait_until='domcontentloaded')
             page.get_by_role('heading',name='Coverage is not certification').wait_for(timeout=10000)
             page.get_by_role('heading',name='Independent known-positive checks').wait_for(timeout=10000)
-            page.get_by_text('79 independently sourced examples',exact=False).wait_for(timeout=10000)
+            page.get_by_text('82 independently sourced examples',exact=False).wait_for(timeout=10000)
             page.get_by_role('heading',name='Actual public-source retrieval tests').wait_for(timeout=10000)
             page.get_by_text('38 returned source material',exact=False).wait_for(timeout=10000)
             page.locator('summary').filter(has_text='107/107 listed plenary verbatim PDFs').wait_for(timeout=10000)

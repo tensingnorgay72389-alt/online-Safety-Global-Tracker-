@@ -74,7 +74,7 @@
     "US-WI": 3,
     "US-WY": 3,
     "US-DC": 4,
-    "TR": 43
+    "TR": 50
   },
   "AU": {
     "note": "Australia was absent from prior weekly scope. All four role groups represented: 38 newly reviewed named political records across the two batches, five actual parliamentary Q&A exchanges (one with two responding officials), plus sourced role observations. This is not full political certification.",
@@ -348,6 +348,11 @@
       "market": "TR-Gazette",
       "source": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-26",
       "note": "Two of seven current-week dated issue indexes retrieved on Mac (December 24: 19 article links; December 26: 11). Five other dates timed out; collector now seeds dates independently. Actual Law 7578 HTML and six-page October 10 Gazette PDF recovered; scan requires Turkish OCR. Direct cloud Gazette access remains incomplete."
+    },
+    {
+      "market": "TR-Committee",
+      "source": "https://www.tbmm.gov.tr/Tutanaklar/KomisyonTutanaklariDonemListele?Kodu=1105&Tur=Ana",
+      "note": "Nine original parliamentary committee PDFs directly retrieved and extracted, including gaming, AI companion concerns and regulator replies. 28 distinct investigation committee PDF references identified; source screening and full two-year corpus review remain incomplete."
     }
   ]
 }

@@ -5,28 +5,28 @@
   "source_corpus_evaluated": false,
   "dashboard_model_evaluated": true,
   "summary": {
-    "cases": 79,
+    "cases": 82,
     "legacy_events": {
-      "no_matching_url": 76,
+      "no_matching_url": 79,
       "dated_event": 1,
       "url_date_missing": 2
     },
     "reviewed_events": {
-      "dated_event": 63,
+      "dated_event": 66,
       "no_matching_url": 14,
       "source_url_only": 2
     },
     "dashboard_events": {
-      "dated_event": 71,
+      "dated_event": 74,
       "date_matches_type_differs": 1,
       "no_matching_url": 4,
       "source_url_only": 2,
       "url_other_date": 1
     },
-    "inventory_with_source": 44,
-    "any_dashboard_reference": 78,
+    "inventory_with_source": 45,
+    "any_dashboard_reference": 81,
     "corpus": {
-      "not_evaluated": 79
+      "not_evaluated": 82
     }
   },
   "comparison_window": {
@@ -407,20 +407,20 @@
       }
     },
     "TR": {
-      "cases": 4,
+      "cases": 7,
       "legacy_events": {
-        "no_matching_url": 4
+        "no_matching_url": 7
       },
       "reviewed_events": {
-        "dated_event": 4
+        "dated_event": 7
       },
       "dashboard_events": {
-        "dated_event": 4
+        "dated_event": 7
       },
-      "inventory_with_source": 0,
-      "any_dashboard_reference": 4,
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 7,
       "corpus": {
-        "not_evaluated": 4
+        "not_evaluated": 7
       }
     },
     "US": {
@@ -586,24 +586,24 @@
       }
     },
     "legislation": {
-      "cases": 26,
+      "cases": 27,
       "legacy_events": {
-        "no_matching_url": 26
+        "no_matching_url": 27
       },
       "reviewed_events": {
-        "dated_event": 21,
+        "dated_event": 22,
         "no_matching_url": 4,
         "source_url_only": 1
       },
       "dashboard_events": {
-        "dated_event": 24,
+        "dated_event": 25,
         "no_matching_url": 1,
         "source_url_only": 1
       },
-      "inventory_with_source": 25,
-      "any_dashboard_reference": 26,
+      "inventory_with_source": 26,
+      "any_dashboard_reference": 27,
       "corpus": {
-        "not_evaluated": 26
+        "not_evaluated": 27
       }
     },
     "parliament_bill": {
@@ -640,23 +640,40 @@
         "not_evaluated": 2
       }
     },
-    "parliament_question": {
-      "cases": 14,
+    "parliament_debate": {
+      "cases": 1,
       "legacy_events": {
-        "no_matching_url": 14
+        "no_matching_url": 1
       },
       "reviewed_events": {
-        "dated_event": 12,
+        "dated_event": 1
+      },
+      "dashboard_events": {
+        "dated_event": 1
+      },
+      "inventory_with_source": 0,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 1
+      }
+    },
+    "parliament_question": {
+      "cases": 15,
+      "legacy_events": {
+        "no_matching_url": 15
+      },
+      "reviewed_events": {
+        "dated_event": 13,
         "no_matching_url": 2
       },
       "dashboard_events": {
-        "dated_event": 13,
+        "dated_event": 14,
         "no_matching_url": 1
       },
       "inventory_with_source": 1,
-      "any_dashboard_reference": 13,
+      "any_dashboard_reference": 14,
       "corpus": {
-        "not_evaluated": 14
+        "not_evaluated": 15
       }
     },
     "parliament_statement": {
@@ -1972,6 +1989,51 @@
       "title": "Mahinur Özdemir Göktaş: Game platform regulation",
       "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/d1dc2870-5c33-4405-9fa9-500d786a138f.pdf",
       "event_date": "2026-09-14",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "TR-CHILD-DIGITAL-3913-REFILED",
+      "market": "TR",
+      "channel": "legislation",
+      "title": "Child digital protection proposal refiled (2/3913)",
+      "url": "https://www.tbmm.gov.tr/Yasama/KanunTeklifi/aa23a9dc-8a3b-499d-b090-01a0fc6bb5ad",
+      "event_date": "2026-10-02",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "TR-Q-55063",
+      "market": "TR",
+      "channel": "parliament_question",
+      "title": "Uğur Bayraktutan: Child safety on game platforms",
+      "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/d2b84afc-59e3-4feb-b5e0-bbb8bdce1e60.pdf",
+      "event_date": "2026-12-04",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "TR-COM-20260701-HALICI",
+      "market": "TR",
+      "channel": "parliament_debate",
+      "title": "Hikmet Yalım Halıcı: Restrictions on paid and timed game mechanics",
+      "url": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5427#page=27",
+      "event_date": "2026-07-01",
       "date_kind": "event",
       "legacy_event": "no_matching_url",
       "reviewed_event": "dated_event",
