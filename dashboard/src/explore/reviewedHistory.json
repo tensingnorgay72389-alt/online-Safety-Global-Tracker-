@@ -35006,7 +35006,7 @@
       "market": "EU",
       "date": "2025-09-30",
       "kind": "Question",
-      "stage": "Written parliamentary question",
+      "stage": "Written parliamentary question · pre-proposal policy discussion",
       "title": "Catherine Griset · Digital Fairness Act and games competitiveness",
       "summary": "Griset questioned whether stronger consumer regulation, including the proposed Digital Fairness Act, would undermine European games developers and investment. She urged a balance between minor protection and competitiveness and asked whether the Commission would favour self-regulation and investment support.",
       "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-003793/E-10-2025-003793_en.pdf",
@@ -35025,7 +35025,7 @@
       "speaker": "Catherine Griset",
       "office": "European Parliament",
       "role": "MEP / Legislator",
-      "instrument": "",
+      "instrument": "EU-DFA-2026",
       "party": "PfE"
     },
     {
@@ -35033,7 +35033,7 @@
       "market": "EU",
       "date": "2026-01-30",
       "kind": "Response",
-      "stage": "Commission written response · actual answer",
+      "stage": "Commission written response · actual answer · pre-proposal policy discussion",
       "title": "Michael McGrath · response on Digital Fairness Act and games competitiveness",
       "summary": "McGrath emphasised games-sector funding, a planned EU video-games strategy and stakeholder consultation on in-game currencies. The DFA impact assessment would examine unfair commercial practices, prioritise protection of minors and simplification, and avoid duplicating existing digital law. No final game-specific duties were announced.",
       "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-003793-ASW/E-10-2025-003793-ASW_en.pdf",
@@ -35052,7 +35052,7 @@
       "speaker": "Michael McGrath",
       "office": "European Commission",
       "role": "European Commissioner",
-      "instrument": "",
+      "instrument": "EU-DFA-2026",
       "party": ""
     },
     {
@@ -35228,7 +35228,7 @@
       "market": "EU",
       "date": "2025-12-17",
       "kind": "Question",
-      "stage": "Written parliamentary question",
+      "stage": "Written parliamentary question · pre-proposal policy discussion",
       "title": "Aura Salla · Game sector co-regulation and Digital Fairness Act",
       "summary": "Salla asked how the Digital Fairness Act could maintain strong consumer protection without disproportionate costs for smaller European game studios. She proposed considering sector-specific EU co-regulation within a horizontal framework and better enforcement of existing rules before introducing new obligations.",
       "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-004987/E-10-2025-004987_en.pdf",
@@ -35247,7 +35247,7 @@
       "speaker": "Aura Salla",
       "office": "European Parliament",
       "role": "MEP / Legislator",
-      "instrument": "",
+      "instrument": "EU-DFA-2026",
       "party": "PPE"
     },
     {
@@ -35255,7 +35255,7 @@
       "market": "EU",
       "date": "2026-03-31",
       "kind": "Response",
-      "stage": "Commission written response · actual answer",
+      "stage": "Commission written response · actual answer · pre-proposal policy discussion",
       "title": "Michael McGrath · response on Game sector co-regulation and Digital Fairness Act",
       "summary": "McGrath said the DFA assessment would consider co-regulation and specific minor-protection measures. Enforcement under DSA Article 28 and consumer law remained a priority; the Commission sought complementary, simpler and more harmonised rules, and was exploring further initiatives for the games sector.",
       "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-004987-ASW/E-10-2025-004987-ASW_en.pdf",
@@ -35274,7 +35274,7 @@
       "speaker": "Michael McGrath",
       "office": "European Commission",
       "role": "European Commissioner",
-      "instrument": "",
+      "instrument": "EU-DFA-2026",
       "party": ""
     },
     {
@@ -35390,7 +35390,7 @@
       "market": "EU",
       "date": "2025-02-07",
       "kind": "Question",
-      "stage": "Written parliamentary question",
+      "stage": "Written parliamentary question · pre-proposal policy discussion",
       "title": "Liesbet Sommen · Social media vulnerable users and addictive design",
       "summary": "Sommen highlighted harmful recommendation systems and mental-health risks affecting young people and other vulnerable groups. She asked whether the Digital Fairness Act would address vulnerabilities and when the Commission expected a proposal.",
       "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-000564/E-10-2025-000564_en.pdf",
@@ -35409,7 +35409,7 @@
       "speaker": "Liesbet Sommen",
       "office": "European Parliament",
       "role": "MEP / Legislator",
-      "instrument": "",
+      "instrument": "EU-DFA-2026",
       "party": "PPE"
     },
     {
@@ -35417,7 +35417,7 @@
       "market": "EU",
       "date": "2025-05-02",
       "kind": "Response",
-      "stage": "Commission written response · actual answer",
+      "stage": "Commission written response · actual answer · pre-proposal policy discussion",
       "title": "Michael McGrath · response on Social media vulnerable users and addictive design",
       "summary": "McGrath pointed to mental-health, equality and cyberbullying initiatives, DSA proportionate safeguards for platforms accessible to minors and systemic-risk duties for designated services. The Commission recognised online consumer vulnerability and would examine further protection through the planned Digital Fairness Act.",
       "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-000564-ASW/E-10-2025-000564-ASW-FF_en.pdf",
@@ -35436,7 +35436,7 @@
       "speaker": "Michael McGrath",
       "office": "European Commission",
       "role": "European Commissioner",
-      "instrument": "",
+      "instrument": "EU-DFA-2026",
       "party": ""
     },
     {
@@ -64586,6 +64586,83 @@
       "topic": "Parliamentary proposal",
       "priority": true,
       "origin": "Historical review · parliamentary transcript and official bulletin",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "EU-DFA-FITNESS-20241003",
+      "market": "EU",
+      "instrument": "EU-DFA-2026",
+      "date": "2024-10-03",
+      "kind": "Milestone",
+      "stage": "Fitness check published",
+      "title": "Digital Fairness Act · consumer-law fitness check",
+      "summary": "SWD(2024)230 fitness check identified digital consumer-protection shortcomings; groundwork, not proposed binding duties.",
+      "url": "https://commission.europa.eu/document/download/59e648ac-aa19-489d-a3a7-0e8a5ded6d91_en?filename=Commission+Staff+Working+Document+Impact+Assessment+report_0.pdf",
+      "citations": [
+        "https://commission.europa.eu/document/download/59e648ac-aa19-489d-a3a7-0e8a5ded6d91_en?filename=Commission+Staff+Working+Document+Impact+Assessment+report_0.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Digital commercial fairness / consultation",
+      "priority": true,
+      "origin": "Historical review · official Commission proposal and impact assessment",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "EU-DFA-CONSULT-20250717",
+      "market": "EU",
+      "instrument": "EU-DFA-2026",
+      "date": "2025-07-17",
+      "kind": "Consultation",
+      "stage": "Historical consultation opened",
+      "title": "Digital Fairness Act · public consultation and call for evidence",
+      "summary": "Commission opened consultation and call for evidence on the planned DFA, including commercial practices and digital consumer protection; deadline 24 October 2025.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=pi_com%3AAres%282025%2911434262",
+      "citations": [
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=pi_com%3AAres%282025%2911434262",
+        "https://commission.europa.eu/document/download/59e648ac-aa19-489d-a3a7-0e8a5ded6d91_en?filename=Commission+Staff+Working+Document+Impact+Assessment+report_0.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Digital commercial fairness / consultation",
+      "priority": true,
+      "origin": "Historical review · official Commission proposal and impact assessment",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2025-10-24"
+    },
+    {
+      "id": "EU-DFA-CONSULT-20251024",
+      "market": "EU",
+      "instrument": "EU-DFA-2026",
+      "date": "2025-10-24",
+      "kind": "Milestone",
+      "stage": "Historical consultation closed",
+      "title": "Digital Fairness Act · consultation closed",
+      "summary": "Public consultation and call for evidence closed; responses informed the impact assessment and proposal.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=pi_com%3AAres%282025%2911434262",
+      "citations": [
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=pi_com%3AAres%282025%2911434262",
+        "https://commission.europa.eu/document/download/59e648ac-aa19-489d-a3a7-0e8a5ded6d91_en?filename=Commission+Staff+Working+Document+Impact+Assessment+report_0.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Digital commercial fairness / consultation",
+      "priority": true,
+      "origin": "Historical review · official Commission proposal and impact assessment",
       "historical_not_new": true,
       "alert": false,
       "deadline": ""

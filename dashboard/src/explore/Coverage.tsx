@@ -1,3 +1,4 @@
+import {detailedLaws} from './reviewedSummaries'
 import sourceAudit from './sourceLinkAudit.json'
 import {useState} from 'react'
 import {Link} from 'react-router-dom'
@@ -8,7 +9,7 @@ import globalBaseline from './globalBaselineSnapshot.json'
 import globalReview from './globalBaselineReview.json'
 import inventory from '../../data/markets.json'
 import reviewedHistory from './reviewedHistory.json'
-import {actorCategory, namedStakeholders, events, weeklyMarkets, directory} from './model'
+import {actorCategory, namedStakeholders, events, weeklyMarkets, directory, laws, historical} from './model'
 import actorRoutes from './priorityActorRoutes.json'
 import registry from '../../data/regulations.json'
 export default function Coverage(){
@@ -24,9 +25,12 @@ export default function Coverage(){
  const stateMarkets=[...weeklyMarkets].filter(m=>m.startsWith('US-'))
  const stateActorCoverage=stateMarkets.filter(m=>people.some(a=>a.market===m&&actorsWithEvents.has(a.id))).length
  const actorMarketRows=[...weeklyMarkets].filter(m=>!m.startsWith('US-')).sort().map(m=>({id:m,name:directory.get(m)||m,people:people.filter(a=>a.market===m)}))
+ const priorityProfiles=[...laws.map(r=>({id:r.id,title:r.name,market:r.jurisdiction_id,status:r.status})),...historical.map(r=>({id:r.id,title:r.title,market:r.market,status:r.status}))].filter(r=>weeklyMarkets.has(r.market))
+ const legislationGaps=priorityProfiles.filter(r=>!detailedLaws[r.id])
  const list=Object.entries(snapshot.markets).filter(([k,m])=> (k+' '+m.name).toLowerCase().includes(query.toLowerCase()))
  return <section>
   <div className="box"><h2>Collection &amp; intake workflow</h2><p>See how official sources, private structured submissions, coverage checks, deduplication and verified review feed the dashboard.</p><a href={import.meta.env.BASE_URL+'diagrams/intake-flow.pdf'} target="_blank" rel="noreferrer">Open workflow flowchart (PDF) ↗</a> · <a href={import.meta.env.BASE_URL+'diagrams/intake-flow.svg'} target="_blank" rel="noreferrer">Scalable diagram ↗</a></div>
+  <div className="box"><h2>Provision-level legal review</h2><p>{priorityProfiles.length-legislationGaps.length}/{priorityProfiles.length} priority-market and US jurisdiction instrument profiles have detailed source-reviewed points. {legislationGaps.length} require separate review or legacy/context reconciliation. A profile without detailed points is not necessarily a missing binding law.</p><details><summary>View remaining provision-summary gaps</summary><ul>{legislationGaps.map(r=><li key={r.id}><Link to={'/explore/law/'+encodeURIComponent(r.id)}>{r.market} · {r.title}</Link> · {r.status}</li>)}</ul></details></div>
   <div className="box"><h2>Coverage is not certification</h2>
    <p>Current scope: {actorMarketRows.length} priority markets and regions, including Australia, plus {stateMarkets.length} US jurisdictions. No market has full certification. A configured route is not a successful collection. The dated samples below come from the historical audit; incomplete extraction, blocked and unattempted sources do not establish an absence of developments.</p>
    <p>Snapshot: {snapshot.asOf} · audit {snapshot.runDate}. Separate future rolling seven-day monitoring from the historical register.</p>

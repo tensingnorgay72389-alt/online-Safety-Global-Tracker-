@@ -1633,6 +1633,18 @@
     "https://parlinfo.aph.gov.au/parlInfo/download/legislation/bills/s1487_first-senate/toc_pdf/26S0320.pdf;fileType=application%2Fpdf": {
       "state": "blocked",
       "note": "Exact official linked bill PDF; retrieval remained restricted. Verified committee evidence and sponsor contribution linked separately."
+    },
+    "https://commission.europa.eu/document/download/0575d59f-554f-4a9e-b54b-e6b717175809_en?filename=Proposal+for+a+Digital+Fairness+Act.pdf": {
+      "state": "verified_document",
+      "note": "Original 72-page Commission proposal retrieved as PDF; official text and article references reviewed."
+    },
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1100": {
+      "state": "verified_document",
+      "note": "Official EUR-Lex proposal identifier checked."
+    },
+    "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0356%28COD%29": {
+      "state": "verified_document",
+      "note": "Official legislative procedure file; preparatory phase, no enactment."
     }
   },
   "limitations": "Exact candidate locators are not all individually browser-verified. Access restrictions, official search portals, and incomplete evidence are distinct from broken links. This is a focused repair, not complete global URL certification.",

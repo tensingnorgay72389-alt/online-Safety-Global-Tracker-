@@ -10,11 +10,12 @@
     "test:signals": "node --experimental-strip-types scripts/signal-view.test.ts",
     "test:review": "node --experimental-strip-types scripts/review-queue.test.ts && node --experimental-strip-types scripts/decision-log.test.ts",
     "test:overview": "node --experimental-strip-types scripts/overview.test.ts",
-    "test": "npm run test:signals && npm run test:review && npm run test:overview && npm run test:explore && npm run test:summary && npm run test:developments",
+    "test": "npm run test:signals && npm run test:review && npm run test:overview && npm run test:explore && npm run test:summary && npm run test:developments && npm run test:spectrum",
     "preview": "vite preview",
     "test:explore": "node --experimental-strip-types scripts/explore.test.ts",
     "test:summary": "node --experimental-strip-types scripts/summary.test.ts",
-    "test:developments": "node --experimental-strip-types scripts/developments.test.ts"
+    "test:developments": "node --experimental-strip-types scripts/developments.test.ts",
+    "test:spectrum": "node --experimental-strip-types scripts/spectrum.test.ts"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.1",
