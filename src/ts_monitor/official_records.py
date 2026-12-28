@@ -1029,6 +1029,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             data=stream.read(24_000_001)
         if len(data)>24_000_000:
             raise ValueError("large_file")
+    from .executive_releases import th_prd_response
+    th_prd=th_prd_response(url,data,since,until)
+    if th_prd is not None:
+        yield from th_prd
+        return
     from .priority_alternatives import parse_th,parse_np,parse_la
     extra=(parse_th(url,data,since,until) if source.market=="th" else parse_np(url,data) if source.market=="np" else parse_la(url,data) if source.market=="la" else None)
     if extra is not None:
@@ -1218,6 +1223,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
     np_detail=np_meeting_detail(url,soup,listing_published)
     if np_detail is not None:
         yield from np_detail
+        return
+    from .executive_releases import parse as executive_parse
+    executive=executive_parse(url,soup,detail,since,until,listing_published,listing_title)
+    if executive is not None:
+        yield from executive
         return
     from .id_dpr import parse as dpr_parse
     dpr=dpr_parse(url,soup,detail,since,until,listing_published)
