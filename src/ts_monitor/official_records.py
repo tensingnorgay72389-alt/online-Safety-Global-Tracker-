@@ -1084,7 +1084,7 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         yield from th_prd
         return
     from .priority_alternatives import parse_th,parse_np,parse_la
-    extra=(parse_th(url,data,since,until) if source.market=="th" else parse_np(url,data) if source.market=="np" else parse_la(url,data) if source.market=="la" else None)
+    extra=(parse_th(url,data,since,until) if source.market=="th" else parse_np(url,data) if source.market=="np" else parse_la(url,data,since,until) if source.market=="la" else None)
     if extra is not None:
         yield from extra
         return
