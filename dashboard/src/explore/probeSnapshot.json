@@ -2965,12 +2965,12 @@
     "actionable_last_slice": 24068,
     "dated_pending": 2625,
     "private_baseline": {
-      "reference_pairs": 5842,
-      "retrieved_source_versions": 112,
+      "reference_pairs": 5917,
+      "retrieved_source_versions": 120,
       "market_codes": 17,
       "claim_links": 9,
-      "turn_locators": 41,
-      "exact_turn_rows": 63,
+      "turn_locators": 65,
+      "exact_turn_rows": 87,
       "restore_verified": true
     }
   }
