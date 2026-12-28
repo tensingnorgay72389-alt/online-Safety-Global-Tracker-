@@ -3495,7 +3495,7 @@ export const detailedLaws: Record<string,DetailedLaw> = {
 }
 
 export const wordCount=(s:string)=>s.trim().split(/\s+/).filter(Boolean).length
-export type PoliticalDigest={ text:string; source:string; basis:'Reviewed primary source' | 'Government public broadcaster · unpaired House response' | 'Government public broadcaster · attributed statement' | 'Government public broadcaster · attributed debate account; official minutes confirm participation' | 'Government public broadcaster · collective ministerial answer confirmed by official minutes' | 'Official indexed legislative chronicle · direct body unavailable; no linked government reply' | 'Speaker-published party transcript · not government response' }
+export type PoliticalDigest={ text:string; source:string; basis:'Reviewed primary source' | 'Government public broadcaster · unpaired House response' | 'Government public broadcaster · attributed statement' | 'Government public broadcaster · attributed debate account; official minutes confirm participation' | 'Government public broadcaster · collective ministerial answer confirmed by official minutes' | 'Official indexed legislative chronicle · direct body unavailable; no linked government reply' | 'Speaker-published party transcript · not government response' | 'Official indexed statement · direct retrieval unavailable' | 'Official indexed parliamentary record · exact linked question and response; direct retrieval unavailable' }
 const d=(text:string,source:string):PoliticalDigest=>({text,source,basis:'Reviewed primary source'})
 const hansard='https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess'
 const written=(q:string,date='2026-12-11')=>'https://questions-statements.parliament.uk/written-questions/detail/'+date+'/'+q
@@ -23431,5 +23431,54 @@ Object.assign(detailedLaws,{
         "url": "https://webserver.rilegislature.gov/Statutes/TITLE6/6-64/6-64-1.htm"
       }
     ]
+  }
+})
+
+// Source-reviewed priority-market esports history and linked government reply.
+Object.assign(politics,{
+  "PK-ESPORTS-20250312-MASHHOOD": {
+    "text": "Mashhood called for committees to design esports regulation and infrastructure, aiming for formal recognition as a sport. He proposed university arenas, an academy, coaching and partnerships, and a six-month development milestone. The meeting also discussed dedicated gamer connectivity, scholarships and international competition.",
+    "source": "https://pid.gov.pk/site/press_detail/28283",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "PK-ESPORTS-20250728-MASHHOOD": {
+    "text": "Mashhood advocated formal esports governance, professional pathways, infrastructure and education on responsible play to support participants’ mental health. He identified the Digital Youth Hub as a way to connect young people with training and work opportunities. This was a policy-development discussion, not an enacted duty.",
+    "source": "https://pid.gov.pk/site/press_detail/29838",
+    "basis": "Reviewed primary source"
+  },
+  "PK-ESPORTS-20250729-KHAWAJA": {
+    "text": "Khawaja argued that domestic developers’ main obstacle was turning their talent into sustainable commercial activity. She prioritised specialised game-technology teaching, financing for youth employment and assistance to help studios sell internationally, while working toward a national esports federation and policy with international partners.",
+    "source": "https://pid.gov.pk/site/press_detail/29843",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "PK-ESPORTS-20250730-SIDDIQUI": {
+    "text": "Siddiqui supported structured esports governance, learning programmes and parental involvement to encourage healthy participation. He discussed higher education curricula and planned pilot school and college competitions, as well as linking digital-game skills with jobs. No binding platform obligations were announced.",
+    "source": "https://pid.gov.pk/site/press_detail/29864",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "PK-ESPORTS-20261016-Q82": {
+    "text": "Sattar sought an account of the Pakistan Sports Board’s work over the previous two years to integrate competitive gaming within the national sports framework. The starred question was tabled as a written question when Question Hour ended. No support or opposition to particular policy clauses is inferred.",
+    "source": "https://na.gov.pk/uploads/documents/6ae817d42a069_262.pdf#page=34",
+    "basis": "Official indexed parliamentary record · exact linked question and response; direct retrieval unavailable"
+  },
+  "PK-ESPORTS-20261016-Q82-A": {
+    "text": "The ministry described the task force’s mandates: a national policy, federation and championship. It said the Sports Board supported events and supplied 20 gaming systems to five Islamabad public schools for PKR9.1 million. The reply describes government measures, rather than platform safety duties.",
+    "source": "https://na.gov.pk/uploads/documents/6ae817d42a069_262.pdf#page=34",
+    "basis": "Official indexed parliamentary record · exact linked question and response; direct retrieval unavailable"
+  },
+  "PK-ESPORTS-20261118-MASHHOOD": {
+    "text": "At the National Youth Summit, Mashhood said the esports policy would be introduced and highlighted game development as a major industry for youth employment. He also described entrepreneurship support. The July cabinet approval is documented separately; the November statement does not establish a new policy or binding rules.",
+    "source": "https://www.radio.gov.pk/18-11-2026/pakistans-first-ever-national-youth-policy-to-be-launched-soon-mashhood",
+    "basis": "Government public broadcaster · attributed statement"
+  },
+  "NP-ESPORTS-20261201-POKHAREL": {
+    "text": "Education and Sports Minister Pokharel welcomed competitive video gaming’s first inclusion in the National Games. He described PUBG Mobile and e-football as a meaningful start and expected more titles to follow. This is official sporting recognition for the event, not a general platform regulation or safety-law amendment.",
+    "source": "https://nepal.gov.np/updates/9a585a73-1def-4610-bcfd-78a572c54d52",
+    "basis": "Reviewed primary source"
+  },
+  "TH-GAMES-20260615-ANUTIN": {
+    "text": "The government spokesperson reported Anutin’s view that games offer high-value jobs and investment. He directed Digital Economy and Society Minister Chaichanok Chidchob to connect global studios with Thai developers, strengthen creative skills and support local businesses. This was an industrial development directive, not an endorsement of specific draft safety provisions.",
+    "source": "https://www.thaigov.go.th/th/news/165129",
+    "basis": "Reviewed primary source"
   }
 })

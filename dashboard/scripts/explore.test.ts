@@ -265,3 +265,8 @@ console.log('Named stakeholder checks passed', named.length, 'named people in', 
 // cohort role existence is not a claim that every source or role is covered.
 const linkedActors = new Set(events.filter(e=>e.url.startsWith('https://')).map(e=>e.actor))
 assert.equal([...weeklyMarkets].filter(m=>m.startsWith('US-')&&named.some(a=>a.market===m&&linkedActors.has(a.id))).length,51)
+
+// Minister in PM office and PM programme chair are not heads of government.
+assert.equal(namedRole("TH","ชูศักดิ์ ศิรินิล"),"Government ministers / equivalents")
+assert.equal(namedRole("TH","Anutin Charnvirakul"),"President / prime minister")
+assert.equal(namedRole("PK","Rana Mashhood Ahmad Khan"),"Other named government officials")

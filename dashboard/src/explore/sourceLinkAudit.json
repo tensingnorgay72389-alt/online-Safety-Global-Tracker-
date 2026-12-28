@@ -2573,6 +2573,42 @@
     "https://moitt.gov.pk/SiteImage/Misc/files/National%20AI%20Policy.pdf": {
       "state": "access_unconfirmed",
       "note": "Old Misc file path returned 404; actual 2025 policy PDF recovered from official Policies path."
+    },
+    "https://pid.gov.pk/site/press_detail/28283": {
+      "state": "access_unconfirmed",
+      "note": "Named official Press Information Department statement and exact dated body recovered from indexed source; direct HTTP access not confirmed (503 for two tested statements)."
+    },
+    "https://pid.gov.pk/site/press_detail/29843": {
+      "state": "access_unconfirmed",
+      "note": "Named official Press Information Department statement and exact dated body recovered from indexed source; direct HTTP access not confirmed (503 for two tested statements)."
+    },
+    "https://pid.gov.pk/site/press_detail/29864": {
+      "state": "access_unconfirmed",
+      "note": "Named official Press Information Department statement and exact dated body recovered from indexed source; direct HTTP access not confirmed (503 for two tested statements)."
+    },
+    "https://na.gov.pk/uploads/documents/6ae817d42a069_262.pdf#page=34": {
+      "state": "access_unconfirmed",
+      "note": "Official indexed complete Q82 question and reply on page 34, sitting date verified on index page 1; direct PDF HTTP 503. No named minister in reply."
+    },
+    "https://www.na.gov.pk/uploads/documents/questions/6b23b491e0622_150.pdf#page=15": {
+      "state": "access_unconfirmed",
+      "note": "Official indexed Q204 and response text; exact sitting date and direct PDF access not verified. Supporting evidence only, not dated event."
+    },
+    "https://www.na.gov.pk/uploads/documents/questions/6b23b491e0622_150.pdf#page=16": {
+      "state": "access_unconfirmed",
+      "note": "Official indexed Q204 and response text; exact sitting date and direct PDF access not verified. Supporting evidence only, not dated event."
+    },
+    "https://nepal.gov.np/updates/9a585a73-1def-4610-bcfd-78a572c54d52": {
+      "state": "verified_document",
+      "note": "Official Nepal government portal body retrieved; exact minister statement on 15 Mangsir 2083, date cross-checked with National Games schedule."
+    },
+    "https://pmyp.gov.pk/press-release": {
+      "state": "access_unconfirmed",
+      "note": "Government PMYP approval announcement indexed 8 July 2026; direct text viewer is JavaScript shell. Source attributed independently by governmental news agency."
+    },
+    "https://www.urdupoint.com/en/pakistan/pakistan-unveils-landmark-e-sports-policy-to-2216581.html": {
+      "state": "mirror_verified",
+      "note": "Full attributed Associated Press of Pakistan government news agency report, 8 July 2026, syndicated by UrduPoint; original policy clauses unavailable."
     }
   },
   "limitations": "Exact candidate locators are not all individually browser-verified. Access restrictions, official search portals, and incomplete evidence are distinct from broken links. This is a focused repair, not complete global URL certification.",
