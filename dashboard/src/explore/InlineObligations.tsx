@@ -1,3 +1,4 @@
+import AuditedSource from './SourceLink'
 import type { Item } from './model'
 import { inlineObligations } from './obligationModel'
 import './inlineObligations.css'
@@ -25,9 +26,9 @@ export default function InlineObligations({ event, expanded = false }: { event: 
       <ol start={3}>{rest.map(point)}</ol>
     </details>}
     {mainSource && <div className="inline-obligations-sources">
-      <a href={mainSource.url} target="_blank" rel="noreferrer">{mainSource.title} ↗</a>
+      <AuditedSource url={mainSource.url} label={mainSource.title}/>
       {review.sources.length > 1 && <details><summary>Additional provision evidence ({review.sources.length - 1})</summary>
-        <ul>{review.sources.slice(1).map((s,i)=><li key={i}><a href={s.url} target="_blank" rel="noreferrer">{s.title} ↗</a></li>)}</ul>
+        <ul>{review.sources.slice(1).map((s,i)=><li key={i}><AuditedSource url={s.url} label={s.title}/></li>)}</ul>
       </details>}
     </div>}
   </section>

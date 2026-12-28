@@ -1,0 +1,1645 @@
+{
+  "checkedAt": "2026-12-28",
+  "reviewedMarkets": [
+    "AU",
+    "ID",
+    "GB",
+    "SG",
+    "VN",
+    "SA",
+    "CA",
+    "BR",
+    "AE",
+    "MX",
+    "EU",
+    "US",
+    "JP",
+    "KR",
+    "IN",
+    "MY",
+    "NP",
+    "TH",
+    "PK",
+    "KH",
+    "LA"
+  ],
+  "repairCounts": {
+    "SG": 13,
+    "VN": 4,
+    "ID": 19,
+    "SA": 1,
+    "GB": 19,
+    "AU": 133,
+    "CA": 2,
+    "BR": 1
+  },
+  "links": {
+    "https://www.spa.gov.sa/en/N1990945": {
+      "state": "access_unconfirmed",
+      "note": "Canonical official story URL; indexed headline matched but actual body not independently opened."
+    },
+    "https://www.spa.gov.sa/en/N2174479": {
+      "state": "access_unconfirmed",
+      "note": "Canonical official story URL; indexed headline matched but actual body not independently opened."
+    },
+    "https://www.spa.gov.sa/fa/N2383209": {
+      "state": "access_unconfirmed",
+      "note": "Canonical official story URL; indexed headline matched but actual body not independently opened."
+    },
+    "https://www.spa.gov.sa/fr/N2702515": {
+      "state": "access_unconfirmed",
+      "note": "Canonical official story URL; indexed headline matched but actual body not independently opened."
+    },
+    "https://www.spa.gov.sa/N2763578": {
+      "state": "access_unconfirmed",
+      "note": "Canonical official story URL; indexed headline matched but actual body not independently opened."
+    },
+    "https://www.meti.gov.sg/newsroom/written-reply-to-pq-on-avenues-of-recourse-for-consumers-facing-predatory-practices-by-blind-box-or-gacha-mechanism-service-providers/": {
+      "state": "verified_document",
+      "note": "Named contribution or government answer matched to actual text; original official locator retained."
+    },
+    "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=13-01-2026": {
+      "state": "sitting",
+      "note": "Official whole sitting locator; locate contribution using named speaker and question number."
+    },
+    "https://www.sgparliament.com/debate/32029": {
+      "state": "mirror_verified",
+      "note": "Named contribution or government answer matched to actual text; original official locator retained."
+    },
+    "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=04-03-2026": {
+      "state": "sitting",
+      "note": "Official whole sitting locator; locate contribution using named speaker and question number."
+    },
+    "https://www.moh.gov.sg/newsroom/social-media-and-gaming-addiction-among-youths/": {
+      "state": "verified_document",
+      "note": "Named contribution or government answer matched to actual text; original official locator retained."
+    },
+    "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=14-10-2025": {
+      "state": "sitting",
+      "note": "Official whole sitting locator; locate contribution using named speaker and question number."
+    },
+    "https://openhansard.sg/reports/oral-answer-4024": {
+      "state": "mirror_verified",
+      "note": "Named contribution or government answer matched to actual text; original official locator retained."
+    },
+    "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=12-02-2026": {
+      "state": "sitting",
+      "note": "Official whole sitting locator; locate contribution using named speaker and question number."
+    },
+    "https://openhansard.sg/reports/written-answer-na-21794": {
+      "state": "mirror_verified",
+      "note": "Named contribution or government answer matched to actual text; original official locator retained."
+    },
+    "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=03-02-2026": {
+      "state": "sitting",
+      "note": "Official whole sitting locator; locate contribution using named speaker and question number."
+    },
+    "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-singapore-s-response-to-us-court-rulings-on-meta-and-alphabet/": {
+      "state": "context",
+      "note": "Initial official question/written cross-reference only, not the supplementary exchange."
+    },
+    "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=06-05-2026": {
+      "state": "sitting",
+      "note": "Official whole sitting locator; locate contribution using named speaker and question number."
+    },
+    "https://www.mddi.gov.sg/newsroom/second-reading-opening-speech-by-minister-josephine-teo-on-the-online-safety--relief-and-accountability--bill/": {
+      "state": "verified_document",
+      "note": "Named contribution or government answer matched to actual text; original official locator retained."
+    },
+    "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025": {
+      "state": "sitting",
+      "note": "Official whole sitting locator; locate contribution using named speaker and question number."
+    },
+    "https://www.sgparliament.com/debate/30531": {
+      "state": "mirror_verified",
+      "note": "Named contribution or government answer matched to actual text; original official locator retained."
+    },
+    "https://www.sgparliament.com/debate/30534": {
+      "state": "mirror_verified",
+      "note": "Named contribution or government answer matched to actual text; original official locator retained."
+    },
+    "https://nxbcongthuong.vn/news/thoi-su/ky-hop-thu-hai-quoc-hoi-khoa-xvi-can-chuyen-tu-loi-khuyen-sang-hanh-dong-bao-ve-tre-em-tren-khong-gian-mang-64107.html": {
+      "state": "mirror_verified",
+      "note": "Named contribution or government answer matched to actual text; original official locator retained."
+    },
+    "https://vov.gov.vn/de-xuat-nghien-cuu-cam-tre-duoi-16-tuoi-dung-smartphone-siet-co-so-bao-ve-tre-dtnew-1173656?keyDevice=true": {
+      "state": "mirror_verified",
+      "note": "Named contribution or government answer matched to actual text; original official locator retained."
+    },
+    "https://new-origin-emedia.dpr.go.id/news/2025/08/08/roblox-disorot-syamsu-rizal-komdigi-harus-tindak-tegas-gim-mengandung-kekerasan": {
+      "state": "superseded",
+      "note": "Previous technical host; use the repaired publisher article."
+    },
+    "https://emedia.dpr.go.id/news/2025/08/08/roblox-disorot-syamsu-rizal-komdigi-harus-tindak-tegas-gim-mengandung-kekerasan": {
+      "state": "verified_document",
+      "note": "Publisher article body and named speaker checked."
+    },
+    "https://new-origin-emedia.dpr.go.id/news/2026/03/31/sekolah-perlu-sinkronkan-aturan-pembatasan-medsos-anak-demi-tangkis-algoritma-berbahaya": {
+      "state": "superseded",
+      "note": "Previous technical host; use the repaired publisher article."
+    },
+    "https://emedia.dpr.go.id/news/2026/03/31/sekolah-perlu-sinkronkan-aturan-pembatasan-medsos-anak-demi-tangkis-algoritma-berbahaya": {
+      "state": "verified_document",
+      "note": "Publisher article body and named speaker checked."
+    },
+    "https://www.spa.gov.sa/N2391095": {
+      "state": "access_unconfirmed",
+      "note": "Canonical official story URL; indexed headline matched but actual body not independently opened."
+    },
+    "https://www.spa.gov.sa/en/N2354239": {
+      "state": "verified_document",
+      "note": "Canonical official story title and HTTP200 confirmed; complete body not independently opened."
+    },
+    "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426452": {
+      "state": "machine",
+      "note": "Original Hansard API record and numerical contribution reference; use HTML debate."
+    },
+    "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety": {
+      "state": "verified_debate",
+      "note": "Official complete debate text checked; numeric API turn retained in evidence, not used as HTML anchor."
+    },
+    "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426462": {
+      "state": "machine",
+      "note": "Original Hansard API record and numerical contribution reference; use HTML debate."
+    },
+    "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426467": {
+      "state": "machine",
+      "note": "Original Hansard API record and numerical contribution reference; use HTML debate."
+    },
+    "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426468": {
+      "state": "machine",
+      "note": "Original Hansard API record and numerical contribution reference; use HTML debate."
+    },
+    "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426469": {
+      "state": "machine",
+      "note": "Original Hansard API record and numerical contribution reference; use HTML debate."
+    },
+    "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426472": {
+      "state": "machine",
+      "note": "Original Hansard API record and numerical contribution reference; use HTML debate."
+    },
+    "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426474": {
+      "state": "machine",
+      "note": "Original Hansard API record and numerical contribution reference; use HTML debate."
+    },
+    "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426478": {
+      "state": "machine",
+      "note": "Original Hansard API record and numerical contribution reference; use HTML debate."
+    },
+    "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426481": {
+      "state": "machine",
+      "note": "Original Hansard API record and numerical contribution reference; use HTML debate."
+    },
+    "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426483": {
+      "state": "machine",
+      "note": "Original Hansard API record and numerical contribution reference; use HTML debate."
+    },
+    "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426486": {
+      "state": "machine",
+      "note": "Original Hansard API record and numerical contribution reference; use HTML debate."
+    },
+    "https://hansard-api.parliament.uk/debates/debate/7E641919-48F1-4F80-BF08-09DD5EF1549E.json#43324814": {
+      "state": "machine",
+      "note": "Original Hansard API record and numerical contribution reference; use HTML debate."
+    },
+    "https://hansard.parliament.uk/Commons/2025-04-03/debates/7E641919-48F1-4F80-BF08-09DD5EF1549E/details": {
+      "state": "verified_debate",
+      "note": "Official complete debate text checked; numeric API turn retained in evidence, not used as HTML anchor."
+    },
+    "https://hansard-api.parliament.uk/debates/debate/7E641919-48F1-4F80-BF08-09DD5EF1549E.json#43324815": {
+      "state": "machine",
+      "note": "Original Hansard API record and numerical contribution reference; use HTML debate."
+    },
+    "https://hansard-api.parliament.uk/debates/debate/8BE32B30-2C14-4FCC-B7D9-61C1FDB19918.json#49519632": {
+      "state": "machine",
+      "note": "Original Hansard API record and numerical contribution reference; use HTML debate."
+    },
+    "https://hansard.parliament.uk/Commons/2026-04-16/debates/8BE32B30-2C14-4FCC-B7D9-61C1FDB19918/details": {
+      "state": "verified_debate",
+      "note": "Official complete debate text checked; numeric API turn retained in evidence, not used as HTML anchor."
+    },
+    "https://hansard-api.parliament.uk/debates/debate/8BE32B30-2C14-4FCC-B7D9-61C1FDB19918.json#49519633": {
+      "state": "machine",
+      "note": "Original Hansard API record and numerical contribution reference; use HTML debate."
+    },
+    "https://hansard-api.parliament.uk/debates/debate/8BE32B30-2C14-4FCC-B7D9-61C1FDB19918.json#49519634": {
+      "state": "machine",
+      "note": "Original Hansard API record and numerical contribution reference; use HTML debate."
+    },
+    "https://hansard-api.parliament.uk/debates/debate/8BE32B30-2C14-4FCC-B7D9-61C1FDB19918.json#49519635": {
+      "state": "machine",
+      "note": "Original Hansard API record and numerical contribution reference; use HTML debate."
+    },
+    "https://hansard-api.parliament.uk/debates/debate/C603C07C-1BB5-41EF-A3C1-1AE1FEBBB95D.json#45405391": {
+      "state": "machine",
+      "note": "Original Hansard API record and numerical contribution reference; use HTML debate."
+    },
+    "https://hansard.parliament.uk/Commons/2025-11-03/debates/C603C07C-1BB5-41EF-A3C1-1AE1FEBBB95D/details": {
+      "state": "verified_debate",
+      "note": "Official complete debate text checked; numeric API turn retained in evidence, not used as HTML anchor."
+    },
+    "https://hansard-api.parliament.uk/debates/debate/C603C07C-1BB5-41EF-A3C1-1AE1FEBBB95D.json#45405422": {
+      "state": "machine",
+      "note": "Original Hansard API record and numerical contribution reference; use HTML debate."
+    },
+    "https://new-origin-emedia.dpr.go.id/news/2026/01/09/lindungi-anak-indonesia-dari-konten-kekerasan-pengembang-gim-daring-harus-patuhi-hukum-digital": {
+      "state": "superseded",
+      "note": "Previous technical host; use the repaired publisher article."
+    },
+    "https://emedia.dpr.go.id/news/2026/01/09/lindungi-anak-indonesia-dari-konten-kekerasan-pengembang-gim-daring-harus-patuhi-hukum-digital": {
+      "state": "verified_document",
+      "note": "Publisher article body and named speaker checked."
+    },
+    "https://new-origin-emedia.dpr.go.id/news/2026/10/09/apresiasi-komdigi-tertibkan-jutaan-akun-anak-dorong-platform-perkuat-perlindungan-digital": {
+      "state": "superseded",
+      "note": "Previous technical host; use the repaired publisher article."
+    },
+    "https://emedia.dpr.go.id/news/2026/10/09/apresiasi-komdigi-tertibkan-jutaan-akun-anak-dorong-platform-perkuat-perlindungan-digital": {
+      "state": "verified_document",
+      "note": "Publisher article body and named speaker checked."
+    },
+    "https://new-origin-emedia.dpr.go.id/news/2026/03/31/pp-tunas-resmi-berlaku-lestari-moerdijat-ciptakan-ruang-digital-aman-untuk-anak": {
+      "state": "superseded",
+      "note": "Previous technical host; use the repaired publisher article."
+    },
+    "https://emedia.dpr.go.id/news/2026/03/31/pp-tunas-resmi-berlaku-lestari-moerdijat-ciptakan-ruang-digital-aman-untuk-anak": {
+      "state": "verified_document",
+      "note": "Publisher article body and named speaker checked."
+    },
+    "https://new-origin-emedia.dpr.go.id/news/2025/08/12/dinilai-berbahaya-bagi-anak-anak-komisi-x-dukung-larangan-gim-roblox": {
+      "state": "superseded",
+      "note": "Previous technical host; use the repaired publisher article."
+    },
+    "https://emedia.dpr.go.id/news/2025/08/12/dinilai-berbahaya-bagi-anak-anak-komisi-x-dukung-larangan-gim-roblox": {
+      "state": "verified_document",
+      "note": "Publisher article body and named speaker checked."
+    },
+    "https://new-origin-emedia.dpr.go.id/news/2025/11/12/sambut-baik-wacana-batasi-game-online-dorong-sistem-pengawasan-internal-sekolah": {
+      "state": "superseded",
+      "note": "Previous technical host; use the repaired publisher article."
+    },
+    "https://emedia.dpr.go.id/news/2025/11/12/sambut-baik-wacana-batasi-game-online-dorong-sistem-pengawasan-internal-sekolah": {
+      "state": "verified_document",
+      "note": "Publisher article body and named speaker checked."
+    },
+    "https://new-origin-emedia.dpr.go.id/news/2026/03/31/pembatasan-penggunaan-ai-instan-dan-medsos-bagi-anak-di-bawah-umur-langkah-progresif-lindungi-generasi-muda": {
+      "state": "superseded",
+      "note": "Previous technical host; use the repaired publisher article."
+    },
+    "https://emedia.dpr.go.id/news/2026/03/31/pembatasan-penggunaan-ai-instan-dan-medsos-bagi-anak-di-bawah-umur-langkah-progresif-lindungi-generasi-muda": {
+      "state": "verified_document",
+      "note": "Publisher article body and named speaker checked."
+    },
+    "https://new-origin-emedia.dpr.go.id/news/2026/01/27/dorong-roadmap-ai-legislator-sebut-perlunya-pengaturan-terukur": {
+      "state": "superseded",
+      "note": "Previous technical host; use the repaired publisher article."
+    },
+    "https://emedia.dpr.go.id/news/2026/01/27/dorong-roadmap-ai-legislator-sebut-perlunya-pengaturan-terukur": {
+      "state": "verified_document",
+      "note": "Publisher article body and named speaker checked."
+    },
+    "https://new-origin-emedia.dpr.go.id/news/2026/05/28/abraham-ketentuan-pidana-dalam-ruu-kks-harus-jadi-ultimum-remedium": {
+      "state": "superseded",
+      "note": "Previous technical host; use the repaired publisher article."
+    },
+    "https://emedia.dpr.go.id/news/2026/05/28/abraham-ketentuan-pidana-dalam-ruu-kks-harus-jadi-ultimum-remedium": {
+      "state": "verified_document",
+      "note": "Publisher article body and named speaker checked."
+    },
+    "https://new-origin-emedia.dpr.go.id/news/2026/12/09/tata-kelola-pengasuhan-hingga-ancaman-kejahatan-digital-jadi-perhatian-di-ruu-perlindungan-anak": {
+      "state": "superseded",
+      "note": "Previous technical host; use the repaired publisher article."
+    },
+    "https://emedia.dpr.go.id/news/2026/12/09/tata-kelola-pengasuhan-hingga-ancaman-kejahatan-digital-jadi-perhatian-di-ruu-perlindungan-anak": {
+      "state": "verified_document",
+      "note": "Publisher article body and named speaker checked."
+    },
+    "https://new-origin-emedia.dpr.go.id/news/2026/12/09/ruu-perlindungan-anak-perkuat-perlindungan-korban-dan-keamanan-ruang-digital": {
+      "state": "superseded",
+      "note": "Previous technical host; use the repaired publisher article."
+    },
+    "https://emedia.dpr.go.id/news/2026/12/09/ruu-perlindungan-anak-perkuat-perlindungan-korban-dan-keamanan-ruang-digital": {
+      "state": "verified_document",
+      "note": "Publisher article body and named speaker checked."
+    },
+    "https://new-origin-emedia.dpr.go.id/news/2026/03/31/kehadiran-ai-harus-mampu-memperkuat-proses-berpikir-kritis-peserta-didik": {
+      "state": "superseded",
+      "note": "Previous technical host; use the repaired publisher article."
+    },
+    "https://emedia.dpr.go.id/news/2026/03/31/kehadiran-ai-harus-mampu-memperkuat-proses-berpikir-kritis-peserta-didik": {
+      "state": "verified_document",
+      "note": "Publisher article body and named speaker checked."
+    },
+    "https://new-origin-emedia.dpr.go.id/news/2026/11/26/ruu-hak-cipta-atur-tanda-ai-dan-sanksi-platform-digital": {
+      "state": "superseded",
+      "note": "Previous technical host; use the repaired publisher article."
+    },
+    "https://emedia.dpr.go.id/news/2026/11/26/ruu-hak-cipta-atur-tanda-ai-dan-sanksi-platform-digital": {
+      "state": "verified_document",
+      "note": "Publisher article body and named speaker checked."
+    },
+    "https://new-origin-emedia.dpr.go.id/news/2026/10/28/puan-minta-implementasi-pp-tunas-dimaksimalkan-demi-atasi-perundungan-siber-pada-anak": {
+      "state": "superseded",
+      "note": "Previous technical host; use the repaired publisher article."
+    },
+    "https://emedia.dpr.go.id/news/2026/10/28/puan-minta-implementasi-pp-tunas-dimaksimalkan-demi-atasi-perundungan-siber-pada-anak": {
+      "state": "verified_document",
+      "note": "Publisher article body and named speaker checked."
+    },
+    "https://new-origin-emedia.dpr.go.id/news/2025/08/11/fikri-faqih-dukung-kebijakan-pembatasan-roblox-usulkan-verifikasi-konten-digital": {
+      "state": "superseded",
+      "note": "Previous technical host; use the repaired publisher article."
+    },
+    "https://emedia.dpr.go.id/news/2025/08/11/fikri-faqih-dukung-kebijakan-pembatasan-roblox-usulkan-verifikasi-konten-digital": {
+      "state": "verified_document",
+      "note": "Publisher article body and named speaker checked."
+    },
+    "https://new-origin-emedia.dpr.go.id/news/2025/08/11/larangan-game-roblox-harus-diiringi-reformasi-literasi-digital-anak": {
+      "state": "superseded",
+      "note": "Previous technical host; use the repaired publisher article."
+    },
+    "https://emedia.dpr.go.id/news/2025/08/11/larangan-game-roblox-harus-diiringi-reformasi-literasi-digital-anak": {
+      "state": "verified_document",
+      "note": "Publisher article body and named speaker checked."
+    },
+    "https://new-origin-emedia.dpr.go.id/news/2025/08/11/perlindungan-anak-di-dunia-digital-harus-sejalan-dengan-literasi-dan-kreativitas": {
+      "state": "superseded",
+      "note": "Previous technical host; use the repaired publisher article."
+    },
+    "https://emedia.dpr.go.id/news/2025/08/11/perlindungan-anak-di-dunia-digital-harus-sejalan-dengan-literasi-dan-kreativitas": {
+      "state": "verified_document",
+      "note": "Publisher article body and named speaker checked."
+    },
+    "https://new-origin-emedia.dpr.go.id/news/2025/12/09/butuh-regulasi-ketat-dan-literasi-digital-masif-untuk-lindungi-anak-di-ruang-siber": {
+      "state": "superseded",
+      "note": "Previous technical host; use the repaired publisher article."
+    },
+    "https://emedia.dpr.go.id/news/2025/12/09/butuh-regulasi-ketat-dan-literasi-digital-masif-untuk-lindungi-anak-di-ruang-siber": {
+      "state": "verified_document",
+      "note": "Publisher article body and named speaker checked."
+    },
+    "https://daihoidang.baoquangninh.vn/thiet-lap-khong-gian-mang-an-toan-lanh-manh-trong-ky-nguyen-so-3384516.html": {
+      "state": "mirror_verified",
+      "note": "Named contribution or government answer matched to actual text; original official locator retained."
+    },
+    "https://hdndtuyenquang.gov.vn/tin-hoat-dong/doan-dai-bieu-quoc-hoi!/pho-truong-doan-dai-bieu-quoc-hoi-tinh-ma-thi-thuy-de-nghi-mo-rong-bao-ve-nhom-yeu-the-tren-khong-gian-mang-7661.html": {
+      "state": "mirror_verified",
+      "note": "Named contribution or government answer matched to actual text; original official locator retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-11-24.47.2": {
+      "state": "mirror_verified",
+      "note": "Independent Hansard HTML; actual speaker, date and contribution matched."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29196%2F0099%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29196%2F0099%22": {
+      "state": "blocked",
+      "note": "Official Parliament route blocked in checks; readable exact mirror linked first."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-11-24.48.1": {
+      "state": "mirror_verified",
+      "note": "Independent Hansard HTML; actual speaker, date and contribution matched."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-11-23.101.2": {
+      "state": "mirror_verified",
+      "note": "Independent Hansard HTML; actual speaker, date and contribution matched."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29195%2F0389%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29195%2F0389%22": {
+      "state": "blocked",
+      "note": "Official Parliament route blocked in checks; readable exact mirror linked first."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-11-23.101.1": {
+      "state": "mirror_verified",
+      "note": "Independent Hansard HTML; actual speaker, date and contribution matched."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-11-23.102.6": {
+      "state": "mirror_verified",
+      "note": "Independent Hansard HTML; actual speaker, date and contribution matched."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0177%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0177%22": {
+      "state": "blocked",
+      "note": "Official Parliament contribution locator retained; direct retrieval blocked; matching readable mirror not established."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-11-23.16.1": {
+      "state": "mirror_verified",
+      "note": "Independent Hansard HTML; actual speaker, date and contribution matched."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-11-23.16.5": {
+      "state": "mirror_verified",
+      "note": "Independent Hansard HTML; actual speaker, date and contribution matched."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0025%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0025%22": {
+      "state": "blocked",
+      "note": "Official Parliament route blocked in checks; readable exact mirror linked first."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-11-23.11.1": {
+      "state": "mirror_verified",
+      "note": "Independent Hansard HTML; actual speaker, date and contribution matched."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-11-23.11.5": {
+      "state": "mirror_verified",
+      "note": "Independent Hansard HTML; actual speaker, date and contribution matched."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0020%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0020%22": {
+      "state": "blocked",
+      "note": "Official Parliament route blocked in checks; readable exact mirror linked first."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0188%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0188%22": {
+      "state": "blocked",
+      "note": "Official Parliament contribution locator retained; direct retrieval blocked; matching readable mirror not established."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0181%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0181%22": {
+      "state": "blocked",
+      "note": "Official Parliament contribution locator retained; direct retrieval blocked; matching readable mirror not established."
+    },
+    "https://www.spa.gov.sa/ar/N2660141?type=news&uuid=N2660141": {
+      "state": "access_unconfirmed",
+      "note": "Canonical official story URL; indexed headline matched but actual body not independently opened."
+    },
+    "https://www.spa.gov.sa/en/N2366274": {
+      "state": "access_unconfirmed",
+      "note": "Canonical official story URL; indexed headline matched but actual body not independently opened."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2025-02-04.77.2": {
+      "state": "mirror_verified",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Named contribution body checked."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2025-02-04.79.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2025-02-04.81.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/senate_debates/2025-02-04.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2025-02-04.78.1": {
+      "state": "mirror_verified",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Named contribution body checked."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2025-02-04.80.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2025-02-04.82.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2025-02-05.5.3": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/senate_debates/2025-02-05.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2025-02-05.6.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2025-02-05.9.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2025-10-29.109.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2025-10-29.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2025-10-29.113.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2025-10-29.115.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-03-03.147.2": {
+      "state": "mirror_verified",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Named contribution body checked."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-03-03.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-03-23.175.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-03-23.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-03-26.118.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-03-26.120.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-03-26.122.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-03-26.122.4": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-03-26.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-03-26.119.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-03-26.119.3": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-03-26.121.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-03-26.121.3": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-03-26.121.5": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-03-05.55.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-03-05.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-03-05.56.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-03-05.57.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-03-05.57.5": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-03-26.13.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-03-26.16.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-03-26.17.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2025-02-05.171.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2025-02-05.173.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2025-02-05.174.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-27.125.3": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-27.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-09-14.64.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-14.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-09-14.65.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-06-30.122.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-30.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-11-23.19.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-11-23.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-27.106.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-27.111.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-06-30.67.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-06-30.68.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-11-23.38.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-11-23.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-09-16.80.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-16.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-09-16.81.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-09-14.79.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-09-14.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-09-14.80.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-09-08.156.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-08.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-15.56.4": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-15.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-15.57.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-02-10.40.2": {
+      "state": "mirror_verified",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Named contribution body checked."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-02-10.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-02-10.41.1": {
+      "state": "mirror_verified",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Named contribution body checked."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-11-23.17.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-11-23.36.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-03-03.204.2": {
+      "state": "mirror_verified",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Named contribution body checked."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-03-03.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-11-24.194.4": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-11-24.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-09-08.154.3": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-08-12.149.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-08-12.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-09-09.19.3": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-09.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-08-12.133.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-03-04.43.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-03-04.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2025-02-05.10.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2025-02-05.192.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-13.118.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-13.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-09-15.20.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-15.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-11-23.107.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-08-19.17.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-08-19.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-04-01.25.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-04-01.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-08-19.380.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-08-19.380.3": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-08-19.380.5": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-11-25.26.1": {
+      "state": "mirror_verified",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Named contribution body checked."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-11-25.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-11-25.21.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-06-30.22.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-11-23.13.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-27.108.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-06-04.113.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-04.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-06-04.114.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-11-23.37.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-28.22.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-28.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-28.24.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-27.110.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-06-30.111.3": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-11-23.12.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-11-23.15.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-11-19.182.3": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-11-19.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-27.102.3": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-27.104.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-27.109.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-27.113.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-27.115.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-12.88.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-12.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-12.89.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-09-09.79.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-09-09.80.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-09-08.40.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-09-08.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-09-08.41.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-07-01.22.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-07-01.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-06-25.5.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-06-25.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-06-25.7.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-11-26.53.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-11-26.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-11-24.102.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-11-24.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-11-23.23.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-11-23.42.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-15.48.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-13.61.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-13.62.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-09-09.201.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-09-09.105.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-09-09.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-03-04.9.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-09-08.40.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-09-08.41.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-06-04.156.3": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-29.136.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-29.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-09-17.107.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-09-17.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-05-28.43.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-05-28.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-02-04.172.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-02-04.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2025-08-26.23.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/senate_debates/2025-08-26.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-04-01.195.2": {
+      "state": "mirror_verified",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Named contribution body checked."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-04-01.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-06-30.112.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-06-30.118.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-07-01.23.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-09-09.198.3": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-09-10.17.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-10.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-09-10.18.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-03-31.59.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-03-31.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-03-31.60.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2025-09-01.81.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2025-09-01.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2025-09-01.82.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-06-29.86.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-29.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-06-29.87.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2025-07-29.139.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://data.openaustralia.org.au/scrapedxml/senate_debates/2025-07-29.xml": {
+      "state": "machine",
+      "note": "Original machine-readable transcript data; not the reader permalink."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2025-07-29.142.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-27.126.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2026-10-27.15.2": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-11-23.21.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-11-23.20.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.openaustralia.org.au/senate/?id=2026-03-04.8.1": {
+      "state": "exact_locator",
+      "note": "Independent readable Hansard reproduction; exact speech identifier from retrieved transcript. Individual HTML route not independently opened; proof status retained."
+    },
+    "https://www.legislation.gov.au/C2024A00127/asmade/2024-12-10/text/original/epub/OEBPS/document_1/document_1.html": {
+      "state": "verified_document",
+      "note": "Federal Register as-made full text; Act No.127, 10 December 2024. Former incorrect identifier returned a generic page."
+    },
+    "https://www.legislation.gov.au/C2024A00157/asmade": {
+      "state": "superseded",
+      "note": "Incorrect legislation identifier; corrected to No.127."
+    },
+    "https://static.aph.gov.au/-/media/Committees/scrb_ctte/reports/2026/Scrutiny_Digest_6_of_2026/section/Report_snapshot.pdf?rev=710649bc93454444a36fc7597412f246#page=13": {
+      "state": "verified_document",
+      "note": "Official parliamentary scrutiny report; confirms bill, not complete text of proposal."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:%22legislation/billhome/s1491%22": {
+      "state": "blocked",
+      "note": "Actual official bill-record link located; full text retrieval blocked."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:%22legislation/ems/s1491_ems_717e424d-a3f4-48a3-bccf-9c4d6d099bb8%22": {
+      "state": "blocked",
+      "note": "Actual official explanatory memorandum link located; retrieval blocked."
+    },
+    "https://static.aph.gov.au/-/media/Committees/pjchr_ctte/reports/2026/Report_3_of_2026/section/Report_snapshot.pdf?rev=d3ad904fdf414069b9c79bd3a7bb91d0#page=2": {
+      "state": "verified_document",
+      "note": "Official parliamentary scrutiny report; confirms bill, not complete text of proposal."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:%22legislation/billhome/s1487%22": {
+      "state": "blocked",
+      "note": "Actual official bill-record link located; full text retrieval blocked."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:%22legislation/ems/s1487_ems_0e9e9913-4c83-4507-bb11-458e1573bddd%22": {
+      "state": "blocked",
+      "note": "Actual official explanatory memorandum link located; retrieval blocked."
+    },
+    "https://www.legislation.gov.au/C2021A00076/2026-12-03/2026-12-03/text/original/epub/OEBPS/document_1/document_1.html": {
+      "state": "retrieved",
+      "note": "Publisher response retrieved; HTML body."
+    },
+    "https://www.infrastructure.gov.au/media-technology-communications/internet/online-safety/current-legislation": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud check restricted or timed out; not proof that public document is missing."
+    },
+    "https://www.esafety.gov.au/industry/codes/register-online-industry-codes-standards": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud check restricted or timed out; not proof that public document is missing."
+    },
+    "https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud check restricted or timed out; not proof that public document is missing."
+    },
+    "https://www.legislation.gov.au/C2026A00117/asmade/2026-12-02/text/original/epub/OEBPS/document_1/document_1.html": {
+      "state": "retrieved",
+      "note": "Publisher response retrieved; HTML body."
+    },
+    "https://www.legislation.gov.au/C2026A00117/latest/details": {
+      "state": "retrieved",
+      "note": "Publisher response retrieved; HTML body."
+    },
+    "https://www.esafety.gov.au/sites/default/files/2026-08/Roblox-Enforceable-Undertaking-August2026.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud check restricted or timed out; not proof that public document is missing."
+    },
+    "https://www.esafety.gov.au/industry/codes/enforcement-action": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud check restricted or timed out; not proof that public document is missing."
+    },
+    "https://www.esafety.gov.au/newsroom/media-releases/esafety-commences-civil-penalty-proceedings-against-telegram-over-alleged-failings-to-tackle-terror": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud check restricted or timed out; not proof that public document is missing."
+    },
+    "https://www.pm.gov.au/media/digital-duty-care": {
+      "state": "retrieved",
+      "note": "Publisher response retrieved; HTML body."
+    },
+    "https://minister.infrastructure.gov.au/wells/media-release/digital-duty-care-next-step-australias-world-leading-reforms": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud check restricted or timed out; not proof that public document is missing."
+    },
+    "https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud check restricted or timed out; not proof that public document is missing."
+    },
+    "https://www.esafety.gov.au/newsroom/media-releases/new-industry-codes-seek-to-take-on-ai-chatbots-that-encourage-suicide-and-engage-in-sexually-explicit-conversations-with-aussie-kids": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud check restricted or timed out; not proof that public document is missing."
+    },
+    "https://www.esafety.gov.au/newsroom/media-releases/esafety-report-shows-ai-companions-are-putting-children-at-risk": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud check restricted or timed out; not proof that public document is missing."
+    },
+    "https://www.esafety.gov.au/newsroom/media-releases/esafety-secures-court-enforceable-undertaking-from-roblox-to-do-more-to-protect-australian-kids-from-grooming-and-sexual-exploitation": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud check restricted or timed out; not proof that public document is missing."
+    },
+    "https://www.oaic.gov.au/news/media-centre/landmark-code-sets-new-standard-for-childrens-online-privacy": {
+      "state": "retrieved",
+      "note": "Publisher response retrieved; HTML body."
+    },
+    "https://www.minister.industry.gov.au/t-ayres/media/new-australian-ai-safety-and-security-protections": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud check restricted or timed out; not proof that public document is missing."
+    },
+    "https://www.legislation.gov.au/F2023L01424/asmade/2023-10-27/text/original/epub/OEBPS/document_1/document_1.html": {
+      "state": "retrieved",
+      "note": "Publisher response retrieved; HTML body."
+    },
+    "https://www.classification.gov.au/classification-ratings/new-classifications-for-gambling-content-video-games": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud check restricted or timed out; not proof that public document is missing."
+    },
+    "https://www.legislation.gov.au/F2025L01538/asmade/2025-12-12/text/original/epub/OEBPS/document_1/document_1.html": {
+      "state": "retrieved",
+      "note": "Publisher response retrieved; HTML body."
+    },
+    "https://www.legislation.gov.au/F2026L01709/asmade/2026-12-10/text/original/epub/OEBPS/document_1/document_1.html": {
+      "state": "retrieved",
+      "note": "Publisher response retrieved; HTML body."
+    },
+    "https://www.oaic.gov.au/privacy/privacy-registers/privacy-codes/childrens-online-privacy-code": {
+      "state": "retrieved",
+      "note": "Publisher response retrieved; HTML body."
+    },
+    "https://www.ags.gov.au/sites/default/files/lwip195.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud check restricted or timed out; not proof that public document is missing."
+    },
+    "https://www.ags.gov.au/sites/default/files/lwip198.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud check restricted or timed out; not proof that public document is missing."
+    },
+    "https://www.legislation.gov.au/F2025N00628/asmade/2025-07-30/text/original/pdf": {
+      "state": "retrieved",
+      "note": "Publisher response retrieved; PDF document."
+    },
+    "https://www.legislation.gov.au/C2026A00083/asmade/2026-09-11/text/original/pdf": {
+      "state": "retrieved",
+      "note": "Publisher response retrieved; PDF document."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A4%2F2%2F2025;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A5%2F2%2F2025;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A29%2F10%2F2025;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A3%2F3%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A23%2F3%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A26%2F3%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A5%2F3%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A27%2F10%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A14%2F9%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A30%2F6%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A23%2F11%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A23%2F11%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A16%2F9%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A14%2F9%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A8%2F9%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A15%2F10%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A10%2F2%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A3%2F3%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A24%2F11%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A12%2F8%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A9%2F9%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A4%2F3%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A13%2F10%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A15%2F9%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A19%2F8%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A1%2F4%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A25%2F11%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A4%2F6%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A28%2F10%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A19%2F11%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A12%2F10%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A8%2F9%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A1%2F7%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A25%2F6%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A26%2F11%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A24%2F11%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A9%2F9%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A29%2F10%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A17%2F9%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A28%2F5%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A4%2F2%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A26%2F8%2F2025;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A1%2F4%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A10%2F9%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A31%2F3%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A1%2F9%2F2025;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A29%2F6%2F2026;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A29%2F7%2F2025;rec=0;resCount=Default": {
+      "state": "blocked",
+      "note": "Publisher search/contribution locator; direct retrieval was restricted; use readable evidence when available."
+    },
+    "https://www2.camara.leg.br/legin/fed/lei/2024/lei-14852-3-maio-2024-795567-publicacaooriginal-171677-pl.html": {
+      "state": "verified_document",
+      "note": "Exact official statute body or PDF checked."
+    },
+    "https://www.moet.gov.ae/documents/20121/0/Law_15_2020_pdf.pdf/b676fd26-275c-3652-e949-8b3663e7bd79": {
+      "state": "access_unconfirmed",
+      "note": "Ministry PDF direct response unavailable; base consumer law alternative in evidence, not separate amendment verification."
+    },
+    "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-15/evidence#Int-13258426": {
+      "state": "verified_document",
+      "note": "Canonical official committee contribution share link; named speaker and body checked."
+    },
+    "https://www.ourcommons.ca/documentviewer/en/45-1/ETHI/meeting-24/evidence#Int-13314394": {
+      "state": "verified_document",
+      "note": "Canonical official committee contribution share link; named speaker and body checked."
+    },
+    "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-2C194B78-5BD4-477C-93FB-EB06B0ECAD0A": {
+      "state": "verified_document",
+      "note": "Official Hansard share contribution GUID matched to exact API ItemId and named speaker; complete HTML debate verified."
+    },
+    "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-7C86E795-F564-4CF9-BED6-ECFE19288BE0": {
+      "state": "verified_document",
+      "note": "Official Hansard share contribution GUID matched to exact API ItemId and named speaker; complete HTML debate verified."
+    },
+    "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-4ADC4943-B8DB-4B65-9A90-D30E2ED38B05": {
+      "state": "verified_document",
+      "note": "Official Hansard share contribution GUID matched to exact API ItemId and named speaker; complete HTML debate verified."
+    },
+    "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-881147EB-8B03-4FD9-BCDB-3056E55B730A": {
+      "state": "verified_document",
+      "note": "Official Hansard share contribution GUID matched to exact API ItemId and named speaker; complete HTML debate verified."
+    },
+    "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-F548D5F2-3264-4149-AC63-980572259B09": {
+      "state": "verified_document",
+      "note": "Official Hansard share contribution GUID matched to exact API ItemId and named speaker; complete HTML debate verified."
+    },
+    "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-D0B931E2-2C70-43DA-97D2-A9FD85BB904C": {
+      "state": "verified_document",
+      "note": "Official Hansard share contribution GUID matched to exact API ItemId and named speaker; complete HTML debate verified."
+    },
+    "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-08B9A2C1-698F-4DF3-8CA7-B59F64A0A79C": {
+      "state": "verified_document",
+      "note": "Official Hansard share contribution GUID matched to exact API ItemId and named speaker; complete HTML debate verified."
+    },
+    "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-85FF3C99-E4E2-48B8-8580-F6722AE47366": {
+      "state": "verified_document",
+      "note": "Official Hansard share contribution GUID matched to exact API ItemId and named speaker; complete HTML debate verified."
+    },
+    "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-B38F2B19-2DE6-4EE8-AEA7-798C3982BDFE": {
+      "state": "verified_document",
+      "note": "Official Hansard share contribution GUID matched to exact API ItemId and named speaker; complete HTML debate verified."
+    },
+    "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-425CC0C9-BE2C-492A-BF73-55EF74BEFC80": {
+      "state": "verified_document",
+      "note": "Official Hansard share contribution GUID matched to exact API ItemId and named speaker; complete HTML debate verified."
+    },
+    "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-EF1F1548-FB42-493B-B78B-137E190F1C14": {
+      "state": "verified_document",
+      "note": "Official Hansard share contribution GUID matched to exact API ItemId and named speaker; complete HTML debate verified."
+    },
+    "https://hansard.parliament.uk/Commons/2025-04-03/debates/7E641919-48F1-4F80-BF08-09DD5EF1549E/details#contribution-2061B595-CF8E-4BB3-BF8C-056FBA886166": {
+      "state": "verified_document",
+      "note": "Official Hansard share contribution GUID matched to exact API ItemId and named speaker; complete HTML debate verified."
+    },
+    "https://hansard.parliament.uk/Commons/2025-04-03/debates/7E641919-48F1-4F80-BF08-09DD5EF1549E/details#contribution-98101D43-0B05-4E89-8015-AD0D11261B65": {
+      "state": "verified_document",
+      "note": "Official Hansard share contribution GUID matched to exact API ItemId and named speaker; complete HTML debate verified."
+    },
+    "https://hansard.parliament.uk/Commons/2026-04-16/debates/8BE32B30-2C14-4FCC-B7D9-61C1FDB19918/details#contribution-63E1DDC7-04FE-4644-8696-25C2A1B69951": {
+      "state": "verified_document",
+      "note": "Official Hansard share contribution GUID matched to exact API ItemId and named speaker; complete HTML debate verified."
+    },
+    "https://hansard.parliament.uk/Commons/2026-04-16/debates/8BE32B30-2C14-4FCC-B7D9-61C1FDB19918/details#contribution-C0B2065D-A9EA-4026-813E-4D6995FED650": {
+      "state": "verified_document",
+      "note": "Official Hansard share contribution GUID matched to exact API ItemId and named speaker; complete HTML debate verified."
+    },
+    "https://hansard.parliament.uk/Commons/2026-04-16/debates/8BE32B30-2C14-4FCC-B7D9-61C1FDB19918/details#contribution-791DBE1E-DE74-4538-82A5-62BB53D4ABFB": {
+      "state": "verified_document",
+      "note": "Official Hansard share contribution GUID matched to exact API ItemId and named speaker; complete HTML debate verified."
+    },
+    "https://hansard.parliament.uk/Commons/2026-04-16/debates/8BE32B30-2C14-4FCC-B7D9-61C1FDB19918/details#contribution-30AE6DA2-704C-455A-B5A4-C54B49F68D26": {
+      "state": "verified_document",
+      "note": "Official Hansard share contribution GUID matched to exact API ItemId and named speaker; complete HTML debate verified."
+    },
+    "https://hansard.parliament.uk/Commons/2025-11-03/debates/C603C07C-1BB5-41EF-A3C1-1AE1FEBBB95D/details#contribution-C79077EF-BB1F-48F1-8E36-98A68EF7FD91": {
+      "state": "verified_document",
+      "note": "Official Hansard share contribution GUID matched to exact API ItemId and named speaker; complete HTML debate verified."
+    },
+    "https://hansard.parliament.uk/Commons/2025-11-03/debates/C603C07C-1BB5-41EF-A3C1-1AE1FEBBB95D/details#contribution-66A6486C-D722-4EBB-9524-473919FA5862": {
+      "state": "verified_document",
+      "note": "Official Hansard share contribution GUID matched to exact API ItemId and named speaker; complete HTML debate verified."
+    },
+    "https://uaelegislation.gov.ae/en/legislations/1455/download": {
+      "state": "verified_document",
+      "note": "Exact official statute body or PDF checked."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/download/legislation/bills/s1491_first-senate/toc_pdf/26S0820.pdf;fileType=application%2Fpdf": {
+      "state": "blocked",
+      "note": "Exact official linked bill PDF; retrieval remained restricted. Verified committee evidence and sponsor contribution linked separately."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/download/legislation/bills/s1487_first-senate/toc_pdf/26S0320.pdf;fileType=application%2Fpdf": {
+      "state": "blocked",
+      "note": "Exact official linked bill PDF; retrieval remained restricted. Verified committee evidence and sponsor contribution linked separately."
+    }
+  },
+  "limitations": "Exact candidate locators are not all individually browser-verified. Access restrictions, official search portals, and incomplete evidence are distinct from broken links. This is a focused repair, not complete global URL certification.",
+  "legalProfileProbe": {
+    "checked": 64,
+    "retrieved": 58,
+    "restricted": 6,
+    "note": "Non-Asian initial primary legal records; actual document or matching page retrieved. Gateway restrictions retained separately. Brazil and UAE recovered alternate official statute bodies."
+  }
+}

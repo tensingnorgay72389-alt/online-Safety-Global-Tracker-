@@ -1,3 +1,4 @@
+import AuditedSource from './SourceLink'
 import { useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { asOf, canonical, directory, instruments, isNamedStakeholder, people, places, related, reviewedNotes, weeklyCollectionQuality } from './model'
@@ -19,7 +20,7 @@ const clean = (value: string) => value.replace(/\u00ad/g, '').replace(/\s+/g, ' 
 const path = (name: string, id: string) => '/explore/' + name + '/' + encodeURIComponent(id)
 
 function SourceLink({ url, label }: { url: string; label: string }) {
-  return canonical(url) ? <a href={url} target="_blank" rel="noreferrer">{label} ↗</a> : null
+  return canonical(url) ? <AuditedSource url={url} label={label}/> : null
 }
 
 function DevelopmentRow({ d, groupIDs, expandObligations }: { d: Development; groupIDs: Set<string>; expandObligations: boolean }) {
