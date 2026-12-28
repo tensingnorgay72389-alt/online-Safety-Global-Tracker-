@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { actorCategories, actorCategory, directory, events, instruments, isPrimary, canonical, namedStakeholders, weeklyMarkets, people, related, type Item, type Actor } from './model'
-import { availablePropositions, spectrumBands, spectrumRows, positionInstrument, orderedSpectrumBandCount, spectrumSourceLabel, spectrumSourceAccepted, type SpectrumBand } from './spectrumModel'
+import { availablePropositions, spectrumBands, spectrumRows, positionInstrument, positionItems, orderedSpectrumBandCount, spectrumSourceLabel, spectrumSourceAccepted, type SpectrumBand } from './spectrumModel'
 import { politics, verifiedGovernmentLinks } from './reviewedSummaries'
 import AuditedSource from './SourceLink'
 import { displayPolicyText, displayProse, formatUSDate } from './presentation'
@@ -20,12 +20,14 @@ export default function StakeholderSpectrum({market}: {market: string}) {
   const [selectedBand, setSelectedBand] = useState<SpectrumBand | ''>('')
   const roster = useMemo(() => namedStakeholders().filter(a => a.market === market), [market])
   const rows = useMemo(() => events.filter(e => e.market === market), [market])
+  const positionRows = useMemo(() => positionItems(rows), [rows])
   const rosterIds = useMemo(() => new Set(roster.map(a => a.id)), [roster])
-  const instrumentOptions = useMemo(() => [...new Set(rows.filter(e => rosterIds.has(e.actor) && positionInstrument(e) && instruments.has(positionInstrument(e))).map(positionInstrument))].map(id=>[id,instruments.get(id)!.name] as const).sort((a,b)=>a[1].localeCompare(b[1])), [rows,rosterIds])
+  const instrumentOptions = useMemo(() => [...new Set(positionRows.filter(e => rosterIds.has(e.actor) && positionInstrument(e) && instruments.has(positionInstrument(e))).map(positionInstrument))].map(id=>[id,instruments.get(id)!.name] as const).sort((a,b)=>a[1].localeCompare(b[1])), [positionRows,rosterIds])
   const selectedInstrument = instrumentOptions.some(([id])=>id===instrument) ? instrument : ''
-  const scoped = selectedInstrument ? rows.filter(e=>positionInstrument(e)===selectedInstrument) : rows
+  const scoped = selectedInstrument ? positionRows.filter(e=>positionInstrument(e)===selectedInstrument) : positionRows
+  const focusRows = selectedInstrument ? rows.filter(e=>positionInstrument(e)===selectedInstrument || positionItems([e]).some(p=>positionInstrument(p)===selectedInstrument)) : rows
   const options = availablePropositions(scoped, rosterIds, instruments, sourceEligible)
-  const proposition = options.find(x => x.id === choice) || options[0]
+  const proposition = options.find(x => x.id === choice) || (market==='TR' ? [...options].sort((a,b)=>b.evidenceCount-a.evidenceCount)[0] : options[0])
   const filtered = role ? roster.filter(a => actorCategory(a) === role) : roster
   const positions = proposition ? spectrumRows(filtered, scoped, proposition, sourceEligible) : []
   const groups = spectrumBands.map(band => ({band, rows: positions.filter(x => x.band === band)}))
@@ -63,14 +65,14 @@ export default function StakeholderSpectrum({market}: {market: string}) {
             <Link to={'/explore/people/'+encodeURIComponent(r.actor.id)} state={{back:loc.pathname+loc.search,parent:loc.state}}>{r.actor.name} →</Link>
             <small>{actorCategory(r.actor)}</small>
             {r.evidence.length ? <details><summary>{r.evidence.length} dated source record{r.evidence.length!==1?'s':''}</summary>{r.evidence.map(({item,url,band}) => <div className="spectrum-evidence" key={item.id}>
-              <strong>{formatUSDate(item.date)} · {displayProse(item.stance)}</strong><small>{band} · {spectrumSourceLabel(item)} · {item.title}{item.sourceLocator ? " · "+item.sourceLocator : ""}</small><p>{displayPolicyText(item.summary || item.proposition)}</p><AuditedSource url={url} label={item.stanceEvidence ? spectrumSourceLabel(item) : "Dated source"}/>
+              <strong>{formatUSDate(item.date)} · {displayProse(item.stance)}</strong><small>{band} · {spectrumSourceLabel(item)} · {item.title}{item.sourceLocator ? " · "+item.sourceLocator : ""}</small><p>{displayPolicyText(item.positionRationale || item.summary || item.proposition)}</p><AuditedSource url={url} label={item.stanceEvidence ? spectrumSourceLabel(item) : "Dated source"}/>
             </div>)}</details> : <small>No explicit position on this proposition.</small>}
           </article>)}</div>
         </details>)}
         {!positions.length && <p>No named people match this role filter.</p>}
       </div>
     </>}
-    <IssueFocus actors={filtered} rows={scoped} market={market} selectedInstrument={selectedInstrument}/>
+    <IssueFocus actors={filtered} rows={focusRows} market={market} selectedInstrument={selectedInstrument}/>
   </section>
 }
 
