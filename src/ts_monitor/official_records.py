@@ -47,6 +47,13 @@ def request_url(url):
 
 
 def fetch(url):
+    # Public endpoints are opt-in, publisher-advertised and metadata-only.
+    # Never fall through to a generic requester on a denied or malformed URL.
+    from .public_endpoints import endpoint_for_url
+    if endpoint_for_url(url) is not None:
+        from .kh_pru import fetch as public_fetch
+        from .paths import repo_root
+        return public_fetch(repo_root(),url)
     from .sg_hansard import special_fetch as sg_fetch
     singapore=sg_fetch(url)
     if singapore is not None:return singapore
@@ -68,6 +75,9 @@ def fetch(url):
     headers={"User-Agent": "OnlineSafetyPolicyMonitor/1.0 (weekly research)"}
     if urlsplit(url).hostname=="sidof.segob.gob.mx" and urlsplit(url).path.startswith("/dof/sidof/notas"):
         headers["Accept"]="*/*"  # documented JSON service rejects application/json Accept on actual notes endpoints
+    from .np_government_portal import feed_key as np_portal_key
+    if np_portal_key(url) is not None:
+        headers["Accept"] = "application/json"
     from .np_parliament import key as np_meeting_key
     if np_meeting_key(url) is not None:
         headers.update({"Accept":"application/json","X-Requested-With":"XMLHttpRequest","Referer":"https://digital.parliament.gov.np/baithak"})
@@ -293,6 +303,13 @@ def index_urls(source, since, until):
     A failed day or edition must not stop discovery of the next day. The
     archive applies the exact rolling cutoff to the resulting documents.
     """
+    from .western_native import windows as western_windows
+    western=western_windows(source.url,since,until)
+    if western is not None:return western
+    from .kh_pru import windows as pru_windows
+    pru=pru_windows(source.url,since,until)
+    if pru is not None:
+        return pru
     u=urlsplit(source.url)
     ed=parse_qs(u.query).get("edicion",[""])[0]
     if u.hostname in ("dof.gob.mx","www.dof.gob.mx") and u.path=="/index.php" and ed in ("MAT","VES"):
@@ -349,6 +366,9 @@ def index_urls(source, since, until):
     uae=uae_windows(source.url,since,until)
     if uae is not None:
         return uae
+    from .kr_policy_briefing import windows as korea_policy_windows
+    policy=korea_policy_windows(source.url,since,until)
+    if policy is not None:return policy
     from .kr_regulators import kftc_windows,grac_windows,agenda_windows
     agenda=agenda_windows(source.url,since,until)
     if agenda is not None:return agenda
@@ -1108,12 +1128,26 @@ def feed_publication(value):
 
 
 def parse_page(url, data, mime, source, detail=False, until=None, *, since=None, listing_title="", listing_published=""):
+    from .public_endpoints import endpoint_for_url
+    endpoint=endpoint_for_url(url)
+    if endpoint is not None:
+        if (source.url!=endpoint.url or source.market!=endpoint.market or detail
+                or mime!="application/json"):
+            raise ValueError("public_endpoint_unverified")
+        from .kh_pru import rows as pru_rows
+        yield from pru_rows(url,data)
+        return
     if data.startswith(b"\x1f\x8b"):
         import gzip
         with gzip.GzipFile(fileobj=io.BytesIO(data)) as stream:
             data=stream.read(24_000_001)
         if len(data)>24_000_000:
             raise ValueError("large_file")
+    from .western_native import response as western_response
+    western=western_response(url,data,since,until)
+    if western is not None:
+        yield from western
+        return
     if source.market=="tr" and not data.startswith(b"%PDF") and mime!="application/pdf":
         from .tr_parliament import index as tr_index, detail as tr_detail
         tr_soup=BeautifulSoup(data,"html.parser")
@@ -1158,6 +1192,16 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         if kh is not None:
             yield from kh
             return
+    from .np_government_portal import SEED as np_portal_seed, feed as np_portal_feed, pdf_body as np_portal_pdf
+    if source.market == "np" and source.url == np_portal_seed:
+        if detail:
+            yield from np_portal_pdf(url, data, listing_title, listing_published, pdf_text)
+        else:
+            out = np_portal_feed(url, data, since, until)
+            if out is None:
+                raise ValueError("index_layout_changed")
+            yield from out
+        return
     from .priority_alternatives import parse_th,parse_np,parse_la
     extra=(parse_th(url,data,since,until) if source.market=="th" else parse_np(url,data) if source.market=="np" else parse_la(url,data,since,until) if source.market=="la" else None)
     if extra is not None:
@@ -1466,7 +1510,9 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         from .ca_senate import listing as senate_listing
         from .india_korea import mcst_listing
         from .kr_regulators import pipc_listing,kftc_listing,agenda_listing
-        rows = pipc_listing(url,soup,since)
+        from .kr_policy_briefing import listing as korea_policy_listing
+        rows = korea_policy_listing(source.url,url,soup,since,until)
+        if rows is None: rows = pipc_listing(url,soup,since)
         if rows is None:
             rows = agenda_listing(url,soup,since,until)
         if rows is None:
@@ -1510,7 +1556,9 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         from .ca_questions import detail as ca_detail
         from .ca_senate import detail as senate_detail
         from .kr_regulators import pipc_detail,kftc_detail,agenda_detail
-        korean=pipc_detail(url,soup)
+        from .kr_policy_briefing import detail as korea_policy_detail
+        korean=korea_policy_detail(source.url,url,soup,listing_title,listing_published)
+        if korean is None:korean=pipc_detail(url,soup)
         if korean is None:korean=agenda_detail(url,soup)
         if korean is None:korean=kftc_detail(url,soup)
         if korean is not None:

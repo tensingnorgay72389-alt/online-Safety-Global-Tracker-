@@ -272,3 +272,11 @@
 .coverage-group{border-top:1px solid var(--line,#dce4ef);padding:.65rem 0}
 .coverage-group summary{cursor:pointer;font-weight:600;color:inherit}
 .coverage-group p{margin:.65rem 0 0 1.1rem;line-height:1.6}
+
+/* A law has one canonical profile; dated changes live in its compact timeline. */
+.instrumentGroup .expandedLaw{margin:12px 0;padding:14px}
+.instrumentGroup .expandedLaw h2{font-size:1rem;margin:0 0 8px}
+.instrumentMilestones{margin:14px 0}
+.instrumentMilestones ol{padding-left:1.4rem}
+.instrumentMilestones li{margin:0 0 .85rem}
+.instrumentMilestones li p{margin:.25rem 0}

@@ -8,6 +8,7 @@ const games='Game platform age ratings, parental controls and local representati
 const ratings='Game age and content ratings'
 const p=(instrument:string,proposition:string,stance:string,rationale:string):ReviewedPolicyPosition=>({instrument,proposition,stance,rationale})
 export const turkeyPolicyPositions:Record<string,ReviewedPolicyPosition[]>={
+ "TR-20261227-GOKTAS":[{"instrument": "TR-YON-SAS-2026", "proposition": "Private child accounts and restrictions on unsolicited contact", "stance": "Supports private child accounts and contact restrictions", "rationale": "Explicitly stated children’s accounts should not be publicly visible and unknown users should not directly contact them."}, {"instrument": "TR-YON-SAS-2026", "proposition": "Limits on addictive features for children", "stance": "Supports limits on addictive features", "rationale": "Called for restrictions on features that elevate addiction risk for children."}, {"instrument": "TR-LAW-7578-2026", "proposition": "Social network provider child safety duties", "stance": "Supports social network-provider duties", "rationale": "Argued platforms must provide age-appropriate services, fulfill responsibilities, and face implementation oversight."}],
  'TR-20260420-ERDOGAN':[
   p(law,ban,'Supports the under-15 restriction','Endorsed the restriction and stronger child protection.'),
   p(law,verify,'Supports stronger age verification','Called for identity and age checks and controls against circumvention.'),

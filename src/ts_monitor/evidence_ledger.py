@@ -93,6 +93,11 @@ def finish_attempt(db, key, status, *, url="", mime="", data=None, error=""):
     clean = canonical(url)
     digest = sha256(data) if data is not None else None
     size = len(data if isinstance(data,bytes) else data.encode("utf-8")) if data is not None else None
+    # Metadata-only publisher adapters carry a transport-computed wire digest
+    # and discard the original body. The sanitized envelope is not the wire.
+    from .public_endpoints import WireEnvelope
+    if isinstance(data, WireEnvelope):
+        digest,size=data.wire_sha256,data.wire_bytes
     db.execute("""UPDATE evidence_attempts SET final_url=?,final_key=?,finished_at=?,
        status=?,error=?,mime=?,response_sha256=?,response_bytes=? WHERE id=?""",
        (safe_url(url),clean,stamp(),status,error,mime,digest,size,key))

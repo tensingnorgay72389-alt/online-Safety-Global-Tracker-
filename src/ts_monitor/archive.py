@@ -423,7 +423,10 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
             label = f"HTTP {code}" if code else type(exc).__name__
             if type(exc) is ValueError and str(exc) in {"empty_or_unparsed","unreadable_page","large_file",
                                                      "unsupported_api","interstitial","index_layout_changed","javascript_required",
-                                                     "unmatched_consultation","partial_question_answer","publication_date_conflict"}:
+                                                     "unmatched_consultation","partial_question_answer","publication_date_conflict",
+                                                     "public_endpoint_not_approved","public_endpoint_unverified",
+                                                     "public_endpoint_robots_unverified","public_endpoint_robots_denied",
+                                                     "public_endpoint_terms_changed","public_endpoint_not_advertised"}:
                 label = str(exc)
             errors.append(label)
             with db:
