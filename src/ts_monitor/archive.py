@@ -15,6 +15,7 @@ from urllib.parse import urlsplit
 from dateutil.parser import parse
 
 from .evidence_sources import identity
+from . import evidence_ledger as ledger
 from .official_records import fetch, index_urls, parse_page
 from .weekly_markets import WEEKLY_LOOKBACK_DAYS
 
@@ -51,8 +52,12 @@ def publication(value, cutoff):
 
 
 def connect(path=DB):
-    path.parent.mkdir(exist_ok=True, parents=True)
+    path = Path(path)
+    path.parent.mkdir(exist_ok=True, parents=True, mode=0o700)
+    new = not path.exists()
     db = sqlite3.connect(path, timeout=60)
+    if new:
+        path.chmod(0o600)
     db.row_factory = sqlite3.Row
     db.executescript("""
     CREATE TABLE IF NOT EXISTS sources(id TEXT PRIMARY KEY, details TEXT, checked TEXT,
@@ -90,6 +95,7 @@ def connect(path=DB):
     CREATE TABLE IF NOT EXISTS sweep_source_forms(sweep TEXT, source TEXT, form TEXT, documents INTEGER,
         PRIMARY KEY(sweep,source,form));
     """)
+    ledger.init(db)
     return db
 
 
@@ -107,11 +113,13 @@ def chunks(text, length=6000):
         start = end - 300
 
 
-def save(db, source, url, title, published, content):
+def save(db, source, url, title, published, content, *, attempt=None,
+         raw_published=None, extraction_status="extracted_text", quality=None,
+         text_policy=None, retrieved_at=None):
     digest = identity(content)
     key = identity(source.market, url, digest, published)
     inserted = db.execute("INSERT OR IGNORE INTO documents VALUES (?,?,?,?,?,?,?,?)",
-                          (key, source.market, url, title, published, TODAY, content, digest))
+                          (key, source.market, url, title, published, retrieved_at[:10] if retrieved_at else TODAY, content, digest))
     db.execute("INSERT OR IGNORE INTO origins VALUES (?,?)", (key, source.id))
     if inserted.rowcount:
         for offset, part in chunks(content):
@@ -119,6 +127,9 @@ def save(db, source, url, title, published, content):
             db.execute("INSERT OR IGNORE INTO passages(id,market,content) VALUES (?,?,?)",
                        (pid, source.market, part))
             db.execute("INSERT INTO evidence VALUES (?,?,?)", (key, pid, offset))
+    ledger.observe(db, source, key, url, raw_published if raw_published is not None else published,
+                   content, attempt=attempt, extraction_status=extraction_status, quality=quality,
+                   text_policy=text_policy, retrieved_at=retrieved_at)
     return key
 
 
@@ -163,6 +174,7 @@ class SourceProgress:
     has a fresh key and can retry failed/deferred items.
     """
     run: str = field(default_factory=lambda: uuid4().hex)
+    sweep: str | None = None
     seeded: bool = False
     visited: set = field(default_factory=set)
     documents: set = field(default_factory=set)
@@ -240,6 +252,9 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                         db.execute("DELETE FROM tasks WHERE source=? AND url=?", (source.id, url))
                 continue
         visited.add(url)
+        with db:
+            attempt = ledger.start_attempt(db, source, url, task["kind"], progress.sweep or run)
+        final, data, mime = "", None, ""
         try:
             final, data, mime = getter(url)
             records = list(parse_page(final, data, mime, source, task["kind"] == "doc", today,
@@ -267,6 +282,7 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                 if listed and printed and printed!={listed}:
                     errors.append("publication_date_conflict")
                     with db:
+                        ledger.finish_attempt(db, attempt, "date_conflict", url=final, mime=mime, data=data, error="publication_date_conflict")
                         note(url,"; ".join(sorted(printed)),"publication_date_conflict")
                         candidate(url,task["published"],"date_conflict")
                         db.execute("UPDATE tasks SET error=?,attempted=? WHERE source=? AND url=?",
@@ -315,9 +331,6 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                                            (run, source.id, url))
                             continue
                         db.execute("DELETE FROM date_checks WHERE source=? AND url=?", (source.id,link))
-                        doc_id = save(db, source, link, title or task["title"] or source.institution,
-                                      timestamp, body)
-                        documents.add(doc_id)
                         if data.startswith(b"%PDF") or mime == "application/pdf" or (urlsplit(final).hostname=="hansard-api.parliament.uk" and urlsplit(final).path=="/pdfs/pdf.json" and body.startswith("[Original official daily/committee PDF]")):
                             form = 'pdf_partial' if '[OCR unresolved]' in body else 'pdf_text'
                         elif body.startswith('[OCR image] '):
@@ -325,6 +338,9 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                         else:
                             from .np_broadcaster import key as radio_bulk_key
                             form = 'detail_body' if task["kind"] == "doc" or radio_bulk_key(final) is not None else 'listing_body'
+                        doc_id = save(db, source, link, title or task["title"] or source.institution,
+                                      timestamp, body, attempt=attempt, raw_published=raw, extraction_status=form)
+                        documents.add(doc_id)
                         # Distinguish listing summaries from retrieved content. A
                         # detail body can still be partial; this is not full-text certification.
                         ranks = {'listing_body':0,'detail_body':1,'image_ocr':2,'pdf_partial':2,'pdf_text':3}
@@ -373,7 +389,10 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                         candidate(url,task["published"],"metadata_retrieved")
                     else:
                         candidate(url,task["published"],"attachment_or_date_pending")
-                if data.startswith(b"%PDF") and any("[OCR unresolved]" in row[4] for row in records):
+                partial = data.startswith(b"%PDF") and any("[OCR unresolved]" in row[4] for row in records)
+                ledger.finish_attempt(db, attempt, "partial_extraction" if partial else "parsed",
+                                      url=final, mime=mime, data=data, error="partial_ocr" if partial else "")
+                if partial:
                     errors.append("partial_ocr")
                     candidate(url,task["published"],"partial_ocr")
                     db.execute("INSERT OR REPLACE INTO tasks VALUES(?,?,?,?,?,?,?)",
@@ -388,6 +407,7 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                 label = str(exc)
             errors.append(label)
             with db:
+                ledger.finish_attempt(db, attempt, "failed", url=final, mime=mime, data=data, error=label)
                 if task["kind"] == "doc":
                     candidate(url,task["published"],"failed")
                 db.execute("UPDATE tasks SET error=?,attempted=? WHERE source=? AND url=?",
@@ -492,7 +512,7 @@ def collect(sources, seconds=7200, path=DB, *, cutoff=RUN_AT, collector=None,
         db.executemany("INSERT INTO sweep_sources(sweep,source,market,channel) VALUES(?,?,?,?)",
                        ((run, s.id, s.market, s.kind) for s in sources))
     db.close()
-    progress = {s.id: SourceProgress() for s in sources} if native else {}
+    progress = {s.id: SourceProgress(sweep=run) for s in sources} if native else {}
     previous = {}
 
     def work(source, ordinal, phase):

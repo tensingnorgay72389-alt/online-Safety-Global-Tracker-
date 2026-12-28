@@ -56,12 +56,12 @@ assert.equal(sourceCheck('javascript:alert(1)',reviewedAP),false)
 
 import { mediaAuditSummary, mediaAuditRows } from '../src/explore/mediaEvidenceAudit.ts'
 import mediaData from '../src/explore/mediaSpectrumEvidence.json' with {type:'json'}
-assert.deepEqual(mediaAuditSummary,{marketsSearched:22,marketsWithEvidence:21,mediaRecords:41,unknown:5,officialRecords:9})
-assert.equal(new Set(mediaData.map(x=>x.id)).size,50)
+assert.deepEqual(mediaAuditSummary,{marketsSearched:22,marketsWithEvidence:21,mediaRecords:54,unknown:9,officialRecords:9})
+assert.equal(new Set(mediaData.map(x=>x.id)).size,63)
 assert.equal(mediaAuditRows.find(x=>x.market==='SA')?.interviews,0)
 assert.equal(mediaAuditRows.find(x=>x.market==='SA')?.reports,0)
 assert.match(mediaAuditRows.find(x=>x.market==='SA')!.result,/No additional verified named media evidence/)
-assert.equal(mediaAuditRows.filter(x=>x.unknown===1).map(x=>x.market).sort().join(','),'GB,VN')
+assert.equal(mediaAuditRows.filter(x=>x.unknown===1).map(x=>x.market).sort().join(','),'GB,PH,VN')
 assert.equal(mediaAuditRows.find(x=>x.market==='AE')?.unknown,3)
 assert.equal(mediaAuditRows.reduce((sum,r)=>sum+r.official,0),9)
 const aeStances = mediaData.filter(e=>e.market==='AE' && e.proposition==='Cabinet Resolution 106/2026: under-15 account restriction')
@@ -69,3 +69,5 @@ assert.equal(aeStances.length,2)
 assert.ok(aeStances.every(e=>e.instrument==='AE-CR-106-2026' && classifyExplicitStance(e.stance)==='Supportive'))
 assert.equal(mediaData.find(e=>e.id==='AE-POSITION-20260429-TAHNOUN-Q')?.kind,'Question')
 assert.equal(classifyExplicitStance(mediaData.find(e=>e.id==='AE-POSITION-20260429-KHADEM')!.stance),'Not classified')
+
+assert.equal(mediaAuditRows.find(x=>x.market==='KR')?.unknown,3)

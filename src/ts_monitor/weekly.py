@@ -3,6 +3,8 @@ import argparse
 import json
 import os
 import re
+import sqlite3
+import tempfile
 import zlib
 from collections import Counter
 from datetime import date, timedelta
@@ -11,6 +13,7 @@ from pathlib import Path
 from cryptography.fernet import Fernet
 
 from .archive import DB, TODAY, RUN_AT, collect, connect, publication, save
+from . import evidence_ledger as ledger
 from .evidence_sources import ROOT, Source, identity, registry
 from .gnews import fetch_gnews
 from .game_policy import classify as game_topics
@@ -51,11 +54,40 @@ def cipher():
     return Fernet(key)
 
 
+def pack():
+    """Atomically encrypt a consistent SQLite snapshot, retaining the prior one on failure."""
+    PRIVATE.mkdir(parents=True, exist_ok=True, mode=0o700)
+    with tempfile.NamedTemporaryFile(dir=PRIVATE, prefix="snapshot-", suffix=".db") as tmp:
+        with sqlite3.connect(DB) as source, sqlite3.connect(tmp.name) as target:
+            source.backup(target)
+            if target.execute("PRAGMA quick_check").fetchone()[0] != "ok":
+                raise RuntimeError("Evidence snapshot integrity check failed")
+        with tempfile.NamedTemporaryFile(dir=PRIVATE, prefix="weekly-", suffix=".enc", delete=False) as encrypted:
+            temp = Path(encrypted.name)
+            try:
+                encrypted.write(cipher().encrypt(zlib.compress(Path(tmp.name).read_bytes())))
+                encrypted.flush()
+                os.fsync(encrypted.fileno())
+                temp.replace(BUNDLE)
+            finally:
+                temp.unlink(missing_ok=True)
+
+
 def unpack():
     data = zlib.decompress(cipher().decrypt(BUNDLE.read_bytes()))
-    temp = DB.with_suffix(".tmp")
-    temp.write_bytes(data)
-    temp.replace(DB)
+    PRIVATE.mkdir(parents=True, exist_ok=True, mode=0o700)
+    with tempfile.NamedTemporaryFile(dir=PRIVATE, prefix="restore-", suffix=".db", delete=False) as stream:
+        temp = Path(stream.name)
+        try:
+            stream.write(data)
+            stream.flush()
+            os.fsync(stream.fileno())
+            with sqlite3.connect(temp) as restored:
+                if restored.execute("PRAGMA quick_check").fetchone()[0] != "ok":
+                    raise RuntimeError("Evidence checkpoint integrity check failed")
+            temp.replace(DB)
+        finally:
+            temp.unlink(missing_ok=True)
 
 
 def news(db):
@@ -88,14 +120,16 @@ def crawl():
     cipher()
     sources = registry()
     db = connect()
+    seed = ROOT / "dashboard/src/explore/reviewedHistory.json"
+    if seed.is_file():
+        with db:
+            ledger.baseline_refs(db, json.loads(seed.read_text()))
     news(db)
     db.close()
     try:
         sweep = collect(sources)
     finally:
-        temp = BUNDLE.with_suffix(".tmp")
-        temp.write_bytes(cipher().encrypt(zlib.compress(DB.read_bytes())))
-        temp.replace(BUNDLE)
+        pack()
     db = connect()
     health = source_sweep_report(db, sweep, expected_sources=sources)
     db.close()
@@ -231,6 +265,8 @@ def export(db, decisions, *, collection_gate=None):
         for event in decision["events"]:
             validate(item, event)
             eid = identity(item["market"], item["url"], event["event"], event.get("actor"), event["quote"])
+            ledger.link_event(db, eid, item, event["quote"],
+                              relation="supports" if disposition=="relevant" else "uncertain")
             if eid in events:
                 continue
             record = {k:event.get(k,"") for k in ("actor","office","role","event","topic","stage",
@@ -299,6 +335,7 @@ def main():
                                     expected_sources=registry())
             print_collection_gate(gate)
             export(db, decisions, collection_gate=gate)
+        pack()
 
 
 if __name__ == "__main__":
