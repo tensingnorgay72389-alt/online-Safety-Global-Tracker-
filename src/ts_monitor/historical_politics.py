@@ -117,6 +117,8 @@ def archive_indexed(url):
     # Existing native adapters have verified date-bearing catalogue / pagination
     # parsing but no distinct date seed. Run once per requested interval,
     # preserving every listed date and marking archive boundaries as gaps.
+    if host in ('na.gov.pk','www.na.gov.pk') and path=='/en/questions.php':
+        return 'Pakistan National Assembly public tenure-21 parliamentary-year/session selector; dated question PDF references, actual volumes/OCR and independent sitting coverage remain to verify'
     if host in ("senate.gov.pk","www.senate.gov.pk") and path in ("/en/debates.php","/en/questions.php"):
         return "Pakistan Senate complete public table of question and debate PDF references; document/OCR completeness and independent sitting census still required"
     if host=="www.shura.gov.sa" and path=="/wps/wcm/connect/shuraarabic/internet/news":

@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
 import { detailedLaws, politics, wordCount, verifiedGovernmentLinks } from '../src/explore/reviewedSummaries.ts'
 import { events, historical, laws, byID, reviewedCases, weekly, related, active } from '../src/explore/model.ts'
 const order=['Social media','Video games','AI companions','General / other']
@@ -13,7 +14,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,403);assert.equal(events.length,2625)
+assert.equal(historical.length,409);assert.equal(events.length,2657)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,137)
@@ -386,3 +387,13 @@ assert.ok(detailedLaws['ID-SAMAN-522-2024'].points.some(p=>p.text.includes('IDR1
 assert.ok(detailedLaws['PE-CHILD-DIGITAL-498-819-825-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('loot-box')))
 assert.ok(related(byID.get('TH-HOUSE-20261126-LOANAPP-Q')!).some(x=>x.id==='TH-HOUSE-20261126-LOANAPP-A'))
 assert.ok(politics['TH-HOUSE-20261126-LOANAPP-A'].text.includes('second consultation'))
+
+assert.ok(detailedLaws['LA-DEC3643-2025'].points.some(p=>p.text.includes('ISO/IEC 23894')))
+assert.ok(detailedLaws['KH-MPTC-COP-2023'].tierNote.includes('Nonbinding'))
+assert.ok(historical.find(h=>h.id==='LA-DEC143-2017')?.status.includes('replaces'))
+assert.ok(related(byID.get('PK-NA-20260402-Q49')!).some(x=>x.id==='PK-NA-20260402-Q49-A'))
+
+const pkAudit=JSON.parse(readFileSync(new URL('../src/explore/pakistanSenateAudit.json', import.meta.url),'utf8'))
+assert.equal(pkAudit.rows.length,174)
+assert.equal(pkAudit.rows.filter((r:{headerStatus:string})=>r.headerStatus==='conflict').length,2)
+assert.equal(pkAudit.rows.reduce((n:number,r:{pages:number})=>n+r.pages,0),11183)

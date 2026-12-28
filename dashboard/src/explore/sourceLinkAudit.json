@@ -31,7 +31,8 @@
     "GB": 19,
     "AU": 133,
     "CA": 2,
-    "BR": 1
+    "BR": 1,
+    "JP": 13
   },
   "links": {
     "https://www.spa.gov.sa/en/N1990945": {
@@ -2315,232 +2316,232 @@
       "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-000032/E-10-2025-000032_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-000032/2025 matched. Cloud access differs."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-000032-ASW/E-10-2025-000032-ASW-FF_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-000032/2025 matched. Cloud access differs."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-001010/E-10-2025-001010_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-001010/2025 matched. Cloud access differs."
     },
     "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261201&lsiSeq=292285": {
       "state": "access_unconfirmed",
       "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-001010-ASW/E-10-2025-001010-ASW-FF_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-001010/2025 matched. Cloud access differs."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-003581/E-10-2025-003581_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-003581/2025 matched. Cloud access differs."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-003581-ASW/E-10-2025-003581-ASW_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-003581/2025 matched. Cloud access differs."
     },
     "https://digital-strategy.ec.europa.eu/en/news/digital-services-act-eus-landmark-rules-online-platforms-enter-force": {
       "state": "access_unconfirmed",
       "note": "Direct source link probe 429; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-003793/E-10-2025-003793_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-003793/2025 matched. Cloud access differs."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-003793-ASW/E-10-2025-003793-ASW_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-003793/2025 matched. Cloud access differs."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-004826/E-10-2025-004826_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-004826/2025 matched. Cloud access differs."
     },
     "https://www.govinfo.gov/content/pkg/BILLS-119hr11563ih/html/BILLS-119hr11563ih.htm": {
       "state": "access_unconfirmed",
       "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-004826-ASW/E-10-2025-004826-ASW_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-004826/2025 matched. Cloud access differs."
     },
     "https://www.govinfo.gov/content/pkg/BILLS-119hres1710ih/html/BILLS-119hres1710ih.htm": {
       "state": "access_unconfirmed",
       "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-004987/E-10-2025-004987_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-004987/2025 matched. Cloud access differs."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-004987-ASW/E-10-2025-004987-ASW_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-004987/2025 matched. Cloud access differs."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-004963/E-10-2025-004963_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-004963/2025 matched. Cloud access differs."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-004963-ASW/E-10-2025-004963-ASW_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-004963/2025 matched. Cloud access differs."
     },
     "https://questions-statements.parliament.uk/written-statements/detail/2026-12-04/HCWS537": {
       "state": "access_unconfirmed",
       "note": "Direct source link probe 403; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-001715/E-10-2025-001715_de.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-001715/2025 matched. Cloud access differs."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-001715-ASW/E-10-2025-001715-ASW_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-001715/2025 matched. Cloud access differs."
     },
     "https://kokkai.ndl.go.jp/txt/122215385X00320261028/97": {
       "state": "verified_document",
       "note": "Browser renders exact House of Councillors 28 October 2026 committee speech 97, Digital Minister Toshiharu Furukawa, on inter-ministry automated-driving policy. Direct HTTP retrieves the JavaScript viewer shell; valid interactive source."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-000564/E-10-2025-000564_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-000564/2025 matched. Cloud access differs."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-000564-ASW/E-10-2025-000564-ASW-FF_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-000564/2025 matched. Cloud access differs."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-004506/E-10-2025-004506_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-004506/2025 matched. Cloud access differs."
     },
     "https://kokkai.ndl.go.jp/txt/122215385X00320261028/50": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "exact_locator",
+      "note": "Exact human-readable speech locator. The publisher’s exact contribution API returned the full speech, matching speaker and date; human-readable page not independently confirmed."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-004506-ASW/E-10-2025-004506-ASW_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-004506/2025 matched. Cloud access differs."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-001454/E-10-2025-001454_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-001454/2025 matched. Cloud access differs."
     },
     "https://kokkai.ndl.go.jp/txt/122215385X00320261028/37": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "exact_locator",
+      "note": "Exact human-readable speech locator. The publisher’s exact contribution API returned the full speech, matching speaker and date; human-readable page not independently confirmed."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-001454-ASW/E-10-2025-001454-ASW-FF_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-001454/2025 matched. Cloud access differs."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-002140/E-10-2025-002140_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-002140/2025 matched. Cloud access differs."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-002140-ASW/E-10-2025-002140-ASW-FF_en.pdf": {
       "state": "access_unconfirmed",
       "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
     },
     "https://kokkai.ndl.go.jp/txt/122215385X00320261028/94": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "exact_locator",
+      "note": "Exact human-readable speech locator. The publisher’s exact contribution API returned the full speech, matching speaker and date; human-readable page not independently confirmed."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-003843/E-10-2025-003843_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-003843/2025 matched. Cloud access differs."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-003843-ASW/E-10-2025-003843-ASW_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-003843/2025 matched. Cloud access differs."
     },
     "https://kokkai.ndl.go.jp/txt/122215385X00320261028/95": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "exact_locator",
+      "note": "Exact human-readable speech locator. The publisher’s exact contribution API returned the full speech, matching speaker and date; human-readable page not independently confirmed."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-002018/E-10-2025-002018_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-002018/2025 matched. Cloud access differs."
     },
     "https://kokkai.ndl.go.jp/txt/122215385X00320261028/93": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "exact_locator",
+      "note": "Exact human-readable speech locator. The publisher’s exact contribution API returned the full speech, matching speaker and date; human-readable page not independently confirmed."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-002018-ASW/E-10-2025-002018-ASW-FF_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-002018/2025 matched. Cloud access differs."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-004287/E-10-2025-004287_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-004287/2025 matched. Cloud access differs."
     },
     "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-004287-ASW/E-10-2025-004287-ASW-FF_en.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-004287/2025 matched. Cloud access differs."
     },
     "https://kokkai.ndl.go.jp/txt/122215385X00320261028/156": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "exact_locator",
+      "note": "Exact human-readable speech locator. The publisher’s exact contribution API returned the full speech, matching speaker and date; human-readable page not independently confirmed."
     },
     "https://kokkai.ndl.go.jp/txt/122215385X00320261028/11": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "exact_locator",
+      "note": "Exact human-readable speech locator. The publisher’s exact contribution API returned the full speech, matching speaker and date; human-readable page not independently confirmed."
     },
     "https://kokkai.ndl.go.jp/txt/122215385X00220261023/2": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "exact_locator",
+      "note": "Exact human-readable speech locator. The publisher’s exact contribution API returned the full speech, matching speaker and date; human-readable page not independently confirmed."
     },
     "https://kokkai.ndl.go.jp/txt/122214601X00520261208/120": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "exact_locator",
+      "note": "Exact human-readable speech locator. The publisher’s exact contribution API returned the full speech, matching speaker and date; human-readable page not independently confirmed."
     },
     "https://kokkai.ndl.go.jp/txt/122214601X00520261208/121": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "exact_locator",
+      "note": "Exact human-readable speech locator. The publisher’s exact contribution API returned the full speech, matching speaker and date; human-readable page not independently confirmed."
     },
     "https://kokkai.ndl.go.jp/txt/122214601X00520261208/122": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "exact_locator",
+      "note": "Exact human-readable speech locator. The publisher’s exact contribution API returned the full speech, matching speaker and date; human-readable page not independently confirmed."
     },
     "https://kokkai.ndl.go.jp/txt/122214601X00520261208/123": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "exact_locator",
+      "note": "Exact human-readable speech locator. The publisher’s exact contribution API returned the full speech, matching speaker and date; human-readable page not independently confirmed."
     },
     "https://kokkai.ndl.go.jp/txt/122214601X00520261208/124": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "exact_locator",
+      "note": "Exact human-readable speech locator. The publisher’s exact contribution API returned the full speech, matching speaker and date; human-readable page not independently confirmed."
     },
     "https://kokkai.ndl.go.jp/txt/122214601X00520261208/125": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "exact_locator",
+      "note": "Exact human-readable speech locator. The publisher’s exact contribution API returned the full speech, matching speaker and date; human-readable page not independently confirmed."
     },
     "https://kokkai.ndl.go.jp/txt/122214601X00520261208/126": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "exact_locator",
+      "note": "Exact human-readable speech locator. The publisher’s exact contribution API returned the full speech, matching speaker and date; human-readable page not independently confirmed."
     },
     "https://kokkai.ndl.go.jp/txt/122214601X00520261208/127": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "exact_locator",
+      "note": "Exact human-readable speech locator. The publisher’s exact contribution API returned the full speech, matching speaker and date; human-readable page not independently confirmed."
     },
     "https://kokkai.ndl.go.jp/txt/122214601X00520261208/128": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "exact_locator",
+      "note": "Exact human-readable speech locator. The publisher’s exact contribution API returned the full speech, matching speaker and date; human-readable page not independently confirmed."
     },
     "https://kokkai.ndl.go.jp/txt/122214601X00520261208/129": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "exact_locator",
+      "note": "Exact human-readable speech locator. The publisher’s exact contribution API returned the full speech, matching speaker and date; human-readable page not independently confirmed."
     },
     "https://kokkai.ndl.go.jp/txt/122214601X00520261208/130": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "exact_locator",
+      "note": "Exact human-readable speech locator. The publisher’s exact contribution API returned the full speech, matching speaker and date; human-readable page not independently confirmed."
     },
     "https://kokkai.ndl.go.jp/txt/122214601X00520261208/131": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "exact_locator",
+      "note": "Exact human-readable speech locator. The publisher’s exact contribution API returned the full speech, matching speaker and date; human-readable page not independently confirmed."
     },
     "https://kokkai.ndl.go.jp/txt/122214601X00520261208/141": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "exact_locator",
+      "note": "Exact human-readable speech locator. The publisher’s exact contribution API returned the full speech, matching speaker and date; human-readable page not independently confirmed."
     },
     "https://senate.gov.pk/uploads/documents/1756730996_183.pdf#page=3": {
       "state": "verified_document",
@@ -2717,9 +2718,289 @@
     "https://www.tpchannel.org/news/32537": {
       "state": "retrieved",
       "note": "Actual official parliamentary broadcaster article returned HTTP 200; named remarks verified against actual article text."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122215385X00320261028_050&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Official National Diet Library speech API returned exactly one contribution, matching speaker, date and full meeting transcript character count."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122215385X00320261028_037&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Official National Diet Library speech API returned exactly one contribution, matching speaker, date and full meeting transcript character count."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122215385X00320261028_094&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Official National Diet Library speech API returned exactly one contribution, matching speaker, date and full meeting transcript character count."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122215385X00320261028_095&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Official National Diet Library speech API returned exactly one contribution, matching speaker, date and full meeting transcript character count."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122215385X00320261028_093&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Official National Diet Library speech API returned exactly one contribution, matching speaker, date and full meeting transcript character count."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122215385X00320261028_156&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Official National Diet Library speech API returned exactly one contribution, matching speaker, date and full meeting transcript character count."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122215385X00320261028_011&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Official National Diet Library speech API returned exactly one contribution, matching speaker, date and full meeting transcript character count."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122215385X00220261023_002&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Official National Diet Library speech API returned exactly one contribution, matching speaker, date and full meeting transcript character count."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_120&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Official National Diet Library speech API returned exactly one contribution, matching speaker, date and full meeting transcript character count."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_121&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Official National Diet Library speech API returned exactly one contribution, matching speaker, date and full meeting transcript character count."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_122&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Official National Diet Library speech API returned exactly one contribution, matching speaker, date and full meeting transcript character count."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_123&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Official National Diet Library speech API returned exactly one contribution, matching speaker, date and full meeting transcript character count."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_124&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Official National Diet Library speech API returned exactly one contribution, matching speaker, date and full meeting transcript character count."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_125&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Official National Diet Library speech API returned exactly one contribution, matching speaker, date and full meeting transcript character count."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_126&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Official National Diet Library speech API returned exactly one contribution, matching speaker, date and full meeting transcript character count."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_127&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Official National Diet Library speech API returned exactly one contribution, matching speaker, date and full meeting transcript character count."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_128&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Official National Diet Library speech API returned exactly one contribution, matching speaker, date and full meeting transcript character count."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_129&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Official National Diet Library speech API returned exactly one contribution, matching speaker, date and full meeting transcript character count."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_130&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Official National Diet Library speech API returned exactly one contribution, matching speaker, date and full meeting transcript character count."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_131&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Official National Diet Library speech API returned exactly one contribution, matching speaker, date and full meeting transcript character count."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_141&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Official National Diet Library speech API returned exactly one contribution, matching speaker, date and full meeting transcript character count."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-002140-ASW/E-10-2025-002140-ASW_en.pdf": {
+      "state": "retrieved",
+      "note": "Official European Parliament PDF retrieved on alternate execution environment, HTTP 200. Complete PDF text extracted; document number E-002140/2025 matched. Cloud access differs."
+    },
+    "https://na.gov.pk/uploads/documents/questions/69ce7f43653a7_383.pdf#page=51": {
+      "state": "retrieved",
+      "note": "Original National Assembly 487-page PDF retrieved HTTP 200; relevant scanned page OCR and adjacent pages reviewed."
+    },
+    "https://na.gov.pk/uploads/documents/questions/69ce7f43653a7_383.pdf#page=52": {
+      "state": "retrieved",
+      "note": "Original National Assembly 487-page PDF retrieved HTTP 200; relevant scanned page OCR and adjacent pages reviewed."
+    },
+    "https://na.gov.pk/uploads/documents/questions/69ce7f43653a7_383.pdf#page=53": {
+      "state": "retrieved",
+      "note": "Original National Assembly 487-page PDF retrieved HTTP 200; relevant scanned page OCR and adjacent pages reviewed."
+    },
+    "https://na.gov.pk/uploads/documents/questions/69ce7f43653a7_383.pdf#page=54": {
+      "state": "retrieved",
+      "note": "Original National Assembly 487-page PDF retrieved HTTP 200; relevant scanned page OCR and adjacent pages reviewed."
+    },
+    "https://senate.gov.pk/uploads/documents/questions/1771905942_700.pdf#page=59": {
+      "state": "retrieved",
+      "note": "Original Senate PDF body retrieved and relevant question or actual response pages extracted or OCR reviewed."
+    },
+    "https://senate.gov.pk/uploads/documents/questions/1771905942_700.pdf#page=60": {
+      "state": "retrieved",
+      "note": "Original Senate PDF body retrieved and relevant question or actual response pages extracted or OCR reviewed."
+    },
+    "https://senate.gov.pk/uploads/documents/questions/1771905942_700.pdf#page=61": {
+      "state": "retrieved",
+      "note": "Original Senate PDF body retrieved and relevant question or actual response pages extracted or OCR reviewed."
+    },
+    "https://senate.gov.pk/uploads/documents/questions/1771905942_700.pdf#page=62": {
+      "state": "retrieved",
+      "note": "Original Senate PDF body retrieved and relevant question or actual response pages extracted or OCR reviewed."
+    },
+    "https://senate.gov.pk/uploads/documents/debates/1793266658_261.pdf#page=20": {
+      "state": "retrieved",
+      "note": "Original Senate PDF body retrieved and relevant question or actual response pages extracted or OCR reviewed."
+    },
+    "https://senate.gov.pk/uploads/documents/debates/1793266658_261.pdf#page=21": {
+      "state": "retrieved",
+      "note": "Original Senate PDF body retrieved and relevant question or actual response pages extracted or OCR reviewed."
+    },
+    "https://senate.gov.pk/uploads/documents/debates/1793266658_261.pdf#page=22": {
+      "state": "retrieved",
+      "note": "Original Senate PDF body retrieved and relevant question or actual response pages extracted or OCR reviewed."
+    },
+    "https://senate.gov.pk/uploads/documents/debates/1793266658_261.pdf#page=23": {
+      "state": "retrieved",
+      "note": "Original Senate PDF body retrieved and relevant question or actual response pages extracted or OCR reviewed."
+    },
+    "https://na.parliament.gov.np/uploads/attachments/zvkyxhmpjs9e6dci.pdf#page=1": {
+      "state": "access_unconfirmed",
+      "note": "Original official National Assembly PDF text retrieved via indexed publisher document; direct transfer still HTTP 503. Actual named intervention reviewed."
+    },
+    "https://na.parliament.gov.np/uploads/attachments/gurvd6r69cdxe6pq.pdf#page=1": {
+      "state": "access_unconfirmed",
+      "note": "Actual indexed original official amendment compilation, 35 named proposers, 155 proposals; direct transfer unavailable. No exact filing date."
+    },
+    "https://taepras.github.io/mptracker/meeting/2026-11-25/": {
+      "state": "mirror_verified",
+      "note": "Actual public ASRS-derived reproduction with 260 ordered speech turns; not independently verified video or official verbatim."
+    },
+    "https://taepras.github.io/mptracker/api/meeting/2026-11-25/speeches.json": {
+      "state": "mirror_verified",
+      "note": "Actual public ASRS-derived reproduction with 260 ordered speech turns; not independently verified video or official verbatim."
+    },
+    "https://www.parliament.go.th/section77/manage/files/file_20260529075526_3_576.pdf": {
+      "state": "retrieved",
+      "note": "Actual 11-page original parliamentary draft retrieved and reviewed."
+    },
+    "https://www.oja.go.th/2026/11/27/%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%AF-%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84/": {
+      "state": "access_unconfirmed",
+      "note": "Official OJA detailed indexed body corroborates first-reading vote; direct publisher HTTP 403."
+    },
+    "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/29-12-1447-02": {
+      "state": "retrieved",
+      "note": "Official Shura actual detailed sitting body HTTP 200, 84,125 bytes; named contributions and committee response identified."
+    },
+    "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/03-12-1447-01": {
+      "state": "retrieved",
+      "note": "Official Shura actual detailed sitting body HTTP 200, 84,493 bytes; May 20 publication, May 19 sitting, collective resolution."
+    },
+    "https://www.wam.ae/ar/article/bzyl2dk-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D9%8A%D9%88%D8%B5%D9%8A-%D8%A8%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D8%AC%D9%84%D8%B3-%D9%84%D9%84%D9%87%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9": {
+      "state": "access_unconfirmed",
+      "note": "Full indexed official publisher article reviewed; direct automated transfer not established. Procedural oversight only."
+    },
+    "https://www.wam.ae/ar/article/c21los7-%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D9%86-%D8%B1%D8%A7%D8%B4%D8%AF-%D9%8A%D8%AA%D8%B1%D8%A3%D8%B3-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D8%A7-%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%88%D9%8A%D9%88%D8%AC%D9%87": {
+      "state": "access_unconfirmed",
+      "note": "Full indexed official publisher article reviewed; direct automated transfer not established. Procedural oversight only."
+    },
+    "https://www.wam.ae/ar/article/c2urwzi-%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B9%D8%AA%D9%85%D8%AF-%D8%AE%D8%B7%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%85%D9%88%D8%B6%D9%88%D8%B9-%D8%A7%D9%84%D8%AF%D8%B9%D9%85": {
+      "state": "access_unconfirmed",
+      "note": "Full indexed official publisher article reviewed; direct automated transfer not established. Procedural oversight only."
+    },
+    "https://www.wam.ae/ar/article/c3f0nzk-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9": {
+      "state": "access_unconfirmed",
+      "note": "Full indexed official publisher article reviewed; direct automated transfer not established. Procedural oversight only."
+    },
+    "https://uaecabinet.ae/ar/news/mohammed-bin-rashid-chairs-uae-cabinet-meeting-sets-out-three-messages-to-government-teams-as-new-season-begins": {
+      "state": "access_unconfirmed",
+      "note": "Full indexed official publisher article reviewed; direct automated transfer not established. Procedural oversight only."
+    },
+    "https://www.mtc.gov.la/index.php?file=dm6dJnUYu8h2enfJoN9xzi%2F0ab9aafd7d6777a862a7a67b302d0f9a.pdf&r=site%2Fdownloadfile": {
+      "state": "retrieved",
+      "note": "24-page original scanned PDF, retrieved directly, all pages OCR; Art. 24, Art. 56 particularly reviewed."
+    },
+    "https://laoofficialgazette.gov.la/index.php?id=2464&r=site%2Fdisplay": {
+      "state": "retrieved",
+      "note": "24-page original scanned PDF, retrieved directly, all pages OCR; Art. 24, Art. 56 particularly reviewed."
+    },
+    "https://mtc.gov.la/index.php?id=2192&r=site%2Fdetail": {
+      "state": "verified_document",
+      "note": "Reviewed source document with a dated named statement or attributed meeting role; direct automated route coverage may vary."
+    },
+    "https://www.laotradeportal.gov.la/upload/files/Provision%20on%20Management%2C%20Inpection%20and%20Permit%20all%20Games%20in%20Lao%20PDR.pdf": {
+      "state": "retrieved",
+      "note": "6-page original PDF, rendered Lao OCR used due legacy encoding; legal and historical business formality source directly retrieved."
+    },
+    "https://www.laotradeportal.gov.la/en-gb/site/display/866": {
+      "state": "retrieved",
+      "note": "6-page original PDF, rendered Lao OCR used due legacy encoding; legal and historical business formality source directly retrieved."
+    },
+    "https://www.laotradeportal.gov.la/upload/files/94._License_to_Operate_Gaming_Business.pdf": {
+      "state": "retrieved",
+      "note": "6-page original PDF, rendered Lao OCR used due legacy encoding; legal and historical business formality source directly retrieved."
+    },
+    "https://www.unicef.org/cambodia/media/8126/file/Full%20Final%20Guidelines_English.pdf": {
+      "state": "retrieved",
+      "note": "Full signed MPTC report recovered via UNICEF co-publisher; government mirror returned HTML."
+    },
+    "https://www.unicef.org/cambodia/press-releases/cambodia-launches-child-online-protection-guidelines-digital-industry-ensure-safety": {
+      "state": "retrieved",
+      "note": "Full signed MPTC report recovered via UNICEF co-publisher; government mirror returned HTML."
+    },
+    "https://www.unicef.org/cambodia/reports/cambodian-child-online-protection-guidelines": {
+      "state": "retrieved",
+      "note": "Full signed MPTC report recovered via UNICEF co-publisher; government mirror returned HTML."
+    },
+    "https://data.opendevelopmentcambodia.net/en/dataset/e8a76bfe-763b-4f26-871a-cdc79c2611f1/resource/81a7bb58-7c90-4bda-8e05-471f36cc9fb2/download/nvac-2025-2030-english-version.pdf.pdf": {
+      "state": "mirror_verified",
+      "note": "Original government plan unofficial English translation via open archive; official CNCC indexed source + UNICEF timing."
+    },
+    "https://www.cncc.gov.kh/public/media/resource/1754529657_d5677a783e6964566b0b.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Official indexed plan corroboration; exact separate direct transfer not established."
+    },
+    "https://www.unicef.org/cambodia/reports/cambodias-national-plan-end-violence-against-children": {
+      "state": "retrieved",
+      "note": "Original government plan unofficial English translation via open archive; official CNCC indexed source + UNICEF timing."
+    },
+    "https://data.opendevelopmentcambodia.net/en/dataset/5524b0b4-bb31-4cad-abf4-a36f8e82073d/resource/a35e29b9-3dbf-4a5d-92a9-4d3558ed3c03/download/nais-v5-en-for-consultation-clean.pdf": {
+      "state": "mirror_verified",
+      "note": "29-page original June 2025 consultation draft recovered; 2026 version separately unresolved."
+    },
+    "https://new.mptc.cloud/en/2025/06/announcement-on-progress-of-preparing-and-opening-public-consultation-on-draft-national-artificial-intelligence-strategy/": {
+      "state": "retrieved",
+      "note": "29-page original June 2025 consultation draft recovered; 2026 version separately unresolved."
+    },
+    "https://ai.gov.kh/press-release-on-process-of-artificial-intelligence-governance/": {
+      "state": "retrieved",
+      "note": "29-page original June 2025 consultation draft recovered; 2026 version separately unresolved."
+    },
+    "https://cadt.edu.kh/official-launching-of-the-artificial-intelligence-readiness-assessment-report-in-cambodia/": {
+      "state": "retrieved",
+      "note": "29-page original June 2025 consultation draft recovered; 2026 version separately unresolved."
+    },
+    "https://kpl.gov.la/EN/detail.aspx?id=96675": {
+      "state": "verified_document",
+      "note": "Reviewed source document with a dated named statement or attributed meeting role; direct automated route coverage may vary."
+    },
+    "https://mtc.gov.la/index.php?id=2304&r=site%2Fdetail": {
+      "state": "verified_document",
+      "note": "Reviewed source document with a dated named statement or attributed meeting role; direct automated route coverage may vary."
+    },
+    "https://ai.gov.kh/%E1%9E%AF%E1%9E%80%E1%9E%A7%E1%9E%8F%E1%9F%92%E1%9E%8F%E1%9E%98%E1%9E%9A%E1%9E%8A%E1%9F%92%E1%9E%8B%E1%9E%9B%E1%9F%81%E1%9E%81%E1%9E%B6%E1%9E%92%E1%9E%B7%E1%9E%80%E1%9E%B6%E1%9E%9A-%E1%9E%80%E1%9F%82/": {
+      "state": "verified_document",
+      "note": "Reviewed source document with a dated named statement or attributed meeting role; direct automated route coverage may vary."
+    },
+    "https://www.khmersme.gov.kh/en/news/cambodia-commits-to-advancing-creative-industry-at-asean-digital-content-summit/": {
+      "state": "verified_document",
+      "note": "Reviewed source document with a dated named statement or attributed meeting role; direct automated route coverage may vary."
+    },
+    "https://akp.gov.kh/index.php/post/detail/385636": {
+      "state": "verified_document",
+      "note": "Reviewed source document with a dated named statement or attributed meeting role; direct automated route coverage may vary."
+    },
+    "https://senate.gov.pk/uploads/documents/debates/1793784334_576.pdf": {
+      "state": "context",
+      "note": "Wrong printed date for indexed sitting: index 2026-10-30, actual header 2026-10-03. Do not use as dated evidence for the indexed day."
+    },
+    "https://senate.gov.pk/uploads/documents/debates/1761801304_312.pdf": {
+      "state": "context",
+      "note": "Wrong printed date for indexed sitting: index 2025-02-25, actual header 1992-02-25. Do not use as dated evidence for the indexed day."
     }
   },
-  "limitations": "Exact candidate locators are not all individually browser-verified. Access restrictions, official search portals, and incomplete evidence are distinct from broken links. This is a focused repair, not complete global URL certification.",
+  "limitations": "Exact primary document bodies, indexed original evidence, mirrors, candidate locators and access restrictions are reported separately. This focused audit does not establish complete global URL or parliamentary certification.",
   "legalProfileProbe": {
     "checked": 64,
     "retrieved": 58,

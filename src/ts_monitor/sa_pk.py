@@ -178,15 +178,32 @@ def detail(url,soup):
     return None
 
 
+def pakistan_senate_alias(url):
+    """The same exact public PDF is available on both official host aliases."""
+    p=urlsplit(url)
+    if p.scheme!='https' or p.netloc not in ('senate.gov.pk','www.senate.gov.pk') or p.query or p.fragment or not re.fullmatch(r'/uploads/documents/(questions|debates)/\d+_\d+\.pdf',p.path):
+        return ''
+    return p._replace(netloc='www.senate.gov.pk' if p.netloc=='senate.gov.pk' else 'senate.gov.pk').geturl()
+
+
 def pakistan_debate_header(url,body):
     p=urlsplit(url)
     if p.hostname not in ("senate.gov.pk","www.senate.gov.pk") or not p.path.startswith("/uploads/documents/debates/"):
         return "",""
-    header=body[:2500]
-    if not re.search(r"THE\s+SENATE OF PAKISTAN\s+DEBATES\s+OFFICIAL REPORT",header,re.I):
-        return "",""
-    match=re.search(r"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s+(?:the\s+)?([A-Za-z]+\s+\d{1,2},\s*\d{4})",header,re.I)
+    header=re.sub(r"[\u200e\u200f\u202a-\u202e\u2066-\u2069\u0655]", "", body[:2500])
+    official_cover=re.search(r"THE\s+SENATE OF PAKISTAN\s+DEBATES\s+OFFICIAL REPORT",header,re.I)
+    # Historic scanned originals occasionally begin directly with the formal
+    # sitting header instead of a cover. The 25 Feb 2025 index link actually
+    # points to a 1992 sitting, so date-check that verified header layout too.
+    historic_header=(re.search(r"SENATE OF PAKISTAN\s+SENATE DEBATES",header[:800],re.I)
+                     and re.search(r"The Senate of Pakistan met in the Senate Hall",header[:1200],re.I))
+    if not (official_cover or historic_header):return "",""
+    match=re.search(r"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+(?:the\s+)?([A-Za-z]+\s+\d{1,2},\s*\d{4})",header,re.I)
     day=local_day(" ".join(match[1].split())) if match else ""
+    if not day:
+        # Actual catalogue includes both US-style and ordinal day-first covers.
+        alt=re.search(r"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+(?:the\s+)?(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+),?\s+(\d{4})",header,re.I)
+        day=local_day(f"{alt[2]} {alt[1]}, {alt[3]}") if alt else ""
     return ("Senate official report · "+day,day) if day else ("","")
 
 
@@ -197,13 +214,143 @@ def pakistan_senate_pdf(url,body,listing_title,listing_published):
     if not listing_published:
         return None
     if "/questions/" in p.path:
-        header=body[:2400]
+        header=re.sub(r"[\u200e\u200f\u202a-\u202e\u2066-\u2069]", "", body[:2400])
         match=re.search(r"(?:QUESTIONS FOR ORAL ANSWERS AND THEIR REPLIES|QUESTIONS AND ANSWERS).*?(?:held on|sitting on)\s+(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+(?:the\s+)?(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+),?\s*(\d{4})",header,re.I|re.S)
         stamp=local_day(f"{match[2]} {match[1]}, {match[3]}") if match else ""
     else:
         _,stamp=pakistan_debate_header(url,body)
     if stamp and stamp!=listing_published:raise ValueError("publication_date_conflict")
     title=listing_title or "Senate sitting report"
-    out=[("body",url,title,listing_published,body)]
-    if not stamp:out.append(("scope_gap",url,"Senate report date verified from publisher index only; document header unresolved",listing_published,""))
+    # Stable publisher identity for both hosts; retrieval records retain fetched alias.
+    canonical=p._replace(netloc="senate.gov.pk").geturl()
+    out=[("body",canonical,title,listing_published,body)]
+    if not stamp:out.append(("scope_gap",canonical,"Senate report date verified from publisher index only; document header unresolved",listing_published,""))
     return out
+
+
+def pakistan_image_ocr_needed(page):
+    """Detect large embedded scan panels, including mixed text/image Q&A.
+
+    An extractable question can sit above an image-only ministerial response.
+    Inspect public PDF image metadata without decoding each bitmap; recursively
+    handle form XObjects. A positive result is an OCR work requirement, not
+    evidence the page actually contains relevant material or readable text.
+    """
+    seen=set()
+    def visit(resources,depth=0):
+        if not resources or depth>6:return False
+        try:
+            resources=resources.get_object() if hasattr(resources,'get_object') else resources
+            objects=resources.get('/XObject',{})
+            objects=objects.get_object() if hasattr(objects,'get_object') else objects
+            for ref in objects.values():
+                key=(getattr(ref,'idnum',None),getattr(ref,'generation',None)) if hasattr(ref,'idnum') else id(ref)
+                if key in seen:continue
+                seen.add(key)
+                obj=ref.get_object() if hasattr(ref,'get_object') else ref
+                if obj.get('/Subtype')=='/Image':
+                    width=int(obj.get('/Width',0));height=int(obj.get('/Height',0))
+                    if min(width,height)>=200 and width*height>=150_000:return True
+                elif obj.get('/Subtype')=='/Form' and visit(obj.get('/Resources',{}),depth+1):return True
+        except (AttributeError,TypeError,ValueError,KeyError):
+            # If metadata itself is unparseable, treat it as an OCR requirement
+            # rather than certifying text-only coverage.
+            return True
+        return False
+    return visit(page.get('/Resources',{})) if hasattr(page,'get') else False
+
+
+NA_HOSTS=('na.gov.pk','www.na.gov.pk')
+NA_QUESTIONS='/en/questions.php'
+NA_SELECT='/en/includes/getpartlimentyears.php'
+
+
+def na_question_url(url):
+    p=urlsplit(url)
+    return p.scheme=='https' and p.hostname in NA_HOSTS and not p.query and not p.fragment and re.fullmatch(r'/uploads/documents/questions/[a-f0-9]+_\d+\.pdf',p.path,re.I)
+
+
+def na_question_day(value):
+    match=re.fullmatch(r'(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+(?:the\s+)?(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+),?\s+(\d{4})',' '.join(value.split()),re.I)
+    return local_day(f'{match[2]} {match[1]}, {match[3]}') if match else ''
+
+
+def na_questions_listing(url,soup,since):
+    """Official public session selector and downloadable written Q&A tables.
+
+    Default no-question display is an unselected form, not an empty sitting.
+    The publisher's observed tenure and parliamentary-year choices determine
+    session enumeration; no guessed session identifiers.
+    """
+    p=urlsplit(url);host=p.hostname
+    if p.scheme!='https' or host not in NA_HOSTS:return None
+    root=f'https://{host}'
+    if p.path==NA_QUESTIONS and not p.query:
+        tenure=soup.select_one('select#tenure_id,select[name=tenure_id]');years=soup.select_one('select#py_id')
+        if not tenure or not years:raise ValueError('index_layout_changed')
+        opts=[o for o in tenure.select('option[value]') if o['value'].strip()=='21']
+        if len(opts)!=1:raise ValueError('index_layout_changed')
+        year_opts=[o for o in years.select('option[value]') if o['value'].strip()]
+        if not year_opts:
+            # The publisher root can leave years unpopulated; use observed
+            # normal public AJAX first-level option endpoint, not guessed IDs.
+            return [('page',root+NA_SELECT+'?tenure_id=21','','','')]
+        return _na_years(root,year_opts)
+    if p.path!=NA_SELECT:return None
+    args=parse_qs(p.query)
+    if any(len(v)!=1 for v in args.values()):raise ValueError('index_layout_changed')
+    if args=={'tenure_id':['21']}:
+        return _na_years(root,soup.select('option[value]'))
+    if set(args)=={'Tenure_ID','ParYear_id'} and args['Tenure_ID']==['21'] and args['ParYear_id'][0].isdigit():
+        year=args['ParYear_id'][0];out=[];seen=set()
+        for o in soup.select('option[value]'):
+            val=o['value'].strip();label=text(o)
+            if not val:continue
+            if not val.isdigit() or not re.fullmatch(r'\d+(?:st|nd|rd|th) Session',label,re.I) or val in seen:raise ValueError('index_layout_changed')
+            seen.add(val);out.append(('page',root+NA_SELECT+f'?tenureid=21&py_id={year}&session_id={val}',label,'',''))
+        if not out:raise ValueError('index_layout_changed')
+        return out
+    if set(args)!={'tenureid','py_id','session_id'} or args['tenureid']!=['21'] or not all(args[k][0].isdigit() for k in ('py_id','session_id')):raise ValueError('index_layout_changed')
+    records=[];empty=[];seen=set()
+    for tr in soup.select('tr'):
+        cells=tr.find_all('td',recursive=False)
+        if len(cells)==1 and cells[0].get('colspan')=='3' and text(cells[0])=='No Question Found For this Session':
+            empty.append(True);continue
+        if not cells:continue
+        if len(cells)!=3 or not text(cells[0]).isdigit():raise ValueError('index_layout_changed')
+        a=cells[2].select_one('a[href]');stamp=na_question_day(text(cells[1]))
+        link=urljoin(root+NA_QUESTIONS,a['href']) if a else ''
+        if not na_question_url(link) or not stamp:raise ValueError('index_layout_changed')
+        key=(urlsplit(link).path,stamp)
+        if key in seen:continue
+        seen.add(key)
+        # Preserve publisher year/session IDs in title and original query path;
+        # dates are sitting dates, not a claim of having fetched the body.
+        records.append(('doc',link,f'National Assembly questions · year {args["py_id"][0]} · session {args["session_id"][0]} · {stamp}',stamp,''))
+    if empty and not records and len(empty)==1:return [('empty',url,'Publisher explicitly lists no questions for selected session','','')]
+    if not records or empty:raise ValueError('index_layout_changed')
+    return records
+
+
+def _na_years(root,opts):
+    out=[];seen=set()
+    for o in opts:
+        val=o['value'].strip();label=text(o)
+        if not val:continue
+        if not val.isdigit() or not re.fullmatch(r'\d+(?:st|nd|rd|th) Parliamentary Year',label,re.I) or val in seen:raise ValueError('index_layout_changed')
+        seen.add(val);out.append(('page',root+NA_SELECT+f'?Tenure_ID=21&ParYear_id={val}',label,'',''))
+    if not out:raise ValueError('index_layout_changed')
+    return out
+
+
+def na_question_pdf(url,body,title,listed):
+    if not na_question_url(url) or not listed:return None
+    header=re.sub(r'[\u200e\u200f\u202a-\u202e\u2066-\u2069]','',body[:2800])
+    if not re.search(r'NATIONAL\s+ASSEMBLY\s+SECRETARIAT',header,re.I):raise ValueError('index_layout_changed')
+    match=re.search(r'(?:held on|sitting on)\s+((?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+(?:the\s+)?\d{1,2}(?:st|nd|rd|th)?\s+[A-Za-z]+,?\s+\d{4})',header,re.I)
+    stamp=na_question_day(match[1]) if match else ''
+    if stamp and stamp!=listed:raise ValueError('publication_date_conflict')
+    canonical=urlsplit(url)._replace(netloc='na.gov.pk').geturl()
+    rows=[('body',canonical,title or 'National Assembly questions',listed,body)]
+    if not stamp:rows.append(('scope_gap',canonical,'Question volume sitting date verified from index only; document header unresolved',listed,''))
+    return rows

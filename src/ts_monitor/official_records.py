@@ -74,15 +74,24 @@ def fetch(url):
         headers.update({"Referer":"https://lis.senate.go.th/dashboards/internet2s"})
     from .ep_politics import recognized as ep_api, empty_response as ep_empty
     if ep_api(url):headers["Accept"]="application/ld+json"
+    from .sa_pk import pakistan_senate_alias, NA_HOSTS, NA_SELECT
+    if urlsplit(url).hostname in NA_HOSTS and urlsplit(url).path==NA_SELECT:
+        headers.update({'X-Requested-With':'XMLHttpRequest','Referer':f'https://{urlsplit(url).hostname}/en/questions.php'})
+    alias=pakistan_senate_alias(url)
+    current=url
     for attempt in range(3):
         try:
-            request = Request(request_url(url), headers=headers)
+            request = Request(request_url(current), headers=headers)
             with urlopen(request, timeout=18) as response:
                 if response.status==204 and ep_empty(url):
                     return response.geturl(), b'{"data":[]}', "application/json"
                 data = response.read(24_000_001)
                 if len(data) > 24_000_000:
                     raise ValueError("large_file")
+                if alias and current==alias:
+                    final=urlsplit(response.geturl());expected=urlsplit(url)
+                    if final.hostname not in ('senate.gov.pk','www.senate.gov.pk') or final.path!=expected.path or final.query or not data.startswith(b"%PDF"):
+                        raise ValueError("index_layout_changed")
                 if th_senate_index:
                     if response.geturl()!=url:raise ValueError("index_layout_changed")
                     return url,senate_sanitize(url,data),"application/json"
@@ -97,6 +106,9 @@ def fetch(url):
             delay = exc.headers.get("Retry-After", "")
             if delay and (not delay.isdigit() or int(delay) > 30):
                 raise
+            # Verified same publisher alias for transient service failure only;
+            # never retry another host on 401/403/429 or unrelated record paths.
+            if alias and exc.code in (500,502,503,504):current=alias if current==url else url
             time.sleep(int(delay) if delay else 2 ** (attempt + 1))
 
 
@@ -138,7 +150,10 @@ def pdf_text(data, market, *, force_ocr=False, vertical_jp=False):
             controls = len(re.findall(r"[\x00-\x08\x0b\x0e-\x1f]", body))
             corrupt_legacy = (market=="th" and controls>=4 and controls>=len(body)*.02
                               or market=="ph" and controls>=4)
-            if force_ocr or corrupt_legacy or len(body.strip()) < 20:
+            from .sa_pk import pakistan_image_ocr_needed
+            pk_image=market=="pk" and pakistan_image_ocr_needed(page)
+            pk_corrupt=market=="pk" and body.count("\ufffd")>=4 and body.count("\ufffd")>=len(body)*.01
+            if force_ocr or corrupt_legacy or pk_image or pk_corrupt or len(body.strip()) < 20:
                 try:
                     lang = LANG.get(market,"eng")
                     if available is None:
@@ -155,11 +170,16 @@ def pdf_text(data, market, *, force_ocr=False, vertical_jp=False):
                         cmd=["tesseract","stdin","stdout","-l","jpn_vert","--psm","5"]
                     else:
                         image = subprocess.check_output(["pdftoppm", "-f", str(number), "-l", str(number),
-                                                         "-singlefile", "-r", "160", "-png", str(path)], timeout=45)
+                                                         "-singlefile", "-r", "250" if pk_image or pk_corrupt else "160", "-png", str(path)], timeout=45)
                         cmd=["tesseract", "stdin", "stdout", "-l", lang + "+eng" if lang!="eng" else "eng"]
                     text = subprocess.check_output(cmd,input=image,timeout=90,stderr=subprocess.DEVNULL,
                                                    env=dict(os.environ,OMP_THREAD_LIMIT="1")).decode().strip()
-                    body = "[OCR] " + text if text else "[OCR unresolved] " + body
+                    if (pk_image or pk_corrupt) and len(body.strip())>=20:
+                        # Mixed page: keep native question and separately OCR
+                        # scanned reply; a failed or short scan stays a gap.
+                        body += "\n[OCR supplement] " + text if len(text.strip())>=20 else "\n[OCR unresolved] " + text
+                    else:
+                        body = "[OCR] " + text if text else "[OCR unresolved] " + body
                     if market=="th":body=normalize_thai_text(body)
                 except (OSError, subprocess.SubprocessError, UnicodeError):
                     body = "[OCR unresolved] " + body
@@ -1122,7 +1142,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         if jp_question:
             yield "body",url,listing_title,question_stamp(url,body,listing_published),body
             return
-        from .sa_pk import pakistan_senate_pdf
+        from .sa_pk import pakistan_senate_pdf,na_question_pdf
+        pk_na=na_question_pdf(url,body,listing_title,listing_published)
+        if pk_na is not None:
+            yield from pk_na
+            return
         pk_senate=pakistan_senate_pdf(url,body,listing_title,listing_published)
         if pk_senate is not None:
             yield from pk_senate
@@ -1245,6 +1269,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
     executive=executive_parse(url,soup,detail,since,until,listing_published,listing_title)
     if executive is not None:
         yield from executive
+        return
+    from .sa_pk import na_questions_listing
+    pk_na=na_questions_listing(url,soup,since) if not detail else None
+    if pk_na is not None:
+        yield from pk_na
         return
     from .id_dpr import parse as dpr_parse
     dpr=dpr_parse(url,soup,detail,since,until,listing_published)
