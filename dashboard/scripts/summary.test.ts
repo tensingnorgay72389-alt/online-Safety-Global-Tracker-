@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,413);assert.equal(events.length,2685+positionEvidence.length)
+assert.equal(historical.length,414);assert.equal(events.length,2695+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,137)
@@ -408,3 +408,12 @@ const npAudit=JSON.parse(readFileSync(new URL('../src/explore/nepalVerbatimAudit
 assert.equal(npAudit.rows.length,141)
 assert.equal(npAudit.rows.reduce((n:number,r:{pages:number})=>n+r.pages,0),9995)
 assert.equal(npAudit.rows.filter((r:{published_at:string|null})=>!r.published_at).length,3)
+
+// Original Nepal Film Bill and committee-level changes: do not treat draft as an operative law.
+assert.ok(historical.find(x=>x.id==='NP-NA-FILM-2081')?.status.includes('not enacted'))
+assert.ok(detailedLaws['NP-NA-FILM-2081'].points.some(p=>p.provision.includes('17')&&p.text.includes('license')))
+assert.ok(detailedLaws['NP-NA-FILM-2081'].points.some(p=>p.text.includes('NPR500,000')))
+assert.equal(byID.get('NP-HR-20261207-SHRESTHA-ONLINE-FILM')?.instrument,'NP-NA-FILM-2081')
+assert.equal(related(byID.get('NP-FILM-SHAKYA-20250623')!).length,0)
+assert.ok(byID.get('NP-NA-PARIYAR-20260909')?.stance==='')
+for (const id of ['NP-FILM-SHAKYA-20250623','NP-FILM-GURUNG-20250623','NP-NA-KOIRALA-20250223','NP-NA-JHA-20260803','NP-NA-DANGAL-20260909','NP-NA-PARIYAR-20260909']) assert.ok(byID.has(id)&&!weekly(byID.get(id)!))
