@@ -88,6 +88,11 @@ def windows(span: Window):
         cursor = hi
 
 def archive_indexed(url):
+    from .sg_hansard import ORDER
+    if url==ORDER:return "Singapore public Order Papers census and individually dated full Hansard reports; independent sitting calendar and attachments remain to verify"
+    from .ep_politics import MEETINGS, QUESTIONS
+    if url==MEETINGS:return 'European Parliament year-indexed plenary sitting census; actual full linked verbatim reports and independent calendar checks required'
+    if url==QUESTIONS:return 'European Parliament annual question ID census and individually linked dated answers; metadata is not a full review'
     p=urlsplit(url); host=p.hostname; path=p.path.lower().rstrip('/')
     # Existing native adapters have verified date-bearing catalogue / pagination
     # parsing but no distinct date seed. Run once per requested interval,
@@ -526,7 +531,9 @@ def main(argv=None):
         else:print(json.dumps(summary(db),ensure_ascii=False,indent=2))
         db.close()
         return
-    agenda=plan(registry(),span,set(args.market or []),set(args.source or []),args.sample_index)
+    from .ep_politics import QUESTIONS
+    sources=registry()+[Source("eu","parliament","European Parliament historical question and answer archive",QUESTIONS)]
+    agenda=plan(sources,span,set(args.market or []),set(args.source or []),args.sample_index)
     if not args.execute:
         print(json.dumps(agenda,ensure_ascii=False,indent=2))
         return

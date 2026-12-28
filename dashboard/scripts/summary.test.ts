@@ -13,7 +13,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,163);assert.equal(events.length,1307)
+assert.equal(historical.length,163);assert.equal(events.length,1493)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,87)
@@ -247,3 +247,16 @@ assert.ok(politics['IN-RS267-3900-A'].text.includes('No proposed game-play time 
 
 assert.equal(related(byID.get('CA-SEN62-CUZNER-BANS-Q')!).find(x=>x.kind==='Response')?.id,'CA-SEN62-CUZNER-BANS-A')
 assert.ok(politics['BR-ECA-EMP15-20250820-ROSARIO'].source.startsWith('https://'))
+
+// Second two-year tranche: no new alert; explicit actual and collective replies.
+assert.ok(politics['SG-V6-20260304-4-SUP-Q'].text.includes('gacha'))
+assert.ok(verifiedGovernmentLinks['SG-V6-20260304-4-SUP-A'].includes('SG-V6-20260304-4-SUP-Q'))
+assert.ok(politics['MY-V6-20261124-AI-1-A'].text.includes('incident reporting'))
+assert.ok(politics['EU-V6-004963-A'].text.includes('No blanket virtual-currency ban'))
+assert.equal(verifiedGovernmentLinks['EU-V6-004826-A'].length,5)
+assert.equal(verifiedGovernmentLinks['EU-V6-PL-20261006-VIRKKUNEN-CLOSE'].length,5)
+assert.ok(politics['EU-V6-PL-20261006-VIRKKUNEN-OPEN'].text.includes('proposed, not enacted'))
+assert.ok(politics['MX-SEN-IEPS-20251028-MICHER'].text.includes('Defended'))
+assert.ok(politics['MX-SEN-IEPS-20251028-COLOSIO'].text.includes('Opposed'))
+assert.equal(events.filter(e=>e.id==='ID-ROBLOX-TUNAS-20260430').length,1)
+assert.ok(byID.get('ID-ROBLOX-TUNAS-20260430')?.summary.includes('not a fine'))

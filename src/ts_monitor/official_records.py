@@ -47,6 +47,9 @@ def request_url(url):
 
 
 def fetch(url):
+    from .sg_hansard import special_fetch as sg_fetch
+    singapore=sg_fetch(url)
+    if singapore is not None:return singapore
     from .th_house import special_fetch as house_fetch
     thai_house=house_fetch(url)
     if thai_house is not None:return thai_house
@@ -66,10 +69,14 @@ def fetch(url):
         headers.update({"Accept":"application/json","Referer":"https://lis.senate.go.th/dashboards/internet2s"})
     elif urlsplit(url).netloc=="lis.senate.go.th" and urlsplit(url).path.startswith(("/api/download/2/","/api/download-int-followup/")):
         headers.update({"Referer":"https://lis.senate.go.th/dashboards/internet2s"})
+    from .ep_politics import recognized as ep_api, empty_response as ep_empty
+    if ep_api(url):headers["Accept"]="application/ld+json"
     for attempt in range(3):
         try:
             request = Request(request_url(url), headers=headers)
             with urlopen(request, timeout=18) as response:
+                if response.status==204 and ep_empty(url):
+                    return response.geturl(), b'{"data":[]}', "application/json"
                 data = response.read(24_000_001)
                 if len(data) > 24_000_000:
                     raise ValueError("large_file")
@@ -211,6 +218,9 @@ def index_urls(source, since, until):
             result.append(u._replace(query=urlencode(dict(day=current.day,month=current.month,year=current.year,edicion=ed))).geturl())
             current-=timedelta(days=1)
         return result
+    from .ep_politics import windows as ep_windows
+    ep=ep_windows(source.url,since,until)
+    if ep is not None:return ep
     from .uk_legislation import windows as uk_windows
     uk=uk_windows(source.url,since,until)
     if uk is not None:return uk
@@ -1004,6 +1014,20 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             data=stream.read(24_000_001)
         if len(data)>24_000_000:
             raise ValueError("large_file")
+    from .sg_hansard import response as sg_response
+    sg=sg_response(url,data)
+    if sg is not None:
+        yield from sg
+        return
+    from .ep_politics import response as ep_response, recognized as ep_api, PDF_HOSTS as ep_pdf_hosts
+    if ep_api(url):
+        yield from ep_response(url,data,since,until)
+        return
+    if source.market=="eu" and ep_api(source.url) and (mime=="application/pdf" or data.startswith(b"%PDF")):
+        if urlsplit(url).hostname not in ep_pdf_hosts or not listing_published or not listing_title:
+            raise ValueError("index_layout_changed")
+        yield "body",url,listing_title,listing_published,pdf_text(data,source.market)
+        return
     from .uk_legislation import feed as uk_feed,body as uk_body
     uk=uk_body(url,data,listing_title,listing_published) if detail else uk_feed(url,data)
     if uk is not None:
@@ -1179,6 +1203,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
     pids=pids_detail(url,soup) if detail else pids_list(url,soup,since)
     if pids is not None:
         yield from pids
+        return
+    from .sg_hansard import catalogue as sg_catalogue
+    sg=sg_catalogue(url,soup,since,until)
+    if sg is not None:
+        yield from sg
         return
     from .my_hansard import catalogue as my_hansard_catalogue,detail as my_hansard_detail
     malaysia_hansard=my_hansard_detail(url,soup) if detail else my_hansard_catalogue(url,soup,since,until)

@@ -2335,12 +2335,12 @@
   "historical_politics": {
     "from": "2024-12-28",
     "through": "2026-12-27",
-    "routes": 887,
-    "jobs": 2854,
-    "native_markets": 14,
-    "index_only": 841,
+    "routes": 891,
+    "jobs": 2857,
+    "native_markets": 16,
+    "index_only": 842,
     "date_addressable": 24,
-    "archive_indexed": 19,
+    "archive_indexed": 22,
     "session_routed": 1,
     "session_limited": 2,
     "certified": 0,
@@ -2388,10 +2388,10 @@
       "verified_reply_sets": 3,
       "note": "Actual Nepal state parliamentary indexed full sitting 39 and withdrawal motion, 16 named interventions/collective ministerial reply; Thailand official Senate sitting report and signed question plus minister statements. Some direct transcript servers unavailable; broadcaster-only sources labelled."
     },
-    "curated_new_political": 153,
-    "upgraded_political": 17,
-    "verified_reply_sets": 58,
-    "note": "Bounded initial backtracking only. Raw public corpus and local review decisions remain private. No historical alert, paid account, or production refresh. Whole two-year collection and public social-account monitoring remain incomplete.",
+    "curated_new_political": 339,
+    "upgraded_political": 18,
+    "verified_reply_sets": 110,
+    "note": "Two bounded historical tranches, retaining actual complete source bodies privately before focused named review. Full corpus processing, committees, public X and LinkedIn monitoring and remaining priority markets are incomplete. Historical additions never trigger a new alert and do not extend the rolling weekly update.",
     "brazil_canada": {
       "brazil_named": 15,
       "canada_named": 17,
@@ -2401,6 +2401,105 @@
       "canada_written_question_windows": 2,
       "paired_replies": 8,
       "note": "Brazil actual 20 Aug 2025 full plenary stenographic record, signed gaming/loot-box amendments and a signed ministerial written reply; ministerial hearing full transcript unavailable (504), two written requests lack substantive responses. Canada official Senate debates and House committee transcripts; actual Senate replies including chat-enabled gaming scope. Two written-question activity windows paginated, no in-scope replies verified there."
+    },
+    "sg_malaysia": {
+      "MY": {
+        "catalogue_sittings": 151,
+        "body_sittings": 151,
+        "speech_turns": 100523,
+        "final_label": 1,
+        "keyword_hits_by_category": {
+          "AGE": 101,
+          "PLATFORM": 80,
+          "GAMES": 107,
+          "COMPANION": 27
+        },
+        "notes": "All catalogue-listed lower-house sittings fetched; most carry draft flag. No claim about committees outside chamber or missing source dates. Keyword screening is broad but manual review bounded.",
+        "senate": {
+          "catalogue_sittings": 58,
+          "body_sittings": 58,
+          "speech_turns": 25842,
+          "final_label": 21,
+          "keyword_hits_by_category": {
+            "PLATFORM": 30,
+            "AGE": 33,
+            "GAMES": 32,
+            "COMPANION": 11
+          },
+          "catalogue_last_date": "2026-08-04",
+          "notes": "All 58 catalogue-listed Senate sittings fetched, but catalogue stops August 4 2026; no claim about late-2026 upper-house source coverage."
+        }
+      },
+      "SG": {
+        "sitemap_candidates_attempted": 137,
+        "sitemap_bodies": 137,
+        "sitemap_in_window": 74,
+        "parliament_reports_attempted": 57,
+        "full_reports": 56,
+        "body_sections": 6022,
+        "notes": "137/137 official ministry candidate documents fetched, 74 in date range. 56/56 unique dated parliamentary sittings in independently collected official Order Paper catalogue fetched as full Hansard JSON; 6,022 full speech/Q&A sections retained privately. One additional candidate outside Order Paper census (2026-01-17, Saturday) failed HTTP 500. Official Votes and Proceedings index shows 628 records but date/offset/limit POST did not change first 10 records; independent votes census not certified. The order paper list ends 2026-11-04; December sittings and committee hearings not independently certified. Manual curated review is bounded and no new records were published from the additional 19 sitting bodies. Separate parliamentary report PDFs, annexures, attachments, vernacular records, and committee materials have not been independently retrieved/completeness-certified against the HTML body corpus.",
+        "order_paper_catalogue_records": 2177,
+        "order_paper_period_documents": 71,
+        "order_paper_period_sittings": 56,
+        "order_paper_full_reports": 56,
+        "order_paper_2025_reports": 26,
+        "order_paper_2026_reports": 30,
+        "order_paper_latest": "2026-11-04",
+        "votes_proceedings_catalogue_total": 628,
+        "votes_proceedings_initial_page_records": 10
+      }
+    },
+    "ph_vietnam": {
+      "VN": {
+        "verified": "Official National Assembly indexed records, Ministry of Science and Technology full articles for 21 Nov 2025 group deliberations and 27 Nov 2025 AI Law plenary. Named minister collective reply linked to attributed plenary contributions, not individual responses. Three gaming-related legislative statements through official Culture Ministry/Assembly and Trade ministry newspaper. October and November 2026 child-protection debate reports.",
+        "gaps": [
+          "Official quochoi pages direct delivery often inaccessible/zero readable lines, some evidence retrieved via source-indexed full passage and ministry republication.",
+          "No full two-year sitting corpus or national parliamentary written-question index retrieved; these are verified date-bounded positive cases, not comprehensive recall.",
+          "Mock Children’s National Assembly 5–6 December 2026 not counted as actual legislators.",
+          "No additional verified specific government replies to individual gaming, child or companion questions; collective 27 Nov response retained as such."
+        ],
+        "additional_regulator": "Official Culture Ministry 12 March and 29 December 2025 compliance statements; government game portal 5 June 2026 attributed game-industry policy position. Separate from parliamentary debate; no provider enforcement inferred."
+      },
+      "PH": {
+        "verified": "Official House communications releases 10173/10274 and House legislative status for child safety and game access; direct Senate bill 2299 and resolution 67 signed proposal + official Senate docket; government PNA/PIA named ministers and actual August 20 committee hearing attributed CICC remarks. Official April 14 Roblox inquiry photo confirms meeting but not individual views; retained as lead.",
+        "gaps": [
+          "No complete two-year House/Senate signed transcript retrieval in this bounded tranche; prior September 7 SMART Kids journal already present and deduplicated.",
+          "No individual government Q&A pairing newly verified; identified actual named official hearing contribution without a question link.",
+          "Some web official press URLs returned inaccessible but search index contained direct official text; no inference from generic titles or attendance."
+        ],
+        "additional_index_check": "House Congressional Record 4 August 2026 retrieved indexed official PDF (https://docs.congress.hrep.online/legisdocs/congrec/20th/2nd/20CRS2RS-VOL1-20260804.pdf#page=40), confirms existing HB10486 sponsor/first-reading document; not counted as new position. Official committee docket surfaced related SAFE Kids consolidated measures; no complete two-year corpus claimed."
+      }
+    },
+    "mx_indonesia": {
+      "MX": {
+        "actual": "Eight PAN speaker-published intervention pages directly retrieved, six executive stenographic press conferences directly retrieved; indexed official SIL sessions and proposal pages preserved privately as excerpts (direct SIL/Chamber/Gaceta fetches HTTP 503). Cross-party gaming-tax positions include opposition and governing-coalition speakers.",
+        "limitations": "No complete congressional chamber transcript or direct actual parliamentary government reply recovered. Executive press Q&A labelled statements, not government answers to legislators. March/April/Nov/Dec child safety bill versions may be the same initiative; no separate duplicate draft IDs added."
+      },
+      "ID": {
+        "actual": "Official named DPR Parliamentaria articles directly retrieved; State Secretariat minister releases and BPSDM official gaming addiction launch report directly retrieved. Official DPR TV meeting pages Feb 4 and May 25 and YouTube player metadata returned 200; caption track was advertised but actual public caption responses were empty.",
+        "limitations": "Direct DPR risalah, archive, PPID routes and Komdigi premier news pages returned HTTP 403; InfoPublik ministry-release mirrors returned HTTP 503, with official indexed text preserved. Missing full committee minutes, written question/reply register, and verified replies. Separate ministry comments are not linked as parliamentary replies."
+      }
+    },
+    "eu": {
+      "plenary_index_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "plenary_sittings": 107,
+      "full_plenary_pdfs": 107,
+      "plenary_pdf_bytes": 156971764,
+      "plenary_text_characters": 62195530,
+      "question_metadata_2024": 4,
+      "question_metadata_2025": 4854,
+      "question_metadata_2026": 5022,
+      "question_metadata_total": 9880,
+      "question_2026_page_requests": 6,
+      "question_groups_reviewed": 15,
+      "question_answer_pdf_bodies": 30,
+      "named_records": 48,
+      "linked_response_sets": 18,
+      "note": "All 107 dated plenary sittings listed within the two-year window returned actual multilingual full verbatim PDFs; independent committee calendar and translations remain gaps. Annual 2024/25 published question datasets expose dates/titles/names, while 2026 API exposes 5,022 unique question IDs only, without individual date/body verification. Fifteen selected question and response pairs were independently retrieved, including one original German question. The full plenary corpus is not all manually classified. Questions and answers are independently dated; older questions can have newer replies. No full certification."
     }
   }
 }
