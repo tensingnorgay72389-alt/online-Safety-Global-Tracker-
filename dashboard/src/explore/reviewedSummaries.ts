@@ -21102,7 +21102,7 @@ Object.assign(detailedLaws,{
       },
       {
         "title": "Separate Snap appeal",
-        "url": "https://media.ca11.uscourts.gov/opinions/unpub/files/202512814.pdf"
+        "url": "https://media.ca11.uscourts.gov/opinions/pub/files/202512814.pdf"
       }
     ]
   },
@@ -22604,7 +22604,7 @@ Object.assign(detailedLaws,{
     ]
   },
   "PK-REVIEW-AI-POLICY-2025": {
-    "source": "https://moitt.gov.pk/SiteImage/Misc/files/National%20AI%20Policy.pdf",
+    "source": "https://www.moitt.gov.pk/SiteImage/Policies/National%20AI%20Policy.pdf",
     "scope": "Approved National AI Policy; policy goals/framework, not enacted operator-specific risk or companion legislation.",
     "authority": "Pakistan Ministry of IT and Telecom; planned AI Council and Directorate",
     "tierNote": "Cabinet announcement 30 Jul 2025; ministry approved register 31 Jul. High-impact references, no enacted numerical tiers or statutory obligations from policy itself.",

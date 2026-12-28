@@ -2557,6 +2557,22 @@
     "https://www.cao.go.jp/minister/2602_k_onoda/kaiken/20260616kaiken.html": {
       "state": "verified_document",
       "note": "Official Cabinet Office 16 June 2026 ministerial press conference body, directly retrieved; prior IP Plan context, not consultation notice."
+    },
+    "https://www.moitt.gov.pk/SiteImage/Policies/National%20AI%20Policy.pdf": {
+      "state": "verified_document",
+      "note": "Direct official 437,575-byte PDF, National Artificial Intelligence Policy 2025 title and body matched; ministry register shows approved 31 July 2025."
+    },
+    "https://media.ca11.uscourts.gov/opinions/pub/files/202512814.pdf": {
+      "state": "verified_document",
+      "note": "Direct official 23-page published opinion 25-12814, 14 October 2026, Snap Inc.; vacated injunction denial and reversed denial of remand, remanded to state court. Not a merits finding."
+    },
+    "https://media.ca11.uscourts.gov/opinions/unpub/files/202512814.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Old unpublished PDF route returned 404; exact published opinion now linked instead."
+    },
+    "https://moitt.gov.pk/SiteImage/Misc/files/National%20AI%20Policy.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Old Misc file path returned 404; actual 2025 policy PDF recovered from official Policies path."
     }
   },
   "limitations": "Exact candidate locators are not all individually browser-verified. Access restrictions, official search portals, and incomplete evidence are distinct from broken links. This is a focused repair, not complete global URL certification.",
@@ -2583,5 +2599,22 @@
       "not_attempted_after_publisher_terms_manual_only": 12
     },
     "note": "Completed bounded direct-link accessibility audit of the pre-expansion priority-market inventory. 1,400 requests attempted; 300 not attempted after access restrictions or publisher manual-only guidance. 759 HTML bodies and 309 PDF headers retrieved, 27 machine responses and 126 viewer/short responses; 179 failed/restricted responses including eight HTTP 404s. A retrieved body is not proof of matching content, and blocked access here does not establish a dead link. Newly added endpoints are outside this original manifest; exact document-content checks and repairs are tracked separately."
+  },
+  "deltaAudit": {
+    "variants": 747,
+    "eligibleNetworkDocuments": 357,
+    "attempted": 345,
+    "counts": {
+      "network_error": 11,
+      "html_body_needs_semantic_review": 148,
+      "http_failure": 35,
+      "document_pdf_header": 40,
+      "restricted": 9,
+      "not_found": 3,
+      "generic_or_short_body": 30,
+      "not_attempted_after_restricted": 12,
+      "machine_body": 69
+    },
+    "note": "273 variants already shared a previously tested network document, 96 on previously restricted publisher hosts, 20 duplicate fragments of new documents and one publisher manual-only were excluded from the new request list. The remaining eligible documents were processed with same-host limits; restrictions stop subsequent requests. Document retrieval is not semantic confirmation of every citation fragment. Two inaccessible originals were replaced with directly retrieved official Florida appellate opinion and Pakistan approved AI policy PDFs; Japan now has verified supplemental Cabinet Office sources."
   }
 }
