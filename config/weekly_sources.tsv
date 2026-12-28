@@ -417,7 +417,7 @@ th	debates	Thai House native term 27 verbatim reports index	https://msbis.parlia
 pk	questions	Pakistan National Assembly questions and answers	https://www.na.gov.pk/en/questions.php
 pk	debates	Pakistan National Assembly debates	https://www.na.gov.pk/en/debates.php
 pk	newsroom	Radio Pakistan government broadcaster national archive	https://www.radio.gov.pk/national
-np	debates	Nepal National Assembly verbatim report index	https://na.parliament.gov.np/np/verbatims
+np	debates	Nepal House of Representatives verbatim report API	https://hr.parliament.gov.np/api/v1/verbatims
 np	debates	Nepal National Assembly verbatim report API	https://na.parliament.gov.np/api/v1/verbatims
 kh	debates	Cambodia Senate official sitting index	https://senate.gov.kh/about-senate/senate-session/
 kh	debates	Cambodia Senate official report index	https://senate.gov.kh/report/

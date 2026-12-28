@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { availablePropositions, classifyExplicitStance, spectrumRows, instrumentStance } from '../src/explore/spectrumModel.ts'
+import { availablePropositions, classifyExplicitStance, spectrumRows, instrumentStance, spectrumSourceAccepted } from '../src/explore/spectrumModel.ts'
 import type { Actor, Item } from '../src/explore/model.ts'
 const names = new Map([['law1',{name:'Policy A'}], ['law2',{name:'Policy B'}]])
 const actors: Actor[] = ['A','B','C','D','E','F'].map(id => ({id, name:id, market:'AU', roles:[], refs:[], type:'Person'}))
@@ -40,3 +40,26 @@ const duplicate = {...records[0],id:'duplicate'}
 assert.equal(spectrumRows(actors,[...records,duplicate],whole,safe).find(x=>x.actor.id==='A')?.evidence.length,1)
 const varyingStrength = [event('s','A','Strongly supports bill'),event('q','A','Qualified support for provision')]
 assert.equal(spectrumRows(actors,varyingStrength,exact,safe).find(x=>x.actor.id==='A')?.band,'Qualified support')
+
+const apURL='https://apnews.com/article/example'
+const checkPrimary = (s:string) => safe(s) && !s.includes('apnews.com')
+const checkCanonical = (s:string) => safe(s) ? s : ''
+const sourceCheck=(url:string, item?:Item)=>spectrumSourceAccepted(url,item,checkPrimary,checkCanonical)
+const plainAP=event('ap','A','Supports bill','Test proposal','law1','Statement',apURL)
+const reviewedAP={...plainAP, id:'verified-ap', stanceEvidence:'media-report' as const}
+assert.equal(availablePropositions([plainAP],new Set(['A']),names,sourceCheck).length,0)
+const apProposition=availablePropositions([reviewedAP],new Set(['A']),names,sourceCheck).find(p=>p.mode==='exact')!
+assert.ok(apProposition)
+assert.equal(spectrumRows(actors,[plainAP,reviewedAP],apProposition,sourceCheck).find(x=>x.actor.id==='A')?.band,'Supportive')
+assert.equal(sourceCheck('http://apnews.com/a',reviewedAP),false)
+assert.equal(sourceCheck('javascript:alert(1)',reviewedAP),false)
+
+import { mediaAuditSummary, mediaAuditRows } from '../src/explore/mediaEvidenceAudit.ts'
+import mediaData from '../src/explore/mediaSpectrumEvidence.json' with {type:'json'}
+assert.deepEqual(mediaAuditSummary,{marketsSearched:22,marketsWithEvidence:21,mediaRecords:33,unknown:3,officialRecords:9})
+assert.equal(new Set(mediaData.map(x=>x.id)).size,42)
+assert.equal(mediaAuditRows.find(x=>x.market==='SA')?.interviews,0)
+assert.equal(mediaAuditRows.find(x=>x.market==='SA')?.reports,0)
+assert.match(mediaAuditRows.find(x=>x.market==='SA')!.result,/No additional verified named media evidence/)
+assert.equal(mediaAuditRows.filter(x=>x.unknown===1).map(x=>x.market).sort().join(','),'AE,GB,VN')
+assert.equal(mediaAuditRows.reduce((sum,r)=>sum+r.official,0),9)

@@ -77,6 +77,11 @@ def fetch(url):
     from .sa_pk import pakistan_senate_alias, NA_HOSTS, NA_SELECT
     if urlsplit(url).hostname in NA_HOSTS and urlsplit(url).path==NA_SELECT:
         headers.update({'X-Requested-With':'XMLHttpRequest','Referer':f'https://{urlsplit(url).hostname}/en/questions.php'})
+    from .np_verbatims import key as verbatim_key, alias as verbatim_alias, attachment as verbatim_attachment, API as verbatim_api
+    np_verbatim = verbatim_key(url)
+    np_alias = verbatim_alias(url)
+    if np_verbatim and np_verbatim[1] == verbatim_api:
+        headers["Accept"] = "application/json"
     alias=pakistan_senate_alias(url)
     current=url
     for attempt in range(3):
@@ -92,6 +97,10 @@ def fetch(url):
                     final=urlsplit(response.geturl());expected=urlsplit(url)
                     if final.hostname not in ('senate.gov.pk','www.senate.gov.pk') or final.path!=expected.path or final.query or not data.startswith(b"%PDF"):
                         raise ValueError("index_layout_changed")
+                if np_verbatim and verbatim_key(response.geturl()) != verbatim_key(current):
+                    raise ValueError("index_layout_changed")
+                if verbatim_attachment(url) and response.geturl() != url:
+                    raise ValueError("index_layout_changed")
                 if th_senate_index:
                     if response.geturl()!=url:raise ValueError("index_layout_changed")
                     return url,senate_sanitize(url,data),"application/json"
@@ -109,6 +118,9 @@ def fetch(url):
             # Verified same publisher alias for transient service failure only;
             # never retry another host on 401/403/429 or unrelated record paths.
             if alias and exc.code in (500,502,503,504):current=alias if current==url else url
+            if np_alias and exc.code in (500,502,503,504):
+                current = np_alias if current == url else url
+                headers["Accept"] = "text/html" if current == np_alias else "application/json"
             time.sleep(int(delay) if delay else 2 ** (attempt + 1))
 
 
@@ -1081,6 +1093,20 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
     if au_hansard is not None:
         # Apply exact archive discovery date boundaries.
         yield from au_hansard
+        return
+    from .np_verbatims import catalogue as verbatim_catalogue, key as verbatim_key, attachment as verbatim_attachment
+    if source.market == "np" and verbatim_key(source.url):
+        if not detail:
+            rows = verbatim_catalogue(url, data, since, until)
+            if rows is None:
+                raise ValueError("index_layout_changed")
+            yield from rows
+            return
+        if not verbatim_attachment(url) or not data.startswith(b"%PDF"):
+            raise ValueError("index_layout_changed")
+        if not listing_title or not listing_published:
+            raise ValueError("missing_publication_date")
+        yield "body", url, listing_title, listing_published, pdf_text(data, source.market)
         return
     from .np_parliament import catalogue as np_catalogue
     np_list=np_catalogue(url,data)

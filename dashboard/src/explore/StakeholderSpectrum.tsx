@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import { actorCategories, actorCategory, directory, events, instruments, isPrimary, namedStakeholders, weeklyMarkets, people, related, type Item, type Actor } from './model'
-import { availablePropositions, spectrumBands, spectrumRows, positionInstrument, orderedSpectrumBandCount, spectrumSourceLabel, type SpectrumBand } from './spectrumModel'
+import { actorCategories, actorCategory, directory, events, instruments, isPrimary, canonical, namedStakeholders, weeklyMarkets, people, related, type Item, type Actor } from './model'
+import { availablePropositions, spectrumBands, spectrumRows, positionInstrument, orderedSpectrumBandCount, spectrumSourceLabel, spectrumSourceAccepted, type SpectrumBand } from './spectrumModel'
 import { politics, verifiedGovernmentLinks } from './reviewedSummaries'
 import AuditedSource from './SourceLink'
 import { displayPolicyText, displayProse, formatUSDate } from './presentation'
@@ -10,6 +10,7 @@ import './stakeholderSpectrum.css'
 const colors: Record<SpectrumBand, string> = {
   'Strongly opposed': '#962b32', Opposed: '#b84542', 'Qualified opposition': '#ae6c69', Neutral: '#687382', 'Qualified support': '#608a68', Supportive: '#247451', 'Strongly supportive': '#155d3b', 'Mixed / conditional': '#8b6524', 'Not classified': '#97a0ac',
 }
+const sourceEligible = (url: string, item?: Item) => spectrumSourceAccepted(url, item, isPrimary, canonical)
 const short = (text: string) => text.length > 120 ? text.slice(0,117) + '…' : text
 export default function StakeholderSpectrum({market}: {market: string}) {
   const loc = useLocation()
@@ -23,10 +24,10 @@ export default function StakeholderSpectrum({market}: {market: string}) {
   const instrumentOptions = useMemo(() => [...new Set(rows.filter(e => rosterIds.has(e.actor) && positionInstrument(e) && instruments.has(positionInstrument(e))).map(positionInstrument))].map(id=>[id,instruments.get(id)!.name] as const).sort((a,b)=>a[1].localeCompare(b[1])), [rows,rosterIds])
   const selectedInstrument = instrumentOptions.some(([id])=>id===instrument) ? instrument : ''
   const scoped = selectedInstrument ? rows.filter(e=>positionInstrument(e)===selectedInstrument) : rows
-  const options = availablePropositions(scoped, rosterIds, instruments, isPrimary)
+  const options = availablePropositions(scoped, rosterIds, instruments, sourceEligible)
   const proposition = options.find(x => x.id === choice) || options[0]
   const filtered = role ? roster.filter(a => actorCategory(a) === role) : roster
-  const positions = proposition ? spectrumRows(filtered, scoped, proposition, isPrimary) : []
+  const positions = proposition ? spectrumRows(filtered, scoped, proposition, sourceEligible) : []
   const groups = spectrumBands.map(band => ({band, rows: positions.filter(x => x.band === band)}))
   if (!weeklyMarkets.has(market)) return null
   return <section className="box stakeholder-spectrum" aria-label="Stakeholder policy support spectrum">
@@ -87,7 +88,7 @@ function IssueFocus({actors,rows,market,selectedInstrument}:{actors:Actor[];rows
   function evidenceSource(e:Item) {
     const summary=politics[e.id]
     const url=summary?.source && isPrimary(summary.source) ? summary.source : e.url
-    return isPrimary(url) ? <AuditedSource url={url}/> : <small>Source link not confirmed</small>
+    return sourceEligible(url,e) ? <AuditedSource url={url} label={e.stanceEvidence ? spectrumSourceLabel(e) : undefined}/> : <small>Source link not confirmed</small>
   }
   return <section className="spectrum-focus" aria-label="Stakeholder issue focus">
     <h3>Issue focus and questions · {grouped.length} stakeholders</h3>

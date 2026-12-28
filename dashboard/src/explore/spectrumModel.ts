@@ -7,7 +7,15 @@ export type SpectrumEvidence = { item: Item; band: SpectrumBand; url: string }
 export type SpectrumRow = { actor: Actor; band: SpectrumBand; evidence: SpectrumEvidence[] }
 const normalize = (s: string) => s.normalize('NFKC').trim().replace(/\s+/g, ' ').toLowerCase()
 const question = (e: Item) => /question|petition|procedural|roster/i.test(e.kind) || /^(?:question|request(?:s|ed)? explanation|procedural)/i.test(e.stance)
-const eligible = (e: Item, safe: (url: string) => boolean) => !!e.actor && !!e.proposition.trim() && !!e.stance.trim() && !question(e) && safe(e.url)
+type SourceCheck = (url: string, item?: Item) => boolean
+export function spectrumSourceAccepted(url: string, item: Item | undefined, primarySafe: (url: string) => boolean, canonicalSafe: (url: string) => string) {
+  if (item?.stanceEvidence === 'media-interview' || item?.stanceEvidence === 'media-report') {
+    const safe = canonicalSafe(url)
+    return !!safe && safe.startsWith('https://')
+  }
+  return primarySafe(url)
+}
+const eligible = (e: Item, safe: SourceCheck) => !!e.actor && !!e.proposition.trim() && !!e.stance.trim() && !question(e) && safe(e.url, e)
 const statementKey = (e: Item) => [e.actor, pkey(e), e.date, normalize(e.stance), e.statementKey || e.source || e.url].join('|')
 export const orderedSpectrumBandCount = 7
 export function spectrumSourceLabel(e: Item) {
@@ -45,7 +53,7 @@ export function instrumentStance(e: Item): SpectrumBand {
 export const positionInstrument = (e:Item) => e.instrument || e.relatedInstrument || ''
 const pkey = (e: Item) => 'exact:' + JSON.stringify([positionInstrument(e), normalize(e.proposition)])
 const ikey = (e: Item) => 'instrument:' + positionInstrument(e)
-export function availablePropositions(items: Item[], actorIds: Set<string>, instrumentNames: Map<string, {name: string}>, safe: (url: string) => boolean): SpectrumProposition[] {
+export function availablePropositions(items: Item[], actorIds: Set<string>, instrumentNames: Map<string, {name: string}>, safe: SourceCheck): SpectrumProposition[] {
   const out = new Map<string, SpectrumProposition>()
   const add = (p: SpectrumProposition) => {
     const prior = out.get(p.id)
@@ -68,7 +76,7 @@ export function availablePropositions(items: Item[], actorIds: Set<string>, inst
   }
   return [...out.values()].sort((a,b) => Number(b.mode === 'instrument') - Number(a.mode === 'instrument') || b.evidenceCount - a.evidenceCount || a.label.localeCompare(b.label))
 }
-export function spectrumRows(actors: Actor[], items: Item[], selected: SpectrumProposition, safe: (url: string) => boolean): SpectrumRow[] {
+export function spectrumRows(actors: Actor[], items: Item[], selected: SpectrumProposition, safe: SourceCheck): SpectrumRow[] {
   const eligibleActors = new Map(actors.map(a => [a.id, a]))
   const evidence = new Map<string, SpectrumEvidence[]>()
   const seen = new Set<string>()
