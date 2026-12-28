@@ -17734,3 +17734,274 @@ Object.assign(verifiedGovernmentLinks, {
     "AU-HR-20261123-0389-Q"
   ]
 })
+
+// Actual Australian historical parliamentary evidence; statutory source additions.
+Object.assign(detailedLaws, {
+  "AU-GAME-CLASS-2023": {
+    "source": "https://www.legislation.gov.au/F2023L01424/asmade/2023-10-27/text/original/epub/OEBPS/document_1/document_1.html",
+    "scope": "Classification of computer games under the Classification (Publications, Films and Computer Games) Act 1995. Mandatory classification criteria; not an unqualified platform-wide age-verification duty.",
+    "authority": "Australian Classification Board and state/territory enforcement bodies",
+    "tierNote": "Made 24 October 2023, registered 27 October 2023; commenced 22 September 2024. G/PG, M/MA15+ and R18+ classification thresholds below. M is advice, not a legal under-15 ban. No heat-map change.",
+    "points": [
+      {
+        "sector": "Video games",
+        "provision": "§2; Sch.1 G/PG",
+        "text": "Content including purchases determined by chance or simulated gambling does not qualify for G or PG classification."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Sch.1 M and MA15+",
+        "text": "Games with chance-based in-game purchases, including paid loot boxes, require at least M; simulated gambling is excluded from M and MA15+. M is not recommended for under-15s, unlike legally restricted MA15+."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Sch.1 R18+",
+        "text": "Simulated gambling results in an adult-only R18+ classification; ordinary games are not universally restricted to adults."
+      },
+      {
+        "sector": "Video games",
+        "provision": "List of terms",
+        "text": "Chance-based purchases include goods or services acquired with money or purchasable virtual currencies, items or credits. Paid loot boxes are covered."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official regulator explanation",
+        "url": "https://www.classification.gov.au/classification-ratings/new-classifications-for-gambling-content-video-games"
+      }
+    ]
+  },
+  "AU-GAME-ADVICE-2025": {
+    "source": "https://www.legislation.gov.au/F2025L01538/asmade/2025-12-12/text/original/epub/OEBPS/document_1/document_1.html",
+    "scope": "Prescribed consumer advice accompanying ratings for classified computer games, including gambling-like mechanics and online interactivity.",
+    "authority": "Australian Classification Board",
+    "tierNote": "Made 10 December 2025, registered 12 December; commencement after the specified three-month period, calculated 12 March 2026. Separate from the minimum rating rules.",
+    "points": [
+      {
+        "sector": "Video games",
+        "provision": "Sch.2 M/MA15+/R18+",
+        "text": "Provide applicable consumer advice for purchases linked to chance, including loot boxes, alongside the game classification."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Sch.2 R18+",
+        "text": "Consumer advice identifies high-impact simulated gambling where applicable."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Sch.2 rating categories",
+        "text": "Applicable online interactivity, chat and in-game purchase labels provide consumers information; advice does not establish a standalone platform age gate."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Classification guideline 2023",
+        "url": "https://www.legislation.gov.au/F2023L01424/asmade/2023-10-27/text/original/epub/OEBPS/document_1/document_1.html"
+      }
+    ]
+  },
+  "AU-CHILD-PRIVACY-CODE-2026": {
+    "source": "https://www.legislation.gov.au/F2026L01709/asmade/2026-12-10/text/original/epub/OEBPS/document_1/document_1.html",
+    "scope": "Applicable APP entities providing social media, relevant electronic or designated internet services likely accessed by or primarily concerning children, including covered games/chatbots. Exemptions under ss7–9.",
+    "authority": "Australian Information Commissioner (OAIC)",
+    "tierNote": "Signed 8 December, registered 10 December 2026; begins 10 December 2027 per s2 and issuer. No platform risk-tier system. Child privacy obligations, no heat-map change.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§§11–12",
+        "text": "Reasonably ascertain child status before collecting data unless applying code to all users; destroy sensitive age-check ID material when lawful. Default collection/use/disclosure strictly necessary for service."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§§13–14,16–23",
+        "text": "Child best interests primary; where consent legally required obtain parental consent for under-15s, age-appropriate notice, voluntary/informed/specific consent withdrawable without coercion."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§§25–31",
+        "text": "Child-directed privacy policy and prominent age-appropriate notices; review practices, explain cross-border disclosure and access; age-appropriate direct marketing opt-out."
+      },
+      {
+        "sector": "Video games",
+        "provision": "§38",
+        "text": "Age-appropriate notification of parental mechanisms controlling or monitoring the service, including purchase restrictions and precise geolocation, where provided."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "§§11–14",
+        "text": "Where chatbot service is covered, child-status and necessary-data safeguards apply to processing; no specific companion emotional-safety rule created."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§33–36",
+        "text": "Respond to child access/correction and destruction requests within applicable timeframes (generally 30 days); statutory exceptions apply."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§40–41",
+        "text": "Explain privacy rights and embed prominent child-friendly processes for enquiries, access/correction/destruction requests and complaints."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§43–46",
+        "text": "Where applicable, assess privacy impacts before specified new/changed activities; maintain assessment register and ensure relevant personnel receive privacy education."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official OAIC code register",
+        "url": "https://www.oaic.gov.au/privacy/privacy-registers/privacy-codes/childrens-online-privacy-code"
+      }
+    ]
+  },
+  "AU-FRONTIER-AI-PLAN-2026": {
+    "source": "https://www.minister.industry.gov.au/t-ayres/media/new-australian-ai-safety-and-security-protections",
+    "scope": "Announced intended legislative protections for frontier AI companies; specific statutory thresholds, sanctions and commencement not published in this statement.",
+    "authority": "Proposed targeted AI safety regulator, supported by Australian AI Safety Institute",
+    "tierNote": "Government announced intended legislation 10 November 2026; not enacted or a verified formal consultation. Frontier AI distinguished from general AI services; no precise binding risk thresholds.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Official joint announcement",
+        "text": "Proposes lifecycle safety and security, including controls to assess and manage serious risks."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Official joint announcement",
+        "text": "Proposes independent evaluations and notification of incidents, and maintenance and publication of safety and security frameworks."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Official joint announcement",
+        "text": "Proposes targeted regulator with technical support from AI Safety Institute; protections to evolve with international standards."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Government minister statement",
+        "url": "https://www.minister.industry.gov.au/t-ayres/media/new-australian-ai-safety-and-security-protections"
+      }
+    ]
+  }
+})
+Object.assign(politics, {
+  "AU-MIRROR-20250204-POCOCK-Q": {
+    "text": "Asked why duty-of-care was recommended, pressed government for a timetable, challenged reported delay and urged implementation of penalties equal to five per cent of global annual turnover to make platforms genuinely accountable.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2025-02-04.xml",
+    "basis": "Actual complete available mirrored publisher transcript; original ParlInfo daily source linked; status not independently confirmed; precise turn IDs retained"
+  },
+  "AU-MIRROR-20250204-MCCARTHY-A": {
+    "text": "Reaffirmed commitment to platform duty of care and increased penalties; said consultations continued and government would balance online hate with freedom of speech. Referred questions about legislative timetable and five-per-cent fine to minister; did not commit to exact deadline or penalty formula.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2025-02-04.xml",
+    "basis": "Actual complete available mirrored publisher transcript; original ParlInfo daily source linked; status not independently confirmed; precise turn IDs retained"
+  },
+  "AU-MIRROR-20250205-HANSONYOUNG": {
+    "text": "Supported comprehensively banning online gambling advertising, citing exposure of children to targeted social-media ads and delay after parliamentary inquiry. Offered a pragmatic pathway for online restrictions; urged action before the election.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2025-02-05.xml",
+    "basis": "Actual complete available mirrored publisher transcript; original ParlInfo daily source linked; status not independently confirmed; precise turn IDs retained"
+  },
+  "AU-MIRROR-20250205-GROGAN": {
+    "text": "Opposed the private bill while endorsing stronger safeguards, arguing advertising shifted online and poorly designed rules may cause channel substitution; cited new classification for gambling-like video game content and promised consultation before further legislation.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2025-02-05.xml",
+    "basis": "Actual complete available mirrored publisher transcript; original ParlInfo daily source linked; status not independently confirmed; precise turn IDs retained"
+  },
+  "AU-MIRROR-20250205-DARMANIN": {
+    "text": "Cited concerns about gambling messages reaching children through Roblox and other games; called for evidence-based controls and referenced classification of gambling-like game content as part of reform. Opposed the proposed bill because consultation had revealed policy complexities.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2025-02-05.xml",
+    "basis": "Actual complete available mirrored publisher transcript; original ParlInfo daily source linked; status not independently confirmed; precise turn IDs retained"
+  },
+  "AU-MIRROR-20251029-RYAN": {
+    "text": "Defended gambling harm reduction, stating chance-based paid loot boxes receive minimum M and simulated gambling minimum R18+. Presented these classification changes alongside wagering protections, emphasising continued action to protect young and vulnerable people.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2025-10-29.xml",
+    "basis": "Actual complete available mirrored publisher transcript; original ParlInfo daily source linked; status not independently confirmed; precise turn IDs retained"
+  },
+  "AU-MIRROR-20251029-REPACHOLI": {
+    "text": "Linked gambling harm to mental health and family stress, supported R18+ simulated gambling and M loot-box ratings so parents understand game content, alongside other wagering safeguards.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2025-10-29.xml",
+    "basis": "Actual complete available mirrored publisher transcript; original ParlInfo daily source linked; status not independently confirmed; precise turn IDs retained"
+  },
+  "AU-MIRROR-20251029-BRISKEY": {
+    "text": "Argued online gambling now follows consumers into everyday life; endorsed M ratings for loot boxes and adult-only simulated gambling, explaining classification gives parents information. Supported measured regulation and continued harm reduction.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2025-10-29.xml",
+    "basis": "Actual complete available mirrored publisher transcript; original ParlInfo daily source linked; status not independently confirmed; precise turn IDs retained"
+  },
+  "AU-MIRROR-20260303-WILLCOX": {
+    "text": "Criticised paid random-reward microtransactions as predatory gambling-like mechanics targeting children. Compared social-media penalties with a perceived gaming gap and urged stronger child protections for game monetisation. These are the member’s attributed concerns, not established scientific findings.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-03-03.xml",
+    "basis": "Actual complete available mirrored publisher transcript; original ParlInfo daily source linked; status not independently confirmed; precise turn IDs retained"
+  },
+  "AU-MIRROR-20260323-CHANEY": {
+    "text": "Called for digital duty of care covering AI chatbots, including preventing foreseeable psychological harms; regulators should have technical expertise to disrupt AI-enabled scams and manage disinformation. Supported a better-resourced independent AI Safety Institute.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-03-23.xml",
+    "basis": "Actual complete available mirrored publisher transcript; original ParlInfo daily source linked; status not independently confirmed; precise turn IDs retained"
+  },
+  "AU-MIRROR-20260326-HANSONYOUNG-Q": {
+    "text": "Challenged delay in digital duty legislation after a US verdict on platform addictive designs; sought rights for users of all ages to opt out of harmful recommender algorithms and asked whether government feared political pressure.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-03-26.xml",
+    "basis": "Actual complete available mirrored publisher transcript; original ParlInfo daily source linked; status not independently confirmed; precise turn IDs retained"
+  },
+  "AU-MIRROR-20260326-FARRELL-A": {
+    "text": "Defended Australia’s earlier leadership in youth social-media protections and acknowledged the US verdict against Meta and Google; insisted government was acting for Australians. Did not provide a duty timetable or answer the request for mandatory harmful-algorithm opt-out.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-03-26.xml",
+    "basis": "Actual complete available mirrored publisher transcript; original ParlInfo daily source linked; status not independently confirmed; precise turn IDs retained"
+  },
+  "AU-MIRROR-20260305-STEGGALL-Q": {
+    "text": "Asked for urgent safeguards through truth-in-political-advertising laws and a prohibition on generative AI and deepfakes in political advertising, citing discriminatory misinformation campaigns.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-03-05.xml",
+    "basis": "Actual complete available mirrored publisher transcript; original ParlInfo daily source linked; status not independently confirmed; precise turn IDs retained"
+  },
+  "AU-MIRROR-20260305-ALBANESE-A": {
+    "text": "Offered discussion on referral to the electoral matters committee, emphasised free political expression while combating disinformation and hateful advocacy; did not commit to a specific prohibition.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-03-05.xml",
+    "basis": "Actual complete available mirrored publisher transcript; original ParlInfo daily source linked; status not independently confirmed; precise turn IDs retained"
+  },
+  "AU-MIRROR-20260305-WELLS-A": {
+    "text": "Reported digital-duty consultation closed at the end of 2025 and responses were being reviewed; aimed to enact by year end. Said duty would make platform systems proactively responsible for preventing harms including AI-generated sexual imagery, deepfakes and online hate.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-03-05.xml",
+    "basis": "Actual complete available mirrored publisher transcript; original ParlInfo daily source linked; status not independently confirmed; precise turn IDs retained"
+  },
+  "AU-MIRROR-20260326-WATT": {
+    "text": "Defended eSafety’s role in reporting aggregate minimum-age implementation outcomes; said releasing specific information obtained from providers could prejudice ongoing compliance investigations, emphasising independent regulator oversight.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-03-26.xml",
+    "basis": "Actual complete available mirrored publisher transcript; original ParlInfo daily source linked; status not independently confirmed; precise turn IDs retained"
+  },
+  "AU-MIRROR-20260326-HENDERSON": {
+    "text": "Criticised implementation of age restrictions, questioned reliability of aggregate deactivation counts, warned of circumvention and demanded transparency into algorithmic systems and stronger action on harms beyond age checks.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-03-26.xml",
+    "basis": "Actual complete available mirrored publisher transcript; original ParlInfo daily source linked; status not independently confirmed; precise turn IDs retained"
+  },
+  "AU-MIRROR-20260326-SHOEBRIDGE": {
+    "text": "Requested independent evidence on minimum-age outcomes; warned youth could circumvent controls or migrate to less supervised spaces. Advocated platform duty and choice to opt out of harmful recommendation algorithms.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-03-26.xml",
+    "basis": "Actual complete available mirrored publisher transcript; original ParlInfo daily source linked; status not independently confirmed; precise turn IDs retained"
+  },
+  "AU-MIRROR-20250205-PAYMAN": {
+    "text": "Called for stronger safeguards against children’s exposure to explicit harmful content, criticising inconsistencies between social-media restrictions and access to adult sites.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2025-02-05.xml",
+    "basis": "Actual complete available mirrored publisher transcript; original ParlInfo daily source linked; status not independently confirmed; precise turn IDs retained"
+  },
+  "AU-MIRROR-20250205-GREEN": {
+    "text": "Described proposed phase-two industry codes and an age-assurance trial aimed at limiting children’s access to online explicit material; noted tools to limit adults’ exposure and criminalisation of non-consensual sexual deepfakes. Debate contribution, not a formal ministerial answer.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2025-02-05.xml",
+    "basis": "Actual complete available mirrored publisher transcript; original ParlInfo daily source linked; status not independently confirmed; precise turn IDs retained"
+  },
+  "AU-MIRROR-20250205-WATERS": {
+    "text": "Favoured platform obligations preventing inappropriate sexual material from being recommended to children over an age ban alone; called for education and stronger prevention, supporting action against non-consensual deepfake creation.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2025-02-05.xml",
+    "basis": "Actual complete available mirrored publisher transcript; original ParlInfo daily source linked; status not independently confirmed; precise turn IDs retained"
+  }
+})
+Object.assign(verifiedGovernmentLinks, {
+  "AU-MIRROR-20250204-MCCARTHY-A": [
+    "AU-MIRROR-20250204-POCOCK-Q"
+  ],
+  "AU-MIRROR-20260326-FARRELL-A": [
+    "AU-MIRROR-20260326-HANSONYOUNG-Q"
+  ],
+  "AU-MIRROR-20260305-ALBANESE-A": [
+    "AU-MIRROR-20260305-STEGGALL-Q"
+  ],
+  "AU-MIRROR-20260305-WELLS-A": [
+    "AU-MIRROR-20260305-STEGGALL-Q"
+  ]
+})

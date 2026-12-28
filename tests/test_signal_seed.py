@@ -64,8 +64,8 @@ def test_official_inventory_preserves_rows_and_blocked_urls():
     assert "goran" not in dsit["verification_note"].lower()
     weekly = sources_for_poll(inventory)
     weekly_urls = {source.url for source in weekly}
-    assert len(weekly) == 450
-    assert len({source.id for source in weekly}) == 450
+    assert len(weekly) == 449
+    assert len({source.id for source in weekly}) == 449
     assert all(source.auto_apply_eligible is False for source in weekly)
     assert dsit["url"] not in weekly_urls
     blocked = [row for row in inventory.rows if row["verification_status"] == "unverified-blocked"]

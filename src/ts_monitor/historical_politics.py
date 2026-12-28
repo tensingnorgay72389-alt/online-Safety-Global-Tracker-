@@ -88,6 +88,9 @@ def windows(span: Window):
         cursor = hi
 
 def archive_indexed(url):
+    from .priority_alternatives import archive_source as priority_archive
+    extra=priority_archive(url)
+    if extra:return extra
     from .au_hansard import archive_source as au_archive
     if au_archive(url):return "OpenAustralia independent Hansard mirror, publisher-origin transcripts; all listed dated bodies preserve speech turns and proof status; direct official calendar/committee/written answer verification remains separate"
     from .np_parliament import SEED as np_digital
@@ -549,7 +552,8 @@ def main(argv=None):
         db.close()
         return
     from .ep_politics import QUESTIONS
-    sources=registry()+[Source("eu","parliament","European Parliament historical question and answer archive",QUESTIONS)]
+    from .priority_alternatives import NP_SITEMAP
+    sources=registry()+[Source("eu","parliament","European Parliament historical question and answer archive",QUESTIONS),Source("np","debates_archive","Nepal Digital Parliament independent historical sitemap",NP_SITEMAP)]
     agenda=plan(sources,span,set(args.market or []),set(args.source or []),args.sample_index)
     if not args.execute:
         print(json.dumps(agenda,ensure_ascii=False,indent=2))

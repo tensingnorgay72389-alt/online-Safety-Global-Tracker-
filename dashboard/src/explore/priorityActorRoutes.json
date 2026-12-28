@@ -19,14 +19,14 @@
     "KR": 35,
     "BR": 38,
     "MX": 25,
-    "AE": 20,
+    "AE": 22,
     "PH": 35,
-    "TH": 34,
+    "TH": 40,
     "VN": 23,
-    "KH": 15,
-    "LA": 12,
-    "NP": 28,
-    "PK": 18,
+    "KH": 18,
+    "LA": 14,
+    "NP": 30,
+    "PK": 21,
     "US-AL": 5,
     "US-AR": 4,
     "US-CO": 4,
@@ -46,7 +46,7 @@
     "US-TN": 3,
     "US-UT": 7,
     "US-WA": 4,
-    "SA": 15,
+    "SA": 14,
     "US-AK": 3,
     "US-AZ": 4,
     "US-DE": 5,
@@ -76,8 +76,8 @@
     "US-DC": 4
   },
   "AU": {
-    "note": "Australia was absent from the previous rolling scope. Added to the priority source registry; all four role groups represented, with 17 newly reviewed named political records and two actual parliamentary Q&A pairs. Routes below show a bounded actual transport test, not a full sweep.",
-    "mirror": "Both mirrored 25 November 2026 chamber bodies retrieved: 292 House and 359 Senate speech, continuation and interjection elements. The mirror is an independent reproduction of published Hansard, not an official source, and these files are provisional proofs. Latest mirror sitting 26 November; committees and written answers require independent checking. Historical batch checkpoint: 75/201 listed in-window bodies stored privately (38 House, 37 Senate), 23,986 ordered speech elements. Further collection and review pending; no direct official census certification.",
+    "note": "Australia was absent from prior weekly scope. All four role groups represented: 38 newly reviewed named political records across the two batches, five actual parliamentary Q&A exchanges (one with two responding officials), plus sourced role observations. This is not full political certification.",
+    "mirror": "All 201 in-window files listed by the independent public OpenAustralia reproduction of publisher Hansard acquired: 108 House and 93 Senate, 29,185 and 33,707 ordered speech, continuation and interjection elements (62,892 total); 45 House and 41 Senate explicitly provisional proofs. 5,581 high-priority candidate passages, not all reviewed. Latest mirror sitting 26 November 2026. Independent official calendars, committees and written answer retrieval remain separate gaps.",
     "checks": [
       {
         "name": "Prime Minister media archive",
@@ -192,6 +192,43 @@
       "name": "Australian Information Commissioner media centre",
       "url": "https://www.oaic.gov.au/news/media-centre",
       "result": "HTTP 200, actual media centre"
+    }
+  ],
+  "additionalMarketChecks": [
+    {
+      "market": "TH",
+      "source": "https://msbis.parliament.go.th/ewtadmin/ewt/parliament_report/api_service/meeting_ss_3.php?yearno=27",
+      "note": "All six native term 26/27 minutes, vote, verbatim JSON indexes HTTP200 (664 total references, 353 in window). Verified two actual PDF transfers via established public form: 84,290-byte minutes and 18,403,074-byte verbatim report; full PDF extraction not yet checked. Verbatim term 27 latest May29, minutes Dec14; publication gaps remain."
+    },
+    {
+      "market": "PK",
+      "source": "https://senate.gov.pk/en/debates.php",
+      "note": "Actual Senate archive HTTP200 and two recent original unedited reports downloaded and extracted: December 21 (109,225 text bytes) and December 18 (171,904). Urdu full OCR and House written-question archive remain gaps."
+    },
+    {
+      "market": "NP",
+      "source": "https://digital.parliament.gov.np/sitemap.xml",
+      "note": "Independent sitemap HTTP200, 544 unique meeting detail references. Six actual sampled meeting bodies; three expose 27, 6 and 19 named contribution references. Additional metadata is not speech text; upper chamber verbatim index and API 503. Sitemap is historical-only to avoid repeated weekly downloads."
+    },
+    {
+      "market": "KH",
+      "source": "https://www.trc.gov.kh/en/media/news-releases/",
+      "note": "Telecom regulator listing and selected actual issue body HTTP200. Senate index/report HTTP200 returned rejected-request interstitial, not usable parliamentary evidence. Lower-house official summary retrieved, not verbatim."
+    },
+    {
+      "market": "LA",
+      "source": "https://na.gov.la/feed/",
+      "note": "Official RSS retrieved 20 dated articles with complete embedded body in native parser replay; ministry index and dated article actual HTTP200. Selected parliamentary news and speeches, not full verbatim sitting corpus."
+    },
+    {
+      "market": "SA",
+      "source": "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/News/",
+      "note": "Three actual Shura sitting summaries returned HTTP200. Known-positive 11th sitting included already reviewed child-safety Article 12 proposal and named legislators. No duplicate alert; not complete official debate. SPA disallows automated extraction without prior written approval (https://spa.gov.sa/en/settings/terms-and-conditions), so retained as manual source only."
+    },
+    {
+      "market": "AE",
+      "source": "https://tdra.gov.ae/en/media/press-release",
+      "note": "Official telecom regulator news index and article body HTTP200; official Family Ministry detail retrieved. FNC ministry session list HTML shell loads scripted content, current entries not retrieved, direct FNC 503. No full 2026 transcript established."
     }
   ]
 }
