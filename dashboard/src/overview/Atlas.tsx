@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { getEchartsCountryName } from '../data/isoEchartsMap'
-import { bands, members, type Area, type Market } from './assessments'
+import { bands, type Area, type Market } from './assessments'
 import { excluded, label } from './baseline'
 import states from './states.json'
 
@@ -34,9 +34,16 @@ const views = {
   eu: '-13 -72 50 39',
   us: '-62 6 1030 610',
 }
-const euShapes = members.map(getEchartsCountryName)
-const omitted = excluded.map(getEchartsCountryName)
-type Shape = { name: string; path: string }
+type Shape = { name: string; path: string; point?: [number, number] }
+function smallMarketPoint(feature: Feature): [number,number] | undefined {
+  const polygons = feature.geometry.type === 'Polygon' ? [feature.geometry.coordinates] : feature.geometry.coordinates
+  const points = polygons.flatMap(poly => poly[0] ?? [])
+  if (!points.length) return
+  const xs = points.map(p=>p[0]), ys = points.map(p=>p[1])
+  const left=Math.min(...xs), right=Math.max(...xs), bottom=Math.min(...ys), top=Math.max(...ys)
+  // Make small real polygons legible at world scale without displacing their locations.
+  if (right-left < 2 && top-bottom < 2) return [(left+right)/2,-(bottom+top)/2]
+}
 export default function Atlas({
   area,
   rows,
@@ -65,6 +72,7 @@ export default function Atlas({
           data.features.map((f: Feature) => ({
             name: f.properties.name,
             path: outline(f),
+            point: smallMarketPoint(f),
           })),
         )
       })
@@ -73,7 +81,7 @@ export default function Atlas({
       })
     return () => abort.abort()
   }, [])
-  const shapes = area === 'us' ? Object.values(states) : world
+  const shapes: Shape[] = area === 'us' ? Object.values(states) : world
   const names = new Map(
     rows.map((r) => [
       area === 'us' ? r.name : getEchartsCountryName(r.id) || r.name,
@@ -82,12 +90,7 @@ export default function Atlas({
   )
   const items = shapes.map((s) => ({
     ...s,
-    row:
-      area === 'world' &&
-      euShapes.includes(s.name) &&
-      !(seed && omitted.includes(s.name))
-        ? names.get('European Union')
-        : names.get(s.name),
+    row: names.get(s.name),
   }))
   const active = items.filter((s) => s.row && s.row.id === selected)
   return (
@@ -110,7 +113,7 @@ export default function Atlas({
       </div>
       {tip && rows.includes(tip) && (
         <div className="maptip">
-          {tip.name} · {label(tip.band, seed)}
+          {tip.name} · {seed && excluded.includes(tip.id) ? 'Outside 2026 baseline' : !seed && tip.baselineEvidence ? 'Uncertain: regulatory status not established' : label(tip.band, seed)}
         </div>
       )}
       {error && area !== 'us' && (
@@ -118,7 +121,7 @@ export default function Atlas({
       )}
       <div className="scrollmap">
         <svg
-          role="img"
+          role="group"
           aria-label="Regulation map. All markets can also be selected in the list below."
           viewBox={views[area]}
           style={{ width: zoom * 100 + '%', height: zoom * 100 + '%' }}
@@ -142,6 +145,12 @@ export default function Atlas({
           {items.map(({ name, path, row }, i) => (
             <path
               key={name + i}
+              aria-label={row ? row.name + ': ' + (seed && excluded.includes(row.id) ? 'Outside 2026 baseline' : !seed && row.baselineEvidence ? 'Uncertain: regulatory status not established' : label(row.band, seed)) : undefined}
+              role={row ? 'button' : undefined}
+              tabIndex={row ? 0 : undefined}
+              onFocus={() => setTip(row)}
+              onBlur={() => setTip(undefined)}
+              onKeyDown={(e) => { if (row && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); choose(row.id) } }}
               data-market={row?.id}
               d={path}
               fillRule="evenodd"
@@ -160,7 +169,17 @@ export default function Atlas({
               onClick={() => {
                 if (row) choose(row.id)
               }}
-            />
+            >{row && <title>{row.name}</title>}</path>
+          ))}
+          {area === 'world' && items.filter(s=>s.point && s.row).map(({name,row,point})=>(
+            <circle key={name+'-marker'} data-market-marker={row!.id} aria-hidden="true"
+              cx={point![0]} cy={point![1]} r={0.9}
+              fill={row!.band==='none' ? 'url(#unrated)' : bands[row!.band][1]}
+              stroke={row!.id===selected ? '#00225A' : '#62748a'} strokeWidth={0.8} vectorEffect="non-scaling-stroke"
+              onMouseEnter={()=>setTip(row)} onMouseLeave={()=>setTip(undefined)}
+              onClick={()=>choose(row!.id)} style={{cursor:'pointer'}}>
+              <title>{row!.name}</title>
+            </circle>
           ))}
           {active.map((s) => (
             <path
@@ -175,7 +194,7 @@ export default function Atlas({
           ))}
         </svg>
       </div>
-      <span className="mapkey">White · Outside selection</span>
+      <span className="mapkey">Purple: uncertain or unresolved regulatory status. Pattern: baseline not established. White: outside current selection or market inventory.</span>
     </div>
   )
 }

@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { displayPolicyText } from '../../explore/presentation'
 import type { Market } from '../../types'
 import { OBLIGATION_TYPE_META, PRIORITY_THEME_META } from '../../types'
 import { useData } from '../../context/DataContext'
@@ -22,7 +23,6 @@ export default function MarketDetail({ market: m }: { market: Market }) {
           </h3>
           <p className="text-xs text-slate-500">
             {jurisdiction?.region ? `${jurisdiction.region} · ` : ''}{m.id}
-            {m.locally_edited ? ' · local edit' : ''}
           </p>
         </div>
         <Link
@@ -42,7 +42,7 @@ export default function MarketDetail({ market: m }: { market: Market }) {
           <div>
             <h4 className="text-xs font-semibold text-slate-500 uppercase tracking-wide mb-1">Assessment</h4>
             <p className="text-sm text-slate-700 leading-relaxed whitespace-pre-wrap">
-              {m.assessment_note || 'No assessment note recorded.'}
+              {displayPolicyText(m.assessment_note) || 'Assessment not established.'}
             </p>
           </div>
 

@@ -61,7 +61,7 @@
         "transparency_reporting",
         "user_empowerment"
       ],
-      "assessment_note": "Under-16 social-media minimum-age regime moving toward Dec-2025/2026 commencement; eSafety age-assurance expectations dominate the H1 agenda. Online Safety Amendment (Strengthening Enforcement) Act commenced 12 September 2026. Online Safety Amendment (Digital Duty of Care) Bill 2026 passed both Houses on 25 November 2026 (Royal Assent not listed; still a bill and not in force).",
+      "assessment_note": "Under-16 social-media minimum-age regime moving toward Dec-2025/2026 commencement; eSafety age-assurance expectations dominate the H1 agenda. Online Safety Amendment (Strengthening Enforcement) Act commenced September 12, 2026. Online Safety Amendment (Digital Duty of Care) Bill 2026 passed both Houses on November 25, 2026 (Royal Assent not listed; still a bill and not in force).",
       "source_url": "https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions",
       "updated_at": "2026-11-27T03:52:00Z"
     },
@@ -328,7 +328,7 @@
         "risk_assessment",
         "transparency_reporting"
       ],
-      "assessment_note": "DSA enforcement; child-online-safety and defence-linked tech caution frame the market.",
+      "assessment_note": "DSA enforcement; child-online-safety and defense-linked tech caution frame the market.",
       "source_url": "https://commission.europa.eu/news-and-media/news/digital-services-act-keeping-us-safe-online-2025-09-22_en",
       "updated_at": "2026-07-16T08:02:57Z"
     },
@@ -541,7 +541,7 @@
       "regulatory_severity_band": "high",
       "china_sentiment": 55,
       "china_sentiment_band": "moderate",
-      "china_sentiment_trigger": "Continued app bans/restrictions and data-localisation pressure on Chinese apps",
+      "china_sentiment_trigger": "Continued app bans/restrictions and data-localization pressure on Chinese apps",
       "obligation_ids": [
         "age_assurance",
         "parental_consent",
@@ -552,7 +552,7 @@
         "transparency_reporting",
         "ai_transparency"
       ],
-      "assessment_note": "IT Rules and DPDP Act obligations biting; sustained restriction posture toward Chinese apps is the dominant sentiment driver. Gaming: DPDP Act Rule 10 verifiable parental consent for under-18 applies to game data controllers (in force from ~2027-05-13; not yet a hard floor).",
+      "assessment_note": "IT Rules and DPDP Act obligations biting; sustained restriction posture toward Chinese apps is the dominant sentiment driver. Gaming: DPDP Act Rule 10 verifiable parental consent for under-18 applies to game data controllers (in force from ~May 13, 2027; not yet a hard floor).",
       "source_url": "https://www.meity.gov.in/",
       "updated_at": "2026-07-16T08:02:57Z"
     },
@@ -584,7 +584,7 @@
         "risk_assessment",
         "transparency_reporting"
       ],
-      "assessment_note": "DSA enforcement plus national age-verification app initiative; moderate China posture. Law 5350/2026 prohibiting use of online social networking services by minors under 15 signed 26 October 2026, commencing 1 January 2027 (implementation period).",
+      "assessment_note": "DSA enforcement plus national age-verification app initiative; moderate China posture. Law 5350/2026 prohibiting use of online social networking services by minors under 15 signed October 26, 2026, commencing January 1, 2027 (implementation period).",
       "source_url": "https://commission.europa.eu/news-and-media/news/digital-services-act-keeping-us-safe-online-2025-09-22_en",
       "updated_at": "2026-11-27T03:52:00Z"
     },
@@ -646,7 +646,7 @@
         "risk_assessment",
         "transparency_reporting"
       ],
-      "assessment_note": "Online Safety (Relief and Accountability) Act 2025 (OSRAA): Online Safety Commission commences 29 Jun 2026 with content-removal powers and statutory victim torts. App Distribution Services CoP (effective 1 Apr 2026): app stores must enforce age assurance for under-18. IMDA Online Safety Code, SMS CoP, OCHA, POFMA, PDPA child framework. Enforcement: X & TikTok under Enhanced Supervision (Mar 2026) for CSEA/terrorism detection gaps; first OCHA directive against Meta with S$1M fine (Nov 2025).",
+      "assessment_note": "Online Safety (Relief and Accountability) Act 2025 (OSRAA): Online Safety Commission commences June 29, 2026 with content-removal powers and statutory victim torts. App Distribution Services CoP (effective April 1, 2026): app stores must enforce age assurance for under-18. IMDA Online Safety Code, SMS CoP, OCHA, POFMA, PDPA child framework. Enforcement: X & TikTok under Enhanced Supervision (Mar 2026) for CSEA/terrorism detection gaps; first OCHA directive against Meta with S$1M fine (Nov 2025).",
       "source_url": "https://www.imda.gov.sg/regulations-and-licensing-listing/content-standards-and-classification",
       "updated_at": "2026-07-16T08:02:57Z"
     },
@@ -678,7 +678,7 @@
         "risk_assessment",
         "transparency_reporting"
       ],
-      "assessment_note": "ECA Digital (Law 15,211/2025), effective Mar 2026: hard child-safety code - mandatory age verification, under-16 accounts linked to a guardian, bans infinite scroll/autoplay and profiling-based ads for minors, strict loot-box ban; fines up to R$50M or 10% of revenue. STF platform-liability ruling (Jun 2025) plus ANPD full autonomy (Apr 2026). Enforcement: X banned + fined R$28.6M (2024); Roblox restricted for under-18 over loot boxes (2026). Decree No. 12.880 of 18 March 2026 regulates the ECA Digital.",
+      "assessment_note": "ECA Digital (Law 15,211/2025), effective Mar 2026: hard child-safety code - mandatory age verification, under-16 accounts linked to a guardian, bans infinite scroll/autoplay and profiling-based ads for minors, strict loot-box ban; fines up to R$50M or 10% of revenue. STF platform-liability ruling (Jun 2025) plus ANPD full autonomy (Apr 2026). Enforcement: X banned + fined R$28.6M (2024); Roblox restricted for under-18 over loot boxes (2026). Decree No. 12.880 of March 18, 2026 regulates the ECA Digital.",
       "source_url": "https://www.gov.br/anpd/pt-br",
       "updated_at": "2026-11-27T03:52:00Z"
     },
@@ -1165,7 +1165,7 @@
         "data_protection",
         "content_moderation"
       ],
-      "assessment_note": "Social-media/disinformation law with representative and content duties effective; low China-specific framing. Law No. 7578 amending Law 5651 (under-15 social media ban and game-platform duties) and the Regulation on child-specific segregated social network services and age verification entered into force 1 November 2026.",
+      "assessment_note": "Social-media/disinformation law with representative and content duties effective; low China-specific framing. Law No. 7578 amending Law 5651 (under-15 social media ban and game-platform duties) and the Regulation on child-specific segregated social network services and age verification entered into force November 1, 2026.",
       "source_url": "https://www.resmigazete.gov.tr/",
       "updated_at": "2026-11-27T03:52:00Z"
     },
@@ -1271,7 +1271,7 @@
         "data_protection",
         "content_moderation"
       ],
-      "assessment_note": "Platform-labour and telecom reforms effective; child-safety duties nascent. Decree on safe digital environments for children and adolescents (MX-EDS-2026) published and entered into force 14 October 2026, with a 30-day compliance reporting deadline of 13 November 2026.",
+      "assessment_note": "Platform-labor and telecom reforms effective; child-safety duties nascent. Decree on safe digital environments for children and adolescents (MX-EDS-2026) published and entered into force October 14, 2026, with a 30-day compliance reporting deadline of November 13, 2026.",
       "source_url": "https://www.gtlaw.com/en/insights/2025/1/reform-to-mexicos-federal-labor-law-related-to-digital-platforms",
       "updated_at": "2026-11-27T03:52:00Z"
     },
@@ -1916,7 +1916,7 @@
         "data_protection",
         "content_moderation"
       ],
-      "assessment_note": "Personal-data localisation and content duties effective; low China framing.",
+      "assessment_note": "Personal-data localization and content duties effective; low China framing.",
       "source_url": "https://mitc.uz/en",
       "updated_at": "2026-07-16T08:02:57Z"
     },

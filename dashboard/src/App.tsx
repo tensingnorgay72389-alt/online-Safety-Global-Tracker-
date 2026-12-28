@@ -1,7 +1,7 @@
 import { Suspense, lazy } from 'react'
 import { BrowserRouter, Routes, Route, NavLink } from 'react-router-dom'
 import { DataProvider, useData } from './context/DataContext'
-import { ReviewProvider, useReview } from './context/ReviewContext'
+import { ReviewProvider } from './context/ReviewContext'
 import { FilterProvider } from './context/FilterContext'
 import './styles/index.css'
 
@@ -19,7 +19,7 @@ function formatDate(iso: string | null) {
   if (!iso) return ''
   try {
     return (
-      new Date(iso).toLocaleString('en-GB', {
+      new Date(iso).toLocaleString('en-US', {
         day: 'numeric',
         month: 'long',
         year: 'numeric',
@@ -35,8 +35,7 @@ function formatDate(iso: string | null) {
 }
 
 function Header() {
-  const { lastUpdated, editedCount } = useData()
-  const { decisionCount } = useReview()
+  const { lastUpdated } = useData()
 
   const links = [
     { to: '/', label: 'Overview' },
@@ -107,11 +106,6 @@ function Header() {
           ))}
           <NavLink to="/explore/coverage">Coverage audit</NavLink>
         </nav>
-        {(editedCount > 0 || decisionCount > 0) && (
-          <small>
-            {editedCount} local edits · {decisionCount} decisions
-          </small>
-        )}
         {lastUpdated && (
           <span className="sr-only">
             Register refreshed {formatDate(lastUpdated)}
@@ -129,7 +123,7 @@ function Footer() {
         <div className="flex flex-col sm:flex-row items-center justify-between gap-2 text-sm text-slate-500">
           <p>Global Trust &amp; Safety Dashboard</p>
           <p>
-            158 baseline markets · Historical scores available in Legacy map
+            158 markets · Global policy intelligence
           </p>
         </div>
       </div>

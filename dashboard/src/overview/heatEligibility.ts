@@ -1,3 +1,4 @@
+import { globalEligibility } from './globalHeatmapAssessment.ts'
 // Explicit, reference-specific decisions for the reviewed map. The legal
 // register is broader than this map, and new intake records cannot change a
 // colour until their qualifying duties, status and (for red) enforcement are
@@ -94,5 +95,5 @@ const ai: Record<string, Eligibility> = {
   'e59bbf31477fc834e74ecdf4aada32bd': allow('Binding sector-specific frontier AI developer safety-framework disclosure and reporting statute.'),
 }
 export function eligibility(lens: 'ai'|'safety', ref: string): Eligibility {
-  return (lens === 'ai' ? ai : safety)[ref] || context('Not yet checked against the sector-specific heat-map evidence standard.')
+  return (lens === 'ai' ? ai : safety)[ref] || globalEligibility(lens,ref) || context('Not yet checked against the sector-specific heat-map evidence standard.')
 }

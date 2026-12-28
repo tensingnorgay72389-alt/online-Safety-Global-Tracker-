@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
+import { formatUSDate as formatReportDate } from '../../explore/presentation'
 import { useReview } from '../../context/ReviewContext'
-import { displayText, formatReportDate } from '../../data/signals'
+import { displayText } from '../../data/signals'
 import { approvedSignals, formatConfidence, type ApprovedSignalRecord } from '../../data/reviewQueue.ts'
 import { jurisdictionNames, reviewQueue } from '../../data/reviewQueueData.ts'
 
@@ -101,9 +102,8 @@ function ApprovedEntry({
         <div id={panelId} className="px-4 pb-4 space-y-2 bg-slate-50">
           <p className="text-sm text-slate-800 whitespace-pre-wrap leading-relaxed">{displayText(signal.evidence_extract)}</p>
           {signal.needs_match && (
-            <p className="text-sm text-slate-700">This item still needs a regulation match. It is not on the instrument list.</p>
+            <p className="text-sm text-slate-700">Related instrument not confirmed.</p>
           )}
-          <p className="text-xs text-slate-500">{displayText(signal.weight_rule)}</p>
           {signal.article_url.trim() && (
             <a href={signal.article_url} target="_blank" rel="noreferrer" className="block text-sm text-blue-700 hover:text-blue-900 [overflow-wrap:break-word]">
               {displayText(signal.article_title.trim() || 'Source article')}

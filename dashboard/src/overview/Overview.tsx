@@ -1,12 +1,11 @@
 import {
+  excluded,
   displayMarkets,
   label,
-  provenance,
-  recovered,
-  totals as reconciliation,
   useStartingView,
 } from './baseline'
 import { Comparison } from './Comparison'
+import { displayPolicyText, displayProse, formatUSDate } from '../explore/presentation'
 import { Link } from 'react-router-dom'
 import { useMemo, useState } from 'react'
 import {
@@ -29,17 +28,19 @@ function Details({
   area,
   drill,
   compare,
+  seed,
 }: {
   market: Market
   area: Area
   compare: boolean
+  seed: boolean
   drill: (a: Area) => void
 }) {
   const a = m.review
   return (
     <aside className="evidence" aria-live="polite">
       <div className="eyebrow">
-        {area === 'eu'
+        {m.shared
           ? 'Shared EU framework'
           : area === 'us'
             ? 'State / district'
@@ -51,24 +52,23 @@ function Details({
         Open market profile →
       </Link>
       {compare ? (
-        <Comparison id={m.id} reviewed={a?.band || 'none'} />
+        <Comparison id={m.id} reviewed={a?.band || (m.baselineEvidence ? 'purple' : 'none')} unresolved={!a && !!m.baselineEvidence} />
       ) : (
         <span className="bandlabel">
           <i className={m.band} style={{ backgroundColor: bands[m.band][1] }} />
-          {bands[m.band][0]}
+          {!a && m.baselineEvidence && !seed ? 'Uncertain: regulatory status not established' : label(m.band, seed)}
         </span>
       )}
-      {area === 'eu' && (
+      {m.shared && (
         <p>
-          EU-wide rules only. Domestic laws and enforcement in {m.name} have not
-          been assessed.
+          This rating reflects EU-wide rules. Domestic laws and enforcement in {m.name} may differ. <Link to="/explore/markets/EU">EU profile →</Link>
         </p>
       )}
       {a ? (
         <>
           <h4>{a.scope}</h4>
-          <p>{a.why}</p>
-          <p className="gap"><b>Heat-map eligibility</b> · {a.eligibility.reason}</p>
+          <p>{displayPolicyText(a.why)}</p>
+
           <div className="refs">
             <a href={m.url} target="_blank" rel="noreferrer">
               {m.title} ↗
@@ -82,27 +82,29 @@ function Details({
               </a>
             )}
           </div>
-          <p className="gap">
-            <b>Coverage</b> · {a.gap}
-          </p>
           <small>
             {a.confidence} confidence ·{' '}
             <time dateTime={a.date}>
-              {new Date(a.date).toLocaleDateString('en-GB', {
-                timeZone: 'UTC',
-                day: 'numeric',
-                month: 'short',
-                year: 'numeric',
-              })}
+              {formatUSDate(a.date)}
             </time>
           </small>
         </>
-      ) : (
-        <p>
-          This lens has no reviewed assessment here. The absence of a rating
-          says nothing about the rules in force.
-        </p>
-      )}
+      ) : m.baselineEvidence ? (
+        <>
+          <h4>Current regulatory status not established</h4>
+          <p>{displayPolicyText(m.baselineEvidence.why)}</p>
+          <p>{displayPolicyText(m.baselineEvidence.gap)}</p>
+          {m.baselineEvidence.source && <div className="refs">
+            <span>Legal context</span>
+            <a href={m.baselineEvidence.source} target="_blank" rel="noreferrer">{m.baselineEvidence.title || 'Official source'} ↗</a>
+          </div>}
+          <details>
+            <summary>Coverage and source quality</summary>
+            <p>{displayProse(m.baselineEvidence.coverage)}</p>
+            <Link to="/explore/coverage">View coverage →</Link>
+          </details>
+        </>
+      ) : <p>Regulatory status not established.</p>}
       {a && (
         <p className="sector-note">
           {m.sectors.join(' · ') || 'Sector unspecified'}
@@ -114,7 +116,7 @@ function Details({
             {bands[item.band][0]} · {item.scope}
           </b>
           <p>
-            {item.why} {item.gap} <b>Eligibility:</b> {item.eligibility.reason}
+            {displayPolicyText(item.why)}
           </p>
           <a href={url} target="_blank" rel="noreferrer">
             {title} ↗
@@ -123,12 +125,12 @@ function Details({
       ))}
       {m.contextual.length > 0 && (
         <details>
-          <summary>Context only · excluded from heat-map colour ({m.contextual.length})</summary>
+          <summary>Related policy context ({m.contextual.length})</summary>
           {m.contextual.map(({item,title,url}) => (
             <div className="refs more" key={item.ref}>
               <b>{item.scope}</b>
-              <p>{item.why} {item.gap}</p>
-              <p><b>Why excluded:</b> {item.eligibility.reason}</p>
+              <p>{displayPolicyText(item.why)}</p>
+
               {url && <a href={url} target="_blank" rel="noreferrer">{title} ↗</a>}
             </div>
           ))}
@@ -136,21 +138,20 @@ function Details({
       )}
       {(m.register.length > 0 || m.historical) && (
         <details>
-          <summary>Historical records &amp; leads</summary>
+          <summary>Other instruments</summary>
           <p>
-            Outside this rating and sector filters. Verify current status before
-            use.
+Separate from this regulatory assessment.
           </p>
           {m.historical && (
             <a href={m.historical.source_url} target="_blank" rel="noreferrer">
-              July 2026 legacy record · {m.historical.regulatory_status_label} ↗
+              July 2026 record · {m.historical.regulatory_status_label} ↗
             </a>
           )}
           {m.register.map((r) => (
             <p key={r.id}>
               {r.source_url ? (
                 <a href={r.source_url} target="_blank" rel="noreferrer">
-                  {r.id} ↗
+                  Source ↗
                 </a>
               ) : (
                 r.id
@@ -170,10 +171,10 @@ function Details({
           ))}
         </div>
       )}
-      {area === 'world' && ['US', 'EU'].includes(m.id) && (
+      {area === 'world' && (m.id === 'US' || m.shared) && (
         <button
           className="drill"
-          onClick={() => drill(m.id === 'EU' ? 'eu' : 'us')}
+          onClick={() => drill(m.shared ? 'eu' : 'us')}
         >
           {m.id === 'US' ? 'Explore states + DC' : 'Explore EU members'} →
         </button>
@@ -186,12 +187,11 @@ export default function Overview() {
   const [area, setArea] = useState<Area>('world')
   const [query, setQuery] = useState('')
   const [filter, setFilter] = useState<Band>()
-  const [id, setId] = useState('EU')
+  const [id, setId] = useState('DE')
   const [sector, setSector] = useState<Sector[]>([])
   const [inventory, setInventory] = useState(false)
-  const [requested, setRequested] = useState(true)
+  const [requested, setRequested] = useState(false)
   const seed = useStartingView(lens, area, sector, requested)
-  const canSeed = lens === 'safety' && !sector.length && area !== 'us'
   function mode(value: boolean) {
     setRequested(value)
     setFilter(undefined)
@@ -201,21 +201,23 @@ export default function Overview() {
     }
   }
   const rows = useMemo(
-    () => displayMarkets(area, lens, sector, seed),
+    () => displayMarkets(area === 'world' ? 'inventory' : area, lens, sector, seed),
     [area, lens, sector, seed],
   )
   const all = useMemo(
     () => displayMarkets('inventory', lens, sector, seed),
     [lens, sector, seed],
   )
-  const baseSize = area === 'world' ? 139 : area === 'us' ? 51 : seed ? 20 : 27
+  const baseSize = rows.length
   const match = (r: Market) =>
     [
       r.name,
       r.id,
+      r.shared ? 'European Union EU' : '',
       r.review?.ref,
       r.title,
       r.review?.scope,
+      r.baselineEvidence?.title,
       ...r.related.map((x) => x.title),
       ...r.other.map((x) => x.title),
       ...r.register.map((x) => x.name),
@@ -238,11 +240,11 @@ export default function Overview() {
     setArea(next)
     setFilter(undefined)
     setQuery('')
-    setId(next === 'us' ? 'US-CA' : next === 'eu' ? 'DE' : 'EU')
+    setId(next === 'us' ? 'US-CA' : 'DE')
   }
   function choose(next: string) {
     if (inventory) {
-      setArea(all.find((r) => r.id === next)?.shared ? 'eu' : 'world')
+      setArea('world')
       setQuery('')
       setFilter(undefined)
       setInventory(false)
@@ -263,7 +265,7 @@ export default function Overview() {
           <h1>Regulation heat map</h1>
         </div>
         <span className="asof">
-          {seed ? provenance : 'Reviewed sample · 26 Dec 2026'}
+          {seed ? '2026 baseline' : 'As of December 26, 2026'}
         </span>
       </div>
       <div className="lenses" role="group" aria-label="Regulatory lens">
@@ -292,72 +294,20 @@ export default function Overview() {
               2026 baseline
             </button>
             <button aria-pressed={!seed} onClick={() => mode(false)}>
-              Reviewed evidence
+              Current assessment
             </button>
           </div>
-          <span>
-            {!canSeed
-              ? 'Sector and US state views use reviewed evidence only.'
-              : seed
-                ? 'Historical reference · exact date unspecified · no current legal conclusion'
-                : 'Evidence through 26 Dec 2026 · partial coverage'}
-          </span>
+          <Link to="/explore/coverage">Coverage &amp; source quality →</Link>
         </div>
       )}
-      {seed ? (
-        <section className="reference">
-          <div>
-            <strong>{recovered} of 158 assigned</strong> · {158 - recovered}{' '}
-            unresolved · Reference · 95 coloured (35 red, 38 amber, 15 purple, 7
-            teal) and 63 grey.
-          </div>
-          <details>
-            <summary>Compare the 158-market totals</summary>
-            <table>
-              <thead>
-                <tr>
-                  <th>Category</th>
-                  <th>Reference</th>
-                  <th>Assigned</th>
-                  <th>Gap</th>
-                </tr>
-              </thead>
-              <tbody>
-                {reconciliation.map((x) => (
-                  <tr key={x.band}>
-                    <td>
-                      <i style={{ background: bands[x.band][1] }} />
-                      {bands[x.band][0]}
-                    </td>
-                    <td>{x.reference}</td>
-                    <td>{x.assigned}</td>
-                    <td>{x.missing}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-            <p>
-              The user supplied the 2026 Heat and Tension Mapping reference.
-              Only individually identified markets and the specified 20 EU
-              members receive a colour. The seven excluded EU members are
-              Belgium, Cyprus, Estonia, Latvia, Luxembourg, Malta and Slovenia.
-              US rules vary by state.
-            </p>
-            <p>
-              Hatching marks unresolved assignments. Grey requires explicit
-              evidence. The reviewed view evaluates the available instruments
-              independently. A difference does not establish a legal change.
-            </p>
-          </details>
-        </section>
-      ) : (
-        <p className="scope">
-          {lens === 'ai'
-            ? 'Binding substantive AI obligations and statutory proposals only. General privacy, procurement policy and nonbinding guidance remain context. Independent of the online safety baseline.'
-            : 'Sector-specific social-media, gaming and AI companion access-control, reporting, safety and design duties. General privacy and nonbinding guidance do not change the colour. Sector filters use reviewed applicability only.'}{' '}
-          Enforcement history is limited to the evidence reviewed.
-        </p>
-      )}
+      <p className="scope">
+        {seed
+          ? 'Historical baseline; current legal status may differ.'
+          : lens === 'ai'
+            ? 'Binding AI obligations and statutory proposals. General privacy, procurement policy, and nonbinding guidance are context only.'
+            : 'Sector-specific access controls, reporting, safety, and design duties for social media, video games, and AI companions.'}
+        {lens==='ai' && <> <Link to="/explore/coverage">Coverage &amp; source quality →</Link></>}
+      </p>
       <div className="panel">
         <div className="toolbar">
           <div className="regions" role="group" aria-label="Geographic view">
@@ -414,17 +364,15 @@ export default function Overview() {
               {x}
             </button>
           ))}
-          <span>Match any · reviewed scope</span>
+          <span>Match any sector. Markets without matching evidence remain visible.</span>
         </div>
         <div className="legend-caption">
-          {seed ? 'Assigned map entries' : 'Reviewed map entries'} ·{' '}
+          {seed ? 'Baseline markets' : 'Market assessments'} ·{' '}
           {area === 'world'
-            ? 'EU grouped once'
+            ? '158 markets · EU rules shared'
             : area === 'us'
               ? '50 states and DC'
-              : seed
-                ? '20 reference members'
-                : '27 members · EU law only'}
+              : '27 members · EU law only'}
         </div>
         <div className="legend" role="group" aria-label="Filter by assessment">
           {totals.map(({ band, count }) => (
@@ -451,18 +399,17 @@ export default function Overview() {
               {visible.length} of {baseSize}
             </b>{' '}
             {area === 'eu'
-              ? seed
-                ? 'members · reference'
-                : 'members · EU law only'
+              ? 'members · EU law only'
               : area === 'world'
-                ? 'markets · EU counted once'
+                ? 'markets'
                 : 'states and DC'}{' '}
-            · {visible.filter((r) => r.band !== 'none').length}{' '}
+            · {visible.filter((r) => seed ? r.band !== 'none' : !!r.review).length}{' '}
             {seed
               ? 'assigned'
               : area === 'eu'
                 ? 'with EU coverage'
-                : 'assessed'}
+                : 'source-supported assessments'}
+            {!seed && <> · {visible.filter(r=>!r.review).length} unresolved</>}
           </span>
           {(query || filter || sector.length > 0) && (
             <button
@@ -488,6 +435,7 @@ export default function Overview() {
           {current ? (
             <Details
               compare={lens === 'safety' && !sector.length}
+              seed={seed}
               market={current}
               area={area}
               drill={switchArea}
@@ -499,65 +447,28 @@ export default function Overview() {
           )}
         </div>
         <details>
-          <summary>How to read the colours and counts</summary>
-          <p>
-            Reviewed category definitions apply to the instruments examined.
-            Baseline colours reproduce the reference independently of those
-            checks.
-          </p>
+          <summary>How to read the map</summary>
           {Object.entries(bands).map(([key, [name, , meaning]]) => (
-            <p key={key}>
-              <b>
-                {seed && key === 'none' ? 'Baseline not established' : name}
-              </b>{' '}
-              ·{' '}
-              {seed && key === 'none'
-                ? 'No country assignment in the named reference.'
-                : meaning}
-            </p>
+            <p key={key}><b>{seed && key === 'none' ? 'Baseline not established' : name}</b> · {seed && key === 'none' ? 'No country assignment in the reference.' : displayProse(meaning)}</p>
           ))}
-          <p>
-            Reviewed evidence only. Verified action takes precedence over other
-            binding rules, uncertain enforcement and drafts, in that order. A
-            proposal cannot replace a reviewed binding law. General privacy and nonbinding guidance are context only. Red describes an
-            action under the regime and does not imply enforcement in every
-            covered sector. Grey requires a specific minimal-rules or
-            state-control finding.
-          </p>
-          <p>
-            Sector filters combine any matching reviewed scope. Unspecified
-            sectors and unassessed records appear only under All. General AI
-            duties alone do not imply companion coverage. Historical leads never
-            determine colour.
-          </p>
-          <p>
-            Counts follow the search. Select a colour to isolate it. The 16 July
-            2026 legacy record has 158 markets. Grouping 20 listed EU countries
-            into one gives 139 world entries. The EU view shows 20 members in
-            the reference and 27 in the reviewed view. US states and DC have
-            separate assessments. Neither drilldown adds to world counts.
-          </p>
-          <p>
-            The earlier scores use legal status and severity. They cannot
-            establish enforcement history for either lens. Evidence dates vary.
-            The assessment date records when the sources were reviewed.
-          </p>
+          <p>Purple can also indicate unresolved regulatory status where qualifying evidence is unavailable. Red identifies documented provider-level enforcement. An action under a regime does not establish enforcement in every sector. Select a color to filter the map.</p>
+          <Link to="/explore/coverage">Coverage and methodology →</Link>
         </details>
       </div>
       <section className="directory">
         <h2>Market directory</h2>
-        <div className="regions" role="group" aria-label="Directory scope">
+        {area !== 'world' && <div className="regions" role="group" aria-label="Directory scope">
           <button aria-pressed={!inventory} onClick={() => setInventory(false)}>
             Map selection
           </button>
           <button aria-pressed={inventory} onClick={() => setInventory(true)}>
             158 baseline markets
           </button>
-        </div>
+        </div>}
         <p>
           {directory.length} results ·{' '}
           {inventory
-            ? 'EU countries share the EU rating. Choosing one opens the EU view.'
+            ? 'EU members share the EU-level assessment; domestic rules may differ.'
             : 'Choose a market to inspect the evidence above.'}
         </p>
         <div className="tablewrap">
@@ -566,7 +477,7 @@ export default function Overview() {
               <tr>
                 <th>Market</th>
                 <th>{seed ? '2026 baseline' : 'Assessment'}</th>
-                <th>Reviewed scope</th>
+                <th>Regulatory scope</th>
                 <th>Evidence</th>
               </tr>
             </thead>
@@ -598,16 +509,16 @@ export default function Overview() {
                           className={r.band}
                           style={{ backgroundColor: bands[r.band][1] }}
                         />
-                        {label(r.band, seed)}
+                        {seed && excluded.includes(r.id) ? 'Outside 2026 baseline' : !seed && !r.review && r.baselineEvidence ? 'Uncertain: regulatory status not established' : label(r.band, seed)}
                       </span>
                       {seed && (
                         <small>
-                          Reviewed · {bands[r.review?.band || 'none'][0]}
+                          Assessment · {r.review ? bands[r.review.band][0] : 'Regulatory status not established'}
                         </small>
                       )}
                     </td>
                     <td>
-                      {r.review?.scope || r.related[0]?.status || 'Unverified'}
+                      {r.review?.scope || r.baselineEvidence?.title || r.related[0]?.status || 'Regulatory status not established'}
                       <br />
                       <small>
                         {r.sectors.join(' · ') || 'Sector unspecified'}
@@ -616,11 +527,11 @@ export default function Overview() {
                     <td>
                       {r.url ? (
                         <a href={r.url} target="_blank" rel="noreferrer">
-                          {r.review?.ref.length === 32
-                            ? 'Official source'
-                            : r.review?.ref}{' '}
+                          Official source{' '}
                           ↗
                         </a>
+                      ) : r.baselineEvidence?.source ? (
+                        <a href={r.baselineEvidence.source} target="_blank" rel="noreferrer">Legal context ↗</a>
                       ) : r.related.length ? (
                         <a
                           href={r.related[0].url}
@@ -630,7 +541,7 @@ export default function Overview() {
                           Context only ↗
                         </a>
                       ) : (
-                        '—'
+                        'Unavailable'
                       )}
                     </td>
                   </tr>

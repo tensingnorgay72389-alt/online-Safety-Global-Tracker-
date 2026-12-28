@@ -2587,16 +2587,16 @@
       "note": "Named official Press Information Department statement and exact dated body recovered from indexed source; direct HTTP access not confirmed (503 for two tested statements)."
     },
     "https://na.gov.pk/uploads/documents/6ae817d42a069_262.pdf#page=34": {
-      "state": "access_unconfirmed",
-      "note": "Official indexed complete Q82 question and reply on page 34, sitting date verified on index page 1; direct PDF HTTP 503. No named minister in reply."
+      "state": "verified_document",
+      "note": "Original National Assembly 94-page transcript retrieved on the connected Mac. PDFKit verified October 16, 2026, on page 1 and the complete question and ministry reply at PDF page 34."
     },
     "https://www.na.gov.pk/uploads/documents/questions/6b23b491e0622_150.pdf#page=15": {
-      "state": "access_unconfirmed",
-      "note": "Official indexed Q204 and response text; exact sitting date and direct PDF access not verified. Supporting evidence only, not dated event."
+      "state": "verified_document",
+      "note": "Original National Assembly 115-page question booklet retrieved on the connected Mac. PDFKit verified December 17, 2026, on page 1, question 204 on page 15 and complete relevant reply on pages 16 to 17."
     },
     "https://www.na.gov.pk/uploads/documents/questions/6b23b491e0622_150.pdf#page=16": {
-      "state": "access_unconfirmed",
-      "note": "Official indexed Q204 and response text; exact sitting date and direct PDF access not verified. Supporting evidence only, not dated event."
+      "state": "verified_document",
+      "note": "Original National Assembly 115-page question booklet retrieved on the connected Mac. PDFKit verified December 17, 2026, on page 1, question 204 on page 15 and complete relevant reply on pages 16 to 17."
     },
     "https://nepal.gov.np/updates/9a585a73-1def-4610-bcfd-78a572c54d52": {
       "state": "verified_document",
@@ -2609,6 +2609,42 @@
     "https://www.urdupoint.com/en/pakistan/pakistan-unveils-landmark-e-sports-policy-to-2216581.html": {
       "state": "mirror_verified",
       "note": "Full attributed Associated Press of Pakistan government news agency report, 8 July 2026, syndicated by UrduPoint; original policy clauses unavailable."
+    },
+    "https://na.gov.pk/uploads/documents/6ae817d42a069_262.pdf#page=1": {
+      "state": "verified_document",
+      "note": "Original National Assembly 94-page transcript retrieved on the connected Mac. PDFKit verified October 16, 2026, on page 1 and the complete question and ministry reply at PDF page 34."
+    },
+    "https://www.na.gov.pk/uploads/documents/questions/6b23b491e0622_150.pdf#page=1": {
+      "state": "verified_document",
+      "note": "Original National Assembly 115-page question booklet retrieved on the connected Mac. PDFKit verified December 17, 2026, on page 1, question 204 on page 15 and complete relevant reply on pages 16 to 17."
+    },
+    "https://www.na.gov.pk/uploads/documents/questions/6b23b491e0622_150.pdf#page=17": {
+      "state": "verified_document",
+      "note": "Original National Assembly 115-page question booklet retrieved on the connected Mac. PDFKit verified December 17, 2026, on page 1, question 204 on page 15 and complete relevant reply on pages 16 to 17."
+    },
+    "https://www.mtc.gov.la/index.php?r=site/downloadfile&file=bACDSDkFJwYXOg4hau7EoW/cc084016b8ff11d0218f45b41a282a07.pdf": {
+      "state": "verified_document",
+      "note": "Official Ministry 17-page signed PDF, 18,151,503 bytes, retrieved both on Mac and cloud. Local Lao OCR all pages; visual checks confirm title, dates, sectors, key fee amounts, fine range and blank Article 51 commencement field."
+    },
+    "https://laoofficialgazette.gov.la/index.php?id=2463&r=site%2Fdisplay": {
+      "state": "verified_document",
+      "note": "Official Gazette record 2463 confirms September 29, 2025, issuance, October 2, 2025, publication; current listing corroborated by Gazette list."
+    },
+    "https://www.mtc.gov.la/index.php?id=1946&r=site%2Fdetail": {
+      "state": "verified_document",
+      "note": "Official ministry publication detail with matching exact public PDF attachment."
+    },
+    "https://www.ratchakitcha.soc.go.th/DATA/PDF/2565/E/254/T_0057.PDF": {
+      "state": "access_unconfirmed",
+      "note": "Official Royal Gazette PDF text and exact operative clauses verified via publisher-indexed body; cloud direct request returned HTTP 403. Public URL retained."
+    },
+    "https://ratchakitcha.soc.go.th/documents/120935.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Official Royal Gazette PDF text and exact operative clauses verified via publisher-indexed body; cloud direct request returned HTTP 403. Public URL retained."
+    },
+    "https://jdih.komdigi.go.id/produk_hukum/unduh/id/935/t/keputusan%2Bmenteri%2Bkomunikasi%2Bdan%2Binformatika%2Bnomor%2B522%2Btahun%2B2024": {
+      "state": "verified",
+      "note": "Official signed 41-page PDF retrieved in full (HTTP 200), including payment and penalty annex."
     }
   },
   "limitations": "Exact candidate locators are not all individually browser-verified. Access restrictions, official search portals, and incomplete evidence are distinct from broken links. This is a focused repair, not complete global URL certification.",

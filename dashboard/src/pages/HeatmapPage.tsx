@@ -156,8 +156,8 @@ export default function HeatmapPage() {
           </h2>
           <p className="text-sm text-slate-500">
             {metric === 'regulatory_severity'
-              ? 'Regulatory severity (0–100) across 158 markets. Select a market to inspect its assessment.'
-              : 'China sentiment (0–100) across 158 markets. Select a market to inspect its assessment.'}
+              ? 'Regulatory severity (0 to 100) across 158 markets. Select a market to inspect its assessment.'
+              : 'China sentiment (0 to 100) across 158 markets. Select a market to inspect its assessment.'}
           </p>
         </div>
         <div style={{ height: '600px' }}>
@@ -215,7 +215,7 @@ export default function HeatmapPage() {
         </div>
 
         <div className="bg-white rounded-xl border border-slate-200 p-4">
-          <h3 className="text-sm font-semibold text-slate-900 mb-3">Top 5 — {METRIC_LABEL[metric]}</h3>
+          <h3 className="text-sm font-semibold text-slate-900 mb-3">Top 5: {METRIC_LABEL[metric]}</h3>
           <div className="space-y-2">
             {riskScores.slice(0, 5).map((rs, i) => (
               <button

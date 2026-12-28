@@ -19,7 +19,7 @@
       "id": "AU-OSA-2024",
       "name": "Online Safety Amendment (Social Media Minimum Age) Act 2024",
       "jurisdiction_id": "AU",
-      "summary": "Australia's landmark legislation banning children under 16 from using social media platforms. Platforms must take reasonable steps to prevent underage users from holding accounts. Non-compliance penalties up to AUD 50 million.\n\nVerified register (27 November 2026): Amendment to the Online Safety Act 2021 requiring age-restricted social media platforms to take reasonable steps to prevent children under 16 from holding accounts. Duties took effect on 10 December 2025. Penalties were later increased by the 2026 Strengthening Enforcement Act.",
+      "summary": "Australia's landmark legislation banning children under 16 from using social media platforms. Platforms must take reasonable steps to prevent underage users from holding accounts. Non-compliance penalties up to AUD 50 million.\n\nVerified register (November 27, 2026): Amendment to the Online Safety Act 2021 requiring age-restricted social media platforms to take reasonable steps to prevent children under 16 from holding accounts. Duties took effect on December 10, 2025. Penalties were later increased by the 2026 Strengthening Enforcement Act.",
       "status": "enforced",
       "service_type_ids": [
         "social_media"
@@ -143,7 +143,7 @@
       "id": "UK-OSA-2023",
       "name": "Online Safety Act 2023",
       "jurisdiction_id": "GB",
-      "summary": "UK's comprehensive online safety legislation requiring platforms to protect children from harmful content. Includes age assurance requirements for services likely to be accessed by children. Ofcom is the regulator.\n\nVerified register (27 November 2026): UK statute imposing illegal-content and child-safety duties of care on user-to-user and search services, with Ofcom as regulator. Highly effective age assurance is required where needed to prevent under-18 access to pornography and other specified harmful content. Penalties may reach £18 million or 10% of qualifying worldwide revenue.",
+      "summary": "UK's comprehensive online safety legislation requiring platforms to protect children from harmful content. Includes age assurance requirements for services likely to be accessed by children. Ofcom is the regulator.\n\nVerified register (November 27, 2026): UK statute imposing illegal-content and child-safety duties of care on user-to-user and search services, with Ofcom as regulator. Highly effective age assurance is required where needed to prevent under-18 access to pornography and other specified harmful content. Penalties may reach £18 million or 10% of qualifying worldwide revenue.",
       "status": "enforced",
       "service_type_ids": [
         "social_media",
@@ -298,7 +298,7 @@
       "id": "EU-DSA-2022",
       "name": "Digital Services Act (DSA) — Age Assurance and Minors-Protection Provisions",
       "jurisdiction_id": "EU",
-      "summary": "EU regulation requiring online platforms accessible to minors to protect minors' privacy, safety, and security. The DSA does not itself impose a general age-verification or parental-consent mandate, but it does impose minors-protection duties and additional systemic-risk obligations on very large platforms.\n\nVerified register (27 November 2026): EU regulation imposing illegal-content, systemic-risk and minors-protection duties on intermediary services. It does not itself impose a general age-verification or parental-consent mandate. Very large platforms face audits, risk assessments and additional obligations. Fines may reach 6% of global annual turnover.",
+      "summary": "EU regulation requiring online platforms accessible to minors to protect minors' privacy, safety, and security. The DSA does not itself impose a general age-verification or parental-consent mandate, but it does impose minors-protection duties and additional systemic-risk obligations on very large platforms.\n\nVerified register (November 27, 2026): EU regulation imposing illegal-content, systemic-risk and minors-protection duties on intermediary services. It does not itself impose a general age-verification or parental-consent mandate. Very large platforms face audits, risk assessments and additional obligations. Fines may reach 6% of global annual turnover.",
       "status": "enforced",
       "service_type_ids": [
         "social_media",
@@ -424,7 +424,7 @@
       "id": "US-CA-AB-2273",
       "name": "California Age-Appropriate Design Code Act (A.B. 2273)",
       "jurisdiction_id": "US-CA",
-      "summary": "California AADC partially enjoined; Ninth Circuit 12 March 2026 affirms injunction of §31(b)(1)–(4),(7), earlier DPIA injunction remains; remaining second PI vacated. Verify subsequent district order/merits.",
+      "summary": "California AADC partially enjoined; Ninth Circuit March 12, 2026 affirms injunction of §31(b)(1) to (4),(7), earlier DPIA injunction remains; remaining second PI vacated. Verify subsequent district order/merits.",
       "status": "challenged",
       "service_type_ids": [
         "social_media",
@@ -540,7 +540,7 @@
       "id": "US-FL-HB-3",
       "name": "Florida HB 3 — Social Media Use by Minors",
       "jurisdiction_id": "US-FL",
-      "summary": "Florida HB3 operative statutory date 1 January 2025; Eleventh Circuit 14 October 2026 vacated preliminary injunction; litigation ongoing, no final merits determination.",
+      "summary": "Florida HB3 operative statutory date January 1, 2025; Eleventh Circuit October 14, 2026 vacated preliminary injunction; litigation ongoing, no final merits determination.",
       "status": "challenged",
       "service_type_ids": [
         "social_media"
@@ -653,7 +653,7 @@
       "id": "US-TX-HB-18",
       "name": "Texas SCOPE Act (H.B. 18)",
       "jurisdiction_id": "US-TX",
-      "summary": "Texas SCOPE Act statutory operative 1 September 2024. District injunctions cover specified provisions; July 2026 panel decision vacated for en banc rehearing 28 October. No full enforcement claim.",
+      "summary": "Texas SCOPE Act statutory operative September 1, 2024. District injunctions cover specified provisions; July 2026 panel decision vacated for en banc rehearing October 28. No full enforcement claim.",
       "status": "challenged",
       "service_type_ids": [
         "social_media",
@@ -765,7 +765,7 @@
       "id": "FR-SMA-2023",
       "name": "France Social Media Age Verification Law (SREN / related measures)",
       "jurisdiction_id": "FR",
-      "summary": "French law requiring social media platforms to verify user age and obtain parental consent for children under 15. Platforms must use certified age verification systems approved by ARCOM.\n\nVerified register (27 November 2026): French age-verification / social media minors-protection measures as recorded in the dashboard. Details and any 2026 amendment requested by the EU were not independently re-verified against the official journal in this update.",
+      "summary": "French law requiring social media platforms to verify user age and obtain parental consent for children under 15. Platforms must use certified age verification systems approved by ARCOM.\n\nVerified register (November 27, 2026): French age-verification / social media minors-protection measures as recorded in the dashboard. Details and any 2026 amendment requested by the EU were not independently re-verified against the official journal in this update.",
       "status": "effective",
       "service_type_ids": [
         "social_media",
@@ -859,7 +859,7 @@
       "id": "KR-YOUTH-2024",
       "name": "South Korea Youth Protection Act — youth-harmful media restrictions",
       "jurisdiction_id": "KR",
-      "summary": "South Korea's youth-protection framework restricts minors' access to youth-harmful media and adult content. It is not a general social-media minimum-age law, and the former late-night gaming 'shutdown law' was repealed in 2021.\n\nVerified register (27 November 2026): South Korean youth-protection provisions concerning youth-harmful media, as recorded in the dashboard with status enforced.",
+      "summary": "South Korea's youth-protection framework restricts minors' access to youth-harmful media and adult content. It is not a general social-media minimum-age law, and the former late-night gaming 'shutdown law' was repealed in 2021.\n\nVerified register (November 27, 2026): South Korean youth-protection provisions concerning youth-harmful media, as recorded in the dashboard with status enforced.",
       "status": "enforced",
       "service_type_ids": [
         "pornography",
@@ -890,7 +890,7 @@
           "id": "KR-YOUTH-2024-OBL-2",
           "regulation_id": "KR-YOUTH-2024",
           "type": "access_restriction",
-          "description": "Youth-harmful media must be labelled and kept unavailable to minors",
+          "description": "Youth-harmful media must be labeled and kept unavailable to minors",
           "threshold_age": 19,
           "threshold_label": "Under 19",
           "applies_to_service_types": [
@@ -910,7 +910,7 @@
       "id": "US-UT-SMA-2024",
       "name": "Utah Minor Protection in Social Media Act (SB194, 2024; replacement of 2023 law)",
       "jurisdiction_id": "US-UT",
-      "summary": "2023 Social Media Regulation Act repealed/replaced by 2024 SB194, whole chapter preliminarily enjoined 10 September 2024; appeal pending. HB464 private action separate.",
+      "summary": "2023 Social Media Regulation Act repealed/replaced by 2024 SB194, whole chapter preliminarily enjoined September 10, 2024; appeal pending. HB464 private action separate.",
       "status": "enjoined",
       "service_type_ids": [
         "social_media"
@@ -1014,7 +1014,7 @@
       "id": "CN-PIPL-2021",
       "name": "China Personal Information Protection Law (PIPL) — minor protection provisions",
       "jurisdiction_id": "CN",
-      "summary": "China's comprehensive data protection law includes specific provisions for minors under 14, requiring parental consent and special data handling. Combined with gaming restrictions and real-name verification requirements.\n\nVerified register (27 November 2026): China's personal information statute, included from the dashboard for its minor-protection provisions, commonly including under-14 parental-consent rules for personal information processing.",
+      "summary": "China's comprehensive data protection law includes specific provisions for minors under 14, requiring parental consent and special data handling. Combined with gaming restrictions and real-name verification requirements.\n\nVerified register (November 27, 2026): China's personal information statute, included from the dashboard for its minor-protection provisions, commonly including under-14 parental-consent rules for personal information processing.",
       "status": "enforced",
       "service_type_ids": [
         "social_media",
@@ -1129,7 +1129,7 @@
       "id": "CA-C34-2026",
       "name": "Bill C-34, the Safe Social Media Act",
       "jurisdiction_id": "CA",
-      "summary": "Canada introduced Bill C-34 on June 10, 2026. The bill would enact the Digital Safety Act and the Digital Safety Commission of Canada Act. It would regulate social media services and AI chatbot services through child-safety duties, digital safety plans, design obligations, complaint-handling tools, and an intended 16-year-old minimum age requirement for social media accounts, subject to commission exemptions for sufficiently safe services.\n\nVerified register (27 November 2026): Government House bill C-34 of the 45th Parliament, first session, sponsored by the Minister of Canadian Identity and Culture. Official LEGISinfo records first reading on 10 June 2026 and second reading and referral to the Standing Committee on Canadian Heritage on 29 October 2026. Official LEGISinfo and official CHPC minutes record that the committee was still considering the bill in November 2026, including meetings on 17, 19, 24 and 26 November 2026. Official status remains at consideration in committee in the House of Commons. The official Government of Canada fact sheet states that the bill would apply to certain social media services and AI chatbot services, impose a Duty to Protect Children (including a minimum age of 16 for certain social media accounts, supported by age-verification or age-estimation, with a Commission exemption pathway, and an age threshold of 18 for pornographic content), require privacy-protective age assurance, and create a Digital Safety Commission able to issue compliance orders and administrative monetary penalties of up to 3% of gross global revenue or 10 million dollars, whichever is higher. Not enacted.",
+      "summary": "Canada introduced Bill C-34 on June 10, 2026. The bill would enact the Digital Safety Act and the Digital Safety Commission of Canada Act. It would regulate social media services and AI chatbot services through child-safety duties, digital safety plans, design obligations, complaint-handling tools, and an intended 16-year-old minimum age requirement for social media accounts, subject to commission exemptions for sufficiently safe services.\n\nVerified register (November 27, 2026): Government House bill C-34 of the 45th Parliament, first session, sponsored by the Minister of Canadian Identity and Culture. Official LEGISinfo records first reading on June 10, 2026 and second reading and referral to the Standing Committee on Canadian Heritage on October 29, 2026. Official LEGISinfo and official CHPC minutes record that the committee was still considering the bill in November 2026, including meetings on 17, 19, 24 and November 26, 2026. Official status remains at consideration in committee in the House of Commons. The official Government of Canada fact sheet states that the bill would apply to certain social media services and AI chatbot services, impose a Duty to Protect Children (including a minimum age of 16 for certain social media accounts, supported by age-verification or age-estimation, with a Commission exemption pathway, and an age threshold of 18 for pornographic content), require privacy-protective age assurance, and create a Digital Safety Commission able to issue compliance orders and administrative monetary penalties of up to 3% of gross global revenue or 10 million dollars, whichever is higher. Not enacted.",
       "status": "proposed",
       "service_type_ids": [
         "social_media",
@@ -1189,7 +1189,7 @@
           "id": "CA-C34-2026-OBL-4",
           "regulation_id": "CA-C34-2026",
           "type": "content_moderation",
-          "description": "Social media services would be subject to duties to make certain content inaccessible and to act responsibly by mitigating harmful-content exposure, labelling synthetic content, and providing flagging and blocking tools",
+          "description": "Social media services would be subject to duties to make certain content inaccessible and to act responsibly by mitigating harmful-content exposure, labeling synthetic content, and providing flagging and blocking tools",
           "threshold_age": null,
           "applies_to_service_types": [
             "social_media",
@@ -1201,7 +1201,7 @@
           "id": "CA-C34-2026-OBL-5",
           "regulation_id": "CA-C34-2026",
           "type": "content_moderation",
-          "description": "AI chatbot services would be required to act responsibly by mitigating harmful chatbot output, implementing emergency measures in crisis situations, and reducing harmful behaviour risks",
+          "description": "AI chatbot services would be required to act responsibly by mitigating harmful chatbot output, implementing emergency measures in crisis situations, and reducing harmful behavior risks",
           "threshold_age": null,
           "applies_to_service_types": [
             "ai_service"
@@ -1246,7 +1246,7 @@
           "regulation_id": "CA-C34-2026",
           "type": "committee_review",
           "date": "2026-11-19",
-          "description": "Official CHPC minutes: the committee resumed consideration of Bill C-34 on 19 November 2026 (meeting 54). A previous meeting was held on 17 November 2026 (meeting 53).",
+          "description": "Official CHPC minutes: the committee resumed consideration of Bill C-34 on November 19, 2026 (meeting 54). A previous meeting was held on November 17, 2026 (meeting 53).",
           "source_url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-54/minutes"
         },
         {
@@ -1254,7 +1254,7 @@
           "regulation_id": "CA-C34-2026",
           "type": "committee_review",
           "date": "2026-11-24",
-          "description": "Official CHPC minutes: the committee resumed consideration of Bill C-34 on 24 November 2026 (meeting 55).",
+          "description": "Official CHPC minutes: the committee resumed consideration of Bill C-34 on November 24, 2026 (meeting 55).",
           "source_url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-55/minutes"
         },
         {
@@ -1262,7 +1262,7 @@
           "regulation_id": "CA-C34-2026",
           "type": "committee_review",
           "date": "2026-11-26",
-          "description": "Official CHPC minutes: the committee resumed consideration of Bill C-34 on 26 November 2026 (meeting 56). Official LEGISinfo still lists current status as at consideration in committee in the House of Commons. Third reading has not been reached.",
+          "description": "Official CHPC minutes: the committee resumed consideration of Bill C-34 on November 26, 2026 (meeting 56). Official LEGISinfo still lists current status as at consideration in committee in the House of Commons. Third reading has not been reached.",
           "source_url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-56/minutes"
         }
       ],
@@ -1420,7 +1420,7 @@
       "id": "SG-OSO-2024",
       "name": "Code of Practice for Online Safety for Social Media Services",
       "jurisdiction_id": "SG",
-      "summary": "Singapore's Code of Practice requires designated social media services to implement systems and processes that improve online safety for users, especially children. It is broader than age assurance and focuses on child-safety measures, reporting, and platform governance.\n\nVerified register (27 November 2026): Legally binding IMDA code requiring designated social media services to mitigate specified harmful and egregious content and to meet safety-management duties. IMDA may place services under enhanced supervision for non-compliance.",
+      "summary": "Singapore's Code of Practice requires designated social media services to implement systems and processes that improve online safety for users, especially children. It is broader than age assurance and focuses on child-safety measures, reporting, and platform governance.\n\nVerified register (November 27, 2026): Legally binding IMDA code requiring designated social media services to mitigate specified harmful and egregious content and to meet safety-management duties. IMDA may place services under enhanced supervision for non-compliance.",
       "status": "enforced",
       "service_type_ids": [
         "social_media"
@@ -1510,7 +1510,7 @@
       "id": "EU-AIA-2024",
       "name": "EU AI Act — Child Safety, Transparency and High-Risk AI Provisions",
       "jurisdiction_id": "EU",
-      "summary": "The EU AI Act contains child-safety and risk-management provisions for certain AI systems, but it is not a general age-verification law for AI services. Obligations phase in over time based on system category.\n\nVerified register (27 November 2026): EU regulation on AI systems with phased application. Relevant T&S duties include transparency for certain AI interactions and synthetic content, and prohibitions relating to certain harmful AI practices. Child-safety and high-risk rules apply according to the Act's staged commencements.",
+      "summary": "The EU AI Act contains child-safety and risk-management provisions for certain AI systems, but it is not a general age-verification law for AI services. Obligations phase in over time based on system category.\n\nVerified register (November 27, 2026): EU regulation on AI systems with phased application. Relevant T&S duties include transparency for certain AI interactions and synthetic content, and prohibitions relating to certain harmful AI practices. Child-safety and high-risk rules apply according to the Act's staged commencements.",
       "status": "implementation_period",
       "service_type_ids": [
         "ai_service"
@@ -1702,7 +1702,7 @@
       "official_title": "Online Safety Amendment (Digital Duty of Care) Act 2026",
       "jurisdiction_id": "AU",
       "jurisdiction_name": "Australia",
-      "summary": "Royal Assent 2 December 2026. Schedules 1 and 4 commence 3 December 2026; Schedules 2 and 3 (core digital duty of care) commence 2 December 2027. Primary text verified.",
+      "summary": "Royal Assent December 2, 2026. Schedules 1 and 4 commence December 3, 2026; Schedules 2 and 3 (core digital duty of care) commence December 2, 2027. Primary text verified.",
       "status": "enacted",
       "instrument_kind": "law",
       "service_type_ids": [
@@ -1732,7 +1732,7 @@
           "regulation_id": "AU-DDOC-2026",
           "type": "committee_review",
           "date": "2026-11-20",
-          "description": "Senate Environment and Communications Legislation Committee report (referred 15 October 2026).",
+          "description": "Senate Environment and Communications Legislation Committee report (referred October 15, 2026).",
           "source_url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:legislation/billhome/r7553"
         },
         {
@@ -1764,7 +1764,7 @@
           "regulation_id": "AU-DDOC-2026",
           "type": "committee_review",
           "date": "2026-11-25",
-          "description": "Official bill homepage progress list recorded a Senate third reading agreed on 25 November 2026, with 42 Government and 10 Australian Greens amendments.",
+          "description": "Official bill homepage progress list recorded a Senate third reading agreed on November 25, 2026, with 42 Government and 10 Australian Greens amendments.",
           "source_url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:legislation/billhome/r7553"
         },
         {
@@ -1772,7 +1772,7 @@
           "regulation_id": "AU-DDOC-2026",
           "type": "passed",
           "date": "2026-11-25",
-          "description": "Official bill homepage records House consideration of the Senate message and finally passed both Houses on 25 November 2026. Royal Assent was not listed. The instrument is not an Act and is not in force.",
+          "description": "Official bill homepage records House consideration of the Senate message and finally passed both Houses on November 25, 2026. Royal Assent was not listed. The instrument is not an Act and is not in force.",
           "source_url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:legislation/billhome/r7553"
         }
       ],
@@ -1813,7 +1813,7 @@
           "regulation_id": "AU-SE-SMMA-2026",
           "type": "effective",
           "date": "2026-09-12",
-          "description": "Commenced 12 September 2026.",
+          "description": "Commenced September 12, 2026.",
           "source_url": "https://www.legislation.gov.au/C2026A00083/asmade/2026-09-11/text/original/pdf"
         }
       ],
@@ -1862,7 +1862,7 @@
       "official_title": "Lei nº 15.211, de 17 de setembro de 2025 (Estatuto Digital da Criança e do Adolescente)",
       "jurisdiction_id": "BR",
       "jurisdiction_name": "Brazil",
-      "summary": "Brazilian statute on the protection of children and adolescents in digital environments. It includes robust age verification, guardian-linked accounts for under-16s, a ban on targeted advertising based on profiling of minors, design restrictions such as limits on infinite scroll and autoplay for minors, and a strict ban on loot boxes in games accessible to minors, as described in the source Excel and official explainers.",
+      "summary": "Brazilian statute on the protection of children and adolescents in digital environments. It includes strong age verification, guardian-linked accounts for under-16s, a ban on targeted advertising based on profiling of minors, design restrictions such as limits on infinite scroll and autoplay for minors, and a strict ban on loot boxes in games accessible to minors, as described in the source Excel and official explainers.",
       "status": "enforced",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -1883,7 +1883,7 @@
           "regulation_id": "BR-ECA-2025",
           "type": "signed",
           "date": "2025-09-17",
-          "description": "Sanctioned as Lei nº 15.211 of 17 September 2025.",
+          "description": "Sanctioned as Lei nº 15.211 of September 17, 2025.",
           "source_url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm"
         },
         {
@@ -1891,7 +1891,7 @@
           "regulation_id": "BR-ECA-2025",
           "type": "effective",
           "date": "2026-03-17",
-          "description": "Entered into force on 17 March 2026.",
+          "description": "Entered into force on March 17, 2026.",
           "source_url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm"
         }
       ],
@@ -1905,7 +1905,7 @@
       "official_title": "Commission guidelines on Article 28 DSA (protection of minors) as referred to in the user's Excel (2025, non-binding)",
       "jurisdiction_id": "EU",
       "jurisdiction_name": "European Union",
-      "summary": "Non-binding Commission guidelines on protecting minors under the DSA, described in the source Excel as recommending private-by-default minors' accounts and limits on features that contribute to excessive use. The Excel recorded a 2026 review with an intent to convert them to binding requirements. Binding conversion was not independently verified at the research cutoff.",
+      "summary": "Nonbinding Commission guidelines on protecting minors under the DSA, described in the source Excel as recommending private-by-default minors' accounts and limits on features that contribute to excessive use. The Excel recorded a 2026 review with an intent to convert them to binding requirements. Binding conversion was not independently verified at the research cutoff.",
       "status": "under_review",
       "instrument_kind": "guidance",
       "service_type_ids": [
@@ -1929,7 +1929,7 @@
       "official_title": "Proposal for a Regulation on promoting fair business-to-consumer commercial practices in the offline and digital single market (Digital Fairness Act), COM(2026) 1100 final, 2026/0356 (COD)",
       "jurisdiction_id": "EU",
       "jurisdiction_name": "European Union",
-      "summary": "Commission proposal adopted 11 November 2026 (COM(2026) 1100; 2026/0356 COD). Proposed protections address dark patterns, influencer marketing, profiling, games monetisation and compulsive-use design. Not enacted, legislative preparations ongoing.",
+      "summary": "Commission proposal adopted November 11, 2026 (COM(2026) 1100; 2026/0356 COD). Proposed protections address dark patterns, influencer marketing, profiling, games monetization and compulsive-use design. Not enacted, legislative preparations ongoing.",
       "status": "proposed",
       "instrument_kind": "bill",
       "service_type_ids": [
@@ -2002,7 +2002,7 @@
       "official_title": "Revision of Directive 2011/93/EU (political agreement of June 2026, formal adoption not verified as complete)",
       "jurisdiction_id": "EU",
       "jurisdiction_name": "European Union",
-      "summary": "European Parliament adopted agreed first-reading recast directive text 15 December 2026; procedure ongoing, final Council enactment and OJ publication unverified. Member State criminal law, not proposed CSAM platform regulation.",
+      "summary": "European Parliament adopted agreed first-reading recast directive text December 15, 2026; procedure ongoing, final Council enactment and OJ publication unverified. Member State criminal law, not proposed CSAM platform regulation.",
       "status": "proposed",
       "instrument_kind": "bill",
       "service_type_ids": [
@@ -2036,7 +2036,7 @@
       "official_title": "Νόμος 5350/2026 «Απαγόρευση χρήσης επιγραμμικών υπηρεσιών κοινωνικής δικτύωσης από ανηλίκους» (FEK A’ 177/26.10.2026)",
       "jurisdiction_id": "GR",
       "jurisdiction_name": "Greece",
-      "summary": "Greek statute adding a new Article 4A to Law 5099/2024 that prohibits access to online social networking services provided by online platforms for children who have not completed their 15th year. The prohibition takes effect on 1 January 2027 and would automatically cease if an EU regulation covers the same issue.",
+      "summary": "Greek statute adding a new Article 4A to Law 5099/2024 that prohibits access to online social networking services provided by online platforms for children who have not completed their 15th year. The prohibition takes effect on January 1, 2027 and would automatically cease if an EU regulation covers the same issue.",
       "status": "implementation_period",
       "instrument_kind": "enacted",
       "service_type_ids": [
@@ -2079,7 +2079,7 @@
           "regulation_id": "GR-5350-2026",
           "type": "implementation_period",
           "date": "2026-10-26",
-          "description": "Law in existence but operative prohibition commences 1 January 2027.",
+          "description": "Law in existence but operative prohibition commences January 1, 2027.",
           "source_url": null
         },
         {
@@ -2127,7 +2127,7 @@
       "official_title": "IT (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021, as amended including G.S.R. 120(E) of 10 February 2026",
       "jurisdiction_id": "IN",
       "jurisdiction_name": "India",
-      "summary": "2026 amendment to India's 2021 intermediary rules introducing a legal definition of synthetically generated information, mandatory labelling of AI-generated content, compressed takedown clocks and related due-diligence duties. Official MeitY text dated 10 February 2026.",
+      "summary": "2026 amendment to India's 2021 intermediary rules introducing a legal definition of synthetically generated information, mandatory labeling of AI-generated content, compressed takedown clocks and related due-diligence duties. Official MeitY text dated February 10, 2026.",
       "status": "effective",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -2148,7 +2148,7 @@
           "regulation_id": "IN-IT-RULES-2026",
           "type": "effective",
           "date": "2026-02-10",
-          "description": "G.S.R. 120(E) of 10 February 2026, official MeitY updated text.",
+          "description": "G.S.R. 120(E) of February 10, 2026, official MeitY updated text.",
           "source_url": "https://www.meity.gov.in/static/uploads/2026/02/550681ab908f8afb135b0ad42816a1c9.pdf"
         }
       ],
@@ -2162,7 +2162,7 @@
       "official_title": "The Promotion and Regulation of Online Gaming Act, 2025 (Act No. 32 of 2025)",
       "jurisdiction_id": "IN",
       "jurisdiction_name": "India",
-      "summary": "Central Act No. 32 of 2025, with President's assent and Gazette notification dated 22 August 2025 and a corrigendum dated 28 August 2025 (the official compilation also records publication in the Gazette, Extraordinary, Part II, Section 1, dated 22 September 2025). By S.O. 1994(E) of 22 April 2026 the Central Government appointed 1 May 2026 as the commencement date of the Act. Section 5 prohibits offering, aiding, abetting, inducing or otherwise engaging in the offering of an online money game or online money gaming service, whether the game is based on skill, chance or both. Sections 6 and 7 prohibit related advertising and the facilitation of payments. Section 8 provides for an Authority. Section 14 provides for blocking of an online money gaming service. E-sports and online social games (which do not involve staking money or other stakes for monetary gain) are recognised rather than prohibited. The companion Rules are coded as IN-PROG-RULES-2026.",
+      "summary": "Central Act No. 32 of 2025, with President's assent and Gazette notification dated August 22, 2025 and a corrigendum dated August 28, 2025 (the official compilation also records publication in the Gazette, Extraordinary, Part II, Section 1, dated September 22, 2025). By S.O. 1994(E) of April 22, 2026 the Central Government appointed May 1, 2026 as the commencement date of the Act. Section 5 prohibits offering, aiding, abetting, inducing or otherwise engaging in the offering of an online money game or online money gaming service, whether the game is based on skill, chance or both. Sections 6 and 7 prohibit related advertising and the facilitation of payments. Section 8 provides for an Authority. Section 14 provides for blocking of an online money gaming service. E-sports and online social games (which do not involve staking money or other stakes for monetary gain) are recognized rather than prohibited. The companion Rules are coded as IN-PROG-RULES-2026.",
       "status": "enforced",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -2181,7 +2181,7 @@
           "regulation_id": "IN-PROGA-2025",
           "type": "signed",
           "date": "2025-08-22",
-          "description": "Official compilation: President's assent and Gazette notification dated 22 August 2025, with a corrigendum dated 28 August 2025.",
+          "description": "Official compilation: President's assent and Gazette notification dated August 22, 2025, with a corrigendum dated August 28, 2025.",
           "source_url": "https://www.meity.gov.in/static/uploads/2025/10/8a7f103cefc68ed8aaa2ebc9a2ed7c13.pdf"
         },
         {
@@ -2189,7 +2189,7 @@
           "regulation_id": "IN-PROGA-2025",
           "type": "effective",
           "date": "2026-05-01",
-          "description": "S.O. 1994(E) of 22 April 2026 appoints 1 May 2026 as the date on which the provisions of the Act come into force.",
+          "description": "S.O. 1994(E) of April 22, 2026 appoints May 1, 2026 as the date on which the provisions of the Act come into force.",
           "source_url": "https://www.meity.gov.in/static/uploads/2026/04/089ca9904b13f019b41a391584ab10ea.pdf"
         }
       ],
@@ -2203,7 +2203,7 @@
       "official_title": "Promotion and Regulation of Online Gaming Rules, 2026 (G.S.R. 303(E))",
       "jurisdiction_id": "IN",
       "jurisdiction_name": "India",
-      "summary": "Central rules made under sections 8(4) and 19 of the Promotion and Regulation of Online Gaming Act, 2025 (32 of 2025). Gazette notification G.S.R. 303(E) dated 22 April 2026, in force on 1 May 2026. They establish procedures for the Online Gaming Authority of India, determination of whether a game is an online money game, registration of e-sports and online social games, grievance redress, and related compliance. User safety features are defined to include age verification or age gating, time restrictions, parental controls, reporting and grievance mechanisms, counselling support and fair-play tools, as appropriate to the risk of the game.",
+      "summary": "Central rules made under sections 8(4) and 19 of the Promotion and Regulation of Online Gaming Act, 2025 (32 of 2025). Gazette notification G.S.R. 303(E) dated April 22, 2026, in force on May 1, 2026. They establish procedures for the Online Gaming Authority of India, determination of whether a game is an online money game, registration of e-sports and online social games, grievance redress, and related compliance. User safety features are defined to include age verification or age gating, time restrictions, parental controls, reporting and grievance mechanisms, counseling support and fair-play tools, as appropriate to the risk of the game.",
       "status": "effective",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -2222,7 +2222,7 @@
           "regulation_id": "IN-PROG-RULES-2026",
           "type": "effective",
           "date": "2026-05-01",
-          "description": "G.S.R. 303(E) of 22 April 2026, Rule 1(2): the Rules come into force on 1 May 2026.",
+          "description": "G.S.R. 303(E) of April 22, 2026, Rule 1(2): the Rules come into force on May 1, 2026.",
           "source_url": "https://www.meity.gov.in/static/uploads/2026/04/7e0b02d37fd07f81fa48578a9996aa85.pdf"
         }
       ],
@@ -2280,7 +2280,7 @@
           "regulation_id": "ID-PP-17-2025",
           "type": "effective",
           "date": "2026-03-28",
-          "description": "Official government statements cited in a prior official-document pack describe under-16 deactivation on high-risk platforms from 28 March 2026. The Excel used a more general March 2026 commencement.",
+          "description": "Official government statements cited in a prior official-document pack describe under-16 deactivation on high-risk platforms from March 28, 2026. The Excel used a more general March 2026 commencement.",
           "source_url": null
         }
       ],
@@ -2319,7 +2319,7 @@
       "official_title": "Draft guidelines of the Ministry of Internal Affairs and Communications on measures by specified social media operators in relation to election-related misinformation (as reported, official title not independently retrieved)",
       "jurisdiction_id": "JP",
       "jurisdiction_name": "Japan",
-      "summary": "Finalised text announced 15 December 2026 following public feedback; scheduled 1 March 2027. Formal notice date unverified. Nonbinding concrete guidance under binding future Act 58 obligations, not a separate enacted law.",
+      "summary": "Finalized text announced December 15, 2026 following public feedback; scheduled March 1, 2027. Formal notice date unverified. Nonbinding concrete guidance under binding future Act 58 obligations, not a separate enacted law.",
       "status": "implementation_period",
       "instrument_kind": "consultation",
       "service_type_ids": [
@@ -2371,7 +2371,7 @@
           "regulation_id": "MY-GAMING-SUBCODE-2026",
           "type": "proposed",
           "date": "2026-09-09",
-          "description": "Monitoring report records the opening of a 45-day public consultation, to close on 24 October 2026.",
+          "description": "Monitoring report records the opening of a 45-day public consultation, to close on October 24, 2026.",
           "source_url": "https://www.businesstoday.com.my/2026/09/09/cmcf-seeks-public-feedback-on-new-gaming-safeguards-for-children-loot-boxes-and-in-game-spending/"
         }
       ],
@@ -2409,7 +2409,7 @@
       "official_title": "Online Safety Act 2025 [Act 866]",
       "jurisdiction_id": "MY",
       "jurisdiction_name": "Malaysia",
-      "summary": "Malaysia's principal online safety statute. It underpins licensed social media duties on child protection, risk mitigation and online safety plans, including the statutory minimum-age framework given effect from 1 June 2026.",
+      "summary": "Malaysia's principal online safety statute. It underpins licensed social media duties on child protection, risk mitigation and online safety plans, including the statutory minimum-age framework given effect from June 1, 2026.",
       "status": "enforced",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -2428,7 +2428,7 @@
           "regulation_id": "MY-ONSA-2025",
           "type": "signed",
           "date": "2025-05-06",
-          "description": "Royal Assent. Gazetted 22 May 2025.",
+          "description": "Royal Assent. Gazetted May 22, 2025.",
           "source_url": null
         },
         {
@@ -2436,7 +2436,7 @@
           "regulation_id": "MY-ONSA-2025",
           "type": "effective",
           "date": "2026-01-01",
-          "description": "Online Safety (Period) Regulations 2025, P.U. (A) 465, in force 1 January 2026.",
+          "description": "Online Safety (Period) Regulations 2025, P.U. (A) 465, in force January 1, 2026.",
           "source_url": null
         }
       ],
@@ -2450,7 +2450,7 @@
       "official_title": "Online Safety Act 2025: Child Protection Code (published 22 May 2026, effective 1 June 2026)",
       "jurisdiction_id": "MY",
       "jurisdiction_name": "Malaysia",
-      "summary": "MCMC code under the Online Safety Act 2025 requiring licensed social media services to implement effective age verification so that only users identified as 16 and above may register accounts and access age-appropriate features. In force 1 June 2026.",
+      "summary": "MCMC code under the Online Safety Act 2025 requiring licensed social media services to implement effective age verification so that only users identified as 16 and above may register accounts and access age-appropriate features. In force June 1, 2026.",
       "status": "enforced",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -2477,7 +2477,7 @@
           "regulation_id": "MY-CPC-2026",
           "type": "effective",
           "date": "2026-06-01",
-          "description": "Code came into force. MCMC media statement of 1 June 2026.",
+          "description": "Code came into force. MCMC media statement of June 1, 2026.",
           "source_url": "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_CHILD_PROTECTION_CODE_AGE_VERIFICATION_20260601_1303HRS.pdf"
         }
       ],
@@ -2491,7 +2491,7 @@
       "official_title": "Online Safety Act 2025: Risk Mitigation Code (published 22 May 2026, effective 1 June 2026)",
       "jurisdiction_id": "MY",
       "jurisdiction_name": "Malaysia",
-      "summary": "MCMC code under the Online Safety Act 2025 requiring licensed service providers to implement risk assessments, content moderation, user safety controls and related platform-accountability measures. In force 1 June 2026.",
+      "summary": "MCMC code under the Online Safety Act 2025 requiring licensed service providers to implement risk assessments, content moderation, user safety controls and related platform-accountability measures. In force June 1, 2026.",
       "status": "enforced",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -2524,7 +2524,7 @@
       "official_title": "DECRETO de entornos digitales seguros para niñas, niños y adolescentes",
       "jurisdiction_id": "MX",
       "jurisdiction_name": "Mexico",
-      "summary": "Presidential decree published in the Diario Oficial de la Federacion on 14 October 2026, evening edition, publication 282/2026, SIDOF note 5801237, and in force the same day. Founded on LGDNNA articles 101 Bis 2 and 101 Bis 3. Article 3 prohibits digital platforms from allowing children and adolescents access, exposure or recommendation of specified harmful content (cyber-bullying, sexual abuse or exploitation, hate and mass violence, incitement, pornography and explicit sexual material, and suicide, self-harm and eating disorders). Article 4 requires reliable age-identification mechanisms that must not be limited to self-declaration, published takedown and age-classification criteria, immediate removal of Article 3 accounts or content, accessible reporting tools, parental-supervision mechanisms, safety by design, strict privacy and safety defaults for new accounts, and periodic risk assessments plus statistical reports to competent authorities. Article 5 requires a 24/7 justice-authority contact point, preservation of digital evidence for at least 90 business days after a removal, and immediate alerts to national authorities in specified cases. Transitory Article 4 required platforms to document and report the actions taken to comply within a maximum of 30 calendar days from entry into force (that is, by 13 November 2026). Transitory Article 3 instructs the Legal Counsel of the Federal Executive to install a working group to prepare regulatory proposals.",
+      "summary": "Presidential decree published in the Diario Oficial de la Federacion on October 14, 2026, evening edition, publication 282/2026, SIDOF note 5801237, and in force the same day. Founded on LGDNNA articles 101 Bis 2 and 101 Bis 3. Article 3 prohibits digital platforms from allowing children and adolescents access, exposure or recommendation of specified harmful content (cyber-bullying, sexual abuse or exploitation, hate and mass violence, incitement, pornography and explicit sexual material, and suicide, self-harm and eating disorders). Article 4 requires reliable age-identification mechanisms that must not be limited to self-declaration, published takedown and age-classification criteria, immediate removal of Article 3 accounts or content, accessible reporting tools, parental-supervision mechanisms, safety by design, strict privacy and safety defaults for new accounts, and periodic risk assessments plus statistical reports to competent authorities. Article 5 requires a 24/7 justice-authority contact point, preservation of digital evidence for at least 90 business days after a removal, and immediate alerts to national authorities in specified cases. Transitory Article 4 required platforms to document and report the actions taken to comply within a maximum of 30 calendar days from entry into force (that is, by November 13, 2026). Transitory Article 3 instructs the Legal Counsel of the Federal Executive to install a working group to prepare regulatory proposals.",
       "status": "effective",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -2562,7 +2562,7 @@
           "regulation_id": "MX-EDS-2026",
           "type": "other",
           "date": "2026-11-13",
-          "description": "Transitory Article 4 deadline: platforms must document and report compliance actions within 30 calendar days of the 14 October 2026 entry into force.",
+          "description": "Transitory Article 4 deadline: platforms must document and report compliance actions within 30 calendar days of the October 14, 2026 entry into force.",
           "source_url": "https://sidof.segob.gob.mx/notas/docFuente/5801237"
         }
       ],
@@ -2576,7 +2576,7 @@
       "official_title": "IMDA Code of Practice for Online Safety for App Distribution Services",
       "jurisdiction_id": "SG",
       "jurisdiction_name": "Singapore",
-      "summary": "IMDA code requiring app distribution services to implement age-assurance and related child-safety measures for apps likely to be accessed by minors. Official commencement is 31 March 2025.",
+      "summary": "IMDA code requiring app distribution services to implement age-assurance and related child-safety measures for apps likely to be accessed by minors. Official commencement is March 31, 2025.",
       "status": "enforced",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -2609,7 +2609,7 @@
       "official_title": "Online Safety (Relief and Accountability) Regulations 2026 suite, including S 396/2026, S 397/2026, S 400/2026, S 401/2026, S 402/2026, S 403/2026, S 411/2026, S 412/2026 and S 413/2026",
       "jurisdiction_id": "SG",
       "jurisdiction_name": "Singapore",
-      "summary": "2026 subsidiary legislation under OSRAA covering reports to the Commissioner, prescribed providers, online harm notices, damages in court proceedings, exclusion of liability, service of documents, end-user identity, and reconsideration and appeal. In force 29 June 2026.",
+      "summary": "2026 subsidiary legislation under OSRAA covering reports to the Commissioner, prescribed providers, online harm notices, damages in court proceedings, exclusion of liability, service of documents, end-user identity, and reconsideration and appeal. In force June 29, 2026.",
       "status": "effective",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -2666,7 +2666,7 @@
       "official_title": "Online Safety (Relief and Accountability) Act 2025 (Act 23 of 2025)",
       "jurisdiction_id": "SG",
       "jurisdiction_name": "Singapore",
-      "summary": "Singapore statute establishing the Online Safety Commission and a victim-relief scheme, including platform content-removal powers and statutory torts. Phase one operations focus on intimate image abuse, image-based child abuse, doxxing, harassment and stalking. The Act and its 2026 regulations commenced on 29 June 2026.",
+      "summary": "Singapore statute establishing the Online Safety Commission and a victim-relief scheme, including platform content-removal powers and statutory torts. Phase one operations focus on intimate image abuse, image-based child abuse, doxxing, harassment and stalking. The Act and its 2026 regulations commenced on June 29, 2026.",
       "status": "enforced",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -2759,7 +2759,7 @@
       "official_title": "Amendment to the Act on Promotion of Information and Communications Network Utilization and Information Protection, Bill No. 2221679 (as identified in legislative-notice materials)",
       "jurisdiction_id": "KR",
       "jurisdiction_name": "South Korea",
-      "summary": "Proposed Korean amendment that would require qualifying social network providers to verify age, allow under-14 sign-up only with guardian consent, and cap personalised recommendations for under-14s. Not enacted at the research cutoff.",
+      "summary": "Proposed Korean amendment that would require qualifying social network providers to verify age, allow under-14 sign-up only with guardian consent, and cap personalized recommendations for under-14s. Not enacted at the research cutoff.",
       "status": "proposed",
       "instrument_kind": "bill",
       "service_type_ids": [
@@ -2792,7 +2792,7 @@
       "official_title": "Sosyal Hizmetler Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun (Kanun No. 7578)",
       "jurisdiction_id": "TR",
       "jurisdiction_name": "Turkey",
-      "summary": "Omnibus Law No. 7578, accepted 22 April 2026 and published in the Official Gazette on 1 May 2026 (No. 33240). Articles 22 and 23 amend Law 5651. Social network providers may not serve children who have not completed the age of 15 and must take measures including age verification. They must offer segregated services and usable parental-control tools for children who have completed 15. Article 23 adds Ek Madde 5 on game platforms (rating, parental controls and, for foreign platforms with daily access above 100,000, a local representative). Articles 22 and 23 entered into force six months after publication, on 1 November 2026.",
+      "summary": "Omnibus Law No. 7578, accepted April 22, 2026 and published in the Official Gazette on May 1, 2026 (No. 33240). Articles 22 and 23 amend Law 5651. Social network providers may not serve children who have not completed the age of 15 and must take measures including age verification. They must offer segregated services and usable parental-control tools for children who have completed 15. Article 23 adds Ek Madde 5 on game platforms (rating, parental controls and, for foreign platforms with daily access above 100,000, a local representative). Articles 22 and 23 entered into force six months after publication, on November 1, 2026.",
       "status": "effective",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -2812,7 +2812,7 @@
           "regulation_id": "TR-LAW-7578-2026",
           "type": "passed",
           "date": "2026-04-22",
-          "description": "Law accepted on 22 April 2026 (Kanun No. 7578).",
+          "description": "Law accepted on April 22, 2026 (Kanun No. 7578).",
           "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7578.htm"
         },
         {
@@ -2820,7 +2820,7 @@
           "regulation_id": "TR-LAW-7578-2026",
           "type": "signed",
           "date": "2026-05-01",
-          "description": "Published in the Official Gazette, 1 May 2026, number 33240.",
+          "description": "Published in the Official Gazette, May 1, 2026, number 33240.",
           "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7578.htm"
         },
         {
@@ -2842,7 +2842,7 @@
       "official_title": "Sosyal Ağ Sağlayıcı Tarafından Çocuklara Özgü Ayrıştırılmış Hizmet Sunulmasına ve Yaş Doğrulamaya İlişkin Yönetmelik",
       "jurisdiction_id": "TR",
       "jurisdiction_name": "Turkey",
-      "summary": "Implementing regulation published in the Official Gazette on 10 October 2026 (No. 33396) and in force on 1 November 2026 (Article 13). Social network providers accessible from Turkey may not serve children who have not completed 15. Age must be verified at account creation through an e-Devlet age-verification token that indicates only whether the user has completed 15 and, if so, whether the user has completed 18. Children who have completed 15 receive a segregated service. Existing accounts without a token must be verified at least once by 31 March 2027. Under-15 existing accounts are closed after notice. Executed by the President of Cybersecurity.",
+      "summary": "Implementing regulation published in the Official Gazette on October 10, 2026 (No. 33396) and in force on November 1, 2026 (Article 13). Social network providers accessible from Turkey may not serve children who have not completed 15. Age must be verified at account creation through an e-Devlet age-verification token that indicates only whether the user has completed 15 and, if so, whether the user has completed 18. Children who have completed 15 receive a segregated service. Existing accounts without a token must be verified at least once by March 31, 2027. Under-15 existing accounts are closed after notice. Executed by the President of Cybersecurity.",
       "status": "effective",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -2861,7 +2861,7 @@
           "regulation_id": "TR-YON-SAS-2026",
           "type": "signed",
           "date": "2026-10-10",
-          "description": "Published in the Official Gazette, 10 October 2026, number 33396.",
+          "description": "Published in the Official Gazette, October 10, 2026, number 33396.",
           "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.46333.pdf"
         },
         {
@@ -2869,7 +2869,7 @@
           "regulation_id": "TR-YON-SAS-2026",
           "type": "effective",
           "date": "2026-11-01",
-          "description": "Article 13: the regulation enters into force on 1 November 2026.",
+          "description": "Article 13: the regulation enters into force on November 1, 2026.",
           "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.46333.pdf"
         },
         {
@@ -2910,7 +2910,7 @@
           "regulation_id": "AE-CR-106-2026",
           "type": "effective",
           "date": "2026-06-30",
-          "description": "Official materials describe the resolution as effective 30 June 2026, with a transition window recorded in the source Excel.",
+          "description": "Official materials describe the resolution as effective June 30, 2026, with a transition window recorded in the source Excel.",
           "source_url": "https://uaelegislation.gov.ae/en/legislations/4506"
         }
       ],
@@ -3006,7 +3006,7 @@
           "regulation_id": "UK-CWSA-2026",
           "type": "signed",
           "date": "2026-04-29",
-          "description": "Received Royal Assent. The official introduction to the Act on legislation.gov.uk is dated 29 April 2026 (2026 c. 21).",
+          "description": "Received Royal Assent. The official introduction to the Act on legislation.gov.uk is dated April 29, 2026 (2026 c. 21).",
           "source_url": "https://www.legislation.gov.uk/ukpga/2026/21/introduction"
         },
         {
@@ -3014,7 +3014,7 @@
           "regulation_id": "UK-CWSA-2026",
           "type": "proposed",
           "date": "2026-06-15",
-          "description": "Source Excel records a government announcement of an under-16 social media ban on 15 June 2026, to be implemented via this Act and later regulations.",
+          "description": "Source Excel records a government announcement of an under-16 social media ban on June 15, 2026, to be implemented via this Act and later regulations.",
           "source_url": "https://www.gov.uk/government/news/social-media-to-be-banned-for-under-16s-in-landmark-government-move-to-givekids-their-childhood-back"
         }
       ],
@@ -3028,7 +3028,7 @@
       "official_title": "Crime and Policing Act 2026 (c. 20)",
       "jurisdiction_id": "GB",
       "jurisdiction_name": "United Kingdom",
-      "summary": "Enacted UK statute (c. 20). Section 100 amends the Online Safety Act 2023 to require regulated user-to-user and search services to operate proportionate systems and processes designed to take down reported intimate image content, and content identified as the same or substantially the same, as soon as reasonably practicable and no later than 48 hours after a qualifying report, with duties to provide an easy reporting route and an expedited complaints procedure. Official legislation.gov.uk annotations and S.I. 2026/689 regulation 2(1)(j) record sections 100 and 101 in force on 29 June 2026. The Act also includes a power to extend Online Safety Act illegal-content duties to AI chatbot services by secondary legislation. Those chatbot regulations had not been verified as laid at the v2 research cutoff and were not re-located in this official check.",
+      "summary": "Enacted UK statute (c. 20). Section 100 amends the Online Safety Act 2023 to require regulated user-to-user and search services to operate proportionate systems and processes designed to take down reported intimate image content, and content identified as the same or substantially the same, as soon as reasonably practicable and no later than 48 hours after a qualifying report, with duties to provide an easy reporting route and an expedited complaints procedure. Official legislation.gov.uk annotations and S.I. 2026/689 regulation 2(1)(j) record sections 100 and 101 in force on June 29, 2026. The Act also includes a power to extend Online Safety Act illegal-content duties to AI chatbot services by secondary legislation. Those chatbot regulations had not been verified as laid at the v2 research cutoff and were not re-located in this official check.",
       "status": "effective",
       "instrument_kind": "enacted",
       "service_type_ids": [
@@ -3051,7 +3051,7 @@
           "regulation_id": "UK-CPA-2026",
           "type": "effective",
           "date": "2026-06-29",
-          "description": "Sections 100 and 101 (taking down intimate image content and consequential amendments) came into force on 29 June 2026, by The Crime and Policing Act 2026 (Commencement No. 1 and Saving Provision) Regulations 2026, S.I. 2026/689, regulation 2(1)(j).",
+          "description": "Sections 100 and 101 (taking down intimate image content and consequential amendments) came into force on June 29, 2026, by The Crime and Policing Act 2026 (Commencement No. 1 and Saving Provision) Regulations 2026, S.I. 2026/689, regulation 2(1)(j).",
           "source_url": "https://www.legislation.gov.uk/uksi/2026/689/made"
         }
       ],
@@ -3065,7 +3065,7 @@
       "official_title": "Consultation: Intimate image abuse takedown",
       "jurisdiction_id": "GB",
       "jurisdiction_name": "United Kingdom",
-      "summary": "Ofcom opened this consultation on 25 November 2026 on proposed updates to its Illegal Content Codes of Practice and associated guidance. The proposals would require user-to-user and search services to offer easy reporting of intimate image abuse, operate an expedited transparent complaints process and take down reported intimate image content as soon as reasonably practicable and no later than 48 hours after a report. This is a consultation on draft codes, not a final code and not enactment of the statutory duty. The 48-hour duty itself is already in the Crime and Policing Act 2026, section 100, in force from 29 June 2026. The official consultation page states that responses must be submitted no later than 5pm on 20 January 2027.",
+      "summary": "Ofcom opened this consultation on November 25, 2026 on proposed updates to its Illegal Content Codes of Practice and associated guidance. The proposals would require user-to-user and search services to offer easy reporting of intimate image abuse, operate an expedited transparent complaints process and take down reported intimate image content as soon as reasonably practicable and no later than 48 hours after a report. This is a consultation on draft codes, not a final code and not enactment of the statutory duty. The 48-hour duty itself is already in the Crime and Policing Act 2026, section 100, in force from June 29, 2026. The official consultation page states that responses must be submitted no later than 5pm on January 20, 2027.",
       "status": "proposed",
       "instrument_kind": "consultation",
       "service_type_ids": [
@@ -3087,7 +3087,7 @@
           "regulation_id": "UK-OFCOM-IIA-CODES-2026",
           "type": "proposed",
           "date": "2026-11-25",
-          "description": "Ofcom opened the consultation. The official consultation page invites responses no later than 5pm on 20 January 2027.",
+          "description": "Ofcom opened the consultation. The official consultation page invites responses no later than 5pm on January 20, 2027.",
           "source_url": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/intimate-image-abuse-takedown"
         }
       ],
@@ -3101,7 +3101,7 @@
       "official_title": "FTC Children's Online Privacy Protection Rule, as amended (90 Fed. Reg., 22 April 2025)",
       "jurisdiction_id": "US",
       "jurisdiction_name": "United States (Federal)",
-      "summary": "Amended US federal COPPA Rule expanding the definition of personal information and updating parental-consent, security and related duties. Effective 23 June 2025, with a general compliance date of 22 April 2026.",
+      "summary": "Amended US federal COPPA Rule expanding the definition of personal information and updating parental-consent, security and related duties. Effective June 23, 2025, with a general compliance date of April 22, 2026.",
       "status": "enforced",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -3145,7 +3145,7 @@
       "official_title": "H.R. 7757, 119th Congress, KIDS Act",
       "jurisdiction_id": "US",
       "jurisdiction_name": "United States (Federal)",
-      "summary": "US House omnibus child-online-safety bill, passed by the House on 29 June 2026 and referred to the Senate Commerce Committee on 13 July 2026. The source Excel described it as combining measures including COPPA 2.0, the SCREEN Act, the SPY KIDS Act, the SAFE Bots Act and the Safer GAMING Act. It is not enacted.",
+      "summary": "US House omnibus child-online-safety bill, passed by the House on June 29, 2026 and referred to the Senate Commerce Committee on July 13, 2026. The source Excel described it as combining measures including COPPA 2.0, the SCREEN Act, the SPY KIDS Act, the SAFE Bots Act and the Safer GAMING Act. It is not enacted.",
       "status": "proposed",
       "instrument_kind": "bill",
       "service_type_ids": [
@@ -3189,7 +3189,7 @@
       "official_title": "Tools to Address Known Exploitation by Immobilizing Technological Deepfakes on Websites and Networks Act",
       "jurisdiction_id": "US",
       "jurisdiction_name": "United States (Federal)",
-      "summary": "Federal statute enacted as Public Law 119-12 and approved on 19 May 2025. It amends Communications Act section 223 to create criminal offences for the intentional publication of nonconsensual intimate visual depictions, including digital forgeries, of adults and of minors. Covered platforms must, not later than one year after enactment (19 May 2026), establish a notice-and-removal process. After a valid request they must remove the depiction as soon as possible and not later than 48 hours, and make reasonable efforts to remove known identical copies. The Federal Trade Commission enforces the platform duties as an unfair or deceptive act or practice.",
+      "summary": "Federal statute enacted as Public Law 119-12 and approved on May 19, 2025. It amends Communications Act section 223 to create criminal offenses for the intentional publication of nonconsensual intimate visual depictions, including digital forgeries, of adults and of minors. Covered platforms must, not later than one year after enactment (May 19, 2026), establish a notice-and-removal process. After a valid request they must remove the depiction as soon as possible and not later than 48 hours, and make reasonable efforts to remove known identical copies. The Federal Trade Commission enforces the platform duties as an unfair or deceptive act or practice.",
       "status": "enforced",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -3232,7 +3232,7 @@
       "official_title": "Arkansas Children and Teens' Online Privacy Protection Act, HB 1717 (2025)",
       "jurisdiction_id": "US-AR",
       "jurisdiction_name": "United States - Arkansas",
-      "summary": "Act 952 child/teen privacy law approved 21 April 2025, effective 1 July 2026. COPPA-compliant interactive gaming operators expressly exempt. Contextual privacy legislation, not standalone platform-access law.",
+      "summary": "Act 952 child/teen privacy law approved April 21, 2025, effective July 1, 2026. COPPA-compliant interactive gaming operators expressly exempt. Contextual privacy legislation, not standalone platform-access law.",
       "status": "effective",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -3256,7 +3256,7 @@
       "official_title": "Arkansas Social Media Safety Act, S.B. 396 (2023)",
       "jurisdiction_id": "US-AR",
       "jurisdiction_name": "United States - Arkansas",
-      "summary": "Act689 permanently enjoined; successor Act900 scheduled 21 April 2026, preliminary injunction 20 April, consolidated appeals pending. Do not treat either as operative.",
+      "summary": "Act689 permanently enjoined; successor Act900 scheduled April 21, 2026, preliminary injunction April 20, consolidated appeals pending. Do not treat either as operative.",
       "status": "enjoined",
       "instrument_kind": "enacted",
       "service_type_ids": [
@@ -3306,7 +3306,7 @@
       "official_title": "An act to add Chapter 22.6 (commencing with Section 22601) to Division 8 of the Business and Professions Code, relating to artificial intelligence (SB 243, Chapter 677, Statutes of 2025)",
       "jurisdiction_id": "US-CA",
       "jurisdiction_name": "United States - California",
-      "summary": "Chaptered on 13 October 2025 as Chapter 677 of the Statutes of 2025, adding Business and Professions Code sections 22601 to 22606. Effective 1 January 2026. Operators of companion chatbot platforms must issue a clear notice where a reasonable person would be misled that the chatbot is human, maintain a protocol to prevent suicidal ideation or self-harm content (including a crisis-service referral) and publish that protocol. For a user the operator knows is a minor, the operator must disclose that the user is interacting with AI, give a default break reminder at least every three hours, and take reasonable measures to prevent visually explicit sexual material or direct statements that the minor should engage in sexually explicit conduct. Annual reporting to the Office of Suicide Prevention begins 1 July 2027. A private civil action is authorised for a person who suffers injury in fact.",
+      "summary": "Chaptered on October 13, 2025 as Chapter 677 of the Statutes of 2025, adding Business and Professions Code sections 22601 to 22606. Effective January 1, 2026. Operators of companion chatbot platforms must issue a clear notice where a reasonable person would be misled that the chatbot is human, maintain a protocol to prevent suicidal ideation or self-harm content (including a crisis-service referral) and publish that protocol. For a user the operator knows is a minor, the operator must disclose that the user is interacting with AI, give a default break reminder at least every three hours, and take reasonable measures to prevent visually explicit sexual material or direct statements that the minor should engage in sexually explicit conduct. Annual reporting to the Office of Suicide Prevention begins July 1, 2027. A private civil action is authorized for a person who suffers injury in fact.",
       "status": "effective",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -3333,7 +3333,7 @@
           "regulation_id": "US-CA-SB243-2025",
           "type": "effective",
           "date": "2026-01-01",
-          "description": "Chapter effective 1 January 2026.",
+          "description": "Chapter effective January 1, 2026.",
           "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22601."
         }
       ],
@@ -3347,7 +3347,7 @@
       "official_title": "Digital Age Assurance Act (Title 1.81.9, Civil Code sections 1798.500 to 1798.505, added by AB 1043, Chapter 675, Statutes of 2025)",
       "jurisdiction_id": "US-CA",
       "jurisdiction_name": "United States - California",
-      "summary": "AB1043 as amended by AB1856 Chapter 184 (signed 10 September 2026). Main duties operative 1 January 2027; specified existing devices/apps transition 1 July 2027.",
+      "summary": "AB1043 as amended by AB1856 Chapter 184 (signed September 10, 2026). Main duties operative January 1, 2027; specified existing devices/apps transition July 1, 2027.",
       "status": "implementation_period",
       "instrument_kind": "enacted",
       "service_type_ids": [
@@ -3377,7 +3377,7 @@
           "regulation_id": "US-CA-AB1043-2025",
           "type": "effective",
           "date": "2027-01-01",
-          "description": "Title becomes operative on 1 January 2027 (Civil Code section 1798.505).",
+          "description": "Title becomes operative on January 1, 2027 (Civil Code section 1798.505).",
           "source_url": "https://www.leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CIV&division=3.&title=1.81.9.&part=4."
         }
       ],
@@ -3391,7 +3391,7 @@
       "official_title": "Maryland Age-Appropriate Design Code Act (2024)",
       "jurisdiction_id": "US-MD",
       "jurisdiction_name": "United States - Maryland",
-      "summary": "Maryland AADC Act effective 1 October 2024. Challenge pending, no injunction identified. Existing product assessments due April 2026 if continuing after July.",
+      "summary": "Maryland AADC Act effective October 1, 2024. Challenge pending, no injunction identified. Existing product assessments due April 2026 if continuing after July.",
       "status": "challenged",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -3415,7 +3415,7 @@
       "official_title": "H.F. No. 4138, Chapter 111, 2026 Regular Session, adding Minnesota Statutes section 325M.40 and amending section 325M.33",
       "jurisdiction_id": "US-MN",
       "jurisdiction_name": "United States - Minnesota",
-      "summary": "Minnesota Session Laws 2026, Chapter 111 (H.F. 4138), presented to the Governor on 20 May 2026 and signed on 26 May 2026. It adds section 325M.40, Stop Harms from Addictive Social Media, and amends the existing social media transparency section 325M.33 to require an explanation of the age-estimation process. The new and amended sections are effective 1 July 2027, and section 325M.40 applies to accounts created before, on or after that date. The official chapter text includes age-estimation, birth-month and year collection, and verifiable parental consent duties for accounts of children aged 15 or younger, plus enforcement including attorney-general authority and a private damages pathway for reckless or knowing violations.",
+      "summary": "Minnesota Session Laws 2026, Chapter 111 (H.F. 4138), presented to the Governor on May 20, 2026 and signed on May 26, 2026. It adds section 325M.40, Stop Harms from Addictive Social Media, and amends the existing social media transparency section 325M.33 to require an explanation of the age-estimation process. The new and amended sections are effective July 1, 2027, and section 325M.40 applies to accounts created before, on or after that date. The official chapter text includes age-estimation, birth-month and year collection, and verifiable parental consent duties for accounts of children aged 15 or younger, plus enforcement including attorney-general authority and a private damages pathway for reckless or knowing violations.",
       "status": "implementation_period",
       "instrument_kind": "enacted",
       "service_type_ids": [
@@ -3434,7 +3434,7 @@
           "regulation_id": "US-MN-CH111-2026",
           "type": "signed",
           "date": "2026-05-26",
-          "description": "Signed by the Governor on 26 May 2026 at 9:12 a.m., after presentation on 20 May 2026.",
+          "description": "Signed by the Governor on May 26, 2026 at 9:12 a.m., after presentation on May 20, 2026.",
           "source_url": "https://www.revisor.mn.gov/laws/2026/0/111/"
         },
         {
@@ -3442,7 +3442,7 @@
           "regulation_id": "US-MN-CH111-2026",
           "type": "effective",
           "date": "2027-07-01",
-          "description": "Official chapter: this section is effective 1 July 2027 and applies to accounts created before, on or after that date.",
+          "description": "Official chapter: this section is effective July 1, 2027 and applies to accounts created before, on or after that date.",
           "source_url": "https://www.revisor.mn.gov/laws/2026/0/111/"
         }
       ],
@@ -3456,7 +3456,7 @@
       "official_title": "Nebraska Age-Appropriate Online Design Code Act, LB 504 (2025)",
       "jurisdiction_id": "US-NE",
       "jurisdiction_name": "United States - Nebraska",
-      "summary": "Original LB504 operative 1 January 2026, civil-penalty eligibility 1 July. LB838 amendments operative 18 July 2026; new scope and design duties.",
+      "summary": "Original LB504 operative January 1, 2026, civil-penalty eligibility July 1. LB838 amendments operative July 18, 2026; new scope and design duties.",
       "status": "effective",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -3480,7 +3480,7 @@
       "official_title": "Nebraska Parental Rights in Social Media Act, LB 383 (2025)",
       "jurisdiction_id": "US-NE",
       "jurisdiction_name": "United States - Nebraska",
-      "summary": "Parental consent statute operative 1 July 2026. Partial preliminary injunction 27 June restrains AG enforcement of §§28(1)(a) and 28(2) only; remaining provisions may be enforced; cross-appeals pending.",
+      "summary": "Parental consent statute operative July 1, 2026. Partial preliminary injunction June 27 restrains AG enforcement of §§28(1)(a) and 28(2) only; remaining provisions may be enforced; cross-appeals pending.",
       "status": "challenged",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -3504,7 +3504,7 @@
       "official_title": "General Business Law Article 47, Artificial Intelligence Companion Models (sections 1700 and following)",
       "jurisdiction_id": "US-NY",
       "jurisdiction_name": "United States - New York",
-      "summary": "New York enacted AI companion safeguards as General Business Law Article 47 as part of the FY 2026 State Budget. The official Governor's notice dated 10 November 2025 states that the duties took effect on 5 November 2025. Operators must take reasonable efforts to detect and address suicidal ideation or self-harm, including a referral to crisis services such as the 9-8-8 line, and must give a clear notice at the start of an interaction (not required more than once per day) and at least every three hours of continued use that the user is not communicating with a human. The Attorney General enforces the law.",
+      "summary": "New York enacted AI companion safeguards as General Business Law Article 47 as part of the FY 2026 State Budget. The official Governor's notice dated November 10, 2025 states that the duties took effect on November 5, 2025. Operators must take reasonable efforts to detect and address suicidal ideation or self-harm, including a referral to crisis services such as the 9-8-8 line, and must give a clear notice at the start of an interaction (not required more than once per day) and at least every three hours of continued use that the user is not communicating with a human. The Attorney General enforces the law.",
       "status": "effective",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -3523,7 +3523,7 @@
           "regulation_id": "US-NY-GBL47-2025",
           "type": "effective",
           "date": "2025-11-05",
-          "description": "Official Governor's notice of 10 November 2025: safeguard requirements took effect on 5 November 2025.",
+          "description": "Official Governor's notice of November 10, 2025: safeguard requirements took effect on November 5, 2025.",
           "source_url": "https://www.governor.ny.gov/news/governor-hochul-pens-letter-ai-companion-companies-notifying-them-safeguard-requirements-are"
         }
       ],
@@ -3537,7 +3537,7 @@
       "official_title": "New York Child Data Protection Act, S.7695B (2023)",
       "jurisdiction_id": "US-NY",
       "jurisdiction_name": "United States - New York",
-      "summary": "Signed 20 June 2024; effective 20 June 2025, current version revised 27 June 2025. Child data protections distinct from SAFE feed requirements.",
+      "summary": "Signed June 20, 2024; effective June 20, 2025, current version revised June 27, 2025. Child data protections distinct from SAFE feed requirements.",
       "status": "effective",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -3561,7 +3561,7 @@
       "official_title": "SAFE by Design Act, A10008C/S9008C, Chapter 58 Part Y",
       "jurisdiction_id": "US-NY",
       "jurisdiction_name": "United States - New York",
-      "summary": "Enacted 26 May 2026, operative 1 January 2027. Age assurance before covered contact, gaming purchases/exchanges and integrated AI companion access; default safety and parental controls. No blanket loot-box ban; S10091 remains proposed.",
+      "summary": "Enacted May 26, 2026, operative January 1, 2027. Age assurance before covered contact, gaming purchases/exchanges and integrated AI companion access; default safety and parental controls. No blanket loot-box ban; S10091 remains proposed.",
       "status": "implementation_period",
       "instrument_kind": "other",
       "service_type_ids": [
@@ -3585,7 +3585,7 @@
       "official_title": "New York SAFE for Kids Act, S.7694A (2024)",
       "jurisdiction_id": "US-NY",
       "jurisdiction_name": "United States - New York",
-      "summary": "New York Stop Addictive Feeds Exploitation (SAFE) for Kids Act (S.7694A, 2024). It requires social media companies to restrict algorithmically personalised feeds and nighttime notifications for users under 18 unless they obtain parental consent. Official Governor and Attorney General announcement of 28 July 2026: final rules were released that day and were to be published in the State Register on 29 July 2026, with the Act going into effect 180 days later, on 25 January 2027. The rules set criteria for which platforms are in scope and standards for determining age and obtaining parental consent. Duties are not yet operative.",
+      "summary": "New York Stop Addictive Feeds Exploitation (SAFE) for Kids Act (S.7694A, 2024). It requires social media companies to restrict algorithmically personalized feeds and nighttime notifications for users under 18 unless they obtain parental consent. Official Governor and Attorney General announcement of July 28, 2026: final rules were released that day and were to be published in the State Register on July 29, 2026, with the Act going into effect 180 days later, on January 25, 2027. The rules set criteria for which platforms are in scope and standards for determining age and obtaining parental consent. Duties are not yet operative.",
       "status": "implementation_period",
       "instrument_kind": "enacted",
       "service_type_ids": [
@@ -3604,7 +3604,7 @@
           "regulation_id": "US-NY-SAFE-2024",
           "type": "other",
           "date": "2026-07-28",
-          "description": "Final rule published, operative 25 January 2027.",
+          "description": "Final rule published, operative January 25, 2027.",
           "source_url": "https://ag.ny.gov/safe-for-kids-act-final-rule"
         },
         {
@@ -3612,7 +3612,7 @@
           "regulation_id": "US-NY-SAFE-2024",
           "type": "effective",
           "date": "2027-01-25",
-          "description": "Official announcement: the Act goes into effect 180 days after the 29 July 2026 State Register publication, on 25 January 2027.",
+          "description": "Official announcement: the Act goes into effect 180 days after the July 29, 2026 State Register publication, on January 25, 2027.",
           "source_url": "https://www.governor.ny.gov/news/governor-hochul-and-attorney-general-james-announce-final-safe-kids-act-rules-protect-children"
         }
       ],
@@ -3626,7 +3626,7 @@
       "official_title": "Legislation S4505/A5346 requiring social media platforms with specified features to display warning labels",
       "jurisdiction_id": "US-NY",
       "jurisdiction_name": "United States - New York",
-      "summary": "Chapter 689 signed 19 December 2025; S8827 Chapter 85 amended 13 February 2026. Warnings for addictive features effective 1 January 2027; lawsuit filed November, no final decision verified.",
+      "summary": "Chapter 689 signed December 19, 2025; S8827 Chapter 85 amended February 13, 2026. Warnings for addictive features effective January 1, 2027; lawsuit filed November, no final decision verified.",
       "status": "implementation_period",
       "instrument_kind": "enacted",
       "service_type_ids": [
@@ -3659,7 +3659,7 @@
       "official_title": "Texas App Store Accountability Act, S.B. 2420 (2025)",
       "jurisdiction_id": "US-TX",
       "jurisdiction_name": "United States - Texas",
-      "summary": "Effective 1 January 2026; Fifth Circuit stayed preliminary injunction pending appeal June 4, permitting enforcement; Supreme Court denied vacatur July 6. Merits unresolved.",
+      "summary": "Effective January 1, 2026; Fifth Circuit stayed preliminary injunction pending appeal June 4, permitting enforcement; Supreme Court denied vacatur July 6. Merits unresolved.",
       "status": "challenged",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -3684,7 +3684,7 @@
       "official_title": "Vermont Age-Appropriate Design Code (2025)",
       "jurisdiction_id": "US-VT",
       "jurisdiction_name": "United States - Vermont",
-      "summary": "Act 63 signed 12 June 2025; duties scheduled 1 January 2027. Rules approved 19 November 2026; challenge filed 24 November, no injunction grant verified.",
+      "summary": "Act 63 signed June 12, 2025; duties scheduled January 1, 2027. Rules approved November 19, 2026; challenge filed November 24, no injunction grant verified.",
       "status": "implementation_period",
       "instrument_kind": "enacted",
       "service_type_ids": [
@@ -3708,7 +3708,7 @@
       "official_title": "Code of Virginia section 59.1-577.1, Social media platforms; responsibilities and prohibitions related to minors (2025, c. 703)",
       "jurisdiction_id": "US-VA",
       "jurisdiction_name": "United States - Virginia",
-      "summary": "Virginia SB854 one-hour limit, effective 1 January 2026; preliminary injunction 27 February 2026 only bars enforcement against NetChoice members; appeals pending.",
+      "summary": "Virginia SB854 one-hour limit, effective January 1, 2026; preliminary injunction February 27, 2026 only bars enforcement against NetChoice members; appeals pending.",
       "status": "challenged",
       "instrument_kind": "enacted",
       "service_type_ids": [
@@ -3732,7 +3732,7 @@
       "official_title": "Decree No. 147/2024/ND-CP",
       "jurisdiction_id": "VN",
       "jurisdiction_name": "Vietnam",
-      "summary": "Vietnamese decree imposing user authentication, content-moderation access, 24-hour removal and data-localisation duties on internet services and online information, as recorded in the source Excel.",
+      "summary": "Vietnamese decree imposing user authentication, content-moderation access, 24-hour removal and data-localization duties on internet services and online information, as recorded in the source Excel.",
       "status": "enforced",
       "instrument_kind": "in force",
       "service_type_ids": [

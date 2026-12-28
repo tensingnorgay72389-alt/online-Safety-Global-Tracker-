@@ -7,7 +7,6 @@ import {
 } from '../data/decisionLog.ts'
 import {
   actionLabel,
-  formatCalendarDate,
   formatConfidence,
   listReviewItems,
   plainText,
@@ -20,6 +19,7 @@ import {
   type ReviewBucket,
   type ReviewDecisionName,
 } from '../data/reviewQueue.ts'
+import { formatUSDate as formatCalendarDate, displayPolicyText, displayProse } from '../explore/presentation'
 import { jurisdictionNames, reviewQueue } from '../data/reviewQueueData.ts'
 
 type DecisionFilter = 'all' | 'undecided' | 'accepted' | 'rejected'
@@ -128,12 +128,11 @@ export default function ReviewPage() {
         <div className="max-w-3xl space-y-3">
           <h2 className="text-xl font-bold text-slate-900">Review</h2>
           <p className="text-sm text-slate-600">
-            The weekly queue lists items held back for a person to read. Queued signals are the higher-confidence items. The other list needs a closer look.
+            Review pending signals.
           </p>
           <p className="text-sm text-slate-600">
-            Accept or reject an item here. A reason is optional. The choice stays in this browser after a refresh. Download the decision log if you want a private copy. This page does not upload it and it does not write to the repository. An accepted item can show under Approved on the Signals page in this browser. It does not change a market score and it is not added to the instrument list.
+            Accept or reject an item. Decisions stay in this browser. Approved items appear in Signals. A decision does not change a market score. Download a private decision log if needed.
           </p>
-          <p className="text-sm text-slate-600">{reviewQueue.note}</p>
           <p className="text-sm font-medium text-slate-800">
             {countLabel(reviewQueue.signals.length, 'queued signal', 'queued signals')}. {countLabel(reviewQueue.review.length, 'item needs', 'items need')} a closer look. {countLabel(reviewQueue.urgent_count, 'item is', 'items are')} marked urgent. {countLabel(reviewQueue.discarded_count, 'item was', 'items were')} set aside before this queue.
           </p>
@@ -361,7 +360,7 @@ function ReviewCard({
 }) {
   const item = row.item
   const title = plainText(item.title || 'Title not recorded')
-  const summary = plainText(item.summary || '')
+  const summary = displayPolicyText(plainText(item.summary || ''))
   const dateLabel = formatCalendarDate(reviewArticleIso(item.published_at))
   const panelId = `review-panel-${row.id.replace(/[^a-z0-9]+/gi, '-')}`
   const reasonFieldId = `review-reason-${row.id.replace(/[^a-z0-9]+/gi, '-')}`
@@ -388,7 +387,7 @@ function ReviewCard({
           <div className="min-w-0 space-y-1">
             <h3 className="text-base font-semibold text-slate-900">{title}</h3>
             <p className="text-sm text-slate-600">
-              {market}. {dateLabel}. Confidence {formatConfidence(item.confidence)}. {actionLabel(item.action_type)}.
+              {market}. {dateLabel}. Confidence {formatConfidence(item.confidence)}. {displayProse(actionLabel(item.action_type))}.
             </p>
             <p className="text-sm text-slate-500">{actorLine(item)}</p>
           </div>

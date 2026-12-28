@@ -81,6 +81,5 @@ export function displayMarkets(
   )
     return rows
   return rows
-    .filter((r) => !excluded.includes(r.id))
     .map((r) => ({ ...r, band: starting(r.id) }))
 }
