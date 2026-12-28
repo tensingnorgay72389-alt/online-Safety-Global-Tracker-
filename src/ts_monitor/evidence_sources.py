@@ -50,6 +50,12 @@ def registry():
             if source.market not in SCOPE or not source.url.startswith("https://"):
                 raise ValueError(source)
             sources[source.id] = source
+    # Supplementary public endpoints never substitute or deactivate an
+    # existing official route. No default approval is shipped.
+    from .public_endpoints import opted_in
+    for endpoint in opted_in(ROOT):
+        source=Source(endpoint.market,"publisher_metadata",endpoint.institution,endpoint.url)
+        sources[source.id]=source
     # Superseded session searches, API documentation and broken deep links.
     retired = ("api.congress.gov/", "/bill/search/2026", "/billsDetails.php?type=2&id=-",
                "/search/#/home", "/app/collection/BILLS", "/app/collection/CREC", "/taxonomy/congress/")

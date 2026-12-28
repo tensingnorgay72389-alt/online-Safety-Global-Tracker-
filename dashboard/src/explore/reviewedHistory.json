@@ -78244,6 +78244,97 @@
         "Child privacy in AI and emerging technology"
       ],
       "span": "Exact dated UNI-OIC indexed body; direct web reader failed. Official OIC event corroborates speaker and topic. Contextual privacy, no heatmap change or AI companion-specific duty."
+    },
+    {
+      "id": "TR-20261227-GOKTAS",
+      "market": "TR",
+      "date": "2026-12-27",
+      "speaker": "Mahinur Özdemir Göktaş",
+      "role": "Government minister",
+      "office": "Minister of Family and Social Services",
+      "title": "Mahinur Özdemir Göktaş: Private accounts, contact controls and addictive design limits",
+      "summary": "In a video about under-15 social media regulation, Göktaş called for age-appropriate services, private child accounts, restrictions on direct contact by unknown users and limits on features that increase addiction risk. She urged implementation oversight, platform accountability and continued support for families.",
+      "url": "https://www.trthaber.com/haber/gundem/bakan-goktas-cocuklarimizi-gercek-dunyada-korudugumuz-gibi-dijital-dunyada-da-korumaliyiz-968054.html",
+      "citations": [
+        "https://www.trthaber.com/haber/gundem/bakan-goktas-cocuklarimizi-gercek-dunyada-korudugumuz-gibi-dijital-dunyada-da-korumaliyiz-968054.html",
+        "https://m.aa.com.tr/tr/gundem/bakan-goktas-hedefimiz-cocuklarin-dijital-dunyadan-guvenle-yararlanmalarini-saglamak/4172645",
+        "https://www.haberturk.com/gundem/bakan-goktas-cocuklarimizi-dijital-dunyada-da-korumaliyiz-3938229"
+      ],
+      "stance": "Supports child safety duties",
+      "proposition": "Social network provider child safety duties",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child safety-by-design and platform accountability",
+      "issueFocus": [
+        "Private accounts",
+        "Contact controls",
+        "Addictive design",
+        "Age-appropriate services",
+        "Implementation oversight"
+      ],
+      "instrument": "TR-YON-SAS-2026",
+      "kind": "Statement",
+      "stage": "Attributed ministerial video (AA / TRT)",
+      "origin": "Review · verified current sweep",
+      "priority": true,
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "stanceEvidence": "media-report",
+      "span": "Full dated AA-attributed TRT body reviewed; 27 December 20:22 local publication. The source reports NSosyal video, not a formally issued legal rule or new implementation deadline. No standalone new alert. Links are news accounts of the same event; one timeline record.",
+      "cues": [
+        "Private accounts",
+        "Contact controls",
+        "Addictive design",
+        "Age-appropriate services",
+        "Implementation oversight"
+      ]
+    },
+    {
+      "id": "KR-PRES-AI-20261228-LEE",
+      "market": "KR",
+      "date": "2026-12-28",
+      "kind": "Statement",
+      "stage": "Presidential policy briefing",
+      "title": "Presidential AI adviser sets out South Korea’s 2027 AI priorities",
+      "summary": "Lee identified economic growth, safety and an AI-enabled society as the three pillars for 2027. The government will strengthen the AI Safety Institute, pursue frontier AI and establish safeguards addressing emerging risks and public rights. Semiconductor, data center and physical AI projects, alongside public AI education, anchor the development agenda.",
+      "url": "https://www.korea.kr/briefing/presidentView.do?newsId=148978867",
+      "citations": [
+        "https://www.korea.kr/briefing/presidentView.do?newsId=148978867"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "2027 AI policy and safety governance",
+      "cues": [
+        "frontier AI",
+        "AI safety institute",
+        "AI risk governance",
+        "AI literacy",
+        "public AI access",
+        "AI infrastructure"
+      ],
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "speaker": "이해민",
+      "role": "Government official",
+      "office": "Presidential Office Senior Secretary for AI Future Planning",
+      "instrument": "KR-AI-FRAMEWORK-2025",
+      "stance": "",
+      "proposition": "",
+      "issueFocus": [
+        "frontier AI",
+        "AI safety institute",
+        "AI risk governance",
+        "AI literacy",
+        "public AI access",
+        "AI infrastructure"
+      ],
+      "span": "Official December 28 Presidential Office briefing, full dated original text."
     }
   ],
   "corrections": {
@@ -80281,6 +80372,22 @@
       "text": "The official Senate Journals record adoption and request under Rule 12-23(1). Rule 12-23(3) requires response or explanation no later than 150 calendar days: 7 May 2027 is calculated from 8 December 2026, subject to prorogation/dissolution or earlier response. No actual response verified, and recommendation to consult on child AI/chatbots is not a consultation opening.",
       "points": [],
       "url": "https://sencanada.ca/en/about/procedural-references/rules/chapter-twelve-committees/"
+    },
+    "091fd4cb9e43ad85bc565708331aeed9": {
+      "text": "Texas Attorney General announced a separate $75 million Roblox settlement on December 23. The official release describes platform safety reforms and independent assessment requirements. Read the agreement for its exact commitments.",
+      "url": "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf",
+      "points": [
+        "Strengthen age assurance and restrict communications between adults and minors.",
+        "Expand parental controls, parent notifications and default screen-time limits for children under 13.",
+        "Improve cooperation with law enforcement and conduct independent assessments."
+      ]
+    },
+    "7ce39aa05274f2e0b792c65ddad25ee7": {
+      "text": "The Attorney General reported a partial summary judgment on December 22 concerning TikTok’s Texas SCOPE Act parental verification and supervision duties. Litigation remains ongoing on personal-information sharing and the extent of violations.",
+      "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-secures-historic-legal-victory-against-tiktok-protect-children-and",
+      "points": [
+        "Court finding described in the official Attorney General release; distinguish the partial ruling from the unresolved claims."
+      ]
     }
   },
   "relationships": [

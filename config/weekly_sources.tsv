@@ -481,3 +481,15 @@ np	debates	House official parliamentary notices and agenda bulletins	https://hr.
 np	debates	National Assembly official parliamentary notices and agenda bulletins	https://na.parliament.gov.np/np/parliamentary-notices
 np	questions	House question-and-answer session publication catalogue	https://hr.parliament.gov.np/index.php/np/department/Questions%20management%20Section%20%28HoR%29/publications
 np	questions	National Assembly question-and-answer session publication catalogue	https://na.parliament.gov.np/en/department/Questions%20Management%20Section%28NA%29/publications
+kr	ministerial_release	Korea Policy Briefing all ministry press releases	https://www.korea.kr/briefing/pressReleaseList.do
+kr	ministerial_release	Korea Policy Briefing official speeches	https://www.korea.kr/briefing/speechList.do
+kr	ministerial_release	Korea Policy Briefing presidential written briefings	https://www.korea.kr/briefing/presidentList.do
+ca	consultation	Government of Canada consultation catalogue (open data)	https://open.canada.ca/static/current_consultations_open.csv
+us	consultation	Federal Register current public inspection metadata	https://www.federalregister.gov/api/v1/public-inspection-documents/current.json
+br	debates	Câmara current member speech discovery (public API)	https://dadosabertos.camara.leg.br/api/v2/deputados
+br	debates	Congresso Nacional plenary agenda metadata (public API)	https://legis.senado.leg.br/dadosabertos/plenario/agenda/cn
+us-ca	news	California Attorney General dated newsroom	https://oag.ca.gov/news
+us-ny	news	New York Governor dated releases	https://www.governor.ny.gov/news
+us-tx	news	Texas Attorney General dated releases	https://www.texasattorneygeneral.gov/news/releases
+tr	ministerial_release	Transport and Infrastructure Ministry dated news archive	https://www.uab.gov.tr/haberler
+np	ministerial_release	Nepal Government Updates Portal approved executive and ministry posts	https://nepal.gov.np/api/updates

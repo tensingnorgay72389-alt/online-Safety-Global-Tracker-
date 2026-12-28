@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "registered": 1023,
+  "registered": 1035,
   "before": 1019,
   "marketCount": 74,
   "countedProbeAttempts": 114,
@@ -22,14 +22,14 @@
     },
     {
       "market": "BR",
-      "registered": 38,
+      "registered": 40,
       "targetedProbes": 8,
       "http200": 7,
       "note": "Public Chamber speech data and Senate agenda confirmed; agenda is not speech text."
     },
     {
       "market": "CA",
-      "registered": 45,
+      "registered": 46,
       "targetedProbes": 4,
       "http200": 3,
       "note": "Official consultation CSV and Gazette index retrieved; complete corpus not certified."
@@ -78,7 +78,7 @@
     },
     {
       "market": "KR",
-      "registered": 35,
+      "registered": 38,
       "targetedProbes": 5,
       "http200": 4,
       "note": "All-ministry news, speeches and briefings dated; Assembly verbatim unavailable."
@@ -106,10 +106,10 @@
     },
     {
       "market": "NP",
-      "registered": 41,
+      "registered": 42,
       "targetedProbes": 0,
       "http200": 0,
-      "note": "Two chamber notice archives and Q&A catalogues verified on alternate network; legacy encoding and complete verbatim retrieval unresolved. Four new routes registered. Nepal samples are not included in the other market HTTP totals."
+      "note": "Two chamber notice archives and Q&A catalogues verified on alternate network; legacy encoding and complete verbatim retrieval unresolved. Five new routes registered. Nepal samples are not included in the other market HTTP totals."
     },
     {
       "market": "PH",
@@ -148,14 +148,14 @@
     },
     {
       "market": "TR",
-      "registered": 50,
+      "registered": 51,
       "targetedProbes": 11,
       "http200": 7,
       "note": "Dated Transport Ministry archive and three public media feeds available; some regulator and Gazette routes blocked."
     },
     {
       "market": "US",
-      "registered": 61,
+      "registered": 62,
       "targetedProbes": 3,
       "http200": 3,
       "note": "Federal Register public-inspection listing confirmed; prepublication is not final publication."
@@ -190,7 +190,7 @@
     },
     {
       "market": "US-CA",
-      "registered": 10,
+      "registered": 11,
       "targetedProbes": 1,
       "http200": 1,
       "note": "State-level inventory reviewed; representative public checks performed."
@@ -400,7 +400,7 @@
     },
     {
       "market": "US-NY",
-      "registered": 6,
+      "registered": 7,
       "targetedProbes": 3,
       "http200": 1,
       "note": "State-level inventory reviewed; representative public checks performed."
@@ -463,7 +463,7 @@
     },
     {
       "market": "US-TX",
-      "registered": 9,
+      "registered": 10,
       "targetedProbes": 1,
       "http200": 1,
       "note": "State-level inventory reviewed; representative public checks performed."
@@ -528,17 +528,17 @@
   "candidates": [
     {
       "market": "KR",
-      "class": "Official candidate",
+      "class": "Configured official route",
       "title": "Korea Policy Briefing complete ministry releases",
       "url": "https://www.korea.kr/briefing/pressReleaseList.do",
-      "status": "Dated index and sample detail tested; new adapter required"
+      "status": "Native adapter tested; weekly coverage not yet measured."
     },
     {
       "market": "KR",
-      "class": "Official candidate",
+      "class": "Configured official route",
       "title": "Korea Policy Briefing official speeches",
       "url": "https://www.korea.kr/briefing/speechList.do",
-      "status": "Dated index tested; detail required"
+      "status": "Native adapter tested; weekly coverage not yet measured."
     },
     {
       "market": "VN",
@@ -647,10 +647,10 @@
     },
     {
       "market": "CA",
-      "class": "Official candidate",
+      "class": "Configured official route",
       "title": "Government of Canada consultations two-year CSV",
       "url": "https://open.canada.ca/static/current_consultations_open.csv",
-      "status": "Native schema adapter required"
+      "status": "Native adapter tested; weekly coverage not yet measured."
     },
     {
       "market": "CA",
@@ -661,31 +661,31 @@
     },
     {
       "market": "US",
-      "class": "Official candidate",
+      "class": "Configured official route",
       "title": "Federal Register open public inspection API",
       "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-      "status": "Native schema adapter required"
+      "status": "Native adapter tested; weekly coverage not yet measured."
     },
     {
       "market": "US-CA",
-      "class": "Official candidate",
+      "class": "Configured official route",
       "title": "California attorney general press releases",
       "url": "https://oag.ca.gov/news",
-      "status": "Verify dated detail extraction/relevance; scope before activation"
+      "status": "Native adapter tested; weekly coverage not yet measured."
     },
     {
       "market": "US-NY",
-      "class": "Official candidate",
+      "class": "Configured official route",
       "title": "New York governor news",
       "url": "https://www.governor.ny.gov/news",
-      "status": "Verify dated detail extraction/relevance; scope before activation"
+      "status": "Native adapter tested; weekly coverage not yet measured."
     },
     {
       "market": "US-TX",
-      "class": "Official candidate",
+      "class": "Configured official route",
       "title": "Texas attorney general releases",
       "url": "https://www.texasattorneygeneral.gov/news/releases",
-      "status": "Verify dated detail extraction/relevance; scope before activation"
+      "status": "Native adapter tested; weekly coverage not yet measured."
     },
     {
       "market": "BR",
@@ -759,10 +759,10 @@
     },
     {
       "market": "TR",
-      "class": "Official candidate",
+      "class": "Configured official route",
       "title": "Transport and Infrastructure Ministry dated news archive",
       "url": "https://www.uab.gov.tr/haberler",
-      "status": "verified dated index and two actual article bodies"
+      "status": "Native adapter tested; weekly coverage not yet measured."
     },
     {
       "market": "TR",
@@ -790,7 +790,7 @@
       "class": "Official candidate",
       "title": "Cabinet PRU public WordPress archive",
       "url": "https://pressocm.gov.kh/wp-json/wp/v2/posts",
-      "status": "Six published December 25 results; known positive AI strategy ID 129718. Adapter subject to publisher permission and runtime validation."
+      "status": "Six dated records in bounded sample. Opt-in adapter remains disabled until publisher terms and robots validation."
     },
     {
       "market": "KH",
@@ -798,7 +798,21 @@
       "title": "Cabinet PRU public RSS",
       "url": "https://pressocm.gov.kh/feed",
       "status": "Ten dated items; limited recent listing."
+    },
+    {
+      "market": "NP",
+      "class": "Configured official route",
+      "title": "Nepal Government Updates Portal approved post feed",
+      "url": "https://nepal.gov.np/api/updates",
+      "status": "Actual three-page replay: 20 full in-window approved posts; three public PDFs obtained, one requires OCR. Posting timestamps; not original event dates."
+    },
+    {
+      "market": "KR",
+      "class": "Configured official route",
+      "title": "Presidential Office written briefings",
+      "url": "https://www.korea.kr/briefing/presidentList.do",
+      "status": "Nine dated rows and verified Dec28 AI briefing body; complete weekly collection not tested."
     }
   ],
-  "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publicly advertised native APIs and RSS are investigated first. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."
+  "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."
 }

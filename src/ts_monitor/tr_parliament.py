@@ -48,6 +48,9 @@ def in_window(stamp,since,until):
     return (not since or stamp>=since) and (not until or stamp<=until)
 
 def index(url,soup,since,until):
+    from .tr_uab import index as uab_index
+    uab_rows=uab_index(url,soup,since,until)
+    if uab_rows is not None:return uab_rows
     host,path,q=parsed(url)
     if host in GAZETTE and path=="/fihrist":return gazette_index(url,soup)
     if host!=HOST:return None
@@ -139,6 +142,9 @@ def pdf_date(body):
     return day(body[:2400])
 
 def detail(url,soup,listing_title,listing_published):
+    from .tr_uab import detail as uab_detail
+    uab_rows=uab_detail(url,soup,listing_title,listing_published)
+    if uab_rows is not None:return uab_rows
     host,path,q=parsed(url)
     if host in GAZETTE and gazette_file(url) and path.endswith(".htm"):
         return gazette_detail(url,soup,listing_title,listing_published)

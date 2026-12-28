@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,436);assert.equal(events.length,2892+positionEvidence.length)
+assert.equal(historical.length,436);assert.equal(events.length,2894+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,145)
@@ -490,3 +490,16 @@ assert.ok(detailedLaws["TR-CHILD-DIGITAL-3913-2026"].points.some(p=>p.sector==="
 assert.ok(historical.find(x=>x.id==="TR-CHILD-DIGITAL-3913-2026")?.status.includes("Proposed"))
 assert.ok(related(byID.get("TR-COM-20260604-SUNAT")!).some(x=>x.id==="TR-COM-20260604-GUN-SUNAT"))
 assert.equal(byID.get("TR-Q-55063")?.stance,"")
+
+// One profile per canonical instrument; all real legislative milestones remain accessible.
+import {groupRegulatoryRows} from '../src/explore/instrumentViews.ts'
+const koreanGameRows=events.filter(e=>e.market==='KR'&&e.instrument==='KR-GAME-7941-2006'&&e.kind==='Legislation').map(e=>({e,deadline:false,date:e.date}))
+assert.ok(koreanGameRows.length>=10)
+const krGroups=groupRegulatoryRows(koreanGameRows)
+assert.equal(krGroups.length,1)
+assert.equal(krGroups[0].instrument,'KR-GAME-7941-2006')
+assert.equal(krGroups[0].rows.length,koreanGameRows.length)
+assert.equal(groupRegulatoryRows(koreanGameRows,false).length,koreanGameRows.length)
+const koreanOther=events.filter(e=>e.instrument==='KR-BILL-2211564-2025'&&e.kind==='Legislation').map(e=>({e,deadline:false,date:e.date}))
+assert.ok(koreanOther.length)
+assert.equal(groupRegulatoryRows([...koreanGameRows,...koreanOther]).length,2)
