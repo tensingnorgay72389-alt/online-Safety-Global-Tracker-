@@ -4,6 +4,7 @@ import { DataProvider, useData } from './context/DataContext'
 import { ReviewProvider } from './context/ReviewContext'
 import { FilterProvider } from './context/FilterContext'
 import './styles/index.css'
+import './styles/policyPolish.css'
 
 const Explorer = lazy(() => import('./explore/Explorer'))
 const Developments = lazy(() => import('./explore/Developments'))
@@ -142,8 +143,9 @@ function PageFallback() {
 function AppContent() {
   return (
     <div className="min-h-screen flex flex-col">
+      <a className="skip-link" href="#dashboard-main">Skip to main content</a>
       <Header />
-      <main className="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6">
+      <main id="dashboard-main" tabIndex={-1} className="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6">
         <Suspense fallback={<PageFallback />}>
           <Routes>
             <Route path="/" element={<Overview />} />
