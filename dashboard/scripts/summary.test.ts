@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,436);assert.equal(events.length,3020+positionEvidence.length)
+assert.equal(historical.length,436);assert.equal(events.length,3046+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,145)
@@ -514,3 +514,9 @@ const overnightMalaysia=events.filter(e=>e.id.startsWith("MY-OVN-"))
 assert.equal(overnightMalaysia.length,23)
 assert.equal(overnightMalaysia.filter(e=>e.kind==="Response"&&e.target&&related(byID.get(e.target)!).some(x=>x.id===e.id)).length,11)
 assert.ok(overnightMalaysia.every(e=>e.origin.includes("provisional")&&politics[e.id]))
+
+const newJapanIDs=["JP-DIET-121714370X01620250605-79", "JP-DIET-121714370X01620250605-80", "JP-DIET-122114080X00320260326-170", "JP-DIET-122114080X00320260326-171", "JP-DIET-122104889X02520260710-193", "JP-DIET-122104889X02520260710-194", "JP-DIET-122115104X01220260714-70", "JP-DIET-122115104X01220260714-71", "JP-DIET-122114281X00320260525-125", "JP-DIET-122114281X00320260525-126", "JP-DIET-122114281X00320260525-127", "JP-DIET-122114281X00320260525-128", "JP-DIET-122115104X01020260611-69", "JP-DIET-122115104X01020260611-70", "JP-DIET-122115104X01020260611-71", "JP-DIET-122115104X01020260611-72", "JP-DIET-122115104X01020260611-73", "JP-DIET-122115104X01020260611-74", "JP-DIET-122215104X00220261027-155", "JP-DIET-122215104X00220261027-156", "JP-DIET-122115386X00220260401-84", "JP-DIET-122115386X00220260401-85", "JP-DIET-122115386X00220260401-86", "JP-DIET-122115386X00220260401-87"]
+assert.equal(newJapanIDs.length,24)
+for(const id of newJapanIDs){assert.ok(byID.has(id)&&politics[id]);const row=byID.get(id)!;if(row.kind==="Response"){assert.ok(row.target&&related(byID.get(row.target)!).some(e=>e.id===id));}}
+assert.ok(byID.get("TH-OVN-20260813-ROBLOX")?.url.includes("11419"))
+assert.ok(!byID.get("PK-OVN-20260907-MINOR-SOCIAL")?.actor)

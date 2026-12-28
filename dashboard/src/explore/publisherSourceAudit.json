@@ -3,8 +3,8 @@
   "registered": 1035,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 124,
-  "http200": 71,
+  "countedProbeAttempts": 149,
+  "http200": 95,
   "rows": [
     {
       "market": "AE",
@@ -65,9 +65,9 @@
     {
       "market": "JP",
       "registered": 28,
-      "targetedProbes": 4,
-      "http200": 2,
-      "note": "Native PM speech route unavailable; Diet coverage distinct."
+      "targetedProbes": 24,
+      "http200": 22,
+      "note": "Native PM speech route unavailable; Diet coverage distinct. Twelve targeted NDL speech searches (including one zero-result query and one broad first page), plus eight exact official meeting API records retrieved with complete turn arrays. Source-specific selection of new policy passages; not a census of all debates."
     },
     {
       "market": "KH",
@@ -121,9 +121,9 @@
     {
       "market": "PK",
       "registered": 22,
-      "targetedProbes": 5,
-      "http200": 1,
-      "note": "Government news index accessible; executive and parliament OCR gaps remain."
+      "targetedProbes": 8,
+      "http200": 4,
+      "note": "Government news index accessible; executive and parliament OCR gaps remain. Three official Senate committee announcement bodies returned HTTP200; one confirmed a child social-media policy briefing without a named speaker. Others covered secure domestic messaging and online betting oversight, with no personal policy stance attributed."
     },
     {
       "market": "SA",
@@ -142,9 +142,9 @@
     {
       "market": "TH",
       "registered": 42,
-      "targetedProbes": 2,
-      "http200": 1,
-      "note": "Public news index accessible; complete official PDFs and OCR still required."
+      "targetedProbes": 4,
+      "http200": 2,
+      "note": "Public news index accessible; complete official PDFs and OCR still required. Thai Government article 167596 returned HTTP403; direct MDES article 11419 returned an actual same-event body, confirming the Roblox meeting."
     },
     {
       "market": "TR",
@@ -890,6 +890,76 @@
       "title": "House of Representatives Digital Hansard 2026-10-06",
       "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-10-06",
       "status": "Actual HTTP 200 official speaker-turn record (532 turns, provisional). Corresponding legacy PDF returned HTTP 503; not a finalized transcript."
+    },
+    {
+      "market": "JP",
+      "class": "Official parliamentary evidence",
+      "title": "2025-06-05 · 財政金融委員会",
+      "url": "https://kokkai.ndl.go.jp/api/meeting?issueID=121714370X01620250605&maximumRecords=1&recordPacking=json",
+      "status": "Actual official NDL meeting JSON HTTP200, 101 speaker-turn records with native identifiers; relevant turns verified against original."
+    },
+    {
+      "market": "JP",
+      "class": "Official parliamentary evidence",
+      "title": "2026-07-14 · 文教科学委員会",
+      "url": "https://kokkai.ndl.go.jp/api/meeting?issueID=122115104X01220260714&maximumRecords=1&recordPacking=json",
+      "status": "Actual official NDL meeting JSON HTTP200, 117 speaker-turn records with native identifiers; relevant turns verified against original."
+    },
+    {
+      "market": "JP",
+      "class": "Official parliamentary evidence",
+      "title": "2026-07-10 · 内閣委員会",
+      "url": "https://kokkai.ndl.go.jp/api/meeting?issueID=122104889X02520260710&maximumRecords=1&recordPacking=json",
+      "status": "Actual official NDL meeting JSON HTTP200, 201 speaker-turn records with native identifiers; relevant turns verified against original."
+    },
+    {
+      "market": "JP",
+      "class": "Official parliamentary evidence",
+      "title": "2026-04-01 · こども・子育て・若者活躍に関する特別委員会",
+      "url": "https://kokkai.ndl.go.jp/api/meeting?issueID=122115386X00220260401&maximumRecords=1&recordPacking=json",
+      "status": "Actual official NDL meeting JSON HTTP200, 119 speaker-turn records with native identifiers; relevant turns verified against original."
+    },
+    {
+      "market": "JP",
+      "class": "Official parliamentary evidence",
+      "title": "2026-10-27 · 文教科学委員会",
+      "url": "https://kokkai.ndl.go.jp/api/meeting?issueID=122215104X00220261027&maximumRecords=1&recordPacking=json",
+      "status": "Actual official NDL meeting JSON HTTP200, 224 speaker-turn records with native identifiers; relevant turns verified against original."
+    },
+    {
+      "market": "JP",
+      "class": "Official parliamentary evidence",
+      "title": "2026-05-25 · 行政監視委員会",
+      "url": "https://kokkai.ndl.go.jp/api/meeting?issueID=122114281X00320260525&maximumRecords=1&recordPacking=json",
+      "status": "Actual official NDL meeting JSON HTTP200, 184 speaker-turn records with native identifiers; relevant turns verified against original."
+    },
+    {
+      "market": "JP",
+      "class": "Official parliamentary evidence",
+      "title": "2026-06-11 · 文教科学委員会",
+      "url": "https://kokkai.ndl.go.jp/api/meeting?issueID=122115104X01020260611&maximumRecords=1&recordPacking=json",
+      "status": "Actual official NDL meeting JSON HTTP200, 119 speaker-turn records with native identifiers; relevant turns verified against original."
+    },
+    {
+      "market": "JP",
+      "class": "Official parliamentary evidence",
+      "title": "2026-03-26 · 経済産業委員会",
+      "url": "https://kokkai.ndl.go.jp/api/meeting?issueID=122114080X00320260326&maximumRecords=1&recordPacking=json",
+      "status": "Actual official NDL meeting JSON HTTP200, 197 speaker-turn records with native identifiers; relevant turns verified against original."
+    },
+    {
+      "market": "TH",
+      "class": "Official ministerial evidence",
+      "title": "August 13, 2026 Roblox meeting",
+      "url": "https://www.mdes.go.th/news/detail/11419",
+      "status": "Actual official ministry body HTTP200; government mirror returned HTTP403."
+    },
+    {
+      "market": "PK",
+      "class": "Official committee report",
+      "title": "September 7, 2026 Interior Committee briefing",
+      "url": "https://senate.gov.pk/en/news_content.php?id=Nzg3MA%3D%3D",
+      "status": "Actual official committee body HTTP200; institutional briefing only, no named merits attribution."
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."
