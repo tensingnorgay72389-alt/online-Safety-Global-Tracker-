@@ -1,0 +1,37 @@
+import evidence from './mediaSpectrumEvidence.json' with {type:'json'}
+import { classifyExplicitStance } from './spectrumModel.ts'
+
+// Scope recorded by two targeted public-media sweeps on December 28, 2026.
+// A searched market does not establish complete source coverage.
+export const mediaSearchDate = '2026-12-28'
+export const mediaSearchScope = ['AE','AU','BR','CA','EU','GB','ID','IN','JP','KH','KR','LA','MX','MY','NP','PH','PK','SA','SG','TH','US','VN'] as const
+const limits: Partial<Record<typeof mediaSearchScope[number],string>> = {
+  AE:'Additional implementation briefing attribution only; existing named ministerial and regulator statements were retained.',
+  KH:'Additional state news agency attribution verified. Other candidate sources could not be read in full.',
+  KR:'Five legislators made a jointly attributed statement; separate individual views were not established.',
+  LA:'Prime minister’s position on online content verified. No additional game or AI companion position verified.',
+  SA:'No additional verified named media evidence. Three existing sponsor positions were retained; institutional remarks were not assigned to individuals.',
+  VN:'One regulatory explanation did not establish a personal stance.',
+  GB:'One consultation explanation did not establish a personal stance.',
+}
+const media = evidence.filter(e => e.stanceEvidence === 'media-interview' || e.stanceEvidence === 'media-report')
+const official = evidence.filter(e => e.stanceEvidence === 'official-transcript')
+const unknown = (e: typeof media[number]) => classifyExplicitStance(e.stance) === 'Not classified'
+export const mediaAuditRows = mediaSearchScope.map(market => {
+  const items = media.filter(e => e.market === market)
+  return {
+    market,
+    interviews: items.filter(e => e.stanceEvidence === 'media-interview').length,
+    reports: items.filter(e => e.stanceEvidence === 'media-report').length,
+    unknown: items.filter(unknown).length,
+    official: official.filter(e => e.market === market).length,
+    result: limits[market] || 'New dated, named media evidence verified.',
+  }
+})
+export const mediaAuditSummary = {
+  marketsSearched: mediaAuditRows.length,
+  marketsWithEvidence: mediaAuditRows.filter(row => row.interviews + row.reports > 0).length,
+  mediaRecords: new Set(media.map(e => e.id)).size,
+  unknown: media.filter(unknown).length,
+  officialRecords: new Set(official.map(e=>e.id)).size,
+}
