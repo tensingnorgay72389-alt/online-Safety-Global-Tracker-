@@ -18005,3 +18005,127 @@ Object.assign(verifiedGovernmentLinks, {
     "AU-MIRROR-20260305-STEGGALL-Q"
   ]
 })
+
+// Actual attributed policy records closing roster-only role gaps.
+Object.assign(politics, {
+  "EU-REG-TALUS-20250212": {
+    "text": "Supported age assurance to protect minors while calling for least-intrusive verification and protection of children’s personal data. Announced coordination of data protection authorities through an AI-enforcement task force. This statement is not a binding new platform rule.",
+    "source": "https://www.edpb.europa.eu/news/edpb-adopts-statement-on-age-assurance-creates-a-task-force-on-ai-enforcement-and-gives_en",
+    "basis": "Reviewed official publication"
+  },
+  "UK-REG-DAWES-20260312": {
+    "text": "Outlined Ofcom’s focus on age rules, stranger grooming, safer recommendations and predeployment AI risk assessment. Gave six services including Roblox an April 30 response deadline and warned that inadequate progress could lead to enforcement. A regulatory priority statement, not a finding of violation.",
+    "source": "https://www.ofcom.org.uk/online-safety/protecting-children/remarks-by-melanie-dawes-ofcom-chief-executive-at-the-nspcc?language=en",
+    "basis": "Reviewed official publication"
+  },
+  "IN-REG-NCPCR-PREMCHAND-20261219": {
+    "text": "Called for safety by default for under-18 users and primary platform responsibility while preserving internet benefits. Highlighted game spending, grooming, data and addictive design. Sought cooperation on draft guidelines; comments due January 20. This briefing is not enacted requirements.",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&lang=2&reg=48",
+    "basis": "Official government press briefing"
+  },
+  "IN-REG-NCPCR-SHARMA-20261219": {
+    "text": "Outlined 47 safety concerns across ten categories, asking providers to identify implementation gaps. Draft proposals include restrictions on paid loot boxes for under-16s and safeguards for chatbots. No current binding restriction was created by the briefing.",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&lang=2&reg=48",
+    "basis": "Official government press briefing"
+  },
+  "MX-MIN-DELGADO-20261007": {
+    "text": "Called for a decree requiring platforms to proactively monitor, detect, remove and report violent or abusive content. Emphasised algorithms capable of identifying hazards and argued responsibility should not rest solely with authorities.",
+    "source": "https://educacionbasica.sep.gob.mx/gobierno-de-mexico-llama-a-plataformas-digitales-a-asumir-responsabilidad-para-proteger-a-ninas-ninos-y-jovenes-del-pais/",
+    "basis": "Reviewed official publication"
+  },
+  "MX-OFF-PENA-MERINO-20261009": {
+    "text": "Said the government would work with platforms to improve detection methods, sharing effective approaches. Noted that automated systems already identify high-risk material and behaviours. This is agency coordination, not a separately verified telecom regulator enforcement action.",
+    "source": "https://educacionbasica.sep.gob.mx/con-decreto-plataformas-digitales-seran-espacios-seguros-para-ninos-y-jovenes-presidenta-sheinbaum/",
+    "basis": "Reviewed official publication"
+  },
+  "MX-REG-IBARRA-20250129": {
+    "text": "Called a safe internet for children a shared public- and private-sector responsibility. Highlighted cooperation with the internet association and the importance of protecting personal information. Dated official press-clip publication; INAI was subsequently abolished.",
+    "source": "https://www.youtube.com/watch?v=SnMXCiAYpt4",
+    "basis": "Historic regulator official public channel press-clip description · publication date"
+  },
+  "MX-REG-ALCALA-20250129": {
+    "text": "Warned digital violence can cause psychological and social harm and undermine children’s exercise of rights. Stressed proper handling of sensitive personal data to prevent misuse against minors. Dated official press-clip publication; INAI was subsequently abolished.",
+    "source": "https://www.youtube.com/watch?v=SnMXCiAYpt4",
+    "basis": "Historic regulator official public channel press-clip description · publication date"
+  },
+  "US-MIN-KENNEDY-20260520": {
+    "text": "Announced the Surgeon General’s advisory on youth screen use, highlighting risks for wellbeing and development. The advisory urges technology companies to reduce manipulative design and strengthen safety settings and transparency; it does not itself impose binding platform obligations.",
+    "source": "https://www.hhs.gov/press-room/secretary-kennedy-announces-hhs-action-reduce-harmful-screen-use-protect-children-online.html",
+    "basis": "Reviewed official publication"
+  },
+  "MY-REG-ZULKARNAIN-20260911": {
+    "text": "Called for consistent service-level compliance, proactive child protection and safety by design. Highlighted addictive algorithms and inconsistent removal cooperation, supporting strict enforcement. Interview held September 10 and published September 11; no specific enforcement decision claimed.",
+    "source": "https://asean.bernama.com/news.php?id=2605922",
+    "basis": "State news agency reporting an attributed regulator interview · publication date"
+  },
+  "MY-REG-ENENG-20260102": {
+    "text": "Said platforms should proactively identify and remove abuse rather than relying only on user reporting. Called for comprehensive safety plans, reporting channels, usage guidance and education. This is public regulatory commentary, not a platform-specific enforcement finding.",
+    "source": "https://www.bernama.com/en/news.php?id=2508050",
+    "basis": "State news agency directly attributed regulator remarks"
+  },
+  "SG-REG-NG-20260922": {
+    "text": "Explained case teams assess reports over seven days, contact platforms and issue binding blocking or access-disabling directions where needed. Emphasised rapid relief, support and review safeguards. This describes regulator powers, not a new enforcement decision.",
+    "source": "https://www.gov.sg/features/lets-table-it/online-harassment-doxxing-help/",
+    "basis": "Official government podcast recap"
+  },
+  "SG-REG-WEE-20260223": {
+    "text": "Supported a victim-centred approach to online sexual harms and prompt removal of harmful content. Explained that the incoming Online Safety Commission would be empowered to order platforms to remove reported material; stressed timely, effective action. Symposium occurred February 23; organiser reported March 11.",
+    "source": "https://news.nus.edu.sg/combating-online-sexual-harms/",
+    "basis": "Official university organiser report of regulator remarks"
+  },
+  "CA-HEAD-CARNEY-20260604": {
+    "text": "Launching the national AI strategy, Carney committed to modernizing privacy and online safety laws and standards to protect children and personal data in the AI era. The accompanying policy release explicitly identifies social media and chatbots. This announces policy direction, not enacted obligations.",
+    "source": "https://www.pm.gc.ca/en/news/speeches/2026/06/04/prime-minister-carney-launches-ai-all-canadas-new-national-artificial",
+    "basis": "Official prime minister speech and accompanying policy release"
+  },
+  "GB-HEAD-STARMER-20260615": {
+    "text": "Starmer announced an under-16 social media ban following consultation. He recognized the technology’s benefits but cited bullying, harmful content and addictive design, and emphasized that implementation would require effective enforcement. This is a political announcement, not the date the rules entered force.",
+    "source": "https://www.gov.uk/government/speeches/pm-remarks-from-downing-street-on-social-media-15-june-2026",
+    "basis": "Verbatim official prime minister speech"
+  },
+  "GB-HEAD-BURNHAM-20261207": {
+    "text": "Burnham argued technology companies should take responsibility for children’s safety, prioritizing protection from harmful content, predators and social-media pressure. The government release announces a minimum account age of 16 from 26 May 2027. Publication date is 7 December; the release identifies parliamentary laying on 8 December.",
+    "source": "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027",
+    "basis": "Official release quoting prime minister; publication date"
+  },
+  "ID-HEAD-PRABOWO-20250328": {
+    "text": "Prabowo approved PP TUNAS on child protection by electronic-system operators. He warned that poorly governed digital media can harm children’s psychological wellbeing and development, despite its benefits. He presented the regulation as a government commitment to a safer digital environment.",
+    "source": "https://setkab.go.id/en/president-prabowo-issues-government-regulation-on-child-protection-commitment-to-protect-children-from-digital-threats/",
+    "basis": "Official Cabinet Secretariat report quoting president; presidential transcript indexed"
+  },
+  "IN-HEAD-MODI-20250821": {
+    "text": "Modi welcomed passage of the Online Gaming Bill by both Houses. He argued it would encourage esports and online social games, strengthen India’s gaming and innovation ambitions, and shield society from harmful online money games. His position was published by his office, reproducing his X post.",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2159579&lang=2&reg=48",
+    "basis": "Prime Minister Office release reproducing dated X statement"
+  },
+  "KR-HEAD-LEE-20260806": {
+    "text": "Lee reviewed proposed measures to improve adolescents’ social-media environment. He questioned the scope, age thresholds and restriction mechanisms, including consistency with other legal age thresholds, and called for wider social discussion. The presidential briefing records deliberation, not adoption of an access ban.",
+    "source": "https://www.president.go.kr/briefings/QZln91Ez",
+    "basis": "Official presidential spokesperson briefing"
+  },
+  "MY-HEAD-ANWAR-20251017": {
+    "text": "Anwar announced the Cabinet was considering a restriction on smartphone use by students under 16, citing social media and online gaming among factors associated with school misconduct. He favored a firm approach but said measures remained under review. This was not a platform-access law.",
+    "source": "https://www.bernama.com/en/news.php?id=2480052",
+    "basis": "National news agency report with direct prime minister quotation"
+  },
+  "US-HEAD-TRUMP-20250519": {
+    "text": "Trump signed S.146 into law, establishing a federal prohibition on intentional disclosure of nonconsensual intimate depictions and a removal duty for covered platforms, including qualifying deepfakes. This is documented presidential assent, not a separate personal policy speech or government reply.",
+    "source": "https://www.whitehouse.gov/presidential-actions/2025/05/president-donald-j-trump-signed-s-146-into-law/",
+    "basis": "White House signed-action notice"
+  },
+  "US-HEAD-TRUMP-20260320": {
+    "text": "The Trump administration unveiled legislative recommendations urging child safety safeguards for AI services likely used by minors, parental controls, and prevention of sexual exploitation and self-harm. This is a presidential administration policy framework, not a personal speech or binding act of Congress.",
+    "source": "https://www.whitehouse.gov/releases/2026/03/president-donald-j-trump-unveils-national-ai-legislative-framework/",
+    "basis": "White House announcement and administration policy document"
+  },
+  "VN-HEAD-CHINH-20260323": {
+    "text": "Chinh signed Decision 468 approving a child online safety programme emphasizing prevention, legal improvements, business accountability and support for children. It targets harmful-content blocking measures by all internet access providers and stronger digital skills. This is an official programme decision, not a new general platform statute.",
+    "source": "https://vanban.chinhphu.vn/?docid=217275&pageid=27160",
+    "basis": "Official decision index; full government explanatory article"
+  },
+  "VN-HEAD-HUNG-20260806": {
+    "text": "Hung argued that cybersecurity must protect both systems and people, calling for stronger implementation of legal frameworks, personal data protection and enforcement against online harms. The address sets a broader cybersecurity direction, not a specific gaming, social-media or companion access proposal.",
+    "source": "https://baochinhphu.vn/thu-tuong-le-minh-hung-bao-dam-an-ninh-mang-phai-gan-ket-chat-che-dong-bo-giua-bao-ve-he-thong-va-bao-ve-con-nguoi-102260806084343344.htm",
+    "basis": "Published official speech transcript"
+  }
+})
