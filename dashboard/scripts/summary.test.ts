@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,436);assert.equal(events.length,2894+positionEvidence.length)
+assert.equal(historical.length,436);assert.equal(events.length,2957+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,145)
@@ -503,3 +503,9 @@ assert.equal(groupRegulatoryRows(koreanGameRows,false).length,koreanGameRows.len
 const koreanOther=events.filter(e=>e.instrument==='KR-BILL-2211564-2025'&&e.kind==='Legislation').map(e=>({e,deadline:false,date:e.date}))
 assert.ok(koreanOther.length)
 assert.equal(groupRegulatoryRows([...koreanGameRows,...koreanOther]).length,2)
+
+const allLegislation=events.filter(e=>e.kind==='Legislation').map(e=>({e,deadline:false,date:e.date}))
+const globalGroups=groupRegulatoryRows(allLegislation)
+assert.equal(globalGroups.reduce((n,g)=>n+g.rows.length,0),allLegislation.length)
+assert.equal(new Set(globalGroups.filter(g=>g.instrument).map(g=>g.instrument)).size,globalGroups.filter(g=>g.instrument).length)
+assert.ok(globalGroups.length<allLegislation.length)

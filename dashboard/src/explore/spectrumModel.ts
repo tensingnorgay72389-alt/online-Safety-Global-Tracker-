@@ -1,9 +1,10 @@
 import type { Actor, Item } from './model.ts'
 import { turkeyPolicyPositions } from './turkeyPolicyPositions.ts'
+import { reviewedPolicyPositions, excludedSpectrumEvents, type ReviewedPosition } from './reviewedPolicyPositions.ts'
 
 export const spectrumBands = ['Strongly opposed', 'Opposed', 'Qualified opposition', 'Neutral', 'Qualified support', 'Supportive', 'Strongly supportive', 'Mixed / conditional', 'Not classified'] as const
 export type SpectrumBand = typeof spectrumBands[number]
-export type SpectrumProposition = { id: string; label: string; instrument: string; mode: 'instrument' | 'exact'; proposition: string; evidenceCount: number }
+export type SpectrumProposition = { id: string; label: string; instrument: string; mode: 'instrument' | 'exact' | 'issue'; proposition: string; evidenceCount: number; actorCount: number }
 export type SpectrumEvidence = { item: Item; band: SpectrumBand; url: string }
 export type SpectrumRow = { actor: Actor; band: SpectrumBand; evidence: SpectrumEvidence[] }
 const normalize = (s: string) => s.normalize('NFKC').trim().replace(/\s+/g, ' ').toLowerCase()
@@ -55,36 +56,53 @@ export const positionInstrument = (e:Item) => e.instrument || e.relatedInstrumen
 // The spectrum derives comparable policy questions from source-reviewed statements.
 // Original event records remain untouched for the timeline and issue-focus view.
 export function positionItems(items: Item[]): Item[] {
-  return items.flatMap(e => (turkeyPolicyPositions[e.id] || []).length
-    ? turkeyPolicyPositions[e.id].map(p => ({...e, instrument:p.instrument, proposition:p.proposition, stance:p.stance,
-        positionRationale:p.rationale, stanceEvidence:e.kind==='Debate' ? 'official-transcript' : e.stanceEvidence}))
-    : [e])
+  return items.flatMap(e => {
+    if(excludedSpectrumEvents[e.id]) return [{...e,stance:'',positionRationale:''}]
+    const uniqueMappings=new Map<string,ReviewedPosition>()
+    for(const p of [...(turkeyPolicyPositions[e.id]||[]),...(reviewedPolicyPositions[e.id]||[])])uniqueMappings.set(p.instrument+'|'+normalize(p.proposition),p)
+    const mapped=[...uniqueMappings.values()]
+    return mapped.length ? mapped.map(p => ({...e, instrument:p.instrument, relatedInstrument:'', proposition:p.proposition, stance:p.stance,
+      positionRationale:p.rationale, url:p.url || e.url, stanceEvidence:p.stanceEvidence || (e.kind==='Debate' ? 'official-transcript' : e.stanceEvidence)})) : [e]
+  })
 }
 
 const pkey = (e: Item) => 'exact:' + JSON.stringify([positionInstrument(e), normalize(e.proposition)])
 const ikey = (e: Item) => 'instrument:' + positionInstrument(e)
+const issuekey = (e: Item) => 'issue:'+normalize(e.proposition)
 export function availablePropositions(items: Item[], actorIds: Set<string>, instrumentNames: Map<string, {name: string}>, safe: SourceCheck): SpectrumProposition[] {
   const out = new Map<string, SpectrumProposition>()
-  const add = (p: SpectrumProposition) => {
-    const prior = out.get(p.id)
-    if (prior) prior.evidenceCount++
-    else out.set(p.id, p)
+  const actorsByOption=new Map<string,Set<string>>()
+  const add = (p: SpectrumProposition, actor:string) => {
+    const roster=actorsByOption.get(p.id)||new Set<string>()
+    roster.add(actor)
+    actorsByOption.set(p.id,roster)
+    const prior=out.get(p.id)
+    if(prior){prior.evidenceCount++;prior.actorCount=roster.size}
+    else out.set(p.id,{...p,actorCount:roster.size})
   }
   const seen = new Set<string>()
+  const issueInstruments=new Map<string,Set<string>>()
+  for(const e of items){
+    if(!actorIds.has(e.actor)||!eligible(e,safe)||classifyExplicitStance(e.stance)==='Not classified')continue
+    const key=issuekey(e), refs=issueInstruments.get(key)||new Set<string>()
+    refs.add(positionInstrument(e));issueInstruments.set(key,refs)
+  }
   for (const e of items) {
     if (!actorIds.has(e.actor) || !eligible(e, safe) || seen.has(statementKey(e))) continue
     seen.add(statementKey(e))
     if (classifyExplicitStance(e.stance) !== 'Not classified') add({
-      id: pkey(e), mode: 'exact', label: e.proposition, proposition: e.proposition, instrument: positionInstrument(e), evidenceCount: 1,
-    })
+      id: pkey(e), mode: 'exact', label: e.proposition, proposition: e.proposition, instrument: positionInstrument(e), evidenceCount: 1, actorCount:1,
+    }, e.actor)
+    if(classifyExplicitStance(e.stance)!=='Not classified' && (issueInstruments.get(issuekey(e))?.size||0)>1)
+      add({id:issuekey(e),mode:'issue',label:'Across instruments: '+e.proposition,proposition:e.proposition,instrument:'',evidenceCount:1,actorCount:1},e.actor)
     const name = instrumentNames.get(positionInstrument(e))?.name
     if (name && instrumentStance(e) !== 'Not classified') add({
       id: ikey(e), mode: 'instrument', label: 'Pass / adopt: ' + name,
       proposition: 'Support passage or adoption of the named instrument, as discussed in the evidence. Conditional support is shown separately.',
-      instrument: positionInstrument(e), evidenceCount: 1,
-    })
+      instrument: positionInstrument(e), evidenceCount: 1, actorCount:1,
+    }, e.actor)
   }
-  return [...out.values()].sort((a,b) => Number(b.mode === 'instrument') - Number(a.mode === 'instrument') || b.evidenceCount - a.evidenceCount || a.label.localeCompare(b.label))
+  return [...out.values()].filter(p=>p.mode!=='issue'||p.actorCount>1).sort((a,b) => b.actorCount-a.actorCount || b.evidenceCount-a.evidenceCount || Number(b.mode === 'instrument') - Number(a.mode === 'instrument') || a.label.localeCompare(b.label))
 }
 export function spectrumRows(actors: Actor[], items: Item[], selected: SpectrumProposition, safe: SourceCheck): SpectrumRow[] {
   const eligibleActors = new Map(actors.map(a => [a.id, a]))
@@ -93,7 +111,7 @@ export function spectrumRows(actors: Actor[], items: Item[], selected: SpectrumP
   for (const item of items) {
     if (!eligibleActors.has(item.actor) || !eligible(item, safe) || seen.has(statementKey(item))) continue
     seen.add(statementKey(item))
-    if ((selected.mode === 'instrument' ? ikey(item) : pkey(item)) !== selected.id) continue
+    if ((selected.mode === 'instrument' ? ikey(item) : selected.mode==='issue' ? issuekey(item) : pkey(item)) !== selected.id) continue
     const band = selected.mode === 'instrument' ? instrumentStance(item) : classifyExplicitStance(item.stance)
     if (band === 'Not classified') continue
     const list = evidence.get(item.actor) || []

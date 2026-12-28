@@ -78335,6 +78335,2397 @@
         "AI infrastructure"
       ],
       "span": "Official December 28 Presidential Office briefing, full dated original text."
+    },
+    {
+      "id": "SG-SPECTRUM-20251105-HE",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "He Ting Ru",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "instrument": "SG-OSRAA-2025",
+      "topic": "Platform accountability and victim relief",
+      "proposition": "Pass Online Safety (Relief and Accountability) Bill with safeguards",
+      "stance": "Qualified support",
+      "title": "He Ting Ru · Platform accountability and victim relief",
+      "summary": "He Ting Ru supported tougher action on online harm and faster victim relief, seeking express coverage of material encouraging self-harm and sexual grooming of minors or vulnerable adults. Her amendments called for independent judicial oversight and greater transparency. She favored stronger protections alongside procedural safeguards.",
+      "url": "https://www.wp.sg/parliament/speech-by-he-ting-ru-on-speech-on-online-safety-relief-and-accountability-bill",
+      "citations": [
+        "https://www.wp.sg/parliament/speech-by-he-ting-ru-on-speech-on-online-safety-relief-and-accountability-bill",
+        "https://www.sgparliament.com/debate/30531"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [
+        "Platform accountability and victim relief"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "stage": "Parliamentary statement",
+      "origin": "Historical review · source-reviewed named statement",
+      "span": "Second reading speech",
+      "issueFocus": [
+        "Pass Online Safety (Relief and Accountability) Bill with safeguards"
+      ]
+    },
+    {
+      "id": "SG-SPECTRUM-20251105-HE-REPLY",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Rahayu Mahzam",
+      "office": "Government minister",
+      "role": "Minister",
+      "instrument": "SG-OSRAA-2025",
+      "topic": "Platform accountability and victim relief",
+      "proposition": "",
+      "stance": "",
+      "title": "Rahayu Mahzam · response to He Ting Ru",
+      "summary": "Mahzam agreed that sexual grooming and material encouraging self-harm were serious harms. She said existing broadcasting and criminal legislation provided tools to address such content, while grooming involving harassment or stalking could trigger Commission remedies. A parent or guardian could report on behalf of an affected minor.",
+      "url": "https://www.mddi.gov.sg/newsroom/second-reading-closing-speech-by-mos-rahayu-mahzam-on-the-online-safety--relief-and-accountability--bill/",
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/second-reading-closing-speech-by-mos-rahayu-mahzam-on-the-online-safety--relief-and-accountability--bill/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [
+        "Platform accountability and victim relief"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Response",
+      "stage": "Government response to parliamentary contribution",
+      "origin": "Historical review · source-reviewed government response",
+      "target": "SG-SPECTRUM-20251105-HE",
+      "span": "Dated official parliamentary closing or oral response",
+      "issueFocus": [
+        "Platform accountability and victim relief"
+      ]
+    },
+    {
+      "id": "SG-SPECTRUM-20251105-LOW",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Andre Low",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "instrument": "SG-OSRAA-2025",
+      "topic": "Platform accountability and victim relief",
+      "proposition": "Pass Online Safety (Relief and Accountability) Bill with safeguards",
+      "stance": "Qualified support",
+      "title": "Andre Low · Platform accountability and victim relief",
+      "summary": "Low backed protections for victims and urged a stronger evidentiary threshold for directions, express safeguards for public-interest and fair comment, and independent judicial appeals. His support for relief measures came with specific requests to protect legitimate expression and procedural fairness.",
+      "url": "https://www.wp.sg/parliament/evidence-fairness-and-judicial-oversight-strengthening-osra",
+      "citations": [
+        "https://www.wp.sg/parliament/evidence-fairness-and-judicial-oversight-strengthening-osra",
+        "https://www.sgparliament.com/debate/30531"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [
+        "Platform accountability and victim relief"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "stage": "Parliamentary statement",
+      "origin": "Historical review · source-reviewed named statement",
+      "span": "Second reading speech",
+      "issueFocus": [
+        "Pass Online Safety (Relief and Accountability) Bill with safeguards"
+      ]
+    },
+    {
+      "id": "SG-SPECTRUM-20251105-LOW-REPLY",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Rahayu Mahzam",
+      "office": "Government minister",
+      "role": "Minister",
+      "instrument": "SG-OSRAA-2025",
+      "topic": "Platform accountability and victim relief",
+      "proposition": "",
+      "stance": "",
+      "title": "Rahayu Mahzam · response to Andre Low",
+      "summary": "Mahzam defended the existing reason-to-suspect threshold as established in other legislation. She said fair comment and public interest would be weighed in individual assessments instead of operating as automatic exceptions. Parties dissatisfied after the Appeal Committee process retained the option of judicial review in court.",
+      "url": "https://www.mddi.gov.sg/newsroom/second-reading-closing-speech-by-mos-rahayu-mahzam-on-the-online-safety--relief-and-accountability--bill/",
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/second-reading-closing-speech-by-mos-rahayu-mahzam-on-the-online-safety--relief-and-accountability--bill/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [
+        "Platform accountability and victim relief"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Response",
+      "stage": "Government response to parliamentary contribution",
+      "origin": "Historical review · source-reviewed government response",
+      "target": "SG-SPECTRUM-20251105-LOW",
+      "span": "Dated official parliamentary closing or oral response",
+      "issueFocus": [
+        "Platform accountability and victim relief"
+      ]
+    },
+    {
+      "id": "SG-SPECTRUM-20251105-CHONG",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Eileen Chong",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "instrument": "SG-OSRAA-2025",
+      "topic": "Platform accountability and victim relief",
+      "proposition": "Pass Online Safety (Relief and Accountability) Bill with safeguards",
+      "stance": "Qualified support",
+      "title": "Eileen Chong · Platform accountability and victim relief",
+      "summary": "Chong endorsed the Bill’s objective of prompt victim relief and sought qualified case officers, court oversight, and mandatory annual reporting on directions and trends. She supported identity disclosure in principle while requesting thresholds and safeguards that protect privacy and ensure accountability.",
+      "url": "https://www.wp.sg/parliament/speech-by-eileen-chong-on-the-online-safety-relief-and-accountability-bill",
+      "citations": [
+        "https://www.wp.sg/parliament/speech-by-eileen-chong-on-the-online-safety-relief-and-accountability-bill",
+        "https://www.sgparliament.com/debate/30531"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [
+        "Platform accountability and victim relief"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "stage": "Parliamentary statement",
+      "origin": "Historical review · source-reviewed named statement",
+      "span": "Second reading speech",
+      "issueFocus": [
+        "Pass Online Safety (Relief and Accountability) Bill with safeguards"
+      ]
+    },
+    {
+      "id": "SG-SPECTRUM-20251105-CHONG-REPLY",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Josephine Teo",
+      "office": "Government minister",
+      "role": "Minister",
+      "instrument": "SG-OSRAA-2025",
+      "topic": "Platform accountability and victim relief",
+      "proposition": "",
+      "stance": "",
+      "title": "Josephine Teo · response to Eileen Chong",
+      "summary": "Teo committed to guidelines explaining the factors the Commission would consider, giving the public a basis to assess consistent and fair decisions. She emphasized objective thresholds and oversight, acknowledging Chong’s concern about independence. The reply did not promise the specific mandatory annual reporting amendment Chong requested.",
+      "url": "https://www.mddi.gov.sg/newsroom/second-reading-closing-speech-by-minister-josephine-teo-on-the-online-safety--relief-and-accountability--bill/",
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/second-reading-closing-speech-by-minister-josephine-teo-on-the-online-safety--relief-and-accountability--bill/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [
+        "Platform accountability and victim relief"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Response",
+      "stage": "Government response to parliamentary contribution",
+      "origin": "Historical review · source-reviewed government response",
+      "target": "SG-SPECTRUM-20251105-CHONG",
+      "span": "Dated official parliamentary closing or oral response",
+      "issueFocus": [
+        "Platform accountability and victim relief"
+      ]
+    },
+    {
+      "id": "SG-SPECTRUM-20251105-PRITAM",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Pritam Singh",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "instrument": "SG-OSRAA-2025",
+      "topic": "Platform accountability and victim relief",
+      "proposition": "Pass Online Safety (Relief and Accountability) Bill with safeguards",
+      "stance": "Conditional support for the bill",
+      "title": "Pritam Singh · Platform accountability and victim relief",
+      "summary": "Singh confirmed the Workers’ Party would support the Bill and outlined amendments and clarifications sought by its members. He addressed education, procedural fairness, reasons for reconsideration decisions, and safeguards for disclosure of end-user identity. His position concerned the Bill and proposed safeguards.",
+      "url": "https://www.wp.sg/parliament/speech-by-pritam-singh-on-osra",
+      "citations": [
+        "https://www.wp.sg/parliament/speech-by-pritam-singh-on-osra",
+        "https://www.sgparliament.com/debate/30531"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [
+        "Platform accountability and victim relief"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "stage": "Parliamentary statement",
+      "origin": "Historical review · source-reviewed named statement",
+      "span": "Pritam Singh original published second reading speech",
+      "issueFocus": [
+        "Pass Online Safety (Relief and Accountability) Bill with safeguards"
+      ]
+    },
+    {
+      "id": "SG-SPECTRUM-20251105-PRITAM-REPLY",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Josephine Teo",
+      "office": "Government minister",
+      "role": "Minister",
+      "instrument": "SG-OSRAA-2025",
+      "topic": "Platform accountability and victim relief",
+      "proposition": "",
+      "stance": "",
+      "title": "Josephine Teo · response to Pritam Singh",
+      "summary": "Teo assured Singh that ministerial directions were not intended to intervene in the Commissioner’s day-to-day handling of individual cases. She gave resource prioritization as an example of a general direction. In her closing speech, she also explained the need for objective criteria and transparent decision-making.",
+      "url": "https://www.mddi.gov.sg/newsroom/second-reading-closing-speech-by-minister-josephine-teo-on-the-online-safety--relief-and-accountability--bill/",
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/second-reading-closing-speech-by-minister-josephine-teo-on-the-online-safety--relief-and-accountability--bill/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [
+        "Platform accountability and victim relief"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Response",
+      "stage": "Government response to parliamentary contribution",
+      "origin": "Historical review · source-reviewed government response",
+      "target": "SG-SPECTRUM-20251105-PRITAM",
+      "span": "Dated official parliamentary closing or oral response",
+      "issueFocus": [
+        "Platform accountability and victim relief"
+      ]
+    },
+    {
+      "id": "SG-SPECTRUM-20260302-HE",
+      "market": "SG",
+      "date": "2026-03-02",
+      "speaker": "He Ting Ru",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "instrument": "SG-OSO-2024",
+      "topic": "Addictive design and synthetic sexual content",
+      "proposition": "Regulate addictive platform design features",
+      "stance": "Supports design-based platform safeguards",
+      "title": "He Ting Ru · Addictive design and synthetic sexual content",
+      "summary": "He argued that online safety rules should address addictive design as well as harmful content, citing infinite scroll, autoplay, and algorithmic recommendations. She sought examination of foreign social media restrictions. Her questions about Grok and synthetic sexual material requested scrutiny; they establish no position on a blanket social media ban.",
+      "url": "https://www.wp.sg/parliament/speech-by-he-ting-ru-on-mddi-indecent-ai-content",
+      "citations": [
+        "https://www.wp.sg/parliament/speech-by-he-ting-ru-on-mddi-indecent-ai-content"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "cues": [
+        "Addictive design and synthetic sexual content"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "stage": "Parliamentary statement",
+      "origin": "Historical review · source-reviewed named statement",
+      "span": "Committee of Supply debate",
+      "issueFocus": [
+        "Regulate addictive platform design features"
+      ]
+    },
+    {
+      "id": "SG-SPECTRUM-20260302-MAHZAM",
+      "market": "SG",
+      "date": "2026-03-02",
+      "speaker": "Rahayu Mahzam",
+      "office": "Government minister",
+      "role": "Government minister",
+      "instrument": "SG-OSO-2024",
+      "topic": "Social media age assurance",
+      "proposition": "Extend age assurance to social media",
+      "stance": "Supports extension of age assurance",
+      "title": "Rahayu Mahzam · Social media age assurance",
+      "summary": "Mahzam explained the government’s plan to extend age assurance to social media and consultation on implementation. She described foreign age-limit approaches as matters for continued study. Game-specific and chatbot-specific safeguards were also being examined. The speech established policy direction, with no final age threshold or implementation date.",
+      "url": "https://www.mddi.gov.sg/newsroom/-speech-by-mos-rahayu-mahzam-at-the-committee-of-supply-debate-2026/",
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/-speech-by-mos-rahayu-mahzam-at-the-committee-of-supply-debate-2026/"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions",
+        "Video games"
+      ],
+      "cues": [
+        "Social media age assurance"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "stage": "Parliamentary statement",
+      "origin": "Historical review · source-reviewed named statement",
+      "span": "Committee of Supply debate, section on online safety",
+      "issueFocus": [
+        "Extend age assurance to social media"
+      ],
+      "stanceEvidence": "official-transcript"
+    },
+    {
+      "id": "IN-SPECTRUM-20260402-KAVYA",
+      "market": "IN",
+      "date": "2026-04-02",
+      "speaker": "Kadiyam Kavya",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "instrument": "",
+      "topic": "Under-16 social media access",
+      "proposition": "Prohibit social media access for under-16s nationally",
+      "stance": "Supports a national under-16 social media ban",
+      "title": "Kadiyam Kavya · Under-16 social media access",
+      "summary": "Kavya urged Parliament to prohibit social media use by children under 16 nationally, citing adverse effects on mental health, development and family relationships. She referred to action in some states. Her intervention advocated a national age restriction; it did not announce legislation or establish the status of state measures.",
+      "url": "https://sansad.in/ls/debates/view-debate?dbslno=6602&ls=18&session=7",
+      "citations": [
+        "https://sansad.in/ls/debates/view-debate?dbslno=6602&ls=18&session=7"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [
+        "Under-16 social media access"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "stage": "Parliamentary statement",
+      "origin": "Historical review · source-reviewed named statement",
+      "span": "Lok Sabha Zero Hour intervention, April 2, 2026",
+      "issueFocus": [
+        "Prohibit social media access for under-16s nationally"
+      ],
+      "stanceEvidence": "official-transcript"
+    },
+    {
+      "id": "IN-SPECTRUM-20260204-LAVU",
+      "market": "IN",
+      "date": "2026-02-04",
+      "speaker": "Lavu Srikrishna Devarayalu",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "instrument": "",
+      "topic": "Minimum social media age and age verification",
+      "proposition": "Require minimum age and age verification for social media",
+      "stance": "Supports national minimum age and verification",
+      "title": "Lavu Srikrishna Devarayalu · Minimum social media age and age verification",
+      "summary": "Devarayalu called for a policy setting a minimum social media age, effective age verification, and strict deletion of children’s data. He said he had submitted a private member’s bill and cited Australia’s approach. The speech specified no domestic minimum age. Its reference to a bill is not proof of introduction.",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/3018691/1/lsd_18_VII_04-02-2026_original_corrected.pdf#page=1136",
+      "citations": [
+        "https://eparlib.sansad.in/bitstream/123456789/3018691/1/lsd_18_VII_04-02-2026_original_corrected.pdf#page=1136"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [
+        "Minimum social media age and age verification"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "stage": "Parliamentary statement",
+      "origin": "Historical review · source-reviewed named statement",
+      "span": "Corrected Lok Sabha transcript, printed pages 1133 to 1134",
+      "issueFocus": [
+        "Require minimum age and age verification for social media"
+      ],
+      "stanceEvidence": "official-transcript"
+    },
+    {
+      "id": "IN-SPECTRUM-20260306-KARNATAKA",
+      "market": "IN",
+      "date": "2026-03-06",
+      "speaker": "Siddaramaiah",
+      "office": "Chief Minister of Karnataka (at event date)",
+      "role": "Government minister",
+      "instrument": "",
+      "topic": "Under-16 social media access in Karnataka",
+      "proposition": "Prohibit social media access for under-16s in Karnataka",
+      "stance": "Supports a state under-16 restriction",
+      "title": "Siddaramaiah · Under-16 social media access in Karnataka",
+      "summary": "In Karnataka’s budget speech, Siddaramaiah proposed prohibiting social media use by children under 16, citing harmful effects of mobile phone use. The proposal applied to Karnataka. The speech sets out a state government policy intention; it does not establish an enacted national prohibition or current enforcement.",
+      "url": "https://kla.kar.nic.in/council/houseproceedings/158/debates06032026.pdf#page=142",
+      "citations": [
+        "https://kla.kar.nic.in/council/houseproceedings/158/debates06032026.pdf#page=142",
+        "https://www.reuters.com/technology/indias-tech-state-karnataka-bans-social-media-children-under-16-2026-03-06/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [
+        "Under-16 social media access in Karnataka"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "stage": "State budget policy statement",
+      "origin": "Historical review · source-reviewed named statement",
+      "span": "Karnataka budget speech paragraph 118, Legislative Council proceedings",
+      "issueFocus": [
+        "Prohibit social media access for under-16s in Karnataka"
+      ],
+      "stanceEvidence": "official-transcript"
+    },
+    {
+      "id": "IN-SPECTRUM-20250319-JOTHIMANI-ORAL",
+      "market": "IN",
+      "date": "2025-03-19",
+      "speaker": "S. Jothimani",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "instrument": "",
+      "topic": "Youth harms, gambling and federal regulation",
+      "proposition": "National prohibition of harmful online money games",
+      "stance": "Supports national prohibition of harmful online money games",
+      "title": "S. Jothimani · Youth harms, gambling and federal regulation",
+      "summary": "Jothimani argued that Tamil Nadu’s restrictions could not address cross-border access and advertising without Union action. She sought a nationwide prohibition of harmful online gaming and a committee to study addiction data, distinguishing games of skill and chance. Her intervention concerned gambling-related harm, not a prohibition of all video games.",
+      "url": "https://sansad.in/getFile/debatestextmk/18/IV/19.03.2025.pdf?source=loksabhadocs#page=32",
+      "citations": [
+        "https://sansad.in/getFile/debatestextmk/18/IV/19.03.2025.pdf?source=loksabhadocs#page=32"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "Youth harms, gambling and federal regulation"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "stage": "Parliamentary statement",
+      "origin": "Historical review · source-reviewed named statement",
+      "span": "Lok Sabha oral supplementary to starred question 262, printed pages 30 to 32",
+      "issueFocus": [
+        "National prohibition of harmful online money games"
+      ],
+      "stanceEvidence": "official-transcript"
+    },
+    {
+      "id": "IN-SPECTRUM-20250319-JOTHIMANI-ORAL-REPLY",
+      "market": "IN",
+      "date": "2025-03-19",
+      "speaker": "Ashwini Vaishnaw",
+      "office": "Government minister",
+      "role": "Minister",
+      "instrument": "",
+      "topic": "Youth harms, gambling and federal regulation",
+      "proposition": "",
+      "stance": "",
+      "title": "Ashwini Vaishnaw · response to S. Jothimani",
+      "summary": "Vaishnaw pointed to state jurisdiction over betting and gambling under Entry 34, alongside central intermediary requirements. He described a shared enforcement role for the Union and states under existing laws, noted the role of state-reported data, and did not commit to a national ban at that sitting.",
+      "url": "https://sansad.in/getFile/debatestextmk/18/IV/19.03.2025.pdf?source=loksabhadocs#page=32",
+      "citations": [
+        "https://sansad.in/getFile/debatestextmk/18/IV/19.03.2025.pdf?source=loksabhadocs#page=32"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "Youth harms, gambling and federal regulation"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Response",
+      "stage": "Government response to parliamentary contribution",
+      "origin": "Historical review · source-reviewed government response",
+      "target": "IN-SPECTRUM-20250319-JOTHIMANI-ORAL",
+      "span": "Dated official parliamentary closing or oral response",
+      "issueFocus": [
+        "Youth harms, gambling and federal regulation"
+      ]
+    },
+    {
+      "id": "IN-SPECTRUM-20250326-MARAN-ORAL",
+      "market": "IN",
+      "date": "2025-03-26",
+      "speaker": "Dayanidhi Maran",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "instrument": "",
+      "topic": "Online money gaming, taxation and federal regulation",
+      "proposition": "National prohibition of harmful online money games",
+      "stance": "Supports national prohibition of harmful online money games",
+      "title": "Dayanidhi Maran · Online money gaming, taxation and federal regulation",
+      "summary": "Maran challenged whether taxing online gaming effectively addressed its harms and pressed the Union government to prohibit the harmful sites instead. He invoked existing state restrictions and questioned the national approach. His intervention occurred in a debate on gaming taxes and monetary regulation, rather than general non-money video games.",
+      "url": "https://sansad.in/getFile/debatestextmk/18/IV/26.03.2025.pdf?source=loksabhadocs#page=76",
+      "citations": [
+        "https://sansad.in/getFile/debatestextmk/18/IV/26.03.2025.pdf?source=loksabhadocs#page=76"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "Online money gaming, taxation and federal regulation"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "stage": "Parliamentary statement",
+      "origin": "Historical review · source-reviewed named statement",
+      "span": "Lok Sabha oral supplementary to starred question 366, printed pages 74 to 75",
+      "issueFocus": [
+        "National prohibition of harmful online money games"
+      ],
+      "stanceEvidence": "official-transcript"
+    },
+    {
+      "id": "IN-SPECTRUM-20250326-MARAN-ORAL-REPLY",
+      "market": "IN",
+      "date": "2025-03-26",
+      "speaker": "Ashwini Vaishnaw",
+      "office": "Government minister",
+      "role": "Minister",
+      "instrument": "",
+      "topic": "Online money gaming, taxation and federal regulation",
+      "proposition": "",
+      "stance": "",
+      "title": "Ashwini Vaishnaw · response to Dayanidhi Maran",
+      "summary": "The minister referred to the constitutional allocation of betting and gambling to state legislatures under Entry 34. He explained that states hold lawmaking authority over this subject at the time of the debate. The response gave no undertaking to introduce a federal prohibition.",
+      "url": "https://sansad.in/getFile/debatestextmk/18/IV/26.03.2025.pdf?source=loksabhadocs#page=76",
+      "citations": [
+        "https://sansad.in/getFile/debatestextmk/18/IV/26.03.2025.pdf?source=loksabhadocs#page=76"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "Online money gaming, taxation and federal regulation"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Response",
+      "stage": "Government response to parliamentary contribution",
+      "origin": "Historical review · source-reviewed government response",
+      "target": "IN-SPECTRUM-20250326-MARAN-ORAL",
+      "span": "Dated official parliamentary closing or oral response",
+      "issueFocus": [
+        "Online money gaming, taxation and federal regulation"
+      ]
+    },
+    {
+      "id": "IN-SPECTRUM-20250820-VAISHNAW",
+      "market": "IN",
+      "date": "2025-08-20",
+      "speaker": "Ashwini Vaishnaw",
+      "office": "Government minister",
+      "role": "Government minister",
+      "instrument": "IN-PROGA-2025",
+      "topic": "National online gaming regulation",
+      "proposition": "National prohibition of harmful online money games",
+      "stance": "Supports targeted national prohibition of online money games",
+      "title": "Ashwini Vaishnaw · National online gaming regulation",
+      "summary": "Vaishnaw formally moved the Bill to create national oversight of esports, educational and social games and prohibit online money games, including cross-border and foreign operations. The motion cited youth and vulnerable-user protection, financial integrity, public health and national regulatory consistency as grounds for adopting this approach.",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/2992951/1/lsd_18_V_20-08-2025.pdf#page=970",
+      "citations": [
+        "https://eparlib.sansad.in/bitstream/123456789/2992951/1/lsd_18_V_20-08-2025.pdf#page=970",
+        "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155075&lang=1&reg=1"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "National online gaming regulation"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "stage": "Parliamentary statement",
+      "origin": "Historical review · source-reviewed named statement",
+      "span": "Lok Sabha corrected transcript, printed page 968, minister’s motion",
+      "issueFocus": [
+        "National prohibition of harmful online money games"
+      ],
+      "stanceEvidence": "official-transcript"
+    },
+    {
+      "id": "US-AR-POSITION-20260622-GRIFFIN",
+      "market": "US-AR",
+      "date": "2026-06-22",
+      "speaker": "Tim Griffin",
+      "office": "Attorney General of Arkansas",
+      "role": "Government official",
+      "title": "Tim Griffin: Roblox and Discord child safety accountability",
+      "summary": "Griffin explicitly criticized both platforms’ safety assurances, absence of adequate age verification and parental consent, and unsafe contact design. He stated that companies must be accountable for alleged harm to children. The June 22 public position is distinct from the June 11 complaint filing; the allegations were not adjudicated.",
+      "url": "https://arkansasag.gov/news-release/attorney-general-griffin-sues-roblox-and-discord-for-knowingly-profiting-from-putting-children-at-risk/",
+      "citations": [
+        "https://arkansasag.gov/news-release/attorney-general-griffin-sues-roblox-and-discord-for-knowingly-profiting-from-putting-children-at-risk/"
+      ],
+      "stance": "Supports platform accountability",
+      "proposition": "Require transparency and accountability for gaming-platform child safety risks",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "topic": "Game safety, parental controls and age assurance",
+      "issueFocus": [
+        "Game safety, parental controls and age assurance"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · original official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "span": "Full official source reviewed",
+      "cues": [
+        "Game safety, parental controls and age assurance"
+      ]
+    },
+    {
+      "id": "US-CO-POSITION-20260526-WEISER",
+      "market": "US-CO",
+      "date": "2026-05-26",
+      "speaker": "Phil Weiser",
+      "office": "Attorney General of Colorado",
+      "role": "Government official",
+      "title": "Phil Weiser: oppose federal preemption in KIDS Act",
+      "summary": "Weiser explicitly opposed federal efforts to preempt stronger state safeguards and called for meaningful duties enforceable at federal and state levels. He joined the state attorneys general coalition criticizing the House KIDS Act and favoring Senate KOSA’s duty of care. This concerns the proposed May 2026 text, not subsequent amendments.",
+      "url": "https://coag.gov/press-releases/weiser-joins-coalition-opposing-kids-act-supports-stronger-online-protections-for-children/",
+      "citations": [
+        "https://coag.gov/press-releases/weiser-joins-coalition-opposing-kids-act-supports-stronger-online-protections-for-children/"
+      ],
+      "stance": "Opposes broad federal preemption",
+      "proposition": "Broad federal preemption of stronger state online safety laws",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "State preemption and duty of care",
+      "issueFocus": [
+        "State preemption and duty of care"
+      ],
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · original official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "span": "Full official source reviewed",
+      "cues": [
+        "State preemption and duty of care"
+      ],
+      "relatedInstrument": "US-HR-7757-2026",
+      "instrument": "",
+      "sharedDevelopment": "US-AG-KIDS-20260526"
+    },
+    {
+      "id": "US-CO-POSITION-20260918-CAMACHO",
+      "market": "US-CO",
+      "date": "2026-09-18",
+      "speaker": "Sean Camacho",
+      "office": "Colorado State Representative",
+      "role": "Legislator",
+      "title": "Sean Camacho: risk-specific chatbot regulation and product exemptions",
+      "summary": "Camacho defended HB26-1263’s aim of preventing unsafe intimate interactions with children and other harmful AI outputs. He supported exemptions for commercial AI, search and other uses to avoid Colorado becoming an unenforceable outlier. He described the enacted law as an initial step, not a complete solution.",
+      "url": "https://www.opb.org/article/2026/09/18/ai-chatbot-laws-google/",
+      "citations": [
+        "https://www.opb.org/article/2026/09/18/ai-chatbot-laws-google/",
+        "https://www.leg.colorado.gov/bills/HB26-1263"
+      ],
+      "stance": "Qualified support for risk-specific chatbot safeguards",
+      "proposition": "Child chatbot safeguards with exclusions for non-companion commercial applications",
+      "sectors": [
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "Chatbot scope and exemptions",
+      "issueFocus": [
+        "Chatbot scope and exemptions"
+      ],
+      "instrument": "US-CO-HB1263-2026",
+      "kind": "Statement",
+      "stage": "Attributed media statement",
+      "origin": "Historical review · attributed media statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stanceEvidence": "media-interview",
+      "span": "Full attributed interview body reviewed; bill linked",
+      "cues": [
+        "Chatbot scope and exemptions"
+      ]
+    },
+    {
+      "id": "US-DE-POSITION-20261217-GRIFFITH",
+      "market": "US-DE",
+      "date": "2026-12-17",
+      "speaker": "Krista Griffith",
+      "office": "Delaware State Representative; Chair, AI Commission",
+      "role": "Legislator",
+      "title": "Krista Griffith: HB42 child chatbot safeguards",
+      "summary": "Griffith publicly endorsed HB42 as a first step to protect children from manipulative chatbot interactions and unhealthy emotional attachment, while holding providers accountable. Her introduced bill would restrict companionship and other harmful chatbot features for minors, require AI disclosure and provide crisis referral safeguards. It remains proposed.",
+      "url": "https://housedems.delaware.gov/2026/12/17/rep-griffith-files-legislation-to-create-safeguards-surrounding-chatbots/",
+      "citations": [
+        "https://housedems.delaware.gov/2026/12/17/rep-griffith-files-legislation-to-create-safeguards-surrounding-chatbots/",
+        "https://legis.delaware.gov/BillDetail?LegislationId=143703"
+      ],
+      "stance": "Supports child chatbot safeguards",
+      "proposition": "Prohibit harmful AI chatbot features and simulated inappropriate relationships for minors",
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Child chatbot access and safety design",
+      "issueFocus": [
+        "Child chatbot access and safety design"
+      ],
+      "instrument": "US-DE-HB42-2026",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · original official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "span": "Full official source reviewed",
+      "cues": [
+        "Child chatbot access and safety design"
+      ]
+    },
+    {
+      "id": "US-DE-POSITION-20261217-CRUCE",
+      "market": "US-DE",
+      "date": "2026-12-17",
+      "speaker": "Dan Cruce",
+      "office": "Delaware State Senator; Legislative Kids Caucus Co-Chair",
+      "role": "Legislator",
+      "title": "Dan Cruce: HB42 child chatbot safeguards",
+      "summary": "Cruce expressly endorsed HB42 to protect minors from manipulative or inappropriate chatbot content, create deployer accountability and provide legal recourse for deceptive or harmful AI technology. The proposal would restrict unsafe chatbot features for minors. The direct statement appeared alongside the bill’s introduction.",
+      "url": "https://housedems.delaware.gov/2026/12/17/rep-griffith-files-legislation-to-create-safeguards-surrounding-chatbots/",
+      "citations": [
+        "https://housedems.delaware.gov/2026/12/17/rep-griffith-files-legislation-to-create-safeguards-surrounding-chatbots/",
+        "https://legis.delaware.gov/BillDetail?LegislationId=143703"
+      ],
+      "stance": "Supports child chatbot safeguards",
+      "proposition": "Prohibit harmful AI chatbot features and simulated inappropriate relationships for minors",
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Child chatbot access and safety design",
+      "issueFocus": [
+        "Child chatbot access and safety design"
+      ],
+      "instrument": "US-DE-HB42-2026",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · original official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "span": "Full official source reviewed",
+      "cues": [
+        "Child chatbot access and safety design"
+      ]
+    },
+    {
+      "id": "US-FL-POSITION-20251020-UTHMEIER",
+      "market": "US-FL",
+      "date": "2025-10-20",
+      "speaker": "James Uthmeier",
+      "office": "Attorney General of Florida",
+      "role": "Government official",
+      "title": "James Uthmeier: Roblox child safety accountability",
+      "summary": "Uthmeier explicitly pledged to hold companies exposing children to harm accountable when announcing criminal subpoenas to Roblox. His office identified concerns about age verification, moderation, parental warnings and exploitation through game features. The announcement is a distinct investigative action from his later civil lawsuit and does not establish liability.",
+      "url": "https://www.myfloridalegal.com/print/pdf/node/28038",
+      "citations": [
+        "https://www.myfloridalegal.com/print/pdf/node/28038"
+      ],
+      "stance": "Supports platform accountability",
+      "proposition": "Require transparency and accountability for gaming-platform child safety risks",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game moderation, age assurance and enforcement",
+      "issueFocus": [
+        "Game moderation, age assurance and enforcement"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · original official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "span": "Full official source reviewed",
+      "cues": [
+        "Game moderation, age assurance and enforcement"
+      ]
+    },
+    {
+      "id": "US-KY-POSITION-20260218-LOCKETT",
+      "market": "US-KY",
+      "date": "2026-02-18",
+      "speaker": "Matt Lockett",
+      "office": "Kentucky State Representative",
+      "role": "Legislator",
+      "title": "Matt Lockett: parental oversight and addictive social media design",
+      "summary": "Speaking at committee, Lockett advocated protecting children from harmful addictive social media features, including automatic scrolling and algorithm-driven recommendations. He distinguished HB227’s safeguards and parent oversight from an outright prohibition on minors’ social media use. The committee advanced the bill; this did not establish enactment.",
+      "url": "https://apps.legislature.ky.gov/publicservices/pio/OlderRelease.html",
+      "citations": [
+        "https://apps.legislature.ky.gov/publicservices/pio/OlderRelease.html",
+        "https://apps.legislature.ky.gov/record/26rs/hb227.html"
+      ],
+      "stance": "Supports risk-feature restrictions and parental oversight",
+      "proposition": "Restrict addictive social media features while retaining supervised minor access",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Addictive design and parental controls",
+      "issueFocus": [
+        "Addictive design and parental controls"
+      ],
+      "instrument": "US-KY-HB227-2026",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · original official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "span": "Official legislative archive, section “Committee advances legislation to protect youth from addictive platforms,” February 18, 2026, source body reviewed",
+      "cues": [
+        "Addictive design and parental controls"
+      ]
+    },
+    {
+      "id": "US-LA-POSITION-20250814-MURRILL",
+      "market": "US-LA",
+      "date": "2025-08-14",
+      "speaker": "Liz Murrill",
+      "office": "Attorney General of Louisiana",
+      "role": "Government official",
+      "title": "Liz Murrill: game platform accountability and age assurance",
+      "summary": "Murrill announced Louisiana’s child protection lawsuit against Roblox, criticizing alleged failures to safeguard children and inform parents. She advocated stronger age verification and platform accountability, including injunctive relief. The official press statement is corroborated by dated WAFB reporting; allegations remained unadjudicated.",
+      "url": "https://www.wafb.com/2025/08/14/attorney-general-files-child-protection-lawsuit-against-roblox/",
+      "citations": [
+        "https://www.wafb.com/2025/08/14/attorney-general-files-child-protection-lawsuit-against-roblox/",
+        "https://www.ag.louisiana.gov/Article/322",
+        "https://ag.louisiana.gov/Files/Article/322/Documents/RobloxLawsuit.pdf"
+      ],
+      "stance": "Supports platform accountability",
+      "proposition": "Require transparency and accountability for gaming-platform child safety risks",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game safety and age verification",
+      "issueFocus": [
+        "Game safety and age verification"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Attributed media statement",
+      "origin": "Historical review · attributed media statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stanceEvidence": "media-report",
+      "span": "Dated attributed press reporting and original Louisiana AG indexed statement corroborate; direct official body access restricted during review",
+      "cues": [
+        "Game safety and age verification"
+      ]
+    },
+    {
+      "id": "US-MI-POSITION-20251217-POLEHANKI",
+      "market": "US-MI",
+      "date": "2025-12-17",
+      "speaker": "Dayna Polehanki",
+      "office": "Michigan State Senator",
+      "role": "Legislator",
+      "title": "Dayna Polehanki: restrict unsafe AI companions for minors",
+      "summary": "Polehanki explicitly called for restrictions preventing children from accessing dangerous AI companions, saying lawmakers should respond to unsafe chatbot behavior and require companies to keep harmful products away from minors. Her December 17 statement accompanied SB760’s introduction; the bill’s later legislative status requires separate verification.",
+      "url": "https://senatedems.com/polehanki/2025/12/17/senate-democrats-champion-bill-package-to-protect-michigan-kids-from-dangers-associated-with-social-media-ai-usage/",
+      "citations": [
+        "https://senatedems.com/polehanki/2025/12/17/senate-democrats-champion-bill-package-to-protect-michigan-kids-from-dangers-associated-with-social-media-ai-usage/",
+        "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0760"
+      ],
+      "stance": "Supports restricting child access",
+      "proposition": "Restrict minors’ access to unsafe AI companions",
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI companion child access",
+      "issueFocus": [
+        "AI companion child access"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · original official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "span": "Full official source reviewed",
+      "cues": [
+        "AI companion child access"
+      ]
+    },
+    {
+      "id": "US-MO-POSITION-20261215-HANAWAY",
+      "market": "US-MO",
+      "date": "2026-12-15",
+      "speaker": "Catherine Hanaway",
+      "office": "Attorney General of Missouri",
+      "role": "Government official",
+      "title": "Catherine Hanaway: Snapchat child safety and accountable algorithms",
+      "summary": "Hanaway expressly argued that children’s attention and personal information should not be treated as commodities, and pledged accountability if product design prioritizes profits over child safety. Her office opened a Snapchat investigation covering age verification, algorithms, AI, data practices and adult-minor contact. No findings of liability were announced.",
+      "url": "https://ago.mo.gov/attorney-general-hanaway-launches-investigation-into-snapchats-treatment-of-children/",
+      "citations": [
+        "https://ago.mo.gov/attorney-general-hanaway-launches-investigation-into-snapchats-treatment-of-children/"
+      ],
+      "stance": "Supports platform accountability",
+      "proposition": "Require provider accountability for deceptive child safety claims and unsafe engagement design",
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Platform design, age verification and data safeguards",
+      "issueFocus": [
+        "Platform design, age verification and data safeguards"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · original official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "span": "Full official source reviewed",
+      "cues": [
+        "Platform design, age verification and data safeguards"
+      ]
+    },
+    {
+      "id": "EU-DFA-POSITION-20261111-VIRKKUNEN",
+      "market": "EU",
+      "date": "2026-11-11",
+      "speaker": "Henna Virkkunen",
+      "office": "Executive Vice-President for Tech Sovereignty, Security and Democracy",
+      "role": "Government minister",
+      "title": "Henna Virkkunen: DFA default-off game monetization for minors",
+      "summary": "Virkkunen told reporters that gaming is an important creative sector but argued for greater monetization transparency and disabling child spending features by default, with activation decided by parents. She emphasized the DFA should complement existing sector-specific rules instead of duplicating them. The proposal remains under legislative consideration.",
+      "url": "https://audiovisual.ec.europa.eu/en/media/video/I-297604",
+      "citations": [
+        "https://audiovisual.ec.europa.eu/en/media/video/I-297604",
+        "https://commission.europa.eu/news-and-media/news/making-your-online-experience-fairer-2026-11-11_en"
+      ],
+      "stance": "Supports default-off paid currencies for minors",
+      "proposition": "Default disablement of paid virtual currencies for minors with parental approval",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game monetization and parental controls",
+      "issueFocus": [
+        "Game monetization and parental controls"
+      ],
+      "instrument": "EU-DFA-2026",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · original official statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Virkkunen told reporters that gaming is an important creative sector but argued for greater monetization transparency and disabling child spending features by default, with activation decided by parents. She emphasized the DFA should complement existing sector-specific rules instead of duplicating them. The proposal remains under legislative consideration.",
+      "sourceLocator": "Official Commission press conference Q&A, first question on online games; Virkkunen’s response before McGrath",
+      "span": "Official source transcript reviewed",
+      "cues": [
+        "Game monetization and parental controls"
+      ]
+    },
+    {
+      "id": "EU-DFA-POSITION-20261111-MCGRATH",
+      "market": "EU",
+      "date": "2026-11-11",
+      "speaker": "Michael McGrath",
+      "office": "European Commissioner for Democracy, Justice, the Rule of Law and Consumer Protection",
+      "role": "Government minister",
+      "title": "Michael McGrath: DFA paid random rewards and monetization restrictions",
+      "summary": "McGrath defended the DFA’s distinction between minors and adults. For children, the proposal would prohibit paid random rewards and pay-to-win or pay-to-progress mechanisms and disable paid virtual currencies by default, subject to parental approval. For adults, it would provide options to switch off problematic paid features while retaining consumer choice.",
+      "url": "https://audiovisual.ec.europa.eu/en/media/video/I-297604",
+      "citations": [
+        "https://audiovisual.ec.europa.eu/en/media/video/I-297604",
+        "https://audiovisual.ec.europa.eu/en/media/video/I-297603",
+        "https://commission.europa.eu/news-and-media/news/making-your-online-experience-fairer-2026-11-11_en"
+      ],
+      "stance": "Supports default-off paid currencies for minors",
+      "proposition": "Default disablement of paid virtual currencies for minors with parental approval",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game monetization and paid randomized rewards",
+      "issueFocus": [
+        "Game monetization and paid randomized rewards"
+      ],
+      "instrument": "EU-DFA-2026",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · original official statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "McGrath defended the DFA’s distinction between minors and adults. For children, the proposal would prohibit paid random rewards and pay-to-win or pay-to-progress mechanisms and disable paid virtual currencies by default, subject to parental approval. For adults, it would provide options to switch off problematic paid features while retaining consumer choice.",
+      "sourceLocator": "Official Commission press conference Q&A, first question on online games; McGrath’s response following Virkkunen",
+      "span": "Official source transcript reviewed",
+      "cues": [
+        "Game monetization and paid randomized rewards"
+      ]
+    },
+    {
+      "id": "GB-POSITION-20261022-PATEL-GAMES",
+      "market": "GB",
+      "date": "2026-10-22",
+      "speaker": "Lord Patel",
+      "office": "Member of the House of Lords",
+      "role": "Legislator",
+      "title": "Lord Patel: gaming-industry responsibility and cross-platform migration",
+      "summary": "Patel advocated parental education, industry responsibility, legislative action, law enforcement and international cooperation to reduce risks to children. He specifically urged restricting migration from mainstream gaming services into harmful online environments. His proposal addresses risk-bearing interactions rather than a blanket prohibition on gaming.",
+      "url": "https://hansard.parliament.uk/Lords/2026-10-22/debates/4463AB3F-3798-487A-9E3B-F796E755B75D/AIScreenUsageAndSocialMediaEffectOnChildren",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-10-22/debates/4463AB3F-3798-487A-9E3B-F796E755B75D/AIScreenUsageAndSocialMediaEffectOnChildren"
+      ],
+      "stance": "Supports game industry safety and contact protections",
+      "proposition": "Restrict unsafe cross-platform migration and contact from games",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "topic": "Gaming contact and migration",
+      "issueFocus": [
+        "Gaming contact and migration"
+      ],
+      "instrument": "",
+      "kind": "Debate",
+      "stage": "Published debate",
+      "origin": "Historical review · original official statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Patel advocated parental education, industry responsibility, legislative action, law enforcement and international cooperation to reduce risks to children. He specifically urged restricting migration from mainstream gaming services into harmful online environments. His proposal addresses risk-bearing interactions rather than a blanket prohibition on gaming.",
+      "stanceEvidence": "official-transcript",
+      "sourceLocator": "Lord Patel, opening speech, AI, Screen Usage and Social Media: Effect on Children",
+      "span": "Official source transcript reviewed",
+      "cues": [
+        "Gaming contact and migration"
+      ]
+    },
+    {
+      "id": "GB-POSITION-20261022-WHEATCROFT",
+      "market": "GB",
+      "date": "2026-10-22",
+      "speaker": "Baroness Wheatcroft",
+      "office": "Member of the House of Lords",
+      "role": "Legislator",
+      "title": "Baroness Wheatcroft: limited youth social media and AI access",
+      "summary": "Wheatcroft explicitly backed tight restrictions on young people’s social media access, while warning that circumvention and inconsistent parental involvement could diminish their effectiveness. She favored limiting children’s AI access until they could manage risks but recognized beneficial uses and supported digital literacy.",
+      "url": "https://hansard.parliament.uk/Lords/2026-10-22/debates/4463AB3F-3798-487A-9E3B-F796E755B75D/AIScreenUsageAndSocialMediaEffectOnChildren",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-10-22/debates/4463AB3F-3798-487A-9E3B-F796E755B75D/AIScreenUsageAndSocialMediaEffectOnChildren"
+      ],
+      "stance": "Qualified support for youth access restrictions",
+      "proposition": "Restrict minors’ access to social media subject to workable safeguards",
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Age limits, effectiveness and digital literacy",
+      "issueFocus": [
+        "Age limits, effectiveness and digital literacy"
+      ],
+      "instrument": "",
+      "kind": "Debate",
+      "stage": "Published debate",
+      "origin": "Historical review · original official statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Wheatcroft explicitly backed tight restrictions on young people’s social media access, while warning that circumvention and inconsistent parental involvement could diminish their effectiveness. She favored limiting children’s AI access until they could manage risks but recognized beneficial uses and supported digital literacy.",
+      "stanceEvidence": "official-transcript",
+      "sourceLocator": "Baroness Wheatcroft, 1:25 pm contribution",
+      "span": "Official source transcript reviewed",
+      "cues": [
+        "Age limits, effectiveness and digital literacy"
+      ]
+    },
+    {
+      "id": "AE-20261228-SUHAIL-DIGITAL",
+      "market": "AE",
+      "date": "2026-12-28",
+      "speaker": "Sana bint Mohammed Suhail",
+      "role": "Government minister",
+      "office": "Minister of Family; Chair, Child Digital Safety Council",
+      "title": "Sana Suhail: Platform accountability and age verification implementation",
+      "summary": "Suhail advocated adapting legislation to technological advances, protecting children’s privacy and ensuring platform accountability. The Council separately reviewed draft TDRA technical guidelines covering age verification, safe defaults, privacy and parental controls, examined a data-minimizing UAE PASS age-group model, and discussed platform implementation coordination.",
+      "url": "https://www.wam.ae/en/article/c3z9m5k-child-digital-safety-council-discusses-future",
+      "citations": [
+        "https://www.wam.ae/en/article/c3z9m5k-child-digital-safety-council-discusses-future"
+      ],
+      "instrument": "AE-CR-106-2026",
+      "proposition": "Social media platform accountability and age-appropriate safeguards",
+      "stance": "Supports adapting regulation and platform accountability",
+      "issueFocus": [
+        "Age assurance",
+        "Privacy safeguards",
+        "Safety by design",
+        "Parental controls"
+      ],
+      "topic": "Age assurance",
+      "sectors": [
+        "Social media"
+      ],
+      "kind": "Statement",
+      "stage": "Attributed public statement",
+      "origin": "Review · verified current sweep",
+      "priority": true,
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "span": "WAM complete dated source, Dec28 17:24 GST. Guideline preparation and UAE PASS model reviewed by Council collectively, not Suhail personal endorsement of specific method. No instrument issuance, deadline change or consultation opening.",
+      "cues": [
+        "Age assurance",
+        "Privacy safeguards",
+        "Safety by design",
+        "Parental controls"
+      ]
+    },
+    {
+      "id": "AE-20260429-OLOMA-CHILDAI",
+      "market": "AE",
+      "date": "2026-04-29",
+      "speaker": "Omar Sultan Al Olama",
+      "role": "Government minister",
+      "office": "Minister of State for Artificial Intelligence, Digital Economy and Remote Work Applications",
+      "title": "Omar Al Olama: Proactive child-centered AI regulation",
+      "summary": "At the second day of the child well-being AI retreat, Al Olama acknowledged AI-related addiction, mental health challenges and harmful content exposure. He called for proactive regulation and sustained AI literacy, emphasizing governments’ responsibility to ensure technological transformation benefits children. No specific companion restriction was announced.",
+      "url": "https://www.unicef.org/gulf/ai-child-well-being",
+      "citations": [
+        "https://www.unicef.org/gulf/ai-child-well-being",
+        "https://unitedarabemirates.un.org/en/317445-ai-child-well-being"
+      ],
+      "instrument": "",
+      "proposition": "Child-centered AI regulation and literacy",
+      "stance": "Supports proactive AI regulation and literacy",
+      "issueFocus": [
+        "Child AI safety",
+        "Addictive design",
+        "Mental health",
+        "AI literacy"
+      ],
+      "topic": "Child AI safety",
+      "sectors": [
+        "General / other"
+      ],
+      "kind": "Statement",
+      "stage": "Attributed public statement",
+      "origin": "Historical review · source-reviewed public statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "span": "UNICEF Gulf event cohost full report assigns speaker to Day Two, April29; corroborating United Nations UAE. Publicly named keynote, not attributed from Chatham House discussion.",
+      "cues": [
+        "Child AI safety",
+        "Addictive design",
+        "Mental health",
+        "AI literacy"
+      ]
+    },
+    {
+      "id": "AE-20260428-FALASI-CHILDAI",
+      "market": "AE",
+      "date": "2026-04-28",
+      "speaker": "Al Reem bint Abdullah Al Falasi",
+      "role": "Government official",
+      "office": "Secretary-General, Supreme Council for Motherhood and Childhood",
+      "title": "Al Reem Al Falasi: Stronger frameworks for responsible child AI use",
+      "summary": "Al Falasi opened the UNICEF and Supreme Council retreat by noting AI’s role in children’s everyday access to knowledge. Citing the AI strategy, child digital safety law and digital well-being pact, she called for stronger tools and frameworks guiding responsible use.",
+      "url": "https://www.unicef.org/gulf/ai-child-well-being",
+      "citations": [
+        "https://www.unicef.org/gulf/ai-child-well-being",
+        "https://unitedarabemirates.un.org/en/317445-ai-child-well-being"
+      ],
+      "instrument": "",
+      "proposition": "Child-centered AI regulation and literacy",
+      "stance": "Supports stronger responsible AI frameworks",
+      "issueFocus": [
+        "Child AI safety",
+        "Responsible use",
+        "AI literacy"
+      ],
+      "topic": "Child AI safety",
+      "sectors": [
+        "General / other"
+      ],
+      "kind": "Statement",
+      "stage": "Attributed public statement",
+      "origin": "Historical review · source-reviewed public statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "span": "UNICEF co-host full dated event report, first-day opening April28; name rendered Rym there, same title and person as Feb17 record; avoid duplicate actor alias.",
+      "cues": [
+        "Child AI safety",
+        "Responsible use",
+        "AI literacy"
+      ]
+    },
+    {
+      "id": "AE-20261014-OLOMA-AGENTIC",
+      "market": "AE",
+      "date": "2026-10-14",
+      "speaker": "Omar Sultan Al Olama",
+      "role": "Government minister",
+      "office": "Minister of State for Artificial Intelligence, Digital Economy and Remote Work Applications",
+      "title": "Omar Al Olama: AI agent monitoring and proactive safety standards",
+      "summary": "Al Olama called for proactive AI safety standards and stronger public-private governance. He described government agent monitoring through a control tower with human and automated audits and warned against deployments affecting human life or livelihoods. He did not personally address companion-specific safeguards in this report.",
+      "url": "https://www.wam.ae/en/article/c2qm3yf-the-currency-the-future-trust-uae-building",
+      "citations": [
+        "https://www.wam.ae/en/article/c2qm3yf-the-currency-the-future-trust-uae-building",
+        "https://www.weforum.org/stories/forum-in-focus/amgfl26-dubai-future-leaders-drive-change",
+        "https://events.weforum.org/en/events/annual-meeting-of-global-future-leaders-2026/sessions/trust-test-for-agentic-ai"
+      ],
+      "instrument": "",
+      "proposition": "Proactive AI safety standards and government AI accountability",
+      "stance": "Supports proactive safety standards and human oversight",
+      "issueFocus": [
+        "AI governance",
+        "Audit",
+        "Human oversight",
+        "Agentic AI"
+      ],
+      "topic": "AI governance",
+      "sectors": [
+        "General / other"
+      ],
+      "kind": "Statement",
+      "stage": "Attributed public statement",
+      "origin": "Historical review · source-reviewed public statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "span": "WAM original dated full report; WEF original session/live report corroborates. AI companion comments were Aoukar’s, not minister’s.",
+      "cues": [
+        "AI governance",
+        "Audit",
+        "Human oversight",
+        "Agentic AI"
+      ]
+    },
+    {
+      "id": "AE-20261126-OLOMA-PARENTS",
+      "market": "AE",
+      "date": "2026-11-26",
+      "speaker": "Omar Sultan Al Olama",
+      "role": "Government minister",
+      "office": "Minister of State for Artificial Intelligence, Digital Economy and Remote Work Applications",
+      "title": "Omar Al Olama: Family-centered AI literacy",
+      "summary": "At publication of the parents’ AI education guide, Al Olama advocated accessible AI knowledge and preparation beginning in the family. The joint government guide encourages oversight of children’s AI tools, privacy protection, verification of generated content and healthy device limits. It is nonbinding guidance.",
+      "url": "https://www.wam.ae/en/article/c3g7r54",
+      "citations": [
+        "https://www.wam.ae/en/article/c3g7r54",
+        "https://moe.gov.ae/en/mediacenter/news/Pages/MOE-and-AI-Office-launch-Parents-Guide-to-Artificial-Intelligence-in-Education.aspx"
+      ],
+      "instrument": "",
+      "proposition": "Child-centered AI regulation and literacy",
+      "stance": "Supports family-centered AI literacy",
+      "issueFocus": [
+        "AI literacy",
+        "Family guidance",
+        "Child privacy"
+      ],
+      "topic": "AI literacy",
+      "sectors": [
+        "General / other"
+      ],
+      "kind": "Statement",
+      "stage": "Attributed public statement",
+      "origin": "Historical review · source-reviewed public statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "span": "Official WAM November26; Ministry of Education exact indexed original. Distinct speaker from existing Sarah Al Amiri launch statement.",
+      "cues": [
+        "AI literacy",
+        "Family guidance",
+        "Child privacy"
+      ]
+    },
+    {
+      "id": "AE-20260608-MAJED-AGE",
+      "market": "AE",
+      "date": "2026-06-08",
+      "speaker": "Amina Abdullah Al Majed",
+      "role": "Government official",
+      "office": "National Human Rights Institution Board of Trustees member; founder and president, Women Support the Nation Association",
+      "title": "Amina Al Majed: Restrictions on children’s social media accounts",
+      "summary": "Al Majed explicitly endorsed banning minors’ social media accounts or restricting access at younger ages. She warned that uncontrolled early use weakens family communication and recommended alternative social, cultural and sporting activities. She did not specify a minimum age or claim to speak for the entire NHRI.",
+      "url": "https://www.emaratalyoum.com/local-section/other/2026-06-08-1.2053175",
+      "citations": [
+        "https://www.emaratalyoum.com/local-section/other/2026-06-08-1.2053175",
+        "https://www.wam.ae/en/article/bynk1g8-uae-president-issues-decision-reconstitute-board"
+      ],
+      "instrument": "AE-FD-26-2025",
+      "proposition": "Evaluate minimum age and age-appropriate safeguards for social media",
+      "stance": "Supports restricting minors’ access",
+      "issueFocus": [
+        "Minimum age",
+        "Child safety",
+        "Family guidance"
+      ],
+      "topic": "Minimum age",
+      "sectors": [
+        "Social media"
+      ],
+      "kind": "Statement",
+      "stage": "Attributed public statement",
+      "origin": "Historical review · source-reviewed public statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stanceEvidence": "media-report",
+      "span": "Full dated media report lines101–102; WAM presidential appointment Feb9 confirms NHRI board membership; remarks personal public advocacy, not NHRI formal decision.",
+      "cues": [
+        "Minimum age",
+        "Child safety",
+        "Family guidance"
+      ]
+    },
+    {
+      "id": "AE-20260619-MAJED-AGE",
+      "market": "AE",
+      "date": "2026-06-19",
+      "speaker": "Amina Abdullah Al Majed",
+      "role": "Government official",
+      "office": "National Human Rights Institution Board of Trustees member; founder and president, Women Support the Nation Association",
+      "title": "Amina Al Majed: Support for the announced age-15 rule",
+      "summary": "Al Majed welcomed the Cabinet decision restricting children’s social media access and characterized it as balancing technology and family protection. She emphasized the risks of uncontrolled early use and the need for clear regulatory frameworks. The statement followed earlier support for restrictions; it records no legislative vote.",
+      "url": "https://www.emaratalyoum.com/local-section/other/2026-06-19-1.2056889",
+      "citations": [
+        "https://www.emaratalyoum.com/local-section/other/2026-06-19-1.2056889",
+        "https://www.wam.ae/en/article/bynk1g8-uae-president-issues-decision-reconstitute-board"
+      ],
+      "instrument": "AE-CR-106-2026",
+      "proposition": "Minimum social media account age of 15",
+      "stance": "Supports the announced decision",
+      "issueFocus": [
+        "Minimum age",
+        "Child safety",
+        "Family guidance"
+      ],
+      "topic": "Minimum age",
+      "sectors": [
+        "Social media"
+      ],
+      "kind": "Statement",
+      "stage": "Attributed public statement",
+      "origin": "Historical review · source-reviewed public statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stanceEvidence": "media-report",
+      "span": "Full dated June19 report lines95–98; separate event from June8 advocacy because Cabinet decision intervened. NHRI affiliation independently verified.",
+      "cues": [
+        "Minimum age",
+        "Child safety",
+        "Family guidance"
+      ]
+    },
+    {
+      "id": "AE-20261122-SHOUMI-GAMECHAT",
+      "market": "AE",
+      "date": "2026-11-22",
+      "speaker": "Moza Salem Abdullah Al Shoumi",
+      "role": "Government official",
+      "office": "National Human Rights Institution Board of Trustees member; deputy chairwoman, UAE Child Protection Association",
+      "title": "Moza Al Shoumi: Game contact controls and local-language moderation",
+      "summary": "Al Shoumi urged game companies to test safety tools across Arabic dialects before enabling children’s chat and assess protection by their ability to restrict contact between strangers and children. She supported age verification and AI-assisted prevention, alongside proactive action and parental supervision.",
+      "url": "https://www.thenationalnews.com/news/uae/2026/11/22/roblox-still-lacks-effective-tools-to-moderate-arabic-chat/",
+      "citations": [
+        "https://www.thenationalnews.com/news/uae/2026/11/22/roblox-still-lacks-effective-tools-to-moderate-arabic-chat/",
+        "https://www.wam.ae/en/article/bynk1g8-uae-president-issues-decision-reconstitute-board"
+      ],
+      "instrument": "AE-FD-26-2025",
+      "proposition": "Restrictions on contact between children and strangers in games",
+      "stance": "Supports proactive contact safeguards and tested moderation",
+      "issueFocus": [
+        "Game chat",
+        "Age assurance",
+        "Arabic moderation",
+        "Contact controls"
+      ],
+      "topic": "Game chat",
+      "sectors": [
+        "Video games"
+      ],
+      "kind": "Statement",
+      "stage": "Attributed public statement",
+      "origin": "Historical review · source-reviewed public statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stanceEvidence": "media-report",
+      "span": "Full Nov22 direct interview. Speaking as UAE Child Protection Association deputy chairwoman, not official NHRI statement. Presidential appointment also confirms NHRI board membership. Report date, interview date unspecified.",
+      "cues": [
+        "Game chat",
+        "Age assurance",
+        "Arabic moderation",
+        "Contact controls"
+      ]
+    },
+    {
+      "id": "AE-20261027-DUBAIPOLICE-SHEHHI",
+      "market": "AE",
+      "date": "2026-10-27",
+      "speaker": "Abdullah Al Shehhi",
+      "role": "Government official",
+      "office": "Lieutenant Colonel; Director of Cybercrime Investigations Department, Dubai Police",
+      "title": "Abdullah Al Shehhi: Game safety reporting and platform cooperation",
+      "summary": "Al Shehhi urged families to supervise games, educate children about unknown contacts and promptly report online exploitation. At a Dubai Police and Meta forum, he emphasized evidence preservation and cooperation between police, technology companies and families to prevent harms. No platform penalty or new legal duty was announced.",
+      "url": "https://www.alkhaleej.ae/2026-10-27/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AF%D8%A8%D9%8A-%D9%88%D9%85%D9%8A%D8%AA%D8%A7-%D8%AA%D8%B9%D8%B2%D8%B2%D8%A7%D9%86-%D8%A7%D9%84%D9%88%D8%B9%D9%8A-%D8%A8%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-%D9%88%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A",
+      "citations": [
+        "https://www.alkhaleej.ae/2026-10-27/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AF%D8%A8%D9%8A-%D9%88%D9%85%D9%8A%D8%AA%D8%A7-%D8%AA%D8%B9%D8%B2%D8%B2%D8%A7%D9%86-%D8%A7%D9%84%D9%88%D8%B9%D9%8A-%D8%A8%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-%D9%88%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A",
+        "https://www.emaratalyoum.com/local-section/other/2026-10-28-1.2096886"
+      ],
+      "instrument": "AE-FD-26-2025",
+      "proposition": "Prompt reporting and family guidance for child online safety",
+      "stance": "Supports early reporting and platform cooperation",
+      "issueFocus": [
+        "Game safety",
+        "Reporting",
+        "Parental guidance",
+        "Platform cooperation"
+      ],
+      "topic": "Game safety",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "kind": "Statement",
+      "stage": "Attributed public statement",
+      "origin": "Historical review · source-reviewed public statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stanceEvidence": "media-report",
+      "span": "Full October27 article and next-day corroboration; only policy speech retained, no individual crime case. Police role not platform regulator.",
+      "cues": [
+        "Game safety",
+        "Reporting",
+        "Parental guidance",
+        "Platform cooperation"
+      ]
+    },
+    {
+      "id": "SA-20250929-DOSARI-ROBLOX",
+      "market": "SA",
+      "date": "2025-09-29",
+      "speaker": "Salman bin Yusuf Al-Dosari",
+      "role": "Government minister",
+      "office": "Minister of Media",
+      "title": "Salman Al-Dosari: Roblox safety restrictions and parental controls",
+      "summary": "Al-Dosari defended action against serious Roblox content violations, citing meetings that resulted in chat suspension and restriction of over 300,000 games pending effective monitoring tools. He prioritized family supervision, parental controls and adherence to age ratings. The press briefing did not establish new action against another platform.",
+      "url": "https://www.aleqt.com/2025/09/29/article_2767219.html",
+      "citations": [
+        "https://www.aleqt.com/2025/09/29/article_2767219.html",
+        "https://www.alwatan.com.sa/article/1170658",
+        "https://ajel.sa/local/7i2xg9hw42"
+      ],
+      "instrument": "",
+      "proposition": "Temporary restrictions on Roblox communications",
+      "stance": "Supports temporary safety restrictions",
+      "issueFocus": [
+        "Roblox",
+        "Game chat",
+        "Content moderation",
+        "Parental controls"
+      ],
+      "topic": "Roblox",
+      "sectors": [
+        "Video games"
+      ],
+      "kind": "Statement",
+      "stage": "Attributed public statement",
+      "origin": "Historical review · source-reviewed public statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stanceEvidence": "media-report",
+      "span": "Full dated Al Eqtisadiah report with Al Watan corroboration and Al Riyadh Oct12 commentary. Actual ministerial answer to media question, not parliament Q&A. Distinct Sept4 Tawili interview.",
+      "cues": [
+        "Roblox",
+        "Game chat",
+        "Content moderation",
+        "Parental controls"
+      ]
+    },
+    {
+      "id": "SA-20261220-RABDI-AI",
+      "market": "SA",
+      "date": "2026-12-20",
+      "speaker": "Al Rabdi bin Fahd Al Rabdi",
+      "role": "Regulator",
+      "office": "Head of National Data Management Office, Saudi Data and AI Authority",
+      "title": "Al Rabdi: Rights-aware AI regulation and risk assessment",
+      "summary": "Al Rabdi urged protecting digital rights against technology risks while ensuring equitable access. He described Saudi privacy complaint mechanisms, AI ethics principles aligned with UNESCO, risk assessment tools and voluntary ethics labels. His parliamentary dialogue remarks addressed general rights-based AI governance, not a companion-specific duty.",
+      "url": "https://albiladdaily.com/2026/12/21/%D8%A3%D9%83%D8%AF-%D8%A3%D9%86-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%8A%D8%AA%D9%8A%D8%AD-%D9%81%D8%B1%D8%B5%D8%A7%D9%8B-%D9%88%D8%A7%D8%B3/",
+      "citations": [
+        "https://albiladdaily.com/2026/12/21/%D8%A3%D9%83%D8%AF-%D8%A3%D9%86-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%8A%D8%AA%D9%8A%D8%AD-%D9%81%D8%B1%D8%B5%D8%A7%D9%8B-%D9%88%D8%A7%D8%B3/",
+        "https://www.spa.gov.sa/ar/w2761066"
+      ],
+      "instrument": "",
+      "proposition": "Rights-based AI governance and risk assessment",
+      "stance": "Supports rights-protective governance and risk assessment",
+      "issueFocus": [
+        "AI governance",
+        "Risk assessment",
+        "Privacy",
+        "Ethics"
+      ],
+      "topic": "AI governance",
+      "sectors": [
+        "General / other"
+      ],
+      "kind": "Statement",
+      "stage": "Attributed public statement",
+      "origin": "Historical review · source-reviewed public statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stanceEvidence": "media-report",
+      "span": "Dec21 media body dates Sunday Dec20 statement; original SPA indexed full text and OIC event corroboration, actual SPA reader blank. No automated SPA requests.",
+      "cues": [
+        "AI governance",
+        "Risk assessment",
+        "Privacy",
+        "Ethics"
+      ]
+    },
+    {
+      "id": "SA-20261214-ALTUWAJIRI-AI",
+      "market": "SA",
+      "date": "2026-12-14",
+      "speaker": "Hala bint Mazyad Al Tuwaijri",
+      "role": "Government official",
+      "office": "President of Saudi Human Rights Commission (minister rank)",
+      "title": "Hala Al Tuwaijri: Human rights by design and children’s digital risks",
+      "summary": "Al Tuwaijri advocated embedding human rights considerations throughout AI design, development, deployment and impact assessment. Highlighting new risks to children online, she called for adapting legal, regulatory, research and awareness measures to technological change. No dedicated AI companion law or binding technical requirement was announced.",
+      "url": "https://www.urdupoint.com/arabic/story/2312010.html",
+      "citations": [
+        "https://www.urdupoint.com/arabic/story/2312010.html",
+        "https://www.spa.gov.sa/N2754393"
+      ],
+      "instrument": "",
+      "proposition": "Rights-based AI governance and risk assessment",
+      "stance": "Supports rights-by-design and proactive safeguards",
+      "issueFocus": [
+        "AI governance",
+        "Child AI safety",
+        "Rights impact assessment",
+        "Safety by design"
+      ],
+      "topic": "AI governance",
+      "sectors": [
+        "General / other"
+      ],
+      "kind": "Statement",
+      "stage": "Attributed public statement",
+      "origin": "Historical review · source-reviewed public statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stanceEvidence": "media-report",
+      "span": "Full dated December14 SPA-origin report publicly republished by UrduPoint; SPA primary indexed, no automated SPA extraction.",
+      "cues": [
+        "AI governance",
+        "Child AI safety",
+        "Rights impact assessment",
+        "Safety by design"
+      ]
+    },
+    {
+      "id": "SA-20261214-SHAALAN-AI",
+      "market": "SA",
+      "date": "2026-12-14",
+      "speaker": "Abdulmajeed bin Abdulrahman Al Shaalan",
+      "role": "Government official",
+      "office": "Member of Saudi Human Rights Commission Board",
+      "title": "Abdulmajeed Al Shaalan: Rights considerations in AI governance",
+      "summary": "Al Shaalan highlighted AI-related privacy, equality, discrimination, misinformation and education concerns. He argued for incorporating human rights considerations into AI policies and practices, alongside opportunities to improve realization of rights. The account identifies general AI governance priorities rather than a sector-specific child safety duty.",
+      "url": "https://www.urdupoint.com/arabic/story/2312010.html",
+      "citations": [
+        "https://www.urdupoint.com/arabic/story/2312010.html",
+        "https://www.spa.gov.sa/N2754393"
+      ],
+      "instrument": "",
+      "proposition": "Rights-based AI governance and risk assessment",
+      "stance": "Supports integrating rights considerations into AI governance",
+      "issueFocus": [
+        "AI governance",
+        "Privacy",
+        "Discrimination",
+        "Misinformation"
+      ],
+      "topic": "AI governance",
+      "sectors": [
+        "General / other"
+      ],
+      "kind": "Statement",
+      "stage": "Attributed public statement",
+      "origin": "Historical review · source-reviewed public statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stanceEvidence": "media-report",
+      "span": "Full dated SPA-origin article republished by UrduPoint, paragraph naming Al Shaalan. No companion-specific attribution.",
+      "cues": [
+        "AI governance",
+        "Privacy",
+        "Discrimination",
+        "Misinformation"
+      ]
+    },
+    {
+      "id": "SA-20261214-NIZAMUDDIN-AI",
+      "market": "SA",
+      "date": "2026-12-14",
+      "speaker": "Layla Nizam Al Din",
+      "role": "Government official",
+      "office": "Family Studies Specialist, Family Affairs Council",
+      "title": "Layla Nizam Al Din: Family guidance and safe child AI use",
+      "summary": "Nizam Al Din identified education, parenting, privacy, digital safety, harmful content and exploitation as child AI concerns. She reviewed Saudi and international approaches and called for strengthening families’ role in guiding safe and responsible use. No mandatory provider safeguard or specific age threshold was stated.",
+      "url": "https://www.urdupoint.com/arabic/story/2312010.html",
+      "citations": [
+        "https://www.urdupoint.com/arabic/story/2312010.html",
+        "https://www.spa.gov.sa/N2754393"
+      ],
+      "instrument": "",
+      "proposition": "Child-centered AI regulation and literacy",
+      "stance": "Supports stronger family guidance on AI use",
+      "issueFocus": [
+        "Child AI safety",
+        "Family guidance",
+        "Harmful content",
+        "Privacy"
+      ],
+      "topic": "Child AI safety",
+      "sectors": [
+        "General / other"
+      ],
+      "kind": "Statement",
+      "stage": "Attributed public statement",
+      "origin": "Historical review · source-reviewed public statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stanceEvidence": "media-report",
+      "span": "Full dated SPA-origin report republished by UrduPoint, named FAC expert, not minister; no binding rule attributed.",
+      "cues": [
+        "Child AI safety",
+        "Family guidance",
+        "Harmful content",
+        "Privacy"
+      ]
+    },
+    {
+      "id": "JP-DIET-122104601X01320260611-16",
+      "market": "JP",
+      "date": "2026-06-11",
+      "speaker": "平林晃",
+      "office": "衆議院 · 総務委員会",
+      "role": "Legislator",
+      "title": "Hirabayashi on effective and service-specific age assurance",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=122104601X01320260611_016&recordPacking=json",
+      "summary": "Hirabayashi described identity and age checks for social media as important to protecting young people and users. Differences between providers’ takedown performance, service features and use patterns made uniform implementation difficult. He advocated effective system design and asked the minister how regulatory monitoring should inform the future verification regime.",
+      "topic": "Age assurance and differing platform risks",
+      "sectors": [
+        "Social media"
+      ],
+      "kind": "Statement",
+      "stage": "Parliamentary statement within interpellation",
+      "instrument": "",
+      "priority": true,
+      "origin": "Historical review · primary official evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "stanceEvidence": "official-transcript",
+      "stance": "Qualified support for age assurance",
+      "proposition": "Effective, service-specific social media age assurance",
+      "target": "",
+      "deadline": "",
+      "citations": [
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122104601X01320260611_016&recordPacking=json"
+      ],
+      "cues": [
+        "Age assurance and differing platform risks"
+      ],
+      "issueFocus": [
+        "Age assurance and differing platform risks"
+      ],
+      "span": "Parliamentary statement within interpellation"
+    },
+    {
+      "id": "JP-DIET-122104889X02620260715-57",
+      "market": "JP",
+      "date": "2026-07-15",
+      "speaker": "古川直季",
+      "office": "Cabinet Office Parliamentary Vice-Minister; Reconstruction Parliamentary Vice-Minister",
+      "role": "Government official",
+      "title": "Furukawa on youth safeguards and proportionality",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=122104889X02620260715_057&recordPacking=json",
+      "summary": "Furukawa supported age-appropriate content and services, with attention to effectiveness and social media’s role in offering support. He said the government would consult widely on blanket age restrictions. An expert draft raised platform risk assessment, age assurance, protective measures and disclosure; the agency targeted a concrete policy direction within 2026.",
+      "topic": "Youth safety and proportionality",
+      "sectors": [
+        "Social media"
+      ],
+      "kind": "Response",
+      "stage": "Parliamentary government response",
+      "instrument": "JP-REVIEW-ACT75-2017",
+      "priority": true,
+      "origin": "Historical review · primary official evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "stanceEvidence": "official-transcript",
+      "stance": "Supports age-appropriate safety measures",
+      "proposition": "Age-appropriate protection and proportionate youth social media safeguards",
+      "target": "",
+      "deadline": "",
+      "citations": [
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122104889X02620260715_057&recordPacking=json"
+      ],
+      "cues": [
+        "Youth safety and proportionality"
+      ],
+      "issueFocus": [
+        "Youth safety and proportionality"
+      ],
+      "span": "Parliamentary government response"
+    },
+    {
+      "id": "JP-DIET-122115104X00820260602-11",
+      "market": "JP",
+      "date": "2026-06-02",
+      "speaker": "上野通子",
+      "office": "参議院 · 文教科学委員会",
+      "role": "Legislator",
+      "title": "Ueno calls for stronger school digital literacy",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=122115104X00820260602_011&recordPacking=json",
+      "summary": "Ueno called for proactive digital ethics education in schools to protect children. She referred to the G7 common principles under discussion and Japan’s expert panel considering provider age verification. Her explicit request concerned education and teacher capacity; she did not endorse a particular social media age limit or verification method.",
+      "topic": "Youth digital literacy and safe online participation",
+      "sectors": [
+        "Social media"
+      ],
+      "kind": "Statement",
+      "stage": "Parliamentary statement within broader debate",
+      "instrument": "",
+      "priority": true,
+      "origin": "Historical review · primary official evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "stanceEvidence": "official-transcript",
+      "stance": "Supports stronger school digital literacy",
+      "proposition": "Child digital literacy and safe online participation",
+      "target": "",
+      "deadline": "",
+      "citations": [
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122115104X00820260602_011&recordPacking=json"
+      ],
+      "cues": [
+        "Youth digital literacy and safe online participation"
+      ],
+      "issueFocus": [
+        "Youth digital literacy and safe online participation"
+      ],
+      "span": "Parliamentary statement within broader debate"
+    },
+    {
+      "id": "MY-DR-20261111-WONG-AGE-Q",
+      "market": "MY",
+      "date": "2026-11-11",
+      "speaker": "Wong Shu Qi",
+      "office": "Member of Parliament for Kluang",
+      "role": "Legislator",
+      "title": "Wong asks about age assurance compliance figures",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-11?q=Insuran",
+      "summary": "Wong asked for the number of existing accounts verified and accounts belonging to under-16 users restricted, broken down by platform. She asked about action against providers failing verification requirements and the six-month transition. In a supplementary intervention, she queried the absence of figures and how MCMC would assess platform compliance.",
+      "topic": "Age verification and compliance reporting",
+      "sectors": [
+        "Social media"
+      ],
+      "kind": "Question",
+      "stage": "Official Digital Hansard (provisional)",
+      "instrument": "MY-ONSA-2025",
+      "priority": true,
+      "origin": "Historical review · primary official evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "stanceEvidence": "official-transcript",
+      "stance": "",
+      "proposition": "",
+      "target": "MY-DR-20261111-TEO-AGE-A",
+      "deadline": "",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-11?q=Insuran"
+      ],
+      "cues": [
+        "Age verification and compliance reporting"
+      ],
+      "issueFocus": [
+        "Age verification and compliance reporting"
+      ],
+      "span": "Official Digital Hansard (provisional)"
+    },
+    {
+      "id": "MY-DR-20261111-TEO-AGE-A",
+      "market": "MY",
+      "date": "2026-11-11",
+      "speaker": "Teo Nie Ching",
+      "office": "Deputy Communications Minister",
+      "role": "Government minister",
+      "title": "Teo confirms age verification directions and monitoring",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-11?q=Insuran",
+      "summary": "Teo said MCMC issued Section 30 directions to Meta, TikTok and Google to implement age verification, with Section 32 notices seeking implementation data. She pledged monitoring and engagement during transition. Failure to comply with Child Protection Code verification duties could constitute noncompliance under Section 18 and lead to regulatory action.",
+      "topic": "Enforcement of social media age verification",
+      "sectors": [
+        "Social media"
+      ],
+      "kind": "Response",
+      "stage": "Official Digital Hansard (provisional)",
+      "instrument": "MY-ONSA-2025",
+      "priority": true,
+      "origin": "Historical review · primary official evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "stanceEvidence": "official-transcript",
+      "stance": "Supports effective age assurance implementation",
+      "proposition": "Social media provider age assurance",
+      "target": "MY-DR-20261111-WONG-AGE-Q",
+      "deadline": "",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-11?q=Insuran"
+      ],
+      "cues": [
+        "Enforcement of social media age verification"
+      ],
+      "issueFocus": [
+        "Enforcement of social media age verification"
+      ],
+      "span": "Official Digital Hansard (provisional)"
+    },
+    {
+      "id": "MY-DN-20261209-WONG-GAMES-Q",
+      "market": "MY",
+      "date": "2026-12-09",
+      "speaker": "Wong You Fong",
+      "office": "Senator",
+      "role": "Legislator",
+      "title": "Wong asks about age checks for gaming services",
+      "url": "https://www.bernama.com/en/news.php?id=2645819",
+      "summary": "Wong asked whether the government planned to extend age and digital identity verification requirements to online gaming providers, particularly platforms with many children and teenagers. The question concerns the possible extension of a social media requirement. It establishes parliamentary interest, without demonstrating that he supports a specified gaming age restriction.",
+      "topic": "Gaming age assurance and digital identity",
+      "sectors": [
+        "Video games"
+      ],
+      "kind": "Question",
+      "stage": "Attributed parliamentary report; direct transcript unavailable",
+      "instrument": "MY-GAMING-SUBCODE-2026",
+      "priority": true,
+      "origin": "Historical review · attributed government news reporting",
+      "historical_not_new": true,
+      "alert": false,
+      "stanceEvidence": "media-report",
+      "stance": "",
+      "proposition": "",
+      "target": "MY-DN-20261209-TEO-GAMES-A",
+      "deadline": "",
+      "citations": [
+        "https://www.bernama.com/en/news.php?id=2645819"
+      ],
+      "cues": [
+        "Gaming age assurance and digital identity"
+      ],
+      "issueFocus": [
+        "Gaming age assurance and digital identity"
+      ],
+      "span": "Attributed parliamentary report; direct transcript unavailable"
+    },
+    {
+      "id": "MY-DN-20261209-TEO-GAMES-A",
+      "market": "MY",
+      "date": "2026-12-09",
+      "speaker": "Teo Nie Ching",
+      "office": "Deputy Communications Minister",
+      "role": "Government minister",
+      "title": "Teo says gaming safeguards under review; no special licensing planned",
+      "url": "https://www.bernama.com/en/news.php?id=2645819",
+      "summary": "Teo confirmed continued review of game age limits, verification, content and interactions, with no special social-media-style licensing contemplated. Industry consultations informed a voluntary gaming subcode. She identified Section 99 and possible financial penalties, alongside other provisions of the Communications and Multimedia Act, as potential enforcement options subject to further assessment.",
+      "topic": "Gaming-specific age safeguards and licensing",
+      "sectors": [
+        "Video games"
+      ],
+      "kind": "Response",
+      "stage": "Attributed parliamentary report; direct transcript unavailable",
+      "instrument": "MY-GAMING-SUBCODE-2026",
+      "priority": true,
+      "origin": "Historical review · attributed government news reporting",
+      "historical_not_new": true,
+      "alert": false,
+      "stanceEvidence": "media-report",
+      "stance": "Qualified opposition to immediate special licensing",
+      "proposition": "Special social-media-style licensing for online gaming",
+      "target": "MY-DN-20261209-WONG-GAMES-Q",
+      "deadline": "",
+      "citations": [
+        "https://www.bernama.com/en/news.php?id=2645819"
+      ],
+      "cues": [
+        "Gaming-specific age safeguards and licensing"
+      ],
+      "issueFocus": [
+        "Gaming-specific age safeguards and licensing"
+      ],
+      "span": "Attributed parliamentary report; direct transcript unavailable"
+    },
+    {
+      "id": "KH-MPTC-20250814-CHANNAY-COP",
+      "market": "KH",
+      "date": "2025-08-14",
+      "speaker": "Prak Channay",
+      "office": "Secretary of State, Ministry of Post and Telecommunications",
+      "role": "Government official",
+      "title": "Channay calls for child safety reporting and monitoring cooperation",
+      "url": "https://new.mptc.cloud/en/2025/08/secretary-of-state-prak-channay-led-a-meeting-on-the-establishment-of-an-inter-ministerial-working-group-for-online-content-monitoring/",
+      "summary": "Channay advocated a shared reporting and case-management system alongside an interministerial monitoring group. She linked these initiatives to industry adoption of existing Child Online Protection Guidelines and effective identification of abuse trends using platform data. The proposed mechanisms would inform policy and help coordinate handling of harmful-content reports.",
+      "topic": "Child protection guidance and reporting systems",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "kind": "Statement",
+      "stage": "Ministry meeting statement",
+      "instrument": "",
+      "priority": true,
+      "origin": "Historical review · primary official evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "stance": "Supports coordinated child online protection",
+      "proposition": "National child online protection and prevention",
+      "target": "",
+      "deadline": "",
+      "citations": [
+        "https://new.mptc.cloud/en/2025/08/secretary-of-state-prak-channay-led-a-meeting-on-the-establishment-of-an-inter-ministerial-working-group-for-online-content-monitoring/"
+      ],
+      "cues": [
+        "Child protection guidance and reporting systems"
+      ],
+      "issueFocus": [
+        "Child protection guidance and reporting systems"
+      ],
+      "span": "Ministry meeting statement"
+    },
+    {
+      "id": "KH-MPTC-20250801-VAT-SAFETY",
+      "market": "KH",
+      "date": "2025-08-01",
+      "speaker": "Chun Vat",
+      "office": "Secretary of State, Ministry of Post and Telecommunications",
+      "role": "Government official",
+      "title": "Chun Vat calls for industry safety guidelines and education",
+      "url": "https://new.mptc.cloud/en/2025/08/secretary-of-state-chun-vat-presided-over-the-online-safety-forum-2025-under-the-theme-building-trust-in-the-age-of-ai/",
+      "summary": "Vat emphasized shared responsibilities at the Online Safety Forum. Government should set policies, while technology companies should implement technical safety guidelines protecting products, services and users. He called for people to strengthen their safety knowledge and contribute to a safer environment, especially for children, amid risks arising from generative AI.",
+      "topic": "Online safety guidelines and child protection",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "kind": "Statement",
+      "stage": "Ministry forum statement",
+      "instrument": "",
+      "priority": true,
+      "origin": "Historical review · primary official evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "stance": "Supports technical safety guidelines and collaboration",
+      "proposition": "National child online protection and prevention",
+      "target": "",
+      "deadline": "",
+      "citations": [
+        "https://new.mptc.cloud/en/2025/08/secretary-of-state-chun-vat-presided-over-the-online-safety-forum-2025-under-the-theme-building-trust-in-the-age-of-ai/"
+      ],
+      "cues": [
+        "Online safety guidelines and child protection"
+      ],
+      "issueFocus": [
+        "Online safety guidelines and child protection"
+      ],
+      "span": "Ministry forum statement"
+    },
+    {
+      "id": "KH-MPTC-20260218-VANDETH-UN",
+      "market": "KH",
+      "date": "2026-02-18",
+      "speaker": "Chea Vandeth",
+      "office": "Minister of Post and Telecommunications",
+      "role": "Government minister",
+      "title": "Vandeth and UN coordinator affirm digital cooperation",
+      "url": "https://www.akp.gov.kh/post/detail/362471",
+      "summary": "Vandeth met the UN Resident Coordinator and discussed cooperation on digital literacy, online child protection, cybersecurity and content creation. The ministry account records both parties reaffirming cooperation. His remarks described Cambodia’s digital identity verification platform and regional interest. The statement contained no specific platform age rule, legal obligation or deadline.",
+      "topic": "Online child protection and international cooperation",
+      "sectors": [
+        "General / other"
+      ],
+      "kind": "Statement",
+      "stage": "Government news agency report; February 18 publication, Tuesday meeting",
+      "instrument": "",
+      "priority": true,
+      "origin": "Historical review · attributed government news reporting",
+      "historical_not_new": true,
+      "alert": false,
+      "stanceEvidence": "media-report",
+      "stance": "Supports international child protection cooperation",
+      "proposition": "National child online protection and prevention",
+      "target": "",
+      "deadline": "",
+      "citations": [
+        "https://www.akp.gov.kh/post/detail/362471"
+      ],
+      "cues": [
+        "Online child protection and international cooperation"
+      ],
+      "issueFocus": [
+        "Online child protection and international cooperation"
+      ],
+      "span": "Government news agency report; February 18 publication, Tuesday meeting"
+    },
+    {
+      "id": "PH-DILG-20260825-REMULLA-ROBLOX",
+      "market": "PH",
+      "date": "2026-08-25",
+      "speaker": "Jonvic Remulla",
+      "office": "Secretary of the Interior and Local Government",
+      "role": "Government minister",
+      "title": "Remulla advocates Roblox ban",
+      "url": "https://region6.dilg.gov.ph/remulla-in-zambo-city-to-oversee-adzu-shooting-probe-cites-online-games-influence-on-shooter/",
+      "summary": "Remulla said he would press for a ban on Roblox and urged parents to supervise children’s social media and gaming activities. His remarks followed an ongoing school incident investigation assessing possible online-game influence. The DILG report records a proposed platform-specific prohibition, without establishing an enacted ban or verified causal relationship.",
+      "topic": "Proposed platform-specific ban and parental oversight",
+      "sectors": [
+        "Video games"
+      ],
+      "kind": "Statement",
+      "stage": "Official regional DILG report; August 25 publication, exact speech date unspecified",
+      "instrument": "",
+      "priority": true,
+      "origin": "Historical review · primary official evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "stance": "Supports a Roblox-specific access ban",
+      "proposition": "Restrictions on access to harmful or high-risk online games",
+      "target": "",
+      "deadline": "",
+      "citations": [
+        "https://region6.dilg.gov.ph/remulla-in-zambo-city-to-oversee-adzu-shooting-probe-cites-online-games-influence-on-shooter/"
+      ],
+      "cues": [
+        "Proposed platform-specific ban and parental oversight"
+      ],
+      "issueFocus": [
+        "Proposed platform-specific ban and parental oversight"
+      ],
+      "span": "Official regional DILG report; August 25 publication, exact speech date unspecified"
+    },
+    {
+      "id": "PH-PCO-20260623-CASTRO-GAMES",
+      "market": "PH",
+      "date": "2026-06-23",
+      "speaker": "Claire Castro",
+      "office": "Palace Press Officer and Presidential Communications Office Undersecretary",
+      "role": "Government official",
+      "title": "Castro indicates support for restrictions on harmful violent gaming apps",
+      "url": "https://pco.gov.ph/wp-content/uploads/2026/06/20260623-MALACANANG-PRESS-BRIEFING-OF-PALACE-PRESS-OFFICER-AND-PCO-UNDERSECRETARY-CLAIRE-CASTRO-JUNE-23-2026.pdf#page=13",
+      "summary": "Castro said the Palace had discussed prohibiting violent gaming apps considered harmful to children and that the president was open to legislation. Answering a question about international youth social media restrictions, she welcomed proposals for a legal response. No particular account age, product-wide prohibition or enacted measure was announced.",
+      "topic": "Restrictions on violent online games and child protection",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "kind": "Statement",
+      "stage": "Official Palace press briefing transcript, printed page 13",
+      "instrument": "",
+      "priority": true,
+      "origin": "Historical review · primary official evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "stance": "Supports restricting harmful violent games",
+      "proposition": "Restrictions on extremely violent games for children",
+      "target": "",
+      "deadline": "",
+      "citations": [
+        "https://pco.gov.ph/wp-content/uploads/2026/06/20260623-MALACANANG-PRESS-BRIEFING-OF-PALACE-PRESS-OFFICER-AND-PCO-UNDERSECRETARY-CLAIRE-CASTRO-JUNE-23-2026.pdf#page=13"
+      ],
+      "cues": [
+        "Restrictions on violent online games and child protection"
+      ],
+      "issueFocus": [
+        "Restrictions on violent online games and child protection"
+      ],
+      "span": "Official Palace press briefing transcript, printed page 13"
+    },
+    {
+      "id": "KR-MOGEF-20260305-WON-DIGISAFETY",
+      "market": "KR",
+      "date": "2026-03-05",
+      "speaker": "원민경",
+      "office": "Minister of Gender Equality and Family",
+      "role": "Government minister",
+      "title": "Won advocates youth-input online safety framework",
+      "url": "https://www.mogef.go.kr/nw/enw/nw_enw_s001d.do?bbtSn=713312&mid=mda700",
+      "summary": "Won identified AI and social media overuse and harmful content as risks arising alongside digital opportunities. She pledged to reflect young users’ views in a practical protection framework. The ministry announced plans for age-differentiated safeguards, tailored overuse support and digital citizenship education in advance of its March 6 consultation.",
+      "topic": "Age-appropriate child online safety and youth input",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "kind": "Statement",
+      "stage": "Official ministry statement at consultation announcement",
+      "instrument": "",
+      "priority": true,
+      "origin": "Historical review · primary official evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "stance": "Supports age-appropriate protection and youth participation",
+      "proposition": "Age-appropriate child online protection",
+      "target": "",
+      "deadline": "",
+      "citations": [
+        "https://www.mogef.go.kr/nw/enw/nw_enw_s001d.do?bbtSn=713312&mid=mda700"
+      ],
+      "cues": [
+        "Age-appropriate child online safety and youth input"
+      ],
+      "issueFocus": [
+        "Age-appropriate child online safety and youth input"
+      ],
+      "span": "Official ministry statement at consultation announcement"
+    },
+    {
+      "id": "KR-MOGEF-20260122-WON-SAFETY",
+      "market": "KR",
+      "date": "2026-01-22",
+      "speaker": "원민경",
+      "office": "Minister of Gender Equality and Family",
+      "role": "Government minister",
+      "title": "Won pledges stronger online youth protection",
+      "url": "https://www.mogef.go.kr/nw/enw/nw_enw_s001d.do?bbtSn=713218&mid=mda700",
+      "summary": "Won highlighted emerging child safety risks in AI services, social platforms and open chat, and pledged stronger prevention and protection through interagency and expert collaboration. The ministry’s expert meeting was intended to examine grooming penalties, offender management, technical safeguards and prevention of AI-generated abuse. These topics remained under policy discussion.",
+      "topic": "Youth online protection across AI, social media and chat",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "kind": "Statement",
+      "stage": "Official ministry expert-meeting announcement",
+      "instrument": "",
+      "priority": true,
+      "origin": "Historical review · primary official evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "stance": "Supports strengthening youth protection systems",
+      "proposition": "Age-appropriate child online protection",
+      "target": "",
+      "deadline": "",
+      "citations": [
+        "https://www.mogef.go.kr/nw/enw/nw_enw_s001d.do?bbtSn=713218&mid=mda700"
+      ],
+      "cues": [
+        "Youth online protection across AI, social media and chat"
+      ],
+      "issueFocus": [
+        "Youth online protection across AI, social media and chat"
+      ],
+      "span": "Official ministry expert-meeting announcement"
+    },
+    {
+      "id": "KR-MOGEF-KMCC-20260123-WON",
+      "market": "KR",
+      "date": "2026-01-23",
+      "speaker": "원민경",
+      "office": "Minister of Gender Equality and Family",
+      "role": "Government minister",
+      "title": "Interagency pledge for age-appropriate AI service safeguards",
+      "url": "https://www.mogef.go.kr/nw/enw/nw_enw_s001d.do?bbtSn=713220&mid=mda700",
+      "summary": "Won called for a firm response to AI misuse and harmful information to sustain digital innovation. The signed interagency agreement included developing age-appropriate technical duties for AI services, possible sanctions, improved victim support and closer cooperation on removal. She explicitly pledged ministerial collaboration; implementation requires subsequent legal and regulatory work.",
+      "topic": "Age-appropriate AI services and platform accountability",
+      "sectors": [
+        "General / other"
+      ],
+      "kind": "Statement",
+      "stage": "Signed interagency policy agreement; future implementation",
+      "instrument": "",
+      "priority": true,
+      "origin": "Historical review · primary official evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "stance": "Supports coordinated development of AI youth safeguards",
+      "proposition": "Age-appropriate technical safeguards for AI services",
+      "target": "",
+      "citations": [
+        "https://www.kmcc.go.kr/download.do?fileSeq=62569"
+      ],
+      "deadline": "",
+      "cues": [
+        "Age-appropriate AI services and platform accountability"
+      ],
+      "issueFocus": [
+        "Age-appropriate AI services and platform accountability"
+      ],
+      "span": "Signed interagency policy agreement; future implementation"
+    },
+    {
+      "id": "KR-MOGEF-KMCC-20260123-KIM",
+      "market": "KR",
+      "date": "2026-01-23",
+      "speaker": "김종철",
+      "office": "Chair of Korea Media and Communications Commission",
+      "role": "Regulator",
+      "title": "Interagency pledge for age-appropriate AI service safeguards",
+      "url": "https://www.mogef.go.kr/nw/enw/nw_enw_s001d.do?bbtSn=713220&mid=mda700",
+      "summary": "Kim pledged coordinated youth protections in the changing AI environment and prompt handling of digital abuse. Under the signed interagency agreement, the two agencies plan age-appropriate technical requirements for AI services, sanctions for violations and stronger platform removal compliance. No newly enforceable service obligation arose from the agreement itself.",
+      "topic": "Age-appropriate AI services and platform accountability",
+      "sectors": [
+        "General / other"
+      ],
+      "kind": "Statement",
+      "stage": "Signed interagency policy agreement; future implementation",
+      "instrument": "",
+      "priority": true,
+      "origin": "Historical review · primary official evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "stance": "Supports coordinated development of AI youth safeguards",
+      "proposition": "Age-appropriate technical safeguards for AI services",
+      "target": "",
+      "citations": [
+        "https://www.kmcc.go.kr/download.do?fileSeq=62569"
+      ],
+      "deadline": "",
+      "cues": [
+        "Age-appropriate AI services and platform accountability"
+      ],
+      "issueFocus": [
+        "Age-appropriate AI services and platform accountability"
+      ],
+      "span": "Signed interagency policy agreement; future implementation"
+    },
+    {
+      "id": "KR-GRAC-20260428-SEO-LOOT",
+      "market": "KR",
+      "date": "2026-04-28",
+      "speaker": "서태건",
+      "office": "Chair, Game Rating and Administration Committee",
+      "role": "Regulator",
+      "title": "Seo emphasizes fair relief for chance-based item disputes",
+      "url": "https://www.yna.co.kr/view/AKR20260428160100017",
+      "summary": "Seo emphasized rapid and fair relief for users harmed by chance-based game items and the role of the new review panel. He pledged continued institutional improvements for player protection. The panel began reviewing compensation measures and decisions to reopen investigations. The ministry confirmed the relief mechanism; no new duty announced.",
+      "topic": "Paid random item disclosure and consumer redress",
+      "sectors": [
+        "Video games"
+      ],
+      "kind": "Statement",
+      "stage": "Attributed agency statement; official mechanism corroborated",
+      "instrument": "KR-GAME-7941-2006",
+      "priority": true,
+      "origin": "Historical review · attributed government news reporting",
+      "historical_not_new": true,
+      "alert": false,
+      "stanceEvidence": "media-report",
+      "stance": "Supports timely and fair consumer redress",
+      "proposition": "Consumer redress for chance-based item violations",
+      "target": "",
+      "citations": [
+        "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22377",
+        "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156746585"
+      ],
+      "deadline": "",
+      "cues": [
+        "Paid random item disclosure and consumer redress"
+      ],
+      "issueFocus": [
+        "Paid random item disclosure and consumer redress"
+      ],
+      "span": "Attributed agency statement; official mechanism corroborated"
     }
   ],
   "corrections": {

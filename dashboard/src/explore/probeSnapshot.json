@@ -2965,10 +2965,10 @@
     "actionable_last_slice": 24068,
     "dated_pending": 2625,
     "private_baseline": {
-      "reference_pairs": 5580,
-      "retrieved_source_versions": 72,
+      "reference_pairs": 5775,
+      "retrieved_source_versions": 73,
       "market_codes": 24,
-      "claim_links": 267,
+      "claim_links": 273,
       "restore_verified": true
     }
   }

@@ -1,0 +1,529 @@
+{
+  "asOf": "2026-12-29",
+  "jurisdictions": 74,
+  "withClassified": 74,
+  "named": 1150,
+  "classified": 564,
+  "multiActorPropositions": 118,
+  "rows": [
+    {
+      "market": "AE",
+      "named": 33,
+      "classified": 14,
+      "propositions": 19,
+      "multiActorPropositions": 6
+    },
+    {
+      "market": "AU",
+      "named": 82,
+      "classified": 64,
+      "propositions": 68,
+      "multiActorPropositions": 5
+    },
+    {
+      "market": "BR",
+      "named": 39,
+      "classified": 26,
+      "propositions": 27,
+      "multiActorPropositions": 8
+    },
+    {
+      "market": "CA",
+      "named": 41,
+      "classified": 18,
+      "propositions": 20,
+      "multiActorPropositions": 5
+    },
+    {
+      "market": "EU",
+      "named": 42,
+      "classified": 13,
+      "propositions": 17,
+      "multiActorPropositions": 9
+    },
+    {
+      "market": "GB",
+      "named": 126,
+      "classified": 17,
+      "propositions": 18,
+      "multiActorPropositions": 5
+    },
+    {
+      "market": "ID",
+      "named": 26,
+      "classified": 22,
+      "propositions": 33,
+      "multiActorPropositions": 2
+    },
+    {
+      "market": "IN",
+      "named": 57,
+      "classified": 9,
+      "propositions": 10,
+      "multiActorPropositions": 4
+    },
+    {
+      "market": "JP",
+      "named": 63,
+      "classified": 22,
+      "propositions": 24,
+      "multiActorPropositions": 1
+    },
+    {
+      "market": "KH",
+      "named": 22,
+      "classified": 21,
+      "propositions": 31,
+      "multiActorPropositions": 2
+    },
+    {
+      "market": "KR",
+      "named": 37,
+      "classified": 23,
+      "propositions": 26,
+      "multiActorPropositions": 6
+    },
+    {
+      "market": "LA",
+      "named": 15,
+      "classified": 12,
+      "propositions": 13,
+      "multiActorPropositions": 3
+    },
+    {
+      "market": "MX",
+      "named": 32,
+      "classified": 20,
+      "propositions": 18,
+      "multiActorPropositions": 3
+    },
+    {
+      "market": "MY",
+      "named": 26,
+      "classified": 7,
+      "propositions": 8,
+      "multiActorPropositions": 1
+    },
+    {
+      "market": "NP",
+      "named": 55,
+      "classified": 43,
+      "propositions": 29,
+      "multiActorPropositions": 13
+    },
+    {
+      "market": "PH",
+      "named": 39,
+      "classified": 16,
+      "propositions": 23,
+      "multiActorPropositions": 3
+    },
+    {
+      "market": "PK",
+      "named": 31,
+      "classified": 13,
+      "propositions": 16,
+      "multiActorPropositions": 4
+    },
+    {
+      "market": "SA",
+      "named": 28,
+      "classified": 14,
+      "propositions": 11,
+      "multiActorPropositions": 3
+    },
+    {
+      "market": "SG",
+      "named": 43,
+      "classified": 8,
+      "propositions": 9,
+      "multiActorPropositions": 3
+    },
+    {
+      "market": "TH",
+      "named": 36,
+      "classified": 24,
+      "propositions": 27,
+      "multiActorPropositions": 2
+    },
+    {
+      "market": "TR",
+      "named": 34,
+      "classified": 17,
+      "propositions": 21,
+      "multiActorPropositions": 8
+    },
+    {
+      "market": "US",
+      "named": 67,
+      "classified": 42,
+      "propositions": 59,
+      "multiActorPropositions": 11
+    },
+    {
+      "market": "US-AK",
+      "named": 4,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-AL",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-AR",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-AZ",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-CA",
+      "named": 4,
+      "classified": 2,
+      "propositions": 3,
+      "multiActorPropositions": 1
+    },
+    {
+      "market": "US-CO",
+      "named": 3,
+      "classified": 2,
+      "propositions": 2,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-CT",
+      "named": 3,
+      "classified": 2,
+      "propositions": 2,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-DC",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-DE",
+      "named": 4,
+      "classified": 2,
+      "propositions": 1,
+      "multiActorPropositions": 1
+    },
+    {
+      "market": "US-FL",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-GA",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-HI",
+      "named": 3,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-IA",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-ID",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-IL",
+      "named": 3,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-IN",
+      "named": 4,
+      "classified": 2,
+      "propositions": 1,
+      "multiActorPropositions": 1
+    },
+    {
+      "market": "US-KS",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-KY",
+      "named": 3,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-LA",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-MA",
+      "named": 4,
+      "classified": 3,
+      "propositions": 1,
+      "multiActorPropositions": 1
+    },
+    {
+      "market": "US-MD",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-ME",
+      "named": 3,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-MI",
+      "named": 3,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-MN",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-MO",
+      "named": 3,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-MS",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-MT",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-NC",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-ND",
+      "named": 3,
+      "classified": 2,
+      "propositions": 2,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-NE",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-NH",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-NJ",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-NM",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-NV",
+      "named": 3,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-NY",
+      "named": 8,
+      "classified": 6,
+      "propositions": 6,
+      "multiActorPropositions": 2
+    },
+    {
+      "market": "US-OH",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-OK",
+      "named": 2,
+      "classified": 1,
+      "propositions": 2,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-OR",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-PA",
+      "named": 2,
+      "classified": 1,
+      "propositions": 2,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-RI",
+      "named": 3,
+      "classified": 2,
+      "propositions": 3,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-SC",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-SD",
+      "named": 2,
+      "classified": 1,
+      "propositions": 3,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-TN",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-TX",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-UT",
+      "named": 4,
+      "classified": 2,
+      "propositions": 2,
+      "multiActorPropositions": 1
+    },
+    {
+      "market": "US-VA",
+      "named": 3,
+      "classified": 2,
+      "propositions": 3,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-VT",
+      "named": 2,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-WA",
+      "named": 4,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-WI",
+      "named": 3,
+      "classified": 2,
+      "propositions": 2,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-WV",
+      "named": 3,
+      "classified": 1,
+      "propositions": 1,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "US-WY",
+      "named": 3,
+      "classified": 2,
+      "propositions": 3,
+      "multiActorPropositions": 0
+    },
+    {
+      "market": "VN",
+      "named": 39,
+      "classified": 30,
+      "propositions": 24,
+      "multiActorPropositions": 4
+    }
+  ],
+  "note": "Explicit positions are recorded separately from stakeholder interests, questions, sponsorship and attendance. Coverage counts are not a census of all public statements; absence of evidence does not mean neutrality."
+}

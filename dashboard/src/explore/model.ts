@@ -256,6 +256,19 @@ export function actorCategory(a: Actor): ActorCategory {
 export const people = new Map<string, Actor>()
 // Use this list for all person-facing directories, not the full provenance map.
 export const namedStakeholders = () => [...people.values()].filter(isNamedStakeholder)
+// Exact, role-corroborated aliases only. Do not merge similarly named officials.
+const reviewedActorAliases:Record<string,string> = {
+ 'KR~Person~김종철':'Kim Jong-cheol',
+ 'KR~Person~서태건':'Seo Tae-geon',
+ 'AE~Person~omar sultan al olama':'Omar bin Sultan Al Olama',
+ 'IN~Person~s. jothimani':'S Jothimani',
+}
+export function canonicalActorID(id:string){
+ const name=reviewedActorAliases[id]
+ return name ? id.split('~').slice(0,2).join('~')+'~'+norm(name) : id
+}
+function actorAliasesFor(id:string){return Object.entries(reviewedActorAliases).filter(([alias])=>canonicalActorID(alias)===id).map(([alias])=>alias.split('~').slice(2).join('~'))}
+
 
 function person(
   m: string,
@@ -277,7 +290,9 @@ function person(
       ? 'Committee'
       : 'Institution'
     : 'Person'
-  const id = m + '~' + type + '~' + norm(name).replaceAll('/', '-')
+  const originalID=m+'~'+type+'~'+norm(name).replaceAll('/','-')
+  if(type==='Person'&&reviewedActorAliases[originalID])name=reviewedActorAliases[originalID]
+  const id=canonicalActorID(originalID)
   const p: Actor = people.get(id) ?? {
     id,
     name,
@@ -790,6 +805,7 @@ export function matches(e: Item, f: Filters) {
           e.stage,
           e.venue,
           a?.name,
+          ...(a?actorAliasesFor(a.id):[]),
           directory.get(e.market),
           e.instrument,
           instruments.get(e.instrument)?.name,
