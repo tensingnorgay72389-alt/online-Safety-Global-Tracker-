@@ -19714,3 +19714,427 @@ const preciseContributionLinks: Record<string,string> = {
 for(const [id,url] of Object.entries(preciseContributionLinks)){if(politics[id])politics[id].source=url}
 
 for(const [id,url] of Object.entries({"BR-REVIEW-14852-2024": "https://www2.camara.leg.br/legin/fed/lei/2024/lei-14852-3-maio-2024-795567-publicacaooriginal-171677-pl.html", "AE-CONSUMER15-2020": "https://uaelegislation.gov.ae/en/legislations/1455/download"})){if(detailedLaws[id]){const old=detailedLaws[id].source;detailedLaws[id].source=url;detailedLaws[id].supplemental=[{title:"Original publisher link (access unconfirmed)",url:old},...(detailedLaws[id].supplemental||[])]}}
+
+Object.assign(detailedLaws,{
+  "EU-DFA-2026": {
+    "source": "https://commission.europa.eu/document/download/0575d59f-554f-4a9e-b54b-e6b717175809_en?filename=Proposal+for+a+Digital+Fairness+Act.pdf",
+    "scope": "B2C commercial practices before, during or after transactions, including overseas traders targeting EU consumers; more specific EU rules prevail. COM(2026) 1100 final; 2026/0356(COD). Arts 14(1), 15(3) exclude social/video/AI companion/general chatbots already subject to proposed KIDS Art 13.",
+    "authority": "National consumer-protection authorities and proposed European Commission powers under linked CPC proposal.",
+    "tierNote": "Proposal adopted 11 Nov 2026; legislative preparation, not enacted. No general size/risk tiers; heightened duties for minors/vulnerable consumers. Art 40: entry 20 days after future Official Journal publication; application 12 months later. KIDS Act cross-references are proposed, not current exemptions.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art. 10, Annex I Pt III",
+        "text": "Prohibit deceptive/manipulative interfaces that materially distort consumer choices; listed dark patterns are prohibited outright."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art. 11",
+        "text": "Label each influencer promotion; use applicable DSA disclosure functions. No direct purchase exhortations to children or unsafe/inappropriate products; advertisers contractually ensure compliance."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts. 12–13",
+        "text": "Ban profiling-based ads using known minor or sensitive data (Art. 12 excludes DSA Chapter III Section 3 platforms); ban harmful profiling-based prices for known minors/vulnerable consumers."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art. 14",
+        "text": "Display real-money equivalents; disable paid currencies by default for child-directed or reasonably known minor users; activation requires parental approval."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art. 15",
+        "text": "Disclose paid random reward availability/probabilities; accessible disable tools for all; ban paid loot boxes/variable rewards for child-directed or reasonably known minor users."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art. 16",
+        "text": "Prohibit paid progression or competitive-advantage mechanisms for child-directed or reasonably known minor users."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Art. 17",
+        "text": "Accessible tools to disable compulsive-use features, including autoplay, unrelated notifications, engagement rewards/penalties and simulated relationships; specified KIDS Act practices/services excluded."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 25–26",
+        "text": "Human customer support on request when other means fail; adjustable automated-contract approval rules and explicit first-use consent."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 20–24",
+        "text": "Trial-conversion reminders and express paid consent; qualifying renewal notices; prominent termination and withdrawal functions."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 30,34–35",
+        "text": "Authorities can demand design/effect evidence; proposed Commission fines up to 6% worldwide turnover for qualifying widespread infringements under linked CPC proposal."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "EUR-Lex proposal, CELEX 52026PC1100",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1100"
+      },
+      {
+        "title": "European Parliament legislative dossier",
+        "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0356%28COD%29"
+      }
+    ]
+  }
+})
+
+detailedLaws['EU-DFA-2026'].supplemental!.push({title:'Official annexes — prohibited dark patterns',url:'https://commission.europa.eu/document/download/a0539d90-2758-48e5-9010-1e856030d166_en?filename=Annexes+to+the+Proposal+for+a+Digital+Fairness+Act.pdf'},{title:'Commission impact assessment and consultation chronology',url:'https://commission.europa.eu/document/download/59e648ac-aa19-489d-a3a7-0e8a5ded6d91_en?filename=Commission+Staff+Working+Document+Impact+Assessment+report_0.pdf'})
+
+Object.assign(detailedLaws,{
+  "EU-KIDS-2026": {
+    "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=COM%3A2026%3A681%3AFIN",
+    "scope": "Art. 2: social networks, video-sharing, online games, app stores, operating systems, AI companions and general-purpose chatbots; protection of minors under 18.",
+    "authority": "Art. 34: existing Digital Services Act and AI Act competent authorities.",
+    "tierNote": "Commission proposal COM/2026/681, 17 Sep 2026; 2026/0286(COD), not enacted. No autonomous social/video accounts below 15; ages 13–14 may use permitted guardian-controlled services. Exceptional under-13 guardian-controlled access only to qualifying age-appropriate video services. No binding commencement date.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts. 5–7",
+        "text": "Delay autonomous accounts until 15; guardian-controlled access within permitted criteria; narrow age-appropriate video exception for under 13."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts. 8–10",
+        "text": "Apply child protections by default, including unregistered access until adult status established; prohibit compulsive design, provide time tools, protect sleep/school and use child-safe recommenders."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts. 11–12",
+        "text": "Default privacy and safety settings; limit risky contact and disable unsafe features for minors."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art. 15",
+        "text": "Apply specified design, privacy and contact protections; prevent off-platform contact enticement; user-generated games platforms provide compliance tools."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Arts. 13,15; recital 40",
+        "text": "Clearly identify purchases and real-currency costs, prevent excessive or impulsive spending and variable-reward systems for minors."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Art. 14",
+        "text": "Avoid emotional-dependency design, default against using prior child interactions except safety, prevent harmful outputs, and perform pre-release tests and post-market monitoring. Embedded companions/chatbots must not auto-activate or be prominently promoted; provide opt-out."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 16",
+        "text": "App stores apply app age ratings and age assurance, prevent age-inappropriate access/purchases, and require guardian control for under-13 access."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 18–20",
+        "text": "Child-accessible controls, priority harm reports, redress/support and age-tailored guardian tools."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 29–32",
+        "text": "Apply appropriate age-assurance measures, verification for account-age limits and measures for existing accounts."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 34",
+        "text": "Existing DSA and AI Act supervisory/enforcement structures apply; obligations differ by service category."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "EUR-Lex legislative proposal",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0681"
+      }
+    ]
+  }
+})
+
+Object.assign(detailedLaws,{
+  "AU-OSA-2024": {
+    "source": "https://www.legislation.gov.au/C2024A00127/asmade/2024-12-10/text/original/epub/OEBPS/document_1/document_1.html",
+    "scope": "Australian users under 16 on covered age-restricted social media platforms: significant social interaction purpose, user interaction/linking and posting, subject to ministerial rules specifying inclusions/exclusions. No blanket online-games ban.",
+    "authority": "eSafety Commissioner; Information Commissioner for applicable privacy requirements.",
+    "tierNote": "Assent 10 Dec 2024; commenced 11 Dec 2024. Section 63D duty effective 10 Dec 2025. Under-16 account prohibition, no parental consent bypass. Original maximum penalties 30,000 units for ss63D/DA/DB; separately see strengthened 2026 Act, not backdated.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "ss. 5,63C",
+        "text": "Classify covered social media platforms, including ministerial rule-based inclusions/exclusions."
+      },
+      {
+        "sector": "Social media",
+        "provision": "s. 63D",
+        "text": "Take reasonable steps to prevent Australian under-16 users holding accounts; no parental-consent exception."
+      },
+      {
+        "sector": "Social media",
+        "provision": "s. 63E",
+        "text": "Scope includes existing accounts, not only new registrations."
+      },
+      {
+        "sector": "Social media",
+        "provision": "s. 63DA",
+        "text": "Do not collect information prohibited by legislative rules, subject to narrow exception if no reasonable compliance steps remain."
+      },
+      {
+        "sector": "Social media",
+        "provision": "s. 63DB",
+        "text": "Do not require government identification or accredited digital ID without providing a reasonable alternative."
+      },
+      {
+        "sector": "Social media",
+        "provision": "s. 63F",
+        "text": "Restrict secondary use/disclosure of collected information to the age assurance purpose, specified privacy exceptions or separate valid withdrawable consent."
+      },
+      {
+        "sector": "Social media",
+        "provision": "s. 63F(3)",
+        "text": "Destroy collected personal information after permitted use/disclosure."
+      },
+      {
+        "sector": "Social media",
+        "provision": "ss. 63G–H",
+        "text": "Comply with written Commissioner requests for relevant information/documents."
+      },
+      {
+        "sector": "Social media",
+        "provision": "ss. 63J–K",
+        "text": "Commissioner may publish notices identifying noncompliance."
+      },
+      {
+        "sector": "Social media",
+        "provision": "s. 239B",
+        "text": "Independent statutory review within two years after minimum-age duty takes effect."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official commencement instrument",
+        "url": "https://www.legislation.gov.au/F2025N00628/asmade/2025-07-30/text/original/pdf"
+      }
+    ]
+  }
+})
+
+Object.assign(detailedLaws,{
+  "SG-OSRAA-2025": {
+    "source": "https://sso.agc.gov.sg/Acts-Supp/23-2025/Published/20251208?DocDate=20251208&ViewType=Pdf",
+    "scope": "Broad internet services and online activity targeting Singapore; prescribed service providers face stronger directions. Applies to harmful material and conduct, not a general video-game monetisation or AI companion law.",
+    "authority": "Commissioner of Online Safety",
+    "tierNote": "Assented 25 Nov 2025; staggered initial commencement 29 Jun 2026; current version amended 16 Oct 2026. Distinguish prescribed providers and initial operative harm categories from provisions not confirmed commenced; no general revenue-based risk tiers.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "ss. 22–25",
+        "text": "Affected users can submit reports; Commissioner assesses and investigates, may dismiss frivolous reports. Initial operative harms include harassment, doxxing, stalking and intimate/child-image abuse."
+      },
+      {
+        "sector": "Social media",
+        "provision": "ss. 28,32–33",
+        "text": "Providers comply with specified-time access-disabling directions; prescribed providers may face class-level/identical-material and anti-reupload directions (up to two years)."
+      },
+      {
+        "sector": "Social media",
+        "provision": "ss. 29–31,37–38",
+        "text": "Administrators/communicators may be ordered to stop communication, restrain conduct, label material or restrict accounts."
+      },
+      {
+        "sector": "Social media",
+        "provision": "s. 39",
+        "text": "Providers may be ordered to constrain interaction or disable accounts; prescribed providers may face recreated-account requirements for up to two years."
+      },
+      {
+        "sector": "Social media",
+        "provision": "s. 40",
+        "text": "Prescribed providers may be ordered to reduce Singapore users’ engagement with specified classes of harmful material."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ss. 43–45",
+        "text": "Noncompliance can trigger access-blocking or app-removal orders to internet access or app-store providers."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ss. 48–50",
+        "text": "Retain relevant records on notice for a year or longer as specified; produce controlled records and information including overseas."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s. 52",
+        "text": "Prescribed provider takes reasonable steps to identify suspected harmful user on written notice, supplying information and reporting steps by deadline."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ss. 58–62",
+        "text": "Reconsideration and appeal; statutory enforcement powers do not establish a verdict in any case."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Current official consolidation",
+        "url": "https://sso.agc.gov.sg/Act/OSRAA2025"
+      }
+    ]
+  }
+})
+
+Object.assign(detailedLaws,{
+  "MY-OSP-REGS-2026": {
+    "source": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3582105/PUA%20244_2026.pdf",
+    "scope": "Licensed application and content application service providers under Act 866. Documents implementation of statutory safety plans and codes; no separate games or AI companion-specific obligation within this instrument.",
+    "authority": "Malaysian Communications and Multimedia Commission (MCMC)",
+    "tierNote": "Made 26 Jun 2026; gazetted 30 Jun; effective 1 Jul 2026. Regulated licensed providers, no distinct general risk tiers here.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Reg. 2(1)–(3)",
+        "text": "Submit safety plan within 180 days of commencement or subsequent licence effective date; update regularly, submit annually and upon material changes."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Reg. 3, Schedule A",
+        "text": "Disclose provider, licence, service and plan preparation/update particulars."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Schedule B1; Act s.13",
+        "text": "Document risk mitigation and code compliance; justify alternative measures as better with evidence/internal assessment."
+      },
+      {
+        "sector": "Social media",
+        "provision": "B2; s.14",
+        "text": "Show accessible, clear, updated user guidance on safety controls and how updates are communicated."
+      },
+      {
+        "sector": "Social media",
+        "provision": "B3; s.15",
+        "text": "Demonstrate filters, privacy/contact settings and user guidance; document enhanced child defaults including adult-contact limits and visibility where appropriate."
+      },
+      {
+        "sector": "Social media",
+        "provision": "B4; s.16",
+        "text": "Describe harmful-content reporting mechanism compliant with Commission code."
+      },
+      {
+        "sector": "Social media",
+        "provision": "B5; s.17",
+        "text": "Describe helpdesk, chat, FAQ or in-app assistance; accessibility, responsiveness, language enhancements and user routing."
+      },
+      {
+        "sector": "Social media",
+        "provision": "B6; s.18",
+        "text": "Document child safety code compliance; evidence better effectiveness for alternative measures."
+      },
+      {
+        "sector": "Social media",
+        "provision": "B7; s.19",
+        "text": "Describe mechanisms to make priority harmful content inaccessible to all users consistent with code."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Regs. 4–5",
+        "text": "Appoint at least one online safety officer; breach punishable on conviction by fine up to RM1 million."
+      }
+    ]
+  }
+})
+
+Object.assign(detailedLaws,{
+  "SG-OSRAA-SI-2026": {
+    "source": "https://sso.agc.gov.sg/Act/OSRAA2025?ViewType=Sl",
+    "scope": "Nine subsidiary instruments S396,397,400–403,411–413 implementing OSRAA. Read each instrument for its prescribed service/provider scope, victim notices and procedures rather than assuming the designated-provider lists match.",
+    "authority": "Commissioner of Online Safety, MDDI, courts and Ministry of Law.",
+    "tierNote": "Made 24 Jun, published 25–26 Jun, effective 29 Jun 2026. Prescribed providers and designated providers differ: S397 schedule provision and commencement-specific; full schedule table not independently retrieved. No new general game/companion obligation.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "S396 rr. 2–3",
+        "text": "Singapore connection extends to listed pass holders; report to provider at least 24h before Commissioner except child/intimate image abuse and doxxing."
+      },
+      {
+        "sector": "Social media",
+        "provision": "S397 r. 2",
+        "text": "Prescribed providers for Parts 5/6 depend on schedule provision and effective date; not necessarily same as S400 designations."
+      },
+      {
+        "sector": "Social media",
+        "provision": "S400 r. 2",
+        "text": "Section 94(8) designations: Google (YouTube, Maps Reviews), Meta (Facebook, Instagram, Threads), WhatsApp, X, HardwareZone, TikTok, Reddit, Telegram, WeChat."
+      },
+      {
+        "sector": "Social media",
+        "provision": "S401 rr. 2–4",
+        "text": "Prescribed victim notice form; parents/guardians may submit for minors via designated electronic or specified alternative channels."
+      },
+      {
+        "sector": "Social media",
+        "provision": "S401 r. 5",
+        "text": "Civil-liability periods: six hours specified intimate/child-abuse images; 24 hours other intimate/child abuse images; 48 hours other matters. Not universal takedown order deadlines."
+      },
+      {
+        "sector": "General / other",
+        "provision": "S402 rr. 3–6",
+        "text": "Section 94 damages cap S$500,000; S$5,000 minimum per qualifying image; enhanced damages capped at twice underlying award."
+      },
+      {
+        "sector": "General / other",
+        "provision": "S403 r. 2",
+        "text": "Court considers bargaining power and convenience/cost of dispute resolution for contractual exclusion."
+      },
+      {
+        "sector": "General / other",
+        "provision": "S411 rr. 3–6; S412 rr. 3–5",
+        "text": "Prescribe service method/time and identity disclosure for contemplated proceedings; 12-month application period and withdrawal."
+      },
+      {
+        "sector": "General / other",
+        "provision": "S413 rr. 3–14",
+        "text": "Reconsideration and appeal generally within 14 days with prescribed standing, evidence and withdrawal process."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official S396 text",
+        "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S396-2026?DocDate=20260625"
+      },
+      {
+        "title": "Official S397 text",
+        "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S397-2026?DocDate=20260625"
+      },
+      {
+        "title": "Official S400 text",
+        "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S400-2026?DocDate=20260625"
+      },
+      {
+        "title": "Official S401 text",
+        "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S401-2026?DocDate=20260625"
+      },
+      {
+        "title": "Official S402 text",
+        "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S402-2026?DocDate=20260625"
+      },
+      {
+        "title": "Official S403 text",
+        "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S403-2026?DocDate=20260625"
+      },
+      {
+        "title": "Official S411 text",
+        "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S411-2026?DocDate=20260626"
+      },
+      {
+        "title": "Official S412 text",
+        "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S412-2026?DocDate=20260626"
+      },
+      {
+        "title": "Official S413 text",
+        "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S413-2026?DocDate=20260626"
+      }
+    ]
+  }
+})

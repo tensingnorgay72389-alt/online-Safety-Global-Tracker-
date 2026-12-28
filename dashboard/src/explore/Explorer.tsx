@@ -1,3 +1,4 @@
+import StakeholderSpectrum from './StakeholderSpectrum'
 import AuditedSource from './SourceLink'
 import { useEffect, useState } from 'react'
 import { Link, useLocation, useParams, useSearchParams } from 'react-router-dom'
@@ -861,6 +862,7 @@ export default function Explorer() {
               ))}
             </details>
           )}
+          {market && (place || (view==='people' && !actor)) && <StakeholderSpectrum key={market} market={market}/>}
           {personList && (
             <section className="box">
               <h2>Stakeholders · {actors.length}</h2>

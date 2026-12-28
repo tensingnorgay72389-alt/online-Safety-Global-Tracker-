@@ -1,0 +1,77 @@
+import type { Actor, Item } from './model.ts'
+
+export const spectrumBands = ['Opposed', 'Neutral', 'Supportive', 'Mixed / conditional', 'Not classified'] as const
+export type SpectrumBand = typeof spectrumBands[number]
+export type SpectrumProposition = { id: string; label: string; instrument: string; mode: 'instrument' | 'exact'; proposition: string; evidenceCount: number }
+export type SpectrumEvidence = { item: Item; band: SpectrumBand; url: string }
+export type SpectrumRow = { actor: Actor; band: SpectrumBand; evidence: SpectrumEvidence[] }
+const normalize = (s: string) => s.normalize('NFKC').trim().replace(/\s+/g, ' ').toLowerCase()
+const question = (e: Item) => /question|petition|procedural|roster/i.test(e.kind) || /^(?:question|request(?:s|ed)? explanation|procedural)/i.test(e.stance)
+const eligible = (e: Item, safe: (url: string) => boolean) => !!e.actor && !!e.proposition.trim() && !!e.stance.trim() && !question(e) && safe(e.url)
+
+// Do not infer polarity from topic, party, office, sentiment, summaries or proximity.
+export function classifyExplicitStance(stance: string): SpectrumBand {
+  const s = normalize(stance)
+  if (/^(?:mixed|ambivalent|conditional support|qualified support)\b/.test(s)) return 'Mixed / conditional'
+  if (/^(?:explicitly )?(?:neutral|no position|neither supports nor opposes)\b/.test(s) && !/no position/.test(s)) return 'Neutral'
+  if (/^supports?\b/.test(s)) {
+    if (/\b(?:but|provided that|conditional on|only if|with amendments|as amended|while opposing|opposes?|subject to)\b/.test(s)) return 'Mixed / conditional'
+    return 'Supportive'
+  }
+  if (/^opposes?\b/.test(s)) return 'Opposed'
+  return 'Not classified'
+}
+
+// For an instrument-wide proposition, an explicit bill/passage stance is required.
+// Support for a specific provision or amendment must not be promoted to whole-bill stance.
+export function instrumentStance(e: Item): SpectrumBand {
+  const s = normalize(e.stance)
+  if (/^supports? (?:the )?(?:bill|passage|enactment|adoption)(?:\b|$)/.test(s)) return classifyExplicitStance(s)
+  if (/^opposes? (?:the )?(?:bill|passage|enactment|adoption)(?:\b|$)/.test(s)) return classifyExplicitStance(s)
+  if (/^(?:neutral (?:on|toward) (?:the )?bill|mixed (?:position|views) on (?:the )?bill|conditional support (?:for|of) (?:the )?bill)\b/.test(s)) return classifyExplicitStance(s)
+  return 'Not classified'
+}
+
+const pkey = (e: Item) => 'exact:' + JSON.stringify([e.instrument, normalize(e.proposition)])
+const ikey = (e: Item) => 'instrument:' + e.instrument
+export function availablePropositions(items: Item[], actorIds: Set<string>, instrumentNames: Map<string, {name: string}>, safe: (url: string) => boolean): SpectrumProposition[] {
+  const out = new Map<string, SpectrumProposition>()
+  const add = (p: SpectrumProposition) => {
+    const prior = out.get(p.id)
+    if (prior) prior.evidenceCount++
+    else out.set(p.id, p)
+  }
+  for (const e of items) {
+    if (!actorIds.has(e.actor) || !eligible(e, safe)) continue
+    if (classifyExplicitStance(e.stance) !== 'Not classified') add({
+      id: pkey(e), mode: 'exact', label: e.proposition, proposition: e.proposition, instrument: e.instrument, evidenceCount: 1,
+    })
+    const name = instrumentNames.get(e.instrument)?.name
+    if (name && instrumentStance(e) !== 'Not classified') add({
+      id: ikey(e), mode: 'instrument', label: 'Pass / adopt: ' + name,
+      proposition: 'Support passage or adoption of the named instrument, as discussed in the evidence. Conditional support is shown separately.',
+      instrument: e.instrument, evidenceCount: 1,
+    })
+  }
+  return [...out.values()].sort((a,b) => Number(b.mode === 'instrument') - Number(a.mode === 'instrument') || b.evidenceCount - a.evidenceCount || a.label.localeCompare(b.label))
+}
+export function spectrumRows(actors: Actor[], items: Item[], selected: SpectrumProposition, safe: (url: string) => boolean): SpectrumRow[] {
+  const eligibleActors = new Map(actors.map(a => [a.id, a]))
+  const evidence = new Map<string, SpectrumEvidence[]>()
+  for (const item of items) {
+    if (!eligibleActors.has(item.actor) || !eligible(item, safe)) continue
+    if ((selected.mode === 'instrument' ? ikey(item) : pkey(item)) !== selected.id) continue
+    const band = selected.mode === 'instrument' ? instrumentStance(item) : classifyExplicitStance(item.stance)
+    if (band === 'Not classified') continue
+    const list = evidence.get(item.actor) || []
+    list.push({item, band, url: item.url})
+    evidence.set(item.actor, list)
+  }
+  return actors.map(actor => {
+    const refs = (evidence.get(actor.id) || []).sort((a,b) => b.item.date.localeCompare(a.item.date))
+    const bands = new Set(refs.map(x => x.band))
+    // Do not erase a conflicting earlier recorded stance with a later one.
+    const band: SpectrumBand = bands.size > 1 ? 'Mixed / conditional' : refs[0]?.band || 'Not classified'
+    return {actor, band, evidence: refs}
+  }).sort((a,b) => a.actor.name.localeCompare(b.actor.name))
+}

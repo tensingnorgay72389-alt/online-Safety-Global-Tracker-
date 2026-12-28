@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict'
+import { availablePropositions, classifyExplicitStance, spectrumRows, instrumentStance } from '../src/explore/spectrumModel.ts'
+import type { Actor, Item } from '../src/explore/model.ts'
+const names = new Map([['law1',{name:'Policy A'}], ['law2',{name:'Policy B'}]])
+const actors: Actor[] = ['A','B','C','D','E','F'].map(id => ({id, name:id, market:'AU', roles:[], refs:[], type:'Person'}))
+const event = (id:string,actor:string,stance:string,proposition='Prohibit paid loot boxes',instrument='law1',kind='Debate',url='https://example.gov/source'):Item =>
+  ({id,actor,stance,proposition,instrument,kind,url,date:'2026-01-01',market:'AU'} as Item)
+const records = [
+  event('1','A','Supports bill'),event('2','B','Opposes bill as drafted'),
+  event('3','C','Supports bill with amendments'),event('4','D','Neutral on bill'),
+  event('5','E','Supports bill','Different proposal','law2'),
+  event('6','F','Supports bill','Prohibit paid loot boxes','law1','Question'),
+  event('7','B','Supports bill','Prohibit paid loot boxes','law1'),
+  event('8','E','Supports amendment','Prohibit paid loot boxes','law1'),
+  event('9','A','Opposes bill','Different proposal','law2'),
+  event('10','F','Opposes bill','Prohibit paid loot boxes','law1','Debate','javascript:alert(1)'),
+]
+const safe = (s:string) => s.startsWith('https://')
+const options=availablePropositions(records,new Set(actors.map(a=>a.id)),names,safe)
+const whole=options.find(x=>x.id==='instrument:law1')!
+const result=spectrumRows(actors,records,whole,safe)
+assert.deepEqual(Object.fromEntries(result.map(x=>[x.actor.id,x.band])),{A:'Supportive',B:'Mixed / conditional',C:'Mixed / conditional',D:'Neutral',E:'Not classified',F:'Not classified'})
+assert.equal(result.find(x=>x.actor.id==='B')?.evidence.length,2)
+const exact=options.find(x=>x.mode==='exact' && x.instrument==='law1' && x.proposition==='Prohibit paid loot boxes')!
+assert.equal(spectrumRows(actors,records,exact,safe).find(x=>x.actor.id==='E')?.band,'Supportive')
+assert.equal(classifyExplicitStance('Requests stronger restrictions'),'Not classified')
+assert.equal(classifyExplicitStance('Supports bill but seeks stronger remedies'),'Mixed / conditional')
+assert.equal(classifyExplicitStance('No position'),'Not classified')
+assert.equal(instrumentStance(event('x','A','Supports amendment')),'Not classified')
+assert.equal(instrumentStance(event('x','A','Supports stronger enforcement')),'Not classified')
+assert.ok(!options.some(p=>p.evidenceCount===0))
+console.log('Stakeholder spectrum tests passed')
