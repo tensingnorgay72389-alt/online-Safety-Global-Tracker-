@@ -222,6 +222,7 @@ function Instrument({ id, rows }: { id: string; rows: Item[] }) {
         </h2>
         <p>{displayStage(h.status)}</p>
         {detailedLaws[id] ? <ExpandedLaw id={id}/> : <>
+          {h.scope && <p><b>Scope:</b> {displayProse(h.scope)}</p>}
           <h3>{legalReviewDispositions[id]?.label || (h.points.length ? 'Selected requirements' : 'Scope')}</h3>{legalReviewDispositions[id]&&<p>{displayPolicyText(legalReviewDispositions[id].note)} <Source url={legalReviewDispositions[id].source} label="Official evidence"/></p>}
           {legalReviewDispositions[id]&&h.points.length>0&&<small>Context only; binding provisions not established.</small>}<ol>{h.points.slice(0,10).map(t=><li key={t}>{displayPolicyText(t)}</li>)}</ol>
         </>}
@@ -300,15 +301,17 @@ function Instrument({ id, rows }: { id: string; rows: Item[] }) {
       ) : (
         <p>{correction ? 'See provisions above.' : 'Binding obligations not established.'}</p>
       ))}
-      <p>
-        <b>Scope</b> ·{' '}
-        {duty?.scope ||
-          law?.service_type_ids.join(', ').replaceAll('_', ' ') ||
-          'Unknown'}
-      </p>
-      <p>
-        <b>Responsible authority</b> · {duty?.authority || 'Unknown'}
-      </p>
+      {!detailedLaws[id] && <>
+        <p>
+          <b>Scope:</b>{' '}
+          {displayProse(duty?.scope ||
+            law?.service_type_ids.join(', ').replaceAll('_', ' ') ||
+            'Unknown')}
+        </p>
+        <p>
+          <b>Responsible authority:</b> {duty?.authority || 'Unknown'}
+        </p>
+      </>}
       {rows.some((x) => isNamedStakeholder(people.get(x.actor))) && (
         <p>
           Related stakeholders ·{' '}

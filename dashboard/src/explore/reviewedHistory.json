@@ -10471,6 +10471,152 @@
       "deadline": null,
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "CL-CHILD-DIGITAL-18224-2026",
+      "market": "CL",
+      "title": "Consolidated safe digital environments bills 18224-18, 18246-18, 18318-19 and 18415-18",
+      "status": "House approved; Senate second legislative stage",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "sources": [
+        "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18224-18&prmID=18893",
+        "https://www.camara.cl/cms/2026/11/24/prohibir-acceso-a-redes-sociales-a-menores-de-14-anos-avanza-a-segundo-tramite/",
+        "https://www.senado.cl/comunicaciones/noticias/llega-al-senado-proyecto-que-fija-en-14-anos-la-edad-minima-para-acceder"
+      ],
+      "scope": "Proposed rules for social networks, child-facing digital platforms, online games with social interaction features, livestreaming, gambling and adult-content platforms. Different access limits apply by age and service. Direct private messaging, email, educational, governmental, financial, health and emergency services are excluded in the House account.",
+      "points": [
+        "Social networks would deny registration, access and use to under-14s. Ages 14 to 17 receive additional privacy and safety safeguards.",
+        "Under-18s would face access restrictions on betting, pornography and platforms monetizing personal content through subscriptions.",
+        "The House synopsis describes differentiated age and feature-based restrictions for livestreaming and games. Exact thresholds depend on the passed text.",
+        "Prohibit addictive design features directed at minors, including infinite scrolling, autoplay and time-engagement rewards.",
+        "Providers must verify age and suspend accounts that fail the applicable conditions.",
+        "Platforms with more than 200,000 monthly active users in Chile would publish annual accessible reports on underage users, ineligible access attempts and recommendation criteria.",
+        "Provide free parental controls for schedules, time limits, privacy changes, feature permissions and alerts, without exposing private messages.",
+        "The proposal assigns supervision to the data protection authority, with corrective orders and fines up to 10,000 UTM; courts could restrict platform access. The summaries also describe potential compensation claims."
+      ],
+      "context": [
+        "First bill entered April 27, 2026. The consolidated House vote on November 24 was 132 in favor with one abstention. Senate referral followed; December 21 simple urgency assigns scheduling priority.",
+        "Provisions are from official House and Senate accounts; the passed-text attachment remains unavailable."
+      ],
+      "evidence": "Official House and Senate detailed synopses plus legislative register reviewed. The passed-text attachment returned an access interstitial; these are synopsis-based provisions, not clause-level certification.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "CO-PL551-2026-CONVERSATIONAL-AI",
+      "market": "CO",
+      "title": "House Bill 551/2026C · protection of children from sexual risks in conversational AI",
+      "status": "Introduced December 10, 2026; proposed",
+      "lens": "Online safety",
+      "sector": "AI companions",
+      "sources": [
+        "https://www.camara.gov.co/proteccion-de-la-ninez-frente-a-riesgos-sexuales-en-ia",
+        "https://www.camara.gov.co/wp-content/uploads/2026/12/proyectos-ley/documentos/proyecto-36625/P.L.551-2026SC-PROTECCION-DE-LA-NINEZ-FRENTE-A-RIESGOS-SEXUALES-EN-IA.pdf"
+      ],
+      "scope": "Conversational AI services offered to users in Colombia that interact directly with users, control dialogue configuration and continuity, and target or are reasonably foreseeable to be used by minors. The proposal concerns child sexual safety; its scope is service- and feature-based.",
+      "points": [
+        "Article 2 would add Article 9A to Law 2489. Providers must adopt and test proportionate, reasonable measures preventing outputs that encourage or facilitate initiation, continuation or concealment of sexual contact with adults.",
+        "Preserve age-appropriate information on consent, sexual and reproductive health, violence prevention and obtaining help.",
+        "Correct reproducible failures without delay, contain risks, test the correction and coordinate with third-party technology providers.",
+        "Provide a free, visible Spanish-language reporting mechanism within the conversation and on the public website without requiring an account.",
+        "Accept descriptions, acknowledge immediately, allow tracking and enable human review of reports.",
+        "Minimize collected data, restrict access and delete or anonymize once the purpose ends unless legally required to retain it. Do not use reports for advertising, commercial profiling or general-purpose model training.",
+        "Article 3 would authorize MinTIC, with CRC technical support, to regulate, verify compliance and issue reasoned, proportionate corrective orders after procedural safeguards.",
+        "Article 4 would add an assistance pathway under Law 2564, allowing children and families to seek guidance without identifying the adult or first reporting to the provider.",
+        "Article 5 provides commencement upon promulgation if enacted. The proposed regime uses preventive duties and corrective orders."
+      ],
+      "context": [
+        "Introduced December 10, 2026; proposed amendments to Laws 2489 and 2564."
+      ],
+      "evidence": "Official 15-page introduced bill PDF, Articles 1 to 5 (printed pages 2 to 4) and explanatory rationale reviewed.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "PE-CHILD-DIGITAL-8017-10880-13453-2026",
+      "market": "PE",
+      "title": "Child mental health and safe internet proposals 8017/2023-CR, 10880/2024-CR and 13453/2025-CR",
+      "status": "Prior legislature Health Committee approved February 9, 2026; current carryover unverified",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "sources": [
+        "https://comunicaciones.congreso.gob.pe/noticias/aprueba-dictamenes-para-proteger-la-salud-mental-infantil-y-uso-seguro-de-internet/",
+        "https://comunicaciones.congreso.gob.pe/despacho-informa/proyecto-de-ley-busca-garantizar-entornos-digitales-seguros-para-ninos-y-adolescentes/"
+      ],
+      "scope": "Historical proposals intended to protect minors from harmful digital environments. They address public authorities, families, schools and digital service providers. The official committee account does not establish precise statutory service definitions or final platform duties.",
+      "points": [
+        "Committee report describes prevention, education and parental participation in safe internet use.",
+        "The report describes public health and education coordination. Sponsors emphasized equipping parents with preventive tools.",
+        "The committee debated authorization for certain online activities for ages 14 to 17; precise final conditions require the text."
+      ],
+      "context": [
+        "February 9 committee vote: 11 in favor, one against, three abstentions. Prior legislature proposal; current carryover and final passage unconfirmed. Proposals 498, 819 and 825 belong to the new legislature."
+      ],
+      "evidence": "Official legislative committee report and workshop announcement reviewed; original consolidated clause text not obtained.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "BR-PL5593-2026",
+      "market": "BR",
+      "title": "PL 5593/2026: ECA Digital age verification and access safeguards",
+      "status": "Pending Senate committee; awaiting rapporteur",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "scope": "Proposed amendment to ECA Digital Article 9 covering under-18 access to inappropriate content and interactive livestreams (including games) without real-time moderation, plus social or messaging services with private communication spaces lacking integrated parental supervision. School-restricted pedagogical tools with institutional moderation are exempt from the two new categories.",
+      "sources": [
+        "https://legis.senado.gov.br/sdleg-getter/documento/download/3dc7461f-fa42-46e9-aa85-0ff9dd90f0a9?disposition=inline&rendition_principal=S&ts=1796993170364",
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/175985"
+      ],
+      "points": [
+        "Social networks, including messaging-first applications, would prevent under-18 account creation when users can create private servers, rooms or channels without integrated parental supervision.",
+        "Interactive live-video streaming, expressly including electronic games, would restrict minor access and account creation where voice, text or video interaction lacks real-time content moderation.",
+        "Apply reliable age verification on each access to covered inappropriate products, content or services. Self-declaration is prohibited; facial biometric age estimation becomes an expressly permitted, nonexclusive method.",
+        "Age-restricted categories also include pornographic or explicitly sexual material and other products or services prohibited by current law.",
+        "Exclude school-restricted pedagogical applications subject to institutional moderation from the new interactive livestreaming and private communication categories.",
+        "Limit age-verification data to its designated purpose and prohibit mass, generic or indiscriminate surveillance.",
+        "Would enter into force upon publication if enacted."
+      ],
+      "context": [
+        "Filed October 19 and published October 20, 2026. Referred November 24, amendment window November 25 to December 1; awaiting rapporteur December 2."
+      ],
+      "evidence": "Original signed three-page bill retrieved, actual text and Senate docket verified.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MX-GAME-CHILD-SAFETY-PEREZ-2026",
+      "market": "MX",
+      "title": "Child rights law amendment: video games and digital content (Pérez Gabino initiative)",
+      "status": "Gazetted October 20; referred to Child and Adolescent Rights Committee November 9",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "scope": "Proposed amendment to the General Law on the Rights of Children and Adolescents covering video game distributors and digital providers whose features expose minors to age-inappropriate content, contacts, location disclosure, purchases or paid random rewards. Child-account duties apply based on configuration, legitimate information or necessary age assurance; duties follow provider-controlled functions.",
+      "sources": [
+        "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5185573_20261103_1793030148.pdf#page=74",
+        "https://www.sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5187432&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS",
+        "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5185573_20261103_1793030148.pdf#page=76",
+        "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5185573_20261103_1793030148.pdf#page=81"
+      ],
+      "points": [
+        "Configure known child accounts to reduce exposure to unsuitable content. Disable unsolicited external direct contact and public precise location by default; provide blocking, muting and accessible protective settings.",
+        "Display age classification and content descriptors clearly in Spanish across physical and digital distribution. Disclose interaction, integrated purchases and paid random rewards; require visible classification before advertising, sale, rental or download.",
+        "Default purchases off for known child accounts. Require explicit, verifiable and revocable adult approval for ordinary purchases; keep paid random rewards disabled even with adult permission. Free earned rewards remain outside the paid-transaction restriction.",
+        "Offer free, accessible family tools for content selection, contacts, time notifications and purchase control where those functions exist. Inform minors about monitoring controls.",
+        "Apply proportionate age assurance for adult-restricted content, using the information legitimately available and necessary verification mechanisms. Child safety defaults apply to identified child accounts.",
+        "Report action or status within 72 calendar hours following a report. Act promptly and notify competent authorities where immediate danger or indications of sexual exploitation of a minor arise.",
+        "Document foreseeable function-related risks, measures and reviews following material changes, proportional to service characteristics, size and risk. Retain accountability for provider-controlled functions.",
+        "Commencement the day after official publication if enacted; 180 days for implementing criteria and 270 days for provider compliance, with a reasoned extension of up to 90 days."
+      ],
+      "context": [
+        "Signed and published in the Parliamentary Gazette October 20, 2026; committee referral published November 9. Proposed duties only."
+      ],
+      "evidence": "Official indexed legislative pages and session synopsis. Direct original PDF retrieval unavailable (HTTP 503); selected provisions reviewed, not full-text certification.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "items": [
@@ -72348,6 +72494,1338 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "CL-CHILD-DIGITAL-18224-2026-HOUSE",
+      "market": "CL",
+      "instrument": "CL-CHILD-DIGITAL-18224-2026",
+      "date": "2026-11-24",
+      "kind": "Legislation",
+      "stage": "House approved; Senate second stage",
+      "title": "House approves consolidated digital child safety bills",
+      "summary": "The House approved the consolidated proposal by 132 votes with one abstention. It would set an under-14 social-network access limit and differentiated restrictions for games and other services. The Senate must still consider the text.",
+      "url": "https://www.camara.cl/cms/2026/11/24/prohibir-acceso-a-redes-sociales-a-menores-de-14-anos-avanza-a-segundo-tramite/",
+      "citations": [
+        "https://www.camara.cl/cms/2026/11/24/prohibir-acceso-a-redes-sociales-a-menores-de-14-anos-avanza-a-segundo-tramite/",
+        "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18224-18&prmID=18893",
+        "https://www.senado.cl/comunicaciones/noticias/llega-al-senado-proyecto-que-fija-en-14-anos-la-edad-minima-para-acceder"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Age assurance and safety by design",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "CL-CHILD-DIGITAL-18224-2026-SENATE",
+      "market": "CL",
+      "instrument": "CL-CHILD-DIGITAL-18224-2026",
+      "date": "2026-12-01",
+      "kind": "Legislation",
+      "stage": "Second legislative stage",
+      "title": "Senate receives child digital safety proposal",
+      "summary": "The Senate received the consolidated House bill and referred consideration to committees covering children and future, science and innovation matters. It remains at the second legislative stage.",
+      "url": "https://www.senado.cl/comunicaciones/noticias/llega-al-senado-proyecto-que-fija-en-14-anos-la-edad-minima-para-acceder",
+      "citations": [
+        "https://www.senado.cl/comunicaciones/noticias/llega-al-senado-proyecto-que-fija-en-14-anos-la-edad-minima-para-acceder",
+        "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18224-18&prmID=18893"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Parliamentary progress",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "CL-CHILD-DIGITAL-18224-2026-URGENCY",
+      "market": "CL",
+      "instrument": "CL-CHILD-DIGITAL-18224-2026",
+      "date": "2026-12-21",
+      "kind": "Legislation",
+      "stage": "Simple urgency designation",
+      "title": "Executive assigns simple urgency",
+      "summary": "Message 546-374 assigns simple urgency, giving the Senate proposal scheduling priority. The substantive text remains at the second legislative stage.",
+      "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18224-18&prmID=18893",
+      "citations": [
+        "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18224-18&prmID=18893"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Parliamentary scheduling",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "CO-PL551-2026-CONVERSATIONAL-AI-INTRO",
+      "market": "CO",
+      "instrument": "CO-PL551-2026-CONVERSATIONAL-AI",
+      "date": "2026-12-10",
+      "kind": "Legislation",
+      "stage": "Introduced",
+      "title": "Bill 551/2026C introduced in House",
+      "summary": "The bill proposes tested safeguards for conversational AI, Spanish-language reporting, human review, prompt correction of harmful outputs and child-protection referrals. It would amend Laws 2489 and 2564 through provider prevention duties and regulatory corrective orders.",
+      "url": "https://www.camara.gov.co/proteccion-de-la-ninez-frente-a-riesgos-sexuales-en-ia",
+      "citations": [
+        "https://www.camara.gov.co/proteccion-de-la-ninez-frente-a-riesgos-sexuales-en-ia",
+        "https://www.camara.gov.co/wp-content/uploads/2026/12/proyectos-ley/documentos/proyecto-36625/P.L.551-2026SC-PROTECCION-DE-LA-NINEZ-FRENTE-A-RIESGOS-SEXUALES-EN-IA.pdf"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI companion safety and child protection",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "CO-PL551-2026-CONVERSATIONAL-AI-TORO",
+      "market": "CO",
+      "instrument": "CO-PL551-2026-CONVERSATIONAL-AI",
+      "date": "2026-12-10",
+      "kind": "Statement",
+      "stage": "Sponsor proposal",
+      "title": "David Alejandro Toro Ramírez advocates child protection in conversational AI",
+      "summary": "Toro presented legislation targeting harmful conversational AI responses that facilitate sexual contact with adults. His proposal would assign providers prevention and correction duties, while allowing children and families to seek public child-protection assistance without first reporting to the platform. Age-appropriate information on health and consent would remain accessible.",
+      "url": "https://www.camara.gov.co/wp-content/uploads/2026/12/proyectos-ley/documentos/proyecto-36625/P.L.551-2026SC-PROTECCION-DE-LA-NINEZ-FRENTE-A-RIESGOS-SEXUALES-EN-IA.pdf",
+      "citations": [
+        "https://www.camara.gov.co/wp-content/uploads/2026/12/proyectos-ley/documentos/proyecto-36625/P.L.551-2026SC-PROTECCION-DE-LA-NINEZ-FRENTE-A-RIESGOS-SEXUALES-EN-IA.pdf",
+        "https://www.camara.gov.co/proteccion-de-la-ninez-frente-a-riesgos-sexuales-en-ia"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI companion safeguards",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "David Alejandro Toro Ramírez",
+      "role": "Representative",
+      "office": "House of Representatives (Antioquia, Pacto Histórico)",
+      "stance": "Supports bill as introduced",
+      "proposition": "House Bill 551/2026C as introduced"
+    },
+    {
+      "id": "NO-LOOTBOX-2026-JAFFERY",
+      "market": "NO",
+      "instrument": "NO-LOOTBOX-2026",
+      "date": "2026-10-12",
+      "kind": "Statement",
+      "stage": "Ministerial consultation announcement",
+      "title": "Lubna Jaffery considers tighter loot box rules",
+      "summary": "Jaffery called for tighter regulation of loot boxes to maintain a safe and inclusive gaming environment, citing evidence associating their purchase with gambling problems. The commissioned report considers licensing, promotion and blocking measures through gambling regulation. The consultation will inform the government’s final approach.",
+      "url": "https://www.regjeringen.no/no/aktuelt/vurderer-strengere-regulering-av-lootbokser-i-dataspill/id3177013/",
+      "citations": [
+        "https://www.regjeringen.no/no/aktuelt/vurderer-strengere-regulering-av-lootbokser-i-dataspill/id3177013/"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Loot boxes and gambling-like mechanics",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lubna Jaffery",
+      "role": "Minister of Culture and Equality",
+      "office": "Government of Norway",
+      "stance": "Supports",
+      "proposition": "Stronger regulation of loot boxes; final model unsettled"
+    },
+    {
+      "id": "NO-LOOTBOX-2026-VAGSLID",
+      "market": "NO",
+      "instrument": "NO-LOOTBOX-2026",
+      "date": "2026-10-12",
+      "kind": "Statement",
+      "stage": "Ministerial consultation announcement",
+      "title": "Lene Vågslid questions unknown paid rewards in children’s games",
+      "summary": "Vågslid argued that children’s games should exclude mechanisms that encourage spending without revealing the resulting reward. Her focus is paid randomized rewards for minors. The commissioned report examines possible regulatory models, including licensing and restrictions under gambling rules.",
+      "url": "https://www.regjeringen.no/no/aktuelt/vurderer-strengere-regulering-av-lootbokser-i-dataspill/id3177013/",
+      "citations": [
+        "https://www.regjeringen.no/no/aktuelt/vurderer-strengere-regulering-av-lootbokser-i-dataspill/id3177013/"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Loot boxes and minors",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lene Vågslid",
+      "role": "Minister of Children and Families",
+      "office": "Government of Norway",
+      "stance": "Supports",
+      "proposition": "Restrictions on paid randomized rewards for children"
+    },
+    {
+      "id": "NZ-LOOTBOX-FLEMING-20260728",
+      "market": "NZ",
+      "instrument": "",
+      "date": "2026-07-28",
+      "kind": "Statement",
+      "stage": "Hansard sitting continued July 29; speech day not separately confirmed",
+      "title": "Greg Fleming calls for broader digital gambling advertising scrutiny",
+      "summary": "Fleming called for closer examination of gambling advertising and digital gambling-like mechanics, including randomized game rewards and skins. He raised concern that repeated exposure can normalize gambling for young people. The remarks address the Petitions Committee’s gambling advertising recommendations.",
+      "url": "https://hansard.parliament.nz/hansard-transcript/2026-07-28/debates-petitions?sId=7c713d7c383c1175cabf0168d9d96df3",
+      "citations": [
+        "https://hansard.parliament.nz/hansard-transcript/2026-07-28/debates-petitions?sId=7c713d7c383c1175cabf0168d9d96df3"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming monetization and gambling policy",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Greg Fleming",
+      "role": "Member of Parliament",
+      "office": "National Party",
+      "stance": "Supports",
+      "proposition": "Broader oversight of digital gambling-like mechanics"
+    },
+    {
+      "id": "NZ-LOOTBOX-LEARY-20260728",
+      "market": "NZ",
+      "instrument": "",
+      "date": "2026-07-28",
+      "kind": "Statement",
+      "stage": "Hansard sitting continued July 29; speech day not separately confirmed",
+      "title": "Ingrid Leary challenges omission of loot boxes",
+      "summary": "Leary commended Fleming’s focus on gambling harms and criticized the exclusion of loot boxes from online gambling legislation. She identified randomized in-game purchases as a coverage gap warranting attention within gambling policy.",
+      "url": "https://hansard.parliament.nz/hansard-transcript/2026-07-28/debates-petitions?sId=7c713d7c383c1175cabf0168d9d96df3",
+      "citations": [
+        "https://hansard.parliament.nz/hansard-transcript/2026-07-28/debates-petitions?sId=7c713d7c383c1175cabf0168d9d96df3"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming monetization and gambling policy",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ingrid Leary",
+      "role": "Member of Parliament",
+      "office": "Labour Party",
+      "stance": "Supports",
+      "proposition": "Include loot box mechanisms in gambling oversight"
+    },
+    {
+      "id": "ZA-FPB-APPLE-PERMIT-2025",
+      "market": "ZA",
+      "instrument": "ZA-FPA-11-2019",
+      "date": "2025-03-31",
+      "kind": "Enforcement",
+      "stage": "Financial year ending March 31, 2025; permit and payment resolved, action date unreported",
+      "title": "Apple resolves Film and Publication Board distributor permit noncompliance",
+      "summary": "The Film and Publication Board annual report identifies Apple as previously noncompliant for more than four years. Apple obtained an online distributor permit and paid outstanding years. The financial year ended March 31, 2025; the exact resolution date, payment amount and content category remain unreported.",
+      "url": "https://fpb.org.za/wp-content/uploads/2025/11/FPB-Annual-Report-290925_1730.pdf#page=29",
+      "citations": [
+        "https://fpb.org.za/wp-content/uploads/2025/11/FPB-Annual-Report-290925_1730.pdf#page=29"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Online distributor registration and compliance",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "PE-CHILD-DIGITAL-8017-10880-13453-2026-COMMITTEE",
+      "market": "PE",
+      "instrument": "PE-CHILD-DIGITAL-8017-10880-13453-2026",
+      "date": "2026-02-09",
+      "kind": "Legislation",
+      "stage": "Health Committee approved in prior legislature",
+      "title": "Committee approves child mental health and safe internet proposals",
+      "summary": "The Health Committee approved the consolidated report by 11 votes to one, with three abstentions. Its account emphasizes education, prevention and parental involvement. Present legislative carryover and enactment are not verified.",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueba-dictamenes-para-proteger-la-salud-mental-infantil-y-uso-seguro-de-internet/",
+      "citations": [
+        "https://comunicaciones.congreso.gob.pe/noticias/aprueba-dictamenes-para-proteger-la-salud-mental-infantil-y-uso-seguro-de-internet/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child digital safety",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "PE-CHILD-DIGITAL-8017-10880-13453-2026-BUSTAMANTE",
+      "market": "PE",
+      "instrument": "PE-CHILD-DIGITAL-8017-10880-13453-2026",
+      "date": "2026-02-09",
+      "kind": "Question",
+      "stage": "Health Committee debate",
+      "title": "Ernesto Bustamante questions authorization for teenagers",
+      "summary": "Bustamante questioned whether authorization rules for online activities involving ages 14 to 17 were consistent with other rights recognized at age 14. He requested further consideration before proceeding. The committee approved the report by 11 votes to one, with three abstentions.",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueba-dictamenes-para-proteger-la-salud-mental-infantil-y-uso-seguro-de-internet/",
+      "citations": [
+        "https://comunicaciones.congreso.gob.pe/noticias/aprueba-dictamenes-para-proteger-la-salud-mental-infantil-y-uso-seguro-de-internet/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Age thresholds and legal consistency",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ernesto Bustamante",
+      "role": "Congressman",
+      "office": "Fuerza Popular",
+      "stance": "Requests explanation",
+      "proposition": "Authorization requirements for ages 14 to 17"
+    },
+    {
+      "id": "PE-CHILD-DIGITAL-8017-10880-13453-2026-MALAGA",
+      "market": "PE",
+      "instrument": "PE-CHILD-DIGITAL-8017-10880-13453-2026",
+      "date": "2025-08-27",
+      "kind": "Statement",
+      "stage": "Legislative workshop",
+      "title": "Edward Málaga favors parental tools over blanket internet prohibition",
+      "summary": "Málaga explained that the proposal sought to equip families with preventive tools. He envisaged companies providing tools to parents and committed to incorporating stakeholder input. Technical standards and final legislative language remained under discussion at the workshop.",
+      "url": "https://comunicaciones.congreso.gob.pe/despacho-informa/proyecto-de-ley-busca-garantizar-entornos-digitales-seguros-para-ninos-y-adolescentes/",
+      "citations": [
+        "https://comunicaciones.congreso.gob.pe/despacho-informa/proyecto-de-ley-busca-garantizar-entornos-digitales-seguros-para-ninos-y-adolescentes/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Parental controls and platform responsibility",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Edward Málaga",
+      "role": "Congressman",
+      "office": "Congress of Peru",
+      "stance": "Supports",
+      "proposition": "Parental tools and safe digital environments"
+    },
+    {
+      "id": "PE-CHILD-DIGITAL-8017-10880-13453-2026-JAUREGUI",
+      "market": "PE",
+      "instrument": "PE-CHILD-DIGITAL-8017-10880-13453-2026",
+      "date": "2025-08-27",
+      "kind": "Statement",
+      "stage": "Legislative workshop",
+      "title": "Milagros Jáuregui emphasizes adults’ child-protection responsibility",
+      "summary": "Jáuregui framed digital child protection as an adult responsibility, citing differences in maturity and susceptibility to online risks. She supported preventive action and participated in the legislative workshop on safe digital environments.",
+      "url": "https://comunicaciones.congreso.gob.pe/despacho-informa/proyecto-de-ley-busca-garantizar-entornos-digitales-seguros-para-ninos-y-adolescentes/",
+      "citations": [
+        "https://comunicaciones.congreso.gob.pe/despacho-informa/proyecto-de-ley-busca-garantizar-entornos-digitales-seguros-para-ninos-y-adolescentes/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child protection and parental responsibility",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Milagros Jáuregui",
+      "role": "Congresswoman",
+      "office": "Congress of Peru",
+      "stance": "Supports",
+      "proposition": "Protective digital environments for minors"
+    },
+    {
+      "id": "PE-CHILD-DIGITAL-8017-10880-13453-2026-LUNA",
+      "market": "PE",
+      "instrument": "PE-CHILD-DIGITAL-8017-10880-13453-2026",
+      "date": "2025-08-27",
+      "kind": "Statement",
+      "stage": "Legislative workshop",
+      "title": "Fernando Luna León advocates gambling controls and algorithm transparency",
+      "summary": "Luna endorsed the child mental health objective and called for attention to online betting, addiction protocols in schools and clinical settings, and algorithmic transparency. His focus is preventive public health measures and platform design.",
+      "url": "https://comunicaciones.congreso.gob.pe/despacho-informa/proyecto-de-ley-busca-garantizar-entornos-digitales-seguros-para-ninos-y-adolescentes/",
+      "citations": [
+        "https://comunicaciones.congreso.gob.pe/despacho-informa/proyecto-de-ley-busca-garantizar-entornos-digitales-seguros-para-ninos-y-adolescentes/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Digital addiction, online betting and algorithms",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Fernando Luna León",
+      "role": "National Mental Health Institute director",
+      "office": "National Mental Health Institute",
+      "stance": "Supports",
+      "proposition": "Preventive digital safety and mental health measures"
+    },
+    {
+      "id": "UY-CONSULT-DIGITAL-CHILD-2026-COSSE",
+      "market": "UY",
+      "instrument": "UY-CONSULT-DIGITAL-CHILD-2026",
+      "date": "2026-06-23",
+      "kind": "Statement",
+      "stage": "Consultation launch",
+      "title": "Carolina Cosse on child digital safety policy",
+      "summary": "Cosse favored collectively designed, adaptable regulation of digital environments and a rights-based approach to AI. She emphasized dialogue and teacher training, identifying the policy process and educational interventions as priorities.",
+      "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/consulta-publica-sobre-impacto-del-entorno-digital-ninos-ninas-adolescentes",
+      "citations": [
+        "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/consulta-publica-sobre-impacto-del-entorno-digital-ninos-ninas-adolescentes"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Digital child safety and consultation",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Carolina Cosse",
+      "role": "Vice President and General Assembly President",
+      "office": "Government of Uruguay",
+      "stance": "Supports",
+      "proposition": "Collective development of child digital safety policy"
+    },
+    {
+      "id": "UY-CONSULT-DIGITAL-CHILD-2026-GONI",
+      "market": "UY",
+      "instrument": "UY-CONSULT-DIGITAL-CHILD-2026",
+      "date": "2026-06-23",
+      "kind": "Statement",
+      "stage": "Consultation launch",
+      "title": "Rodrigo Goñi on child digital safety policy",
+      "summary": "Goñi argued that different sectors share responsibility for protecting children from digital harms while preserving safe opportunities. He supported a coordinated child-protection policy process.",
+      "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/consulta-publica-sobre-impacto-del-entorno-digital-ninos-ninas-adolescentes",
+      "citations": [
+        "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/consulta-publica-sobre-impacto-del-entorno-digital-ninos-ninas-adolescentes"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Digital child safety and consultation",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Rodrigo Goñi",
+      "role": "President of the House of Representatives",
+      "office": "Parliament of Uruguay",
+      "stance": "Supports",
+      "proposition": "Collective development of child digital safety policy"
+    },
+    {
+      "id": "UY-CONSULT-DIGITAL-CHILD-2026-BORBONET",
+      "market": "UY",
+      "instrument": "UY-CONSULT-DIGITAL-CHILD-2026",
+      "date": "2026-06-23",
+      "kind": "Statement",
+      "stage": "Consultation launch",
+      "title": "Daniel Borbonet on child digital safety policy",
+      "summary": "Borbonet emphasized broad agreement on protecting children, digital education and collaboration among institutions. His remarks focus on an inclusive cross-sector policy process.",
+      "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/consulta-publica-sobre-impacto-del-entorno-digital-ninos-ninas-adolescentes",
+      "citations": [
+        "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/consulta-publica-sobre-impacto-del-entorno-digital-ninos-ninas-adolescentes"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Digital child safety and consultation",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Daniel Borbonet",
+      "role": "Senator",
+      "office": "Senate of Uruguay",
+      "stance": "Supports",
+      "proposition": "Collective development of child digital safety policy"
+    },
+    {
+      "id": "UY-CONSULT-DIGITAL-CHILD-2026-CAMPO",
+      "market": "UY",
+      "instrument": "UY-CONSULT-DIGITAL-CHILD-2026",
+      "date": "2026-06-23",
+      "kind": "Statement",
+      "stage": "Consultation launch",
+      "title": "Maximiliano Campo on child digital safety policy",
+      "summary": "Campo called for policy action directing technology toward education, parenting and child wellbeing, while recognizing potential risks and opportunities in the digital environment.",
+      "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/consulta-publica-sobre-impacto-del-entorno-digital-ninos-ninas-adolescentes",
+      "citations": [
+        "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/consulta-publica-sobre-impacto-del-entorno-digital-ninos-ninas-adolescentes"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Digital child safety and consultation",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Maximiliano Campo",
+      "role": "Representative",
+      "office": "House of Representatives",
+      "stance": "Supports",
+      "proposition": "Collective development of child digital safety policy"
+    },
+    {
+      "id": "UY-CONSULT-DIGITAL-CHILD-2026-GRANA",
+      "market": "UY",
+      "instrument": "UY-CONSULT-DIGITAL-CHILD-2026",
+      "date": "2026-06-23",
+      "kind": "Statement",
+      "stage": "Consultation launch",
+      "title": "Federico Graña on child digital safety policy",
+      "summary": "Graña emphasized evidence and collective responsibility in developing child digital policy. He supported an informed public process covering social networks, video games, recommendation algorithms and AI.",
+      "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/consulta-publica-sobre-impacto-del-entorno-digital-ninos-ninas-adolescentes",
+      "citations": [
+        "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/consulta-publica-sobre-impacto-del-entorno-digital-ninos-ninas-adolescentes"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Digital child safety and consultation",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Federico Graña",
+      "role": "Deputy Minister of Social Development",
+      "office": "Government of Uruguay",
+      "stance": "Supports",
+      "proposition": "Collective development of child digital safety policy"
+    },
+    {
+      "id": "UY-CONSULT-DIGITAL-CHILD-2026-ZUBILLAGA",
+      "market": "UY",
+      "instrument": "UY-CONSULT-DIGITAL-CHILD-2026",
+      "date": "2026-11-23",
+      "kind": "Statement",
+      "stage": "Consultation results event",
+      "title": "Cristina Zubillaga discusses platform responsibility after consultation",
+      "summary": "Zubillaga supported developing platform and content regulation with companies, alongside education, accompaniment and critical thinking. She emphasized listening to children’s experiences as part of the post-consultation policy process.",
+      "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/10000-participaciones-consulta-publica-sobre-ninos-ninos-adolescentes-entorno",
+      "citations": [
+        "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/10000-participaciones-consulta-publica-sobre-ninos-ninos-adolescentes-entorno"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Platform accountability and digital education",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Cristina Zubillaga",
+      "role": "Executive Director",
+      "office": "Agesic",
+      "stance": "Supports",
+      "proposition": "Platform and content regulation with education"
+    },
+    {
+      "id": "EC-CHILD-SOCIAL-BILL-2026-PACHECO",
+      "market": "EC",
+      "instrument": "EC-CHILD-SOCIAL-BILL-2026",
+      "date": "2026-02-24",
+      "kind": "Statement",
+      "stage": "Committee presentation of original proposal",
+      "title": "Katherine Pacheco proposes under-15 social media access restriction",
+      "summary": "Pacheco presented a proposal to restrict social media for under-15s, verify user ages, cancel noncompliant accounts and authorize penalties up to 5% of annual local turnover. The later August first-debate text used different age thresholds; her February position applies to the original proposal.",
+      "url": "https://www.asambleanacional.gob.ec/es/noticia/114077-comision-de-ninez-conocio-sobre-proyecto-de-ley-que",
+      "citations": [
+        "https://www.asambleanacional.gob.ec/es/noticia/114077-comision-de-ninez-conocio-sobre-proyecto-de-ley-que",
+        "https://www.asambleanacional.gob.ec/es/node/119922"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media minimum age and verification",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Katherine Pacheco",
+      "role": "Assembly member",
+      "office": "National Assembly of Ecuador",
+      "stance": "Supports",
+      "proposition": "Original under-15 social media access restriction"
+    },
+    {
+      "id": "GR-SOCIAL-5350-2026-MITSOTAKIS-MAR17",
+      "market": "GR",
+      "instrument": "GR-SOCIAL-5350-2026",
+      "date": "2026-03-17",
+      "kind": "Statement",
+      "stage": "Prime minister policy remarks",
+      "title": "Kyriakos Mitsotakis supports social-media minimum age",
+      "summary": "Mitsotakis advocated an age limit of 15 for social media, citing addictive scrolling and risks to children’s mental health. He discussed platform obligations and the EU Digital Services Act. His remarks outline the government’s policy direction before the subsequent national measure.",
+      "url": "https://www.primeminister.gr/en/2026/03/17/38138",
+      "citations": [
+        "https://www.primeminister.gr/en/2026/03/17/38138"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media minimum age and addictive design",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kyriakos Mitsotakis",
+      "role": "Prime Minister",
+      "office": "Government of Greece",
+      "stance": "Supports",
+      "proposition": "Social media minimum age of 15"
+    },
+    {
+      "id": "GR-SOCIAL-5350-2026-MITSOTAKIS-NOV13",
+      "market": "GR",
+      "instrument": "GR-SOCIAL-5350-2026",
+      "date": "2026-11-13",
+      "kind": "Statement",
+      "stage": "Prime minister implementation remarks",
+      "title": "Kyriakos Mitsotakis discusses enforcement and EU action",
+      "summary": "Mitsotakis discussed the national under-15 measure, indicating that enforcement through legislative penalties would start January 1, 2027. He also favored EU-level action. The remarks distinguish national implementation from the government’s continuing effort to secure wider common European rules.",
+      "url": "https://www.primeminister.gr/en/2026/11/13/39742",
+      "citations": [
+        "https://www.primeminister.gr/en/2026/11/13/39742"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media age restriction and enforcement",
+      "priority": true,
+      "origin": "Historical review · official source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kyriakos Mitsotakis",
+      "role": "Prime Minister",
+      "office": "Government of Greece",
+      "stance": "Supports",
+      "proposition": "Enforcement of national under-15 measure"
+    },
+    {
+      "id": "BR-PL5593-2026-INTRO",
+      "market": "BR",
+      "instrument": "BR-PL5593-2026",
+      "date": "2026-10-20",
+      "kind": "Legislation",
+      "title": "PL 5593/2026: ECA Digital age verification and access safeguards",
+      "stage": "Published proposal",
+      "summary": "Social networks, including messaging-first applications, would prevent under-18 account creation when users can create private servers, rooms or channels without integrated parental supervision. Interactive live-video streaming, expressly including electronic games, would restrict minor access and account creation where voice, text or video interaction lacks real-time content moderation.",
+      "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3dc7461f-fa42-46e9-aa85-0ff9dd90f0a9?disposition=inline&rendition_principal=S&ts=1796993170364",
+      "citations": [
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/175985"
+      ],
+      "topic": "Age assurance and access safeguards",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "priority": true,
+      "origin": "Historical review · official legislative proposal",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "BR-PL5593-2026-REFERRAL",
+      "market": "BR",
+      "instrument": "BR-PL5593-2026",
+      "date": "2026-11-24",
+      "kind": "Legislation",
+      "title": "Senate refers PL 5593/2026 to committees",
+      "stage": "Committee referral",
+      "summary": "Human Rights Committee consideration followed by the Science and Technology Committee; amendments closed December 1.",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175985",
+      "topic": "Legislative progress",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "priority": true,
+      "origin": "Historical review · official legislative record",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "BR-PL5593-2026-RAPPORTEUR",
+      "market": "BR",
+      "instrument": "BR-PL5593-2026",
+      "date": "2026-12-02",
+      "kind": "Legislation",
+      "title": "PL 5593/2026 awaits rapporteur",
+      "stage": "Awaiting rapporteur",
+      "summary": "The Human Rights Committee received no amendments by the deadline; the proposal awaits assignment.",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175985",
+      "topic": "Legislative progress",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "priority": true,
+      "origin": "Historical review · official legislative record",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MX-GAME-CHILD-SAFETY-PEREZ-2026-INTRO",
+      "market": "MX",
+      "instrument": "MX-GAME-CHILD-SAFETY-PEREZ-2026",
+      "date": "2026-10-20",
+      "kind": "Legislation",
+      "title": "Child rights law amendment: video games and digital content (Pérez Gabino initiative)",
+      "stage": "Published proposal",
+      "summary": "Configure known child accounts to reduce exposure to unsuitable content. Disable unsolicited external direct contact and public precise location by default; provide blocking, muting and accessible protective settings. Display age classification and content descriptors clearly in Spanish across physical and digital distribution. Disclose interaction, integrated purchases and paid random rewards; require visible classification before advertising, sale, rental or download.",
+      "url": "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5185573_20261103_1793030148.pdf#page=74",
+      "citations": [
+        "https://www.sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5187432&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS",
+        "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5185573_20261103_1793030148.pdf#page=76",
+        "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5185573_20261103_1793030148.pdf#page=81"
+      ],
+      "topic": "Game monetization and child safety",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "priority": true,
+      "origin": "Historical review · official legislative proposal",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MX-GAME-CHILD-SAFETY-PEREZ-2026-REFERRAL",
+      "market": "MX",
+      "instrument": "MX-GAME-CHILD-SAFETY-PEREZ-2026",
+      "date": "2026-11-09",
+      "kind": "Legislation",
+      "title": "Child safety gaming initiative referred to committee",
+      "stage": "Committee referral",
+      "summary": "The legislative session record confirms referral to the Child and Adolescent Rights Committee for consideration.",
+      "url": "https://www.sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5187432&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS",
+      "topic": "Legislative progress",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "priority": true,
+      "origin": "Historical review · official legislative record",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "BR-POSITION-20250827-ARNS",
+      "market": "BR",
+      "date": "2025-08-27",
+      "speaker": "Flávio Arns",
+      "role": "Legislator",
+      "office": "Federal Senate",
+      "title": "Flávio Arns: ECA Digital child safety and loot box ban",
+      "summary": "As rapporteur, Arns supported restoring the Senate loot box ban and backed age assurance and parental controls. He rejected an automatic access restriction based solely on advisory ratings.",
+      "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/pronunciamento/516259",
+      "citations": [
+        "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/pronunciamento/516259",
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/170017"
+      ],
+      "stance": "Supports",
+      "proposition": "ECA Digital child safety and loot box ban",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Loot boxes",
+      "issueFocus": [
+        "Loot boxes",
+        "Age assurance",
+        "Parental controls"
+      ],
+      "instrument": "BR-ECA-2025",
+      "kind": "Statement",
+      "stage": "Senate plenary debate",
+      "origin": "Historical review · primary source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-POSITION-20250827-BRITO",
+      "market": "BR",
+      "date": "2025-08-27",
+      "speaker": "Augusta Brito",
+      "role": "Legislator",
+      "office": "Federal Senate",
+      "title": "Augusta Brito: ECA Digital loot box prohibition",
+      "summary": "Brito welcomed the restoration of the loot box prohibition and argued that chance-based game features foster addiction among young people. She backed passage of the child safety bill.",
+      "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/pronunciamento/516264",
+      "citations": [
+        "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/pronunciamento/516264",
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/170017"
+      ],
+      "stance": "Supports prohibition",
+      "proposition": "ECA Digital loot box prohibition",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Loot boxes",
+      "issueFocus": [
+        "Loot boxes",
+        "Youth addiction"
+      ],
+      "instrument": "BR-ECA-2025",
+      "kind": "Statement",
+      "stage": "Senate plenary debate",
+      "origin": "Historical review · primary source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-POSITION-20250827-DORINHA",
+      "market": "BR",
+      "date": "2025-08-27",
+      "speaker": "Professora Dorinha Seabra",
+      "role": "Legislator",
+      "office": "Federal Senate",
+      "title": "Professora Dorinha Seabra: ECA Digital regulator design",
+      "summary": "Dorinha backed child protection and objected to a new standalone agency on cost and bureaucracy grounds. She favored coordination through existing authorities, including Anatel, and stronger family and school education about filtering.",
+      "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/pronunciamento/516275",
+      "citations": [
+        "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/pronunciamento/516275",
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/170017"
+      ],
+      "stance": "Opposes standalone agency",
+      "proposition": "Standalone ECA Digital regulator",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Regulator design",
+      "issueFocus": [
+        "Regulator design",
+        "Digital literacy"
+      ],
+      "instrument": "BR-ECA-2025",
+      "kind": "Statement",
+      "stage": "Senate plenary debate",
+      "origin": "Historical review · primary source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-POSITION-20250827-GIRAO",
+      "market": "BR",
+      "date": "2025-08-27",
+      "speaker": "Eduardo Girão",
+      "role": "Legislator",
+      "office": "Federal Senate",
+      "title": "Eduardo Girão: ECA Digital bill",
+      "summary": "Girão welcomed removing monetization from addictive game mechanics but voted against the bill, citing rushed consideration, risks to speech and potential regulatory pressure on startups.",
+      "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/pronunciamento/516282",
+      "citations": [
+        "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/pronunciamento/516282",
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/170017"
+      ],
+      "stance": "Opposes bill",
+      "proposition": "ECA Digital bill",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Loot boxes",
+      "issueFocus": [
+        "Loot boxes",
+        "Legislative scrutiny",
+        "Freedom of expression"
+      ],
+      "instrument": "BR-ECA-2025",
+      "kind": "Statement",
+      "stage": "Senate plenary debate",
+      "origin": "Historical review · primary source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-POSITION-20250827-PORTINHO",
+      "market": "BR",
+      "date": "2025-08-27",
+      "speaker": "Carlos Portinho",
+      "role": "Legislator",
+      "office": "Federal Senate",
+      "title": "Carlos Portinho: ECA Digital bill",
+      "summary": "Portinho favored parent controls, industry self-regulation and age verification. He opposed the bill because of concerns about state oversight and freedom of expression.",
+      "url": "https://legis.senado.leg.br/escriba-servicosweb/sessao/pdf/473499#page=40",
+      "citations": [
+        "https://legis.senado.leg.br/escriba-servicosweb/sessao/pdf/473499#page=40",
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/170017"
+      ],
+      "stance": "Opposes bill",
+      "proposition": "ECA Digital bill",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Parental controls",
+      "issueFocus": [
+        "Parental controls",
+        "Age assurance",
+        "Regulator authority"
+      ],
+      "instrument": "BR-ECA-2025",
+      "kind": "Statement",
+      "stage": "Senate plenary debate",
+      "origin": "Historical review · primary source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-POSITION-20250827-VIEIRA",
+      "market": "BR",
+      "date": "2025-08-27",
+      "speaker": "Alessandro Vieira",
+      "role": "Legislator",
+      "office": "Federal Senate",
+      "title": "Alessandro Vieira: ECA Digital regulator design",
+      "summary": "Vieira explained that establishing the regulator required separate legislation. He indicated that lawmakers could examine timing, costs and possible incorporation in Anatel independently of the child protection bill.",
+      "url": "https://legis.senado.leg.br/escriba-servicosweb/sessao/pdf/473499#page=39",
+      "citations": [
+        "https://legis.senado.leg.br/escriba-servicosweb/sessao/pdf/473499#page=39",
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/170017"
+      ],
+      "stance": "",
+      "proposition": "ECA Digital regulator design",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Regulator design",
+      "issueFocus": [
+        "Regulator design",
+        "Institutional authority"
+      ],
+      "instrument": "BR-ECA-2025",
+      "kind": "Statement",
+      "stage": "Senate plenary debate",
+      "origin": "Historical review · primary source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-POSITION-20250827-PONTES",
+      "market": "BR",
+      "date": "2025-08-27",
+      "speaker": "Astronauta Marcos Pontes",
+      "role": "Legislator",
+      "office": "Federal Senate",
+      "title": "Astronauta Marcos Pontes: Consolidated digital regulator",
+      "summary": "Pontes suggested strengthening one authority to oversee data protection, AI, cybersecurity and child protection rather than creating separate institutions.",
+      "url": "https://legis.senado.leg.br/escriba-servicosweb/sessao/pdf/473499#page=39",
+      "citations": [
+        "https://legis.senado.leg.br/escriba-servicosweb/sessao/pdf/473499#page=39",
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/170017"
+      ],
+      "stance": "Supports consolidated authority",
+      "proposition": "Consolidated digital regulator",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Regulator design",
+      "issueFocus": [
+        "Regulator design",
+        "Digital governance"
+      ],
+      "instrument": "BR-ECA-2025",
+      "kind": "Statement",
+      "stage": "Senate plenary debate",
+      "origin": "Historical review · primary source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-POSITION-20250827-CAMPOS",
+      "market": "BR",
+      "date": "2025-08-27",
+      "speaker": "Jayme Campos",
+      "role": "Legislator",
+      "office": "Federal Senate",
+      "title": "Jayme Campos: ECA Digital bill",
+      "summary": "Campos backed the bill, citing online child sexualization, manipulation of data and exposure to inappropriate material as reasons for stronger protection.",
+      "url": "https://legis.senado.leg.br/escriba-servicosweb/sessao/pdf/473499#page=31",
+      "citations": [
+        "https://legis.senado.leg.br/escriba-servicosweb/sessao/pdf/473499#page=31",
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/170017"
+      ],
+      "stance": "Supports bill",
+      "proposition": "ECA Digital bill",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Harmful content",
+      "issueFocus": [
+        "Harmful content",
+        "Child protection"
+      ],
+      "instrument": "BR-ECA-2025",
+      "kind": "Statement",
+      "stage": "Senate plenary debate",
+      "origin": "Historical review · primary source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-POSITION-20250901-MOURA",
+      "market": "BR",
+      "date": "2025-09-01",
+      "speaker": "Confúcio Moura",
+      "role": "Legislator",
+      "office": "Federal Senate",
+      "title": "Confúcio Moura: Child-directed in-game advertising restrictions",
+      "summary": "Moura supported ECA Digital and proposed complementary restrictions on abusive child-directed advertising in games, including proposed penalties up to R$50 million. He called for greater platform accountability alongside family support.",
+      "url": "https://legis.senado.leg.br/escriba-servicosweb/sessao/pdf/480046#page=8",
+      "citations": [
+        "https://legis.senado.leg.br/escriba-servicosweb/sessao/pdf/480046#page=8"
+      ],
+      "stance": "Supports",
+      "proposition": "Child-directed in-game advertising restrictions",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Child advertising",
+      "issueFocus": [
+        "Child advertising",
+        "Platform accountability"
+      ],
+      "instrument": "BR-ECA-2025",
+      "kind": "Statement",
+      "stage": "Senate plenary debate",
+      "origin": "Historical review · primary source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "VN-POSITION-20260420-HANH",
+      "market": "VN",
+      "date": "2026-04-20",
+      "speaker": "Nguyễn Thị Mỹ Hạnh",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "title": "Nguyễn Thị Mỹ Hạnh: Online game cultural industry tax incentives",
+      "summary": "Hạnh proposed excluding online video games from cultural industry tax support, citing potential adverse effects on young people.",
+      "url": "https://quochoi.vn/tintuc/Pages/tin-doan-dai-bieu-quoc.aspx?ItemID=99510",
+      "citations": [
+        "https://quochoi.vn/tintuc/Pages/tin-doan-dai-bieu-quoc.aspx?ItemID=99510",
+        "https://quochoi.vn/UserControls/Publishing/News/BinhLuan/pFormPrint.aspx?ItemID=99510&UrlListProcess=%2Fcontent%2Ftintuc%2Flists%2Fnews"
+      ],
+      "stance": "Opposes including online games",
+      "proposition": "Online game cultural industry tax incentives",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game industry development",
+      "issueFocus": [
+        "Game industry development",
+        "Tax incentives"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "National Assembly group discussion",
+      "origin": "Historical review · official indexed print record; direct body unavailable",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "VN-POSITION-20260420-VAN",
+      "market": "VN",
+      "date": "2026-04-20",
+      "speaker": "Trần Thị Vân",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "title": "Trần Thị Vân: Online game cultural industry tax incentives",
+      "summary": "Vân argued that properly developed games can promote Vietnamese culture internationally. She proposed a preferential corporate income tax rate of approximately 10% for cultural industries, alongside longer-term support.",
+      "url": "https://quochoi.vn/tintuc/Pages/tin-doan-dai-bieu-quoc.aspx?ItemID=99510",
+      "citations": [
+        "https://quochoi.vn/tintuc/Pages/tin-doan-dai-bieu-quoc.aspx?ItemID=99510",
+        "https://quochoi.vn/UserControls/Publishing/News/BinhLuan/pFormPrint.aspx?ItemID=99510&UrlListProcess=%2Fcontent%2Ftintuc%2Flists%2Fnews"
+      ],
+      "stance": "Supports conditional cultural industry incentives",
+      "proposition": "Online game cultural industry tax incentives",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game industry development",
+      "issueFocus": [
+        "Game industry development",
+        "Tax incentives"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "National Assembly group discussion",
+      "origin": "Historical review · official indexed print record; direct body unavailable",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "ID-POSITION-20250411-PUAN",
+      "market": "ID",
+      "date": "2025-04-11",
+      "speaker": "Puan Maharani",
+      "role": "Legislator",
+      "office": "House of Representatives (Speaker)",
+      "title": "Puan Maharani: Digital literacy and online game fraud prevention",
+      "summary": "Puan urged a national digital literacy effort beginning with families and communities. She highlighted online games as a channel for data theft and fraudulent account sales and supported stronger parental guidance and parliamentary oversight of cybercrime.",
+      "url": "https://emedia.dpr.go.id/news/2025/04/11/puan-literasi-digital-harus-jadi-gerakan-nasional-mulai-dari-keluarga",
+      "citations": [
+        "https://emedia.dpr.go.id/news/2025/04/11/puan-literasi-digital-harus-jadi-gerakan-nasional-mulai-dari-keluarga"
+      ],
+      "stance": "Supports national digital literacy",
+      "proposition": "Digital literacy and online game fraud prevention",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Digital literacy",
+      "issueFocus": [
+        "Digital literacy",
+        "Gaming fraud",
+        "Parental guidance"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · primary source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "ID-POSITION-20261203-SELLY",
+      "market": "ID",
+      "date": "2026-12-03",
+      "speaker": "Selly Andriany Gantina",
+      "role": "Legislator",
+      "office": "House of Representatives",
+      "title": "Selly Andriany Gantina: Child protection in digital content",
+      "summary": "Selly called for legal protections covering digital exploitation of children, especially when parents monetize their children’s content. She identified a need to clarify child protection obligations as the legislature reviewed proposed amendments.",
+      "url": "https://www.dpr.go.id/kegiatan-dpr/berita/Penyusunan-RUU-PA-dan-SPPA-Perlu-Atur-Perlindungan-Anak-di-Platform-Digital-71369",
+      "citations": [
+        "https://www.dpr.go.id/kegiatan-dpr/berita/Penyusunan-RUU-PA-dan-SPPA-Perlu-Atur-Perlindungan-Anak-di-Platform-Digital-71369"
+      ],
+      "stance": "Supports stronger child exploitation protections",
+      "proposition": "Child protection in digital content",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child content monetization",
+      "issueFocus": [
+        "Child content monetization",
+        "Digital exploitation"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · primary source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "MX-POSITION-20260407-DOMINGUEZ",
+      "market": "MX",
+      "date": "2026-04-07",
+      "speaker": "Roberto Ángel Domínguez Rodríguez",
+      "role": "Legislator",
+      "office": "Chamber of Deputies",
+      "title": "Roberto Ángel Domínguez Rodríguez: Child online safety and responsible gaming",
+      "summary": "Domínguez proposed amending the child rights law to promote safe and responsible use of games with social interaction. His focus was education on digital risks across social networks, messaging and games.",
+      "url": "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/04/asun_5073134_20260421_1775654132.pdf#page=6",
+      "citations": [
+        "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/04/asun_5073134_20260421_1775654132.pdf#page=6",
+        "https://sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5076358&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS"
+      ],
+      "stance": "Supports educational safeguards",
+      "proposition": "Child online safety and responsible gaming",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Gaming safety",
+      "issueFocus": [
+        "Gaming safety",
+        "Digital literacy",
+        "Online interactions"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Signed and gazetted legislative proposal",
+      "origin": "Historical review · primary source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "MX-POSITION-20260303-VELAZCO",
+      "market": "MX",
+      "date": "2026-03-03",
+      "speaker": "Aremy Velazco Bautista",
+      "role": "Legislator",
+      "office": "Chamber of Deputies",
+      "title": "Aremy Velazco Bautista: Digital game classification and parental controls",
+      "summary": "Velazco proposed visible game classifications across digital distribution and app stores, notices about parental controls for titles classified for minors, and authority for SEGOB to develop guidelines and precautionary measures.",
+      "url": "https://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Asunto=5026424&Seguimiento=5090391",
+      "citations": [
+        "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/03/asun_5026424_20260303_1773101743.pdf#page=82",
+        "https://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Asunto=5026424&Seguimiento=5090391"
+      ],
+      "stance": "Supports mandatory disclosures",
+      "proposition": "Digital game classification and parental controls",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Age ratings",
+      "issueFocus": [
+        "Age ratings",
+        "Parental controls",
+        "Digital distribution"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Filed legislative proposal",
+      "origin": "Historical review · primary source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "MX-POSITION-20261020-PEREZ",
+      "market": "MX",
+      "date": "2026-10-20",
+      "speaker": "Gildardo Pérez Gabino",
+      "role": "Legislator",
+      "office": "Chamber of Deputies",
+      "title": "Gildardo Pérez Gabino: Child safety in games and digital services",
+      "summary": "Pérez proposed a game and digital platform regime requiring age-appropriate design, parental tools, default purchase restrictions and a prohibition on paid randomized rewards for child accounts even with parental consent. The bill would also impose reporting and risk-documentation duties.",
+      "url": "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5185573_20261103_1793030148.pdf#page=74",
+      "citations": [
+        "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5185573_20261103_1793030148.pdf#page=74",
+        "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5185573_20261103_1793030148.pdf#page=76",
+        "https://www.sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5187432&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS"
+      ],
+      "stance": "Supports binding child safety and monetization restrictions",
+      "proposition": "Child safety in games and digital services",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Loot boxes",
+      "issueFocus": [
+        "Loot boxes",
+        "Safety by design",
+        "Age assurance",
+        "Parental consent"
+      ],
+      "instrument": "MX-GAME-CHILD-SAFETY-PEREZ-2026",
+      "kind": "Statement",
+      "stage": "Signed and gazetted legislative proposal; passage not established",
+      "origin": "Historical review · indexed original legislative proposal",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-POSITION-20261020-HIRAN",
+      "market": "BR",
+      "date": "2026-10-20",
+      "speaker": "Dr. Hiran",
+      "role": "Legislator",
+      "office": "Federal Senate",
+      "title": "Dr. Hiran: PL 5593/2026 age verification and communication safeguards",
+      "summary": "Hiran’s proposal permits facial age estimation as one option. It would restrict unmoderated interactive livestreams, including games, and private communication spaces without integrated parental supervision for minors. School-restricted, institutionally moderated tools receive an exception; the bill limits age data use and mass surveillance.",
+      "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3dc7461f-fa42-46e9-aa85-0ff9dd90f0a9?disposition=inline&rendition_principal=S&ts=1796993170364",
+      "citations": [
+        "https://legis.senado.gov.br/sdleg-getter/documento/download/3dc7461f-fa42-46e9-aa85-0ff9dd90f0a9?disposition=inline&rendition_principal=S&ts=1796993170364",
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/175985"
+      ],
+      "stance": "Supports age verification and access restrictions",
+      "proposition": "PL 5593/2026 age verification and communication safeguards",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Age assurance",
+      "issueFocus": [
+        "Age assurance",
+        "Moderation",
+        "Private communication"
+      ],
+      "instrument": "BR-PL5593-2026",
+      "kind": "Statement",
+      "stage": "Published sponsor bill",
+      "origin": "Historical review · primary source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
     }
   ],
   "corrections": {
@@ -74268,6 +75746,12 @@
       "subject": "Roblox",
       "jurisdiction": "US-OK",
       "reason": "Platform provider action, not individual-level enforcement. Provider lawsuit filed · allegations"
+    },
+    "ZA-FPB-APPLE-PERMIT-2025": {
+      "decision": "include",
+      "subject": "Apple",
+      "jurisdiction": "ZA",
+      "reason": "Named online distributor permit compliance in the annual report; exact resolution date, payment and affected product category unreported."
     }
   },
   "annotations": {

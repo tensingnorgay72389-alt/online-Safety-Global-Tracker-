@@ -6,6 +6,7 @@ type InlinePoint = { text: string; sector?: string; provision?: string }
 export type InlineObligations = {
   label: string
   status: string
+  scope?: string
   tierNote: string
   versionNote: string
   points: InlinePoint[]
@@ -42,6 +43,7 @@ export function inlineObligations(e: Item): InlineObligations | null {
     return {
       label: versioned ? (versionSpecificFuture ? 'Future amendment obligations / provisions · version-specific review' : 'Version-specific obligations / provisions · primary-source review') : 'Key obligations / provisions · primary-source review',
       status,
+      scope: d.scope,
       tierNote: d.tierNote,
       versionNote,
       points: [...d.points].sort((a,b) => order.indexOf(a.sector) - order.indexOf(b.sector)).slice(0,10),
@@ -55,6 +57,7 @@ export function inlineObligations(e: Item): InlineObligations | null {
   if (h?.points.length && h.sources.some(isPrimary)) return {
     label: 'Selected reviewed provisions · partial coverage',
     status,
+    scope: h.scope,
     tierNote: 'Risk tiers and full applicability have not been separately reviewed.',
     versionNote,
     points: h.points.slice(0,10).map(text => ({text})),
@@ -63,6 +66,7 @@ export function inlineObligations(e: Item): InlineObligations | null {
   if (initial?.points.length && law?.source_url && isPrimary(law.source_url)) return {
     label: 'Initial provision review · ' + initial.basis,
     status,
+    scope: initial.scope,
     tierNote: 'Risk-tier coverage requires further review.',
     versionNote,
     points: initial.points.slice(0,10).map(text => ({text})),

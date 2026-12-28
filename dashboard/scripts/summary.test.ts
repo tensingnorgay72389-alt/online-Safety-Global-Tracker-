@@ -15,10 +15,10 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,417);assert.equal(events.length,2724+positionEvidence.length)
+assert.equal(historical.length,422);assert.equal(events.length,2770+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
-assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,137)
+assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,138)
 assert.ok(politics['ece4f904827bfb72e9a0bee8d8e6e8ca'].text.includes('PEGI'))
 console.log('Expanded source-reviewed profiles:',Object.keys(detailedLaws).length,'political records:',Object.keys(politics).length)
 assert.ok(detailedLaws['MX-EDS-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('expressly')))
@@ -214,6 +214,14 @@ assert.ok(futureSummary.versionNote.includes('specifically describe the reviewed
 assert.ok(futureSummary.label.includes('version-specific review'))
 assert.ok(futureSummary.sources.some(p=>p.url.includes('291207')))
 assert.notDeepEqual(futureSummary.points, inlineObligations(existingGame)!.points)
+assert.notEqual(futureSummary.scope, inlineObligations(existingGame)!.scope)
+assert.equal(inlineObligations(existingGame)!.scope,detailedLaws['KR-GAME-7941-2006'].scope)
+assert.ok(detailedLaws['EU-KIDS-2026'].scope.includes('ages 13 to 14'))
+assert.ok(detailedLaws['EU-DSA-2022'].scope.includes('45 million'))
+assert.ok(detailedLaws['AU-OSA-2024'].scope.includes('primarily for online gaming'))
+assert.ok(detailedLaws['UK-OSA-UNDER16-DRAFT-2027'].scope.includes('notification, not coverage'))
+assert.ok(detailedLaws['TH-DPS-2565'].scope.includes('5,000 monthly users'))
+
 const futurePromulgation = byID.get('KR-GAME-7941-2006@22085')!
 assert.deepEqual(inlineObligations(futurePromulgation)?.points, futureSummary.points)
 assert.ok(inlineObligations(futurePromulgation)!.label.includes('Future amendment obligations'))
@@ -434,3 +442,14 @@ assert.equal(byID.get('LA-CYBER87-2025@2026-03-20')?.stage,'Gazette publication'
 assert.ok(byID.get('KH-NA-SUDARY-COP-20261105')?.summary.includes('parliamentary roundtable'))
 assert.equal(related(byID.get('KH-NA-SUDARY-COP-20261105')!).length,0)
 assert.ok(byID.get('KH-NA-VANNARITH-AI-20261027')?.summary.includes('human judgment'))
+
+// December 28 expanded evidence: separate proposals, exact media Q&A, and source-limited scopes.
+assert.equal(byID.get('NZ-LOOTBOX-FLEMING-20260728')?.instrument,'')
+assert.equal(byID.get('NZ-LOOTBOX-LEARY-20260728')?.instrument,'')
+assert.ok(detailedLaws['BR-PL5593-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('real-time content moderation')))
+assert.ok(detailedLaws['MX-GAME-CHILD-SAFETY-PEREZ-2026'].tierNote.includes('HTTP 503'))
+assert.ok(detailedLaws['CO-PL551-2026-CONVERSATIONAL-AI'].scope.includes('dialogue'))
+assert.equal(related(byID.get('KR-POSITION-20261012-KIM')!).filter(e=>e.kind==='Response').map(e=>e.id).join(','),'KR-POSITION-20261012-SEO-KIM')
+assert.equal(related(byID.get('KR-POSITION-20261012-JUNG-JUNHO')!).filter(e=>e.kind==='Response').map(e=>e.id).join(','),'KR-POSITION-20261012-SEO-JUNG')
+assert.equal(related(byID.get('KR-POSITION-20261012-JUNG-YEONWOOK')!).filter(e=>e.kind==='Response').map(e=>e.id).join(','),'KR-POSITION-20261012-SEO-YEONWOOK')
+assert.ok(!byID.get('ZA-FPB-APPLE-PERMIT-2025')?.sectors.includes('Video games'))

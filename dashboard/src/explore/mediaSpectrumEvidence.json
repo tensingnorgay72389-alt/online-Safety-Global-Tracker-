@@ -1520,5 +1520,451 @@
       "Social media advertising",
       "Arabic-language content"
     ]
+  },
+  {
+    "id": "KR-POSITION-20261012-KIM",
+    "market": "KR",
+    "date": "2026-10-12",
+    "speaker": "Kim Jae-won",
+    "role": "Legislator",
+    "office": "National Assembly committee",
+    "title": "Kim Jae-won: Overseas game provider domestic representative threshold",
+    "summary": "Kim questioned the calculation of local representative thresholds per title rather than publisher. He said only 40 of 277 foreign providers receiving corrective requests in three years met the threshold and sought stronger coverage.",
+    "url": "https://m.kukinews.com/article/view/kuk202610120160",
+    "citations": [
+      "https://m.kukinews.com/article/view/kuk202610120160",
+      "https://gameshot.net/common/con_view.php?code=GA6acc9e8595bef"
+    ],
+    "stance": "Supports closing regulatory gap",
+    "proposition": "Overseas game provider domestic representative threshold",
+    "sectors": [
+      "Video games"
+    ],
+    "topic": "Foreign platform accountability",
+    "issueFocus": [
+      "Foreign platform accountability",
+      "Local representative"
+    ],
+    "instrument": "KR-GAME-7941-2006",
+    "kind": "Question",
+    "stage": "Reported parliamentary audit",
+    "origin": "Historical review · attributed media reporting",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-report"
+  },
+  {
+    "id": "KR-POSITION-20261012-SEO-KIM",
+    "market": "KR",
+    "date": "2026-10-12",
+    "speaker": "Seo Tae-geon",
+    "role": "Regulator",
+    "office": "Game Rating and Administration Committee",
+    "title": "Seo Tae-geon: Overseas game provider domestic representative threshold",
+    "summary": "Seo acknowledged limits on action against recurring violations and undertook to consult the Culture Ministry on regulatory and enforcement improvements.",
+    "url": "https://m.kukinews.com/article/view/kuk202610120160",
+    "citations": [
+      "https://m.kukinews.com/article/view/kuk202610120160",
+      "https://gameshot.net/common/con_view.php?code=GA6acc9e8595bef"
+    ],
+    "stance": "Acknowledges legal enforcement gap",
+    "proposition": "Overseas game provider domestic representative threshold",
+    "sectors": [
+      "Video games"
+    ],
+    "topic": "Foreign platform accountability",
+    "issueFocus": [
+      "Foreign platform accountability",
+      "Legal enforcement gap"
+    ],
+    "instrument": "KR-GAME-7941-2006",
+    "kind": "Response",
+    "stage": "Reported parliamentary audit",
+    "origin": "Historical review · attributed media reporting",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-report",
+    "target": "KR-POSITION-20261012-KIM"
+  },
+  {
+    "id": "KR-POSITION-20261012-JUNG-JUNHO",
+    "market": "KR",
+    "date": "2026-10-12",
+    "speaker": "Jung Jun-ho",
+    "role": "Legislator",
+    "office": "National Assembly committee",
+    "title": "Jung Jun-ho: Loot box inspector staffing",
+    "summary": "Jung questioned why only 18 of 24 funded loot box inspection positions were filled and criticized short-term staffing for disrupting enforcement continuity. He asked for stable specialist staffing.",
+    "url": "https://gameshot.net/common/con_view.php?code=GA6acc9e8595bef",
+    "citations": [
+      "https://gameshot.net/common/con_view.php?code=GA6acc9e8595bef",
+      "https://m.kukinews.com/article/view/kuk202610120160"
+    ],
+    "stance": "Supports additional permanent oversight capacity",
+    "proposition": "Loot box inspector staffing",
+    "sectors": [
+      "Video games"
+    ],
+    "topic": "Loot boxes",
+    "issueFocus": [
+      "Loot boxes",
+      "Regulatory staffing"
+    ],
+    "instrument": "KR-GAME-7941-2006",
+    "kind": "Question",
+    "stage": "Reported parliamentary audit",
+    "origin": "Historical review · attributed media reporting",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-report"
+  },
+  {
+    "id": "KR-POSITION-20261012-SEO-JUNG",
+    "market": "KR",
+    "date": "2026-10-12",
+    "speaker": "Seo Tae-geon",
+    "role": "Regulator",
+    "office": "Game Rating and Administration Committee",
+    "title": "Seo Tae-geon: Loot box inspector staffing",
+    "summary": "Seo said he would discuss budgets and permanent staffing with relevant ministries and report back.",
+    "url": "https://gameshot.net/common/con_view.php?code=GA6acc9e8595bef",
+    "citations": [
+      "https://gameshot.net/common/con_view.php?code=GA6acc9e8595bef"
+    ],
+    "stance": "Commits to staffing and budget discussions",
+    "proposition": "Loot box inspector staffing",
+    "sectors": [
+      "Video games"
+    ],
+    "topic": "Loot boxes",
+    "issueFocus": [
+      "Loot boxes",
+      "Regulatory staffing"
+    ],
+    "instrument": "KR-GAME-7941-2006",
+    "kind": "Response",
+    "stage": "Reported parliamentary audit",
+    "origin": "Historical review · attributed media reporting",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-report",
+    "target": "KR-POSITION-20261012-JUNG-JUNHO"
+  },
+  {
+    "id": "KR-POSITION-20261012-JUNG-YEONWOOK",
+    "market": "KR",
+    "date": "2026-10-12",
+    "speaker": "Jung Yeon-wook",
+    "role": "Legislator",
+    "office": "National Assembly committee",
+    "title": "Jung Yeon-wook: Unlawful cash conversion in rated games",
+    "summary": "Jung questioned follow-up enforcement against unlawful cash conversion in rated sports-prediction games. He requested a review of 88 rated titles and targeted monitoring of higher-risk products.",
+    "url": "https://www.gamey.kr/news/articleView.html?idxno=3019133",
+    "citations": [
+      "https://www.gamey.kr/news/articleView.html?idxno=3019133"
+    ],
+    "stance": "Supports targeted enforcement",
+    "proposition": "Unlawful cash conversion in rated games",
+    "sectors": [
+      "Video games"
+    ],
+    "topic": "Game monetization",
+    "issueFocus": [
+      "Game monetization",
+      "Unlawful cash conversion"
+    ],
+    "instrument": "KR-GAME-7941-2006",
+    "kind": "Question",
+    "stage": "Reported parliamentary audit",
+    "origin": "Historical review · attributed media reporting",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-report"
+  },
+  {
+    "id": "KR-POSITION-20261012-SEO-YEONWOOK",
+    "market": "KR",
+    "date": "2026-10-12",
+    "speaker": "Seo Tae-geon",
+    "role": "Regulator",
+    "office": "Game Rating and Administration Committee",
+    "title": "Seo Tae-geon: Unlawful cash conversion in rated games",
+    "summary": "Seo acknowledged inadequate follow-up, undertook to examine the 88 titles and proposed coordination with investigative authorities.",
+    "url": "https://www.gamey.kr/news/articleView.html?idxno=3019133",
+    "citations": [
+      "https://www.gamey.kr/news/articleView.html?idxno=3019133"
+    ],
+    "stance": "Commits to review",
+    "proposition": "Unlawful cash conversion in rated games",
+    "sectors": [
+      "Video games"
+    ],
+    "topic": "Game monetization",
+    "issueFocus": [
+      "Game monetization",
+      "Enforcement follow-up"
+    ],
+    "instrument": "KR-GAME-7941-2006",
+    "kind": "Response",
+    "stage": "Reported parliamentary audit",
+    "origin": "Historical review · attributed media reporting",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-report",
+    "target": "KR-POSITION-20261012-JUNG-YEONWOOK"
+  },
+  {
+    "id": "PH-POSITION-20260324-HONTIVEROS",
+    "market": "PH",
+    "date": "2026-03-24",
+    "speaker": "Risa Hontiveros",
+    "role": "Legislator",
+    "office": "Senate",
+    "title": "Risa Hontiveros: Risk-based online game safeguards",
+    "summary": "Hontiveros filed a resolution seeking a Senate inquiry into online games. She proposed mandatory age verification and safety standards, emphasizing evidence-based safeguards and digital literacy.",
+    "url": "https://mb.com.ph/2026/03/24/hontiveros-seeks-senate-probe-into-roblox-other-online-games",
+    "citations": [
+      "https://mb.com.ph/2026/03/24/hontiveros-seeks-senate-probe-into-roblox-other-online-games"
+    ],
+    "stance": "Supports targeted safeguards",
+    "proposition": "Risk-based online game safeguards",
+    "sectors": [
+      "Video games",
+      "Social media"
+    ],
+    "topic": "Age assurance",
+    "issueFocus": [
+      "Age assurance",
+      "Child safety",
+      "Gaming platforms"
+    ],
+    "instrument": "",
+    "kind": "Statement",
+    "stage": "Attributed media report",
+    "origin": "Historical review · attributed media reporting",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-report"
+  },
+  {
+    "id": "PH-POSITION-20260414-HONTIVEROS",
+    "market": "PH",
+    "date": "2026-04-14",
+    "speaker": "Risa Hontiveros",
+    "role": "Legislator",
+    "office": "Senate",
+    "title": "Risa Hontiveros: Online game platform accountability",
+    "summary": "Hontiveros called for gaming platforms to bear responsibility for safeguarding children. She advocated rights-based platform standards and framed online protection as a provider accountability issue.",
+    "url": "https://businessmirror.com.ph/2026/04/14/senator-pushes-stricter-accountability-among-digital-gaming-platforms/",
+    "citations": [
+      "https://businessmirror.com.ph/2026/04/14/senator-pushes-stricter-accountability-among-digital-gaming-platforms/"
+    ],
+    "stance": "Supports binding platform safety duties",
+    "proposition": "Online game platform accountability",
+    "sectors": [
+      "Video games",
+      "Social media"
+    ],
+    "topic": "Gaming platform accountability",
+    "issueFocus": [
+      "Gaming platform accountability",
+      "Child safety"
+    ],
+    "instrument": "",
+    "kind": "Statement",
+    "stage": "Attributed media report",
+    "origin": "Historical review · attributed media reporting",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-report"
+  },
+  {
+    "id": "PH-POSITION-20260917-HONTIVEROS",
+    "market": "PH",
+    "date": "2026-09-17",
+    "speaker": "Risa Hontiveros",
+    "role": "Legislator",
+    "office": "Senate",
+    "title": "Risa Hontiveros: Roblox local representation",
+    "summary": "Hontiveros urged Roblox to provide Philippine-based legal representatives and strengthen protections against grooming. She also raised interoperability with the national identification system for age assurance.",
+    "url": "https://mb.com.ph/2026/09/17/hontiveros-urges-roblox-to-send-philippine-based-legal-representatives",
+    "citations": [
+      "https://mb.com.ph/2026/09/17/hontiveros-urges-roblox-to-send-philippine-based-legal-representatives"
+    ],
+    "stance": "Supports local accountability",
+    "proposition": "Roblox local representation",
+    "sectors": [
+      "Video games",
+      "Social media"
+    ],
+    "topic": "Local representative",
+    "issueFocus": [
+      "Local representative",
+      "Grooming",
+      "Age assurance"
+    ],
+    "instrument": "",
+    "kind": "Statement",
+    "stage": "Attributed media report",
+    "origin": "Historical review · attributed media reporting",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-report"
+  },
+  {
+    "id": "PH-POSITION-20261008-HONTIVEROS",
+    "market": "PH",
+    "date": "2026-10-08",
+    "speaker": "Risa Hontiveros",
+    "role": "Legislator",
+    "office": "Senate",
+    "title": "Risa Hontiveros: SMART Kids Act under-18 restrictions",
+    "summary": "Hontiveros dissented from the bill’s under-18 restriction. She favored graduated age protections, privacy controls, restrictions on adult contact, targeted advertising and addictive design, and a possible lower age threshold.",
+    "url": "https://mb.com.ph/2026/10/08/senate-oks-bill-restricting-minors-from-high-risk-digital-platforms-meta-roblox",
+    "citations": [
+      "https://mb.com.ph/2026/10/08/senate-oks-bill-restricting-minors-from-high-risk-digital-platforms-meta-roblox"
+    ],
+    "stance": "Opposes under-18 restriction",
+    "proposition": "SMART Kids Act under-18 restrictions",
+    "sectors": [
+      "Video games",
+      "Social media"
+    ],
+    "topic": "Access restriction",
+    "issueFocus": [
+      "Access restriction",
+      "Safety by design",
+      "Targeted advertising"
+    ],
+    "instrument": "PH-SBN-20-2424",
+    "kind": "Statement",
+    "stage": "Attributed media report",
+    "origin": "Historical review · attributed media reporting",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-report"
+  },
+  {
+    "id": "PH-POSITION-20260627-MARCOLETA",
+    "market": "PH",
+    "date": "2026-06-27",
+    "speaker": "Rodante Marcoleta",
+    "role": "Legislator",
+    "office": "Senate",
+    "title": "Rodante Marcoleta: Evidence-based age-restricted game oversight",
+    "summary": "Marcoleta cautioned against attributing real-world violence directly to games without evidence. He urged the DICT and CICC to review existing restrictions on access to age-inappropriate content.",
+    "url": "https://mb.com.ph/2026/06/27/marcoleta-frowns-over-fellow-senators-rush-to-blame-video-game-for-tacloban-school-shooting",
+    "citations": [
+      "https://mb.com.ph/2026/06/27/marcoleta-frowns-over-fellow-senators-rush-to-blame-video-game-for-tacloban-school-shooting"
+    ],
+    "stance": "Supports review of existing rules",
+    "proposition": "Evidence-based age-restricted game oversight",
+    "sectors": [
+      "Video games",
+      "Social media"
+    ],
+    "topic": "Age ratings",
+    "issueFocus": [
+      "Age ratings",
+      "Evidence-based regulation"
+    ],
+    "instrument": "",
+    "kind": "Statement",
+    "stage": "Attributed media report",
+    "origin": "Historical review · attributed media reporting",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-report"
+  },
+  {
+    "id": "PH-POSITION-20260628-GATCHALIAN",
+    "market": "PH",
+    "date": "2026-06-28",
+    "speaker": "Sherwin Gatchalian",
+    "role": "Legislator",
+    "office": "Senate",
+    "title": "Sherwin Gatchalian: Social media and game access restrictions for minors",
+    "summary": "Gatchalian called for prioritizing a proposed social media ban for children aged 16 and below. He also favored covering online games with violent material and referenced Roblox.",
+    "url": "https://mb.com.ph/2026/06/28/gatchalian-proposed-social-media-ban-for-minors-should-be-priority",
+    "citations": [
+      "https://mb.com.ph/2026/06/28/gatchalian-proposed-social-media-ban-for-minors-should-be-priority"
+    ],
+    "stance": "Supports",
+    "proposition": "Social media and game access restrictions for minors",
+    "sectors": [
+      "Video games",
+      "Social media"
+    ],
+    "topic": "Access restriction",
+    "issueFocus": [
+      "Access restriction",
+      "Age ratings"
+    ],
+    "instrument": "",
+    "kind": "Statement",
+    "stage": "Attributed media report",
+    "origin": "Historical review · attributed media reporting",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-report"
+  },
+  {
+    "id": "PH-POSITION-20260827-AGUDA",
+    "market": "PH",
+    "date": "2026-08-27",
+    "speaker": "Henry Aguda",
+    "role": "Government minister",
+    "office": "Department of Information and Communications Technology",
+    "title": "Henry Aguda: Platform child safety commitments",
+    "summary": "Aguda said Meta and Roblox agreed to measures covering local presence, age verification, cooperation with law enforcement and faster harmful content removal. These are reported negotiated commitments.",
+    "url": "https://www.reuters.com/world/asia-pacific/meta-roblox-agree-child-safety-measures-sought-by-philippines-minister-says-2026-08-27/",
+    "citations": [
+      "https://www.reuters.com/world/asia-pacific/meta-roblox-agree-child-safety-measures-sought-by-philippines-minister-says-2026-08-27/"
+    ],
+    "stance": "",
+    "proposition": "Platform child safety commitments",
+    "sectors": [
+      "Social media",
+      "Video games"
+    ],
+    "topic": "Age assurance",
+    "issueFocus": [
+      "Age assurance",
+      "Local representation",
+      "Platform cooperation"
+    ],
+    "instrument": "",
+    "kind": "Statement",
+    "stage": "Attributed media report",
+    "origin": "Historical review · attributed media reporting",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-report"
   }
 ]

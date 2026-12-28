@@ -666,6 +666,7 @@ type HistoryProfile = {
   sector: string
   sources: string[]
   points: string[]
+  scope?: string
   context: string[]
   evidence: string
   deadline?: string
