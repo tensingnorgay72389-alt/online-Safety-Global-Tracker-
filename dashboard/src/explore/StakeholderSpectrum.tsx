@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { actorCategories, actorCategory, directory, events, instruments, isPrimary, namedStakeholders, weeklyMarkets, people, related, type Item, type Actor } from './model'
-import { availablePropositions, spectrumBands, spectrumRows, type SpectrumBand } from './spectrumModel'
+import { availablePropositions, spectrumBands, spectrumRows, positionInstrument, type SpectrumBand } from './spectrumModel'
 import { politics, verifiedGovernmentLinks } from './reviewedSummaries'
 import AuditedSource from './SourceLink'
 import './stakeholderSpectrum.css'
@@ -19,9 +19,9 @@ export default function StakeholderSpectrum({market}: {market: string}) {
   const roster = useMemo(() => namedStakeholders().filter(a => a.market === market), [market])
   const rows = useMemo(() => events.filter(e => e.market === market), [market])
   const rosterIds = useMemo(() => new Set(roster.map(a => a.id)), [roster])
-  const instrumentOptions = useMemo(() => [...new Set(rows.filter(e => rosterIds.has(e.actor) && e.instrument && instruments.has(e.instrument)).map(e=>e.instrument))].map(id=>[id,instruments.get(id)!.name] as const).sort((a,b)=>a[1].localeCompare(b[1])), [rows,rosterIds])
+  const instrumentOptions = useMemo(() => [...new Set(rows.filter(e => rosterIds.has(e.actor) && positionInstrument(e) && instruments.has(positionInstrument(e))).map(positionInstrument))].map(id=>[id,instruments.get(id)!.name] as const).sort((a,b)=>a[1].localeCompare(b[1])), [rows,rosterIds])
   const selectedInstrument = instrumentOptions.some(([id])=>id===instrument) ? instrument : ''
-  const scoped = selectedInstrument ? rows.filter(e=>e.instrument===selectedInstrument) : rows
+  const scoped = selectedInstrument ? rows.filter(e=>positionInstrument(e)===selectedInstrument) : rows
   const options = availablePropositions(scoped, rosterIds, instruments, isPrimary)
   const proposition = options.find(x => x.id === choice) || options[0]
   const filtered = role ? roster.filter(a => actorCategory(a) === role) : roster
@@ -103,7 +103,7 @@ function IssueFocus({actors,rows,market,selectedInstrument}:{actors:Actor[];rows
       {items.map(e=><article key={e.id} className="spectrum-focus-record">
         <small>{e.date} · {e.kind} · {e.topic || e.issue || 'Issue requires classification'}</small>
         <strong>{e.title}</strong>
-        {e.instrument && !selectedInstrument && <Link to={'/explore/law/'+encodeURIComponent(e.instrument)}>{instruments.get(e.instrument)?.name || e.instrument} →</Link>}
+        {positionInstrument(e) && !selectedInstrument && <Link to={'/explore/law/'+encodeURIComponent(positionInstrument(e))}>{instruments.get(positionInstrument(e))?.name || positionInstrument(e)} →</Link>}
         <p>{politics[e.id]?.text || e.summary || e.proposition || 'No reviewed summary yet.'}</p>
         {e.issueFocus?.length ? <p><b>Issue focus:</b> {e.issueFocus.join(' · ')}</p>:null}{e.addressee&&<p><b>Addressee:</b> {e.addressee}</p>}{e.requestedAction&&<p><b>Requested action / clarification:</b> {e.requestedAction}</p>}{e.kind==='Question' ? <small>Scrutiny / unclassified stance · addressee only as stated in the recorded question or source</small> : <small>{e.stance || 'Unclassified stance'}</small>}
         {evidenceSource(e)}

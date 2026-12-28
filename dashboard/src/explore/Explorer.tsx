@@ -445,6 +445,7 @@ function Entry({ e, deadline = false, expandObligations = false }: { e: Item; de
               label={'Instrument · ' + instruments.get(e.instrument)?.name}
             />
           )}
+          {e.relatedInstrument && !e.instrument && <Go view="law" id={e.relatedInstrument} label={'Related instrument · '+(instruments.get(e.relatedInstrument)?.name||e.relatedInstrument)} />}
           <Source url={e.url} />
         </div>
         <small>

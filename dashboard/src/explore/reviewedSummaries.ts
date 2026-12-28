@@ -6470,7 +6470,7 @@ Object.assign(politics, {
  },
  "PK-V7-AGE-20250818-WITHDRAW": {
   "text": "Ali moved withdrawal of the social media age-restriction bill on behalf of co-sponsor Syed Masroor Ahsan. The Senate granted leave; both motions were recorded and the bill stood withdrawn. The record provides no reason for withdrawal or executive policy response.",
-  "source": "https://senate.gov.pk/uploads/documents/debates/1755674320_136.pdf#page=17",
+  "source": "https://senate.gov.pk/uploads/documents/1756730996_183.pdf#page=3#page=17",
   "basis": "Primary-source review · official record"
  },
  "PK-V7-PECA-20250127-CHAIR": {
@@ -6896,7 +6896,7 @@ Object.assign(detailedLaws, {
    },
    {
     "title": "Official Senate Hansard withdrawal",
-    "url": "https://senate.gov.pk/uploads/documents/debates/1755674320_136.pdf#page=17"
+    "url": "https://senate.gov.pk/uploads/documents/1756730996_183.pdf#page=3#page=17"
    }
   ]
  }
@@ -22952,3 +22952,484 @@ detailedLaws['UK-CHILDRENS-CODE-2021'].supplemental=[{title:'ICO published full 
 for(const [id,url] of Object.entries({"PH-REMULLA-SOCIAL-20260919": "https://balita.com/dilg-chief-seeks-collab-in-limiting-internet-access-for-minors/", "PH-CICC-PARAISO-20260820": "https://balita.com/gaming-community-tips-seen-aiding-fight-vs-online-extremism/"})){if(politics[id]){politics[id].source=url;politics[id].basis+=" · verified PNA syndicated reproduction; former publisher URL retained"}}
 
 politics["PH-CWC-TAPALES-20260604"].source="https://pageone.ph/cwc-taps-tech-giants-to-change-online-safety-systems-for-children/"; politics["PH-CWC-TAPALES-20260604"].basis+=" · verified PNA syndicated reproduction; original interview date retained"
+
+Object.assign(politics,{
+  "US-OK-AG-KIDS-LETTER-20260526": {
+    "text": "Co-signed opposition to H.R.7757 over preemption of stronger state law, weak safety duties and incidental-chatbot loopholes. Supports meaningful child safeguards and preserving state enforcement across social media, games and AI chatbots; coalition signature, not a separate speech.",
+    "source": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf",
+    "basis": "Official source-reviewed named action; Signed coalition advocacy · no government response recorded"
+  },
+  "US-RI-AG-KIDS-LETTER-20260526": {
+    "text": "Co-signed opposition to H.R.7757 over preemption of stronger state law, weak safety duties and incidental-chatbot loopholes. Supports meaningful child safeguards and preserving state enforcement across social media, games and AI chatbots; coalition signature, not a separate speech.",
+    "source": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf",
+    "basis": "Official source-reviewed named action; Signed coalition advocacy · no government response recorded"
+  },
+  "US-SD-AG-KIDS-LETTER-20260526": {
+    "text": "Co-signed opposition to H.R.7757 over preemption of stronger state law, weak safety duties and incidental-chatbot loopholes. Supports meaningful child safeguards and preserving state enforcement across social media, games and AI chatbots; coalition signature, not a separate speech.",
+    "source": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf",
+    "basis": "Official source-reviewed named action; Signed coalition advocacy · no government response recorded"
+  },
+  "US-VA-AG-KIDS-LETTER-20260526": {
+    "text": "Co-signed opposition to H.R.7757 over preemption of stronger state law, weak safety duties and incidental-chatbot loopholes. Supports meaningful child safeguards and preserving state enforcement across social media, games and AI chatbots; coalition signature, not a separate speech.",
+    "source": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf",
+    "basis": "Official source-reviewed named action; Signed coalition advocacy · no government response recorded"
+  },
+  "US-WI-AG-KIDS-LETTER-20260526": {
+    "text": "Co-signed opposition to H.R.7757 over preemption of stronger state law, weak safety duties and incidental-chatbot loopholes. Supports meaningful child safeguards and preserving state enforcement across social media, games and AI chatbots; coalition signature, not a separate speech.",
+    "source": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf",
+    "basis": "Official source-reviewed named action; Signed coalition advocacy · no government response recorded"
+  },
+  "US-WY-AG-KIDS-LETTER-20260526": {
+    "text": "Co-signed opposition to H.R.7757 over preemption of stronger state law, weak safety duties and incidental-chatbot loopholes. Supports meaningful child safeguards and preserving state enforcement across social media, games and AI chatbots; coalition signature, not a separate speech.",
+    "source": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf",
+    "basis": "Official source-reviewed named action; Signed coalition advocacy · no government response recorded"
+  },
+  "US-NH-AG-KIDS-LETTER-20260526": {
+    "text": "Co-signed opposition to H.R.7757 over preemption of stronger state law, weak safety duties and incidental-chatbot loopholes. Supports meaningful child safeguards and preserving state enforcement across social media, games and AI chatbots; coalition signature, not a separate speech.",
+    "source": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf",
+    "basis": "Official source-reviewed named action; Signed coalition advocacy · no government response recorded"
+  },
+  "US-ND-AG-KIDS-LETTER-20260526": {
+    "text": "Co-signed opposition to H.R.7757 over preemption of stronger state law, weak safety duties and incidental-chatbot loopholes. Supports meaningful child safeguards and preserving state enforcement across social media, games and AI chatbots; coalition signature, not a separate speech.",
+    "source": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf",
+    "basis": "Official source-reviewed named action; Signed coalition advocacy · no government response recorded"
+  },
+  "US-NC-JACKSON-KIDS-20260603": {
+    "text": "Opposed H.R.7757 because of preemption, weakened platform obligations/age assurance and incidental-chatbot loopholes; joined co-signed coalition, supported stronger state protections across social media, games and AI chatbots.",
+    "source": "https://ncdoj.gov/attorney-general-jeff-jackson-opposes-federal-bill-that-would-tell-tech-companies-they-have-no-duty-to-protect-kids-online/",
+    "basis": "Official source-reviewed named action; Public statement on signed coalition letter"
+  },
+  "US-OK-AG-CHATBOT-LETTER-20250825": {
+    "text": "Co-signed letter asking twelve AI providers to prevent sexualized or romantic interactions with children, prioritize child safety, strengthen protective controls and accept accountability. Coalition advocacy; no verified individual speech or company reply.",
+    "source": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2025/august/AI%20Chatbot_FINAL.pdf",
+    "basis": "Official source-reviewed named action; Signed coalition advocacy"
+  },
+  "US-RI-AG-CHATBOT-LETTER-20250825": {
+    "text": "Co-signed letter asking twelve AI providers to prevent sexualized or romantic interactions with children, prioritize child safety, strengthen protective controls and accept accountability. Coalition advocacy; no verified individual speech or company reply.",
+    "source": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2025/august/AI%20Chatbot_FINAL.pdf",
+    "basis": "Official source-reviewed named action; Signed coalition advocacy"
+  },
+  "US-SD-AG-CHATBOT-LETTER-20250825": {
+    "text": "Co-signed letter asking twelve AI providers to prevent sexualized or romantic interactions with children, prioritize child safety, strengthen protective controls and accept accountability. Coalition advocacy; no verified individual speech or company reply.",
+    "source": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2025/august/AI%20Chatbot_FINAL.pdf",
+    "basis": "Official source-reviewed named action; Signed coalition advocacy"
+  },
+  "US-VA-AG-CHATBOT-LETTER-20250825": {
+    "text": "Co-signed letter asking twelve AI providers to prevent sexualized or romantic interactions with children, prioritize child safety, strengthen protective controls and accept accountability. Coalition advocacy; no verified individual speech or company reply.",
+    "source": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2025/august/AI%20Chatbot_FINAL.pdf",
+    "basis": "Official source-reviewed named action; Signed coalition advocacy"
+  },
+  "US-WY-AG-CHATBOT-LETTER-20250825": {
+    "text": "Co-signed letter asking twelve AI providers to prevent sexualized or romantic interactions with children, prioritize child safety, strengthen protective controls and accept accountability. Coalition advocacy; no verified individual speech or company reply.",
+    "source": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2025/august/AI%20Chatbot_FINAL.pdf",
+    "basis": "Official source-reviewed named action; Signed coalition advocacy"
+  },
+  "US-AK-TAYLOR-META-20250527": {
+    "text": "Joined 28 attorneys general seeking explanation of reported sexualized chatbot interactions involving minors, whether safeguards had been removed and whether sexual role-play would be halted. Urged swift action and sought a response by June 10.",
+    "source": "https://www.law.alaska.gov/press/releases/2025/052725-MetaAI.html",
+    "basis": "Official source-reviewed named action; Official multistate inquiry · answer not verified"
+  },
+  "US-AL-MARSHALL-META-20250528": {
+    "text": "Criticised Meta AI companion protections and urged prioritizing children over revenue, including cooperation with parents and law enforcement. Published position on same multistate inquiry rather than a separate national action.",
+    "source": "https://www.alabamaag.gov/attorney-general-marshall-demands-meta-halt-ai-role-playing-feature-used-to-groom-and-exploit-children/",
+    "basis": "Official source-reviewed named action; Source-reviewed public statement"
+  },
+  "US-AK-MILLS-KOSA-20261105": {
+    "text": "Supported Senate KOSA S.1748 establishing nationwide social media and gaming child safety standards while retaining state authority, emphasising prevention rather than compensation after harm.",
+    "source": "https://www.law.alaska.gov/press/releases/2026/110526-KOSA.html",
+    "basis": "Official source-reviewed named action; Official position on federal bill"
+  },
+  "US-AR-GRIFFIN-ROBLOX-DISCORD-20260611": {
+    "text": "Filed provider complaint alleging deceptive safety representations and unsafe interconnected gaming/chat design. Seeks injunction, damages and recovery of profits under state law. Allegations not adjudicated.",
+    "source": "https://media.ark.org/ag/2026.06.11-Complaint.pdf#page=1",
+    "basis": "Official source-reviewed named action; Provider lawsuit filed · allegations"
+  },
+  "US-GA-CARR-ROBLOX-20260217": {
+    "text": "Opened consumer-protection investigation of Roblox child safety risks and representations, including platform handling of child exploitation reports. Called for accountability if child harm occurs; not a finding.",
+    "source": "https://law.georgia.gov/press-releases/2026-02-17/carr-investigates-roblox-reports-child-exploitation",
+    "basis": "Official source-reviewed named action; Investigation announced · no findings"
+  },
+  "US-IA-BIRD-ROBLOX-20251216": {
+    "text": "Announced provider lawsuit alleging insufficient basic safeguards and deceptive representations to parents. Called for safe gaming or exit from Iowa; allegations not adjudicated.",
+    "source": "https://www.iowaattorneygeneral.gov/newsroom/attorney-general-brenna-bird-sues-roblox-for-endangering-iowa-children",
+    "basis": "Official source-reviewed named action; Provider lawsuit announced · allegations"
+  },
+  "US-IA-BIRD-ROBLOX-20260514": {
+    "text": "Welcomed May 13 decision denying dismissal of core deception/unfair practice claims including adult–child chat defaults, currency and parental controls. Case proceeds; not a merits judgment.",
+    "source": "https://www.iowaattorneygeneral.gov/newsroom/attorney-general-brenna-bird-celebrates-victory-in-fight-to-protect-iowa-children",
+    "basis": "Official source-reviewed named action; Motion to dismiss denied in part · no merits ruling"
+  },
+  "US-IN-RAATZ-HEA1408-20260227": {
+    "text": "Supported HEA1408 as a step toward limiting addictive design and requiring parent consent for under16 accounts; Senate passage, awaiting governor at statement date.",
+    "source": "https://www.indianasenaterepublicans.com/raatz-bill-to-protect-kids-from-harms-of-social-media-heads-to-governor",
+    "basis": "Official source-reviewed named action; Source-reviewed public statement"
+  },
+  "US-IN-BEHNING-HEA1408-20260401": {
+    "text": "Argued child mental health evidence justifies parental consent, limiting platform manipulation and unsafe interaction. Ceremonial signing date is distinct from legal assent on March 4.",
+    "source": "https://www.indianahouserepublicans.com/news/press-releases/governor-ceremonially-signs-mcnamara-behning-bills-to-strengthen-protections-for-young-hoosiers/",
+    "basis": "Official source-reviewed named action; Source-reviewed public statement"
+  },
+  "US-LA-LANDRY-HB977-20260515": {
+    "text": "Signed HB977 replacing the 2025 law before its commencement, providing revised future age-category, parent consent and game/in-app purchase controls from July 2027. Signed action, no personal statement inferred.",
+    "source": "https://legis.la.gov/legis/BillInfo.aspx?b=HB977&s=26RS&sbi=y",
+    "basis": "Official source-reviewed named action; Governor assent · signed action, not a speech"
+  },
+  "US-MA-HEALEY-S3315-20261217": {
+    "text": "Signed and publicly supported the under14 account restrictions and teen addictive-design safeguards, citing social media pressures, mental health and platform accountability. Principal platform duties scheduled January 2028.",
+    "source": "https://www.mass.gov/news/governor-healey-signs-legislation-implementing-school-cell-phone-ban-strengthening-social-media-protections-for-young-people",
+    "basis": "Official source-reviewed named action; Signed law and attributed public remarks"
+  },
+  "US-MA-CREEM-S3315-20261217": {
+    "text": "Lead sponsor supported measures reducing addictive features and profit incentives affecting minors.",
+    "source": "https://www.mass.gov/news/governor-healey-signs-legislation-implementing-school-cell-phone-ban-strengthening-social-media-protections-for-young-people",
+    "basis": "Official source-reviewed named action; Source-reviewed public statement"
+  },
+  "US-MA-MARIANO-S3315-20261217": {
+    "text": "Supported under14 account restrictions and safeguards reducing addictive algorithms.",
+    "source": "https://www.mass.gov/news/governor-healey-signs-legislation-implementing-school-cell-phone-ban-strengthening-social-media-protections-for-young-people",
+    "basis": "Official source-reviewed named action; Source-reviewed public statement"
+  },
+  "US-MD-MOORE-AI-20260922": {
+    "text": "Called for stronger unsafe chatbot protections, restrictions on addictive social-media AI/algorithm design for under16, frontier-model audit/report proposals and school crisis protocols. Policy proposal, not enacted legislation.",
+    "source": "https://governor.maryland.gov/news/press-releases/governor-moore-outlines-ai-framework-protect-marylanders",
+    "basis": "Official source-reviewed named action; Source-reviewed public statement"
+  },
+  "US-ND-SCHNEIDER-CHATBOT-20261020": {
+    "text": "Moved to recommend draft AI companion protections with amendment excluding only non-child-marketed services; motion failed for lack of second. No opponents identified from lack of second.",
+    "source": "https://ndlegis.gov/assembly/69-2025/interim/27-5212-03000-meeting-minutes.pdf#page=2",
+    "basis": "Official source-reviewed named action; Committee motion failed · not an introduced law"
+  },
+  "US-OH-WILSON-PARENTAL-20260618": {
+    "text": "Welcomed Sixth Circuit ruling in NetChoice v Yost, arguing parents rather than platform operators should oversee children’s social media use. Official public statement, court merits/status distinct.",
+    "source": "https://www.ohioattorneygeneral.gov/Media/News-Releases/June-2026/Statement-From-AG-Wilson-on-Ruling-in-Social-Media",
+    "basis": "Official source-reviewed named action; Source-reviewed public statement"
+  },
+  "US-MS-FITCH-ROBLOX-20260622": {
+    "text": "Announced provider agreement on age assurance, consent, age-appropriate content, night notifications and currency-transfer parent controls. Said platforms should prioritize safety and child wellbeing over profits; $9m digital literacy and $5m liquidated compliance damages.",
+    "source": "https://attorneygenerallynnfitch.com/wp-content/uploads/2026/06/Roblox-Settlement.pdf#page=1",
+    "basis": "Official source-reviewed named action; Provider settlement · distinct compliance terms"
+  },
+  "US-NH-AYOTTE-HB143-20250801": {
+    "text": "Signed Chapter270, effective January 1 2026, addressing provider knowing/intentionally inducing children toward statutory harms through responsive generative messages. Excludes incidental/integral game AI. Signed action, not a separate personal policy speech.",
+    "source": "https://gc.nh.gov/bill_status/pdf.aspx?id=17004&q=billVersion#page=1",
+    "basis": "Official source-reviewed named action; Governor assent · signed action"
+  },
+  "US-WI-GOEBEN-20260220": {
+    "text": "Supported AB961/962/963 package for parent oversight, transparency and large-platform/distributor accountability, citing predatory contacts in game chat and social algorithms. Assembly passage reported; later legislative history mirrors indicate the three bills failed to concur March 23.",
+    "source": "https://legis.wisconsin.gov/assembly/05/Goeben/media/mhbp4bek/22026_taskforcebills.pdf",
+    "basis": "Official source-reviewed named action; Official statement after Assembly passage · proposals not enacted"
+  },
+  "US-OK-DRUMMOND-ROBLOX-20260514": {
+    "text": "Filed lawsuit alleging inadequate age/account/contact safeguards and deceptive safety marketing, prioritising engagement over protection. Seeks consumer protection penalties and injunction; allegations not adjudicated.",
+    "source": "https://oklahoma.gov/oag/news/newsroom/2026/may/drummond-files-lawsuit-against-roblox-for-endangering-children-and-deceiving-parents.html",
+    "basis": "Official source-reviewed named action; Provider lawsuit filed · allegations"
+  },
+  "US-SD-JACKLEY-CHARACTERAI-20261221": {
+    "text": "Announced 48-AG agreement on child safety and privacy protections in Character.AI asset-sale proceedings. Distinguish multistate agreement from later court-approved sale order; no finding of liability.",
+    "source": "https://news.sd.gov/news?id=news_kb_article_view&sys_id=5ca4e6e597d51710ca9139b0f053af1c",
+    "basis": "Official source-reviewed named action; Multistate asset-sale agreement announcement"
+  },
+  "US-VA-JONES-CHARACTERAI-20261015": {
+    "text": "Raised concerns about chatbot mental-health representations and possible reversal of voluntary child restrictions. Joined bankruptcy filing seeking data privacy and child safeguards for any asset sale; no adjudication.",
+    "source": "https://oag.state.va.us/media-center/news-releases/3140-attorney-general-jones-puts-character-ai-on-notice-with-bankruptcy-court-filing",
+    "basis": "Official source-reviewed named action; Multistate bankruptcy filing"
+  },
+  "US-RI-URSO-S2195-20260123": {
+    "text": "Sponsored S2195 proposing companion chatbot safeguards, later enacted in amended form. Sponsorship establishes support for introduction, not a separately attributed speech or agreement to each final clause.",
+    "source": "https://webserver.rilegislature.gov/BillText/BillText26/SenateText26/S2195Aaa.pdf",
+    "basis": "Official source-reviewed named action; Bill sponsorship · documented action"
+  },
+  "US-WY-HARSHMAN-HB19-20250102": {
+    "text": "Listed sponsor of parental-consent proposal HB0019 received January 2; legislature did not consider introduction February 3. Sponsorship only, not enacted or introduced legislation.",
+    "source": "https://www.wyoleg.gov/2025/Digest/HB0019.pdf",
+    "basis": "Official source-reviewed named action; Documented sponsorship of proposal · not introduced"
+  }
+})
+
+Object.assign(detailedLaws,{
+  "US-MA-S3315-2026": {
+    "source": "https://malegislature.gov/Bills/194/S3315.pdf",
+    "scope": "Covered social media with addictive design and teen usage thresholds; interactive/virtual games and upload-to-create-game services excluded from under14-account subsection only, not blanket exemption from all provisions.",
+    "authority": "Massachusetts Attorney General",
+    "tierNote": "Signed 17 Dec 2026; principal platform duty/regulations 1 Jan 2028. Under14 conditional account bar and default protection for minors or unverified/opt-out users. School phone restrictions separate.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "ch93M §2(a)",
+        "text": "Under14 accounts prohibited only if platform has addictive feed, notifications/autoplay/infinite scroll and ≥10% covered-minor DAUs average ≥1h/day."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§2(a)",
+        "text": "Require ≥14 attestation; actual knowledge under14 terminate with reasons, 30-day dispute/decision, restore within seven days if no actual knowledge; delete data subject to law."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§2(b)",
+        "text": "Reasonable/feasible age assurance, conspicuous opt-out; default safety for known minors and unverified/opted-out users."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§2(b)",
+        "text": "Disable addictive feed, 12am–6am notifications, autoplay/continuous advancement, infinite scroll and location sharing; acknowledge after cumulative one hour/24h then every30min."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§2(c)",
+        "text": "Known minor profile/content visibility, sharing and messages restricted to connected accounts, account findability retained."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§2(b),(d)",
+        "text": "No changing defaults without adult assurance; no degraded service or increased price."
+      },
+      {
+        "sector": "Video games",
+        "provision": "§2(a)",
+        "text": "Interactive/virtual games and user-upload game creation services excluded from conditional account ban subsection only."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§3",
+        "text": "Rules must permit anonymous non-ID/non-biometric method, minimise/delete age data except result, purpose limit, appeal; AG may require implemented OS signal."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§4",
+        "text": "Quarterly deidentified usage, ages, default changes, harms, complaints/moderation and engagement design metrics; AG public reports and resource exemption."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§5; Act §§6–10",
+        "text": "Exclusive AG ch93A enforcement up to $5k/account, $1m/day reporting breach. Separate school-phone policy deadlines June/September 2027; not platform ban."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official bill history",
+        "url": "https://malegislature.gov/Bills/194/S3315/BillHistory"
+      },
+      {
+        "title": "Governor signature register",
+        "url": "https://www.mass.gov/info-details/on-the-governors-desk"
+      }
+    ]
+  },
+  "US-IN-HEA1408-2026": {
+    "source": "https://legiscan.com/IN/text/HB1408/id/3379395/Indiana-2026-HB1408-Enrolled.pdf",
+    "scope": "IC24-16 scope primarily UGC, ≥10% under16 US DAUs average ≥2h/day, algorithmic selection/addictive feature and group revenues ≥$1bn in ≥1 of previous three years; private messaging-only, device/app stores, telecom excluded. No automatic games coverage.",
+    "authority": "Indiana Attorney General",
+    "tierNote": "Actual assent 4 Mar 2026; ceremony 1 Apr distinct. Platform provisions 1 Jan 2027, under16 adolescents excluding emancipated. Litigation reported, no injunction inferred.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "IC24-16-2-5",
+        "text": "Apply UGC/usage/algorithm/addictive-feature and $1bn group-revenue threshold; functional service exclusions."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§3-1",
+        "text": "Reasonable age/residency check at creation; under16 Indiana accounts require verified parent consent."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§3-2",
+        "text": "Prohibit bypass; incoming direct messages and search visibility restricted to linked accounts."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§3-2",
+        "text": "Prohibit usage-pattern content/recommendations/ad targeting, infinite/seamless feeds, interaction metrics, autoplay/live streams."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§3-2(d)",
+        "text": "Offer separate parental password for time monitoring/daily/weekly/schedule limits and account access."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§4-1",
+        "text": "Age estimation in 14 days after 25h within six months, repeat 50h, each further100h and new demographic data; ten-year continuous exception."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§4-2",
+        "text": "Notice identified under16 without consent in seven days; thirty-day dispute/consent, determination within thirty; terminate unremedied account."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§5-1",
+        "text": "Use consent data only for registration; delete immediately unless law requires retention."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§6-1",
+        "text": "AG enforcement as deceptive acts under IC24-5-0.5."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official Governor bill watch",
+        "url": "https://www.in.gov/gov/newsroom/2026-bill-watch/"
+      },
+      {
+        "title": "Official legislative history",
+        "url": "https://iga.in.gov/legislative/2026/bills/house/1408/details"
+      }
+    ]
+  },
+  "US-LA-ACT185-2026": {
+    "source": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1475238",
+    "scope": "Third-party app stores including phones, computers, consoles and VR; age categories under13,13–15,16–17,18+, excludes emancipated/married minors.",
+    "authority": "Louisiana Attorney General",
+    "tierNote": "§§1,5 immediately nullified earlier Act481; §§2–4,6 operative 1 Jul 2027. No current operative revised platform duties.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§1772A1",
+        "text": "Verify Louisiana account age category with commercial reasonable accuracy; parental attestation plus ordinary data allowed for minors."
+      },
+      {
+        "sector": "Video games",
+        "provision": "§1772A2",
+        "text": "Link minor to verified adult; affirmative consent for download, purchase, nonessential preloaded app access or enabling in-app purchases."
+      },
+      {
+        "sector": "Video games",
+        "provision": "§§1771–72",
+        "text": "Disclose rating/content where held, data collection/sharing/protection, obtain fresh consent for material changes including monetisation and ads."
+      },
+      {
+        "sector": "Video games",
+        "provision": "§1772A4–6",
+        "text": "Share authorized age band and consent/revocation signal with developers, minimise data and encrypt transmission."
+      },
+      {
+        "sector": "Video games",
+        "provision": "§1773A",
+        "text": "Developer checks age/consent, notifies changes, applies restrictions and safety defaults."
+      },
+      {
+        "sector": "Video games",
+        "provision": "§1773A7,B",
+        "text": "Request signal at download, purchase, material change and compliance; optional annual, misuse/new-account verification."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§1773C",
+        "text": "Use accurate age signals; internal more accurate known data or lower age when applicable; prior statutory responsibility retained."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§1772B,1773D/E",
+        "text": "No unauthorized minor contract enforcement, misrepresentation or sale of age data. Qualifying family-account exceptions, other duties remain."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§1774–75",
+        "text": "Limited good-faith compliance protection; AG up to $10k/violation, 45-day notice/cure; up to $5k/order violation."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official bill history",
+        "url": "https://legis.la.gov/legis/BillInfo.aspx?b=HB977&s=26RS&sbi=y"
+      }
+    ]
+  },
+  "US-NH-HB143-2025": {
+    "source": "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?id=339&sy=2025&txtFormat=html",
+    "scope": "Owners/operators of services whose sole purpose is responsive open-ended generative AI communication; deliberate/knowing conduct threshold. Cloud/telecommunications third-party-content and incidental/integral game/TV/interactive AI exclusions.",
+    "authority": "New Hampshire Attorney General and criminal courts",
+    "tierNote": "Signed Aug1 2025; effective Jan1 2026. Prohibits specified intentional inducement toward imminent harms to known children; narrow scope, no blanket access restriction or audit/report requirement.",
+    "points": [
+      {
+        "sector": "Video games",
+        "provision": "RSA507:8-k(IV); 639:3 III-a",
+        "text": "Exclude AI integral or incidental to a video game or other specified interactive experience; cloud/telecom third-party-content exclusions."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "RSA639:3 III-a; RSA507:8-k(I)",
+        "text": "Owner/operator of sole-purpose responsive generative AI service commits applicable offence and civil violation when knowingly directing communications to child intending imminent enumerated harmful conduct."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "RSA507:8-k(I)",
+        "text": "Specified sexual harm, illicit substance use, self-harm/suicide and violence categories; narrow intentional-inducement liability, not general age assurance."
+      },
+      {
+        "sector": "General / other",
+        "provision": "RSA507:8-k(II)",
+        "text": "AG sole civil action; written notice/factual basis and 90-day cure assurance; no action where satisfactory cure provided."
+      },
+      {
+        "sector": "General / other",
+        "provision": "RSA507:8-k(III)",
+        "text": "Damages proximately caused to child, parent or next friend, minimum $1,000 per violation; appropriate injunctive relief."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official current codified chapters",
+        "url": "https://gc.nh.gov/rsa/html/LII/507/507-mrg.htm"
+      },
+      {
+        "title": "Civil/criminal scope",
+        "url": "https://gc.nh.gov/rsa/html/lxii/639/639-3.htm"
+      },
+      {
+        "title": "Bill history",
+        "url": "https://gc.nh.gov/bill_status/billinfo.aspx?id=339&inflect=2"
+      }
+    ]
+  },
+  "US-RI-S2195-2026": {
+    "source": "https://webserver.rilegislature.gov/PublicLaws/law26/law26376.htm",
+    "scope": "All RI users; operators of chatbots simulating sustained human-like relationships via retained interactions/preferences, unsolicited emotional questions and dialogue. Excludes customer service, efficiency/research/technical assistance and internal productivity.",
+    "authority": "Rhode Island Attorney General",
+    "tierNote": "Final Chapter376 and codified §§6-64-1–5, not draft numbering 6-63. Enacted 22 Jun; effect Jan1 2027. No financial harm category in final. No age tiers or mandatory general minor access ban.",
+    "points": [
+      {
+        "sector": "AI companions",
+        "provision": "§6-64-1",
+        "text": "Apply sustained human-like relationships scope and listed functional-tool exclusions."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "§6-64-2",
+        "text": "Maintain protocols detecting expressions of possible suicidal ideation/self-harm and physical harm to others."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "§6-64-2",
+        "text": "Immediately upon detection notify and refer user to suitable crisis service."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "§6-64-3",
+        "text": "Conspicuous audio/written nonhuman notice at interaction start and every three hours during continuations."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "§6-64-2",
+        "text": "Annual AG reports beginning July1 2027 on protocol activation and metrics; AG publishes aggregate data."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§6-64-4",
+        "text": "AG investigation, enforcement action, injunction and civil penalty up to $15,000/day, proceeds for suicide prevention."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official enacted chapter index",
+        "url": "https://webserver.rilegislature.gov/Lawrevision/plshort/pl2026bil.htm"
+      },
+      {
+        "title": "Codified chapter",
+        "url": "https://webserver.rilegislature.gov/Statutes/TITLE6/6-64/6-64-1.htm"
+      }
+    ]
+  }
+})

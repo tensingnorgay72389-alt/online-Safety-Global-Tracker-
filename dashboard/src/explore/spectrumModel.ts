@@ -32,8 +32,9 @@ export function instrumentStance(e: Item): SpectrumBand {
   return 'Not classified'
 }
 
-const pkey = (e: Item) => 'exact:' + JSON.stringify([e.instrument, normalize(e.proposition)])
-const ikey = (e: Item) => 'instrument:' + e.instrument
+export const positionInstrument = (e:Item) => e.instrument || e.relatedInstrument || ''
+const pkey = (e: Item) => 'exact:' + JSON.stringify([positionInstrument(e), normalize(e.proposition)])
+const ikey = (e: Item) => 'instrument:' + positionInstrument(e)
 export function availablePropositions(items: Item[], actorIds: Set<string>, instrumentNames: Map<string, {name: string}>, safe: (url: string) => boolean): SpectrumProposition[] {
   const out = new Map<string, SpectrumProposition>()
   const add = (p: SpectrumProposition) => {
@@ -44,13 +45,13 @@ export function availablePropositions(items: Item[], actorIds: Set<string>, inst
   for (const e of items) {
     if (!actorIds.has(e.actor) || !eligible(e, safe)) continue
     if (classifyExplicitStance(e.stance) !== 'Not classified') add({
-      id: pkey(e), mode: 'exact', label: e.proposition, proposition: e.proposition, instrument: e.instrument, evidenceCount: 1,
+      id: pkey(e), mode: 'exact', label: e.proposition, proposition: e.proposition, instrument: positionInstrument(e), evidenceCount: 1,
     })
-    const name = instrumentNames.get(e.instrument)?.name
+    const name = instrumentNames.get(positionInstrument(e))?.name
     if (name && instrumentStance(e) !== 'Not classified') add({
       id: ikey(e), mode: 'instrument', label: 'Pass / adopt: ' + name,
       proposition: 'Support passage or adoption of the named instrument, as discussed in the evidence. Conditional support is shown separately.',
-      instrument: e.instrument, evidenceCount: 1,
+      instrument: positionInstrument(e), evidenceCount: 1,
     })
   }
   return [...out.values()].sort((a,b) => Number(b.mode === 'instrument') - Number(a.mode === 'instrument') || b.evidenceCount - a.evidenceCount || a.label.localeCompare(b.label))

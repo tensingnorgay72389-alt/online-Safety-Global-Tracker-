@@ -344,6 +344,9 @@ export type Item = {
   requestedAction?: string
   issueFocus?: string[]
   positionRationale?: string
+  sharedDevelopment?: string
+  sharedDevelopmentTitle?: string
+  relatedInstrument?: string
 }
 export const events: Item[] = []
 function put(

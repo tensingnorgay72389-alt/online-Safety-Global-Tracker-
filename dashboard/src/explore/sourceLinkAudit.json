@@ -2085,6 +2085,466 @@
     "https://japan.kantei.go.jp/105/actions/202606/12chizai.html": {
       "state": "verified_document",
       "note": "Exact official English counterpart to Japanese 12 June meeting, source body matched."
+    },
+    "https://sil.gobernacion.gob.mx/Librerias/pp_Intervenciones.php?Asunto=5156358": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://sil.gobernacion.gob.mx/ModulosSIL/index.php?CveSesion=5155057": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://moic.gov.np/category/243/": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://sil.gobernacion.gob.mx/Calendario_Sesiones/MxM.php?CveSesion=4958562&Fecha=2025-10-28&Sesion=2&strTipoSesion1=Sesi%EF%BF%BDn+Ordinaria": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/01/asun_5004273_20260113_1767898335.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://moic.gov.np/content/8361/8361-directives-for-managing-the-us/": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://sil.gobernacion.gob.mx/ModulosSIL/index.php?CveSesion=5080742&Fecha=2026-04-28&Sesion=1&strTipoSesion1=%3Cb%3ESesi%EF%BF%BDn+Ordinaria+de+la+C%EF%BF%BDmara+de+Diputados%3C%2Fb%3E": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/06/asun_5099695_20260601_1780421128.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://moic.gov.np/content/13000/notice-from-the-ministry-of-communication-and/": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://moic.gov.np/content/12999/information-and-information-notice-of-the-family/": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://commission.europa.eu/document/download/59e648ac-aa19-489d-a3a7-0e8a5ded6d91_en?filename=Commission+Staff+Working+Document+Impact+Assessment+report_0.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 429; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://eur-lex.europa.eu/eli/reg/2022/2065/oj": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 202; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://eur-lex.europa.eu/eli/reg/2024/1689/oj": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 202; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=pi_com%3AAres%282025%2911434262": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 202; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://eur-lex.europa.eu/eli/reg/2022/2065": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 202; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://eur-lex.europa.eu/eli/reg/2024/1689": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 202; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52025XC05519": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 202; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0681": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 202; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=COM%3A2026%3A681%3AFIN": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 202; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1110": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 202; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://na.parliament.gov.np/np/bills/JCC7TZJz": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://na.parliament.gov.np/uploads/attachments/i0mqs2rannkfb69d.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://vanban.chinhphu.vn/?docid=220667&pageid=27160": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://na.parliament.gov.np/uploads/attachments/ktdyjoobt1zprjlp.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://na.parliament.gov.np/uploads/attachments/culd6pnypgaarhon.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://na.parliament.gov.np/uploads/attachments/tvxlqngsitqbh4ut.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://vanban.chinhphu.vn/?pageid=27160&docid=220815": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://na.parliament.gov.np/uploads/attachments/0qbicazidgmddi9n.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:legislation/billhome/r7553": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 403; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://na.parliament.gov.np/np/videos/--1755595844": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://www.laotradeportal.gov.la/upload/files/Legal_1557474430lo_LA.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://lis.senate.go.th/api/download/2/9419/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%A7%E0%B8%B2%E0%B8%88%E0%B8%B2%20081%20%E0%B8%A7..pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://www.laotradeportal.gov.la/upload/files/MPT_Decision-143_20012017-LA.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://lis.senate.go.th/api/download/2/7025/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%20026%20%E0%B8%A3.%20%201.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://sso.agc.gov.sg/Act/POFMA2019": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 202; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://sso.agc.gov.sg/Acts-Supp/38-2022/Published/": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 202; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://lis.senate.go.th/api/download/2/8041/%E0%B8%84%E0%B8%B3%E0%B8%95%E0%B8%AD%E0%B8%9A%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%97%E0%B8%B5%E0%B9%88%20026%20%E0%B8%A3.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://www.laotradeportal.gov.la/upload/files/MPT_Decision-143_20012017-EN.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://sso.agc.gov.sg/SL-Supp/S29-2023/Published/20230131?DocDate=20230131": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 202; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://sso.agc.gov.sg/Acts-Supp/38-2022/Published/20221221": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 202; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://lis.senate.go.th/api/download/2/7443/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%A7%E0%B8%B2%E0%B8%88%E0%B8%B2%20020%20%E0%B8%A7%2008%2006%2069%282%29.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=141000252": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 403; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://lis.senate.go.th/api/download/2/9292/%E0%B8%AA%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C%20%28%E0%B8%97%20%E0%B8%A7%E0%B8%B8%E0%B8%92%E0%B8%B4%E0%B8%9E%E0%B8%87%E0%B8%A8%E0%B9%8C%29.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://www.laotradeportal.gov.la/en-gb/site/display/2644": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://lis.senate.go.th/api/download/2/8658/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%20083.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://lis.senate.go.th/api/download/2/7945/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%20004%20%28%E0%B8%A3.%29.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://www.laotradeportal.gov.la/en-gb/site/display/1716": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://lis.senate.go.th/api/download/2/9290/TH-AI%20Passport%20(%E0%B8%97%20%E0%B8%99%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%99%E0%B8%B2).pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://lis.senate.go.th/api/download/2/2863/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%B4%E0%B8%88%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://congbao.chinhphu.vn/van-ban/luat-so-134-2025-qh15-468694.htm": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://lis.senate.go.th/api/download/2/4646/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%20121%20%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%86%E0%B8%A9%E0%B8%93%E0%B8%B2%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%99%E0%B8%B1%E0%B8%99%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C%20%28%E0%B8%97%20%E0%B8%AA%E0%B8%B4%E0%B8%97%E0%B8%98%E0%B8%B4%E0%B8%81%E0%B8%A3%29%2023%2007%2068.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-142-2026-nd-cp-469480.htm": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://sidof.segob.gob.mx/notas/docFuente/5763167": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://senate.gov.pk/uploads/documents/debates/1755674320_136.pdf": {
+      "state": "superseded",
+      "note": "Old publisher locator direct 404; official actual Senate proceedings p.3 replace this source."
+    },
+    "https://senate.gov.pk/com/pressreleasedetail.php?id=MzIw&pressid=NTg1Mw%3D%3D": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-000032/E-10-2025-000032_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-000032-ASW/E-10-2025-000032-ASW-FF_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-001010/E-10-2025-001010_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261201&lsiSeq=292285": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-001010-ASW/E-10-2025-001010-ASW-FF_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-003581/E-10-2025-003581_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-003581-ASW/E-10-2025-003581-ASW_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://digital-strategy.ec.europa.eu/en/news/digital-services-act-eus-landmark-rules-online-platforms-enter-force": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 429; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-003793/E-10-2025-003793_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-003793-ASW/E-10-2025-003793-ASW_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-004826/E-10-2025-004826_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://www.govinfo.gov/content/pkg/BILLS-119hr11563ih/html/BILLS-119hr11563ih.htm": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-004826-ASW/E-10-2025-004826-ASW_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://www.govinfo.gov/content/pkg/BILLS-119hres1710ih/html/BILLS-119hres1710ih.htm": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-004987/E-10-2025-004987_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-004987-ASW/E-10-2025-004987-ASW_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-004963/E-10-2025-004963_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-004963-ASW/E-10-2025-004963-ASW_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://questions-statements.parliament.uk/written-statements/detail/2026-12-04/HCWS537": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 403; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-001715/E-10-2025-001715_de.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-001715-ASW/E-10-2025-001715-ASW_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122215385X00320261028/97": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-000564/E-10-2025-000564_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-000564-ASW/E-10-2025-000564-ASW-FF_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-004506/E-10-2025-004506_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122215385X00320261028/50": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-004506-ASW/E-10-2025-004506-ASW_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-001454/E-10-2025-001454_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122215385X00320261028/37": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-001454-ASW/E-10-2025-001454-ASW-FF_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-002140/E-10-2025-002140_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-002140-ASW/E-10-2025-002140-ASW-FF_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122215385X00320261028/94": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-003843/E-10-2025-003843_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-003843-ASW/E-10-2025-003843-ASW_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122215385X00320261028/95": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-002018/E-10-2025-002018_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122215385X00320261028/93": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-002018-ASW/E-10-2025-002018-ASW-FF_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-004287/E-10-2025-004287_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-004287-ASW/E-10-2025-004287-ASW-FF_en.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122215385X00320261028/156": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122215385X00320261028/11": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122215385X00220261023/2": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122214601X00520261208/120": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122214601X00520261208/121": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122214601X00520261208/122": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122214601X00520261208/123": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122214601X00520261208/124": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122214601X00520261208/125": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122214601X00520261208/126": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122214601X00520261208/127": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122214601X00520261208/128": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122214601X00520261208/129": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122214601X00520261208/130": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122214601X00520261208/131": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://kokkai.ndl.go.jp/txt/122214601X00520261208/141": {
+      "state": "access_unconfirmed",
+      "note": "Direct source link probe 200; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+    },
+    "https://senate.gov.pk/uploads/documents/1756730996_183.pdf#page=3": {
+      "state": "verified_document",
+      "note": "Actual official Senate proceeding p.3, withdrawal under Rule 115 and bill status checked."
     }
   },
   "limitations": "Exact candidate locators are not all individually browser-verified. Access restrictions, official search portals, and incomplete evidence are distinct from broken links. This is a focused repair, not complete global URL certification.",
@@ -2097,19 +2557,19 @@
   "structuralAudit": {
     "asOf": "2026-12-28",
     "manifestUniqueEndpoints": 1700,
-    "processed": 501,
+    "processed": 1590,
     "counts": {
-      "restricted": 38,
-      "html_body_needs_semantic_review": 248,
-      "document_pdf_header": 99,
-      "http_failure": 52,
-      "generic_or_short_body": 8,
-      "network_error": 3,
-      "not_found": 7,
-      "machine_body": 9,
-      "not_attempted_after_restricted": 35,
-      "not_attempted_after_publisher_terms_manual_only": 2
+      "restricted": 45,
+      "html_body_needs_semantic_review": 734,
+      "document_pdf_header": 309,
+      "http_failure": 88,
+      "generic_or_short_body": 45,
+      "network_error": 38,
+      "not_found": 8,
+      "machine_body": 23,
+      "not_attempted_after_restricted": 288,
+      "not_attempted_after_publisher_terms_manual_only": 12
     },
-    "note": "Progressive bounded direct-link accessibility checks. A retrieved HTTP body or PDF header is not proof of matching content, and a restriction is not proof the public link is invalid. Publisher blocks stop further automatic checks on that host."
+    "note": "Progressive bounded direct-link accessibility checks on the pre-expansion priority source inventory. HTTP body/PDF header is not proof of matching content. A restricted or failed response from this environment is not proof the user’s public link is invalid; publisher blocks stop further automated checks on that host."
   }
 }
