@@ -2966,9 +2966,9 @@
     "dated_pending": 2625,
     "private_baseline": {
       "reference_pairs": 5580,
-      "retrieved_source_versions": 44,
+      "retrieved_source_versions": 53,
       "market_codes": 24,
-      "claim_links": 179,
+      "claim_links": 207,
       "restore_verified": true
     }
   }
