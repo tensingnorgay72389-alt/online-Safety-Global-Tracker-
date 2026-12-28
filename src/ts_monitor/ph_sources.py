@@ -147,3 +147,67 @@ def journal_page_dates(url,body):
         else:stamp=""
         out[n]=stamp
     return out
+
+
+def lawphil_index_key(url):
+    p=urlsplit(url)
+    if p.hostname!="lawphil.net":return None
+    m=re.fullmatch(r"/(executive/execord/eo|statutes/repacts/ra)(20\d{2})/(?:eo|ra)\2[.]html",p.path)
+    if not m:return None
+    return ("eo" if m[1].endswith("eo") else "ra",m[2])
+
+
+def lawphil_windows(url,since,until):
+    key=lawphil_index_key(url)
+    if not key:return None
+    stem="executive/execord/eo" if key[0]=="eo" else "statutes/repacts/ra"
+    return [f"https://lawphil.net/{stem}{year}/{key[0]}{year}.html" for year in range(int(until[:4]),int(since[:4])-1,-1)]
+
+
+def lawphil_list(url,soup,since=None):
+    """Legal-text mirror, not issuer or proof of current official coverage."""
+    key=lawphil_index_key(url)
+    if not key:return None
+    form,year=key;rows=[];seen={}
+    for tr in soup.select("tr.xy"):
+        cells=tr.find_all("td",recursive=False)
+        if len(cells)<3:continue
+        a=cells[0].select_one("a")
+        if not a:continue
+        label=a.get_text(" ",strip=True)
+        n=re.search(r"(?:Executive Order|Republic Act|IRR) No[.]?\s*(\d+)",label,re.I)
+        dates=re.findall(rf"{MONTH}\s+\d{{1,2}},\s*20\d{{2}}",cells[0].get_text(" ",strip=True),re.I)
+        if not n or len(dates)!=1:continue
+        stamp=date_label(dates[0])
+        if not stamp or stamp[:4]!=year:raise ValueError("index_layout_changed")
+        filekind="i" if label.upper().startswith("IRR") else form
+        valid=re.compile(rf"{filekind}_{n[1]}_{year}[.](?:pdf|html)")
+        html=a.get("href","")
+        pdf=cells[2].select_one("a[href]")
+        ref=html if valid.fullmatch(html) else (pdf.get("href","") if pdf else "")
+        if not valid.fullmatch(ref):raise ValueError("index_layout_changed")
+        link=urljoin(url,ref)
+        if link in seen:
+            if seen[link]!=stamp:raise ValueError("publication_date_conflict")
+            continue
+        seen[link]=stamp
+        rows.append(("doc",link,label+" · mirror-listed approval/signing date · "+cells[1].get_text(" ",strip=True),stamp,""))
+    if not rows:raise ValueError("index_layout_changed")
+    # A mirror whose entire annual index is older than this sweep cannot establish
+    # absence of current legal action. Explicitly flag a publication-lag gap.
+    if since and max(x[3] for x in rows)<since:
+        rows.append(("scope_gap",url,"Legal-text mirror index stale; issuer publication window unverified",since,""))
+    return rows
+
+
+def lawphil_detail(url,soup):
+    p=urlsplit(url)
+    m=re.fullmatch(r"/(executive/execord/eo|statutes/repacts/ra)(20\d{2})/(eo|ra)_(\d+)_\2[.]html",p.path)
+    if p.hostname!="lawphil.net" or not m:return None
+    area=soup.select_one("blockquote")
+    if not area:raise ValueError("index_layout_changed")
+    body=area.get_text("\n",strip=True)
+    h=re.search(rf"(?:EXECUTIVE ORDER|REPUBLIC ACT)\s+NO[.]?\s*{m[4]}\s*,\s*({MONTH}\s+\d{{1,2}},\s*20\d{{2}})",body[:1500],re.I)
+    date=date_label(h[1]) if h else ""
+    if not date:raise ValueError("index_layout_changed")
+    return [("body",url,("Executive Order" if m[3]=="eo" else "Republic Act")+f" No. {m[4]} · mirror text · signed/approval date",date,body)]

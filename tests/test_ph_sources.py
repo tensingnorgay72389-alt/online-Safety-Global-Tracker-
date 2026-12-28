@@ -48,3 +48,16 @@ def test_ph_legacy_control_glyphs_ocr(monkeypatch):
     monkeypatch.setattr(records.subprocess,"check_output",lambda *a,**k:b"Recovered text from page")
     text=records.pdf_text(b"%PDF","ph")
     assert "[page 1]\nNormal English" in text and "[page 2]\n[OCR] Recovered" in text
+
+
+def test_lawphil_mirror_staleness_and_calendar_rollover():
+    from ts_monitor.ph_sources import lawphil_list,lawphil_windows,lawphil_detail
+    index="https://lawphil.net/executive/execord/eo2026/eo2026.html"
+    html='<tr class=xy><td><a xref="eo_124_2026.html">Executive Order No. 124</a><br>September 8, 2026</td><td>Education programme</td><td><a href="eo_124_2026.pdf">PDF</a></td></tr>'
+    rows=lawphil_list(index,BeautifulSoup(html,"html.parser"),"2026-12-20")
+    assert rows[0][1].endswith("eo_124_2026.pdf") and rows[0][3]=="2026-09-08"
+    assert rows[-1][0]=="scope_gap" and rows[-1][3]=="2026-12-20"
+    assert lawphil_windows(index,"2026-12-28","2027-01-04")==["https://lawphil.net/executive/execord/eo2027/eo2027.html",index]
+    detail="https://lawphil.net/executive/execord/eo2026/eo_131_2026.html"
+    r=lawphil_detail(detail,BeautifulSoup("<blockquote>[ EXECUTIVE ORDER NO. 131, November 12, 2026 ] AI governance.</blockquote>","html.parser"))
+    assert r[0][3]=="2026-11-12"

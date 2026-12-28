@@ -187,6 +187,9 @@ def index_urls(source, since, until):
             result.append(u._replace(query=urlencode(dict(day=current.day,month=current.month,year=current.year,edicion=ed))).geturl())
             current-=timedelta(days=1)
         return result
+    from .ph_sources import lawphil_windows
+    ph_mirror=lawphil_windows(source.url,since,until)
+    if ph_mirror is not None:return ph_mirror
     from .th_senate import windows as senate_windows
     senate=senate_windows(source.url,since,until)
     if senate is not None:return senate
@@ -1078,7 +1081,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         raise ValueError("unmatched_consultation")
     if not detail and host in ("sansad.in","www.sansad.in") and urlsplit(url).path.rstrip("/") in ("/ls/questions/questions-and-answers","/rs/questions/questions-and-answers") and not soup.select('a[href*="/getFile/"]'):
         raise ValueError("javascript_required")
-    from .ph_sources import pids_list,pids_detail
+    from .ph_sources import pids_list,pids_detail,lawphil_list,lawphil_detail
+    ph_mirror=lawphil_detail(url,soup) if detail else lawphil_list(url,soup,since)
+    if ph_mirror is not None:
+        yield from ph_mirror
+        return
     pids=pids_detail(url,soup) if detail else pids_list(url,soup,since)
     if pids is not None:
         yield from pids

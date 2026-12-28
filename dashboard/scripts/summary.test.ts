@@ -13,7 +13,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,135);assert.equal(events.length,1064)
+assert.equal(historical.length,144);assert.equal(events.length,1094)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,83)
@@ -183,3 +183,11 @@ assert.equal(byID.get("PH-HB11566-2026-THIRD")?.date,"2026-10-12")
 assert.equal(related(byID.get("PH-SBN-20-2424-SOTTO-Q")!).find(x=>x.id==="PH-SBN-20-2424-PADILLA-A")?.role,"Legislator")
 assert.ok(!verifiedGovernmentLinks["PH-SBN-20-2424-PADILLA-A"])
 assert.equal(byID.get("PH-PIDS-20261124-TUANO")?.date,"2026-11-24")
+
+assert.equal(detailedLaws["PH-HB12014-2026"].points.length,10)
+assert.ok(detailedLaws["PH-HB12014-2026"].points.some(p=>p.sector==="AI companions"&&p.text.includes("crisis-referral")))
+assert.ok(detailedLaws["PH-HB12014-2026"].tierNote.includes("not enacted"))
+assert.ok(historical.find(p=>p.id==="PH-EO131-2026")?.status.includes("12 November"))
+assert.ok(detailedLaws["PH-HB12024-2026"].tierNote.includes("Small providers"))
+assert.equal(byID.get("PH-HB02738-2025-FILED")?.date,"2025-07-30")
+assert.equal(byID.get("PH-HB11300-2026-FILED")?.date,"2026-09-14")

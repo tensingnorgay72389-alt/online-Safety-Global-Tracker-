@@ -181,6 +181,8 @@ ph	bills	House current legislative documents	https://www.congress.gov.ph/legisla
 ph	bills	Senate current bill docket	https://senate.gov.ph/legislative-documents/bills?congress=20th+Congress
 ph	debates	Senate current journal docket	https://senate.gov.ph/legislative-documents/journals?congress=20th+Congress
 ph	research	Philippine Institute for Development Studies press releases	https://pids.gov.ph/content/public/search-contenttype?contenttype=news&category=press-releases
+ph	research	LawPhil public legal-text mirror executive orders (check issuer separately)	https://lawphil.net/executive/execord/eo2026/eo2026.html
+ph	research	LawPhil public legal-text mirror republic acts (check issuer separately)	https://lawphil.net/statutes/repacts/ra2026/ra2026.html
 in	debates	Sansad digital library	https://elibrary.sansad.in/
 my	bills	Dewan Negara bills	https://www.parlimen.gov.my/bills-dewan-negara.html?uweb=dn&lang=en
 my	debates	Dewan Negara official reports	https://parlimen.gov.my/hansard-dewan-negara.html?uweb=dn

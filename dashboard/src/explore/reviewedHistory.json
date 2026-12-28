@@ -3368,6 +3368,195 @@
       "evidence": "Actual original six-page as-filed PDF retrieved and full text extracted; official indexed committee records substitution.",
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "PH-EO131-2026",
+      "market": "PH",
+      "title": "Executive Order No. 131 (2026) · National AI Governance Framework",
+      "status": "Signed 12 November 2026 · effective upon publication; indexed publication 13 November",
+      "lens": "AI",
+      "sector": "General AI",
+      "sources": [
+        "https://officialgazette.gov.ph/downloads/2026/11nov/20261112-EO-131-FRM-1.pdf",
+        "https://officialgazette.gov.ph/2026/11/12/executive-order-no-131-s-2026/",
+        "https://lawphil.net/executive/execord/eo2026/eo_131_2026.html",
+        "https://ldr.senate.gov.ph/executive-issuance/executive-order-no-131-s-2026"
+      ],
+      "points": [],
+      "context": [
+        "Signed 12 November. Official Gazette upload 14 November; Senate library indexed newspaper publication 13 November, actual newspaper issue not fetched.",
+        "Section 12 immediate effect upon publication in Gazette or newspaper of general circulation.",
+        "Executive branch framework, not a horizontal statutory provider-sanction regime."
+      ],
+      "evidence": "Full reproduced text retrieved via LawPhil, corroborated by official Gazette indexed PDF and Senate library metadata. Direct original Gazette PDF and LDR HTML returned 403.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "PH-NPC-AI-2024-04",
+      "market": "PH",
+      "title": "NPC Advisory 2024-04 · personal data in AI development and deployment",
+      "status": "Issued 19 December 2024 · interpretive data protection guidance",
+      "lens": "AI",
+      "sector": "General AI / AI companions",
+      "sources": [
+        "https://privacy.gov.ph/wp-content/uploads/2025/02/Advisory-2024.12.19-Guidelines-on-Artificial-Intelligence-w-SGD.pdf",
+        "https://privacy.gov.ph/pips-and-pics/advisories-circulars/",
+        "https://privacy.gov.ph/Data-Privacy-Act/"
+      ],
+      "points": [],
+      "context": [
+        "Signed 19 December 2024, not the later upload date.",
+        "Advisory interprets the Data Privacy Act, IRR and NPC issuances; underlying statutory duties apply."
+      ],
+      "evidence": "Complete five-page original official PDF text reviewed via public search index/open, including signed final page; direct PDF retrieval at both issuer upload URLs returned 403. Not a successful direct collector retrieval.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "PH-HB12014-2026",
+      "market": "PH",
+      "title": "AI Para sa Tao Act · House Bill 12014",
+      "status": "Filed 23 November 2026 · pending ICT committee since 25 November · proposed",
+      "lens": "AI",
+      "sector": "General AI / Social media / AI companions",
+      "sources": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB12014.pdf",
+        "https://congress.gov.ph/committees/committee/view/E504",
+        "https://docs.congress.hrep.online/legisdocs/journals_20/J14-2RS-20261123.pdf",
+        "https://officialgazette.gov.ph/2026/11/12/executive-order-no-131-s-2026/"
+      ],
+      "points": [],
+      "context": [
+        "Filed 23 November by Javier Miguel Lopez Benitez; referred 25 November.",
+        "Proposes statutory rights and a governance office building on signed EO 131. Section 12 explicitly regulates AI companions; this is a bill, not current law."
+      ],
+      "evidence": "Actual complete 83-page as-filed primary PDF retrieved; source-located provisions ss.8–13,25–40,46,68,78 and 84. Referral confirmed by exact House Journal and indexed ICT committee docket.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "PH-HB12024-2026",
+      "market": "PH",
+      "title": "Tiwala-Tingin Act · House Bill 12024",
+      "status": "Filed 23 November 2026 · pending ICT committee since 25 November · proposed",
+      "lens": "AI",
+      "sector": "Social media / General AI",
+      "sources": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB12024.pdf",
+        "https://congress.gov.ph/committees/committee/view/E504",
+        "https://docs.congress.hrep.online/legisdocs/journals_20/J14-2RS-20261123.pdf"
+      ],
+      "points": [],
+      "context": [
+        "Introduced by Elmer V. Catulpos on 23 November; read/referred 25 November.",
+        "Distinct synthetic-content provenance proposal, not approval or truth-certification regime."
+      ],
+      "evidence": "Actual 11-page original as-filed scan retrieved and OCR reviewed; House Journal 14 pp.55–56 and indexed committee record corroborate referral.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "PH-HB10362-2026",
+      "market": "PH",
+      "title": "National AI Governance Act · House Bill 10362",
+      "status": "Filed 29 July 2026 · pending ICT committee since 3 August · proposed",
+      "lens": "AI",
+      "sector": "General AI / Social media",
+      "sources": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB10362.pdf",
+        "https://congress.gov.ph/committees/committee/view/E504"
+      ],
+      "points": [],
+      "context": [
+        "Filed 29 July; referred 3 August. Four Akbayan/Dinagat authors on original cover.",
+        "Official committee schedule lists combined AI substitute working group date 27 August but meeting cancelled; no substitute approval established."
+      ],
+      "evidence": "Actual original 20-page primary PDF retrieved, full text; indexed official ICT committee status and cancelled working-group schedule.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "PH-HB00013-2025",
+      "market": "PH",
+      "title": "Artificial Intelligence Development and Regulation Act · House Bill 13",
+      "status": "Filed 30 June 2025 · pending ICT committee since 29 July 2025 · proposed",
+      "lens": "AI",
+      "sector": "General AI",
+      "sources": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB00013.pdf",
+        "https://congress.gov.ph/committees/committee/view/E504"
+      ],
+      "points": [],
+      "context": [
+        "Original early Twentieth Congress proposal by Ferdinand Martin Romualdez, Andrew Julian Romualdez and Jude Acidre. Indexed committee referral 29 July 2025.",
+        "Listed within later combined working-group agenda; no verified substituted/approved bill.",
+        "Actual original receiving stamp visually verified 30 June 2025; prior referral remains separate."
+      ],
+      "evidence": "Actual 20-page original scan retrieved and OCR reviewed; official indexed House committee status and 27 August 2026 cancelled working-group agenda. First page receiving stamp visually confirms 30 June 2025.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "PH-HB00057-2025",
+      "market": "PH",
+      "title": "National Artificial Intelligence Code · House Bill 57",
+      "status": "Filed 30 June 2025 · pending ICT committee since 29 July 2025 · proposed",
+      "lens": "AI",
+      "sector": "General AI / Social media",
+      "sources": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB00057.pdf",
+        "https://congress.gov.ph/committees/committee/view/E504"
+      ],
+      "points": [],
+      "context": [
+        "Original proposal by Raymond Adrian Salceda; official indexed committee referral 29 July 2025.",
+        "Listed with combined working-group proposal, no verified substitute passage.",
+        "Actual original receiving stamp visually verified 30 June 2025; prior referral remains separate."
+      ],
+      "evidence": "Actual 24-page original scan retrieved and OCR reviewed; official indexed House status. First page receiving stamp visually confirms 30 June 2025.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "PH-HB02738-2025",
+      "market": "PH",
+      "title": "Internet Games Review and Classification Act · House Bill 2738",
+      "status": "Filed 30 July 2025 · pending ICT committee since 4 August · proposed",
+      "lens": "Online safety",
+      "sector": "Video games",
+      "sources": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB02738.pdf",
+        "https://congress.gov.ph/committees/committee/view/E504"
+      ],
+      "points": [],
+      "context": [
+        "Filed 30 July 2025 by Julius Cesar Vergara; read/referred 4 August.",
+        "No verified substitution, passage or enactment."
+      ],
+      "evidence": "Actual seven-page original as-filed scan retrieved and OCR reviewed; official indexed committee dates.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "PH-HB11300-2026",
+      "market": "PH",
+      "title": "E-Sports Act · House Bill 11300",
+      "status": "Filed 14 September 2026 · pending Youth and Sports Development since 16 September · proposed",
+      "lens": "Online safety",
+      "sector": "Video games",
+      "sources": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB11300.pdf",
+        "https://congress.gov.ph/committees/committee/view/0543"
+      ],
+      "points": [],
+      "context": [
+        "Filed 14 September by Alfred Delos Santos; read 16 September.",
+        "Government support/industry development proposal, not game safety or gambling regulation."
+      ],
+      "evidence": "Actual four-page original as-filed PDF retrieved, full text; official indexed committee dates.",
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "items": [
@@ -17479,6 +17668,800 @@
       "speaker": "Mariz Roxanne Datiles-Caraan",
       "office": "Philippine National Police Anti-Cybercrime Group",
       "role": "Government official",
+      "target": ""
+    },
+    {
+      "id": "PH-EO131-2026-SIGNED",
+      "market": "PH",
+      "instrument": "PH-EO131-2026",
+      "date": "2026-11-12",
+      "kind": "Policy",
+      "stage": "Executive order signed",
+      "title": "President adopts national AI governance framework",
+      "summary": "Executive Order 131 creates the National AI Council and adopts whole-of-government ethics, standards, risk-proportionate policy tools and enabling resources. It coordinates public agencies, rather than introducing a standalone private-provider AI statute.",
+      "url": "https://officialgazette.gov.ph/2026/11/12/executive-order-no-131-s-2026/",
+      "citations": [
+        "https://officialgazette.gov.ph/2026/11/12/executive-order-no-131-s-2026/",
+        "https://officialgazette.gov.ph/downloads/2026/11nov/20261112-EO-131-FRM-1.pdf",
+        "https://lawphil.net/executive/execord/eo2026/eo_131_2026.html",
+        "https://ldr.senate.gov.ph/executive-issuance/executive-order-no-131-s-2026"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI governance and online safety",
+      "priority": true,
+      "origin": "Historical review · actual reproduced text and indexed official original",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-EO131-2026-PUBLICATION",
+      "market": "PH",
+      "instrument": "PH-EO131-2026",
+      "date": "2026-11-13",
+      "kind": "Implementation",
+      "stage": "Indexed newspaper publication · effective on publication",
+      "title": "EO 131 publication and commencement evidence",
+      "summary": "Senate library index lists Manila Bulletin publication on 13 November; section 12 takes effect immediately upon publication. Gazette website records upload 14 November. Actual newspaper issue not retrieved.",
+      "url": "https://ldr.senate.gov.ph/executive-issuance/executive-order-no-131-s-2026",
+      "citations": [
+        "https://ldr.senate.gov.ph/executive-issuance/executive-order-no-131-s-2026",
+        "https://officialgazette.gov.ph/2026/11/12/executive-order-no-131-s-2026/",
+        "https://lawphil.net/executive/execord/eo2026/eo_131_2026.html"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI governance and online safety",
+      "priority": true,
+      "origin": "Historical review · official indexed publication metadata; direct item blocked",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-EO131-2026-MARCOS",
+      "market": "PH",
+      "instrument": "PH-EO131-2026",
+      "date": "2026-11-12",
+      "kind": "Statement",
+      "stage": "Signed executive policy · not speech",
+      "title": "Marcos establishes AI governance council",
+      "summary": "The President signed the framework directing government coordination, risk-proportionate policy, technical assurance, infrastructure and workforce capability. The council must monitor implementation and advise on further policies and legislation. The order does not legislate standalone platform penalties.",
+      "url": "https://lawphil.net/executive/execord/eo2026/eo_131_2026.html",
+      "citations": [
+        "https://lawphil.net/executive/execord/eo2026/eo_131_2026.html",
+        "https://officialgazette.gov.ph/2026/11/12/executive-order-no-131-s-2026/",
+        "https://officialgazette.gov.ph/downloads/2026/11nov/20261112-EO-131-FRM-1.pdf"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI governance and online safety",
+      "priority": true,
+      "origin": "Historical review · signed original reproduced text; indexed Gazette corroboration",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Ferdinand Marcos Jr.",
+      "office": "President of the Philippines",
+      "role": "Government official",
+      "target": ""
+    },
+    {
+      "id": "PH-NPC-AI-2024-04-ISSUED",
+      "market": "PH",
+      "instrument": "PH-NPC-AI-2024-04",
+      "date": "2024-12-19",
+      "kind": "Guidance",
+      "stage": "Advisory issued",
+      "title": "NPC personal-data AI guidance issued",
+      "summary": "NPC Advisory 2024-04 explains privacy duties for AI training, testing and deployment, meaningful human review, bias mitigation, lawful processing of public data and effective data-subject rights.",
+      "url": "https://privacy.gov.ph/wp-content/uploads/2025/02/Advisory-2024.12.19-Guidelines-on-Artificial-Intelligence-w-SGD.pdf",
+      "citations": [
+        "https://privacy.gov.ph/wp-content/uploads/2025/02/Advisory-2024.12.19-Guidelines-on-Artificial-Intelligence-w-SGD.pdf",
+        "https://privacy.gov.ph/pips-and-pics/advisories-circulars/"
+      ],
+      "sectors": [
+        "General / other",
+        "AI companions"
+      ],
+      "topic": "AI governance and online safety",
+      "priority": true,
+      "origin": "Historical review · complete official PDF text in public index, direct retrieval blocked",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB12014-2026-FILED",
+      "market": "PH",
+      "instrument": "PH-HB12014-2026",
+      "date": "2026-11-23",
+      "kind": "Legislation",
+      "stage": "Bill filed",
+      "title": "AI Para sa Tao Act filed in House",
+      "summary": "Comprehensive risk-based AI proposal includes explicit AI companion crisis referrals and child safeguards, synthetic-media notice duties, model obligations, AI-agent accountability and creator rights. Not enacted.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB12014.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB12014.pdf",
+        "https://officialgazette.gov.ph/2026/11/12/executive-order-no-131-s-2026/",
+        "https://congress.gov.ph/committees/committee/view/E504"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "AI governance and online safety",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB12014-2026-REF",
+      "market": "PH",
+      "instrument": "PH-HB12014-2026",
+      "date": "2026-11-25",
+      "kind": "Legislation",
+      "stage": "Pending ICT committee",
+      "title": "AI Para sa Tao proposal referred to ICT committee",
+      "summary": "The signed House Journal and indexed House docket record referral to Information and Communications Technology. The filing does not establish committee approval or enacted rights.",
+      "url": "https://docs.congress.hrep.online/legisdocs/journals_20/J14-2RS-20261123.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/journals_20/J14-2RS-20261123.pdf",
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB12014.pdf",
+        "https://congress.gov.ph/committees/committee/view/E504"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "AI governance and online safety",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB12014-2026-BENITEZ",
+      "market": "PH",
+      "instrument": "PH-HB12014-2026",
+      "date": "2026-11-23",
+      "kind": "Statement",
+      "stage": "Sponsor explanatory memorandum",
+      "title": "Javier Miguel Lopez Benitez · sponsor position",
+      "summary": "Benitez argued that existing privacy, cybercrime, copyright and labour statutes do not fully establish enforceable AI rights or remedies. The bill would build on EO 131 rather than replace its Council, protecting affected persons and children while enabling innovation and supporting creative workers.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB12014.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB12014.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "AI governance and online safety",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Javier Miguel Lopez Benitez",
+      "office": "House of Representatives",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-HB12024-2026-FILED",
+      "market": "PH",
+      "instrument": "PH-HB12024-2026",
+      "date": "2026-11-23",
+      "kind": "Legislation",
+      "stage": "Bill filed",
+      "title": "Tiwala-Tingin synthetic-content provenance bill filed",
+      "summary": "Catulpos proposes disclosure for defined harmful high-risk synthetic media, a voluntary provenance registry, protected anonymity, and proportionate notice-based platform and small-provider duties.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB12024.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB12024.pdf",
+        "https://congress.gov.ph/committees/committee/view/E504"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "AI governance and online safety",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB12024-2026-REF",
+      "market": "PH",
+      "instrument": "PH-HB12024-2026",
+      "date": "2026-11-25",
+      "kind": "Legislation",
+      "stage": "Pending ICT committee",
+      "title": "Synthetic-content provenance proposal referred",
+      "summary": "Official House journal and indexed committee docket record referral to Information and Communications Technology; not enacted.",
+      "url": "https://docs.congress.hrep.online/legisdocs/journals_20/J14-2RS-20261123.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/journals_20/J14-2RS-20261123.pdf",
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB12024.pdf",
+        "https://congress.gov.ph/committees/committee/view/E504"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "AI governance and online safety",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB12024-2026-CATULPOS",
+      "market": "PH",
+      "instrument": "PH-HB12024-2026",
+      "date": "2026-11-23",
+      "kind": "Statement",
+      "stage": "Sponsor explanatory memorandum",
+      "title": "Elmer Catulpos · sponsor position",
+      "summary": "Catulpos argued that manipulated digital content can create false authenticity claims and real harm, while technical signals cannot alone establish truth. Proposed risk-based disclosure, voluntary interoperable verification and protections for anonymous expression and smaller providers rather than blanket monitoring or censorship.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB12024.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB12024.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "AI governance and online safety",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Elmer Catulpos",
+      "office": "House of Representatives",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-HB10362-2026-FILED",
+      "market": "PH",
+      "instrument": "PH-HB10362-2026",
+      "date": "2026-07-29",
+      "kind": "Legislation",
+      "stage": "Bill filed",
+      "title": "National AI Governance Act proposal submitted",
+      "summary": "Four coauthors propose rights, DICT-led governance, synthetic content disclosure, research/innovation and worker transition protections. Pending ICT committee in indexed docket.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB10362.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB10362.pdf",
+        "https://congress.gov.ph/committees/committee/view/E504"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "AI governance and online safety",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB10362-2026-TWG-CANCEL",
+      "market": "PH",
+      "instrument": "PH-HB10362-2026",
+      "date": "2026-08-27",
+      "kind": "Committee",
+      "stage": "Scheduled combined working group cancelled",
+      "title": "AI framework working-group meeting listed as cancelled",
+      "summary": "Official House committee schedule listed a substitute technical working group including HB10362, HB13 and HB57, but marks the meeting cancelled. No resulting approval established.",
+      "url": "https://www.congress.gov.ph/committees/committee-meetings/daily/2026/08/27",
+      "citations": [
+        "https://www.congress.gov.ph/committees/committee-meetings/daily/2026/08/27",
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB10362.pdf",
+        "https://congress.gov.ph/committees/committee/view/E504"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI governance and online safety",
+      "priority": true,
+      "origin": "Historical review · official indexed schedule, cancellation explicit",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB10362-2026-DIOKNO",
+      "market": "PH",
+      "instrument": "PH-HB10362-2026",
+      "date": "2026-07-29",
+      "kind": "Statement",
+      "stage": "Joint sponsor explanatory memorandum",
+      "title": "Jose Manuel Tadeo Diokno · sponsor position",
+      "summary": "Joint explanatory memorandum of the four coauthors argues for human-centred AI governance, enforceable rights against harmful automated decisions and synthetic deception, institutional readiness, worker protection and responsible adoption. This is a shared sponsor document, not a separately attributed individual speech.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB10362.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB10362.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "AI governance and online safety",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Jose Manuel Tadeo Diokno",
+      "office": "House of Representatives",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-HB10362-2026-CENDAÑA",
+      "market": "PH",
+      "instrument": "PH-HB10362-2026",
+      "date": "2026-07-29",
+      "kind": "Statement",
+      "stage": "Joint sponsor explanatory memorandum",
+      "title": "Percival Cendaña · sponsor position",
+      "summary": "Joint explanatory memorandum of the four coauthors argues for human-centred AI governance, enforceable rights against harmful automated decisions and synthetic deception, institutional readiness, worker protection and responsible adoption. This is a shared sponsor document, not a separately attributed individual speech.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB10362.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB10362.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "AI governance and online safety",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Percival Cendaña",
+      "office": "House of Representatives",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-HB10362-2026-ISMULA",
+      "market": "PH",
+      "instrument": "PH-HB10362-2026",
+      "date": "2026-07-29",
+      "kind": "Statement",
+      "stage": "Joint sponsor explanatory memorandum",
+      "title": "Dadah Kiram Ismula · sponsor position",
+      "summary": "Joint explanatory memorandum of the four coauthors argues for human-centred AI governance, enforceable rights against harmful automated decisions and synthetic deception, institutional readiness, worker protection and responsible adoption. This is a shared sponsor document, not a separately attributed individual speech.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB10362.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB10362.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "AI governance and online safety",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Dadah Kiram Ismula",
+      "office": "House of Representatives",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-HB10362-2026-BAG-AO",
+      "market": "PH",
+      "instrument": "PH-HB10362-2026",
+      "date": "2026-07-29",
+      "kind": "Statement",
+      "stage": "Joint sponsor explanatory memorandum",
+      "title": "Kaka Bag-ao · sponsor position",
+      "summary": "Joint explanatory memorandum of the four coauthors argues for human-centred AI governance, enforceable rights against harmful automated decisions and synthetic deception, institutional readiness, worker protection and responsible adoption. This is a shared sponsor document, not a separately attributed individual speech.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB10362.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB10362.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "AI governance and online safety",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Kaka Bag-ao",
+      "office": "House of Representatives",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-HB00013-2025-REF",
+      "market": "PH",
+      "instrument": "PH-HB00013-2025",
+      "date": "2025-07-29",
+      "kind": "Legislation",
+      "stage": "Pending ICT committee · indexed",
+      "title": "AI Development and Regulation Act early House proposal",
+      "summary": "Original House Bill 13 sets safety, equality, privacy, transparency and human-remedy rights with proposed AI governance institutions. Committee referral date indexed, exact filing stamp not relied on.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB00013.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB00013.pdf",
+        "https://congress.gov.ph/committees/committee/view/E504"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI governance and online safety",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB00057-2025-REF",
+      "market": "PH",
+      "instrument": "PH-HB00057-2025",
+      "date": "2025-07-29",
+      "kind": "Legislation",
+      "stage": "Pending ICT committee · indexed",
+      "title": "National AI Code early House proposal",
+      "summary": "Original House Bill 57 outlines risk-based BAIS registration, AI user rights, prohibited practices and synthetic-media disclosures. Committee referral indexed, no enacted code.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB00057.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB00057.pdf",
+        "https://congress.gov.ph/committees/committee/view/E504"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "AI governance and online safety",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB02738-2025-FILED",
+      "market": "PH",
+      "instrument": "PH-HB02738-2025",
+      "date": "2025-07-30",
+      "kind": "Legislation",
+      "stage": "Bill filed",
+      "title": "Internet game classification bill filed",
+      "summary": "Vergara proposes a DICT-attached age/content ratings board, mandatory prior classification via ISPs, and age-appropriate access at registered internet cafés. Pending committee, not law.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB02738.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB02738.pdf",
+        "https://congress.gov.ph/committees/committee/view/E504"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "AI governance and online safety",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB02738-2025-VERGARA",
+      "market": "PH",
+      "instrument": "PH-HB02738-2025",
+      "date": "2025-07-30",
+      "kind": "Statement",
+      "stage": "Sponsor explanatory memorandum",
+      "title": "Julius Cesar Vergara · sponsor position",
+      "summary": "Vergara argued online games have benefits but also pose potential age-inappropriate content and monetisation risks. Proposed a dedicated classification board to guide parents, developers, distributors, ISPs and cafés, with rules on age suitability and access rather than assuming self-regulation alone.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB02738.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB02738.pdf"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game rating · age suitability",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Julius Cesar Vergara",
+      "office": "House of Representatives",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-HB11300-2026-FILED",
+      "market": "PH",
+      "instrument": "PH-HB11300-2026",
+      "date": "2026-09-14",
+      "kind": "Legislation",
+      "stage": "Bill filed",
+      "title": "Esports recognition and training-facilities bill filed",
+      "summary": "Delos Santos proposes PSC-facilitated esports infrastructure and partnership with PeSO; a gaming industry development proposal, not a platform age or monetisation restriction.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB11300.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB11300.pdf",
+        "https://congress.gov.ph/committees/committee/view/0543"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "AI governance and online safety",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB11300-2026-SANTOS",
+      "market": "PH",
+      "instrument": "PH-HB11300-2026",
+      "date": "2026-09-14",
+      "kind": "Statement",
+      "stage": "Sponsor explanatory memorandum",
+      "title": "Alfred Delos Santos · sponsor position",
+      "summary": "Delos Santos described esports as an established competitive and professional activity that merits institutional support. Proposed government facilitation of training and practice infrastructure in partnership with esports organizations, positioning the sector as a legitimate sporting and economic opportunity.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB11300.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB11300.pdf"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Esports development",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Alfred Delos Santos",
+      "office": "House of Representatives",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-HR00794-2026-FILED",
+      "market": "PH",
+      "instrument": "",
+      "date": "2026-02-18",
+      "kind": "Emerging policy",
+      "stage": "House resolution requesting inquiry · pending committee",
+      "title": "Resolution 794 seeks inquiry into pre-teen game spending",
+      "summary": "Original resolution requests inquiry into digital spending and effects, existing law, platform accountability, parental consent and age assurance. Indexed referral to Welfare of Children 4 March; no actual hearing or legislation confirmed.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HR00794.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HR00794.pdf",
+        "https://congress.gov.ph/committees/committee/view/F501"
+      ],
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "topic": "Gaming monetisation · proposed parliamentary inquiry",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HR00794-2026-ODUCADO",
+      "market": "PH",
+      "instrument": "",
+      "date": "2026-02-18",
+      "kind": "Statement",
+      "stage": "Resolution sponsor position",
+      "title": "Oducado seeks evidence on pre-teen gaming and purchases",
+      "summary": "Oducado called for a committee inquiry into pre-teen internet use and in-game purchases, examining financial, social and developmental impacts, platform safeguards, parental controls and digital literacy. Asked relevant government agencies to provide evidence and policy recommendations; no actual government response established.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HR00794.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HR00794.pdf",
+        "https://congress.gov.ph/committees/committee/view/F501"
+      ],
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "topic": "Gaming monetisation · proposed parliamentary inquiry",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Nathaniel Oducado",
+      "office": "House of Representatives · 1Tahanan party-list",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-HB00013-2025-FILED",
+      "market": "PH",
+      "instrument": "PH-HB00013-2025",
+      "date": "2025-06-30",
+      "kind": "Legislation",
+      "stage": "Filed · original receiving stamp verified",
+      "title": "AI Development and Regulation Act filed",
+      "summary": "First-round proposal for AI development, governance and rights, with a Philippine Council and AI Board. Actual received stamp 30 June 2025; later committee referral 29 July.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB00013.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB00013.pdf",
+        "https://congress.gov.ph/committees/committee/view/E504"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI governance · proposed statutory framework",
+      "priority": true,
+      "origin": "Historical review · actual original scan and visually verified filing stamp",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB00013-2025-FERDINAND-MARTIN-ROMUALDEZ",
+      "market": "PH",
+      "instrument": "PH-HB00013-2025",
+      "date": "2025-06-30",
+      "kind": "Statement",
+      "stage": "Joint sponsor explanatory memorandum",
+      "title": "Ferdinand Martin Romualdez · AI bill sponsor position",
+      "summary": "Joint sponsor memorandum argues for a national governance framework that enables economic and public-service benefits while reducing privacy, discrimination, workforce and harmful-use risks. Proposes safety testing, human accountability and understandable decisions. This is a shared position, not separate speeches.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB00013.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB00013.pdf",
+        "https://congress.gov.ph/committees/committee/view/E504"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI governance · sponsor policy position",
+      "priority": true,
+      "origin": "Historical review · actual original scan and verified stamp",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Ferdinand Martin Romualdez",
+      "office": "House of Representatives",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-HB00013-2025-ANDREW-JULIAN-ROMUALDEZ",
+      "market": "PH",
+      "instrument": "PH-HB00013-2025",
+      "date": "2025-06-30",
+      "kind": "Statement",
+      "stage": "Joint sponsor explanatory memorandum",
+      "title": "Andrew Julian Romualdez · AI bill sponsor position",
+      "summary": "Joint sponsor memorandum argues for a national governance framework that enables economic and public-service benefits while reducing privacy, discrimination, workforce and harmful-use risks. Proposes safety testing, human accountability and understandable decisions. This is a shared position, not separate speeches.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB00013.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB00013.pdf",
+        "https://congress.gov.ph/committees/committee/view/E504"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI governance · sponsor policy position",
+      "priority": true,
+      "origin": "Historical review · actual original scan and verified stamp",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Andrew Julian Romualdez",
+      "office": "House of Representatives",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-HB00013-2025-JUDE-ACIDRE",
+      "market": "PH",
+      "instrument": "PH-HB00013-2025",
+      "date": "2025-06-30",
+      "kind": "Statement",
+      "stage": "Joint sponsor explanatory memorandum",
+      "title": "Jude Acidre · AI bill sponsor position",
+      "summary": "Joint sponsor memorandum argues for a national governance framework that enables economic and public-service benefits while reducing privacy, discrimination, workforce and harmful-use risks. Proposes safety testing, human accountability and understandable decisions. This is a shared position, not separate speeches.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB00013.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB00013.pdf",
+        "https://congress.gov.ph/committees/committee/view/E504"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI governance · sponsor policy position",
+      "priority": true,
+      "origin": "Historical review · actual original scan and verified stamp",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Jude Acidre",
+      "office": "House of Representatives",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-HB00057-2025-FILED",
+      "market": "PH",
+      "instrument": "PH-HB00057-2025",
+      "date": "2025-06-30",
+      "kind": "Legislation",
+      "stage": "Filed · original receiving stamp verified",
+      "title": "National AI Code filed",
+      "summary": "Original Salceda proposal for a national AI code and DICT bureau, including high-risk registration, audits and disclosure. Actual received stamp 30 June 2025; committee referral 29 July.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB00057.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB00057.pdf",
+        "https://congress.gov.ph/committees/committee/view/E504"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI governance · proposed statutory framework",
+      "priority": true,
+      "origin": "Historical review · actual original scan and visually verified filing stamp",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-HB00057-2025-RAYMOND-ADRIAN-SALCEDA",
+      "market": "PH",
+      "instrument": "PH-HB00057-2025",
+      "date": "2025-06-30",
+      "kind": "Statement",
+      "stage": "Sponsor explanatory memorandum",
+      "title": "Raymond Adrian Salceda · AI bill sponsor position",
+      "summary": "Salceda argued that AI growth requires an institutional framework with enforceable rights, risk classifications, audits and transparency. His proposed national code addresses harmful uses and high-risk deployment while supporting innovation, infrastructure and skills.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB00057.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB00057.pdf",
+        "https://congress.gov.ph/committees/committee/view/E504"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI governance · sponsor policy position",
+      "priority": true,
+      "origin": "Historical review · actual original scan and verified stamp",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Raymond Adrian Salceda",
+      "office": "House of Representatives",
+      "role": "Legislator",
       "target": ""
     }
   ],

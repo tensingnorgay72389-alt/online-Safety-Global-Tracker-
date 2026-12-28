@@ -2258,5 +2258,22 @@
     "house_dated_pages": 78,
     "house_undated_pages": 2,
     "house_ocr_unresolved": 0
+  },
+  "ph_ai": {
+    "mirror_eo_refs": 15,
+    "mirror_ra_refs": 13,
+    "mirror_eo_latest": "2026-09-08",
+    "mirror_ra_latest": "2026-09-04",
+    "stale_scope_gaps": 2,
+    "eo_mirror_text_chars": 13494,
+    "official_eo_direct_403": 1,
+    "npc_direct_403": 3,
+    "npc_indexed_full_pages": 5,
+    "additional_bill_pdfs": 7,
+    "additional_bill_pdf_pages": 169,
+    "game_inquiry_pdf_pages": 2,
+    "mirror_current_requests": 2,
+    "mirror_current_documents": 0,
+    "mirror_transport_failures": 0
   }
 }

@@ -55,7 +55,11 @@ for (const lens of ['ai', 'safety'] as const) {
   assert.equal(india.band, 'purple')
   assert(india.other.some((x) => x.item.band === 'teal'))
 }
-assert.equal(markets('world', 'ai', ['AI companions']).length, 0)
+assert.deepEqual(markets('world', 'ai', ['AI companions']).map(r=>r.id), ['PH'])
+assert.equal(markets('world', 'safety', ['AI companions']).find(r=>r.id==='PH')?.band,'teal')
+assert.equal(markets('world', 'safety', ['Video games']).find(r=>r.id==='PH')?.band,'red')
+assert.equal(markets('world', 'ai').find(r=>r.id==='PH')?.review?.ref,'PH-EO131-2026')
+assert.ok(markets('world', 'ai').find(r=>r.id==='PH')?.title?.includes('Executive Order'))
 assert.deepEqual(
   markets('us', 'safety', ['AI companions']).map((r) => r.id),
   ['US-CA', 'US-NY'],
