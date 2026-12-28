@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { detailedLaws, politics, wordCount, verifiedGovernmentLinks } from '../src/explore/reviewedSummaries.ts'
-import { events, historical, laws, byID, reviewedCases, weekly, related } from '../src/explore/model.ts'
+import { events, historical, laws, byID, reviewedCases, weekly, related, active } from '../src/explore/model.ts'
 const order=['Social media','Video games','AI companions','General / other']
 for(const [id,x] of Object.entries(detailedLaws)){
  assert.ok(laws.some(r=>r.id===id)||historical.some(r=>r.id===id))
@@ -13,7 +13,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,383);assert.equal(events.length,2509)
+assert.equal(historical.length,384);assert.equal(events.length,2528)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,131)
@@ -352,3 +352,15 @@ assert.ok(detailedLaws['EU-CSAM-DIR-2026'].tierNote.includes('Not enacted'))
 assert.ok(detailedLaws['US-CO-HB1263-2026'].tierNote.includes('12 August 2026'))
 assert.equal(reviewedCases['US-NE-LB504-OPENAI-20261014'].subject,'OpenAI')
 assert.ok(!weekly(byID.get('US-NE-LB504-OPENAI-20261014')!))
+assert.equal(byID.get('EU-DFA-2026-COM1100-FEEDBACK')?.deadline,'2027-01-15')
+assert.equal(byID.get('EU-SIMPLIFY-1110-2026-FEEDBACK')?.deadline,'2027-01-18')
+assert.ok(detailedLaws['EU-CONSUMER-SIMPLIFY-1110-2026'].points.some(x=>x.text.includes('€50')))
+assert.equal(byID.get('EU-DFA-TAKETWO-20261210-Q')?.addressee,'European Commission, DG JUST.B2')
+assert.ok(!byID.get('EU-DFA-TAKETWO-20261210-Q')?.actor)
+assert.ok(related(byID.get('EU-DFA-TAKETWO-20261210-Q')!).some(x=>x.id==='EU-DFA-TAKETWO-20261210-A'))
+assert.ok(!laws.some(x=>['ID-SOCIAL-2026','ID-DEC-140-2026','MY-SOCIAL-2026'].includes(x.id)))
+assert.equal(byID.get('ID-SOCIAL-2026-MS-2')?.instrument,'ID-DECREE-140-2026')
+assert.equal(byID.get('MY-SOCIAL-2026-MS-1')?.instrument,'MY-CPC-2026')
+assert.ok(!byID.has('ID-SOCIAL-2026-MS-1')&&!byID.has('MY-SOCIAL-2026-MS-2'))
+
+assert.ok(active(byID.get("EU-DFA-2026-COM1100-FEEDBACK")!) && !weekly(byID.get("EU-DFA-2026-COM1100-FEEDBACK")!))

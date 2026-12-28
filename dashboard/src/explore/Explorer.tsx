@@ -14,6 +14,7 @@ import {
   categoryForRole,
   isNamedStakeholder,
   namedStakeholders,
+  canonicalInstrumentID,
   directory,
   duties,
   events,
@@ -229,6 +230,7 @@ function Instrument({ id, rows }: { id: string; rows: Item[] }) {
           <ol>{h.points.slice(0,10).map(t=><li key={t}>{t}</li>)}</ol>
         </>}
         <InstrumentLineage id={id}/>
+        {historyFor(id).length>0&&<details><summary>Consolidated legacy register names</summary>{historyFor(id).map(r=><p key={r.id}>{r.name} · original register reference{r.source_url&&<> · <Source url={r.source_url} label="Original reference"/></>}</p>)}</details>}
         <ul>{(h.context||[]).map(t=><li key={t}>{t}</li>)}</ul>
         <p>{h.evidence}</p>
         {h.deadline && <p>Recorded profile deadline · {h.deadline}</p>}
@@ -383,6 +385,7 @@ function Entry({ e, deadline = false, expandObligations = false }: { e: Item; de
             See hearing participants →
           </Link>
         )}
+        {(e.addressee||e.requestedAction||e.issueFocus?.length) && <section className="reply"><strong>Specific policy scrutiny</strong>{e.issueFocus?.length ? <p><b>Issue focus:</b> {e.issueFocus.join(' · ')}</p>:null}{e.addressee&&<p><b>Addressee:</b> {e.addressee}</p>}{e.requestedAction&&<p><b>Requested action / clarification:</b> {e.requestedAction}</p>}{e.positionRationale&&<p><b>Rationale:</b> {e.positionRationale}</p>}</section>}
         {e.proposition && (
           <p>
             <strong>{e.proposition}</strong> {e.stance && '· ' + e.stance}
@@ -451,8 +454,8 @@ function Entry({ e, deadline = false, expandObligations = false }: { e: Item; de
   )
 }
 export default function Explorer() {
-  const { view = 'markets', id = '' } = useParams(),
-    loc = useLocation()
+  const { view = 'markets', id: rawID = '' } = useParams(),
+    loc = useLocation(), id = view==='law' ? canonicalInstrumentID(rawID) : rawID
   const [params, set] = useSearchParams(),
     f: Filters = Object.fromEntries(params)
   const [limit, more] = useState(24)

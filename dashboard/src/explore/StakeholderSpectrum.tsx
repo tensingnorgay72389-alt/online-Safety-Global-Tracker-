@@ -80,7 +80,7 @@ function IssueFocus({actors,rows,market,selectedInstrument}:{actors:Actor[];rows
   const [query,setQuery]=useState('')
   const [onlyQuestions,setOnlyQuestions]=useState(false)
   const term=query.trim().toLowerCase()
-  const usable=rows.filter(e=>['Question','Statement','Response','Committee','Debate','Milestone'].includes(e.kind) && (!onlyQuestions || e.kind==='Question') && (!term || [e.topic,e.proposition,e.title,e.issue,e.summary,politics[e.id]?.text,people.get(e.actor)?.name].join(' ').toLowerCase().includes(term)))
+  const usable=rows.filter(e=>['Question','Statement','Response','Committee','Debate','Milestone'].includes(e.kind) && (!onlyQuestions || e.kind==='Question') && (!term || [e.topic,e.proposition,e.title,e.issue,e.summary,e.addressee,e.requestedAction,...(e.issueFocus||[]),politics[e.id]?.text,people.get(e.actor)?.name].join(' ').toLowerCase().includes(term)))
   const grouped=actors.map(actor=>({actor,items:usable.filter(e=>e.actor===actor.id).sort((a,b)=>b.date.localeCompare(a.date))})).filter(g=>g.items.length)
   function attribution(id:string){const a=people.get(id);return a?.name}
   function evidenceSource(e:Item) {
@@ -105,7 +105,7 @@ function IssueFocus({actors,rows,market,selectedInstrument}:{actors:Actor[];rows
         <strong>{e.title}</strong>
         {e.instrument && !selectedInstrument && <Link to={'/explore/law/'+encodeURIComponent(e.instrument)}>{instruments.get(e.instrument)?.name || e.instrument} →</Link>}
         <p>{politics[e.id]?.text || e.summary || e.proposition || 'No reviewed summary yet.'}</p>
-        {e.kind==='Question' ? <small>Scrutiny / unclassified stance · addressee only as stated in the recorded question or source</small> : <small>{e.stance || 'Unclassified stance'}</small>}
+        {e.issueFocus?.length ? <p><b>Issue focus:</b> {e.issueFocus.join(' · ')}</p>:null}{e.addressee&&<p><b>Addressee:</b> {e.addressee}</p>}{e.requestedAction&&<p><b>Requested action / clarification:</b> {e.requestedAction}</p>}{e.kind==='Question' ? <small>Scrutiny / unclassified stance · addressee only as stated in the recorded question or source</small> : <small>{e.stance || 'Unclassified stance'}</small>}
         {evidenceSource(e)}
         {e.kind==='Question' && (()=>{const replies=related(e).filter(x=>x.market===market && isGovernmentReply(x));return replies.length ? <div className="spectrum-replies"><strong>Linked government {replies.length===1?'reply':'replies'}</strong>{replies.map(x=><div key={x.id}><small>{x.date} · {attribution(x.actor) || x.venue || 'Government respondent not individually identified'}</small><p>{politics[x.id]?.text || x.summary || 'No reviewed reply summary yet.'}</p>{evidenceSource(x)}</div>)}</div> : <small className="spectrum-no-reply">No linked government reply verified.</small>})()}
       </article>)}

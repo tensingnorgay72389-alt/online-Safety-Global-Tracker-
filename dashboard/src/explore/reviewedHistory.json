@@ -9540,6 +9540,26 @@
         "Introduced 7 January 2026; House passed changed version 9 March; returned to Senate Judiciary 1 April; enactment not verified."
       ],
       "evidence": "Original publisher bill text and legislative status"
+    },
+    {
+      "id": "EU-CONSUMER-SIMPLIFY-1110-2026",
+      "market": "EU",
+      "title": "Consumer protection simplification directive · COM(2026)1110",
+      "status": "Commission proposal 11 November 2026; 23 November 2026–18 January 2027 public feedback; not enacted.",
+      "lens": "Online safety",
+      "sector": "General consumer law / gaming microtransactions",
+      "sources": [
+        "https://commission.europa.eu/document/download/f3b0c009-d27e-45e2-b253-e291f7d9254f_en?filename=Proposal+for+a+Simplification+Directive_0.pdf",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1110",
+        "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14622-Digital-Fairness-Act"
+      ],
+      "points": [
+        "Companion directive would streamline information requirements for defined microtransactions and subscription withdrawal; not the DFA regulation or a separate safety-by-design regime."
+      ],
+      "context": [
+        "Distinct proposal 2026/0357(COD); no heat-map change from proposal."
+      ],
+      "evidence": "Official Commission proposal and feedback portal"
     }
   ],
   "items": [
@@ -35113,7 +35133,15 @@
       "office": "European Parliament",
       "role": "MEP / Legislator",
       "instrument": "EU-DFA-2026",
-      "party": "PfE"
+      "party": "PfE",
+      "addressee": "European Commission",
+      "requestedAction": "Explain whether stronger consumer regulation could undermine games competitiveness and whether sector self-regulation or investment support would be favoured.",
+      "issueFocus": [
+        "Gaming competitiveness",
+        "Minor protection",
+        "Self-regulation",
+        "EU investment"
+      ]
     },
     {
       "id": "EU-V6-003793-A",
@@ -35335,7 +35363,15 @@
       "office": "European Parliament",
       "role": "MEP / Legislator",
       "instrument": "EU-DFA-2026",
-      "party": "PPE"
+      "party": "PPE",
+      "addressee": "European Commission",
+      "requestedAction": "Explain how DFA can protect consumers without disproportionate costs for smaller game studios, including sector co-regulation and existing-rule enforcement.",
+      "issueFocus": [
+        "SME game studios",
+        "Co-regulation",
+        "Proportionality",
+        "Existing law enforcement"
+      ]
     },
     {
       "id": "EU-V6-004987-A",
@@ -35497,7 +35533,15 @@
       "office": "European Parliament",
       "role": "MEP / Legislator",
       "instrument": "EU-DFA-2026",
-      "party": "PPE"
+      "party": "PPE",
+      "addressee": "European Commission",
+      "requestedAction": "Explain whether DFA will address vulnerable users and harmful recommendation systems, and clarify expected proposal timing.",
+      "issueFocus": [
+        "Vulnerable users",
+        "Addictive design",
+        "Recommenders",
+        "Mental health"
+      ]
     },
     {
       "id": "EU-V6-000564-A",
@@ -65182,6 +65226,354 @@
       "topic": "Verified legislative status / legal history",
       "priority": true,
       "origin": "Historical review · source-reviewed legal status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-AB2273-CA9-20260312",
+      "market": "US-CA",
+      "instrument": "US-CA-AB-2273",
+      "date": "2026-03-12",
+      "kind": "Litigation",
+      "stage": "Partial injunction affirmed; remainder vacated",
+      "title": "California AADC · Ninth Circuit decision",
+      "summary": "Ninth Circuit affirmed injunction of §31(b)(1)–(4),(7); prior DPIA injunction remains and rest of second injunction vacated. No final merits determination.",
+      "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/03/12/25-2366.pdf",
+      "citations": [
+        "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/03/12/25-2366.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Source-reviewed legal status",
+      "priority": true,
+      "origin": "Historical review · actual statute or court record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-FL-HB3-APPEAL-20261014",
+      "market": "US-FL",
+      "instrument": "US-FL-HB-3",
+      "date": "2026-10-14",
+      "kind": "Litigation",
+      "stage": "Preliminary injunction vacated",
+      "title": "Florida HB3 · Eleventh Circuit decision",
+      "summary": "Eleventh Circuit vacated preliminary injunction, litigation ongoing; no final merits ruling.",
+      "url": "https://media.ca11.uscourts.gov/opinions/pub/files/202511881.pdf",
+      "citations": [
+        "https://media.ca11.uscourts.gov/opinions/pub/files/202511881.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Source-reviewed legal status",
+      "priority": true,
+      "origin": "Historical review · actual statute or court record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-TX-HB18-ENBANC-20261028",
+      "market": "US-TX",
+      "instrument": "US-TX-HB-18",
+      "date": "2026-10-28",
+      "kind": "Litigation",
+      "stage": "Panel disposition vacated for en banc rehearing",
+      "title": "Texas SCOPE Act · en banc order",
+      "summary": "Fifth Circuit vacated July24 panel disposition. Individual district injunctions and current status must be checked; not complete enforcement or invalidation.",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-50096-CV1.pdf",
+      "citations": [
+        "https://www.ca5.uscourts.gov/opinions/pub/25/25-50096-CV1.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Source-reviewed legal status",
+      "priority": true,
+      "origin": "Historical review · actual statute or court record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-UT-SB194-SIGNED-20240313",
+      "market": "US-UT",
+      "instrument": "US-UT-SMA-2024",
+      "date": "2024-03-13",
+      "kind": "Legislation",
+      "stage": "Signed replacement law",
+      "title": "Utah SB194 · 2024 replacement",
+      "summary": "Governor signed Chapter206 replacing 2023 regime. Statutory effective date October 1; later entire chapter preliminarily enjoined.",
+      "url": "https://le.utah.gov/Session/2024/bills/static/SB0194.html",
+      "citations": [
+        "https://le.utah.gov/Session/2024/bills/static/SB0194.html"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Source-reviewed legal status",
+      "priority": true,
+      "origin": "Historical review · actual statute or court record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-UT-SB194-PI-20240910",
+      "market": "US-UT",
+      "instrument": "US-UT-SMA-2024",
+      "date": "2024-09-10",
+      "kind": "Litigation",
+      "stage": "Whole chapter preliminarily enjoined",
+      "title": "Utah SB194 · preliminary injunction",
+      "summary": "Court preliminarily enjoined enforcement of entire chapter before scheduled October1 start; appeal 24-4100 pending. Separate HB464 not covered by same order.",
+      "url": "https://netchoice.org/wp-content/uploads/2024/09/NetChoice-v-Reyes-2024.09.10-ECF-86-ORDER-Granting-PI.pdf",
+      "citations": [
+        "https://netchoice.org/wp-content/uploads/2024/09/NetChoice-v-Reyes-2024.09.10-ECF-86-ORDER-Granting-PI.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Source-reviewed legal status",
+      "priority": true,
+      "origin": "Historical review · actual statute or court record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-AR-ACT900-PI-20260420",
+      "market": "US-AR",
+      "instrument": "US-AR-SB396-2023",
+      "date": "2026-04-20",
+      "kind": "Litigation",
+      "stage": "Successor Act900 preliminary injunction",
+      "title": "Arkansas successor social media Act900 · preliminary injunction",
+      "summary": "Court preliminarily enjoined successor Act900 before scheduled April21 operative date, separate from permanently enjoined Act689; consolidated appeals pending.",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-arwd-5_25-cv-05140/pdf/USCOURTS-arwd-5_25-cv-05140-1.pdf",
+      "citations": [
+        "https://www.govinfo.gov/content/pkg/USCOURTS-arwd-5_25-cv-05140/pdf/USCOURTS-arwd-5_25-cv-05140-1.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Source-reviewed legal status",
+      "priority": true,
+      "origin": "Historical review · actual statute or court record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-VA-SB854-PI-20260227",
+      "market": "US-VA",
+      "instrument": "US-VA-59.1-577.1",
+      "date": "2026-02-27",
+      "kind": "Litigation",
+      "stage": "Preliminary injunction · NetChoice members only",
+      "title": "Virginia minor social use limit · preliminary injunction",
+      "summary": "Enforcement against NetChoice members preliminarily enjoined; not a universal or final ruling. Appeal pending.",
+      "url": "https://netchoice.org/wp-content/uploads/2026/02/Virginia-PI-Opinion_Granted.pdf",
+      "citations": [
+        "https://netchoice.org/wp-content/uploads/2026/02/Virginia-PI-Opinion_Granted.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Source-reviewed legal status",
+      "priority": true,
+      "origin": "Historical review · actual statute or court record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-AR-HB1717-APPROVED-20250421",
+      "market": "US-AR",
+      "instrument": "US-AR-HB1717-2025",
+      "date": "2025-04-21",
+      "kind": "Legislation",
+      "stage": "Signed",
+      "title": "Arkansas child and teen privacy Act952 · assent",
+      "summary": "Approved 21 April 2025; effective 1 July 2026. COPPA-compliant interactive gaming operator exemption. Context law only.",
+      "url": "https://webftp.blr.arkansas.gov/Home/FTPDocument?path=ACTS%2F2025R%2FPublic%2FACT952.pdf",
+      "citations": [
+        "https://webftp.blr.arkansas.gov/Home/FTPDocument?path=ACTS%2F2025R%2FPublic%2FACT952.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Source-reviewed legal status",
+      "priority": true,
+      "origin": "Historical review · actual statute or court record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "EU-DFA-2026-COM1100-FEEDBACK",
+      "market": "EU",
+      "instrument": "EU-DFA-2026",
+      "date": "2026-11-17",
+      "kind": "Consultation",
+      "stage": "Post-adoption legislative feedback · open",
+      "title": "Digital Fairness Act · COM(2026)1100 feedback",
+      "summary": "Commission proposal feedback open 17 November 2026–15 January 2027, midnight Brussels time. Separate from closed July–October 2025 consultation and COM(2026)1110 simplification feedback. Portal maintenance notice does not itself extend this deadline.",
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14622-Digital-Fairness-Act",
+      "citations": [
+        "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14622-Digital-Fairness-Act"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "priority": true,
+      "origin": "Historical review · official European Commission record",
+      "historical_not_new": true,
+      "alert": false,
+      "topic": "Digital consumer fairness",
+      "deadline": "2027-01-15"
+    },
+    {
+      "id": "EU-SIMPLIFY-1110-2026-INTRO",
+      "market": "EU",
+      "instrument": "EU-CONSUMER-SIMPLIFY-1110-2026",
+      "date": "2026-11-11",
+      "kind": "Legislation",
+      "stage": "Commission proposal · not enacted",
+      "title": "Consumer protection simplification directive · COM(2026)1110",
+      "summary": "Separate companion directive proposes simplified consumer contract disclosure and defined microtransactions up to €50. Not the Digital Fairness Act regulation.",
+      "url": "https://commission.europa.eu/document/download/f3b0c009-d27e-45e2-b253-e291f7d9254f_en?filename=Proposal+for+a+Simplification+Directive_0.pdf",
+      "citations": [
+        "https://commission.europa.eu/document/download/f3b0c009-d27e-45e2-b253-e291f7d9254f_en?filename=Proposal+for+a+Simplification+Directive_0.pdf"
+      ],
+      "sectors": [
+        "Video games",
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · official European Commission record",
+      "historical_not_new": true,
+      "alert": false,
+      "topic": "Digital consumer fairness",
+      "deadline": ""
+    },
+    {
+      "id": "EU-SIMPLIFY-1110-2026-FEEDBACK",
+      "market": "EU",
+      "instrument": "EU-CONSUMER-SIMPLIFY-1110-2026",
+      "date": "2026-11-23",
+      "kind": "Consultation",
+      "stage": "Post-adoption legislative feedback · open",
+      "title": "Consumer protection simplification directive · COM(2026)1110 feedback",
+      "summary": "Separate feedback period 23 November 2026 through 18 January 2027, midnight Brussels time. Do not confuse with DFA regulation deadline 15 January.",
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14622-Digital-Fairness-Act",
+      "citations": [
+        "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14622-Digital-Fairness-Act"
+      ],
+      "sectors": [
+        "Video games",
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · official European Commission record",
+      "historical_not_new": true,
+      "alert": false,
+      "topic": "Digital consumer fairness",
+      "deadline": "2027-01-18"
+    },
+    {
+      "id": "EU-DFA-TAKETWO-20261210-Q",
+      "market": "EU",
+      "instrument": "EU-DFA-2026",
+      "date": "2026-12-10",
+      "kind": "Question",
+      "stage": "Commission meeting · industry scrutiny, not parliamentary question",
+      "title": "Take-Two Interactive · games monetisation and KIDS overlap",
+      "summary": "Take-Two raised concerns about proposed paid currencies, random rewards and paid progression/competitive benefits, including effect on player experience and commercial outlook. Asked about overlap with other digital rules, especially KIDS. Individual industry speakers are not named.",
+      "url": "https://ec.europa.eu/transparency-initiative/meetings/data/meetings/2956b4a5-ad59-40a6-bf4c-6e995b901557/minutes",
+      "citations": [
+        "https://ec.europa.eu/transparency-initiative/meetings/data/meetings/2956b4a5-ad59-40a6-bf4c-6e995b901557/minutes"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "priority": true,
+      "origin": "Historical review · official European Commission record",
+      "historical_not_new": true,
+      "alert": false,
+      "topic": "Paid currencies, loot boxes, paid progression and KIDS overlap",
+      "deadline": "",
+      "venue": "Take-Two Interactive Software, Inc. (institutional attribution)",
+      "role": "Interest representative · institutional",
+      "addressee": "European Commission, DG JUST.B2",
+      "requestedAction": "Clarify the interaction and complementarity of DFA monetisation provisions with the proposed EU KIDS Act.",
+      "issueFocus": [
+        "Paid virtual currencies",
+        "Paid random rewards / loot boxes",
+        "Paid progression / competitive advantage",
+        "Commercial impact and user experience",
+        "Interaction with KIDS Act"
+      ],
+      "group": "EU-DFA-TAKETWO-20261210"
+    },
+    {
+      "id": "EU-DFA-TAKETWO-20261210-A",
+      "market": "EU",
+      "instrument": "EU-DFA-2026",
+      "date": "2026-12-10",
+      "kind": "Response",
+      "stage": "Commission meeting · institutional reply",
+      "title": "European Commission · response to Take-Two questions",
+      "summary": "Commission explained how DFA and the digital rulebook, including proposed KIDS Act, complement one another, referred to previous consultation and directed stakeholders to the open feedback portal. No commitment to amend recorded.",
+      "url": "https://ec.europa.eu/transparency-initiative/meetings/data/meetings/2956b4a5-ad59-40a6-bf4c-6e995b901557/minutes",
+      "citations": [
+        "https://ec.europa.eu/transparency-initiative/meetings/data/meetings/2956b4a5-ad59-40a6-bf4c-6e995b901557/minutes"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "priority": true,
+      "origin": "Historical review · official European Commission record",
+      "historical_not_new": true,
+      "alert": false,
+      "topic": "DFA / KIDS complementarity",
+      "deadline": "",
+      "venue": "European Commission DG JUST.B2 (institutional reply; meeting attended by Maria-Myrto Kanellopoulou)",
+      "role": "Government respondent · institutional",
+      "target": "EU-DFA-TAKETWO-20261210-Q",
+      "group": "EU-DFA-TAKETWO-20261210",
+      "issueFocus": [
+        "Complementarity of digital legislation",
+        "Public feedback process"
+      ]
+    },
+    {
+      "id": "US-NY-SAFE-DESIGN-PARTY-20260526",
+      "market": "US-NY",
+      "instrument": "US-NY-GOV-PKG-2026",
+      "date": "2026-05-26",
+      "kind": "Legislation",
+      "stage": "Signed · implementation period",
+      "title": "New York SAFE by Design Act · Chapter 58 Part Y",
+      "summary": "Governor signed the FY2027 budget with Part Y, effective 1 January 2027. Covered online platforms and games face new age assurance, default contact safety, parent controls and purchase/AI companion restrictions; separate loot box proposal not enacted.",
+      "url": "https://assembly.ny.gov/2026budget/2026_bills/enacted/A10008c.pdf?v=1779794433",
+      "citations": [
+        "https://assembly.ny.gov/2026budget/2026_bills/enacted/A10008c.pdf?v=1779794433"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Age assurance, game purchases, integrated companions",
+      "priority": true,
+      "origin": "Historical review · enacted budget act",
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
