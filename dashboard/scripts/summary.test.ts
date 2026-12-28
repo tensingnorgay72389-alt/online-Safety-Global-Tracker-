@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,436);assert.equal(events.length,2997+positionEvidence.length)
+assert.equal(historical.length,436);assert.equal(events.length,3020+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,145)
@@ -509,3 +509,8 @@ const globalGroups=groupRegulatoryRows(allLegislation)
 assert.equal(globalGroups.reduce((n,g)=>n+g.rows.length,0),allLegislation.length)
 assert.equal(new Set(globalGroups.filter(g=>g.instrument).map(g=>g.instrument)).size,globalGroups.filter(g=>g.instrument).length)
 assert.ok(globalGroups.length<allLegislation.length)
+
+const overnightMalaysia=events.filter(e=>e.id.startsWith("MY-OVN-"))
+assert.equal(overnightMalaysia.length,23)
+assert.equal(overnightMalaysia.filter(e=>e.kind==="Response"&&e.target&&related(byID.get(e.target)!).some(x=>x.id===e.id)).length,11)
+assert.ok(overnightMalaysia.every(e=>e.origin.includes("provisional")&&politics[e.id]))

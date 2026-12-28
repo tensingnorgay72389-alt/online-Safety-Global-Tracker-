@@ -3,8 +3,8 @@
   "registered": 1035,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 114,
-  "http200": 66,
+  "countedProbeAttempts": 124,
+  "http200": 71,
   "rows": [
     {
       "market": "AE",
@@ -100,9 +100,9 @@
     {
       "market": "MY",
       "registered": 39,
-      "targetedProbes": 3,
-      "http200": 2,
-      "note": "PMO blocked; media index accessible, publication dates not certified."
+      "targetedProbes": 13,
+      "http200": 7,
+      "note": "PMO blocked; media index accessible, publication dates not certified. Five additional dated Digital Hansard HTML records (four lower-house and one Senate) returned complete displayed provisional speaker-turn data; corresponding legacy PDF routes all returned HTTP 503. These are provisional transcripts and sampled dates, not complete parliament coverage."
     },
     {
       "market": "NP",
@@ -855,6 +855,41 @@
       "title": "Independent parliamentary audiovisual archive assessment",
       "url": "https://research.openparliament.tv/report/SA/",
       "status": "Identifies short clips and summary outputs rather than complete public full-session records; use for coverage assessment only."
+    },
+    {
+      "market": "MY",
+      "class": "Official parliamentary evidence",
+      "title": "House of Representatives Digital Hansard 2026-01-28",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-28",
+      "status": "Actual HTTP 200 official speaker-turn record (730 turns, provisional). Corresponding legacy PDF returned HTTP 503; not a finalized transcript."
+    },
+    {
+      "market": "MY",
+      "class": "Official parliamentary evidence",
+      "title": "Senate Digital Hansard 2026-02-25",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-02-25",
+      "status": "Actual HTTP 200 official speaker-turn record (545 turns, provisional). Corresponding legacy PDF returned HTTP 503; not a finalized transcript."
+    },
+    {
+      "market": "MY",
+      "class": "Official parliamentary evidence",
+      "title": "House of Representatives Digital Hansard 2026-06-24",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-24",
+      "status": "Actual HTTP 200 official speaker-turn record (679 turns, provisional). Corresponding legacy PDF returned HTTP 503; not a finalized transcript."
+    },
+    {
+      "market": "MY",
+      "class": "Official parliamentary evidence",
+      "title": "House of Representatives Digital Hansard 2026-07-02",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-07-02",
+      "status": "Actual HTTP 200 official speaker-turn record (418 turns, provisional). Corresponding legacy PDF returned HTTP 503; not a finalized transcript."
+    },
+    {
+      "market": "MY",
+      "class": "Official parliamentary evidence",
+      "title": "House of Representatives Digital Hansard 2026-10-06",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-10-06",
+      "status": "Actual HTTP 200 official speaker-turn record (532 turns, provisional). Corresponding legacy PDF returned HTTP 503; not a finalized transcript."
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."
