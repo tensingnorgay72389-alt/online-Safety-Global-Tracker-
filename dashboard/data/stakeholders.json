@@ -240,6 +240,76 @@
     "basis": "Official profile"
   },
   {
+    "person_id": "7c433b39b2a7cb543df2a6c5616accbc",
+    "market": "au",
+    "name": "Andrew Charlton",
+    "office": "Minister",
+    "institution": "",
+    "observed": "2026-10-09",
+    "url": "https://www.abc.net.au/news/2026-10-08/federal-politics-ai-regulation-andrew-charlton-speech/107241674",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "d62c019b56d5cc3c4f7fbfc8edb7976a",
+    "market": "au",
+    "name": "Anika Wells",
+    "office": "Minister",
+    "institution": "",
+    "observed": "2026-07-31",
+    "url": "https://www.abc.net.au/news/2026-07-29/age-checking-companies-want-esafety-to-test-social-media-giants/106968702",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "36f3c4bc38fc27e26c4567954e57d96c",
+    "market": "au",
+    "name": "Anthony Albanese",
+    "office": "Prime Minister",
+    "institution": "",
+    "observed": "2026-07-03",
+    "url": "https://www.theguardian.com/australia-news/2026/jun/27/australia-under-16-social-media-ban-tech-companies-penalty-double",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "85580d0f9ed412b1162a0e2b4d31ca5c",
+    "market": "au",
+    "name": "Julie Inman Grant",
+    "office": "Commissioner | eSafety Commissioner",
+    "institution": "",
+    "observed": "2026-01-26",
+    "url": "https://www.bbc.com/news/articles/c5y33xjmm3mo",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "0fe878d2fd9301cafa12005bab248f33",
+    "market": "au",
+    "name": "Richard Marles",
+    "office": "Deputy Prime Minister",
+    "institution": "",
+    "observed": "2026-10-09",
+    "url": "https://www.abc.net.au/news/2026-10-08/federal-politics-ai-regulation-andrew-charlton-speech/107241674",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "ea94dc80d3e010af971538da688c75e9",
+    "market": "au",
+    "name": "Sabine Winton",
+    "office": "Education Minister of Western Australia",
+    "institution": "",
+    "observed": "2026-09-25",
+    "url": "https://www.abc.net.au/news/2026-09-22/smart-glasses-to-be-banned-in-all-wa-public-schools/107180384",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "ec48767022a46aeea7e28169c1b2476e",
+    "market": "au",
+    "name": "Tanya Plibersek",
+    "office": "Minister",
+    "institution": "",
+    "observed": "2026-09-04",
+    "url": "https://www.theguardian.com/australia-news/2026/aug/30/australia-could-make-social-media-algorithms-optional-and-follow-uk-ban-on-pornography-depicting-strangulation",
+    "basis": "Historical report"
+  },
+  {
     "person_id": "e2bf17bb12167897d74ea411899ad29d",
     "market": "ca",
     "name": "Marc Miller",
@@ -830,6 +900,26 @@
     "basis": "Historical report"
   },
   {
+    "person_id": "d4f34dd402e25a11477be76d0216ee83",
+    "market": "au",
+    "name": "Fatima Payman",
+    "office": "Senator",
+    "institution": "",
+    "observed": "2026-07-17",
+    "url": "https://www.theguardian.com/technology/2026/jul/11/most-popular-porn-sites-now-have-age-checks-for-australians-but-online-watchdog-to-assess-vpn-loopholes",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "14e2ada9809b80000acf80fd6fec084b",
+    "market": "au",
+    "name": "Joe Morris",
+    "office": "MP",
+    "institution": "",
+    "observed": "2026-11-20",
+    "url": "https://www.parliament.uk/business/publications/written-questions-answers-statements/written-question/Commons/2026-11-04/40682#answer",
+    "basis": "Historical report"
+  },
+  {
     "person_id": "10cc0c5d7e26f26650f685b9ed1c9fb6",
     "market": "gb",
     "name": "Helen Hayes",
@@ -887,6 +977,16 @@
     "institution": "",
     "observed": "2026-04-09",
     "url": "https://techcrunch.com/2026/04/08/openai-releases-a-new-safety-blueprint-to-address-the-rise-in-child-sexual-exploitation/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "188825b70559629aaed223aeb2a4b33f",
+    "market": "au",
+    "name": "Jana Stewart",
+    "office": "Senator",
+    "institution": "",
+    "observed": "2026-07-31",
+    "url": "https://www.abc.net.au/news/2026-07-28/meta-indigenous-content-moderators/106966688",
     "basis": "Historical report"
   },
   {
@@ -1037,16 +1137,6 @@
     "institution": "",
     "observed": "2026-08-28",
     "url": "https://www.indiatodayne.in/arunachal-pradesh/story/arunachal-governor-calls-for-preventive-child-protection-framework-1441487-2026-08-22",
-    "basis": "Historical report"
-  },
-  {
-    "person_id": "1a89e32ce7c4a54ac563b83deeae7ff6",
-    "market": "jp",
-    "name": "Baroness Keeley",
-    "office": "Chair",
-    "institution": "",
-    "observed": "2026-07-31",
-    "url": "https://www.japantimes.co.jp/news/2026/07/28/japan/justice-ministry-approval-ai-draft/",
     "basis": "Historical report"
   },
   {
@@ -1317,6 +1407,16 @@
     "institution": "",
     "observed": "2026-09-18",
     "url": "https://www.washingtonpost.com/technology/2026/09/14/anthropic-openai-google-discussed-creating-new-ai-safety-body/",
+    "basis": "Historical report"
+  },
+  {
+    "person_id": "d6b3384cc141289bf802cfc741084ec4",
+    "market": "au",
+    "name": "Ian Russell",
+    "office": "founder family / campaigner, Molly Rose Foundation",
+    "institution": "Molly Rose Foundation",
+    "observed": "2026-05-29",
+    "url": "https://www.theguardian.com/uk-news/2026/may/26/labour-crackdown-social-media-children",
     "basis": "Historical report"
   },
   {
@@ -2467,6 +2567,276 @@
     "institution": "Wyoming",
     "observed": "2026-12-25",
     "url": "https://www.naag.org/find-my-ag/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "f056b495bd93a5537246924f4311e2f8",
+    "market": "np",
+    "name": "Arjun Ghimire",
+    "office": "Chairman",
+    "institution": "Nepal Telecommunications Authority",
+    "observed": "2026-12-26",
+    "url": "https://nta.gov.np/ntamembers",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "aafcb06e2cf0c3925e611262e0dcd550",
+    "market": "np",
+    "name": "राजेन्द्र कुमार पौडेल",
+    "office": "Secretary",
+    "institution": "Ministry of Communication and Information Technology",
+    "observed": "2026-12-26",
+    "url": "https://moic.gov.np/our-team/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "2165319546431cf84d6e6a6e7579c16c",
+    "market": "np",
+    "name": "बिष्णु प्रसाद कोइराला",
+    "office": "Joint Secretary and Spokesperson",
+    "institution": "Ministry of Communication and Information Technology",
+    "observed": "2026-12-26",
+    "url": "https://moic.gov.np/our-team/",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "36f3c4bc38fc27e26c4567954e57d96c",
+    "market": "au",
+    "name": "Anthony Albanese",
+    "office": "Prime Minister of Australia · Prime Minister",
+    "institution": "Prime Minister of Australia",
+    "observed": "2026-10-27",
+    "url": "https://www.pm.gov.au/media/digital-duty-care",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "d62c019b56d5cc3c4f7fbfc8edb7976a",
+    "market": "au",
+    "name": "Anika Wells",
+    "office": "Minister for Communications and Sport · Government minister",
+    "institution": "Minister for Communications and Sport",
+    "observed": "2026-10-15",
+    "url": "https://minister.infrastructure.gov.au/wells/media-release/digital-duty-care-next-step-australias-world-leading-reforms",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "d62c019b56d5cc3c4f7fbfc8edb7976a",
+    "market": "au",
+    "name": "Anika Wells",
+    "office": "Minister for Communications and Sport · Government minister",
+    "institution": "Minister for Communications and Sport",
+    "observed": "2026-11-25",
+    "url": "https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "85580d0f9ed412b1162a0e2b4d31ca5c",
+    "market": "au",
+    "name": "Julie Inman Grant",
+    "office": "eSafety Commissioner · Regulator",
+    "institution": "eSafety Commissioner",
+    "observed": "2025-09-09",
+    "url": "https://www.esafety.gov.au/newsroom/media-releases/new-industry-codes-seek-to-take-on-ai-chatbots-that-encourage-suicide-and-engage-in-sexually-explicit-conversations-with-aussie-kids",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "85580d0f9ed412b1162a0e2b4d31ca5c",
+    "market": "au",
+    "name": "Julie Inman Grant",
+    "office": "eSafety Commissioner · Regulator",
+    "institution": "eSafety Commissioner",
+    "observed": "2026-03-24",
+    "url": "https://www.esafety.gov.au/newsroom/media-releases/esafety-report-shows-ai-companions-are-putting-children-at-risk",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "85580d0f9ed412b1162a0e2b4d31ca5c",
+    "market": "au",
+    "name": "Julie Inman Grant",
+    "office": "eSafety Commissioner · Regulator",
+    "institution": "eSafety Commissioner",
+    "observed": "2026-08-20",
+    "url": "https://www.esafety.gov.au/newsroom/media-releases/esafety-secures-court-enforceable-undertaking-from-roblox-to-do-more-to-protect-australian-kids-from-grooming-and-sexual-exploitation",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "c1cd0394f4158fb0f64a8dc8804984d7",
+    "market": "au",
+    "name": "Elizabeth Tydd",
+    "office": "Australian Information Commissioner · Regulator",
+    "institution": "Australian Information Commissioner",
+    "observed": "2026-12-10",
+    "url": "https://www.oaic.gov.au/news/media-centre/landmark-code-sets-new-standard-for-childrens-online-privacy",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "255077ea6cba674433d8241678af40cb",
+    "market": "au",
+    "name": "Tim Ayres",
+    "office": "Minister for Industry and Innovation and Science · Government minister",
+    "institution": "Minister for Industry and Innovation and Science",
+    "observed": "2026-11-10",
+    "url": "https://www.minister.industry.gov.au/t-ayres/media/new-australian-ai-safety-and-security-protections",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "ee0e2a55412695f6b6679f5ee4177563",
+    "market": "au",
+    "name": "Kate Thwaites",
+    "office": "House of Representatives MP for Jagajaga · Legislator",
+    "institution": "House of Representatives MP for Jagajaga",
+    "observed": "2026-11-24",
+    "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29196%2F0099%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29196%2F0099%22",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "d62c019b56d5cc3c4f7fbfc8edb7976a",
+    "market": "au",
+    "name": "Anika Wells",
+    "office": "Minister for Communications and Sport · Government minister",
+    "institution": "Minister for Communications and Sport",
+    "observed": "2026-11-24",
+    "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29196%2F0099%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29196%2F0099%22",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "b186dd7888e01649ff00acd07e414fbc",
+    "market": "au",
+    "name": "Claire Clutterham",
+    "office": "House of Representatives MP for Sturt · Legislator",
+    "institution": "House of Representatives MP for Sturt",
+    "observed": "2026-11-23",
+    "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29195%2F0389%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29195%2F0389%22",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "ec48767022a46aeea7e28169c1b2476e",
+    "market": "au",
+    "name": "Tanya Plibersek",
+    "office": "Minister for Social Services · Government minister",
+    "institution": "Minister for Social Services",
+    "observed": "2026-11-23",
+    "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29195%2F0389%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29195%2F0389%22",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "c2c340e9a9cf0551418344b08ac6eaf5",
+    "market": "au",
+    "name": "Dorinda Cox",
+    "office": "Senator for Western Australia · Legislator",
+    "institution": "Senator for Western Australia",
+    "observed": "2026-11-23",
+    "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0177%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0177%22",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "d25edc26d5fff6b64e66975450250c6b",
+    "market": "au",
+    "name": "Varun Ghosh",
+    "office": "Senator for Western Australia; Senate Environment and Communications Legislation Committee chair · Legislator",
+    "institution": "Senator for Western Australia; Senate Environment and Communications Legislation Committee chair",
+    "observed": "2026-11-23",
+    "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0025%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0025%22",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "23c33f17b55cb9c3a721130f36b42d66",
+    "market": "au",
+    "name": "Sarah Hanson-Young",
+    "office": "Senator for South Australia; Australian Greens Senate Business Manager · Legislator",
+    "institution": "Senator for South Australia; Australian Greens Senate Business Manager",
+    "observed": "2026-11-23",
+    "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0020%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0020%22",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "8f9fbd550d9552def5f89c00f984d02a",
+    "market": "au",
+    "name": "Chris Gatenby",
+    "office": "Senator for Tasmania; Deputy Opposition Whip · Legislator",
+    "institution": "Senator for Tasmania; Deputy Opposition Whip",
+    "observed": "2026-11-23",
+    "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0188%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0188%22",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "13dcd8760a6fa8203840f7a09494664e",
+    "market": "au",
+    "name": "Richard Colbeck",
+    "office": "Senator for Tasmania · Legislator",
+    "institution": "Senator for Tasmania",
+    "observed": "2026-11-23",
+    "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0181%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0181%22",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "72b2251beb147c8cc0234752b1e6d289",
+    "market": "id",
+    "name": "Dani Kustoni",
+    "office": "Acting Director-General of Digital Space Supervision · Regulator",
+    "institution": "Komdigi",
+    "observed": "2026-12-14",
+    "url": "https://www.komdigi.go.id/berita/siaran-pers/detail/menkomdigi-tunjuk-dani-kustoni-sebagai-plh-direktur-jenderal-pengawasan-ruang-digital",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "f4d2a7d0ba55a0e5b0c53bbd1dc1a330",
+    "market": "mx",
+    "name": "Norma Solano Rodríguez",
+    "office": "President Commissioner · Regulator",
+    "institution": "Telecommunications Regulatory Commission (CRT)",
+    "observed": "2026-09-24",
+    "url": "https://portal.crt.gob.mx/SesionDelPlenoPublica/DescargarArchivo?nombreArchivo=f174db693c2e4a99997f9b380465dbef_Acta_19aOrd_240926.pdf&tipo=sesion",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "f8823b2dfc76eb54469cd544c9883f5c",
+    "market": "sa",
+    "name": "Haytham Al-Ohali",
+    "office": "Governor · Regulator",
+    "institution": "Communications, Space and Technology Commission (CST)",
+    "observed": "2026-02-12",
+    "url": "https://www.cst.gov.sa/en/media-center/news/N2026021200",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "dcc48363dcc2a3cd7bba951cb74dc234",
+    "market": "sa",
+    "name": "Hattan Al-Tuwaili",
+    "office": "General Supervisor of Electronic Games · Regulator",
+    "institution": "General Authority for Media Regulation",
+    "observed": "2026-10-15",
+    "url": "https://spa.gov.sa/N2702515",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "c27e2b042a43a91d663019de7fdf4cc9",
+    "market": "sa",
+    "name": "Reem bint Saif Al-Islam bin Saud",
+    "office": "Vice President, Strategy and Empowerment Sector · Regulator",
+    "institution": "General Authority for Media Regulation",
+    "observed": "2026-10-15",
+    "url": "https://spa.gov.sa/N2702515",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "1eb3b9d20d69e84295232947eac3d561",
+    "market": "la",
+    "name": "Minasai Philavong",
+    "office": "Director, National Internet Center · Government internet oversight",
+    "institution": "Ministry of Technology and Communications",
+    "observed": "2025-12-25",
+    "url": "https://kpl.gov.la/En/detail.aspx/detail.aspx?id=96228",
+    "basis": "Official publication"
+  },
+  {
+    "person_id": "e0dc4a8f2364a64966a37c5274190813",
+    "market": "la",
+    "name": "Vilai Lakhamphong",
+    "office": "Chair of National Internet Management Committee; Deputy Prime Minister and Public Security Minister",
+    "institution": "National Internet Management Committee",
+    "observed": "2025-12-25",
+    "url": "https://kpl.gov.la/En/detail.aspx/detail.aspx?id=96228",
     "basis": "Official publication"
   }
 ]

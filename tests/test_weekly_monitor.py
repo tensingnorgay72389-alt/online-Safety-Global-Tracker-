@@ -24,7 +24,7 @@ from ts_monitor.weekly_markets import (
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOW = ROOT / ".github" / "workflows" / "monitor.yml"
 
-APPROVED = set("jp kr sg my vn ph in br mx eu gb id ae sa th np pk kh la us ca".split())
+APPROVED = set("jp kr sg my vn ph in br mx eu gb id ae sa th np pk kh la us ca au".split())
 APPROVED.update("us-" + state for state in (
     "al ak az ar ca co ct de dc fl ga hi id il in ia ks ky la me md ma mi mn ms mo mt ne "
     "nv nh nj nm ny nc nd oh ok or pa ri sc sd tn tx ut vt va wa wv wi wy").split())
@@ -32,7 +32,7 @@ APPROVED.update("us-" + state for state in (
 
 def test_approved_markets_stay_on_the_weekly_inventory_poll():
     assert WEEKLY_OFFICIAL_MARKET_IDS == APPROVED
-    assert len(APPROVED) == 72
+    assert len(APPROVED) == 73
     assert "gr" not in WEEKLY_OFFICIAL_MARKET_IDS
     assert "no" not in WEEKLY_OFFICIAL_MARKET_IDS
     assert "kp" not in WEEKLY_OFFICIAL_MARKET_IDS
@@ -42,7 +42,7 @@ def test_approved_markets_stay_on_the_weekly_inventory_poll():
     weekly = sources_to_collect(inventory)
     assert [source.url for source in sources_for_poll(inventory)] == [row["url"] for row in weekly]
 
-    assert len(weekly) == 429
+    assert len(weekly) == 450
     assert {row["market_id"] for row in weekly} == APPROVED
     assert all(row_on_weekly_poll(row) for row in weekly)
     assert any(row["market_id"].startswith("us-") for row in weekly)
@@ -61,7 +61,7 @@ def test_approved_markets_stay_on_the_weekly_inventory_poll():
 def test_excluded_markets_remain_archived():
     inventory = load_official_inventory()
     ids = {r["market_id"] for r in inventory.rows}
-    assert {"gr", "no", "au"} <= ids - APPROVED
+    assert {"gr", "no"} <= ids - APPROVED
 
 
 def test_inventory_row_counts_and_score_files_stay_unchanged():
@@ -76,7 +76,7 @@ def test_inventory_row_counts_and_score_files_stay_unchanged():
     sources_to_collect(inventory)
     sources_for_poll(inventory)
     catalog = assemble_weekly_fetch_catalog(load_catalog(), load_regulator_map())
-    assert len(catalog.sources) == 165
+    assert len(catalog.sources) == 177
     assert {path: path.read_bytes() for path in paths} == before
 
     raw = json.loads(before[paths[0]])

@@ -1169,6 +1169,37 @@
         "Bill C-34",
         "synthetic content"
       ]
+    },
+    {
+      "id": "AU-DDOC-2026@2026-12-02",
+      "market": "AU",
+      "channel": "legislation",
+      "title": "Digital Duty of Care Act 2026",
+      "urls": [
+        "https://www.legislation.gov.au/C2026A00117/asmade/2026-12-02/text/original/epub/OEBPS/document_1/document_1.html"
+      ],
+      "event_date": "2026-12-02",
+      "event_type": "Legislation",
+      "date_kind": "event",
+      "text_cues": [
+        "digital duty of care"
+      ]
+    },
+    {
+      "id": "AU-HR-20261124-0099-Q",
+      "market": "AU",
+      "channel": "parliament_question",
+      "title": "Kate Thwaites question on digital duty of care",
+      "urls": [
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29196%2F0099%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29196%2F0099%22"
+      ],
+      "event_date": "2026-11-24",
+      "event_type": "Question",
+      "date_kind": "event",
+      "text_cues": [
+        "digital duty of care",
+        "THWAITES"
+      ]
     }
   ],
   "comparison_window": {

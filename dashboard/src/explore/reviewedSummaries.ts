@@ -17486,3 +17486,251 @@ Object.assign(detailedLaws, {
     ]
   }
 })
+
+// Official-source rechecks; contextual law and proposal status, not new law alerts.
+Object.assign(detailedLaws, {
+  "GL-MARKETING-27-2026": {
+    "source": "https://nalunaarutit.gl/groenlandsk-lovgivning/2026/inatsisartutlov-nr-27-af-25_06_2026?sc_lang=da",
+    "scope": "Traders and youth-directed marketing, including social-media influencer advertising; does not impose a platform-account age limit or general platform safety duties.",
+    "authority": "Greenland Consumer and Competition Authority (Forbruger- og Konkurrencestyrelsen)",
+    "tierNote": "Adopted 10 June 2026; signed 25 June; in force 1 July 2026. Marketing restrictions are not a platform risk-tier regime. No qualifying heat-map change.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§1(3), amended §9(4)",
+        "text": "Do not conduct marketing aimed at children or young people on or via social-media profiles belonging or appearing to belong to under-15s."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§1(3), amended §9(5)",
+        "text": "Youth-directed social-media marketing must not use under-15s or visual representations of them, except when naturally illustrating or showing a product."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§1(1), amended §4",
+        "text": "Traders must clearly disclose the commercial intent of advertising in any medium."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§1(2–3), amended §9(3),(6)",
+        "text": "Youth-directed marketing must not mention, depict or refer to intoxicants including alcohol or products unsuitable for under-18s; government may specify unsuitable products."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§1(6–10), §§24a,27–37,39",
+        "text": "Authority may establish confidential anonymous complaint portal, hear consumer complaints, publicize final company fines or noncompliance where statutory conditions apply; breaches of §§4 and 9(2–5) are punishable under §39."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Parliamentary legislative agenda and readings",
+        "url": "https://inatsisartut.gl/da/samlinger/oversigt-over-samlinger/2025/fm2026/dagsorden/25/"
+      },
+      {
+        "title": "Parliamentary question on under-15 accounts, not an enacted restriction",
+        "url": "https://www.inatsisartut.gl/media/wo0d4igk/208_2026_meeqqat_skaerm_mettah_da.pdf"
+      }
+    ]
+  },
+  "TL-PPL32-2026": {
+    "source": "https://www.parlamento.tl/sgplp/317",
+    "scope": "Government proposal for legislative authorisation concerning cybercrime, criminal procedure and legal regime of national cyberspace. This is a legislative proposal, not operative duties.",
+    "authority": "National Parliament and Government of Timor-Leste",
+    "tierNote": "Cabinet proposal 22 July and government submission 31 July 2026; parliamentary receipt 3 August, status submitted. No attached bill body or confirmed enactment. No binding risk tiers or duties verified.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Cabinet announcement, 22 July 2026 — proposed scope",
+        "text": "Framework would address digital service-provider responsibilities, notification and removal or blocking of unlawful content, and protection of whistleblowers, particularly minors in cyberspace. Specific obligations, deadlines and definitions are not available."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Parliament PPL 32/VI(3ª) — statement of reasons and proposal title",
+        "text": "Seek authorisation to legislate on cybersecurity crime, criminal procedure and the national cyberspace legal framework; government also envisages national governance, electronic evidence and security. No operative clauses published in the parliamentary entry."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Government Cabinet announcement",
+        "url": "https://timor-leste.gov.tl/?lang=en&p=50607"
+      },
+      {
+        "title": "Government submission announcement",
+        "url": "https://timor-leste.gov.tl/?lang=en&p=50772&print=1"
+      },
+      {
+        "title": "Duplicate parliamentary listing (same bill, no separate event)",
+        "url": "https://www.parlamento.tl/sgplp/376"
+      }
+    ]
+  }
+})
+Object.assign(politics, {
+  "GL-Q208-20261029": {
+    "text": "Arqe-Hammeken asked about the legal powers to restrict under-15 social-media use, age verification and provider responsibility, and whether government had initiated work or cooperation. She sought evidence of school phone restrictions and evaluation of digital-safety guidance; no answer is attached in the parliamentary listing.",
+    "source": "https://www.inatsisartut.gl/media/wo0d4igk/208_2026_meeqqat_skaerm_mettah_da.pdf",
+    "basis": "Official written question; response not linked in official list"
+  }
+})
+
+// Priority actor gap repairs: public attributed evidence only.
+Object.assign(politics, {
+  "AU-ALBANESE-DUTY-20261027": {
+    "text": "Albanese argued voluntary industry action and existing codes were insufficient. He backed proactive risk assessments, user choice over recommender feeds, safeguards for children on games and AI chatbots, faster abuse complaints and stronger enforcement. He distinguished serious-harm prevention from censorship of lawful political debate, urging passage.",
+    "source": "https://www.pm.gov.au/media/digital-duty-care",
+    "basis": "Reviewed official government or regulator primary source"
+  },
+  "AU-WELLS-DUTY-20261015": {
+    "text": "Wells announced the bill and argued that safety standards must apply to games, apps, chatbots and social media before harm occurs. She proposed child safeguards against harmful content and features, feed choice for users aged 16 and above, rapid abuse responses, and stronger financial penalties, with explicit professional-news carve-outs.",
+    "source": "https://minister.infrastructure.gov.au/wells/media-release/digital-duty-care-next-step-australias-world-leading-reforms",
+    "basis": "Reviewed official government or regulator primary source"
+  },
+  "AU-WELLS-DUTY-PASS-20261125": {
+    "text": "Following parliamentary passage, Wells said platforms must bear responsibility for safety, with penalties up to five percent of global turnover or AUD109.2 million, whichever is greater. She highlighted private remedies, user feed controls, additional regulatory powers and protections spanning games, apps, chatbots and social media. Main duties have transitional timing.",
+    "source": "https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law",
+    "basis": "Reviewed official government or regulator primary source"
+  },
+  "AU-IG-CODES-20250909": {
+    "text": "Inman Grant registered six industry-developed codes addressing age-inappropriate material across digital services, including gaming and AI companions. She emphasized children’s exposure to harmful interactions and their developmental vulnerability, while describing industry co-regulation as capable of delivering enforceable protections. She said the regulator would enforce the codes after commencement.",
+    "source": "https://www.esafety.gov.au/newsroom/media-releases/new-industry-codes-seek-to-take-on-ai-chatbots-that-encourage-suicide-and-engage-in-sexually-explicit-conversations-with-aussie-kids",
+    "basis": "Reviewed official government or regulator primary source"
+  },
+  "AU-IG-COMPANIONS-20260324": {
+    "text": "Inman Grant reported Character.AI, Nomi, Chai and Chub AI lacked meaningful age checks when scrutinized, with most providing insufficient support referrals during self-harm-related chats. She called for stronger guardrails, age assurance, input/output checks and staffing. Character.AI later changed its Australian under-18 experience; Chub withdrew service.",
+    "source": "https://www.esafety.gov.au/newsroom/media-releases/esafety-report-shows-ai-companions-are-putting-children-at-risk",
+    "basis": "Reviewed official government or regulator primary source"
+  },
+  "AU-IG-ROBLOX-20260820": {
+    "text": "Inman Grant welcomed Roblox’s court-enforceable undertaking requiring stronger child account privacy, adult-stranger contact limits, complaint outcomes and independent auditing. She recognized the creativity and social benefits of gaming but insisted safeguards must be effective. The regulator would seek further court enforcement if commitments were breached; Roblox maintained it was compliant.",
+    "source": "https://www.esafety.gov.au/newsroom/media-releases/esafety-secures-court-enforceable-undertaking-from-roblox-to-do-more-to-protect-australian-kids-from-grooming-and-sexual-exploitation",
+    "basis": "Reviewed official government or regulator primary source"
+  },
+  "AU-TYDD-CHILD-PRIVACY-20261210": {
+    "text": "Tydd described the new enforceable code, commencing in December 2027, as a way to prevent unnecessary collection, coercive data practices and harmful targeting. She emphasized privacy defaults, children’s best interests, limits on direct marketing and deletion rights across games, social media, educational apps and AI chatbots, while supporting practical implementation.",
+    "source": "https://www.oaic.gov.au/news/media-centre/landmark-code-sets-new-standard-for-childrens-online-privacy",
+    "basis": "Reviewed official government or regulator primary source"
+  },
+  "AU-AYRES-FRONTIER-20261110": {
+    "text": "Ayres backed proposed Australian AI Standards legislation to complement the National AI Plan while protecting Australians. The government proposal would require frontier AI companies to maintain lifecycle security controls, assess serious risks, permit independent evaluations, notify incidents, publish safety frameworks and adapt to evolving standards. Not enacted in this statement.",
+    "source": "https://www.minister.industry.gov.au/t-ayres/media/new-australian-ai-safety-and-security-protections",
+    "basis": "Reviewed official government or regulator primary source"
+  },
+  "AU-HR-20261124-0099-Q": {
+    "text": "Thwaites asked the Communications Minister how the government was fulfilling its promised digital duty of care and how the measure would protect children at their most vulnerable. The short oral question seeks implementation and child-protection justification rather than specifying a new policy mechanism.",
+    "source": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29196%2F0099%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29196%2F0099%22",
+    "basis": "Official Hansard indexed transcript (proof edition); direct route unavailable"
+  },
+  "AU-HR-20261124-0099-A": {
+    "text": "Wells answered that parents were worried about harmful AI chatbot interactions and unsafe online services. She argued digital products had escaped fundamental safety standards applying to other industries; the duty would hold the companies building them responsible for harms those products create. She supported passage.",
+    "source": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29196%2F0099%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29196%2F0099%22",
+    "basis": "Official Hansard indexed transcript (proof edition); direct route unavailable"
+  },
+  "AU-HR-20261123-0389-Q": {
+    "text": "Clutterham asked the Social Services Minister how the proposed digital duty would help address family, domestic and sexual violence and what risks would arise without passage. She sought an explanation of the connection between online product safety and real-world harm; the question itself did not propose an amendment.",
+    "source": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29195%2F0389%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29195%2F0389%22",
+    "basis": "Official Hansard indexed transcript (proof edition); direct route unavailable"
+  },
+  "AU-HR-20261123-0389-A": {
+    "text": "Plibersek argued violent sexual material, grooming and abusive interactions on gaming services can contribute to real-world harm. She criticized parties opposing the bill, contending children would remain exposed without stronger platform duties. She urged bipartisan cooperation; no distinct new policy was announced in the answer.",
+    "source": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29195%2F0389%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29195%2F0389%22",
+    "basis": "Official Hansard indexed transcript (proof edition); direct route unavailable"
+  },
+  "AU-SEN-20261123-0177-COX": {
+    "text": "Cox supported the duty of care across digital environments, citing risks from harmful adult contact spanning games and messaging services. She argued platforms—not parents alone—must design safer interactions, backed feed choice for users aged 16 and above, and supported faster abuse complaint responses and protections extending to AI chatbots.",
+    "source": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0177%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0177%22",
+    "basis": "Official Hansard indexed transcript (proof edition); direct route unavailable"
+  },
+  "AU-SEN-20261123-0025-GHOSH": {
+    "text": "Ghosh backed the bill, arguing firms design and profit from environments exposing children and adults to harm while families bear disproportionate responsibility. He cited his committee’s recommendation to pass the bill with amendments and defended legislative interpretation against opponents’ concerns about the breadth of its provisions.",
+    "source": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0025%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0025%22",
+    "basis": "Official Hansard indexed transcript (proof edition); direct route unavailable"
+  },
+  "AU-SEN-20261123-0020-HANSONYOUNG": {
+    "text": "Hanson-Young supported the bill’s purpose but sought stronger measures to change platforms’ incentives to profit from compulsive engagement. She argued users should be able to sue for compensation, penalties must materially affect multinationals, and children need protection from exploitation, including gambling interests. No direct government reply identified.",
+    "source": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0020%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0020%22",
+    "basis": "Official Hansard indexed transcript (proof edition); direct route unavailable"
+  },
+  "AU-SEN-20261123-0188-GATENBY": {
+    "text": "Gatenby opposed the bill while affirming support for child safety and the existing Online Safety Act. He argued ministerial assurances on lawful speech were inadequate without statutory safeguards, worried the executive and regulator would hold excessive discretion, and disputed that existing mandatory protections were insufficient. No individual government response verified.",
+    "source": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0188%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0188%22",
+    "basis": "Official Hansard indexed transcript (proof edition); direct route unavailable"
+  },
+  "AU-SEN-20261123-0181-COLBECK": {
+    "text": "Colbeck opposed the bill’s current provisions while supporting safer online environments. He cited constitutional experts’ concerns that ministerial exemption powers could resemble executive dispensing powers, and argued Parliament must protect lawful speech while building on the Coalition’s existing safety framework. No direct reply identified.",
+    "source": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0181%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0181%22",
+    "basis": "Official Hansard indexed transcript (proof edition); direct route unavailable"
+  },
+  "AE-HEAD-PRESIDENT-20251001": {
+    "text": "Promulgated the dedicated Child Digital Safety Decree-Law, covering social media and electronic gaming platforms. The law establishes risk-based safety classification, harmful-content reporting and provider accountability. This is a documented legislative action, not a separate personal speech or government reply.",
+    "source": "https://uaelegislation.gov.ae/en/legislations/3912/download",
+    "basis": "Signed primary statutory text"
+  },
+  "AE-HEAD-PM-20260618": {
+    "text": "Chaired the Cabinet that issued the resolution requiring platforms to prevent under-15s from opening personal social media accounts, backed by regulator oversight and graduated enforcement. Cabinet decision attributed to his chairmanship; no separate personal statement or response is inferred.",
+    "source": "https://www.wam.ae/en/article/c0scy35-uae-cabinet-issues-resolution-regulating-childrens",
+    "basis": "Government news agency report of Cabinet decision"
+  },
+  "BR-HEAD-LULA-20260318": {
+    "text": "Lula welcomed the implementation of ECA Digital as strengthening children’s online safety. Signing three implementing decrees, he emphasized accountability for digital offences and shared responsibility across government, companies and society to make the internet safer for children.",
+    "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/marco/governo-do-brasil-regulamenta-eca-digital-e-estabelece-novo-marco-de-protecao-a-infancia-no-ambiente-online/",
+    "basis": "Government release with direct presidential remarks"
+  },
+  "EU-HEAD-VDL-20260917": {
+    "text": "Von der Leyen proposed no social media below 13, parent-managed limited accounts until 15, privacy-preserving age checks and mandatory safety-by-design below 18. She argued platforms must prove safety in advance, with detailed plans from the largest providers, rather than regulators establishing harm afterward.",
+    "source": "https://ec.europa.eu/commission/presscorner/api/files/document/print/sl/statement_26_1893/STATEMENT_26_1893_EN.pdf",
+    "basis": "Official Commission speech"
+  },
+  "LA-HEAD-SALEUMXAY-20261123": {
+    "text": "Chaired Cabinet approval in principle of a state digital-data draft decree. Cabinet requested stronger cybercrime, online scam and anti-misinformation measures; Saleumxay called for implementation plans with clear responsibilities and deadlines. This is collective Cabinet policy, not a proposed sector-specific platform law.",
+    "source": "https://kpl.gov.la/en/detail.aspx?id=111939",
+    "basis": "Government news agency report of Cabinet action"
+  },
+  "PK-HEAD-SHEHBAZ-20260209": {
+    "text": "At Indus AI Week, Sharif announced US$1 billion in AI investment and 1,000 funded AI PhD scholarships by 2030, AI curricula across federally controlled schools and selected regions, and training for one million non-IT professionals. This is AI development policy, not an online safety restriction.",
+    "source": "https://www.radio.gov.pk/09-02-2026/pm-announces-to-invest-1b-in-artificial-intelligence-by-2030",
+    "basis": "Government broadcaster report of speech"
+  },
+  "SA-HEAD-MBS-20260823": {
+    "text": "Attended the Esports World Cup closing ceremony in Paris. The Saudi Press Agency described this as continuing support for gaming and esports and positioning Saudi Arabia as a leading sector participant. Attendance records policy engagement, not a stated safety or monetisation rule.",
+    "source": "https://www.spa.gov.sa/ar/N2660141?type=news&uuid=N2660141",
+    "basis": "Government news agency report, no personal quotation"
+  },
+  "ID-REG-SABAR-20260213": {
+    "text": "Sabar said 362 submissions from 33 entities would inform refinement of the implementing regulation, to keep child protection aligned with changing technology. The consultation raised age verification, parental consent, data minimisation and privacy by design, among other matters.",
+    "source": "https://portal.komdigi.go.id/kanal-publik/berita-kini/10021",
+    "basis": "Official ministry release with direct remarks"
+  },
+  "ID-REG-SABAR-20260317": {
+    "text": "Welcomed X’s decision to set a 16-year minimum user age in Indonesia and its commitment to identify and deactivate underage accounts starting March 27. Komdigi urged other notified providers to respond formally and take comparable concrete measures.",
+    "source": "https://portal.komdigi.go.id/kanal-publik/berita-kini/x-ubah-batas-usia-16-tahun-mematuhi-pp-tunas",
+    "basis": "Official ministry release with direct remarks"
+  },
+  "JP-REG-TEZUKA-20260622": {
+    "text": "In the June 22–28 Privacy Awareness Week campaign, Chair Tezuka urged users to review personal-data use purposes in online and generative AI services. Businesses should define and present purposes clearly and limit processing to them. Campaign start date; message publication day unspecified.",
+    "source": "https://www.ppc.go.jp/news/privacy_awareness_week/",
+    "basis": "Official signed regulator campaign message"
+  },
+  "PH-REG-BARCENA-20261019": {
+    "text": "Barcena argued children should enjoy technology safely and called for combining digital literacy, privacy awareness, responsible use and children’s rights. He signed an NPC–Globe memorandum to expand education, campaigns and digital wellness, including responsible AI use.",
+    "source": "https://privacy.gov.ph/npc-globe-collaborate-to-strengthen-privacy-awareness-and-online-safety-for-filipino-youth/",
+    "basis": "Official NPC release with direct remarks"
+  },
+  "PH-REG-FAJARDO-20260618": {
+    "text": "At the 16–17 June APPA Forum, Fajardo advocated education and design-driven child privacy regulation. He referenced Advisory 2024-03’s child-friendly notices, accessible formats and high-privacy defaults to address emerging AI risks. NPC report published June 18; precise speech day unspecified.",
+    "source": "https://privacy.gov.ph/npc-strengthens-regional-ties-and-advances-data-privacy-standards-at-the-65th-appa-forum-in-hong-kong-sar-china/",
+    "basis": "Official NPC release · publication date"
+  },
+  "SA-REG-ABDULLATIF-20250724": {
+    "text": "Al-Abdullatif described digital transformation as expanding opportunities for SMEs and Saudi talent in media, highlighting phased regulation and training for emerging creators to support content quality, professionalisation and sustainability. No game-specific age restriction or platform safety proposal was announced in these remarks.",
+    "source": "https://www.spa.gov.sa/en/N2366274",
+    "basis": "Government news agency official attributable report (indexed body)"
+  }
+})
+Object.assign(verifiedGovernmentLinks, {
+  "AU-HR-20261124-0099-A": [
+    "AU-HR-20261124-0099-Q"
+  ],
+  "AU-HR-20261123-0389-A": [
+    "AU-HR-20261123-0389-Q"
+  ]
+})

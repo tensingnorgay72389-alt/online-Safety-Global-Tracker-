@@ -13,7 +13,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,372);assert.equal(events.length,2275)
+assert.equal(historical.length,374);assert.equal(events.length,2310)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,120)
@@ -286,3 +286,17 @@ for(const id of ['VE-TSJ-TIKTOK-20241230','TR-ROBLOX-BLOCK-20240807','SS-NCA-FB-
 }
 assert.ok(detailedLaws['IQ-GAME-REG-2025'].points.some(p=>p.text.toLowerCase().includes('loot')))
 assert.ok(detailedLaws['ZW-COP-POLICY-2026-2030'].tierNote.includes('policy'))
+
+// Priority actor coverage cannot silently revert to zero in any national/region market.
+import {namedStakeholders, actorCategory, weeklyMarkets} from '../src/explore/model.ts'
+for(const market of [...weeklyMarkets].filter(m=>!m.startsWith('US-'))){
+ const people=namedStakeholders().filter(a=>a.market===market)
+ for(const role of ['President / prime minister','Government ministers / equivalents','Politicians / legislators','Regulators']){
+  assert.ok(people.some(a=>actorCategory(a)===role),market+' missing '+role)
+ }
+}
+assert.ok(namedStakeholders().filter(a=>a.market==='AU').length>=14)
+assert.ok(related(byID.get('AU-HR-20261124-0099-Q')!).some(e=>e.id==='AU-HR-20261124-0099-A'))
+assert.ok(related(byID.get('AU-HR-20261123-0389-Q')!).some(e=>e.id==='AU-HR-20261123-0389-A'))
+assert.ok(detailedLaws['GL-MARKETING-27-2026'].points.some(p=>p.provision.includes('§9(4)')))
+assert.ok(detailedLaws['TL-PPL32-2026'].tierNote.includes('No attached bill body'))
