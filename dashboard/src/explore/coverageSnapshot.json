@@ -22,6 +22,7 @@
     "SA",
     "SG",
     "TH",
+    "TR",
     "US",
     "US-AK",
     "US-AL",
@@ -3517,6 +3518,17 @@
       "name": "Australia",
       "gates": 22,
       "health": {},
+      "channels": {},
+      "errors": {},
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "TR": {
+      "name": "Turkey",
+      "gates": 0,
+      "health": {
+        "not_assessed": 1
+      },
       "channels": {},
       "errors": {},
       "positions": 0,

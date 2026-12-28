@@ -3,7 +3,7 @@ from ts_monitor.weekly_markets import MARKETS
 
 def test_baseline_scope_partition(tmp_path,monkeypatch):
     p=plan()
-    assert len(p['markets'])==137
+    assert len(p['markets'])==136
     assert not {m.lower() for m in p['markets']} & set(MARKETS)
     assert set(p['markets'])=={r.market for r in p['routes']}|set(p['no_configured_routes'])
     ids=[r.id for r in p['routes']]

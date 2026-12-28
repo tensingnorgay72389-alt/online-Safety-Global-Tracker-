@@ -10667,6 +10667,103 @@
       "evidence": "Official signed eight-page Gazette PDF, Article 3 page 4 and Article 7 page 7; government register corroborates issue and effective dates.",
       "historical_not_new": false,
       "alert": false
+    },
+    {
+      "id": "TR-LAW-7590-2026",
+      "market": "TR",
+      "title": "Law No. 7590: transfer of internet regulation powers",
+      "status": "Binding; effective July 31, 2026",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "sources": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/07/20260731-2.htm"
+      ],
+      "scope": "Transfers specified online content and platform regulation functions under Law 5651, including the new social-media and gaming provisions, from BTK to the Cybersecurity Presidency. Telecommunications functions outside transferred fields are not automatically reassigned.",
+      "points": [
+        "Article 27 redirects the specified Law 5651 regulatory functions and references to the Cybersecurity Presidency.",
+        "Article 26 preserves existing secondary rules until replacement and reads references to BTK as references to the Presidency in transferred fields.",
+        "The receiving authority exercises the relevant notice, regulatory and enforcement powers under the amended online-platform regime.",
+        "Article 31 makes the relevant general provisions effective on publication."
+      ],
+      "context": [
+        "Adopted July 24, approved July 30 and published July 31, 2026. This reallocates statutory powers; it does not create a separate gaming or social media prohibition."
+      ],
+      "evidence": "Official primary document reviewed",
+      "deadline": ""
+    },
+    {
+      "id": "TR-AI-BILL-2-4182",
+      "market": "TR",
+      "title": "Bill 2/4182: AI Digital Content Detection Authority",
+      "status": "Proposed; remains in committee",
+      "lens": "AI regulation",
+      "sector": "General / other",
+      "sources": [
+        "https://www.tbmm.gov.tr/Yasama/KanunTeklifi/86c97923-604b-4d80-b075-01a29905d622",
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T2/WebOnergeMetni/9900dfcb-45bb-4af9-a0e4-8f7d2dbb95bd.pdf"
+      ],
+      "scope": "Synthetic or manipulated AI digital content; establishes an independent public technical authority, court and election referrals, public-sector authenticity measures and voluntary private-platform technical collaboration. No AI companion-specific duty.",
+      "points": [
+        "Create an independent public authority for technical content analysis and nonbinding forensic reports. It cannot order removal, blocking, penalties, proactive surveillance or political truth determinations (Art. 4).",
+        "Publish national technical standards after a 30-day consultation; review standards every two years and publish annual blind-test error rates.",
+        "Enable court and election bodies to request forensic technical analysis. Reports are evidence, not adjudications.",
+        "Require public bodies to publish official content provenance and provide free technical verification; private-platform participation is voluntary (Arts. 25 to 26).",
+        "Exclude personal data exchange from voluntary platform cooperation.",
+        "Prohibit public technical notes on intimate or child content, allow free private review and exclude those sensitive materials from research retention.",
+        "Preserve report chains for ten years and content for six months after appeal or under judicial direction (Art. 27)."
+      ],
+      "context": [
+        "Filed December 21, 2026, referred December 24; Digital Media Committee leads. Sponsored by Selçuk Özdağ (Yeni Yol, Muğla). Proposal only, no binding duty."
+      ],
+      "evidence": "Official primary document reviewed",
+      "deadline": ""
+    },
+    {
+      "id": "TR-AI-BILL-2-2234",
+      "market": "TR",
+      "title": "Bill 2/2234: Artificial Intelligence Law",
+      "status": "Proposed; remains in committee",
+      "lens": "AI regulation",
+      "sector": "General / other",
+      "sources": [
+        "https://www.tbmm.gov.tr/Yasama/KanunTeklifi/e21539a0-888a-4500-81be-01904a918c53",
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y2/T2/WebOnergeMetni/e50ccc8a-ab90-45fa-a553-76b880c78fb8.pdf"
+      ],
+      "scope": "Providers, distributors, users and importers of AI systems and persons affected by them. General risk-based AI governance proposal, not a specific AI companion law.",
+      "points": [
+        "Require safe operation, transparent and understandable information, fairness, accountability and privacy (Art. 3).",
+        "Require risk assessment, special measures for high-risk systems, registration and conformity assessment (Art. 4). The text does not enumerate the high-risk categories.",
+        "Provide for compliance oversight and enforcement (Art. 5), without naming the authority in the operative provisions.",
+        "Propose fines of TRY 35 million or 7% of turnover for prohibited practices; TRY 15 million or 3% for other breaches; and TRY 7.5 million or 1.5% for misleading information (Art. 6). The draft does not enumerate prohibited practices."
+      ],
+      "context": [
+        "Filed June 24, 2024; referred June 25. Proposal remains pending according to official docket; commencement would occur on publication if enacted."
+      ],
+      "evidence": "Official primary document reviewed",
+      "deadline": ""
+    },
+    {
+      "id": "TR-CIRCULAR-2026-15",
+      "market": "TR",
+      "title": "Presidential Circular No. 2026/15: child rights and digital safety",
+      "status": "Government policy directions; no standalone platform duty",
+      "lens": "Online safety",
+      "sector": "Social media",
+      "sources": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-2.pdf"
+      ],
+      "scope": "Public authorities implementing the child rights and digital safety action agenda. Government coordination and awareness directions, not a standalone platform regulation.",
+      "points": [
+        "Point 15 directs authorities to monitor and enforce the existing under-15 restrictions and differentiated services for ages 15 to 17 without delay.",
+        "Point 16 promotes awareness of cyberbullying, threats, privacy and harmful content.",
+        "Point 19 addresses social comparison and validation through follower counts.",
+        "Point 20 promotes consumer literacy around luxury goods and promotional content."
+      ],
+      "context": [
+        "Signed December 11 and published December 12, 2026. Creates no new standalone platform duties, fine schedule or marketing prohibition."
+      ],
+      "evidence": "Official primary document reviewed",
+      "deadline": ""
     }
   ],
   "items": [
@@ -75249,6 +75346,1298 @@
       "origin": "Review · verified current sweep",
       "historical_not_new": false,
       "alert": false
+    },
+    {
+      "id": "TR-20250203-ERDOGAN",
+      "market": "TR",
+      "date": "2025-02-03",
+      "speaker": "Recep Tayyip Erdoğan",
+      "role": "President / prime minister",
+      "office": "President",
+      "title": "Recep Tayyip Erdoğan: Child digital protection measures",
+      "summary": "Erdoğan pledged new measures in 2025 addressing risks from digital games and sharing platforms as part of the Family Year agenda.",
+      "url": "https://www.tccb.gov.tr/haberler/410/156510/-dijital-mecralarin-kontrolsuz-ve-pek-cok-tehditle-dolu-ikliminde-evlatlarimizi-yalniz-birakamayiz-",
+      "citations": [
+        "https://www.tccb.gov.tr/haberler/410/156510/-dijital-mecralarin-kontrolsuz-ve-pek-cok-tehditle-dolu-ikliminde-evlatlarimizi-yalniz-birakamayiz-"
+      ],
+      "stance": "Supports",
+      "proposition": "Child digital protection measures",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child online safety",
+      "issueFocus": [
+        "Child online safety"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "cues": [
+        "game regulation"
+      ]
+    },
+    {
+      "id": "TR-20260420-ERDOGAN",
+      "market": "TR",
+      "date": "2026-04-20",
+      "speaker": "Recep Tayyip Erdoğan",
+      "role": "President / prime minister",
+      "office": "President",
+      "title": "Recep Tayyip Erdoğan: Under-15 social media restriction and platform accountability",
+      "summary": "Erdoğan endorsed the under-15 social network restriction and called for faster content filtering, stronger age and identity checks, and measures against circumvention. He said identity verification and information-sharing duties would follow.",
+      "url": "https://www.tccb.gov.tr/haberler/410/164679/-okullarimizin-guvenligi-meselesi-onceliklerimizin-en-basindadir-",
+      "citations": [
+        "https://www.tccb.gov.tr/haberler/410/164679/-okullarimizin-guvenligi-meselesi-onceliklerimizin-en-basindadir-"
+      ],
+      "stance": "Supports",
+      "proposition": "Under-15 social media restriction and platform accountability",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age assurance",
+      "issueFocus": [
+        "Age assurance",
+        "Content moderation",
+        "Identity verification"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "cues": []
+    },
+    {
+      "id": "TR-20261124-ERDOGAN",
+      "market": "TR",
+      "date": "2026-11-24",
+      "speaker": "Recep Tayyip Erdoğan",
+      "role": "President / prime minister",
+      "office": "President",
+      "title": "Recep Tayyip Erdoğan: Social media age restrictions and parental controls",
+      "summary": "Erdoğan defended the rules effective November 1, stressing controlled service for users aged 15 to 17, parental controls, and shared platform responsibility for child protection.",
+      "url": "https://www.tccb.gov.tr/haberler/410/167165/-ogretmenlerimizin-evlatlarimizi-daha-iyi-yetistirebilmeleri-icin-tum-imk-nlarimizi-seferber-ediyoruz-",
+      "citations": [
+        "https://www.tccb.gov.tr/haberler/410/167165/-ogretmenlerimizin-evlatlarimizi-daha-iyi-yetistirebilmeleri-icin-tum-imk-nlarimizi-seferber-ediyoruz-"
+      ],
+      "stance": "Supports",
+      "proposition": "Social media age restrictions and parental controls",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age assurance",
+      "issueFocus": [
+        "Age assurance",
+        "Parental controls"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "cues": []
+    },
+    {
+      "id": "TR-20261223-GOKTAS",
+      "market": "TR",
+      "date": "2026-12-23",
+      "speaker": "Mahinur Özdemir Göktaş",
+      "role": "Government minister",
+      "office": "Minister of Family and Social Services",
+      "title": "Mahinur Özdemir Göktaş: Social media age verification implementation",
+      "summary": "Göktaş confirmed a March 31, 2027 transition deadline, repeat e-government age verification when minors are detected, separate teen accounts, limits on unknown followers and livestreaming, and prevention of misleading advertising.",
+      "url": "https://aile.gov.tr/haberler/bakanimiz-mahinur-ozdemir-goktas-basin-mensuplariyla-yil-sonu-degerlendirme-toplantisinda-konustu/",
+      "citations": [
+        "https://aile.gov.tr/haberler/bakanimiz-mahinur-ozdemir-goktas-basin-mensuplariyla-yil-sonu-degerlendirme-toplantisinda-konustu/"
+      ],
+      "stance": "Supports",
+      "proposition": "Social media age verification implementation",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age assurance",
+      "issueFocus": [
+        "Age assurance",
+        "Advertising",
+        "Livestreaming",
+        "Contact controls"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Review · verified current sweep",
+      "priority": true,
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "cues": []
+    },
+    {
+      "id": "TR-20260421-POYRAZ",
+      "market": "TR",
+      "date": "2026-04-21",
+      "speaker": "Uğur Poyraz",
+      "role": "Legislator",
+      "office": "İYİ Party MP, Antalya",
+      "title": "Uğur Poyraz: Under-15 social media restriction",
+      "summary": "Poyraz opposed child access bans as a substitute for parental literacy and education, arguing that parents need support and training.",
+      "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Ham/4a367fb7-97d4-42df-a468-c184f124a462.html",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Ham/4a367fb7-97d4-42df-a468-c184f124a462.html"
+      ],
+      "stance": "Opposes",
+      "proposition": "Under-15 social media restriction",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age restriction",
+      "issueFocus": [
+        "Age restriction",
+        "Digital literacy"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Debate",
+      "stage": "Plenary debate, April 21",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "cues": []
+    },
+    {
+      "id": "TR-20260421-AKCAY",
+      "market": "TR",
+      "date": "2026-04-21",
+      "speaker": "Erkan Akçay",
+      "role": "Legislator",
+      "office": "MHP MP, Manisa",
+      "title": "Erkan Akçay: Social media and game platform obligations",
+      "summary": "Akçay endorsed the social network duties, game age ratings and local representative requirements as overdue steps toward protection.",
+      "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Ham/4a367fb7-97d4-42df-a468-c184f124a462.html",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Ham/4a367fb7-97d4-42df-a468-c184f124a462.html"
+      ],
+      "stance": "Supports",
+      "proposition": "Social media and game platform obligations",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Age ratings",
+      "issueFocus": [
+        "Age ratings",
+        "Local representative"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Debate",
+      "stage": "Plenary debate, April 21",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "cues": [
+        "game regulation",
+        "ratings and classification"
+      ]
+    },
+    {
+      "id": "TR-20260421-AKBASOGLU",
+      "market": "TR",
+      "date": "2026-04-21",
+      "speaker": "Muhammet Emin Akbaşoğlu",
+      "role": "Legislator",
+      "office": "AK Party MP, Çankırı",
+      "title": "Muhammet Emin Akbaşoğlu: Under-15 social media restriction",
+      "summary": "Akbaşoğlu defended the under-15 measure as preventive protection and regulation, emphasizing family support.",
+      "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Ham/4a367fb7-97d4-42df-a468-c184f124a462.html",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Ham/4a367fb7-97d4-42df-a468-c184f124a462.html"
+      ],
+      "stance": "Supports",
+      "proposition": "Under-15 social media restriction",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age restriction",
+      "issueFocus": [
+        "Age restriction",
+        "Child online safety"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Debate",
+      "stage": "Plenary debate, April 21",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "cues": []
+    },
+    {
+      "id": "TR-20260421-OZTUNC",
+      "market": "TR",
+      "date": "2026-04-21",
+      "speaker": "Ali Öztunç",
+      "role": "Legislator",
+      "office": "CHP MP, Kahramanmaraş",
+      "title": "Ali Öztunç: Child access and gaming purchase restrictions",
+      "summary": "Öztunç supported under-15 internet restrictions and questioned children’s access to violent games using their parents’ payment cards.",
+      "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Ham/4a367fb7-97d4-42df-a468-c184f124a462.html",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Ham/4a367fb7-97d4-42df-a468-c184f124a462.html"
+      ],
+      "stance": "Supports",
+      "proposition": "Child access and gaming purchase restrictions",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Age restriction",
+      "issueFocus": [
+        "Age restriction",
+        "Game purchases"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Debate",
+      "stage": "Plenary debate, April 21",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "cues": [
+        "game regulation",
+        "microtransactions and monetisation"
+      ]
+    },
+    {
+      "id": "TR-20260421-OZYAVUZ",
+      "market": "TR",
+      "date": "2026-04-21",
+      "speaker": "İbrahim Özyavuz",
+      "role": "Legislator",
+      "office": "MHP MP, Şanlıurfa",
+      "title": "İbrahim Özyavuz: Age and identity controls",
+      "summary": "Özyavuz supported age and identity checks, potential TikTok restrictions, and age-based restrictions on violent games.",
+      "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Ham/4a367fb7-97d4-42df-a468-c184f124a462.html",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Ham/4a367fb7-97d4-42df-a468-c184f124a462.html"
+      ],
+      "stance": "Supports",
+      "proposition": "Age and identity controls",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Age assurance",
+      "issueFocus": [
+        "Age assurance",
+        "Game content"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Debate",
+      "stage": "Plenary debate, April 21",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "cues": [
+        "game regulation"
+      ]
+    },
+    {
+      "id": "TR-20260421-OZTURK",
+      "market": "TR",
+      "date": "2026-04-21",
+      "speaker": "Hasan Öztürk",
+      "role": "Legislator",
+      "office": "CHP MP, Bursa",
+      "title": "Hasan Öztürk: Under-15 ban and age verification design",
+      "summary": "Öztürk criticized the e-government token model as surveillance risk, advocating digital literacy, platform transparency and responsibility instead of blanket restrictions.",
+      "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Ham/4a367fb7-97d4-42df-a468-c184f124a462.html",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Ham/4a367fb7-97d4-42df-a468-c184f124a462.html"
+      ],
+      "stance": "Opposes",
+      "proposition": "Under-15 ban and age verification design",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age assurance",
+      "issueFocus": [
+        "Age assurance",
+        "Privacy",
+        "Digital literacy"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Debate",
+      "stage": "Plenary debate, April 21",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "cues": []
+    },
+    {
+      "id": "TR-20260421-GURBAN",
+      "market": "TR",
+      "date": "2026-04-21",
+      "speaker": "Mehmet Mustafa Gürban",
+      "role": "Legislator",
+      "office": "MP, Gaziantep",
+      "title": "Mehmet Mustafa Gürban: Age verification design",
+      "summary": "Gürban questioned age verification methods, standards and data safeguards, warning that identity data could reach social media companies.",
+      "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Ham/4a367fb7-97d4-42df-a468-c184f124a462.html",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Ham/4a367fb7-97d4-42df-a468-c184f124a462.html"
+      ],
+      "stance": "Conditional",
+      "proposition": "Age verification design",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age assurance",
+      "issueFocus": [
+        "Age assurance",
+        "Privacy"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Debate",
+      "stage": "Plenary debate, April 21",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "cues": []
+    },
+    {
+      "id": "TR-20260421-ESEN",
+      "market": "TR",
+      "date": "2026-04-21",
+      "speaker": "Elif Esen",
+      "role": "Legislator",
+      "office": "MP, Istanbul; Digital Platforms Committee member",
+      "title": "Elif Esen: Game platform regulation",
+      "summary": "Esen supported game ratings, parental controls and local representation, but sought child-risk thresholds, PEGI/ESRB recognition, independent audits rather than code disclosure, and proportionate sanctions.",
+      "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Ham/4a367fb7-97d4-42df-a468-c184f124a462.html",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Ham/4a367fb7-97d4-42df-a468-c184f124a462.html"
+      ],
+      "stance": "Conditional",
+      "proposition": "Game platform regulation",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Age ratings",
+      "issueFocus": [
+        "Age ratings",
+        "Monetization",
+        "Platform scope",
+        "Independent audits",
+        "Sanctions"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Debate",
+      "stage": "Plenary debate, April 21",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "cues": [
+        "game regulation",
+        "ratings and classification"
+      ]
+    },
+    {
+      "id": "TR-20260421-OZKAN",
+      "market": "TR",
+      "date": "2026-04-21",
+      "speaker": "Ahmet Tuncay Özkan",
+      "role": "Legislator",
+      "office": "CHP MP, İzmir",
+      "title": "Ahmet Tuncay Özkan: Child gaming and social media limits",
+      "summary": "Özkan backed categorical game limits, under-15 social media restrictions and an explicit under-18 virtual gambling ban.",
+      "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Ham/4a367fb7-97d4-42df-a468-c184f124a462.html",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Ham/4a367fb7-97d4-42df-a468-c184f124a462.html"
+      ],
+      "stance": "Supports",
+      "proposition": "Child gaming and social media limits",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Age restriction",
+      "issueFocus": [
+        "Age restriction",
+        "Virtual gambling",
+        "Game ratings"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Debate",
+      "stage": "Plenary debate, April 21",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "cues": [
+        "game regulation"
+      ]
+    },
+    {
+      "id": "TR-20260421-USTA",
+      "market": "TR",
+      "date": "2026-04-21",
+      "speaker": "Leyla Şahin Usta",
+      "role": "Legislator",
+      "office": "AK Party MP, Ankara",
+      "title": "Leyla Şahin Usta: Virtual gambling prohibition",
+      "summary": "Usta replied that virtual gambling was already prohibited during discussion of the rejected opposition amendment.",
+      "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Ham/4a367fb7-97d4-42df-a468-c184f124a462.html",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Ham/4a367fb7-97d4-42df-a468-c184f124a462.html"
+      ],
+      "stance": "Existing prohibition",
+      "proposition": "Virtual gambling prohibition",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Virtual gambling",
+      "issueFocus": [
+        "Virtual gambling"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Debate",
+      "stage": "Plenary debate, April 21",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "cues": [
+        "game regulation"
+      ]
+    },
+    {
+      "id": "TR-Q-40037",
+      "market": "TR",
+      "date": "2026-02-06",
+      "speaker": "Mustafa Bilici",
+      "role": "Legislator",
+      "office": "Yeni Yol MP, İzmir",
+      "title": "Mustafa Bilici: Game platform regulation",
+      "summary": "Bilici asked how local representation, bandwidth throttling and penalties for game stores were justified, whether economic impacts on small developers had been assessed, and how provider and distributor definitions would determine scope.",
+      "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/81567c7a-1e66-4274-8e11-66d70ae56148.pdf",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/81567c7a-1e66-4274-8e11-66d70ae56148.pdf",
+        "https://www.tbmm.gov.tr/Denetim/Yazili-Soru-Onergesi-Detay/6f954ca7-3583-4df7-a291-019c47e960b0"
+      ],
+      "stance": "",
+      "proposition": "Game platform regulation",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game regulation",
+      "issueFocus": [
+        "Game regulation",
+        "Monetization",
+        "Age ratings",
+        "Platform scope",
+        "Sanctions"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Question",
+      "stage": "Written question filed, 40037",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "cues": [
+        "game regulation"
+      ]
+    },
+    {
+      "id": "TR-A-40037",
+      "market": "TR",
+      "date": "2026-09-14",
+      "speaker": "Mahinur Özdemir Göktaş",
+      "role": "Government minister",
+      "office": "Minister of Family and Social Services",
+      "title": "Mahinur Özdemir Göktaş: Game platform regulation",
+      "summary": "Göktaş explained that game providers develop games, while distributors supply end-user platforms or sales. The distinction allocates rating, local representative and parental control duties according to capacity. BTK will implement these provisions; the reply did not supply a separate economic impact analysis.",
+      "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/d1dc2870-5c33-4405-9fa9-500d786a138f.pdf",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/d1dc2870-5c33-4405-9fa9-500d786a138f.pdf",
+        "https://www.tbmm.gov.tr/Denetim/Yazili-Soru-Onergesi-Detay/6f954ca7-3583-4df7-a291-019c47e960b0"
+      ],
+      "stance": "",
+      "proposition": "Game platform regulation",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game regulation",
+      "issueFocus": [
+        "Game regulation",
+        "Platform scope"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Response",
+      "stage": "Late written reply, 40037",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Actual scanned reply PDF inspected",
+      "target": "TR-Q-40037",
+      "cues": [
+        "game regulation",
+        "ratings and classification"
+      ]
+    },
+    {
+      "id": "TR-Q-40220",
+      "market": "TR",
+      "date": "2026-02-06",
+      "speaker": "Rıdvan Uz",
+      "role": "Legislator",
+      "office": "İYİ Party MP, Çanakkale",
+      "title": "Rıdvan Uz: Game platform regulation",
+      "summary": "Uz asked whether game purchases, subscriptions and loot boxes would require parental consent, and sought clarity on PEGI/ESRB, local representatives, thresholds, BTK data requests, trade secrets, user access and proportionate sanctions.",
+      "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/a0b4627c-c7a6-442d-aa7e-b3a20b023a11.pdf",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/a0b4627c-c7a6-442d-aa7e-b3a20b023a11.pdf",
+        "https://www.tbmm.gov.tr/Denetim/Yazili-Soru-Onergesi-Detay/6b55e817-71d7-466d-8aa0-019c46c1a95a"
+      ],
+      "stance": "",
+      "proposition": "Game platform regulation",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game regulation",
+      "issueFocus": [
+        "Game regulation",
+        "Monetization",
+        "Age ratings",
+        "Platform scope",
+        "Sanctions"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Question",
+      "stage": "Written question filed, 40220",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "cues": [
+        "game regulation",
+        "paid random rewards",
+        "microtransactions and monetisation",
+        "ratings and classification"
+      ],
+      "group": "TR-20260206-UZ-GAME-QUESTIONS"
+    },
+    {
+      "id": "TR-A-40220",
+      "market": "TR",
+      "date": "2026-04-07",
+      "speaker": "Abdulkadir Uraloğlu",
+      "role": "Government minister",
+      "office": "Minister of Transport and Infrastructure",
+      "title": "Abdulkadir Uraloğlu: Game platform regulation",
+      "summary": "Uraloğlu replied that the Cybersecurity Presidency handles critical infrastructure and cybersecurity activities under Decree 177 and Law 7545. The issues raised fell outside his ministry’s remit. He did not answer the detailed gaming questions substantively.",
+      "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/eb218a49-eb60-479f-a930-db782fb290ee.pdf",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/eb218a49-eb60-479f-a930-db782fb290ee.pdf",
+        "https://www.tbmm.gov.tr/Denetim/Yazili-Soru-Onergesi-Detay/6b55e817-71d7-466d-8aa0-019c46c1a95a"
+      ],
+      "stance": "",
+      "proposition": "Game platform regulation",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game regulation",
+      "issueFocus": [
+        "Game regulation",
+        "Platform scope"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Response",
+      "stage": "Late written reply, 40220",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Actual scanned reply PDF inspected",
+      "target": "TR-Q-40220",
+      "cues": [
+        "game regulation"
+      ],
+      "group": "TR-20260206-UZ-GAME-QUESTIONS"
+    },
+    {
+      "id": "TR-Q-40044",
+      "market": "TR",
+      "date": "2026-02-06",
+      "speaker": "Rıdvan Uz",
+      "role": "Legislator",
+      "office": "İYİ Party MP, Çanakkale",
+      "title": "Rıdvan Uz: Game platform regulation",
+      "summary": "Uz submitted the same detailed gaming-policy questions to the Family Ministry, including parental consent for loot boxes and purchases, ratings, age verification, regulatory information demands and remedies for consumers affected by sanctions.",
+      "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/b4e5c339-7339-4ff2-b4d7-7cde80a77ecc.pdf",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/b4e5c339-7339-4ff2-b4d7-7cde80a77ecc.pdf",
+        "https://www.tbmm.gov.tr/Denetim/Yazili-Soru-Onergesi-Detay/5da42a72-47ce-4cdc-91ab-019c46b67d62"
+      ],
+      "stance": "",
+      "proposition": "Game platform regulation",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Loot boxes",
+      "issueFocus": [
+        "Loot boxes",
+        "Age ratings",
+        "Parental controls",
+        "Sanctions"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "group": "TR-20260206-UZ-GAME-QUESTIONS",
+      "cues": [
+        "game regulation",
+        "paid random rewards",
+        "microtransactions and monetisation",
+        "ratings and classification"
+      ]
+    },
+    {
+      "id": "TR-A-40044",
+      "market": "TR",
+      "date": "2026-09-14",
+      "speaker": "Mahinur Özdemir Göktaş",
+      "role": "Government minister",
+      "office": "Minister of Family and Social Services",
+      "title": "Mahinur Özdemir Göktaş: Game platform regulation",
+      "summary": "Göktaş explained that developers must rate games and distributors must remove improperly rated content; unrated titles can be offered under the highest age category. BTK will specify procedures and age criteria. She cited parental purchase approval and spending supervision but did not address loot boxes separately.",
+      "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/6712771a-b98a-448b-824f-b57ec6cd6d5f.pdf",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/6712771a-b98a-448b-824f-b57ec6cd6d5f.pdf",
+        "https://www.tbmm.gov.tr/Denetim/Yazili-Soru-Onergesi-Detay/5da42a72-47ce-4cdc-91ab-019c46b67d62"
+      ],
+      "stance": "",
+      "proposition": "Game platform regulation",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game ratings",
+      "issueFocus": [
+        "Game ratings",
+        "Parental controls",
+        "Monetization"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Response",
+      "stage": "Late written reply, 7/40044",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "target": "TR-Q-40044",
+      "group": "TR-20260206-UZ-GAME-QUESTIONS",
+      "cues": [
+        "game regulation",
+        "paid random rewards",
+        "microtransactions and monetisation"
+      ]
+    },
+    {
+      "id": "TR-Q-40974",
+      "market": "TR",
+      "date": "2026-02-20",
+      "speaker": "Mehmet Satuk Buğra Kavuncu",
+      "role": "Legislator",
+      "office": "İYİ Party MP, Istanbul",
+      "title": "Mehmet Satuk Buğra Kavuncu: Game industry funding and growth",
+      "summary": "Kavuncu requested data on game-industry exports, employment and studios, and asked about R&D, technology parks, early-stage funding, incentives, AI integration and a strategy to strengthen domestic game development.",
+      "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/29082876-a87d-4f46-98b2-2320649863db.pdf",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/29082876-a87d-4f46-98b2-2320649863db.pdf",
+        "https://www.tbmm.gov.tr/Denetim/Yazili-Soru-Onergesi-Detay/7b6f8e60-690b-42fa-8848-019c8ab47947"
+      ],
+      "stance": "",
+      "proposition": "Game industry funding and growth",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game industry development",
+      "issueFocus": [
+        "Game industry development",
+        "Investment"
+      ],
+      "instrument": "",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "cues": [
+        "game regulation"
+      ]
+    },
+    {
+      "id": "TR-A-40974",
+      "market": "TR",
+      "date": "2026-03-23",
+      "speaker": "Mehmet Fatih Kacır",
+      "role": "Government minister",
+      "office": "Minister of Industry and Technology",
+      "title": "Mehmet Fatih Kacır: Game industry funding and growth",
+      "summary": "Kacır reported 876 game firms in technology parks, more than 14,000 employees and roughly $1.03 billion in five-year exports. He outlined TÜBİTAK support for 211 projects, KOSGEB aid, investment incentives, a gaming cluster and an EU-funded creative industry hub.",
+      "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/61740c93-0010-4656-a7e0-e0228f77f291.pdf",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/61740c93-0010-4656-a7e0-e0228f77f291.pdf",
+        "https://www.tbmm.gov.tr/Denetim/Yazili-Soru-Onergesi-Detay/7b6f8e60-690b-42fa-8848-019c8ab47947"
+      ],
+      "stance": "",
+      "proposition": "Game industry funding and growth",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game industry development",
+      "issueFocus": [
+        "Game industry development",
+        "Investment"
+      ],
+      "instrument": "",
+      "kind": "Response",
+      "stage": "Written reply received March 23, 7/40974",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "target": "TR-Q-40974",
+      "cues": [
+        "game regulation"
+      ]
+    },
+    {
+      "id": "TR-20250507-URALOGLU",
+      "market": "TR",
+      "date": "2025-05-07",
+      "speaker": "Abdulkadir Uraloğlu",
+      "role": "Government minister",
+      "office": "Minister of Transport and Infrastructure",
+      "title": "Abdulkadir Uraloğlu: Preliminary social media age policy",
+      "summary": "In a meeting with TikTok’s regional public policy head, Uraloğlu described work on different rules for children under 13 and ages 13 to 16, with stronger platform responsibility and oversight against harmful content. The age bands were proposals at that time.",
+      "url": "https://www.uab.gov.tr/haberler/cocuklarimizi-dijital-duenyanin-risklerinden-koruyacagiz/",
+      "citations": [
+        "https://www.uab.gov.tr/haberler/cocuklarimizi-dijital-duenyanin-risklerinden-koruyacagiz/"
+      ],
+      "stance": "Supports",
+      "proposition": "Preliminary social media age policy",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age restrictions",
+      "issueFocus": [
+        "Age restrictions",
+        "Platform responsibility"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "cues": []
+    },
+    {
+      "id": "TR-20251128-URALOGLU",
+      "market": "TR",
+      "date": "2025-11-28",
+      "speaker": "Abdulkadir Uraloğlu",
+      "role": "Government minister",
+      "office": "Minister of Transport and Infrastructure",
+      "title": "Abdulkadir Uraloğlu: Social media parental approval",
+      "summary": "Uraloğlu told the parliamentary child rights delegation that officials were considering parental approval and supervision when children access social networks or create accounts, alongside stronger oversight of harmful content and expanded platform duties.",
+      "url": "https://www.uab.gov.tr/haberler/cocuklarin-dijital-haklari-sosyal-medyada-da-korunacak",
+      "citations": [
+        "https://www.uab.gov.tr/haberler/cocuklarin-dijital-haklari-sosyal-medyada-da-korunacak"
+      ],
+      "stance": "Supports",
+      "proposition": "Social media parental approval",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age restrictions",
+      "issueFocus": [
+        "Age restrictions",
+        "Parental controls"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "cues": []
+    },
+    {
+      "id": "TR-20261117-KARAGOZOGLU",
+      "market": "TR",
+      "date": "2026-11-17",
+      "speaker": "Ömer Abdullah Karagözoğlu",
+      "role": "Regulator",
+      "office": "BTK President (as identified by publisher)",
+      "title": "Ömer Abdullah Karagözoğlu: Child online protection and education",
+      "summary": "Karagözoğlu called for collaboration between regulators, access providers and content providers to protect children from harmful online material. He described Safe Internet Service, digital addiction and cyberbullying as prevention priorities.",
+      "url": "https://btk.gov.tr/en/news/guvenli-internet-gunu-btk-da-duzenlendi",
+      "citations": [
+        "https://btk.gov.tr/en/news/guvenli-internet-gunu-btk-da-duzenlendi"
+      ],
+      "stance": "Supports",
+      "proposition": "Child online protection and education",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child online safety",
+      "issueFocus": [
+        "Child online safety",
+        "Cyberbullying",
+        "Digital addiction"
+      ],
+      "instrument": "TR-5651-2007",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Official full article; publisher date November 17, 2026, content references 2024 training figures and Family Year 2025, so verify original event date before time-sensitive publication.",
+      "cues": []
+    },
+    {
+      "id": "TR-20260326-DONMEZ",
+      "market": "TR",
+      "date": "2026-03-26",
+      "speaker": "Fatih Dönmez",
+      "role": "Legislator",
+      "office": "AK Party MP, Eskişehir; AI Research Committee Chair",
+      "title": "Fatih Dönmez: Risk-based AI regulation",
+      "summary": "Dönmez advocated ethics standards, risk-based regulation and institutional coordination to manage algorithmic discrimination, data security and privacy without constraining innovation. He described a 100-recommendation committee report based on expert consultation.",
+      "url": "https://www.tbmm.gov.tr/Haber/Detay?Id=a5cf661f-e7c5-47e6-a9ae-019d2b862b3c",
+      "citations": [
+        "https://www.tbmm.gov.tr/Haber/Detay?Id=a5cf661f-e7c5-47e6-a9ae-019d2b862b3c"
+      ],
+      "stance": "Supports",
+      "proposition": "Risk-based AI regulation",
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI governance",
+      "issueFocus": [
+        "AI governance",
+        "Risk classification",
+        "Privacy"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · official primary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceValidation": "Full source body reviewed",
+      "cues": []
+    },
+    {
+      "id": "TR-7590-PUBLISHED",
+      "market": "TR",
+      "instrument": "TR-LAW-7590-2026",
+      "date": "2026-07-31",
+      "kind": "Legislation",
+      "stage": "effective",
+      "title": "Cybersecurity Presidency assumes specified platform regulation powers",
+      "summary": "Law 7590 transfers relevant internet and platform oversight powers previously exercised by BTK. Existing secondary rules continue pending replacement.",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260731-2.htm",
+      "citations": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/07/20260731-2.htm"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Regulator and enforcement powers",
+      "priority": true,
+      "origin": "Historical review · official primary record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TR-AI-4182-FILED",
+      "market": "TR",
+      "instrument": "TR-AI-BILL-2-4182",
+      "date": "2026-12-21",
+      "kind": "Legislation",
+      "stage": "introduced",
+      "title": "AI Digital Content Detection Authority bill introduced",
+      "summary": "Özdağ and cosponsors proposed an independent technical authority to identify synthetic or altered content. Scientific authentication reports would support courts and public bodies. Private platform assistance is voluntary; the authority would have no removal or fining powers.",
+      "url": "https://www.tbmm.gov.tr/Yasama/KanunTeklifi/86c97923-604b-4d80-b075-01a29905d622",
+      "citations": [
+        "https://www.tbmm.gov.tr/Yasama/KanunTeklifi/86c97923-604b-4d80-b075-01a29905d622",
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T2/WebOnergeMetni/9900dfcb-45bb-4af9-a0e4-8f7d2dbb95bd.pdf"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI authenticity and deepfakes",
+      "priority": true,
+      "origin": "Historical review · official primary record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Selçuk Özdağ",
+      "office": "Yeni Yol MP, Muğla",
+      "role": "Legislator",
+      "stance": "Supports bill",
+      "proposition": "Establish an independent AI content authenticity authority"
+    },
+    {
+      "id": "TR-AI-4182-REFERRAL",
+      "market": "TR",
+      "instrument": "TR-AI-BILL-2-4182",
+      "date": "2026-12-24",
+      "kind": "Legislation",
+      "stage": "referred to committee",
+      "title": "AI Digital Content Detection Authority bill referred to committees",
+      "summary": "The Digital Media Committee leads review, with Justice, Constitution, Budget and Technology committees also referred. The proposal creates no current binding service obligations.",
+      "url": "https://www.tbmm.gov.tr/Yasama/KanunTeklifi/86c97923-604b-4d80-b075-01a29905d622",
+      "citations": [
+        "https://www.tbmm.gov.tr/Yasama/KanunTeklifi/86c97923-604b-4d80-b075-01a29905d622",
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T2/WebOnergeMetni/9900dfcb-45bb-4af9-a0e4-8f7d2dbb95bd.pdf"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI authenticity and deepfakes",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TR-AI-2234-FILED",
+      "market": "TR",
+      "instrument": "TR-AI-BILL-2-2234",
+      "date": "2024-06-24",
+      "kind": "Legislation",
+      "stage": "introduced",
+      "title": "Artificial Intelligence Law proposal filed",
+      "summary": "Bill 2/2234 proposes general risk assessment, conformity, registration and administrative penalties. The draft does not supply a precise high-risk taxonomy or enumerate prohibited practices.",
+      "url": "https://www.tbmm.gov.tr/Yasama/KanunTeklifi/e21539a0-888a-4500-81be-01904a918c53",
+      "citations": [
+        "https://www.tbmm.gov.tr/Yasama/KanunTeklifi/e21539a0-888a-4500-81be-01904a918c53",
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y2/T2/WebOnergeMetni/e50ccc8a-ab90-45fa-a553-76b880c78fb8.pdf"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI governance",
+      "priority": true,
+      "origin": "Historical review · official primary record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TR-CIRCULAR-2026-15-PUB",
+      "market": "TR",
+      "instrument": "TR-CIRCULAR-2026-15",
+      "date": "2026-12-12",
+      "kind": "Statement",
+      "stage": "published",
+      "title": "Presidential circular prioritizes enforcement of child social network protections",
+      "summary": "The circular directs public authorities to implement and monitor existing social network child protections and awareness programs. It does not amend the platform duties or impose additional penalties.",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-2.pdf",
+      "citations": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-2.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child protection enforcement priorities",
+      "priority": true,
+      "origin": "Historical review · official primary record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TR-INSTAGRAM-BLOCK-20240802",
+      "market": "TR",
+      "instrument": "TR-5651-2007",
+      "date": "2024-08-02",
+      "kind": "Enforcement",
+      "stage": "platform access blocked",
+      "title": "Instagram access blocked",
+      "summary": "The national access restriction began August 2. The transport minister cited catalogue crimes and repeated platform warnings. A formal administrative order and full legal rationale have not been independently retrieved.",
+      "url": "https://www.uab.gov.tr/haberler/instagram-kanunlara-uyarsa-erisim-yasagi-kalkacak/",
+      "citations": [
+        "https://www.uab.gov.tr/haberler/instagram-kanunlara-uyarsa-erisim-yasagi-kalkacak/",
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y2/T7/WebOnergeMetni/2ac98bd2-07a5-43ab-bdff-12a3ba297f44.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Content removal and platform access",
+      "priority": true,
+      "origin": "Historical review · platform enforcement evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TR-INSTAGRAM-RESTORE-20240810",
+      "market": "TR",
+      "instrument": "TR-5651-2007",
+      "date": "2024-08-10",
+      "kind": "Enforcement",
+      "stage": "platform access restored",
+      "title": "Instagram access restored",
+      "summary": "Parliamentary records identify August 10 as the restoration date. The full administrative restoration order was not retrieved.",
+      "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y2/T7/WebOnergeMetni/2ac98bd2-07a5-43ab-bdff-12a3ba297f44.pdf",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y2/T7/WebOnergeMetni/2ac98bd2-07a5-43ab-bdff-12a3ba297f44.pdf",
+        "https://www.uab.gov.tr/haberler/instagram-kanunlara-uyarsa-erisim-yasagi-kalkacak/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Content moderation and platform access",
+      "priority": true,
+      "origin": "Historical review · platform enforcement evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TR-KICK-BLOCK-20240220",
+      "market": "TR",
+      "instrument": "TR-5651-2007",
+      "date": "2024-02-20",
+      "kind": "Enforcement",
+      "stage": "platform access blocked",
+      "title": "Kick access restriction over gambling broadcasts",
+      "summary": "The National Lottery Administration annual report records access restrictions on live-stream platforms over gambling content. A civil society monitor reproduces the regulator lookup identifying Kick order 2024/5 dated February 20. This is platform enforcement, not television broadcasting.",
+      "url": "https://www.mpi.gov.tr/files/faaliyet_2024.pdf#page=98",
+      "citations": [
+        "https://www.mpi.gov.tr/files/faaliyet_2024.pdf#page=98",
+        "https://ifade.org.tr/engelliweb/yayin-platformlari-twitch-ve-kick-erisime-engellendi/"
+      ],
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "topic": "Gambling and streaming",
+      "priority": true,
+      "origin": "Historical review · platform enforcement evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TR-TWITCH-BLOCK-20240222",
+      "market": "TR",
+      "instrument": "TR-5651-2007",
+      "date": "2024-02-22",
+      "kind": "Enforcement",
+      "stage": "platform access blocked",
+      "title": "Twitch access restriction over gambling broadcasts",
+      "summary": "The National Lottery Administration annual report records the blocking of live-stream platforms over gambling content. A civil society monitor reproduces the regulator lookup identifying Twitch order 2024/7 dated February 22. Formal restoration order has not been retrieved.",
+      "url": "https://www.mpi.gov.tr/files/faaliyet_2024.pdf#page=98",
+      "citations": [
+        "https://www.mpi.gov.tr/files/faaliyet_2024.pdf#page=98",
+        "https://ifade.org.tr/engelliweb/yayin-platformlari-twitch-ve-kick-erisime-engellendi/"
+      ],
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "topic": "Gambling and streaming",
+      "priority": true,
+      "origin": "Historical review · platform enforcement evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TR-KICK-RESTORE-20240226",
+      "market": "TR",
+      "instrument": "TR-5651-2007",
+      "date": "2024-02-26",
+      "kind": "Enforcement",
+      "stage": "platform access restored",
+      "title": "Kick access restored",
+      "summary": "The civil society monitoring report identifies February 26 as the lifting date. The formal restoration order has not been retrieved; the underlying restriction is separately corroborated by the National Lottery Administration annual report.",
+      "url": "https://ifade.org.tr/reports/EngelliWeb_2024.pdf#page=48",
+      "citations": [
+        "https://ifade.org.tr/reports/EngelliWeb_2024.pdf#page=48",
+        "https://www.mpi.gov.tr/files/faaliyet_2024.pdf#page=98"
+      ],
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "topic": "Gambling and streaming",
+      "priority": true,
+      "origin": "Historical review · attributed civil society report corroborated by regulator annual report",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TR-GROK-INVESTIGATION-20250709",
+      "market": "TR",
+      "instrument": "",
+      "date": "2025-07-09",
+      "kind": "Enforcement",
+      "stage": "investigation opened",
+      "title": "Prosecutor opens investigation into Grok outputs",
+      "summary": "The investigation concerns allegedly unlawful AI-generated content; the court ordered access restrictions on specific posts and accounts. It does not establish a blanket Grok ban, corporate fine, or adjudicated provider liability.",
+      "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y1/T10/DosyaKomisyonRaporunuVerdi/9f0e7abf-41f6-4133-ab3d-4879113f7f9f.pdf#page=847",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y1/T10/DosyaKomisyonRaporunuVerdi/9f0e7abf-41f6-4133-ab3d-4879113f7f9f.pdf#page=847",
+        "https://www.aa.com.tr/en/turkiye/turkiye-launches-investigation-into-offensive-posts-by-grok-ai-/3626329"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Conversational AI content safety",
+      "priority": true,
+      "origin": "Historical review · platform enforcement evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TR-TIKTOK-KVKK-PUBLICATION-20230301",
+      "market": "TR",
+      "instrument": "",
+      "date": "2023-03-01",
+      "kind": "Enforcement",
+      "stage": "fine imposed",
+      "title": "KVKK publishes TikTok data protection penalty",
+      "summary": "Decision 2023/134 imposes TRY 1.75 million over data protection practices, including public child-account defaults, under-13 consent risks, cookies and profiling, and user terms. Publication date is used; decision date is unverified. This privacy-only decision does not alter the online safety heat-map category.",
+      "url": "https://www.kvkk.gov.tr/Icerik/7538/2023-134",
+      "citations": [
+        "https://www.kvkk.gov.tr/Icerik/7538/2023-134",
+        "https://www.erdemerdem.com/bilgi-bankasi/kisisel-verilerin-korunmasi-bulteni-2023-1-ceyrek"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child privacy and platform data protection",
+      "priority": true,
+      "origin": "Historical review · platform enforcement evidence",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TR-SGB-20260121-ONAL",
+      "market": "TR",
+      "instrument": "",
+      "date": "2026-01-21",
+      "kind": "Statement",
+      "stage": "Official panel statement",
+      "title": "Ümit Önal: Synthetic content and platform privacy risks",
+      "summary": "Önal identified deepfakes and AI-enabled social engineering as risks to information integrity and public trust. He emphasized digital platforms’ ability to influence behavior through data and called attention to privacy and security risks. His comments establish policy interests rather than a position on a particular bill.",
+      "url": "https://siberguvenlik.gov.tr/haberler/detay/sn_umit_onal_sifir_guven_donemine_giriyoruz",
+      "citations": [
+        "https://siberguvenlik.gov.tr/haberler/detay/sn_umit_onal_sifir_guven_donemine_giriyoruz"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "AI-generated content, deepfakes and data privacy",
+      "priority": true,
+      "origin": "Historical review · official regulator statement",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Ümit Önal",
+      "role": "Regulator",
+      "office": "President of the Cybersecurity Presidency",
+      "issueFocus": [
+        "AI synthetic content",
+        "Deepfakes",
+        "Privacy",
+        "Platform responsibility"
+      ]
     }
   ],
   "corrections": {
@@ -77175,6 +78564,48 @@
       "subject": "Apple",
       "jurisdiction": "ZA",
       "reason": "Named online distributor permit compliance in the annual report; exact resolution date, payment and affected product category unreported."
+    },
+    "TR-INSTAGRAM-BLOCK-20240802": {
+      "decision": "include",
+      "subject": "Instagram",
+      "jurisdiction": "TR",
+      "reason": "platform access blocked; platform-level historical evidence. Exact underlying legal order where available."
+    },
+    "TR-INSTAGRAM-RESTORE-20240810": {
+      "decision": "include",
+      "subject": "Instagram",
+      "jurisdiction": "TR",
+      "reason": "platform access restored; platform-level historical evidence. Exact underlying legal order where available."
+    },
+    "TR-KICK-BLOCK-20240220": {
+      "decision": "include",
+      "subject": "Kick",
+      "jurisdiction": "TR",
+      "reason": "platform access blocked; platform-level historical evidence. Exact underlying legal order where available."
+    },
+    "TR-TWITCH-BLOCK-20240222": {
+      "decision": "include",
+      "subject": "Twitch",
+      "jurisdiction": "TR",
+      "reason": "platform access blocked; platform-level historical evidence. Exact underlying legal order where available."
+    },
+    "TR-KICK-RESTORE-20240226": {
+      "decision": "include",
+      "subject": "Kick",
+      "jurisdiction": "TR",
+      "reason": "platform access restored; platform-level historical evidence. Exact underlying legal order where available."
+    },
+    "TR-GROK-INVESTIGATION-20250709": {
+      "decision": "include",
+      "subject": "Grok (X)",
+      "jurisdiction": "TR",
+      "reason": "investigation opened; platform-level historical evidence. Exact underlying legal order where available."
+    },
+    "TR-TIKTOK-KVKK-PUBLICATION-20230301": {
+      "decision": "include",
+      "subject": "TikTok",
+      "jurisdiction": "TR",
+      "reason": "fine imposed; platform-level historical evidence. Exact underlying legal order where available."
     }
   },
   "annotations": {
@@ -77365,6 +78796,13 @@
       "type": "Earlier separately reviewed draft version",
       "source": "https://data.opendevelopmentcambodia.net/en/dataset/5524b0b4-bb31-4cad-abf4-a36f8e82073d/resource/a35e29b9-3dbf-4a5d-92a9-4d3558ed3c03/download/nais-v5-en-for-consultation-clean.pdf",
       "note": "Separate version and legal status preserved; no backdated change."
+    },
+    {
+      "instrument": "TR-5651-2007",
+      "target": "TR-LAW-7590-2026",
+      "type": "Regulatory authority transferred",
+      "source": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260731-2.htm",
+      "note": "July 31, 2026 authority transfer; prior secondary rules remain until replaced."
     }
   ]
 }

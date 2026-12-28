@@ -73,7 +73,8 @@
     "US-WV": 5,
     "US-WI": 3,
     "US-WY": 3,
-    "US-DC": 4
+    "US-DC": 4,
+    "TR": 43
   },
   "AU": {
     "note": "Australia was absent from prior weekly scope. All four role groups represented: 38 newly reviewed named political records across the two batches, five actual parliamentary Q&A exchanges (one with two responding officials), plus sourced role observations. This is not full political certification.",
@@ -337,6 +338,16 @@
       "market": "EU",
       "source": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj",
       "note": "Nine EUR-Lex routes returned empty HTTP 202 responses on Mac. Recovered actual original official Publications Office DSA (102 pages), AI Act (144 pages), KIDS Act draft (99 pages) and separate consumer Simplification Directive (16 pages) PDFs through direct HTTPS Cellar routes. Original DFA COM(2026) 1100 (72 pages) retrieved directly from the Commission. Canonical locators retained; direct source alternatives now linked. DSA minor guidelines original indexed official text reviewed; direct Cellar route remains unavailable."
+    },
+    {
+      "market": "TR",
+      "source": "https://www.tbmm.gov.tr/Tutanaklar/TutanakMetinleri",
+      "note": "Actual official Turkish plenary sitting and two committee PDFs retrieved; current year lists 41 sitting references, two in last week. Four written question/reply pairs and 58 incoming-paper references (four in last week); formal query forms return empty or rejected response and clerk register lacks links to every original. Direct docket and PDF routes recover original texts. Full two-year corpus and scheduled collection remain unverified."
+    },
+    {
+      "market": "TR-Gazette",
+      "source": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-26",
+      "note": "Two of seven current-week dated issue indexes retrieved on Mac (December 24: 19 article links; December 26: 11). Five other dates timed out; collector now seeds dates independently. Actual Law 7578 HTML and six-page October 10 Gazette PDF recovered; scan requires Turkish OCR. Direct cloud Gazette access remains incomplete."
     }
   ]
 }

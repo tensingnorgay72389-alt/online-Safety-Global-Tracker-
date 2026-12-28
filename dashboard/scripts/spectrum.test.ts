@@ -56,8 +56,8 @@ assert.equal(sourceCheck('javascript:alert(1)',reviewedAP),false)
 
 import { mediaAuditSummary, mediaAuditRows } from '../src/explore/mediaEvidenceAudit.ts'
 import mediaData from '../src/explore/mediaSpectrumEvidence.json' with {type:'json'}
-assert.deepEqual(mediaAuditSummary,{marketsSearched:22,marketsWithEvidence:22,mediaRecords:60,unknown:11,officialRecords:9})
-assert.equal(new Set(mediaData.map(x=>x.id)).size,69)
+assert.deepEqual(mediaAuditSummary,{marketsSearched:23,marketsWithEvidence:23,mediaRecords:61,unknown:11,officialRecords:9})
+assert.equal(new Set(mediaData.map(x=>x.id)).size,70)
 assert.equal(mediaAuditRows.find(x=>x.market==='SA')?.interviews,0)
 assert.equal(mediaAuditRows.find(x=>x.market==='SA')?.reports,1)
 assert.match(mediaAuditRows.find(x=>x.market==='SA')!.result,/One named NCA Governor statement/)

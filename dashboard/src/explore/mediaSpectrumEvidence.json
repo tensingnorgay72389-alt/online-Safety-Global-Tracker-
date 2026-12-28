@@ -2175,5 +2175,40 @@
     "alert": false,
     "deadline": "",
     "stanceEvidence": "media-report"
+  },
+  {
+    "id": "TR-20260331-DONMEZ",
+    "market": "TR",
+    "date": "2026-03-31",
+    "speaker": "Fatih Dönmez",
+    "role": "Legislator",
+    "office": "AK Party MP, Eskişehir; AI Research Committee Chair",
+    "title": "Fatih Dönmez: AI content transparency and safeguards",
+    "summary": "Dönmez told Anadolu Agency that primary AI legislation should set ethics, privacy and misuse-prevention principles, while technical standards belong in secondary rules. He favored AI-generated content labeling, algorithmic transparency and accountability.",
+    "url": "https://h.aa.com.tr/tr/gundem/tbmm-yapay-zeka-arastirma-komisyonu-baskani-donmez-yapay-zekada-etik-tartismalarini-degerlendirdi/3886320",
+    "citations": [
+      "https://h.aa.com.tr/tr/gundem/tbmm-yapay-zeka-arastirma-komisyonu-baskani-donmez-yapay-zekada-etik-tartismalarini-degerlendirdi/3886320"
+    ],
+    "stance": "Supports",
+    "proposition": "AI content transparency and safeguards",
+    "sectors": [
+      "General / other"
+    ],
+    "topic": "AI governance",
+    "issueFocus": [
+      "AI governance",
+      "Content labeling",
+      "Accountability"
+    ],
+    "instrument": "",
+    "kind": "Statement",
+    "stage": "Official statement",
+    "origin": "Historical review · attributed Anadolu Agency interview",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "sourceValidation": "Full source body reviewed",
+    "stanceEvidence": "media-report"
   }
 ]

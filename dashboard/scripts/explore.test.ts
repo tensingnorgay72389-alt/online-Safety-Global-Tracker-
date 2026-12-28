@@ -211,8 +211,8 @@ assert.ok(
 )
 
 import { weeklyMarkets, tags } from '../src/explore/model.ts'
-assert.equal(weeklyMarkets.size, 73)
-for (const id of ['NP', 'TH', 'AU']) {
+assert.equal(weeklyMarkets.size, 74)
+for (const id of ['NP', 'TH', 'AU', 'TR']) {
   assert.ok(weeklyMarkets.has(id) && directory.has(id))
   const entry = {
     ...q,

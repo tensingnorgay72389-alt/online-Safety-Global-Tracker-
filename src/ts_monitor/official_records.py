@@ -23,7 +23,7 @@ NEXT = re.compile(r"^(next( page)?|older|suivant|siguiente|próxim[oa]|seguinte|
 RECORD = re.compile(r"20[12]\d|[?&](id|no|seq|doc|bill)=|\.pdf\b|news|press|release|speech|debate|question|statement|consult|draft|regulat|bill|meeting|committee|hearing|議事|会議|報道|회의|ข่าว|ประชุม|กระทู้ถาม|รับฟัง|ร่างกฎหมาย|กฎหมาย|विधेयक|समिति|बैठक|प्रश्न|सूचना|मस्यौदा|berita|tin-tuc|noticias|notícias|جلسة|أخبار", re.I)
 SKIP = re.compile(r"\.(?:mp[34]|zip|jpe?g|gif|png|svg|css|js|xlsx?|webp|woff2?)(?:\?|$)", re.I)
 LANG = dict(jp="jpn", kr="kor", th="tha", np="nep", vn="vie", br="por", mx="spa", ae="ara", sa="ara",
-            la="lao", kh="khm", pk="urd", my="msa", id="ind", ca="fra", **{"in":"hin"})
+            la="lao", kh="khm", pk="urd", my="msa", id="ind", ca="fra", tr="tur", **{"in":"hin"})
 
 
 def day(value):
@@ -193,13 +193,14 @@ def pdf_text(data, market, *, force_ocr=False, vertical_jp=False):
                               or market=="ph" and controls>=4)
             from .sa_pk import pakistan_image_ocr_needed
             pk_image=market=="pk" and pakistan_image_ocr_needed(page)
+            tr_scan=market=="tr" and len(body.strip())<150 and pakistan_image_ocr_needed(page)
             pk_corrupt=market=="pk" and body.count("\ufffd")>=4 and body.count("\ufffd")>=len(body)*.01
             pk_urdu=market=="pk" and pakistan_native_urdu_fragmented(body)
             pk_extra=pk_urdu and not (force_ocr or pk_image or pk_corrupt or len(body.strip())<20)
             if pk_extra and pk_extra_attempts>=3:
                 pages.append(f"[page {number}]\n[OCR unresolved] Native Urdu fragmentation; bounded quality OCR pending.\n{body}")
                 continue
-            if force_ocr or corrupt_legacy or pk_image or pk_corrupt or pk_urdu or len(body.strip()) < 20:
+            if force_ocr or corrupt_legacy or pk_image or pk_corrupt or pk_urdu or tr_scan or len(body.strip()) < 20:
                 try:
                     lang = LANG.get(market,"eng")
                     if available is None:
@@ -217,7 +218,7 @@ def pdf_text(data, market, *, force_ocr=False, vertical_jp=False):
                         cmd=["tesseract","stdin","stdout","-l","jpn_vert","--psm","5"]
                     else:
                         image = subprocess.check_output(["pdftoppm", "-f", str(number), "-l", str(number),
-                                                         "-singlefile", "-r", "250" if pk_image or pk_corrupt or pk_urdu else "160", "-png", str(path)], timeout=20 if pk_extra else 45)
+                                                         "-singlefile", "-r", "250" if pk_image or pk_corrupt or pk_urdu or tr_scan else "160", "-png", str(path)], timeout=20 if pk_extra else 45)
                         cmd=["tesseract", "stdin", "stdout", "-l", lang + "+eng" if lang!="eng" else "eng"]
                     text = subprocess.check_output(cmd,input=image,timeout=35 if pk_extra else 90,stderr=subprocess.DEVNULL,
                                                    env=dict(os.environ,OMP_THREAD_LIMIT="1")).decode().strip()
@@ -233,7 +234,7 @@ def pdf_text(data, market, *, force_ocr=False, vertical_jp=False):
                         # scanned reply; a failed or short scan stays a gap.
                         body += "\n[OCR supplement] " + text if len(text.strip())>=20 else "\n[OCR unresolved] " + text
                     else:
-                        body = "[OCR] " + text if text else "[OCR unresolved] " + body
+                        body = "[OCR] " + text if text and (not tr_scan or len(text)>=20) else "[OCR unresolved] " + body
                     if market=="th":body=normalize_thai_text(body)
                 except (OSError, subprocess.SubprocessError, UnicodeError):
                     body = "[OCR unresolved] " + body
@@ -302,6 +303,9 @@ def index_urls(source, since, until):
             result.append(u._replace(query=urlencode(dict(day=current.day,month=current.month,year=current.year,edicion=ed))).geturl())
             current-=timedelta(days=1)
         return result
+    from .tr_parliament import gazette_windows as tr_gazette_windows
+    tr_issues=tr_gazette_windows(source.url,since,until)
+    if tr_issues is not None:return tr_issues
     from .th_house import windows as th_house_windows
     th_house_seeds=th_house_windows(source.url,since,until)
     if th_house_seeds is not None:return th_house_seeds
@@ -1110,6 +1114,14 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             data=stream.read(24_000_001)
         if len(data)>24_000_000:
             raise ValueError("large_file")
+    if source.market=="tr" and not data.startswith(b"%PDF") and mime!="application/pdf":
+        from .tr_parliament import index as tr_index, detail as tr_detail
+        tr_soup=BeautifulSoup(data,"html.parser")
+        tr_records=tr_detail(url,tr_soup,listing_title,listing_published)
+        if tr_records is None:tr_records=tr_index(url,tr_soup,since,until)
+        if tr_records is not None:
+            yield from tr_records
+            return
     if source.market=="ae" and urlsplit(url).hostname=="www.mfnca.gov.ae":
         from .ae_fnc import detail as fnc_detail, listing as fnc_listing
         fnc = fnc_detail(url, BeautifulSoup(data, "html.parser"), listing_published) if detail else fnc_listing(url,data,since,until)
@@ -1228,6 +1240,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         jp_question=question_pdf(url)
         body=pdf_text(data, source.market, force_ocr=True) if press_legacy else (
             pdf_text(data,source.market,vertical_jp=True) if jp_question else pdf_text(data, source.market))
+        if source.market=="tr":
+            from .tr_parliament import pdf_record as tr_pdf
+            tr_rows=tr_pdf(url,body,listing_title,listing_published)
+            if tr_rows is not None:
+                yield from tr_rows
+                return
         if jp_question:
             yield "body",url,listing_title,question_stamp(url,body,listing_published),body
             return

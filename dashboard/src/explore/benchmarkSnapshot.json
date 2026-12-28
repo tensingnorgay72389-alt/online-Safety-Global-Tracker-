@@ -5,28 +5,28 @@
   "source_corpus_evaluated": false,
   "dashboard_model_evaluated": true,
   "summary": {
-    "cases": 73,
+    "cases": 79,
     "legacy_events": {
-      "no_matching_url": 70,
+      "no_matching_url": 76,
       "dated_event": 1,
       "url_date_missing": 2
     },
     "reviewed_events": {
-      "dated_event": 58,
-      "no_matching_url": 13,
+      "dated_event": 63,
+      "no_matching_url": 14,
       "source_url_only": 2
     },
     "dashboard_events": {
-      "dated_event": 67,
+      "dated_event": 71,
       "date_matches_type_differs": 1,
-      "no_matching_url": 2,
+      "no_matching_url": 4,
       "source_url_only": 2,
       "url_other_date": 1
     },
-    "inventory_with_source": 41,
-    "any_dashboard_reference": 73,
+    "inventory_with_source": 44,
+    "any_dashboard_reference": 78,
     "corpus": {
-      "not_evaluated": 73
+      "not_evaluated": 79
     }
   },
   "comparison_window": {
@@ -46,7 +46,7 @@
     "dashboard_events": {
       "dated_event": 8
     },
-    "inventory_with_source": 2,
+    "inventory_with_source": 4,
     "any_dashboard_reference": 8,
     "corpus": {
       "not_evaluated": 8
@@ -68,6 +68,25 @@
       "any_dashboard_reference": 1,
       "corpus": {
         "not_evaluated": 1
+      }
+    },
+    "AU": {
+      "cases": 2,
+      "legacy_events": {
+        "no_matching_url": 2
+      },
+      "reviewed_events": {
+        "dated_event": 1,
+        "no_matching_url": 1
+      },
+      "dashboard_events": {
+        "dated_event": 1,
+        "no_matching_url": 1
+      },
+      "inventory_with_source": 1,
+      "any_dashboard_reference": 1,
+      "corpus": {
+        "not_evaluated": 2
       }
     },
     "BR": {
@@ -115,7 +134,7 @@
         "no_matching_url": 1
       },
       "dashboard_events": {
-        "dated_event": 1
+        "no_matching_url": 1
       },
       "inventory_with_source": 1,
       "any_dashboard_reference": 1,
@@ -172,7 +191,7 @@
       "dashboard_events": {
         "dated_event": 16
       },
-      "inventory_with_source": 2,
+      "inventory_with_source": 4,
       "any_dashboard_reference": 16,
       "corpus": {
         "not_evaluated": 16
@@ -387,6 +406,23 @@
         "not_evaluated": 4
       }
     },
+    "TR": {
+      "cases": 4,
+      "legacy_events": {
+        "no_matching_url": 4
+      },
+      "reviewed_events": {
+        "dated_event": 4
+      },
+      "dashboard_events": {
+        "dated_event": 4
+      },
+      "inventory_with_source": 0,
+      "any_dashboard_reference": 4,
+      "corpus": {
+        "not_evaluated": 4
+      }
+    },
     "US": {
       "cases": 1,
       "legacy_events": {
@@ -472,7 +508,7 @@
         "no_matching_url": 1,
         "dated_event": 7
       },
-      "inventory_with_source": 6,
+      "inventory_with_source": 8,
       "any_dashboard_reference": 8,
       "corpus": {
         "not_evaluated": 8
@@ -496,21 +532,21 @@
       }
     },
     "government_response": {
-      "cases": 11,
+      "cases": 13,
       "legacy_events": {
-        "no_matching_url": 11
+        "no_matching_url": 13
       },
       "reviewed_events": {
-        "dated_event": 10,
+        "dated_event": 12,
         "no_matching_url": 1
       },
       "dashboard_events": {
-        "dated_event": 11
+        "dated_event": 13
       },
       "inventory_with_source": 1,
-      "any_dashboard_reference": 11,
+      "any_dashboard_reference": 13,
       "corpus": {
-        "not_evaluated": 11
+        "not_evaluated": 13
       }
     },
     "government_statement": {
@@ -550,23 +586,24 @@
       }
     },
     "legislation": {
-      "cases": 25,
+      "cases": 26,
       "legacy_events": {
-        "no_matching_url": 25
+        "no_matching_url": 26
       },
       "reviewed_events": {
-        "dated_event": 20,
+        "dated_event": 21,
         "no_matching_url": 4,
         "source_url_only": 1
       },
       "dashboard_events": {
         "dated_event": 24,
+        "no_matching_url": 1,
         "source_url_only": 1
       },
-      "inventory_with_source": 24,
-      "any_dashboard_reference": 25,
+      "inventory_with_source": 25,
+      "any_dashboard_reference": 26,
       "corpus": {
-        "not_evaluated": 25
+        "not_evaluated": 26
       }
     },
     "parliament_bill": {
@@ -604,21 +641,22 @@
       }
     },
     "parliament_question": {
-      "cases": 11,
+      "cases": 14,
       "legacy_events": {
-        "no_matching_url": 11
+        "no_matching_url": 14
       },
       "reviewed_events": {
-        "dated_event": 10,
-        "no_matching_url": 1
+        "dated_event": 12,
+        "no_matching_url": 2
       },
       "dashboard_events": {
-        "dated_event": 11
+        "dated_event": 13,
+        "no_matching_url": 1
       },
       "inventory_with_source": 1,
-      "any_dashboard_reference": 11,
+      "any_dashboard_reference": 13,
       "corpus": {
-        "not_evaluated": 11
+        "not_evaluated": 14
       }
     },
     "parliament_statement": {
@@ -861,6 +899,7 @@
       "reviewed_event": "no_matching_url",
       "dashboard_event": "no_matching_url",
       "inventory": [
+        "historical_candidate",
         "expanded_review"
       ],
       "corpus": "not_evaluated"
@@ -983,7 +1022,10 @@
       "legacy_event": "url_date_missing",
       "reviewed_event": "no_matching_url",
       "dashboard_event": "dated_event",
-      "inventory": [],
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
       "corpus": "not_evaluated"
     },
     {
@@ -997,7 +1039,10 @@
       "legacy_event": "url_date_missing",
       "reviewed_event": "no_matching_url",
       "dashboard_event": "dated_event",
-      "inventory": [],
+      "inventory": [
+        "historical_candidate",
+        "expanded_review"
+      ],
       "corpus": "not_evaluated"
     },
     {
@@ -1044,7 +1089,7 @@
       "date_kind": "event",
       "legacy_event": "no_matching_url",
       "reviewed_event": "no_matching_url",
-      "dashboard_event": "dated_event",
+      "dashboard_event": "no_matching_url",
       "inventory": [
         "canonical",
         "expanded_review"
@@ -1250,7 +1295,8 @@
       "reviewed_event": "dated_event",
       "dashboard_event": "dated_event",
       "inventory": [
-        "historical_candidate"
+        "historical_candidate",
+        "expanded_review"
       ],
       "corpus": "not_evaluated"
     },
@@ -1812,8 +1858,7 @@
       "reviewed_event": "dated_event",
       "dashboard_event": "dated_event",
       "inventory": [
-        "canonical",
-        "expanded_review"
+        "canonical"
       ],
       "corpus": "not_evaluated"
     },
@@ -1829,8 +1874,7 @@
       "reviewed_event": "dated_event",
       "dashboard_event": "dated_event",
       "inventory": [
-        "canonical",
-        "expanded_review"
+        "canonical"
       ],
       "corpus": "not_evaluated"
     },
@@ -1841,6 +1885,93 @@
       "title": "Bill C-34 · Privacy safeguards in proposed C-34",
       "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261208/",
       "event_date": "2026-12-08",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "AU-DDOC-2026@2026-12-02",
+      "market": "AU",
+      "channel": "legislation",
+      "title": "Digital Duty of Care Act 2026",
+      "url": "https://www.legislation.gov.au/C2026A00117/asmade/2026-12-02/text/original/epub/OEBPS/document_1/document_1.html",
+      "event_date": "2026-12-02",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [
+        "canonical",
+        "expanded_review"
+      ],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "AU-HR-20261124-0099-Q",
+      "market": "AU",
+      "channel": "parliament_question",
+      "title": "Kate Thwaites question on digital duty of care",
+      "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29196%2F0099%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29196%2F0099%22",
+      "event_date": "2026-11-24",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "no_matching_url",
+      "dashboard_event": "no_matching_url",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "TR-Q-40220",
+      "market": "TR",
+      "channel": "parliament_question",
+      "title": "Rıdvan Uz: Game platform regulation",
+      "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/a0b4627c-c7a6-442d-aa7e-b3a20b023a11.pdf",
+      "event_date": "2026-02-06",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "TR-A-40220",
+      "market": "TR",
+      "channel": "government_response",
+      "title": "Abdulkadir Uraloğlu: Game platform regulation",
+      "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/eb218a49-eb60-479f-a930-db782fb290ee.pdf",
+      "event_date": "2026-04-07",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "TR-Q-40037",
+      "market": "TR",
+      "channel": "parliament_question",
+      "title": "Mustafa Bilici: Game platform regulation",
+      "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/81567c7a-1e66-4274-8e11-66d70ae56148.pdf",
+      "event_date": "2026-02-06",
+      "date_kind": "event",
+      "legacy_event": "no_matching_url",
+      "reviewed_event": "dated_event",
+      "dashboard_event": "dated_event",
+      "inventory": [],
+      "corpus": "not_evaluated"
+    },
+    {
+      "id": "TR-A-40037",
+      "market": "TR",
+      "channel": "government_response",
+      "title": "Mahinur Özdemir Göktaş: Game platform regulation",
+      "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/d1dc2870-5c33-4405-9fa9-500d786a138f.pdf",
+      "event_date": "2026-09-14",
       "date_kind": "event",
       "legacy_event": "no_matching_url",
       "reviewed_event": "dated_event",
