@@ -19,7 +19,7 @@
     "KR": 35,
     "BR": 38,
     "MX": 25,
-    "AE": 22,
+    "AE": 23,
     "PH": 35,
     "TH": 40,
     "VN": 23,
@@ -299,8 +299,8 @@
     },
     {
       "market": "AE",
-      "source": "https://tdra.gov.ae/en/media/press-release",
-      "note": "Official telecom and family ministry document recovery retained. Four complete indexed official WAM reports and Cabinet September 2 article verify the April 29 request, Cabinet approval, October committee agenda and November referral. Direct FNC 503 and incomplete ministry session shell persist; no full two-year transcript or individual response inferred."
+      "source": "https://www.wam.ae/sitemap.xml",
+      "note": "Official telecom and family ministry records retained. WAM Arabic sitemap: 25 of 25 monthly files, 72,544 dated article references through December 27, including 790 parliamentary headline matches (385 Federal National Council); title metadata only, not full transcript coverage. Direct WAM article HTML remains a client shell. Emirates Today secondary news archive: 930 distinct article references from eight actual recent sitemaps; bounded replay retrieved 33 substantive articles, one deferred, 897 pending. Six directly read local Arabic articles yielded eight attributed records, including a reported parliamentary question. Full Council transcripts and individually matched government replies remain unresolved."
     },
     {
       "market": "JP",

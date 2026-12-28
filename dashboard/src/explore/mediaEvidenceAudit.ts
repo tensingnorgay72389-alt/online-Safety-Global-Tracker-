@@ -6,7 +6,7 @@ import { classifyExplicitStance } from './spectrumModel.ts'
 export const mediaSearchDate = '2026-12-28'
 export const mediaSearchScope = ['AE','AU','BR','CA','EU','GB','ID','IN','JP','KH','KR','LA','MX','MY','NP','PH','PK','SA','SG','TH','US','VN'] as const
 const limits: Partial<Record<typeof mediaSearchScope[number],string>> = {
-  AE:'Additional implementation briefing attribution only; existing named ministerial and regulator statements were retained.',
+  AE:'Six additional classified, directly retrieved positions from two FNC members; one reported parliamentary question and one regulator explanation, without a verified individual answer.',
   KH:'Additional state news agency attribution verified. Other candidate sources could not be read in full.',
   KR:'Five legislators made a jointly attributed statement; separate individual views were not established.',
   LA:'Prime minister’s position on online content verified. No additional game or AI companion position verified.',

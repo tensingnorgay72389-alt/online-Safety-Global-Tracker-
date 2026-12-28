@@ -1074,6 +1074,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             data=stream.read(24_000_001)
         if len(data)>24_000_000:
             raise ValueError("large_file")
+    if source.market=="ae" and source.kind=="news" and urlsplit(url).hostname=="www.emaratalyoum.com":
+        from .ae_media import listing as news_listing, detail as news_detail
+        report = news_detail(url, BeautifulSoup(data, "html.parser")) if detail else news_listing(url, data, since, until)
+        if report is not None:
+            yield from report
+            return
     if source.market=="th" and urlsplit(url).hostname=="www.tpchannel.org":
         from .th_house import tp_news
         parliamentary_news=tp_news(url,BeautifulSoup(data,"html.parser"),detail,listing_published)
