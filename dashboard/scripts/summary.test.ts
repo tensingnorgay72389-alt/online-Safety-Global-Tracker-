@@ -13,7 +13,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,374);assert.equal(events.length,2310)
+assert.equal(historical.length,378);assert.equal(events.length,2335)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,120)
@@ -300,3 +300,7 @@ assert.ok(related(byID.get('AU-HR-20261124-0099-Q')!).some(e=>e.id==='AU-HR-2026
 assert.ok(related(byID.get('AU-HR-20261123-0389-Q')!).some(e=>e.id==='AU-HR-20261123-0389-A'))
 assert.ok(detailedLaws['GL-MARKETING-27-2026'].points.some(p=>p.provision.includes('§9(4)')))
 assert.ok(detailedLaws['TL-PPL32-2026'].tierNote.includes('No attached bill body'))
+assert.ok(related(byID.get('AU-MIRROR-20250204-POCOCK-Q')!).some(e=>e.id==='AU-MIRROR-20250204-MCCARTHY-A'))
+assert.equal(related(byID.get('AU-MIRROR-20260305-STEGGALL-Q')!).length,2)
+assert.ok(detailedLaws['AU-GAME-CLASS-2023'].tierNote.includes('not a legal under-15 ban'))
+assert.ok(detailedLaws['AU-CHILD-PRIVACY-CODE-2026'].tierNote.includes('10 December 2027'))

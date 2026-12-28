@@ -16,6 +16,7 @@ import json
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlsplit
 
 from ts_monitor.paths import default_official_inventory_path
 from ts_monitor.sources import Source
@@ -80,6 +81,11 @@ def row_on_weekly_poll(row: dict[str, Any]) -> bool:
     are left off the weekly poll. Blocked URLs inside the approved set stay on it.
     """
     if not row_is_pollable(row):
+        return False
+    # Publisher terms prohibit automated extraction without prior written approval.
+    # Keep the public link for manual evidence, never a scheduled scrape.
+    host=urlsplit(str(row.get("url") or "")).hostname or ""
+    if host == "spa.gov.sa" or host.endswith(".spa.gov.sa"):
         return False
     market_id = str(row.get("market_id") or "").strip().lower()
     return market_id in WEEKLY_OFFICIAL_MARKET_IDS

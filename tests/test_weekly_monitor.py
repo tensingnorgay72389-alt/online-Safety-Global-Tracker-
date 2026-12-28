@@ -42,7 +42,7 @@ def test_approved_markets_stay_on_the_weekly_inventory_poll():
     weekly = sources_to_collect(inventory)
     assert [source.url for source in sources_for_poll(inventory)] == [row["url"] for row in weekly]
 
-    assert len(weekly) == 450
+    assert len(weekly) == 449
     assert {row["market_id"] for row in weekly} == APPROVED
     assert all(row_on_weekly_poll(row) for row in weekly)
     assert any(row["market_id"].startswith("us-") for row in weekly)

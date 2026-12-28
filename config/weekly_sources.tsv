@@ -405,3 +405,22 @@ br	ministerial_release	Brazil Presidency news releases	https://www.gov.br/planal
 kh	ministerial_release	Cambodia Council of Ministers press and quick reaction unit	https://pressocm.gov.kh/en/archives/category/general-news
 au	ministerial_release	Australian Industry and Science Minister speeches and releases	https://www.minister.industry.gov.au/t-ayres/media
 au	regulator_newsroom	Australian Information Commissioner media centre	https://www.oaic.gov.au/news/media-centre
+th	debates	Thai House native term 26 minutes index	https://msbis.parliament.go.th/ewtadmin/ewt/parliament_report/api_service/meeting_ss_1.php?yearno=26
+th	debates	Thai House native term 26 votes index	https://msbis.parliament.go.th/ewtadmin/ewt/parliament_report/api_service/meeting_ss_2.php?yearno=26
+th	debates	Thai House native term 26 verbatim reports index	https://msbis.parliament.go.th/ewtadmin/ewt/parliament_report/api_service/meeting_ss_3.php?yearno=26
+th	debates	Thai House native term 27 minutes index	https://msbis.parliament.go.th/ewtadmin/ewt/parliament_report/api_service/meeting_ss_1.php?yearno=27
+th	debates	Thai House native term 27 votes index	https://msbis.parliament.go.th/ewtadmin/ewt/parliament_report/api_service/meeting_ss_2.php?yearno=27
+th	debates	Thai House native term 27 verbatim reports index	https://msbis.parliament.go.th/ewtadmin/ewt/parliament_report/api_service/meeting_ss_3.php?yearno=27
+pk	questions	Pakistan National Assembly questions and answers	https://www.na.gov.pk/en/questions.php
+pk	debates	Pakistan National Assembly debates	https://www.na.gov.pk/en/debates.php
+pk	newsroom	Radio Pakistan government broadcaster national archive	https://www.radio.gov.pk/national
+np	debates	Nepal National Assembly verbatim report index	https://na.parliament.gov.np/np/verbatims
+np	debates	Nepal National Assembly verbatim report API	https://na.parliament.gov.np/api/v1/verbatims
+kh	debates	Cambodia Senate official sitting index	https://senate.gov.kh/about-senate/senate-session/
+kh	debates	Cambodia Senate official report index	https://senate.gov.kh/report/
+kh	regulator_newsroom	Cambodia Telecommunications Regulator news releases	https://www.trc.gov.kh/en/media/news-releases/
+la	debates	Lao National Assembly official full article RSS	https://na.gov.la/feed/
+la	ministerial_release	Lao Ministry of Technology and Communications	https://mtc.gov.la/
+ae	debates	UAE ministry Federal National Council session list	https://www.mfnca.gov.ae/ar/areas-of-focus/coordination-between-gov-and-fnc/government-council-sessions
+ae	regulator_newsroom	UAE TDRA official press releases	https://tdra.gov.ae/en/media/press-release
+ae	ministerial_release	UAE Family Ministry news	https://www.family.gov.ae/en/news/
