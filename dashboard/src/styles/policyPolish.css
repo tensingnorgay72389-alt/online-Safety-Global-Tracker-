@@ -1,0 +1,226 @@
+/*
+ * Evidence-first visual polish. Design review informed by Unslop,
+ * Damir Sokolovsky (https://github.com/heydamir/unslop), CC BY 4.0.
+ * These original styles retain the dashboard's approved layout and semantic
+ * map/chart colors. The chrome is neutral; analytical content carries color.
+ */
+:root {
+  --policy-canvas: #f6f7f8;
+  --policy-surface: #fff;
+  --policy-raised: #f1f3f5;
+  --policy-line: #dbe0e6;
+  --policy-control: #8391a3;
+  --policy-ink: #152a43;
+  --policy-text: #34465a;
+  --policy-muted: #526275;
+  --policy-accent: #0052c7;
+  --policy-active: #e7eef8;
+  --policy-focus: #0052c7;
+  --policy-card-radius: 12px;
+  --policy-control-radius: 8px;
+}
+body { background: var(--policy-canvas); color: var(--policy-ink); }
+.skip-link {
+  position: fixed; top: 8px; left: 8px; z-index: 100;
+  background: var(--policy-ink); color: white; padding: 12px 16px;
+  border-radius: var(--policy-control-radius); transform: translateY(-200%);
+}
+.skip-link:focus-visible { transform: translateY(0); outline: 3px solid #0052c7; outline-offset: 2px; }
+#dashboard-main:focus { outline: none; }
+#dashboard-main { scroll-margin-top: 132px; }
+.mast { color: var(--policy-ink); border-color: var(--policy-line); }
+.mast > div { padding: 12px 32px; gap: 12px; }
+.mast .brand { gap: 12px; font-size: 18px; letter-spacing: 0; font-weight: 600; }
+.mast nav { gap: 4px; padding-bottom: 2px; }
+.mast nav a, .mast .classic summary { font-weight: 500; }
+.mast nav a { padding: 8px 12px; min-height: 36px; border-radius: 6px; }
+.mast nav a.active { background: var(--policy-active); color: #08468e; box-shadow: inset 0 -2px var(--policy-accent); }
+.mast nav a:not(.active):hover { background: var(--policy-raised); color: var(--policy-ink); }
+.mast .classic > div { border-color: var(--policy-line); border-radius: 8px; box-shadow: 0 8px 24px #1f293712; }
+.mast .classic > summary { padding: 4px 8px; border-radius: 6px; }
+main .overview, main .explore, main .developments {
+  color: var(--policy-ink); line-height: 1.55;
+  --ink: var(--policy-ink); --blue: var(--policy-accent); --muted: var(--policy-muted); --line: var(--policy-line);
+}
+main :is(.overview,.explore,.developments) :is(h1,h2,h3) { font-weight: 600; letter-spacing: -.018em; line-height: 1.25; }
+main :is(.overview,.explore,.developments) h1 { font-size: clamp(30px, 4vw, 38px); line-height: 1.18; }
+main :is(.overview,.explore,.developments) :is(.eyebrow,.kicker,.development-kicker) {
+  color: var(--policy-muted); text-transform: none; letter-spacing: 0;
+  font-size: 12px; font-weight: 500; line-height: 1.4;
+}
+main :is(.overview,.explore,.developments) :is(a,summary,button,input,select,textarea,[tabindex]):focus-visible,
+.mast :is(a,summary):focus-visible {
+  outline: 3px solid var(--policy-focus); outline-offset: 2px;
+}
+main :is(.overview,.explore,.developments) :is(a,summary) { text-underline-offset: 3px; }
+main :is(.overview,.explore,.developments) :is(a,summary):hover { text-decoration: underline; }
+main .overview :is(.asof,.legend b,.summary b), main .explore .when,
+main .developments :is(.development-date,.development-metrics strong,.development-row-meta time),
+main :is(.rings-layout,.stakeholder-spectrum) :is(strong,.spectrum-count,.rings-total) {
+  font-variant-numeric: tabular-nums;
+}
+main .overview .intro { margin: 4px 0 16px; }
+main .overview .scope { margin: 12px 0 24px; color: var(--policy-text); }
+main .overview :is(.panel,.directory) {
+  border-radius: var(--policy-card-radius); border-color: var(--policy-line); box-shadow: none;
+}
+main .overview :is(.lenses,.regions) { background: var(--policy-raised); border-radius: 8px; gap: 4px; padding: 4px; }
+main .overview :is(.lenses,.regions) button { border-radius: 6px; font-weight: 500; min-height: 36px; padding: 8px 16px; box-shadow: none; }
+main .overview .regions button[aria-pressed=true] { border: 1px solid var(--policy-control); background: white; color: #08468e; box-shadow: none; }
+main .overview .lenses button[aria-pressed=true] { background: var(--policy-accent); border-color: var(--policy-accent); box-shadow: none; }
+main .overview .search { border-color: var(--policy-control); border-radius: 8px; height: 44px; padding: 0 12px; }
+main .overview .search:focus-within { outline: 2px solid var(--policy-focus); outline-offset: 2px; }
+main .overview .search input:focus-visible { outline: none; }
+main .overview .sectors { gap: 8px; }
+main .overview .sectors button { border-radius: 6px; padding: 8px 12px; border-color: var(--policy-control); font-weight: 500; min-height: 36px; }
+main .overview .sectors button[aria-pressed=true] { background: var(--policy-active); color: #08468e; border-color: #879fbc; }
+main .overview .legend button { padding: 12px 16px; color: var(--policy-text); font-size: 13px; font-weight: 400; }
+main .overview .legend b { font-size: 28px; font-weight: 600; letter-spacing: 0; }
+main .overview .legend :is(button:hover,[aria-pressed=true]) { background: var(--policy-raised); }
+main .overview .canvas { gap: 16px; }
+main .overview .atlas { background: #f0f3f5; border-color: var(--policy-line); border-radius: 8px; }
+main .overview .evidence { background: #f7f8fa; border-color: var(--policy-line); border-radius: 8px; padding: 16px; }
+main .overview .evidence p { color: var(--policy-text); }
+main .overview .directory th { background: var(--policy-raised); }
+main .overview .directory .current { background: var(--policy-active); }
+main .overview .directory tbody tr:hover { background: #f8fafb; }
+main .overview .directory tbody tr.current:hover { background: var(--policy-active); }
+main .overview .zoom { box-shadow: 0 1px 2px #1f293714; border-color: var(--policy-control); }
+main .overview .zoom button { width: 40px; height: 40px; }
+
+main .explore h1 { margin: 8px 0 20px; }
+main .explore h2 { margin: 24px 0 12px; font-size: 24px; }
+main .explore h3 { margin: 8px 0; font-size: 18px; }
+main .explore :is(p,small,label) { color: var(--policy-text); }
+main .explore small { font-weight: 400; color: var(--policy-muted); line-height: 1.5; }
+main .explore :is(input[type=checkbox],input[type=radio]) { display: inline-block; min-height: 18px; height: 18px; width: 18px; margin: 0; accent-color: var(--policy-accent); }
+main .explore label { font-size: 14px; font-weight: 500; line-height: 1.4; }
+main .explore :is(input,select,textarea):not([type=checkbox]):not([type=radio]),
+main .developments .development-fields :is(input,select) {
+  border-color: var(--policy-control); border-radius: var(--policy-control-radius);
+  color: var(--policy-ink); min-height: 44px; padding: 8px 12px;
+}
+main .explore :is(.box,.entry,.cards > a) {
+  border-radius: var(--policy-card-radius); border-color: var(--policy-line);
+  margin: 16px 0; padding: 20px;
+}
+main .explore .cards > a { margin: 0; }
+main .explore :is(.filters,.pair section,.roster > a,.dates div) { background: var(--policy-raised); }
+main .explore .pair section:first-child, main .explore .pair section + section { background: var(--policy-surface); }
+main .explore .pills { gap: 8px; }
+main .explore .pills span:not(.hot) { background: var(--policy-raised); color: var(--policy-text); border-radius: 6px; padding: 4px 8px; font-weight: 500; }
+main .explore .pills .hot { border-radius: 6px; }
+main .explore button:not(.rings-marker):not(.rings-position):not(.spectrum-bin),
+main .developments :is(.development-categories,.development-periods) button,
+main .developments :is(.development-clear,.development-load) {
+  min-height: 40px; border-radius: var(--policy-control-radius);
+  border-color: var(--policy-control); font-weight: 500; color: var(--policy-ink);
+}
+main .explore button:not(.rings-marker):not(.rings-position):not(.spectrum-bin):hover,
+main .developments :is(.development-categories,.development-periods) button:not([aria-pressed=true]):hover,
+main .developments :is(.development-clear,.development-load):hover {
+  background: var(--policy-raised); color: var(--policy-ink);
+}
+main .explore button[aria-pressed=true]:not(.rings-marker):not(.rings-position):not(.spectrum-bin),
+main .developments .development-categories button[aria-pressed=true] {
+  background: var(--policy-active); color: #08468e; border-color: #879fbc;
+}
+main .explore button.primary:not(.rings-marker):not(.rings-position):not(.spectrum-bin),
+main .developments .development-periods button[aria-pressed=true] { background: var(--policy-accent); color: white; border-color: var(--policy-accent); }
+main .explore button.primary:not(.rings-marker):not(.rings-position):not(.spectrum-bin):hover { background: #00469f; color: white; }
+main .explore .when { border-right-color: var(--policy-line); }
+main .explore :is(.reply,.politicalDigest) { background: #f7f8fa; border-left-color: #7890ae; }
+main .explore .roster > a, main .explore .dates div { padding: 12px; border-radius: 8px; }
+main :is(.explore,.developments) .inline-obligations {
+  background: #f7f8fa; border-left-color: #6f8cae;
+  padding: 12px 16px; font-size: 14px; color: var(--policy-text); line-height: 1.55;
+}
+main :is(.explore,.developments) .inline-obligations :is(p,li) { font-size: 14px; line-height: 1.55; color: var(--policy-text); }
+main :is(.explore,.developments) .inline-obligations .inline-obligations-heading { color: var(--policy-ink); font-weight: 600; }
+main :is(.explore,.developments) .inline-obligations li { margin: 8px 0; }
+main :is(.explore,.developments) .inline-obligations :is(.inline-obligations-status,.inline-obligations-version,.inline-obligations-sources) { color: var(--policy-muted); font-size: 13px; }
+
+main .developments :is(.development-window,.development-filters,.development-card,.development-metrics > div) { border-radius: var(--policy-card-radius); border-color: var(--policy-line); }
+main .developments .development-periods { gap: 8px; }
+main .developments .development-periods button { background: var(--policy-raised); min-height: 56px; }
+main .developments .development-periods button strong { font-weight: 600; }
+main .developments .development-context { background: #f7f8fa; border-left-color: #7890ae; }
+main .developments .development-metrics strong { font-size: 28px; font-weight: 600; letter-spacing: 0; }
+main .developments .development-metrics span { font-size: 13px; font-weight: 500; color: var(--policy-muted); }
+main .developments .development-categories { gap: 8px; }
+main .developments .development-categories button { background: white; color: var(--policy-ink); padding: 8px 12px; }
+main .developments .development-fields label { font-weight: 500; font-size: 13px; color: var(--policy-muted); }
+main .developments .development-fields { gap: 12px; }
+main .developments .development-card > header { background: var(--policy-raised); border-color: var(--policy-line); padding: 16px 20px; }
+main .developments .development-row { gap: 16px; }
+main .developments .development-summary, main .developments .development-linked-response p { color: var(--policy-text); font-size: 14px; line-height: 1.55; }
+main .developments .development-linked-response { background: #f7f8fa; padding: 12px; }
+main .developments .development-badges span:not(.development-priority) { background: var(--policy-raised); color: var(--policy-text); font-size: 12px; font-weight: 500; }
+main .developments .development-evidence { font-size: 12px; font-weight: 500; padding: 4px 8px; }
+main .developments .development-origin { font-size: 12px; }
+main :is(.stakeholder-spectrum,.stakeholder-rings) :is(.spectrum-count,.rings-total) {
+  border: 0; border-radius: 0; padding: 4px 0; font-size: 13px; color: var(--policy-muted); font-weight: 500;
+}
+main .stakeholder-spectrum .spectrum-bin > span:first-child { font-size: 12px; line-height: 1.3; font-weight: 500; }
+main .stakeholder-spectrum .spectrum-bin > strong { font-weight: 600; }
+main .stakeholder-spectrum .spectrum-bin:not(.active):hover { background: var(--policy-raised); }
+main :is(.stakeholder-spectrum,.stakeholder-rings) :is(.spectrum-proposition,.spectrum-person-list article,.rings-selected,.rings-list-group,.spectrum-focus-actor) {
+  border-color: var(--policy-line); border-radius: 8px; padding: 12px;
+}
+main :is(.stakeholder-spectrum,.stakeholder-rings) :is(.spectrum-note,.rings-footnote,.rings-caption,.rings-match,.spectrum-issue-preview,.spectrum-focus-record small) {
+  font-size: 13px; color: var(--policy-muted); line-height: 1.5;
+}
+main .stakeholder-rings .rings-position { min-height: 44px; padding: 8px !important; }
+main .stakeholder-rings .rings-position > span { font-size: 12px; font-weight: 500; }
+main .stakeholder-rings .rings-position > small { font-size: 11px; }
+main .stakeholder-rings .rings-marker { box-shadow: 0 1px 2px #19364435; }
+main .stakeholder-rings .rings-selected { font-size: 13px; }
+main :is(.stakeholder-spectrum,.stakeholder-rings) :is(.spectrum-person-list article small,.rings-person-list article > small) { font-size: 13px; line-height: 1.5; color: var(--policy-muted); }
+@media(max-width: 1080px) {
+  .mast > div { padding: 8px 16px; gap: 8px; }
+  .mast .brand { font-size: 16px; gap: 8px; }
+}
+@media(max-width: 850px) {
+  main .overview .intro { gap: 8px; }
+  main .overview .scope { margin-bottom: 16px; }
+  main .overview :is(.lenses,.regions) button { padding: 8px; min-height: 44px; }
+  main .overview .canvas { gap: 12px; padding: 0 12px 12px; }
+  main .overview .legend button { padding: 12px; font-size: 13px; }
+  main .overview .legend b { font-size: 24px; }
+  main .overview .sectors button { min-height: 44px; }
+  main .overview .zoom button { width: 44px; height: 44px; }
+  main .overview .directory { padding: 16px; }
+}
+@media(max-width: 700px) {
+  .mast nav a { padding: 12px; min-height: 44px; font-size: 14px; }
+  .mast .brand { font-size: 15px; line-height: 1.25; }
+  main .explore :is(.box,.entry,.cards > a) { padding: 16px; margin: 12px 0; }
+  main .explore .cards > a { margin: 0; }
+  main .explore .entry { gap: 12px; }
+  main .explore button:not(.rings-marker):not(.rings-position):not(.spectrum-bin),
+  main .developments :is(.development-categories,.development-periods) button,
+  main .developments :is(.development-clear,.development-load) { min-height: 44px; }
+  main .explore :is(input,select,textarea):not([type=checkbox]):not([type=radio]),
+  main .developments .development-fields :is(input,select) { font-size: 16px; }
+  main .explore .when { border: 0; border-bottom: 1px solid var(--policy-line); padding: 0 0 8px; }
+}
+@media(max-width: 550px) {
+  .mast .brand { max-width: 72%; gap: 8px; }
+  .mast .classic summary { padding: 4px; }
+  main .overview .legend { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  main .overview .legend button { padding: 8px 12px; font-size: 12px; min-height: 76px; border-bottom: 1px solid var(--policy-line); border-left: 0; }
+  main .overview .legend button:nth-child(even) { border-left: 1px solid var(--policy-line); }
+  main .overview .legend-reference button:last-child { grid-column: 1/-1; display: flex; align-items: center; gap: 12px; min-height: 44px; border-bottom: 0; }
+  main .overview .legend button span { gap: 8px; }
+  main .developments .development-row { padding: 16px; gap: 12px; }
+  main .developments .development-card > header { padding: 16px; }
+  main .developments .development-periods button { min-height: 56px; padding: 8px 4px; }
+  main .developments .development-metrics > div { padding: 12px; }
+  main .developments .development-categories button { padding: 8px; }
+  main .developments .development-window { padding: 12px; }
+  main .stakeholder-spectrum .spectrum-bin { min-height: 72px; padding: 8px 4px; }
+  main .stakeholder-spectrum .spectrum-bin > span:first-child { font-size: 11px; }
+}
+@media(prefers-reduced-motion: reduce) {
+  main :is(.overview,.explore,.developments) * { transition: none !important; scroll-behavior: auto !important; }
+}
