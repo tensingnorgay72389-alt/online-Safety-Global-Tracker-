@@ -3997,6 +3997,103 @@
         "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=02-03-2026",
         "stanceEvidence": "official-transcript"
       }
+    ],
+    "PH-SBN-20-2424-PADILLA-A": [
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Child safety access restrictions for games with chat features",
+        "stance": "Supports including games with chat features",
+        "rationale": "Confirmed the committee-stage bill was intended to include games with communications features.",
+        "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=31"
+      },
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Direct DICT enforcement powers under the SMART Kids proposal",
+        "stance": "Supports direct DICT authority and accessible reporting",
+        "rationale": "Supported direct enforcement and agreed with Sotto’s proposed public reporting mechanism.",
+        "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=31"
+      },
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Transition period for existing underage social media accounts",
+        "stance": "Qualified support for a transition period",
+        "rationale": "Open to amendment allowing two weeks to a maximum of 60 days.",
+        "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=30"
+      }
+    ],
+    "PH-SBN-20-2424-GATCHALIAN": [
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Child safety access restrictions for games with chat features",
+        "stance": "Supports including games with chat features",
+        "rationale": "Proposed amendments to prevent interactive games such as Roblox from avoiding coverage.",
+        "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=32"
+      },
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Higher platform fines under the SMART Kids proposal",
+        "stance": "Supports stronger platform penalties",
+        "rationale": "Considered the proposed PHP1 million fine too low to deter large platforms.",
+        "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=33"
+      }
+    ],
+    "PH-SBN-20-2424-HONTIVEROS": [
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Child safety access restrictions for games with chat features",
+        "stance": "Supports including games with chat features",
+        "rationale": "Explicitly proposed coverage of game chat features to address child grooming and recruitment.",
+        "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=32"
+      }
+    ],
+    "PH-SBN-20-2424-PADILLA-TULFO": [
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Higher platform fines under the SMART Kids proposal",
+        "stance": "Qualified support for stronger platform penalties",
+        "rationale": "Expressed openness to amendments raising the fines already provided by the bill.",
+        "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=33"
+      },
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Direct DICT enforcement powers under the SMART Kids proposal",
+        "stance": "Supports direct DICT enforcement powers",
+        "rationale": "Requested enforcement authority beyond receiving complaints.",
+        "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=33"
+      }
+    ],
+    "PH-DECLARO-20261014-PREVENTION": [
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Preventing social media misuse rather than suspending entire platforms",
+        "stance": "Qualified support for prevention over platform suspension",
+        "rationale": "Favored preventing harmful use and stronger cybersecurity. No stated position on the proposed minimum age itself."
+      }
+    ],
+    "PH-SBN-20-2424-SOTTO-RECOMMEND": [
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Direct DICT enforcement powers under the SMART Kids proposal",
+        "stance": "Supports direct DICT authority and accessible reporting",
+        "rationale": "Expressly agreed to empower DICT and proposed a public reporting channel.",
+        "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=31"
+      },
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Transition period for existing underage social media accounts",
+        "stance": "Supports a transition period",
+        "rationale": "Requested harmonized transition and disabling orders rather than immediate termination.",
+        "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=30"
+      }
+    ],
+    "PH-SBN-20-2424-TULFO-FINES": [
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Higher platform fines under the SMART Kids proposal",
+        "stance": "Supports stronger platform penalties",
+        "rationale": "Explicitly urged higher Philippine penalties for platforms capable of paying large fines abroad.",
+        "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=33"
+      }
     ]
   },
   "excluded": {
@@ -4045,6 +4142,9 @@
     "ID-DPR-20261208-MELATI-CHILD": "Written faction submission. Preserve named presenter and faction position; do not infer a personal stance.",
     "ID-DPR-20261208-SELLY-CHILD": "Written faction submission. Preserve named presenter and faction position; do not infer a personal stance.",
     "ID-OVN-20261208-ATALIA-CHILD": "Written faction submission. Preserve named presenter and faction position; do not infer a personal stance.",
-    "ID-OVN-20261208-RENI-CHILD": "Written faction submission. Preserve named presenter and faction position; do not infer a personal stance."
+    "ID-OVN-20261208-RENI-CHILD": "Written faction submission. Preserve named presenter and faction position; do not infer a personal stance.",
+    "PH-SAGIP-20260506-HONTIVEROS": "Procedural amendment sponsorship; no merits stance inferred on revised provisions.",
+    "PH-SBN-20-2424-SOTTO-Q": "Question retained separately; explicit recommendations recorded in the linked sitting statement.",
+    "PH-SBN-20-2424-TULFO-Q": "Question retained separately; explicit recommendations recorded in the linked sitting statement."
   }
 }
