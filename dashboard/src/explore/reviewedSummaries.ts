@@ -24583,3 +24583,11 @@ Object.assign(verifiedGovernmentLinks, {
     "EU-INDEP-20260122-BENIFEI-Q"
   ]
 })
+
+if (detailedLaws["EU-DSA-2022"]) { const v=detailedLaws["EU-DSA-2022"]; const previous=v.source; v.source="https://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.01/DOC_1"; v.supplemental=[...(v.supplemental||[]),{title:"Canonical legislative locator",url:previous}]; }
+
+if (detailedLaws["EU-AIA-2024"]) { const v=detailedLaws["EU-AIA-2024"]; const previous=v.source; v.source="https://publications.europa.eu/resource/cellar/dc8116a1-3fe6-11ef-865a-01aa75ed71a1.0006.01/DOC_1"; v.supplemental=[...(v.supplemental||[]),{title:"Canonical legislative locator",url:previous}]; }
+
+if (detailedLaws["EU-KIDS-2026"]) { const v=detailedLaws["EU-KIDS-2026"]; const previous=v.source; v.source="https://publications.europa.eu/resource/cellar/a9ea9e22-b271-11f1-b9e5-01aa75ed71a1.0001.02/DOC_1"; v.supplemental=[...(v.supplemental||[]),{title:"Canonical legislative locator",url:previous}]; }
+
+if (detailedLaws["EU-DFA-2026"]) { const v=detailedLaws["EU-DFA-2026"]; v.supplemental=[...(v.supplemental||[]),{title:"Separate accompanying Simplification Directive proposal (COM 2026 1110)",url:"https://publications.europa.eu/resource/cellar/bf26f07a-de86-11f1-ba80-01aa75ed71a1.0001.02/DOC_1"}]; }

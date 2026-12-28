@@ -14,6 +14,7 @@ import {actorCategory, namedStakeholders, events, weeklyMarkets, directory, laws
 import actorRoutes from './priorityActorRoutes.json'
 import pakistanSenate from './pakistanSenateAudit.json'
 import politicalSearch from './priorityPoliticalSearch.json'
+import nepalVerbatim from './nepalVerbatimAudit.json'
 import registry from '../../data/regulations.json'
 import { totals as baselineTotals } from '../overview/baseline'
 import { markets as assessedMarkets, bands } from '../overview/assessments'
@@ -65,6 +66,10 @@ export default function Coverage(){
     <div style={{overflowX:'auto'}}><table><thead><tr><th>Market</th><th>Search focus</th><th>Candidate sources</th><th>New named records</th></tr></thead><tbody>{politicalSearch.markets.filter(m=>(m.market+' '+(directory.get(m.market)||'')).toLowerCase().includes(query.toLowerCase())).map(m=><tr key={m.market}><td>{m.market==='US-state'?'US state targeted pass':directory.get(m.market)||m.market}</td><td>{m.scope}</td><td>{m.candidateCount}</td><td>{m.newNamedRecords}</td></tr>)}</tbody></table></div>
    </details>
    <details className="coverage-group"><summary>Priority-market and document recovery checks</summary><ul>{actorRoutes.additionalMarketChecks.map(r=><li key={r.source}><b>{r.market}:</b> {r.note} <a href={r.source} target="_blank" rel="noreferrer">Official route ↗</a></li>)}</ul></details>
+   <details className="coverage-group"><summary>Nepal National Assembly · {nepalVerbatim.rows.length}/141 candidate PDF bodies retrieved</summary>
+    <p>23/23 advertised API pages, 449 unique publisher records. The two-year publication window contains 140 dated entries, including two with missing attachments; three additional records have uncertain publication dates and potentially in-window sitting titles. All 141 candidate PDF bodies were retrieved and text extracted ({nepalVerbatim.rows.reduce((n,r)=>n+r.pages,0).toLocaleString()} pages, including overlapping compilations). {nepalVerbatim.rows.reduce((n,r)=>n+r.weakTextPages,0)} weak-text pages. {nepalVerbatim.candidateKeywordLeads} keyword leads across {nepalVerbatim.candidateDocuments} documents warrant source-level review. Full named semantic coverage and the lower-house archive are not certified.</p>
+    <details><summary>View original document retrieval and text status</summary><div style={{overflowX:'auto'}}><table><thead><tr><th>Publication date</th><th>Original sitting title</th><th>Pages</th><th>Weak text</th></tr></thead><tbody>{nepalVerbatim.rows.map(r=><tr key={r.id}><td>{r.published_at?formatUSDate(r.published_at):'Unconfirmed'}</td><td><a href={r.url} target="_blank" rel="noreferrer">{r.title||r.native_title} ↗</a></td><td>{r.pages}</td><td>{r.weakTextPages}</td></tr>)}</tbody></table></div></details>
+   </details>
    <details className="coverage-group"><summary>Pakistan Senate · {pakistanSenate.rows.filter(r=>r.headerStatus==='verified').length}/{pakistanSenate.retrievedDocuments} printed dates corroborated</summary>
     <p>{pakistanSenate.retrievedDocuments} distinct PDF files retrieved between the requested historical dates. {pakistanSenate.rows.reduce((n,r)=>n+r.pages,0).toLocaleString()} pages; {pakistanSenate.rows.reduce((n,r)=>n+r.weakTextPages,0).toLocaleString()} weak-text and {pakistanSenate.rows.reduce((n,r)=>n+r.corruptTextPages,0).toLocaleString()} corrupt-text pages (overlapping categories). Full OCR and semantic review remain incomplete.</p>
     <p>Publisher date conflicts are excluded from dated evidence. {pakistanSenate.rows.filter(r=>r.headerStatus==='conflict').map(r=><span key={r.canonicalUrl}> Index {formatUSDate(r.indexDate)}: printed {formatUSDate(r.headerDate)}. </span>)}</p>

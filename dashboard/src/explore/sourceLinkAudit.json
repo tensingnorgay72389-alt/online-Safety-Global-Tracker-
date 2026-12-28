@@ -1636,8 +1636,8 @@
       "note": "Exact official linked bill PDF; retrieval remained restricted. Verified committee evidence and sponsor contribution linked separately."
     },
     "https://commission.europa.eu/document/download/0575d59f-554f-4a9e-b54b-e6b717175809_en?filename=Proposal+for+a+Digital+Fairness+Act.pdf": {
-      "state": "verified_document",
-      "note": "Original 72-page Commission proposal retrieved as PDF; official text and article references reviewed."
+      "state": "retrieved",
+      "note": "Actual original 72-page Commission COM(2026) 1100 final, 2026/0356 COD proposal PDF retrieved and full text extracted. Articles 14 to 17 on virtual currency, paid variable rewards, pay-to-win and addictive design independently verified."
     },
     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1100": {
       "state": "verified_document",
@@ -2133,11 +2133,11 @@
     },
     "https://eur-lex.europa.eu/eli/reg/2022/2065/oj": {
       "state": "access_unconfirmed",
-      "note": "Direct source link probe 202; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "note": "Canonical EUR-Lex route returned HTTP 202 with empty body on Mac. Exact actual original official Publications Office PDF is linked separately."
     },
     "https://eur-lex.europa.eu/eli/reg/2024/1689/oj": {
       "state": "access_unconfirmed",
-      "note": "Direct source link probe 202; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "note": "Canonical EUR-Lex route returned HTTP 202 with empty body on Mac. Exact actual original official Publications Office PDF is linked separately."
     },
     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=pi_com%3AAres%282025%2911434262": {
       "state": "access_unconfirmed",
@@ -2157,7 +2157,7 @@
     },
     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0681": {
       "state": "access_unconfirmed",
-      "note": "Direct source link probe 202; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "note": "Canonical EUR-Lex route returned HTTP 202 with empty body on Mac. Exact actual original official Publications Office PDF is linked separately."
     },
     "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=COM%3A2026%3A681%3AFIN": {
       "state": "access_unconfirmed",
@@ -2196,8 +2196,8 @@
       "note": "Actual original Nepal parliamentary 1-page PDF retrieved on Mac, HTTP 200, with extractable native text and matching document title/session. Cloud access differs."
     },
     "https://na.parliament.gov.np/uploads/attachments/tvxlqngsitqbh4ut.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Mac returned actual PDF header HTTP 200 but exceeded the automated 24MB ceiling. Full bounded manual transfer pending; original indexed text was previously reviewed."
+      "state": "retrieved",
+      "note": "Actual full official original PDF transferred manually on Mac (70.6MB annual report or 25.1MB amendments). Legacy/image-based extraction limits remain; exact cited page claim requires separate text review."
     },
     "https://vanban.chinhphu.vn/?pageid=27160&docid=220815": {
       "state": "access_unconfirmed",
@@ -2860,8 +2860,8 @@
       "note": "Actual original 54-page Nepal National Assembly transcript retrieved on Mac, HTTP 200; January 23, 2026 sitting header and Bhusal contribution located in extracted text. Cloud access differs."
     },
     "https://na.parliament.gov.np/uploads/attachments/gurvd6r69cdxe6pq.pdf#page=1": {
-      "state": "access_unconfirmed",
-      "note": "Mac returned actual PDF header HTTP 200 but exceeded the automated 24MB ceiling. Full bounded manual transfer pending; original indexed text was previously reviewed."
+      "state": "retrieved",
+      "note": "Actual full official original PDF transferred manually on Mac (70.6MB annual report or 25.1MB amendments). Legacy/image-based extraction limits remain; exact cited page claim requires separate text review."
     },
     "https://taepras.github.io/mptracker/meeting/2026-11-25/": {
       "state": "mirror_verified",
@@ -3190,6 +3190,30 @@
     "https://lis.senate.go.th/api/download/2/8041/%E0%B8%84%E0%B8%B3%E0%B8%95%E0%B8%AD%E0%B8%9A%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%97%E0%B8%B5%E0%B9%88%20026%20%E0%B8%A3.pdf#page=9": {
       "state": "retrieved",
       "note": "Original Gazette ministerial written reply retrieved; page-level Thai OCR reviewed, including legal framework and aggregate URL performance data."
+    },
+    "https://na.parliament.gov.np/api/v1/verbatims": {
+      "state": "retrieved",
+      "note": "Actual publisher API census completed on Mac: 23/23 pages, 449 unique records; 140 dated in-window records, 138 with PDF attachments, 42 null or sentinel dates; three additional potentially in-window sitting titles. All 141 candidate PDF bodies retrieved. Cloud access differs."
+    },
+    "https://hr.parliament.gov.np/api/v1/verbatims": {
+      "state": "context",
+      "note": "Actual public API HTTP 200 with total 0. No lower-house transcript evidence or independent completeness implied; other parliamentary routes remain necessary."
+    },
+    "https://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.01/DOC_1": {
+      "state": "retrieved",
+      "note": "Official Journal Regulation (EU) 2022/2065, 102 pages, 421,122 characters; actual full PDF and identity verified. Direct HTTPS PDF route independently verified."
+    },
+    "https://publications.europa.eu/resource/cellar/dc8116a1-3fe6-11ef-865a-01aa75ed71a1.0006.01/DOC_1": {
+      "state": "retrieved",
+      "note": "Official Journal Regulation (EU) 2024/1689, 144 pages, 595,705 characters; actual full PDF and identity verified. Direct HTTPS PDF route independently verified."
+    },
+    "https://publications.europa.eu/resource/cellar/a9ea9e22-b271-11f1-b9e5-01aa75ed71a1.0001.02/DOC_1": {
+      "state": "retrieved",
+      "note": "Official Commission COM(2026) 681 final KIDS Act proposal, 99 pages, 306,802 characters; actual full PDF and identity verified, not enacted. Direct HTTPS PDF route independently verified."
+    },
+    "https://publications.europa.eu/resource/cellar/bf26f07a-de86-11f1-ba80-01aa75ed71a1.0001.02/DOC_1": {
+      "state": "retrieved",
+      "note": "Actual original 16-page COM(2026) 1110 final, 2026/0357 COD companion Simplification Directive PDF retrieved. Separate instrument from the Digital Fairness Act COM(2026) 1100; not the DFA substantive provisions."
     }
   },
   "limitations": "Exact primary document bodies, indexed original evidence, mirrors, candidate locators and access restrictions are reported separately. This focused audit does not establish complete global URL or parliamentary certification.",
