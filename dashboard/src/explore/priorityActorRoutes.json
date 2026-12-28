@@ -270,7 +270,7 @@
     {
       "market": "TH",
       "source": "https://msbis.parliament.go.th/ewtadmin/ewt/parliament_report/api_service/meeting_ss_3.php?yearno=27",
-      "note": "All six native term 26/27 indexes yielded 353 in-window references; 18/18 alternative official minute PDFs retrieved. All 64 available date-specific public ASRS reproduction datasets retrieved in prior audit (23,666 speech turns); November 25 corpus has 260 turns, and original 11-page private-member criminal-code bill retrieved. Reproduction is machine-derived, not official verbatim; official report form remains unreliable. No complete official transcript certification."
+      "note": "All six native term 26/27 indexes yielded 353 in-window references; 18/18 alternative official minute PDFs retrieved. All 64 available date-specific public ASRS reproduction datasets retrieved in prior audit (23,666 speech turns); November 25 corpus has 260 turns, and original 11-page private-member criminal-code bill retrieved. Reproduction is machine-derived, not official verbatim; official report form remains unreliable. No complete official transcript certification. Mac recheck retrieved all 10 previously unconfirmed exact Senate source PDFs, including oral and written questions and the actual July 22 Gazette response to question 26. Seven documents were OCR replayed; previously recorded contributions and replies remain deduplicated."
     },
     {
       "market": "PK",
@@ -280,7 +280,7 @@
     {
       "market": "NP",
       "source": "https://digital.parliament.gov.np/sitemap.xml",
-      "note": "Official parliamentary direct body routes still return 503. Independent sitemap previously yielded 544 meeting references, 148 government public broadcaster articles examined and original indexed National Assembly January 23 transcript reviewed. Official indexed amendment compilation contains 35 named proposers and 155 proposals. No exact filing date for amendments; question management index discovered, but actual answer bodies unavailable. Public-source coverage remains partial."
+      "note": "Mac recovered the official withdrawn bill record, 33-page original draft, 63-page August 19 transcript, 54-page January 23 transcript, 328-page session compilation, sitting minutes and four official question-answer volumes (142 pages; session 16 predates window). First upper-house verbatim index page contains 20 actual dated PDF references; subsequent pagination timed out. Two large original files exceeded automated cap and manual full transfer remains pending. Lower-house full verbatim archive and current ministry source access remain incomplete."
     },
     {
       "market": "KH",
@@ -290,7 +290,7 @@
     {
       "market": "LA",
       "source": "https://na.gov.la/feed/",
-      "note": "Official RSS previously retrieved 20 dated articles. Signed original Decision 3643/MTC (24 pages) and gaming Order 664 (6 pages) recovered with Lao OCR and official Gazette/trade portal corroboration. General AI licensing requirements and historic game-venue controls now reviewed; exact decision commencement and current old game-license application need confirmation. Legislative transcript access remains incomplete."
+      "note": "Official RSS previously retrieved 20 dated articles. Signed original Decision 3643/MTC (24 pages) and gaming Order 664 (6 pages) recovered with Lao OCR and official Gazette/trade portal corroboration. General AI licensing requirements and historic game-venue controls now reviewed; exact decision commencement and current old game-license application need confirmation. Legislative transcript access remains incomplete. Three exact historical official Trade Portal PDFs and two matching legal catalog pages retrieved on Mac; original Lao image text retains OCR caveat."
     },
     {
       "market": "SA",
@@ -316,6 +316,21 @@
       "market": "PK",
       "source": "https://www.na.gov.pk/en/questions.php",
       "note": "Public form and normal AJAX session route recovered on Mac; 39 session tables examined, 105 distinct dated document identities in the two-year window. One full original PDF and Q49 pages verified. Full archival extraction pending."
+    },
+    {
+      "market": "MX",
+      "source": "https://sil.gobernacion.gob.mx/Librerias/pp_Intervenciones.php?Asunto=5156358",
+      "note": "All six previously unconfirmed exact official SIL sources returned actual bodies on Mac, including two original initiative PDFs and four named legislative narratives. Named speaker, sitting or bill topic matched; narrative summaries are not full verbatim proceedings."
+    },
+    {
+      "market": "AU",
+      "source": "https://www.esafety.gov.au/industry/codes/enforcement-action",
+      "note": "Eight previously unconfirmed eSafety sources timed out on Mac; selected actual indexed official media-release bodies reviewed through independent hosted search. OpenAustralia exact contribution HTML returned 403 from both environments; existing original transcript-derived locators and source caveats remain. No claim of successful direct access."
+    },
+    {
+      "market": "EU",
+      "source": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj",
+      "note": "Nine EUR-Lex direct routes returned HTTP 202 with zero body bytes on Mac; no successful document retrieval inferred. Exact indexed official publications and alternate sources retained; continue official Publications Office route recovery."
     }
   ]
 }

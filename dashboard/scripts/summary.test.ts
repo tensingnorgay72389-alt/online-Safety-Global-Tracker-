@@ -14,7 +14,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,409);assert.equal(events.length,2657)
+assert.equal(historical.length,413);assert.equal(events.length,2685)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,137)
@@ -397,3 +397,8 @@ const pkAudit=JSON.parse(readFileSync(new URL('../src/explore/pakistanSenateAudi
 assert.equal(pkAudit.rows.length,174)
 assert.equal(pkAudit.rows.filter((r:{headerStatus:string})=>r.headerStatus==='conflict').length,2)
 assert.equal(pkAudit.rows.reduce((n:number,r:{pages:number})=>n+r.pages,0),11183)
+
+const freshSearch=JSON.parse(readFileSync(new URL('../src/explore/priorityPoliticalSearch.json', import.meta.url),'utf8'))
+assert.equal(freshSearch.markets.filter((m:{market:string})=>m.market!=='US-state').length,22)
+assert.ok(related(byID.get('MY-INDEP-20251103-JOHAN-Q')!).some(x=>x.id==='MY-INDEP-20251103-FAHMI-A'))
+assert.ok(related(byID.get('GB-INDEP-20261203-FOSTER-Q')!).some(x=>x.id==='GB-INDEP-20261217-MACKENZIE-A'))
