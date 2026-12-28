@@ -68,6 +68,7 @@ function Details({
         <>
           <h4>{a.scope}</h4>
           <p>{a.why}</p>
+          <p className="gap"><b>Heat-map eligibility</b> · {a.eligibility.reason}</p>
           <div className="refs">
             <a href={m.url} target="_blank" rel="noreferrer">
               {m.title} ↗
@@ -113,13 +114,26 @@ function Details({
             {bands[item.band][0]} · {item.scope}
           </b>
           <p>
-            {item.why} {item.gap}
+            {item.why} {item.gap} <b>Eligibility:</b> {item.eligibility.reason}
           </p>
           <a href={url} target="_blank" rel="noreferrer">
             {title} ↗
           </a>
         </div>
       ))}
+      {m.contextual.length > 0 && (
+        <details>
+          <summary>Context only · excluded from heat-map colour ({m.contextual.length})</summary>
+          {m.contextual.map(({item,title,url}) => (
+            <div className="refs more" key={item.ref}>
+              <b>{item.scope}</b>
+              <p>{item.why} {item.gap}</p>
+              <p><b>Why excluded:</b> {item.eligibility.reason}</p>
+              {url && <a href={url} target="_blank" rel="noreferrer">{title} ↗</a>}
+            </div>
+          ))}
+        </details>
+      )}
       {(m.register.length > 0 || m.historical) && (
         <details>
           <summary>Historical records &amp; leads</summary>
@@ -339,8 +353,8 @@ export default function Overview() {
       ) : (
         <p className="scope">
           {lens === 'ai'
-            ? 'General and sectoral AI rules. Independent of the online safety baseline.'
-            : 'Online safety and companion duties. Sector filters use reviewed applicability only.'}{' '}
+            ? 'Binding substantive AI obligations and statutory proposals only. General privacy, procurement policy and nonbinding guidance remain context. Independent of the online safety baseline.'
+            : 'Sector-specific social-media, gaming and AI companion access-control, reporting, safety and design duties. General privacy and nonbinding guidance do not change the colour. Sector filters use reviewed applicability only.'}{' '}
           Enforcement history is limited to the evidence reviewed.
         </p>
       )}
@@ -505,7 +519,7 @@ export default function Overview() {
           <p>
             Reviewed evidence only. Verified action takes precedence over other
             binding rules, uncertain enforcement and drafts, in that order. A
-            proposal cannot replace a reviewed binding law. Red describes an
+            proposal cannot replace a reviewed binding law. General privacy and nonbinding guidance are context only. Red describes an
             action under the regime and does not imply enforcement in every
             covered sector. Grey requires a specific minimal-rules or
             state-control finding.

@@ -1,11 +1,13 @@
 import { useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { asOf, canonical, directory, instruments, people, places, related, reviewedNotes } from './model'
+import { asOf, canonical, directory, instruments, isNamedStakeholder, people, places, related, reviewedNotes } from './model'
 import { politics, verifiedGovernmentLinks } from './reviewedSummaries'
 import {
   periods, developmentKinds, developmentWindow, developmentCutoff, evidenceOf, filterDevelopments,
   groupDevelopments, prepareDevelopments, type Development, type DevelopmentGroup, type Period,
 } from './developmentModel'
+import InlineObligations from './InlineObligations'
+import { firstObligationCard } from './obligationModel'
 import './developments.css'
 
 const prepared = prepareDevelopments()
@@ -20,7 +22,7 @@ function SourceLink({ url, label }: { url: string; label: string }) {
   return canonical(url) ? <a href={url} target="_blank" rel="noreferrer">{label} ↗</a> : null
 }
 
-function DevelopmentRow({ d, groupIDs }: { d: Development; groupIDs: Set<string> }) {
+function DevelopmentRow({ d, groupIDs, expandObligations }: { d: Development; groupIDs: Set<string>; expandObligations: boolean }) {
   const e = d.event
   const digest = politics[e.id]
   const annotation = reviewedNotes[e.id]
@@ -45,11 +47,13 @@ function DevelopmentRow({ d, groupIDs }: { d: Development; groupIDs: Set<string>
         <h3>{clean(e.title)}</h3>
         <p className="development-stage">{e.stage || 'Reported action / statement'}{e.deadline &&
           <> <span> · {unverifiedDeadline ? 'Reported deadline (unconfirmed)' : 'Deadline'} {formatDay(e.deadline)}</span></>}</p>
-        {actor && <p className="development-attribution">
-          {actor.type === 'Person' ? <Link to={path('people', actor.id)}>{actor.name}</Link> : actor.name}
+        {(actor || e.venue) && <p className="development-attribution">
+          {isNamedStakeholder(actor) ? <Link to={path('people', actor.id)}>{actor.name}</Link> : actor ? <>{actor.name} · {actor.type === 'Person' ? 'Attribution requires verification' : 'Institution / unnamed speaker'}</> : e.venue}
           {e.role && ' · ' + e.role}
+          {actor && e.venue && e.venue !== actor.name && ' · Source / venue: ' + e.venue}
         </p>}
         {digest?.text || annotation?.text || e.summary ? <p className="development-summary">{digest?.text || annotation?.text || e.summary}</p> : null}
+        <InlineObligations event={e} expanded={expandObligations}/>
         {annotation?.points?.length ? <ul className="development-points">{annotation.points.map(text => <li key={text}>{text}</li>)}</ul> : null}
         {government.length > 0 && <section className="development-linked-response">
           <h4>Linked government reply · context only</h4>
@@ -75,6 +79,7 @@ function DevelopmentRow({ d, groupIDs }: { d: Development; groupIDs: Set<string>
 
 function GroupCard({ group }: { group: DevelopmentGroup }) {
   const groupIDs = new Set(group.items.flatMap(d => d.records.map(r => r.id)))
+  const expandedObligations = firstObligationCard(group.items.map(d => d.event))
   const instrument = instruments.get(group.instrument)
   const timeline = new URLSearchParams({market: group.market, ...(group.instrument ? {instrument: group.instrument} : {})}).toString()
   return (
@@ -90,10 +95,10 @@ function GroupCard({ group }: { group: DevelopmentGroup }) {
           <Link to={'/explore/timeline?' + timeline}>Timeline →</Link>
         </div>
       </header>
-      {group.items.slice(0, 4).map(d => <DevelopmentRow key={d.event.id} d={d} groupIDs={groupIDs} />)}
+      {group.items.slice(0, 4).map(d => <DevelopmentRow key={d.event.id} d={d} groupIDs={groupIDs} expandObligations={expandedObligations.has(d.event.id)} />)}
       {group.items.length > 4 && <details className="development-more-in-group">
         <summary>See {group.items.length - 4} more distinct developments</summary>
-        {group.items.slice(4).map(d => <DevelopmentRow key={d.event.id} d={d} groupIDs={groupIDs} />)}
+        {group.items.slice(4).map(d => <DevelopmentRow key={d.event.id} d={d} groupIDs={groupIDs} expandObligations={expandedObligations.has(d.event.id)} />)}
       </details>}
     </section>
   )

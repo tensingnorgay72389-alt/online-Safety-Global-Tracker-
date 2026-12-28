@@ -13,7 +13,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,158);assert.equal(events.length,1147)
+assert.equal(historical.length,158);assert.equal(events.length,1149)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,87)
@@ -202,3 +202,33 @@ assert.equal(byID.get('MX-LFDA-2020-2026-EFFECT')?.date,'2027-06-16')
 assert.ok(detailedLaws['MX-LFDA-2020-2026'].tierNote.includes('180 calendar days'))
 assert.ok(detailedLaws['MX-LMTR-232-2025'].authority.includes('Gobernación'))
 assert.ok(!related(byID.get('MX-CD-20261007-KALIONCHIZ')!).some(x=>x.kind==='Response'))
+
+// Legal-card inline summary contracts: preserve review source and version boundaries.
+const { inlineObligations, firstObligationCard } = await import('../src/explore/obligationModel.ts')
+const futureGame = byID.get('KR-GAME-7941-2006@22085-effective')!
+const existingGame = byID.get('KR-GAME-7941-2006@20485-effective')!
+const futureSummary = inlineObligations(futureGame)!
+assert.ok(futureSummary.versionNote.includes('specifically describe the reviewed future amendment'))
+assert.ok(futureSummary.label.includes('version-specific review'))
+assert.ok(futureSummary.sources.some(p=>p.url.includes('291207')))
+assert.notDeepEqual(futureSummary.points, inlineObligations(existingGame)!.points)
+const futurePromulgation = byID.get('KR-GAME-7941-2006@22085')!
+assert.deepEqual(inlineObligations(futurePromulgation)?.points, futureSummary.points)
+assert.ok(inlineObligations(futurePromulgation)!.label.includes('Future amendment obligations'))
+const unknownFuture = {...futureGame, id:'not-version-reviewed'}
+assert.ok(inlineObligations(unknownFuture)!.versionNote.includes('not verified new obligations'))
+assert.equal(firstObligationCard([futureGame, futurePromulgation, existingGame]).size,2)
+assert.ok(!firstObligationCard([futureGame, futurePromulgation, existingGame]).has(futurePromulgation.id))
+assert.ok(firstObligationCard([futureGame,existingGame]).has(futureGame.id))
+assert.ok(!inlineObligations(existingGame)!.versionNote.includes('Future amendment/version:'))
+const noProfile = {...futureGame,instrument:'', id:'unreviewed-legal-card'}
+assert.equal(inlineObligations(noProfile)?.points.length,0)
+assert.ok(inlineObligations(noProfile)?.label.includes('not reviewed'))
+for(const e of events){
+  const review=inlineObligations(e)
+  if(!review)continue
+  assert.ok(review.points.length<=10)
+  if(review.points.length>0) assert.ok(review.sources.length>0)
+  assert.ok(review.points.every((p,i)=>!i||!p.sector||order.indexOf(review.points[i-1].sector!)<=order.indexOf(p.sector)))
+}
+console.log('Inline legal-card summary contracts passed')

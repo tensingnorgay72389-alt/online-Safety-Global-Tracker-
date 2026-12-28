@@ -6700,7 +6700,7 @@
       "stage": "Amendment promulgated",
       "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291207",
       "title": "Game Industry Promotion Act · Act 7941 and amendments",
-      "summary": "Act 22085; future effective date.",
+      "summary": "Act 22085 strengthens domestic user complaints, overseas game provider representative appointment and supervision, regulatory evidence submission and corrective orders. Promulgated 20 October 2026; starts 21 April 2027.",
       "topic": "Gaming regulation and chance-based item disclosure",
       "sectors": [
         "Video games"
@@ -6710,6 +6710,8 @@
         "game regulation"
       ],
       "citations": [
+        "https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=291207&lsRvsGubun=all",
+        "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20270421&lsiSeq=291207&urlMode=lsInfoP",
         "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291207"
       ],
       "deadline": "",
@@ -6724,10 +6726,10 @@
       "instrument": "KR-GAME-7941-2006",
       "date": "2027-04-21",
       "kind": "Legislation",
-      "stage": "Future amended version",
+      "stage": "Future amended version · not yet operative",
       "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291207",
       "title": "Game Industry Promotion Act · Act 7941 and amendments",
-      "summary": "Future version effective 21 April 2027; not yet operative.",
+      "summary": "Act 22085 strengthens domestic user complaints, overseas game provider representative appointment and supervision, regulatory evidence submission and corrective orders. Promulgated 20 October 2026; starts 21 April 2027.",
       "topic": "Gaming regulation and chance-based item disclosure",
       "sectors": [
         "Video games"
@@ -6737,6 +6739,8 @@
         "game regulation"
       ],
       "citations": [
+        "https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=291207&lsRvsGubun=all",
+        "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20270421&lsiSeq=291207&urlMode=lsInfoP",
         "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291207"
       ],
       "deadline": "",
@@ -20094,6 +20098,58 @@
       "origin": "Historical review · primary public source",
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "MX-SEN-20261103-SANMIGUEL",
+      "market": "MX",
+      "instrument": "MX-LFDA-2020-2026",
+      "date": "2026-11-03",
+      "kind": "Debate",
+      "stage": "Senate floor debate · speaker-published transcript",
+      "title": "Imelda Sanmiguel Sánchez · secondary copyright liability",
+      "summary": "Sanmiguel opposed secondary liability, arguing that requiring providers to remove accounts, suspend connections and filter content could encourage over-removal and chill political satire and dissent. She called for due process and opposed the measure in the Senate. Her party’s published speech records her position, not government policy.",
+      "url": "https://www.pan.senado.gob.mx/2026/11/senadora-imelda-sanmiguel-sanchez-respecto-al-dictamen-en-materia-de-responsabilidad-secundaria-para-proveedores-de-internet/",
+      "citations": [
+        "https://www.pan.senado.gob.mx/2026/11/senadora-imelda-sanmiguel-sanchez-respecto-al-dictamen-en-materia-de-responsabilidad-secundaria-para-proveedores-de-internet/",
+        "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5184484_20261103_1793758202.pdf#page=40"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Copyright · platform liability and free expression",
+      "priority": true,
+      "origin": "Historical review · full speaker-published party transcript; chamber body unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Imelda Sanmiguel Sánchez",
+      "office": "Senator · PAN",
+      "role": "Legislator"
+    },
+    {
+      "id": "MX-SEN-20261103-CAMPUZANO",
+      "market": "MX",
+      "instrument": "MX-LFDA-2020-2026",
+      "date": "2026-11-03",
+      "kind": "Debate",
+      "stage": "Senate floor debate · speaker-published transcript",
+      "title": "Gina Campuzano González · secondary copyright liability",
+      "summary": "Campuzano presented PAN’s opposition to the bill, arguing that penalties and repeat-infringer termination policies could discourage legitimate criticism, investigations, videos and political cartoons. She demanded effective safeguards for lawful publications and against unjustified loss of internet access. Her party’s published transcript is not a government reply.",
+      "url": "https://www.pan.senado.gob.mx/2026/11/advierte-gppan-en-el-senado-que-ley-antimemes-podria-ser-censura-para-creadores-y-blindaje-para-funcionarios/",
+      "citations": [
+        "https://www.pan.senado.gob.mx/2026/11/advierte-gppan-en-el-senado-que-ley-antimemes-podria-ser-censura-para-creadores-y-blindaje-para-funcionarios/",
+        "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5184484_20261103_1793758202.pdf#page=40"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Copyright · platform liability and free expression",
+      "priority": true,
+      "origin": "Historical review · full speaker-published party transcript; chamber body unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Gina Campuzano González",
+      "office": "Senator · PAN",
+      "role": "Legislator"
     }
   ],
   "corrections": {

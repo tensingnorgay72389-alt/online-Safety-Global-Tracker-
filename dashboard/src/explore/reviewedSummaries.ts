@@ -929,8 +929,11 @@ export const detailedLaws: Record<string,DetailedLaw> = {
  'KR-GAME-7941-2006':{
   source:'https://www.law.go.kr/LSW/lsInfoP.do?lsId=010196',
   scope:'Game makers, publishers and service providers; chance-based item rules apply to covered online games, with decree exceptions.',
-  authority:'Ministry of Culture, Sports and Tourism / Game Rating and Administration Committee',tierNote:'Game ratings (including youth/age categories) and activity-specific duties; chance-based items require probability transparency, not a blanket loot-box prohibition. Later October 2026 amendment effective April 2027 must be tracked separately.',
+  authority:'Ministry of Culture, Sports and Tourism / Game Rating and Administration Committee',tierNote:'Ratings: all ages, 12+, 15+, adults only (youth excluded); specified game venues use all-ages/adults-only. Activity-specific duties, not fixed provider risk tiers. Probability disclosure, not blanket loot-box ban. Act 22085 starts April 2027 separately.',
   points:[
+   p(G,'Art. 12-3(1)','Covered public online game services verify real name, age and identity on registration; obtain guardian consent for youth, and allow youth/guardian requested use and time limits. Display overuse warnings and elapsed gameplay time.'),
+   p(G,'Art. 12-3(1),(4)–(7)','Tell youths/guardians game features, rating, paid policy, time and payment history. Supply prevention reports on MCST request absent special reason; report corrective results within ten days.'),
+   p(G,'Art. 21(1)–(2),(5)–(8)','Obtain content classification before production/distribution subject to statutory exceptions; report covered changes in advance or within 24 hours, subject to exceptions.'),
    p(G,'Art. 33(1)','Display producer or publisher business name, game rating and content information on distributed games.'),
    p(G,'Art. 33(2)','Disclose chance-based item types and supply probabilities for each type in the game, its website and relevant advertising/promotional material.'),
    p(G,'Enforcement Decree Art. 19-2, App. 3-2','Display limited quantity/period and other notified material information. Exceptions: specified arcade/nonclassified games and where every maker/publisher/provider is a qualifying ICT SME with average annual sales ≤KRW100m over three years.'),
@@ -3484,7 +3487,7 @@ export const detailedLaws: Record<string,DetailedLaw> = {
 }
 
 export const wordCount=(s:string)=>s.trim().split(/\s+/).filter(Boolean).length
-export type PoliticalDigest={ text:string; source:string; basis:'Reviewed primary source' | 'Government public broadcaster · unpaired House response' | 'Government public broadcaster · attributed statement' | 'Government public broadcaster · attributed debate account; official minutes confirm participation' | 'Government public broadcaster · collective ministerial answer confirmed by official minutes' | 'Official indexed legislative chronicle · direct body unavailable; no linked government reply' }
+export type PoliticalDigest={ text:string; source:string; basis:'Reviewed primary source' | 'Government public broadcaster · unpaired House response' | 'Government public broadcaster · attributed statement' | 'Government public broadcaster · attributed debate account; official minutes confirm participation' | 'Government public broadcaster · collective ministerial answer confirmed by official minutes' | 'Official indexed legislative chronicle · direct body unavailable; no linked government reply' | 'Speaker-published party transcript · not government response' }
 const d=(text:string,source:string):PoliticalDigest=>({text,source,basis:'Reviewed primary source'})
 const hansard='https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess'
 const written=(q:string,date='2026-12-11')=>'https://questions-statements.parliament.uk/written-questions/detail/'+date+'/'+q
@@ -3546,6 +3549,8 @@ export const verifiedGovernmentLinks:Record<string,string[]>={
 const mddi='https://www.mddi.gov.sg/newsroom/'
 const sg=(slug:string)=>mddi+slug+'/'
 export const politics:Record<string,PoliticalDigest>={
+ "MX-SEN-20261103-CAMPUZANO":{"text": "Campuzano presented PAN’s opposition to the bill, arguing that penalties and repeat-infringer termination policies could discourage legitimate criticism, investigations, videos and political cartoons. She demanded effective safeguards for lawful publications and against unjustified loss of internet access. Her party’s published transcript is not a government reply.", "source": "https://www.pan.senado.gob.mx/2026/11/advierte-gppan-en-el-senado-que-ley-antimemes-podria-ser-censura-para-creadores-y-blindaje-para-funcionarios/", "basis": "Speaker-published party transcript · not government response"},
+ "MX-SEN-20261103-SANMIGUEL":{"text": "Sanmiguel opposed secondary liability, arguing that requiring providers to remove accounts, suspend connections and filter content could encourage over-removal and chill political satire and dissent. She called for due process and opposed the measure in the Senate. Her party’s published speech records her position, not government policy.", "source": "https://www.pan.senado.gob.mx/2026/11/senadora-imelda-sanmiguel-sanchez-respecto-al-dictamen-en-materia-de-responsabilidad-secundaria-para-proveedores-de-internet/", "basis": "Speaker-published party transcript · not government response"},
  "MX-CD-20261007-KALIONCHIZ":{"text": "Kalionchiz opposed the draft, arguing that copyright liability could prevent people sharing critical political information on social media, including reused audio, political cartoons, memes and opinion texts about government officials. This was his stated concern during debate, not a confirmed legal effect.", "source": "https://sil.gobernacion.gob.mx/ModulosSIL/index.php?CveSesion=5155057", "basis": "Official indexed legislative chronicle · direct body unavailable; no linked government reply"},
  "MX-CD-20261007-VIDALES":{"text": "Vidales questioned the proposed sanctions on internet providers and digital platforms, focusing on measures that would lead them to impose consequences on users, including internet-service suspension. The official legislative chronicle records this criticism, not a government response or a finding about the final statute.", "source": "https://sil.gobernacion.gob.mx/ModulosSIL/index.php?CveSesion=5155057", "basis": "Official indexed legislative chronicle · direct body unavailable; no linked government reply"},
  "MX-CD-20261007-HERRERA":{"text": "Herrera defended the presidential initiative as an attempt to make internet-service providers responsible for the proper use of their services by users under the US–Mexico–Canada trade agreement’s copyright provisions. The official intervention summary frames his support around copyright protection and provider responsibility.", "source": "https://sil.gobernacion.gob.mx/Librerias/pp_Intervenciones.php?Asunto=5156358", "basis": "Official indexed legislative chronicle · direct body unavailable; no linked government reply"},
@@ -3878,4 +3883,64 @@ export const politics:Record<string,PoliticalDigest>={
  'SG-PQ-20260908-40-Q':d('Choo Pei Ling asked how government evaluates whether successive online child-protection measures achieve their intended results, and which outcome indicators inform future policy. The question sought an outcome-based assessment rather than counting regulations or the existence of platform safeguards.',sg('mddi-response-to-pq-on-evaluating-effectiveness-of-online-child-protection-measures-and-key-outcome-indicators-used')),
  'SG-PQ-20260908-40-A':d('MDDI cited public assessments of designated services’ annual reports and enhanced supervision of X and TikTok after identified weaknesses. It also described parental awareness, confidence and adoption of healthy digital practices as indicators for the parenting campaign. The reply did not specify a single quantitative safety target.',sg('mddi-response-to-pq-on-evaluating-effectiveness-of-online-child-protection-measures-and-key-outcome-indicators-used'))
 
+}
+
+// Date-specific obligations from the actual promulgated amendment; never substitute current consolidated duties.
+const kr22085:DetailedLaw={
+ "source": "https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=291207&lsRvsGubun=all",
+ "scope": "Game-related businesses, particularly overseas game distributors/providers meeting prescribed user or revenue criteria with no domestic address/business premises.",
+ "authority": "Ministry of Culture, Sports and Tourism / Game Rating and Administration Committee",
+ "tierNote": "Act 22085 promulgated 20 October 2026; obligations below commence 21 April 2027. Applicability of domestic representative still depends on prescribed criteria; no new general age tier or odds-disclosure change.",
+ "points": [
+  {
+   "sector": "Video games",
+   "provision": "Art.28(1)(7-2)",
+   "text": "Respond to harm suffered by domestic users and handle their complaints. For e-commerce intermediaries, the relevant duty follows Consumer Protection in Electronic Commerce Act Art.20(3)."
+  },
+  {
+   "sector": "Video games",
+   "provision": "Art.31-2(1),(3)",
+   "text": "Domestic representatives must handle user protection/complaints, statutory reports, game display obligations and regulator evidence requests."
+  },
+  {
+   "sector": "Video games",
+   "provision": "Art.31-2(2)",
+   "text": "Where a qualifying provider has an established Korean subsidiary or domestic entity under prescribed dominant influence, appoint that entity. Only if neither exists may another capable corporation be appointed."
+  },
+  {
+   "sector": "Video games",
+   "provision": "Art.31-2(4)–(5)",
+   "text": "Train, supervise and monitor representative performance; maintain appointment uninterrupted during Korean distribution or service, with changes governed by decree."
+  },
+  {
+   "sector": "Video games",
+   "provision": "Art.31-2(6)–(8)",
+   "text": "Carry forward contact particulars in terms and effective communications with representative. The provider is deemed responsible for representative violations in the delegated matters."
+  },
+  {
+   "sector": "Video games",
+   "provision": "Art.39-3",
+   "text": "Submit requested objects, records or other evidence to MCST/GRAC in suspected violation, complaint/report, eligibility verification or prescribed cases unless justified reason."
+  },
+  {
+   "sector": "Video games",
+   "provision": "Arts.38(7),(9)–(12), 48",
+   "text": "MCST may order correction of representative violations and direct intermediary restrictions for disobeyed orders. Fines up to KRW20m for appointment/qualification/training-supervision failures; up to KRW10m for unjustified or false evidence submission."
+  },
+  {
+   "sector": "Video games",
+   "provision": "Transitional Art.2",
+   "text": "New designation rules apply after commencement. Existing representatives must be replaced by a qualifying domestic corporation within six months if one exists."
+  }
+ ],
+ "supplemental": [
+  {
+   "title": "Official consolidated future text",
+   "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20270421&lsiSeq=291207&urlMode=lsInfoP"
+  }
+ ]
+}
+export const versionedLawDuties:Record<string,DetailedLaw>={
+ "KR-GAME-7941-2006@22085":kr22085,
+ "KR-GAME-7941-2006@22085-effective":kr22085,
 }
