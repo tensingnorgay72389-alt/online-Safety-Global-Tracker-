@@ -196,7 +196,7 @@
     "office": "Minister for Information Technology and Telecommunication",
     "role": "Minister",
     "title": "Shaza Fatima Khawaja: risks of indiscriminate restrictions",
-    "summary": "At an Islamabad online safety event on October 28, Khawaja cautioned that broad restrictions could send children to less regulated services through circumvention tools. She emphasized age assurance and built-in platform safeguards. The remarks announce no new restriction or implementation timetable.",
+    "summary": "Khawaja cautioned that blanket restrictions could drive children toward less regulated platforms. At the summit, she also called for safety embedded in technology, proactive industry measures, digital literacy in classrooms and awareness campaigns reaching rural and remote communities.",
     "url": "https://www.arabnews.pk/pakistan/pakistan-it-minister-warns-social-media-bans-could-push-children-to-riskier-platforms-3005534",
     "stance": "Qualified opposition to blanket social media bans",
     "proposition": "Blanket social media bans for children",
@@ -217,6 +217,10 @@
       "Age assurance",
       "Circumvention",
       "Safety-by-design"
+    ],
+    "citations": [
+      "https://www.arabnews.pk/pakistan/pakistan-it-minister-warns-social-media-bans-could-push-children-to-riskier-platforms-3005534",
+      "https://moitt.gov.pk/NewsDetail/ZTJiMDdlMDctNjEwMy00Yzg2LWI5NjgtZjM1Mzk5YzBlNThh"
     ]
   },
   {
@@ -1997,6 +2001,175 @@
     "kind": "Statement",
     "stage": "House special-time intervention; no reply established",
     "origin": "Historical review · attributed media statement and official locator",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-report"
+  },
+  {
+    "id": "PK-POSITION-20260901-SARAH",
+    "market": "PK",
+    "date": "2026-09-01",
+    "speaker": "Sarah Ahmad",
+    "role": "Legislator",
+    "office": "Punjab Provincial Assembly; Child Protection and Welfare Bureau chair",
+    "title": "Sarah Ahmad: Federal under-16 social media access restrictions",
+    "summary": "Ahmad sponsored the Punjab Assembly’s unanimous recommendation for federal under-16 social media restrictions, reliable age verification and parental or guardian consent. It also advocates child protection standards, prompt restrictions on harmful content and education campaigns. The provincial resolution is nonbinding.",
+    "url": "https://www.geo.tv/latest/680195-punjab-assembly-passes-resolution-seeking-social-media-ban-for-under-16s",
+    "citations": [
+      "https://www.geo.tv/latest/680195-punjab-assembly-passes-resolution-seeking-social-media-ban-for-under-16s",
+      "https://tribune.com.pk/story/2626920/punjab-passes-resolution-to-restrict-social-media-access-for-children-under-16",
+      "https://www.independenturdu.com/node/186789"
+    ],
+    "stance": "Supports under-16 restrictions with parental consent and age verification",
+    "proposition": "Federal under-16 social media access restrictions",
+    "sectors": [
+      "Social media"
+    ],
+    "topic": "Age assurance",
+    "issueFocus": [
+      "Age assurance",
+      "Parental consent",
+      "Access restrictions"
+    ],
+    "instrument": "",
+    "kind": "Statement",
+    "stage": "Provincial resolution passed; federal recommendation",
+    "origin": "Historical review · attributed media statement",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-report"
+  },
+  {
+    "id": "PK-POSITION-20260924-AFNAN",
+    "market": "PK",
+    "date": "2026-09-24",
+    "speaker": "Afnan Ullah Khan",
+    "role": "Legislator",
+    "office": "Senate Standing Committee on IT and Telecommunications",
+    "title": "Afnan Ullah Khan: TikTok Live harmful content",
+    "summary": "Khan raised concerns about harmful and religiously offensive content on TikTok Live during Senate committee scrutiny of livestream restrictions. His questions centered on implementation and adequacy of existing safeguards.",
+    "url": "https://jang.com.pk/news/1618656",
+    "citations": [
+      "https://jang.com.pk/news/1618656"
+    ],
+    "stance": "Questions adequacy of current controls",
+    "proposition": "TikTok Live harmful content",
+    "sectors": [
+      "Social media"
+    ],
+    "topic": "Live-stream moderation",
+    "issueFocus": [
+      "Live-stream moderation",
+      "Harmful content"
+    ],
+    "instrument": "",
+    "kind": "Statement",
+    "stage": "Attributed Senate committee exchange",
+    "origin": "Historical review · attributed media statement",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-report"
+  },
+  {
+    "id": "PK-POSITION-20260924-HAFEEZ",
+    "market": "PK",
+    "date": "2026-09-24",
+    "speaker": "Hafeez Ur Rehman",
+    "role": "Regulator",
+    "office": "Pakistan Telecommunication Authority (Chairman)",
+    "title": "Hafeez Ur Rehman: TikTok Live and child social media controls",
+    "summary": "The PTA chair told the Senate committee that TikTok Live was officially restricted but enforcement faced technical limitations. He cited overseas under-16 social media restrictions and consultations with Minister of State Talal Chaudhry on child social media use.",
+    "url": "https://jang.com.pk/news/1618656",
+    "citations": [
+      "https://jang.com.pk/news/1618656",
+      "https://moitt.gov.pk/NewsDetail/ZTJiMDdlMDctNjEwMy00Yzg2LWI5NjgtZjM1Mzk5YzBlNThh"
+    ],
+    "stance": "Describes enforcement limits and age restriction discussions",
+    "proposition": "TikTok Live and child social media controls",
+    "sectors": [
+      "Social media"
+    ],
+    "topic": "Live-stream moderation",
+    "issueFocus": [
+      "Live-stream moderation",
+      "Age restrictions"
+    ],
+    "instrument": "",
+    "kind": "Statement",
+    "stage": "Attributed committee briefing; no independently recovered verbatim answer",
+    "origin": "Historical review · attributed media statement",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-report"
+  },
+  {
+    "id": "SA-POSITION-20251001-MAZYED",
+    "market": "SA",
+    "date": "2025-10-01",
+    "speaker": "Majed Al-Mazyed",
+    "role": "Regulator",
+    "office": "National Cybersecurity Authority (Governor)",
+    "title": "Majed Al-Mazyed: Child protection in cyberspace cooperation",
+    "summary": "Al-Mazyed described the Crown Prince’s Child Protection in Cyberspace initiative as a means to coordinate international efforts and increase policymaker awareness of threats to children online. He linked it to broader cybersecurity capacity building and international partnership.",
+    "url": "https://www.aleqt.com/2025/10/01/article_2767338.html",
+    "citations": [
+      "https://www.aleqt.com/2025/10/01/article_2767338.html"
+    ],
+    "stance": "Supports international coordination",
+    "proposition": "Child protection in cyberspace cooperation",
+    "sectors": [
+      "Social media"
+    ],
+    "topic": "International child online safety",
+    "issueFocus": [
+      "International child online safety"
+    ],
+    "instrument": "",
+    "kind": "Statement",
+    "stage": "Global Cybersecurity Forum opening remarks",
+    "origin": "Historical review · attributed media statement",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-report"
+  },
+  {
+    "id": "KH-POSITION-20261028-SOPHEAP",
+    "market": "KH",
+    "date": "2026-10-28",
+    "speaker": "Nhep Sopheap",
+    "role": "Government official",
+    "office": "Ministry of Social Affairs, Veterans and Youth Rehabilitation (Secretary of State)",
+    "title": "Nhep Sopheap: Draft child protection law covering online abuse",
+    "summary": "Sopheap confirmed the ministry was preparing draft child protection legislation covering online abuse and exploitation. She called on technology companies, law enforcement, parents and civil society to jointly prevent harms and support victims.",
+    "url": "https://cambojanews.com/survey-shows-cambodian-youth-face-online-sexual-exploitation-scams/",
+    "citations": [
+      "https://cambojanews.com/survey-shows-cambodian-youth-face-online-sexual-exploitation-scams/"
+    ],
+    "stance": "Supports legislation and industry coordination",
+    "proposition": "Draft child protection law covering online abuse",
+    "sectors": [
+      "Social media"
+    ],
+    "topic": "Child protection law",
+    "issueFocus": [
+      "Child protection law",
+      "Online child exploitation",
+      "Technology company cooperation"
+    ],
+    "instrument": "",
+    "kind": "Statement",
+    "stage": "Attributed public consultation remarks; published October 29",
+    "origin": "Historical review · attributed media statement",
     "priority": true,
     "historical_not_new": true,
     "alert": false,

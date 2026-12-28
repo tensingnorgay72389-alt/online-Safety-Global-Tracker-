@@ -74374,6 +74374,370 @@
       "origin": "Historical review · official statute",
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "PK-POSITION-20260211-MALIK",
+      "market": "PK",
+      "date": "2026-02-11",
+      "speaker": "Aqeel Malik",
+      "role": "Government minister",
+      "office": "Minister of State for Law and Justice",
+      "title": "Aqeel Malik: Child digital safety legislation",
+      "summary": "Malik called for protecting children online while preserving digital freedoms. He identified cyberbullying, AI misuse and misleading content as priorities for legislative measures, oversight and policy development.",
+      "url": "https://na.gov.pk/en/pressrelease_detail.php?id=7646",
+      "citations": [
+        "https://na.gov.pk/en/pressrelease_detail.php?id=7646"
+      ],
+      "stance": "Supports stronger safeguards while preserving freedoms",
+      "proposition": "Child digital safety legislation",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child online safety",
+      "issueFocus": [
+        "Child online safety",
+        "Cyberbullying",
+        "AI misuse"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "National Assembly caucus convention",
+      "origin": "Historical review · official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PK-POSITION-20260211-CHAUDHARY",
+      "market": "PK",
+      "date": "2026-02-11",
+      "speaker": "Danyal Chaudhary",
+      "role": "Legislator",
+      "office": "Parliamentary Secretary for Information and Broadcasting",
+      "title": "Danyal Chaudhary: Youth digital safety and synthetic content",
+      "summary": "Chaudhary advocated safeguarding children online while preserving access to knowledge. He emphasized digital education, the Cyber Agahi awareness program, integrating safety into school curricula, protecting children from harmful content and cyberbullying, and identifying AI-generated material through watermarking.",
+      "url": "https://na.gov.pk/en/pressrelease_detail.php?id=7646",
+      "citations": [
+        "https://na.gov.pk/en/pressrelease_detail.php?id=7646"
+      ],
+      "stance": "Supports safeguards and access to knowledge",
+      "proposition": "Youth digital safety and synthetic content",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Digital literacy",
+      "issueFocus": [
+        "Digital literacy",
+        "AI content labeling",
+        "Cyberbullying"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "National Assembly caucus convention",
+      "origin": "Historical review · official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PK-POSITION-20261028-FAROOQ",
+      "market": "PK",
+      "date": "2026-10-28",
+      "speaker": "Ayesha Raza Farooq",
+      "role": "Regulator",
+      "office": "National Commission on the Rights of Child (Chairperson)",
+      "title": "Ayesha Raza Farooq: Child safety by design rather than broad bans",
+      "summary": "Farooq warned that outright bans may drive children to less regulated environments. She favored private-by-default accounts, restrictions on addictive features, swift removal of inappropriate material, child-friendly complaints handling and digital literacy.",
+      "url": "https://moitt.gov.pk/NewsDetail/ZTJiMDdlMDctNjEwMy00Yzg2LWI5NjgtZjM1Mzk5YzBlNThh",
+      "citations": [
+        "https://moitt.gov.pk/NewsDetail/ZTJiMDdlMDctNjEwMy00Yzg2LWI5NjgtZjM1Mzk5YzBlNThh"
+      ],
+      "stance": "Supports targeted product safety duties",
+      "proposition": "Child safety by design rather than broad bans",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Safety by design",
+      "issueFocus": [
+        "Safety by design",
+        "Addictive features",
+        "Age-related restrictions"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Named public statement",
+      "origin": "Historical review · official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PK-POSITION-20261028-ZAFAR",
+      "market": "PK",
+      "date": "2026-10-28",
+      "speaker": "Salman Zafar",
+      "role": "Regulator",
+      "office": "Social Media Protection and Regulatory Authority (Member)",
+      "title": "Salman Zafar: Child online safety platform accountability",
+      "summary": "Zafar assigned child online safety responsibilities to platforms, regulators and parents. He advocated secure product design, privacy protection, accountable reporting systems and coordination among the relevant institutions.",
+      "url": "https://moitt.gov.pk/NewsDetail/ZTJiMDdlMDctNjEwMy00Yzg2LWI5NjgtZjM1Mzk5YzBlNThh",
+      "citations": [
+        "https://moitt.gov.pk/NewsDetail/ZTJiMDdlMDctNjEwMy00Yzg2LWI5NjgtZjM1Mzk5YzBlNThh"
+      ],
+      "stance": "Supports",
+      "proposition": "Child online safety platform accountability",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform accountability",
+      "issueFocus": [
+        "Platform accountability",
+        "Reporting mechanisms",
+        "Privacy"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Named public statement",
+      "origin": "Historical review · official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PK-POSITION-20261201-BATOOL",
+      "market": "PK",
+      "date": "2026-12-01",
+      "speaker": "Syeda Amnah Batool",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "title": "Syeda Amnah Batool: AI-enabled harassment and existing PECA protections",
+      "summary": "Batool listed a Rule 259 motion proposing parliamentary scrutiny of online and AI-enabled harassment, including manipulated imagery targeting women and young people, and safeguards under PECA 2016. The official disposition lists the motion as left over; debate and government response remain unestablished.",
+      "url": "https://na.gov.pk/uploads/documents/6b12be8848a09_779.pdf#page=5",
+      "citations": [
+        "https://www.na.gov.pk/uploads/documents/Orders%20of%20the%20Day%2001-12-2026.pdf#page=3",
+        "https://na.gov.pk/uploads/documents/6b12be8848a09_779.pdf#page=5"
+      ],
+      "stance": "Requests review",
+      "proposition": "AI-enabled harassment and existing PECA protections",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "AI-enabled harassment",
+      "issueFocus": [
+        "AI-enabled harassment",
+        "PECA safeguards"
+      ],
+      "instrument": "",
+      "kind": "Procedural motion",
+      "stage": "Motion scheduled; left over, not debated",
+      "origin": "Historical review · official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PK-POSITION-20261201-FARUQUI",
+      "market": "PK",
+      "date": "2026-12-01",
+      "speaker": "Sharmila Faruqui",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "title": "Sharmila Faruqui: Child social media safety and platform accountability",
+      "summary": "Faruqui listed a Rule 259 motion on child social media use, exploitation, harmful content, cyberbullying, personal data misuse and platform accountability. The official proceedings mark the motion left over. It returned to the December 22 agenda.",
+      "url": "https://na.gov.pk/uploads/documents/6b12be8848a09_779.pdf#page=5",
+      "citations": [
+        "https://www.na.gov.pk/uploads/documents/Orders%20of%20the%20Day%2001-12-2026.pdf#page=3",
+        "https://na.gov.pk/uploads/documents/6b12be8848a09_779.pdf#page=5",
+        "https://na.gov.pk/uploads/documents/ORDERS%20OF%20THE%20DAY%20%2822-12-26%29.pdf#page=3"
+      ],
+      "stance": "Requests review",
+      "proposition": "Child social media safety and platform accountability",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child safety",
+      "issueFocus": [
+        "Child safety",
+        "Platform accountability",
+        "Cyberbullying"
+      ],
+      "instrument": "",
+      "kind": "Procedural motion",
+      "stage": "Motion scheduled; left over, listed again December 22",
+      "origin": "Historical review · official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "SA-POSITION-20261117-ALFAADHEL",
+      "market": "SA",
+      "date": "2026-11-17",
+      "speaker": "Alaa M. AlFaadhel",
+      "role": "Other public official",
+      "office": "Global Cybersecurity Forum, Head of Programs and Initiatives (speaking capacity)",
+      "title": "Alaa M. AlFaadhel: Safer gaming guidance and player safety messaging",
+      "summary": "Speaking as GCF Head of Programs and Initiatives, AlFaadhel endorsed the voluntary Safer Gaming Toolkit, which helps developers communicate safety measures through youth-informed messages. He called for dialogue among gaming platforms, policymakers and young players.",
+      "url": "https://www.weprotect.org/news/weprotect-global-alliance-and-global-cybersecurity-forum-gcf-launch-youth-informed-messaging-toolkit-to-strengthen-safety-in-online-gaming/",
+      "citations": [
+        "https://www.weprotect.org/news/weprotect-global-alliance-and-global-cybersecurity-forum-gcf-launch-youth-informed-messaging-toolkit-to-strengthen-safety-in-online-gaming/",
+        "https://www.rsaconference.com/experts/aalaa-alfaadhel"
+      ],
+      "stance": "",
+      "proposition": "Youth-informed safety communications",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming safety",
+      "issueFocus": [
+        "Gaming safety",
+        "Safety messaging",
+        "Child protection"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Voluntary industry guidance launch · GCF capacity",
+      "origin": "Historical review · primary partnership announcement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KH-POSITION-20250723-MANET",
+      "market": "KH",
+      "date": "2025-07-23",
+      "speaker": "Hun Manet",
+      "role": "Prime Minister",
+      "office": "Office of the Prime Minister",
+      "title": "Hun Manet: Child protection and cybercrime response",
+      "summary": "Hun Manet called on government bodies, industry and civil society to expand participation in combating child abuse. At the Lotus Centre opening, the official agency reported the facility would house the national Task Force on Cybercrime Against Children.",
+      "url": "https://www.akp.gov.kh/post/detail/342993",
+      "citations": [
+        "https://www.akp.gov.kh/post/detail/342993"
+      ],
+      "stance": "Supports public-private cooperation",
+      "proposition": "Child protection and cybercrime response",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child online exploitation",
+      "issueFocus": [
+        "Child online exploitation",
+        "Law enforcement cooperation"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Official agency report of prime ministerial speech",
+      "origin": "Historical review · official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KH-POSITION-20260601-MANET",
+      "market": "KH",
+      "date": "2026-06-01",
+      "speaker": "Hun Manet",
+      "role": "Prime Minister",
+      "office": "Office of the Prime Minister",
+      "title": "Hun Manet: Child online safety national priority",
+      "summary": "Hun Manet’s International Children’s Day message identified online child safety among the government’s priorities, alongside prevention of child abuse and labor exploitation. He called for timely assistance to children exposed to threats, exploitation and abuse.",
+      "url": "https://www.information.gov.kh/articles/194087",
+      "citations": [
+        "https://www.information.gov.kh/articles/194087",
+        "https://rgsu.gov.kh/?p=10462"
+      ],
+      "stance": "Supports timely prevention and response",
+      "proposition": "Child online safety national priority",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child online safety",
+      "issueFocus": [
+        "Child online safety",
+        "Policy priorities"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Named public statement",
+      "origin": "Historical review · official indexed ministry report; direct body unavailable",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KH-POSITION-20261222-NOP",
+      "market": "KH",
+      "date": "2026-12-22",
+      "speaker": "ណុប ឬទ្ធា",
+      "role": "Government official",
+      "office": "Cambodia National Council for Children (Deputy Secretary-General)",
+      "title": "ណុប ឬទ្ធា: Online child safeguarding referral capacity",
+      "summary": "Nop emphasized strengthening social-service staff capacity to prevent and respond to online child harms, identify risks and refer affected children promptly for appropriate protection and support. He called for continued coordination with local authorities and partners.",
+      "url": "https://www.akp.gov.kh/index.php/kh/post/detail/390275",
+      "citations": [
+        "https://www.akp.gov.kh/index.php/kh/post/detail/390275",
+        "https://kandal.info.gov.kh/km/article/01a29ca4-e57f-7190-b72e-029474eacf00"
+      ],
+      "stance": "Supports stronger response systems",
+      "proposition": "Online child safeguarding referral capacity",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Online harms response",
+      "issueFocus": [
+        "Online harms response",
+        "Child safeguarding"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Named public statement",
+      "origin": "Historical review · official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PK-POSITION-20261028-HAFEEZ",
+      "market": "PK",
+      "date": "2026-10-28",
+      "speaker": "Hafeez Ur Rehman",
+      "role": "Regulator",
+      "office": "Pakistan Telecommunication Authority (Chairman)",
+      "title": "Hafeez Ur Rehman: technical safeguards and youth awareness",
+      "summary": "The PTA chairman emphasized technical safeguards, digital safety education for children and guidance for parents. He identified the authority’s participation in a digital literacy initiative as part of its effort to strengthen child online safety through cooperation with platforms.",
+      "url": "https://moitt.gov.pk/NewsDetail/ZTJiMDdlMDctNjEwMy00Yzg2LWI5NjgtZjM1Mzk5YzBlNThh",
+      "citations": [
+        "https://moitt.gov.pk/NewsDetail/ZTJiMDdlMDctNjEwMy00Yzg2LWI5NjgtZjM1Mzk5YzBlNThh"
+      ],
+      "stance": "Supports",
+      "proposition": "Technical child safety safeguards and digital literacy",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child online safety",
+      "issueFocus": [
+        "Digital literacy",
+        "Technical safeguards"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Named regulator public statement",
+      "origin": "Historical review · official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
     }
   ],
   "corrections": {

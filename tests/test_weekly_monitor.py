@@ -123,7 +123,19 @@ def test_schedule_is_monday_morning_hong_kong_with_a_seven_day_lookback():
     trigger = loaded.get(True, loaded.get("on"))
     assert trigger["schedule"][0]["cron"] == "0 1 * * 1"
     assert "workflow_dispatch" in trigger
-    assert len(trigger["schedule"]) == 1
+    schedules = [entry["cron"] for entry in trigger["schedule"]]
+    assert schedules in (["0 1 * * 1"], ["0 1 * * 1", "5 10 30 12 *"])
+    if len(schedules) == 2:
+        # The user-authorized December 30 trial is date-gated and temporary.
+        trial = datetime(2026, 12, 30, 10, 5, tzinfo=timezone.utc).astimezone(ZoneInfo("Asia/Hong_Kong"))
+        assert (trial.weekday(), trial.hour, trial.minute) == (2, 18, 5)
+        steps = loaded["jobs"]["collect"]["steps"]
+        guard = next(step for step in steps if step.get("name") == "Validate one-time trial date")
+        assert "github.event.schedule == '5 10 30 12 *'" in guard["if"]
+        assert '2026-12-30' in guard["run"]
+        env = next(step["env"] for step in steps if step.get("name") == "Enumerate, extract and archive records")
+        assert "secrets.NEWS_API_KEY_FREE" in env["NEWS_API_KEY_FREE"]
+        assert "github.event.schedule != '5 10 30 12 *'" in env["GNEWS_API_KEY"]
     assert loaded["permissions"] == {"contents": "read", "actions": "read"}
     assert "XAI_API_KEY" not in text and "OPENAI_API_KEY" not in text
     assert "ts_monitor.weekly crawl" in text
