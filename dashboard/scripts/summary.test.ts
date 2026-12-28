@@ -13,7 +13,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,378);assert.equal(events.length,2335)
+assert.equal(historical.length,378);assert.equal(events.length,2359)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,120)
@@ -304,3 +304,12 @@ assert.ok(related(byID.get('AU-MIRROR-20250204-POCOCK-Q')!).some(e=>e.id==='AU-M
 assert.equal(related(byID.get('AU-MIRROR-20260305-STEGGALL-Q')!).length,2)
 assert.ok(detailedLaws['AU-GAME-CLASS-2023'].tierNote.includes('not a legal under-15 ban'))
 assert.ok(detailedLaws['AU-CHILD-PRIVACY-CODE-2026'].tierNote.includes('10 December 2027'))
+// Each national priority role has at least one dated source-linked record.
+// Historical officeholders are valid observations, not asserted present incumbents.
+const linkedActors=new Set(events.filter(e=>e.actor&&e.url).map(e=>e.actor))
+for(const market of [...weeklyMarkets].filter(m=>!m.startsWith('US-'))){
+ const people=namedStakeholders().filter(a=>a.market===market)
+ for(const role of ['President / prime minister','Government ministers / equivalents','Politicians / legislators','Regulators']){
+  assert.ok(people.some(a=>actorCategory(a)===role&&linkedActors.has(a.id)),market+' missing dated source-linked '+role)
+ }
+}

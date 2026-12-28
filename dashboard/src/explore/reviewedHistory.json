@@ -59346,6 +59346,731 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "EU-REG-TALUS-20250212",
+      "market": "EU",
+      "instrument": "",
+      "date": "2025-02-12",
+      "kind": "Statement",
+      "stage": "Public policy statement",
+      "title": "Anu Talus · Age verification and privacy",
+      "summary": "Supported age assurance to protect minors while calling for least-intrusive verification and protection of children’s personal data. Announced coordination of data protection authorities through an AI-enforcement task force. This statement is not a binding new platform rule.",
+      "url": "https://www.edpb.europa.eu/news/edpb-adopts-statement-on-age-assurance-creates-a-task-force-on-ai-enforcement-and-gives_en",
+      "citations": [
+        "https://www.edpb.europa.eu/news/edpb-adopts-statement-on-age-assurance-creates-a-task-force-on-ai-enforcement-and-gives_en"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Age verification and privacy",
+      "priority": true,
+      "origin": "Historical political source review · Reviewed official publication",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Anu Talus",
+      "office": "Chair of European Data Protection Board",
+      "role": "Regulator",
+      "proposition": "Age verification and privacy",
+      "span": "Dated publication or action as explicitly indicated"
+    },
+    {
+      "id": "UK-REG-DAWES-20260312",
+      "market": "GB",
+      "instrument": "UK-OSA-2023",
+      "date": "2026-03-12",
+      "kind": "Statement",
+      "stage": "Public policy statement",
+      "title": "Melanie Dawes · Child safety enforcement and game platforms",
+      "summary": "Outlined Ofcom’s focus on age rules, stranger grooming, safer recommendations and predeployment AI risk assessment. Gave six services including Roblox an April 30 response deadline and warned that inadequate progress could lead to enforcement. A regulatory priority statement, not a finding of violation.",
+      "url": "https://www.ofcom.org.uk/online-safety/protecting-children/remarks-by-melanie-dawes-ofcom-chief-executive-at-the-nspcc?language=en",
+      "citations": [
+        "https://www.ofcom.org.uk/online-safety/protecting-children/remarks-by-melanie-dawes-ofcom-chief-executive-at-the-nspcc?language=en"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child safety enforcement and game platforms",
+      "priority": true,
+      "origin": "Historical political source review · Reviewed official publication",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Melanie Dawes",
+      "office": "Ofcom Chief Executive",
+      "role": "Regulator",
+      "proposition": "Child safety enforcement and game platforms",
+      "span": "Dated publication or action as explicitly indicated"
+    },
+    {
+      "id": "IN-REG-NCPCR-PREMCHAND-20261219",
+      "market": "IN",
+      "instrument": "",
+      "date": "2026-12-19",
+      "kind": "Statement",
+      "stage": "Public policy statement",
+      "title": "Valeti Premchand · Child-safety defaults and gaming monetisation",
+      "summary": "Called for safety by default for under-18 users and primary platform responsibility while preserving internet benefits. Highlighted game spending, grooming, data and addictive design. Sought cooperation on draft guidelines; comments due January 20. This briefing is not enacted requirements.",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&lang=2&reg=48",
+      "citations": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&lang=2&reg=48"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child-safety defaults and gaming monetisation",
+      "priority": true,
+      "origin": "Historical political source review · Official government press briefing",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Valeti Premchand",
+      "office": "NCPCR Chair",
+      "role": "Regulator",
+      "proposition": "Child-safety defaults and gaming monetisation",
+      "span": "Dated publication or action as explicitly indicated"
+    },
+    {
+      "id": "IN-REG-NCPCR-SHARMA-20261219",
+      "market": "IN",
+      "instrument": "",
+      "date": "2026-12-19",
+      "kind": "Statement",
+      "stage": "Public policy statement",
+      "title": "Sanjeev Sharma · Gaming and chatbot risks in draft guidelines",
+      "summary": "Outlined 47 safety concerns across ten categories, asking providers to identify implementation gaps. Draft proposals include restrictions on paid loot boxes for under-16s and safeguards for chatbots. No current binding restriction was created by the briefing.",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&lang=2&reg=48",
+      "citations": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&lang=2&reg=48"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Gaming and chatbot risks in draft guidelines",
+      "priority": true,
+      "origin": "Historical political source review · Official government press briefing",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Sanjeev Sharma",
+      "office": "NCPCR Member Secretary",
+      "role": "Regulator",
+      "proposition": "Gaming and chatbot risks in draft guidelines",
+      "span": "Dated publication or action as explicitly indicated"
+    },
+    {
+      "id": "MX-MIN-DELGADO-20261007",
+      "market": "MX",
+      "instrument": "MX-EDS-2026",
+      "date": "2026-10-07",
+      "kind": "Statement",
+      "stage": "Public policy statement",
+      "title": "Mario Delgado Carrillo · Platform responsibility for protecting minors",
+      "summary": "Called for a decree requiring platforms to proactively monitor, detect, remove and report violent or abusive content. Emphasised algorithms capable of identifying hazards and argued responsibility should not rest solely with authorities.",
+      "url": "https://educacionbasica.sep.gob.mx/gobierno-de-mexico-llama-a-plataformas-digitales-a-asumir-responsabilidad-para-proteger-a-ninas-ninos-y-jovenes-del-pais/",
+      "citations": [
+        "https://educacionbasica.sep.gob.mx/gobierno-de-mexico-llama-a-plataformas-digitales-a-asumir-responsabilidad-para-proteger-a-ninas-ninos-y-jovenes-del-pais/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Platform responsibility for protecting minors",
+      "priority": true,
+      "origin": "Historical political source review · Reviewed official publication",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Mario Delgado Carrillo",
+      "office": "Secretary of Public Education",
+      "role": "Government minister",
+      "proposition": "Platform responsibility for protecting minors",
+      "span": "Dated publication or action as explicitly indicated"
+    },
+    {
+      "id": "MX-OFF-PENA-MERINO-20261009",
+      "market": "MX",
+      "instrument": "MX-EDS-2026",
+      "date": "2026-10-09",
+      "kind": "Statement",
+      "stage": "Public policy statement",
+      "title": "José Antonio Peña Merino · Coordinating platform child-safety detection",
+      "summary": "Said the government would work with platforms to improve detection methods, sharing effective approaches. Noted that automated systems already identify high-risk material and behaviours. This is agency coordination, not a separately verified telecom regulator enforcement action.",
+      "url": "https://educacionbasica.sep.gob.mx/con-decreto-plataformas-digitales-seran-espacios-seguros-para-ninos-y-jovenes-presidenta-sheinbaum/",
+      "citations": [
+        "https://educacionbasica.sep.gob.mx/con-decreto-plataformas-digitales-seran-espacios-seguros-para-ninos-y-jovenes-presidenta-sheinbaum/",
+        "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-09-de-octubre-de-2026?idiom=es"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Coordinating platform child-safety detection",
+      "priority": true,
+      "origin": "Historical political source review · Reviewed official publication",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "José Antonio Peña Merino",
+      "office": "Head of Digital Transformation and Telecommunications Agency (ATDT)",
+      "role": "Government official",
+      "proposition": "Coordinating platform child-safety detection",
+      "span": "Dated publication or action as explicitly indicated"
+    },
+    {
+      "id": "MX-REG-IBARRA-20250129",
+      "market": "MX",
+      "instrument": "",
+      "date": "2025-01-29",
+      "kind": "Statement",
+      "stage": "Public policy statement",
+      "title": "Blanca Lilia Ibarra Cadena · Shared responsibility for safe digital childhood",
+      "summary": "Called a safe internet for children a shared public- and private-sector responsibility. Highlighted cooperation with the internet association and the importance of protecting personal information. Dated official press-clip publication; INAI was subsequently abolished.",
+      "url": "https://www.youtube.com/watch?v=SnMXCiAYpt4",
+      "citations": [
+        "https://www.youtube.com/watch?v=SnMXCiAYpt4",
+        "https://www.quadratin.com.mx/sucesos/impulsa-el-inai-un-entorno-digital-seguro-para-la-ninez/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Shared responsibility for safe digital childhood",
+      "priority": true,
+      "origin": "Historical political source review · Historic regulator official public channel press-clip description · publication date",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Blanca Lilia Ibarra Cadena",
+      "office": "INAI Commissioner (historical institution)",
+      "role": "Regulator",
+      "proposition": "Shared responsibility for safe digital childhood",
+      "span": "Dated publication or action as explicitly indicated"
+    },
+    {
+      "id": "MX-REG-ALCALA-20250129",
+      "market": "MX",
+      "instrument": "",
+      "date": "2025-01-29",
+      "kind": "Statement",
+      "stage": "Public policy statement",
+      "title": "Adrián Alcalá Méndez · Children’s rights and digital violence",
+      "summary": "Warned digital violence can cause psychological and social harm and undermine children’s exercise of rights. Stressed proper handling of sensitive personal data to prevent misuse against minors. Dated official press-clip publication; INAI was subsequently abolished.",
+      "url": "https://www.youtube.com/watch?v=SnMXCiAYpt4",
+      "citations": [
+        "https://www.youtube.com/watch?v=SnMXCiAYpt4",
+        "https://www.quadratin.com.mx/sucesos/impulsa-el-inai-un-entorno-digital-seguro-para-la-ninez/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Children’s rights and digital violence",
+      "priority": true,
+      "origin": "Historical political source review · Historic regulator official public channel press-clip description · publication date",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Adrián Alcalá Méndez",
+      "office": "INAI President Commissioner (historical institution)",
+      "role": "Regulator",
+      "proposition": "Children’s rights and digital violence",
+      "span": "Dated publication or action as explicitly indicated"
+    },
+    {
+      "id": "US-MIN-KENNEDY-20260520",
+      "market": "US",
+      "instrument": "",
+      "date": "2026-05-20",
+      "kind": "Statement",
+      "stage": "Public policy statement",
+      "title": "Robert F. Kennedy Jr. · Youth screen exposure, manipulative design and safety",
+      "summary": "Announced the Surgeon General’s advisory on youth screen use, highlighting risks for wellbeing and development. The advisory urges technology companies to reduce manipulative design and strengthen safety settings and transparency; it does not itself impose binding platform obligations.",
+      "url": "https://www.hhs.gov/press-room/secretary-kennedy-announces-hhs-action-reduce-harmful-screen-use-protect-children-online.html",
+      "citations": [
+        "https://www.hhs.gov/press-room/secretary-kennedy-announces-hhs-action-reduce-harmful-screen-use-protect-children-online.html"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Youth screen exposure, manipulative design and safety",
+      "priority": true,
+      "origin": "Historical political source review · Reviewed official publication",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Robert F. Kennedy Jr.",
+      "office": "Secretary of Health and Human Services",
+      "role": "Government minister",
+      "proposition": "Youth screen exposure, manipulative design and safety",
+      "span": "Dated publication or action as explicitly indicated"
+    },
+    {
+      "id": "MY-REG-ZULKARNAIN-20260911",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-09-11",
+      "kind": "Statement",
+      "stage": "Public policy statement",
+      "title": "Zulkarnain Mohd Yasin · Compliance standards and child safety by design",
+      "summary": "Called for consistent service-level compliance, proactive child protection and safety by design. Highlighted addictive algorithms and inconsistent removal cooperation, supporting strict enforcement. Interview held September 10 and published September 11; no specific enforcement decision claimed.",
+      "url": "https://asean.bernama.com/news.php?id=2605922",
+      "citations": [
+        "https://asean.bernama.com/news.php?id=2605922"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Compliance standards and child safety by design",
+      "priority": true,
+      "origin": "Historical political source review · State news agency reporting an attributed regulator interview · publication date",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Zulkarnain Mohd Yasin",
+      "office": "MCMC Senior Advisor (Operations)",
+      "role": "Regulator",
+      "proposition": "Compliance standards and child safety by design",
+      "span": "Dated publication or action as explicitly indicated"
+    },
+    {
+      "id": "MY-REG-ENENG-20260102",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-01-02",
+      "kind": "Statement",
+      "stage": "Public policy statement",
+      "title": "Eneng Faridah Iskandar · Proactive removal of harmful material",
+      "summary": "Said platforms should proactively identify and remove abuse rather than relying only on user reporting. Called for comprehensive safety plans, reporting channels, usage guidance and education. This is public regulatory commentary, not a platform-specific enforcement finding.",
+      "url": "https://www.bernama.com/en/news.php?id=2508050",
+      "citations": [
+        "https://www.bernama.com/en/news.php?id=2508050"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proactive removal of harmful material",
+      "priority": true,
+      "origin": "Historical political source review · State news agency directly attributed regulator remarks",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Eneng Faridah Iskandar",
+      "office": "MCMC Deputy Managing Director (Development)",
+      "role": "Regulator",
+      "proposition": "Proactive removal of harmful material",
+      "span": "Dated publication or action as explicitly indicated"
+    },
+    {
+      "id": "SG-REG-NG-20260922",
+      "market": "SG",
+      "instrument": "",
+      "date": "2026-09-22",
+      "kind": "Statement",
+      "stage": "Public policy statement",
+      "title": "Francis Ng · Victim relief and binding platform directions",
+      "summary": "Explained case teams assess reports over seven days, contact platforms and issue binding blocking or access-disabling directions where needed. Emphasised rapid relief, support and review safeguards. This describes regulator powers, not a new enforcement decision.",
+      "url": "https://www.gov.sg/features/lets-table-it/online-harassment-doxxing-help/",
+      "citations": [
+        "https://www.gov.sg/features/lets-table-it/online-harassment-doxxing-help/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Victim relief and binding platform directions",
+      "priority": true,
+      "origin": "Historical political source review · Official government podcast recap",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Francis Ng",
+      "office": "Commissioner of Online Safety",
+      "role": "Regulator",
+      "proposition": "Victim relief and binding platform directions",
+      "span": "Dated publication or action as explicitly indicated"
+    },
+    {
+      "id": "SG-REG-WEE-20260223",
+      "market": "SG",
+      "instrument": "",
+      "date": "2026-02-23",
+      "kind": "Statement",
+      "stage": "Public policy statement",
+      "title": "Edward Wee · Victim-centred online safety relief",
+      "summary": "Supported a victim-centred approach to online sexual harms and prompt removal of harmful content. Explained that the incoming Online Safety Commission would be empowered to order platforms to remove reported material; stressed timely, effective action. Symposium occurred February 23; organiser reported March 11.",
+      "url": "https://news.nus.edu.sg/combating-online-sexual-harms/",
+      "citations": [
+        "https://news.nus.edu.sg/combating-online-sexual-harms/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Victim-centred online safety relief",
+      "priority": true,
+      "origin": "Historical political source review · Official university organiser report of regulator remarks",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Edward Wee",
+      "office": "Director, IMDA Online Communications Office",
+      "role": "Regulator",
+      "proposition": "Victim-centred online safety relief",
+      "span": "Dated publication or action as explicitly indicated"
+    },
+    {
+      "id": "CA-HEAD-CARNEY-20260604",
+      "market": "CA",
+      "instrument": "",
+      "date": "2026-06-04",
+      "kind": "Statement",
+      "stage": "Attributed official position",
+      "title": "AI strategy and child online safety legislation",
+      "summary": "Launching the national AI strategy, Carney committed to modernizing privacy and online safety laws and standards to protect children and personal data in the AI era. The accompanying policy release explicitly identifies social media and chatbots. This announces policy direction, not enacted obligations.",
+      "url": "https://www.pm.gc.ca/en/news/speeches/2026/06/04/prime-minister-carney-launches-ai-all-canadas-new-national-artificial",
+      "citations": [
+        "https://www.pm.gc.ca/en/news/speeches/2026/06/04/prime-minister-carney-launches-ai-all-canadas-new-national-artificial",
+        "https://www.pm.gc.ca/en/news/news-releases/2026/06/04/prime-minister-carney-launches-ai-all-canadas-new-national-artificial"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "AI strategy and child online safety legislation",
+      "priority": true,
+      "origin": "Historical review · Official prime minister speech and accompanying policy release",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Mark Carney",
+      "role": "Prime Minister",
+      "office": "Prime Minister of Canada at event date",
+      "stance": "Supports updated child safety and privacy laws",
+      "proposition": "AI strategy and child online safety legislation",
+      "target": "",
+      "group": "CA-HEAD-CARNEY-20260604",
+      "span": "Action date unless publication date explicitly marked"
+    },
+    {
+      "id": "GB-HEAD-STARMER-20260615",
+      "market": "GB",
+      "instrument": "UK-OSA-UNDER16-DRAFT-2027",
+      "date": "2026-06-15",
+      "kind": "Statement",
+      "stage": "Attributed official position",
+      "title": "Under-16 social media prohibition",
+      "summary": "Starmer announced an under-16 social media ban following consultation. He recognized the technology’s benefits but cited bullying, harmful content and addictive design, and emphasized that implementation would require effective enforcement. This is a political announcement, not the date the rules entered force.",
+      "url": "https://www.gov.uk/government/speeches/pm-remarks-from-downing-street-on-social-media-15-june-2026",
+      "citations": [
+        "https://www.gov.uk/government/speeches/pm-remarks-from-downing-street-on-social-media-15-june-2026"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Under-16 social media prohibition",
+      "priority": true,
+      "origin": "Historical review · Verbatim official prime minister speech",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Keir Starmer",
+      "role": "Prime Minister",
+      "office": "Prime Minister of the United Kingdom at event date",
+      "stance": "Supports under-16 ban",
+      "proposition": "Under-16 social media prohibition",
+      "target": "",
+      "group": "GB-HEAD-STARMER-20260615",
+      "span": "Action date unless publication date explicitly marked"
+    },
+    {
+      "id": "GB-HEAD-BURNHAM-20261207",
+      "market": "GB",
+      "instrument": "UK-OSA-UNDER16-DRAFT-2027",
+      "date": "2026-12-07",
+      "kind": "Statement",
+      "stage": "Attributed official position",
+      "title": "Social media age checks and platform responsibility",
+      "summary": "Burnham argued technology companies should take responsibility for children’s safety, prioritizing protection from harmful content, predators and social-media pressure. The government release announces a minimum account age of 16 from 26 May 2027. Publication date is 7 December; the release identifies parliamentary laying on 8 December.",
+      "url": "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027",
+      "citations": [
+        "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media age checks and platform responsibility",
+      "priority": true,
+      "origin": "Historical review · Official release quoting prime minister; publication date",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Andy Burnham",
+      "role": "Prime Minister",
+      "office": "Prime Minister of the United Kingdom at event date",
+      "stance": "Supports age restriction and corporate accountability",
+      "proposition": "Social media age checks and platform responsibility",
+      "target": "",
+      "group": "GB-HEAD-BURNHAM-20261207",
+      "span": "Action date unless publication date explicitly marked"
+    },
+    {
+      "id": "ID-HEAD-PRABOWO-20250328",
+      "market": "ID",
+      "instrument": "ID-PP-17-2025",
+      "date": "2025-03-28",
+      "kind": "Statement",
+      "stage": "Signed action and attributed remarks",
+      "title": "Child digital safety regulation PP TUNAS",
+      "summary": "Prabowo approved PP TUNAS on child protection by electronic-system operators. He warned that poorly governed digital media can harm children’s psychological wellbeing and development, despite its benefits. He presented the regulation as a government commitment to a safer digital environment.",
+      "url": "https://setkab.go.id/en/president-prabowo-issues-government-regulation-on-child-protection-commitment-to-protect-children-from-digital-threats/",
+      "citations": [
+        "https://setkab.go.id/en/president-prabowo-issues-government-regulation-on-child-protection-commitment-to-protect-children-from-digital-threats/",
+        "https://presidenri.go.id/transkrip/pengesahan-peraturan-pemerintah-tentang-tata-kelola-penyelenggaraan-sistem-elektronik-dalam-perlindungan-anak/",
+        "https://peraturan.bpk.go.id/Details/316698/pp-no-17-tahun-2025"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child digital safety regulation PP TUNAS",
+      "priority": true,
+      "origin": "Historical review · Official Cabinet Secretariat report quoting president; presidential transcript indexed",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Prabowo Subianto",
+      "role": "President",
+      "office": "President of Indonesia at event date",
+      "stance": "Supports child-safe electronic-system governance",
+      "proposition": "Child digital safety regulation PP TUNAS",
+      "target": "",
+      "group": "ID-HEAD-PRABOWO-20250328",
+      "span": "Action date unless publication date explicitly marked"
+    },
+    {
+      "id": "IN-HEAD-MODI-20250821",
+      "market": "IN",
+      "instrument": "IN-PROGA-2025",
+      "date": "2025-08-21",
+      "kind": "Statement",
+      "stage": "Attributed official position",
+      "title": "Online gaming bill and money-game harms",
+      "summary": "Modi welcomed passage of the Online Gaming Bill by both Houses. He argued it would encourage esports and online social games, strengthen India’s gaming and innovation ambitions, and shield society from harmful online money games. His position was published by his office, reproducing his X post.",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2159579&lang=2&reg=48",
+      "citations": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2159579&lang=2&reg=48"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Online gaming bill and money-game harms",
+      "priority": true,
+      "origin": "Historical review · Prime Minister Office release reproducing dated X statement",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Narendra Modi",
+      "role": "Prime Minister",
+      "office": "Prime Minister of India at event date",
+      "stance": "Supports esports and social games; restricts money games",
+      "proposition": "Online gaming bill and money-game harms",
+      "target": "",
+      "group": "IN-HEAD-MODI-20250821",
+      "span": "Action date unless publication date explicitly marked"
+    },
+    {
+      "id": "KR-HEAD-LEE-20260806",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-08-06",
+      "kind": "Statement",
+      "stage": "Attributed official position",
+      "title": "Youth social media age limits under review",
+      "summary": "Lee reviewed proposed measures to improve adolescents’ social-media environment. He questioned the scope, age thresholds and restriction mechanisms, including consistency with other legal age thresholds, and called for wider social discussion. The presidential briefing records deliberation, not adoption of an access ban.",
+      "url": "https://www.president.go.kr/briefings/QZln91Ez",
+      "citations": [
+        "https://www.president.go.kr/briefings/QZln91Ez"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Youth social media age limits under review",
+      "priority": true,
+      "origin": "Historical review · Official presidential spokesperson briefing",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Lee Jae-myung",
+      "role": "President",
+      "office": "President of South Korea at event date",
+      "stance": "Seeks further public discussion and evidence",
+      "proposition": "Youth social media age limits under review",
+      "target": "",
+      "group": "KR-HEAD-LEE-20260806",
+      "span": "Action date unless publication date explicitly marked"
+    },
+    {
+      "id": "MY-HEAD-ANWAR-20251017",
+      "market": "MY",
+      "instrument": "",
+      "date": "2025-10-17",
+      "kind": "Statement",
+      "stage": "Attributed official position",
+      "title": "Student smartphone restrictions and gaming harms",
+      "summary": "Anwar announced the Cabinet was considering a restriction on smartphone use by students under 16, citing social media and online gaming among factors associated with school misconduct. He favored a firm approach but said measures remained under review. This was not a platform-access law.",
+      "url": "https://www.bernama.com/en/news.php?id=2480052",
+      "citations": [
+        "https://www.bernama.com/en/news.php?id=2480052"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Student smartphone restrictions and gaming harms",
+      "priority": true,
+      "origin": "Historical review · National news agency report with direct prime minister quotation",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Anwar Ibrahim",
+      "role": "Prime Minister",
+      "office": "Prime Minister of Malaysia at event date",
+      "stance": "Supports stronger school safeguards; proposal under review",
+      "proposition": "Student smartphone restrictions and gaming harms",
+      "target": "",
+      "group": "MY-HEAD-ANWAR-20251017",
+      "span": "Action date unless publication date explicitly marked"
+    },
+    {
+      "id": "US-HEAD-TRUMP-20250519",
+      "market": "US",
+      "instrument": "US-TAKEITDOWN-2025",
+      "date": "2025-05-19",
+      "kind": "Statement",
+      "stage": "Signed legislative action",
+      "title": "TAKE IT DOWN Act presidential signature",
+      "summary": "Trump signed S.146 into law, establishing a federal prohibition on intentional disclosure of nonconsensual intimate depictions and a removal duty for covered platforms, including qualifying deepfakes. This is documented presidential assent, not a separate personal policy speech or government reply.",
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/05/president-donald-j-trump-signed-s-146-into-law/",
+      "citations": [
+        "https://www.whitehouse.gov/presidential-actions/2025/05/president-donald-j-trump-signed-s-146-into-law/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "TAKE IT DOWN Act presidential signature",
+      "priority": true,
+      "origin": "Historical review · White House signed-action notice",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Donald Trump",
+      "role": "President",
+      "office": "President of the United States at event date",
+      "stance": "Signed platform-removal legislation",
+      "proposition": "TAKE IT DOWN Act presidential signature",
+      "target": "",
+      "group": "US-HEAD-TRUMP-20250519",
+      "span": "Action date unless publication date explicitly marked"
+    },
+    {
+      "id": "US-HEAD-TRUMP-20260320",
+      "market": "US",
+      "instrument": "",
+      "date": "2026-03-20",
+      "kind": "Statement",
+      "stage": "Presidential administration proposal",
+      "title": "National AI legislative framework and children",
+      "summary": "The Trump administration unveiled legislative recommendations urging child safety safeguards for AI services likely used by minors, parental controls, and prevention of sexual exploitation and self-harm. This is a presidential administration policy framework, not a personal speech or binding act of Congress.",
+      "url": "https://www.whitehouse.gov/releases/2026/03/president-donald-j-trump-unveils-national-ai-legislative-framework/",
+      "citations": [
+        "https://www.whitehouse.gov/releases/2026/03/president-donald-j-trump-unveils-national-ai-legislative-framework/",
+        "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "National AI legislative framework and children",
+      "priority": true,
+      "origin": "Historical review · White House announcement and administration policy document",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Donald Trump",
+      "role": "President",
+      "office": "President of the United States at event date",
+      "stance": "Administration supports child safeguards in AI services",
+      "proposition": "National AI legislative framework and children",
+      "target": "",
+      "group": "US-HEAD-TRUMP-20260320",
+      "span": "Action date unless publication date explicitly marked"
+    },
+    {
+      "id": "VN-HEAD-CHINH-20260323",
+      "market": "VN",
+      "instrument": "",
+      "date": "2026-03-23",
+      "kind": "Statement",
+      "stage": "Signed policy decision",
+      "title": "Child online safety programme 2026–2030",
+      "summary": "Chinh signed Decision 468 approving a child online safety programme emphasizing prevention, legal improvements, business accountability and support for children. It targets harmful-content blocking measures by all internet access providers and stronger digital skills. This is an official programme decision, not a new general platform statute.",
+      "url": "https://vanban.chinhphu.vn/?docid=217275&pageid=27160",
+      "citations": [
+        "https://vanban.chinhphu.vn/?docid=217275&pageid=27160",
+        "https://baochinhphu.vn/bao-ve-thuc-day-tre-em-phat-trien-lanh-manh-tich-cuc-tren-moi-truong-mang-102260323171228081.htm"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child online safety programme 2026–2030",
+      "priority": true,
+      "origin": "Historical review · Official decision index; full government explanatory article",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Pham Minh Chinh",
+      "role": "Prime Minister",
+      "office": "Prime Minister of Vietnam at event date",
+      "stance": "Approves proactive child protection programme",
+      "proposition": "Child online safety programme 2026–2030",
+      "target": "",
+      "group": "VN-HEAD-CHINH-20260323",
+      "span": "Action date unless publication date explicitly marked"
+    },
+    {
+      "id": "VN-HEAD-HUNG-20260806",
+      "market": "VN",
+      "instrument": "VN-CYBER-116-2025",
+      "date": "2026-08-06",
+      "kind": "Statement",
+      "stage": "Attributed official position",
+      "title": "Cybersecurity and protection of people",
+      "summary": "Hung argued that cybersecurity must protect both systems and people, calling for stronger implementation of legal frameworks, personal data protection and enforcement against online harms. The address sets a broader cybersecurity direction, not a specific gaming, social-media or companion access proposal.",
+      "url": "https://baochinhphu.vn/thu-tuong-le-minh-hung-bao-dam-an-ninh-mang-phai-gan-ket-chat-che-dong-bo-giua-bao-ve-he-thong-va-bao-ve-con-nguoi-102260806084343344.htm",
+      "citations": [
+        "https://baochinhphu.vn/thu-tuong-le-minh-hung-bao-dam-an-ninh-mang-phai-gan-ket-chat-che-dong-bo-giua-bao-ve-he-thong-va-bao-ve-con-nguoi-102260806084343344.htm"
+      ],
+      "sectors": [],
+      "topic": "Cybersecurity and protection of people",
+      "priority": true,
+      "origin": "Historical review · Published official speech transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Le Minh Hung",
+      "role": "Prime Minister",
+      "office": "Prime Minister of Vietnam at event date",
+      "stance": "Supports human-centric cybersecurity and law enforcement",
+      "proposition": "Cybersecurity and protection of people",
+      "target": "",
+      "group": "VN-HEAD-HUNG-20260806",
+      "span": "Action date unless publication date explicitly marked"
     }
   ],
   "corrections": {
