@@ -1,4 +1,5 @@
 import type { Actor, Item } from './model.ts'
+import { turkeyPolicyPositions } from './turkeyPolicyPositions.ts'
 
 export const spectrumBands = ['Strongly opposed', 'Opposed', 'Qualified opposition', 'Neutral', 'Qualified support', 'Supportive', 'Strongly supportive', 'Mixed / conditional', 'Not classified'] as const
 export type SpectrumBand = typeof spectrumBands[number]
@@ -51,6 +52,15 @@ export function instrumentStance(e: Item): SpectrumBand {
 }
 
 export const positionInstrument = (e:Item) => e.instrument || e.relatedInstrument || ''
+// The spectrum derives comparable policy questions from source-reviewed statements.
+// Original event records remain untouched for the timeline and issue-focus view.
+export function positionItems(items: Item[]): Item[] {
+  return items.flatMap(e => (turkeyPolicyPositions[e.id] || []).length
+    ? turkeyPolicyPositions[e.id].map(p => ({...e, instrument:p.instrument, proposition:p.proposition, stance:p.stance,
+        positionRationale:p.rationale, stanceEvidence:e.kind==='Debate' ? 'official-transcript' : e.stanceEvidence}))
+    : [e])
+}
+
 const pkey = (e: Item) => 'exact:' + JSON.stringify([positionInstrument(e), normalize(e.proposition)])
 const ikey = (e: Item) => 'instrument:' + positionInstrument(e)
 export function availablePropositions(items: Item[], actorIds: Set<string>, instrumentNames: Map<string, {name: string}>, safe: SourceCheck): SpectrumProposition[] {

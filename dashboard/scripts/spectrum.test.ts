@@ -71,3 +71,23 @@ assert.equal(mediaData.find(e=>e.id==='AE-POSITION-20260429-TAHNOUN-Q')?.kind,'Q
 assert.equal(classifyExplicitStance(mediaData.find(e=>e.id==='AE-POSITION-20260429-KHADEM')!.stance),'Not classified')
 
 assert.equal(mediaAuditRows.find(x=>x.market==='KR')?.unknown,3)
+
+import {positionItems} from '../src/explore/spectrumModel.ts'
+import {events,namedStakeholders,instruments,isPrimary} from '../src/explore/model.ts'
+const turkeyActors=namedStakeholders().filter(a=>a.market==='TR')
+const trPositions=positionItems(events.filter(e=>e.market==='TR'))
+const trOptions=availablePropositions(trPositions,new Set(turkeyActors.map(a=>a.id)),instruments,isPrimary)
+const trBan=trOptions.find(p=>p.proposition==='Under-15 social network access restriction')!
+const trAge=trOptions.find(p=>p.proposition==='Mandatory social network age verification and privacy safeguards')!
+const trGames=trOptions.find(p=>p.proposition==='Game platform age ratings, parental controls and local representation')!
+assert.ok(trBan && trAge && trGames)
+const trBand=(prop:typeof trBan,name:string)=>spectrumRows(turkeyActors,trPositions,prop,isPrimary).find(r=>r.actor.name===name)?.band
+assert.equal(trBand(trBan,'Recep Tayyip Erdoğan'),'Supportive')
+assert.equal(trBand(trBan,'Uğur Poyraz'),'Opposed')
+assert.equal(trBand(trAge,'Mehmet Mustafa Gürban'),'Qualified opposition')
+assert.equal(trBand(trGames,'Elif Esen'),'Mixed / conditional')
+assert.equal(trBand(trGames,'Erkan Akçay'),'Supportive')
+assert.equal(trBand(trGames,'Rıdvan Uz'),'Not classified')
+assert.equal(new Set(trPositions.map(e=>e.id)).size,events.filter(e=>e.market==='TR').length)
+assert.ok(trBan.evidenceCount>=5)
+console.log('Turkey policy-specific spectrum regression passed')
