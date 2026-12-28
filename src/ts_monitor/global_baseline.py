@@ -130,9 +130,29 @@ def capture(r:Route,raw_dir:pathlib.Path,opener=None):
     return result
 
 
+def bootstrap(folder):
+    '''Resume public route outcomes even if private raw evidence is unavailable.'''
+    folder.mkdir(mode=0o700,parents=True,exist_ok=True)
+    ledger=folder/'route-audit.jsonl'
+    published=ROOT/'data/global_baseline_route_audit.jsonl'
+    if not ledger.exists() and published.exists():
+        ledger.write_text(published.read_text())
+    return ledger
+
+def export_ledger(folder,target):
+    '''Export only public route IDs/outcomes; never downloaded bodies or extracted text.'''
+    ledger=bootstrap(folder)
+    fields=('market','kind','institution','url','origin','id','checked','status','http_status','bytes','text_chars','candidate_links','pdf_pages_extracted','sha256')
+    rows={}
+    if ledger.exists():
+        for line in ledger.read_text().splitlines():
+            r=json.loads(line)
+            if public(r.get('url','')):rows[r['id']]={k:r[k] for k in fields if k in r}
+    target.write_text(''.join(json.dumps(r,ensure_ascii=False)+'\n' for r in rows.values()))
+
 def batch(routes,folder,limit=80,workers=5):
     folder.mkdir(mode=0o700,parents=True,exist_ok=True);raw=folder/'raw';raw.mkdir(mode=0o700,exist_ok=True)
-    ledger=folder/'route-audit.jsonl'
+    ledger=bootstrap(folder)
     done=set()
     if ledger.exists():
         for line in ledger.read_text().splitlines():done.add(json.loads(line)['id'])
@@ -151,7 +171,8 @@ def batch(routes,folder,limit=80,workers=5):
 
 
 def summary(plan,folder):
-    rows=[json.loads(s) for s in (folder/'route-audit.jsonl').read_text().splitlines()] if (folder/'route-audit.jsonl').exists() else []
+    ledger=bootstrap(folder)
+    rows=[json.loads(s) for s in ledger.read_text().splitlines()] if ledger.exists() else []
     routes=plan['routes']
     by=collections.defaultdict(collections.Counter)
     for r in routes:by[r.market]['configured']+=1
@@ -162,9 +183,10 @@ def summary(plan,folder):
 
 
 def main(argv=None):
-    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--execute',action='store_true');ap.add_argument('--requests',type=int,default=80);ap.add_argument('--market',action='append');ap.add_argument('--status',action='store_true');args=ap.parse_args(argv)
+    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--execute',action='store_true');ap.add_argument('--requests',type=int,default=80);ap.add_argument('--market',action='append');ap.add_argument('--status',action='store_true');ap.add_argument('--export-route-audit',action='store_true');args=ap.parse_args(argv)
     if not 1<=args.requests<=150:ap.error('requests must be 1–150')
     p=plan()
     if args.execute:batch([r for r in p['routes'] if not args.market or r.market in args.market],PRIVATE,args.requests)
+    if args.export_route_audit:export_ledger(PRIVATE,ROOT/'data/global_baseline_route_audit.jsonl')
     print(json.dumps(summary(p,PRIVATE),indent=2))
 if __name__=='__main__':main()

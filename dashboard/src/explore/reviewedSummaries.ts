@@ -12272,3 +12272,3188 @@ Object.assign(detailedLaws, {
     ]
   }
 })
+
+Object.assign(detailedLaws, {
+  "BA-VSP-96-2023": {
+    "source": "https://docs.rak.ba/articles/5370e55e-9aef-498a-9150-46c155f05190.pdf",
+    "scope": "VSPs with jurisdictional connection, including services whose essential functionality is user-generated video; not all social media.",
+    "authority": "Communications Regulatory Agency",
+    "tierNote": "Adopted Feb24, signed May22 2023. Art13 commencement eight days after gazette publication; regulator confirms 2023 entry into force, exact gazette date unresolved. Proportionate controls, no fixed tiers.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts4–6",
+        "text": "Register qualifying service with CRA and make provider identification/contact and relevant service information accessible."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art7",
+        "text": "Protect children from harmful audiovisual content and the general public from incitement to violence/hatred and specified criminal content; include user safety terms, age checks, reporting and parental controls as appropriate."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art8",
+        "text": "Apply commercial communications restrictions to platform-controlled advertising and appropriate measures for user advertising; provide clear disclosure."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts9–10",
+        "text": "CRA resolves disputes and sanctions rule contraventions under the Communications Act and implementing rules."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "http://www.sluzbenilist.ba/page/akt/WTPfvyN9BbM="
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://docs.rak.ba/documents/e3bd8c0c-1adb-4bdd-bf0f-90d5166b1384.pdf"
+      }
+    ]
+  },
+  "MK-VSP-AMEND-154-2023": {
+    "source": "https://avmu.mk/wp-content/uploads/2023/12/Zakon-za-izmenuvanje-i-dopolnuvanje-na-ZAVMU-SVRSM-br.154-2023.pdf",
+    "scope": "VSPs within North Macedonian jurisdiction; video-sharing functionality, not broadcast-only services.",
+    "authority": "AVMU",
+    "tierNote": "Gazette July20 2023, effective July28 per regulator. No size tiers identified.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art144-a/b",
+        "text": "Prior registration required for VSPs subject to North Macedonian jurisdiction."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art144-в",
+        "text": "Protect minors against harmful user videos, programs and ads; protect public against specified discriminatory, hate and criminal content."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art144-г(1)–(4)",
+        "text": "Incorporate safeguards into terms; immediately remove or block known covered content; use understandable warnings and continuous age-appropriate display symbols for harmful content."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art144-г(5)–(6)",
+        "text": "Provide age verification, accessible ratings, parental controls, reporting and feedback, complaint mechanisms and media literacy. Child data gathered for safeguards must not be commercially processed."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art144-д",
+        "text": "Apply advertising rules for platform-controlled ads and proportionate measures for third-party advertising; disclose known commercial communications."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art144-е/ж",
+        "text": "Report turnover to regulator by March15 and pay supervision fee by April15; supply requested data."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://avmu.mk/legislativa/domasna-legislativa/podzakonski-akti/elektronski-mediumi/"
+      }
+    ]
+  },
+  "ME-VSP-ACT-54-2024": {
+    "source": "https://amu.me/wp-content/uploads/2024/07/Zakon-o-audiovizuelnim-medijskim-uslugama.pdf",
+    "scope": "Video-sharing platforms within jurisdiction, not TV-only services.",
+    "authority": "Agency for Audiovisual Media Services",
+    "tierNote": "Adopted June7, promulgated June8, published June11 2024. Exact commencement day pending independent confirmation. Proportionate measures, heightened protection for highest-risk content.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art128",
+        "text": "Shield minors from harmful audiovisual content and the public from specified hate, violence and criminal content."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art129",
+        "text": "Meet advertising rules for ads sold or arranged by the platform; take appropriate steps for other ads and clearly disclose user commercial content when known."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art130",
+        "text": "Incorporate safety and ad standards in terms; provide user reporting and feedback, age checks, rating tools, parental controls and literacy mechanisms when appropriate."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art130(3)–(4)",
+        "text": "Apply strictest access controls to content most harmful to minors; do not commercially process child data obtained through safeguards or age controls."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art131",
+        "text": "Provide complaint mechanisms and impartial dispute resolution. Distinguish statutory penalties from actual enforcement."
+      }
+    ],
+    "supplemental": []
+  },
+  "MD-VSP-CODE-LP125-2025": {
+    "source": "https://www.legis.md/cautare/downloadpdf/150538",
+    "scope": "Video-sharing platforms within Moldovan jurisdiction; not TV-only services or all social media.",
+    "authority": "Audiovisual Council",
+    "tierNote": "LP125 adopted May29 2025; Gazette 329–332 June24 2025, effective June24 2026. Proportionate measures for risk and scope.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art61¹(1)",
+        "text": "Protect minors from harmful content and public from hate and specified illegal content in programs, user-generated videos and advertising."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art61¹(2)–(4)",
+        "text": "Apply commercial communications safeguards for platform-arranged ads and appropriate measures for others; disclose known advertising."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art61¹(7)",
+        "text": "Embed safeguards in terms, provide accessible notifications and feedback, age verification, content ratings, parental controls and literacy tools as appropriate."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art61¹(8)–(9)",
+        "text": "Do not use minor data obtained via protective mechanisms commercially; establish internal dispute resolution without precluding judicial appeal."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art61¹(10)–(12)",
+        "text": "Prioritize trusted flaggers; Council may issue prescribed removal, access restriction, warning or temporary account disable orders under notice procedure."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art61²",
+        "text": "File required declaration before providing qualifying services."
+      }
+    ],
+    "supplemental": []
+  },
+  "AD-CHILD-DIGITAL-2026": {
+    "source": "https://seu.consellgeneral.ad/documentPublic/download/3438",
+    "scope": "Child digital environment; social platforms, parents, telecoms, connectivity operators, creators distinct duties.",
+    "authority": "Andorra Digital / Government / National Commission for Children and Adolescents",
+    "tierNote": "Parliament adopted Nov26, 21–0 with 3 abstentions. Latest committee text Oct22, final promulgation not located. Commencement day after publication; six-month adaptation and secondary regulations. Two risk bands: designated harmful social services prohibited under16; other social services parental consent under16.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Proposed Art127(3)–(4)",
+        "text": "Prohibit under16 access to regulated harmful online social network services; require parent authorization for others. Government lists services within six months of approval following risk assessment and updates list at least every two years."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Proposed Art127(5), Arts132–133",
+        "text": "Telecom providers offer free filtering, access restriction and parental-control tools activated by default at initial setup; develop secure age checks, automatic filtering/blocking, minimize data and avoid commercial use of child protection data."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Proposed Arts134–135",
+        "text": "Content creators and affected businesses protect children from harmful material, appropriate rating and advertising restrictions; connectivity providers adopt measures for child protection."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Proposed Arts131–132",
+        "text": "Parents supervise time and access to games, online games and social services using age-appropriate tools; telecom filtering supports this. Not a separate game provider ban."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Transitional provision; final3/5",
+        "text": "Operators and public bodies have six months after commencement to adapt, including child protection and reporting mechanisms; commencement next day after publication."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://seu.consellgeneral.ad/normativaMilloradaAnunciPublic/showPublicacion/1361?cat.id=15"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.consellgeneral.ad/ca/noticies/sessio-de-consell-general-del-26-de-novembre-del-2026/"
+      }
+    ]
+  },
+  "AD-ESPORTS-8-2021": {
+    "source": "https://portaljuridicandorra.ad/L2021008",
+    "scope": "Organized competitive gaming events and esports clubs, not ordinary online games.",
+    "authority": "Andorran Esports Commission",
+    "tierNote": "Published May19, effective next day. Professional/nonprofessional participants differentiated; no online platform risk tiers.",
+    "points": [
+      {
+        "sector": "Video games",
+        "provision": "Art13",
+        "text": "Event organizers prevent unlawful/discriminatory or violent game content; obtain rights/permissions, ensure sufficient resources and notify Commission. Disclose game age suitability and PEGI classification."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Arts15(4),19(2)",
+        "text": "Minors participating in esports competitions require prior parental/legal guardian consent."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Arts40,42",
+        "text": "Failure to disclose age suitability or obtain minor consent is sanctionable; no provider enforcement verified."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://portaljuridicandorra.ad/L2021008_F"
+      }
+    ]
+  },
+  "LI-VSP-MEDIENG-2025": {
+    "source": "https://www.gesetze.li/konso/pdf/2005250000",
+    "scope": "Video-sharing platform providers within jurisdiction, not all social networking services.",
+    "authority": "Office for Communications",
+    "tierNote": "Media Ordinance adopted Mar25 2025 and effective May1. Consolidated statutory edition Nov1 2026. DSA and AI Act EEA incorporation separately tracked; do not assume EU direct application.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Media Act Art82c",
+        "text": "Take appropriate measures to protect minors from developmentally harmful content and public from specified hate/incitement and illegal content."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Media Ordinance (VSP safeguards)",
+        "text": "Apply proportionate measures including protective terms, user reporting and feedback, age verification, parental controls, ratings and complaint systems, subject to implementing rules."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Media Act Arts82a–82d / ordinance",
+        "text": "Observe service notification, commercial communication and dispute-resolution rules applicable to VSPs."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.gesetze.li/chrono/pdf/2025240000"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.gesetze.li/konso/2025240000/meta?lgblid_von=&lrnr=&observe_date=&search_loc=&search_text=&version=1"
+      }
+    ]
+  },
+  "DE-JUSCHG-2002": {
+    "source": "https://www.gesetze-im-internet.de/juschg/BJNR273000002.html",
+    "scope": "Online platforms accessible by minors and commercial games/film platforms; distinguish national DSA implementation from independent game classification regime.",
+    "authority": "Federal Agency for Child and Youth Media Protection (BzKJ)",
+    "tierNote": "2021 reform effective May1 2021; May2024 DDG alignment ties §24a platform measures to DSA Art28. Game classification 0/6/12/16/18; §14a exemption for fewer than one million users in Germany.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§24a(1)–(2)",
+        "text": "DSA Art28 proportionate precautions include child-friendly report/remedy, user-generated audiovisual adult ratings and age-verification tools, independent support information, parental controls and child-protective defaults."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§24a(2)(6)",
+        "text": "Illustrative defaults: profiles not searchable/public, location/contact/communication not public, contacts restricted to chosen circles, anonymous or pseudonymous use."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§24b",
+        "text": "BzKJ assesses, consults and can order necessary precautions under DSA if provider compliance remains inadequate; this is national implementation, not a separate EU-wide legal regime."
+      },
+      {
+        "sector": "Video games",
+        "provision": "§10b",
+        "text": "Age rating must consider significant risks from communication, purchasing, gambling-like mechanics, excessive-use incentives, unauthorized data sharing and child-directed purchase appeals."
+      },
+      {
+        "sector": "Video games",
+        "provision": "§§14,14a",
+        "text": "Commercial game platforms must visibly display approved or recognized age ratings using specified procedures. Exemption below one million German users; foreign-established services also covered."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.gesetze-im-internet.de/juschg/__24a.html"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.gesetze-im-internet.de/juschg/__24b.html"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.gesetze-im-internet.de/juschg/__14a.html"
+      }
+    ]
+  },
+  "DE-JMSTV-2025": {
+    "source": "https://www.die-medienanstalten.de/service/rechtsgrundlagen/jugendmedienschutz-staatsvertrag/",
+    "scope": "Online media/content providers and relevant operating systems; excludes TV-only enforcement in this register.",
+    "authority": "State media authorities / KJM",
+    "tierNote": "Sixth treaty signed March2025, ratified by states and in force December1 2025; regulator confirms operating system changes and financial payment intervention. Detailed full treaty sections/transition still require direct edition validation.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "2025 amendment",
+        "text": "Introduces youth protection feature at operating-system level to help parents readily configure child protection and strengthens access restrictions for unlawful/youth-harmful services."
+      },
+      {
+        "sector": "Video games",
+        "provision": "2025 amendment",
+        "text": "Operating-system-level parental safeguards relevant for access to applications and games; no blanket game ban."
+      },
+      {
+        "sector": "General / other",
+        "provision": "2025 amendment",
+        "text": "Strengthens mechanism for payment services to interrupt payments to unlawful or youth-harmful offerings."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.die-medienanstalten.de/fileadmin/user_upload/die_medienanstalten/Ueber_uns/GK_Schlussberichte/Schlussbericht_DLM-Vorsitz_2024-2025.pdf"
+      }
+    ]
+  },
+  "FR-SOCIAL-MAJORITY-2023": {
+    "source": "https://www.legifrance.gouv.fr/eli/loi/2023/7/7/JUSX2306064L/jo/texte",
+    "scope": "Social network providers operating in France; commencement dependent on EU compatibility response/decree.",
+    "authority": "ARCOM",
+    "tierNote": "Promulgated July7 2023. Article7 requires decree after EU response establishing compatibility. Do not represent as operative, and separate later social age ban legislation.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art4 / LCEN Art6-7",
+        "text": "Under15 registrations require parental authorization; certified age/consent verification, understandable information and parental usage-time controls."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts1–2",
+        "text": "Online hate reporting, harassment prevention and assistance information, and expedited eligible authority information requests."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art7",
+        "text": "Conditional decree commencement; existing accounts transition two years thereafter as prescribed."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000047799540"
+      }
+    ]
+  },
+  "FR-SOCIAL-2026-813": {
+    "source": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000054743001/2026-09-15",
+    "scope": "Surviving measures in enacted law; under15 platform ban struck before promulgation.",
+    "authority": "Education authorities; online duties where surviving LCEN amendments apply",
+    "tierNote": "Constitutional Council struck Article1 on Aug14; promulgated Aug24, published Aug26. School changes effective 2026–27 school year. No general under15 ban in enacted text.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art1 / Decision 2026-911 DC",
+        "text": "Proposed general under15 access ban declared unconstitutional; no enforceable ban from this law. Court emphasized disproportionate scope and absence of parental discretion."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Surviving LCEN amendment",
+        "text": "Update specified illegal-content references; no new general provider age-ban duty."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Education provisions",
+        "text": "Schools incorporate digital risks awareness in education plans and apply rules/exception arrangements for device restrictions; not platform duties."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054743009"
+      }
+    ]
+  },
+  "FR-SOCIAL-BILL-3668-2026": {
+    "source": "https://www.assemblee-nationale.fr/dyn/docs/PRJLANR5L17B3668.raw",
+    "scope": "Risk-featured DMA-defined social networking services supplied by DSA online platforms; exceptions for specified lower-risk services.",
+    "authority": "ARCOM / EU authorities under DSA",
+    "tierNote": "Government filed Dec17 2026 expedited procedure; committee referral. Not enacted. Under13 vs 13–14 parental exception; risk-based service scope; sunset at EU equivalent or Dec31 2028.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Single Art / proposed LCEN Art6-9",
+        "text": "Prohibit under15 access to social networks with at least one listed hazardous feature/practice; minors aged13–14 may access with express parental authorization."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Proposed Art6-9",
+        "text": "Apply objective risk feature criteria and exemptions for educational, scientific, collaborative, noncommercial and other specified low-risk services."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Proposed Art6-9",
+        "text": "Use age verification and parental consent mechanisms under existing EU framework. Contracts violating prohibition void; apply existing DSA supervisory and illegal-content mechanisms rather than duplicating EU provider sanctions."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Scope",
+        "text": "Not a blanket online-game ban: assess service against social-network functionality and exceptions; ordinary games not automatically in scope."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Sunset",
+        "text": "Proposed law expires when corresponding EU regulation applies or by Dec31 2028."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/mineurs_reseaux_sociaux_2"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.conseil-etat.fr/avis-consultatifs/derniers-avis-rendus/au-gouvernement/avis-sur-un-projet-de-loi-encadrant-l-acces-des-mineurs-aux-reseaux-sociaux"
+      }
+    ]
+  },
+  "FR-JONUM-SREN-2024": {
+    "source": "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000049565770/",
+    "scope": "Online chance-based games using paid stakes and monetizable digital objects without cash payout by provider; not every game or loot box.",
+    "authority": "Autorité nationale des jeux (ANJ)",
+    "tierNote": "Law promulgated May21 2024; initial three-year experiment from promulgation. Decree Feb4 2026 specifies authorized categories/conditions. Later consolidated changes need final review.",
+    "points": [
+      {
+        "sector": "Video games",
+        "provision": "Art40",
+        "text": "Experiment authorizes prescribed chance-based paid games involving monetizable digital objects for adults only, excludes direct cash gains or provider buybacks."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art41",
+        "text": "Operators declare activity to ANJ; ensure account opening/identity and age checks, protect against excessive play, provide required information/monitoring and implement anti-money laundering obligations."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art41(XIII)–(XIV)",
+        "text": "Influencer promotion permitted only on platforms technically excluding under18 audiences and where mechanism activated. Operators and concert parties may not supply monetary/digital-asset loans for purchase or facilitate player loans."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Decree 2026-60",
+        "text": "Sets authorized game categories, accessory reward ceilings, account lifecycle, addiction safeguards and ANJ information access."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art41 enforcement",
+        "text": "ANJ oversight powers include prescribed orders and, after notice periods, access restriction/delisting for illegal offerings. No actual sanction inferred."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000049563459"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.legifrance.gouv.fr/eli/decret/2026/2/4/2026-60/jo/texte"
+      }
+    ]
+  },
+  "NL-VSP-MEDIAWET-2020": {
+    "source": "https://zoek.officielebekendmakingen.nl/stb-2020-391.html",
+    "scope": "VSPs established/deemed established in NL; regulator identifies Snapchat and Reddit, not their private chat or overseas-regulated platforms.",
+    "authority": "Commissariaat voor de Media",
+    "tierNote": "2020 amendment adopted Sep30, effective Nov1. Statutory code requirement with proportional safeguards and independent evaluation; no blanket social-media restriction.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts3a.1–2",
+        "text": "Qualifying video platforms must make name, establishment, contact details and regulator accessible."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art3a.3",
+        "text": "Adopt and implement mandatory code incorporating AVMSD Article28ter safeguards against harm to minors, hate and specified illegal content. Include clear goals, regular transparent independent evaluation, effective proportionate sanctions and stakeholder support."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts3a.4–5",
+        "text": "Platforms marketing/selling/organizing ads affiliate with Dutch Advertising Code or analogous arrangement and certify affiliation. Ads identifiable; no subliminal/hidden ads; clearly disclose known user commercial content."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Regulator code oversight",
+        "text": "Appropriate measures include reporting, age verification, parental controls and evaluation as applicable; regulator oversees code implementation."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.cvdm.nl/sector/videoplatformdiensten/"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://zoek.officielebekendmakingen.nl/kst-34562-19.html"
+      }
+    ]
+  },
+  "IE-ONLINE-SAFETY-CODE-2024": {
+    "source": "https://www.cnam.ie/wp-content/uploads/2024/10/Coimisiun-na-Mean_Online-Safety-Code.pdf",
+    "scope": "Designated video-sharing services subject to Irish jurisdiction; not all online platforms, separate DSA jurisdiction.",
+    "authority": "Coimisiún na Meán",
+    "tierNote": "Code made Oct10 2024; applied by determination Oct17; Part A deadline Nov19 2024, Part B phased with service-specific dates including X July21 2025. Part A general, Part B more targeted duties.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Part A",
+        "text": "Adopt appropriate measures to protect minors and public from prescribed harmful/illegal content, terms, user reporting, feedback, complaints and media literacy."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Part A age verification",
+        "text": "Effective age assurance where required for developmentally harmful content; age declaration alone is insufficient."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Part B",
+        "text": "Prohibit specified harmful content through terms and act on reports; platforms allowing adult content must use effective age assurance preventing ordinary child access."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Part B parental controls",
+        "text": "Offer parental control systems when designated platforms permit adult content and children under16 use service."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Broadcasting Act §139O",
+        "text": "Regulator may issue binding information notices and investigate compliance; actual provider decisions separately tracked."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.cnam.ie/industry-and-professionals/online-safety-framework/online-safety-code/designations-and-online-safety-code-application/"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.cnam.ie/app/uploads/2024/12/RTC_and_Decision_Application_to_VSPS_Online-Safety-Code.pdf"
+      }
+    ]
+  },
+  "DK-VSP-1158-2020": {
+    "source": "https://www.retsinformation.dk/eli/lta/2020/1158",
+    "scope": "Commercial VSPs in Danish jurisdiction; social networks included when public user video is essential functionality, not merely incidental.",
+    "authority": "Radio and Television Board",
+    "tierNote": "Signed Jun18, published Jul11 2020; official register current. Exact commencement day pending. Proportionate safeguards.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§§4–9",
+        "text": "Qualifying platforms notify jurisdiction changes, register with authority, submit establishment/ownership/business information and report material changes or cessation."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§11",
+        "text": "Take appropriate measures to protect children from harmful programs, user videos and advertising; public from specified hate/incitement and criminal material."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Chapter3",
+        "text": "Implement appropriate protective measures including accessible reporting, age controls, parental safeguards and advertising compliance; avoid unlawful upload filtering or general prior control."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.retsinformation.dk/eli/lta/2020/1350"
+      }
+    ]
+  },
+  "DK-SOCIAL-AGE-DRAFT-2026": {
+    "source": "https://www.ft.dk/samling/20252/almdel/ERU/bilag/78/3180655.pdf",
+    "scope": "Three cumulative conditions: DMA social network or VSP, DSA designated VLOP, user-profile login. Exempt professional networking/skill development.",
+    "authority": "Digital Agency / EU DSA supervisory authorities",
+    "tierNote": "Public consultation Sept7–Oct5 2026. Proposed effective July1 2027. Latest December government reply route located; no passage verified. No parental exemption from13 in latest draft.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§1",
+        "text": "Limit coverage to services meeting all three scope tests; exempt principally professional networking/development services."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§2",
+        "text": "Prohibit under15 access to covered digital services; no sanctions on parent or child. Explanatory memorandum expects effective provider age assurance under existing DSA framework, not a new independent provider penalty."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§§3–4",
+        "text": "Proposed July1 2027 commencement; Greenland and Faroe Islands excluded."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.ft.dk/samling/20252/almdel/ERU/bilag/78/3180656.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.ft.dk/samling/20261/almdel/ERU/spm/93/svar/2262075/index.htm"
+      }
+    ]
+  },
+  "FI-VSP-1207-2020": {
+    "source": "https://www.finlex.fi/fi/lainsaadanto/2014/917",
+    "scope": "VSPs established or deemed established in Finland; scope excludes ordinary non-VSP games and private communication.",
+    "authority": "Traficom / competent sector authorities",
+    "tierNote": "Amendment Dec30 2020. VSP safeguards proportional to damage, nature and size; exact commencement of Chapter26a pending.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§226a onward",
+        "text": "Qualifying VSPs impose terms prohibiting specified criminal content and ensure age-appropriate child protection."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Chapter 26a VSP chapter",
+        "text": "Adopt appropriate notification, user feedback, age and parental controls, rating/complaint tools and media-literacy measures; apply advertising safeguards."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Proportionality provision",
+        "text": "Measures calibrated to content, potential harm, platform size and rights/legitimate interests of providers and users."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2020/1207"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.finlex.fi/api/media/statute-foreign-language-translation/687931/mainPdf/main.pdf?timestamp=2014-11-06T22%3A00%3A00.000Z"
+      }
+    ]
+  },
+  "FI-GAME-RATING-710-2011": {
+    "source": "https://www.finlex.fi/fi/lainsaadanto/2011/710?language=swe",
+    "scope": "Scope includes interactive audiovisual games provided in Finland; distinguish TV-only provision.",
+    "authority": "National Audiovisual Institute (KAVI)",
+    "tierNote": "Enacted Jun17 2011; effective Jan1 2012. Age grades all ages, 7,12,16,18. Subsequent consolidated version February2023.",
+    "points": [
+      {
+        "sector": "Video games",
+        "provision": "§§4–5",
+        "text": "Providers notify relevant professional provision activities and ensure covered games classified or assigned adults-only mark, with clear age and content markings, subject to statutory exemptions."
+      },
+      {
+        "sector": "Video games",
+        "provision": "§§6–7",
+        "text": "Prevent access by minors below rated age and prohibit under18 access to age18 games; limited exceptions for accompanied younger children do not apply to 18+ material. Online supply must use appropriate means to support age limits."
+      },
+      {
+        "sector": "Video games",
+        "provision": "§§15–16",
+        "text": "Classification assesses content harmful to development and assigns age band and descriptors; recognized foreign classification procedures where applicable."
+      },
+      {
+        "sector": "Video games",
+        "provision": "§§23–27",
+        "text": "Institute supervises rating and provision compliance, may inspect and obtain relevant documents. Provider case outcomes not verified."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2011/710"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2011/710/muutoshistoria/20201209"
+      }
+    ]
+  },
+  "SE-VSP-2020-875": {
+    "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/radio-och-tv-lag-2010696_sfs-2010-696/",
+    "scope": "VSP services in Swedish jurisdiction; not TV-broadcast-only cases.",
+    "authority": "Mediemyndigheten, Consumer Agency and data authority",
+    "tierNote": "SFS2020:875 in force Dec1 2020; current consolidated Ch9a includes 2022/2023 changes. Suitable measures, no VSP size tier.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Ch9a §§1–3",
+        "text": "Appropriate measures against realistic serious violence and pornography accessible to children; no commercial reuse of child data gathered for safeguards. Address specified threats, hate, criminal content and incitement."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Ch9a §§4–10",
+        "text": "Disclose regulated product placement/sponsorship and advertising; no platform product placement in videos mainly directed to under12s; no ads immediately before/during/after such videos or ads designed to attract under12s."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Ch9a §§11–14",
+        "text": "Apply other prohibited marketing, take appropriate measures for user compliance with rules, comply with EU terrorist content provisions."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Ch16 §9a; Ch17 §11a",
+        "text": "Provide information requested for supervision; regulator may issue compliance orders for specified safeguards."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/riksrevisionens-rapport-om-granskningsnamndens_h801ku29/html/"
+      }
+    ]
+  },
+  "SE-BBS-1998-112": {
+    "source": "https://data.riksdagen.se/dokument/sfs-1998-112.html",
+    "scope": "Public electronic bulletin-board services, subject to statutory exclusions including distinctions for DSA intermediary services.",
+    "authority": "Courts / relevant authorities",
+    "tierNote": "1998 statute; current consolidated version has DSA exemption from monitoring. Not a generic all-platform monitoring rule.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§§3–4a",
+        "text": "Inform users of provider identity and public posting scope; reasonably supervise service only where monitoring duty applies. DSA intermediary services excluded from §4 monitoring obligation."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§5",
+        "text": "Remove or prevent onward dissemination of messages obviously involving listed criminal material or evident copyright infringement, subject to statute’s conditions and applicable intermediary framework."
+      }
+    ],
+    "supplemental": []
+  },
+  "LT-VSP-XIV180-2021": {
+    "source": "https://e-seimas.lrs.lt/rs/legalact/TAD/5f73eba2b94111efa6bcd8fd37368776/",
+    "scope": "Video-sharing platform providers within Lithuanian jurisdiction; no general coverage of all social media.",
+    "authority": "Radio and Television Commission of Lithuania",
+    "tierNote": "Amendment XIV-180 Jan14, Gazette Jan26 2021; current consolidated law confirms obligations; exact commencement day unresolved.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts40³–40⁴",
+        "text": "Register/notify qualifying services; protect minors from detrimental content and general public from specified prohibited material."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art40⁴(1)–(2)",
+        "text": "Follow commercial audiovisual rules including proportionate measures for third-party ads; disclose known ads. Appropriate user protection measures include terms, reporting, age verification, parental controls, complaints and media literacy."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art40⁵",
+        "text": "Provider liability under this Act and information society law; complaints may go to Commission or court, without extinguishing court access."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://e-seimas.lrs.lt/portal/legalActPrint/lt?actualEditionId=ntNUgPyTGs&category=TAD&documentId=TAIS.29884&jfwid=-15mved1lkp"
+      }
+    ]
+  },
+  "UZ-AI-ZRU1115-2026": {
+    "source": "https://lex.uz/ru/docs/8011377",
+    "scope": "AI-based information resources and systems, legally significant decision-making, AI-related data processing. Not companion-specific law.",
+    "authority": "Authorized informatization authority; administrative courts",
+    "tierNote": "Adopted lower house 12 August 2025, Senate approval 1 November 2025; commenced upon official publication 21 Jan 2026. No risk tiers in this amendment.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Informatization Act Art7¹",
+        "text": "AI information resources and systems must not harm life, health, freedom, honour, dignity or other inalienable rights."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art7¹",
+        "text": "Do not rely solely on conclusions of AI-based systems when taking legally significant decisions affecting human rights or freedoms."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art12¹; Administrative Liability Code Art46²",
+        "text": "Unlawful personal-data processing using AI and dissemination in media, telecom networks or internet is specifically prohibited; penalty 50–100 base calculation units and confiscation under amended Code."
+      }
+    ],
+    "supplemental": []
+  },
+  "UZ-CHILD-444-2017": {
+    "source": "https://lex.uz/en/docs/3333805",
+    "scope": "Information-product producers/distributors including internet content and computer games, as defined by Art3; not a universal account age-gate.",
+    "authority": "Specially authorized state body",
+    "tierNote": "Five content age classes: 0+, 7+, 12+, 16+, 18+; implementer Resolution848 22 Oct 2018. Original gazette 9 Sep; exact calendar commencement date not independently rechecked.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts3,16",
+        "text": "Classify harmful information separately from information prohibited for children; categories include specified harmful and illegal material; internet information products in scope."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Arts3,17",
+        "text": "Computer games explicitly in scope. Producers/distributors must classify information products before circulation in Uzbekistan."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art17",
+        "text": "Rate and mark products according to 0+, 7+, 12+, 16+ or 18+ classification; assess theme, genre, content, design, child comprehension and likelihood of harm."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts18–19",
+        "text": "Public circulation of harmful material requires administrative, organizational or technical protection measures; Cabinet resolution sets criteria."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts20–22",
+        "text": "Official examinations may identify misclassification. Classifier bears responsibility; producers/distributors must comply with corrective instructions issued following expert determination."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://lex.uz/uz/acts/4013408"
+      }
+    ]
+  },
+  "MM-CYBER-1-2025": {
+    "source": "https://www.moi.gov.mm/moi%3Aeng/index.php/news/16633",
+    "scope": "Digital platform service providers and cybersecurity service operators; domestic and registration scope per law.",
+    "authority": "Cybersecurity department and steering committee",
+    "tierNote": "Registration threshold: over 100,000 domestic users under s24; s64 penalty formulates 100,000 or above. Notification113/2025 effective 30 July 2025.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "ss24–27",
+        "text": "Digital platforms over 100,000 domestic users must register as companies and apply for platform registration; seek renewal at least six months before expiry."
+      },
+      {
+        "sector": "Social media",
+        "provision": "ss30–32",
+        "text": "Follow registration conditions; promptly block/remove/suspend material listed in s31 whether discovered independently or notified by authority, including designated harmful child imagery and broadly defined unlawful content."
+      },
+      {
+        "sector": "Social media",
+        "provision": "ss33–34",
+        "text": "Retain user personal data, service-use records and specified additional data for three years; supply lawfully requested information in writing."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s35",
+        "text": "Cooperate with relevant business committee on cybersecurity threats, incidents and misuse."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ss64–65",
+        "text": "Unregistered operator reaching statutory threshold faces criminal fine of at least K100m; continuing without renewal at least K50m."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.moi.gov.mm/moi%3Aeng/news/16656"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.moi.gov.mm/nlm/sites/default/files/newspaper-pdf/2025-01/7_Jan_25_gnlm.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.moi.gov.mm/nlm/sites/default/files/newspaper-pdf/2025-01/9_Jan_25_gnlm.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.moi.gov.mm/nlm/sites/default/files/newspaper-pdf/2025-07/31_July_25_gnlm.pdf"
+      }
+    ]
+  },
+  "FJ-OSA8-2018": {
+    "source": "https://www.fiji.gov.fj/getattachment/2b2f6f07-1016-48b5-9922-dc489cba1dd8/Act-8---Online-Safety-Act.aspx",
+    "scope": "Online content hosts controlling the website/application on which electronic communication is posted, including relevant extraterritorial acts. Court order model, not general proactive monitoring.",
+    "authority": "Online Safety Commission and courts",
+    "tierNote": "Assent 18 May; Legal Notice111/2018 gazetted 31 December sets date 1 Jan 2019. No platform size/risk tiers.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "ss2,4,22(2)",
+        "text": "Comply with court orders addressed to online content hosts requiring takedown or disabling public access to material already posted/sent."
+      },
+      {
+        "sector": "Social media",
+        "provision": "s22(2)",
+        "text": "Comply with orders to disclose anonymous/pseudonymous authorship to court, publish correction, or grant right of reply in specified manner."
+      },
+      {
+        "sector": "Social media",
+        "provision": "s23",
+        "text": "Noncompliance without reasonable excuse is an offence; corporate penalty up to FJD20,000, with distinct director/manager/officer liability."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ss13–22",
+        "text": "Commission investigates complaints and court can grant interim/final orders when statutory threshold met; not automatic duty to remove every reported item."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://cyrilla.org/api/files/1549875609520tohpu41eubc.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://mcttt.gov.fj/wp-content/uploads/2022/08/Fuel-Ammendment-1.pdf"
+      }
+    ]
+  },
+  "IL-MINORS-508-26-2026": {
+    "source": "https://fs.knesset.gov.il/26/law/26_lst_16561773.pdf",
+    "scope": "Digital platforms permitting user content or communication among ≥3 users, including websites, social media, messaging, online games and forums. Separate harmful-content apps definition.",
+    "authority": "Minister of Communications proposed; Knesset preliminary stage",
+    "tierNote": "Sponsor Yosef Taieb. Tabled 30 Nov; committee not yet assigned. Proposed commencement 90 days after publication if enacted; safe platform/education exemptions.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "ss2–3",
+        "text": "Digital platforms would prohibit under-16 account opening/account-dependent services, audit user ages and delete accounts below minimum age. Minister may approve lower age for particular platforms."
+      },
+      {
+        "sector": "Social media",
+        "provision": "ss4–5",
+        "text": "Apps carrying harmful material would deny access to minors; deploy reliable effective age verification, preserve privacy where possible and prohibit secondary use of verification data."
+      },
+      {
+        "sector": "Video games",
+        "provision": "ss2–5",
+        "text": "Online games are expressly included in platform definition where communication/user content condition met; harmful content apps include gambling and other specified harmful content."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s6",
+        "text": "Minister-approved safe platform categories and services accessed via Education Ministry authentication excluded."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ss7–9",
+        "text": "Minister could impose statutory financial sanction and issue implementing rules; proposed obligations apply also to existing accounts after commencement."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawBill.aspx?lawitemid=2247436&t=LawSuggestionsSearch"
+      }
+    ]
+  },
+  "BT-ICM-2018": {
+    "source": "https://tech.gov.bt/wp-content/uploads/2024/09/ICM-Act-2018_0.pdf",
+    "scope": "Internet service providers, hosting and access/transmission; conditional intermediary liability rather than universal platform safety duties.",
+    "authority": "Bhutan InfoComm and Media Authority and courts",
+    "tierNote": "Section2 sets exact commencement, Act repeals predecessor 2006. No risk tiers.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "ss362–363",
+        "text": "Provider liable under ordinary laws for own content. Hosting third-party content conditional safe harbour depends on knowledge, expeditious removal/disabling access, or inability reasonably to block."
+      },
+      {
+        "sector": "Social media",
+        "provision": "ss364–365",
+        "text": "Transmission/access safe harbour where provider neither initiates communication, chooses receiver nor selects/modifies content; temporary storage limited to necessary duration."
+      },
+      {
+        "sector": "Social media",
+        "provision": "s366",
+        "text": "Court or Authority may require internet service provider to terminate or prevent infringement notwithstanding conduit safe harbour."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.bicma.gov.bt/data/publications/act/BICM_Act_2018_English.pdf"
+      }
+    ]
+  },
+  "IR-COMPUTER-CRIMES-2009": {
+    "source": "https://sherloc.unodc.org/cld/zh/legislation/irn/computer_crimes_act/section_1_-_chapter_6/articles_19-24/article_19-24.html",
+    "scope": "Internet access and hosting service providers. UNODC repository English law translation sourced to Iranian cyber police. Current consolidated amendment status not revalidated.",
+    "authority": "Filtering Committee and judicial authorities",
+    "tierNote": "No size/risk tiers; initial event date is month precision June 2009 (display normalized day 1, not exact).",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art21",
+        "text": "Access providers filter criminal content against legal and technical criteria supplied by Filtering Committee; specified website/private plaintiff exceptions apply."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art23",
+        "text": "Hosting services must immediately prevent access after Committee or judicial order; report criminal content immediately upon awareness."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts21,23",
+        "text": "Willful refusal can lead to dissolution; negligent first and second breaches incur escalating fines, third temporary closure under original text. Current indexed fine amounts not rechecked."
+      }
+    ],
+    "supplemental": []
+  },
+  "LB-ETRANS-81-2018": {
+    "source": "https://www.bdl.gov.lb/CB%20Com/Laws%20And%20Regulations/Laws/Law_81_AR%C2%A72572_1.pdf",
+    "scope": "Network service providers/data hosts, separate from general privacy regulation. Prohibits no universal monitoring; hosting notice/knowledge and criminal case court powers.",
+    "authority": "Courts, Public Prosecution, telecommunications minister",
+    "tierNote": "Signed 10 October 2018; final provision effective three months after publication. Exact gazette date not independently verified.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts68–70",
+        "text": "No general monitoring requirement; network service provider must immediately remove/block temporarily stored information upon sender request or competent court decision; data host must immediately remove or prevent access upon knowledge of illegality."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art72",
+        "text": "Keep identifying, traffic and other technical communications data for three years; preserve additional identified data up to 30 days when judicial police requests under statutory conditions."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Arts125–126",
+        "text": "Final court order may suspend services, block sites or cancel accounts linked to listed offences including prohibited gambling and child sexual material; temporary Public Prosecution measure maximum 30 days, once renewable with reasons."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts72,74",
+        "text": "Protect retained technical data confidentiality subject to lawful judicial powers and provide requested traffic data under applicable judicial decision."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://smex.org/wp-content/uploads/2018/10/E-transaction-law-Lebanon-Official-Gazette-English.pdf"
+      }
+    ]
+  },
+  "PG-CYBER-35-2016": {
+    "source": "https://www.parliament.gov.pg/uploads/acts/16A_35.pdf",
+    "scope": "ICT service providers; criminal liability and court assistance, not general social or game-safety law.",
+    "authority": "Courts and law enforcement",
+    "tierNote": "Actual Act PDF original preserved by UNIDIR; regulator index certification date; direct parliament route unavailable. No risk tiers.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "s44(1)(a)–(b)",
+        "text": "Providers must not monitor transmitted/stored user information or actively seek illegal activity without lawful justification; must not unlawfully facilitate commission of offences."
+      },
+      {
+        "sector": "Social media",
+        "provision": "s44(1)(c)–(e)",
+        "text": "Do not conceal/frustrate investigations or knowingly omit required acts; comply with court orders to assist investigations or prevent/terminate actions constituting offences; avoid negligent employee violations."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s44",
+        "text": "Body corporate conviction may attract up to PGK1m fine."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s45",
+        "text": "Maintain confidentiality of court-ordered investigation details where required by order/law."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://database.cyberpolicyportal.org/api/files/1669374918974kul7tpnvh0a.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.nicta.gov.pg/cyber-crime-code-act-2016/"
+      }
+    ]
+  },
+  "OM-CYBER-61-2026": {
+    "source": "https://www.mjla.gov.om/images/decrees/file/Book766266.pdf",
+    "scope": "Technology crime including social platforms and AI systems; general criminal liability, not provider-wide safety compliance law.",
+    "authority": "MTCIT, Cyber Defense Center and judicial authorities",
+    "tierNote": "Gazette1651 dated 7 June; effective next day. Scope includes AI systems/social networks as information systems but does not establish AI lifecycle risk tiers.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts1,4",
+        "text": "Social media platforms and AI systems included in information-system definition. Ministry may seek data from domestic/foreign government or non-government counterpart entities on sufficient criminal grounds and judicial order."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Art36(6)",
+        "text": "Prohibits manipulating another person’s audio/visual material with defamation/insult or reputational harm intent; applies to AI-generated manipulation, not a general companion-specific duty."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art57",
+        "text": "Corporate criminal liability applies where offence committed for/in name of company through designated managers or representatives; not blanket liability for user content."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.mtcit.gov.om/web/content/66918?download=true&unique=655cd54debd06f4c61037f3354e95c3e10949881"
+      }
+    ]
+  },
+  "DO-PL06374-2026": {
+    "source": "https://s-sil.camaradediputados.gob.do:8095/ReportesGenerales/VerDocumento?documentoId=263255",
+    "scope": "Social platforms operating in Dominican Republic and educational institutions, under-15 social access restrictions.",
+    "authority": "INDOTEL / Ministry of Education",
+    "tierNote": "Under 15 access only with express parental consent and direct supervision; no fixed service risk tiers. Draft proposes 30-day commencement after publication plus 6-month adaptation from promulgation; not enacted.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts. 10–11",
+        "text": "Allow under-15 social access only with express guardian consent and direct supervision; restrict inappropriate content, verify age at registration against INDOTEL standards."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art. 11",
+        "text": "Automatically enable parental controls for under-15 accounts: contact, activity and screen monitoring, unauthorised-contact restrictions and age-inappropriate content controls; monthly parent reports not for advertising."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art. 12",
+        "text": "Annual child mental-health, safety and wellbeing impact assessments to INDOTEL; submit impact report for prior INDOTEL evaluation of significant algorithm or feature changes."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art. 13",
+        "text": "Prohibit collecting/using minors’ data for commercial, advertising or profiling purposes; minimise data; INDOTEL approval for extra processing, encryption and periodic security reviews."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art. 13",
+        "text": "Free parental access, correction and deletion requests, response within ten business days."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts. 26, 30–31",
+        "text": "INDOTEL supervises age assurance, parental controls and privacy; quarterly platform audits and compliance reports including implemented measures and identified incidents."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts. 14, 40",
+        "text": "Draft contains conflicting penalty caps: platform-specific Art.14 max 1% of national annual revenue after reasoned correction opportunity, while general Art.40 allows up to 1%, 3%, 5% by severity. Reconciliation required."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts. 14, 41",
+        "text": "Prior reasoned notice and correction window up to 60 days under Art.14; general rectification plan within 30 business days after sanction."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 46–47, 50",
+        "text": "After enactment: 30 days post-publication commencement; 6 months from promulgation for adaptation, monthly progress reports; implementing rules within 3 months of entry into force."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.diputadosrd.gob.do/sil/api/iniciativa/iniciativa/159828"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.diputadosrd.gob.do/sil/api/iniciativa/historicos?page=1&id=159828"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.diputadosrd.gob.do/sil/api/iniciativa/proponentes?page=1&id=159828"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.diputadosrd.gob.do/sil/api/iniciativa/documentos?page=1&id=159828"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.diputadosrd.gob.do/sil/api/iniciativa/comisiones?page=1&id=159828"
+      }
+    ]
+  },
+  "PA-PL426-2025": {
+    "source": "https://transclusion.co/en/bills/8095/pdf",
+    "scope": "Online/social services targeting Panama or with significant local usage, including messaging and multiplayer video games.",
+    "authority": "Proposed interagency regulatory commission",
+    "tierNote": "First-debate text; no fixed platform risk tiers, proportionate duties by design, service, usage and risk. Proposed commencement one year from promulgation, none confirmed.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts. 4–5",
+        "text": "Annual risk assessment and proportionate technical/organisational controls, clear content moderation policies and appeals; child protections, age assurance, parental controls and safety by default."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts. 6–8",
+        "text": "Publish six-monthly transparency reports covering harmful content and complaints; maintain timely reasoned reporting/appeal mechanisms and cooperate with competent authorities."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts. 10, 12",
+        "text": "Estimate age at registration and for existing users within six months of commencement; require parental consent before first access by minors via civil registry connection; provide screen-time/contact/profile and reporting supervision."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art. 12",
+        "text": "High privacy and safety defaults, significant restrictions on adult-initiated direct contact with minors, limit harmful behavioural advertising and prohibit ads for harmful products/services."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts. 13–15",
+        "text": "Immediately remove/restrict precisely identified content upon lawful authority order; prioritise severe harms; remove detected child sexual abuse/exploitation material and grooming content, report relevant details to authorities."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Arts. 2–3",
+        "text": "Multiplayer connected video games expressly included among online services; general safeguards apply including proportionate contact, age and parental controls."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Art. 4(4)",
+        "text": "AI safeguards to prevent systems generating, amplifying or recommending harmful content; require human oversight, functional transparency and continuous child-impact assessment. Not companion-specific."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 22",
+        "text": "Minimise minors’ data, informed verifiable consent, accessible profile/data/content deletion and no sale unless expressly required by law or judicial order."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 18–19, 23–24",
+        "text": "Proposed light/severe/very severe violations; monetary bands to be set by Cabinet decree. Effective one year after promulgation if passed."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.asamblea.gob.pa/Uploads/OrdenDia/524/Documento_ORDEN_DEL_DIA_JUEVES_29_DE_OCTUBRE_DE_2026.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.asamblea.gob.pa/Noticias/Actualidad/COMISION-DE-LA-MUJER-UNA-LEGISLATURA-CARACTERIZADA-POR-PROTECCION-DE-LA-FAMILIA-Y-EL-MENOR"
+      }
+    ]
+  },
+  "UY-CONSULT-DIGITAL-CHILD-2026": {
+    "source": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/consulta-publica-sobre-impacto-del-entorno-digital-ninos-ninas-adolescentes",
+    "scope": "Public multiactor consultation covering children, platforms, games, algorithmic systems and AI.",
+    "authority": "Parliament / Agesic / UNICEF / UNDP / Ceibal / child-rights advisory council",
+    "tierNote": "Consultation only. Digital consultation 23 June–10 September, results presented 23 November. No adopted regulation or obligations.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Consultation results",
+        "text": "Participants identified privacy, greater control of personal data, age-adapted protections and digital violence risks."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Consultation launch and results",
+        "text": "Gaming included in scope alongside social media; participants sought tools for controlling time spent on digital services, safety literacy and support."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Consultation launch",
+        "text": "Algorithmic systems and artificial intelligence included in public dialogue; no companion-specific draft or enacted obligations."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Results, 23 November",
+        "text": "More than 10,000 participations; evidence intended to inform future policies and legislation, not a vote or binding rule."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/10000-participaciones-consulta-publica-sobre-ninos-ninos-adolescentes-entorno"
+      }
+    ]
+  },
+  "CL-LAW-20756-GAME": {
+    "source": "https://obtienearchivo.bcn.cl/obtienearchivo?id=recursoslegales%2F10221.3%2F74772%2F1%2Fdocumento_7057_1710251989658.pdf",
+    "scope": "Game manufacturers/importers, suppliers and merchants; original physical sales/renting extended by 2018 amendment to warnings on platforms and supports.",
+    "authority": "Consumer authority / local police judge / Cinematographic Classification Council",
+    "tierNote": "Five classifications: specially recommended for children; all ages; not recommended under 8, under 14 or under 18. Promulgated 2 June, published 9 June 2014. Later amendment published 13 Sep 2018; exact specific commencement review pending.",
+    "points": [
+      {
+        "sector": "Video games",
+        "provision": "Law 20.756 Art.1 / Consumer Act Art.49 bis (amended)",
+        "text": "Clearly label level of violence on packages, supports or commercial platforms; physical packaging warning occupies at least 25% of both faces."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Consumer Act Art.49 bis, amended 2018",
+        "text": "Sell/rent age-restricted games only to persons verifying required age; identity card expressly required for each physical sale/rental. Do not infer a universal online ID-document requirement."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Law 19.846 Art.11 bis",
+        "text": "Apply five age/content classifications; equivalent foreign systems exempt from domestic classification only where recognised by Council resolution."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Law 19.846 Art.22 / Consumer Act Art.49 bis",
+        "text": "Violating classification or sales/rental requirements can attract confiscation and fines. Original 1–50 UTM amended to up to 300 UTM; actual enforcement not verified."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Law 19.846 Art.29",
+        "text": "Classification procedure encompasses a video game synopsis."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1160403&idParte=10239872&idVersion=2024-11-15"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=206396&idParte=7296446&idVersion=2022-12-30"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=1123020"
+      }
+    ]
+  },
+  "CL-AI-BILLS-15869-16821": {
+    "source": "https://www.senado.cl/comunicaciones/noticias/regulacion-de-la-ia-aprueban-idea-de-legislar-anticipando-el-debate-en",
+    "scope": "Proposed cross-sector AI framework. Distinguish Chamber text from subsequent Executive substitution; not enacted.",
+    "authority": "Congress / executive and relevant sector authorities",
+    "tierNote": "First Chamber version used four risk tiers; Executive 4 Dec substitute seeks to remove risk-tier classification and authorisation, favoring sector-based rules. Senate general approval did not resolve version or substantive amendments.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Official Senate description, 4 Dec substitute",
+        "text": "Executive proposes technology-neutral framework without AI-only permits, registries or mandatory certification purely because AI is used; existing sector-law duties remain."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Official Senate description, substitution debate",
+        "text": "Proposed client express authorisation for training/improving models on client data or content; providers substantiate legal basis for third-party model/data usage, cybersecurity and trade-secret protections."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Official Senate description, public sector",
+        "text": "Proposed public bodies use AI as assistance while legal decisions and responsibility remain with humans/public institution."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Senate 23 Dec",
+        "text": "Senate general approval 34 votes in favour, four abstentions; amendment window through 8 Jan 2027. No operative obligations or settled risk tiers."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.senado.cl/comunicaciones/noticias/regulacion-de-la-ia-expertos-y-parlamentarios-analizaron-los-desafios-de-la"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=17429"
+      }
+    ]
+  },
+  "PY-LAW5653-2016": {
+    "source": "https://www.conectateseguro.gov.py/controles-parentales/",
+    "scope": "Internet service providers and child protection software; not direct social media or gaming platform regulation.",
+    "authority": "MITIC / CONATEL",
+    "tierNote": "No platform risk tiers. Law dated 24 August 2016; technical specifications adopted 24 October 2017; implementing decree dated 27 October 2022. Separate effective-date calculation pending.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Law 5653; MITIC implementation page",
+        "text": "All internet access providers supply one or more parental-control software products and user instructions free of charge; installation and configuration at family discretion."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Law Art. 4; Decree Art. 4; Resolution 143/2017",
+        "text": "Software must automatically filter or block website content by category or patterns, support allowlists and blocklists, and be installable or deactivatable by a responsible adult with password or equivalent protection."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Resolution 143/2017; MITIC implementation page",
+        "text": "Provide software through operating-system application stores or preinstallation; MITIC reviews software submitted by ISPs against minimum specifications. Current listed options include operating-system controls and third-party products."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.cert.gov.py/wp-content/uploads/2023/01/Ley-5653-1.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.cert.gov.py/wp-content/uploads/2023/01/Decreto-8098.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.cert.gov.py/wp-content/uploads/2023/01/Resolucin-Senatics-N-143.17-Por-la-cual-se-aprueban-las-especificaciones-tcnicas-mnimas-del-software-de-Proteccin-de-nios-y-nias-establecido-en-la-Ley-N-5653.16-2.pdf"
+      }
+    ]
+  },
+  "GY-CHILD-ONLINE-FRAMEWORK-2026": {
+    "source": "https://dpi.gov.gy/govt-launches-national-consultation-on-social-media-risks-facing-children/",
+    "scope": "Proposed social-media safety and age access rules; not an enacted obligation or formally introduced bill.",
+    "authority": "Ministry of Parliamentary Affairs and Governance / Attorney General; proposed Child Online Protection Authority",
+    "tierNote": "June 2 initial stakeholder consultation; further sessions proposed, no closing date verified. Drafting reported September 11.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Ministerial consultation proposal",
+        "text": "Proposed minimum age 16 with limited parental-consent access for those aged 13–15."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Ministerial consultation proposal",
+        "text": "Place age verification responsibilities on platforms rather than parents."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Ministerial consultation proposal",
+        "text": "Child-safe platform design, including default private accounts, restricted direct messaging and limits on targeted advertising."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Ministerial consultation proposal",
+        "text": "Digital literacy at school, a national awareness campaign and family safety resources."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Ministerial consultation proposal",
+        "text": "Proposed Child Online Protection Authority for monitoring, compliance oversight and international cooperation. September government legislative review emphasises constitutional freedom of expression."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://dpi.gov.gy/guyana-advances-social-media-legislation-as-government-balances-regulation-with-constitutional-freedoms/"
+      }
+    ]
+  },
+  "GY-AI-CONTENT-FRAMEWORK-2026": {
+    "source": "https://dpi.gov.gy/government-plans-national-framework-to-tackle-growing-misuse-of-ai-content-pres-ali/",
+    "scope": "Proposed AI-generated content safeguard and AI use in government; general AI not companion-specific.",
+    "authority": "Office of the President / Attorney General",
+    "tierNote": "No formal risk tiers, deadlines or legal commencement confirmed. President tasked Attorney General with examining legal measures.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Presidential announcement",
+        "text": "Target creation and dissemination of nonconsensual abusive synthetic imagery and applications specifically designed for abusive content."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Presidential announcement",
+        "text": "Proposed rapid reporting and removal with platform/provider and law enforcement cooperation, preventing reposts and enabling court-directed deletion."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Presidential announcement",
+        "text": "Clear labelling or watermarking for AI-generated content in public communications, advertising and political activities."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Presidential announcement",
+        "text": "Strengthen organisational privacy, cybersecurity and personal/biometric data safeguards; require public-service AI affecting consequential services to have human oversight, legal authority and formal risk assessment."
+      }
+    ],
+    "supplemental": []
+  },
+  "CR-BILL25876-2026": {
+    "source": "https://www.imprentanacional.go.cr/pub/2026/11/09/ALCA148_09_11_2026.pdf",
+    "scope": "Proposed child digital violence protections and criminal-law changes. No general affirmative provider moderation duty or age gate.",
+    "authority": "MEP / PANI / health authorities / competent authorities",
+    "tierNote": "No service risk tiers. Gazette legislative proposal (not enacted law).",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art. 9",
+        "text": "Competent authorities would assess digital evidence preservation and seek content withdrawal, blocking or restriction pursuant to their powers and applicable procedures, protecting child identity and data."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts. 2–5",
+        "text": "Digital violence definition includes cyberbullying, grooming, doxxing, digital impersonation, manipulated harmful content and other technology-mediated abuse regardless of medium."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 6–8",
+        "text": "Education and child-protection authorities coordinate incident response, digital literacy and confidential support; proposal also modifies criminal penalties under existing criminal law."
+      }
+    ],
+    "supplemental": []
+  },
+  "TZ-OC-GN57-2025": {
+    "source": "https://www.tcra.go.tz/tovuti/2025/mamlaka-website/documents/regulations/en_1738833320_Online_Content_Amendment_Regulations_2025_GN_No_57_of_28_January_2025_fad57339dc.pdf",
+    "scope": "Social media platform owners, internet service providers, and online media services. No indication of game-specific duties.",
+    "authority": "Tanzania Communications Regulatory Authority",
+    "tierNote": "Official Gazette notice signed 21 January and published 28 January 2025. No separate operative date in 3-page text; parent 2020 regulations and later amendments require consolidation.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "reg.15A",
+        "text": "Social media platform owners must establish a process to filter and remove prohibited material from their services."
+      },
+      {
+        "sector": "General / other",
+        "provision": "reg.9A(a)–(c)",
+        "text": "ISPs must deploy mechanisms preventing access to prohibited content, inform customers about restrictions and avoid hosting prohibited content if hosting is offered."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Schedule para.1(d)",
+        "text": "Expands the prohibited-content schedule to include unethical, fabricated and AI-generated audiovisual or still-image material; not a comprehensive AI Act."
+      },
+      {
+        "sector": "General / other",
+        "provision": "reg.6(1)",
+        "text": "Online media service applicants must use Authority licensing portal and pay prescribed fees; replaced by 2026 GN158i."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.tcra.go.tz/laws-and-guidelines/regulations/the-electronic-and-postal-communications-online-content-amendment-regulations-20-4"
+      }
+    ]
+  },
+  "TZ-OC-GN158I-2026": {
+    "source": "https://www.tcra.go.tz/tcra-tovuti/2026/mamlaka-website/documents/regulations/GN_NO_158i_OF_2026_THE_ELECTRONIC_AND_POSTAL_COMMUNICATIONS_ONLINE_CONTENT_AMENDMENT_REGULATIONS_2026_ce0a5cdb05.pdf",
+    "scope": "Online media service licensing under parent regulations; no separate game or AI companion rules identified.",
+    "authority": "Tanzania Communications Regulatory Authority",
+    "tierNote": "Operative 1 July 2026. Categories A/B established; Category C added for amateur new entrants.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "regs.5,6",
+        "text": "Adds Category C licence for amateur online media services. Apply through Authority portal; provide prescribed documents and pay scheduled fees."
+      },
+      {
+        "sector": "General / other",
+        "provision": "reg.6(2)–(3)",
+        "text": "A/B require business registration, tax clearance where applicable, ownership and staffing documents. Category C distinguishes natural and legal persons and specifies documents."
+      },
+      {
+        "sector": "General / other",
+        "provision": "reg.6A",
+        "text": "Amateur licence restricted to new entrants for one year; after expiry apply for Category A/B or stop offering the online media service."
+      }
+    ],
+    "supplemental": []
+  },
+  "RW-CYBER-60-2018": {
+    "source": "https://www.minijust.gov.rw/fileadmin/user_upload/Minijust/Publications/Laws/Law.Cyber_Crime_2018.pdf",
+    "scope": "Electronic communications and service providers as broadly defined by law, not a dedicated social network/game/companion instrument.",
+    "authority": "Cyber-security authority and security organs",
+    "tierNote": "Original law published 25 September 2018; check subsequent consolidation and sector-specific application. No size tiers verified.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Art.4",
+        "text": "Inform users of cybercrime risks and protective measures, establish reporting procedures for users, and inform victims and the responsible authority of offences."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art.5",
+        "text": "Immediately notify the cyber-security authority when aware of use of provider systems to commit covered offences; retain information relevant to investigation."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art.6",
+        "text": "Upon notice by security organs of unlawful or harmful material or activity, remove the material, suspend or terminate the associated service, and provide necessary information to investigators or prosecutors on request."
+      }
+    ],
+    "supplemental": []
+  }
+})
+
+Object.assign(detailedLaws, {
+  "MU-ICTA-TD4-2025": {
+    "source": "https://www.icta.mu/documents/2025/12/TD_4_of_2025.pdf",
+    "scope": "Public mobile network and internet service licensees, not social media, game publishers or AI companions directly.",
+    "authority": "Information and Communication Technologies Authority",
+    "tierNote": "Under ICT Act s17(3); effective 1 December 2025. Initial measures due 10 December 2025; rollout plan within three months. No size tiers.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "§§4.6, 5.1–5.3",
+        "text": "Offer commercial plans incorporating child safety controls by design; clearly communicate measures and make plans available to new and existing customers without changing mobile numbers. Parent adoption voluntary."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§5.4–5.5",
+        "text": "Account for harmful content categories and adopt proportionate anti-circumvention measures."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§5.6.1",
+        "text": "By 10 December 2025 offer initial plans with network or third-party application controls, potentially filtering, app access control or time limits."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§5.6.2",
+        "text": "Submit medium and long-term rollout plan with timelines within three months."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§5.7",
+        "text": "Provide usable parental controls on mobile devices and home routers over time; periodically improve offerings."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§5.8",
+        "text": "File quarterly reports on activation, improvements and complaints; cooperate with ICTA compliance audits."
+      }
+    ],
+    "supplemental": []
+  },
+  "ET-HATE-1185-2020": {
+    "source": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1185-2012.pdf",
+    "scope": "Social media service enterprises under Art.8; content duties concern hate speech and disinformation as defined by the law.",
+    "authority": "Ethiopian Broadcast Authority as originally named; Council of Ministers",
+    "tierNote": "Art.10 effective on Gazette publication. Art.8 English translation uses “should” for provider obligations; no provider-size tiers or separate games/companion measures identified.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art.8(1)",
+        "text": "Make efforts to prevent the circulation of hate speech and disinformation through the service."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art.8(2)",
+        "text": "Act within 24 hours of notification to remove or stop the circulation of covered content."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art.8(3)",
+        "text": "Maintain policies and procedures to meet the two preceding duties."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art.8(4), (7)",
+        "text": "The regulator is tasked with public compliance reporting and the Council of Ministers may issue detailed implementing rules."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://justice.gov.et/am/law/hate-speech-and-disinformation-prevention-and-suppression-proclamation/"
+      }
+    ]
+  },
+  "MW-ETCA-33-2016": {
+    "source": "https://www.mwcert.mw/storage/2023/01/Electronic-Transactions-Cybersecurity-Act-2016.pdf",
+    "scope": "Broad electronic communications intermediaries including hosts, caching and conduits, not a dedicated youth-safety platform statute.",
+    "authority": "Malawi Communications Regulatory Authority",
+    "tierNote": "Part IV distinguishes transmission, caching and hosting. Revised edition records commencement 1 June 2017 under Government Notice 25/2017. Current amendments not certified.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "s25(1)–(2)",
+        "text": "Conditional intermediary immunity for transmission not initiated by provider and no actual or constructive knowledge; no general monitoring requirement under this section; obey laws and lawful orders."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s25(3)–(4)",
+        "text": "On knowledge of liability-producing material, promptly remove it from systems under control and stop related services; good-faith acts protected."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ss26–27",
+        "text": "Conduit and caching immunities depend on covered conditions concerning transmission and storage; caching must act promptly upon learning source removal or disabling."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ss28–30",
+        "text": "Separate host liability and notice-and-takedown framework applies; exact latest consolidated procedures require verification."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://macra.mw/download/35/others/252699/e-transactions-act-2016.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://media.malawilii.org/media/legislation/11995/source_file/9c736ff4bfd58fb2/2016-33.pdf"
+      }
+    ]
+  }
+})
+
+Object.assign(detailedLaws, {
+  "IT-VSP-208-2021": {
+    "source": "https://www.gazzettaufficiale.it/eli/gu/2021/12/10/293/so/44/sg/pdf",
+    "scope": "VSPs subject to Italian jurisdiction; other EU VSP cooperation where appropriate.",
+    "authority": "AGCOM",
+    "tierNote": "Decree Nov8 published Dec10 2021; current status confirmed by AGCOM 2025 implementing decision. Exact consolidated amendments separately checked.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts41–42",
+        "text": "Protect children from harmful audiovisual content and public from specified incitement/illegal material."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art42(7)",
+        "text": "Use suitable terms, reporting and feedback, age verification, parental controls, content assessment and dispute mechanisms where appropriate; restrict commercial reuse of child protective data."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts41–42",
+        "text": "Apply advertising safeguards and cooperate in relevant cross-border regulator process; keep reporting mechanisms accessible to Italian users where prescribed."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.agcom.it/sites/default/files/media/allegato/2025/Allegato%20B%20-%20delibera%2096-25-CONS.pdf"
+      }
+    ]
+  },
+  "IT-AGE-96-25-CONS": {
+    "source": "https://www.agcom.it/provvedimenti/delibera-96-25-cons",
+    "scope": "Websites and video-sharing platforms distributing adult sexual content in Italy; not general under18 social ban.",
+    "authority": "AGCOM",
+    "tierNote": "Law159 Nov13 2023 added Art13-bis; decision approved Apr8 2025. List published Oct31 2025; non-Italy EU providers covered per official Feb1 2026 deadline.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art13-bis / Decision96 AnnexA",
+        "text": "Verify users are adults before providing covered content; privacy preserving independent third party supplies age proof, not complete identity to platform."
+      },
+      {
+        "sector": "Social media",
+        "provision": "AnnexA requirements",
+        "text": "Systems must be proportionate, effective and accurate, secure, accessible, non-discriminatory, minimize data and provide clear user information and complaints."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art13-bis enforcement",
+        "text": "AGCOM may issue notice to comply within 20 days, sanctions up to prescribed limit, then order blocking if noncompliance continues."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.agcom.it/sites/default/files/media/allegato/2025/Allegato%20A%20-%20delibera%2096-25-CONS.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.agcom.it/node/45654/printable/print"
+      }
+    ]
+  },
+  "IT-GAME-CLASS-74-19": {
+    "source": "https://www.agcom.it/sites/default/files/migration/attachment/Allegato%2017-4-2019_0.pdf",
+    "scope": "Video games distributed through any enabling communication means; distinct age classification, not all commercial game mechanics.",
+    "authority": "AGCOM",
+    "tierNote": "Adopted March6 2019 under Decree203/2017 Art10. PEGI recognized as equivalent game classification route; exact subsequent amendment/commencement check open.",
+    "points": [
+      {
+        "sector": "Video games",
+        "provision": "Arts1–3",
+        "text": "Classify covered games by age suitability and content descriptors under unified classification principles."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Game classification chapter",
+        "text": "Use prescribed age and content labels; recognize classification systems satisfying equivalence including PEGI. Provide users age-suitability information for covered games."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Technical safeguards",
+        "text": "Appropriate measures for preventing children from normally accessing prohibited material where law requires; no categorical loot-box prohibition inferred."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.agcom.it/provvedimenti/delibera-74-19-cons"
+      }
+    ]
+  },
+  "IT-AI-132-2025": {
+    "source": "https://www.gazzettaufficiale.it/eli/id/2025/09/25/25G00143/SG",
+    "scope": "AI systems/models and sector-specific functions; access provisions can cover companions but no separate dedicated companion act.",
+    "authority": "National competent AI authorities and sectoral authorities",
+    "tierNote": "Law signed Sept23, published Sept25, effective Oct10 2025. National complement to EU AI Act, not replacement risk tiers.",
+    "points": [
+      {
+        "sector": "AI companions",
+        "provision": "Art4(3)–(4)",
+        "text": "AI access by children under14 and resulting data processing require parental consent. Ages14–17 can consent to related processing if information is accessible and comprehensible; not merely generic privacy law."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art3",
+        "text": "Develop/deploy AI consistently with fundamental rights, transparency, proportionality, security, accuracy, nondiscrimination and sustainability; lifecycle cybersecurity and specific risk-based controls."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art4",
+        "text": "Provide clear user information on risks and right to object to authorized data processing; observe lawful, fair and transparent processing."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Sector-specific provisions",
+        "text": "Law allocates governance and sector-specific requirements; medical, work, professional and judicial provisions distinct from general AI Act requirements; detailed articles await fuller review."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.gazzettaufficiale.it/eli/gu/2025/09/25/223/sg/pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=25G00143&art.dataPubblicazioneGazzetta=2025-09-25&art.flagTipoArticolo=0&art.idArticolo=4&art.idGruppo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1"
+      }
+    ]
+  },
+  "ES-VSP-13-2022": {
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-11311",
+    "scope": "VSPs subject to Spanish jurisdiction, non-TV functions.",
+    "authority": "CNMC / other competent bodies",
+    "tierNote": "Law July7 2022, consolidated Oct3 2026 edition. Appropriate measures proportionate to content/risks/size, heightened for most harmful content.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts88–89",
+        "text": "Protect minors from harmful material and public from specified illegal content; incorporate restrictions into terms, provide reporting/feedback, content classification, age verification and parental controls."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art89(e)",
+        "text": "Age verification for harmful material must block minors from most harmful audiovisual content."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts89–91",
+        "text": "Facilitate alternative dispute resolution; comply with applicable advertising disclosures/restrictions; no commercial processing of child data gathered for safeguards."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Commercial communications",
+        "text": "Gambling/betting ads only under prescribed relevant account/channel conditions, available underage access controls and responsible-gambling messaging; not blanket game monetization regulation."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.boe.es/buscar/pdf/2022/BOE-A-2022-11311-consolidado.pdf"
+      }
+    ]
+  },
+  "ES-MINOR-DIGITAL-121-52": {
+    "source": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-52-1.PDF",
+    "scope": "Digital device manufacturers, covered digital service access/reward mechanics and broader child safeguards.",
+    "authority": "Spanish government / relevant consumer authorities",
+    "tierNote": "Official initial bill published April2025; return amendment vote Sep10 2025, amendments Dec12 2025. No promulgation verified; summaries original proposal, amendments not assumed adopted.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art4",
+        "text": "Device manufacturers warn of risks and provide built-in free parental controls capable of limiting harmful applications/services/content, activated by default upon initial setup."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art5",
+        "text": "Prohibit minors accessing/activating paid random reward mechanisms in video games involving real-money purchase or indirectly purchased virtual currency, where rewards can be exchanged for cash or virtual objects; narrow future regulatory exceptions possible."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Final provisions",
+        "text": "Strengthen consumer protection and digital safety education; proposal contains linked criminal/legal amendments whose final form remains under legislative consideration."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.congreso.es/es/proyectos-de-ley?_iniciativas_id=121%2F000052&_iniciativas_legislatura=XV&_iniciativas_mode=mostrarDetalle&p_p_id=iniciativas&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-52-4.PDF"
+      }
+    ]
+  },
+  "AT-VSP-AMDG": {
+    "source": "https://ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001412",
+    "scope": "VSPs established in Austrian jurisdiction; not TV-only.",
+    "authority": "KommAustria",
+    "tierNote": "Current legal register version Dec26 2026. 2020 VSP reform; exact original commencement date unverified. Risk proportionality with strict age verification for particularly harmful content.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§54d",
+        "text": "Protect minors from developmentally harmful content and public from specified illegal content including incitement and hate."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§54e",
+        "text": "Accessible user report system and feedback; promptly remove or block reported content if reasonable assessment yields clear justified suspicion of a listed offence."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§54e",
+        "text": "Provide ratings and parental control to prevent routine minor access to relevant material; effective age verification for particularly harmful content."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§54e and related provisions",
+        "text": "Terms, ad safeguards and dispute mechanisms; preserve applicable EU framework and proportionality."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001412&Paragraf=54e"
+      }
+    ]
+  },
+  "PL-VSP-1676-2021": {
+    "source": "https://api.sejm.gov.pl/eli/acts/DU/2021/1676/text.html",
+    "scope": "VSPs within Polish jurisdiction.",
+    "authority": "KRRiT",
+    "tierNote": "Act Aug11 2021; regulator confirmed implementation in annual report. Exact commencement check open. Proportionate safety measures.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts47l–n",
+        "text": "Notify/register qualifying service and provide accessible terms and required provider information."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts47o–p",
+        "text": "Prohibit specified hate and criminal material; harmful child content only with effective technical controls, classification and age safeguards."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts47q–u",
+        "text": "Implement advertising controls, reporting/removal processes, explanation and appeals/complaints."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art47w",
+        "text": "Promote media literacy and accessible information about rights/obligations."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Sanctions provision",
+        "text": "Regulator may impose financial penalty after failure to cease listed infringement within 14 days of notice; no case inferred."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://eli.gov.pl/api/acts/DU/2021/1676/text/O/D20211676.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.gov.pl/web/krrit/2021-rok"
+      }
+    ]
+  },
+  "PL-SOCIAL-UD492-2026": {
+    "source": "https://www.gov.pl/web/konsultacje/media-spolecznosciowe-od-15-roku-zycia-projekt-ustawy-skierowany-do-konsultacji",
+    "scope": "Covered risky online social services enabling social relations, communication/content sharing and risk features; excludes messaging and education platforms.",
+    "authority": "UKE President proposed supervisor",
+    "tierNote": "Government project register Oct27; consultation Nov23–Dec20 2026. No enactment; actual draft legislative process attachment not yet retrieved, official government detailed summary only.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Government draft summary",
+        "text": "Prohibit under15 accounts on covered risky social services; risk factors include stranger contact, profile-based recommender systems and excessive-use designs."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Government draft summary",
+        "text": "Require effective age verification, eIDAS digital wallet, dedicated mObywatel function or trusted approved alternative; protect privacy by limiting age evidence."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Government draft summary",
+        "text": "Proposed penalties up to 6% of annual global turnover; school digital hygiene, online harm and privacy education separate."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.gov.pl/web/premier/projekt-ustawy-o-minimalnym-wieku-dostepu-do-internetowych-serwisow-spolecznosciowych"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.gov.pl/web/cyfryzacja/media-spolecznosciowe-od-15-roku-zycia-projekt-ustawy-skierowany-do-konsultacji"
+      }
+    ]
+  },
+  "SV-DECR234-AI-2025": {
+    "source": "https://goldservice.com.sv/wp-content/uploads/2025/03/DECRETO-N-234-Ley-de-Fomento-a-Inteligencia-Artificial-y-Tecnologias-en-El-Salvador.pdf",
+    "scope": "Cross-sector AI developers, researchers, implementers, service providers and data participants, including generative AI; no dedicated AI-companion regime.",
+    "authority": "National AI Agency (ANIA), State Cybersecurity Agency (ACE) and applicable sector regulators",
+    "tierNote": "No statutory numerical risk tiers. Art. 17 requires risk-framework compliance only for systems handling legally confidential, reserved or personal data. Original law commenced eight days after 3 March 2025 gazette; amendment text still to be obtained.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Arts. 3, 5",
+        "text": "Apply fairness, transparency, responsibility, informed consent, data minimisation, inclusion and non-discrimination across covered AI activities."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 16",
+        "text": "Noncommercial, nonpublic projects using only openly available or proprietary data register to obtain statutory safeguards. Public-function or administratively supervised activities also comply with ACE and competent authority technical security rules."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 17",
+        "text": "ANIA establishes flexible risk assessment framework; compliance mandatory only for systems processing legally confidential, reserved or personal data."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 18",
+        "text": "Commercial AI or AI determining access to rights/services requires notification whether a decision is AI-made or AI-driven, comprehensible explanation and appeal to a competent human able to confirm, modify or revoke. Compliance is necessary for statutory safeguards."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 19",
+        "text": "Registered, technically compliant actors qualify for safeguards, including conditional experimental/sandbox and third-party misuse liability protections. Reasonable safety, ethics and operational efforts required for latter."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 20",
+        "text": "Developers design to ethical and technical standards; implementers ensure appropriate implementation and security; service providers maintain secure infrastructure; end users respect intended scope."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 22",
+        "text": "Personal data use complies with data protection law and issued technical rules under ANIA/ACE supervision."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 23, 25–26",
+        "text": "Respect intellectual property and applicable contractual rights; avoid unjustified restrictions on technology competition or reuse in circumstances governed by this law."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/6137"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/277EFC88-1C8D-4ACD-BE44-9DAFD64C6797.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.asamblea.gob.sv/leyes-y-decretos/decretos-por-anios/2025/0"
+      }
+    ]
+  },
+  "CU-DL35-2021": {
+    "source": "https://www.directoriocubano.info/wp-content/uploads/2021/08/goc-2021-o92-comprimido.pdf",
+    "scope": "Licensed public telecom and ICT network/service operators. State-controlled communications framework; not general social-media platform-specific safety regime.",
+    "authority": "Ministry of Communications / competent authorities",
+    "tierNote": "No online-platform tiers. Original gazette full text confirms publication and immediate commencement 17 August 2021.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art. 69",
+        "text": "Telecom/ICT operators and providers, coordinating with authorities, apply technical operating and supervision measures to minimise risks or interrupt services used for specified harmful or illegal transmissions, including false information, harassment, discrimination and public-order grounds."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 18(e), (k)–(n)",
+        "text": "Protect network communication secrecy, user privacy and infrastructure security; operate prompt complaint handling and provide authority-requested technical assistance and information, subject to law."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 68",
+        "text": "Detect and handle security incidents; maintain facilities for technical supervision and lawful interception and provide personnel, technical resources and authority-requested investigative information concerning illicit or harmful technology use."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 17–19",
+        "text": "Public services require applicable concessions or authorisations; providers may suspend service where permitted and failures may attract administrative measures in addition to other liability."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2021-o92.pdf"
+      }
+    ]
+  },
+  "EG-CYBER-175-2018": {
+    "source": "https://fra.gov.eg/wp-content/uploads/2025/01/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B1%D9%82%D9%85-175-%D9%84%D8%B3%D9%86%D8%A9-2018-%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-2018-08-14.pdf",
+    "scope": "ICT service providers, including those processing/storing information; judicial blocking orders. Not a comprehensive social-media safety or AI framework.",
+    "authority": "National Telecommunications Regulatory Authority and courts",
+    "tierNote": "Signed 14 Aug, official gazette issue dated 14 Aug; Art45 effective following publication. Current regulation and consolidated amendments not separately certified.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art2(1)",
+        "text": "Retain information system or IT logs for 180 consecutive days including user identification, controlled content and communications traffic/device data; secure confidentiality and disclose on competent judicial order."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art7",
+        "text": "Investigator may order blocking of criminal content threatening national security, national economy/security; submit to competent court within 24 hours. Provider must implement court orders."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art30",
+        "text": "Refusal to implement court blocking decision may lead to fine EGP500k–1m or imprisonment; aggravation and licence revocation under specified outcomes."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art2(2)",
+        "text": "Make prescribed provider identity, contact and service information accessible; additional information and technical assistance duties as prescribed."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.escc.gov.eg/assets/docs/law-175-2018.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://eg.andersen.com/wp-content/uploads/2025/06/Law-No.-175-of-2018-Concerning-Information-Technology-Crimes.pdf"
+      }
+    ]
+  },
+  "TM-INTERNET-159-2014": {
+    "source": "https://mejlis.gov.tm/single-law/182?lang=ru",
+    "scope": "Internet service operators, hosts, owners/admins of public internet access points and online game distribution; state control context is separate from platform-law evidence.",
+    "authority": "Internet service regulatory state bodies",
+    "tierNote": "Signed 20 Dec 2014; Art34 publication commencement. Actual consolidated parliament and state register Russian text; no risk tiers except age restrictions prescribed elsewhere.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts25,28",
+        "text": "Operators retain user/service data at least 12 months and provide on court or law enforcement request; child internet access in covered educational settings subject to content protection."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art29(1)",
+        "text": "Prohibit hidden insertions, technical techniques influencing children’s subconscious or harming health/development, including hidden functionality or bonuses giving access to material prohibited for children."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art29(2)",
+        "text": "Prohibit distribution to children of online computer/electronic games containing enumerated violent, sexual, terror-inducing or antisocial content."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art29(3)",
+        "text": "Internet operators and public access site owners/administrators enforce age restrictions on multiplayer online games through verifiable confirmation of user age."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.drg.gov.tm/ru/legislation/13/38"
+      }
+    ]
+  },
+  "KG-CHILD-185-2015-176-2023": {
+    "source": "https://cbd.minjust.gov.kg/111229/edition/1273540/ru",
+    "scope": "Communications operators providing children internet access, producers/distributors of information products. Official database metadata; verbatim consolidated text accessible via legal mirror.",
+    "authority": "Competent state authority",
+    "tierNote": "Law185 dated 21 July 2015; amendment176 dated 9 Aug 2023. Scope includes internet and computer programs, not blanket gaming-account age ban.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art3¹(1)",
+        "text": "Communication operators may provide children access to information via internet/telecommunications networks only using technical and software/hardware safeguards against information detrimental to health/development."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Definitions/Art3¹",
+        "text": "Computer programs and databases are included in information-product definition under amendment; child harmful information distribution restrictions apply where covered, not a verified standalone game rating or monetization duty."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://dalil.kg/ky/document/111229?edition=1273540&text=ru"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://cbd.minjust.gov.kg/112655/edition/35522/ru"
+      }
+    ]
+  },
+  "SY-CYBER-20-2022": {
+    "source": "https://ouruba.alwehda.gov.sy/?p=44408",
+    "scope": "Network access, hosting and application service providers under 2022 regime. Current post-transition legal continuity not independently verified.",
+    "authority": "Former regulatory authority and competent courts",
+    "tierNote": "Official state newspaper full law text, 18 April 2022; Art50 effective one month from issuance. Do not represent as current verified law.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts2–3",
+        "text": "Providers need standard licence and supply requested information to competent judiciary; access providers retain subscriber traffic data and provide optional user content/site filtering, not general monitoring."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art4",
+        "text": "Hosting providers retain traffic/content copy; modify/delete unlawfully known material, material subject to an entitled user request, or judicial decision within 24 hours of statutory trigger."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art5",
+        "text": "Application providers preserve exchanged content and identifying traffic records and meet security/technical standards; prominently display provider/manager identity and contact details."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art6",
+        "text": "Failure to retain information/content/traffic records under statutory duty attracts criminal liability."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://jamahir.alwehda.gov.sy/?p=77117"
+      }
+    ]
+  },
+  "BH-CYBER-60-2014": {
+    "source": "https://www.lloc.gov.bh/Legislation/HTM/K6014",
+    "scope": "Service-provider data preservation and evidence orders under cybercrime procedure; does not establish general platform content moderation obligations.",
+    "authority": "Public Prosecution and courts",
+    "tierNote": "Signed 30 Sep 2014; Art24 commencement month after publication, gazette date not checked.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Art14",
+        "text": "Judicial authority may order service-provider preservation of traffic data related to offence and sufficient disclosure to identify provider and transmission route under specified criminal-procedure grounds."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art15",
+        "text": "Public Prosecution may issue reasoned search/access order for connected information systems and stored data under law."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.lloc.gov.bh/Legislation/HTM/RTCRA1717"
+      }
+    ]
+  }
+})
+
+Object.assign(detailedLaws, {
+  "GR-VSP-4779-2021": {
+    "source": "https://api.et.gr/apiLAW/1/2021/4779/pdf",
+    "scope": "Greek-jurisdiction VSPs; social media included only insofar as covered audiovisual functionality.",
+    "authority": "National Council for Radio and Television (ESR)",
+    "tierNote": "Official Gazette 27 Feb20 2021. Risk-proportionate safeguards; strictest controls for highest-harm content.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts2,31",
+        "text": "Determine jurisdiction and maintain current provider information for regulator list."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art32(1)–(3)",
+        "text": "Protect minors from harmful video and ads, public from specified hate/incitement/illegal content; apply advertising safeguards and clearly disclose known commercial content."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art32(5)–(6)",
+        "text": "Implement safeguards in terms, commercial-content declarations, accessible report and feedback, age verification, ratings, parental control, complaints and literacy as appropriate. Apply strictest access controls to most harmful content."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art32(7)–(10)",
+        "text": "Prohibit commercial use of minor data collected via protection systems; submit required information to ESR including complaint categories. ESR can inspect and impose sanctions under Art36."
+      }
+    ],
+    "supplemental": []
+  },
+  "GR-SOCIAL-5350-2026": {
+    "source": "https://api.et.gr/apiLAW/1/2026/5350/pdf",
+    "scope": "Online social-network services provided by online platforms; no ordinary game prohibition.",
+    "authority": "ESR and Data Protection Authority; DSA coordination",
+    "tierNote": "Published Oct26 2026 Gazette177. Binding but not commenced at Dec27 cutoff. Effective Jan1 2027; automatically ceases upon corresponding EU regulation.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art4 / new Art4A(1)",
+        "text": "Prohibit access to online social networking services by persons under15. Age proof may use state digital-document or KidsWallet functions, neither mandatory sole method."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art4 / Art4A(2)",
+        "text": "For application, January1 deemed birthday for all persons born in the same calendar year."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art5",
+        "text": "ESR and Data Protection Authority supervise age rule using specified existing DSA implementing powers; ministry explains provider age verification responsibility and possible DSA sanctions."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art6",
+        "text": "Commences Jan1 2027; automatically expires when equivalent EU regulation is established."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.moh.gov.gr/articles/ministry/grafeio-typoy/press-releases/14881-yperpshfi-sthke--to-nomosxe-dio-gia-thn-prostasi-a-twn-anhli-kwn-sta-me-sa-koinwnikh-s-dikty-wshs"
+      }
+    ]
+  },
+  "PT-VSP-74-2020": {
+    "source": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2007-34561375-149404994",
+    "scope": "VSP providers in Portuguese jurisdiction; exclude TV-only.",
+    "authority": "ERC",
+    "tierNote": "Official consolidated ChVI-A effective Feb17 2021; provider registration implementing order Jan1 2022.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts69-A/B",
+        "text": "Protect children from developmental harm and public from specified prohibited content; apply regulated commercial communication rules."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art69-C",
+        "text": "Enforce relevant terms, allow ad declarations, reporting/ratings and outcome feedback, age verification, parental control, complaints and media-literacy tools."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Personal-data amendment",
+        "text": "Do not commercially process child data collected through safeguarding age/parental controls."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Regulatory Decree7/2021",
+        "text": "Register qualifying VSPs with provider identity, platform designation, responsible individuals, establishment and contact information."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://diariodarepublica.pt/dr/detalhe/lei/74-2020-148963298"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/1999-175504239"
+      }
+    ]
+  },
+  "PT-CHILD-DIGITAL-398-2026": {
+    "source": "https://app.parlamento.pt/webutils/docs/doc.pdf?Inline=true&fich=55e6d2f3-1519-4120-8c31-a4056a9509fd.docx&path=effQ8LlsUxFfUEOBQ0vksWyVrrpwRA4DQlt6D%2FZo0aAOlAGoi5wwp79ZZdh34xpHGnl%2BQoWwhDjSDZHV%2BmCeL41jomz9q1FuvS1PFB00WbG3UaeTk%2B5uy4XCpfDQgEk%2Bw%2BGu95BB%2BHndk2Fn40GFOcUVXRQ2znpHTL6IfACx0dC%2Fr5X4B1o8pkEDPGZRfMHPJUxdmJyvRm92AF5k7sL%2FKLsh0DSQTwsaFsk10cdgjRTzJJLfCAzQ38qxZqB%2FPd3b0MkU%2FgbYK5IWL1MGIYO5oewhYjNI0WG6IVDv2D1KTUeO4NkJUgSDXIaoQkFRi8ZzxsJSEGSOPyLheDm9LMLjW%2BUD%2FpQz0PY0I7Rz5vQQNy8%3D",
+    "scope": "Social, online gaming/betting, image/video, hosting, communication and app stores or other harmful services; educational/informational exceptions.",
+    "authority": "ANACOM / CNPD proposed",
+    "tierNote": "Consultation listed Feb4 2026; approved in general Feb12, specialty committee hearings May. No final enactment verified. Under13 barred, 13–15 verified consent, autonomous 16+.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts5–8",
+        "text": "Age proof for covered residents; no self-declaration, secure privacy-preserving methods including digital mobile key/suitable equivalents, fraud resistance and interoperable credentials. Under13 no access; ages13–15 informed assent and verified revocable parental permission."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art6",
+        "text": "Child/parent dashboard for time limits, risky contact monitoring, privacy controls and regular usage feedback."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts9–10",
+        "text": "High-risk content providers block child access; child accounts private, unsearchable, safe nonaddictive recommendations and hidden social metrics by default."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts11–12",
+        "text": "For under16 disable autoplay, infinite scroll, usage-prolonging gamification, nonessential notices and fake image/video tools. Detect suspicious contacts, block specified harmful messages, prioritize child reports within24h."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Arts2,5,11",
+        "text": "Online games expressly covered, with educational carveouts. Loot boxes or equivalent features prohibited in under16 accounts."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts13–15",
+        "text": "ANACOM/CNPD oversight, possible independent audits, 60-day reports upon request, proposed fines and service restriction/delisting; not binding yet."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356058"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.parlamento.pt/Cidadania/Paginas/08_ContributosIniciativasII.aspx?ID_Ini=650"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/01/054/2026-02-12/2"
+      }
+    ]
+  },
+  "CZ-VSP-242-2022": {
+    "source": "https://rrtv.gov.cz/cz/static/o-rade/otazky-a-odpovedi/sluzby-platforem-pro-sdileni-videonahravek.htm",
+    "scope": "Public VSP service functions, no editorial responsibility; ordinary hosting/noncommercial private sites not automatically covered.",
+    "authority": "RRTV",
+    "tierNote": "Act Aug10, regulator annual report says effective Sep15 2022; proportional measures.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§6(2)",
+        "text": "Notify regulator at least fifteen days before providing covered service."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§7",
+        "text": "Protect minors against harmful material through age verification or other technical safeguards; protect public from specified hate and criminal content."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§7–8",
+        "text": "Use appropriate service terms, reporting/feedback, parental controls, complaints, advertising and literacy tools."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§§10–11",
+        "text": "Regulator can demand remediation and set deadline; adequate remedy avoids infringement proceedings, otherwise fines authorized."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.rrtv.gov.cz/cz/files/pdf/Informace_pro_poskytovatele_AVMSnV_a_sluzeb_platforem_pro_sdileni_videonahravek_v_souvislosti_s_overovanim_veku_uzivatelu_sluzeb.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://rrtv.gov.cz/cz/files/zpravy/VZ2022.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.zakonyprolidi.cz/cs/2022-242"
+      }
+    ]
+  },
+  "HU-VSP-CVIII-2020": {
+    "source": "https://nmhh.hu/document/213838/act_cviii_of_2001.pdf",
+    "scope": "Commercial video-sharing platforms subject to Hungarian jurisdiction, not all general digital services.",
+    "authority": "NMHH",
+    "tierNote": "Rules effective June12 2020, regulator current page confirms; original English translation Aug2020. Proportionate measures by nature, size, harm.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§15/C",
+        "text": "Register with NMHH; registration infringements sanctionable."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§15/D",
+        "text": "Protect children from harmful audiovisual material and public from specified hate, incitement and criminal content."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§15/E–G",
+        "text": "Incorporate precautions into terms, accessible complaints/reporting and user feedback, advertising rules, genuine-age-based effective age verification and parental controls. No unlawful ex-ante filtering."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§15/I and following",
+        "text": "Regulator reviews safeguards and can impose sanctions under specified conditions. Actual provider-level decisions not yet checked."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://english.nmhh.hu/video-sharing-platforms"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://nmhh.hu/cikk/212898/Tajekoztato_a_videomegosztoplatformszolgaltatokra_vonatkozo_2020_junius_12_napjatol_hatalyos_torvenyi_rendelkezesekrol"
+      }
+    ]
+  }
+})
+
+Object.assign(detailedLaws, {
+  "NG-NITDA-COP-2022": {
+    "source": "https://nitda.gov.ng/documents/code-of-practice-for-interactive-computer-service-platforms-and",
+    "scope": "Interactive computer service platforms and internet intermediaries explicitly including gaming platforms; users resident in Nigeria.",
+    "authority": "NITDA, NCC and NBC",
+    "tierNote": "Final signed version defines large platforms as over 1 million registered Nigerian users, with possible agency designation of smaller services. Code cites NITDA Act s6, says noncompliance is breach of three enabling Acts; regulator catalogue calls it a guideline. Distinguish from draft 100k threshold; no automatic category change.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Part I §§1–4",
+        "text": "Respond promptly to court orders; confirm government unlawful-content notices and remove within 48 hours, user notices as soon as practicable; covered non-consensual intimate content or abusive deepfake complaints within 48 hours."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Part II §§2–4",
+        "text": "Ensure terms prohibit specified harmful conduct; label, redact, censor or control access to prevent child viewing inappropriate material. Assess notified content risks and mitigate harm."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Part II §§5–9",
+        "text": "Preserve removed material and former-user records as required by law; label removals with reasons and tell users about rule updates."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Part II §10",
+        "text": "File annual compliance report with NITDA covering removals, account closures, reuploads, complaints, child/adult protection and misinformation."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Part III §§1–6",
+        "text": "Large platforms: Nigerian incorporation and physical address; liaison officer; human review of automated tools; explain ad targeting on request."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Definitions and Parts I–III",
+        "text": "Gaming platforms expressly fall in interactive service platform definition; corresponding content, child access and risk duties apply. No separate loot-box limits in this code."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Part IV",
+        "text": "Remove court-declared prohibited content within the time specified by court."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://nitda.gov.ng/wp-content/uploads/2022/10/APPROVED-NITDA-CODE-OF-PRACTIVE-FOR-INTERACTIVE-COMPUTER-SERVICE-PLATFORMS-INTERNET-INTERMEDIARIES-2022-002.pdf"
+      }
+    ]
+  },
+  "GH-CYBER-1038-2020": {
+    "source": "https://csa.gov.gh/resources/cybersecurity_Act_2020%28Act_1038%29.pdf",
+    "scope": "Online service, blog, internet and bulletin-board operators under s64; broader cybersecurity service and communication providers under separate provisions.",
+    "authority": "Cyber Security Authority; courts",
+    "tierNote": "Signed and Gazette notified 29 Dec 2020; CSA operational from Oct 2021. No separate platform size or age-access tier verified.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "s64(1)–(2)",
+        "text": "Online service owners or operators must not assist unlawful child solicitation or permit their service to facilitate covered abuse. Criminal offence; not a standalone general monitoring, reporting or moderation regime."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ss62–63, 65–66",
+        "text": "Prohibits specified child abuse material, grooming, cyberstalking and sexual extortion; these are offences, not automatically platform duties."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s59",
+        "text": "Authority establishes and enforces cybersecurity standards; breaches may incur administrative penalties. This is broader cybersecurity regulation, not a dedicated social network or game law."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.csa.gov.gh/ncsam_train_ended.php"
+      }
+    ]
+  }
+})
+
+Object.assign(detailedLaws, {
+  "RO-VSP-504-190-2022": {
+    "source": "https://media.cna.ro/TABEL_Proiect_de_Decizie_VSP_sedinta_17_02_2026_Adoptare_fd768929b2.pdf",
+    "scope": "VSPs in Romanian jurisdiction; distinguish editorial media channels and individual creators.",
+    "authority": "National Audiovisual Council (CNA)",
+    "tierNote": "2022 Law190 introduced VSP protections. Official CNA table compares current law with implementing rule voted Feb24 2026; final signed decision and Gazette commencement not located. VSP duties in current statute distinguished from draft supplementary procedures.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts42⁵–42⁶",
+        "text": "Qualifying Romanian jurisdiction providers are subject to notification/list and CNA oversight rules."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts42⁷–42⁹",
+        "text": "Take appropriate protection measures for children/public and advertising; implement prescribed Council requests promptly, no later than 48 hours under Art42⁹(8)."
+      },
+      {
+        "sector": "Social media",
+        "provision": "2026 implementation decision (approved)",
+        "text": "CNA approved implementing notification, safeguards and content-restriction procedures Feb24; final publication and precise operative requirements remain unverified."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.cna.ro/a-extras-din-procesul-verbal-al-sedintelor-de-marti-24-februarie-2026-si-miercuri-25-februarie-2026-orele-1000-qzcu4i5t8nt78lx1yaqoxqmw/"
+      }
+    ]
+  },
+  "RO-ONLINE-MAJORITY-L190-2025": {
+    "source": "https://www.senat.ro/legis/PDF/2025/25L190FS.pdf?nocache=true",
+    "scope": "Broad online services including social media, streaming, e-commerce, online games, banking and mobile apps; education exemption.",
+    "authority": "ANCOM proposed",
+    "tierNote": "Senate adopted Oct6 2025 121–0, 5 abstained per official docket; Chamber Oct13, latest Feb9 2026 committee opinion. Government favorable Oct27 2025. Not enacted.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art2",
+        "text": "Under16 access and personal accounts require verified parental consent; online adulthood at16; parental suspension/deletion and restriction rights."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts3–4",
+        "text": "Apply proportional safety-by-design interfaces, filters and content adaptation for known minor users. No profiling-based ads to minors; age estimation and privacy-preserving validation permitted, no obligation to collect additional data solely for Art4."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art5",
+        "text": "Label content by age and request verified parental permission for existing accounts within180 days of publication. Require effective filters/identity mechanisms for age-restricted material."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art2",
+        "text": "Online games expressly part of broad online-service definition; age/parental and content protections extend to covered game services, not separate loot-box ban."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts6–7",
+        "text": "ANCOM oversight and reporting; proposed national-turnover fines of 0.1–0.2% or 0.2–0.4% for prescribed violations, repeated infringements allow activity suspension. No sanctions while still draft."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.senat.ro/legis/lista.aspx?an_cls=2025&nr_cls=L190"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.senat.ro/StiriSenatDetaliu.aspx?ID=B8150020-EBB0-4B0D-A406-EC7C33F1258C"
+      }
+    ]
+  },
+  "SK-VSP-264-2022": {
+    "source": "https://static.slov-lex.sk/static/SK/ZZ/2022/264/vyhlasene_znenie.print.html",
+    "scope": "Video-sharing service providers in Slovak jurisdiction; separate broad DSA rules not duplicated.",
+    "authority": "Council for Media Services",
+    "tierNote": "2022 Act with 2026 consolidated versions; exact original promulgation/effective day not independently extracted. Apply feasible, proportionate measures.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§47",
+        "text": "Provide required public service identity information and annual user counts to regulator by Jan31 for January1 data."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§48",
+        "text": "Protect minors from harmful audiovisual content and public from specified illegal hate and criminal content; address third-party advertising appropriately."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§49",
+        "text": "As appropriate implement terms, user declarations of advertising, report/flag and feedback, rating, complaint, literacy, parental control and age verification. Do not impose unlawful upload filtering or commercial use of minor safety data."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§50",
+        "text": "Provide requested information about protective measures, including supplemental evidence for regulator evaluation."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§§51–52",
+        "text": "Apply commercial ad safeguards and disclose known ads; allow out-of-court dispute resolution or regulator settlement without impairing court rights."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2022/264/"
+      }
+    ]
+  },
+  "BG-VSP-109-2020": {
+    "source": "https://www.cem.bg/files/1763712645_zrt_21.11.2025.pdf",
+    "scope": "VSPs established/deemed established in Bulgaria; provider cases only, not broadcasting.",
+    "authority": "Council for Electronic Media (CEM)",
+    "tierNote": "Current consolidated Nov21 2025 confirms VSP amendments effective Dec22 2020. Measures proportionate to harm, rights and service size/nature.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art19г; Arts125р–125х",
+        "text": "Notify/register service subject to local jurisdiction and provide draft general terms for CEM review; regulator maintains provider list."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art19д(1)–(5)",
+        "text": "Protect minors from harmful video/ads and public from hate/incitement and specified illegal content; comply with advertising rules and disclose known advertising."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art19д(6)–(8)",
+        "text": "Take suitable risk-proportionate measures, including declaration, reporting/feedback, age verification, content ratings, parental controls, complaint handling and literacy. No unlawful prior control."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art19д(9)–(10)",
+        "text": "Do not commercially use minor data obtained through safeguards; provider terms subject to CEM conformity review and incorporate impartial out-of-court dispute resolution."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154572"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.cem.bg/files/1744017563_procedura_vpisvane_platformi.pdf"
+      }
+    ]
+  },
+  "HR-VSP-111-2021": {
+    "source": "https://narodne-novine.nn.hr/clanci/sluzbeni/2021_10_111_1942.html",
+    "scope": "VSPs in Croatian jurisdiction; not broadcast-only.",
+    "authority": "Council for Electronic Media / Agency for Electronic Media",
+    "tierNote": "Adopted Oct1 published Oct14 2021; Art108 effective eighth day following publication except unrelated provisions. Proportionate safeguards.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art95",
+        "text": "Qualifying providers subject to country-of-origin jurisdiction, register with regulator as required and maintain information; authority maintains list."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art96(1)–(6)",
+        "text": "Protect children against developmentally harmful videos/ads, public against specified incitement/hate and illegal content. Apply advertising requirements and clear disclosure."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art96(7)",
+        "text": "Include relevant terms, ad declarations, reporting/feedback, age verification, content rating, parental controls, complaint handling and media literacy."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art96(8)–(10)",
+        "text": "No commercial reuse of age-check/parental-control minor data. Regulator reviews effectiveness of measures."
+      }
+    ],
+    "supplemental": []
+  },
+  "IQ-GAME-REG-2025": {
+    "source": "https://cmc.iq/wp-content/uploads/2025/12/Regulation-of-electronic-games-1.pdf",
+    "scope": "Commercial/general developers, publishers, game operators, distribution/game platforms, relevant ISPs and tournament operators inside Iraq; social media and digital streaming platforms for game content under Art25. Primary platform-only enforcement scope.",
+    "authority": "Communications and Media Commission (CMC)",
+    "tierNote": "Child under13; minor under18. Age classes general, 12+,16+,18+ or equivalent. Art35 binding on both board approval and website publication; legal regularization 3 months from operative trigger. Board approval Dec16 2025, exact initial publication date not retrieved.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art25",
+        "text": "Social media/video/game streaming platforms active in Iraq must remove or block prohibited game broadcasts promptly on CMC request, provide age-rating controls and verify applicable local licences for monetized content creators."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art5",
+        "text": "Obtain prior CMC licence for developing/publishing/operating public or commercial games, game servers/distribution services and esports competitions within Iraq."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Arts13–15",
+        "text": "Age classify games, display ratings prominently before digital download/purchase or on packaging. Prohibit enumerated unlawful content, betting or gambling elements unless expressly licensed."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art19(1)–(2)",
+        "text": "Prevent cheating/manipulation and disclose fair-play rules; disclose real-money item/loot-box cost, nature and rare-item probabilities, and prohibit coercive or deceptive exploitative spending design, especially for minors."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art19(3)–(4), Art30",
+        "text": "Use lawful approved payment channels/currencies; publish clear refund/cancellation policy; comply with Central Bank AML controls and payment reporting."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art20",
+        "text": "Provide reporting for purchase, safety and harassment issues; enforce behaviour code fairly, enable muting, blocking, exiting chat and reporting."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art21(1)–(2)",
+        "text": "Take due care verifying ages and restricting unsuitable content; if detailed age checks unavailable, apply age-classification requirements to all. Require verifiable guardian consent for under-13 accounts."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art21(3)–(4)",
+        "text": "Accessible guardian controls for ratings, spending, play time and communication; highest privacy/security defaults for under18 accounts, voice/video chat only after explicit guardian consent and appropriate supervision. Child ads and parent dashboards under Art21(5)–(6)."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art28",
+        "text": "ISPs provide optional child-safe filters, avoid hosting unlicensed/prohibited game services and notify regulator/stop service on discovery; preserve net neutrality for legal games."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Arts31–35",
+        "text": "Enforcement includes warnings, IQD5m fines, licence withdrawal, sale/distribution bans or blocking; appeals within 15 days. Existing operators specified three-month legal regularization period."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://cmc.iq/?p=19474"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://cmc.iq/2024/01/23/%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9-%D8%B9%D8%A7%D9%85%D8%A9-%D8%AD%D9%88%D9%84-%D9%85%D8%B3%D9%88%D8%AF%D8%A9-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%AA%D9%86%D8%B8/"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://baghdadtoday.news/289213-.html"
+      }
+    ]
+  },
+  "KW-CITRA-73-2025": {
+    "source": "https://www.citra.gov.kw/sites/ar/Pages/DecisionsDetails.aspx?id=81",
+    "scope": "Licensed telecom/internet and content providers within network integration requirement; gateway content blocking, not comprehensive social media moderation obligation.",
+    "authority": "Communication and Information Technology Regulatory Authority (CITRA)",
+    "tierNote": "Decision issued 24 Apr 2025, Art6 applies from issuance and requires gazette publication; enables Art3(j), (sh) and Art53 of Law37/2014 as stated in decision.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Decision Arts2,4",
+        "text": "Licensed telecom/ISP and information/content providers connect their networks to CITRA gateway under specified privacy, technical and procedural standards."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art3",
+        "text": "CITRA verifies licensed providers take necessary technical steps to block materials, sites, programs or content contrary to Kuwait laws, public order or public morals."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts5–6",
+        "text": "On violation CITRA may apply Art64 Law37/2014 procedures; operative from issuance date."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.citra.gov.kw/sites/en/LawofCITRA/Law%20No.%2037-%202014.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.citra.gov.kw/sites/en/Pages/WebContentRequest.aspx?CatID=14"
+      }
+    ]
+  },
+  "TJ-CHILD-2196-2025": {
+    "source": "https://mmih.tj/Search/DocumentView?documentId=171033&secondLanguage=True",
+    "scope": "General child harmful information protection, age restricted information products; no detailed platform-specific duty or tier verified.",
+    "authority": "Government and relevant authorities",
+    "tierNote": "Official bilingual ADLIA current status and date exact. Lower chamber 7 May, Senate 1 Oct, signed 1 Oct. Implementing rules not retrieved.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Art5 amendment",
+        "text": "Government authority approves rules protecting children from information harming health or development."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art29¹",
+        "text": "Protection from harmful information including information products is carried out in the manner prescribed by Tajik legislation; includes products whose dissemination to children of certain ages is restricted/prohibited under law. Operative provider obligations require additional rules, not supplied here."
+      }
+    ],
+    "supplemental": []
+  }
+})
+
+Object.assign(detailedLaws, {
+  "VE-HATE-LAW-2017": {
+    "source": "https://www.asambleanacional.gob.ve/storage/documentos/leyes/ley-constitucional-contra-el-odio-por-la-convivencia-pacifica-y-la-tolerancia-20220215163238.pdf",
+    "scope": "Companies administering social networks and electronic media; broad state content restrictions and removal duties. Excludes broadcast-only obligations from this profile.",
+    "authority": "Competent state authorities under the law",
+    "tierNote": "No service risk tiers. Signed 8 November 2017; original Gazette 41.274 and corrected Gazette 41.276 dated 10 November. Final provision commences on publication.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art. 14",
+        "text": "Social network and electronic media administrators must prevent dissemination of war propaganda or messages inciting hatred, intolerance, discrimination or violence on specified grounds, including political and ideological grounds."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art. 14",
+        "text": "Legal entities administering social networks or electronic media must adopt appropriate preventive measures and immediately remove prohibited messages."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art. 22",
+        "text": "If the specified messages remain available six hours after publication, responsible legal entity faces a fine of 50,000–100,000 tax units and possible portal blocking, without prejudice to civil or criminal liability."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.alc.com.ve/wp-content/uploads/2024/09/ley-contra-el-odio-por-la-convivencia-pacifica-y-la-tolerancia.pdf"
+      }
+    ]
+  },
+  "BZ-CYBERCRIME-2020": {
+    "source": "https://agm.gov.bz/uploads/laws/63976d192f056_CAP_106.01_Cybercrime_Act.pdf",
+    "scope": "Public/private communications service providers and entities processing or storing data for communication services or users. General cybercrime law, not standalone social-platform age or gaming rules.",
+    "authority": "Supreme Court / Director of Public Prosecutions / Police",
+    "tierNote": "No risk tiers; official revised edition dates Act 32 of 2020 to 5 October 2020 and reflects law as at 31 December 2020.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Sec. 13",
+        "text": "Provider or user not deemed publisher or speaker of another provider’s or user’s information; good-faith voluntary restriction of objectionable material and provision of user blocking tools protected from liability."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Sec. 28",
+        "text": "Court may direct service provider or entity within domain-name server to remove or disable access to computer data when specified handling or access contravenes this Act or another law."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Sec. 14",
+        "text": "Keep subscriber traffic data from generation until 90 days after termination of customer service agreement; noncompliance is an offence, with fine of BZD20,000 and statutory imprisonment provision."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Secs. 19–20, 26",
+        "text": "Comply with judicial storage directions to retain specified data in Belize and provide to named police officer, and production orders requiring data or subscriber information."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Sec. 27",
+        "text": "Judicial expedited preservation orders may require data integrity preservation up to 90 days; case-specific extensions may reach one year."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Secs. 30–31",
+        "text": "Confidentiality restrictions apply to court-order details and related data subject to exceptions; lawful enforcement assistance protected from liability."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.nationalassembly.gov.bz/wp-content/uploads/2020/10/Act-No.-32-of-2020-Cybercrime.pdf"
+      }
+    ]
+  },
+  "NI-CYBERCRIME-1042": {
+    "source": "https://digesto.asamblea.gob.ni/consultas/util/pdf.php?rdd=SN1tt24fk8U%3D&type=rdd",
+    "scope": "Public/private providers of ICT-based communications, cybersecurity, processing or storage services. General criminal investigation and content controls, not blanket minor safety or game-specific requirements.",
+    "authority": "Criminal courts / Police / Public Ministry / TELCOR",
+    "tierNote": "No service tiers. Art.48 commencement 60 days after original publication (29 Dec 2020 by calendar calculation); amendment signed 10 Sept 2024, effective on publication 12 Sept 2024.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Law 1219, Arts. 1–2 and revised Art. 30",
+        "text": "Expressly extends cybercrime scope to social networks and mobile apps and deliberately alarming false or distorted information; covers facilitators and domestic or extraterritorial offences. No standing proactive moderation duty inferred."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Law 1042 Art.39(8)",
+        "text": "Judiciary may make inaccessible or remove content of an information system accessed for criminal investigation."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 38–39(1), (2), (4)",
+        "text": "Provide immediately requested data under court order; preserve system integrity and traffic, connection, access or other investigative data for up to 90 days, renewable once for equal period; providers supply user data in possession/control."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 39(9)–(11)",
+        "text": "Court may order information about system operations or data protection, extraction or collection of data, and service-provider collection of user and real-time traffic data."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 41–42",
+        "text": "Judicial custodian and investigation participants protect integrity and confidentiality of entrusted information and restrict use to investigation."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 46 / TELCOR Agreement 001-2021",
+        "text": "TELCOR issued preservation rules for licensed telecom providers, requiring covered communications metadata retained 12 months from occurrence. Separate scope from general social-network providers."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://digesto.asamblea.gob.ni/consultas/util/pdf.php?rdd=v4ytzkvyBj4%3D&type=rdd"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://telcor.gob.ni/biblioteca/previewFile/id/11275/hash/297e469a8e6f0f7c4007510cf386ff1ce8aaabe2/key/798819457/"
+      }
+    ]
+  },
+  "SR-ELECTRONIC-TRANSACTIONS-2017": {
+    "source": "https://www.dna.sr/media/hkhjwvlu/sb_2017___86.pdf",
+    "scope": "Intermediaries and providers of electronic information services, and e-commerce providers under separate clause; no dedicated social-media child age restriction, video games or AI companion duties.",
+    "authority": "Ministries responsible for economic and legal affairs; Public Prosecutor; courts",
+    "tierNote": "No platform tiers. Law signed 24 September 2017; Staatsblad No.86 issued 5 October 2017; Art. 78 commences next day.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art. 44(1)",
+        "text": "After actual knowledge of electronic information potentially creating civil or criminal liability, intermediary/provider must promptly withdraw it from public access and secure the information in its systems."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art. 44(1)(b), (2)–(3)",
+        "text": "For criminal liability, notify Public Prosecutor of facts and known customer identity; good-faith acts under Art.44 protected against third-party liability. False reports causing unjustified removal can create liability for reporter."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art. 45",
+        "text": "Mere transmission-line provider protected from content liability without actual knowledge, subject to Art.44."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art. 46",
+        "text": "Intermediaries/providers must comply with conduct codes and service standards enacted by or pursuant to state decree."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art. 57",
+        "text": "E-commerce providers get conditional transmission/storage immunity subject to lack of origination, recipient/content selection or alteration, knowledge or prohibition. Remove/disable access following reasoned ministerial order or where illegality is apparent; broad public-order and security grounds apply."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 60",
+        "text": "Minister or designated body may order corrective action with financial coercive penalty, up to SRD500 daily and SRD100,000 total under original text."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.dna.sr/wetgeving/surinaamse-wetten/wetten-na-2005/wet-elektronisch-rechtsverkeer/"
+      }
+    ]
+  },
+  "BB-CYBERCRIME-BILL-2024": {
+    "source": "https://www.barbadosparliament.com/uploads/quick_link/0687a745528696da18a55d5845b16c66.PDF",
+    "scope": "Former draft general criminal offences and investigation rules; no enactment or present provider duty from this bill.",
+    "authority": "Proposed courts, police and prosecution authorities",
+    "tierNote": "No service risk tiers. Referred February 2024 and report published August 2024; not passed before January 2026 dissolution. No reintroduced bill recorded by official library through 24 October 2026.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Original bill Cl. 16–20",
+        "text": "Proposed child sexual exploitation, malicious communication and cyberbullying offences; original criminal offence text not general platform proactive moderation duty."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Original bill Cl. 26",
+        "text": "Would allow judge or magistrate to require service providers offering services in Barbados to produce subscriber data held or controlled; defined subscriber data excluded traffic/content data."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Original bill Cl. 27–28",
+        "text": "Would enable court-directed expedited traffic-data preservation/disclosure and data preservation/integrity orders up to 90 days."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Committee report",
+        "text": "Committee assessed freedom of expression, proportionality and oversight safeguards; original bill never passed by dissolution."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.barbadosparliament.com/bills/details/759"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://library.barbadosparliament-laws.com/jscreports.html"
+      }
+    ]
+  }
+})
+
+Object.assign(detailedLaws, {
+  "IL-INTERNET-ORDERS-2017": {
+    "source": "https://fs.knesset.gov.il/20/law/20_lsr_390328.pdf",
+    "scope": "Internet access providers, online search services and hosting services subject to targeted district-court orders, not general platform moderation duty.",
+    "authority": "District courts and authorized prosecutors",
+    "tierNote": "Knesset passed 17 July; Gazette2650 26 July; Art17 commencement two months after publication. Knesset register notes 2023 indirect amendment.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "ss2–3",
+        "text": "District court may order access restriction if essential to prevent continuation or exposure in Israel to specified crimes with required connection; court may also order search result restriction."
+      },
+      {
+        "sector": "Video games",
+        "provision": "ss1–2",
+        "text": "Specified offences include unlawful gambling, drug supply and child sexual material. Orders apply on statutory conditions; not a general loot-box prohibition."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s4",
+        "text": "Court may order hosting removal of site if stored on Israel server or controlled by person in Israel under statutory conditions."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ss5–8",
+        "text": "Order must be limited to what is necessary; procedural safeguards include affected-party participation and publication/appeal mechanisms as provided."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://main.knesset.gov.il/APPS/legislation/main/laws/2020878"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/hr-1/he/HumanRightsConvention_Core%20Document-2ndupdate-January2021-Final-7.2.21-Accessible.pdf"
+      }
+    ]
+  },
+  "NZ-FVPC-43-2021": {
+    "source": "https://www.legislation.govt.nz/act/public/2021/0043/latest/whole.html",
+    "scope": "Online content hosts controlling accessible online publications, including social media; prohibited/objectionable publications regime; games subject to principal classification law.",
+    "authority": "Department of Internal Affairs inspectors and Classification Office",
+    "tierNote": "Assent 2 November 2021; Part7A commenced 1 Feb 2022. No size/risk tiers. Distinguish host takedown duty from HDC safe harbour.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Principal Act ss119A,119C",
+        "text": "Inspector may issue take-down notice for publication classified objectionable or likely objectionable under interim classification; informal prior request not mandatory."
+      },
+      {
+        "sector": "Social media",
+        "provision": "ss119D–119E",
+        "text": "Host must remove or prevent public access to every controlled copy as soon as reasonably practicable and by specified required period. Notice may continue during classification processes; permanent on final objectionable classification."
+      },
+      {
+        "sector": "Social media",
+        "provision": "s4AA, Part7A",
+        "text": "HDC safe harbour ss23–25 does not apply to these processes; statutory review available, continue to comply where notice remains effective."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Principal Act classification regime",
+        "text": "Video games classified objectionable cannot legally be distributed; restricted games subject to classification restrictions. Unrestricted games generally exempt; no general universal game rating mandate."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Part7A offence provisions",
+        "text": "Failure to comply with a statutory notice can lead to enforcement and corporate fines up to NZD200,000 according to regulator guidance."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.legislation.govt.nz/act/public/1993/94/en/latest/sections/LMS637519/"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.dia.govt.nz/Countering-Violent-Extremism-Legislation-and-legal-process"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.classificationoffice.govt.nz/classification-info/what-we-classify/video-games/"
+      }
+    ]
+  }
+})
