@@ -1169,6 +1169,17 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         # Apply exact archive discovery date boundaries.
         yield from au_hansard
         return
+    from .np_notices import source as np_notice_source, listing as np_notice_list, detail as np_notice_detail, pdf_body as np_notice_pdf
+    if source.market == "np" and np_notice_source(source.url):
+        if detail and data.startswith(b"%PDF"):
+            yield from np_notice_pdf(url, pdf_text(data, source.market), listing_published, listing_title)
+            return
+        soup = BeautifulSoup(data, "html.parser")
+        out = np_notice_detail(url, soup, listing_published, listing_title) if detail else np_notice_list(url, soup, since, until)
+        if out is None:
+            raise ValueError("index_layout_changed")
+        yield from out
+        return
     from .np_verbatims import catalogue as verbatim_catalogue, key as verbatim_key, attachment as verbatim_attachment
     if source.market == "np" and verbatim_key(source.url):
         if not detail:

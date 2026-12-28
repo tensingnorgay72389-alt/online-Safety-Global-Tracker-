@@ -177,6 +177,10 @@ class SourceProgress:
     sweep: str | None = None
     seeded: bool = False
     visited: set = field(default_factory=set)
+    # Current sweep seeds and target links discovered through a current index.
+    # Older pending tasks remain durable and selectable after fresh discovery.
+    seeds: set = field(default_factory=set)
+    fresh_tasks: set = field(default_factory=set)
     documents: set = field(default_factory=set)
     forms: dict = field(default_factory=dict)
     errors: list = field(default_factory=list)
@@ -198,6 +202,8 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
             db.execute("""INSERT INTO sources(id,details,status) VALUES(?,?,'Pending')
                        ON CONFLICT(id) DO UPDATE SET details=excluded.details, status='Pending'""",
                        (source.id, json.dumps(asdict(source))))
+            progress.seeds.update(indexes)
+            progress.fresh_tasks.update(indexes)
             for page in indexes:
                 enqueue(db, source, page, "page")
                 db.execute("UPDATE tasks SET kind='page' WHERE source=? AND url=?", (source.id,page))
@@ -213,6 +219,10 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
             return 1
         return 0
     db.create_function('retrieval_priority',1,retrieval_priority,deterministic=True)
+    # These sets evolve during each slice, so do not declare their functions
+    # deterministic. Register on every continuation connection.
+    db.create_function('current_seed',1,lambda url:int(url in progress.seeds))
+    db.create_function('fresh_task',1,lambda url:int(url in progress.fresh_tasks))
     visited = progress.visited
     documents = progress.documents
     errors = progress.errors
@@ -231,8 +241,9 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
     prefer_pages = "lis.senate.go.th/link_menu051.php" in source.url or "/written-questions/questions" in source.url or "/ls/questions/questions-and-answers" in source.url or "/rs/questions/questions-and-answers" in source.url or "กระทู้ถามที่ตอบในราชกิจจานุเบกษา" in source.url or "mcst.go.kr/site/s_notice/press/" in source.url or "pipc.go.kr/np/default/agenda.do" in source.url or "pipc.go.kr/np/cop/bbs/" in source.url or "korea.kr/briefing/pressReleaseList.do" in source.url or "questions-statements-api.parliament.uk" in source.url or "itdb_shitsumon.nsf" in source.url.lower() or "/kousei/syuisyo/" in source.url or "itdb_kouhou.nsf" in source.url.lower() or "public-comment.e-gov.go.jp/pcm/list" in source.url or len(indexes)>1 or "congbao.chinhphu.vn/cong-bao.htm" in source.url
     while time.monotonic() < deadline:
         task = db.execute("""SELECT * FROM tasks WHERE source=? AND attempted<>?
-                          ORDER BY (url=?) DESC, CASE WHEN ? THEN (kind='page') ELSE 0 END DESC,
-                          (kind='doc' AND published<>'') DESC, (kind='page') DESC,
+                          ORDER BY (url=?) DESC, current_seed(url) DESC,
+                          CASE WHEN ? THEN (kind='page' AND fresh_task(url)) ELSE 0 END DESC,
+                          fresh_task(url) DESC, (kind='doc' AND published<>'') DESC, (kind='page') DESC,
                           CASE WHEN ? AND kind='doc' THEN retrieval_priority(title) ELSE 0 END DESC,
                           attempted, rowid LIMIT 1""",
                           (source.id, run, index, prefer_pages, 'lis.senate.go.th/link_menu051.php' in source.url or '/written-questions/questions' in source.url or '/ls/questions/' in source.url or '/rs/questions/' in source.url or 'mcst.go.kr/site/s_notice/press/' in source.url or 'pipc.go.kr/np/cop/bbs/' in source.url or 'korea.kr/briefing/pressReleaseList.do' in source.url or 'itdb_shitsumon.nsf' in source.url.lower() or '/kousei/syuisyo/' in source.url or 'public-comment.e-gov.go.jp/pcm/list' in source.url or 'sidof.segob.gob.mx/dof/sidof/notas' in source.url)).fetchone()
@@ -339,7 +350,12 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                             from .np_broadcaster import key as radio_bulk_key
                             form = 'detail_body' if task["kind"] == "doc" or radio_bulk_key(final) is not None or (final_url.hostname in ('pid.gov.pk','www.pid.gov.pk') and re.fullmatch(r'/site/press_detail/\d+',final_url.path)) else 'listing_body'
                         doc_id = save(db, source, link, title or task["title"] or source.institution,
-                                      timestamp, body, attempt=attempt, raw_published=raw, extraction_status=form)
+                                      timestamp, body, attempt=attempt, raw_published=raw, extraction_status=form,
+                                      # This collector only polls the official route inventory.
+                                      # "news" is also an official release channel, not the
+                                      # GNews secondary discovery classification.
+                                      quality="official_route_unverified_completeness",
+                                      text_policy="public_source_extraction")
                         documents.add(doc_id)
                         # Distinguish listing summaries from retrieved content. A
                         # detail body can still be partial; this is not full-text certification.
@@ -350,6 +366,10 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                     elif link not in visited:
                         # Follow undated indexes/details to discover a verifiable date.
                         if kind == "page" or publication(published, cutoff)[1] != "older":
+                            # Only rediscovery from a fresh parent promotes a
+                            # previously queued link into the current-priority lane.
+                            if url in progress.fresh_tasks:
+                                progress.fresh_tasks.add(link)
                             enqueue(db, source, link, kind, title, published)
                         else:
                             progress.outside = True

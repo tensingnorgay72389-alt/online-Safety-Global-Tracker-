@@ -192,10 +192,10 @@ function ExpandedLaw({ id }: {id:string}) {
   const d = detailedLaws[id]
   if (!d) return null
   return <section className="box expandedLaw">
-    <h2>Key obligations</h2><p><b>Scope:</b> {displayProse(d.scope)}</p>
+    <h2>{legalReviewDispositions[id]?.label || "Key obligations"}</h2>{legalReviewDispositions[id]&&<p>{displayPolicyText(legalReviewDispositions[id].note)}</p>}<p><b>Scope:</b> {displayProse(d.scope)}</p>
     <p><b>Risk tiers / differentiated applicability:</b> {displayTierNote(d.tierNote)}</p>
     <ol>{d.points.map((p,i)=><li key={i}><b>{p.sector} · {displayProse(p.provision)}</b><br/>{displayPolicyText(p.text)}</li>)}</ol>
-    <p><b>Authority:</b> {d.authority}</p><Source url={d.source} label="Official instrument"/>
+    <p><b>Authority:</b> {d.authority}</p><Source url={d.source} label={legalReviewDispositions[id] ? "Reviewed scope source" : "Official instrument"}/>
     {d.supplemental?.map(x=><p key={x.url}><Source url={x.url} label={x.title}/></p>)}
   </section>
 }

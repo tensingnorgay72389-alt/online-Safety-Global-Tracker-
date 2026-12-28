@@ -7,7 +7,7 @@ import sqlite3
 import tempfile
 import zlib
 from collections import Counter
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 from cryptography.fernet import Fernet
@@ -109,7 +109,8 @@ def news(db):
                 source = Source(market,"news",item["source"]["name"],item["url"])
                 db.execute("INSERT OR IGNORE INTO sources(id,details,status) VALUES(?,?,'Secondary lead')",
                            (source.id, json.dumps(vars(source))))
-                save(db, source, source.url, item["title"], stamp, content)
+                save(db, source, source.url, item["title"], stamp, content,
+                     quality="secondary_discovery", text_policy="discovery_excerpt_only")
     db.commit()
 
 
@@ -194,19 +195,49 @@ def public_collection_quality(gate):
                 regression_routes=len(gate["regressions"]),
                 collection_complete=False, zero_signal_claim_allowed=False)
 
-def pending(db, reviewed):
-    for row in db.execute("""SELECT p.id,p.market,p.content,d.url,d.published,d.observed,d.title,
-                          s.details,e.position FROM passages p JOIN evidence e ON p.id=e.passage
-                          JOIN documents d ON e.document=d.id JOIN origins o ON o.document=d.id
-                          JOIN sources s ON s.id=o.source GROUP BY p.id"""):
+def _review_priority(market, title, content):
+    title, content = title or "", content or ""
+    priority = 2 * bool(PRIORITY.search(title)) + bool(PRIORITY.search(content))
+    if (market == "kr" and KR_ONLINE_PRIORITY.search(title+" "+content)) or game_topics(title + " " + content, official_action=True):
+        return 3
+    return priority
+
+
+def pending(db, reviewed, *, cutoff=None):
+    """Keep the full review backlog, but surface the acquisition window first.
+
+    Choose a reproducible source when multiple documents contain the same
+    passage. A recent, primary-origin record takes precedence over a secondary
+    discovery lead in the same window. Older copies remain linked privately.
+    Use the actual sweep cutoff, not the day a reviewer later opens the archive.
+    """
+    if cutoff is None:
+        latest = db.execute("SELECT cutoff FROM sweeps ORDER BY started DESC,id DESC LIMIT 1").fetchone()
+        cutoff = datetime.fromisoformat(latest[0]) if latest else RUN_AT
+    start = (cutoff - timedelta(days=WEEKLY_LOOKBACK_DAYS)).date().isoformat()
+    through = cutoff.date().isoformat()
+    db.create_function("review_priority", 3, _review_priority, deterministic=True)
+    rows = db.execute("""WITH ranked AS (
+        SELECT e.passage,d.market,d.url,d.published,d.observed,d.title,s.details,e.position,
+          (d.published>=? AND d.published<=?) AS in_window,
+          ROW_NUMBER() OVER (PARTITION BY e.passage ORDER BY
+            (d.published>=? AND d.published<=?) DESC,
+            (COALESCE(s.status,'')<>'Secondary lead') DESC,
+            d.published DESC, d.url, s.id, e.position, d.id) AS rownum
+        FROM evidence e JOIN documents d ON e.document=d.id
+        JOIN origins o ON o.document=d.id JOIN sources s ON s.id=o.source
+      ) SELECT p.id,r.market,p.content,r.url,r.published,r.observed,r.title,r.details,r.position,
+          r.in_window,review_priority(r.market,r.title,p.content) AS priority
+        FROM ranked r JOIN passages p ON p.id=r.passage WHERE r.rownum=1
+        ORDER BY r.in_window DESC,priority DESC,r.published DESC,p.id""",
+        (start,through,start,through))
+    for row in rows:
         if row["id"] in reviewed:
             continue
         item = dict(row)
         details = json.loads(item.pop("details"))
-        item.update(kind=details["kind"], institution=details["institution"])
-        item["priority"] = 2 * bool(PRIORITY.search(item["title"])) + bool(PRIORITY.search(item["content"]))
-        if (item["market"]=="kr" and KR_ONLINE_PRIORITY.search(item["title"]+" "+item["content"])) or game_topics(item["title"] + " " + item["content"], official_action=True):
-            item["priority"] = 3
+        item.update(kind=details["kind"], institution=details["institution"],
+                    intake_window="current" if item.pop("in_window") else "backlog")
         yield item
 
 
@@ -224,12 +255,14 @@ def prepare(db):
         db.commit()
         sample.close()
     counts = Counter()
+    window_counts = Counter()
     work = PRIVATE / "pending.jsonl"
     with work.open("w") as out:
         for item in pending(db, reviewed):
             counts[item["market"]] += 1
+            window_counts[item["intake_window"]] += 1
             out.write(json.dumps(item, ensure_ascii=False) + "\n")
-    print(sum(counts.values()), "pending", dict(counts))
+    print(sum(counts.values()), "pending", dict(counts), "by review window", dict(window_counts))
 
 
 def validate(item, event):
