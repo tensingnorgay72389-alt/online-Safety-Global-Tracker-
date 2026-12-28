@@ -1,6 +1,6 @@
 import type { Actor, Item } from './model.ts'
 
-export const spectrumBands = ['Opposed', 'Neutral', 'Supportive', 'Mixed / conditional', 'Not classified'] as const
+export const spectrumBands = ['Strongly opposed', 'Opposed', 'Qualified opposition', 'Neutral', 'Qualified support', 'Supportive', 'Strongly supportive', 'Mixed / conditional', 'Not classified'] as const
 export type SpectrumBand = typeof spectrumBands[number]
 export type SpectrumProposition = { id: string; label: string; instrument: string; mode: 'instrument' | 'exact'; proposition: string; evidenceCount: number }
 export type SpectrumEvidence = { item: Item; band: SpectrumBand; url: string }
@@ -8,11 +8,21 @@ export type SpectrumRow = { actor: Actor; band: SpectrumBand; evidence: Spectrum
 const normalize = (s: string) => s.normalize('NFKC').trim().replace(/\s+/g, ' ').toLowerCase()
 const question = (e: Item) => /question|petition|procedural|roster/i.test(e.kind) || /^(?:question|request(?:s|ed)? explanation|procedural)/i.test(e.stance)
 const eligible = (e: Item, safe: (url: string) => boolean) => !!e.actor && !!e.proposition.trim() && !!e.stance.trim() && !question(e) && safe(e.url)
+const statementKey = (e: Item) => [e.actor, pkey(e), e.date, normalize(e.stance), e.statementKey || e.source || e.url].join('|')
+export const orderedSpectrumBandCount = 7
+export function spectrumSourceLabel(e: Item) {
+  return e.stanceEvidence === 'media-interview' ? 'Attributed media interview' :
+    e.stanceEvidence === 'media-report' ? 'Attributed media reporting' : e.stanceEvidence === 'official-transcript' ? 'Official parliamentary transcript' : 'Recorded source'
+}
 
 // Do not infer polarity from topic, party, office, sentiment, summaries or proximity.
 export function classifyExplicitStance(stance: string): SpectrumBand {
   const s = normalize(stance)
-  if (/^(?:mixed|ambivalent|conditional support|qualified support)\b/.test(s)) return 'Mixed / conditional'
+  if (/^(?:mixed|ambivalent|conditional support)\b/.test(s)) return 'Mixed / conditional'
+  if (/^(?:strongly supports?|strong support)\b/.test(s)) return 'Strongly supportive'
+  if (/^(?:strongly opposes?|strong opposition)\b/.test(s)) return 'Strongly opposed'
+  if (/^qualified support\b/.test(s)) return 'Qualified support'
+  if (/^qualified opposition\b/.test(s)) return 'Qualified opposition'
   if (/^(?:explicitly )?(?:neutral|no position|neither supports nor opposes)\b/.test(s) && !/no position/.test(s)) return 'Neutral'
   if (/^supports?\b/.test(s)) {
     if (/\b(?:but|provided that|conditional on|only if|with amendments|as amended|while opposing|opposes?|subject to)\b/.test(s)) return 'Mixed / conditional'
@@ -26,8 +36,8 @@ export function classifyExplicitStance(stance: string): SpectrumBand {
 // Support for a specific provision or amendment must not be promoted to whole-bill stance.
 export function instrumentStance(e: Item): SpectrumBand {
   const s = normalize(e.stance)
-  if (/^supports? (?:the )?(?:bill|passage|enactment|adoption)(?:\b|$)/.test(s)) return classifyExplicitStance(s)
-  if (/^opposes? (?:the )?(?:bill|passage|enactment|adoption)(?:\b|$)/.test(s)) return classifyExplicitStance(s)
+  if (/^(?:strongly )?supports? (?:the )?(?:bill|passage|enactment|adoption)(?:\b|$)/.test(s)) return classifyExplicitStance(s)
+  if (/^(?:strongly )?opposes? (?:the )?(?:bill|passage|enactment|adoption)(?:\b|$)/.test(s)) return classifyExplicitStance(s)
   if (/^(?:neutral (?:on|toward) (?:the )?bill|mixed (?:position|views) on (?:the )?bill|conditional support (?:for|of) (?:the )?bill)\b/.test(s)) return classifyExplicitStance(s)
   return 'Not classified'
 }
@@ -42,8 +52,10 @@ export function availablePropositions(items: Item[], actorIds: Set<string>, inst
     if (prior) prior.evidenceCount++
     else out.set(p.id, p)
   }
+  const seen = new Set<string>()
   for (const e of items) {
-    if (!actorIds.has(e.actor) || !eligible(e, safe)) continue
+    if (!actorIds.has(e.actor) || !eligible(e, safe) || seen.has(statementKey(e))) continue
+    seen.add(statementKey(e))
     if (classifyExplicitStance(e.stance) !== 'Not classified') add({
       id: pkey(e), mode: 'exact', label: e.proposition, proposition: e.proposition, instrument: positionInstrument(e), evidenceCount: 1,
     })
@@ -59,8 +71,10 @@ export function availablePropositions(items: Item[], actorIds: Set<string>, inst
 export function spectrumRows(actors: Actor[], items: Item[], selected: SpectrumProposition, safe: (url: string) => boolean): SpectrumRow[] {
   const eligibleActors = new Map(actors.map(a => [a.id, a]))
   const evidence = new Map<string, SpectrumEvidence[]>()
+  const seen = new Set<string>()
   for (const item of items) {
-    if (!eligibleActors.has(item.actor) || !eligible(item, safe)) continue
+    if (!eligibleActors.has(item.actor) || !eligible(item, safe) || seen.has(statementKey(item))) continue
+    seen.add(statementKey(item))
     if ((selected.mode === 'instrument' ? ikey(item) : pkey(item)) !== selected.id) continue
     const band = selected.mode === 'instrument' ? instrumentStance(item) : classifyExplicitStance(item.stance)
     if (band === 'Not classified') continue
@@ -72,7 +86,14 @@ export function spectrumRows(actors: Actor[], items: Item[], selected: SpectrumP
     const refs = (evidence.get(actor.id) || []).sort((a,b) => b.item.date.localeCompare(a.item.date))
     const bands = new Set(refs.map(x => x.band))
     // Do not erase a conflicting earlier recorded stance with a later one.
-    const band: SpectrumBand = bands.size > 1 ? 'Mixed / conditional' : refs[0]?.band || 'Not classified'
+    const supportive = ['Qualified support', 'Supportive', 'Strongly supportive']
+    const opposed = ['Qualified opposition', 'Opposed', 'Strongly opposed']
+    // Different strengths alone are not opposite positions. Keep the most cautious
+    // evidenced classification; contradictory directions stay mixed.
+    const band: SpectrumBand = bands.size <= 1 ? refs[0]?.band || 'Not classified' :
+      [...bands].every(b => supportive.includes(b)) ? supportive.find(b => bands.has(b as SpectrumBand)) as SpectrumBand :
+      [...bands].every(b => opposed.includes(b)) ? opposed.find(b => bands.has(b as SpectrumBand)) as SpectrumBand :
+      'Mixed / conditional'
     return {actor, band, evidence: refs}
   }).sort((a,b) => a.actor.name.localeCompare(b.actor.name))
 }

@@ -30,3 +30,13 @@ assert.equal(instrumentStance(event('x','A','Supports amendment')),'Not classifi
 assert.equal(instrumentStance(event('x','A','Supports stronger enforcement')),'Not classified')
 assert.ok(!options.some(p=>p.evidenceCount===0))
 console.log('Stakeholder spectrum tests passed')
+
+assert.equal(classifyExplicitStance('Strongly supports passage of the GUARD Act'),'Strongly supportive')
+assert.equal(classifyExplicitStance('Qualified support for age checks with privacy protections'),'Qualified support')
+assert.equal(classifyExplicitStance('Qualified opposition to blanket bans'),'Qualified opposition')
+assert.equal(classifyExplicitStance('Strongly opposes outright exclusion'),'Strongly opposed')
+assert.equal(classifyExplicitStance('Concerned about loot boxes'),'Not classified')
+const duplicate = {...records[0],id:'duplicate'}
+assert.equal(spectrumRows(actors,[...records,duplicate],whole,safe).find(x=>x.actor.id==='A')?.evidence.length,1)
+const varyingStrength = [event('s','A','Strongly supports bill'),event('q','A','Qualified support for provision')]
+assert.equal(spectrumRows(actors,varyingStrength,exact,safe).find(x=>x.actor.id==='A')?.band,'Qualified support')

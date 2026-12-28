@@ -7,7 +7,7 @@
 .spectrum-controls select{width:100%;min-width:0;max-width:100%;border:1px solid #b9c3cf;border-radius:5px;background:white;padding:.55rem;color:#26374a;font:inherit}
 .spectrum-proposition{border:1px solid #dce1e7;background:#f7f9fc;border-radius:6px;padding:.8rem;margin-bottom:1rem;overflow-wrap:anywhere}
 .spectrum-proposition p{margin:.3rem 0;font-size:.85rem}
-.spectrum-scale{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding-top:.7rem;position:relative}
+.spectrum-scale{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;padding-top:.7rem;position:relative}
 .spectrum-scale:before{content:"";position:absolute;inset:0 0 auto;height:7px;border-radius:4px;background:linear-gradient(90deg,#b84542,#dddfe1 50%,#247451)}
 .spectrum-bin{padding:.65rem .4rem;min-width:0;background:#fff;border:1px solid #d4dae2;border-radius:6px;text-align:center;color:var(--band);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:.3rem;font:inherit}
 .spectrum-bin.active,.spectrum-extra button[aria-pressed=true]{outline:2px solid var(--band);outline-offset:1px}
@@ -30,3 +30,5 @@
 @media(max-width:620px){.spectrum-focus-controls{grid-template-columns:1fr}}
 
 .spectrum-issue-preview{display:flex;gap:.3rem;flex-wrap:wrap;margin:.35rem 0 .05rem;font-size:.72rem;color:#46586b;font-weight:400}.spectrum-issue-preview>span{border:1px solid #dce1e7;background:#f7f9fc;padding:.2rem .35rem;border-radius:4px;overflow-wrap:anywhere}
+
+@media(max-width:620px){.spectrum-scale{grid-template-columns:repeat(4,minmax(0,1fr));}.spectrum-bin>span:first-child{overflow-wrap:anywhere}}

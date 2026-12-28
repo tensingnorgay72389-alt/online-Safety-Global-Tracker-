@@ -4,6 +4,7 @@ import roster from '../../data/stakeholders.json' with { type: 'json' }
 import pilot from './preview.json' with { type: 'json' }
 import {verifiedGovernmentLinks,politics} from './reviewedSummaries.ts'
 import reviewedHistory from './reviewedHistory.json' with { type: 'json' }
+import mediaSpectrumEvidence from './mediaSpectrumEvidence.json' with { type: 'json' }
 import { markets, sectors, members } from '../overview/assessments.ts'
 
 export const asOf = archive.as_of
@@ -347,6 +348,9 @@ export type Item = {
   requestedAction?: string
   issueFocus?: string[]
   positionRationale?: string
+  stanceEvidence?: 'media-interview' | 'media-report' | 'official-transcript'
+  sourceLocator?: string
+  statementKey?: string
   sharedDevelopment?: string
   sharedDevelopmentTitle?: string
   relatedInstrument?: string
@@ -698,7 +702,7 @@ for (const p of historical) {
         !historical.some(x => x.id === prior)) instruments.delete(prior)
   }
 }
-for (const { speaker, office, party, ...entry } of overlay?.items ?? []) {
+for (const { speaker, office, party, ...entry } of [...(overlay?.items ?? []), ...mediaSpectrumEvidence as typeof __HISTORY_PREVIEW__['items']]) {
   if (events.some((e) => e.id === entry.id))
     throw Error('Historical event collision')
   put({
