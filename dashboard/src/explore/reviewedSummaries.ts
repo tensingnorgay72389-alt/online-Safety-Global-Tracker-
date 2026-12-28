@@ -15457,3 +15457,2032 @@ Object.assign(detailedLaws, {
     ]
   }
 })
+
+Object.assign(detailedLaws, {
+  "DJ-DIGITAL-019-2025": {
+    "source": "https://www.journalofficiel.dj/wp-content/uploads/2025/09/code-numerique.pdf",
+    "scope": "Internet access, hosting and caching intermediaries; separate online-commerce services. No dedicated age-of-social-media law or AI companion regime verified.",
+    "authority": "Competent public and judicial authorities; multisector regulator",
+    "tierNote": "Special Gazette edition dated 6 July; portal publication date differs (18 Sep). Annex Book VIII provides transitional deadlines, exact effective date and subsequent measures require separate review. No size tiers.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Arts649–650",
+        "text": "No general monitoring or search for unlawful activity; first-instance court president may order measures to prevent or end harm from online public content."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts651–653",
+        "text": "Access and hosting providers retain contributor-identification data for one year; provide visible accessible illegal-content/activity reporting; promptly notify authorities of reported illegal activity and publicise countermeasures."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art654",
+        "text": "Noncompliance with covered intermediary obligations punishable by up to one year imprisonment and DJF4 million fine."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts655–656",
+        "text": "Conduit immunity conditional on transmission role; access providers inform subscribers about filtering and offer at least one tool for restricting/selecting services."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts657–659",
+        "text": "Hosts have conditional civil immunity if without knowledge of unlawfulness or prompt removal/disablement on knowledge; notice particulars in Art657; caching immunity separately conditional."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts363–365",
+        "text": "Online-commerce marketplaces verify trader identity and suspend incomplete accounts; e-commerce providers and online services must report known suspicious or unlawful activities. Remove/restrict unlawful trader content and explain decision to trader."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.journalofficiel.dj/texte-juridique/loi-n019-an-23-9eme-l-portant-code-numerique/"
+      }
+    ]
+  },
+  "DZ-CYBER-09-04-2009": {
+    "source": "https://www.joradp.dz/ftp/jo-francais/2009/f2009047.pdf",
+    "scope": "Communications and data service providers as defined by Art2; Art12 specifically internet access providers, not blanket game/social network service obligations.",
+    "authority": "Judicial investigators and competent authority",
+    "tierNote": "Original official Gazette no.47. No service-size tiers; amendments and operative implementing rules require checking.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Arts10–11",
+        "text": "Assist judicial investigators with lawfully requested data; keep inquiry requests confidential and retain specified identification and traffic data in accordance with service type."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art12(a)",
+        "text": "Internet access providers must promptly remove or disable access to law-infringing material as soon as they become aware of it."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art12(b)",
+        "text": "Deploy technical restriction tools for distributors of content contrary to public order or morals and inform subscribers."
+      }
+    ],
+    "supplemental": []
+  },
+  "ML-CYBER-056-2019": {
+    "source": "https://amrtp-mali.com/wp-content/uploads/2025/09/LOI-2019-056.pdf",
+    "scope": "Providers of public communication services by electronic means; no dedicated games/companion tier.",
+    "authority": "Competent public and judicial authorities",
+    "tierNote": "Chapter IX provisions for public electronic-communications providers; no platform-size tiers, current amendment text not independently confirmed.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Art24",
+        "text": "Operate a visible accessible reporting mechanism for specified illegal material, including hate-incitement and child abuse content. Noncompliance punishable under Art24."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art25",
+        "text": "Promptly inform competent public authorities of reported illegal activities undertaken by service users."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art26",
+        "text": "Retain information identifying contributors to hosted content and comply with judicial requests for that information."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://amrtp.ml/download/loi-n2019-056-du-05-decembre-2019-portant-repression-de-la-cybercriminalite/"
+      }
+    ]
+  },
+  "TG-ETRANS-007-2017": {
+    "source": "https://commerce.gouv.tg/wp-content/uploads/2026/02/Loi_2017-007_relative_aux_transactions_electroniques-.pdf",
+    "scope": "Electronic communications operators, access providers, hosts and other covered electronic services. Excludes gambling under Art3; no separate video-game monetisation regime verified.",
+    "authority": "Competent judicial and administrative authorities; communications ministry",
+    "tierNote": "Original 2017 text; later amendment 2023-012 identified, affecting trust service provisions among others, exact consolidated current scope requires checking.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Arts55–56",
+        "text": "Conduits and hosts have conditional liability protections; hosts must act promptly after gaining knowledge of unlawful material. Operators must implement notified blocking within 48 hours under Art55."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art57",
+        "text": "No general surveillance or investigation of unlawful activity; targeted, temporary lawful monitoring remains possible."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art58",
+        "text": "Provide visible accessible mechanisms for reporting specified serious illegal content; notify authorities promptly of reports and publicise countermeasures. Online/paper forms and free call service specified."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts59–60",
+        "text": "Make effective access restriction and content-filtering tools available, including child browsing and parental controls. First two statutory filter categories default on, with deactivation on request; maintain tools and inform users."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts61–63",
+        "text": "Targeted temporary surveillance on competent request; liability for leaving manifestly illegal content online after official notice; court prevention/removal orders; retain contributor IDs at least one year."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://arcep.tg/wp-content/uploads/2020/11/Loi_2017-007_relative_aux_transactions_electroniques-1.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://jo.gouv.tg/sites/default/files/JO/JOS_07_07_2017-62E%20ANNEE%20N%C2%B021%20QUARTO.pdf"
+      }
+    ]
+  },
+  "TD-ETRANS-008-2015": {
+    "source": "https://arcep.td/sites/default/files/Loi-N%C2%B0-08-PR-2015.pdf",
+    "scope": "Information society services including hosting, access, transmission and caching; broadcast-only services excluded by definition.",
+    "authority": "ANSICE and competent judicial or administrative authorities",
+    "tierNote": "Original official bilingual law; operative date and effects of later revisions not verified. No size tier.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Arts86–88",
+        "text": "No general monitoring requirement; voluntary checks must respect communications confidentiality and privacy. Specific temporary judicial monitoring is possible where authorised by law."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts89–91",
+        "text": "Promptly inform competent authorities of alleged unlawful activities or information by users; retain contributor-identifying data and respect confidentiality."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts94–96",
+        "text": "Hosting immunity depends on lack of knowledge or prompt removal/disablement. On actual knowledge notify certification authority, which refers to prosecutor; 48-hour judicial decision provision conditional on nonmanifest illegality."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art187",
+        "text": "Failure to comply with Arts89–91 may result in criminal penalties and fines."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.arcep.td/lois.html"
+      }
+    ]
+  },
+  "ZM-ECT-4-2021": {
+    "source": "https://www.parliament.gov.zm/sites/default/files/documents/acts/Act%20No.%204%20of%202021%2C%20The%20Electronic%20Communications%20and%20Transactions_0.pdf",
+    "scope": "Information-system providers including conduits, cache, hosts, hyperlinks and search/location tools; no dedicated child account restrictions.",
+    "authority": "ZICTA and competent courts",
+    "tierNote": "SI23 of 2021 effective upon publication 1 April 2021. Conditional exemptions differ by intermediary role, no size tiers identified.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "ss76–79",
+        "text": "Conditional liability exemptions for transmission, cache, hyperlinks and hosts. Hosting exemption requires designated notice agent with accessible contact details and prompt removal on valid notice."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s80",
+        "text": "Courts can require service providers to terminate or prevent unlawful activity."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s81",
+        "text": "Location-tool providers have conditional protection where no knowledge, no direct financial benefit and prompt removal of offending references after notification."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s82",
+        "text": "Respond to written takedown notification as soon as practicable; statutory notice contents and dispute referral to Authority; false notices punishable."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s83",
+        "text": "No general duty to monitor or seek facts about unlawful activity; Minister may prescribe authority reporting procedures."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.parliament.gov.zm/node/8842"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://media.zambialii.org/media/legislation/20800/source_file/a77400cdd22f1749/zm-act-si-2021-23-publication-document.pdf"
+      }
+    ]
+  },
+  "ZM-CYBER-4-2025": {
+    "source": "https://zambiapolice.gov.zm/wp-content/uploads/2025/05/Acts-No.-4-of-2025-The-Cyber-Crimes.pdf",
+    "scope": "General cyber offences and criminal investigation provisions, not a dedicated social network, game or companion duty of care.",
+    "authority": "Police, competent courts, cyber security authorities",
+    "tierNote": "Government minister confirmed commencement 12 May 2025 in 9 July 2025 parliamentary statement. Original SI not retrieved.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "ss15–17",
+        "text": "Criminalises child sexual abuse material, online solicitation and grooming; not automatically a provider-wide age assurance obligation."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ss19–22",
+        "text": "Addresses prohibited deceptive communications, unlawful use and harassment; distinguish individual offences from provider sanctions."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ss29–32",
+        "text": "Provides lawful assistance, preservation and disclosure/collection processes for investigations; no verified dedicated provider safety reporting rule from this Act."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.parliament.gov.zm/node/12320"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://pbo.parliament.gov.zm/node/12490"
+      }
+    ]
+  },
+  "MZ-DEC59-2023-PLATFORMS": {
+    "source": "https://www.intic.gov.mz/wp-content/uploads/2023/11/BR_206_I_SERIE_2023.pdf",
+    "scope": "Electronic intermediaries and digital platforms serving recipients in Mozambique irrespective of establishment; excludes services already registered/licensed by competent financial/post/telecom regulators as specified in amended Art.2.",
+    "authority": "INTIC (ICT regulator)",
+    "tierNote": "Digital market/search/repository/communication/community/payment categories, no safety tiers. Original decree Art.2 says 60 days after 27 Oct 2023 publication, INTIC says 27 Jan 2024; amendment 30 days after 28 Nov 2025 publication; INTIC licensing operational from 29 Dec 2025.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts. 9, 18; amended Art. 2",
+        "text": "Register services/platforms and obtain licence from ICT authority even without local establishment; registration certificate prerequisite. Exclusions apply to separately regulated services."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art. 6",
+        "text": "Designate representative if locally established; empower representative for regulator compliance, maintain publicly accessible and updated contact details; foreign providers serving Mozambique also require licence."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts. 44, 47",
+        "text": "Maintain service contracts at least two years and electronic complaints information five years; report detected unlawful activities and provide identifying information to competent authorities on request."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art. 47(e)–(g)",
+        "text": "Keep information identifying content-providing entities, identify users transmitting or storing offensive content through anonymous-sender services, and act immediately on specified complaints of theft/loss or illicit use of electronic means."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art. 48(1)–(4),(6)",
+        "text": "Portuguese-language, plain and clear terms describing content moderation tools, policy and restrictions; inform users timely of significant changes; apply restrictions objectively, diligently and proportionately."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art. 48(5)",
+        "text": "For services directed at or predominantly used by minors, explain conditions and restrictions in language children and guardians understand."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 45, 49–50",
+        "text": "Permit regulator inspection and access to requested systems/documents; notify listed changes within 15 or 30 days."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Amended Arts. 51, 54, 56-B",
+        "text": "Fixed licence fee one public-service minimum salary; annual fee 1% gross operating revenue for domestic and foreign entities (qualified startup exemption from annual fee only). Registration, licensing and terms violations carry defined monetary sanctions."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://intic.gov.mz/wp-content/uploads/2025/12/BR_229_I_SERIE_2025.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://intic.gov.mz/arranca-oficialmente-o-processo-de-licenciamento-dos-provedores-intermediarios-de-servicos-eletronicos-e-dos-operadores-de-plataformas-digitais/"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://intic.gov.mz/intic-atribui-primeiras-licencas-a-provedores-intermediarios-de-servicos-electronicos-operadores-de-plataformas-digitais-e-centros-de-dados/"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://intic.gov.mz/wp-content/uploads/2026/02/Requisitos-de-Licenciamento_23_02_2026.pdf"
+      }
+    ]
+  },
+  "MZ-LAW13-2026-CYBER": {
+    "source": "https://www.incm.gov.mz/wp-content/uploads/2026/07/LEI-NR-14-2026-CRIMES-CIBERNETICOS-BR_123_I_SERIE__2026.pdf",
+    "scope": "Economically operated internet application platforms, digital service providers and other infrastructure entities; cybersecurity obligations, not a dedicated AI-companion or gaming law.",
+    "authority": "National Cybersecurity Authority; CSIRT Nacional",
+    "tierNote": "Entity categories rather than online-harm tiers; platform-specific Arts.24–25, digital services Arts.22–23, essential operators Arts.20–21. Approval 29 Apr, promulgation 10 June, publication 1 July 2026; Art.80 90-day commencement (29 Sept by calendar calculation).",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts. 24–25",
+        "text": "Digital platform operator registers users and registers with National Cybersecurity Authority; establishes institutional CSIRT. State-provided platform services subject to separate regulation."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art. 25(c)–(f)",
+        "text": "Apply cybersecurity risk governance, identification/protection, detection, response and recovery; maintain communications confidentiality; provide user data upon competent authority request authorised by criminal investigating judge and cooperate as required."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 22–23",
+        "text": "Analogous user registration, institutional CSIRT and cybersecurity governance obligations apply to digital service providers (separate entity category)."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 20–21",
+        "text": "Essential service operators register, maintain recovery procedures and communications confidentiality, and disclose specified unlawful content pursuant to reasoned judicial or administrative decision."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 75–80",
+        "text": "Administrative contraventions and corresponding sanctions; implementing rules due within 180 days of publication."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://intic.gov.mz/mocambique-publica-no-boletim-da-republica-as-leis-da-seguranca-cibernetica-e-dos-crimes-ciberneticos/"
+      }
+    ]
+  },
+  "MZ-TELECOM-REVISION-2026": {
+    "source": "https://www.incm.gov.mz/2026/12/15/incm-transforma-se-em-autoridade-reguladora-das-comunicacoes-arecom/",
+    "scope": "Telecommunications operators and internet access services, not general online platform safety rules.",
+    "authority": "INCM / successor ARECOM communications regulator",
+    "tierNote": "No online service risk tiers. Regulator official statement reports Parliamentary approval in specificity; formal final law number, publication and commencement not verified.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Official regulator announcement",
+        "text": "Reorganises INCM into ARECOM with added functional and technical autonomy. Traffic monitoring restricted to aggregated/statistical data; individual content, browsing, location and profiling restrictions; judge authorisation required for interception/access to individual data."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Official regulator announcement",
+        "text": "Telecommunications suspension reserved for grave imminent risk by court order; judge decides within 24 hours; suspension maximum 30 days, renewable while reasons remain."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Official regulator announcement",
+        "text": "Technical fraud action on offending routes/equipment should not affect legitimate communications; operators protect technical records using robust encryption and immediately notify regulator/competent authorities where attack compromises user data."
+      }
+    ],
+    "supplemental": []
+  },
+  "GQ-LAW7-2024-SOCIAL": {
+    "source": "https://www.guineaecuatorialpress.com/noticias/ley_por_la_que_se_regula_el_uso_de_las_redes_sociales_los_delitos_informaticos_y_la_ciber_delincuencia",
+    "scope": "Social network providers and administrators, digital platform administrators, internet service and technology companies; certain shared duties also apply to users.",
+    "authority": "Ministry of Telecommunications and New Technologies / ANCIC / Presidency of Government / courts",
+    "tierNote": "No service tiers. Final provision 90 days after official publication; original publication date not recovered. Official government reprinted full text and affirmed in-force status 1 July 2026.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art. 7",
+        "text": "Report suspected crimes known through social networks to competent authorities; technical blocking tools for users and their children to protect against illicit, offensive, abusive or undesired content."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts. 7, 9",
+        "text": "Permit profile access only to properly identified persons; platform administrators include respect for third-party fundamental rights in standard contracts or codes of conduct."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts. 10–12",
+        "text": "Technology and internet-service companies participate in child education, awareness and safe-use protection, with mandatory formation/training framework."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art. 13",
+        "text": "Government to agree codes with platforms for rapid, effective suspension of illegal or specified abusive content; affected user must be notified and able to contest. Simplify platform policies and categorise security, privacy and authenticity rules. Government regulation envisaged."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art. 24",
+        "text": "ANCIC proposes administrative sanctions against infringing users or administrators operating within/outside territory, up to CFA20 million, subject to due process and proportionality."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 59",
+        "text": "Courts may order preservation of data for 90 days, renewable once; immediate production of information, provider disclosures and blocking/removal of content accessed in investigation."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.guineaecuatorialpress.com/noticias/el_gobierno_recuerda_la_plena_vigencia_de_la_ley_que_regula_el_uso_de_las_redes_sociales_los_delitos_informaticos_y_la_ciber_delincuencia"
+      }
+    ]
+  },
+  "GQ-DSA-DRAFT-2026": {
+    "source": "https://www.guineaecuatorialpress.com/index.php/noticias/juan_jose_ekuna_esono_mangue_amplia_los_temas_abordados_en_el_consejo_de_ministros",
+    "scope": "Preliminary government Digital Services Law proposal; no restrictions or provider obligations ascertainable from announcement.",
+    "authority": "Government Cabinet / relevant ministry",
+    "tierNote": "The government spokesperson explicitly called it an anteproyecto; no public text, parliamentary filing or enactment verified.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Official Cabinet spokesperson statement",
+        "text": "Digital Services Law preliminary draft presented together with separate electronic communications and cybersecurity preliminary bills. No binding duties or implementation dates announced."
+      }
+    ],
+    "supplemental": []
+  },
+  "GA-LAW25-2021-TRANSACTIONS": {
+    "source": "https://cesttoutdroit.com/wp-content/uploads/2023/06/28-decembre-2021-Loi-n%C2%B0025-2021-portant-reglementation-des-transactions-electroniques-en-Republique-Gabonaise.pdf",
+    "scope": "Online public communication providers, transmission, access, caching, storage and platform publishing services; not a dedicated AI or gaming regime.",
+    "authority": "Administrative/judicial authorities / telecom and data authorities",
+    "tierNote": "No platform safety tiers. Gazette 145 dated 1 January 2022; promulgated 28 December 2021.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts. 12–13",
+        "text": "Disclose access-restriction tools in subscriber contracts; no general monitoring or illicit-activity search obligation. Voluntary searches preserve communication secrecy/privacy; specific temporary monitoring may be ordered by authority."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts. 14–16",
+        "text": "Contribute to combating specified crimes, racial-hate incitement and child sexual abuse content; notify authorities without delay of illegal activity/information and publicly disclose measures. Courts may prevent/stop harm and request data."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts. 17–18",
+        "text": "Retain data identifying content contributors according to personal-data law; regulatory instrument defines duration. Provide platform publishers identity-compliance tools."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts. 19–21",
+        "text": "Conditional intermediary liability standards for transmission, caching and hosting, including prompt removal or access disabling when illicit information known. Original Art.21 active-role wording appears inconsistent, avoid broader exemption inference."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts. 22–24",
+        "text": "Pending judicial decision take precautionary steps preventing access; publishers disclose identifying information, subject to nonprofessional exception. A named person has reply, modification, deletion or objection rights as regulations specify."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.journal-officiel.ga/18190-025-2021-/"
+      }
+    ]
+  },
+  "AO-ISS-202-2011": {
+    "source": "https://inacom.gov.ao/wp-content/uploads/2025/06/1_lei_202_de_2011-22_de_julho_de_2011-1.pdf",
+    "scope": "General online information society services and network intermediaries, including hosting; not a dedicated social media/game child-safety system.",
+    "authority": "INACOM and competent public/judicial authorities",
+    "tierNote": "Gazette I-139 July22 2011. Historical decree body and current regulatory index; later amendments/commencement day not independently verified. Contextual intermediary duties, not sector-specific heat-map evidence.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art34",
+        "text": "Competent courts/authorities may proportionately restrict access to foreign services threatening human dignity, public order including child protection/hate incitement, health, security or consumer interests."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art38",
+        "text": "Immediately report known illegal activities to competent authorities, provide identification information upon eligible requests, promptly implement removal/access restriction orders and supply requested list of hosted websites."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts40–43",
+        "text": "Conditional liability exemptions for carriage/cache/hosting/search. Hosts with knowledge of manifest illegality promptly remove/disable access; user control/subordination removes safe harbor."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art44",
+        "text": "Provide electronic contact for notices. Notify content supplier; absent response within five working days remove/disable access; maintain if supplier objects unless reporting party has filed court action."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://inacom.gov.ao/legislacao-sociedade-da-informacao/"
+      }
+    ]
+  },
+  "BJ-DIGITAL-CODE-2017-20": {
+    "source": "https://finances.bj/wp-content/uploads/2019/11/code_du_numerique_du_benin_2018.pdf",
+    "scope": "Online service providers and ISPs in digital offence/intermediary framework, not dedicated platform child-safety regime.",
+    "authority": "ARCEP and judicial/police authorities",
+    "tierNote": "Promulgated Apr20 2018; government register Apr24. Law2020-35 amends Arts121,125,464 and minister title; no changes to Arts495–502. Contextual cross-sector crime reporting, not standalone sector regulation.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts495–498",
+        "text": "Conditional intermediary liability; specified notices communicate date, identities, facts, legal reasons and prior contact with author/editor; false notices punishable."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art499",
+        "text": "No general monitoring or obligation to seek illegal activity; statutory vigilance and targeted temporary competent authority monitoring remain."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art500",
+        "text": "Accessible visible reporting mechanism for specified unlawful content, including child sexual abuse material and racial hate; promptly notify competent authorities of reported unlawful activities and publish measures used. Court can order cessation/prevention of content harm."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts501–502",
+        "text": "Provide appropriate editor/host identity disclosures; preserve nonprofessional editor confidentiality except eligible authority requests. Provider/manager failure to meet Arts495–500 attracts prescribed sanctions."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://sgg.gouv.bj/upload/files/documentheque/0246712001524573416.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://sgg.gouv.bj/doc/loi-2020-35/download"
+      }
+    ]
+  },
+  "BF-ARCOD-038-2026": {
+    "source": "https://legiburkina.gov.bf/documents/01a14ef5-cac1-7334-93be-a0f311b1620b/download",
+    "scope": "Communication/public online content, digital platform/intermediary and data regulator powers; distinct from dedicated platform design/access safety statute.",
+    "authority": "ARCOD",
+    "tierNote": "Adopted Aug3, promulgated Sep22 via Decree2026-1035/PF. Repeals Organic Law041-2023; transitional cases remain predecessor jurisdiction until effective establishment. Exact Gazette commencement date not verified.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts5–7",
+        "text": "Cover public digital communications and content of accounts/sites with at least5,000 followers; authority oversees law, harms, hate, misleading content and media literacy. Not a provider-wide safety-design mandate."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art66",
+        "text": "Digital-platform operators, directories or reference services may be ordered to cease indexing specified public audiovisual communication services."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art67",
+        "text": "ISPs, hosts and technical intermediaries may be ordered immediately to suspend access to harmful services/content."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art68",
+        "text": "Rights holders may, on regulator decision, request technical intermediary block/removal of unlawfully exploited audiovisual content."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts70–74",
+        "text": "Administrative judicial appeal permitted; predecessor CSC/CIL pending matters transition; earlier Organic Law041-2023 repealed."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.an.bf/index.php/831"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://csc.bf/index.php/actualite/355-semaine-nationale-de-lutte-contre-la-cybercriminalite-l-arcod-mobilisee-pour-un-espace-numerique-responsable"
+      }
+    ]
+  },
+  "BW-ECT-14-2014": {
+    "source": "https://www.bocra.org.bw/sites/default/files/Electronic-Communications-and-Transactions-Act-2014.pdf",
+    "scope": "General information system providers: carriage, hosting, linking/caching. No dedicated social media or game-specific safety regime inferred.",
+    "authority": "BOCRA and courts",
+    "tierNote": "Assented May14 2014, effective Apr1 2016 per BOCRA. General safe-harbor/notice and optional reporting, not substantive sector-specific obligations.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§§40–43",
+        "text": "Conditional civil-liability safe harbors for carriage, caching, hosting and links. Host removes/disables expeditiously on qualifying notice; designate public contact for notice agent."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§44",
+        "text": "BOCRA administers takedown notices addressed to regulator and provider/designated agent; required identification, alleged infringed right, location, requested remedy, good-faith and accuracy statements."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§45",
+        "text": "No general monitoring or illegal-activity search obligation; minister may prescribe reports to competent authorities and identity responses."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§40–42",
+        "text": "Courts may order preventive or termination measures under other laws; no provider enforcement outcome inferred."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.bocra.org.bw/electronic-communications-transactions"
+      }
+    ]
+  },
+  "CG-CYBER-27-2020": {
+    "source": "https://www.sgg.cg/JO/2020/congo-jo-2020-23.pdf",
+    "scope": "Providers of public electronic communication; crime cooperation duties, not dedicated social platform age/safety design act.",
+    "authority": "Competent authorities and courts",
+    "tierNote": "Law signed Jun5 and Gazette23 published Jun11 2020. Contextual cross-sector reporting and user identification; not automatic sector heat-map change.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art37",
+        "text": "Maintain accessible visible means for users to report specified illicit data (racial hate, child sexual abuse material, terrorism); promptly inform competent authorities of reported unlawful activity by recipients."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art38",
+        "text": "Retain data identifying contributors to service content and provide those data on competent judicial request. Violations subject to specified penalties."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art39",
+        "text": "Public online editors disclose required identification; service providers supply technical means for compliance."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art36",
+        "text": "Knowingly false takedown demands are prohibited; distinct from legitimate reports."
+      }
+    ],
+    "supplemental": []
+  },
+  "SN-ETRANS-08-2008": {
+    "source": "https://www.archives.sn/docs/lois/loi-n-2008-08-du-25-janvier-2008-sur-les-transactions-electroniques",
+    "scope": "Public ICT access and hosts storing third-party information/content; safe-harbour model plus affirmative reporting and judicial remedies.",
+    "authority": "Competent public and judicial authorities",
+    "tierNote": "Signed 25 Jan 2008; no size or risk tiers. National Assembly 30 Nov 2007 and Senate 15 Jan 2008 adopted text; general gambling activity excluded from electronic commerce chapter.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art3(1)",
+        "text": "Access providers disclose technical filtering/selection tools in subscriber contracts."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art3(2)–(4)",
+        "text": "Conditional civil/criminal hosting safe harbour: lack of actual knowledge or prompt removal/disable access after knowledge; specified complete notification presumed knowledge; exception where user under host control."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art3(5)",
+        "text": "No general monitoring duty, without prejudice to targeted temporary judicial surveillance. Providers must offer visible accessible reporting of specified serious illegal content, promptly inform competent authorities and publish resources devoted to combating it."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art3(6)",
+        "text": "Comply with judicial orders to prevent or stop harm caused by online communication content."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts4–5",
+        "text": "Retain identifying contributor data under prescribed rules; provide identification tools and disclose data on judicial request. Website publisher identity duties apply separately."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.wipo.int/wipolex/fr/text/475489"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://senegalnumeriquesa.sn/sites/default/files/lois/7-transactions.pdf"
+      }
+    ]
+  },
+  "NE-CYBER-33-2019": {
+    "source": "https://mcnti.gouv.ne/wp-content/uploads/2025/11/Loi_2019-33_portant-repression-de-la-cybercriminalite-au-Niger_-VF.pdf",
+    "scope": "Website operators, hosting/access providers subject to criminal-case judicial orders; no general platform risk obligations.",
+    "authority": "Competent courts and criminal investigators",
+    "tierNote": "Original law issued 3 July 2019; no risk tiers. Actual 22-page ministry source. Later changes to criminal speech penalties not reviewed.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art33",
+        "text": "After conviction for electronic communication offence, court may order provisional/permanent site access or hosting prohibition; legal operator or technically capable party can be ordered to implement it."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art33",
+        "text": "Violation of court prohibition carries statutory criminal sanction; original law sets fines CFA500k–5m and imprisonment, current penalties not revalidated."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art41",
+        "text": "Domestic service providers may be ordered to supply subscriber data in possession/control for investigation."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts40,44–45",
+        "text": "Cooperate with data preservation/disclosure and lawful interception/collection orders under statutory procedural safeguards."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://mcnti.gouv.ne/ova_doc/loi_2019-33_portant-repression-de-la-cybercriminalite-au-niger_-vf/"
+      }
+    ]
+  },
+  "SL-CYBER-7-2021": {
+    "source": "https://parliament.gov.sl/uploads/acts/THE%20CYBERSECURITY%20AND%20CRIME%20ACT%2C%202021%20-%20%2025TH%20NOVEMBER%2C%202021.pdf",
+    "scope": "Service providers and controlled computer systems; criminal liability limitations and court evidence obligations. No general proactive platform monitoring mandate verified.",
+    "authority": "Courts and national cybersecurity coordination bodies",
+    "tierNote": "Assent 15 Nov; gazette published 25 Nov; ministry PDF actual but assent blanks, official Parliament signed version indexed. No platform tiers.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "s16",
+        "text": "Service provider civil/criminal liability depends on actual notice/knowledge or willful malicious intent, or facilitating/abetting misuse of controlled system; omission alone insufficient under statutory conditions."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ss12,14–15",
+        "text": "Comply with judicial production/interception orders regarding specified subscriber, traffic or content data; content-data orders maximum 30 days initially."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s16",
+        "text": "Maintain confidentiality of protected information and lawful investigation details as provided; lawful availability/disclosure protections apply."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s53",
+        "text": "Report qualifying cyber attacks/disruptions to national incident response authority within seven days subject to statutory terms."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://mocti.gov.sl/wp-content/uploads/2024/09/Cyber-Crime-Act-2021.pdf"
+      }
+    ]
+  },
+  "SZ-CYBER-6-2022": {
+    "source": "https://www.gov.sz/images/ICT/COMPUTER-CRIME--CYBERCRIME-ACT.pdf",
+    "scope": "Access, hosting, caching, hyperlinks and search providers under PartV. Conditional safe harbours differentiated by function rather than size/risk.",
+    "authority": "Eswatini Communications Commission, public authorities and courts",
+    "tierNote": "Act6 published 4 Mar 2022; s1(2) operative on publication. Actual 27-page original Gazette via UNIDIR mirror; direct government PDF indexed but origin did not complete.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "s41",
+        "text": "No general obligation to monitor transmitted/stored data or proactively seek illegality; Minister may prescribe procedures for reporting alleged illicit activity and recipient identification data."
+      },
+      {
+        "sector": "Social media",
+        "provision": "ss42–44",
+        "text": "Access safe harbour where provider does not initiate/select/modify transmission; hosts expeditiously remove/disable after competent authority order or promptly notify Commission after independent knowledge. Caching provider remove/disable on specified knowledge/order."
+      },
+      {
+        "sector": "Social media",
+        "provision": "ss45–46",
+        "text": "Hyperlink provider removes on authority order or informs authority after independent knowledge; search provider safe harbour for non-initiation/nonselection/nonmodification."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ss43(2)–(3)",
+        "text": "Hosting safe harbour excludes user controlled by host; removal pursuant to order protected against contractual availability liability."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://database.cyberpolicyportal.org/api/files/16636799145930es30hhq9sni.pdf"
+      }
+    ]
+  },
+  "SD-FILTER-2020": {
+    "source": "https://tpra.gov.sd/wp-content/uploads/2024/12/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%AA%D8%B1%D8%B4%D9%8A%D8%AD-%D9%88%D8%AD%D8%AC%D8%A8-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D9%88%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%B4%D8%A8%D9%83%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%B1%D9%86%D8%AA-%D9%84%D8%B3%D9%86%D8%A9-2020%D9%85-.pdf",
+    "scope": "Licensed internet/network providers and regulator-directed filtering. Current territorial implementation amid conflict cannot be guaranteed.",
+    "authority": "Telecommunications and Post Regulatory Authority",
+    "tierNote": "TPRA Board approval 24 Dec 2020 certified in official PDF p6; article-level text from official indexed source; directly retrieved 2018 cybercrime PDF unreadable glyphs, not used for these distinct duties.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Clauses14–16",
+        "text": "Providers supply necessary technical filtering/blocking systems to protect services against prescribed categories and comply with regulator-defined requirements, lists and classifications."
+      },
+      {
+        "sector": "Social media",
+        "provision": "ChIV penalty schedule",
+        "text": "Failure to provide systems: stated original SDG1m; failure to follow filtering lists/categories SDG500k; failure to respond to regulator blocking request SDG300k."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ChIV penalty schedule",
+        "text": "Comply with requests for most visited websites and filtering/blocking reports; original failure penalty SDG400k. Current penalty modifications not checked."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://tpra.gov.sd/en/regulatory-frameworks/regulations/"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://tpra.gov.sd/en/services/permits-and-approvals/"
+      }
+    ]
+  }
+})
+
+Object.assign(detailedLaws, {
+  "GN-L37-2016-CYBER": {
+    "source": "https://apip.gov.gn/wp-content/uploads/2025/03/LOI-L-2016-037-AN-Relative-a-la-Cybersecurite-et-la-Protection-des-donnees-a-caractere-personnel.pdf",
+    "scope": "Electronic communication access and hosting providers; cross-sector cybercrime, not dedicated child age gates, games or AI companions.",
+    "authority": "Competent administrative and judicial authorities / telecommunications ministry",
+    "tierNote": "No platform tiers. Official signed text 28 July 2016 and final clause enters into force upon promulgation.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts.72–75",
+        "text": "Conditional hosting liability protection if provider lacks actual knowledge of illegal content or responds promptly by removing/disabling access. Detailed third-party notice containing identity, precise location, reasons and prior contact evidence can establish knowledge. False malicious takedown notices punishable."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts.76–77",
+        "text": "No general monitoring or search for illicit activity; authority can require targeted temporary monitoring. ISPs must provide easy visible online reporting mechanism, disclose measures, and notify competent authorities without delay of notified, detected or suspected illicit activity."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art.78",
+        "text": "Authorities can order providers to prevent/stop harm caused by electronic communication content, including collection/recording of unlawful facts or data."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts.79–81",
+        "text": "Retain content-contributor identification data for 3–5 years depending on importance, subject to overriding personal-data rules. Publish provider identification data for locally offered or accessible and targeted services; nonprofessional exception applies."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts.82–83",
+        "text": "Conditional transmission and caching liability protections, including prompt removal/access disablement on knowledge of initial removal or authority order."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://mceni.gov.gn/file/2026/09/Loi-L-2016-037-AN-relative-a-la-Cybersecurite-et-protection-des-donnees-a-caractere-personnel.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://assembleenationale.gov.gn/archive.assemblee/www.assemblee.gov.gn/node/1001.html"
+      }
+    ]
+  },
+  "MR-L22-2018-TRANSACTIONS": {
+    "source": "https://www.apd.mr/fr/wp-content/uploads/2023/10/Loi-2018-022-PR-portant-sur-les-transations-electroniques.pdf",
+    "scope": "Electronic access/network, hosting and storage services, including unpaid online services; not dedicated AI-companion or gaming legislation.",
+    "authority": "Ministry for electronic communications / administrative and judicial authorities / APD",
+    "tierNote": "No formal platform risk tiers. Signed 12 June 2018, Gazette issue 1417 dated 30 July 2018; Art.103 provides execution/publication without separate specified commencement.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art.26",
+        "text": "Conditional hosting safe harbour absent actual knowledge or where prompt removal/disablement follows knowledge; competent authorities may require removal or blocking of illicit material."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts.27–28",
+        "text": "No general monitoring obligation, subject to targeted temporary authority requests; accessible visible reporting mechanism (online form, printable form, free telephone) and prompt authority notification of specified unlawful activities."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts.29–30",
+        "text": "Provide effective accessible filtering for manifestly illicit and pornographic material, activated by default; child-profile access restrictions and accessible current parental-control tool. Fund and regularly update filters, inform users, use ministry-approved common arrangements."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts.31–32",
+        "text": "Targeted temporary surveillance only at competent authority request; liability if notified manifestly illegal content remains online; courts can order protective measures."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts.33–35",
+        "text": "Retain content contributor identifiers only, with scope/duration determined by decree under personal-data rules; professional secrecy subject to legally competent authority access."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art.36",
+        "text": "Statutory provider fines of 500,000 to 50 million ouguiya per breach in original denomination; current redenominated or amended amounts not inferred."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts.37–38",
+        "text": "Online publishers provide identity details subject to nonprofessional anonymity exception and named persons may exercise reply right or seek correction/removal."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://msgg.gov.mr/sites/default/files/2020-11/J.O.%201417F%20DU%2030.07.2018.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.fonctionpublique.gov.mr/sites/default/files/2023-11/Loi%20n%C2%B0%202018-022%20portant%20sur%20les%20transactions%20%C3%A9lectroniques.pdf"
+      }
+    ]
+  },
+  "LR-CYBERCRIME-ACT-2025": {
+    "source": "https://emansion.gov.lr/sites/default/files/documents/Cybercime%20Act%20of%202025.pdf",
+    "scope": "Electronic communications providers and entities providing communication by computer or processing/storing users’ data; court orders, not blanket social media, game or companion regulations.",
+    "authority": "Ministry of Justice / courts / law enforcement / Liberia National Cybersecurity Center",
+    "tierNote": "No platform risk tiers. Official signed and printed Act cover distinguishes title year from presidential approval date. Separate operative date not located in reviewed provisions.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Sec.21",
+        "text": "For specified offences in sections 18–20, court may prohibit further distribution or order electronic communications provider to remove/disable access to data message; order effective on issue and notice; challenge within 10 days. Noncompliance contempt."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Secs.24–25",
+        "text": "On valid Ministry of Justice/law-enforcement order immediately preserve specified computer, traffic, subscriber or communication-content data for up to 90 days, renewable; preserve integrity and confidentiality."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Sec.26",
+        "text": "Submit specified data or subscriber information from possession/control on written reasoned judicial order; service-provider noncompliance subject to court-determined fine."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Sec.29",
+        "text": "Comply with lawful court-authorised communication interception orders, with statutory safeguards including deletion of unrelated information and cessation when conditions cease."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Sec.30",
+        "text": "On valid order enable identification/tracing of offence proceeds or property and freezing/removal/cancellation of services enabling offences. Noncompliance offence, court-determined fine."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Sec.47",
+        "text": "Implementing regulations, standards and compliance guidelines due within 6–12 months of effective date; delays reported to Legislature."
+      }
+    ],
+    "supplemental": []
+  },
+  "LS-LCA-COP-GUIDELINES-2024": {
+    "source": "https://lca.org.ls/wp-content/uploads/2025/12/CHILD-ONLINE-PROTECTION-GUIDELINES_FINAL-2.pdf",
+    "scope": "Guidance for mobile/internet and content service providers and families; titled 2024. Legal effect not established from guidance alone; no enacted platform age rule.",
+    "authority": "Lesotho Communications Authority",
+    "tierNote": "No service risk tiers. Cover 2024; posted official file path 2025/12. No separate legally binding effective date, sanctions or enforcement documented.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Sec.5",
+        "text": "Mobile/internet providers encouraged to embed child safety in products and plans, offer parental-control and age-verification tools, child-appropriate accessible resources and helpline/referrals, and prohibit child abuse content in terms."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Secs.5–6",
+        "text": "Recommend filtering harmful content, including provider-hosted third-party content, high child privacy standards and contractual partner safeguards, parental consent for collecting child data, and processes for reporting abuse and cooperating with investigators."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Secs.6, 12",
+        "text": "Content providers encouraged to restrict child access to harmful/inappropriate content through age assurance/classification; online games guidance addresses child safety, not game monetisation obligations."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://lca.org.ls/legislation/"
+      }
+    ]
+  }
+})
+
+Object.assign(detailedLaws, {
+  "SS-CYBER-MISUSE-2026": {
+    "source": "https://docs.southsudanngoforum.org/sites/default/files/2026-08/South-Sudan-Cybercrimes-And-Computer-Misuse-Act-2026.pdf",
+    "scope": "Service providers and administrators of online accounts/platforms; broad scope including extraterritorial cases.",
+    "authority": "National Communication Authority and National Cybercrime Prosecution Unit; courts",
+    "tierNote": "Actual signed statutory original p33 dated 18 February 2026; s1 operative from signature. No platform size tiers. Original official signed scan archived by NGO Forum, not government origin; pages visually checked.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "s42(1)–(3)",
+        "text": "Administrator of online account/platform must take reasonable steps within prescribed period to restrict/remove specified unlawful content on written authorized investigative/regulatory notice or order; noncompliance punishable by fine or imprisonment up to five years."
+      },
+      {
+        "sector": "Social media",
+        "provision": "s6(1)",
+        "text": "Service providers retain user identification, traffic, peripheral-device and specified other data for 180 consecutive days; take reasonable steps to inform clients of cybercrime trends and disclose abuses to affected victims and authorities."
+      },
+      {
+        "sector": "Social media",
+        "provision": "s6(1)(d), s6(2)–(3)",
+        "text": "Protect data confidentiality, disclose on judicial order, and cooperate with law enforcement within technical capabilities; provide provider identity/contact and required user protection information."
+      },
+      {
+        "sector": "Social media",
+        "provision": "ss22–24",
+        "text": "Comply with authorized real-time traffic/content data court orders and confidentiality; court may order unlawful material/activity data no longer stored/made available or deleted/destroyed."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://docs.southsudanngoforum.org/regulation/legislation/cybercrimes-and-computer-misuse-act-2026"
+      }
+    ]
+  },
+  "SO-COMMUNICATION-5-2017": {
+    "source": "https://nca.gov.so/uploads/documents/regulations/national-communications-law-en.pdf",
+    "scope": "Licensed communications companies/services, including internet services within regulatory mandate. Not broad foreign platform safety regulation.",
+    "authority": "National Communications Authority",
+    "tierNote": "Official English translation actual 30-page PDF; NCA confirms signed 2 Oct. Art70 effect upon presidential signature and official Gazette publication; exact gazette date unresolved.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art64",
+        "text": "Communication companies must safeguard proper service-use conduct according to specified societal and Islamic standards; may discipline/suspend users continuing proscribed behaviour and must report action in writing to Agency."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art65",
+        "text": "Licensees must protect national security and meet lawful Agency requests; subscriber number on written request in security investigations, further information through competent courts; protect confidentiality."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art67",
+        "text": "Agency supervises compliance and may fine entities violating law and award compensation as provided."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://nca.gov.so/resources/law"
+      }
+    ]
+  },
+  "NE-ETRANS-03-2019": {
+    "source": "https://www.justice.gouv.ne/images/2019/PDF/2019_josp_n_4_ProCiv_TribCom.pdf",
+    "scope": "Communications access operators, caching and hosting providers; differentiated intermediary liability.",
+    "authority": "Judicial, police and administrative authorities",
+    "tierNote": "Official Gazette original indexed pages242–243; actual separate ministry original 21p scanned without text; complete scope and 2019 law status reviewed, current consolidation not certified.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art8",
+        "text": "Communications operators have conditional liability for content carried or accessed on networks; competent judicial/police authority may require blocking of manifestly unlawful content."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art10",
+        "text": "Hosts serving third-party content have conditional civil/criminal liability protection where lack actual knowledge of illegality or promptly remove/disable after knowledge; judicial/administrative authorities retain power to order blocking."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art11",
+        "text": "No general monitoring or proactive search duty for transmission/hosting; hosting services nevertheless specific content control obligation to detect possible cybercrime offences, and targeted/temporary judicial monitoring possible under statutory grounds."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://mcnti.gouv.ne/wp-content/uploads/2025/11/Loi-2019-03-du-30-avril-2019-portant-sur-les-transactions-electroniques-au-Niger.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf#page=850"
+      }
+    ]
+  },
+  "NA-CYBER-DRAFT-2026": {
+    "source": "https://www.nmt.africa/uploads/698358a24619d/NAMIBIACYBERCRIMEBILL-30.1.26.pdf",
+    "scope": "Draft account administrators and service providers, critical infrastructures. Not final law.",
+    "authority": "Proposed investigative authority and cybersecurity authority",
+    "tierNote": "Actual dated-in-filename 30 Jan draft 32p from Namibia Media Trust; official Parliament Question578 on 25 June states no dedicated Act. No enactment or tabling established. Date relates to parliamentary status evidence, not official bill introduction.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Draft cl23",
+        "text": "Administrators of online accounts would be responsible for moderating undesirable content brought to attention by investigating authority, including specified misleading, threatening, security and racist content; draft noncompliance penalties up to NAD1m or five years."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Draft cls37–45",
+        "text": "Draft would authorize expedited preservation/data disclosure and specified evidence-production/collection requirements. Not in force."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Draft cls56–57",
+        "text": "Proposed authority could issue cybersecurity directives to providers and critical infrastructure; administrative penalties would consider provider size, sector criticality and effect of violation."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.parliament.na/wp-content/uploads/2026/11/Questions-Paper-No.-26-Thursday-5-November-2026.pdf"
+      }
+    ]
+  }
+})
+
+Object.assign(detailedLaws, {
+  "CM-COP-2023-009": {
+    "source": "https://www.prc.cm/files/56/b3/0f/f9b5396322f6ec13760aab7d02e9d8d7.pdf",
+    "scope": "Social network platforms, online content and service providers, networks and ISPs; games and bets provisions distinct from general video games. Dedicated statutory child safety duties.",
+    "authority": "ICT regulator, telecommunications regulator, communication council and courts",
+    "tierNote": "Enacted July25 2023. General and provider-specific obligations; no tiered size threshold identified. Implementing instruments and later amendments require further verification.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§§11–14",
+        "text": "Prevent/remedy infringements of child rights resulting from services, reduce harmful content access, educate users; comply with competent authority directions to suspend accounts responsible for child-harming publications."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§§15–16",
+        "text": "Search providers de-index when ordered; social network promoters, content providers and ISPs report child sexual abuse material to authorities and block sites identified as offensive to children."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§§18–19",
+        "text": "Do not exploit children’s inexperience or portray vulnerability without legitimate reason; child-directed advertising must not harm education or bodily/moral welfare."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§§20–21",
+        "text": "ISPs provide safety guidance, establish reporting mechanisms and report harmful content/behavior to ICT regulator and security services in a traceable form; provide parental controls and access restriction tools."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§§22–23",
+        "text": "Content/service providers specify target ages and describe offerings; content providers default child personal-data systems to privacy and create mechanisms for immediate removal or blocking of offending publications."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§§24–25",
+        "text": "Network operators promote reporting; network and information systems operators facilitate safety device deployment and evidence collection by competent authorities."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§§27–29,33",
+        "text": "Regulator issues 15-day compliance demand, then fines CFA1–10 million; specified provider reporting/removal and harmful-content failures incur CFA25–250 million fines."
+      },
+      {
+        "sector": "Video games",
+        "provision": "§36",
+        "text": "Promoters of online games and bets must prevent child access through prominent underage warnings, age declaration and identification data, online payment methods and exclusion of children. Statutory penalty CFA5–10 million and/or imprisonment; do not extend this provision automatically to ordinary non-betting games."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.prc.cm/en/news/the-acts/laws/6653-law-no-2023-009-of-25-july-2023-to-institute-the-charter-on-child-online-protection-in-cameroon"
+      }
+    ]
+  },
+  "CI-VSP-2022-979": {
+    "source": "https://www.haca.ci/sites/default/files/2023-01/LOI%20n%C2%B02022%20MODIFIANT%20LA%20LOI%20n%C2%B02017%20COMM%20AUDIOVISUELLE-compress%C3%A9%20%281%29.pdf",
+    "scope": "Online video-sharing services accessible in Côte d’Ivoire and technical intermediaries, not limited to broadcast television.",
+    "authority": "HACA",
+    "tierNote": "Promulgated December20 2022. Qualifying platform-specific safety duties in Art40bis, with separate authorization requirement. No reviewed provider enforcement decision.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art40bis",
+        "text": "Video-sharing platforms implement appropriate measures protecting minors from content harmful to physical, mental or moral development and general public from hate, discrimination, xenophobia and public incitement to crime."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art40bis",
+        "text": "HACA can direct ISPs, hosts and technical intermediaries to immediately suspend access to illegal or harmful audiovisual services or content. Noncompliance attracts statutory sanctions."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art80bis",
+        "text": "Video-sharing platforms accessible in national territory must obtain HACA authorization and pay an annual fee set by decree."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art109bis",
+        "text": "Technical intermediaries must comply with HACA-backed rights-holder requests to prevent access/remove illicitly exploited audiovisual material; search services may be directed to de-index addresses."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art6 introducing Art228bis",
+        "text": "Noncompliance with HACA removal/access orders attracts prescribed criminal penalties including fines CFA2–10 million; no actual case inferred."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.haca.ci/la-haca/textes-juridiques"
+      }
+    ]
+  },
+  "CI-CYBER-2013-451": {
+    "source": "https://anssi.gouv.ci/documents/15/Loi_2013-451_19_juin_2013_relative_%C3%A0_la_lutte_contre_la_cybercriminalit%C3%A9.pdf",
+    "scope": "General online access and hosting services; separate from video-sharing-specific 2022 law.",
+    "authority": "ANSSI and judicial authorities",
+    "tierNote": "Law 2013-451 signed June19, published August12. 2023-593 changes Arts17,33,58,60,62,66, not reviewed Arts46–56. Contextual general intermediary crime and liability obligations.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts46–49",
+        "text": "Conditional host liability; prompt removal or disabling of known unlawful content, specified notice with identifying details, facts, legal grounds and prior publisher contact. Bad-faith notices punishable."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art50",
+        "text": "No general monitoring or search duty; judicial authority may order targeted, temporary monitoring."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art51",
+        "text": "ISPs establish visible accessible reporting facilities, publish resources for combating unlawful content and promptly inform authorities of reported unlawful activities."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts52–53",
+        "text": "Courts may order cessation/prevention of harms; covered providers retain content-contributor identification data for three years and disclose upon judicial request."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art54",
+        "text": "Online providers disclose identifying particulars when services offered from or accessible and aimed at territory; nonprofessional editors may preserve public anonymity subject to provider identification."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://web.commerce.gouv.ci/uploads/publications/171414678255.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.anssi.gouv.ci/reglementations/textes-nationaux/lois/"
+      }
+    ]
+  },
+  "CF-CYBER-24-002": {
+    "source": "https://acdd.gouv.cf/documents/loi-24-002-cybersecurite-cybercriminalite.pdf",
+    "scope": "Internet access, electronic communications, online content providers and hosts, general not dedicated social/games safety regime.",
+    "authority": "ANCy and competent judicial authorities",
+    "tierNote": "Signed February21; Art144 effective upon promulgation. General telecom and system provider rights/safety obligations; no sector-specific case proved.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts20–21,26",
+        "text": "System access providers warn about parental controls and offer access-restriction tools; electronic communication access providers inform subscribers and offer at least one restriction/selectivity tool; operators inform users that unlawful content dissemination is prohibited."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts27–28",
+        "text": "Host liability for failure to meet obligations; retain contributor identification data at least ten years securely and confidentially; disclose on competent judicial request."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts29–32",
+        "text": "Content editors disclose identifying details subject to nonprofessional exception; communications service providers respond to right-of-reply requests for defamation/personality harm; conditional technical intermediary liability."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art36",
+        "text": "Provider liable for content on its information system infringing human dignity, honour or privacy."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts129,131",
+        "text": "Competent judicial authority may require subscriber data and specific communications data assistance within technical ability."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.arcep.cf/page.php?slug=lois-ordonnances"
+      }
+    ]
+  },
+  "CD-DIGITAL-23-010": {
+    "source": "https://adn.cd/fr/public/uploads/documents/04042023-ordonnance-loi-23-010-du-13-mars-portant-code-du-numerique_-20260428165554-17bd996a.pdf",
+    "scope": "Digital services and platforms including specified social networks, content-sharing services, app stores and general online intermediaries.",
+    "authority": "Digital ministry, digital regulator and cybersecurity agency",
+    "tierNote": "Issued March13 2023. Platform authorization and dominant-position regulation not equivalent to dedicated child safety regime; later implementing instruments and current commencement to confirm.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts15–16",
+        "text": "Digital platforms and dominant providers operating in DRC are subject to authorization, issued by digital minister after relevant authority opinion."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts73–74",
+        "text": "Dominance regime expressly includes social networks, content-sharing platforms, app stores and search; assess market influence, turnover, control of end-user access and independence; implementing ministerial order contemplated."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts290–291",
+        "text": "Conditional cache and hyperlink intermediary liability, prompt removal or disabling under specified knowledge and judicial-order conditions; hyperlink providers inform courts promptly to assess illegality."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art293",
+        "text": "Hosting providers must comply promptly with judicial takedown orders; provision sets conditional responsibility for illegal stored content and reporting to courts; user control exception."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts294–296",
+        "text": "Relevant ICT providers obtain conformity certification, disclose known vulnerabilities and mitigation, use qualified detection systems and submit to cybersecurity controls. These are technical cybersecurity obligations, not child safety-design duties."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://are.gouv.cd/download/ordonnance-loi-23-010-du-13-mars-portant-code-du-numerique/"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://arptc.gouv.cd/app/uploads/2025/03/Discours-Pr-Katende-2-ans-du-Code-Numerique.pdf"
+      }
+    ]
+  }
+})
+
+Object.assign(detailedLaws, {
+  "GA-SOCIAL-2026": {
+    "source": "https://journal-officiel.ga/22686-003-2026/",
+    "scope": "Any user, publisher or host of social networks and digital platforms accessible or producing effects in Gabon, including free and paid services. Not a distinct AI-companion or video-game statute.",
+    "authority": "HAC / electronic communications regulator / competent courts",
+    "tierNote": "No service risk tiers. Digital majority 16; age-gated sexual content 18. Art.53 technical age-verification/AI marking schedule 12 months after publication of ordinance; original published April 2026, ratified restatement Oct 9. Whether clock reset by amendment not verified.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts. 4, 16–18, 22",
+        "text": "Formal user identification; no account/profile under 16, except narrow educational/free-software/school exceptions. Block under-16 publishing/sharing/social interaction features unless recorded parental consent; reconcile account prohibition with feature exception."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts.19–23",
+        "text": "Age 18 threshold for adult content; hide it before age verification. HAC technical requirements emphasise reliability/privacy; verification systems audited. Default disable direct contact by unidentified persons for minor accounts."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art.22",
+        "text": "Filter harmful AI-content recommendations for minors; report quarterly minor accounts detected/blocked/deleted and verification methods. False age declarations do not excuse reasonable vigilance. Official online wording of AI filter subclause appears corrupted; verify print."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art.24",
+        "text": "Acknowledge child cyberbullying or harmful-content reports within 24 hours; resolve and notify decision within 72 hours."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts.12–15, 26–28, 48",
+        "text": "Correct/update/erase eligible user data; parental erasure right for under-16; publish named person’s right of reply within 48 hours (CFA2–20m fine). Publishers liable for negligent content dissemination."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts.25, 29–31, 46–49",
+        "text": "Publish provider identifiers; hosts provide identification tools, preserve reported content and notify authorities of known illicit activities. Statutory financial sanctions for noncompliance."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts.32–34, 53",
+        "text": "Prohibit specified abusive synthetic content; reported nonconsensual illicit AI content removal within 24h; detect and visibly label AI-created/modified content, retain and transmit origin metadata to HAC within 8 days of investigation. Technical compliance phased."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts.35–44",
+        "text": "Regulatory cooperation and public national register; HAC processes complaints within 24h; courts may order temporary account/content restriction, origin labelling or platform access limitation up to 72h for grave viral-content disturbances."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://droit-et-politique-en-afrique.info/wp-content/uploads/2026/04/Ordonnance-du-26-fevrier-2026-reglementation-de-lusage-des-reseaux-sociaux-Journal-Officiel-n%C2%B0110-du-8-au-15-avril-2026.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://gouvernement.ga/2026/10/21/gabon-le-gouvernement-renforce-le-cadre-juridique-des-reseaux-sociaux-et-du-numerique/"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://gouvernement.ga/2026/10/24/gabon-la-hac-leve-la-suspension-des-reseaux-sociaux-apres-8-mois-de-restriction/"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://agpgabon.ga/gabon-regulation-des-reseaux-sociaux-la-hac-et-le-groupe-meta-posent-les-bases-dune-cooperation/"
+      }
+    ]
+  },
+  "MA-CHILD-DIGITAL-PROPOSAL-2026": {
+    "source": "https://www.cg.gov.ma/sites/default/files/documents_publications/PG-2026-2031.pdf",
+    "scope": "Proposed age-based social platform and specifically harmful electronic games limits; no introduced bill text, age assurance procedure or binding operator duty verified.",
+    "authority": "Government / future competent regulator not announced",
+    "tierNote": "Government programme adopted by Chamber (confidence vote) 22 October 2026, 204 to 127. Not approval of individual law. CESE earlier nonbinding opinion 28 March 2024.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Government programme, printed p.35",
+        "text": "Government commits to introduce law prohibiting under-15 access to social media platforms to protect children from unlawful or harmful uses. No specific age-assurance or sanction mechanism stated."
+      },
+      {
+        "sector": "Social media",
+        "provision": "CESE opinion 28 Mar 2024, recommendations",
+        "text": "Earlier independent advisory recommendations include minimum social-media age, parental-consent registration controls, clearer platform responsibilities and rapid reporting/handling. Not binding or the actual government bill."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Government programme, printed p.35",
+        "text": "Proposed under-15 access prohibition also expressly extends to dangerous electronic games; no definition, loot-box or monetisation provision published."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Government programme, printed p.35",
+        "text": "National digital childhood programme to phase digital access by age, ban smartphones in primary schools, strengthen digital literacy, provide parental controls and create child-friendly digital-space label."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.cg.gov.ma/fr/node/13056"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.cese.ma/media/2025/01/Pour-un-environnement-numerique-inclusif-et-protecteur-des-enfants.pdf"
+      }
+    ]
+  },
+  "MA-AI-LEGAL-FRAMEWORK-2027": {
+    "source": "https://www.chambredesrepresentants.ma/sites/default/files/2026-12/B.O-CDR-221-16122026.pdf",
+    "scope": "General proposed AI governance, no companion-specific duties or published draft.",
+    "authority": "Minister for AI, Digital Transformation and Administrative Reform",
+    "tierNote": "No verified formal tier definitions, deadlines or draft. Bill promised next year during oral questions.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Official parliamentary record, session 7 Dec 2026",
+        "text": "Minister Ahmed Rahhou stated a legal framework and bill for 2027 would regulate AI and protect personal data and citizens; emphasised AI should narrow rural–urban digital divide and support Amazigh language."
+      }
+    ],
+    "supplemental": []
+  },
+  "LY-LAW5-2022-CYBER": {
+    "source": "https://parliament.ly/wp-content/uploads/2023/03/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B1%D9%82%D9%85-5-%D9%84%D8%B3%D9%86%D8%A9-2022-%D8%A8%D8%B4%D8%A3%D9%86-%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%A6%D9%85-%D8%A7%D9%84%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9.pdf",
+    "scope": "State authority powers over online publications and sites; not standalone platform child-safety duties; territorial application and practical authority across divided institutions not independently confirmed.",
+    "authority": "National Authority for Information Security and Safety / courts",
+    "tierNote": "No platform tiers. Art.53 effective date of issuance 27 September 2022; Parliament confirms first official Gazette of 16 January 2023 published this law.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts.7–8",
+        "text": "National authority may monitor publicly displayed network content, block specified destabilising material, and must block sites/pages displaying specified pornography or material contrary to public morals. Private messages or conversations monitored only by judicial order."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art.50",
+        "text": "Court may order total or time-limited closure of website or premises where offences occurred with owner knowledge, subject to good-faith third-party rights."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art.48",
+        "text": "Corporate management liability if employee commits offence in entity name/benefit due to breach of duties; court may dissolve entity formed for cybercrime. No blanket proactive platform moderation duty established."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://parliament.ly/wp-content/uploads/2023/01/%D8%A7%D9%84%D8%B9%D8%AF%D8%AF-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%85%D9%86-%D8%A7%D9%84%D8%AC%D8%B1%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://parliament.ly/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%AB-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D8%B5%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D8%AF%D8%AF-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%85%D9%86-%D8%A7%D9%84%D8%AC/"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://lawsociety.ly/en/legislation/law-no-5-of-2022-regarding-combating-cybercrimes/"
+      }
+    ]
+  },
+  "MG-CODE2016-029-MEDIA": {
+    "source": "https://pn.gov.mg/wp-content/uploads/2020/07/Loi-N%C2%B0-2016-029-Cybercriminalite.pdf",
+    "scope": "Internet access and other online service providers in relation to hosted websites; separate licensed online press and broadcast provisions not treated as social network duties.",
+    "authority": "National Authority for Regulation of Mediatised Communications (ANRCM)",
+    "tierNote": "No platform tiers. Original Law 2016-029 dated 24 Aug; Constitutional Court reviewed amending Law 2020-006 on 31 Aug 2020. Amendment official indexed text has no Article176 replacement.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Original Art.176",
+        "text": "Internet access and other online service providers verify contents of websites they host; notify ANRCM immediately of unlawful activity/content known to them. Original nonnotification fine MGA1–3m. Hosted website customers must provide real identity and accurate contact details."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts.171–174; HCC Decision13-HCC/D3",
+        "text": "Online communication subject to privacy and technology law; distinguish public online communication from private correspondence. 2020 constitutional review distinguishes professionally controlled online press from broader digital communications."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.assemblee-nationale.mg/wp-content/uploads/2020/09/Loi-n%C2%B02020-006_Comm_-m%C3%A9diatis%C3%A9e.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://www.hcc.gov.mg/?p=5924"
+      }
+    ]
+  }
+})
+
+Object.assign(detailedLaws, {
+  "MZ-LAW14-2026-CYBERCRIME": {
+    "source": "https://www.incm.gov.mz/wp-content/uploads/2026/07/LEI-NR-14-2026-CRIMES-CIBERNETICOS-BR_123_I_SERIE__2026.pdf",
+    "scope": "Information system providers and entities controlling digital evidence; criminal procedure, not proactive social-media moderation or companion/gaming rules.",
+    "authority": "Courts and competent criminal-investigation authorities",
+    "tierNote": "No service tiers. Approved 29 April 2026, promulgated 10 June, gazetted 1 July; Art.36 90-day commencement (29 Sept by calendar calculation).",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Arts.15–16",
+        "text": "Child sexual material offences apply to specified production, offering, distribution or publication, including corporate criminal liability per Penal Code; bona fide authority reporting excluded. No general proactive platform scanning obligation established."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts.18–19",
+        "text": "Service providers must immediately preserve specified computer and traffic data under judicial order, safeguard integrity/confidentiality up to three months per order, renewable up to total one year; identify known other service providers involved."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art.20",
+        "text": "Provide specific data or access under judicial order; subscriber/customer information orders may address foreign providers through applicable treaty, and domain registration providers. Statutory exceptions include protected professional systems."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts.21–22",
+        "text": "Judicial data search warrant valid up to 30 days; data seizure methods may include data blocking or irreversible removal, subject to judicial validation within 72h for investigation-body seizure."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts.34–36",
+        "text": "Repeals specified Penal Code and telecommunications law clauses; implementing regulations due within 180 days of publication."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://intic.gov.mz/mocambique-publica-no-boletim-da-republica-as-leis-da-seguranca-cibernetica-e-dos-crimes-ciberneticos/"
+      }
+    ]
+  },
+  "GA-LAW27-2023-CYBER": {
+    "source": "https://www.afapdp.org/wp-content/uploads/2023/12/Gabon-Loi-025-2023-du-12-juillet-2023-portant-modification-de-la-loi-001-2011-du-25-septembre-relative-a-la-protection-des-donnees-a-caractere-personnel.pdf",
+    "scope": "Network operators, content providers and information systems; cybersecurity and communication safeguards, not dedicated companion or games legislation.",
+    "authority": "Competent cybersecurity authority and courts",
+    "tierNote": "Critical services/infrastructure separately regulated; no online platform harm tiers. Official Gazette 218 bis 15 July 2023, original law heading and promulgation 12 July (online catalogue says 11 July, discrepancy preserved).",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art.40",
+        "text": "Electronic communications providers inform subscribers about technical means of restricting access, and select or offer at least one such means."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Arts.42–43",
+        "text": "Content providers ensure availability of stored content/data, retain content/data in their facilities ten years and implement filters protecting users’ personal data and private life."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art.36",
+        "text": "Operators host a copy of their data domestically, subject to implementing regulations."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts.37–39, 41, 44",
+        "text": "Operators protect communication and traffic-data confidentiality; interception/storage by persons or AI without user consent or lawful authorisation prohibited, subject to necessary technical transmission storage; terminal information access/storage requires consent or lawful third-party authorisation."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts.45–46",
+        "text": "Prohibit electronic marketing with concealed identity or absent stop-request address; communications provider personnel subject to professional secrecy."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://journal-officiel.ga/20087-027-2023"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://journal-officiel.ga/20091-168-pr-/"
+      }
+    ]
+  }
+})
+
+Object.assign(detailedLaws, {
+  "UG-ETA-8-2011": {
+    "source": "https://oldsite.nita.go.ug/sites/default/files/2021-12/Electronic%20Transactions%20Act%202011%20(Act%20No.%208%20of%202011).pdf",
+    "scope": "Electronic service providers and third-party electronic records, not age-gated social media or specific gaming/AI duties.",
+    "authority": "National Information Technology Authority-Uganda and competent courts",
+    "tierNote": "2011 original Act, revised Cap.99 retains Part V structure; statutory instrument appointed 15 April 2011. No provider size tiers.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "s29",
+        "text": "Conditional civil and criminal liability limits for providers merely enabling access to third-party material; does not remove duties imposed under regulatory framework, law or court removal/blocking order."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s30",
+        "text": "Conditional liability limits for information-location tools; assess actual knowledge, apparent unlawful activity and removal of references after notice."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s31",
+        "text": "Written notification procedure for unlawful data or activity with prescribed complainant, material, legal basis and remedial particulars; false statements may result in liability."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s32",
+        "text": "No general monitoring or proactive search requirement; Minister may prescribe procedures for informing public authorities of illegal activities and communicating information to identify recipients."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://infohub.ucc.co.ug/items/fdf1a215-a688-4c86-bfb3-fce2dde6a5d2"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://media.ulii.org/media/legislation/18552/source_file/39eb13432d98aa55/ug-act-si-2011-36-publication-document.pdf"
+      }
+    ]
+  },
+  "ZW-CDPA-5-2021": {
+    "source": "https://www.ictministry.gov.zw/api/documents/6/download",
+    "scope": "Electronic communication network/access, hosting, caching and hyperlink service providers under Criminal Code s379C inserted by Act s35; other data protection provisions contextual.",
+    "authority": "Competent courts and public authorities",
+    "tierNote": "Official ministry hosts historical Laws.Africa edition as at 11 March 2022; correct title/Chapter 12:07. No size tiers. Not an independent dedicated social media/game/companion safety law merely because data protection is regulated.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "s379C(1)–(2)",
+        "text": "Network/access providers have conditional criminal immunity if they do not initiate transmissions, choose recipients or select/modify information; transient storage for transmission covered."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s379C(3)–(6)",
+        "text": "Hosts must promptly remove/disable specific illegal data on court order, or promptly inform authority upon knowledge of illegality. Failure may be an offence; conditional immunity and contractual protection for ordered removals."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s379C(7)–(8)",
+        "text": "Caching immunity conditional on unchanged data, access/update rules, lawful usage metrics and prompt removal on knowledge source removed/disabled or authority order."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s379C(9)–(10)",
+        "text": "Hyperlink providers must promptly remove/disable on authority or court order or inform authority when aware of specific unlawfulness."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s379C(11)",
+        "text": "Knowingly facilitating access, storage, transmission or hyperlinking to unlawful content constitutes offence."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.potraz.gov.zw/wp-content/uploads/2022/02/Data-Protection-Act-5-of-2021.pdf"
+      }
+    ]
+  },
+  "ZW-COP-POLICY-2026-2030": {
+    "source": "https://www.ictministry.gov.zw/api/documents/8/download",
+    "scope": "Technology companies, digital platforms, ISPs and government child protection actors; policy roadmap, not enacted provider law.",
+    "authority": "ICT Ministry and relevant child protection and law enforcement bodies",
+    "tierNote": "2026–2030 policy period, no exact issue day in recovered PDF; policy calls for legislation to implement duties.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Chain of responsibility",
+        "text": "Calls for safe product design and response to harmful or unlawful content; proposes shared responsibility among industry, government and child stakeholders."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Legal and institutional framework (i)–(j)",
+        "text": "Proposes child-rights impact assessments and legislation empowering authorities to require service providers to detect and remove child sexual abuse material."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Legal and institutional framework (f)–(h)",
+        "text": "Proposes stronger enforcement, child-friendly reporting/redress and child data protections. Future legislative measures, not operative independent platform duties."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.ictministry.gov.zw/pages/downloads.html"
+      }
+    ]
+  },
+  "ZW-AI-STRATEGY-2026-2030": {
+    "source": "https://www.ictministry.gov.zw/api/documents/2/download",
+    "scope": "AI development, use and deployment across sectors; strategy roadmap, not binding companion-specific requirements.",
+    "authority": "ICT Ministry and prospective responsible authorities",
+    "tierNote": "Official strategy sets out future policy and legislative intentions, not present binding risk tiers.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Regulatory Framework",
+        "text": "Intends to develop AI system classification, risk assessment, liability and enforcement framework; recommends revising cyber/data protection law for AI."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Cybersecurity and AI Safety",
+        "text": "Proposes sector-specific AI security standards, mandatory future safety requirements and coordinated incident response in critical sectors."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Ethical AI Framework",
+        "text": "Proposes bias testing, fairness, transparency and human oversight; action plan proposes National AI Policy Act and high-risk impact assessment framework."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.ictministry.gov.zw/pages/downloads.html"
+      }
+    ]
+  }
+})
+
+Object.assign(detailedLaws, {
+  "JM-ETA-2006": {
+    "source": "https://icta.gov.jm/wp-content/uploads/2025/08/Electronic-Transactions-Act-Jamaica.pdf",
+    "scope": "Broad electronic-document intermediary liability; application to specific social-media or game providers depends on facts.",
+    "authority": "Courts and competent minister",
+    "tierNote": "No risk tiers. Act 15/2006; official consolidated text specifies 2 April 2007.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "s 25(1)–(2)",
+        "text": "An intermediary sending, receiving or storing electronic documents for another person receives conditional civil/criminal protection if not the originator and without actual knowledge or facts indicating likely liability."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s 25(3)",
+        "text": "No general duty under this section to monitor documents; other laws, court orders, ministerial directions and contracts remain applicable."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s 25(4)",
+        "text": "Upon actual or reasonably inferable knowledge of potential liability, remove the document immediately from systems within control and discontinue related services."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s 25(5)",
+        "text": "Good-faith acts under the section are protected from liability."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Supporting source",
+        "url": "https://laws.moj.gov.jm/library/statute/the-electronic-transactions-act"
+      },
+      {
+        "title": "Supporting source",
+        "url": "https://laws.moj.gov.jm/library/act-of-parliament/06-2023-the-electronic-transactions-amendment-act"
+      },
+      {
+        "title": "Supporting source",
+        "url": "https://jis.gov.jm/house-approves-bill-to-facilitate-electronic-signatures-in-court/"
+      }
+    ]
+  },
+  "TT-ETA-2011": {
+    "source": "https://tradeind.gov.tt/wp-content/uploads/2016/02/Electronic-Transactions-Act-No.-6-of-2011.pdf",
+    "scope": "Intermediaries and telecom providers; not a commenced platform obligation until proclamation proven.",
+    "authority": "Telecommunications Authority of Trinidad and Tobago, Minister",
+    "tierNote": "No risk tiers. Parts I–IV and VII proclaimed in January 2012; 2024 report confirms Part VI not then proclaimed.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "s 50(1)–(3)",
+        "text": "If commenced, mere conduit providers have conditional protection for content where they lack actual/apparent knowledge or subsequently comply with s51; no monitoring mandate, but regulatory, court and contract obligations remain."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s 51(1)",
+        "text": "If commenced, upon actual knowledge of civil/criminal liability promptly remove and secure information and cease service or take other authorised action; for criminal liability notify law enforcement and provide known customer identity."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s 51(2)–(3)",
+        "text": "Good-faith action is protected; knowingly false notifications giving rise to wrongful removal create liability for the notifier."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s 52",
+        "text": "Providers would have to comply with ministerial codes and service standards, if developed."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Supporting source",
+        "url": "https://www.ttparliament.org/wp-content/uploads/2022/01/p12-s4-J-20240611-FLA-r8.pdf"
+      },
+      {
+        "title": "Supporting source",
+        "url": "https://www.ttparliament.org/publication/the-electronic-transactions-act-2011/"
+      }
+    ]
+  },
+  "GT-CYBER-LAW-26-2026": {
+    "source": "https://www.mzaghi.com/wp-content/uploads/2026/11/d2fb5-26-2026.pdf",
+    "scope": "Broad cyber and judicial data duties, not a dedicated online-safety or video-game statute. No enforceability claimed while provisional suspension remains.",
+    "authority": "National cybersecurity directorate; competent courts",
+    "tierNote": "No platform risk tiers; critical essential-service operator scope, with sector-specific exemptions. Approved 3 Nov; sanctioned 16 Nov; gazetted 17 Nov; intended 17 Dec commencement suspended.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Arts 35–37",
+        "text": "If the suspension is lifted, essential-service and critical-system operators are subject to risk-appropriate technical and organisational cybersecurity measures; comply with standards and mitigation duties, subject to sector-specific exemptions."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art 62",
+        "text": "ICT service providers may be judicially ordered to supply data connected with a criminal investigation, customer identification and billing records, service type and location of equipment; order secrecy up to ten days, extendable."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts 63–64",
+        "text": "Court-authorised data searches must delimit systems, object and duration, protect other cloud customers and privileged data, preserve evidence integrity and prioritise selective extraction rather than operational disruption."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Supporting source",
+        "url": "https://www.congreso.gob.gt/detalle_pdf/decretos/13714"
+      },
+      {
+        "title": "Supporting source",
+        "url": "https://guatemala.gob.gt/nueva-ley-de-ciberseguridad-promueve-un-entorno-digital-mas-seguro/"
+      },
+      {
+        "title": "Supporting source",
+        "url": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/cc-frena-ley-de-ciberseguridad/"
+      },
+      {
+        "title": "Supporting source",
+        "url": "https://guatehoynoticias.com/2026/12/17/cc-suspende-aprobacion-de-la-ley-marco-de-ciberseguridad-tras-otorgar-amparo-provisional/"
+      }
+    ]
+  },
+  "HN-DECREE-84-2026": {
+    "source": "https://www.sar.gob.hn/wp-content/uploads/2026/05/DECRETO-84-2026.pdf",
+    "scope": "Provider investigative cooperation and identity record provisions in wider anti-extortion reform; no assumption this covers every social app or game.",
+    "authority": "Courts, CONATEL, public prosecutor, National Crime Agency",
+    "tierNote": "No platform risk tiers; approved May 19, signed May 21; Art8 effective on Gazette publication May 22.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Art 1 / Penal Code art 522",
+        "text": "Covered national and international communications, telecom, data-transmission and internet providers must maintain verified and current customer/end-user identity records in accordance with sectoral law, CONATEL rules and due diligence; intentional noncompliance carries statutory penalties, including legal-entity fines."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art 3",
+        "text": "Covered technology/network and communications companies must respond to judicial demands through lawful procedure; communications interception information within 24 hours and network information as quickly as possible."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art 3",
+        "text": "Establish permanent units able to process and supply lawfully requested real-time data beyond working hours."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art 5",
+        "text": "Relevant providers must provide information to the National Crime Agency for specified extortion-linked telephone and financial-service records where requested, within 30 days."
+      }
+    ],
+    "supplemental": []
+  },
+  "BY-MASS-MEDIA-427-2008": {
+    "source": "https://pravo.by/document/?guid=3871&p0=h10800427",
+    "scope": "Internet resources disseminating mass information, online publications and news aggregators; broad media control regime, not dedicated social platform safety by design.",
+    "authority": "Ministry of Information and competent courts/prosecutors",
+    "tierNote": "Law signed July17 2008. Official consolidated body lists amendments through Law134-Z March16 2026 published Mar20. No inferred effective date for this last amendment. 2018 and 2023 changes separately identified; no automatic heatmap reclassification.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Art3(2),30¹(2.1–2.5)",
+        "text": "Review content and prevent prohibited information, profanity, false information harmful to state/public interests, defamatory false statements; observe media principles and dissemination requirements."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art30¹(2.6,2.8)",
+        "text": "Unregistered online resource owners promptly remove unlawful content on Ministry demand and prevent user publications/comments before prior identity verification."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art30¹(2.7,2¹.3–2¹.5)",
+        "text": "Registered online publications retain published content/source/date six months; news aggregators retain one year, comply with applicable owner duties and avoid material/links from blocked resources."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art38(1.2¹,1.3)",
+        "text": "Prohibit identifying minor victims without representative consent, pornography, violent/cruel material and suicide promotion, alongside broad state-interest and censorship provisions."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Art51¹",
+        "text": "Ministry/prosecutors may order access restrictions on defined statutory grounds, including prohibited content, repeated warnings or failure to supply required information. Separate restoration process under Art51²."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://pravo.by/document/?guid=3961&p0=H10800427"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://e-cis.info/upload/iblock/ae6/syj9ivhph5kz9a6qrr6698yq2o0c7k57.pdf#page=19"
+      }
+    ]
+  },
+  "BY-IDENTITY-850-2018": {
+    "source": "https://eurasiamsu.ru/wp-content/uploads/2022/11/%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D0%B0-%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%BE%D0%B2-%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-23.11.2018-%E2%84%96850.pdf",
+    "scope": "Online resources, online publications; news aggregators also covered as confirmed by 2024 CIS official report. General identification not age-gating or child-specific rights.",
+    "authority": "Council of Ministers / Ministry of Information",
+    "tierNote": "Original signed nationally published text reproduced at university; adopted Nov23 2018, effective Dec1. Official 2025 Resolution513 item36 changed title and deleted fifth paragraph of point7; consolidated current 850 full text not obtained. Avoid relying on historical deleted clause.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Original pts3–4",
+        "text": "Require registration agreement with warning against prohibited content; activate accounts using SMS code or other identification means; one phone/identity dataset per account per resource, then authenticate before posting/commenting."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Original pts5–6",
+        "text": "User can terminate agreement; owner may terminate for false or unlawful registration information with notice; user may appeal within one month."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Original pt7, 2025 amendment §36",
+        "text": "Keep listed user identification/posting records on Belarus-based servers during agreement and one year after termination under original resolution. 2025 amendment removes fifth paragraph: do not assume all historical record requirements remain in force."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://pravo.by/document/?guid=12551&p0=C21800850"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://pravo.by/document/?guid=3871&p0=c22500513"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://e-cis.info/upload/iblock/ae6/syj9ivhph5kz9a6qrr6698yq2o0c7k57.pdf#page=19"
+      }
+    ]
+  }
+})
+
+Object.assign(detailedLaws, {
+  "TN-CYBER-DL54-2022": {
+    "source": "https://jort.tn/view/journal-officiel/fr/2022/103/decret-loi-2022-54/",
+    "scope": "Telecommunications providers including Internet services under Art5; general cyber offences and judicial evidence powers, not dedicated social media/game/companion obligations.",
+    "authority": "Competent judicial and government authorities",
+    "tierNote": "Original JORT no.103, amendment 2026-1 in JORT no.96; original Arabic governs. No service-size or child risk tier.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Arts5–6",
+        "text": "Public telecom providers, including Internet services, retain specified subscriber, traffic, terminal, geographic and value-added access records for a period set by ministerial order, at least two years."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts7, 9–11",
+        "text": "Cooperate with lawful judicial requests for stored data, traffic or communications in covered investigations; maintain required confidentiality."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art24 amended by Decree-Law 2026-1",
+        "text": "Changes general false-document/news offences penalties to fines, with aggravation provisions. Not a standalone platform content reporting or child-safety requirement."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official supporting source",
+        "url": "https://www.icnl.org/wp-content/uploads/Decree-Law-No.-2026-1-of-September-30-2026.pdf"
+      },
+      {
+        "title": "Official supporting source",
+        "url": "https://legislation-securite.tn/latest-laws/decret-loi-n-2022-54-du-13-septembre-2022-relatif-a-la-lutte-contre-les-infractions-se-rapportant-aux-systemes-dinformation-et-de-communication/"
+      }
+    ]
+  }
+})

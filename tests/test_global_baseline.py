@@ -39,3 +39,19 @@ def test_export_and_resume_only_public_metadata(tmp_path,monkeypatch):
     assert json.loads(text)['id']==route.id
     assert gb.bootstrap(tmp_path/'new-private').read_text()==text
     assert gb.summary({'markets':{'ZA':'South Africa'},'routes':[route],'no_configured_routes':[]},tmp_path/'new-private')['attempted_routes']==1
+
+def test_candidate_discovery_replays_only_public_same_host_raw(tmp_path,monkeypatch):
+    import hashlib,json
+    from ts_monitor import global_baseline as gb
+    monkeypatch.setattr(gb,'ROOT',tmp_path)
+    folder=tmp_path/'private'
+    raw=folder/'raw';raw.mkdir(parents=True)
+    body=b'<a href="/law/cybercrime">Child online safety law</a><a href="https://external.gov/child">Child safety</a><a href="/law/secret?token=abc">Online safety</a><a href="/routine">General budget</a>'
+    sha=hashlib.sha256(body).hexdigest();(raw/sha).write_bytes(body)
+    r=gb.Route('ZA','legislation','Public body','https://official.gov/index','catalogue')
+    (folder/'route-audit.jsonl').write_text(json.dumps({'id':r.id,'market':'ZA','url':r.url,'sha256':sha,'status':'html_retrieved'})+'\n')
+    found=gb.discover_candidates(folder,[r])
+    assert [x['url'] for x in found]==['https://official.gov/law/cybercrime']
+    assert found[0]['status']=='unreviewed candidate link'
+    (raw/sha).unlink()
+    assert gb.discover_candidates(folder,[r])==[]

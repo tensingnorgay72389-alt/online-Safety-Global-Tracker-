@@ -7,6 +7,7 @@ and never updates the public register. Raw data is private and resumable.
 from __future__ import annotations
 import argparse, collections, csv, dataclasses, datetime, hashlib, json, os, pathlib, re, subprocess, tempfile, time
 from urllib.parse import urlsplit, urlunsplit, urljoin
+from html.parser import HTMLParser
 from urllib.request import Request, urlopen, HTTPRedirectHandler, build_opener
 from urllib.error import HTTPError, URLError
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -21,7 +22,8 @@ PRIVATE=ROOT/'out/private/global-baseline'
 MAX_BYTES=12_000_000
 SOCIAL={'twitter.com','x.com','linkedin.com','facebook.com','youtube.com','instagram.com','tiktok.com'}
 CHANNEL_ORDER={'legislation':0,'official-legislation':0,'law':0,'gazette':0,'regulations':0,'bills':1,'consultations':1,'enforcement':1,'drafts':1,'legislature-bills':1,'newsroom':2,'regulator_newsroom':2,'news':3,'press':3,'home':4,'debates':5}
-LEXICAL=re.compile(r'online safety|child online|social media|social network|video games?|loot box|online gaming|artificial intelligence|chatbot|plateforme numérique|réseaux sociaux|jeux vidéo|intelligence artificielle|redes sociales|videojuegos|inteligencia artificial|وسائل التواصل|الذكاء الاصطناعي|الألعاب الإلكترونية',re.I)
+# Broad multilingual discovery is a shortlist, not a legal applicability decision.
+LEXICAL=re.compile(r'online safety|child online|social media|social network|video games?|loot box|online gaming|artificial intelligence|chatbot|age assurance|age verif|online harms|intermediar|takedown|platform regulation|plateforme numérique|réseaux sociaux|jeux vidéo|intelligence artificielle|protection des mineurs|contenus? illicites?|cybercriminalité|transactions électroniques|hébergeur|redes sociales|videojuegos|inteligencia artificial|seguridad en línea|protección de menores|cajas de botín|intermediarios|redes sociais|jogos eletrônicos|jogos electrónicos|inteligência artificial|proteção de menores|plataformas digitais|künstliche intelligenz|soziale medien|jugendschutz|altersverifikation|videospiele|sosyal medya|yapay zekâ|социальн\w+ сет|искусственн\w+ интеллект|видеоигр|وسائل التواصل|الذكاء الاصطناعي|الألعاب الإلكترونية|حماية الأطفال|オンライン安全|ソーシャルメディア|人工知能|온라인 안전|인공지능|온라인 게임|安全上网|网络游戏|人工智能|社交媒體',re.I)
 
 @dataclasses.dataclass(frozen=True)
 class Route:
@@ -150,6 +152,45 @@ def export_ledger(folder,target):
             if public(r.get('url','')):rows[r['id']]={k:r[k] for k in fields if k in r}
     target.write_text(''.join(json.dumps(r,ensure_ascii=False)+'\n' for r in rows.values()))
 
+def discover_candidates(folder,routes):
+    '''Replay only locally retained official HTML. Candidates require review;
+    do not auto-fetch or claim downstream source coverage.'''
+    ledger=bootstrap(folder)
+    if not ledger.exists():return []
+    approved={(r.market,r.url) for r in routes}
+    result={}
+    for line in ledger.read_text().splitlines():
+        r=json.loads(line)
+        if r.get('status')!='html_retrieved' or not r.get('sha256'):continue
+        raw=folder/'raw'/r['sha256']
+        if not raw.is_file():continue  # durable metadata is not a saved body
+        u=public(r.get('final_url') or r['url'])
+        if not u:continue
+        h=urlsplit(u).hostname
+        # Bound replay cost and parse only anchor links, without constructing
+        # a complete DOM for potentially multi-megabyte government indexes.
+        class Anchors(HTMLParser):
+            def __init__(self):
+                super().__init__(convert_charrefs=True);self.href=None;self.parts=[];self.links=[]
+            def handle_starttag(self,tag,attrs):
+                if tag=='a':self.href=dict(attrs).get('href');self.parts=[]
+            def handle_data(self,data):
+                if self.href:self.parts.append(data)
+            def handle_endtag(self,tag):
+                if tag=='a' and self.href:
+                    self.links.append((self.href,' '.join(' '.join(self.parts).split())))
+                    self.href=None;self.parts=[]
+        a=Anchors()
+        with raw.open('rb') as f:a.feed(f.read(3_000_000).decode('utf8','replace'))
+        for href,title in a.links:
+            target=public(urljoin(u,href))
+            if not target or urlsplit(target).hostname!=h or target==u or not LEXICAL.search(title+' '+target):continue
+            key=(r['market'],target)
+            if key in approved:continue
+            result.setdefault(key,{'market':r['market'],'url':target,'parent':r['url'],'title':title[:200],'origin_route_id':r['id'],'status':'unreviewed candidate link'})
+    return sorted(result.values(),key=lambda x:(x['market'],x['url']))
+
+
 def batch(routes,folder,limit=80,workers=5):
     folder.mkdir(mode=0o700,parents=True,exist_ok=True);raw=folder/'raw';raw.mkdir(mode=0o700,exist_ok=True)
     ledger=bootstrap(folder)
@@ -183,10 +224,14 @@ def summary(plan,folder):
 
 
 def main(argv=None):
-    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--execute',action='store_true');ap.add_argument('--requests',type=int,default=80);ap.add_argument('--market',action='append');ap.add_argument('--status',action='store_true');ap.add_argument('--export-route-audit',action='store_true');args=ap.parse_args(argv)
+    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--execute',action='store_true');ap.add_argument('--requests',type=int,default=80);ap.add_argument('--market',action='append');ap.add_argument('--status',action='store_true');ap.add_argument('--export-route-audit',action='store_true');ap.add_argument('--discover-candidates',action='store_true');args=ap.parse_args(argv)
     if not 1<=args.requests<=150:ap.error('requests must be 1–150')
     p=plan()
     if args.execute:batch([r for r in p['routes'] if not args.market or r.market in args.market],PRIVATE,args.requests)
+    if args.discover_candidates:
+        candidates=discover_candidates(PRIVATE,p['routes'])
+        (PRIVATE/'candidate-links.json').write_text(json.dumps(candidates,ensure_ascii=False,indent=2))
+        print('Private candidate links: '+str(len(candidates)))
     if args.export_route_audit:export_ledger(PRIVATE,ROOT/'data/global_baseline_route_audit.jsonl')
     print(json.dumps(summary(p,PRIVATE),indent=2))
 if __name__=='__main__':main()
