@@ -434,6 +434,14 @@
         "proposition": "Child-specific platform safety by design",
         "stance": "Supports safety by default",
         "rationale": "NCPCR chair called for default safety for under-18s across social media and games in the draft guidelines."
+      },
+      {
+        "instrument": "IN-NCPCR-DRAFT-2026",
+        "proposition": "Adopt platform safety-by-design protections for minors",
+        "stance": "Supports default minor safeguards",
+        "rationale": "Premchand argued that online platforms should carry primary responsibility for child protection and make safety the default for all users under 18. He identified gaming expenditure, addictive features, grooming, harmful content and AI bots as concerns, while preserving access to beneficial services. The recommendations remained nonbinding draft guidelines.",
+        "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351929&lang=1&reg=1",
+        "stanceEvidence": "official-transcript"
       }
     ],
     "ID-DPR-20251114-JUNICO-PLATFORMS": [
@@ -3321,6 +3329,126 @@
         "proposition": "Consumer redress for chance-based item violations",
         "stance": "Supports timely and fair consumer redress",
         "rationale": "Explicit named statement supporting prompt fair relief, cross-checked against ministry announcements."
+      }
+    ],
+    "SG-SPECTRUM-20260823-WONG-AGE": [
+      {
+        "instrument": "SG-OSO-2024",
+        "proposition": "Extend age assurance to social media",
+        "stance": "Supports reliable age assurance",
+        "rationale": "Committed to reliable age checks and built-in teen safety features.",
+        "url": "https://www.pmo.gov.sg/newsroom/ndr2026/",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "",
+        "proposition": "Restrict minors’ access on platforms with inadequate safeguards",
+        "stance": "Supports conditional higher access age",
+        "rationale": "Said services without adequate safeguards could face a higher minimum access age; no specific higher age announced.",
+        "url": "https://www.pmo.gov.sg/newsroom/ndr2026/",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "IN-REG-NCPCR-SHARMA-20261219": [
+      {
+        "instrument": "IN-NCPCR-DRAFT-2026",
+        "proposition": "Adopt platform safety-by-design protections for minors",
+        "stance": "Supports age-tiered safety defaults",
+        "rationale": "Sharma presented the NCPCR’s draft protections, including distinct defaults for adolescents aged 13 to 15 and 16 to 17, parental consent for younger children where accounts are allowed, and restrictions on AI chatbots for ages 13 to 15. The framework also targets addictive design and children’s spending complaints.",
+        "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351929&lang=1&reg=1",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "IN-SPECTRUM-20250820-THAROOR": [
+      {
+        "instrument": "IN-PROGA-2025",
+        "proposition": "National prohibition of harmful online money games",
+        "stance": "Opposes national prohibition; favors regulation and taxation",
+        "rationale": "Tharoor argued that prohibition of online money games could shift activity into underground markets and strengthen criminal networks. He advocated legalizing, regulating and taxing these activities, drawing on his earlier proposals. He also urged referral to a parliamentary committee to assess the consequences before the Bill became law.",
+        "url": "https://www.theweek.in/wire-updates/national/2025/08/20/del36-pol-online-gaming-tharoor.html",
+        "stanceEvidence": "media-interview"
+      }
+    ],
+    "IN-SPECTRUM-20250820-KARTI": [
+      {
+        "instrument": "IN-PROGA-2025",
+        "proposition": "National prohibition of harmful online money games",
+        "stance": "Qualified opposition to the proposed approach",
+        "rationale": "Chidambaram criticized introduction of the online gaming bill without industry consultation and warned that prohibition could prove counterproductive. He asked the government to refer the bill to a select committee and conduct public hearings. He advocated regulation in place of pushing consumers toward offshore servers.",
+        "url": "https://www.ndtv.com/india-news/the-pros-and-cons-of-online-gaming-bill-2025-9122560",
+        "stanceEvidence": "media-report"
+      }
+    ],
+    "SG-POSITION-20260828-TEO": [
+      {
+        "instrument": "",
+        "proposition": "Restrict minors’ access on platforms with inadequate safeguards",
+        "stance": "Qualified support for restricting access on platforms that fail safeguards",
+        "rationale": "Described restricting under-18 access to services that fail enhanced youth protections, conditional on platform safeguards."
+      }
+    ],
+    "EU-OVN-RENEW-20261110-CIFROVA": [
+      {
+        "instrument": "EU-KIDS-2026",
+        "proposition": "Child chatbot safeguards for emotional dependency risks",
+        "stance": "Supports child chatbot safeguards",
+        "rationale": "Cifrová Ostrihoňová called for evaluation of child chatbot interactions over weeks rather than isolated exchanges, particularly when emotional attachment develops. Her remarks at a Renew Europe seminar addressed gaps in protecting children from AI chatbot harms and the need to account for sustained use.",
+        "url": "https://www.reneweuropegroup.eu/news/2026-11-10/anni-hirvela-1309-13-minutes-ago-to-me-when-ai-chatbots-harm-children-who-is-responsible-renew-europe-seminar-exposes-gaps-in-eu-laws-protecting-children-online",
+        "stanceEvidence": "indexed-party-statement"
+      },
+      {
+        "instrument": "EU-KIDS-2026",
+        "proposition": "Require testing of prolonged child chatbot interactions",
+        "stance": "Supports prolonged interaction testing",
+        "rationale": "Cifrová Ostrihoňová called for evaluation of child chatbot interactions over weeks rather than isolated exchanges, particularly when emotional attachment develops. Her remarks at a Renew Europe seminar addressed gaps in protecting children from AI chatbot harms and the need to account for sustained use.",
+        "url": "https://www.reneweuropegroup.eu/news/2026-11-10/anni-hirvela-1309-13-minutes-ago-to-me-when-ai-chatbots-harm-children-who-is-responsible-renew-europe-seminar-exposes-gaps-in-eu-laws-protecting-children-online",
+        "stanceEvidence": "indexed-party-statement"
+      }
+    ],
+    "EU-OVN-RENEW-20261110-MCNAMARA": [
+      {
+        "instrument": "EU-KIDS-2026",
+        "proposition": "Child chatbot safeguards for emotional dependency risks",
+        "stance": "Supports child chatbot safeguards",
+        "rationale": "McNamara challenged chatbot designers to explain how systems are tested for risks associated with lonely or distressed children and how those risks are mitigated. His intervention focused on product testing and developer responsibility in the context of potential improvements to EU child-safety rules.",
+        "url": "https://www.reneweuropegroup.eu/news/2026-11-10/anni-hirvela-1309-13-minutes-ago-to-me-when-ai-chatbots-harm-children-who-is-responsible-renew-europe-seminar-exposes-gaps-in-eu-laws-protecting-children-online",
+        "stanceEvidence": "indexed-party-statement"
+      },
+      {
+        "instrument": "EU-KIDS-2026",
+        "proposition": "Require designer accountability for child chatbot harm",
+        "stance": "Supports designer accountability",
+        "rationale": "McNamara challenged chatbot designers to explain how systems are tested for risks associated with lonely or distressed children and how those risks are mitigated. His intervention focused on product testing and developer responsibility in the context of potential improvements to EU child-safety rules.",
+        "url": "https://www.reneweuropegroup.eu/news/2026-11-10/anni-hirvela-1309-13-minutes-ago-to-me-when-ai-chatbots-harm-children-who-is-responsible-renew-europe-seminar-exposes-gaps-in-eu-laws-protecting-children-online",
+        "stanceEvidence": "indexed-party-statement"
+      }
+    ],
+    "UK-OVN-50754926": [
+      {
+        "instrument": "",
+        "proposition": "Under-16 social media account restriction",
+        "stance": "Opposes blanket restriction in favor of risk-based ratings",
+        "rationale": "Preferred independent risk ratings over broad age bans; supported restricting higher-risk services."
+      },
+      {
+        "instrument": "UK-OSA-2023",
+        "proposition": "Require proactive safety-by-design duties for child-accessible AI chatbots",
+        "stance": "Supports proactive chatbot design duties",
+        "rationale": "Called for mandatory child impact assessments and a statutory children-and-AI design code; judged illegal-content rules insufficient."
+      }
+    ],
+    "UK-OVN-50754928": [
+      {
+        "instrument": "",
+        "proposition": "Under-16 social media account restriction",
+        "stance": "Supports under-16 account restriction",
+        "rationale": "Reaffirmed the government’s proposed age restriction following national consultation."
+      },
+      {
+        "instrument": "UK-OSA-2023",
+        "proposition": "Restrict sexualized chatbot functionality for users under 18",
+        "stance": "Supports the proposed child chatbot restriction",
+        "rationale": "Confirmed plans including general-purpose chatbot functionality, alongside mandatory breaks and delegated illegal-content powers."
       }
     ]
   },
