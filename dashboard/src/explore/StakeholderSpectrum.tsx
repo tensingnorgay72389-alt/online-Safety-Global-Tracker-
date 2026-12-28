@@ -1,14 +1,14 @@
 import { useMemo, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { actorCategories, actorCategory, directory, events, instruments, isPrimary, namedStakeholders, weeklyMarkets, people, related, type Item, type Actor } from './model'
-import { availablePropositions, spectrumBands, spectrumRows, positionInstrument, type SpectrumBand } from './spectrumModel'
+import { availablePropositions, spectrumBands, spectrumRows, positionInstrument, orderedSpectrumBandCount, spectrumSourceLabel, type SpectrumBand } from './spectrumModel'
 import { politics, verifiedGovernmentLinks } from './reviewedSummaries'
 import AuditedSource from './SourceLink'
 import { displayPolicyText, displayProse, formatUSDate } from './presentation'
 import './stakeholderSpectrum.css'
 
 const colors: Record<SpectrumBand, string> = {
-  Opposed: '#b84542', Neutral: '#687382', Supportive: '#247451', 'Mixed / conditional': '#8b6524', 'Not classified': '#97a0ac',
+  'Strongly opposed': '#962b32', Opposed: '#b84542', 'Qualified opposition': '#ae6c69', Neutral: '#687382', 'Qualified support': '#608a68', Supportive: '#247451', 'Strongly supportive': '#155d3b', 'Mixed / conditional': '#8b6524', 'Not classified': '#97a0ac',
 }
 const short = (text: string) => text.length > 120 ? text.slice(0,117) + '…' : text
 export default function StakeholderSpectrum({market}: {market: string}) {
@@ -46,15 +46,15 @@ export default function StakeholderSpectrum({market}: {market: string}) {
     {!proposition ? <p className="spectrum-empty">No recorded explicit positions for this selection. Absence of a position does not establish neutrality.</p> : <>
       <div className="spectrum-proposition"><strong>{proposition.mode === 'instrument' ? proposition.label : 'Selected proposition'}</strong><p>{displayProse(proposition.proposition)}</p>{proposition.instrument && <Link to={'/explore/law/'+encodeURIComponent(proposition.instrument)}>Instrument profile →</Link>}</div>
       <div className="spectrum-scale" role="group" aria-label="Recorded categorical positions">
-        {groups.slice(0,3).map(({band,rows}) => <button type="button" aria-pressed={selectedBand === band} className={'spectrum-bin '+(selectedBand===band?'active':'')} key={band} onClick={() => setSelectedBand(selectedBand === band ? '' : band)} style={{'--band':colors[band]} as React.CSSProperties}>
+        {groups.slice(0,orderedSpectrumBandCount).map(({band,rows}) => <button type="button" aria-pressed={selectedBand === band} className={'spectrum-bin '+(selectedBand===band?'active':'')} key={band} onClick={() => setSelectedBand(selectedBand === band ? '' : band)} style={{'--band':colors[band]} as React.CSSProperties}>
           <span>{band}</span><strong>{rows.length}</strong><span className="spectrum-dots" aria-hidden="true">{rows.slice(0,24).map(r => <i key={r.actor.id}/>)}{rows.length>24 && <b>+{rows.length-24}</b>}</span>
         </button>)}
       </div>
       <div className="spectrum-extra">
-        {groups.slice(3).map(({band,rows}) => <button type="button" aria-pressed={selectedBand===band} key={band} onClick={() => setSelectedBand(selectedBand===band?'':band)} style={{'--band':colors[band]} as React.CSSProperties}><span className="spectrum-mark"/>{band}: <strong>{rows.length}</strong></button>)}
+        {groups.slice(orderedSpectrumBandCount).map(({band,rows}) => <button type="button" aria-pressed={selectedBand===band} key={band} onClick={() => setSelectedBand(selectedBand===band?'':band)} style={{'--band':colors[band]} as React.CSSProperties}><span className="spectrum-mark"/>{band}: <strong>{rows.length}</strong></button>)}
         {selectedBand && <button type="button" onClick={() => setSelectedBand('')} >Show all</button>}
       </div>
-      <p className="spectrum-note">Neutral and unclassified positions are distinct. Select a category to view stakeholders.</p>
+      <p className="spectrum-note">Positions use attributed remarks, not votes or office. Strong and qualified classifications require explicit evidence. Neutral and unclassified are distinct. Select a category to view stakeholders.</p>
       <div className="spectrum-results">
         {groups.filter(x => !selectedBand || x.band === selectedBand).map(({band,rows}) => rows.length > 0 && <details key={band} open={band!=='Not classified' || selectedBand===band}>
           <summary style={{color:colors[band]}}>{band} · {rows.length}</summary>
@@ -62,7 +62,7 @@ export default function StakeholderSpectrum({market}: {market: string}) {
             <Link to={'/explore/people/'+encodeURIComponent(r.actor.id)} state={{back:loc.pathname+loc.search,parent:loc.state}}>{r.actor.name} →</Link>
             <small>{actorCategory(r.actor)}</small>
             {r.evidence.length ? <details><summary>{r.evidence.length} dated source record{r.evidence.length!==1?'s':''}</summary>{r.evidence.map(({item,url,band}) => <div className="spectrum-evidence" key={item.id}>
-              <strong>{formatUSDate(item.date)} · {displayProse(item.stance)}</strong><small>{band} · {item.title}</small><p>{displayPolicyText(item.summary || item.proposition)}</p><AuditedSource url={url} label="Dated source"/>
+              <strong>{formatUSDate(item.date)} · {displayProse(item.stance)}</strong><small>{band} · {spectrumSourceLabel(item)} · {item.title}{item.sourceLocator ? " · "+item.sourceLocator : ""}</small><p>{displayPolicyText(item.summary || item.proposition)}</p><AuditedSource url={url} label={item.stanceEvidence ? spectrumSourceLabel(item) : "Dated source"}/>
             </div>)}</details> : <small>No explicit position on this proposition.</small>}
           </article>)}</div>
         </details>)}
@@ -103,7 +103,7 @@ function IssueFocus({actors,rows,market,selectedInstrument}:{actors:Actor[];rows
       <Link to={'/explore/people/'+encodeURIComponent(actor.id)} state={{back:loc.pathname+loc.search,parent:loc.state}}>Full stakeholder profile →</Link>
       {items.map(e=><article key={e.id} className="spectrum-focus-record">
         <small>{formatUSDate(e.date)} · {e.kind} · {displayProse(e.topic || e.issue || 'Issue not specified')}</small>
-        <strong>{e.title}</strong>
+        <strong>{e.title}</strong>{e.sourceLocator && <small>{e.sourceLocator}</small>}
         {positionInstrument(e) && !selectedInstrument && <Link to={'/explore/law/'+encodeURIComponent(positionInstrument(e))}>{instruments.get(positionInstrument(e))?.name || positionInstrument(e)} →</Link>}
         <p>{displayPolicyText(politics[e.id]?.text || e.summary || e.proposition) || 'No verified description available.'}</p>
         {e.issueFocus?.length ? <p><b>Issue focus:</b> {displayProse(e.issueFocus.join(' · '))}</p>:null}{e.addressee&&<p><b>Addressee:</b> {e.addressee}</p>}{e.requestedAction&&<p><b>Requested action / clarification:</b> {displayProse(e.requestedAction)}</p>}{e.kind==='Question' ? <small>Question / scrutiny · position not stated</small> : <small>{displayProse(e.stance) || 'Position not stated'}</small>}
