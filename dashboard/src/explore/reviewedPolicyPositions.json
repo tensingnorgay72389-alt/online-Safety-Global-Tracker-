@@ -3990,7 +3990,7 @@
     ],
     "SG-OVN-TAN-20260302": [
       {
-        "instrument": "SG-REVIEW-AGENTIC-V1",
+        "instrument": "",
         "proposition": "Targeted requirements for high-risk or high-impact AI",
         "stance": "Supports risk-tiered requirements",
         "rationale": "Explicitly called for targeted requirements and independent audits where potential harm is substantial.",

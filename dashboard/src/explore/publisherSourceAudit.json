@@ -137,7 +137,7 @@
       "registered": 27,
       "targetedProbes": 12,
       "http200": 12,
-      "note": "Ten exact original Hansard sitting reports retrieved through the native public search endpoint; reviewed second-reading and Committee of Supply contributions, child safety-by-design questions and named ministerial replies. Dated speech locators checked; private source hashes retained, not full text redistribution. Full parliamentary census remains open."
+      "note": "Ten exact original Hansard sitting reports retrieved through the native public search endpoint. Independent retrieval of five selected reports matched all 36 event contribution locators; four complete response hashes matched. Source hashes and dated locators preserved privately; full texts are not redistributed. Full parliamentary census remains open."
     },
     {
       "market": "TH",
