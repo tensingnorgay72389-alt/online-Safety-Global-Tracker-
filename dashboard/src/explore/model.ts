@@ -241,7 +241,7 @@ function person(
   institutionName = '',
 ) {
   if (!name) return ''
-  name = name.replace(/^England Governor Andrew Bailey$/, 'Andrew Bailey')
+  name = name.replace(/^England Governor Andrew Bailey$/, 'Andrew Bailey').replace(/^Letitia James['’]$/, 'Letitia James')
   if (name === 'Governor Kathy Hochul') { name = 'Kathy Hochul'; office ||= 'Governor' }
   const institution = role === 'Institution' || nonPerson.test(name)
   const type = institution
@@ -625,13 +625,16 @@ type HistoryProfile = {
   deadline?: string
   archive_event_ids?: string[]
 }
+export type InstrumentRelationship = {instrument:string;target:string;type:string;source:string;note:string}
 declare const __HISTORY_PREVIEW__: {
   profiles: HistoryProfile[]
+  relationships?: InstrumentRelationship[]
   items: (Parameters<typeof put>[0] & { speaker?: string; office?: string; party?: string })[]
 }
 const overlay =
   typeof __HISTORY_PREVIEW__ === 'undefined' ? (reviewedHistory as unknown as typeof __HISTORY_PREVIEW__) : __HISTORY_PREVIEW__
 export const historical = overlay?.profiles ?? []
+export const instrumentRelationships = overlay?.relationships ?? []
 export const reviewedCorrections = reviewedHistory.corrections as unknown as Record<string, HistoryProfile>
 export const reviewedCases = reviewedHistory.cases as Record<string, {decision: string; subject?: string; jurisdiction?: string; reason?: string}>
 export const reviewedNotes = reviewedHistory.annotations as Record<string, {text?: string; url?: string; points?: string[]}>

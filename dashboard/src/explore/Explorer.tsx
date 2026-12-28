@@ -17,6 +17,7 @@ import {
   duties,
   events,
   instruments,
+  instrumentRelationships,
   laws,
   historical,
   matches,
@@ -205,6 +206,16 @@ function ExpandedLaw({ id }: {id:string}) {
     <small>Concise paraphrase, not a substitute for the official instrument. Dates and commencement are shown separately.</small>
   </section>
 }
+function InstrumentLineage({id}:{id:string}) {
+  const links=instrumentRelationships.filter(r=>r.instrument===id||r.target===id)
+  if(!links.length)return null
+  return <section className="box"><h3>Related legislative lineage · not duplicate operative duties</h3>
+    {links.map(r=>{
+      const target=r.instrument===id?r.target:r.instrument
+      return <div key={r.instrument+r.target}><b>{r.type}</b> · {instruments.has(target)?<Go view="law" id={target}/>:target}<p>{r.note}</p><Source url={r.source} label="Official relationship evidence"/></div>
+    })}
+  </section>
+}
 function Instrument({ id, rows }: { id: string; rows: Item[] }) {
   const h = historical.find((x) => x.id === id)
   const correction = reviewedCorrections[id]
@@ -224,6 +235,7 @@ function Instrument({ id, rows }: { id: string; rows: Item[] }) {
           <h3>{h.points.length ? 'Selected requirements · further provision review needed' : 'Scope and evidence'}</h3>
           <ol>{h.points.slice(0,10).map(t=><li key={t}>{t}</li>)}</ol>
         </>}
+        <InstrumentLineage id={id}/>
         <ul>{(h.context||[]).map(t=><li key={t}>{t}</li>)}</ul>
         <p>{h.evidence}</p>
         {h.deadline && <p>Recorded profile deadline · {h.deadline}</p>}
@@ -288,6 +300,7 @@ function Instrument({ id, rows }: { id: string; rows: Item[] }) {
         </p>
       )}
       <ExpandedLaw id={id}/>
+      <InstrumentLineage id={id}/>
       {correction && <section className="box"><small>Reviewed historical supplement · original status and dates may need correction</small><h2>{correction.title}</h2><p>{correction.status}</p>{!detailedLaws[id]&&<ol>{correction.points.slice(0,10).map(t=><li key={t}>{t}</li>)}</ol>}<p>{correction.evidence}</p><ul>{correction.context.map(t=><li key={t}>{t}</li>)}</ul><div className="pills">{correction.sources.map((url,i)=><Source key={url} url={url} label={'Evidence '+(i+1)}/>)}</div></section>}
       {!detailedLaws[id] && <h2>Obligations · initial coverage</h2>}
       {!detailedLaws[id] && (duty ? (
@@ -383,7 +396,7 @@ function Entry({ e, deadline = false, expandObligations = false }: { e: Item; de
           </p>
         )}
         {isNamedStakeholder(people.get(e.actor)) && !e.stance && (
-          <small>Position unclassified</small>
+          <small>{e.kind==='Question'?'Question / scrutiny · no assumed stance':digest?'Source-reviewed commentary · no categorical stance assigned':'Position unclassified'}</small>
         )}
         {groupItems.length > 1 && (
           <p>
@@ -730,29 +743,20 @@ export default function Explorer() {
                   </p>
                 )
               })}
-              <h3>Recorded positions</h3>
-              {base.some((e) => e.stance) ? (
-                unique(
-                  base.filter((e) => e.stance).map((e) => e.proposition),
-                ).map((p) => (
-                  <div key={p}>
-                    <b>{p}</b>
-                    {base
-                      .filter((e) => e.proposition === p && e.stance)
-                      .sort((a, b) => a.date.localeCompare(b.date))
-                      .map((e) => (
-                        <p key={e.id}>
-                          {e.date} · {e.stance} · <Source url={e.url} />
-                        </p>
-                      ))}
-                  </div>
-                ))
-              ) : (
-                <p>
-                  No reviewed position on a specific proposition. Questions and
-                  mentions carry no assumed stance.
-                </p>
-              )}
+              <h3>Reviewed positions by topic</h3>
+              {rows.some(e=>e.stance||politics[e.id]) ? unique(rows.filter(e=>e.stance||politics[e.id]).map(e=>e.proposition||e.topic||'Other policy issues')).map((topic,index)=>(
+                <details key={topic} open={index===0}>
+                  <summary>{topic} · {rows.filter(e=>(e.proposition||e.topic||'Other policy issues')===topic&&(e.stance||politics[e.id])).length} reviewed records</summary>
+                  {rows.filter(e=>(e.proposition||e.topic||'Other policy issues')===topic&&(e.stance||politics[e.id])).sort((a,b)=>b.date.localeCompare(a.date)).map(e=>(
+                    <div key={e.id} className="reply">
+                      <small>{e.date} · {e.kind==='Question'?'Question / scrutiny · no assumed stance':e.kind==='Response'?'Government response':e.kind}</small>
+                      {e.stance&&<p><b>{e.stance}</b></p>}
+                      <p>{politics[e.id]?.text||e.summary||e.title}</p>
+                      <Source url={politics[e.id]?.source||e.url}/>
+                    </div>
+                  ))}
+                </details>
+              )) : <p>No reviewed proposition or policy commentary in this selection. Questions and mentions do not imply a stance.</p>}
             </section>
           )}
           {place && (

@@ -318,7 +318,7 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                         doc_id = save(db, source, link, title or task["title"] or source.institution,
                                       timestamp, body)
                         documents.add(doc_id)
-                        if data.startswith(b"%PDF") or mime == "application/pdf":
+                        if data.startswith(b"%PDF") or mime == "application/pdf" or (urlsplit(final).hostname=="hansard-api.parliament.uk" and urlsplit(final).path=="/pdfs/pdf.json" and body.startswith("[Original official daily/committee PDF]")):
                             form = 'pdf_partial' if '[OCR unresolved]' in body else 'pdf_text'
                         elif body.startswith('[OCR image] '):
                             form = 'image_ocr'

@@ -2335,12 +2335,12 @@
   "historical_politics": {
     "from": "2024-12-28",
     "through": "2026-12-27",
-    "routes": 891,
-    "jobs": 2857,
-    "native_markets": 16,
-    "index_only": 842,
+    "routes": 895,
+    "jobs": 2863,
+    "native_markets": 18,
+    "index_only": 840,
     "date_addressable": 24,
-    "archive_indexed": 22,
+    "archive_indexed": 28,
     "session_routed": 1,
     "session_limited": 2,
     "certified": 0,
@@ -2388,10 +2388,10 @@
       "verified_reply_sets": 3,
       "note": "Actual Nepal state parliamentary indexed full sitting 39 and withdrawal motion, 16 named interventions/collective ministerial reply; Thailand official Senate sitting report and signed question plus minister statements. Some direct transcript servers unavailable; broadcaster-only sources labelled."
     },
-    "curated_new_political": 339,
-    "upgraded_political": 18,
-    "verified_reply_sets": 110,
-    "note": "Two bounded historical tranches, retaining actual complete source bodies privately before focused named review. Full corpus processing, committees, public X and LinkedIn monitoring and remaining priority markets are incomplete. Historical additions never trigger a new alert and do not extend the rolling weekly update.",
+    "curated_new_political": 604,
+    "upgraded_political": 19,
+    "verified_reply_sets": 167,
+    "note": "Three historical releases and ongoing broader source review span all 21 priority markets/regions at least as initial reviewed positives or coverage findings. No market fully certified. Whole-corpus policy relevance and stance verification, remaining committee and official publication gaps, US state coverage and public X/LinkedIn monitoring are incomplete. Raw source corpus remains private; historical corrections do not trigger alerts.",
     "brazil_canada": {
       "brazil_named": 15,
       "canada_named": 17,
@@ -2500,6 +2500,290 @@
       "named_records": 48,
       "linked_response_sets": 18,
       "note": "All 107 dated plenary sittings listed within the two-year window returned actual multilingual full verbatim PDFs; independent committee calendar and translations remain gaps. Annual 2024/25 published question datasets expose dates/titles/names, while 2026 API exposes 5,022 unique question IDs only, without individual date/body verification. Fifteen selected question and response pairs were independently retrieved, including one original German question. The full plenary corpus is not all manually classified. Questions and answers are independently dated; older questions can have newer replies. No full certification."
+    },
+    "cambodia_laos": {
+      "KH": {
+        "verified": "English Assembly direct article 448; Assembly article links include meeting schedule, monthly bulletin, video/audio archives, law listing. AKP attributed National Assembly vote/government presentation on March 30 and Senate briefing April 1 (Thun Vathana and Chhay Sinarith); multiple named minister/regulator statements. Khmer queries on nac.org.kh and senate.gov.kh yielded older/nonrelevant PDFs, not a full debate record.",
+        "gaps": [
+          "Direct Khmer Assembly website https://www.nac.org.kh/ inaccessible in web tool; https://senate.gov.kh/ returned Rejected Request. English Assembly indexed pages accessible; no exhaustive date-bounded plenary archive, full committee transcript or written Q&A retrieved.",
+          "Cambodia online games translation often refers to online gambling; casino licensing statements explicitly marked as betting not ordinary games. Esports federation lead not included as government position because official office not verified.",
+          "No individual question-response pair verified. Government briefing/presentation not represented as a reply."
+        ]
+      },
+      "LA": {
+        "verified": "Lao National Assembly official homepage and news index searchable, direct homepage inaccessible; Lao-language search on gaming/children yielded no relevant parliamentary passage. KPL full ministerial statements and overseas report, UNICEF co-organizer directly attributed consultation opening. Previously captured 2025 legislators Bounhome and Thanongsin and 2026 minister cybercrime amendment deduplicated.",
+        "gaps": [
+          "No full two-year assembly transcript, committee record or individual written-question corpus retrieved; parliamentary statements previously in baseline remain source-reviewed summaries.",
+          "No gaming-specific platform mandate/loot-box or companion proposal verified. Explicit online gambling policy separate from ordinary video games.",
+          "No matched govt response discovered. National plan consultation and subsequent policy status need promulgation and closure verification."
+        ]
+      }
+    },
+    "us": {
+      "US": {
+        "actual": "9 complete GovInfo hearing HTML and 2 Congressional Record sections retrieved (11/11 HTTP 200), sampled 2025 and 2026. Three actual linked executive responses by FTC chair and CPSC executive director; separate confirmation nominee answer is not government position. Senate November Roblox official hearing page and attributed chair/ranking member/member releases retrieved, full transcript not confirmed. State sources CA, NY, TX directly retrieved; Michigan and Florida direct routes failed 503/403.",
+        "limitations": "No full 119th Congress plenary calendar, all committees, or 51 state jurisdictions reviewed; selection is targeted on high-priority themes. Hearing witnesses who are private experts or former/disputed officials are not treated as government replies. Written confirmation answers have hearing date rather than verified submission date. Do not interpret sampled pages as coverage certification."
+      },
+      "crec": {
+        "issue_packages": 414,
+        "calendar_dates": 412,
+        "planned_chamber_sections": 828,
+        "recorded": 828,
+        "verified": 708,
+        "not_published": 120,
+        "unverified": 0,
+        "pages": 27629,
+        "note": "All 828 annual publisher issue/chamber checks resolved. 708 actual full PDFs, 706 distinct issue/chamber identities after two known version overlaps preserved; 120 absent chambers independently confirmed through package MODS; no unresolved failures. All 27,629 pages screened including one recovered image-only OCR page. 265 lexical candidate pages are initial discovery, not a completed review of every contribution or committee/state coverage.",
+        "unique_issue_chamber_identities": 706,
+        "screened_pages": 27629,
+        "lexical_candidate_pages": 265
+      },
+      "proposal_profiles_verified": 12,
+      "proposal_lineage_note": "Four distinct federal proposals verified against original/committee-reported text and official BILLSTATUS action histories (S.2714, S.3062, H.R.6265, H.R.6489). Standalone H.R.6265/6489 lineage links to existing House-passed H.R.7757, including changed thresholds and preemption. None enacted. Eight further federal proposals verified, including the Senate-passed S.5171 toy study/action-plan bill (held at House desk, not enacted), S.5154 tiered companion-safety proposal, and S.4199/S.4407 reported substitutes. Twelve total new US proposals, none enacted."
+    },
+    "pk_sa_ae": {
+      "PK": {
+        "senate_catalogue_questions": 54,
+        "senate_catalogue_debates": 120,
+        "native_completed_attempts": 174,
+        "pdf_text_successes": 174,
+        "nonempty_text_bodies": 173,
+        "pages_text_extracted": 11183,
+        "notes": "Pakistan Senate sources: complete table indexes in-window 54 question PDFs and 120 debate PDFs. Text extraction counted separately from OCR; only specific targeted six scanned reply pages (Q19 Feb24 and Q64 Mar3) OCR checked for named linked summaries, plus original age-restricted bill PDF separately. Many scanned answers and Urdu text remain unreadable without additional OCR and language verification. National Assembly main/www/staging endpoints returned 503. No comprehensive committee census.",
+        "native_completed_by_type": {
+          "Q": 54,
+          "debate": 120
+        },
+        "native_success_by_type": {
+          "Q": 54,
+          "debate": 120
+        },
+        "ocr_selected_reply_pages": 6,
+        "native_coverage_status": "174/174 listed PDF sources text extracted; scanned answer pages and Urdu text fidelity unresolved",
+        "keyword_hit_docs": 45,
+        "keyword_hits": 133,
+        "scan_gaps": "Many scanned reply and attachment pages returned blank/minimal text; 6 targeted Q&A pages OCR-reviewed separately; not full searchable corpus or certification."
+      },
+      "SA": {
+        "archive_pages_attempted": 30,
+        "archive_pages_responded": 30,
+        "archive_unique_article_links": 324,
+        "news_bodies_attempted_completed": 324,
+        "news_bodies_success": 324,
+        "notes": "Official Saudi Shura WCM news catalogue is a press-summary archive, not verbatim proceedings. All available catalogue target summary bodies fetched; catalogue exhausted across pages 1–30 but archive starts March 2025, leaving Dec 2024–early Mar 2025 gap. Explicit dates parsed from article body; manual review remains bounded and 11 bodies lacked a parseable article date. No independent transcript, complete committee corpus, or government-response attachments. Existing 21 December Article 12 approval/sponsors deduplicated; official website report posted Dec22 but describes Monday sitting. June17 game regulation and June29 under-16 recommendation separately added.",
+        "news_body_dated_articles": 313,
+        "in_window_dated_bodies": 313,
+        "earliest_dated_body": "2025-03-11",
+        "latest_dated_body": "2026-12-22",
+        "native_coverage_status": "324/324 official catalogue article bodies retrieved, 313 in-window body dates independently extracted; source archive not covering entire window"
+      },
+      "AE": {
+        "fnc_direct_body_retrieval": 0,
+        "named_policy_records_curated": 17,
+        "notes": "Federal National Council domains fnc.gov.ae and almajles.gov.ae (www/non-www) returned HTTP503; no FNC question/response transcript verified for this period. Official WAM government policy briefings verified and curated as statements, not legislative debate or government replies. No standalone AI-companion or loot-box specific position verified; no claim of absence."
+      }
+    },
+    "uk": {
+      "calendar_requests": 50,
+      "calendar_matching_house_dates": 632,
+      "listed_house_dates": 632,
+      "full_daily": 632,
+      "failed_daily": 0,
+      "daily_pdf_bytes": 663682241,
+      "focused_full_debates": 65,
+      "focused_turns": 2601,
+      "census": {
+        "debates": {
+          "windows": 25,
+          "complete": 25,
+          "refs": 15117,
+          "requests": 25,
+          "failures": 0
+        },
+        "statements": {
+          "windows": 25,
+          "complete": 25,
+          "refs": 3661,
+          "requests": 25,
+          "failures": 0
+        },
+        "tabled": {
+          "windows": 25,
+          "complete": 25,
+          "refs": 184204,
+          "requests": 199,
+          "failures": 0,
+          "distinct_refs": 184204
+        },
+        "answered": {
+          "windows": 25,
+          "complete": 25,
+          "refs": 182593,
+          "requests": 194,
+          "failures": 0,
+          "distinct_refs": 182593
+        }
+      },
+      "question_shortlist": 504,
+      "gaming_shortlist": 111,
+      "reviewed_named": 72,
+      "verified_reply_sets": 34,
+      "note": "Independent publisher monthly calendar census agrees exactly with the 632 distinct house/date pairs from the unfiltered debate metadata. All listed whole-day official PDFs retrieved. Separate committee PDFs and the full written-question corpus still need body review. Tabled and answered indexes overlap, and answer list snippets are not substantive verified responses. All 504 high-priority lexical candidate question detail records retrieved. Native daily/committee PDF adapter validates exact original PDF bytes, date and house.",
+      "question_bodies_retrieved": 504,
+      "question_bodies_with_answers": 498,
+      "unique_written_question_ids": 185381,
+      "overlapping_written_question_ids": 181416,
+      "ministerial_statement_bodies_retrieved": 30
+    },
+    "jp_latest": {
+      "check_utc": "2026-12-28T02:52:13.008681+00:00",
+      "api": "https://kokkai.ndl.go.jp/api.html",
+      "window": [
+        "2024-12-28",
+        "2026-12-27"
+      ],
+      "publication_total": 2127,
+      "metadata_actual": 2127,
+      "metadata_duplicate_issue_ids": 0,
+      "metadata_turn_index": 217704,
+      "metadata_earliest": "2025-01-22",
+      "metadata_latest": "2026-12-15",
+      "metadata_house": {
+        "衆議院": 1107,
+        "参議院": 1014,
+        "両院": 6
+      },
+      "unique_bodies": 207,
+      "unique_body_turns": 18621,
+      "body_metadata_comparisons": 207,
+      "body_metadata_order_mismatches": [],
+      "body_unique_sitting_dates": 160,
+      "overlap_issues": 33,
+      "raw_download_bytes": 76381340,
+      "publisher_publication_gap": "Latest date in complete API metadata 2026-12-15; no inference of assembly inactivity after that date. House proceedings independently record actual 23 December plenary: https://www.shugiin.go.jp/Internet/itdb_honkaigi.nsf/html/honkai/keika20261223.htm; committee schedule: https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/kaikaijoho/kaikai20261223.htm. Later transcript rerun needed.",
+      "statuses": {
+        "gacha-status": {
+          "label": "gacha",
+          "total": 487,
+          "records": 30,
+          "speeches": 8708,
+          "pages": 3,
+          "next": 31,
+          "errors": [],
+          "complete": false
+        },
+        "full-status": {
+          "label": "full",
+          "total": 2127,
+          "records": 150,
+          "speeches": 4571,
+          "pages": 15,
+          "next": 151,
+          "errors": [],
+          "complete": false
+        },
+        "games-status": {
+          "label": "games",
+          "total": 23,
+          "records": 23,
+          "speeches": 4396,
+          "pages": 3,
+          "next": null,
+          "errors": [],
+          "complete": true
+        },
+        "sns-status": {
+          "label": "sns",
+          "total": 716,
+          "records": 30,
+          "speeches": 1085,
+          "pages": 3,
+          "next": 31,
+          "errors": [],
+          "complete": false
+        },
+        "ai-chat-status": {
+          "label": "ai-chat",
+          "total": 9,
+          "records": 9,
+          "speeches": 1333,
+          "pages": 1,
+          "next": null,
+          "errors": [],
+          "complete": true
+        },
+        "list-status": {
+          "label": "list",
+          "total": 2127,
+          "records": 2127,
+          "speeches": 217704,
+          "pages": 22,
+          "next": null,
+          "errors": [],
+          "complete": true
+        }
+      }
+    },
+    "br_ca_latest": {
+      "CA": {
+        "house": {
+          "catalogue_sittings": 182,
+          "full_body_sittings": 182,
+          "interventions": 60057,
+          "range": [
+            "2025-05-26",
+            "2026-12-09"
+          ]
+        },
+        "senate": {
+          "catalogue_sittings": 116,
+          "full_body_sittings": 116,
+          "speaker_labelled_paragraphs": 17593,
+          "range": [
+            "2025-05-26",
+            "2026-12-16"
+          ]
+        },
+        "committees": {
+          "catalogue_evidence_links": 346,
+          "full_body_meetings": 346,
+          "speech_turns": 72569,
+          "scope": [
+            "CHPC",
+            "ETHI",
+            "INDU",
+            "JUST",
+            "HESA",
+            "SECU",
+            "FEWO"
+          ]
+        },
+        "notes": "All listed 45-1 plenary sittings, English official Hansard copies, and seven complete House committee evidence indexes. The preceding 44-1 House/Senate adjourned December 17, 2024, before the window, and Parliament was prorogued January 6, 2025 then dissolved March 23. Remaining committees, written attachments and in-camera material not covered."
+      },
+      "BR": {
+        "camara_event_catalogue_inwindow": 5350,
+        "camara_deliberative_sessions": 234,
+        "camara_public_hearings": 1264,
+        "camara_body_notes": "Official annual event metadata downloaded across years 2024–26; metadata only, not transcript body. Legacy speech route timed out; Escriba body probes blocked or timed out. Actual curated official parliamentary texts and two RIC responses downloaded separately.",
+        "senate_monthly_agendas_attempted": 25,
+        "senate_monthly_agendas_success": 25,
+        "senate_realized_sessions": 394,
+        "congress_realized_sessions": 59,
+        "ric_reply_full_pdfs": 2,
+        "ric_reply_pages": 51,
+        "notes": "Alternate official Senate full notes HTML route validated: 417/451 distinct realized sessions returned full bodies (386/392 Senate-only, 31/59 joint Congress); 189,304 paragraphs. Six Senate timeouts and 28 empty joint-session records remain. Two additional actual RIC reply PDFs retrieved. Câmara full notes index covers 25 months, 232 dates; direct Escriba full body not verified. Historical corrections, not alerts.",
+        "senate_unique_realized_ids": 451,
+        "senate_full_bodies": 417,
+        "senate_only_full_bodies": 386,
+        "senate_only_realized_ids": 392,
+        "congress_full_bodies": 31,
+        "congress_realized_ids": 59,
+        "senate_body_paragraphs": 189304,
+        "senate_body_dates": [
+          "2025-02-01",
+          "2026-12-22"
+        ]
+      }
     }
   }
 }

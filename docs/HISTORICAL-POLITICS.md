@@ -182,3 +182,69 @@ link sets. The dashboard shows historical corrections on their original
 dates; the weekly alert and seven-day collection policy remain unchanged.
 No raw transcripts, personal account material, or private review exports are
 published. No X/LinkedIn account or paid provider was activated.
+
+### Third historical tranche: independent full-body checks
+
+- **United Kingdom:** 50 independent calendar requests identified exactly 632
+  in-window Commons/Lords house-date pairs, agreeing with unfiltered debate
+  metadata. All 632 official whole-day PDFs were acquired and validated.
+  Twenty-five monthly indexes yielded 15,117 debate and 3,661 written
+  statement references, plus 185,381 distinct written questions across
+  overlapping tabled/answered indexes. Selected full bodies: 65 debates
+  (2,601 ordered turns), 504 question detail records (498 with dated answer
+  text), and 30 ministerial statements. This is not comprehensive manual
+  issue/stance review; separate committee PDFs and unselected answer bodies
+  remain gaps.
+- **United States:** [GovInfo Congressional Record](https://www.govinfo.gov/app/collection/crec)
+  annual indexes identified 414 issue packages over 412 dates. All 828
+  chamber checks resolved: 708 original full PDFs (706 distinct issue/chamber
+  identities, two preserved version overlaps) and 120 non-published chamber
+  sections independently verified against package MODS. All 27,629 pages
+  screened; one image-only page recovered by OCR. 265 lexical candidate pages
+  are a discovery queue, not a fully reviewed corpus. Committee and state
+  coverage remain separate gaps.
+- **Canada:** complete listed 45th Parliament national plenary corpus from
+  official House/Senate sources: 182 House Hansards (60,057 interventions),
+  116 Senate Hansards (17,593 speaker-labelled paragraphs), and all 346
+  meetings of seven selected House committees (72,569 turns). The preceding
+  Parliament's last sittings were 17 December 2024, before the selected
+  window. Other committees, attachment and in-camera coverage remain gaps.
+- **Japan:** 2,127/2,127 listed meeting metadata records, 217,704 ordered
+  speech references; 207 distinct full meeting bodies validated against the
+  metadata, 18,621 speech turns. The latest published transcript date was
+  15 December 2026; separate official records establish a 23 December sitting.
+  Publication lag is not evidence of legislative inactivity.
+- **Pakistan:** 54 Senate question and 120 debate PDFs retrieved (11,183
+  text-extracted pages). Specific scanned reply pages verified with OCR;
+  wider scanned attachments and Urdu fidelity still unresolved. National
+  Assembly access remains unavailable.
+- **Saudi Arabia:** 324/324 catalogue news bodies retrieved, 313 body-dated
+  pieces in window, beginning March 2025. Press accounts are not verbatim
+  parliamentary transcripts. **UAE, Cambodia, Laos:** named primary
+  ministerial, regulator and legislative records; unavailable parliamentary
+  body routes remain explicitly flagged.
+- **Brazil:** 5,350 in-window Chamber event references, including 234
+  deliberative sessions and 1,264 hearings; 25/25 Senate monthly agendas
+  yielded 394 Senate and 59 Congress realized session entries; two separate
+  official executive RIC replies (51 pages) recovered. Metadata alone does
+  not establish a full transcript. Alternate Senate HTML notes route
+  validated; remaining body acquisition is ongoing.
+
+Twelve additional US federal proposals, the withdrawn Pakistan under-age
+social media proposal, UK CP1706 consultation and Brazilian PL 751/2026
+proposal reviewed with original source texts and precise status. Historical
+records retain original dates; all proposals remain distinct from enacted
+laws and do not trigger retrospective new-development alerts. Actual
+government answers are linked to their question(s); positions, questions
+and nonanswers remain distinguishable. No raw corpora, credentials or
+paid-provider integration data published.
+
+Follow-up Brazilian Senate body census completed: 417 of 451 unique
+realized session IDs returned actual full notes (386/392 Senate-only and
+31/59 joint Congress; 189,304 paragraphs). Six Senate timeouts and 28 joint
+sessions without full notes remain. Chamber's 25/25 monthly notes indexes
+returned 232 sitting dates but representative direct transcript endpoints
+returned 504. Canada's S-209 and S-212 Senate-passed texts and LEGISinfo
+action histories additionally verified. S-209 targets commercial pornography
+age assurance; S-212 concerns a government national youth strategy. Neither
+is enacted and neither establishes a general platform safety duty.

@@ -88,6 +88,10 @@ def windows(span: Window):
         cursor = hi
 
 def archive_indexed(url):
+    from .us_crec_daily import is_source as crec_source
+    if crec_source(url):return "GovInfo annual Congressional Record issue sitemap and verified package MODS; full House/Senate chamber PDFs, distinct issue variants, not committee hearings"
+    from .uk_hansard_daily import is_source as uk_daily_source
+    if uk_daily_source(url):return "UK Hansard official monthly sitting calendar and whole-day/committee PDF archive; verify independently against separate written questions and committees"
     from .sg_hansard import ORDER
     if url==ORDER:return "Singapore public Order Papers census and individually dated full Hansard reports; independent sitting calendar and attachments remain to verify"
     from .ep_politics import MEETINGS, QUESTIONS
@@ -97,6 +101,10 @@ def archive_indexed(url):
     # Existing native adapters have verified date-bearing catalogue / pagination
     # parsing but no distinct date seed. Run once per requested interval,
     # preserving every listed date and marking archive boundaries as gaps.
+    if host in ("senate.gov.pk","www.senate.gov.pk") and path in ("/en/debates.php","/en/questions.php"):
+        return "Pakistan Senate complete public table of question and debate PDF references; document/OCR completeness and independent sitting census still required"
+    if host=="www.shura.gov.sa" and path=="/wps/wcm/connect/shuraarabic/internet/news":
+        return "Saudi Shura publisher paginated news reporting; body-date gaps and limited archive start, not full verbatim record"
     if host=='hansard.parlimen.gov.my' and path in ('/katalog/dewan-rakyat','/katalog/dewan-negara'):
         return 'Malaysian parliamentary catalogue; native cycle bounds and gaps retained'
     if host=='sencanada.ca' and path in ('/en/in-the-chamber/debates','/en/in-the-chamber/journals','/en/in-the-chamber/order-papers-notice-papers'):

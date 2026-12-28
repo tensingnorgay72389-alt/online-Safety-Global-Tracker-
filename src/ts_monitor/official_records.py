@@ -218,6 +218,12 @@ def index_urls(source, since, until):
             result.append(u._replace(query=urlencode(dict(day=current.day,month=current.month,year=current.year,edicion=ed))).geturl())
             current-=timedelta(days=1)
         return result
+    from .us_crec_daily import windows as crec_windows
+    crec=crec_windows(source.url,since,until)
+    if crec is not None:return crec
+    from .uk_hansard_daily import windows as uk_hansard_windows
+    daily_hansard=uk_hansard_windows(source.url,since,until)
+    if daily_hansard is not None:return daily_hansard
     from .ep_politics import windows as ep_windows
     ep=ep_windows(source.url,since,until)
     if ep is not None:return ep
@@ -1014,6 +1020,14 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             data=stream.read(24_000_001)
         if len(data)>24_000_000:
             raise ValueError("large_file")
+    from .us_crec_daily import applicable as crec_api,response as crec_response
+    if crec_api(url):
+        yield from crec_response(url,data,since,until)
+        return
+    from .uk_hansard_daily import applicable as uk_daily_api,response as uk_daily_response
+    if uk_daily_api(url):
+        yield from uk_daily_response(url,data,since,until)
+        return
     from .sg_hansard import response as sg_response
     sg=sg_response(url,data)
     if sg is not None:
@@ -1060,6 +1074,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             pdf_text(data,source.market,vertical_jp=True) if jp_question else pdf_text(data, source.market))
         if jp_question:
             yield "body",url,listing_title,question_stamp(url,body,listing_published),body
+            return
+        from .sa_pk import pakistan_senate_pdf
+        pk_senate=pakistan_senate_pdf(url,body,listing_title,listing_published)
+        if pk_senate is not None:
+            yield from pk_senate
             return
         title, stamp=sansad_question_header(url,body)
         from .th_house import report_key, sitting_date

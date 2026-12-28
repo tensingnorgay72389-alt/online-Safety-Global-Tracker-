@@ -305,3 +305,14 @@ retrievable publisher sitting corpora are kept privately (EU 107/107 listed
 plenary PDFs, SG 56/56 Order Paper dates, Malaysia 151 and 58 full chamber
 reports); source publication gaps and provisional labels remain explicit.
 No heat-map category changed merely because of a political position.
+
+Third parliamentary tranche: broadened primary-source review to all 21
+priority markets/regions, with UK and US whole-day corpora, Canadian national
+plenary and selected committee corpora, Japan metadata census, and Pakistan
+Senate PDFs. See [historical coverage and limitations](HISTORICAL-POLITICS.md).
+The coverage panel distinguishes metadata, actual full records, source
+review, and remaining gaps. No market is fully certified. Political profiles
+group source-reviewed positions by issue; government replies are never
+inferred. Related legislative versions preserve separate status, obligations
+and original legislative-text sources. Historical updates are deduplicated
+and do not trigger weekly new-development alerts.

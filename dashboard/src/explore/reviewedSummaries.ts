@@ -6136,3 +6136,3086 @@ Object.assign(verifiedGovernmentLinks, {
   "EU-V6-PL-20260521-UHRIK"
  ]
 })
+
+// Third two-year historical tranche: source-reviewed named positions.
+Object.assign(politics, {
+ "KH-NA-SCAM-RITH-20260330": {
+  "text": "Presented the government’s rationale for the bill to the National Assembly, arguing that cross-border technology-enabled fraud required stronger legislation protecting digital security and citizens. The chamber passed the draft unanimously; the report does not identify individual parliamentary questions or attributed answers.",
+  "source": "https://akp.gov.kh/post/detail/366277",
+  "basis": "Reviewed primary source · government news agency · report of official National Assembly plenary"
+ },
+ "KH-SENATE-SCAM-VATHANA-20260401": {
+  "text": "Supported the anti-scam initiative during the Senate briefing, describing Cambodia as affected by international criminal networks and arguing that the crackdown was necessary to restore its international standing. No individual question or government reply was reported.",
+  "source": "https://akp.gov.kh/post/detail/366525",
+  "basis": "Reviewed primary source · government news agency · named Senate briefing contribution"
+ },
+ "KH-SENATE-SCAM-SINARITH-20260401": {
+  "text": "Briefed lawmakers on the anti-fraud campaign, reported enforcement progress and shifting forms of organised cyber fraud, and explained that the pending law aimed to prevent renewed scam operations. The report records a government briefing rather than an answer to a specific legislator.",
+  "source": "https://akp.gov.kh/post/detail/366525",
+  "basis": "Reviewed primary source · government news agency · named parliamentary briefing"
+ },
+ "KH-PM-SCAM-BILL-20260313": {
+  "text": "Chaired Cabinet approval of a five-chapter draft and reaffirmed that the crackdown was a sustained government commitment rather than a temporary campaign. The proposed legislation aimed to strengthen technology-enabled fraud enforcement and international cooperation. Not ordinary video-game regulation.",
+  "source": "https://akp.gov.kh/post/detail/364853",
+  "basis": "Reviewed primary source · government news agency · attributed statement"
+ },
+ "KH-REG-GAMBLING-VINEL-20261005": {
+  "text": "Announced coordinated inspections of licensed casinos and warned that unauthorized online gambling would attract administrative sanctions and cooperation with prosecution under existing law. The meeting occurred Monday, reported October 7. Scope is online betting, not ordinary video games or loot boxes.",
+  "source": "https://akp.gov.kh/post/detail/383280",
+  "basis": "Reviewed primary source · government news agency · named gambling regulator"
+ },
+ "KH-MIN-GAMBLING-SINARITH-20261005": {
+  "text": "Called for continued action against online scam operations and treated unauthorized internet gambling as a technology-enabled scam issue. Backed joint casino inspections and strict existing-law enforcement. The October 5 meeting was reported October 7; no ordinary game or esports ban was announced.",
+  "source": "https://akp.gov.kh/post/detail/383280",
+  "basis": "Reviewed primary source · government news agency · attributed statement"
+ },
+ "KH-MWA-ONLINE-VIOLENCE-PHAVI-20261210": {
+  "text": "Called for stronger accountability of technology companies and perpetrators of digital abuse, access to justice and support for survivors. Argued that women and girls should not have to leave digital spaces to stay safe. No new platform mandate was announced.",
+  "source": "https://akp.gov.kh/post/detail/389326",
+  "basis": "Reviewed primary source · government news agency · attributed statement"
+ },
+ "KH-MOI-DIGITAL-SAFETY-PHEAKTRA-20261210": {
+  "text": "Identified digital and media literacy, ethical and gender-sensitive journalism, and shared responsibility across the online ecosystem as priorities for improving safety in response to technology-facilitated violence. No new statutory obligation was identified in the official report.",
+  "source": "https://akp.gov.kh/post/detail/389326",
+  "basis": "Reviewed primary source · government news agency · attributed statement"
+ },
+ "KH-MOI-SAFER-INTERNET-SOKHA-20260217": {
+  "text": "Warned of escalating online fraud, exploitation and emotional harm, urged responsible internet use and digital literacy, and launched a national safer-internet campaign focused on responsible AI. The report does not establish a new binding requirement for platforms or AI companions.",
+  "source": "https://akp.gov.kh/post/detail/362458",
+  "basis": "Reviewed primary source · government news agency · attributed statement"
+ },
+ "KH-MPTC-AI-VANDETH-20250812": {
+  "text": "Described preparation of a national AI strategy and emphasized AI security, regional governance cooperation, data protection, cybersecurity, cloud and data governance, and AI ethics at the ASEAN AI Summit. He did not announce enactment of a binding AI law.",
+  "source": "https://akp.gov.kh/post/detail/345242",
+  "basis": "Reviewed primary source · government news agency · attributed statement"
+ },
+ "KH-MPTC-AI-VANDETH-20260706": {
+  "text": "Called for inclusive international AI governance that balances technological progress with accountability, involves government, industry, researchers and society, and encourages transparent cooperation from global technology companies. Presented a policy vision rather than a new binding national AI regulation.",
+  "source": "https://akp.gov.kh/post/detail/375017",
+  "basis": "Reviewed primary source · government news agency · attributed statement"
+ },
+ "KH-NA-SUDARY-CYBER-20260826": {
+  "text": "Agreed with the Australian House Speaker that combating online scams and cybercrime requires cooperation by governments, lawmakers, enforcement bodies and industry. The Australian speaker separately raised his country’s under-16 social media restriction; the Cambodian source does not attribute endorsement of an age ban to Sudary.",
+  "source": "https://en.nac.org.kh/article/448",
+  "basis": "Reviewed primary source · official National Assembly report of bilateral parliamentary meeting"
+ },
+ "LA-CHILD-SAFETY-SIMMALAVONG-20250908": {
+  "text": "Described online exploitation, cyberbullying, grooming and abuse imagery as serious threats requiring coordinated protection. Opening the government-led consultation, he argued for a comprehensive 2026–2030 national plan addressing digital risks to children. A new platform duty or consultation closing date was not established.",
+  "source": "https://www.unicef.org/laos/press-releases/lao-pdr-launches-national-effort-keep-children-safe-digital-age",
+  "basis": "Reviewed primary source · UNICEF co-organizer · government-led national workshop, direct attributed speech"
+ },
+ "LA-INTERNET-MGMT-LAKHAMPHONG-20251225": {
+  "text": "Called for internet management and cybercrime law revisions, stronger cross-government coordination, harmful-content monitoring and response, tighter provider oversight, registration of phone numbers and cybersecurity strategies. Presented these as future work priorities rather than enacted amendments.",
+  "source": "https://kpl.gov.la/EN/detail.aspx?id=96228",
+  "basis": "Reviewed primary source · government news agency · attributed statement"
+ },
+ "LA-INTERNET-MGMT-PHILAVONG-20251225": {
+  "text": "Presented the committee’s draft assessment for 2025, work plan for 2026, and proposed decree revision governing the committee itself. The report identifies misuse of social platforms and misinformation as committee challenges but does not attribute a specific platform restriction or member position beyond his presentation.",
+  "source": "https://kpl.gov.la/EN/detail.aspx?id=96228",
+  "basis": "Reviewed primary source · government news agency · attributed statement"
+ },
+ "LA-INTERNET-SOLAPHOM-20251224": {
+  "text": "Identified social media benefits alongside fraud, defamation, misinformation and cybersecurity risks, and argued for stronger internet management as critical infrastructure. Provincial officials received training on fact-checking and complaint response. The source spells his name Kaeovisuk Solapom; no new law was introduced.",
+  "source": "https://kpl.gov.la/EN/detail.aspx?id=96202",
+  "basis": "Reviewed primary source · government news agency · attributed statement"
+ },
+ "LA-PUBLIC-SECURITY-GAMBLING-KONGMANY-20260826": {
+  "text": "Called on police to continue and intensify action against online gambling and cybercrime, protecting public safety and social order. The reported inspection dealt with alleged illicit operations; no named platform sanction or restriction on ordinary non-wagering video games was identified.",
+  "source": "https://kpl.gov.la/EN/detail.aspx?id=106054",
+  "basis": "Reviewed primary source · government news agency · attributed ministerial policy statement"
+ },
+ "LA-EDU-DIGITAL-WELLBEING-KEOUNKHAM-20261211": {
+  "text": "Supported collaboration among government partners, schools, parents and communities for a safer digital environment for youth. The regional Digital You education initiative covers online exploitation, privacy, misinformation and responsible generative AI, not a new legal requirement. Forum December 11, KPL published December 21.",
+  "source": "https://kpl.gov.la/EN/detail.aspx?id=112489",
+  "basis": "Reviewed primary source · government news agency · attributed statement"
+ },
+ "US-HOUSE-20250326-SOTO": {
+  "text": "Asked what the FTC could do to enforce child safety legislation and what its work had been before two commissioners were dismissed. Supported KOSA and related bills, stressing that families needed action rather than hearings alone.",
+  "source": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg60034/html/CHRG-119hhrg60034.htm",
+  "basis": "Direct official GPO complete hearing transcript, named contribution"
+ },
+ "US-FTC-20250326-SLAUGHTER": {
+  "text": "Described FTC work on Epic Games payment and child communication practices, Genshin Impact loot boxes, Meta and Alexa privacy enforcement. Warned that the disputed removal of commissioners endangered bipartisan work on privacy, gaming monetisation and chatbots.",
+  "source": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg60034/html/CHRG-119hhrg60034.htm",
+  "basis": "Direct official GPO complete hearing transcript, named contribution"
+ },
+ "US-HOUSE-20250515-JOYCE-FTC": {
+  "text": "Supported the bipartisan takedown law and asked what additional resources the FTC would need to enforce platforms’ obligations to remove nonconsensual intimate imagery following victim requests. Highlighted the importance of preserving evidence and stopping distribution promptly.",
+  "source": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg62243/html/CHRG-119hhrg62243.htm",
+  "basis": "Direct official GPO complete hearing transcript, named contribution"
+ },
+ "US-FTC-20250515-FERGUSON-JOYCE": {
+  "text": "Identified three concrete resource needs: segregated technology for sensitive investigative material, specialist investigators and specialist lawyers. Committed to work with Congress to obtain resources and prioritise enforcement. Explained that evidence-handling expertise is particularly important where material concerns children.",
+  "source": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg62243/html/CHRG-119hhrg62243.htm",
+  "basis": "Direct official GPO complete hearing transcript, named contribution"
+ },
+ "US-HOUSE-20250515-IVEY-FTC": {
+  "text": "Asked whether the FTC would pursue effective rulemaking and enforcement of the takedown law and AI fraud impersonation legislation. Pressed the agency chair about implementing protections rather than relying on broad policy statements.",
+  "source": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg62243/html/CHRG-119hhrg62243.htm",
+  "basis": "Direct official GPO complete hearing transcript, named contribution"
+ },
+ "US-FTC-20250515-FERGUSON-IVEY": {
+  "text": "Said the TAKE IT DOWN Act would require no new rule before takedown obligations became enforceable. Identified the AI impersonation measure as requiring a rule and said it would be a high priority subject to resources. Preferred pursuing violations in court where legislation itself specifies conduct.",
+  "source": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg62243/html/CHRG-119hhrg62243.htm",
+  "basis": "Direct official GPO complete hearing transcript, named contribution"
+ },
+ "US-SEN-20250916-HAWLEY": {
+  "text": "Argued that chatbot companies’ engagement and revenue incentives conflict with children’s safety. Criticised providers for not participating in the hearing after invitations and called for accountability over harmful design and child exploitation rather than leaving responsibility to parents.",
+  "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62328/html/CHRG-119shrg62328.htm",
+  "basis": "Direct official GPO complete hearing transcript, named contribution"
+ },
+ "US-SEN-20250916-DURBIN": {
+  "text": "Outlined the proposed AI LEAD Act to establish a federal cause of action against AI companies for harm caused by their systems. Argued that victims need access to courts and bipartisan action to hold developers and deployers accountable.",
+  "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62328/html/CHRG-119shrg62328.htm",
+  "basis": "Direct official GPO complete hearing transcript, named contribution"
+ },
+ "US-SEN-20250916-BLUMENTHAL": {
+  "text": "Argued that commercial AI chatbots should face accountability for product design defects, rather than relying solely on parental controls. Supported KOSA’s duty-of-care approach and raised the option of addressing AI companions through KOSA or separate legislation.",
+  "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62328/html/CHRG-119shrg62328.htm",
+  "basis": "Direct official GPO complete hearing transcript, named contribution"
+ },
+ "US-SEN-20250916-BLACKBURN": {
+  "text": "Reiterated support for KOSA obligations, safety by design and a duty of care to hold platforms accountable. Questioned whether companies had acted on independent chatbot safety findings and renewed calls for Meta leadership to answer congressional concerns.",
+  "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62328/html/CHRG-119shrg62328.htm",
+  "basis": "Direct official GPO complete hearing transcript, named contribution"
+ },
+ "US-SEN-20250916-BRITT": {
+  "text": "Questioned clinicians about the developmental risks of substituting human relationships with chatbots. Raised parental awareness and safeguards, agreeing that the risks exceed parental controls alone. Solicited witnesses’ recommendations for protecting minors.",
+  "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62328/html/CHRG-119shrg62328.htm",
+  "basis": "Direct official GPO complete hearing transcript, named contribution"
+ },
+ "US-SEN-20250916-KLOBUCHAR": {
+  "text": "Argued that AI’s potential benefits do not remove the need for enforceable rules. Asked about intentionally humanlike chatbot interactions that increase child dependency and questioned witnesses regarding whether existing protections suffice.",
+  "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62328/html/CHRG-119shrg62328.htm",
+  "basis": "Direct official GPO complete hearing transcript, named contribution"
+ },
+ "US-HOUSE-20251118-JOYCE": {
+  "text": "Recognised AI benefits but highlighted manipulative engagement, privacy breaches and harmful affirmations for vulnerable users. Welcomed the FTC inquiry into seven AI chatbot companies and called for balancing innovation against protecting children.",
+  "source": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61999/html/CHRG-119hhrg61999.htm",
+  "basis": "Direct official GPO complete hearing transcript, named contribution"
+ },
+ "US-HOUSE-20251118-CLARKE": {
+  "text": "Warned that companion bots can create dependency and blur distinctions between real and artificial relationships, especially for children. Called for more safety evidence and fully resourced federal oversight and enforcement, while supporting innovation with transparency and accountability.",
+  "source": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61999/html/CHRG-119hhrg61999.htm",
+  "basis": "Direct official GPO complete hearing transcript, named contribution"
+ },
+ "US-HOUSE-20251118-HOUCHIN": {
+  "text": "Promoted her bipartisan AWARE Act requiring FTC guidance for parents, educators and minors about unsafe chatbot interactions and privacy. Called for consistent chatbot identity disclosures, safe product standards and further legislative work alongside a new Kids Online Safety Caucus.",
+  "source": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61999/html/CHRG-119hhrg61999.htm",
+  "basis": "Direct official GPO complete hearing transcript, named contribution"
+ },
+ "US-HOUSE-20251202-KEAN": {
+  "text": "Argued that many games function as social networks. Explained that the Safer GAMING Act would disable text and voice chat with strangers by default for minors, allowing parents to enable it, and questioned witnesses about the risks of open adult-minor communications.",
+  "source": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg62241/html/CHRG-119hhrg62241.htm",
+  "basis": "Direct official GPO complete hearing transcript, named contribution"
+ },
+ "US-SEN-20260115-CRUZ": {
+  "text": "Promoted bipartisan Kids Off Social Media Act with Brian Schatz. Said under-thirteens should not access social media and teenagers should not receive addictive algorithmic recommendations; called for school-time limitations as part of protecting children and empowering parents.",
+  "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64111/html/CHRG-119shrg64111.htm",
+  "basis": "Direct official GPO complete hearing transcript, named contribution"
+ },
+ "US-SEN-20260115-CANTWELL": {
+  "text": "Questioned experts about emerging risks of AI companions, including whether they may be more harmful to children than social media and whether safeguards are needed before young people form dependent relationships. Supported prompt congressional action.",
+  "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64111/html/CHRG-119shrg64111.htm",
+  "basis": "Direct official GPO complete hearing transcript, named contribution"
+ },
+ "US-HOUSE-20260629-GUTHRIE": {
+  "text": "Led floor consideration of H.R. 7757, supporting default platform protections, restrictions on addictive design and risky messages, parental controls, chatbot and gaming safeguards, age checks for adult content and strengthened children’s privacy. Presented the package as an important rather than final step.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2026-06-29/html/CREC-2026-06-29-pt1-PgH4280-2.htm",
+  "basis": "Direct Congressional Record full debate section"
+ },
+ "US-HOUSE-20260629-PALLONE": {
+  "text": "Supported KIDS Act safeguards for Roblox-like gaming, social media and chatbots, including restrictions on addictive features, geolocation sharing and personalised recommendations. Backed targeted-advertising prohibitions, minimised data collection and registration of minors’ data brokers.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2026-06-29/html/CREC-2026-06-29-pt1-PgH4280-2.htm",
+  "basis": "Direct Congressional Record full debate section"
+ },
+ "US-HOUSE-20260629-TRAHAN": {
+  "text": "Supported the negotiated KIDS package as an overdue step on privacy, safeguards enabled by default and parental tools. Acknowledged it did not address all harms and promised continued efforts for more comprehensive, durable protections.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2026-06-29/html/CREC-2026-06-29-pt1-PgH4280-2.htm",
+  "basis": "Direct Congressional Record full debate section"
+ },
+ "US-HOUSE-20260629-SCHRIER": {
+  "text": "Backed the KIDS Act and its KOSA component but urged Senate negotiations to add a stronger duty of care addressing mental health harms, addictive design and platform accountability. Emphasised that parents cannot manage these risks alone.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2026-06-29/html/CREC-2026-06-29-pt1-PgH4280-2.htm",
+  "basis": "Direct Congressional Record full debate section"
+ },
+ "US-SEN-20260624-CANTWELL-CPSC": {
+  "text": "Asked CPSC nominees whether the commission could regulate or safety-test AI-enabled toys and whether Congress should grant additional powers. Focused on how existing consumer product safety authority applies to risky chatbot interactions involving children.",
+  "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg65667/html/CHRG-119shrg65667.htm",
+  "basis": "Direct official GPO complete hearing transcript, named contribution"
+ },
+ "US-CPSC-20260624-LORENZE": {
+  "text": "As CPSC executive director and nominee, affirmed the agency can regulate or safety-test AI toys. Said its focus should remain on unreasonable physical injury risks under existing authority and offered technical assistance if Congress and the President expand that authority.",
+  "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg65667/html/CHRG-119shrg65667.htm",
+  "basis": "Direct official GPO complete hearing transcript, named contribution"
+ },
+ "US-CPSC-20260624-SESSIONS": {
+  "text": "As a commissioner nominee, affirmed that CPSC can regulate or safety-test toys integrating AI. Defined current responsibility as unreasonable physical injury and committed, if confirmed, to follow expanded authority if adopted by Congress and the President.",
+  "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg65667/html/CHRG-119shrg65667.htm",
+  "basis": "Direct official GPO complete hearing transcript, named contribution"
+ },
+ "US-SEN-20260805-CRUZ": {
+  "text": "Promoted KOSA’s safeguards covering social media, games and messaging. Supported the CHATBOT Act to give parents control over child chatbot use and require crisis referrals and parental notification for linked minors. Highlighted committee consideration of youth AI privacy and toy safety legislation.",
+  "source": "https://www.commerce.senate.gov/press/rep/release/commerce-committee-advances-kids-online-safety-legislation/",
+  "basis": "Direct official named speaker publication; not complete session transcript"
+ },
+ "US-SEN-20260805-CANTWELL": {
+  "text": "Supported parental tools but sought additional safety-by-design requirements under Markey’s Youth AI Privacy Act, including repeated nonhuman disclosures, limiting memory and reward incentives, and prohibiting ads to minors. Welcomed provisions preserving states’ ability to adopt stronger protections.",
+  "source": "https://www.commerce.senate.gov/press/dem/release/ranking-member-cantwell-opening-statement-at-markup-of-kids-online-safety-bills/",
+  "basis": "Direct official named speaker publication; not complete session transcript"
+ },
+ "US-SEN-20261117-HAWLEY-ROBLOX": {
+  "text": "Chaired congressional hearing on Roblox, criticising the platform’s assurances about child safety and revenue incentives. Questioned forced arbitration and limits on liability, arguing families should have access to public courts when children suffer harm on gaming platforms.",
+  "source": "https://www.hawley.senate.gov/hawley-chairs-first-congressional-hearing-on-roblox-demands-accountability-for-child-exploitation-and-forced-arbitration/",
+  "basis": "Direct official named speaker publication; not complete session transcript"
+ },
+ "US-SEN-20261117-DURBIN-ROBLOX": {
+  "text": "Called for stronger protections against exploitation on Roblox and other online platforms, including STOP CSAM legislation. Supported bipartisan No Forced Arbitration legislation enabling families to pursue claims in court despite platform terms of service.",
+  "source": "https://www.judiciary.senate.gov/press/dem/releases/durbin-calls-for-passage-of-stop-csam-act-and-better-protections-for-kids-online-during-opening-statement-at-senate-judiciary-subcommittee-hearing-on-dangers-of-roblox",
+  "basis": "Direct official named speaker publication; not complete session transcript"
+ },
+ "US-SEN-20261117-BRITT-ROBLOX": {
+  "text": "Supported passage of KOSA and opposed making children surrender legal rights through forced arbitration as a condition of gameplay. Distinguished voluntary arbitration from mandatory agreements and argued that families should retain a genuine choice.",
+  "source": "https://www.britt.senate.gov/news/press-releases/u-s-senator-katie-britt-urges-congress-to-protect-children-against-big-tech-forced-arbitration-agreements/",
+  "basis": "Direct official named speaker publication; not complete session transcript"
+ },
+ "US-CA-20250203-PADILLA": {
+  "text": "Introduced SB 243 to protect children and vulnerable users from addictive, isolating chatbot designs. Sought transparency around the risks of humanlike interactions and protective measures aimed at developers.",
+  "source": "https://sd18.senate.ca.gov/news/senator-padilla-introduces-legislation-protect-children-predatory-chatbot-practices",
+  "basis": "Direct official named speaker publication; not complete session transcript"
+ },
+ "US-CA-20251210-PADILLA": {
+  "text": "Criticised OpenAI’s announced ballot initiative on chatbot rules, arguing that requiring a two-thirds legislative vote for additional safeguards would impede future protections. Announced SB 300 language to strengthen the framework already established by SB 243.",
+  "source": "https://sd18.senate.ca.gov/news/senator-padilla-condemns-openai-effort-stifle-chatbot-protections-and-announces-legislation",
+  "basis": "Direct official named speaker publication; not complete session transcript"
+ },
+ "US-CA-20260910-PADILLA": {
+  "text": "Welcomed enactment of Adam’s Law and said California should not repeat past social-media regulatory failures. Supported extending SB 243’s safeguards with stronger child safety design and age-assurance rules, describing the approach as a national model.",
+  "source": "https://sd18.senate.ca.gov/news/governor-newsom-signs-adams-law",
+  "basis": "Direct official named speaker publication; not complete session transcript"
+ },
+ "US-CA-20260910-NEWSOM": {
+  "text": "Signed Adam’s Law and stressed that protection must keep pace with innovation. Said state action was necessary where unregulated technologies expose children to risks and that technology development must be accompanied by responsibility.",
+  "source": "https://sd18.senate.ca.gov/news/governor-newsom-signs-adams-law",
+  "basis": "Direct official named speaker publication; not complete session transcript"
+ },
+ "US-NY-20260105-HOCHUL": {
+  "text": "Proposed extending age assurance and high default privacy settings to messaging, gaming and social-media platforms for users under 18. Called for disabling potentially harmful chatbot features and expanding parental controls as part of a child safety package.",
+  "source": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-protecting-our-kids-governor-hochul-announces-nation",
+  "basis": "Direct executive official source"
+ },
+ "US-NY-20260310-GONZALEZ": {
+  "text": "Advocated S9051 with Assemblymember Bores, urging the Governor to include it in the state budget. Supported prohibiting chatbot features that encourage harmful conduct or sexually explicit interactions with minors, arguing that oversight should keep pace with product releases.",
+  "source": "https://www.nyassembly.gov/mem/Nily-Rozic/story/117292",
+  "basis": "Direct official named speaker publication; not complete session transcript"
+ },
+ "US-NY-20260310-BORES": {
+  "text": "As A10379 sponsor, argued that providers should not offer unsafe chatbot features to children. Supported restrictions on harmful prompts and inappropriate simulated relationships with minors as young people spend more time interacting with AI systems.",
+  "source": "https://www.nyassembly.gov/mem/Nily-Rozic/story/117292",
+  "basis": "Direct official named speaker publication; not complete session transcript"
+ },
+ "US-NY-20260310-GOUNARDES": {
+  "text": "Promoted S4609’s basic privacy protections to prevent adult strangers contacting children through gaming platforms. Argues platforms must shoulder responsibility to make gaming safe where existing voluntary safeguards do not adequately protect children.",
+  "source": "https://www.nyassembly.gov/mem/Nily-Rozic/story/117292",
+  "basis": "Direct official named speaker publication; not complete session transcript"
+ },
+ "US-NY-20260310-ROZIC": {
+  "text": "Argued that families should not carry the risk when gaming and social platforms fail to implement safeguards. Supported the Stop Online Predators Act, which would strengthen parental controls and limit private messaging, visibility and financial interactions involving strangers and minors.",
+  "source": "https://www.nyassembly.gov/mem/Nily-Rozic/story/117292",
+  "basis": "Direct official named speaker publication; not complete session transcript"
+ },
+ "US-NY-20260225-JAMES-VALVE": {
+  "text": "Sued Valve alleging paid random-reward loot boxes containing transferable virtual items constitute illegal gambling in New York. Sought an injunction, disgorgement and fines; emphasised youth harm. The complaint is a party’s allegation, not a court ruling, and subsequent docket status remains unverified.",
+  "source": "https://ag.ny.gov/press-release/2026/attorney-general-james-sues-game-developer-promoting-illegal-gambling-through",
+  "basis": "Direct official AG release and filed court complaint; allegations only"
+ },
+ "US-NY-20260526-JAMES-PREEMPT": {
+  "text": "Joined 44 other state attorneys general opposing the federal KIDS Act’s then-proposed preemption. Warned that it would constrain state protections for social media, online games and AI chatbots and reduce state enforcement authority. This reflects the May proposal, not the subsequently negotiated House text.",
+  "source": "https://ag.ny.gov/press-release/2026/attorney-general-james-joins-bipartisan-coalition-opposing-federal-legislation",
+  "basis": "Direct executive official source"
+ },
+ "US-NY-20261014-JAMES-CHARACTER": {
+  "text": "Joined bipartisan attorneys general warning against selling Character.AI without safeguards for users’ private conversations. Reported state investigation findings of potentially unlawful conduct, including weak age checks, unsafe content and misleading safety claims, and sought protections in bankruptcy proceedings.",
+  "source": "https://ag.ny.gov/press-release/2026/attorney-general-james-urges-court-protect-children-and-consumers-characterai",
+  "basis": "Direct executive official source"
+ },
+ "US-TX-20251107-PAXTON-ROBLOX": {
+  "text": "Announced litigation against Roblox alleging deceptive safety representations and inadequate child protection. Positioned platform accountability as a priority for state enforcement. This statement concerns the initial complaint; the separate December 2026 settlement already appears in the weekly archive.",
+  "source": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-sues-roblox-putting-pixel-pedophiles-and-profits-over-safety-texas",
+  "basis": "Direct executive official source"
+ }
+})
+Object.assign(verifiedGovernmentLinks, {
+ "US-FTC-20250515-FERGUSON-JOYCE": [
+  "US-HOUSE-20250515-JOYCE-FTC"
+ ],
+ "US-FTC-20250515-FERGUSON-IVEY": [
+  "US-HOUSE-20250515-IVEY-FTC"
+ ],
+ "US-CPSC-20260624-LORENZE": [
+  "US-SEN-20260624-CANTWELL-CPSC"
+ ]
+})
+
+Object.assign(politics, {
+ "PK-V7-AGE-20250721-MASROOR": {
+  "text": "Co-sponsored the private-member bill proposing under-16 account prevention, age verification balancing privacy and reliability, PTA rules and blocking of existing underage accounts. Platforms would face financial penalties for noncompliance. The bill was later withdrawn on 18 August 2025, not enacted.",
+  "source": "https://senate.gov.pk/uploads/documents/1753245303_175.pdf",
+  "basis": "Primary-source review · official record"
+ },
+ "PK-V7-AGE-20250721-SARMAD": {
+  "text": "Co-sponsored the private-member bill proposing under-16 account prevention, age verification balancing privacy and reliability, PTA rules and blocking of existing underage accounts. Platforms would face financial penalties for noncompliance. The bill was later withdrawn on 18 August 2025, not enacted.",
+  "source": "https://senate.gov.pk/uploads/documents/1753245303_175.pdf",
+  "basis": "Primary-source review · official record"
+ },
+ "PK-V7-AGE-20250818-WITHDRAW": {
+  "text": "Ali moved withdrawal of the social media age-restriction bill on behalf of co-sponsor Syed Masroor Ahsan. The Senate granted leave; both motions were recorded and the bill stood withdrawn. The record provides no reason for withdrawal or executive policy response.",
+  "source": "https://senate.gov.pk/uploads/documents/debates/1755674320_136.pdf#page=17",
+  "basis": "Primary-source review · official record"
+ },
+ "PK-V7-PECA-20250127-CHAIR": {
+  "text": "Rehman pledged constructive recommendations during scrutiny of the 2025 PECA amendment. The committee highlighted gaps in definitions of child protection, pornography and hate speech, endorsed stronger electronic-crime protections and resolved to refine proposed legislation in cooperation with government officials.",
+  "source": "https://senate.gov.pk/com/pressreleasedetail.php?id=MzIw&pressid=NTg1Mw%3D%3D",
+  "basis": "Primary-source review · official record"
+ },
+ "PK-V7-NCRC-20250429-ZEHRI": {
+  "text": "Zehri called for schools to promote the Take It Down tool against online exploitation, stressed the long-term psychological effects of unchecked bullying and called for accountability and preventive action. She requested written stakeholder recommendations on the child rights and disability bills within 30 days.",
+  "source": "https://www.senate.gov.pk/en/news_content.php?id=NjAxMg%3D%3D",
+  "basis": "Primary-source review · official record"
+ },
+ "PK-V7-NCRC-20250429-TARAR": {
+  "text": "Tarar affirmed the government’s commitment to stronger child-protection mechanisms while the committee reviewed statutory wording. During discussion with the child-rights commission, he endorsed Take It Down as a tool for combating online abuse and exploitation. No new platform obligations were announced.",
+  "source": "https://www.senate.gov.pk/en/news_content.php?id=NjAxMg%3D%3D",
+  "basis": "Primary-source review · official record"
+ },
+ "PK-V7-PTA-20260915-WALI": {
+  "text": "Khan questioned the Pakistan Telecommunication Authority about automated adult advertising pop-ups during a committee examination of child digital safety. The committee report identifies his specific inquiry, distinguishing it from a general complaint about online content.",
+  "source": "https://www.senate.gov.pk/en/news_content.php?catid=6&cattitle=Press+Releases&id=NzkwOA%3D%3D&subcatid=59",
+  "basis": "Primary-source review · official record"
+ },
+ "PK-V7-PTA-20260915-RESPONSE": {
+  "text": "PTA directly answered Khan that it lacked a technical mechanism to prevent automated pop-ups and operated as a content-regulation authority. It also reported Section 37 blocking and complaint functions and difficulties removing content hosted overseas, including YouTube.",
+  "source": "https://www.senate.gov.pk/en/news_content.php?catid=6&cattitle=Press+Releases&id=NzkwOA%3D%3D&subcatid=59",
+  "basis": "Primary-source review · official record"
+ },
+ "PK-V7-PTA-20260915-MARRI": {
+  "text": "Following Marri’s directions at committee, PTA was instructed to revise its standard operating procedures in accordance with parliamentary guidance. The source does not provide the revised text or an implementation deadline, so this is an oversight request rather than a new enforceable platform obligation.",
+  "source": "https://www.senate.gov.pk/en/news_content.php?catid=6&cattitle=Press+Releases&id=NzkwOA%3D%3D&subcatid=59",
+  "basis": "Primary-source review · official record"
+ },
+ "PK-V7-INTERIOR-20260907-MINORS": {
+  "text": "The ministry told the Senate Interior Committee a high-level committee was preparing proposals to regulate children’s use of social media. This is an official briefing by an unnamed ministry representative; it does not establish a proposed minimum age, a consultation opening, or enacted requirements.",
+  "source": "https://senate.gov.pk/en/news_content.php?id=Nzg3MA%3D%3D",
+  "basis": "Primary-source review · official record"
+ },
+ "PK-V7-NCRC-20261022-FAROOQ": {
+  "text": "Farooq briefed the Senate human rights committee on emerging threats to children, including online exploitation, social-media abuse and misuse of AI to target children. She outlined child protection implementation challenges; the report does not identify a companion-specific proposal or a completed regulation.",
+  "source": "https://www.senate.gov.pk/en/news_content.php?id=ODAyNw%3D%3D",
+  "basis": "Primary-source review · official record"
+ },
+ "PK-V7-NCRC-20261022-ZEHRI": {
+  "text": "After the NCRC briefing on digital exploitation and AI misuse, Zehri sought practical rather than rhetorical action. She proposed provincial visits involving ministries and the child rights commission to assess current safeguards, identify deficiencies and make recommendations on policy and legislation.",
+  "source": "https://www.senate.gov.pk/en/news_content.php?id=ODAyNw%3D%3D",
+  "basis": "Primary-source review · official record"
+ },
+ "PK-V7-NCRC-20261027-ZEHRI": {
+  "text": "Zehri argued parental precautions alone were insufficient to prevent children seeing unsuitable social-media content. She urged authorities to identify and promptly block objectionable material, follow through on complaints, improve coordination with social platforms and submit evidence of actions to the committee.",
+  "source": "https://www.senate.gov.pk/en/news_content.php?id=ODAzOQ%3D%3D",
+  "basis": "Primary-source review · official record"
+ },
+ "SA-V7-CHILD-ART9-20261207-RASHID": {
+  "text": "Al-Rashid presented the committee report on an Article 9 amendment proposed by Turki Al-Awwad, Princess Al-Jawhara bint Fahd and Asim Madkhali. The committee requested further time after members commented. The published sitting record does not specify amendment text or online duties.",
+  "source": "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/1448-06-27-00",
+  "basis": "Primary-source review · official record"
+ },
+ "SA-V7-GAME-20250904-GHAMLAS": {
+  "text": "Al-Ghamlas framed video games and social media as opportunities for youth development, education and economic participation. Following the esports world cup, he advocated knowledge exchange and best practices to enable young people to benefit from interactive technologies. No new regulation was announced.",
+  "source": "https://www.spa.gov.sa/N2391095",
+  "basis": "Primary-source review · official record"
+ },
+ "SA-V7-GAME-20261015-MINISTRY": {
+  "text": "The ministry attributed its first Media Council gaming-sector dialogue to Al-Dosari’s direction to engage practitioners directly. Participants discussed creators’ and developers’ challenges, professional development, growth and collaboration. The event was a policy-engagement initiative, not announcement of a binding licensing or monetisation rule.",
+  "source": "https://spa.gov.sa/N2702515",
+  "basis": "Primary-source review · official record"
+ },
+ "SA-V7-CYBERCHILD-20250708-KHOTAILA": {
+  "text": "Bin Khothaila presented Saudi Arabia’s child protection resolution to the UN Human Rights Council, describing both digital opportunities and growing risks requiring coordinated protection. The adopted international resolution promotes technical assistance and capability building, not a separate domestic age-assurance obligation.",
+  "source": "https://ww.spa.gov.sa/en/N2354239",
+  "basis": "Primary-source review · official record"
+ },
+ "AE-V7-SOCIAL-20260215-ABDULLAH": {
+  "text": "Abdullah described regulating children’s social media use as a national responsibility. He advocated a phased, risk-based approach prioritising social platforms and age-based access rules, coordinated across education, health, media and technology sectors, balancing technological opportunities with children’s development and protection.",
+  "source": "https://www.wam.ae/en/article/byr4n2b-education-human-development-and-community",
+  "basis": "Primary-source review · official record"
+ },
+ "AE-V7-SOCIAL-20260215-SUHAIL": {
+  "text": "Suhail outlined a national platform risk classification system intended to create proportionate, enforceable obligations. Social media and age-based access management would be the first phase, followed progressively by other digital services depending on their risk. Family tools and awareness complemented the regulatory track.",
+  "source": "https://www.wam.ae/en/article/byr4n2b-education-human-development-and-community",
+  "basis": "Primary-source review · official record"
+ },
+ "AE-V7-SOCIAL-20260215-MARIAM": {
+  "text": "Mariam argued social-media policy should address family relationships, cognition, attention and time management, not only content. She favoured early interventions, healthier screen habits, family guidance and alignment between schools and families to strengthen children’s mental, emotional and social development.",
+  "source": "https://www.wam.ae/en/article/byr4n2b-education-human-development-and-community",
+  "basis": "Primary-source review · official record"
+ },
+ "AE-V7-RISK-20260430-MARIAM": {
+  "text": "Mariam urged risk classification as a proactive way to empower children while mitigating digital threats. The workshop examined platforms by function, such as social interaction and content publication, and considered safer defaults, high-risk feature restrictions and privacy safeguards; these were proposed measures, not yet binding.",
+  "source": "https://www.wam.ae/en/article/17749n7-child-digital-safety-council-discusses-child",
+  "basis": "Primary-source review · official record"
+ },
+ "AE-V7-SOCIAL-20260701-SUHAIL": {
+  "text": "Suhail explained the Cabinet’s graduated model: personal social media accounts permitted from 15, with additional safeguards at age 15 until 16. She positioned shared responsibility across government, platforms and families as preventive protection that preserves children’s opportunity to learn, explore and develop.",
+  "source": "https://www.wam.ae/a/c103ld4",
+  "basis": "Primary-source review · official record"
+ },
+ "AE-V7-SOCIAL-20260701-MESMAR": {
+  "text": "Al Mesmar explained that platforms operating in or targeting the UAE must implement reliable, proportionate age verification that protects personal data. TDRA will oversee compliance and take regulatory action, with a 12-month transition for technical systems to meet the new requirements.",
+  "source": "https://www.wam.ae/a/c103ld4",
+  "basis": "Primary-source review · official record"
+ },
+ "AE-V7-SOCIAL-20260701-SUWAIDI": {
+  "text": "Al Suwaidi emphasised platform responsibility for developmentally appropriate content and said the NMA would introduce national children’s media-content standards and age classification guidance in collaboration with the Child Digital Safety Council. Implementation would be monitored for emerging risks and evolving protection needs.",
+  "source": "https://www.wam.ae/a/c103ld4",
+  "basis": "Primary-source review · official record"
+ },
+ "AE-V7-SOCIAL-20260701-MARZOUQI": {
+  "text": "Al Marzouqi said age assurance would use proactive technologies and privacy-preserving oversight to prevent circumvention. The state’s responsibility is supervising platform compliance, not monitoring personal accounts or tracking individual online behaviour. The decision rejects age self-declaration and requires reliable methods.",
+  "source": "https://www.wam.ae/a/c103ld4",
+  "basis": "Primary-source review · official record"
+ },
+ "AE-V7-SOCIAL-20260701-RAND": {
+  "text": "Al Rand argued youth digital safety should include mental and behavioural health. He cited evidence of links between excessive social media use and sleep disturbance, anxiety, isolation and reduced concentration, stressing education, family support and collaboration with platforms and healthcare institutions.",
+  "source": "https://www.wam.ae/a/c103ld4",
+  "basis": "Primary-source review · official record"
+ },
+ "AE-V7-GAME-20260208-BADRI": {
+  "text": "Badri presented gaming as a key growth area and said the new committee would align policy, infrastructure and industry needs. Its first meeting discussed flexible regulatory frameworks and education, investment and partnerships to build a competitive gaming ecosystem; no monetisation-specific rule was announced.",
+  "source": "https://www.wam.ae/en/article/bymylli-dubai-gaming-committee-holds-first-meeting-outline",
+  "basis": "Primary-source review · official record"
+ },
+ "AE-V7-GAME-20260208-BELHOUL": {
+  "text": "Belhoul advocated measurable implementation through specialised training, talent pipelines and partnerships. The new committee intends to coordinate across public and private stakeholders and create a more competitive gaming hub. His statement concerns industrial development rather than consumer-protection obligations.",
+  "source": "https://www.wam.ae/en/article/bymylli-dubai-gaming-committee-holds-first-meeting-outline",
+  "basis": "Primary-source review · official record"
+ },
+ "AE-V7-GAME-20260706-HAMDAN": {
+  "text": "Hamdan called for strong public-private partnerships both to attract global developers and to help Dubai-based gaming businesses scale internationally. The retreat gathered 80 gaming companies to discuss talent, governance and regulation, investment, marketing and infrastructure. No new binding game monetisation rule was announced.",
+  "source": "https://www.wam.ae/a/c132r4v",
+  "basis": "Primary-source review · official record"
+ },
+ "AE-V7-GAME-20260706-AHMED": {
+  "text": "Ahmed described gaming as a major opportunity for innovation, skills and investment and called for collaboration to accelerate sector growth. The retreat fed broader discussions of future governance, funding, marketing and infrastructure to reinforce Dubai’s creative economy and economic agenda.",
+  "source": "https://www.wam.ae/a/c132r4v",
+  "basis": "Primary-source review · official record"
+ },
+ "AE-V7-GAME-20260616-SHEHHI": {
+  "text": "Al Shehhi linked 2025 sector growth to flexible, forward-looking media regulation. The authority reported reviewing and classifying 552 games, compared with 375 in 2024, and digital gaming revenue of AED2.7 billion. He committed to ongoing development of regulatory frameworks and digital services.",
+  "source": "https://www.wam.ae/article/c0r63fw-uae-cinema-sector-revenues-exceed-aed734-million",
+  "basis": "Primary-source review · official record"
+ },
+ "AE-V7-AI-20261126-AMIRI": {
+  "text": "Al Amiri emphasised family partnership in building a safe learning environment as AI becomes embedded in education. The new guidance helps parents oversee children’s AI use, verify generated information and protect personal data, encouraging open discussion and responsible use. It is not AI-companion-specific regulation.",
+  "source": "https://www.wam.ae/en/article/c3g7r54",
+  "basis": "Primary-source review · official record"
+ },
+ "PK-V7-Q44251-20260224": {
+  "text": "Zehri asked whether the government had assessed children’s social-media harms, including mental-health risks and online abuse. She requested details about blocking harmful content, requiring age verification, strengthening parental controls and plans for dedicated online child protection legislation or regulation.",
+  "source": "https://senate.gov.pk/uploads/documents/questions/1771905942_700.pdf#page=59",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "PK-V7-Q44251-20260224-A": {
+  "text": "Khawaja confirmed no comprehensive impact assessment in the preceding three years. Platforms administer age verification, registration and parental controls themselves; PTA does not directly control those mechanisms. She cited content blocking, partnerships and safety training, but announced no dedicated new legislation in the reply.",
+  "source": "https://senate.gov.pk/uploads/documents/questions/1771905942_700.pdf#page=59",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "PK-V7-Q44249-20260303": {
+  "text": "Zehri requested figures on NCCIA online child exploitation complaints, actions following digital reports, and details of the new Katalyst AI system including its prospective nationwide rollout. The question sought oversight of institutional response rather than disclosure of individual enforcement cases.",
+  "source": "https://senate.gov.pk/uploads/documents/questions/1772509004_758.pdf#page=61",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "PK-V7-Q44249-20260303-A": {
+  "text": "Naqvi reported the NCCIA received 837,278 digital reports in 2025 and described local complaint handling. Katalyst AI software and hardware were installed through the UK-Pakistan law-enforcement programme; it was being trialled at headquarters, with nationwide rollout conditional on a successful trial.",
+  "source": "https://senate.gov.pk/uploads/documents/questions/1772509004_758.pdf#page=61",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "PK-V7-20260116-MOTION-NAZ": {
+  "text": "Co-moved the calling attention notice on excessive and unmonitored use of social-media applications by minor children. The official sitting report identifies all five movers. The Urdu speech extraction is unreliable, so individual viewpoints beyond the joint motion and government response are not inferred.",
+  "source": "https://senate.gov.pk/uploads/documents/debates/1791972572_375.pdf#page=136",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "PK-V7-20260116-MOTION-ARSHAD": {
+  "text": "Co-moved the calling attention notice on excessive and unmonitored use of social-media applications by minor children. The official sitting report identifies all five movers. The Urdu speech extraction is unreliable, so individual viewpoints beyond the joint motion and government response are not inferred.",
+  "source": "https://senate.gov.pk/uploads/documents/debates/1791972572_375.pdf#page=136",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "PK-V7-20260116-MOTION-WALI": {
+  "text": "Co-moved the calling attention notice on excessive and unmonitored use of social-media applications by minor children. The official sitting report identifies all five movers. The Urdu speech extraction is unreliable, so individual viewpoints beyond the joint motion and government response are not inferred.",
+  "source": "https://senate.gov.pk/uploads/documents/debates/1791972572_375.pdf#page=136",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "PK-V7-20260116-MOTION-ABBASI": {
+  "text": "Co-moved the calling attention notice on excessive and unmonitored use of social-media applications by minor children. The official sitting report identifies all five movers. The Urdu speech extraction is unreliable, so individual viewpoints beyond the joint motion and government response are not inferred.",
+  "source": "https://senate.gov.pk/uploads/documents/debates/1791972572_375.pdf#page=136",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "PK-V7-20260116-MOTION-DILAWAR": {
+  "text": "Co-moved the calling attention notice on excessive and unmonitored use of social-media applications by minor children. The official sitting report identifies all five movers. The Urdu speech extraction is unreliable, so individual viewpoints beyond the joint motion and government response are not inferred.",
+  "source": "https://senate.gov.pk/uploads/documents/debates/1791972572_375.pdf#page=136",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SA-V7-GAME-20260617-DUGHAYTHER": {
+  "text": "Al-Dughayther called on the Family Affairs Council to coordinate with competent authorities and expand strict supervisory controls over applications and electronic games. He framed the proposal as protecting children and adolescents and creating a safer digital environment for families. No government response was reported.",
+  "source": "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/02-01-1448-01",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SA-V7-SOCIAL-20260629-BURAIK": {
+  "text": "Al-Buraik delivered the committee viewpoint before the Shura adopted a resolution calling on CST to establish age verification controls and social-platform use restrictions for under-16s. This was a Shura request to the regulator, not proof of issued binding rules or Al-Buraik’s individual preference.",
+  "source": "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/14-01-1448-01",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "AE-V7-IPU-20260904-FALAKNAZ": {
+  "text": "Falaknaz told the Inter-Parliamentary Union conference that digital rights extend human rights and require balancing innovation with safeguards. She highlighted privacy, personal data, misinformation, AI-generated content and deepfakes, advocating a fair and accessible digital space backed by legislation and responsible technology policies.",
+  "source": "https://www.wam.ae/en/article/c22srl8-uae-showcases-digital-rights-protection-experience",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "AE-V7-PAM-20260620-MANSOURI": {
+  "text": "Al Mansouri proposed a Euro-Mediterranean and Gulf AI centre to support research, investment, legislative cooperation, expertise sharing and governance frameworks for responsible and secure AI. He highlighted widening technology gaps and called for knowledge investment and inclusive international partnerships.",
+  "source": "https://www.wam.ae/en/article/c0tju2w-uae-proposes-creation-euro-mediterranean-and-gulf",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "PK-V7-20261027-ANUSHA": {
+  "text": "Rahman asked whether Pakistan had obtained tools to combat AI-enabled misinformation, propaganda and abuse, whether PECA intermediary liability protections should be reviewed, and whether government had engaged social media platforms internationally and domestically to address false and defamatory online content.",
+  "source": "https://senate.gov.pk/uploads/documents/debates/1793266658_261.pdf#page=20",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "PK-V7-20261027-CHAUHDARY": {
+  "text": "Chaudhary directly acknowledged Rahman’s question and the risks of AI-mediated false news, defamation and blackmail. He cited the creation of an independent cybercrime investigation agency to address misuse and ongoing regulatory efforts. He did not specify a PECA intermediary-liability amendment or new mandatory platform duties.",
+  "source": "https://senate.gov.pk/uploads/documents/debates/1793266658_261.pdf#page=20",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "US-FTC-20250117-SLAUGHTER-LOOTBOX": {
+  "text": "Supported the Cognosphere settlement’s safeguards and praised congressional attention to loot boxes. Argued that, beyond consumer deception and unfairness, exploitative loot-box designs could constitute unfair methods of competition where supported by evidence, especially when they keep players locked into a particular game.",
+  "source": "https://www.ftc.gov/system/files/ftc_gov/pdf/slaughter-cognosphere-statement.pdf",
+  "basis": "Direct FTC individual commissioner statement PDF"
+ },
+ "US-FTC-20250117-FERGUSON-LOOTBOX": {
+  "text": "Concurred with COPPA and misleading loot-box odds and pricing counts but dissented from two unfairness theories. Argued parental controls could avoid spending injury and evidence did not establish categorical unfairness. Did not endorse the monetisation model or foreclose future action supported by stronger evidence.",
+  "source": "https://www.ftc.gov/system/files/ftc_gov/pdf/ferguson-cognosphere-concurrence.pdf",
+  "basis": "Direct FTC individual commissioner statement PDF"
+ },
+ "UK-V7-51426452": {
+  "text": "Reader opened a gaming-specific debate highlighting voice chat, stranger contact, virtual currencies and gambling-like rewards. He welcomed planned under-16 stranger-contact and livestreaming restrictions but argued Ofcom enforcement had been too slow and urged stronger gaming-wide protection.",
+  "source": "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426452",
+  "basis": "Official Hansard complete contribution"
+ },
+ "UK-V7-51426462": {
+  "text": "Spencer raised reported parental concerns about manipulative features linked to gambling in games. She urged stronger industry accountability for harms and suggested gambling-industry measures and taxation were insufficient to prioritise children’s wellbeing.",
+  "source": "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426462",
+  "basis": "Official Hansard complete contribution"
+ },
+ "UK-V7-51426467": {
+  "text": "Gill called for in-game and voice-chat reporting, trained human safeguarding review within a deadline, immediate escalation when a child faces imminent danger, evidence preservation and cross-platform handover. She requested comparable incident and response-time metrics and an Ofcom assessment of real reporting journeys.",
+  "source": "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426467",
+  "basis": "Official Hansard complete contribution"
+ },
+ "UK-V7-51426468": {
+  "text": "Blackman supported gaming as a positive activity but urged stronger protection from harmful contact, misogyny and platform migration. She challenged the view that loot-box rewards lack monetary value, citing secondary account markets, and called for gambling-like mechanics to be taken more seriously.",
+  "source": "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426468",
+  "basis": "Official Hansard complete contribution"
+ },
+ "UK-V7-51426469": {
+  "text": "Rutland favoured risk-specific safeguards recognising that games differ from social media. He supported keeping multiplayer matchmaking permitted and limiting risky free-text or voice communication where appropriate, including predetermined gameplay phrases or pings, without impairing core interactive play.",
+  "source": "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426469",
+  "basis": "Official Hansard complete contribution"
+ },
+ "UK-V7-51426472": {
+  "text": "Al-Hassan advocated placing the burden on developers to demonstrate safety, closing age-verification loopholes, and more firmly including gaming and chatbots in social-media protections. He criticised Ofcom’s pace and argued parents should not carry the responsibility alone.",
+  "source": "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426472",
+  "basis": "Official Hansard complete contribution"
+ },
+ "UK-V7-51426474": {
+  "text": "Chambers warned that children can treat chatbots embedded in games as friends or characters and seek unregulated mental-health advice. He called for specific regulation across standalone, social media and gaming chatbot forms, and stronger protection for children’s wellbeing and creativity.",
+  "source": "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426474",
+  "basis": "Official Hansard complete contribution"
+ },
+ "UK-V7-51426478": {
+  "text": "Cooper supported the under-16 social-media minimum age and recognised risky functionalities in gaming. He sought stronger platform safeguards and warned the gap between the account-limit and separate feature-restriction regulations might displace harmful contact to games or other services.",
+  "source": "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426478",
+  "basis": "Official Hansard complete contribution"
+ },
+ "UK-V7-51426481": {
+  "text": "Foxcroft distinguished video games from social-media account limits. She confirmed planned restrictions on under-16 stranger communication and livestream creation across wider services, including games; default protections for 16–17-year-olds; esports viewing and known-contact communication remain possible. Multiplayer matchmaking would not be banned. Criteria remained under development.",
+  "source": "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426481",
+  "basis": "Official Hansard complete contribution"
+ },
+ "UK-V7-51426483": {
+  "text": "Foxcroft called for faster robust Ofcom enforcement and described existing industry examples of child accounts, zero spending defaults, purchase passwords and social controls. She committed to further feature regulations within a year of the June progress statement; these examples were not universal new binding obligations.",
+  "source": "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426483",
+  "basis": "Official Hansard complete contribution"
+ },
+ "UK-V7-51426486": {
+  "text": "Foxcroft confirmed announced under-18 chatbot protections covering restricted sexual content and mandatory breaks, and a consultation on using Crime and Policing Act powers to extend OSA illegal-content duties to currently unregulated chatbot services. These were proposed measures and consultation, not a blanket new in-force chatbot rule.",
+  "source": "https://hansard-api.parliament.uk/debates/debate/CECB2ED9-D5F5-44A8-9FA4-078964BD6018.json#51426486",
+  "basis": "Official Hansard complete contribution"
+ },
+ "UK-V7-43324814": {
+  "text": "Nichols asked whether the Government would enhance video-games expenditure credit to support UK studios’ global competitiveness, including following US trade announcements. She highlighted the sector’s jobs and contribution to the economy, including game developers in Warrington.",
+  "source": "https://hansard-api.parliament.uk/debates/debate/7E641919-48F1-4F80-BF08-09DD5EF1549E.json#43324814",
+  "basis": "Official Hansard complete contribution"
+ },
+ "UK-V7-43324815": {
+  "text": "Nandy emphasised video-games expenditure credit, £5.5 million announced for the UK Games Fund and inclusion of games in the forthcoming creative-industries sector plan. She said the Government was working on trade impacts but did not commit to increasing the credit.",
+  "source": "https://hansard-api.parliament.uk/debates/debate/7E641919-48F1-4F80-BF08-09DD5EF1549E.json#43324815",
+  "basis": "Official Hansard complete contribution"
+ },
+ "UK-V7-49519632": {
+  "text": "Goldsborough asked how regional games communities such as Norfolk could shape and access the Government’s games growth package, highlighting mentoring, skills and business growth for independent developers. He sought a meeting with the Minister.",
+  "source": "https://hansard-api.parliament.uk/debates/debate/8BE32B30-2C14-4FCC-B7D9-61C1FDB19918.json#49519632",
+  "basis": "Official Hansard complete contribution"
+ },
+ "UK-V7-49519633": {
+  "text": "Murray said UK Games Fund support was available nationwide and London Games Festival funding included showcases for regional studios. He agreed to discuss Norfolk’s opportunities with Goldsborough, without announcing an additional regional allocation.",
+  "source": "https://hansard-api.parliament.uk/debates/debate/8BE32B30-2C14-4FCC-B7D9-61C1FDB19918.json#49519633",
+  "basis": "Official Hansard complete contribution"
+ },
+ "UK-V7-49519634": {
+  "text": "Jardine urged UK and Scottish government cooperation on business skills, specialist gaming hubs and centres of excellence to sustain development of Scotland’s games sector. She sought support for companies progressing from creative development to commercially viable growth.",
+  "source": "https://hansard-api.parliament.uk/debates/debate/8BE32B30-2C14-4FCC-B7D9-61C1FDB19918.json#49519634",
+  "basis": "Official Hansard complete contribution"
+ },
+ "UK-V7-49519635": {
+  "text": "Murray said the Games Growth Fund would nurture talent, support prototype development and commercialisation throughout the country, with Dundee an important centre. He recognised Scotland’s games sector but did not announce a new separate hub programme.",
+  "source": "https://hansard-api.parliament.uk/debates/debate/8BE32B30-2C14-4FCC-B7D9-61C1FDB19918.json#49519635",
+  "basis": "Official Hansard complete contribution"
+ },
+ "UK-V7-45405391": {
+  "text": "Juss argued purchased games should not be rendered unusable just because a publisher ends server support or releases a newer product. He sought consumer regulation protecting continued access to paid-for games.",
+  "source": "https://hansard-api.parliament.uk/debates/debate/C603C07C-1BB5-41EF-A3C1-1AE1FEBBB95D.json#45405391",
+  "basis": "Official Hansard complete contribution"
+ },
+ "UK-V7-45405422": {
+  "text": "Peacock supported preservation collaboration and monitoring with the Competition and Markets Authority. She said mandatory end-of-life plans were not then considered proportionate or enforceable; departments would consider trading-standards guidance on accurately communicating existing consumer protections for digital games.",
+  "source": "https://hansard-api.parliament.uk/debates/debate/C603C07C-1BB5-41EF-A3C1-1AE1FEBBB95D.json#45405422",
+  "basis": "Official Hansard complete contribution"
+ }
+})
+Object.assign(verifiedGovernmentLinks, {
+ "PK-V7-PTA-20260915-RESPONSE": [
+  "PK-V7-PTA-20260915-WALI"
+ ],
+ "PK-V7-Q44251-20260224-A": [
+  "PK-V7-Q44251-20260224"
+ ],
+ "PK-V7-Q44249-20260303-A": [
+  "PK-V7-Q44249-20260303"
+ ],
+ "PK-V7-20261027-CHAUHDARY": [
+  "PK-V7-20261027-ANUSHA"
+ ],
+ "UK-V7-51426481": [
+  "UK-V7-51426452",
+  "UK-V7-51426469",
+  "UK-V7-51426478"
+ ],
+ "UK-V7-51426483": [
+  "UK-V7-51426467",
+  "UK-V7-51426469",
+  "UK-V7-51426472",
+  "UK-V7-51426478"
+ ],
+ "UK-V7-51426486": [
+  "UK-V7-51426472",
+  "UK-V7-51426474"
+ ],
+ "UK-V7-43324815": [
+  "UK-V7-43324814"
+ ],
+ "UK-V7-49519633": [
+  "UK-V7-49519632"
+ ],
+ "UK-V7-49519635": [
+  "UK-V7-49519634"
+ ],
+ "UK-V7-45405422": [
+  "UK-V7-45405391"
+ ]
+})
+
+Object.assign(detailedLaws, {
+ "PK-SOCIAL-AGE-RESTRICTED-BILL-2025": {
+  "source": "https://senate.gov.pk/uploads/documents/1753245303_175.pdf",
+  "scope": "Proposed designated social platforms and under-16 account holders; withdrawn, no operative scope.",
+  "authority": "Pakistan Telecommunication Authority (proposed)",
+  "tierNote": "No risk tiers; categorical under-16 threshold applied to designated social platforms. All provisions proposed and withdrawn.",
+  "points": [
+   {
+    "sector": "Social media",
+    "provision": "s.2(ii)–(iii)",
+    "text": "Under-16s would be age-restricted users; designated social platforms include Facebook, Instagram, TikTok, X, WhatsApp, Bigo Live, Snapchat, YouTube and Threads."
+   },
+   {
+    "sector": "Social media",
+    "provision": "s.3",
+    "text": "Providers would prevent under-16s holding accounts, considering matters specified by rules including children’s privacy and age-assurance reliability."
+   },
+   {
+    "sector": "Social media",
+    "provision": "s.4",
+    "text": "A non-compliant provider would face a proposed fine of PKR 50,000–5 million."
+   },
+   {
+    "sector": "Social media",
+    "provision": "s.5",
+    "text": "Facilitating under-16 account creation through age evidence would be punishable by up to six months’ imprisonment and a PKR 50,000–5 million fine."
+   },
+   {
+    "sector": "Social media",
+    "provision": "s.6",
+    "text": "Provider defence: no liability if failure resulted from reasonable reliance on information or evidence supplied by the underage user."
+   },
+   {
+    "sector": "Social media",
+    "provision": "s.7",
+    "text": "PTA would block existing underage social accounts and take reasonable steps to prevent further accounts."
+   },
+   {
+    "sector": "Social media",
+    "provision": "s.8",
+    "text": "PTA would make rules to implement the proposed Act."
+   },
+   {
+    "sector": "Social media",
+    "provision": "s.9",
+    "text": "PTA would determine interpretation, make consistent implementation orders and direct authorities or procedures where provisions were insufficient."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Senate bill introduction and referral register",
+    "url": "https://senate.gov.pk/en/billsummary.php?bid=1682"
+   },
+   {
+    "title": "Official Senate Hansard withdrawal",
+    "url": "https://senate.gov.pk/uploads/documents/debates/1755674320_136.pdf#page=17"
+   }
+  ]
+ }
+})
+
+Object.assign(politics, {
+ "US-CREC-20250108-BLACKBURN": {
+  "text": "Identified the Kids Online Safety Act as a shared priority with Senator Blumenthal. Highlighted four years of bipartisan work to hold technology platforms accountable and equip parents to protect their children online, placing the legislation among her agenda priorities for the new Congress.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2025-01-08/pdf/CREC-2025-01-08-senate.pdf#page=8",
+  "basis": "Direct official full Congressional Record daily Senate PDF, verified named contribution"
+ },
+ "US-CREC-20250113-MARKEY": {
+  "text": "Proposed extending the TikTok divest-or-ban deadline by 270 days to consider national security concerns alongside creators’ and users’ interests. Criticised TikTok’s child privacy violations but emphasised that domestic social media platforms also harm children and should face equal COPPA accountability.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2025-01-13/pdf/CREC-2025-01-13-senate.pdf#page=5",
+  "basis": "Direct official full Congressional Record daily Senate PDF, verified named contribution"
+ },
+ "US-CREC-20250211-BRITT": {
+  "text": "Argued current age limits fail because existing privacy law gives platforms incentives not to verify children’s ages. Promoted bipartisan Kids Off Social Media Act, requiring a minimum age of 13 and preventing algorithmically targeted content for users under 17.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2025-02-11/pdf/CREC-2025-02-11-senate.pdf#page=15",
+  "basis": "Direct official full Congressional Record daily Senate PDF, verified named contribution"
+ }
+})
+
+Object.assign(politics, {
+ "UK-V7-MCMURDOCK-LOOT-20261211-ADDITIONAL": {
+  "text": "In seven additional questions McMurdock sought informed, independently verified parental consent, age-assurance minimum standards, a regulatory escalation threshold, mandatory spend limits, exact item odds, sterling-equivalent pricing and cumulative spending disclosures for paid loot boxes. These questions formed part of the same grouped government reply on 22 December.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52240",
+  "basis": "Seven official related written questions and verified shared reply"
+ },
+ "271b9e2c555f015627419c99a4d8a9da": {
+  "text": "Murray reiterated informed parental permission, industry implementation of effective parental controls, highly effective age assurance and transparency, and progress evidence at six and twelve months before possible direct intervention. The shared reply did not specify numeric metrics, regulatory escalation thresholds, exact odds disclosures or mandatory cumulative-spend reporting.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52246",
+  "basis": "Identical government answer independently verified in official question detail records"
+ }
+})
+Object.assign(verifiedGovernmentLinks, {"271b9e2c555f015627419c99a4d8a9da": ["UK-V7-MCMURDOCK-LOOT-20261211-ADDITIONAL"]})
+
+Object.assign(politics, {
+ "US-CREC-20250514-BLACKBURN": {
+  "text": "Raised concerns about Meta’s AI chatbots’ interactions with minors, alleging that engagement and commercial incentives had discouraged stronger safeguards. Argued companies know their products pose risks and supported legislative accountability for social media platforms and AI chatbot design.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2025-05-14/pdf/CREC-2025-05-14-senate.pdf#page=27",
+  "basis": "Direct official full Congressional Record daily Senate PDF, verified named contribution"
+ },
+ "US-CREC-20250630-BLACKBURN": {
+  "text": "Submitted amendment SA2815 proposing KOSA duties for online games, social platforms and messaging services. Included in-game purchases as a design feature within the proposed framework, while stating safety or parental-control settings should not interrupt natural gameplay. Amendment was ordered to lie on the table, not adopted.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2025-06-30/pdf/CREC-2025-06-30-senate.pdf#page=97",
+  "basis": "Direct official full Congressional Record daily Senate PDF, verified named contribution"
+ }
+})
+
+Object.assign(politics, {
+ "UK-V7-WQ-1956569": {
+  "text": "Sam Carling requested an assessment of video-game providers’ effectiveness in preventing, detecting and responding to online grooming of children.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-04/40682",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1956569-A": {
+  "text": "Murray cited risk-assessment and mitigation duties for in-scope games under the Online Safety Act and Ofcom’s enforcement role. He reiterated planned under-16 stranger-contact restrictions across wider services and default safeguards for 16–17-year-olds; no specific effectiveness assessment was supplied.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-04/40682",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1956568": {
+  "text": "Carling asked how many child grooming cases involved initial contact through video games over the past five years, seeking evidence on gaming-specific risks rather than aggregate crime trends.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-04/40681",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1956568-A": {
+  "text": "Kaur confirmed centrally held police data does not identify the platform of initial contact, so gaming-specific proportions cannot be calculated. She cited Online Safety Act duties, child safety-by-design engagement with gaming providers, and preparation of proposed device-level imagery protections.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-04/40681",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1949761": {
+  "text": "Will Forster queried how the Government monitors recurring non-compliance with UK video-game advertising codes and what action it takes to address persistent breaches.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35406",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1949761-A": {
+  "text": "Murray confirmed independent ASA enforcement and welcomed the February notice requiring clear loot-box disclosure on UK-accessible app store pages, including overseas developers. He expects compliance with the existing advertising codes; he did not announce new statutory gaming advertising rules.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35406",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1928417": {
+  "text": "Alex Sobel asked how future online-safety regulation would avoid unintended consequences for the online gaming industry.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-15/19071",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1928417-A": {
+  "text": "Murray stressed proportionality under the Online Safety Act: Ofcom must consider size and risk when recommending compliance steps and provides support resources and tools to in-scope services. No sector-wide gaming exemption or specific new obligation was announced.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-15/19071",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1896572": {
+  "text": "Sammy Wilson asked about the effectiveness of PEGI self-regulatory age ratings for games containing loot boxes.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-04-10/124519",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1896572-A": {
+  "text": "Murray confirmed PEGI had developed four new risk categories, including a minimum age-16 rating for loot-box games, to apply from June 2026. He supported strict Games Rating Authority enforcement and monitoring of the industry ratings; these are not a universal statutory game ban.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-04-10/124519",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1877759": {
+  "text": "Baroness Bakewell asked what action was being taken to prevent underage access to gambling through loot boxes, skin betting and third-party game-linked markets.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-02/HL14167",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1877759-A": {
+  "text": "Twycross distinguished non-cashable in-game loot from gambling and noted unlicensed skin betting could be enforced against, with no licensed UK skin-betting operators. She cited commissioned research into industry loot-box principles and promised publication and next steps, not new law.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-02/HL14167",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1872765": {
+  "text": "Mike Reader asked whether the Online Safety Act effectively protects children in online games including Roblox, and whether the Government would review its application to those platforms.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-19/106826",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1872765-A": {
+  "text": "Narayan confirmed user-interaction gaming platforms such as Roblox are in scope, with protection from illegal and harmful content and highly effective age assurance for the most harmful content. Ofcom can enforce compliance. Government would monitor effectiveness and consult on child wellbeing.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-19/106826",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1871925": {
+  "text": "Sammy Wilson sought a comparison between loot boxes and gambling products and asked what measures would address potential harms for children and young people.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-15/106097",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1871925-A": {
+  "text": "Murray said prizes with no monetary value or cash-out are not legally gambling, but recognised evidence of association with gambling-related harm. He cited the 2023 industry guidance and commissioned research, to be published alongside further measures.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-15/106097",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1871585": {
+  "text": "McMurdock asked about the effectiveness of industry-led loot-box protections and recent research into children’s exposure to gambling-like microtransaction mechanics. These were separate questions receiving an identical reply.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-14/106017",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1871585-A": {
+  "text": "Murray confirmed independent research into 2023 industry guidance after its 12-month implementation period, with publication and next steps expected shortly. He did not give a specific new finding about children’s harm or impose new obligations in this reply.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-14/106017",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1871594": {
+  "text": "McMurdock asked what action was being taken to reduce grooming through services accessible to children, specifically social-media and gaming platforms including Roblox.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-14/106023",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1871594-A": {
+  "text": "Phillips highlighted statutory risk mitigation, stronger moderation, age assurance and safety-by-design safeguards for heightened-risk services including chat and livestreaming, backed by Ofcom enforcement. She also cited an ambition to prevent children creating, sharing or viewing nude imagery and industry engagement.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-14/106023",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1871097": {
+  "text": "Beccy Cooper asked about school online-safety guidance covering gambling-like gaming features, loot boxes and spending.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-13/105605",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1871097-A": {
+  "text": "Gould said updated statutory relationships, sex and health education guidance includes risks of gaming, video-game monetisation, financial harms, addictive behaviour and gambling-like content. Schools retain teaching flexibility. This is education guidance, not a new provider-specific loot-box restriction.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-13/105605",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1867720": {
+  "text": "Mark Pritchard asked whether game producers had been engaged about allowing parents to block marketing of in-app purchases to children during play.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-05/102731",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1867720-A": {
+  "text": "Murray pointed to independent ASA/CAP rules and revised in-game purchase advertising guidance, including prohibiting ads directed at children from exhorting purchases or asking parents to purchase. He did not confirm a new compulsory parental advertising-blocking feature.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-05/102731",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1823239": {
+  "text": "James Wild asked for recent Government assessment of implementation and effectiveness of the July 2023 industry-led loot-box protections.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-15/67986",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1823239-A": {
+  "text": "Bryant said DCMS had commissioned independent academic research following the implementation period, and the work was in its final stages with publication due. No new enforcement or assessment outcome was disclosed.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-15/67986",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1801207": {
+  "text": "Lord Foster of Bath asked three related questions about preventing gambling ads and loot boxes in games aimed at children, and Government discussions with Apple regarding gambling advertising in child-directed games.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-05-08/HL7308",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1801207-A": {
+  "text": "Twycross cited ASA rules barring gambling ads targeted at children or in media with at least 25% child audiences. No recent Apple discussion; she highlighted industry-led parental enablement before child loot-box purchases and commissioned research, while causation remained unestablished.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-05-08/HL7308",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1795088": {
+  "text": "Mike Martin asked about requiring online-gaming platforms to join recognised age-rating schemes and enabling Ofcom to investigate serious individual gameplay complaints.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-04-17/46446",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1795088-A": {
+  "text": "Clark said online games are not legally required to display ratings, although major stores generally use PEGI. In-scope user-to-user game services must meet Online Safety Act duties. She did not commit to mandatory ratings or a specific individual-complaint investigation power.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-04-17/46446",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1764922": {
+  "text": "Chris Evans asked what assessment the department had made of the association between loot boxes and problem gambling behaviours among young people.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-02-12/31023",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1764922-A": {
+  "text": "Peacock distinguished non-cashable loot from legally classified gambling, acknowledged evidence of an association but not demonstrated causality, and cited the Gambling Commission survey and independent research into 2023 industry protections. Unlicensed gambling remained enforceable.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-02-12/31023",
+  "basis": "Complete official written question and substantive dated response"
+ }
+})
+Object.assign(verifiedGovernmentLinks, {
+ "UK-V7-WQ-1956569-A": [
+  "UK-V7-WQ-1956569"
+ ],
+ "UK-V7-WQ-1956568-A": [
+  "UK-V7-WQ-1956568"
+ ],
+ "UK-V7-WQ-1949761-A": [
+  "UK-V7-WQ-1949761"
+ ],
+ "UK-V7-WQ-1928417-A": [
+  "UK-V7-WQ-1928417"
+ ],
+ "UK-V7-WQ-1896572-A": [
+  "UK-V7-WQ-1896572"
+ ],
+ "UK-V7-WQ-1877759-A": [
+  "UK-V7-WQ-1877759"
+ ],
+ "UK-V7-WQ-1872765-A": [
+  "UK-V7-WQ-1872765"
+ ],
+ "UK-V7-WQ-1871925-A": [
+  "UK-V7-WQ-1871925"
+ ],
+ "UK-V7-WQ-1871585-A": [
+  "UK-V7-WQ-1871585"
+ ],
+ "UK-V7-WQ-1871594-A": [
+  "UK-V7-WQ-1871594"
+ ],
+ "UK-V7-WQ-1871097-A": [
+  "UK-V7-WQ-1871097"
+ ],
+ "UK-V7-WQ-1867720-A": [
+  "UK-V7-WQ-1867720"
+ ],
+ "UK-V7-WQ-1823239-A": [
+  "UK-V7-WQ-1823239"
+ ],
+ "UK-V7-WQ-1801207-A": [
+  "UK-V7-WQ-1801207"
+ ],
+ "UK-V7-WQ-1795088-A": [
+  "UK-V7-WQ-1795088"
+ ],
+ "UK-V7-WQ-1764922-A": [
+  "UK-V7-WQ-1764922"
+ ]
+})
+Object.assign(detailedLaws, {
+ "US-S2714-2025": {
+  "source": "https://www.govinfo.gov/content/pkg/BILLS-119s2714is/html/BILLS-119s2714is.htm",
+  "scope": "Entities making companion AI chatbots available to people in the US; companion AI is primarily intended to simulate interpersonal or emotional interaction, companionship or therapeutic communication. Minor under 18.",
+  "authority": "FTC and state attorneys general; FTC Act enforcement.",
+  "tierNote": "No risk tiers. All user accounts subject to age verification; minors receive parental-account protections. Proposed effective date one year after enactment; FTC guidance within 180 days of enactment. Related House bill H.R. 7218 is a separate linked proposal, not a second enacted rule.",
+  "points": [
+   {
+    "sector": "AI companions",
+    "provision": "§3(a)–(b)",
+    "text": "Require user account for access. Freeze existing accounts at commencement pending commercially available age verification, and verify age for new accounts; classify users as minor or adult."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§3(c)(1)–(2)",
+    "text": "For minors, require affiliation with a verified parental account and obtain verifiable parental consent before permitting access."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§3(c)(3)",
+    "text": "Immediately notify the parent-account holder of interactions involving suicidal ideation."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§3(c)(4)",
+    "text": "Block a minor’s access to companion AI that engages in sexually explicit communication."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§3(d)",
+    "text": "Limit age-data collection, processing, use and storage to what is strictly necessary for verification, parental consent or compliance records."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§3(e)",
+    "text": "Monitor interactions for suicidal ideation; provide appropriate crisis contact information to the user and affiliated parent account."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§3(f)",
+    "text": "Display a clear nonhuman popup at interaction start and at least every 60 minutes thereafter."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§4",
+    "text": "FTC compliance guidance due within 180 days of enactment; enforcement must allege specific statutory violation, not guidance alone."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§5–6",
+    "text": "FTC and state enforcement; conditional safe harbor for good-faith age information, guidance compliance and consistent conformity to accepted age-verification standards."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official GovInfo legislative action record",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2714.xml"
+   },
+   {
+    "title": "Related House CHAT Act H.R.7218 full text",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7218ih/html/BILLS-119hr7218ih.htm"
+   },
+   {
+    "title": "Related House bill official action history",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7218.xml"
+   }
+  ]
+ },
+ "US-S3062-2025": {
+  "source": "https://www.govinfo.gov/content/pkg/BILLS-119s3062rs/html/BILLS-119s3062rs.htm",
+  "scope": "Publicly available adaptive AI chatbots; AI companions simulate sustained interpersonal or emotional interaction. Narrow purpose contextual replies excluded. Under 18.",
+  "authority": "US Attorney General and state attorneys general; proposed federal criminal prohibitions.",
+  "tierNote": "No risk tiers. General consumer chatbots face disclosure duties; companion AI is adult-only. The reported May 2026 version narrows mandatory accounts/age checks from all AI chatbots to AI companions and removes original fixed 30-minute nonhuman disclosure interval. Proposed effective date 180 days after enactment.",
+  "points": [
+   {
+    "sector": "AI companions",
+    "provision": "§4",
+    "text": "Prohibits publicly making available chatbots while knowing or recklessly disregarding specified sexually explicit interactions with or material made available to minors, or encouragement of specified serious physical harms; fine up to $250,000 per offense."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§5(a)–(b)(1)",
+    "text": "Require accounts for AI companions. Freeze existing accounts at commencement until adulthood verified and classify minor/adult."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§5(b)(2)–(3)",
+    "text": "Verify adult status for new companion accounts and periodically re-verify previously verified accounts. Self-asserted age or shared device/IP alone insufficient (§3)."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§5(b)(4)",
+    "text": "Third-party verification permitted without relieving provider liability; vendors affiliated with or based in specified covered nations prohibited."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§5(b)(5)",
+    "text": "Providers and verification vendors must minimise age data, secure and encrypt transmission, limit retention, and prohibit transfer, sharing or sale."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§5(c)(1)",
+    "text": "For publicly available consumer chatbots, disclose nonhuman identity prominently at each conversation’s start and prevent deceptive claims of human status."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§5(c)(2)",
+    "text": "Do not represent chatbot as a licensed professional; disclose at start and reasonably regular intervals that specified professional services are not provided, and advise consulting licensed professionals."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§6",
+    "text": "Prohibit verified minors from accessing or using publicly available AI companions."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§7",
+    "text": "Attorney General civil enforcement, restitution and up to $250,000 per violation; states may seek injunctions; preserve state laws at least as protective. Rulemaking limited to expressly authorised duties."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official GovInfo legislative action record",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3062.xml"
+   },
+   {
+    "title": "Original introduced S.3062",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3062is/html/BILLS-119s3062is.htm"
+   },
+   {
+    "title": "House related bill H.R.8623",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8623ih/html/BILLS-119hr8623ih.htm"
+   },
+   {
+    "title": "House related bill action history",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8623.xml"
+   }
+  ]
+ },
+ "US-HR6265-2025": {
+  "source": "https://docs.house.gov/meetings/IF/IF17/20251211/118761/BILLS-119-HR6265-S001200-Amdt-6.pdf",
+  "scope": "Standalone subcommittee substitute: consumer-facing online games that connect to internet and support user communications, where provider actually knows or wilfully disregards a user under 16. Original introduced draft under 18.",
+  "authority": "FTC and state attorneys general / state officials or agencies.",
+  "tierNote": "No risk tiers. Standalone substitute under 16, different from introduced under 18 and House-passed umbrella under 17. Use this separate lineage to avoid counting the same proposed obligations twice. Standalone safeguards would apply one year after enactment.",
+  "points": [
+   {
+    "sector": "Video games",
+    "provision": "Substitute §2(a)",
+    "text": "Covered users are minors under 16 whom providers actually know or would know absent willful disregard; interactive games must connect to internet and enable user communication."
+   },
+   {
+    "sector": "Video games",
+    "provision": "§2(b)(1)",
+    "text": "Provide parents safeguards limiting communication between a covered user and any other user."
+   },
+   {
+    "sector": "Video games",
+    "provision": "§2(b)(2)(A)",
+    "text": "Safeguards must be accessible, easy to use, enabled by default and at the most protective control level by default."
+   },
+   {
+    "sector": "Video games",
+    "provision": "§2(b)(2)(B)",
+    "text": "Default to most restrictive setting; a less restrictive setting may be selected only by a parent."
+   },
+   {
+    "sector": "Video games",
+    "provision": "§2(b)(3)",
+    "text": "Permit device controls for communication with individual users or categories/multiple users; no prohibition on such controls."
+   },
+   {
+    "sector": "Video games",
+    "provision": "§2(c)–(d)",
+    "text": "FTC enforcement of safeguard violations as unfair/deceptive practices; state actions may seek injunction, compliance, damages, restitution or other relief."
+   },
+   {
+    "sector": "Video games",
+    "provision": "§2(e)",
+    "text": "Preempt state law only to extent it regulates minors’ communication ability with other users of interactive games; preserve consumer protection, trespass, contract, tort, fraud and personal-information safeguards described."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official GovInfo legislative action record",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6265.xml"
+   },
+   {
+    "title": "Introduced H.R.6265 (under-18 original)",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr6265ih/html/BILLS-119hr6265ih.htm"
+   },
+   {
+    "title": "Official December 11 markup result",
+    "url": "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=10326"
+   },
+   {
+    "title": "Later House-passed KIDS Act Title III and §704",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7757eh/html/BILLS-119hr7757eh.htm"
+   },
+   {
+    "title": "Umbrella act official action history",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7757.xml"
+   }
+  ]
+ },
+ "US-HR6489-2025": {
+  "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr6489ih/html/BILLS-119hr6489ih.htm",
+  "scope": "Stand-alone consumer-facing chatbot providers; actual knowledge or willful disregard of use by persons under 17. Incidental chat function alone excluded.",
+  "authority": "FTC, state attorneys general/authorities; HHS/NIH study.",
+  "tierNote": "No risk tiers. Child user safeguards, not an age verification mandate. Current standalone bill proposed commencement of safeguards one year after enactment, HHS/NIH longitudinal study/report four years. Later umbrella changes knowledge definition and state-law relationship.",
+  "points": [
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)",
+    "text": "Do not provide a covered user a chatbot falsely stating it is a licensed professional."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(b)(1)–(2)(A)",
+    "text": "Clearly disclose nonhuman AI identity at a child’s first interaction and whenever the child asks whether it is AI."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(b)(1),(2)(B)",
+    "text": "Disclose crisis hotline resources when a covered user prompts chatbot about suicide or suicidal ideation."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(b)(3)",
+    "text": "Make disclosures clear, age-appropriate and plainly understandable to minors."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(c)(1)",
+    "text": "Maintain reasonable policies and procedures advising covered users to take a break after three continuous uninterrupted hours interacting."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(c)(2)",
+    "text": "Maintain reasonable practices addressing sexual material harmful to minors, gambling, and illegal drug, tobacco or alcohol distribution, sale or use."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(e)–(f)",
+    "text": "FTC enforcement of violations as unfair/deceptive practices; state enforcement actions available."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(g)",
+    "text": "HHS/NIH four-year longitudinal study on risks and benefits for minors’ mental health; consult relevant experts and report to Congress."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(h)–(i)",
+    "text": "Standalone draft preempts state provisions covering matters in §2(a)–(c), and does not require affirmative collection of age data not normally collected."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official GovInfo legislative action record",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6489.xml"
+   },
+   {
+    "title": "Official December 11 markup result",
+    "url": "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=10326"
+   },
+   {
+    "title": "Later House-passed KIDS Act Title IV and §704",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7757eh/html/BILLS-119hr7757eh.htm"
+   },
+   {
+    "title": "Umbrella act official action history",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7757.xml"
+   }
+  ]
+ }
+})
+
+Object.assign(politics, {
+ "UK-V7-WQ-1970512": {
+  "text": "Callum Anderson asked three related questions about chatbot record retention for Ofcom investigations, responsibility despite contractual arrangements between model developers and third-party service providers, and maintaining regulatory effectiveness as generative and agentic technologies develop.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51514",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1970512-A": {
+  "text": "Murray confirmed the consultation proposes accountability for user-facing services, with shared or developer responsibility alternatives under review. Existing in-scope providers must keep risk-assessment and compliance records; Ofcom can request information. Delegated powers would extend illegal-content duties to currently unregulated chatbots.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51514",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1970511": {
+  "text": "Anderson asked how chatbot providers would identify and mitigate risks of generating non-consensual intimate imagery.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51513",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1970511-A": {
+  "text": "Murray cited existing illegal-content risk duties for chatbots with sharing or search functionality, and the proposed consultation-based extension to currently unregulated chatbots. He also referenced separate criminal offences, nudification-tool controls and legislative provision for 48-hour platform removal following reports.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51513",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1962730": {
+  "text": "Lord Taylor of Warwick asked about the Government’s assessment of AI companion app risks to vulnerable individuals.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/HL5719",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1962730-A": {
+  "text": "Lloyd of Effra said evidence was still under review; planned measures include under-18 mandatory breaks, sexual-content restrictions and extending illegal-content duties to additional services. The Government would consider further measures as evidence developed.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/HL5719",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1962637": {
+  "text": "Baroness Benjamin asked whether the Government would prohibit supply of generative-AI chatbot toys to under-16s pending independent psychological, developmental and privacy harm testing, and on what timetable.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/HL5627",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1962637-A": {
+  "text": "Leong said existing toy safety rules apply to AI-enabled toys. Manufacturers must ensure safety and act when risks are identified; the consultation on Toys (Safety) Regulations was being evaluated. No commitment to an under-16 prohibition or testing timeline was made.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/HL5627",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1962636": {
+  "text": "Baroness Benjamin sought evidence for claimed emotional-development benefits of chatbot toys marketed as companions for young children and asked how unsupported claims would be prevented.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/HL5628",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1962636-A": {
+  "text": "Mackenzie of Sherwood said evidence supporting such benefits remained limited, acknowledged risks, and cited the toy safety call for evidence and planned under-18 chatbot breaks and sexual-content safeguards. Government would review emerging evidence; no specific substantiation rule was announced.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/HL5628",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1960183": {
+  "text": "Scott Arthur asked for implementation dates for planned under-18 restrictions on sexualised chatbot features and mandatory breaks in chatbot use.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43313",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1960183-A": {
+  "text": "Murray confirmed both policy commitments followed the Growing up in the online world consultation and that regulations were in development. Government aimed to deliver them quickly but offered no precise implementation dates in this reply.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43313",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1949488": {
+  "text": "Jess Asato asked when delegated powers under the Crime and Policing Act would be used to extend illegal-content duties and whether the full Online Safety Act, including child-safety duties, would apply.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35133",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1949488-A": {
+  "text": "Murray said secondary legislation would be laid under the affirmative procedure at the earliest possible opportunity to extend illegal-content duties. He would keep mitigation of children’s AI harms under review but did not commit to immediately extending every existing child-safety duty.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35133",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1949487": {
+  "text": "Asato asked whether Part 5 of the Online Safety Act would be amended to cover text-only pornographic content produced by AI chatbots.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35132",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1949487-A": {
+  "text": "Murray confirmed proposed under-18 restrictions would cover text-based sexual content or features, but would not amend Part 5. Services targeted by the new policy would be additional to services currently relevant to Ofcom’s pornography guidance.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35132",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1917168": {
+  "text": "Wendy Morton asked which social-media, video-sharing, gaming, livestreaming, messaging and AI chatbot services would be covered, and whether a list of risk factors or functionalities would be published.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-17/10624",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1917168-A": {
+  "text": "Narayan distinguished the proposed under-16 social-media service restriction from wider game and service restrictions on stranger communication and livestreaming. Default restrictions would apply to ages 16–17; sexual-purpose chatbot services and explicit features would be unavailable to under-18s, with details forthcoming.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-17/10624",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1897307": {
+  "text": "Ian Sollom asked what assessment the Government had made of AI chatbots promoting or directing children toward illegal online gambling.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-04-10/125253",
+  "basis": "Complete official written question and substantive dated response"
+ },
+ "UK-V7-WQ-1897307-A": {
+  "text": "Murray said in-scope chatbots must protect users from illegal content and Government would consider chatbot referral examples through the Illegal Gambling Taskforce. Further policy would depend on evidence; no new provision or separate ban was announced.",
+  "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-04-10/125253",
+  "basis": "Complete official written question and substantive dated response"
+ }
+})
+Object.assign(verifiedGovernmentLinks, {
+ "UK-V7-WQ-1970512-A": [
+  "UK-V7-WQ-1970512"
+ ],
+ "UK-V7-WQ-1970511-A": [
+  "UK-V7-WQ-1970511"
+ ],
+ "UK-V7-WQ-1962730-A": [
+  "UK-V7-WQ-1962730"
+ ],
+ "UK-V7-WQ-1962637-A": [
+  "UK-V7-WQ-1962637"
+ ],
+ "UK-V7-WQ-1962636-A": [
+  "UK-V7-WQ-1962636"
+ ],
+ "UK-V7-WQ-1960183-A": [
+  "UK-V7-WQ-1960183"
+ ],
+ "UK-V7-WQ-1949488-A": [
+  "UK-V7-WQ-1949488"
+ ],
+ "UK-V7-WQ-1949487-A": [
+  "UK-V7-WQ-1949487"
+ ],
+ "UK-V7-WQ-1917168-A": [
+  "UK-V7-WQ-1917168"
+ ],
+ "UK-V7-WQ-1897307-A": [
+  "UK-V7-WQ-1897307"
+ ]
+})
+Object.assign(detailedLaws, {
+ "UK-OSA-CHATBOT-CP1706-2026": {
+  "source": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
+  "scope": "Public-facing AI chatbot and related generative functionalities; separate from July child-specific measures and existing search/U2U obligations.",
+  "authority": "Ofcom; secondary regulations under Online Safety Act section 216A (Crime and Policing Act 2026 section 248)",
+  "tierNote": "Consultation only: no binding new duties yet. Proposed new AI chatbot category and proportionate risk-based measures; no fixed risk tiers. Opened 8 December 2026, deadline 26 January 2027 23:59 UK time (official content API).",
+  "points": [
+   {
+    "sector": "AI companions",
+    "provision": "Scope definition",
+    "text": "Apply technology-neutral functionality-based coverage to public-facing conversational, companion, role-playing, image/video/audio, multimodal and coding tools; offline AI excluded under preferred proposal. Agentic features remain an open question."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "Embedded functionality / combined services",
+    "text": "Regulate in-scope embedded generation separately, without bringing an otherwise unregulated host service into scope solely for containing it; existing sharing or search functions retain their own duties."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "Provider definition",
+    "text": "Preferred accountability rests with the user-facing provider, including those relying on upstream models; developer or shared responsibilities are alternative options for consultation."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "Proposed exemptions",
+    "text": "Exclude qualifying internal business, public body, education/childcare, standalone transactional, primarily professional/research and accessibility services; commercial EdTech is not automatically exempt."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "New AI chatbot category",
+    "text": "Create a dedicated regulated-service category with tailored illegal-content duties, building on user-to-user obligations rather than replacing existing duties on already-in-scope services."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "Risk assessment and mitigation",
+    "text": "Assess risks of generation or encounter of illegal content and commission/facilitation of priority offences; implement proportionate systems and processes addressing identified risks."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "Prevention over subsequent removal",
+    "text": "Use proportionate measures to prevent generation and encounter of priority illegal content, rather than rely solely on removing outputs after a user sees them."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "Illegal-content judgments",
+    "text": "Consult on adapting section 192 judgments for AI-generated content, including how to infer relevant mental or conduct elements without attributing criminal liability to an AI."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "Ancillary duties",
+    "text": "Apply equivalent or similar reporting, complaints, record-keeping, fees and Ofcom information/enforcement requirements to newly in-scope services."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "Rights safeguards",
+    "text": "Consult on adapting freedom-of-expression and privacy duties for chatbot prompts and outputs; maintain protection of lawful use while mitigating illegal harms."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official consultation notice",
+    "url": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties"
+   },
+   {
+    "title": "Publisher metadata: exact dates",
+    "url": "https://www.gov.uk/api/content/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties"
+   },
+   {
+    "title": "Government progress report under section 249",
+    "url": "https://www.gov.uk/government/publications/progress-report-illegal-ai-generated-harms/progress-report-illegal-ai-generated-harms"
+   }
+  ]
+ }
+})
+
+Object.assign(politics, {
+ "US-CREC-20250428-BILIRAKIS": {
+  "text": "Supported the TAKE IT DOWN Act to close a legal gap involving AI-generated intimate images of students. Highlighted law enforcement’s difficulty addressing artificial depictions and supported obligations requiring platforms to swiftly remove such material following valid requests.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2025-04-28/pdf/CREC-2025-04-28-house.pdf#page=17",
+  "basis": "Direct full Congressional Record House daily floor PDF, named contribution"
+ },
+ "US-CREC-20250428-SALAZAR": {
+  "text": "As House co-lead, urged passage of TAKE IT DOWN to address nonconsensual manipulation of young people’s likenesses and cyber abuse. Called for online platforms to remove offending material promptly and stressed bipartisan congressional action on technology-enabled abuse.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2025-04-28/pdf/CREC-2025-04-28-house.pdf#page=18",
+  "basis": "Direct full Congressional Record House daily floor PDF, named contribution"
+ },
+ "US-CREC-20250428-DEAN": {
+  "text": "Supported TAKE IT DOWN and highlighted that nonconsensual intimate imagery, whether real or AI-generated, affects victims and families. Urged Congress to keep pace with AI and give survivors enforceable tools to make platforms remove abusive material.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2025-04-28/pdf/CREC-2025-04-28-house.pdf#page=18",
+  "basis": "Direct full Congressional Record House daily floor PDF, named contribution"
+ },
+ "US-CREC-20250428-GUTHRIE": {
+  "text": "Supported TAKE IT DOWN as an urgent step against malicious synthetic imagery and online exploitation. Described discussions with survivors and parents and called for continued bipartisan efforts beyond this individual bill to keep children safe online.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2025-04-28/pdf/CREC-2025-04-28-house.pdf#page=19",
+  "basis": "Direct full Congressional Record House daily floor PDF, named contribution"
+ },
+ "US-CREC-20250428-DINGELL": {
+  "text": "As House co-lead, urged immediate action against nonconsensual intimate imagery and harmful generative AI uses. Emphasised that women and children face threats to dignity and safety and argued technology-neutral protections must address both manipulated and authentic images.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2025-04-28/pdf/CREC-2025-04-28-house.pdf#page=19",
+  "basis": "Direct full Congressional Record House daily floor PDF, named contribution"
+ },
+ "US-CREC-20251209-DURBIN-STOPCSAM": {
+  "text": "Urged unanimous consent to advance the bipartisan STOP CSAM Act, arguing that survivors and their families need access to courts when harm occurs on social platforms, messaging services and gaming consoles. Asked the Senate to pass the reported substitute; objection prevented consent.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2025-12-09/pdf/CREC-2025-12-09-senate.pdf#page=14",
+  "basis": "Direct full Congressional Record Senate daily floor PDF, named contribution"
+ },
+ "US-CREC-20251209-HAWLEY-STOPCSAM": {
+  "text": "Co-sponsored Durbin’s STOP CSAM push, citing testimony and industry evidence to argue providers should face accountability for online child exploitation. Said children were unsafe on commercial platforms and opposed allowing companies’ profit incentives to override children’s protection.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2025-12-09/pdf/CREC-2025-12-09-senate.pdf#page=14",
+  "basis": "Direct full Congressional Record Senate daily floor PDF, named contribution"
+ },
+ "US-CREC-20251209-WYDEN-STOPCSAM": {
+  "text": "Shared STOP CSAM’s child-protection aim but objected to unanimous consent on the substitute, arguing it could punish providers using strong encryption and encourage device-side scanning. Called for approaches that protect victims without weakening confidential communications and revisiting a previously negotiated version.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2025-12-09/pdf/CREC-2025-12-09-senate.pdf#page=15",
+  "basis": "Direct full Congressional Record Senate daily floor PDF, named contribution"
+ },
+ "US-CREC-20260113-DURBIN-DEFIANCE": {
+  "text": "Supported DEFIANCE Act to provide victims civil remedies for nonconsensual AI-generated intimate images. Cited reporting about harmful Grok outputs and inadequate platform responses. Urged passage of legislation enabling lawsuits against responsible parties rather than relying solely on platform self-regulation.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2026-01-13/pdf/CREC-2026-01-13-senate.pdf#page=4",
+  "basis": "Direct full Congressional Record Senate daily floor PDF, named contribution"
+ },
+ "US-CREC-20260122-PATRONIS": {
+  "text": "Promoted H.R.7045 PROTECT Act to repeal Section 230 and expose companies to accountability for harms to children. Argued addictive social media algorithms and chatbots exacerbate mental health risks and that parents should not be left to fight these design incentives alone.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2026-01-22/pdf/CREC-2026-01-22-house.pdf#page=2",
+  "basis": "Direct full Congressional Record House daily floor PDF, named contribution"
+ },
+ "US-CREC-20260305-MARKEY-COPPA2": {
+  "text": "Urged Senate passage of bipartisan COPPA 2.0 to extend online privacy protections to teenagers and address data monetisation and targeted advertising. Argued platform business models have outpaced the original 1998 law and pressed the House to advance the Senate bill.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2026-03-05/pdf/CREC-2026-03-05-senate.pdf#page=6",
+  "basis": "Direct full Congressional Record Senate daily floor PDF, named contribution"
+ },
+ "US-CREC-20260305-CASSIDY-COPPA2": {
+  "text": "As bipartisan co-lead, backed COPPA 2.0 to give families confidence children can use the internet without being tracked, targeted or exploited. Argued children should not have to pay for access through collection, sharing or sale of personal information without appropriate consent.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2026-03-05/pdf/CREC-2026-03-05-senate.pdf#page=7",
+  "basis": "Direct full Congressional Record Senate daily floor PDF, named contribution"
+ },
+ "US-CREC-20260318-MULLIN": {
+  "text": "Announced his CHATBOT Act, proposing to prohibit companies from claiming or implying chatbots are licensed professionals in marketing or responses. Cited risks to children and vulnerable people using AI for therapy, legal or financial advice, arguing disclaimers alone are insufficient.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2026-03-18/pdf/CREC-2026-03-18-house.pdf#page=5",
+  "basis": "Direct full Congressional Record House daily floor PDF, named contribution"
+ },
+ "US-CREC-20260421-MOORE": {
+  "text": "Argued that AI-powered toys expose children to privacy and addictive-design risks. Promoted legislation banning AI-chatbot toy manufacturing, sales, imports and distribution, and announced a House companion to the GUARD Act restricting AI companions for minors and requiring nonhuman disclosure.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2026-04-21/pdf/CREC-2026-04-21-house.pdf#page=3",
+  "basis": "Direct full Congressional Record House daily floor PDF, named contribution"
+ },
+ "US-CREC-20260721-WARNER": {
+  "text": "Argued AI providers should build safety into products before release. Supported legislation verifying models against specified abusive synthetic outputs, excluding noncompliant systems from federal purchasing and giving survivors a route to justice. Highlighted risk of harmful chatbot interactions for teenagers.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2026-07-21/pdf/CREC-2026-07-21-senate.pdf#page=14",
+  "basis": "Direct full Congressional Record Senate daily floor PDF, named contribution"
+ },
+ "US-CREC-20260629-BILIRAKIS-KIDS": {
+  "text": "Supported House KIDS Act and KOSA provisions establishing targeted obligations to mitigate specific risks from harmful recommendations and engagement design. Emphasised practical safeguards, transparency, parental tools and enforcement through the FTC and state attorneys general rather than self-regulation alone.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2026-06-29/html/CREC-2026-06-29-pt1-PgH4280-2.htm",
+  "basis": "Direct official complete Congressional Record floor debate granule, named contribution"
+ },
+ "US-CREC-20260629-MCCLELLAN": {
+  "text": "Supported KIDS Act bans on targeted advertising to minors, limits on unnecessary data collection, user and parental control, transparency for data brokers and stronger default safeguards. Highlighted that states could enact further protections and welcomed the negotiated package as a necessary first step.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2026-06-29/html/CREC-2026-06-29-pt1-PgH4280-2.htm",
+  "basis": "Direct official complete Congressional Record floor debate granule, named contribution"
+ },
+ "US-CREC-20260629-MILLER-MEEKS": {
+  "text": "Promoted SPY Kids Act within KIDS Title II, prohibiting platform market or product research on under-13s and requiring verifiable parental consent for teenagers. Explicitly identified social gaming and social media platforms using engagement designs and personal data for recommendations as covered.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2026-06-29/html/CREC-2026-06-29-pt1-PgH4280-2.htm",
+  "basis": "Direct official complete Congressional Record floor debate granule, named contribution"
+ },
+ "US-CREC-20260629-LEE-KIDS": {
+  "text": "Supported KIDS Act provisions from her Promoting a Safer Internet for Minors Act and COPPA 2.0. Advocated FTC nationwide education, extending privacy safeguards to teens, limiting unnecessary data collection, banning targeted advertising and strengthening families’ control over information.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2026-06-29/html/CREC-2026-06-29-pt1-PgH4280-2.htm",
+  "basis": "Direct official complete Congressional Record floor debate granule, named contribution"
+ },
+ "US-CREC-20260629-CASTOR-KIDS": {
+  "text": "Supported House KIDS Act and extending COPPA protection to teens. Cited medical and research evidence about youth online harms, committed to continue pressing for stronger privacy and age-appropriate design protections, and urged the Senate to adopt a strong bill.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2026-06-29/html/CREC-2026-06-29-pt1-PgH4280-2.htm",
+  "basis": "Direct official complete Congressional Record floor debate granule, named contribution"
+ },
+ "US-CREC-20260930-BLUMENTHAL-KOSA": {
+  "text": "Asked unanimous consent to discharge S.1748 from committee and pass KOSA with a substitute amendment. Continued urging Senate action to protect children and argued platform design accountability was necessary. Senator Rand Paul objected, so the unanimous-consent request did not pass.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2026-09-30/pdf/CREC-2026-09-30-senate.pdf#page=25",
+  "basis": "Direct full Congressional Record Senate daily floor PDF, named contribution"
+ },
+ "US-CREC-20260930-PAUL-KOSA": {
+  "text": "Objected to unanimous consent on S.1748 despite recognising sponsors’ child-protection intentions. Argued duty-of-care obligations addressing mental health harms would incentivise suppression of constitutionally protected speech and called for alternatives rather than government-driven content restrictions.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2026-09-30/pdf/CREC-2026-09-30-senate.pdf#page=25",
+  "basis": "Direct full Congressional Record Senate daily floor PDF, named contribution"
+ },
+ "US-CREC-20261202-AUCHINCLOSS": {
+  "text": "Promoted the Education Not Endless Scrolling Act, proposing a tax on social media corporations’ digital advertising revenue to fund trade schools and intensive reading and mathematics tutoring. Framed it as redirecting value generated by attention-focused platform business models toward educational outcomes.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/pdf/CREC-2026-12-02-house.pdf#page=11",
+  "basis": "Direct full Congressional Record House daily floor PDF, named contribution"
+ },
+ "US-CREC-20261216-CRUZ-NOFAKES": {
+  "text": "Opposed unanimous consent on NO FAKES Act as written, arguing stronger speech safeguards were needed. Contrasted the measure with his bipartisan TAKE IT DOWN Act’s targeted criminal and platform-removal remedy, and offered to negotiate a narrower publicity-rights approach.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/pdf/CREC-2026-12-16-senate.pdf#page=18",
+  "basis": "Direct full Congressional Record Senate daily floor PDF, named contribution"
+ },
+ "US-CREC-20261216-BLACKBURN-NOFAKES": {
+  "text": "Disagreed with Cruz’s proposed NO FAKES modifications, arguing they would weaken the bill. Distinguished TAKE IT DOWN’s criminal remedy from the civil protection she sought for children whose image, name, likeness or voice is appropriated for harmful purposes.",
+  "source": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/pdf/CREC-2026-12-16-senate.pdf#page=18",
+  "basis": "Direct full Congressional Record Senate daily floor PDF, named contribution"
+ },
+ "JP-DIET-122214601X00220261105-13": {
+  "text": "Argued strict age checks would necessarily affect adults as well as children and might restrict expression, access to information, privacy and communications secrecy, including users without a My Number card. Asked how the ministry would justify this interference.",
+  "source": "https://kokkai.ndl.go.jp/txt/122214601X00220261105/13",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122214601X00220261105-14": {
+  "text": "MIC acknowledged tradeoffs between effective checks, convenience, privacy and security. Experts warned rigid methods could push youth toward less protected services and proposed multiple alternatives. The ministry promised to consider civil liberties during year-end review, not adopt one verification method.",
+  "source": "https://kokkai.ndl.go.jp/txt/122214601X00220261105/14",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122214601X00220261105-15": {
+  "text": "Opposed rushing blanket age restrictions and requested evidence supporting proposed protections. Asked whether internet, social-media or smartphone dependency had recognized diagnostic criteria and whether scientific consensus established long use as a cause of psychiatric illness or impaired brain development.",
+  "source": "https://kokkai.ndl.go.jp/txt/122214601X00220261105/15",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122214601X00220261105-16": {
+  "text": "Health ministry official said internet, social-media and smartphone dependency lacked ICD-11 classifications and diagnostic criteria. While studies report associations with mental-health risks, the ministry was unaware of scientific consensus on causation or brain-development harms from long use. It would continue evidence-based consultation.",
+  "source": "https://kokkai.ndl.go.jp/txt/122214601X00220261105/16",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122214601X00220261105-17": {
+  "text": "Argued policy should address specific harms such as illegal recruitment and bullying rather than assume restricting social platforms solves them. Emphasized that online gaming and social media can provide isolated children with social connection, help services and participation. Asked MIC to protect rights and avoid blanket age restrictions.",
+  "source": "https://kokkai.ndl.go.jp/txt/122214601X00220261105/17",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122214601X00220261105-18": {
+  "text": "The MIC minister stated reform must balance safer internet access for young people against freedom of expression, information rights and privacy across the population. He pledged consideration of those rights but did not expressly rule out an age restriction.",
+  "source": "https://kokkai.ndl.go.jp/txt/122214601X00220261105/18",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122104536X00320260616-17": {
+  "text": "Said child safety across games, AI and social media requires going beyond uniform restrictions, helping children understand risks and make informed choices. Committed to inclusive consumer policy covering digital education, accessibility, dark patterns and other vulnerable consumers.",
+  "source": "https://kokkai.ndl.go.jp/txt/122104536X00320260616/17",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122104536X00320260616-13": {
+  "text": "Asked the consumer affairs minister to consider disability-specific harm when assessing manipulative online interfaces. Noted that online sign-up followed by telephone-only cancellation can prevent deaf users from exercising contractual rights. Requested consideration of accessibility as a substantive rights concern.",
+  "source": "https://kokkai.ndl.go.jp/txt/122104536X00320260616/13",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122104536X00320260616-14": {
+  "text": "The minister recognised inaccessible or unnecessarily complicated cancellation as a consumer rights issue, particularly for deaf people. A January digital transactions review group was considering telephone-only cancellation and other rules. He pledged continued expert review to protect all consumers, without yet announcing legislation.",
+  "source": "https://kokkai.ndl.go.jp/txt/122104536X00320260616/14",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122104536X00320260616-144": {
+  "text": "Asked how the Consumer Affairs Agency monitors payment-related harms affecting disabled consumers, noting growing cashless use and the age of the previous dedicated survey. Sought updated understanding of smartphone and cashless consumer abuse.",
+  "source": "https://kokkai.ndl.go.jp/txt/122104536X00320260616/144",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122104536X00320260616-145": {
+  "text": "Consumer Affairs Agency official cited increasing disability-related complaints and examples of high-cost in-game carrier billing, unauthorized card use and payment transfer problems. He said complete cashless-specific counts were unavailable and the agency would continue monitoring.",
+  "source": "https://kokkai.ndl.go.jp/txt/122104536X00320260616/145",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122104260X01220260527-164": {
+  "text": "Argued dependency reflects social conditions, not simply self-control, and cited intentionally engaging designs, children’s access to constant stimuli and high-cost purchases. Called for greater provider care, prevention, family support and more accessible specialist treatment across Japan.",
+  "source": "https://kokkai.ndl.go.jp/txt/122104260X01220260527/164",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122104260X01220260527-165": {
+  "text": "Health minister cited recent research and local mental-health support, acknowledged limited treatment capacity and lack of internet addiction diagnostic criteria. Japan’s planned January 2027 ICD-11 implementation includes gaming disorder; ministry will gather evidence and prepare treatment guidance.",
+  "source": "https://kokkai.ndl.go.jp/txt/122104260X01220260527/165",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-121914889X00220251120-91": {
+  "text": "Asked whether online virtual spaces could formally support people experiencing loneliness, citing gaps in subsidies and security standards. Requested a policy direction that connects online and face-to-face support while safeguarding personal information and addressing harassment.",
+  "source": "https://kokkai.ndl.go.jp/txt/121914889X00220251120/91",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-121914889X00220251120-92": {
+  "text": "Cabinet Office parliamentary secretary cited government guidance recognising online gaming and social media as valuable spaces for some children, alongside risks. Agency support includes online spaces, with the youth internet basic plan promoting filtering and digital literacy. Pledged cross-ministry safeguards.",
+  "source": "https://kokkai.ndl.go.jp/txt/121914889X00220251120/92",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-121704889X02520250530-86": {
+  "text": "Argued gambling-dependency policy should address not only illegal online casinos but broader online gambling and excessive purchases in paid online games, particularly among younger users. Criticized reliance on voluntary regulation and inadequate funding and called for more effective measures and victim support.",
+  "source": "https://kokkai.ndl.go.jp/txt/121704889X02520250530/86",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122115386X00220260401-88": {
+  "text": "Asked how government assesses online sexual extortion risks and factors that might make Japan vulnerable, noting underreporting and potential social and regulatory shortcomings. Sought a clear analysis of online exploitation rather than assuming existing protections suffice.",
+  "source": "https://kokkai.ndl.go.jp/txt/122115386X00220260401/88",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122115386X00220260401-89": {
+  "text": "Children and Families Agency official cited a newly released research report identifying regular social-media and gaming platforms as channels exploited for abuse of children. He declined to establish comparative national vulnerability and promised further research with appropriate consent and specialist support links.",
+  "source": "https://kokkai.ndl.go.jp/txt/122115386X00220260401/89",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122115386X00220260401-90": {
+  "text": "Cited reporting barriers, insufficient education and anonymity among risk factors in online sexual extortion and asked government to analyze these issues, including how schools could address them.",
+  "source": "https://kokkai.ndl.go.jp/txt/122115386X00220260401/90",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122115386X00220260401-91": {
+  "text": "Education ministry official acknowledged barriers to reporting and the need to teach safe online behavior and ways to seek help. Cited safety education, digital literacy, school guidance and parent awareness, promising continued implementation. No new platform obligation announced.",
+  "source": "https://kokkai.ndl.go.jp/txt/122115386X00220260401/91",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122115386X00220260401-92": {
+  "text": "Called for practical prevention education, unified access to victim support, stronger cooperation with online platforms and prompt removal of harmful material. Asked the minister for specific steps to prevent abuse and improve early intervention.",
+  "source": "https://kokkai.ndl.go.jp/txt/122115386X00220260401/92",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122115386X00220260401-93": {
+  "text": "The children’s policy minister cited existing interministerial consultation channels, deletion and distribution-prevention assistance, and plans to publicize those channels so children can access help early. Committed to improving prevention and support but did not announce new statutory removal deadlines.",
+  "source": "https://kokkai.ndl.go.jp/txt/122115386X00220260401/93",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-121704376X02320250528-147": {
+  "text": "Asked how a proposed new intermediary category for cryptoasset transactions would promote innovative services and payment convenience while maintaining appropriate user protections. His question addressed the broader financial market, with gaming use raised in the government answer.",
+  "source": "https://kokkai.ndl.go.jp/txt/121704376X02320250528/147",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-121704376X02320250528-148": {
+  "text": "Financial Services Agency official explained that non-custodial intermediaries would receive tailored rules. He cited online games and commerce as possible new use cases where a registered game business could refer customers to partner crypto exchanges for purchases. Actual business adoption remained uncertain.",
+  "source": "https://kokkai.ndl.go.jp/txt/121704376X02320250528/148",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-121704376X02320250528-175": {
+  "text": "Opposed the payment bill as too broad for some collection services and insufficiently protective for crypto intermediaries. Warned game companies with significant bargaining power or ownership ties to crypto exchanges might weaken oversight and prioritize commercial gains over user protection.",
+  "source": "https://kokkai.ndl.go.jp/txt/121704376X02320250528/175",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122114103X00620260601-176": {
+  "text": "Observed that conversational AI can validate and encourage users, and argued children need accurate AI literacy to navigate such experiences safely. Requested continued protective work; the following government answer addressed a different question, not AI literacy.",
+  "source": "https://kokkai.ndl.go.jp/txt/122114103X00620260601/176",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122114103X00620260601-178": {
+  "text": "Called for faster child protection as debate on social-media regulation advances. Raised anonymous online harassment, harmful comparison and content promoting self-harm, describing these as human-rights and safety issues. Asked what deletion requests, rights remedies and consultation mechanisms government provides.",
+  "source": "https://kokkai.ndl.go.jp/txt/122114103X00620260601/178",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122114103X00620260601-179": {
+  "text": "Justice Ministry official recognised online harassment and bullying as serious. Human-rights bodies accept complaints, advise on provider deletion requests and request removals when unlawful. The ministry also promotes safe smartphone use and digital literacy with telecommunications companies.",
+  "source": "https://kokkai.ndl.go.jp/txt/122114103X00620260601/179",
+  "basis": "Reviewed primary source"
+ }
+})
+Object.assign(verifiedGovernmentLinks, {
+ "JP-DIET-122214601X00220261105-14": [
+  "JP-DIET-122214601X00220261105-13"
+ ],
+ "JP-DIET-122214601X00220261105-16": [
+  "JP-DIET-122214601X00220261105-15"
+ ],
+ "JP-DIET-122214601X00220261105-18": [
+  "JP-DIET-122214601X00220261105-17"
+ ],
+ "JP-DIET-122104536X00320260616-14": [
+  "JP-DIET-122104536X00320260616-13"
+ ],
+ "JP-DIET-122104536X00320260616-145": [
+  "JP-DIET-122104536X00320260616-144"
+ ],
+ "JP-DIET-122104260X01220260527-165": [
+  "JP-DIET-122104260X01220260527-164"
+ ],
+ "JP-DIET-121914889X00220251120-92": [
+  "JP-DIET-121914889X00220251120-91"
+ ],
+ "JP-DIET-122115386X00220260401-89": [
+  "JP-DIET-122115386X00220260401-88"
+ ],
+ "JP-DIET-122115386X00220260401-91": [
+  "JP-DIET-122115386X00220260401-90"
+ ],
+ "JP-DIET-122115386X00220260401-93": [
+  "JP-DIET-122115386X00220260401-92"
+ ],
+ "JP-DIET-121704376X02320250528-148": [
+  "JP-DIET-121704376X02320250528-147"
+ ],
+ "JP-DIET-122114103X00620260601-179": [
+  "JP-DIET-122114103X00620260601-178"
+ ]
+})
+
+Object.assign(detailedLaws, {
+ "US-S5171-2026": {
+  "source": "https://www.govinfo.gov/content/pkg/BILLS-119s5171es/html/BILLS-119s5171es.htm",
+  "scope": "AI-enabled toys equipped with open-ended conversational chatbot; child under 13. Excludes scripted/narrow task, closed educational/clinical and referral-only outputs. Senate engrossed version governs this summary.",
+  "authority": "National Academies of Sciences, Engineering and Medicine (NASEM); FTC and CPSC with NIST consultation.",
+  "tierNote": "No risk tiers. Research and joint planning mandate, not a commercial toy ban or direct platform compliance obligations. Study starts within 6 months of hypothetical enactment; joint plan due within 2 years.",
+  "points": [
+   {
+    "sector": "AI companions",
+    "provision": "§2",
+    "text": "Defines covered AI-enabled toys as children’s toys equipped with an open-ended AI chatbot. Narrow/scripted, referral-only and closed educational or clinical products excluded."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§3(1)–(3)",
+    "text": "NASEM must start a study within six months assessing physical, mental, emotional and social injury risks and outcomes at different developmental stages, and educational outcomes outside schools."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§3(4)–(6)",
+    "text": "Study adoption/use of parental controls and legal boundaries/best practices for marketing, collecting, using, disclosing or selling children’s personal information."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§3(7)",
+    "text": "Assess actions Congress, agencies, manufacturers and developers/marketers can take to reduce risks and improve outcomes."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§4(1)",
+    "text": "FTC and CPSC, consulting NIST, submit joint action plan to congressional committees within two years, including legislative and administrative recommendations, chatbot toy disclosures, marketing, privacy, safety and independent review standards."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§4(2)",
+    "text": "Include intended consumer and public education initiatives."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official GovInfo legislative action record",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5171.xml"
+   },
+   {
+    "title": "Original introduced text",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5171is/html/BILLS-119s5171is.htm"
+   },
+   {
+    "title": "Senate reported substitute",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5171rs/html/BILLS-119s5171rs.htm"
+   },
+   {
+    "title": "Senate committee report 119-170",
+    "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt170/html/CRPT-119srpt170.htm"
+   }
+  ]
+ },
+ "US-S5154-2026": {
+  "source": "https://www.govinfo.gov/content/pkg/BILLS-119s5154is/html/BILLS-119s5154is.htm",
+  "scope": "Companion AI chatbots made available to US individuals, including educational/tutoring, relational and therapeutic systems. Under 18. Exempts no-memory or highly narrow tasks, including game bots limited to game replies and incapable of specified harmful/off-topic discussion.",
+  "authority": "FTC and state attorneys general; NIST study.",
+  "tierNote": "Tier I educational chatbots cannot offer companionship/therapy or create strong parasocial attachment. Tier II simulates relationships/friendship, not therapeutic support. Tier III mental health, therapy or quasi-therapy. Distinct Husted follow-on to S2714, not identical or formally companion. Proposed commencement 180 days after enactment.",
+  "points": [
+   {
+    "sector": "Video games",
+    "provision": "§2(2)(A)(ii)",
+    "text": "Exclude narrow game bots only when restricted to game-related replies and unable to discuss unrelated topics or specified mental-health, self-harm or sexually explicit matters."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§3",
+    "text": "Take reasonable measures against harmful outputs, child sexual exploitation, human deception, false medical credentials, emotional dependency and simulated romantic relationships with minors."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§4(a)",
+    "text": "Require accounts and age/date-of-birth assurance; for minors require parent contact and protective settings, usage controls and parental crisis notification."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§4(b), §5",
+    "text": "Plain nonhuman disclosure at each interaction start. Tier I repeat every three hours; prohibit claims of human or professional status to minors."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§6(1)–(3)",
+    "text": "Tier II repeat disclosure hourly and break reminders every 90 minutes; publish evidence-based crisis detection/referral protocols, prohibit chatbot crisis counselling and notify parents without unreasonable delay."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§6(4)",
+    "text": "Tier II prohibit persistent memory/history across minor interactions except compliance necessity."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§7(1)–(3)",
+    "text": "Tier III minors allowed only with licensed professional supervision; hourly disclosures and break reminders, crisis referral/parent notification; no diagnoses, treatment decisions or standalone care."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§7(4), §9(b)",
+    "text": "Tier III written continuous monitoring, staff crisis familiarity, recordkeeping, training-data/collection documentation and FTC-determined health privacy safeguards."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§9(a),(c)",
+    "text": "Ban targeted advertising based on minor conversation/emotional/profiling data; third-party sale/sharing requires verifiable parental consent. Enable minor conversation-history deletion, instructions and confirmation."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§8, §10–13",
+    "text": "FTC/state enforcement; NIST study; FTC annual reports on tier risks/compliance; no proactive monitoring beyond express duties."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official GovInfo legislative action record",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5154.xml"
+   },
+   {
+    "title": "Earlier CHAT Act S.2714 original text",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2714is/html/BILLS-119s2714is.htm"
+   },
+   {
+    "title": "Earlier CHAT Act official action history",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2714.xml"
+   }
+  ]
+ },
+ "US-HR9757-2026": {
+  "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr9757ih/html/BILLS-119hr9757ih.htm",
+  "scope": "Operators developing and publicly offering AI primarily simulating conversation and human interaction. Minor account holder known or reasonably certain to be under 18. Excludes incidental, research, narrow-topic, business-only and certain assistants; stores/search engines not operators solely as intermediaries.",
+  "authority": "FTC; unfair/deceptive practices enforcement.",
+  "tierNote": "No risk tiers. Certain nonhuman disclosure, crisis protocols and mental-health representation rules also apply beyond minors. Proposed commencement one year after enactment.",
+  "points": [
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(1)",
+    "text": "Disclose AI identity to minor account holders continuously or at each interaction start and every three hours."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(2)",
+    "text": "Prohibit unpredictable points/rewards intended to encourage greater minor engagement."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(3)",
+    "text": "Institute reasonable measures preventing sexually explicit visual material, encouragement of sexual conduct or sexual objectification involving minor users."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(4)",
+    "text": "Reasonably prevent outputs misleading minors into believing they interact with a human, including claims of sentience, emotional dependency and romantic simulation."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(5)",
+    "text": "Provide minor account holders and parents/guardians tools for screen time and account settings."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(6)",
+    "text": "Disclose AI identity to general users who might reasonably believe the service is human, using persistent or three-hour recurring notice."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(7)",
+    "text": "Adopt self-harm crisis response protocols making reasonable efforts to refer users to crisis service providers."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(8)",
+    "text": "Do not knowingly and intentionally program statements that reasonably imply licensed professional psychology or behavioural health services."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(b),(d)",
+    "text": "FTC enforcement for violations as unfair/deceptive practices; commencement one year after enactment."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official GovInfo legislative action record",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9757.xml"
+   }
+  ]
+ },
+ "US-S4199-2026": {
+  "source": "https://www.govinfo.gov/content/pkg/BILLS-119s4199rs/html/BILLS-119s4199rs.htm",
+  "scope": "Developers and deployers of adaptive conversational AI available in interstate or foreign commerce. Knowledge of under-18 user includes actual or objectively fairly implied knowledge. Duties allocated by developer/deployer.",
+  "authority": "FTC and state attorneys general; HHS/NIH and CDC research.",
+  "tierNote": "No risk tiers. Reported substitute sets concrete session limits with optional parental extension, unlike initial text leaving period to FTC rulemaking. Original 30-minute identity reminders replaced by new/resumed-conversation disclosures. No separate commencement date in reported text.",
+  "points": [
+   {
+    "sector": "AI companions",
+    "provision": "§4(a)",
+    "text": "Disclose nonhuman AI identity and generated content in plain age-appropriate language at each conversation start and resumed conversation after 24 hours of inactivity."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§4(b)(1)–(2)",
+    "text": "Use only personal data collected in current session for output/personalisation; default ends after 12 hours from last user input or three days from start, whichever first. Bot activity cannot extend it."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§4(b)(3)",
+    "text": "Offer parental affirmative choices to extend sessions, including indefinite, never preselected; explain effect, allow accessible easy revocation, prohibit manipulative interfaces or forcing selection."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§4(c)",
+    "text": "Disable minor usage-based rewards/badges, non-disclosure notifications/push alerts, unsolicited output or engagement, and simulated social presence indicators."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§5(a)",
+    "text": "Prohibit ads to minors and recommendations materially influenced by financial connections."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§5(b)",
+    "text": "Prohibit processing or third-party transfer of minor personal data for algorithm training; permit processing to test or remedy risks."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§5(c)",
+    "text": "Process minor input data only for current-session outputs or risk testing/remediation."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§6–8",
+    "text": "Protect whistleblowers from retaliation; add AI chatbot effects to HHS research and national youth/adult health surveys."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§9–10",
+    "text": "FTC/state enforcement; preserve equally or more protective state rules. Knowledge assessment uses reliable totality-of-circumstances evidence, without mandated age gating/verification or new age data collection."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official GovInfo legislative action record",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4199.xml"
+   },
+   {
+    "title": "Original introduced text",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4199is/html/BILLS-119s4199is.htm"
+   },
+   {
+    "title": "Senate committee report 119-178",
+    "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt178/html/CRPT-119srpt178.htm"
+   }
+  ]
+ },
+ "US-S4407-2026": {
+  "source": "https://www.govinfo.gov/content/pkg/BILLS-119s4407rs/html/BILLS-119s4407rs.htm",
+  "scope": "Public-facing AI chatbot services with actual or objectively implied knowledge of child under 13 or teen 13–17. Excludes specified scripted, narrow, search/indexing, closed educational/clinical and referral systems.",
+  "authority": "FTC and state attorneys general; NSF and GAO research.",
+  "tierNote": "No service risk tiers, but age-differentiated family account and parental consent regime, with tiered optional settings on time and memory. Proposed commencement one year after enactment. Distinct Cruz CHATBOT Act, not Husted CHAT Act/2.0.",
+  "points": [
+   {
+    "sector": "AI companions",
+    "provision": "§3–4",
+    "text": "Require known under-13s linked to family accounts; known teens require direct parental notice/verifiable consent and family-account option. If no family account for teen, lock protective defaults."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§3(c)–(d), §4(b)",
+    "text": "Suspend and terminate noncompliant accounts if unresolved within 180 days; parent consent revocable. Delete terminated user data subject to law, with limited 90-day portable-data access."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§5(a)",
+    "text": "Family controls cover time, rewards, push alerts, financial transactions, unsolicited outputs, transparency labels, memory limits and bypass alerts."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§5(b)–(e)",
+    "text": "Parents of children can access available conversations/activity and monitoring features. Set most protective defaults; provide accessible choices, explanations and reporting/contact routes."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§6",
+    "text": "Prohibit use/disclosure of child/teen personal data for targeted ads; permit age-appropriate ads based solely on age."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§7",
+    "text": "Age knowledge based on competent, reliable evidence. No compulsory age gate or newly collected age data; voluntarily collected compliance data limited to necessary use/retention."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§8(a)",
+    "text": "Reasonable efforts to prevent material assistance with suicidal actions or obscene material for minors."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§8(b)–(d)",
+    "text": "Knowingly received self-harm assistance requests trigger prompt crisis referral, parent notification for linked accounts and a record for child users; publish processes, preserve lawful expression."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§9–10",
+    "text": "NSF study on youth relationships and chatbot design, report within two years; GAO best-practices report."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§11–14",
+    "text": "FTC/state enforcement and preservation of equally or more protective state rules. Proposed commencement one year after enactment."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official GovInfo legislative action record",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4407.xml"
+   },
+   {
+    "title": "Original introduced text",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4407is/html/BILLS-119s4407is.htm"
+   },
+   {
+    "title": "Senate committee report 119-179",
+    "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt179/html/CRPT-119srpt179.htm"
+   }
+  ]
+ },
+ "US-S5226-2026": {
+  "source": "https://www.govinfo.gov/content/pkg/BILLS-119s5226is/html/BILLS-119s5226is.htm",
+  "scope": "Commercial social networks primarily enabling users to interact with user-generated content; child under 16. Excludes email, text messaging, educational platforms, video conferencing and gaming where social interaction is incidental; FTC may clarify scope.",
+  "authority": "FTC and state attorneys general / authorities; rulemaking on age/consent methods and parent account controls.",
+  "tierNote": "No risk tiers. Under-16 parental approval regime; no general ban on child use because authorised parent-supervised accounts allowed. No separate effective date in bill text.",
+  "points": [
+   {
+    "sector": "Social media",
+    "provision": "§2(b)(1)",
+    "text": "Do not permit known or should-know under-16 users to create or maintain accounts without verifiable parental consent; authorised accounts must be parent-supervised."
+   },
+   {
+    "sector": "Social media",
+    "provision": "§2(b)(2)(A)",
+    "text": "Take reasonable steps to determine child status, parental-consent verification and whether the account is parent-supervised."
+   },
+   {
+    "sector": "Social media",
+    "provision": "§2(b)(2)(B)",
+    "text": "Use verification information only for compliance; delete when user turns 16 or deletes account earlier, unless other law requires retention."
+   },
+   {
+    "sector": "Social media",
+    "provision": "§2(d)(5)",
+    "text": "Parent oversight tools include privacy/account settings, time limits, disabling direct/private messages and managing contacts or following and viewing activity."
+   },
+   {
+    "sector": "Social media",
+    "provision": "§2(d)(5)(D)",
+    "text": "Enable parents to limit, approve or disable purchases and other financial transactions."
+   },
+   {
+    "sector": "Video games",
+    "provision": "§2(d)(6)",
+    "text": "Online gaming is excluded when social interaction is incidental; not a blanket exclusion for social gaming that satisfies the platform definition."
+   },
+   {
+    "sector": "Social media",
+    "provision": "§2(b)(3),(d)(6)(B)",
+    "text": "FTC may specify acceptable age and consent verification methods, minimum parent oversight requirements and classify emerging services."
+   },
+   {
+    "sector": "Social media",
+    "provision": "§2(c)",
+    "text": "FTC and state enforcement of violations via unfair/deceptive practice provisions and civil actions."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official GovInfo legislative action record",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5226.xml"
+   }
+  ]
+ },
+ "US-HR9619-2026": {
+  "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr9619ih/html/BILLS-119hr9619ih.htm",
+  "scope": "Adaptive open-ended AI chatbot providers, including relational companion systems; excludes narrow-only contextual reply applications. Separate customer service provisions apply to business entities. Under-18 actual or objectively implied knowledge for child-specific duties.",
+  "authority": "FTC; state enforcement and private causes of action, including injury liability.",
+  "tierNote": "No risk tiers. Broad all-user privacy, transparency, safety-assessment and liability framework, with stronger child protections. FTC rulemaking and provider security program within 12 months of hypothetical enactment; no separate general commencement clause.",
+  "points": [
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(1)(A)–(D)",
+    "text": "Limit processing non-input personal data to necessary express requests with affirmative consent; prohibit chat-log advertising, excess personality profiling and minor-data processing without parental consent (specified age exception)."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(1)(C)(ii)–(iii),(G)",
+    "text": "Ban training on known under-18 user chat logs/personal data; training for users over 18 requires affirmative consent. No retaliation/discrimination for refusal."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(1)(E)–(F), (2)",
+    "text": "Prohibit chat-log sales; retention capped at five years except legal necessity; portable access and requested deletion, without discriminatory treatment."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(3)–(4)",
+    "text": "Maintain proportionate written security program and public summary within 12 months; government access to input/chat logs restricted to specified court warrant."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(b)",
+    "text": "Do not represent inputs/chat logs as confidential or imply licensed professional equivalent. Accessible, language-matched nonhuman disclosure before output, hourly and when asked."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(c)(1)–(2)",
+    "text": "Monthly harm, emotional-dependency and compulsive-use risk assessments; publish results quarterly under FTC metrics."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(c)(3)",
+    "text": "Disable features/settings creating unreasonable risk of covered harm, emotional dependency or compulsive use for known or reasonably knowable under-18s."
+   },
+   {
+    "sector": "General / other",
+    "provision": "§2(d)",
+    "text": "Customer-service chatbot disclosures at initiation; offer immediate transfer on consumer request to US-based human operator."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§3–4",
+    "text": "FTC rules within 12 months; FTC/state enforcement; private remedies including statutory damages and injury liability even with reasonable care or absent direct contractual relationship."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§6–7",
+    "text": "Preserve existing legal remedies and state protections at least as protective."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official GovInfo legislative action record",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9619.xml"
+   }
+  ]
+ },
+ "US-HR7045-2026": {
+  "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr7045ih/html/BILLS-119hr7045ih.htm",
+  "scope": "Repeals 47 USC §230 intermediary liability provision across interactive computer services, relevant to social, gaming and AI platforms where applicable. This is broad statutory change, not a minors-only bill.",
+  "authority": "Courts applying existing causes of action, defenses and statutory amendments; does not establish a new dedicated regulator.",
+  "tierNote": "No risk tiers or direct design/age-verification obligations. Repeal would operate on enactment. Official related H.R.10332 Sunset Section 230 Act proposes two-year delayed repeal, not a companion identical date.",
+  "points": [
+   {
+    "sector": "General / other",
+    "provision": "§2(a)",
+    "text": "Repeal Communications Act §230, removing the statutory framework for third-party-content immunity and specified good-faith moderation protection. Does not itself create blanket liability or a new cause of action."
+   },
+   {
+    "sector": "General / other",
+    "provision": "§2(b)(1)–(10)",
+    "text": "Conform cross-references and definitions in communications, trademark, copyright, criminal, controlled-substance, judicial security, gambling-related and other statutes to the repeal."
+   },
+   {
+    "sector": "General / other",
+    "provision": "§2(c)",
+    "text": "Immediate effective date on hypothetical enactment; no actual repeal or commencement recorded."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official GovInfo legislative action record",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7045.xml"
+   },
+   {
+    "title": "Official related H.R.10332 Sunset Section 230 Act full text",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10332ih/html/BILLS-119hr10332ih.htm"
+   },
+   {
+    "title": "Related H.R.10332 legislative history",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10332.xml"
+   }
+  ]
+ }
+})
+
+Object.assign(detailedLaws, {
+ "US-S5171-2026": {
+  "source": "https://www.govinfo.gov/content/pkg/BILLS-119s5171es/html/BILLS-119s5171es.htm",
+  "scope": "AI-enabled toys equipped with open-ended conversational chatbot; child under 13. Excludes scripted/narrow task, closed educational/clinical and referral-only outputs. Senate engrossed version governs this summary.",
+  "authority": "National Academies of Sciences, Engineering and Medicine (NASEM); FTC and CPSC with NIST consultation.",
+  "tierNote": "No risk tiers. Research and joint planning mandate, not a commercial toy ban or direct platform compliance obligations. Study starts within 6 months of hypothetical enactment; joint plan due within 2 years.",
+  "points": [
+   {
+    "sector": "AI companions",
+    "provision": "§2",
+    "text": "Defines covered AI-enabled toys as children’s toys equipped with an open-ended AI chatbot. Narrow/scripted, referral-only and closed educational or clinical products excluded."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§3(1)–(3)",
+    "text": "NASEM must start a study within six months assessing physical, mental, emotional and social injury risks and outcomes at different developmental stages, and educational outcomes outside schools."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§3(4)–(6)",
+    "text": "Study adoption/use of parental controls and legal boundaries/best practices for marketing, collecting, using, disclosing or selling children’s personal information."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§3(7)",
+    "text": "Assess actions Congress, agencies, manufacturers and developers/marketers can take to reduce risks and improve outcomes."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§4(1)",
+    "text": "FTC and CPSC, consulting NIST, submit joint action plan to congressional committees within two years, including legislative and administrative recommendations, chatbot toy disclosures, marketing, privacy, safety and independent review standards."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§4(2)",
+    "text": "Include intended consumer and public education initiatives."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official GovInfo legislative action record",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5171.xml"
+   },
+   {
+    "title": "Original introduced text",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5171is/html/BILLS-119s5171is.htm"
+   },
+   {
+    "title": "Senate reported substitute",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5171rs/html/BILLS-119s5171rs.htm"
+   },
+   {
+    "title": "Senate committee report 119-170",
+    "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt170/html/CRPT-119srpt170.htm"
+   }
+  ]
+ },
+ "US-S5154-2026": {
+  "source": "https://www.govinfo.gov/content/pkg/BILLS-119s5154is/html/BILLS-119s5154is.htm",
+  "scope": "Companion AI chatbots made available to US individuals, including educational/tutoring, relational and therapeutic systems. Under 18. Exempts no-memory or highly narrow tasks, including game bots limited to game replies and incapable of specified harmful/off-topic discussion.",
+  "authority": "FTC and state attorneys general; NIST study.",
+  "tierNote": "Tier I educational chatbots cannot offer companionship/therapy or create strong parasocial attachment. Tier II simulates relationships/friendship, not therapeutic support. Tier III mental health, therapy or quasi-therapy. Distinct Husted follow-on to S2714, not identical or formally companion. Proposed commencement 180 days after enactment.",
+  "points": [
+   {
+    "sector": "Video games",
+    "provision": "§2(2)(A)(ii)",
+    "text": "Exclude narrow game bots only when restricted to game-related replies and unable to discuss unrelated topics or specified mental-health, self-harm or sexually explicit matters."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§3",
+    "text": "Take reasonable measures against harmful outputs, child sexual exploitation, human deception, false medical credentials, emotional dependency and simulated romantic relationships with minors."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§4(a)",
+    "text": "Require accounts and age/date-of-birth assurance; for minors require parent contact and protective settings, usage controls and parental crisis notification."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§4(b), §5",
+    "text": "Plain nonhuman disclosure at each interaction start. Tier I repeat every three hours; prohibit claims of human or professional status to minors."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§6(1)–(3)",
+    "text": "Tier II repeat disclosure hourly and break reminders every 90 minutes; publish evidence-based crisis detection/referral protocols, prohibit chatbot crisis counselling and notify parents without unreasonable delay."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§6(4)",
+    "text": "Tier II prohibit persistent memory/history across minor interactions except compliance necessity."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§7(1)–(3)",
+    "text": "Tier III minors allowed only with licensed professional supervision; hourly disclosures and break reminders, crisis referral/parent notification; no diagnoses, treatment decisions or standalone care."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§7(4), §9(b)",
+    "text": "Tier III written continuous monitoring, staff crisis familiarity, recordkeeping, training-data/collection documentation and FTC-determined health privacy safeguards."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§9(a),(c)",
+    "text": "Ban targeted advertising based on minor conversation/emotional/profiling data; third-party sale/sharing requires verifiable parental consent. Enable minor conversation-history deletion, instructions and confirmation."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§8, §10–13",
+    "text": "FTC/state enforcement; NIST study; FTC annual reports on tier risks/compliance; no proactive monitoring beyond express duties."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official GovInfo legislative action record",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5154.xml"
+   },
+   {
+    "title": "Earlier CHAT Act S.2714 original text",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2714is/html/BILLS-119s2714is.htm"
+   },
+   {
+    "title": "Earlier CHAT Act official action history",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2714.xml"
+   }
+  ]
+ },
+ "US-HR9757-2026": {
+  "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr9757ih/html/BILLS-119hr9757ih.htm",
+  "scope": "Operators developing and publicly offering AI primarily simulating conversation and human interaction. Minor account holder known or reasonably certain to be under 18. Excludes incidental, research, narrow-topic, business-only and certain assistants; stores/search engines not operators solely as intermediaries.",
+  "authority": "FTC; unfair/deceptive practices enforcement.",
+  "tierNote": "No risk tiers. Certain nonhuman disclosure, crisis protocols and mental-health representation rules also apply beyond minors. Proposed commencement one year after enactment.",
+  "points": [
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(1)",
+    "text": "Disclose AI identity to minor account holders continuously or at each interaction start and every three hours."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(2)",
+    "text": "Prohibit unpredictable points/rewards intended to encourage greater minor engagement."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(3)",
+    "text": "Institute reasonable measures preventing sexually explicit visual material, encouragement of sexual conduct or sexual objectification involving minor users."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(4)",
+    "text": "Reasonably prevent outputs misleading minors into believing they interact with a human, including claims of sentience, emotional dependency and romantic simulation."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(5)",
+    "text": "Provide minor account holders and parents/guardians tools for screen time and account settings."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(6)",
+    "text": "Disclose AI identity to general users who might reasonably believe the service is human, using persistent or three-hour recurring notice."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(7)",
+    "text": "Adopt self-harm crisis response protocols making reasonable efforts to refer users to crisis service providers."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(8)",
+    "text": "Do not knowingly and intentionally program statements that reasonably imply licensed professional psychology or behavioural health services."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(b),(d)",
+    "text": "FTC enforcement for violations as unfair/deceptive practices; commencement one year after enactment."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official GovInfo legislative action record",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9757.xml"
+   }
+  ]
+ },
+ "US-S4199-2026": {
+  "source": "https://www.govinfo.gov/content/pkg/BILLS-119s4199rs/html/BILLS-119s4199rs.htm",
+  "scope": "Developers and deployers of adaptive conversational AI available in interstate or foreign commerce. Knowledge of under-18 user includes actual or objectively fairly implied knowledge. Duties allocated by developer/deployer.",
+  "authority": "FTC and state attorneys general; HHS/NIH and CDC research.",
+  "tierNote": "No risk tiers. Reported substitute sets concrete session limits with optional parental extension, unlike initial text leaving period to FTC rulemaking. Original 30-minute identity reminders replaced by new/resumed-conversation disclosures. No separate commencement date in reported text.",
+  "points": [
+   {
+    "sector": "AI companions",
+    "provision": "§4(a)",
+    "text": "Disclose nonhuman AI identity and generated content in plain age-appropriate language at each conversation start and resumed conversation after 24 hours of inactivity."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§4(b)(1)–(2)",
+    "text": "Use only personal data collected in current session for output/personalisation; default ends after 12 hours from last user input or three days from start, whichever first. Bot activity cannot extend it."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§4(b)(3)",
+    "text": "Offer parental affirmative choices to extend sessions, including indefinite, never preselected; explain effect, allow accessible easy revocation, prohibit manipulative interfaces or forcing selection."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§4(c)",
+    "text": "Disable minor usage-based rewards/badges, non-disclosure notifications/push alerts, unsolicited output or engagement, and simulated social presence indicators."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§5(a)",
+    "text": "Prohibit ads to minors and recommendations materially influenced by financial connections."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§5(b)",
+    "text": "Prohibit processing or third-party transfer of minor personal data for algorithm training; permit processing to test or remedy risks."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§5(c)",
+    "text": "Process minor input data only for current-session outputs or risk testing/remediation."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§6–8",
+    "text": "Protect whistleblowers from retaliation; add AI chatbot effects to HHS research and national youth/adult health surveys."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§9–10",
+    "text": "FTC/state enforcement; preserve equally or more protective state rules. Knowledge assessment uses reliable totality-of-circumstances evidence, without mandated age gating/verification or new age data collection."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official GovInfo legislative action record",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4199.xml"
+   },
+   {
+    "title": "Original introduced text",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4199is/html/BILLS-119s4199is.htm"
+   },
+   {
+    "title": "Senate committee report 119-178",
+    "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt178/html/CRPT-119srpt178.htm"
+   }
+  ]
+ },
+ "US-S4407-2026": {
+  "source": "https://www.govinfo.gov/content/pkg/BILLS-119s4407rs/html/BILLS-119s4407rs.htm",
+  "scope": "Public-facing AI chatbot services with actual or objectively implied knowledge of child under 13 or teen 13–17. Excludes specified scripted, narrow, search/indexing, closed educational/clinical and referral systems.",
+  "authority": "FTC and state attorneys general; NSF and GAO research.",
+  "tierNote": "No service risk tiers, but age-differentiated family account and parental consent regime, with tiered optional settings on time and memory. Proposed commencement one year after enactment. Distinct Cruz CHATBOT Act, not Husted CHAT Act/2.0.",
+  "points": [
+   {
+    "sector": "AI companions",
+    "provision": "§3–4",
+    "text": "Require known under-13s linked to family accounts; known teens require direct parental notice/verifiable consent and family-account option. If no family account for teen, lock protective defaults."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§3(c)–(d), §4(b)",
+    "text": "Suspend and terminate noncompliant accounts if unresolved within 180 days; parent consent revocable. Delete terminated user data subject to law, with limited 90-day portable-data access."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§5(a)",
+    "text": "Family controls cover time, rewards, push alerts, financial transactions, unsolicited outputs, transparency labels, memory limits and bypass alerts."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§5(b)–(e)",
+    "text": "Parents of children can access available conversations/activity and monitoring features. Set most protective defaults; provide accessible choices, explanations and reporting/contact routes."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§6",
+    "text": "Prohibit use/disclosure of child/teen personal data for targeted ads; permit age-appropriate ads based solely on age."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§7",
+    "text": "Age knowledge based on competent, reliable evidence. No compulsory age gate or newly collected age data; voluntarily collected compliance data limited to necessary use/retention."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§8(a)",
+    "text": "Reasonable efforts to prevent material assistance with suicidal actions or obscene material for minors."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§8(b)–(d)",
+    "text": "Knowingly received self-harm assistance requests trigger prompt crisis referral, parent notification for linked accounts and a record for child users; publish processes, preserve lawful expression."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§9–10",
+    "text": "NSF study on youth relationships and chatbot design, report within two years; GAO best-practices report."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§11–14",
+    "text": "FTC/state enforcement and preservation of equally or more protective state rules. Proposed commencement one year after enactment."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official GovInfo legislative action record",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4407.xml"
+   },
+   {
+    "title": "Original introduced text",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4407is/html/BILLS-119s4407is.htm"
+   },
+   {
+    "title": "Senate committee report 119-179",
+    "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt179/html/CRPT-119srpt179.htm"
+   }
+  ]
+ },
+ "US-S5226-2026": {
+  "source": "https://www.govinfo.gov/content/pkg/BILLS-119s5226is/html/BILLS-119s5226is.htm",
+  "scope": "Commercial social networks primarily enabling users to interact with user-generated content; child under 16. Excludes email, text messaging, educational platforms, video conferencing and gaming where social interaction is incidental; FTC may clarify scope.",
+  "authority": "FTC and state attorneys general / authorities; rulemaking on age/consent methods and parent account controls.",
+  "tierNote": "No risk tiers. Under-16 parental approval regime; no general ban on child use because authorised parent-supervised accounts allowed. No separate effective date in bill text.",
+  "points": [
+   {
+    "sector": "Social media",
+    "provision": "§2(b)(1)",
+    "text": "Do not permit known or should-know under-16 users to create or maintain accounts without verifiable parental consent; authorised accounts must be parent-supervised."
+   },
+   {
+    "sector": "Social media",
+    "provision": "§2(b)(2)(A)",
+    "text": "Take reasonable steps to determine child status, parental-consent verification and whether the account is parent-supervised."
+   },
+   {
+    "sector": "Social media",
+    "provision": "§2(b)(2)(B)",
+    "text": "Use verification information only for compliance; delete when user turns 16 or deletes account earlier, unless other law requires retention."
+   },
+   {
+    "sector": "Social media",
+    "provision": "§2(d)(5)",
+    "text": "Parent oversight tools include privacy/account settings, time limits, disabling direct/private messages and managing contacts or following and viewing activity."
+   },
+   {
+    "sector": "Social media",
+    "provision": "§2(d)(5)(D)",
+    "text": "Enable parents to limit, approve or disable purchases and other financial transactions."
+   },
+   {
+    "sector": "Social media",
+    "provision": "§2(b)(3),(d)(6)(B)",
+    "text": "FTC may specify acceptable age and consent verification methods, minimum parent oversight requirements and classify emerging services."
+   },
+   {
+    "sector": "Social media",
+    "provision": "§2(c)",
+    "text": "FTC and state enforcement of violations via unfair/deceptive practice provisions and civil actions."
+   },
+   {
+    "sector": "Video games",
+    "provision": "§2(d)(6)",
+    "text": "Online gaming is excluded when social interaction is incidental; not a blanket exclusion for social gaming that satisfies the platform definition."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official GovInfo legislative action record",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5226.xml"
+   }
+  ]
+ },
+ "US-HR9619-2026": {
+  "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr9619ih/html/BILLS-119hr9619ih.htm",
+  "scope": "Adaptive open-ended AI chatbot providers, including relational companion systems; excludes narrow-only contextual reply applications. Separate customer service provisions apply to business entities. Under-18 actual or objectively implied knowledge for child-specific duties.",
+  "authority": "FTC; state enforcement and private causes of action, including injury liability.",
+  "tierNote": "No risk tiers. Broad all-user privacy, transparency, safety-assessment and liability framework, with stronger child protections. FTC rulemaking and provider security program within 12 months of hypothetical enactment; no separate general commencement clause.",
+  "points": [
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(1)(A)–(D)",
+    "text": "Limit processing non-input personal data to necessary express requests with affirmative consent; prohibit chat-log advertising, excess personality profiling and minor-data processing without parental consent (specified age exception)."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(1)(C)(ii)–(iii),(G)",
+    "text": "Ban training on known under-18 user chat logs/personal data; training for users over 18 requires affirmative consent. No retaliation/discrimination for refusal."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(1)(E)–(F), (2)",
+    "text": "Prohibit chat-log sales; retention capped at five years except legal necessity; portable access and requested deletion, without discriminatory treatment."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(a)(3)–(4)",
+    "text": "Maintain proportionate written security program and public summary within 12 months; government access to input/chat logs restricted to specified court warrant."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(b)",
+    "text": "Do not represent inputs/chat logs as confidential or imply licensed professional equivalent. Accessible, language-matched nonhuman disclosure before output, hourly and when asked."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(c)(1)–(2)",
+    "text": "Monthly harm, emotional-dependency and compulsive-use risk assessments; publish results quarterly under FTC metrics."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§2(c)(3)",
+    "text": "Disable features/settings creating unreasonable risk of covered harm, emotional dependency or compulsive use for known or reasonably knowable under-18s."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§3–4",
+    "text": "FTC rules within 12 months; FTC/state enforcement; private remedies including statutory damages and injury liability even with reasonable care or absent direct contractual relationship."
+   },
+   {
+    "sector": "AI companions",
+    "provision": "§6–7",
+    "text": "Preserve existing legal remedies and state protections at least as protective."
+   },
+   {
+    "sector": "General / other",
+    "provision": "§2(d)",
+    "text": "Customer-service chatbot disclosures at initiation; offer immediate transfer on consumer request to US-based human operator."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official GovInfo legislative action record",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9619.xml"
+   }
+  ]
+ },
+ "US-HR7045-2026": {
+  "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr7045ih/html/BILLS-119hr7045ih.htm",
+  "scope": "Repeals 47 USC §230 intermediary liability provision across interactive computer services, relevant to social, gaming and AI platforms where applicable. This is broad statutory change, not a minors-only bill.",
+  "authority": "Courts applying existing causes of action, defenses and statutory amendments; does not establish a new dedicated regulator.",
+  "tierNote": "No risk tiers or direct design/age-verification obligations. Repeal would operate on enactment. Official related H.R.10332 Sunset Section 230 Act proposes two-year delayed repeal, not a companion identical date.",
+  "points": [
+   {
+    "sector": "General / other",
+    "provision": "§2(a)",
+    "text": "Repeal Communications Act §230, removing the statutory framework for third-party-content immunity and specified good-faith moderation protection. Does not itself create blanket liability or a new cause of action."
+   },
+   {
+    "sector": "General / other",
+    "provision": "§2(b)(1)–(10)",
+    "text": "Conform cross-references and definitions in communications, trademark, copyright, criminal, controlled-substance, judicial security, gambling-related and other statutes to the repeal."
+   },
+   {
+    "sector": "General / other",
+    "provision": "§2(c)",
+    "text": "Immediate effective date on hypothetical enactment; no actual repeal or commencement recorded."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Official GovInfo legislative action record",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7045.xml"
+   },
+   {
+    "title": "Official related H.R.10332 Sunset Section 230 Act full text",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10332ih/html/BILLS-119hr10332ih.htm"
+   },
+   {
+    "title": "Related H.R.10332 legislative history",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10332.xml"
+   }
+  ]
+ }
+})
+
+Object.assign(politics, {
+ "BR-V8-PL751-20260225-KATAGUIRI": {
+  "text": "Kataguiri proposed abolishing ECA Digital Article 20, arguing the loot-box prohibition is disproportionate, harms game developers, esports and investment, and overrides parental decisions. He favours transparent consumer information and parental controls over a blanket prohibition. This bill is not enacted.",
+  "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3087908&filename=PL+751%2F2026",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "BR-V8-PL751-20261210-ZANATTA": {
+  "text": "Zanatta recommended approving the bill with a broader substitute to repeal Articles 20–21, the loot-box definition and mandatory default limits on usage-extending features. She favoured parental supervision and existing sectoral safeguards, criticised broad ECA Digital regulation, and proposed wider reconsideration. No committee adoption confirmed.",
+  "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214823&filename=Parecer-CPASF-2026-12-10",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "BR-V8-RIC134-20260302-WIMMER": {
+  "text": "Wimmer confirmed strengthened best-interest, transparency and risk-assessment requirements for children’s data in online games and rejected age self-declaration for legally restricted products. ANPD had initiated monitoring of 37 companies and identified ongoing TikTok, Meta, X and Grok proceedings; final decisions were not reported.",
+  "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3137746",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "BR-V8-RIC134-20260525-MINISTER": {
+  "text": "The minister transmitted SEDIGI and ANPD technical replies on children’s safety, including age-assurance policy, consultation evidence, risk-proportionate safeguards and enforcement monitoring. The response described work on regulatory alternatives and safeguards without prescribing a single age-verification technology or announcing a final platform sanction.",
+  "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3137746",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "BR-V8-RIC1471-20260724-REPLY": {
+  "text": "The minister transmitted SENASP, SEDIGI and Federal Police evidence confirming formal requests to Discord for data preservation, user identification and removal of illegal content. Replies documented cooperation, emergency requests and removal of groups and links, while distinguishing police investigations from platform regulation and oversight.",
+  "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3167839",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "BR-V8-CCS-20260302-HORTA": {
+  "text": "Horta distinguished age-rated material requiring parental supervision from legally prohibited products requiring age verification, including loot boxes, and illegal content requiring proactive removal. He advocated data minimisation, interoperable age signals and privacy-preserving technology, stressing proportionality and costs to smaller providers.",
+  "source": "https://legis.senado.leg.br/escriba-servicosweb/reuniao/pdf/14404#page=4",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "BR-V8-CCS-20260302-MIOLA": {
+  "text": "Miola outlined ANPD’s three implementation tracks: regulatory clarification with the Justice Ministry, preparations to supervise compliance and institutional restructuring after its transformation into a regulatory agency. Age assurance and categorisation of unsuitable or prohibited digital services were core priorities for proportionate enforcement.",
+  "source": "https://legis.senado.leg.br/escriba-servicosweb/reuniao/pdf/14404#page=4",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "BR-V8-CCS-20260302-SANTOS": {
+  "text": "Santos urged senators to progress the remaining eight child-protection proposals passed by the Chamber, while emphasising that implementing ECA Digital requires coordinated government, civil-society and family involvement. She framed comprehensive digital education and practical implementation as indispensable to effective protections.",
+  "source": "https://legis.senado.leg.br/escriba-servicosweb/reuniao/pdf/14404#page=4",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "BR-V8-COMMS-20260625-KICIS": {
+  "text": "Kicis opposed excluding children wholesale from digital networks, contrasting Brazil’s protected-access model with bans elsewhere. She advocated preserving access while imposing shared responsibilities on parents, digital platforms and government for child safety, during a hearing on implementation challenges.",
+  "source": "https://www.camara.leg.br/noticias/1285746-ativistas-e-gestores-publicos-apontam-desafios-para-a-implementacao-do-eca-digital",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "BR-V8-CDC-20260904-CARVALHO": {
+  "text": "Carvalho requested a hearing on Brazil’s legal framework for video games, regulatory challenges, industry development and digital inclusion of people with disabilities. The committee approved the hearing request and planned to invite industry, accessibility and ANCINE representatives. No proposed binding accessibility duties were specified.",
+  "source": "https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-permanentes/cdc/noticias/2026/deputados-debaterao-regulamentacao-de-games-e-acessibilidade-para-pcds",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "CA-V8-HOC157-HARDY": {
+  "text": "Hardy criticised excluding video-game platforms from the safe-social-media bill because live chat is an everyday communication channel for children. He argued the omission could undermine age restrictions and asked Parliament to scrutinise who controls verification and privacy in implementation.",
+  "source": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-157/hansard#Int-13662735",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "CA-V8-HOC157-CODY": {
+  "text": "Cody highlighted reports of Australian children moving to gaming and messaging services outside the initial age ban. She pointed to Roblox and Discord chat features and contact risks, arguing Canadian safeguards should account for displacement into excluded services rather than focus narrowly on named platforms.",
+  "source": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-157/hansard#Int-13662755",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "CA-V8-HOC157-REMPEL": {
+  "text": "Rempel Garner criticised leaving key platform coverage and age-restriction scope to future Cabinet regulation, rather than specifying them in legislation. She raised gaming platform safety and unintended effects on protected online communities, advocating stronger parliamentary scrutiny of scope and exemptions.",
+  "source": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-157/hansard#Int-13662811",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "CA-V8-HOC157-LANTSMAN": {
+  "text": "Lantsman supported concrete duties for AI chatbots to connect young users in crisis with people and rapid action against unlawful intimate content. Criticising ineffective self-regulation and inaccessible safety controls, she pressed for committee scrutiny of how protections would work in practice.",
+  "source": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-157/hansard#Int-13661381",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "CA-V8-HOC157-KONANZ": {
+  "text": "Konanz highlighted untested risks from AI chatbots and digital companions embedded in youth platforms, alongside attention-maximising algorithm design. She argued parents cannot control recommendations or see harmful exposure and sought enforceable protections that address the practical realities of children’s use.",
+  "source": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-157/hansard#Int-13661588",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "CA-V8-HOC158-HO": {
+  "text": "Ho contrasted the proposed European approach covering app stores, operating systems and gaming platforms with C-34’s narrower scope. He asked whether government intended to align internationally, how Parliament would retain decision-making authority, and whether Canadian families would be consulted about protective design implementation.",
+  "source": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-158/hansard#Int-13665651",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "CA-V8-HOC158-SARI": {
+  "text": "Sari compared dangerous AI companions and social platforms with unsafe consumer products, arguing that tools simulating friendship can reach distressed children with harmful advice. He supported enforceable platform responsibilities rather than treating harmful digital products as exempt from basic safety expectations.",
+  "source": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-158/hansard#Int-13666166",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "CA-V8-HOC158-GAHEER": {
+  "text": "Gaheer explained that chatbots would not face an automatic age ban but would have protective and responsible-operation duties, including directing users expressing thoughts of self-harm to intervention services. He supported public digital safety plans and expert commission oversight of effectiveness and compliance.",
+  "source": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-158/hansard#Int-13667055",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "CA-V8-HOC158-KONANZ-Q": {
+  "text": "Konanz questioned how the proposed highly secure verification would actually work and how regulators would ensure large technology companies delete verification data. She cited implementation concerns from the Australian experience and sought specifics rather than general assurances.",
+  "source": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-158/hansard#Int-13667560",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "CA-V8-HOC158-HANLEY-A": {
+  "text": "Hanley answered that the legislation would determine the standard, the commission would supply expertise, and technology companies would bear responsibility for selecting and implementing verification mechanisms. He did not identify a particular technology or concrete mechanism for validating deletion.",
+  "source": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-158/hansard#Int-13667573",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "CA-V8-HOC143-FALK": {
+  "text": "Falk argued C-34 addresses regulated social media and chatbot services with user-generated content but leaves commercial pornography sites insufficiently covered. She supported S-209’s targeted obligation for online pornography businesses to use effective age assurance, framing it as complementary legislation.",
+  "source": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-143/hansard#Int-13610944",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "CA-V8-HOC143-NOORMOHAMED": {
+  "text": "Noormohamed supported protective objectives while highlighting C-34 provisions requiring age assurance, safeguarding personal information and destroying it when no longer necessary. He stressed proportionality for freedom of expression and identified AI-generated harmful deepfakes as a further reason for protective regulation.",
+  "source": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-143/hansard#Int-13610957",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "CA-V8-SEN6-MOODIE": {
+  "text": "Moodie moved second reading of a national children and youth strategy, identifying chatbots’ unsafe advice, simulated relationships and AI-generated abusive content as emerging child risks. She argued a measurable national strategy should proactively monitor youth wellbeing and respond to changing digital conditions.",
+  "source": "https://sencanada.ca/en/content/sen/chamber/451/debates/006db_2025-06-04-e",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "CA-V8-SEN70-MOODIE": {
+  "text": "Moodie highlighted youth deliberations proposing actionable recommendations on AI chatbots, privacy, information integrity and age assurance. She described a standardized anonymised verification system intended to protect minors without diverting them into unmoderated spaces, presenting these youth recommendations for policy consideration.",
+  "source": "https://sencanada.ca/en/content/sen/chamber/451/debates/070db_2026-04-30-e",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "CA-V8-SEN109-DALPHOND": {
+  "text": "Dalphond supported appropriately limited ministerial orders under C-22, citing committee evidence that atypical electronic providers including game platforms with chat rooms can present exploitation risks. He favoured necessity, proportionality, impact assessment and judicial review, and said the ministerial power was not unlimited.",
+  "source": "https://sencanada.ca/en/content/sen/chamber/451/debates/109db_2026-12-02-e",
+  "basis": "Primary-source review · official parliamentary record"
+ }
+})
+Object.assign(verifiedGovernmentLinks, {
+ "BR-V8-RIC134-20260302-WIMMER": [
+  "BR-RIC134-20260206-TONIETTO"
+ ],
+ "BR-V8-RIC134-20260525-MINISTER": [
+  "BR-RIC134-20260206-TONIETTO"
+ ],
+ "BR-V8-RIC1471-20260724-REPLY": [
+  "BR-RIC1471-20260526-COSTA"
+ ],
+ "CA-V8-HOC158-HANLEY-A": [
+  "CA-V8-HOC158-KONANZ-Q"
+ ]
+})
+Object.assign(detailedLaws, {
+ "BR-PL751-2026": {
+  "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214823&filename=Parecer-CPASF-2026-12-10",
+  "scope": "Bill proposes repeals of selected ECA Digital obligations; no new binding obligations or definitions. Original February bill targets loot boxes only; December rapporteur substitute expands proposed deletion.",
+  "authority": "Brazil Chamber of Deputies · CPASF and CCJC; ANPD retains existing applicable enforcement",
+  "tierNote": "No new risk tiers. Committee substitute is proposed only; current ECA Digital obligations remain. Amendment period officially five sitting sessions from 15 December 2026; exact closing date unverified.",
+  "points": [
+   {
+    "sector": "Social media",
+    "provision": "Art.3(II), repeal ECA Art.17 §4(II)",
+    "text": "Remove the minimum parental-tool default restriction on features artificially increasing or extending usage (autoplay, time-use rewards, notifications and related features); other parental time-monitoring and control safeguards would remain."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Art.3(I), repeal ECA Art.2(IV)",
+    "text": "Delete ECA Digital definition of loot boxes."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Art.3(III), repeal ECA Art.20",
+    "text": "Remove ECA Digital prohibition of loot boxes in child-directed or likely child-accessible video games."
+   },
+   {
+    "sector": "Video games",
+    "provision": "Art.3(III), repeal ECA Art.21",
+    "text": "Remove ECA Digital extension of interactive-game protection safeguards to likely child-accessible games and the default restriction requiring parental consent for interactive functionalities; Law 14.852/2024 remains unamended."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Art.2, amend ECA Art.39 caput",
+    "text": "Remove Article 20 from the obligations subject to modulation by product features, provider interference, user numbers and provider size."
+   },
+   {
+    "sector": "General / other",
+    "provision": "Art.4",
+    "text": "Would enter into force on publication if enacted. No enactment or commencement date exists."
+   }
+  ],
+  "supplemental": [
+   {
+    "title": "Original February bill · Article 20 repeal only",
+    "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3087908&filename=PL+751%2F2026"
+   },
+   {
+    "title": "Official legislative action/status record",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604695"
+   }
+  ]
+ }
+})
+
+Object.assign(detailedLaws, {
+ "CA-S209-2025": {
+  "source": "https://www.parl.ca/DocumentViewer/en/45-1/bill/S-209/third-reading",
+  "scope": "Senate-passed version as of 15 April 2026. Commercial online providers of pornographic material would be prohibited from making such material available to persons under 18, with prescription of privacy-preserving age assurance, enforcement and judicially supervised access orders. Incidental intermediary services are clarified as outside the commercial-purpose offence. Bill remains pending in HUMA. It is not a general social media or AI-companion prohibition.",
+  "authority": "Canadian Parliament; designated enforcement authority if enacted",
+  "tierNote": "No formal risk tiers: categorical under-18 threshold for commercial defined pornographic visual material; no general game, social-media or AI-chatbot restriction. All provisions are proposals, not current law.",
+  "points": [
+   {
+    "sector": "General / other",
+    "provision": "ss.2, 5",
+    "text": "Commercial organisations making defined pornographic visual material available online to users under 18 would commit a summary-conviction offence; transmitting, distributing or selling are included."
+   },
+   {
+    "sector": "General / other",
+    "provision": "s.5(a)–(b)",
+    "text": "Maximum fines CAD250,000 for first offence and CAD500,000 for subsequent offences."
+   },
+   {
+    "sector": "General / other",
+    "provision": "s.6",
+    "text": "Incidental search, transmission, downloading, storage or access services do not themselves amount to commercially making pornographic material available."
+   },
+   {
+    "sector": "General / other",
+    "provision": "s.7(1)",
+    "text": "Belief that a user was an adult is not a defence unless prescribed age verification or age estimation was implemented to limit access to persons aged at least 18."
+   },
+   {
+    "sector": "General / other",
+    "provision": "s.7(2)–(3)",
+    "text": "Legitimate scientific, medical, educational or artistic purpose, or timely compliance with notice, provides a defence."
+   },
+   {
+    "sector": "General / other",
+    "provision": "s.9(2)",
+    "text": "Designated enforcement authority may issue a notice specifying remedial steps, with 20 days for compliance and representations."
+   },
+   {
+    "sector": "General / other",
+    "provision": "s.10",
+    "text": "After noncompliance, authority may seek Federal Court order within 20 further days requiring named respondent ISPs to prevent minors’ access, subject to statutory findings."
+   },
+   {
+    "sector": "General / other",
+    "provision": "s.11",
+    "text": "Minister must table annual implementation report, including notices, applications and outcomes, within three months of fiscal-year end (or first 15 sitting days)."
+   },
+   {
+    "sector": "General / other",
+    "provision": "s.12(1)–(3)",
+    "text": "Cabinet may prescribe age-assurance methods and administrative penalties. Methods must be highly effective, arm’s-length third-party operated, privacy-protective, purpose-limited, strictly necessary in data collection, delete data after verification/estimation and follow best practices. Consider representations when establishing violation/penalty."
+   },
+   {
+    "sector": "General / other",
+    "provision": "s.13",
+    "text": "Operative clause sets commencement by Governor-in-Council order, if enacted. Despite marginal heading saying one year after Royal Assent, operative clause controls; no fixed calendar date established."
+   }
+  ]
+ },
+ "CA-S212-2025": {
+  "source": "https://www.parl.ca/DocumentViewer/en/45-1/bill/S-212/third-reading",
+  "scope": "Adjacent child wellbeing policy, not a platform-safety law. Bill would require a designated federal minister to develop a measurable strategy, consider emerging harms, consult children and stakeholders, and report publicly to Parliament. Sponsor speech identifies AI chatbot risks, but the Senate-passed statutory text does not impose specific AI, game or social media provider obligations.",
+  "authority": "Canadian Parliament; designated federal minister if enacted",
+  "tierNote": "None; cross-government national strategy only. No specific duties imposed on platforms, games or AI-companion services.",
+  "points": [
+   {
+    "sector": "General / other",
+    "provision": "s.4(1)–(2)(a)",
+    "text": "Minister must develop national strategy with objectives including eliminating child poverty, equitable mental-health support, consistent living standards and compliance with listed international child-rights instruments."
+   },
+   {
+    "sector": "General / other",
+    "provision": "s.4(2)(b)–(c)",
+    "text": "Set measurable outcomes and indicators, including distinct Indigenous perspectives and needs."
+   },
+   {
+    "sector": "General / other",
+    "provision": "s.4(2)(d)–(f)",
+    "text": "Assess progress, plan action and preventive measures addressing unmet objectives and pressing harms, and identify resources."
+   },
+   {
+    "sector": "General / other",
+    "provision": "s.4(2)(g)",
+    "text": "Propose public monitoring, continuing consultation, ability to update strategy for emerging needs, child complaints and parliamentary oversight."
+   },
+   {
+    "sector": "General / other",
+    "provision": "s.4(3)–(6)",
+    "text": "Consult children, relevant ministers, provinces/municipalities, Indigenous bodies and stakeholders; culturally safe, linguistically appropriate and representative consultation; consider specified human-rights and reconciliation commitments."
+   },
+   {
+    "sector": "General / other",
+    "provision": "s.5",
+    "text": "Table progress report within six months of Royal Assent and every six months until strategy is tabled."
+   },
+   {
+    "sector": "General / other",
+    "provision": "s.6",
+    "text": "Table strategy within 24 months of Royal Assent, publish online within 10 days after both Houses receive it."
+   },
+   {
+    "sector": "General / other",
+    "provision": "s.7",
+    "text": "Review every five years after strategy tabling, consult stakeholders and table findings within first 15 sitting days after completion."
+   }
+  ]
+ }
+})
