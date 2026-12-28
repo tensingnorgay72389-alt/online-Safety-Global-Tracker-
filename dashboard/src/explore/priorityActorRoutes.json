@@ -280,7 +280,7 @@
     {
       "market": "NP",
       "source": "https://digital.parliament.gov.np/sitemap.xml",
-      "note": "Mac recovered the official withdrawn bill record, 33-page original draft, 63-page August 19 transcript, 54-page January 23 transcript, 328-page session compilation, sitting minutes and four official question-answer volumes (142 pages; session 16 predates window). First upper-house verbatim index page contains 20 actual dated PDF references; subsequent pagination timed out. Two large original files exceeded automated cap and manual full transfer remains pending. Lower-house full verbatim archive and current ministry source access remain incomplete."
+      "note": "Mac actual official upper-house verbatim API: 23/23 advertised pages, 449 unique records. 140 explicitly dated two-year publications (138 attachments, two missing) and three additional unknown-publication records with potentially in-window sitting titles. All 141 exact PDF bodies retrieved and locally extracted, totaling 9,995 PDF pages, including overlapping compilations. 41 weak-text pages; 186 lexical leads across 34 PDFs await named semantic review. 42 null or sentinel publication dates across catalog. Four question-and-answer volumes (142 pages) and the original bill/amendment/committee documents recovered separately. Lower-house API returned explicit zero documents, not proof of no proceedings; ministry access gaps remain."
     },
     {
       "market": "KH",
@@ -330,7 +330,7 @@
     {
       "market": "EU",
       "source": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj",
-      "note": "Nine EUR-Lex direct routes returned HTTP 202 with zero body bytes on Mac; no successful document retrieval inferred. Exact indexed official publications and alternate sources retained; continue official Publications Office route recovery."
+      "note": "Nine EUR-Lex routes returned empty HTTP 202 responses on Mac. Recovered actual original official Publications Office DSA (102 pages), AI Act (144 pages), KIDS Act draft (99 pages) and separate consumer Simplification Directive (16 pages) PDFs through direct HTTPS Cellar routes. Original DFA COM(2026) 1100 (72 pages) retrieved directly from the Commission. Canonical locators retained; direct source alternatives now linked. DSA minor guidelines original indexed official text reviewed; direct Cellar route remains unavailable."
     }
   ]
 }

@@ -402,3 +402,8 @@ const freshSearch=JSON.parse(readFileSync(new URL('../src/explore/priorityPoliti
 assert.equal(freshSearch.markets.filter((m:{market:string})=>m.market!=='US-state').length,22)
 assert.ok(related(byID.get('MY-INDEP-20251103-JOHAN-Q')!).some(x=>x.id==='MY-INDEP-20251103-FAHMI-A'))
 assert.ok(related(byID.get('GB-INDEP-20261203-FOSTER-Q')!).some(x=>x.id==='GB-INDEP-20261217-MACKENZIE-A'))
+
+const npAudit=JSON.parse(readFileSync(new URL('../src/explore/nepalVerbatimAudit.json',import.meta.url),'utf8'))
+assert.equal(npAudit.rows.length,141)
+assert.equal(npAudit.rows.reduce((n:number,r:{pages:number})=>n+r.pages,0),9995)
+assert.equal(npAudit.rows.filter((r:{published_at:string|null})=>!r.published_at).length,3)
