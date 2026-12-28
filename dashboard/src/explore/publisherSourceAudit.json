@@ -3,8 +3,8 @@
   "registered": 1035,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 172,
-  "http200": 111,
+  "countedProbeAttempts": 191,
+  "http200": 116,
   "rows": [
     {
       "market": "AE",
@@ -114,9 +114,9 @@
     {
       "market": "PH",
       "registered": 35,
-      "targetedProbes": 3,
-      "http200": 2,
-      "note": "State news access verified; primary executive and chamber transcripts remain gaps."
+      "targetedProbes": 22,
+      "http200": 7,
+      "note": "Actual official Senate September 7 and May 6 journals, SB 1819 third-reading draft and SB 2299 scanned filed bill, and House HB11566 scanned third-reading PDF retrieved. Fourteen other targeted routes either blocked or indexed only; full Senate SMART Kids third-reading text and final enrolled SAGIP BATA text still unavailable."
     },
     {
       "market": "PK",
@@ -526,6 +526,41 @@
     }
   ],
   "candidates": [
+    {
+      "market": "PH",
+      "class": "Official original legislative document",
+      "title": "May 6 Senate Journal, 2026",
+      "url": "https://senate.gov.ph/legacy/lis_bills/4980245657%21.pdf",
+      "status": "Actual official PDF HTTP200, 2,181,644 bytes; body extracted; provisions or debate turns checked against original."
+    },
+    {
+      "market": "PH",
+      "class": "Official original legislative document",
+      "title": "SB 1819 Senate third-reading draft",
+      "url": "https://senate.gov.ph/legacy/lis_bills/4900946746%21.pdf",
+      "status": "Actual official PDF HTTP200, 827,142 bytes; body extracted; provisions or debate turns checked against original."
+    },
+    {
+      "market": "PH",
+      "class": "Official original legislative document",
+      "title": "HB 11566 third-reading draft scan",
+      "url": "https://docs.congress.hrep.online/legisdocs/third_20/HBT11566.pdf",
+      "status": "Actual official PDF HTTP200, 11,009,191 bytes; scanned PDF; no machine-readable text extracted in this run."
+    },
+    {
+      "market": "PH",
+      "class": "Official original legislative document",
+      "title": "SB 2299 filed draft scan",
+      "url": "https://senate.gov.ph/legacy/lis_bills/5019746059%21.pdf",
+      "status": "Actual official PDF HTTP200, 5,191,981 bytes; scanned PDF; no machine-readable text extracted in this run."
+    },
+    {
+      "market": "PH",
+      "class": "Official original legislative document",
+      "title": "September 7 Senate Journal, 2026",
+      "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+      "status": "Actual official PDF HTTP200, 2,719,163 bytes; body extracted; provisions or debate turns checked against original."
+    },
     {
       "market": "KR",
       "class": "Configured official route",

@@ -1883,28 +1883,35 @@
     {
       "id": "PH-HBN-9461-2026",
       "market": "PH",
-      "title": "House Bill 9461 · Proposed strengthening of online child exploitation law",
+      "title": "Child Online Safety and Protection Act proposal · HB 9461 / SB 1819 (SAGIP BATA)",
       "status": "Enrolled bill sent to President · enactment not verified",
-      "sector": "Social media / Digital intermediaries",
+      "sector": "Social media / Video games / AI-enabled services / Digital intermediaries",
       "lens": "Online safety",
       "sources": [
+        "https://senate.gov.ph/legacy/lis_bills/4900946746%21.pdf",
         "https://docs.congress.hrep.online/legisdocs/first_20/CR00348.pdf",
-        "https://senate.gov.ph/legislative-documents/bills/629178?congress=20th+Congress"
+        "https://senate.gov.ph/legislative-documents/bills/629178?congress=20th+Congress",
+        "https://senate.gov.ph/legacy/lis_bills/4980245657%21.pdf#page=31",
+        "https://senate.gov.ph/legislative-documents/journals/640457?congress=20th+Congress"
       ],
       "points": [
-        "House committee version proposes proportionate risk mitigation, terms and reporting, preservation, removal within specified 24/48-hour periods, reporting within three days, and a designated enhanced-safeguarding tier.",
-        "Do not apply these proposed obligations as final or binding; enrolled version has not been retrieved."
+        "Senate version proposes proportionate risk mitigation, age assurance for specified high-risk and age-restricted content or features, accessible reporting, preservation, removal within 24 or 48 hours, and safety-by-design and model safeguards.",
+        "Enhanced safeguarding designation brings annual assessments, secure authority portal, urgent escalation, safeguarding officer, six-month transparency reports and a Philippine legal representative for designated foreign entities.",
+        "Senate draft and House committee text are distinct versions. The enrolled bill has not been retrieved; these proposed terms cannot establish final binding obligations."
       ],
       "context": [
+        "May 6, 2026: Senate substitution approved during amendment period.",
         "House committee version · May 26, 2026",
         "reported conference ratification · September 30, 2026",
         "enrolled sent to President · December 15, 2026 (indexed Senate docket)",
-        "Existing RA11930 remains separate."
+        "Existing RA11930 remains separate.",
+        "September 21, 2026: Senate third-reading consideration listed, original 244-page Senate draft retrieved."
       ],
-      "evidence": "Official House committee report PDF actually retrieved; later status indexed official docket, enrolled full text not retrieved.",
+      "evidence": "Actual official House committee and Senate third-reading draft PDFs; official May 6 Senate Journal. September 21 journal index and enrolled status indexed; final text unavailable.",
       "deadline": null,
       "historical_not_new": true,
-      "alert": false
+      "alert": false,
+      "scope": "Senate third-reading draft covers social media, interactive games and virtual worlds with user content or communications, messaging, app stores, operating systems, generative AI, cloud services, and other enumerated providers, differentiated by functionality and risk. House and Senate versions form one legislative process; final enrolled text remains unavailable."
     },
     {
       "id": "SA-CHILD-M14-2014",
@@ -17859,7 +17866,9 @@
         "https://senate.gov.ph/legislative-documents/bills/629178?congress=20th+Congress"
       ],
       "sectors": [
-        "General / other"
+        "Social media",
+        "Video games",
+        "AI companions"
       ],
       "topic": "Social media / Digital intermediaries",
       "priority": true,
@@ -17883,7 +17892,9 @@
         "https://senate.gov.ph/legislative-documents/bills/629178?congress=20th+Congress"
       ],
       "sectors": [
-        "General / other"
+        "Social media",
+        "Video games",
+        "AI companions"
       ],
       "topic": "Social media / Digital intermediaries",
       "priority": true,
@@ -25018,9 +25029,10 @@
       "kind": "Question",
       "stage": "Senate interpellation · committee-stage bill",
       "title": "Vicente Sotto III · SMART Kids debate",
-      "summary": "Asked for a transition before disabling under-16 accounts, whether chat-enabled games and monetized child content should be covered, and faster DICT enforcement and reporting. Sought clearer disabling-order procedures and family-court jurisdiction; these were proposals during second reading.",
-      "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+      "summary": "Asked whether chat-enabled games and monetized child content should be covered, and how disabling-order timing and court jurisdiction would work. Padilla addressed the proposed procedures during interpellation.",
+      "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=30",
       "citations": [
+        "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=30",
         "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
         "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill"
       ],
@@ -25048,8 +25060,9 @@
       "stage": "Bill sponsor legislative reply · not government response",
       "title": "Robinhood Padilla · SMART Kids debate",
       "summary": "Said the committee-stage intent was to include games with chat features and preserve educational and family messaging exceptions. Open to a transition from two weeks to 60 days and more direct DICT powers; these are sponsor explanations, not executive commitments or final law.",
-      "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+      "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=30",
       "citations": [
+        "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=30",
         "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
         "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill"
       ],
@@ -25077,8 +25090,9 @@
       "stage": "Senate manifestation · committee-stage bill",
       "title": "Sherwin Gatchalian · SMART Kids debate",
       "summary": "Expressed concern about interactive games such as Roblox and stated that he would recommend amendments ensuring such games could not evade the proposed measure. Also argued that a PHP1 million proposed penalty offered weak deterrence compared with larger overseas penalties.",
-      "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+      "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=32",
       "citations": [
+        "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=32",
         "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
         "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill"
       ],
@@ -25106,8 +25120,9 @@
       "stage": "Senate manifestation · committee-stage bill",
       "title": "Risa Hontiveros · SMART Kids debate",
       "summary": "Urged action on online threats affecting children and said proposed amendments should cover online game chat features. Cited her office’s participation in executive-led discussions with Meta on imminent-threat data sharing; this was a reported meeting commitment, not a new statutory duty.",
-      "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+      "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=32",
       "citations": [
+        "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=32",
         "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
         "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill"
       ],
@@ -25134,9 +25149,10 @@
       "kind": "Question",
       "stage": "Senate interpellation · committee-stage bill",
       "title": "Erwin Tulfo · SMART Kids debate",
-      "summary": "Asked how age misrepresentation would be addressed, whether platforms would be liable for threats and harmful material and whether Philippine fines should increase. Urged meaningful accountability given the scale of large platform businesses.",
-      "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+      "summary": "Asked how age misrepresentation would be handled and whether platforms would be liable when they are used to distribute threats or harmful material. Padilla explained the committee-stage proposal.",
+      "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=32",
       "citations": [
+        "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=32",
         "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
         "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill"
       ],
@@ -25164,8 +25180,9 @@
       "stage": "Bill sponsor legislative reply · not government response",
       "title": "Robinhood Padilla · SMART Kids debate",
       "summary": "Explained that the proposal required stricter age verification subject to data privacy laws, supported direct DICT enforcement powers and was open to increasing platform fines. He spoke as sponsoring senator, not as government respondent.",
-      "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+      "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=33",
       "citations": [
+        "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=33",
         "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
         "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill"
       ],
@@ -85689,6 +85706,174 @@
       "party": "PKS",
       "stance": "Represents faction support for child platform duties",
       "proposition": "Child platform safety, privacy and content duties"
+    },
+    {
+      "id": "PH-SAGIP-20260506-SUBSTITUTE",
+      "market": "PH",
+      "instrument": "PH-HBN-9461-2026",
+      "date": "2026-05-06",
+      "kind": "Legislation",
+      "stage": "Senate amendment by substitution",
+      "title": "Senate approves substituted text of SB 1819",
+      "summary": "On May 6 the Senate approved substitution of the bill text and closed the interpellation period before suspending further consideration. This is a legislative stage; the May substitute is not the September third-reading version.",
+      "url": "https://senate.gov.ph/legacy/lis_bills/4980245657%21.pdf#page=31",
+      "citations": [
+        "https://senate.gov.ph/legacy/lis_bills/4980245657%21.pdf#page=31"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child safety / platform accountability",
+      "priority": true,
+      "origin": "Historical review · actual official Senate Journal, printed p.29",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-SAGIP-20260921-THIRD",
+      "market": "PH",
+      "instrument": "PH-HBN-9461-2026",
+      "date": "2026-09-21",
+      "kind": "Legislation",
+      "stage": "Senate third-reading consideration",
+      "title": "SAGIP BATA Act · Senate third-reading draft",
+      "summary": "The Senate Journal 21 index lists SB 1819 under third reading. The official 244-page draft proposes age assurance for high-risk features, content and reporting duties, enhanced safeguarding and AI model safety; the final bicameral text is not established.",
+      "url": "https://senate.gov.ph/legacy/lis_bills/4900946746%21.pdf",
+      "citations": [
+        "https://senate.gov.ph/legacy/lis_bills/4900946746%21.pdf",
+        "https://senate.gov.ph/legislative-documents/journals/640457?congress=20th+Congress",
+        "https://docs.congress.hrep.online/legisdocs/first_20/CR00348.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child safety / platform accountability",
+      "priority": true,
+      "origin": "Historical review · actual official Senate third-reading draft; indexed Journal 21",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-SAGIP-20260506-HONTIVEROS",
+      "market": "PH",
+      "instrument": "PH-HBN-9461-2026",
+      "date": "2026-05-06",
+      "kind": "Statement",
+      "stage": "Senate amendment by substitution",
+      "title": "Risa Hontiveros · SB 1819 substitution",
+      "summary": "As sponsor, Hontiveros proposed replacing the text to address senators’ concerns while preserving their opportunity to question the measure during amendments. The Senate agreed to substitution. This procedural statement identifies the sponsor; it does not establish her position on individual revised provisions.",
+      "url": "https://senate.gov.ph/legacy/lis_bills/4980245657%21.pdf#page=31",
+      "citations": [
+        "https://senate.gov.ph/legacy/lis_bills/4980245657%21.pdf#page=31"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child safety legislative process",
+      "priority": true,
+      "origin": "Historical review · actual official Senate Journal, printed p.29",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Risa Hontiveros",
+      "role": "Legislator",
+      "office": "Senate of the Philippines",
+      "target": ""
+    },
+    {
+      "id": "PH-DECLARO-20261014-PREVENTION",
+      "market": "PH",
+      "instrument": "PH-SBN-20-2424",
+      "date": "2026-10-14",
+      "kind": "Statement",
+      "stage": "Ministerial interview",
+      "title": "Robert Joseph De Claro · platform prevention and safety",
+      "summary": "The newly appointed DICT secretary favored prevention of social media misuse over suspending platforms. Asked about proposed child access restrictions, he emphasized making harmful use harder and strengthening cybersecurity. His comments concerned platform suspension and prevention; he did not explicitly reject a minimum age requirement.",
+      "url": "https://www.pna.gov.ph/article/new-dict-chief-de-claro-favors-prevention-over-social-media-suspension",
+      "citations": [
+        "https://www.pna.gov.ph/article/new-dict-chief-de-claro-favors-prevention-over-social-media-suspension"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Prevention of social media misuse / platform suspension",
+      "priority": true,
+      "origin": "Historical review · attributed state news interview (indexed body; direct retrieval unavailable)",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Robert Joseph De Claro",
+      "role": "Government minister",
+      "office": "Department of Information and Communications Technology",
+      "target": ""
+    },
+    {
+      "id": "PH-SBN-20-2424-SOTTO-RECOMMEND",
+      "market": "PH",
+      "instrument": "PH-SBN-20-2424",
+      "date": "2026-09-07",
+      "kind": "Statement",
+      "stage": "Senate interpellation · explicit recommendation",
+      "title": "Vicente Sotto III · SMART Kids debate · policy recommendation",
+      "summary": "Sotto recommended harmonizing the transition for existing underage accounts with disabling-order procedures, supported direct DICT account-disabling authority and proposed a public reporting channel. He also suggested assigning jurisdiction to family courts. These were legislative amendments under discussion.",
+      "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=31",
+      "citations": [
+        "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=30",
+        "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+        "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Transition period / direct DICT authority",
+      "priority": true,
+      "origin": "Historical review · actual official Senate Journal, printed pp.28–31",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Vicente Sotto III",
+      "office": "Senate of the Philippines",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-SBN-20-2424-TULFO-FINES",
+      "market": "PH",
+      "instrument": "PH-SBN-20-2424",
+      "date": "2026-09-07",
+      "kind": "Statement",
+      "stage": "Senate interpellation · explicit recommendation",
+      "title": "Erwin Tulfo · SMART Kids debate · policy recommendation",
+      "summary": "Tulfo urged substantially higher Philippine penalties for platforms that can pay large fines in other jurisdictions. He argued that social media companies should take responsibility for monitoring threats and harmful content. His remarks concerned the proposed bill, not a final penalty schedule.",
+      "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=33",
+      "citations": [
+        "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=32",
+        "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
+        "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Platform penalties / accountability",
+      "priority": true,
+      "origin": "Historical review · actual official Senate Journal, printed pp.28–31",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Erwin Tulfo",
+      "office": "Senate of the Philippines",
+      "role": "Legislator",
+      "target": ""
     }
   ],
   "corrections": {
@@ -87870,6 +88055,13 @@
       "type": "Regulatory authority transferred",
       "source": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260731-2.htm",
       "note": "July 31, 2026 authority transfer; prior secondary rules remain until replaced."
+    },
+    {
+      "instrument": "PH-HBN-9461-2026",
+      "target": "PH-RA-11930",
+      "type": "Proposed repeal and replacement",
+      "source": "https://senate.gov.ph/legacy/lis_bills/4900946746%21.pdf#page=244",
+      "note": "Both chamber proposals seek to replace RA 11930. Final enacted text and commencement have not been verified."
     }
   ]
 }

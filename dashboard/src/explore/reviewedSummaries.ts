@@ -25739,3 +25739,111 @@ Object.assign(politics, {
     "basis": "Reviewed primary source"
   }
 })
+
+// Philippines: source-reviewed Senate version of the existing bicameral instrument.
+versionedLawDuties["PH-HBN-9461-2026@2026-05-26"] = detailedLaws["PH-HBN-9461-2026"]
+Object.assign(detailedLaws, {
+  "PH-HBN-9461-2026": {
+    "source": "https://senate.gov.ph/legacy/lis_bills/4900946746%21.pdf",
+    "scope": "Senate third-reading draft covers social media, interactive games and virtual worlds with user content or communications, messaging, app stores, operating systems, generative AI, cloud services, and other enumerated providers, differentiated by functionality and risk. House and Senate versions form one legislative process; final enrolled text remains unavailable.",
+    "authority": "Philippine Congress; proposed NCC designation, coordinated regulatory and NC-COpS implementation",
+    "tierNote": "Senate third-reading draft only. Baseline duties apply to covered entities by function and risk (s.29). NCC designates enhanced entities by scale, reach, transactions, functionality, systemic impact, architecture or repeated reports (ss.3(l),30). S.79 proposes commencement 15 days after publication. Enrolled text and enactment remain unverified.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "S.29(A)(1) to (5)",
+        "text": "Mitigate foreseeable abuse risks proportionately; enforce prohibited-use terms, accessible reporting and correction, public safeguarding information and corporate child protection policies."
+      },
+      {
+        "sector": "Social media",
+        "provision": "S.29(A)(6)",
+        "text": "Verify or assure age before covered risk-linked content, services, accounts or features. Self-declaration alone needs appropriate additional measures; technical standards follow."
+      },
+      {
+        "sector": "Social media",
+        "provision": "S.29(A)(7), (B)(2) to (3)",
+        "text": "Report suspected violations within 48 hours. Restrict specified content within 24 or 48 hours depending on notice and content type; report restrictions within three days."
+      },
+      {
+        "sector": "Social media",
+        "provision": "S.29(B)(4) to (5)",
+        "text": "Maintain proportionate detection and response systems, protective defaults and restrictions on profiling minors for targeted advertising where appropriate; regulator sets standards."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Ss.3,29(B)(9)",
+        "text": "Games with user content or communications are expressly covered. Document risk assessments, including interaction, recommendation and monetization mechanisms, before material product changes."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "S.29(B)(6) to (7)",
+        "text": "AI providers within scope must exclude exploitative child material from training, fine-tuning and evaluation except authorized safety uses; prevent model-generated abuse and provide lawful technical information."
+      },
+      {
+        "sector": "General / other",
+        "provision": "S.29(B)(1), (8)",
+        "text": "Preserve subscriber and traffic data for one year from transaction and content data for one year after competent notice, subject to extension; supply specifically requested lawful data."
+      },
+      {
+        "sector": "General / other",
+        "provision": "S.30(A) to (C)",
+        "text": "Enhanced entities update assessments at least annually and before material changes; provide continuously available secure authority portals and urgent escalation procedures."
+      },
+      {
+        "sector": "General / other",
+        "provision": "S.30(D) to (F)",
+        "text": "Designate a safeguarding officer; publish transparency reports every six months. Designated foreign providers appoint a Philippine legal representative within six months, or sooner on justified order."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "House committee version (May 26)",
+        "url": "https://docs.congress.hrep.online/legisdocs/first_20/CR00348.pdf"
+      },
+      {
+        "title": "Senate September 21 journal index",
+        "url": "https://senate.gov.ph/legislative-documents/journals/640457?congress=20th+Congress"
+      },
+      {
+        "title": "Indexed enrolled bill status",
+        "url": "https://senate.gov.ph/legislative-documents/bills/629178?congress=20th+Congress"
+      }
+    ]
+  }
+})
+versionedLawDuties["PH-SAGIP-20260921-THIRD"] = detailedLaws["PH-HBN-9461-2026"]
+Object.assign(politics, {
+  "PH-SAGIP-20260506-HONTIVEROS": {
+    "text": "As sponsor, Hontiveros proposed replacing the text to address senators’ concerns while preserving their opportunity to question the measure during amendments. The Senate agreed to substitution. This procedural statement identifies the sponsor; it does not establish her position on individual revised provisions.",
+    "source": "https://senate.gov.ph/legacy/lis_bills/4980245657%21.pdf#page=31",
+    "basis": "Reviewed primary source"
+  },
+  "PH-DECLARO-20261014-PREVENTION": {
+    "text": "The newly appointed DICT secretary favored prevention of social media misuse over suspending platforms. Asked about proposed child access restrictions, he emphasized making harmful use harder and strengthening cybersecurity. His comments concerned platform suspension and prevention; he did not explicitly reject a minimum age requirement.",
+    "source": "https://www.pna.gov.ph/article/new-dict-chief-de-claro-favors-prevention-over-social-media-suspension",
+    "basis": "Attributed media report"
+  }
+})
+
+Object.assign(politics, {
+  "PH-SBN-20-2424-SOTTO-Q": {
+    "text": "Asked whether chat-enabled games and monetized child content should be covered, and how disabling-order timing and court jurisdiction would work. Padilla addressed the proposed procedures during interpellation.",
+    "source": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=30",
+    "basis": "Reviewed primary source"
+  },
+  "PH-SBN-20-2424-SOTTO-RECOMMEND": {
+    "text": "Sotto recommended harmonizing the transition for existing underage accounts with disabling-order procedures, supported direct DICT account-disabling authority and proposed a public reporting channel. He also suggested assigning jurisdiction to family courts. These were legislative amendments under discussion.",
+    "source": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=31",
+    "basis": "Reviewed primary source"
+  },
+  "PH-SBN-20-2424-TULFO-Q": {
+    "text": "Asked how age misrepresentation would be handled and whether platforms would be liable when they are used to distribute threats or harmful material. Padilla explained the committee-stage proposal.",
+    "source": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=32",
+    "basis": "Reviewed primary source"
+  },
+  "PH-SBN-20-2424-TULFO-FINES": {
+    "text": "Tulfo urged substantially higher Philippine penalties for platforms that can pay large fines in other jurisdictions. He argued that social media companies should take responsibility for monitoring threats and harmful content. His remarks concerned the proposed bill, not a final penalty schedule.",
+    "source": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=33",
+    "basis": "Reviewed primary source"
+  }
+})
