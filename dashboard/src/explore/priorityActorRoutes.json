@@ -299,8 +299,8 @@
     },
     {
       "market": "AE",
-      "source": "https://www.wam.ae/sitemap.xml",
-      "note": "Official telecom and family ministry records retained. WAM Arabic sitemap: 25 of 25 monthly files, 72,544 dated article references through December 27, including 790 parliamentary headline matches (385 Federal National Council); title metadata only, not full transcript coverage. Direct WAM article HTML remains a client shell. Emirates Today secondary news archive: 930 distinct article references from eight actual recent sitemaps; bounded replay retrieved 33 substantive articles, one deferred, 897 pending. Six directly read local Arabic articles yielded eight attributed records, including a reported parliamentary question. Full Council transcripts and individually matched government replies remain unresolved."
+      "source": "https://www.mfnca.gov.ae/sitemap.xml",
+      "note": "Official ministry session archive recovered from its ordinary public sitemap and confirmed against three browser-rendered directory pages. All 16 of 16 in-window Arabic session pages returned HTTP 200 and matched the sitting date, with government attendance, question headings and agenda tables. The exact seven-day replay returned the 120 older Arabic references in one request, zero failures and no in-window listed sitting. The register is incomplete: latest listed sitting November 24; no full transcript or individually matched government reply. WAM Arabic sitemap: 25 of 25 months; 72,544 dated article references, 790 parliamentary headline matches (385 Federal National Council); direct HTML is a client shell but one rendered official article matched the full body. Emirates Today: 930 recent article references; bounded replay retrieved 33 bodies, one deferred, 897 pending, no failed requests. Secondary media evidence is distinct from original government records."
     },
     {
       "market": "JP",

@@ -212,6 +212,9 @@ def pdf_text(data, market, *, force_ocr=False, vertical_jp=False):
 
 def index_url(source, since, until=None):
     url = source.url
+    from .ae_fnc import ROOT as ae_fnc_root, SITEMAP as ae_fnc_sitemap
+    if url == ae_fnc_root:
+        return ae_fnc_sitemap
     from .india_korea import LS_UI, LS_SESSIONS, RS_UI, RS_SESSIONS
     if url == LS_UI:
         return LS_SESSIONS
@@ -1074,6 +1077,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             data=stream.read(24_000_001)
         if len(data)>24_000_000:
             raise ValueError("large_file")
+    if source.market=="ae" and urlsplit(url).hostname=="www.mfnca.gov.ae":
+        from .ae_fnc import detail as fnc_detail, listing as fnc_listing
+        fnc = fnc_detail(url, BeautifulSoup(data, "html.parser"), listing_published) if detail else fnc_listing(url,data,since,until)
+        if fnc is not None:
+            yield from fnc
+            return
     if source.market=="ae" and source.kind=="news" and urlsplit(url).hostname=="www.emaratalyoum.com":
         from .ae_media import listing as news_listing, detail as news_detail
         report = news_detail(url, BeautifulSoup(data, "html.parser")) if detail else news_listing(url, data, since, until)
