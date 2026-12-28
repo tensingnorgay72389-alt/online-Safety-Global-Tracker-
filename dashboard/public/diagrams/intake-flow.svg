@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1760" role="img" aria-labelledby="title desc">
+<title id="title">Global Trust &amp; Safety Tracker — collection and intake flow</title>
+<desc id="desc">Rolling priority-market monitoring and historical backtracking, with manual and provider-neutral AI intake. Original sources are retained privately, coverage gaps checked, and only evidence-backed, explicitly approved developments are exported. Historical corrections never trigger new-development alerts.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#49677c"/></marker><marker id="amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#aa7625"/></marker></defs>
+<rect width="1600" height="1760" fill="#f2f5f7"/>
+<text x="58" y="55" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1f6793" text-anchor="start">GLOBAL TRUST &amp; SAFETY TRACKER</text>
+<text x="58" y="112" font-family="Arial, Helvetica, sans-serif" font-size="47" font-weight="700" fill="#082f4c" text-anchor="start">Collection &amp; intake workflow</text>
+<text x="58" y="151" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" fill="#49677c" text-anchor="start">One evidence-led pipeline · historical baseline + weekly collection + manual signals</text>
+<text x="58" y="203" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#40728f" text-anchor="start">01  /  INPUT CHANNELS</text>
+<rect x="58" y="220" width="465" height="197" rx="18" fill="#ffffff" stroke="#bdcbd4" stroke-width="2"/>
+<rect x="58" y="220" width="7" height="197" rx="3" fill="#146b8f"/>
+<text x="83" y="252" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#146b8f" text-anchor="start">AUTOMATED</text>
+<text x="83" y="286" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#082f4c" text-anchor="start">Official source collection</text>
+<text x="83" y="320" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Legislation, gazettes, consultations</text>
+<text x="83" y="349" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Parliament, named debates and replies</text>
+<text x="83" y="378" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Regulators, government, local news</text>
+<rect x="568" y="220" width="465" height="197" rx="18" fill="#ffffff" stroke="#bdcbd4" stroke-width="2"/>
+<rect x="568" y="220" width="7" height="197" rx="3" fill="#146b8f"/>
+<text x="593" y="252" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#146b8f" text-anchor="start">HUMAN / AGENT</text>
+<text x="593" y="286" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#082f4c" text-anchor="start">Manual or structured intake</text>
+<text x="593" y="320" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">URL or short notes; structured JSON</text>
+<text x="593" y="349" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Helios or Hermes-compatible batch</text>
+<text x="593" y="378" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Private queue, no public write API</text>
+<rect x="1078" y="220" width="465" height="197" rx="18" fill="#ffffff" stroke="#bdcbd4" stroke-width="2"/>
+<rect x="1078" y="220" width="7" height="197" rx="3" fill="#aa7625"/>
+<text x="1103" y="252" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#aa7625" text-anchor="start">SUPPLEMENTARY</text>
+<text x="1103" y="286" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#082f4c" text-anchor="start">Social discovery</text>
+<text x="1103" y="320" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Public political signals / search leads</text>
+<text x="1103" y="349" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Optional Grok / external provider</text>
+<text x="1103" y="378" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Access and paid calls not activated</text>
+<path d="M290 417 V448 H780 V476" fill="none" stroke="#49677c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M800 417 V476" fill="none" stroke="#49677c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1310 417 V448 H820 V476" fill="none" stroke="#49677c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="58" y="469" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#40728f" text-anchor="start">02  /  ACQUISITION &amp; NORMALIZATION</text>
+<rect x="58" y="490" width="1130" height="174" rx="18" fill="#ffffff" stroke="#bdcbd4" stroke-width="2"/>
+<rect x="58" y="490" width="7" height="174" rx="3" fill="#07558b"/>
+<text x="83" y="522" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#07558b" text-anchor="start">A  ·  RETRIEVE</text>
+<text x="83" y="556" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#082f4c" text-anchor="start">Capture broad source coverage</text>
+<text x="83" y="590" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Initial: up to two years of priority-market history. Subsequent sweep: the preceding seven days.</text>
+<text x="83" y="619" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Native adapters, dated pagination, full published records, cache and resumable queues.</text>
+<text x="83" y="648" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Record each attempted, successful, partial, blocked or unattempted route; no absence inference.</text>
+<rect x="1218" y="490" width="325" height="174" rx="14" fill="#fff2d9" stroke="#94621a" stroke-width="2"/>
+<text x="1238" y="524" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#94621a" text-anchor="start">Coverage feedback</text>
+<text x="1238" y="554" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#18354c" text-anchor="start">Retry / alternate official</text>
+<text x="1238" y="581" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#18354c" text-anchor="start">sources; record gaps,</text>
+<text x="1238" y="608" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#18354c" text-anchor="start">never invent missing text.</text>
+<path d="M1188 578 H1216" fill="none" stroke="#aa7625" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#amber)"/>
+<path d="M1381 664 V690 H1156 V684" fill="none" stroke="#aa7625" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#amber)" stroke-dasharray="8 7"/>
+<path d="M623 664 V692" fill="none" stroke="#49677c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="58" y="710" width="1485" height="170" rx="18" fill="#ffffff" stroke="#bdcbd4" stroke-width="2"/>
+<rect x="58" y="710" width="7" height="170" rx="3" fill="#07558b"/>
+<text x="83" y="742" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#07558b" text-anchor="start">B  ·  NORMALIZE</text>
+<text x="83" y="776" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#082f4c" text-anchor="start">Build a private evidence archive</text>
+<text x="83" y="810" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Keep original source and canonical ID; check publication, question, reply and effective dates separately.</text>
+<text x="83" y="839" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Extract readable text / OCR; keep official text, date, provenance and scope gaps. Preserve records across runs.</text>
+<text x="83" y="868" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Exact URL/ID/content deduplication. Similar records held for review; material amendments remain linked, separate.</text>
+<path d="M800 880 V908" fill="none" stroke="#49677c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="58" y="928" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#40728f" text-anchor="start">03  /  SEGMENT, ENRICH &amp; VERIFY</text>
+<rect x="58" y="947" width="1485" height="180" rx="18" fill="#ffffff" stroke="#bdcbd4" stroke-width="2"/>
+<rect x="58" y="947" width="7" height="180" rx="3" fill="#07558b"/>
+<text x="83" y="979" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#07558b" text-anchor="start">C  ·  TRIAGE</text>
+<text x="83" y="1013" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#082f4c" text-anchor="start">Classify across the two regulatory lenses</text>
+<text x="83" y="1047" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">AI regulation vs online safety / AI companions; social media, video games, AI companions as sector filters.</text>
+<text x="83" y="1076" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Identify consultation, bill stage, platform enforcement, political position, and actual government response.</text>
+<text x="83" y="1105" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Games, monetisation and youth safeguards receive priority. Cheap deterministic filters first; optional AI extraction.</text>
+<path d="M800 1127 V1155" fill="none" stroke="#49677c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="58" y="1170" width="1485" height="176" rx="18" fill="#ffffff" stroke="#bdcbd4" stroke-width="2"/>
+<rect x="58" y="1170" width="7" height="176" rx="3" fill="#07558b"/>
+<text x="83" y="1202" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#07558b" text-anchor="start">D  ·  REVIEW</text>
+<text x="83" y="1236" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#082f4c" text-anchor="start">Verify with primary evidence and a human decision</text>
+<text x="83" y="1270" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Review source locators, official dates/status, affected duties and legal scope; link named actors to real replies.</text>
+<text x="83" y="1299" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Summarize up to 10 obligations / 300 words; political position and genuine linked response up to 50 words each.</text>
+<text x="83" y="1328" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Unverified, duplicate or malformed records stay in private review; no inferred answers or legal obligations.</text>
+<path d="M800 1346 V1380 H423 V1408" fill="none" stroke="#49677c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="58" y="1397" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#40728f" text-anchor="start">04  /  RELEASE &amp; ALERT GATES</text>
+<rect x="58" y="1410" width="730" height="174" rx="18" fill="#ffffff" stroke="#bdcbd4" stroke-width="2"/>
+<rect x="58" y="1410" width="7" height="174" rx="3" fill="#48727d"/>
+<text x="83" y="1442" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#48727d" text-anchor="start">E  ·  QUALITY GATE</text>
+<text x="83" y="1476" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#082f4c" text-anchor="start">Check acquisition &amp; approval</text>
+<text x="83" y="1510" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Coverage regressions or pending evidence</text>
+<text x="83" y="1539" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">hold automatic release / any completeness claim.</text>
+<text x="83" y="1568" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Reviewed positive exceptions explicitly flagged.</text>
+<rect x="813" y="1410" width="730" height="174" rx="18" fill="#ffffff" stroke="#bdcbd4" stroke-width="2"/>
+<rect x="813" y="1410" width="7" height="174" rx="3" fill="#267354"/>
+<text x="838" y="1442" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#267354" text-anchor="start">F  ·  REVIEWED OUTPUT</text>
+<text x="838" y="1476" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#082f4c" text-anchor="start">Publish approved developments</text>
+<text x="838" y="1510" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Deduplicated weekly, month and year views;</text>
+<text x="838" y="1539" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">market and stakeholder pages, two heatmaps.</text>
+<text x="838" y="1568" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#18354c" text-anchor="start">Privacy-only or nonbinding guidance: no category change.</text>
+<path d="M788 1497 H811" fill="none" stroke="#49677c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="58" y="1614" width="730" height="90" rx="14" fill="#fff2d9" stroke="#bd914e" stroke-width="2"/>
+<text x="78" y="1645" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#94621a" text-anchor="start">HOLD · Recover / resolve / re-review</text>
+<text x="78" y="1679" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#18354c" text-anchor="start">Source gaps remain visible; no false zero or full certification.</text>
+<rect x="813" y="1614" width="730" height="90" rx="14" fill="#e5f4eb" stroke="#77a790" stroke-width="2"/>
+<text x="833" y="1645" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#226244" text-anchor="start">ALERT · New verified law or consultation only</text>
+<text x="833" y="1679" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#18354c" text-anchor="start">Historical corrections and duplicate reports never trigger alerts.</text>
+<path d="M423 1584 V1612" fill="none" stroke="#aa7625" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#amber)"/>
+<path d="M1178 1584 V1612" fill="none" stroke="#49677c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="58" y="1740" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#49677c" text-anchor="start">Private raw evidence and queue are not published. Public dashboard exports approved source-linked facts only.</text>
+</svg>

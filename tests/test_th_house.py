@@ -112,3 +112,27 @@ def test_legacy_thai_glyphs_require_ocr(monkeypatch):
     monkeypatch.setattr(rec,"ocr_languages",lambda:{"eng"})
     with pytest.raises(ValueError,match="unreadable_page"):
         rec.pdf_text(b"%PDF","th")
+
+
+def test_older_report_catalogue_preserves_distinct_pdf_parts():
+    title="รายงานการประชุม วันพุธที่ 29 ตุลาคม 2568"
+    values=[{"NewsID":4700,"Title":title,"link":h.WAREHOUSE+"?fileid="+str(x)} for x in (11964,11965)]
+    payload=json.dumps({"total":2,"arrdata":values},ensure_ascii=False)
+    rows=h.response(h.loader_url(7,"26"),payload,"2024-12-28")
+    assert len(rows)==2 and rows[0][1]!=rows[1][1] and all(r[3]=="2025-10-29" for r in rows)
+    assert h.windows(h.DEBATES,"2024-12-28","2026-12-27")==[h.loader_url(7,"26"),h.loader_url(7,"27")]
+    with pytest.raises(ValueError,match="index_layout_changed"):
+        h.response(h.loader_url(7,"26"),json.dumps({"total":2,"arrdata":[values[0],values[0]]}))
+
+
+def test_oral_agenda_catalogue_and_document_are_not_actual_reply():
+    from bs4 import BeautifulSoup
+    url=h.ROOT+"/view/1/รายละเอียด/ระเบียบวาระกระทู้ถามสดด้วยวาจา ชุดที่ 27/14204/TH-TH"
+    title="ระเบียบวาระกระทู้ถามสดด้วยวาจา ในวันพฤหัสบดีที่ 23 เมษายน 2569"
+    payload=json.dumps({"total":1,"arrdata":[{"NewsID":"14204","Title":title,"link":url}]},ensure_ascii=False)
+    row=h.response(h.loader_url(53),payload)[0]
+    assert row[:2]==("doc",url) and row[3]=="2026-04-23" and "not actual question/reply" in row[2]
+    detail=h.oral_detail(url,BeautifulSoup('<a href="/assets/portals/1/fileups/82/files/23042569.pdf">ดาวน์โหลดกระทู้ถามสดด้วยวาจา</a>',"html.parser"),row[2],row[3])
+    assert [r[0] for r in detail]==["metadata","scope_gap","doc"]
+    assert detail[-1][1].endswith("23042569.pdf")
+    assert h.windows(h.ORAL,"2026-12-21","2026-12-27")==[h.loader_url(53)]

@@ -248,3 +248,56 @@ returned 504. Canada's S-209 and S-212 Senate-passed texts and LEGISinfo
 action histories additionally verified. S-209 targets commercial pornography
 age assurance; S-212 concerns a government national youth strategy. Neither
 is enacted and neither establishes a general platform safety duty.
+
+Fourth historical work: the UK full-day corpus was first-pass screened
+across all 57,618 extracted pages, flagging 1,855 candidate pages (overlapping
+categories: 161 games and 163 AI-companion pages). This is a private
+shortlist, not reviewed positions. Thirty selected ministerial statements
+were individually retrieved; the 4 December 2026 loot-box policy statement
+upgrades the original named ministerial record rather than duplicating the
+development. New primary-source profiles document the actual made
+Super-Complaints SI 919/2025 (effective 31 December 2025) and the closed
+Growing Up in the Online World consultation, with separate June and July
+2026 government outcomes. Proposals do not themselves impose binding
+product duties. Canada added selected gaming and regulator Q&A from the
+full committee corpus.
+
+The DPR Parlementaria route now uses a verified public publisher alternative
+host, preserving its original canonical IDs. Actual all-news and category
+index HTML, explicit pagination, localized publication dates, and full
+article bodies were checked; the UTC date in a URL may differ from the
+publisher's WIB date. Conflicting or missing card dates are resolved only
+from actual body metadata. Historical work alternates discovery and document
+drain for this large news archive; no topic filter is used for collection.
+DPR news reports name relevant actors but cannot substitute for verbatim
+proceedings or complete parliamentary response evidence.
+
+The official Nepal Digital Parliament endpoint returns independently filtered
+House, Assembly, joint and committee meeting catalogues. A native private
+21–27 December replay completed four catalogue requests and fifteen detail
+pages, with seventeen substantive scope gaps; actual Gregorian dates come
+from publisher Event JSON-LD, and the parser separates committee written
+minutes, meeting overviews and participant/video metadata rather than treating
+a caption as an attributed speech. The broader portal census yielded 539
+meetings (271 selected detail successes), covering available 2026 terms only.
+Earlier terms and verbatim speeches/answers remain explicit gaps.
+
+Thai House term-26 and term-27 report catalogues were validated from actual
+publisher responses (222 distinct attachments across 165 older meeting IDs;
+103 attachments in the requested window, plus 18 later-term attachments).
+Multiple PDF parts of the same sitting are preserved. The 25 pre-filed oral
+question agenda references are now addressable through the public native
+loader; actual question/answer content requires an independent source.
+Later-term full report retrieval was unsuccessful (503). A retrieved agenda is
+not a debate transcript, enacted requirement, or government reply.
+
+Japan's unfiltered publisher corpus is now retrieved in 213 body pages:
+2,127 distinct meeting bodies and 217,704 ordered speech turns. Every date,
+issue ID and ordered speech ID sequence matched the independently acquired
+22-page metadata census; no comparison mismatches. All published speech
+turns were screened using broad Japanese-language terms: 4,602 candidate
+turns across 1,009 meetings (379 gaming, 481 monetisation, 60 AI-companion,
+2,580 online-safety and 1,311 AI-regulation hits; overlapping, not a manual
+review or verified relevance count). Publisher coverage does not certify
+actual political completeness or an unrecorded reply; verify published
+versions, source excerpts and individual stances before promoting a finding.

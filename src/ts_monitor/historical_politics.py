@@ -88,6 +88,10 @@ def windows(span: Window):
         cursor = hi
 
 def archive_indexed(url):
+    from .np_parliament import SEED as np_digital
+    if url==np_digital:return "Nepal Digital Parliament date-bounded four-chamber and committee catalogue; actual dates from detail JSON-LD; minutes, overviews and video segment metadata only where published"
+    from .id_dpr import archive_source as dpr_archive
+    if dpr_archive(url):return "Indonesia DPR publisher news archive; canonical article identities and local dates; not full verbatim proceedings or a complete answer census"
     from .us_crec_daily import is_source as crec_source
     if crec_source(url):return "GovInfo annual Congressional Record issue sitemap and verified package MODS; full House/Senate chamber PDFs, distinct issue variants, not committee hearings"
     from .uk_hansard_daily import is_source as uk_daily_source
@@ -113,7 +117,7 @@ def archive_indexed(url):
         return 'House written question session directory and linked progress/answer records'
     if host=='www.sangiin.go.jp' and path=='/japanese/joho1/kousei/syuisyo/current/syuisyo.htm':
         return 'Senate written question session directory and linked progress/answer records'
-    if host=='www.parliament.go.th' and path in ('/view/1/รายงานการประชุม_pdf_สส/th-th','/view/1/กระทู้ถามที่ตอบในราชกิจจานุเบกษา/th-th'):
+    if host=='www.parliament.go.th' and path in ('/view/1/รายงานการประชุม_pdf_สส/th-th','/view/1/กระทู้ถามที่ตอบในราชกิจจานุเบกษา/th-th','/view/1/กระทู้ถามสด/th-th'):
         return 'Thai House dated report/question catalogue; independent calendar coverage required'
     if host=='www.mcst.go.kr' and path=='/site/s_notice/press/presslist.jsp':
         return 'Korean culture-ministry date-bearing release pagination'
@@ -460,7 +464,10 @@ def run_batch(db,agenda,request_limit=10,seconds=600,*,getter=polite_fetch,parse
     count=0
     while count<request_limit and time.monotonic()-start<seconds:
         t=db.execute("""SELECT t.* FROM tasks t JOIN jobs j ON t.job=j.id JOIN selected_jobs s ON s.id=j.id
-            WHERE t.state='pending' ORDER BY j.attempts,j.end DESC,(t.kind='page') DESC,t.rowid LIMIT 1""").fetchone()
+            WHERE t.state='pending' ORDER BY j.attempts,j.end DESC,
+            CASE WHEN t.url LIKE 'https://new-origin-emedia.dpr.go.id/news%'
+                 THEN CASE WHEN j.attempts%5=0 THEN (t.kind='page') ELSE (t.kind='doc') END
+                 ELSE (t.kind='page') END DESC,t.rowid LIMIT 1""").fetchone()
         if not t:break
         j=db.execute('SELECT * FROM jobs WHERE id=?',(t['job'],)).fetchone()
         s=source_from(json.loads(db.execute('SELECT data FROM routes WHERE id=?',(j['source'],)).fetchone()[0]))

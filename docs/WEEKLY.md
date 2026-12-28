@@ -24,6 +24,8 @@ The public repository stores an encrypted rolling SQLite snapshot as the weekly-
 
 ## Local Codex classification
 
+Use the [private collection quality gate](COLLECTION-QUALITY.md) before exporting. It holds incomplete acquisition and regressions without suppressing independently verified positive developments; explicit partial-review export remains a manual, flagged local action, not publication or an automatic alert.
+
 Use the configured checkout. Confirm main is clean and fast-forward it. Avoid overwriting any local changes. Check that the newest scheduled collection finished successfully and is newer than the last processed run. Fetch that run only, substituting its numeric ID.
 
 ```sh

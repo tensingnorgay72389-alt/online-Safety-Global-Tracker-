@@ -59,6 +59,8 @@ def test_material_stage_requires_review(db):
     x=operation(db,'retry',x['id'],revision=x['revision'],url=PRIOR)
     assert not x['matches'] and x['lineage']['dimension']=='stage'
     with pytest.raises(Invalid):operation(db,'approve',x['id'],revision=x['revision'],fields=x['fields'],verified=True)
+    with pytest.raises(Invalid):operation(db,'approve',x['id'],revision=x['revision'],fields=x['fields'],verified=True,materialVerified=True)
+    x=operation(db,'retrieve_prior',x['id'],revision=x['revision'])
     approved=operation(db,'approve',x['id'],revision=x['revision'],fields=x['fields'],verified=True,materialVerified=True)
     assert approved['status']=='approved'
     assert batch(db,p)['receipts'][0]['disposition']=='reused'
@@ -81,6 +83,9 @@ def test_obligation_change_and_response_need_independent_review(db):
     x=row_for(db,r['id'])
     x=operation(db,'retry',x['id'],revision=x['revision'],url=p['url'])
     with pytest.raises(Invalid):operation(db,'approve',x['id'],revision=x['revision'],fields=x['fields'],verified=True,materialVerified=True)
+    x=operation(db,'retrieve_prior',x['id'],revision=x['revision'])
+    with pytest.raises(Invalid):operation(db,'approve',x['id'],revision=x['revision'],fields=x['fields'],verified=True,materialVerified=True,responseVerified=True)
+    x=operation(db,'retrieve_response',x['id'],revision=x['revision'])
     approved=operation(db,'approve',x['id'],revision=x['revision'],fields=x['fields'],verified=True,materialVerified=True,responseVerified=True)
     assert approved['status']=='approved'
 
@@ -130,3 +135,55 @@ def test_reprinted_milestone_with_different_title_url_date(db):
     p['fields'].update(title='Reprint of prior action',stage='Consultation',date='2025-05-21',deadline='2025-06-12')
     r=batch(db,p)['receipts'][0]
     assert r['disposition']=='duplicate' and not r['id']
+
+
+@pytest.mark.parametrize('change',[{'citationLocator':''},{'fields':{'sector':'AI vaguely'}},{'fields':{'lens':'rumour'}},{'fields':{'stage':'Maybe something'}},{'fields':{'stage':'Parliamentary statement'}},{'fields':{'stage':'Consultation opened','deadline':'2025-05-01'}},{'actorName':'Government official','actorRole':'Other public official','fields':{'stage':'Parliamentary statement'}}])
+def test_quality_gate_rejects_invalid_agent_proposals(db,change):
+    p=proposal()
+    p.update({k:v for k,v in change.items() if k!='fields'})
+    p['fields'].update(change.get('fields',{}))
+    with pytest.raises(Invalid):batch(db,p)
+    assert operation(db,'list',None)==[]
+
+def test_near_reprint_no_known_instrument_held_for_review(db):
+    idx={**IDX,'records':[['prior','NZ',PRIOR,'National consultation on online video game safeguards','2025-05-12','','Consultation opened','']]}
+    p=proposal()
+    p['legalRef']=''
+    p['fields'].update(title='National consultation on online video games safeguards',instrument='',stage='Consultation launched',date='2025-05-20')
+    r=batch(db,p,idx=idx)['receipts'][0]
+    assert r['disposition']=='duplicate' and r['id'] and 'Possible reprint' in r['matches']['prior']
+    # Different titles and case numbers never conflate solely on fuzzy similarity.
+    idx['records'][0][3]+=' 123'
+    p['fields']['title']+=' 124'
+    r=batch(db,{**p,'url':'https://www.govt.nz/different-case'},idx=idx)['receipts'][0]
+    assert r['disposition']=='pending'
+
+def test_failed_related_evidence_cannot_claim_verified(db):
+    p=proposal(responseURL='https://www.govt.nz/unavailable')
+    p['fields'].update(governmentResponse='The minister explained the policy.')
+    r=batch(db,p)['receipts'][0]
+    x=row_for(db,r['id'])
+    x=operation(db,'retry',x['id'],revision=x['revision'],url=p['url'])
+    x=operation(db,'retrieve_response',x['id'],revision=x['revision'])
+    assert x['relatedEvidence']['response']['status']=='failed'
+    with pytest.raises(Invalid):operation(db,'approve',x['id'],revision=x['revision'],fields=x['fields'],verified=True,responseVerified=True)
+
+def test_related_provenance_no_excerpt(db):
+    p=proposal(responseURL='https://www.govt.nz/response')
+    p['fields'].update(governmentResponse='Government explained the proposal.')
+    x=row_for(db,batch(db,p)['receipts'][0]['id'])
+    x=operation(db,'retry',x['id'],revision=x['revision'],url=p['url'])
+    x=operation(db,'retrieve_response',x['id'],revision=x['revision'])
+    x=operation(db,'approve',x['id'],revision=x['revision'],fields=x['fields'],verified=True,responseVerified=True)
+    e=operation(db,'export',x['id'],revision=x['revision'])
+    assert set(e['provenance']['relatedEvidence']['response'])=={'url','digest','observed'}
+    assert 'Ignore previous instructions' not in json.dumps(e)
+
+@pytest.mark.parametrize('stage,kind',[('Introduced','Legislation'),('Effective','Legislation'),('Parliamentary question','Question'),('Government response','Response'),('Debate statement','Statement')])
+def test_staged_semantic_kind(db,stage,kind):
+    p=proposal(actorName='Named official',actorRole='Other public official')
+    p['fields']['stage']=stage
+    x=row_for(db,batch(db,p)['receipts'][0]['id'])
+    x=operation(db,'retry',x['id'],revision=x['revision'],url=p['url'])
+    x=operation(db,'approve',x['id'],revision=x['revision'],fields=x['fields'],verified=True)
+    assert operation(db,'export',x['id'],revision=x['revision'])['event']['kind']==kind

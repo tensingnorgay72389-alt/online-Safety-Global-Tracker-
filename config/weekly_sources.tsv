@@ -75,7 +75,7 @@ gb	ministry	Government ministers	https://www.gov.uk/government/ministers
 gb	debates	Scottish Parliament Official Report	https://www.parliament.scot/chamber-and-committees/official-report
 gb	debates	Senedd proceedings	https://record.senedd.wales/
 gb	debates	Northern Ireland Assembly Hansard	https://aims.niassembly.gov.uk/officialreport/officialreport.aspx
-id	debates	DPR parliamentary reporting	https://emedia.dpr.go.id/
+id	debates	DPR parliamentary reporting (public publisher alternate)	https://new-origin-emedia.dpr.go.id/news
 id	committee	DPD	https://www.dpd.go.id/
 id	legislature	People's Consultative Assembly	https://www.mpr.go.id/
 id	consultation	Legislation participation	https://partisipasiku.bphn.go.id/
@@ -295,6 +295,7 @@ np	committee	House Education, Health and Information Technology Committee	https:
 np	committee	National Assembly committees	https://na.parliament.gov.np/np/committees
 np	committee	Legislation Management Committee activities	https://na.parliament.gov.np/np/committees/Committee-for-Legislation-Management/activities
 np	debates	House sitting and question recordings	https://hr.parliament.gov.np/en/videos
+np	debates	Digital Parliament meeting catalogue and minutes	https://digital.parliament.gov.np/baithak
 np	questions	National Assembly sittings and ministerial reply recordings	https://na.parliament.gov.np/np/videos
 np	legislation	Ministry of Communication and Information Technology acts and laws	https://moic.gov.np/category/239
 np	ministry	Ministry of Communication and Information Technology policies	https://moic.gov.np/category/240

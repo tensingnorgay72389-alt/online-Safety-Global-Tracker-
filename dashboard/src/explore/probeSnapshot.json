@@ -2335,12 +2335,12 @@
   "historical_politics": {
     "from": "2024-12-28",
     "through": "2026-12-27",
-    "routes": 895,
-    "jobs": 2863,
-    "native_markets": 18,
-    "index_only": 840,
+    "routes": 896,
+    "jobs": 2866,
+    "native_markets": 19,
+    "index_only": 838,
     "date_addressable": 24,
-    "archive_indexed": 28,
+    "archive_indexed": 31,
     "session_routed": 1,
     "session_limited": 2,
     "certified": 0,
@@ -2388,10 +2388,10 @@
       "verified_reply_sets": 3,
       "note": "Actual Nepal state parliamentary indexed full sitting 39 and withdrawal motion, 16 named interventions/collective ministerial reply; Thailand official Senate sitting report and signed question plus minister statements. Some direct transcript servers unavailable; broadcaster-only sources labelled."
     },
-    "curated_new_political": 604,
-    "upgraded_political": 19,
-    "verified_reply_sets": 167,
-    "note": "Three historical releases and ongoing broader source review span all 21 priority markets/regions at least as initial reviewed positives or coverage findings. No market fully certified. Whole-corpus policy relevance and stance verification, remaining committee and official publication gaps, US state coverage and public X/LinkedIn monitoring are incomplete. Raw source corpus remains private; historical corrections do not trigger alerts.",
+    "curated_new_political": 714,
+    "upgraded_political": 23,
+    "verified_reply_sets": 190,
+    "note": "Priority-market official archive coverage and political review remain partial. Native date-bound routes and source fallbacks are tested, but one route can still be blocked or incomplete; listing and actual full-text counts are kept separate. No market is certified and no paid provider or automatic alert sender is activated.",
     "brazil_canada": {
       "brazil_named": 15,
       "canada_named": 17,
@@ -2633,10 +2633,37 @@
       "question_bodies_with_answers": 498,
       "unique_written_question_ids": 185381,
       "overlapping_written_question_ids": 181416,
-      "ministerial_statement_bodies_retrieved": 30
+      "ministerial_statement_bodies_retrieved": 30,
+      "whole_day_lexical_screen": {
+        "files": 632,
+        "pages": 57618,
+        "candidate_pages": 1855,
+        "category_document_counts": {
+          "online_safety": 348,
+          "ai_governance": 191,
+          "gaming": 71,
+          "ai_companions": 67
+        },
+        "category_page_counts": {
+          "online_safety": 1344,
+          "ai_governance": 529,
+          "gaming": 161,
+          "ai_companions": 163
+        },
+        "term_hit_counts": {
+          "online_safety": 3173,
+          "ai_governance": 914,
+          "gaming": 449,
+          "ai_companions": 344
+        },
+        "note": "Complete retrieved whole-day corpus first-pass page lexical screen; not manual relevance or speaker-stance review. Page references private; categories overlap."
+      },
+      "additional_games_question_refs_reviewed": 27,
+      "additional_games_question_groups_reviewed": 20,
+      "additional_games_reply_groups_reviewed": 19
     },
     "jp_latest": {
-      "check_utc": "2026-12-28T02:52:13.008681+00:00",
+      "check_utc": "2026-12-28T03:30:24.599132+00:00",
       "api": "https://kokkai.ndl.go.jp/api.html",
       "window": [
         "2024-12-28",
@@ -2653,13 +2680,13 @@
         "参議院": 1014,
         "両院": 6
       },
-      "unique_bodies": 207,
-      "unique_body_turns": 18621,
-      "body_metadata_comparisons": 207,
+      "unique_bodies": 2127,
+      "unique_body_turns": 217704,
+      "body_metadata_comparisons": 2127,
       "body_metadata_order_mismatches": [],
-      "body_unique_sitting_dates": 160,
+      "body_unique_sitting_dates": 282,
       "overlap_issues": 33,
-      "raw_download_bytes": 76381340,
+      "raw_download_bytes": 366257255,
       "publisher_publication_gap": "Latest date in complete API metadata 2026-12-15; no inference of assembly inactivity after that date. House proceedings independently record actual 23 December plenary: https://www.shugiin.go.jp/Internet/itdb_honkaigi.nsf/html/honkai/keika20261223.htm; committee schedule: https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/kaikaijoho/kaikai20261223.htm. Later transcript rerun needed.",
       "statuses": {
         "gacha-status": {
@@ -2675,12 +2702,12 @@
         "full-status": {
           "label": "full",
           "total": 2127,
-          "records": 150,
-          "speeches": 4571,
-          "pages": 15,
-          "next": 151,
+          "records": 2127,
+          "speeches": 217704,
+          "pages": 213,
+          "next": null,
           "errors": [],
-          "complete": false
+          "complete": true
         },
         "games-status": {
           "label": "games",
@@ -2722,6 +2749,21 @@
           "errors": [],
           "complete": true
         }
+      },
+      "unfiltered_complete": true,
+      "full_lexical_screen": {
+        "checked_utc": "2026-12-28T03:30:53.687310+00:00",
+        "turns_screened": 217704,
+        "candidate_turns": 4602,
+        "distinct_candidate_meetings": 1009,
+        "category_turn_counts": {
+          "online_safety": 2580,
+          "ai_regulation": 1311,
+          "gaming": 379,
+          "game_monetisation": 481,
+          "ai_companions": 60
+        },
+        "note": "Broad local-language lexical discovery of all published full speech turns. Categories overlap and generic matches may be irrelevant; no automatic attribution, classification approval or publication."
       }
     },
     "br_ca_latest": {
@@ -2764,7 +2806,7 @@
         "camara_event_catalogue_inwindow": 5350,
         "camara_deliberative_sessions": 234,
         "camara_public_hearings": 1264,
-        "camara_body_notes": "Official annual event metadata downloaded across years 2024–26; metadata only, not transcript body. Legacy speech route timed out; Escriba body probes blocked or timed out. Actual curated official parliamentary texts and two RIC responses downloaded separately.",
+        "camara_body_notes": "25/25 monthly calendar indexes, 232/232 date indexes yielded 272 distinct Escriba PDF references. Five representative direct body retrievals returned HTTP504; no claim full body retrieval.",
         "senate_monthly_agendas_attempted": 25,
         "senate_monthly_agendas_success": 25,
         "senate_realized_sessions": 394,
@@ -2783,6 +2825,120 @@
           "2025-02-01",
           "2026-12-22"
         ]
+      }
+    },
+    "id_ph_latest": {
+      "ID": {
+        "actual": "20 directly recovered official DPR named articles; 17 distinct newly staged named positions, 2 existing named reports gained alternate official citations, and 1 same-actor/subject article merged as supplementary citation. Four committee/plenary named positions including one actual working meeting with minister, not a complete transcript. Five native listing paths, four category second pages and 13 native keyword searches including Roblox.",
+        "limitations": "DPR official reports are selected reporting, not complete transcripts or written question/reply registers. Original host direct access 403; alternate host has same declared canonical. No actual linked executive replies recovered. Native search no hits for loot box, gacha or monetisasi gim is not proof of absence.",
+        "native_probe": {
+          "listing_pages": 51,
+          "distinct_article_refs": 612,
+          "article_attempts": 22,
+          "article_bodies_after_parser_repair": 22,
+          "article_text_chars": 70547,
+          "note": "Actual native private historical replay recovered 51 index pages and 20 initial bodies. Two streamed-HTML responses exposed parser gaps; reparse of all 22 already retrieved official article responses with mapped public rendered slots and all prose sections succeeded, without a further request. 589 article tasks and subsequent pages pending."
+        }
+      },
+      "PH": {
+        "actual": "12 of 13 indexed House second-session PDFs directly retrieved (398 pages; full text screened), one official Senate September 7 journal retrieved (previously staged debate); House July 27 opening speech added.",
+        "limitations": "House file named July 28 has July 27 sitting stated in body; July 27 URL 403. Congressional Record sample covers July–September 2026, not complete two-year interval. Senate index/dockets blocked 403; official PNA legacy and tested replacement routes 404. No actual linked government replies newly recovered.",
+        "house_totals": {
+          "documents": 12,
+          "pages": 398,
+          "words": 235272,
+          "keyword_occurrences": 23
+        }
+      }
+    },
+    "kr_vn_latest": {
+      "KR": {
+        "status": "Partial; official bill texts, regulation briefings and one full audit report, not complete debate corpus",
+        "audit_source": "https://www.mcst.go.kr/site/s_policy/dept/deptView.jsp?pDataCD=0417000000&pSeq=2178&pType=",
+        "audit_body": "2025 Culture/Sports/Tourism Committee full HWPX recovered; report published 2026-06-29. Collective committee recommended overseas loot-box disclosure/correction/local representative effectiveness, mobile-game loot boxes, youth hate speech and rating delegation issues; no individual attribution or reply inferred.",
+        "access_gaps": "National Assembly current full transcripts and audit API catalogue discovered, API key required or 400/503. Earlier five actual legacy PDFs only through March 2025. No full two-year body census."
+      },
+      "VN": {
+        "status": "Partial: actual National Assembly Office newspaper/government and official group debate reports; no complete transcript body corpus",
+        "metadata": [
+          "https://thuvienso.quochoi.vn/handle/11742/106334",
+          "https://thuvienso.quochoi.vn/handle/11742/108089",
+          "https://thuvienso.quochoi.vn/handle/11742/109419",
+          "https://thuvienso.quochoi.vn/handle/11742/41480"
+        ],
+        "access_gaps": "Digital Library records index transcript/synthesis page counts, not body; direct responses 403. Government written-answer directory only older XV sessions two-six. Some group debate portal links index actual content but direct body fails. Newspaper summaries not verbatim transcript. No complete written-answer or two-year sitting census."
+      }
+    },
+    "np_th_latest": {
+      "NP": {
+        "method": "Official digital.parliament.gov.np /portal/baithak-meetings native GET; meeting_type and Gregorian date_from/date_to, page; all dates on body JSON-LD Event startDate. Census complete for available new term only, not two years.",
+        "native_census": {
+          "House": 72,
+          "National Assembly": 52,
+          "Joint": 2,
+          "committee": 413,
+          "total": 539
+        },
+        "detail_attempts": 274,
+        "detail_success": 271,
+        "detail_failures": 3,
+        "details_by_chamber": {
+          "House": 72,
+          "National Assembly": 49,
+          "Joint": 2,
+          "selected committees": 148
+        },
+        "unattempted_committee_details": 265,
+        "available_detail_dates": "2026-04-02 to 2026-12-23; House 2026-04-02–12-23, National Assembly 2026-05-11–10-02, Joint 2026-05-11–05-29, selected committees 2026-04-17–12-23",
+        "named_contribution_metadata": 2468,
+        "contribution_video_links": 2468,
+        "contributions_with_caption_text": 541,
+        "meetings_with_named_contribution_metadata": 61,
+        "full_transcript_count": 0,
+        "legacy_gaps": "na/hr old servers 503, including amendment PDF index; 2025 full session census missing; video links remain metadata, captions frequently short topics; official sixth-session oral Q/A source surfaced via publisher indexed page only, exact answer date unresolved.",
+        "native_probe": {
+          "listing_pages": 4,
+          "detail_pages": 15,
+          "body_records": 15,
+          "scope_gaps": 17,
+          "note": "Actual private 21–27 Dec bounded native adapter replay; four independent chamber/committee queries and 15 complete detail HTTP responses, dated overviews/written minutes only, scope gaps retained. Not 15 verbatim debates."
+        }
+      },
+      "TH": {
+        "method": "Official House public listing POST /news_module/loadAllData?page=1; all results returned in arrdata and paginated client-side; term26 report222/term27 report18; category52 combined questions/agenda253; 54 gazette answers228; 48 agenda 71; category53 oral agendas25.",
+        "report_catalogue": {
+          "term26_total": 222,
+          "term26_in_window": 103,
+          "term27_total_and_in_window": 18,
+          "term27_reports_attempted": 18,
+          "term27_reports_body_success": 0,
+          "term27_report_503": 18,
+          "term26_in_window_unattempted": 103
+        },
+        "oral_details": {
+          "total": 25,
+          "html_success": 25,
+          "pdf_success": 24,
+          "pdf_404": 1,
+          "pdf_OCR_attempted": 24,
+          "OCR_scope": "names/agenda only, most say actual questions to be asked in sitting; cannot establish actual question or answers"
+        },
+        "house_gazette_metadata": {
+          "total": 228,
+          "combined_question_and_oral_rows": 253,
+          "three_targeted_new_body_attempts": 3,
+          "success": 0,
+          "404": 3
+        },
+        "senate_gap": "Current term earlier census 303; legacy API period list and reports 503; prior term census unresolved. Official National Assembly broadcaster supplements with actual attributed question and response report; seek chamber transcript later.",
+        "parser_replay": {
+          "term26_attachment_refs": 222,
+          "term26_distinct_sitting_news_ids": 165,
+          "term26_in_window_attachment_refs": 103,
+          "term27_attachment_refs": 18,
+          "oral_agenda_refs": 25,
+          "note": "Actual retrieved publisher index payload replays validated; multiple distinct PDF parts share a meeting ID. Date from title, not regenerated posting date. Oral agenda attachments are pre-filed, not actual questions/replies. No full report body proven in this probe."
+        }
       }
     }
   }
