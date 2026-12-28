@@ -3557,6 +3557,82 @@
       "evidence": "Actual four-page original as-filed PDF retrieved, full text; official indexed committee dates.",
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "JP-EGOV-141000252",
+      "market": "JP",
+      "title": "Youth internet environment law review report",
+      "status": "Public consultation open · draft report, not enacted",
+      "lens": "Online safety",
+      "sector": "Social media / Video games / AI companions",
+      "sources": [
+        "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=141000252",
+        "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326071"
+      ],
+      "points": [],
+      "context": [
+        "Official notice: 2026-12-22, 12:00 JST; comments close 2027-01-21, 18:00 JST.",
+        "Layered proposal: broad voluntary cooperation; providers satisfying all three criteria face legal duties; particularly influential providers also periodic government monitoring. Low risk exceptions considered; no fixed thresholds or enacted duties."
+      ],
+      "evidence": "Official e-Gov dated notice and complete original Japanese draft PDF retrieved; source-reviewed proposal, not current law.",
+      "deadline": "2027-01-21"
+    },
+    {
+      "id": "JP-EGOV-095261000",
+      "market": "JP",
+      "title": "AI institutional framework working-group draft report",
+      "status": "Public consultation open · draft report, not enacted",
+      "lens": "AI",
+      "sector": "General AI",
+      "sources": [
+        "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=095261000",
+        "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325887"
+      ],
+      "points": [],
+      "context": [
+        "Official notice: 2026-12-18, 11:00 JST; comments close 2027-01-17, 11:00 JST.",
+        "Proposed targeted high-performance/provider framework, not fixed risk bands. Nonbinding working-group consultation; legislation not enacted."
+      ],
+      "evidence": "Official e-Gov dated notice and complete original Japanese draft PDF retrieved; source-reviewed proposal, not current law.",
+      "deadline": "2027-01-17"
+    },
+    {
+      "id": "JP-EGOV-145210814",
+      "market": "JP",
+      "title": "Draft report on challenges in information circulation in digital spaces",
+      "status": "Public consultation open · draft report, not enacted",
+      "lens": "Online safety",
+      "sector": "Social media",
+      "sources": [
+        "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&Mode=0&id=145210814",
+        "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325991"
+      ],
+      "points": [],
+      "context": [
+        "Official notice: 2026-12-19, 00:00 JST; comments close 2027-01-18, 23:59 JST.",
+        "Draft review of information distribution platform law and related policy measures; no new binding duties from this report."
+      ],
+      "evidence": "Official e-Gov dated notice and complete original Japanese draft PDF retrieved; source-reviewed proposal, not current law.",
+      "deadline": "2027-01-18"
+    },
+    {
+      "id": "JP-EGOV-595320129",
+      "market": "JP",
+      "title": "Digital Governance Code 4.0 draft corporate guidance",
+      "status": "Public consultation open · draft report, not enacted",
+      "lens": "AI",
+      "sector": "General AI",
+      "sources": [
+        "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=595320129",
+        "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325295"
+      ],
+      "points": [],
+      "context": [
+        "Official notice: 2026-12-09, 14:00 JST; comments close 2027-01-12, 23:59 JST.",
+        "Voluntary corporate digital governance guidance; not an AI enforcement regulation or companion-specific law."
+      ],
+      "evidence": "Official e-Gov dated notice and complete original Japanese draft PDF retrieved; source-reviewed proposal, not current law.",
+      "deadline": "2027-01-12"
     }
   ],
   "items": [
@@ -18463,6 +18539,116 @@
       "office": "House of Representatives",
       "role": "Legislator",
       "target": ""
+    },
+    {
+      "id": "JP-EGOV-141000252@2026-12-22",
+      "market": "JP",
+      "instrument": "JP-EGOV-141000252",
+      "date": "2026-12-22",
+      "kind": "Consultation",
+      "stage": "Public consultation open · draft report, not enacted",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=141000252",
+      "title": "Youth internet environment law review report",
+      "summary": "Propose duties for social media and other services meeting all three criteria: likelihood of child use, potentially risky functionality and degree of impact. Lower-risk services may be exempt; thresholds remain to be determined.",
+      "topic": "Youth internet environment law review report",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "cues": [
+        "public consultation",
+        "draft report"
+      ],
+      "citations": [
+        "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=141000252",
+        "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326071"
+      ],
+      "deadline": "2027-01-21",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "JP-EGOV-095261000@2026-12-18",
+      "market": "JP",
+      "instrument": "JP-EGOV-095261000",
+      "date": "2026-12-18",
+      "kind": "Consultation",
+      "stage": "Public consultation open · draft report, not enacted",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=095261000",
+      "title": "AI institutional framework working-group draft report",
+      "summary": "Target AI risks with serious societal harm or significant AI-amplified adverse impacts; propose high-performance AI service provider coverage based on technical performance and domestic usage; role-based treatment for downstream firms. Specific thresholds undecided.",
+      "topic": "AI institutional framework working-group draft report",
+      "sectors": [],
+      "cues": [
+        "public consultation",
+        "draft report"
+      ],
+      "citations": [
+        "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=095261000",
+        "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325887"
+      ],
+      "deadline": "2027-01-17",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "JP-EGOV-145210814@2026-12-19",
+      "market": "JP",
+      "instrument": "JP-EGOV-145210814",
+      "date": "2026-12-19",
+      "kind": "Consultation",
+      "stage": "Public consultation open · draft report, not enacted",
+      "url": "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&Mode=0&id=145210814",
+      "title": "Draft report on challenges in information circulation in digital spaces",
+      "summary": "Review effectiveness of court orders for sender-information disclosure, identifying the provider holding subscriber data, the role and costs of providers, consultation with senders, and preventing misuse of disclosed information.",
+      "topic": "Draft report on challenges in information circulation in digital spaces",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [
+        "public consultation",
+        "draft report"
+      ],
+      "citations": [
+        "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&Mode=0&id=145210814",
+        "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325991"
+      ],
+      "deadline": "2027-01-18",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "JP-EGOV-595320129@2026-12-09",
+      "market": "JP",
+      "instrument": "JP-EGOV-595320129",
+      "date": "2026-12-09",
+      "kind": "Consultation",
+      "stage": "Public consultation open · draft report, not enacted",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=595320129",
+      "title": "Digital Governance Code 4.0 draft corporate guidance",
+      "summary": "Reframe corporate digital transformation around AI-enabled business value, leadership involvement, dynamic strategy review, human/AI role allocation and workforce AI literacy.",
+      "topic": "Digital Governance Code 4.0 draft corporate guidance",
+      "sectors": [],
+      "cues": [
+        "public consultation",
+        "draft report"
+      ],
+      "citations": [
+        "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=595320129",
+        "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325295"
+      ],
+      "deadline": "2027-01-12",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "corrections": {
