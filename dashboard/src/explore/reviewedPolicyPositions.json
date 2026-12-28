@@ -3450,6 +3450,114 @@
         "stance": "Supports the proposed child chatbot restriction",
         "rationale": "Confirmed plans including general-purpose chatbot functionality, alongside mandatory breaks and delegated illegal-content powers."
       }
+    ],
+    "MY-OVN-20260128-123": [
+      {
+        "instrument": "MY-ONSA-2025",
+        "proposition": "Social media provider age assurance",
+        "stance": "Supports effective age assurance implementation",
+        "rationale": "Described the government’s plan to test age assurance and impose provider duties through secondary instruments.",
+        "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-28",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "MY-OVN-20260128-131": [
+      {
+        "instrument": "MY-ONSA-2025",
+        "proposition": "AI developer safety by design",
+        "stance": "Supports preventive AI safeguards",
+        "rationale": "Called for developers to follow safety-by-design practices and for cross-government action.",
+        "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-28",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "MY-OVN-20260225-4": [
+      {
+        "instrument": "MY-ONSA-2025",
+        "proposition": "Social media provider age assurance",
+        "stance": "Supports effective age assurance implementation",
+        "rationale": "Outlined government plans for age-verification requirements and enforcement against licensed social media providers.",
+        "url": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-02-25",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "MY-OVN-20260225-7": [
+      {
+        "instrument": "MY-ONSA-2025",
+        "proposition": "Child-specific platform safety by design",
+        "stance": "Supports proactive child safety duties",
+        "rationale": "Supported age-appropriate algorithms and effective complaints mechanisms in proposed mandatory codes.",
+        "url": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-02-25",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "MY-OVN-20260225-18": [
+      {
+        "instrument": "MY-ONSA-2025",
+        "proposition": "Child-specific platform safety by design",
+        "stance": "Supports proactive child safety duties",
+        "rationale": "Explained that codes would make age-appropriate filtering and safety-by-design measures enforceable.",
+        "url": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-02-25",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "MY-OVN-20260624-43": [
+      {
+        "instrument": "MY-CPC-2026",
+        "proposition": "Social media provider age assurance",
+        "stance": "Supports effective age assurance implementation",
+        "rationale": "Explained and endorsed official-record age verification and the 16-year minimum account age with privacy safeguards.",
+        "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-24",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "MY-OVN-20260624-55": [
+      {
+        "instrument": "MY-ONSA-2025",
+        "proposition": "Enforce platform child safety obligations",
+        "stance": "Supports enforceable compliance duties",
+        "rationale": "Explained the written direction and financial penalty tools available under ONSA.",
+        "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-24",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "MY-OVN-20260702-185": [
+      {
+        "instrument": "MY-ONSA-2025",
+        "proposition": "Social media provider age assurance",
+        "stance": "Supports effective age assurance implementation",
+        "rationale": "Expressly described the minimum account age as a warranted child-protection policy.",
+        "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-07-02",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "MY-OVN-20260702-201": [
+      {
+        "instrument": "MY-ONSA-2025",
+        "proposition": "Child and parent digital literacy",
+        "stance": "Supports cross-sector digital literacy",
+        "rationale": "Welcomed legislators’ participation and community awareness as part of child protection.",
+        "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-07-02",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "MY-OVN-20261006-427": [
+      {
+        "instrument": "MY-ONSA-2025",
+        "proposition": "Child-specific game platform safety standards",
+        "stance": "Supports stronger game safety oversight",
+        "rationale": "Supported esports alongside child-specific detection, reporting, parental support and accountability.",
+        "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-10-06",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "MY-ONSA-2025",
+        "proposition": "Blanket prohibition of online games",
+        "stance": "Opposes a blanket game ban",
+        "rationale": "Explicitly said her concerns about gaming harms were not an argument for banning games.",
+        "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-10-06",
+        "stanceEvidence": "official-transcript"
+      }
     ]
   },
   "excluded": {
@@ -3474,6 +3582,17 @@
     "TR-CHILD-DIGITAL-3460-FILED": "Filing/sponsorship of a bill; no separate personal speech in cited event. Preserve legal proposal and sponsor attribution; score only separately evidenced personal statements.",
     "TR-CHILD-DIGITAL-3913-REFILED": "Filing/sponsorship of a bill; no separate personal speech in cited event. Preserve legal proposal and sponsor attribution; score only separately evidenced personal statements.",
     "TR-AGE-PRIVACY-4012-FILED": "Filing/sponsorship of a bill; no separate personal speech in cited event. Preserve legal proposal and sponsor attribution; score only separately evidenced personal statements.",
-    "TR-CHILD-DIGITAL-2466-FILED": "Filing/sponsorship of a bill; no separate personal speech in cited event. Preserve legal proposal and sponsor attribution; score only separately evidenced personal statements."
+    "TR-CHILD-DIGITAL-2466-FILED": "Filing/sponsorship of a bill; no separate personal speech in cited event. Preserve legal proposal and sponsor attribution; score only separately evidenced personal statements.",
+    "MY-OVN-20260128-121": "Question identifies policy interests; no explicit stance on a particular proposal established.",
+    "MY-OVN-20260128-128": "Question identifies policy interests; no explicit stance on a particular proposal established.",
+    "MY-OVN-20260225-3": "Question identifies policy interests; no explicit stance on a particular proposal established.",
+    "MY-OVN-20260225-6": "Question identifies policy interests; no explicit stance on a particular proposal established.",
+    "MY-OVN-20260225-14": "Question identifies policy interests; no explicit stance on a particular proposal established.",
+    "MY-OVN-20260225-17": "Question identifies policy interests; no explicit stance on a particular proposal established.",
+    "MY-OVN-20260624-41": "Question identifies policy interests; no explicit stance on a particular proposal established.",
+    "MY-OVN-20260624-59": "Question identifies policy interests; no explicit stance on a particular proposal established.",
+    "MY-OVN-20260702-183": "Question identifies policy interests; no explicit stance on a particular proposal established.",
+    "MY-OVN-20260624-53": "Question includes stated policy interests; retained as a linked oral question, not a separately scored position.",
+    "MY-OVN-20260702-199": "Question includes stated policy interests; retained as a linked oral question, not a separately scored position."
   }
 }
