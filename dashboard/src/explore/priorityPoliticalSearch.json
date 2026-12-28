@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-28",
+  "windowStart": "2024-12-28",
+  "windowEnd": "2026-12-27",
+  "markets": [
+    {
+      "market": "JP",
+      "scope": "Diet children internet law, platform design and age tiers in Japanese",
+      "candidateCount": 8,
+      "newNamedRecords": 2,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "KR",
+      "scope": "Korean game probability protections, youth and National Assembly proposals",
+      "candidateCount": 8,
+      "newNamedRecords": 0,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "SG",
+      "scope": "Singapore MHA and MDDI parliamentary loot boxes, age design",
+      "candidateCount": 8,
+      "newNamedRecords": 0,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "MY",
+      "scope": "Malay Parliament Hansard online gaming, Roblox, age assurance",
+      "candidateCount": 8,
+      "newNamedRecords": 3,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "VN",
+      "scope": "Vietnam ministry game, children and platforms in Vietnamese",
+      "candidateCount": 8,
+      "newNamedRecords": 1,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "PH",
+      "scope": "House/Senate child online games and social platform safeguards",
+      "candidateCount": 8,
+      "newNamedRecords": 0,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "IN",
+      "scope": "PIB/Parliament children online games and social media",
+      "candidateCount": 8,
+      "newNamedRecords": 0,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "BR",
+      "scope": "Portuguese Chamber/Senate game loot boxes and child safety",
+      "candidateCount": 8,
+      "newNamedRecords": 0,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "MX",
+      "scope": "Spanish Senate/Chamber game, AI and children initiatives",
+      "candidateCount": 8,
+      "newNamedRecords": 1,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "EU",
+      "scope": "EP questions, game/paid currencies and age assurance",
+      "candidateCount": 10,
+      "newNamedRecords": 2,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "GB",
+      "scope": "UK written questions and loot-box statement",
+      "candidateCount": 8,
+      "newNamedRecords": 3,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "ID",
+      "scope": "Indonesian DPR gaming children and PP TUNAS",
+      "candidateCount": 8,
+      "newNamedRecords": 1,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "AE",
+      "scope": "Arabic WAM child digital safety and game rating",
+      "candidateCount": 8,
+      "newNamedRecords": 0,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "SA",
+      "scope": "Arabic SPA Shura child digital platforms and games",
+      "candidateCount": 7,
+      "newNamedRecords": 0,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "TH",
+      "scope": "Thai official Parliament news and games, online child safety",
+      "candidateCount": 7,
+      "newNamedRecords": 0,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "NP",
+      "scope": "Nepali government/Radio Nepal child online games and platforms",
+      "candidateCount": 8,
+      "newNamedRecords": 0,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "PK",
+      "scope": "Pakistan NA motions, questions and child online safety",
+      "candidateCount": 8,
+      "newNamedRecords": 1,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "KH",
+      "scope": "Khmer/English official media child online safety and platforms",
+      "candidateCount": 8,
+      "newNamedRecords": 0,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "LA",
+      "scope": "Lao official press, national assembly and online gaming",
+      "candidateCount": 8,
+      "newNamedRecords": 0,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "US",
+      "scope": "US Senate companion chatbot and children measures",
+      "candidateCount": 8,
+      "newNamedRecords": 3,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "CA",
+      "scope": "Canadian Commons committee evidence AI and gaming",
+      "candidateCount": 6,
+      "newNamedRecords": 1,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "AU",
+      "scope": "Australia ministry speeches/eSafety games and AI companions",
+      "candidateCount": 8,
+      "newNamedRecords": 1,
+      "status": "Targeted search completed; no full corpus certification."
+    },
+    {
+      "market": "US-state",
+      "scope": "Six targeted state queries WA CT MO TX IL OH plus MI NY CA DE comparison; not complete 51-state census",
+      "candidateCount": 8,
+      "newNamedRecords": 3,
+      "status": "Targeted search completed; no full corpus certification."
+    }
+  ]
+}

@@ -2088,36 +2088,36 @@
       "note": "Exact official English counterpart to Japanese 12 June meeting, source body matched."
     },
     "https://sil.gobernacion.gob.mx/Librerias/pp_Intervenciones.php?Asunto=5156358": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual original Mexican official SIL document retrieved on Mac, HTTP 200; named speaker, bill or sitting topic matched. Actual legislative portal narrative body; not an official verbatim transcript."
     },
     "https://sil.gobernacion.gob.mx/ModulosSIL/index.php?CveSesion=5155057": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual original Mexican official SIL document retrieved on Mac, HTTP 200; named speaker, bill or sitting topic matched. Actual legislative portal narrative body; not an official verbatim transcript."
     },
     "https://moic.gov.np/category/243/": {
       "state": "access_unconfirmed",
       "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
     },
     "https://sil.gobernacion.gob.mx/Calendario_Sesiones/MxM.php?CveSesion=4958562&Fecha=2025-10-28&Sesion=2&strTipoSesion1=Sesi%EF%BF%BDn+Ordinaria": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual original Mexican official SIL document retrieved on Mac, HTTP 200; named speaker, bill or sitting topic matched. Actual legislative portal narrative body; not an official verbatim transcript."
     },
     "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/01/asun_5004273_20260113_1767898335.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual original Mexican official SIL document retrieved on Mac, HTTP 200; named speaker, bill or sitting topic matched. Full PDF text extracted."
     },
     "https://moic.gov.np/content/8361/8361-directives-for-managing-the-us/": {
       "state": "access_unconfirmed",
       "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
     },
     "https://sil.gobernacion.gob.mx/ModulosSIL/index.php?CveSesion=5080742&Fecha=2026-04-28&Sesion=1&strTipoSesion1=%3Cb%3ESesi%EF%BF%BDn+Ordinaria+de+la+C%EF%BF%BDmara+de+Diputados%3C%2Fb%3E": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual original Mexican official SIL document retrieved on Mac, HTTP 200; named speaker, bill or sitting topic matched. Actual legislative portal narrative body; not an official verbatim transcript."
     },
     "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/06/asun_5099695_20260601_1780421128.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual original Mexican official SIL document retrieved on Mac, HTTP 200; named speaker, bill or sitting topic matched. Full PDF text extracted."
     },
     "https://moic.gov.np/content/13000/notice-from-the-ministry-of-communication-and/": {
       "state": "access_unconfirmed",
@@ -2168,68 +2168,68 @@
       "note": "Direct source link probe 202; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
     },
     "https://na.parliament.gov.np/np/bills/JCC7TZJz": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual Nepal official publisher HTML body retrieved on Mac. Withdrawn Social Media Bill registry entry and original draft link matched."
     },
     "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual original Nepal parliamentary 3-page PDF retrieved on Mac, HTTP 200, with extractable native text and matching document title/session. Cloud access differs."
     },
     "https://na.parliament.gov.np/uploads/attachments/i0mqs2rannkfb69d.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual original Nepal parliamentary 3-page PDF retrieved on Mac, HTTP 200, with extractable native text and matching document title/session. Cloud access differs."
     },
     "https://vanban.chinhphu.vn/?docid=220667&pageid=27160": {
       "state": "access_unconfirmed",
       "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
     },
     "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual original Nepal parliamentary 63-page PDF retrieved on Mac, HTTP 200, with extractable native text and matching document title/session. Cloud access differs."
     },
     "https://na.parliament.gov.np/uploads/attachments/ktdyjoobt1zprjlp.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual original Nepal parliamentary 328-page PDF retrieved on Mac, HTTP 200, with extractable native text and matching document title/session. Cloud access differs."
     },
     "https://na.parliament.gov.np/uploads/attachments/culd6pnypgaarhon.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual original Nepal parliamentary 1-page PDF retrieved on Mac, HTTP 200, with extractable native text and matching document title/session. Cloud access differs."
     },
     "https://na.parliament.gov.np/uploads/attachments/tvxlqngsitqbh4ut.pdf": {
       "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "note": "Mac returned actual PDF header HTTP 200 but exceeded the automated 24MB ceiling. Full bounded manual transfer pending; original indexed text was previously reviewed."
     },
     "https://vanban.chinhphu.vn/?pageid=27160&docid=220815": {
       "state": "access_unconfirmed",
       "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
     },
     "https://na.parliament.gov.np/uploads/attachments/0qbicazidgmddi9n.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual original Nepal parliamentary 33-page PDF retrieved on Mac, HTTP 200, with extractable native text and matching document title/session. Cloud access differs."
     },
     "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:legislation/billhome/r7553": {
       "state": "access_unconfirmed",
       "note": "Direct source link probe 403; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
     },
     "https://na.parliament.gov.np/np/videos/--1755595844": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual Nepal official publisher HTML body retrieved on Mac. Bill consideration sitting and named video labels matched; not video transcript retrieval."
     },
     "https://www.laotradeportal.gov.la/upload/files/Legal_1557474430lo_LA.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual official Lao Trade Portal PDF retrieved on Mac. Original Lao document is image-based; existing reviewed evidence retains separate OCR/source limitations."
     },
     "https://lis.senate.go.th/api/download/2/9419/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%A7%E0%B8%B2%E0%B8%88%E0%B8%B2%20081%20%E0%B8%A7..pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual official Thai Senate 1-page PDF retrieved on Mac, HTTP 200; document type/date and subject matched. Offline Thai OCR recovered readable source text; not proof of full parliamentary coverage."
     },
     "https://www.laotradeportal.gov.la/upload/files/MPT_Decision-143_20012017-LA.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual official Lao Trade Portal PDF retrieved on Mac. Original Lao document is image-based; existing reviewed evidence retains separate OCR/source limitations."
     },
     "https://lis.senate.go.th/api/download/2/7025/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%20026%20%E0%B8%A3.%20%201.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual official Thai Senate 3-page PDF retrieved on Mac, HTTP 200; document type/date and subject matched. Offline Thai OCR recovered readable source text; not proof of full parliamentary coverage."
     },
     "https://sso.agc.gov.sg/Act/POFMA2019": {
       "state": "access_unconfirmed",
@@ -2240,12 +2240,12 @@
       "note": "Direct source link probe 202; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
     },
     "https://lis.senate.go.th/api/download/2/8041/%E0%B8%84%E0%B8%B3%E0%B8%95%E0%B8%AD%E0%B8%9A%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%97%E0%B8%B5%E0%B9%88%20026%20%E0%B8%A3.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual official Thai Senate 9-page PDF retrieved on Mac, HTTP 200; document type/date and subject matched. Offline Thai OCR recovered readable source text; not proof of full parliamentary coverage."
     },
     "https://www.laotradeportal.gov.la/upload/files/MPT_Decision-143_20012017-EN.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual official Lao Trade Portal PDF retrieved on Mac. Official-hosted unofficial English translation, extractable text."
     },
     "https://sso.agc.gov.sg/SL-Supp/S29-2023/Published/20230131?DocDate=20230131": {
       "state": "access_unconfirmed",
@@ -2256,48 +2256,48 @@
       "note": "Direct source link probe 202; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
     },
     "https://lis.senate.go.th/api/download/2/7443/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%A7%E0%B8%B2%E0%B8%88%E0%B8%B2%20020%20%E0%B8%A7%2008%2006%2069%282%29.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual official Thai Senate 1-page PDF retrieved on Mac, HTTP 200; document type/date and subject matched. Offline Thai OCR recovered readable source text; not proof of full parliamentary coverage."
     },
     "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=141000252": {
       "state": "access_unconfirmed",
       "note": "Direct source link probe 403; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
     },
     "https://lis.senate.go.th/api/download/2/9292/%E0%B8%AA%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C%20%28%E0%B8%97%20%E0%B8%A7%E0%B8%B8%E0%B8%92%E0%B8%B4%E0%B8%9E%E0%B8%87%E0%B8%A8%E0%B9%8C%29.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual official Thai Senate 10-page PDF retrieved on Mac, HTTP 200; document type/date and subject matched. Original selected document text or contents extracted."
     },
     "https://www.laotradeportal.gov.la/en-gb/site/display/2644": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "verified_document",
+      "note": "Actual official Trade Portal legal catalog page retrieved; matching title and statute number. Underlying law PDF separately identified."
     },
     "https://lis.senate.go.th/api/download/2/8658/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%20083.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual official Thai Senate 2-page PDF retrieved on Mac, HTTP 200; document type/date and subject matched. Offline Thai OCR recovered readable source text; not proof of full parliamentary coverage."
     },
     "https://lis.senate.go.th/api/download/2/7945/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%20004%20%28%E0%B8%A3.%29.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual official Thai Senate 2-page PDF retrieved on Mac, HTTP 200; document type/date and subject matched. Offline Thai OCR recovered readable source text; not proof of full parliamentary coverage."
     },
     "https://www.laotradeportal.gov.la/en-gb/site/display/1716": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe network_error; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "verified_document",
+      "note": "Actual official Trade Portal legal catalog page retrieved; matching title and statute number. Underlying law PDF separately identified."
     },
     "https://lis.senate.go.th/api/download/2/9290/TH-AI%20Passport%20(%E0%B8%97%20%E0%B8%99%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%99%E0%B8%B2).pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual official Thai Senate 12-page PDF retrieved on Mac, HTTP 200; document type/date and subject matched. Original selected document text or contents extracted."
     },
     "https://lis.senate.go.th/api/download/2/2863/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%B4%E0%B8%88%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual official Thai Senate 3-page PDF retrieved on Mac, HTTP 200; document type/date and subject matched. Original selected document text or contents extracted."
     },
     "https://congbao.chinhphu.vn/van-ban/luat-so-134-2025-qh15-468694.htm": {
       "state": "access_unconfirmed",
       "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
     },
     "https://lis.senate.go.th/api/download/2/4646/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%20121%20%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%86%E0%B8%A9%E0%B8%93%E0%B8%B2%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%99%E0%B8%B1%E0%B8%99%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C%20%28%E0%B8%97%20%E0%B8%AA%E0%B8%B4%E0%B8%97%E0%B8%98%E0%B8%B4%E0%B8%81%E0%B8%A3%29%2023%2007%2068.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Direct source link probe 503; inaccessible, restricted, incomplete or generic body in this environment. Alternative public evidence may exist."
+      "state": "retrieved",
+      "note": "Actual official Thai Senate 1-page PDF retrieved on Mac, HTTP 200; document type/date and subject matched. Offline Thai OCR recovered readable source text; not proof of full parliamentary coverage."
     },
     "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-142-2026-nd-cp-469480.htm": {
       "state": "access_unconfirmed",
@@ -2856,12 +2856,12 @@
       "note": "Original Senate PDF body retrieved and relevant question or actual response pages extracted or OCR reviewed."
     },
     "https://na.parliament.gov.np/uploads/attachments/zvkyxhmpjs9e6dci.pdf#page=1": {
-      "state": "access_unconfirmed",
-      "note": "Original official National Assembly PDF text retrieved via indexed publisher document; direct transfer still HTTP 503. Actual named intervention reviewed."
+      "state": "retrieved",
+      "note": "Actual original 54-page Nepal National Assembly transcript retrieved on Mac, HTTP 200; January 23, 2026 sitting header and Bhusal contribution located in extracted text. Cloud access differs."
     },
     "https://na.parliament.gov.np/uploads/attachments/gurvd6r69cdxe6pq.pdf#page=1": {
       "state": "access_unconfirmed",
-      "note": "Actual indexed original official amendment compilation, 35 named proposers, 155 proposals; direct transfer unavailable. No exact filing date."
+      "note": "Mac returned actual PDF header HTTP 200 but exceeded the automated 24MB ceiling. Full bounded manual transfer pending; original indexed text was previously reviewed."
     },
     "https://taepras.github.io/mptracker/meeting/2026-11-25/": {
       "state": "mirror_verified",
@@ -2998,6 +2998,198 @@
     "https://senate.gov.pk/uploads/documents/debates/1761801304_312.pdf": {
       "state": "context",
       "note": "Wrong printed date for indexed sitting: index 2025-02-25, actual header 1992-02-25. Do not use as dated evidence for the indexed day."
+    },
+    "https://na.parliament.gov.np/uploads/attachments/ejiwys9ahbr9cmcl.pdf": {
+      "state": "retrieved",
+      "note": "Actual official National Assembly question-and-answer compilation (14 pages) retrieved from the question management publication index. Native text extracted; full semantic/OCR review remains pending."
+    },
+    "https://na.parliament.gov.np/uploads/attachments/ahr4uo4wbin6swan.pdf": {
+      "state": "retrieved",
+      "note": "Actual official National Assembly question-and-answer compilation (56 pages) retrieved from the question management publication index. Native text extracted; full semantic/OCR review remains pending."
+    },
+    "https://na.parliament.gov.np/uploads/attachments/ggipwhzfsbsh3h4t.pdf": {
+      "state": "retrieved",
+      "note": "Actual official National Assembly question-and-answer compilation (57 pages) retrieved from the question management publication index. Native text extracted; full semantic/OCR review remains pending."
+    },
+    "https://na.parliament.gov.np/uploads/attachments/amvx5kavccul2ozg.pdf": {
+      "state": "retrieved",
+      "note": "Actual official National Assembly question-and-answer compilation (15 pages) retrieved from the question management publication index. Native text extracted; full semantic/OCR review remains pending."
+    },
+    "https://na.parliament.gov.np/np/department/Questions%20Management%20Section%28NA%29/publications": {
+      "state": "retrieved",
+      "note": "Actual official question publication index retrieved; four listed PDF volumes transferred and text extracted. Sessions 17 to 19 are in-window; session 16 predates the two-year window."
+    },
+    "https://na.parliament.gov.np/np/verbatims": {
+      "state": "retrieved",
+      "note": "Actual upper-chamber public verbatim listing retrieved, 20 dated session 21 reports on first page. Further pagination temporarily timed out; complete coverage not established."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122115385X00820260708_094&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Matching official NDL original speech record retrieved via API, July 8, 2026; speaker, speech ID and full text confirmed."
+    },
+    "https://kokkai.ndl.go.jp/simple/txt/122115385X00820260708/94": {
+      "state": "exact_locator",
+      "note": "Exact publisher contribution locator; original official text independently retrieved via matching API."
+    },
+    "https://kokkai.ndl.go.jp/simple/txt/122115385X00820260708/90": {
+      "state": "exact_locator",
+      "note": "Exact publisher contribution locator; original official text independently retrieved via matching API."
+    },
+    "https://kokkai.ndl.go.jp/simple/txt/122115385X00820260708/92": {
+      "state": "exact_locator",
+      "note": "Exact publisher contribution locator; original official text independently retrieved via matching API."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122115385X00820260708_090&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Matching official NDL original speech record retrieved via API, July 8, 2026; speaker, speech ID and full text confirmed."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122115385X00820260708_092&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Matching official NDL original speech record retrieved via API, July 8, 2026; speaker, speech ID and full text confirmed."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122115385X00820260708_095&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Matching official NDL original speech record retrieved via API, July 8, 2026; speaker, speech ID and full text confirmed."
+    },
+    "https://kokkai.ndl.go.jp/simple/txt/122115385X00820260708/95": {
+      "state": "exact_locator",
+      "note": "Exact publisher contribution locator; original official text independently retrieved via matching API."
+    },
+    "https://kokkai.ndl.go.jp/simple/txt/122115385X00820260708/91": {
+      "state": "exact_locator",
+      "note": "Exact publisher contribution locator; original official text independently retrieved via matching API."
+    },
+    "https://kokkai.ndl.go.jp/simple/txt/122115385X00820260708/93": {
+      "state": "exact_locator",
+      "note": "Exact publisher contribution locator; original official text independently retrieved via matching API."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122115385X00820260708_091&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Matching official NDL original speech record retrieved via API, July 8, 2026; speaker, speech ID and full text confirmed."
+    },
+    "https://kokkai.ndl.go.jp/api/speech?speechID=122115385X00820260708_093&recordPacking=json": {
+      "state": "retrieved",
+      "note": "Matching official NDL original speech record retrieved via API, July 8, 2026; speaker, speech ID and full text confirmed."
+    },
+    "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-03": {
+      "state": "verified_document",
+      "note": "Source body reviewed in fresh targeted search; direct scripted accessibility varies. Actual official draft Hansard, November 3 sitting, 2:50pm."
+    },
+    "https://bvhttdl.gov.vn/sua-doi-bo-sung-mot-so-dieu-cua-nghi-dinh-so-1472024nd-cp-xay-dung-mot-khuon-kho-phap-ly-so-hien-dai-minh-bach-on-dinh.htm": {
+      "state": "verified_document",
+      "note": "Source body reviewed in fresh targeted search; direct scripted accessibility varies. Historical independent source review · actual publisher document."
+    },
+    "https://www.pan.senado.gob.mx/2026/03/presenta-michel-gonzalez-paquete-de-10-iniciativas-en-materia-de-inteligencia-artificial-y-proteccion-a-mujeres-y-ninas/": {
+      "state": "verified_document",
+      "note": "Source body reviewed in fresh targeted search; direct scripted accessibility varies. Actual senator parliamentary-group release about floor intervention; not full transcript."
+    },
+    "https://www.curtis.senate.gov/newsroom/press-releases/curtis-schiff-introduce-bipartisan-legislation-to-protect-children-from-ai-chatbot-risks-2/": {
+      "state": "verified_document",
+      "note": "Source body reviewed in fresh targeted search; direct scripted accessibility varies. Historical independent source review · actual publisher document."
+    },
+    "https://www.kim.senate.gov/press_release/senators-kim-and-husted-introduce-bipartisan-bill-to-protect-children-from-ai-companion-chatbots/": {
+      "state": "verified_document",
+      "note": "Source body reviewed in fresh targeted search; direct scripted accessibility varies. Historical independent source review · actual publisher document."
+    },
+    "https://senatedems.ct.gov/senator-maroney-leads-passage-of-bill-to-protect-residents-from-ai-harms-boost-workforce-readiness": {
+      "state": "verified_document",
+      "note": "Source body reviewed in fresh targeted search; direct scripted accessibility varies. Historical independent source review · actual publisher document."
+    },
+    "https://lawfilesext.leg.wa.gov/biennium/2027-28/Htm/Bills/Senate%20Bills/5004.htm": {
+      "state": "verified_document",
+      "note": "Source body reviewed in fresh targeted search; direct scripted accessibility varies. Historical independent source review · actual publisher document."
+    },
+    "https://app.leg.wa.gov/billsummary/?BillNumber=5004&Initiative=false&Year=2027": {
+      "state": "retrieved",
+      "note": "Actual primary legislative text or official status record reviewed. Actual official four-page prefiled bill direct200 and legislature status confirms prefile only."
+    },
+    "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?billid=27964&year=2026": {
+      "state": "retrieved",
+      "note": "Actual primary legislative text or official status record reviewed. Actual official introduced bill PDF direct200, legislative bill summary and action records show referral; official major dates confirms May 15 session end. Text overrides imprecise summary on minor access scope."
+    },
+    "https://www.senate.mo.gov/BillTracking/Actions/DailyActions?selectedId=20260205&session=R&year=2026": {
+      "state": "verified_document",
+      "note": "Source body reviewed in fresh targeted search; direct scripted accessibility varies. Historical independent source review · actual publisher document."
+    },
+    "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/hl6148": {
+      "state": "verified_document",
+      "note": "Source body reviewed in fresh targeted search; direct scripted accessibility varies. Historical independent review · actual official source body retrieved through web reader."
+    },
+    "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52241/": {
+      "state": "verified_document",
+      "note": "Source body reviewed in fresh targeted search; direct scripted accessibility varies. Historical independent review · actual official source body retrieved through web reader."
+    },
+    "https://moitt.gov.pk/NewsDetail/ODFlYjIwMWEtYzg2NC00YmJmLWI4MWMtOGY0MTFkYTI2Yjlm": {
+      "state": "verified_document",
+      "note": "Source body reviewed in fresh targeted search; direct scripted accessibility varies. Historical independent review · actual official source body retrieved through web reader."
+    },
+    "https://emedia.dpr.go.id/news/2026/12/04/penyusunan-ruu-pa-dan-sppa-perlu-atur-perlindungan-anak-di-platform-digital": {
+      "state": "verified_document",
+      "note": "Source body reviewed in fresh targeted search; direct scripted accessibility varies. Actual official Parliament media report published December4, concerning December3 working-group meeting; not full transcript."
+    },
+    "https://www.esafety.gov.au/newsroom/media-releases/gaming-giants-urged-to-level-up-child-safety-measures": {
+      "state": "verified_document",
+      "note": "Source body reviewed in fresh targeted search; direct scripted accessibility varies. Historical independent review · actual official source body retrieved through web reader."
+    },
+    "https://www.ourcommons.ca/content/Committee/451/CHPC/GovResponse/RP13856979/451_CHPC_Rpt2_GR_PDF/451_CHPC_Rpt2_GR-e.pdf": {
+      "state": "verified_document",
+      "note": "Source body reviewed in fresh targeted search; direct scripted accessibility varies. Actual 13-page signed official committee response PDF; presentation date January26 confirmed by committee report register. No individual-legislator question link inferred.."
+    },
+    "https://www.ourcommons.ca/committees/en/CHPC/Work?parl=45&session=1&show=reports": {
+      "state": "verified_document",
+      "note": "Source body reviewed in fresh targeted search; direct scripted accessibility varies. Actual 13-page signed official committee response PDF; presentation date January26 confirmed by committee report register. No individual-legislator question link inferred.."
+    },
+    "https://www.govinfo.gov/content/pkg/BILLS-119s4855is/pdf/BILLS-119s4855is.pdf": {
+      "state": "retrieved",
+      "note": "Actual primary legislative text or official status record reviewed. Actual official numbered 42-page bill PDF and BILLSTATUS XML both direct200."
+    },
+    "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4855.xml": {
+      "state": "retrieved",
+      "note": "Actual primary legislative text or official status record reviewed. Actual official numbered 42-page bill PDF and BILLSTATUS XML both direct200."
+    },
+    "https://www.govinfo.gov/app/details/BILLS-119s4855is": {
+      "state": "retrieved",
+      "note": "Actual primary legislative text or official status record reviewed. Actual official numbered 42-page bill PDF and BILLSTATUS XML both direct200."
+    },
+    "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF": {
+      "state": "retrieved",
+      "note": "Actual primary legislative text or official status record reviewed. Actual 74-page enacted Public Act direct200, approval date on final page, bill history direct200."
+    },
+    "https://www.cga.ct.gov/asp/CGABillStatus/cgabillstatus.asp?bill_num=SB00005&selBillType=Bill&which_year=2026": {
+      "state": "retrieved",
+      "note": "Actual primary legislative text or official status record reviewed. Actual 74-page enacted Public Act direct200, approval date on final page, bill history direct200."
+    },
+    "https://lawfilesext.leg.wa.gov/biennium/2027-28/Pdf/Bills/Senate%20Bills/5004.pdf": {
+      "state": "retrieved",
+      "note": "Actual primary legislative text or official status record reviewed. Actual official four-page prefiled bill direct200 and legislature status confirms prefile only."
+    },
+    "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1455.pdf": {
+      "state": "retrieved",
+      "note": "Actual primary legislative text or official status record reviewed. Actual official introduced bill PDF direct200, legislative bill summary and action records show referral; official major dates confirms May 15 session end. Text overrides imprecise summary on minor access scope."
+    },
+    "https://www.senate.mo.gov/BillTracking/MajorDates": {
+      "state": "retrieved",
+      "note": "Actual primary legislative text or official status record reviewed. Actual official introduced bill PDF direct200, legislative bill summary and action records show referral; official major dates confirms May 15 session end. Text overrides imprecise summary on minor access scope."
+    },
+    "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-000256/E-10-2026-000256_en.pdf": {
+      "state": "retrieved",
+      "note": "Original official European Parliament PDF body retrieved and exact question or answer identity reviewed."
+    },
+    "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2026-000256-ASW/E-10-2026-000256-ASW_en.pdf": {
+      "state": "retrieved",
+      "note": "Original official European Parliament PDF body retrieved and exact question or answer identity reviewed."
+    },
+    "https://lis.senate.go.th/api/download/2/8041/%E0%B8%84%E0%B8%B3%E0%B8%95%E0%B8%AD%E0%B8%9A%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%97%E0%B8%B5%E0%B9%88%20026%20%E0%B8%A3.pdf#page=4": {
+      "state": "retrieved",
+      "note": "Original Gazette ministerial written reply retrieved; page-level Thai OCR reviewed, including legal framework and aggregate URL performance data."
+    },
+    "https://lis.senate.go.th/api/download/2/8041/%E0%B8%84%E0%B8%B3%E0%B8%95%E0%B8%AD%E0%B8%9A%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%97%E0%B8%B5%E0%B9%88%20026%20%E0%B8%A3.pdf#page=7": {
+      "state": "retrieved",
+      "note": "Original Gazette ministerial written reply retrieved; page-level Thai OCR reviewed, including legal framework and aggregate URL performance data."
+    },
+    "https://lis.senate.go.th/api/download/2/8041/%E0%B8%84%E0%B8%B3%E0%B8%95%E0%B8%AD%E0%B8%9A%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%97%E0%B8%B5%E0%B9%88%20026%20%E0%B8%A3.pdf#page=9": {
+      "state": "retrieved",
+      "note": "Original Gazette ministerial written reply retrieved; page-level Thai OCR reviewed, including legal framework and aggregate URL performance data."
     }
   },
   "limitations": "Exact primary document bodies, indexed original evidence, mirrors, candidate locators and access restrictions are reported separately. This focused audit does not establish complete global URL or parliamentary certification.",

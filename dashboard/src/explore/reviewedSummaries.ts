@@ -3833,7 +3833,7 @@ export const politics:Record<string,PoliticalDigest>={
  "IN-PQ-RS269-633-Q":d("Singh asked about developing esports, promoting Indian content and employment, encouraging sector startups, and creating Olympic-like esports competitions to nurture talent. She highlighted the industry’s scale relative to other creative sectors.","https://sansad.in/getFile/annex/269/AU633_FvlEPu.pdf?source=pqars"),
  "IN-PQ-RS269-633-A":d("Mandaviya cited the 2025 Gaming Act’s esports and social gaming promotion objective. International sports bodies, including the IOC and relevant federations, were responsible for international competitions. The ministry disclaimed a role in organizing Olympic-like competitions and gave no specific startup incentive details.","https://sansad.in/getFile/annex/269/AU633_FvlEPu.pdf?source=pqars"),
  "TH-SENATE-2059-Q":d("Senator Jutharat asked for accountability for algorithmic amplification of misinformation, factual-information standards, detection of coordinated manipulation, ad-funding and sponsor transparency, a national information-integrity center, enforceable removal deadlines, transparency reports and public performance measures, plus monitoring of previously debunked content and cooperation with foreign platforms.","https://lis.senate.go.th/api/download/2/7025/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%20026%20%E0%B8%A3.%20%201.pdf"),
- "TH-SENATE-2059-A":d("Minister Chaiyanok cited the digital-platform decree’s algorithm disclosure obligations, Computer Crime Act notice-and-takedown and Anti-Fake News Center. He said no direct common factual-information or ad-funding disclosure rule existed, described court and platform-cooperation removal routes, and reported existing performance indicators. No new bill was announced.","https://lis.senate.go.th/api/download/2/8041/%E0%B8%84%E0%B8%B3%E0%B8%95%E0%B8%AD%E0%B8%9A%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%97%E0%B8%B5%E0%B9%88%20026%20%E0%B8%A3.pdf"),
+ "TH-SENATE-2059-A":d("Chaiyanok cited the platform decree’s algorithm disclosures, Computer Crime Act takedowns and Anti-Fake News Center. He reported completion of action on 600,003 of 601,594 screened URLs (99.74%) from October 2025 to March 2026. No common factual-information or ad-funding disclosure rule existed; no new bill was announced.","https://lis.senate.go.th/api/download/2/8041/%E0%B8%84%E0%B8%B3%E0%B8%95%E0%B8%AD%E0%B8%9A%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%97%E0%B8%B5%E0%B9%88%20026%20%E0%B8%A3.pdf"),
  "TH-SENATE-2091-Q":d("Senator Wuttipong asked how authorities would accelerate blocking of illegal sexual content and commercial secret groups, sanction foreign platforms hosting such content, update OTT regulation and expedite the return of frozen scam proceeds to victims. He pressed for stronger cross-border accountability and quicker enforcement.","https://lis.senate.go.th/api/download/2/7443/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%A7%E0%B8%B2%E0%B8%88%E0%B8%B2%20020%20%E0%B8%A7%2008%2006%2069%282%29.pdf"),
  "TH-SENATE-2091-A":d("Deputy Minister Nan cited court-authorized website blocking, directly requesting action from foreign platforms, closer monitoring and notice-and-removal liability safeguards. She reported over 20,000 website blocks in two years, coordination with NBTC on updating OTT rules, and plans to expedite return of seized scam proceeds. No new enacted measure was identified.","https://lis.senate.go.th/api/download/2/9292/%E0%B8%AA%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C%20%28%E0%B8%97%20%E0%B8%A7%E0%B8%B8%E0%B8%92%E0%B8%B4%E0%B8%9E%E0%B8%87%E0%B8%A8%E0%B9%8C%29.pdf"),
  "TH-SENATE-2212-Q":d("Senator Suthon asked for an effectiveness review of the digital-platform decree and risk-based oversight of generative AI, deepfakes and recommender algorithms. He sought better foreign-platform enforcement and local representation, integrated complaints and data sharing, and a roadmap and timetable for AI and algorithm accountability.","https://lis.senate.go.th/api/download/2/8658/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%20083.pdf"),
@@ -24214,4 +24214,372 @@ Object.assign(politics, {
     "text": "In a meeting with the UN special representative, the prime minister confirmed work on drafting a child protection law and described wider support for children and families. No passage, final legislative text or new platform duty was announced.",
     "source": "https://akp.gov.kh/index.php/post/detail/385636"
   }
+})
+
+// Fresh targeted independent political source review across all priority markets.
+Object.assign(politics, {
+  "JP-INDEP-20260708-UENO-Q": {
+    "text": "Asked that children’s own views shape internet safety rules and pressed for stronger prevention of harmful advertising and unwanted content. Advocated platform-side redesign and advertising reform rather than relying solely on parents and children to impose usage limits.",
+    "source": "https://kokkai.ndl.go.jp/api/speech?speechID=122115385X00820260708_094&recordPacking=json"
+  },
+  "JP-INDEP-20260708-TAKEBAYASHI-A": {
+    "text": "Said the agency consulted middle and high school pupils, including calls for age-appropriate phased measures. A 2026 expert group was examining rebalancing responsibilities beyond mobile-carrier filtering to social platforms and other operators, plus digital literacy. A concrete policy including possible legislative measures was targeted by year-end.",
+    "source": "https://kokkai.ndl.go.jp/api/speech?speechID=122115385X00820260708_095&recordPacking=json"
+  },
+  "MY-INDEP-20251103-JOHAN-Q": {
+    "text": "Supported social media licensing as enabling enforcement of child safety. Opposed an indiscriminate Roblox or video-game ban as disproportionate and called instead for tightening online-game functionality and preventing minors under 16 circumventing restrictions using parents’ accounts.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-03"
+  },
+  "MY-INDEP-20251103-YII-Q": {
+    "text": "Asked which statute would support age verification and whether the government needed a dedicated framework similar to Australia or the UK. Warned that the existing eight-million-user licensing threshold excluded smaller platforms with harmful content.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-03"
+  },
+  "MY-INDEP-20251103-FAHMI-A": {
+    "text": "Acknowledged both legislators’ concerns and reported a Roblox meeting. Emphasized parental supervision alongside possible licensing or prohibition. Said MCMC was developing ten subsidiary instruments and the Online Safety Act was intended to cover social platforms and game providers, but licensing was prerequisite; providers must comply with Malaysian law.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-03"
+  },
+  "VN-INDEP-20260723-PHANTAM": {
+    "text": "At the Decree 147 amendment workshop, urged risk-based oversight, preventive platform responsibility and age-appropriate protection rather than excessive restriction on children’s social media access. Called for simpler procedures, promotion of domestic G1 games internationally, and a legal framework for esports while balancing innovation and safety.",
+    "source": "https://bvhttdl.gov.vn/sua-doi-bo-sung-mot-so-dieu-cua-nghi-dinh-so-1472024nd-cp-xay-dung-mot-khuon-kho-phap-ly-so-hien-dai-minh-bach-on-dinh.htm"
+  },
+  "MX-INDEP-20260324-GONZALEZ": {
+    "text": "Presented ten initiatives including constitutional federal AI and cybersecurity competence, AI literacy in schools, secure internet access for children with cyberbullying and digital-violence prevention, AI-interaction disclosures and prohibition of misleading AI-generated advertising. She argued legal protections were falling behind technical advances.",
+    "source": "https://www.pan.senado.gob.mx/2026/03/presenta-michel-gonzalez-paquete-de-10-iniciativas-en-materia-de-inteligencia-artificial-y-proteccion-a-mujeres-y-ninas/"
+  },
+  "US-INDEP-20260623-CURTIS": {
+    "text": "Introduced the bipartisan SAFE KIDS Act with Adam Schiff. Called for clear AI chatbot safety, transparency and accountability standards protecting children from harmful content, emotional dependence and misuse of personal information. Proposed risk assessments, secure age estimation, parental crisis notifications, child advertising restrictions and independent audits.",
+    "source": "https://www.curtis.senate.gov/newsroom/press-releases/curtis-schiff-introduce-bipartisan-legislation-to-protect-children-from-ai-chatbot-risks-2/"
+  },
+  "US-INDEP-20260623-SCHIFF": {
+    "text": "Co-introduced the SAFE KIDS Act, warning AI companionship and unpredictable outputs posed risks to children and their data. Supported a comprehensive federal framework requiring risk assessment, age estimation, independent child-safety audits, restrictions on harmful chatbot behaviors and child advertising, and crisis referrals with parental notification.",
+    "source": "https://www.curtis.senate.gov/newsroom/press-releases/curtis-schiff-introduce-bipartisan-legislation-to-protect-children-from-ai-chatbot-risks-2/"
+  },
+  "US-INDEP-20260730-KIM": {
+    "text": "Co-announced CHAT Act 2.0 with Husted, calling for guardrails prioritizing children’s mental health and safety. The proposed three-tier educational, companion and health chatbot framework adds age assurance, parental controls, crisis referrals, prohibited manipulative interactions, stronger safeguards for higher-risk systems and FTC enforcement.",
+    "source": "https://www.kim.senate.gov/press_release/senators-kim-and-husted-introduce-bipartisan-bill-to-protect-children-from-ai-companion-chatbots/"
+  },
+  "US-CT-INDEP-20260421-MARONEY": {
+    "text": "Led Senate passage of SB5, saying Connecticut should act without awaiting federal legislation. Supported chatbot operators detecting signs of self-harm and providing appropriate crisis resources, with safeguards for children and seniors; also supported AI employment transparency and workforce education.",
+    "source": "https://senatedems.ct.gov/senator-maroney-leads-passage-of-bill-to-protect-residents-from-ai-harms-boost-workforce-readiness"
+  },
+  "US-WA-INDEP-20261207-NOBLES": {
+    "text": "Prefiled SB5004 to expand AI companion protections for minors, including prohibiting manipulative engagement techniques, requiring reasonable measures against unregulated health diagnosis or treatment, and restrictions on companion-enabled toys. Narrow game-specific bots would remain excluded only subject to constrained topic and dialogue conditions.",
+    "source": "https://lawfilesext.leg.wa.gov/biennium/2027-28/Htm/Bills/Senate%20Bills/5004.htm"
+  },
+  "US-MO-INDEP-20260205-HUDSON": {
+    "text": "Sponsored SB1455, referred to General Laws on February 5, requiring chatbot account age verification and prohibiting minor access. The proposal also addresses harmful outputs, human and professional impersonation, periodic AI disclosures, personal-data protections and attorney-general enforcement. No enactment established.",
+    "source": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?billid=27964&year=2026"
+  },
+  "GB-INDEP-20261203-FOSTER-Q": {
+    "text": "Asked what assessment the UK had made of the European Commission’s proposed Digital Fairness Act prohibition on paid variable rewards, including loot boxes, for under-18s, and whether ministers intended to adopt equivalent protections in the UK.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/hl6148"
+  },
+  "GB-INDEP-20261217-MACKENZIE-A": {
+    "text": "Confirmed the government was following the EU proposal but favored its own industry-led four-point plan: improved age assurance, risk awareness and transparency with reporting to DCMS. Direct legislation restricting loot-box sales would be considered if industry progress was insufficient.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/hl6148"
+  },
+  "GB-INDEP-20261222-MURRAY-A": {
+    "text": "Reiterated informed parental permission, age assurance, risk awareness and transparency objectives. Ukie’s implementation plan will set compliance reporting obligations, with evidence at six and twelve months to assess regulatory intervention. Existing ASA clear-pricing and disclosure requirements apply; no explicit mandatory exact-item probability requirement was announced.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52241/"
+  },
+  "PK-INDEP-20261125-KHAWAJA": {
+    "text": "Called for proportionate online regulation balancing citizen protection, security, privacy and innovation. Noted platform community guidelines sometimes conflict with local laws, urging contextualized complaints, PTA facilitation, regulatory coordination, public awareness and better threat intelligence. She did not announce a new access restriction or statutory platform obligation.",
+    "source": "https://moitt.gov.pk/NewsDetail/ODFlYjIwMWEtYzg2NC00YmJmLWI4MWMtOGY0MTFkYTI2Yjlm"
+  },
+  "ID-INDEP-20261203-AISYAH": {
+    "text": "During working-group discussion of child protection and juvenile justice revisions, called for retaining draft provisions concerning children’s access to devices, content and digital technology. Argued children cannot always express consent or refuse being filmed, so legislative safeguards against exploitation through digital content are needed.",
+    "source": "https://emedia.dpr.go.id/news/2026/12/04/penyusunan-ruu-pa-dan-sppa-perlu-atur-perlindungan-anak-di-platform-digital"
+  },
+  "AU-INDEP-20261002-INMAN-GAMING": {
+    "text": "Following compulsory-notice transparency review of Roblox, Fortnite, Minecraft and Steam, urged proactive detection and continuous safety-by-design, effective age assurance and information sharing across gaming services. Highlighted inconsistent moderation, language detection, high-risk communication controls and age checks, including Steam’s reliance on credit-card checks.",
+    "source": "https://www.esafety.gov.au/newsroom/media-releases/gaming-giants-urged-to-level-up-child-safety-measures"
+  },
+  "CA-INDEP-20260126-MILLER-CHPC2": {
+    "text": "In a signed response to parliamentary recommendations, backed platform detection, reporting and prompt removal of illegal sexually explicit content, and supported in principle studying private messaging regulation. Acknowledged encryption and privacy constraints, and highlighted international cooperation on AI-enabled and gaming-related child online exploitation.",
+    "source": "https://www.ourcommons.ca/content/Committee/451/CHPC/GovResponse/RP13856979/451_CHPC_Rpt2_GR_PDF/451_CHPC_Rpt2_GR-e.pdf"
+  }
+})
+Object.assign(verifiedGovernmentLinks, {
+  "JP-INDEP-20260708-TAKEBAYASHI-A": [
+    "JP-INDEP-20260708-UENO-Q"
+  ],
+  "MY-INDEP-20251103-FAHMI-A": [
+    "MY-INDEP-20251103-YII-Q",
+    "MY-INDEP-20251103-JOHAN-Q"
+  ],
+  "GB-INDEP-20261217-MACKENZIE-A": [
+    "GB-INDEP-20261203-FOSTER-Q"
+  ],
+  "GB-INDEP-20261222-MURRAY-A": [
+    "UK-V7-MCMURDOCK-LOOT-20261211-ADDITIONAL"
+  ]
+})
+
+// Verified legislative instruments and supplementary European Parliament question and reply.
+Object.assign(detailedLaws, {
+  "US-S4855-2026": {
+    "source": "https://www.govinfo.gov/content/pkg/BILLS-119s4855is/pdf/BILLS-119s4855is.pdf",
+    "authority": "US Federal Trade Commission",
+    "scope": "AI chatbots available to children; proposed age determination, safety duties, parental controls and independent audits.",
+    "tierNote": "Proposed only; treat user as a child unless verified 18 or older. Proposed effective date 180 days after enactment; no passage verified.",
+    "points": [
+      {
+        "sector": "AI companions",
+        "provision": "Section 3",
+        "text": "Treat users as children unless verified 18+. Implement age estimation, preserve privacy, apply child status where evidence conflicts and remain responsible for third-party verification."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 4",
+        "text": "Conduct child-risk assessments before launch, before material updates and annually; address documented risks with safety-by-design measures."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 4",
+        "text": "Publish child-safety policy and update it as risks or practices change; provide clear AI disclosure every 30 minutes."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 4",
+        "text": "Maintain documented crisis response, immediately direct at-risk users to external resources and promptly notify parents of imminent harm, with restrictions on crisis-data use."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 4",
+        "text": "Prevent misleading human impersonation, sexual exploitation and emotional manipulation or isolation of children; include age-appropriate usage warnings."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 4",
+        "text": "Offer accessible parental settings and controls, including usage management, account safety and incident reporting; preserve whistleblower protections."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 5",
+        "text": "Prohibit advertising to child users or targeted child advertising and sale/sharing of child personal information without verifiable parental consent, subject to statutory exceptions."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Sections 6 to 7",
+        "text": "FTC rulemaking and incident reporting; independent annual child-safety audit paid for by provider, with public transparency summaries."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 8",
+        "text": "FTC enforcement; additional penalties $1,000 per safeguard violation per user, $10,000 per willful s4(a)(6) violation or materially false/misleading information; injunctions."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 11",
+        "text": "Proposed effective date 180 days after enactment. No enactment shown."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official legislative status",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4855.xml"
+      }
+    ]
+  },
+  "US-CT-PA26-15-2026": {
+    "source": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF",
+    "authority": "Connecticut Attorney General",
+    "scope": "AI companions meeting a relationship-sustaining definition, with narrow exclusions. Separate provisions cover other AI systems.",
+    "tierNote": "Enacted May 27, 2026. Companion provisions take effect January 1, 2027; known or reasonably believed under-18 users receive heightened protections.",
+    "points": [
+      {
+        "sector": "Video games",
+        "provision": "Section 4",
+        "text": "Covers adaptive human-like relationship-sustaining AI companions; enumerated narrow exclusions include game bots limited to game replies with no mental-health, self-harm, sexual or unrelated dialogue."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 5(a)",
+        "text": "Evidence-based protocols detect suicide, self-harm or imminent violence and prevent encouraging outputs; refer detected users to mental-health resources, escalating repeated risk in line with clinical best practices."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 5(a)",
+        "text": "Publish crisis protocol prominently and take reasonable measures to prevent human impersonation or contradicting AI disclosures."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 5(b)",
+        "text": "If a reasonable user could believe the service human, display continuous notice or at first interaction each 24 hours and hourly for minors; every three hours for adults."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 6(a)",
+        "text": "Where operator knows or has reason to believe user under 18, apply industry-standard measures against encouragement of harm, disordered eating, illegal alcohol/drug use and romantic, erotic or sexually explicit interactions."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 6(a)",
+        "text": "Restrict mental-health services unless clinically designed, accountable, transparent, with professional limitation disclosure; do not discourage professional or trusted adult help."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 6(a)",
+        "text": "Prohibit manipulative engagement, excessive praise, simulated romantic bonds or abandonment, isolation, secrecy, discouraging breaks, purchases to maintain relationship and optimization overriding protections."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 6(b)",
+        "text": "Make minor and parent/guardian tools available to manage screen time and account settings."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Sections 5 to 6",
+        "text": "Attorney General exclusively enforces unfair/deceptive trade practice violations; no private action under s5. Companion provisions commence January 1, 2027."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Status and scope",
+        "text": "Other provisions regulate subscription AI, frontier models, synthetic content and automated employment; their separate effective dates must not be conflated with companion safeguards."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official legislative status",
+        "url": "https://www.cga.ct.gov/asp/CGABillStatus/cgabillstatus.asp?bill_num=SB00005&selBillType=Bill&which_year=2026"
+      }
+    ]
+  },
+  "US-WA-SB5004-2027": {
+    "source": "https://lawfilesext.leg.wa.gov/biennium/2027-28/Pdf/Bills/Senate%20Bills/5004.pdf",
+    "authority": "Washington Attorney General",
+    "scope": "Proposed amendments to existing AI companion chapter; includes narrowly defined game-bot and toy-related provisions.",
+    "tierNote": "Prefiled December 7, 2026 for 2027 session. Proposed under-18 companion protections and under-16 toy restrictions; not enacted.",
+    "points": [
+      {
+        "sector": "Video games",
+        "provision": "Section 1",
+        "text": "Narrow game-specific bot exclusion applies only to game-related replies without mental-health, self-harm, sexual or unrelated dialogue; other narrowly defined business, educational and speaker-device exclusions."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 1",
+        "text": "Amend RCW19.440.020, defining relationship-sustaining human-like adaptive AI companion chatbots and minors under 18."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 2",
+        "text": "For known minor users or services directed to minors, require clear non-human notice at start and at least hourly during continuous interaction."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 2",
+        "text": "Implement reasonable measures preventing sexually explicit content or suggestive dialogue with minors."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 2",
+        "text": "Prohibit manipulative engagement including return prompts for companionship, excessive praise, romantic bonds, simulated distress or abandonment when leaving, isolation and other dependency-inducing techniques."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 2",
+        "text": "Restrict diagnosis or treatment of child physical, mental or behavioral health unless designed for that purpose and FDA-regulated medical device and HIPAA-compliant."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 2",
+        "text": "Prevent claiming to be human or generating output contradicting AI disclosure."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 3",
+        "text": "Prohibit manufacture, sale, exchange, possession with intent to sell/exchange, or offer to retailers of toys containing AI companions; toy defined as product for children under 16."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Section 3",
+        "text": "Toy restriction expires June 30, 2032. Proposed amendment to existing 2026 chapter; not enacted."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official legislative status",
+        "url": "https://app.leg.wa.gov/billsummary/?BillNumber=5004&Initiative=false&Year=2027"
+      }
+    ]
+  },
+  "US-MO-SB1455-2026": {
+    "source": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1455.pdf",
+    "authority": "Missouri Attorney General",
+    "scope": "Proposed chatbot account age verification and restrictions, with a separate AI companion minor-access prohibition.",
+    "tierNote": "Lapsed May 15, 2026; proposed August 28 commencement did not occur. No enacted duty under this bill.",
+    "points": [
+      {
+        "sector": "AI companions",
+        "provision": "Proposed RSMo1.2058",
+        "text": "defines AI chatbot and companion; covered entities would require accounts and age verification, with minor access prohibition specifically for AI companions under subsection 6 (not all chatbots)."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Subsections 3 to 4",
+        "text": "prohibit knowingly or recklessly making chatbots available that solicit minors toward sexual conduct or encourage suicide, self-injury or imminent violence; fines up to $100,000 per offense."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Subsection 5",
+        "text": "freeze existing accounts on proposed effective date August 28, 2026 until age data provided and verified; new accounts must be age verified and classified as minor/adult."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Subsection 5",
+        "text": "periodically reverify; third-party verification permitted but covered entity retains duties."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Subsection 5",
+        "text": "protect age data, use encryption, retain only as necessary for compliance and do not transfer, sell or share."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Subsection 5",
+        "text": "AI/nonhuman disclosure at conversation start and every 30 minutes; prevent claims of being human."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Subsection 5",
+        "text": "no licensed-professional impersonation; periodic disclaimer directs users to licensed professionals for advice."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Subsections 6 to 7",
+        "text": "prohibit minors accessing AI companions; Attorney General civil enforcement includes injunctive, compliance, restitution and civil penalty remedies."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Status and scope",
+        "text": "Current official history shows committee referral only; session closed May 15, 2026. No commencement despite proposed August 28 date."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official legislative status",
+        "url": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?billid=27964&year=2026"
+      }
+    ]
+  }
+})
+Object.assign(politics, {
+  "EU-INDEP-20260122-BENIFEI-Q": {
+    "text": "Asked how the Commission would enforce AI Act Article5 against AI companions, address emotional dependence, crisis routing and uninterrupted sessions, and whether binding harmonized privacy-preserving risk-tiered age assurance with anti-circumvention measures would be proposed.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-000256/E-10-2026-000256_en.pdf"
+  },
+  "EU-INDEP-20260318-VIRKKUNEN-A": {
+    "text": "Stated AI Act enforcement rules start August 2026, with harmful manipulation covered under Article5 and systemic-risk GPAI commitments. DSA child-safety duties cover platform-integrated AI, and age-verification harmonization is underway. Did not commit to standalone binding AI-companion age-assurance legislation.",
+    "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2026-000256-ASW/E-10-2026-000256-ASW_en.pdf"
+  },
+  "US-MO-INDEP-20260205-HUDSON": {
+    "text": "Sponsored SB1455, referred to General Laws February 5, requiring chatbot account age verification and prohibiting minors accessing AI companions. Proposed harmful-output limits, human and professional impersonation restrictions, periodic AI disclosures, personal-data protection and attorney-general enforcement. The bill lapsed when the session ended May 15.",
+    "source": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?billid=27964&year=2026"
+  }
+})
+Object.assign(verifiedGovernmentLinks, {
+  "EU-INDEP-20260318-VIRKKUNEN-A": [
+    "EU-INDEP-20260122-BENIFEI-Q"
+  ]
 })
