@@ -9,6 +9,7 @@ const limits: Partial<Record<typeof mediaSearchScope[number],string>> = {
   AE:'Six additional classified, directly retrieved positions from two FNC members; one reported parliamentary question and one regulator explanation, without a verified individual answer.',
   KH:'Additional state news agency attribution verified. Other candidate sources could not be read in full.',
   KR:'Five legislators made a jointly attributed statement; separate individual views were not established. Three additional hearing questions and explicit regulator replies were identified in attributed reporting.',
+  NP:'One additional named House intervention; attributed media corroborated by the official speaker locator, no verbatim speech or individual government answer.',
   PH:'Seven additional attributed political or ministerial records address gaming safety, age tiers, local representation and responsibilities.',
   LA:'Prime minister’s position on online content verified. No additional game or AI companion position verified.',
   SA:'No additional verified named media evidence. Three existing sponsor positions were retained; institutional remarks were not assigned to individuals.',

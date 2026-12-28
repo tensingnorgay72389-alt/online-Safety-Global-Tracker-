@@ -56,8 +56,8 @@ assert.equal(sourceCheck('javascript:alert(1)',reviewedAP),false)
 
 import { mediaAuditSummary, mediaAuditRows } from '../src/explore/mediaEvidenceAudit.ts'
 import mediaData from '../src/explore/mediaSpectrumEvidence.json' with {type:'json'}
-assert.deepEqual(mediaAuditSummary,{marketsSearched:22,marketsWithEvidence:21,mediaRecords:54,unknown:9,officialRecords:9})
-assert.equal(new Set(mediaData.map(x=>x.id)).size,63)
+assert.deepEqual(mediaAuditSummary,{marketsSearched:22,marketsWithEvidence:21,mediaRecords:55,unknown:9,officialRecords:9})
+assert.equal(new Set(mediaData.map(x=>x.id)).size,64)
 assert.equal(mediaAuditRows.find(x=>x.market==='SA')?.interviews,0)
 assert.equal(mediaAuditRows.find(x=>x.market==='SA')?.reports,0)
 assert.match(mediaAuditRows.find(x=>x.market==='SA')!.result,/No additional verified named media evidence/)

@@ -124,6 +124,10 @@ def crawl():
     if seed.is_file():
         with db:
             ledger.baseline_refs(db, json.loads(seed.read_text()))
+    media = ROOT / "dashboard/src/explore/mediaSpectrumEvidence.json"
+    if media.is_file():
+        with db:
+            ledger.baseline_refs(db, {"items": json.loads(media.read_text())})
     news(db)
     db.close()
     try:
