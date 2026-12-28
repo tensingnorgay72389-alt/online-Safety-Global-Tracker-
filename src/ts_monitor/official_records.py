@@ -60,6 +60,8 @@ def fetch(url):
     from .th_senate import sanitize as senate_sanitize, key as senate_key, PERIODS as senate_periods
     th_senate_index=url==senate_periods or senate_key(url) is not None
     headers={"User-Agent": "OnlineSafetyPolicyMonitor/1.0 (weekly research)"}
+    if urlsplit(url).hostname=="sidof.segob.gob.mx" and urlsplit(url).path.startswith("/dof/sidof/notas"):
+        headers["Accept"]="*/*"  # documented JSON service rejects application/json Accept on actual notes endpoints
     if th_senate_index:
         headers.update({"Accept":"application/json","Referer":"https://lis.senate.go.th/dashboards/internet2s"})
     elif urlsplit(url).netloc=="lis.senate.go.th" and urlsplit(url).path.startswith(("/api/download/2/","/api/download-int-followup/")):
@@ -209,6 +211,9 @@ def index_urls(source, since, until):
             result.append(u._replace(query=urlencode(dict(day=current.day,month=current.month,year=current.year,edicion=ed))).geturl())
             current-=timedelta(days=1)
         return result
+    from .mx_sources import windows as mx_windows
+    mx_sidof=mx_windows(source.url,since,until)
+    if mx_sidof is not None:return mx_sidof
     from .jp_sources import egov_windows
     jp_egov=egov_windows(source.url,since,until)
     if jp_egov is not None:return jp_egov
@@ -1063,6 +1068,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         yield "body", url, title, stamp or govinfo_publication(url), body
         return
     if "json" in mime or data.lstrip().startswith((b"{",b"[")):
+        from .mx_sources import response as mx_response
+        mx=mx_response(url,data,listing_title,listing_published)
+        if mx is not None:
+            yield from mx
+            return
         from .th_senate import response as senate_response
         thai_senate=senate_response(url,data,since,until)
         if thai_senate is not None:
@@ -1119,6 +1129,13 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         return
     soup = BeautifulSoup(data, "html.parser")
     host = urlsplit(url).hostname
+    if detail and host=="sidof.segob.gob.mx" and re.fullmatch(r"/notas/docFuente/\d+",urlsplit(url).path):
+        if not listing_published:raise ValueError("missing_publication_date")
+        for tag in soup.select("script,style,noscript,iframe"):tag.decompose()
+        body=soup.get_text("\n",strip=True)
+        if len(body)<50:raise ValueError("empty_or_unparsed")
+        yield "body",url,listing_title,listing_published,body
+        return
     from .jp_sources import egov_listing,egov_detail
     egov=egov_detail(url,soup,listing_title,listing_published) if detail else egov_listing(url,soup,since)
     if egov is not None:

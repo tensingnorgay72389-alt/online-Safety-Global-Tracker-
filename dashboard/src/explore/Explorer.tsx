@@ -8,6 +8,11 @@ import {
   historyFor,
   isPrimary,
   acceptsActor,
+  actorCategories,
+  actorCategory,
+  categoryForRole,
+  isNamedStakeholder,
+  namedStakeholders,
   directory,
   duties,
   events,
@@ -61,6 +66,11 @@ function Go({ view, id, label }: { view: string; id: string; label?: string }) {
         id}
     </Link>
   )
+}
+// Never link an institution as if it were a person.
+function Attribution({ e, venue = false }: { e: Item; venue?: boolean }) {
+  const a = people.get(e.actor)
+  return <>{isNamedStakeholder(a) ? <Go view="people" id={e.actor} /> : a ? <span>{a.name} · Institution / unnamed speaker</span> : <span>{e.venue || 'Speaker not identified'}</span>}{venue && e.venue && e.venue !== a?.name && <small> · Source / venue: {e.venue}</small>}</>
 }
 function Source({ url, label = 'Source' }: { url: string; label?: string }) {
   return isPrimary(url) ? (
@@ -295,10 +305,10 @@ function Instrument({ id, rows }: { id: string; rows: Item[] }) {
       <p>
         <b>Responsible authority</b> · {duty?.authority || 'Unknown'}
       </p>
-      {rows.some((x) => x.actor) && (
+      {rows.some((x) => isNamedStakeholder(people.get(x.actor))) && (
         <p>
           Related stakeholders ·{' '}
-          {unique(rows.map((e) => e.actor)).map((k) => (
+          {unique(rows.filter(e => isNamedStakeholder(people.get(e.actor))).map((e) => e.actor)).map((k) => (
             <Go key={k} view="people" id={k} />
           ))}
         </p>
@@ -341,12 +351,12 @@ function Entry({ e, deadline = false }: { e: Item; deadline?: boolean }) {
           {e.deadline && <b>Due {e.deadline}</b>}
         </div>
         <h3>{e.title}</h3>
-        {e.actor && (
+        {(e.actor || e.venue) && (
           <p>
-            <Go view="people" id={e.actor} /> · {e.role}
+            <Attribution e={e} venue /> · {e.role}
           </p>
         )}
-        {political ? <section className="politicalDigest"><small>{isGovResponse(e)?'Government response':'Stakeholder commentary'} · {digest?digest.basis:'Initial summary · expansion pending'}</small><p>{digest?.text || e.summary || 'No verified description yet.'}</p>{digest && <Source url={digest.source} label="Reviewed source"/>}</section> : e.summary && !note?.points?.length && <p>{e.summary}</p>}
+        {political ? <section className="politicalDigest"><small>{isGovResponse(e)?(isNamedStakeholder(people.get(e.actor))?'Government response':'Government response · institutional attribution'):isNamedStakeholder(people.get(e.actor))?'Stakeholder commentary':'Institutional statement / record'} · {digest?digest.basis:'Initial summary · expansion pending'}</small><p>{digest?.text || e.summary || 'No verified description yet.'}</p>{digest && <Source url={digest.source} label="Reviewed source"/>}</section> : e.summary && !note?.points?.length && <p>{e.summary}</p>}
         {note && <section className="reply"><p>{note.text}</p>{note.url&&<Source url={note.url}/>}<ul>{note.points?.map(t=><li key={t}>{t}</li>)}</ul></section>}
         {e.citations && (
           <details>
@@ -368,7 +378,7 @@ function Entry({ e, deadline = false }: { e: Item; deadline?: boolean }) {
             <strong>{e.proposition}</strong> {e.stance && '· ' + e.stance}
           </p>
         )}
-        {e.actor && people.get(e.actor)?.type === 'Person' && !e.stance && (
+        {isNamedStakeholder(people.get(e.actor)) && !e.stance && (
           <small>Position unclassified</small>
         )}
         {groupItems.length > 1 && (
@@ -399,7 +409,7 @@ function Entry({ e, deadline = false }: { e: Item; deadline?: boolean }) {
               · {x.date} {x.delay}
             </small>
             <br />
-            <Go view="people" id={x.actor} /> · {politics[x.id]?.text || x.summary || x.title}{' '}
+            <Attribution e={x} /> · {politics[x.id]?.text || x.summary || x.title}{' '}
             <Source url={politics[x.id]?.source || x.url} />
             {!politics[x.id]&&<small> · Initial summary</small>}
           </div>
@@ -455,7 +465,8 @@ export default function Explorer() {
     else p.delete(key)
     set(p, { replace: true })
   }
-  const actor = people.get(id),
+  const attribution = people.get(id)
+  const actor = isNamedStakeholder(attribution) ? attribution : undefined,
     law = instruments.get(id),
     place = directory.get(id)
   const market = place ? id : actor?.market || law?.market || f.market
@@ -519,7 +530,7 @@ export default function Explorer() {
   const directoryOnly = view === 'markets' && !id
   const personList = !!place || (view === 'people' && !actor)
 
-  const actors = [...people.values()]
+  const actors = namedStakeholders()
     .filter(
       (a) =>
         (!market || a.market === market) &&
@@ -684,7 +695,7 @@ export default function Explorer() {
           {law && <Instrument id={id} rows={base} />}
           {actor && (
             <section className="box">
-              <Go view="markets" id={actor.market} /> · {actor.type} · Tenure
+              <Go view="markets" id={actor.market} /> · {actorCategory(actor)} · Tenure
               boundaries unknown
               <h3>Recorded roles</h3>
               <small>
@@ -693,12 +704,12 @@ export default function Explorer() {
               </small>
               {unique(
                 actor.roles.map((r) =>
-                  [r.role, r.office, r.party].filter(Boolean).join(' · '),
+                  [categoryForRole(r, actor.market), r.role, r.office, r.party].filter(Boolean).join(' · '),
                 ),
               ).map((s) => {
                 const history = actor.roles.filter(
                   (r) =>
-                    [r.role, r.office, r.party].filter(Boolean).join(' · ') ===
+                    [categoryForRole(r, actor.market), r.role, r.office, r.party].filter(Boolean).join(' · ') ===
                     s,
                 )
                 return (
@@ -853,24 +864,29 @@ export default function Explorer() {
             <section className="box">
               <h2>Stakeholders · {actors.length}</h2>
               <div className="fields">
-                {input('person', 'Find a person or institution')}
+                {input('person', 'Find a named stakeholder')}
                 {select(
                   'type',
-                  'Actor type',
-                  unique([...people.values()].map((x) => x.type)),
+                  'Stakeholder role',
+                  [...actorCategories],
                 )}
                 {select(
                   'party',
                   'Party',
                   unique(
-                    [...people.values()].flatMap((x) =>
+                    namedStakeholders().flatMap((x) =>
                       x.roles.map((r) => r.party),
                     ),
                   ),
                 )}
               </div>
-              <div className="roster">
-                {actors.map((a) => (
+              <p className="stakeholderNote">Named people only. Institutions and legislative chambers remain in source attribution and linked government responses. Roles are based on dated source observations, not confirmed current tenure.</p>
+              {actorCategories.map(category => {
+                const group = actors.filter(a => (actorCategories.includes(f.type as typeof actorCategories[number]) ? f.type : actorCategory(a)) === category)
+                return group.length ? <details className="stakeholderGroup" key={category} open>
+                  <summary><strong>{category}</strong> · {group.length}</summary>
+                  <div className="roster">
+                {group.map((a) => (
                   <Link
                     key={a.id}
                     to={path('people', a.id)}
@@ -881,12 +897,15 @@ export default function Explorer() {
                   >
                     <strong>{a.name} →</strong>
                     <small>
-                      {a.market} · {a.roles[0].office || a.roles.at(-1)?.role} ·{' '}
+                      {a.market} · {a.roles.slice().sort((x,y)=>y.date.localeCompare(x.date))[0]?.office || a.roles.at(-1)?.role} ·{' '}
                       {base.filter((x) => x.actor === a.id).length} records
                     </small>
                   </Link>
                 ))}
-              </div>
+                  </div>
+                </details> : null
+              })}
+              {actors.length === 0 && <p>No named stakeholders match these filters.</p>}
             </section>
           )}
           <h2>

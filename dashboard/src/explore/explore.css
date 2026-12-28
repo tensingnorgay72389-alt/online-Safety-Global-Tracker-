@@ -265,3 +265,7 @@
 }
 
 .expandedLaw ol { padding-left:24px; } .expandedLaw li { margin:10px 0; line-height:1.45; } .politicalDigest {border-left:3px solid #d8e6fb;padding:8px 12px;margin:12px 0 8px;} .politicalDigest small {font-weight:600;} .explore .entry,.explore .box{overflow-wrap:anywhere;}
+.explore .stakeholderGroup { margin: 12px 0; }
+.explore .stakeholderGroup > summary { padding: 10px 0; cursor: pointer; border-bottom: 1px solid #dce3eb; }
+.explore .stakeholderGroup > .roster { margin-top: 8px; }
+.explore .stakeholderNote { color:#536477; font-size:.875rem; }

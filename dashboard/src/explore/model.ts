@@ -158,15 +158,16 @@ function instrument(m: string, s: string) {
   return id
 }
 export const gameTopics = unique(pilot.examples.flatMap((e) => e.cues || []))
-type Role = {
+export type Role = {
   id: string
   role: string
   party: string
   date: string
   url: string
   office: string
+  institution?: string
 }
-type Actor = {
+export type Actor = {
   id: string
   name: string
   market: string
@@ -174,7 +175,60 @@ type Actor = {
   roles: Role[]
   refs: string[]
 }
+// Institutional attributions are retained for event evidence, never promoted into
+// individual profiles. Reject title-only or demonstrably malformed legacy labels.
+const nonPerson = /^(?:government of |cabinet of |ministry of |department of |house of |senate of |(?:the )?national assembly$|(?:the )?parliament$|(?:the )?senate$|(?:the )?house$)|\b(?:general assembly|legislature|commissioned research|committee)\s*$/i
+const malformedNames = new Set(['lt gen', 'courts should be able', 'newsom announces results', 'carl de'])
+export function isNamedStakeholder(a: Actor | undefined): a is Actor & { type: 'Person' } {
+  return !!a && a.type === 'Person' && !nonPerson.test(a.name) && !malformedNames.has(norm(a.name))
+}
+export const actorCategories = [
+  'President / prime minister',
+  'Government ministers / equivalents',
+  'Politicians / legislators',
+  'Regulators',
+  'Other named government officials',
+  'Other named stakeholders',
+  'Role requires confirmation',
+] as const
+export type ActorCategory = typeof actorCategories[number]
+
+export function categoryForRole(r: Role, market: string): ActorCategory {
+  const role = norm(r.role), office = norm(r.office)
+  const description = role + ' ' + office
+  const authority = description + ' ' + norm(r.institution || '')
+  // The words "president" and "chair" alone are not enough to infer national leadership.
+  if (/\b(?:prime minister|first minister|head of government)\b/.test(description) && !/deputy (?:prime|first) minister/.test(description))
+    return 'President / prime minister'
+  if (market !== 'EU' && (office === 'president' || role === 'president' || /president of (?:the )?(?:philippines|united states|indonesia|korea|mexico)/.test(description)))
+    return 'President / prime minister'
+  if (/\b(?:minister|secretary of state|secretary for|secretary of information and communications technology|parliamentary secretary|education secretary|culture secretary|technology secretary|home secretary|defence secretary)\b/.test(description) && !/spokesperson|joint secretary|assistant secretary/.test(description))
+    return 'Government ministers / equivalents'
+  if (market === 'EU' && /\b(?:executive vice-president|european commissioner|commissioner \| vice-president)\b/.test(description))
+    return 'Government ministers / equivalents'
+  if (/\b(?:legislator|senator|senate president|mp|mep|member of the legislative assembly|assemblymember|committee questioner|committee member|committee chair|shura council member|shura committee chair|representative|liberal democrat spokesperson|national assembly vice president|questioner)\b/.test(description) || /house of lords|dewan rakyat|governor|mayor/.test(description) && (market.startsWith('US') || /house of lords|dewan rakyat/.test(description)))
+    return 'Politicians / legislators'
+  if (/\b(?:regulator|ofcom|anpd|anatel|etda|privacy commissioner|data protection authority|federal trade commission|telecommunications authority|telecom regulatory authority|media and communications commission|multimedia commission|fair trade commission|personal information protection commission|national media authority|press council|infocomm media development authority|european ai office|national human rights commission|national commission on the rights of child)\b/.test(authority))
+    return 'Regulators'
+  if (/\b(?:civil society|academic|research witness|witness|un special rapporteur|centre for countering digital hate|center for countering digital hate|nspcc|hateaid|global disinformation index)\b/.test(description))
+    return 'Other named stakeholders'
+  if (/\b(?:government official|government respondent|government research official|official|attorney general|secretary|director(?:-general)?|commissioner|spokesperson|press officer|chief executive|chairperson)\b/.test(description))
+    return 'Other named government officials'
+  return 'Role requires confirmation'
+}
+
+export function actorCategory(a: Actor): ActorCategory {
+  // Latest interpretable role observation, without claiming that tenure began/ended
+  // on that date. Prefer more specific roles over generic or uncertain observations.
+  const observed = [...a.roles].sort((x, y) => y.date.localeCompare(x.date))
+  const categories = observed.map(r => categoryForRole(r, a.market))
+  return categories.find(c => c !== 'Role requires confirmation' && c !== 'Other named government officials') ??
+    categories.find(c => c !== 'Role requires confirmation') ?? 'Role requires confirmation'
+}
 export const people = new Map<string, Actor>()
+// Use this list for all person-facing directories, not the full provenance map.
+export const namedStakeholders = () => [...people.values()].filter(isNamedStakeholder)
+
 function person(
   m: string,
   name: string,
@@ -184,10 +238,12 @@ function person(
   url: string,
   party = '',
   ref = '',
+  institutionName = '',
 ) {
   if (!name) return ''
   name = name.replace(/^England Governor Andrew Bailey$/, 'Andrew Bailey')
-  const institution = role === 'Institution'
+  if (name === 'Governor Kathy Hochul') { name = 'Kathy Hochul'; office ||= 'Governor' }
+  const institution = role === 'Institution' || nonPerson.test(name)
   const type = institution
     ? /committee/i.test(name)
       ? 'Committee'
@@ -202,9 +258,9 @@ function person(
     roles: [],
     refs: [],
   }
-  const tenure = [id, role, office, party, date, url].join('|')
+  const tenure = [id, role, office, party, date, url, institutionName].join('|')
   if (!p.roles.some((r) => r.id === tenure))
-    p.roles.push({ id: tenure, role, office, party, date, url })
+    p.roles.push({ id: tenure, role, office, party, date, url, institution: institutionName })
   if (ref && !p.refs.includes(ref)) p.refs.push(ref)
   people.set(id, p)
   return id
@@ -219,6 +275,7 @@ for (const x of roster)
     x.url,
     '',
     x.person_id,
+    x.institution,
   )
 for (const x of pilot.offices)
   person(
@@ -247,6 +304,7 @@ export type Item = {
   origin: string
   actor: string
   role: string
+  venue: string
   instrument: string
   summary: string
   deadline: string
@@ -272,6 +330,7 @@ function put(
     span: '',
     actor: '',
     role: '',
+    venue: '',
     instrument: '',
     summary: '',
     deadline: '',
@@ -451,7 +510,7 @@ for (const x of archive.events) {
     role,
     x.office,
     date || x.observed,
-    x.url,
+    x.url, '', '', x.institution,
   )
   put({
     id: x.id,
@@ -468,6 +527,7 @@ for (const x of archive.events) {
     topic: x.topic,
     actor,
     role,
+    venue: x.institution,
     instrument: instrument(
       market,
       x.instrument || (x.event === 'Consultation' && x.deadline ? x.title : ''),
@@ -598,6 +658,7 @@ for (const { speaker, office, ...entry } of overlay?.items ?? []) {
     throw Error('Historical event collision')
   put({
     ...entry,
+    venue: entry.venue || office || '',
     actor: speaker
       ? person(
           entry.market,
@@ -621,7 +682,8 @@ export function isPrimary(url: string) {
 }
 export function acceptsActor(a: Actor, f: Filters) {
   return (
-    (!f.type || a.type === f.type) &&
+    isNamedStakeholder(a) &&
+    (!f.type || a.type === f.type || actorCategory(a) === f.type || a.roles.some(r => categoryForRole(r, a.market) === f.type)) &&
     (!f.party || a.roles.some((r) => r.party === f.party)) &&
     (!f.person ||
       [a.name, ...a.roles.map((r) => r.office + ' ' + r.role + ' ' + r.party)]
@@ -675,6 +737,7 @@ export function matches(e: Item, f: Filters) {
           e.id,
           e.span,
           e.stage,
+          e.venue,
           a?.name,
           directory.get(e.market),
           e.instrument,

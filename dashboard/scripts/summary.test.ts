@@ -13,7 +13,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,153);assert.equal(events.length,1133)
+assert.equal(historical.length,158);assert.equal(events.length,1147)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,87)
@@ -197,3 +197,8 @@ assert.ok(related(byID.get('JP-DIET-20261208-122')!).some(x=>x.id==='JP-DIET-202
 assert.ok(byID.get('JP-SENATE-222-117-Q')?.stage.includes('delayed'))
 
 assert.equal(byID.get('b23666a9e0f990c5691d15dd809371be')?.instrument,'JP-AI-ACT53-2025')
+
+assert.equal(byID.get('MX-LFDA-2020-2026-EFFECT')?.date,'2027-06-16')
+assert.ok(detailedLaws['MX-LFDA-2020-2026'].tierNote.includes('180 calendar days'))
+assert.ok(detailedLaws['MX-LMTR-232-2025'].authority.includes('Gobernación'))
+assert.ok(!related(byID.get('MX-CD-20261007-KALIONCHIZ')!).some(x=>x.kind==='Response'))
