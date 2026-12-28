@@ -72,14 +72,11 @@
     "regulator": "Enforcement register actual entries 9, including 3 named and 6 withheld; only provider-level. Codes/standards detailed body not yet fetched."
   },
   "TR": {
-    "body": [
-      "consolidated 31page PDF",
-      "original 7578 gazette HTML",
-      "child regulation official PDF fetched image-only; issuer-indexed pages reviewed"
-    ]
+    "body": "Actual 20MB TBMM official report PDF p175 names four court orders and exact dates; actual government response scanned 2p and official indexed extract identifies Roblox docket. Present status not checked; historical no alert."
   },
   "KZ": {
-    "status": "Official government first-reading date of proposal; body pending, not enacted."
+    "status": "Official government first-reading date of proposal; body pending, not enacted.",
+    "body": "Actual 7.3MB audit report PDF p126 found 118 items including named sites Roblox etc and 75 removals; explicitly no orders limiting access were issued. Not a named enforcement case; no false red category."
   },
   "LK": {
     "body": [
@@ -96,10 +93,11 @@
     ]
   },
   "NZ": {
-    "status": "Official indexed primary text sections and complete explanatory note; direct origin 405, bill tracker actual; partial not full body. Distinguish safe harbour from binding universal duty, bill draft only."
+    "status": "Official indexed exact 2021 law/1993 consolidated Part7A article-level primary text, direct legislature challenge. DIA actual official enforcement report press release dated 4 Aug2026 with aggregate notices; no names. Official regulator game classification page."
   },
   "IL": {
-    "status": "Official index only, direct body challenge."
+    "status": "Official index only, direct body challenge.",
+    "body": "Actual 98KB official Knesset 2017 gazette and legislative register; original binding court-order regime verified, complementing 2026 draft. Current consolidated rules not independently re-reviewed."
   },
   "QA": {
     "status": "Official indexed original Arabic full law/Art21; direct challenge HTML. Arabic correct 90 days; English translation erroneously 19. Provider powers established, no enforcement checked."
@@ -111,7 +109,8 @@
     "body": "Original AGC Gazette PDFs 2 and 7 pages retrieved, explicit operative date. No named provider enforcement."
   },
   "EG": {
-    "status": "Original Arabic intergovernmental WIPO body; national official law source pending."
+    "status": "Original Arabic intergovernmental WIPO body; national official law source pending.",
+    "body": "Actual official regulator Arabic text 203KB + indexed official Cabinet ESCC original Gazette + actual translated PDF. Provider duties verified; implementation and named enforcement not established."
   },
   "AR": {
     "actual_and_gaps": "Original 2005 law plus government metadata direct 200. No current comprehensive status, implementation or provider case validated.",
@@ -135,7 +134,9 @@
   },
   "CL": {
     "actual_and_gaps": "Original gaming legislative history PDF 200; current law and Senate records indexed official source but primary current direct HTML/gazette 401/403. December 23 AI general Senate passage verified through official indexed text; not enacted; direct latest text pending.",
-    "certification": "Not established"
+    "certification": "Not established",
+    "actual": "Original Chile Law 20.756 official legislative history PDF 200 with enacted text, later law and December AI status from official indexed report.",
+    "limitations": "Direct current statutory and AI docket body access 401/403; latest actual substitute text not retrieved."
   },
   "ZA": {
     "status": "Partial actual-source review; not certified",
@@ -187,5 +188,458 @@
   },
   "MN": {
     "body": "Official child protection law, implementing order and penalty amendment retrieved HTML; no actual enforcement established."
+  },
+  "BA": {
+    "checked": [
+      "CRA Rule96 indexed body",
+      "CRA annual report",
+      "Gazette register"
+    ],
+    "gaps": [
+      "exact publication/commencement",
+      "provider-level cases",
+      "gaming/AI and assembly completeness"
+    ],
+    "certified": false
+  },
+  "MK": {
+    "checked": [
+      "AVMU Gazette154 full body",
+      "AVMU implementing index"
+    ],
+    "gaps": [
+      "provider cases",
+      "game law and AI bill discovery",
+      "registration implementation coverage"
+    ],
+    "certified": false
+  },
+  "ME": {
+    "checked": [
+      "AMU full official law indexed body"
+    ],
+    "gaps": [
+      "direct subsequent PDF challenged",
+      "exact date of commencement",
+      "VSP enforcement and gaming/AI laws"
+    ],
+    "certified": false
+  },
+  "MD": {
+    "checked": [
+      "official Code174 consolidated PDF and LP125 date notes"
+    ],
+    "gaps": [
+      "provider enforcement",
+      "gaming/AI legislation",
+      "later secondary measures"
+    ],
+    "certified": false
+  },
+  "AD": {
+    "checked": [
+      "Council General signed committee text and vote",
+      "legal portal full esports law/status"
+    ],
+    "gaps": [
+      "2026 child amendment final Gazette text and commencement",
+      "provider cases",
+      "AI-specific rules"
+    ],
+    "certified": false
+  },
+  "LI": {
+    "checked": [
+      "Media Act and Media Ordinance official legislative register",
+      "EEA DSA/AI Act records"
+    ],
+    "gaps": [
+      "full post-November 2026 consolidated version amendment comparison",
+      "provider cases, games and AI law"
+    ],
+    "certified": false
+  },
+  "DE": {
+    "checked": [
+      "JuSchG consolidated and individual statutory provisions",
+      "JMStV regulator current index and implementation report"
+    ],
+    "gaps": [
+      "JMStV full text transition/sections; provider case register; AI domestic measures"
+    ],
+    "certified": false
+  },
+  "FR": {
+    "checked": [
+      "Légifrance 2023 and 2026 law texts and constitutional decision",
+      "actual Bill3668 + Conseil d’État opinion",
+      "SREN text and indexed 2026 game decree"
+    ],
+    "gaps": [
+      "game decree full body, SREN other provisions; ARCOM/ANJ provider cases; AI implementation"
+    ],
+    "certified": false
+  },
+  "NL": {
+    "checked": [
+      "Gazette law and government commencement",
+      "CvdM Snapchat/Reddit regulator page and dated Reddit code",
+      "highest court loot-box reversal"
+    ],
+    "gaps": [
+      "later game bill, AI implementation, case inventory, code full bodies"
+    ],
+    "certified": false
+  },
+  "IE": {
+    "checked": [
+      "Online Safety Code indexed PDF, designation and official implementation dates",
+      "official 2025 notice and 2026 investigation"
+    ],
+    "gaps": [
+      "full statutory code article review, case outcomes, gaming/AI legislation, amended OSMR instrument"
+    ],
+    "certified": false
+  },
+  "DK": {
+    "checked": [
+      "Official VSP order indexed full body",
+      "Parliament actual age restriction bill and consultation letter"
+    ],
+    "gaps": [
+      "exact order start, December government reply full body, gaming/AI laws and provider cases"
+    ],
+    "certified": false
+  },
+  "FI": {
+    "checked": [
+      "Finlex official VSP and audiovisual game rating laws"
+    ],
+    "gaps": [
+      "exact VSP section numbering/commencement, gaming enforcement and AI-specific law"
+    ],
+    "certified": false
+  },
+  "SE": {
+    "checked": [
+      "Riksdag current Ch9a statutory body and 2020 commencement evidence",
+      "official BBS Act"
+    ],
+    "gaps": [
+      "BBS exact DSA amend date, gaming monetisation and AI domestic regulation, enforcement"
+    ],
+    "certified": false
+  },
+  "LT": {
+    "checked": [
+      "official English law and Lithuanian consolidated amendment footnotes"
+    ],
+    "gaps": [
+      "exact commencement, actual cases and game/AI-specific instruments; direct reretrieve failed"
+    ],
+    "certified": false
+  },
+  "UZ": {
+    "body": "Actual official LexUZ 88KB amendment and 254KB child law, unofficial Russian translation hosted by Justice Ministry; 176KB implementing resolution. Exact 2017 commencement date not separately verified. No actual provider enforcement."
+  },
+  "MM": {
+    "body": "Official Ministry publication first 2 HTML parts and PDFs for subsequent law sections; notification exact July30 2025. No platform case established."
+  },
+  "FJ": {
+    "body": "Actual 13-page original Gazette PDF recovered from independent archive; official govt indexed original PDF and actual govt Gazette commencement PDF. No host enforcement established."
+  },
+  "BT": {
+    "body": "Actual official government 5.3MB bilingual act, sections362–366, exact statutory commencement. No case identified."
+  },
+  "IR": {
+    "body": "Actual UNODC law-hosted HTML, Arts21–23; current consolidation and exact June 2009 date unresolved. Not a named enforcement case."
+  },
+  "LB": {
+    "body": "Original official central bank 277KB Arabic PDF and translated 384KB PDF; host and network duties core, not general privacy categorisation."
+  },
+  "PG": {
+    "body": "Official regulator index plus actual 12MB original certified Act copied by UNIDIR, Parliament direct failure. Commencement and enforcement gaps."
+  },
+  "OM": {
+    "body": "Actual 216KB official Gazette original plus official ministry analytical paper; legal date exact. General criminal/data assistance law only; not evidence of broad platform safety obligation or AI regulatory framework."
+  },
+  "IQ": {
+    "status": "Official CMC 28-page PDF text indexed by article/page (3,5,6,8,9,13,15,16,17,18,24,25,26,27,28); actual direct PDF URL remains inaccessible in cloud. Official board announcement + dated contemporaneous report; current exact first publication date unknown. Previous generic event should merge into new profile."
+  },
+  "TL": {
+    "status": "Official indexed government submission; direct body access pending. Bill body not obtained; proposal only."
+  },
+  "DO": {
+    "actual": "5 native SIL JSON data routes direct 200, complete deposited 47-page PDF and committee acknowledgment direct 200; public client-disclosed download base; 7 history rows, 2 document ids, 2 proponents, 1 committee.",
+    "limitations": "Native HTML shell is not evidence, no passage beyond committee deadline. Other bills remain unaudited."
+  },
+  "PA": {
+    "actual": "Primary first-debate official document reproduced in independent repository, native searchable pages 33–45; official government indexed 29 Oct order paper.",
+    "limitations": "Official website direct access failed; no enactment/current full legislative census."
+  },
+  "UY": {
+    "actual": "Two official Agesic conversation/consultation bodies 200, launch/results dates.",
+    "limitations": "Parliament bill 2979/2026 official docket direct 403; no full original text."
+  },
+  "PY": {
+    "actual": "MITIC implementation body and three official CERT original scanned PDF bodies; regulator gazette scan and letter also recovered.",
+    "gap": "Scanned original exact clauses/commencement and 2026 amendment docket unresolved; no provider enforcement case retrieved."
+  },
+  "GY": {
+    "actual": "Three full government news bureau primary statement bodies.",
+    "gap": "No published draft legal text, complete parliamentary archive or regulator decisions retrieved."
+  },
+  "CR": {
+    "actual": "Gazette original complete proposed bill 25876.",
+    "gap": "SUTEL original Law 8934 PDF returned 503; older public-access filters are not direct social-platform rules. No later bill stage verified."
+  },
+  "JM": {
+    "actual": "Official JIS May 12 House sectoral-debate minister statement article.",
+    "gap": "Health Ministry original webpage 403; no introduced text or enacted child-social-media policy recovered."
+  },
+  "GL": {
+    "actual": "Official Greenland §37 parliamentary question register and 27 Oct 2026 premier manifesto press release; actual Danish draft TRIS PDF expressly excludes Greenland.",
+    "gap": "No enacted Greenland-specific platform regulation established; manifesto nonbinding."
+  },
+  "HN": {
+    "actual": "Official government daily account of SENAF parental-app announcement dated 4 Dec 2026.",
+    "gap": "Congress cyber bill article 503; no enacted platform rule or official bill body established."
+  },
+  "TT": {
+    "actual": "Full National Youth Parliament mock exercise verbatim PDF and UN report.",
+    "gap": "Not elected parliament; no enacted or introduced actual platform bill verified by those sources."
+  },
+  "GT": {
+    "actual": "Parliament committee-opinion candidate located.",
+    "gap": "Official document HTTP403: no actual body or legislative status certified."
+  },
+  "SR": {
+    "actual": "Direct HTTP200 official 6.1MB legal PDF and 137KB native extracted text; Art44 verified.",
+    "gap": "Current implementation/codes, amendments, provider enforcement not identified. No inference that online gambling bill regulates ordinary games."
+  },
+  "TZ": {
+    "status": "Partial primary source text review; not certified",
+    "actualBodies": [
+      "Indexed official PDF text GN57 and GN158i; direct routes interstitial"
+    ],
+    "gaps": "Direct PDFs, full parent and earlier amendments; provider enforcement search remains open."
+  },
+  "RW": {
+    "status": "Partial source review; not certified",
+    "actualBodies": [
+      "Indexed official Gazette original Arts4–6"
+    ],
+    "gaps": "Direct statutory body and subsequent amendments, sector-specific application and platform cases not yet established."
+  },
+  "MU": {
+    "status": "Partial actual statutory directive review; not certified",
+    "actualBodies": [
+      "ICTA TD4 four-page PDF retrieved 193770 bytes, extracted text"
+    ],
+    "gaps": "Licensee enforcement, any dedicated platform or AI-specific rules, consolidated current register."
+  },
+  "ET": {
+    "status": "Partial actual statute review; not certified",
+    "actualBodies": [
+      "Ministry of Justice bilingual official Gazette PDF, Articles 8,10"
+    ],
+    "gaps": "Consolidated status, implementing measures, provider cases, separate AI or gaming obligations."
+  },
+  "MW": {
+    "status": "Partial indexed primary-source review; not certified",
+    "actualBodies": [
+      "Indexed original Government Gazette text and revised edition commencement note; direct PDF retrieval failed"
+    ],
+    "gaps": "Direct final act and commencement notice, amendments, named provider enforcement."
+  },
+  "ZW": {
+    "status": "Official ministry policy catalogue retrieved; not a binding law determination",
+    "actualBodies": [
+      "ICT Ministry public catalogue identifies National Child Online Protection Policy 2026–2030; PDF not yet retrieved"
+    ],
+    "gaps": "Actual policy text, issue date, binding statutory or licensing changes, enforcement; do not change category from policy listing."
+  },
+  "IT": {
+    "checked": [
+      "official VSP decree and AGCOM regulation/annex, age assurance decision and Onlab order, game rating rule, AI statute"
+    ],
+    "gaps": [
+      "later consolidated VSP amendments; AI detailed sector article mapping; exact grading/commencement game rule; broader enforcement"
+    ],
+    "certified": false
+  },
+  "ES": {
+    "checked": [
+      "BOE current platform law; parliamentary full initial bill and amendments"
+    ],
+    "gaps": [
+      "late bill stage and provider cases; AI implementations; sector-specific game rules"
+    ],
+    "certified": false
+  },
+  "AT": {
+    "checked": [
+      "RIS actual VSP consolidated text and OGH game case body"
+    ],
+    "gaps": [
+      "2020 commencement and national AI/other game laws, provider enforcement. Individual civil claimant case recorded solely as legal precedent not enforcement."
+    ],
+    "certified": false
+  },
+  "PL": {
+    "checked": [
+      "actual Sejm VSP statutory body; govt UD492 public consultation and project summary"
+    ],
+    "gaps": [
+      "UD492 actual draft PDF and commencement, provider cases, gaming/AI laws"
+    ],
+    "certified": false
+  },
+  "SV": {
+    "actual": "Entire original DL234 primary law body from mirror; official legislative metadata and amendment listing indexed.",
+    "gap": "Official PDF HTTP503, judiciary amendment detail 403; alternative municipality PDF actually unrelated ordinance, excluded. Verify July 2025 consolidated version and 2026 AI project provisions."
+  },
+  "CU": {
+    "actual": "Original full Gazette issue 92 body from mirror (official source HTTP403).",
+    "gap": "Later implementing and amendment history and actual provider-specific enforcement incomplete."
+  },
+  "NI": {
+    "actual": "Official Digesto original and amendment full gazette text via web extraction, direct cloud HTTP403. TELCOR actual Gazette issue published regulation direct HTTP200.",
+    "gap": "2024 telecom law current details, consolidated cybercrime text, and actual provider-level enforcement not fully verified."
+  },
+  "VE": {
+    "actual": "Official corrected 2017 gazette primary PDF direct HTTP200; exact social network liability and removal clauses.",
+    "gap": "Current consolidated text and specific enforcement under this Act not yet linked."
+  },
+  "BB": {
+    "actual": "Official parliament current library, original resolution and actual JSC complete PDF plus annex recovered HTTP200.",
+    "gap": "Post-24 Oct reintroduction status unverified; previous Computer Misuse Act remains contextual pending review."
+  },
+  "BZ": {
+    "actual": "Revised official Cybercrime Act complete PDF direct HTTP200 via Attorney General.",
+    "gap": "No later consolidated amendments or actual provider-level court orders reviewed."
+  },
+  "TM": {
+    "body": "Two actual official Russian HTML texts; detailed game duties include mandatory verified age confirmation for multiplayer games. No platform case established; no map change."
+  },
+  "KG": {
+    "status": "Official ministry database metadata returned title-only shell, actual consolidated legal-mirror body fetched. Child operator obligation crosschecked. Official cabinet/constitutional court indexed false-information procedure and 2024 decision require separate operative validation."
+  },
+  "SY": {
+    "body": "Actual 2022 state newspaper full statute, current post-transition continuity unverified. Not current certified law."
+  },
+  "BH": {
+    "body": "Actual official 2014 cybercrime statute, 2017 TRA regulation and 2025 press law. Cybercrime procedural duties only; press law narrow publisher licensing, not broad platform. No verified platform enforcement."
+  },
+  "AF": {
+    "status": "Official indexed regulator report, date 28 April 2024 verified English portal metadata and Dari source date; direct origin did not return body. Underlying signed directive and current status pending."
+  },
+  "KW": {
+    "status": "Actual CITRA block/unblock service procedure, binding authority and primary individual platform case unresolved. News reports cite Roblox Aug21 2025 block and Oct28 lifting, not included as verified cases without primary decision.",
+    "body": "Actual official 84KB Decision73 HTML plus official Law37 Arabic 561KB and English 358KB PDFs. Exact issue/effect 24 Apr 2025. Roblox platform action still only contemporaneous press quoting regulator; no signed case located."
+  },
+  "KP": {
+    "status": "ROK Ministry of Government Legislation Unification Law Database publishes archived DPRK 2011 computer network law; official Korean public archived source and NIS 2022 legislation compendium retrieved in indexed text. Network/security/control laws, not verified platform safety rules. DPRK issuing authority source inaccessible; no current platform/provider obligations certified."
+  },
+  "TJ": {
+    "status": "Official ADLIA indexed child law amendments, consolidated 2025 revisions; actual body direct timed out, primary platform duties not independently confirmed. Law 2196 dated Oct1 2025 appears child info protection, follow-up required.",
+    "body": "Actual bilingual 26KB ADLIA current amendment text from mmih.tj alternative domain route, exact effective date. No implementing rules or detailed platform duty verified; do not classify broad law as fully operational platform safety."
+  },
+  "YE": {
+    "status": "Official Saba news agency actual page body and exact dates (Sep17, Oct21), draft status confirmed. No text or binding platform statute; scope of internationally recognized government only."
+  },
+  "UG": {
+    "status": "Official scanned statutory instrument recovered and OCR reviewed; not certified",
+    "actualBodies": [
+      "Uganda Gazette SI91/2019, 32 scanned pages; OCR 39,189 bytes",
+      "UCC online data communications registration page retrieved"
+    ],
+    "gaps": "Content regulation predominantly broadcasting/media; no verified dedicated social media, game or AI companion provider obligation from this instrument. Confirm exact legal basis of online service licensing and distinct provider cases. TV-only matters excluded."
+  },
+  "GR": {
+    "checked": [
+      "actual Gazette 4779 and 5350 full bodies; ministry vote confirmation"
+    ],
+    "gaps": [
+      "game-specific consumer regulations scope (physical venues only); AI instruments and actual provider cases"
+    ],
+    "certified": false
+  },
+  "PT": {
+    "checked": [
+      "official consolidated VSP law and registration; actual initial Bill398 and vote/consultation"
+    ],
+    "gaps": [
+      "final specialty-stage text; provider cases and national AI law"
+    ],
+    "certified": false
+  },
+  "CZ": {
+    "checked": [
+      "RRTV legal/regulator source, official fine full decision and annual report"
+    ],
+    "gaps": [
+      "official Gazette full law; other provider cases, gaming and AI legislation"
+    ],
+    "certified": false
+  },
+  "HU": {
+    "checked": [
+      "NMHH actual official English statutory translation and implementation register"
+    ],
+    "gaps": [
+      "latest consolidated amendments, named provider enforcement, gaming and AI rules"
+    ],
+    "certified": false
+  },
+  "NG": {
+    "status": "Partial regulator code reviewed; not certified",
+    "actualBodies": [
+      "Official NITDA full text page and indexed signed PDF"
+    ],
+    "gaps": "Current enabling-law status, legal effect/application of Code, proposed online harms law status and provider-specific enforcement. No colour inference from guideline or white paper."
+  },
+  "GH": {
+    "status": "Partial indexed official statutory text reviewed; not certified",
+    "actualBodies": [
+      "CSA indexed official PDF Arts62–66 and Gazette/assent pages"
+    ],
+    "gaps": "Direct body, detailed current amendments and platform-specific obligations or cases; exclude cybersecurity-service licence sanctions not related to platform safety."
+  },
+  "RO": {
+    "checked": [
+      "official CNA regulatory comparison and vote; full Senate online majority bill and current procedure register"
+    ],
+    "gaps": [
+      "official Law190/2022 full body and final CNA implementation number/gazette; Chamber final stage; direct provider sanctions vs individual content orders; games/AI"
+    ],
+    "certified": false
+  },
+  "SK": {
+    "checked": [
+      "full Slov-Lex original Act264 §§47–52/current consolidated body"
+    ],
+    "gaps": [
+      "exact commencement, provider case decisions, gaming/AI law and latest domestic drafts"
+    ],
+    "certified": false
+  },
+  "BG": {
+    "checked": [
+      "official consolidated CEM Act and amended Gazette, registration procedure/register"
+    ],
+    "gaps": [
+      "provider sanctions vs mere reports, gaming and AI instruments, later proposals"
+    ],
+    "certified": false
+  },
+  "HR": {
+    "checked": [
+      "actual Official Gazette VSP Act and exact commencement"
+    ],
+    "gaps": [
+      "provider-level case register, later statutory amendments and AI/gaming-specific legislation"
+    ],
+    "certified": false
   }
 }
