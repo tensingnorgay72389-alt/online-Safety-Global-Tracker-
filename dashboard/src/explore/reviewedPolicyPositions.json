@@ -3558,6 +3558,135 @@
         "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-10-06",
         "stanceEvidence": "official-transcript"
       }
+    ],
+    "JP-DIET-122114080X00320260326-171": [
+      {
+        "instrument": "",
+        "proposition": "Effective choice of alternative in-app payments",
+        "stance": "Supports effective enforcement of payment choice",
+        "rationale": "Explained that fees obstructing external payments may raise issues under the competition law; assessment remains case specific.",
+        "url": "https://kokkai.ndl.go.jp/txt/122114080X00320260326/171",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "JP-DIET-122104889X02520260710-194": [
+      {
+        "instrument": "",
+        "proposition": "Privacy-preserving social media age assurance",
+        "stance": "Supports consideration of privacy and technical expertise",
+        "rationale": "Acknowledged privacy and digital agencies’ knowledge is needed to develop workable age assurance.",
+        "url": "https://kokkai.ndl.go.jp/txt/122104889X02520260710/194",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "JP-DIET-122115104X01220260714-71": [
+      {
+        "instrument": "JP-REVIEW-ACT75-2017",
+        "proposition": "Age-appropriate protection and proportionate youth social media safeguards",
+        "stance": "Supports risk-based platform safeguards",
+        "rationale": "Endorsed child-protection measures tailored to Japan and balanced against children’s rights; the exact legislative framework remained under review.",
+        "url": "https://kokkai.ndl.go.jp/txt/122115104X01220260714/71",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "JP-DIET-122114281X00320260525-126": [
+      {
+        "instrument": "",
+        "proposition": "Feature-specific child health risk assessments",
+        "stance": "Supports evidence-based health research",
+        "rationale": "Committed to research focused on service functions and their effects on children.",
+        "url": "https://kokkai.ndl.go.jp/txt/122114281X00320260525/126",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "JP-DIET-122114281X00320260525-128": [
+      {
+        "instrument": "JP-REVIEW-ACT75-2017",
+        "proposition": "Age-appropriate protection and proportionate youth social media safeguards",
+        "stance": "Supports reviewing provider obligations",
+        "rationale": "Explained the policy review of provider responsibilities, age checks and algorithms, with freedom of expression among the topics.",
+        "url": "https://kokkai.ndl.go.jp/txt/122114281X00320260525/128",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "JP-DIET-122115104X01020260611-72": [
+      {
+        "instrument": "",
+        "proposition": "Child digital literacy and safe online participation",
+        "stance": "Supports school and parent education",
+        "rationale": "Described existing curricular and parent-awareness measures in response to concerns about enforceability.",
+        "url": "https://kokkai.ndl.go.jp/txt/122115104X01020260611/72",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "JP-DIET-122115104X01020260611-73": [
+      {
+        "instrument": "",
+        "proposition": "Blanket age-based social media access restrictions",
+        "stance": "Qualified opposition to blanket restrictions",
+        "rationale": "Preferred positive offline activities to social media restrictions for healthy youth development.",
+        "url": "https://kokkai.ndl.go.jp/txt/122115104X01020260611/73",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "JP-DIET-122215104X00220261027-155": [
+      {
+        "instrument": "",
+        "proposition": "Complement youth online safeguards with offline opportunities",
+        "stance": "Supports complementary measures",
+        "rationale": "Advocated offline opportunities alongside consideration of youth social media restrictions.",
+        "url": "https://kokkai.ndl.go.jp/txt/122215104X00220261027/155",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "JP-DIET-122215104X00220261027-156": [
+      {
+        "instrument": "",
+        "proposition": "Complement youth online safeguards with offline opportunities",
+        "stance": "Supports expanding offline opportunities",
+        "rationale": "Endorsed experience programs and access support; no stance on the restriction itself.",
+        "url": "https://kokkai.ndl.go.jp/txt/122215104X00220261027/156",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "JP-DIET-122115386X00220260401-85": [
+      {
+        "instrument": "JP-REVIEW-ACT75-2017",
+        "proposition": "Age-appropriate protection and proportionate youth social media safeguards",
+        "stance": "Supports age-appropriate child safeguards",
+        "rationale": "Called for age-appropriate online safety, education and broader stakeholder responsibilities.",
+        "url": "https://kokkai.ndl.go.jp/txt/122115386X00220260401/85",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "JP-DIET-122115386X00220260401-86": [
+      {
+        "instrument": "JP-REVIEW-ACT75-2017",
+        "proposition": "Age-appropriate device and app safety defaults",
+        "stance": "Supports recommended defaults with parental override",
+        "rationale": "Proposed age-based default settings that parents could override rather than mandatory blanket restrictions.",
+        "url": "https://kokkai.ndl.go.jp/txt/122115386X00220260401/86",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "JP-DIET-122115386X00220260401-87": [
+      {
+        "instrument": "JP-REVIEW-ACT75-2017",
+        "proposition": "Age-appropriate device and app safety defaults",
+        "stance": "Supports promoting parental controls",
+        "rationale": "Endorsed wider availability and use of parental control services; did not commit to Ishii’s exact age cutoff.",
+        "url": "https://kokkai.ndl.go.jp/txt/122115386X00220260401/87",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "TH-OVN-20260813-ROBLOX": [
+      {
+        "instrument": "",
+        "proposition": "Child-specific game platform safety standards",
+        "stance": "Supports stronger game safety oversight",
+        "rationale": "Proposed a joint study of national digital identity and proactive game safety tools subject to privacy safeguards.",
+        "url": "https://www.mdes.go.th/news/detail/11419"
+      }
     ]
   },
   "excluded": {
@@ -3593,6 +3722,15 @@
     "MY-OVN-20260624-59": "Question identifies policy interests; no explicit stance on a particular proposal established.",
     "MY-OVN-20260702-183": "Question identifies policy interests; no explicit stance on a particular proposal established.",
     "MY-OVN-20260624-53": "Question includes stated policy interests; retained as a linked oral question, not a separately scored position.",
-    "MY-OVN-20260702-199": "Question includes stated policy interests; retained as a linked oral question, not a separately scored position."
+    "MY-OVN-20260702-199": "Question includes stated policy interests; retained as a linked oral question, not a separately scored position.",
+    "JP-DIET-121714370X01620250605-79": "Question identifies policy interests; no separate stance on a particular proposal scored.",
+    "JP-DIET-122114080X00320260326-170": "Question identifies policy interests; no separate stance on a particular proposal scored.",
+    "JP-DIET-122104889X02520260710-193": "Question identifies policy interests; no separate stance on a particular proposal scored.",
+    "JP-DIET-122115104X01220260714-70": "Question identifies policy interests; no separate stance on a particular proposal scored.",
+    "JP-DIET-122114281X00320260525-125": "Question identifies policy interests; no separate stance on a particular proposal scored.",
+    "JP-DIET-122114281X00320260525-127": "Question identifies policy interests; no separate stance on a particular proposal scored.",
+    "JP-DIET-122115104X01020260611-69": "Question identifies policy interests; no separate stance on a particular proposal scored.",
+    "JP-DIET-122115104X01020260611-71": "Question identifies policy interests; no separate stance on a particular proposal scored.",
+    "JP-DIET-122115386X00220260401-84": "Question identifies policy interests; no separate stance on a particular proposal scored."
   }
 }

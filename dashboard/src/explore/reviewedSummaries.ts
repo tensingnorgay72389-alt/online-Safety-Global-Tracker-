@@ -25288,3 +25288,170 @@ Object.assign(verifiedGovernmentLinks, {
     "MY-OVN-20260702-199"
   ]
 })
+
+Object.assign(politics, {
+  "JP-DIET-121714370X01620250605-79": {
+    "text": "Umemura raised unauthorized game purchases and asked whether the Financial Services Agency had identified risks or complaints specifically involving cryptocurrency used for game and app payments. She advocated coordinated financial education for children.",
+    "source": "https://kokkai.ndl.go.jp/txt/121714370X01620250605/79",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-121714370X01620250605-80": {
+    "text": "Yashiki said the agency supervises cryptocurrency exchanges and does not directly handle game or app billing complaints. It had identified no such cases through its oversight activities. This response describes information available to the agency, rather than a finding that in-game purchases are safe.",
+    "source": "https://kokkai.ndl.go.jp/txt/121714370X01620250605/80",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122114080X00320260326-170": {
+    "text": "Sakurai questioned whether Apple and Google’s external payment fee structures undermine Article 8 of the Smartphone Software Competition Act. She cited game app payment restrictions and argued that alternative payment systems may offer little practical cost relief.",
+    "source": "https://kokkai.ndl.go.jp/txt/122114080X00320260326/170",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122114080X00320260326-171": {
+    "text": "Fair Trade Commission Chair Chatani explained that charges likely to make alternative payments difficult may raise issues under the Act. Effects on developers and smartphone users require case-specific assessment. He committed to effective enforcement and action against established violations.",
+    "source": "https://kokkai.ndl.go.jp/txt/122114080X00320260326/171",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122104889X02520260710-193": {
+    "text": "Minejima identified gaps in Japan’s interagency working group, citing Roblox, overseas age limits and conflicting possible under-16 privacy rules. He proposed involving the Personal Information Protection Commission and Digital Agency in age-assurance design to protect privacy and technical feasibility.",
+    "source": "https://kokkai.ndl.go.jp/txt/122104889X02520260710/193",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122104889X02520260710-194": {
+    "text": "Furukawa acknowledged both agencies’ relevant expertise and said they would become important in discussions about effective age checks. He committed to reviewing the coordinating group’s membership in light of the proposal. No decision to add them was announced.",
+    "source": "https://kokkai.ndl.go.jp/txt/122104889X02520260710/194",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122115104X01220260714-70": {
+    "text": "Shimono asked about the direction of Japanese youth social media safeguards in light of overseas age-based restrictions and earlier child-health discussions. He called for practical measures that reach parents.",
+    "source": "https://kokkai.ndl.go.jp/txt/122115104X01220260714/70",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122115104X01220260714-71": {
+    "text": "Takebayashi said a June 26 expert-group draft outlined provider risk assessments, age assurance, disclosure of protective measures, digital literacy, national guidelines and public-private cooperation. Policy remained under development, balancing child safety with rights; a concrete direction was targeted by year-end.",
+    "source": "https://kokkai.ndl.go.jp/txt/122115104X01220260714/71",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122114281X00320260525-125": {
+    "text": "Iwamoto asked whether the government treats minors’ social media use as a public health issue, including sleep, dependency, mental health and algorithmic amplification. She sought research on how usage patterns and service features affect children.",
+    "source": "https://kokkai.ndl.go.jp/txt/122114281X00320260525/125",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122114281X00320260525-126": {
+    "text": "Takebayashi said fiscal 2025 research suggested that social media design may amplify risks to youth mental health. The agency planned further fiscal 2026 research focused on particular functions and their physical and psychological effects, coordinating with other ministries.",
+    "source": "https://kokkai.ndl.go.jp/txt/122114281X00320260525/126",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122114281X00320260525-127": {
+    "text": "Iwamoto asked how discussions on age assurance, provider responsibility, recommendation algorithms and freedom of expression had progressed. She stressed the importance of protecting children’s sleep and health.",
+    "source": "https://kokkai.ndl.go.jp/txt/122114281X00320260525/127",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122114281X00320260525-128": {
+    "text": "Tsushima said four working-group meetings had examined those subjects, including rebalancing operator responsibilities and improving youth literacy. An interim review was planned for summer, and a coordinated policy including possible legislative measures was targeted by the end of 2026.",
+    "source": "https://kokkai.ndl.go.jp/txt/122114281X00320260525/128",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122115104X01020260611-69": {
+    "text": "Shimono asked whether Australia’s under-16 social media account restrictions were improving youth development, as overseas governments debated similar rules.",
+    "source": "https://kokkai.ndl.go.jp/txt/122115104X01020260611/69",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122115104X01020260611-70": {
+    "text": "Shiomi said Australia’s restrictions had taken effect only in December 2025 and would be evaluated. She cited reported continued underage use and verification difficulties, and committed to monitoring outcomes. No estimate of effectiveness was established.",
+    "source": "https://kokkai.ndl.go.jp/txt/122115104X01020260611/70",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122115104X01020260611-71": {
+    "text": "Shimono asked why age-based restrictions might be difficult to enforce and whether they would be effective when much use takes place at home.",
+    "source": "https://kokkai.ndl.go.jp/txt/122115104X01020260611/71",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122115104X01020260611-72": {
+    "text": "Shiomi said it was too early to assess bans. The government considers online safety urgent and requires schools to foster digital literacy and information ethics, supplemented by information for parents on healthy internet and smartphone use.",
+    "source": "https://kokkai.ndl.go.jp/txt/122115104X01020260611/72",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122115104X01020260611-73": {
+    "text": "Shimono explicitly argued that Japan should prioritize appealing offline activities rather than restrictions on young people’s social media use. He sought a society-wide approach to creating more opportunities for direct experiences and positive development.",
+    "source": "https://kokkai.ndl.go.jp/txt/122115104X01020260611/73",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122115104X01020260611-74": {
+    "text": "Education Minister Matsumoto supported expanding direct experiences as digitalization changes childhood. He cited local after-school programs, 28 youth facilities and grants for community activities. His response endorsed offline opportunities, without expressing a position on a statutory social media ban.",
+    "source": "https://kokkai.ndl.go.jp/txt/122115104X01020260611/74",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122215104X00220261027-155": {
+    "text": "Shimono argued that taking social media away without providing places for children to play, socialize and learn would fail to address root causes. He called for government-backed opportunities for direct experiences alongside consideration of access restrictions.",
+    "source": "https://kokkai.ndl.go.jp/txt/122215104X00220261027/155",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122215104X00220261027-156": {
+    "text": "Education Minister Seki agreed that diverse experiences are important and described grants supporting community activities, travel assistance for children facing economic barriers, and expanded access to cultural and arts experiences. He did not take a position on the design of social media restrictions.",
+    "source": "https://kokkai.ndl.go.jp/txt/122215104X00220261027/156",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122115386X00220260401-84": {
+    "text": "Ishii described risks from social media, including harassment, privacy loss and dependency. She asked how Japan would ensure safer use by minors given diverging international rules and concerns over domestic acceptance of strict restrictions.",
+    "source": "https://kokkai.ndl.go.jp/txt/122115386X00220260401/84",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122115386X00220260401-85": {
+    "text": "Minister Kikawada said youth internet safety requires urgent action. The expert group had been examining age-appropriate measures by a wider set of stakeholders and digital literacy. He cited schools’ existing information ethics instruction and coordination led by the Children and Families Agency.",
+    "source": "https://kokkai.ndl.go.jp/txt/122115386X00220260401/85",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122115386X00220260401-86": {
+    "text": "Ishii proposed default-disabled social media apps on devices purchased by children aged 13 or younger, alongside age-based time and content limits. Parents could choose to deactivate those settings at contract signing. She favored recommended defaults rather than compulsory restrictions.",
+    "source": "https://kokkai.ndl.go.jp/txt/122115386X00220260401/86",
+    "basis": "Reviewed primary source"
+  },
+  "JP-DIET-122115386X00220260401-87": {
+    "text": "Nakamura said existing law requires mobile service providers to enable filtering measures. Some parental-control services were already available and should be promoted. He said the working group had heard app providers’ proposals and would coordinate with the communications ministry; the new defaults remained under review.",
+    "source": "https://kokkai.ndl.go.jp/txt/122115386X00220260401/87",
+    "basis": "Reviewed primary source"
+  },
+  "TH-OVN-20260813-ROBLOX": {
+    "text": "Chidchob proposed a joint study of Thai digital ID and age checks for Roblox, plus content prescreening, user-history analysis and AI risk assessment, subject to suitability and privacy safeguards. Roblox discussed age-based filtering, chat moderation and IARC ratings planned for 2027.",
+    "source": "https://www.mdes.go.th/news/detail/11419",
+    "basis": "Reviewed primary source"
+  }
+})
+
+Object.assign(verifiedGovernmentLinks, {
+  "JP-DIET-121714370X01620250605-80": [
+    "JP-DIET-121714370X01620250605-79"
+  ],
+  "JP-DIET-122114080X00320260326-171": [
+    "JP-DIET-122114080X00320260326-170"
+  ],
+  "JP-DIET-122104889X02520260710-194": [
+    "JP-DIET-122104889X02520260710-193"
+  ],
+  "JP-DIET-122115104X01220260714-71": [
+    "JP-DIET-122115104X01220260714-70"
+  ],
+  "JP-DIET-122114281X00320260525-126": [
+    "JP-DIET-122114281X00320260525-125"
+  ],
+  "JP-DIET-122114281X00320260525-128": [
+    "JP-DIET-122114281X00320260525-127"
+  ],
+  "JP-DIET-122115104X01020260611-70": [
+    "JP-DIET-122115104X01020260611-69"
+  ],
+  "JP-DIET-122115104X01020260611-72": [
+    "JP-DIET-122115104X01020260611-71"
+  ],
+  "JP-DIET-122115104X01020260611-74": [
+    "JP-DIET-122115104X01020260611-73"
+  ],
+  "JP-DIET-122215104X00220261027-156": [
+    "JP-DIET-122215104X00220261027-155"
+  ],
+  "JP-DIET-122115386X00220260401-85": [
+    "JP-DIET-122115386X00220260401-84"
+  ],
+  "JP-DIET-122115386X00220260401-87": [
+    "JP-DIET-122115386X00220260401-86"
+  ]
+})

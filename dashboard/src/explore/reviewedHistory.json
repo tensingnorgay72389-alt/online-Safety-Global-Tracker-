@@ -83220,6 +83220,1050 @@
       "proposition": "Child-specific game platform safety standards",
       "stance": "Supports stronger game safety oversight",
       "positionRationale": "Supported esports alongside child-specific detection, reporting, parental support and accountability."
+    },
+    {
+      "id": "JP-DIET-121714370X01620250605-79",
+      "market": "JP",
+      "date": "2025-06-05",
+      "speaker": "梅村みずほ",
+      "office": "参議院 · 財政金融委員会",
+      "role": "Legislator",
+      "title": "In-game cryptoasset purchases and consumer risk",
+      "summary": "Umemura raised unauthorized game purchases and asked whether the Financial Services Agency had identified risks or complaints specifically involving cryptocurrency used for game and app payments. She advocated coordinated financial education for children.",
+      "url": "https://kokkai.ndl.go.jp/txt/121714370X01620250605/79",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/121714370X01620250605/79",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=121714370X01620250605_079&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=121714370X01620250605&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "In-game cryptoasset purchase safeguards",
+      "issueFocus": [
+        "In-game cryptoasset purchase safeguards"
+      ],
+      "instrument": "",
+      "kind": "Question",
+      "stage": "Committee question",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "",
+      "group": "JP-DIET-121714370X01620250605",
+      "sourceLocator": "National Diet 217, 参議院 · 財政金融委員会 · 第16号 · turn 79 · 121714370X01620250605_079",
+      "span": "National Diet 217, 参議院 · 財政金融委員会 · 第16号 · turn 79 · 121714370X01620250605_079",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "In-game cryptoasset purchase safeguards"
+      ]
+    },
+    {
+      "id": "JP-DIET-121714370X01620250605-80",
+      "market": "JP",
+      "date": "2025-06-05",
+      "speaker": "屋敷利紀",
+      "office": "金融庁総合政策局長",
+      "role": "Regulator",
+      "title": "Government reply: In-game cryptoasset purchases and consumer risk",
+      "summary": "Yashiki said the agency supervises cryptocurrency exchanges and does not directly handle game or app billing complaints. It had identified no such cases through its oversight activities. This response describes information available to the agency, rather than a finding that in-game purchases are safe.",
+      "url": "https://kokkai.ndl.go.jp/txt/121714370X01620250605/80",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/121714370X01620250605/80",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=121714370X01620250605_080&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=121714370X01620250605&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "In-game cryptoasset purchase safeguards",
+      "issueFocus": [
+        "In-game cryptoasset purchase safeguards"
+      ],
+      "instrument": "",
+      "kind": "Response",
+      "stage": "Government response · verbatim Diet record",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "JP-DIET-121714370X01620250605-79",
+      "group": "JP-DIET-121714370X01620250605",
+      "sourceLocator": "National Diet 217, 参議院 · 財政金融委員会 · 第16号 · turn 80 · 121714370X01620250605_080",
+      "span": "National Diet 217, 参議院 · 財政金融委員会 · 第16号 · turn 80 · 121714370X01620250605_080",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "In-game cryptoasset purchase safeguards"
+      ]
+    },
+    {
+      "id": "JP-DIET-122114080X00320260326-170",
+      "market": "JP",
+      "date": "2026-03-26",
+      "speaker": "櫻井祥子",
+      "office": "参議院 · 経済産業委員会",
+      "role": "Legislator",
+      "title": "Alternative in-app payment fees and competition",
+      "summary": "Sakurai questioned whether Apple and Google’s external payment fee structures undermine Article 8 of the Smartphone Software Competition Act. She cited game app payment restrictions and argued that alternative payment systems may offer little practical cost relief.",
+      "url": "https://kokkai.ndl.go.jp/txt/122114080X00320260326/170",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122114080X00320260326/170",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122114080X00320260326_170&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122114080X00320260326&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Effective choice of alternative in-app payments",
+      "issueFocus": [
+        "Effective choice of alternative in-app payments"
+      ],
+      "instrument": "",
+      "kind": "Question",
+      "stage": "Committee question",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "",
+      "group": "JP-DIET-122114080X00320260326",
+      "sourceLocator": "National Diet 221, 参議院 · 経済産業委員会 · 第3号 · turn 170 · 122114080X00320260326_170",
+      "span": "National Diet 221, 参議院 · 経済産業委員会 · 第3号 · turn 170 · 122114080X00320260326_170",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Effective choice of alternative in-app payments"
+      ]
+    },
+    {
+      "id": "JP-DIET-122114080X00320260326-171",
+      "market": "JP",
+      "date": "2026-03-26",
+      "speaker": "茶谷栄治",
+      "office": "公正取引委員会委員長",
+      "role": "Regulator",
+      "title": "Government reply: Alternative in-app payment fees and competition",
+      "summary": "Fair Trade Commission Chair Chatani explained that charges likely to make alternative payments difficult may raise issues under the Act. Effects on developers and smartphone users require case-specific assessment. He committed to effective enforcement and action against established violations.",
+      "url": "https://kokkai.ndl.go.jp/txt/122114080X00320260326/171",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122114080X00320260326/171",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122114080X00320260326_171&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122114080X00320260326&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Effective choice of alternative in-app payments",
+      "issueFocus": [
+        "Effective choice of alternative in-app payments"
+      ],
+      "instrument": "",
+      "kind": "Response",
+      "stage": "Government response · verbatim Diet record",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "JP-DIET-122114080X00320260326-170",
+      "group": "JP-DIET-122114080X00320260326",
+      "sourceLocator": "National Diet 221, 参議院 · 経済産業委員会 · 第3号 · turn 171 · 122114080X00320260326_171",
+      "span": "National Diet 221, 参議院 · 経済産業委員会 · 第3号 · turn 171 · 122114080X00320260326_171",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Effective choice of alternative in-app payments"
+      ],
+      "proposition": "Effective choice of alternative in-app payments",
+      "stance": "Supports effective enforcement of payment choice",
+      "positionRationale": "Explained that fees obstructing external payments may raise issues under the competition law; assessment remains case specific."
+    },
+    {
+      "id": "JP-DIET-122104889X02520260710-193",
+      "market": "JP",
+      "date": "2026-07-10",
+      "speaker": "峰島侑也",
+      "office": "衆議院 · 内閣委員会",
+      "role": "Legislator",
+      "title": "Include privacy and digital agencies in youth safety reform",
+      "summary": "Minejima identified gaps in Japan’s interagency working group, citing Roblox, overseas age limits and conflicting possible under-16 privacy rules. He proposed involving the Personal Information Protection Commission and Digital Agency in age-assurance design to protect privacy and technical feasibility.",
+      "url": "https://kokkai.ndl.go.jp/txt/122104889X02520260710/193",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122104889X02520260710/193",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122104889X02520260710_193&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122104889X02520260710&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Privacy-preserving social media age assurance",
+      "issueFocus": [
+        "Privacy-preserving social media age assurance"
+      ],
+      "instrument": "",
+      "kind": "Question",
+      "stage": "Committee question",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "",
+      "group": "JP-DIET-122104889X02520260710",
+      "sourceLocator": "National Diet 221, 衆議院 · 内閣委員会 · 第25号 · turn 193 · 122104889X02520260710_193",
+      "span": "National Diet 221, 衆議院 · 内閣委員会 · 第25号 · turn 193 · 122104889X02520260710_193",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Privacy-preserving social media age assurance"
+      ]
+    },
+    {
+      "id": "JP-DIET-122104889X02520260710-194",
+      "market": "JP",
+      "date": "2026-07-10",
+      "speaker": "古川直季",
+      "office": "内閣府大臣政務官・復興大臣政務官",
+      "role": "Minister",
+      "title": "Government reply: Include privacy and digital agencies in youth safety reform",
+      "summary": "Furukawa acknowledged both agencies’ relevant expertise and said they would become important in discussions about effective age checks. He committed to reviewing the coordinating group’s membership in light of the proposal. No decision to add them was announced.",
+      "url": "https://kokkai.ndl.go.jp/txt/122104889X02520260710/194",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122104889X02520260710/194",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122104889X02520260710_194&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122104889X02520260710&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Privacy-preserving social media age assurance",
+      "issueFocus": [
+        "Privacy-preserving social media age assurance"
+      ],
+      "instrument": "",
+      "kind": "Response",
+      "stage": "Government response · verbatim Diet record",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "JP-DIET-122104889X02520260710-193",
+      "group": "JP-DIET-122104889X02520260710",
+      "sourceLocator": "National Diet 221, 衆議院 · 内閣委員会 · 第25号 · turn 194 · 122104889X02520260710_194",
+      "span": "National Diet 221, 衆議院 · 内閣委員会 · 第25号 · turn 194 · 122104889X02520260710_194",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Privacy-preserving social media age assurance"
+      ],
+      "proposition": "Privacy-preserving social media age assurance",
+      "stance": "Supports consideration of privacy and technical expertise",
+      "positionRationale": "Acknowledged privacy and digital agencies’ knowledge is needed to develop workable age assurance."
+    },
+    {
+      "id": "JP-DIET-122115104X01220260714-70",
+      "market": "JP",
+      "date": "2026-07-14",
+      "speaker": "下野六太",
+      "office": "参議院 · 文教科学委員会",
+      "role": "Legislator",
+      "title": "Review youth platform risks and age assurance",
+      "summary": "Shimono asked about the direction of Japanese youth social media safeguards in light of overseas age-based restrictions and earlier child-health discussions. He called for practical measures that reach parents.",
+      "url": "https://kokkai.ndl.go.jp/txt/122115104X01220260714/70",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122115104X01220260714/70",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122115104X01220260714_070&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122115104X01220260714&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age-appropriate protection and proportionate youth social media safeguards",
+      "issueFocus": [
+        "Age-appropriate protection and proportionate youth social media safeguards"
+      ],
+      "instrument": "JP-REVIEW-ACT75-2017",
+      "kind": "Question",
+      "stage": "Committee question",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "",
+      "group": "JP-DIET-122115104X01220260714",
+      "sourceLocator": "National Diet 221, 参議院 · 文教科学委員会 · 第12号 · turn 70 · 122115104X01220260714_070",
+      "span": "National Diet 221, 参議院 · 文教科学委員会 · 第12号 · turn 70 · 122115104X01220260714_070",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Age-appropriate protection and proportionate youth social media safeguards"
+      ]
+    },
+    {
+      "id": "JP-DIET-122115104X01220260714-71",
+      "market": "JP",
+      "date": "2026-07-14",
+      "speaker": "竹林悟史",
+      "office": "こども家庭庁長官官房審議官",
+      "role": "Government official",
+      "title": "Government reply: Review youth platform risks and age assurance",
+      "summary": "Takebayashi said a June 26 expert-group draft outlined provider risk assessments, age assurance, disclosure of protective measures, digital literacy, national guidelines and public-private cooperation. Policy remained under development, balancing child safety with rights; a concrete direction was targeted by year-end.",
+      "url": "https://kokkai.ndl.go.jp/txt/122115104X01220260714/71",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122115104X01220260714/71",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122115104X01220260714_071&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122115104X01220260714&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age-appropriate protection and proportionate youth social media safeguards",
+      "issueFocus": [
+        "Age-appropriate protection and proportionate youth social media safeguards"
+      ],
+      "instrument": "JP-REVIEW-ACT75-2017",
+      "kind": "Response",
+      "stage": "Government response · verbatim Diet record",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "JP-DIET-122115104X01220260714-70",
+      "group": "JP-DIET-122115104X01220260714",
+      "sourceLocator": "National Diet 221, 参議院 · 文教科学委員会 · 第12号 · turn 71 · 122115104X01220260714_071",
+      "span": "National Diet 221, 参議院 · 文教科学委員会 · 第12号 · turn 71 · 122115104X01220260714_071",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Age-appropriate protection and proportionate youth social media safeguards"
+      ],
+      "proposition": "Age-appropriate protection and proportionate youth social media safeguards",
+      "stance": "Supports risk-based platform safeguards",
+      "positionRationale": "Endorsed child-protection measures tailored to Japan and balanced against children’s rights; the exact legislative framework remained under review."
+    },
+    {
+      "id": "JP-DIET-122114281X00320260525-125",
+      "market": "JP",
+      "date": "2026-05-25",
+      "speaker": "岩本麻奈",
+      "office": "参議院 · 行政監視委員会",
+      "role": "Legislator",
+      "title": "Social media feature risks and child public health",
+      "summary": "Iwamoto asked whether the government treats minors’ social media use as a public health issue, including sleep, dependency, mental health and algorithmic amplification. She sought research on how usage patterns and service features affect children.",
+      "url": "https://kokkai.ndl.go.jp/txt/122114281X00320260525/125",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122114281X00320260525/125",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122114281X00320260525_125&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122114281X00320260525&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Feature-specific child health risk assessments",
+      "issueFocus": [
+        "Feature-specific child health risk assessments"
+      ],
+      "instrument": "",
+      "kind": "Question",
+      "stage": "Committee question",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "",
+      "group": "JP-DIET-122114281X00320260525",
+      "sourceLocator": "National Diet 221, 参議院 · 行政監視委員会 · 第3号 · turn 125 · 122114281X00320260525_125",
+      "span": "National Diet 221, 参議院 · 行政監視委員会 · 第3号 · turn 125 · 122114281X00320260525_125",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Feature-specific child health risk assessments"
+      ]
+    },
+    {
+      "id": "JP-DIET-122114281X00320260525-126",
+      "market": "JP",
+      "date": "2026-05-25",
+      "speaker": "竹林悟史",
+      "office": "こども家庭庁長官官房審議官",
+      "role": "Government official",
+      "title": "Government reply: Social media feature risks and child public health",
+      "summary": "Takebayashi said fiscal 2025 research suggested that social media design may amplify risks to youth mental health. The agency planned further fiscal 2026 research focused on particular functions and their physical and psychological effects, coordinating with other ministries.",
+      "url": "https://kokkai.ndl.go.jp/txt/122114281X00320260525/126",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122114281X00320260525/126",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122114281X00320260525_126&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122114281X00320260525&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Feature-specific child health risk assessments",
+      "issueFocus": [
+        "Feature-specific child health risk assessments"
+      ],
+      "instrument": "",
+      "kind": "Response",
+      "stage": "Government response · verbatim Diet record",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "JP-DIET-122114281X00320260525-125",
+      "group": "JP-DIET-122114281X00320260525",
+      "sourceLocator": "National Diet 221, 参議院 · 行政監視委員会 · 第3号 · turn 126 · 122114281X00320260525_126",
+      "span": "National Diet 221, 参議院 · 行政監視委員会 · 第3号 · turn 126 · 122114281X00320260525_126",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Feature-specific child health risk assessments"
+      ],
+      "proposition": "Feature-specific child health risk assessments",
+      "stance": "Supports evidence-based health research",
+      "positionRationale": "Committed to research focused on service functions and their effects on children."
+    },
+    {
+      "id": "JP-DIET-122114281X00320260525-127",
+      "market": "JP",
+      "date": "2026-05-25",
+      "speaker": "岩本麻奈",
+      "office": "参議院 · 行政監視委員会",
+      "role": "Legislator",
+      "title": "Youth law reform: provider responsibility and algorithms",
+      "summary": "Iwamoto asked how discussions on age assurance, provider responsibility, recommendation algorithms and freedom of expression had progressed. She stressed the importance of protecting children’s sleep and health.",
+      "url": "https://kokkai.ndl.go.jp/txt/122114281X00320260525/127",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122114281X00320260525/127",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122114281X00320260525_127&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122114281X00320260525&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age-appropriate protection and proportionate youth social media safeguards",
+      "issueFocus": [
+        "Age-appropriate protection and proportionate youth social media safeguards"
+      ],
+      "instrument": "JP-REVIEW-ACT75-2017",
+      "kind": "Question",
+      "stage": "Committee question",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "",
+      "group": "JP-DIET-122114281X00320260525",
+      "sourceLocator": "National Diet 221, 参議院 · 行政監視委員会 · 第3号 · turn 127 · 122114281X00320260525_127",
+      "span": "National Diet 221, 参議院 · 行政監視委員会 · 第3号 · turn 127 · 122114281X00320260525_127",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Age-appropriate protection and proportionate youth social media safeguards"
+      ]
+    },
+    {
+      "id": "JP-DIET-122114281X00320260525-128",
+      "market": "JP",
+      "date": "2026-05-25",
+      "speaker": "津島淳",
+      "office": "内閣府副大臣",
+      "role": "Minister",
+      "title": "Government reply: Youth law reform: provider responsibility and algorithms",
+      "summary": "Tsushima said four working-group meetings had examined those subjects, including rebalancing operator responsibilities and improving youth literacy. An interim review was planned for summer, and a coordinated policy including possible legislative measures was targeted by the end of 2026.",
+      "url": "https://kokkai.ndl.go.jp/txt/122114281X00320260525/128",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122114281X00320260525/128",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122114281X00320260525_128&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122114281X00320260525&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age-appropriate protection and proportionate youth social media safeguards",
+      "issueFocus": [
+        "Age-appropriate protection and proportionate youth social media safeguards"
+      ],
+      "instrument": "JP-REVIEW-ACT75-2017",
+      "kind": "Response",
+      "stage": "Government response · verbatim Diet record",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "JP-DIET-122114281X00320260525-127",
+      "group": "JP-DIET-122114281X00320260525",
+      "sourceLocator": "National Diet 221, 参議院 · 行政監視委員会 · 第3号 · turn 128 · 122114281X00320260525_128",
+      "span": "National Diet 221, 参議院 · 行政監視委員会 · 第3号 · turn 128 · 122114281X00320260525_128",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Age-appropriate protection and proportionate youth social media safeguards"
+      ],
+      "proposition": "Age-appropriate protection and proportionate youth social media safeguards",
+      "stance": "Supports reviewing provider obligations",
+      "positionRationale": "Explained the policy review of provider responsibilities, age checks and algorithms, with freedom of expression among the topics."
+    },
+    {
+      "id": "JP-DIET-122115104X01020260611-69",
+      "market": "JP",
+      "date": "2026-06-11",
+      "speaker": "下野六太",
+      "office": "参議院 · 文教科学委員会",
+      "role": "Legislator",
+      "title": "Assess effectiveness of Australian social media restrictions",
+      "summary": "Shimono asked whether Australia’s under-16 social media account restrictions were improving youth development, as overseas governments debated similar rules.",
+      "url": "https://kokkai.ndl.go.jp/txt/122115104X01020260611/69",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122115104X01020260611/69",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122115104X01020260611_069&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122115104X01020260611&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Evidence for blanket age-based social media access restrictions",
+      "issueFocus": [
+        "Evidence for blanket age-based social media access restrictions"
+      ],
+      "instrument": "",
+      "kind": "Question",
+      "stage": "Committee question",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "",
+      "group": "JP-DIET-122115104X01020260611",
+      "sourceLocator": "National Diet 221, 参議院 · 文教科学委員会 · 第10号 · turn 69 · 122115104X01020260611_069",
+      "span": "National Diet 221, 参議院 · 文教科学委員会 · 第10号 · turn 69 · 122115104X01020260611_069",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Evidence for blanket age-based social media access restrictions"
+      ]
+    },
+    {
+      "id": "JP-DIET-122115104X01020260611-70",
+      "market": "JP",
+      "date": "2026-06-11",
+      "speaker": "塩見みづ枝",
+      "office": "文部科学省総合教育政策局長",
+      "role": "Government official",
+      "title": "Government reply: Assess effectiveness of Australian social media restrictions",
+      "summary": "Shiomi said Australia’s restrictions had taken effect only in December 2025 and would be evaluated. She cited reported continued underage use and verification difficulties, and committed to monitoring outcomes. No estimate of effectiveness was established.",
+      "url": "https://kokkai.ndl.go.jp/txt/122115104X01020260611/70",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122115104X01020260611/70",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122115104X01020260611_070&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122115104X01020260611&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Evidence for blanket age-based social media access restrictions",
+      "issueFocus": [
+        "Evidence for blanket age-based social media access restrictions"
+      ],
+      "instrument": "",
+      "kind": "Response",
+      "stage": "Government response · verbatim Diet record",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "JP-DIET-122115104X01020260611-69",
+      "group": "JP-DIET-122115104X01020260611",
+      "sourceLocator": "National Diet 221, 参議院 · 文教科学委員会 · 第10号 · turn 70 · 122115104X01020260611_070",
+      "span": "National Diet 221, 参議院 · 文教科学委員会 · 第10号 · turn 70 · 122115104X01020260611_070",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Evidence for blanket age-based social media access restrictions"
+      ]
+    },
+    {
+      "id": "JP-DIET-122115104X01020260611-71",
+      "market": "JP",
+      "date": "2026-06-11",
+      "speaker": "下野六太",
+      "office": "参議院 · 文教科学委員会",
+      "role": "Legislator",
+      "title": "Practical enforcement of youth social media restrictions",
+      "summary": "Shimono asked why age-based restrictions might be difficult to enforce and whether they would be effective when much use takes place at home.",
+      "url": "https://kokkai.ndl.go.jp/txt/122115104X01020260611/71",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122115104X01020260611/71",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122115104X01020260611_071&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122115104X01020260611&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child digital literacy and safe online participation",
+      "issueFocus": [
+        "Child digital literacy and safe online participation"
+      ],
+      "instrument": "",
+      "kind": "Question",
+      "stage": "Committee question",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "",
+      "group": "JP-DIET-122115104X01020260611",
+      "sourceLocator": "National Diet 221, 参議院 · 文教科学委員会 · 第10号 · turn 71 · 122115104X01020260611_071",
+      "span": "National Diet 221, 参議院 · 文教科学委員会 · 第10号 · turn 71 · 122115104X01020260611_071",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Child digital literacy and safe online participation"
+      ]
+    },
+    {
+      "id": "JP-DIET-122115104X01020260611-72",
+      "market": "JP",
+      "date": "2026-06-11",
+      "speaker": "塩見みづ枝",
+      "office": "文部科学省総合教育政策局長",
+      "role": "Government official",
+      "title": "Government reply: Practical enforcement of youth social media restrictions",
+      "summary": "Shiomi said it was too early to assess bans. The government considers online safety urgent and requires schools to foster digital literacy and information ethics, supplemented by information for parents on healthy internet and smartphone use.",
+      "url": "https://kokkai.ndl.go.jp/txt/122115104X01020260611/72",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122115104X01020260611/72",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122115104X01020260611_072&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122115104X01020260611&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child digital literacy and safe online participation",
+      "issueFocus": [
+        "Child digital literacy and safe online participation"
+      ],
+      "instrument": "",
+      "kind": "Response",
+      "stage": "Government response · verbatim Diet record",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "JP-DIET-122115104X01020260611-71",
+      "group": "JP-DIET-122115104X01020260611",
+      "sourceLocator": "National Diet 221, 参議院 · 文教科学委員会 · 第10号 · turn 72 · 122115104X01020260611_072",
+      "span": "National Diet 221, 参議院 · 文教科学委員会 · 第10号 · turn 72 · 122115104X01020260611_072",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Child digital literacy and safe online participation"
+      ],
+      "proposition": "Child digital literacy and safe online participation",
+      "stance": "Supports school and parent education",
+      "positionRationale": "Described existing curricular and parent-awareness measures in response to concerns about enforceability."
+    },
+    {
+      "id": "JP-DIET-122115104X01020260611-73",
+      "market": "JP",
+      "date": "2026-06-11",
+      "speaker": "下野六太",
+      "office": "参議院 · 文教科学委員会",
+      "role": "Legislator",
+      "title": "Prioritize offline experiences over blanket social media limits",
+      "summary": "Shimono explicitly argued that Japan should prioritize appealing offline activities rather than restrictions on young people’s social media use. He sought a society-wide approach to creating more opportunities for direct experiences and positive development.",
+      "url": "https://kokkai.ndl.go.jp/txt/122115104X01020260611/73",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122115104X01020260611/73",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122115104X01020260611_073&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122115104X01020260611&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Blanket age-based social media access restrictions",
+      "issueFocus": [
+        "Blanket age-based social media access restrictions"
+      ],
+      "instrument": "",
+      "kind": "Debate",
+      "stage": "Explicit committee policy statement",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "",
+      "group": "JP-DIET-122115104X01020260611",
+      "sourceLocator": "National Diet 221, 参議院 · 文教科学委員会 · 第10号 · turn 73 · 122115104X01020260611_073",
+      "span": "National Diet 221, 参議院 · 文教科学委員会 · 第10号 · turn 73 · 122115104X01020260611_073",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Blanket age-based social media access restrictions"
+      ],
+      "proposition": "Blanket age-based social media access restrictions",
+      "stance": "Qualified opposition to blanket restrictions",
+      "positionRationale": "Preferred positive offline activities to social media restrictions for healthy youth development."
+    },
+    {
+      "id": "JP-DIET-122115104X01020260611-74",
+      "market": "JP",
+      "date": "2026-06-11",
+      "speaker": "松本洋平",
+      "office": "文部科学大臣",
+      "role": "Minister",
+      "title": "Government reply: Prioritize offline experiences over blanket social media limits",
+      "summary": "Education Minister Matsumoto supported expanding direct experiences as digitalization changes childhood. He cited local after-school programs, 28 youth facilities and grants for community activities. His response endorsed offline opportunities, without expressing a position on a statutory social media ban.",
+      "url": "https://kokkai.ndl.go.jp/txt/122115104X01020260611/74",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122115104X01020260611/74",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122115104X01020260611_074&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122115104X01020260611&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Blanket age-based social media access restrictions",
+      "issueFocus": [
+        "Blanket age-based social media access restrictions"
+      ],
+      "instrument": "",
+      "kind": "Response",
+      "stage": "Government response · verbatim Diet record",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "JP-DIET-122115104X01020260611-73",
+      "group": "JP-DIET-122115104X01020260611",
+      "sourceLocator": "National Diet 221, 参議院 · 文教科学委員会 · 第10号 · turn 74 · 122115104X01020260611_074",
+      "span": "National Diet 221, 参議院 · 文教科学委員会 · 第10号 · turn 74 · 122115104X01020260611_074",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Blanket age-based social media access restrictions"
+      ]
+    },
+    {
+      "id": "JP-DIET-122215104X00220261027-155",
+      "market": "JP",
+      "date": "2026-10-27",
+      "speaker": "下野六太",
+      "office": "参議院 · 文教科学委員会",
+      "role": "Legislator",
+      "title": "Combine youth online restrictions with real-world opportunities",
+      "summary": "Shimono argued that taking social media away without providing places for children to play, socialize and learn would fail to address root causes. He called for government-backed opportunities for direct experiences alongside consideration of access restrictions.",
+      "url": "https://kokkai.ndl.go.jp/txt/122215104X00220261027/155",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122215104X00220261027/155",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122215104X00220261027_155&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122215104X00220261027&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Complement youth online safeguards with offline opportunities",
+      "issueFocus": [
+        "Complement youth online safeguards with offline opportunities"
+      ],
+      "instrument": "",
+      "kind": "Debate",
+      "stage": "Explicit committee policy statement",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "",
+      "group": "JP-DIET-122215104X00220261027",
+      "sourceLocator": "National Diet 222, 参議院 · 文教科学委員会 · 第2号 · turn 155 · 122215104X00220261027_155",
+      "span": "National Diet 222, 参議院 · 文教科学委員会 · 第2号 · turn 155 · 122215104X00220261027_155",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Complement youth online safeguards with offline opportunities"
+      ],
+      "proposition": "Complement youth online safeguards with offline opportunities",
+      "stance": "Supports complementary measures",
+      "positionRationale": "Advocated offline opportunities alongside consideration of youth social media restrictions."
+    },
+    {
+      "id": "JP-DIET-122215104X00220261027-156",
+      "market": "JP",
+      "date": "2026-10-27",
+      "speaker": "関芳弘",
+      "office": "文部科学大臣",
+      "role": "Minister",
+      "title": "Government reply: Combine youth online restrictions with real-world opportunities",
+      "summary": "Education Minister Seki agreed that diverse experiences are important and described grants supporting community activities, travel assistance for children facing economic barriers, and expanded access to cultural and arts experiences. He did not take a position on the design of social media restrictions.",
+      "url": "https://kokkai.ndl.go.jp/txt/122215104X00220261027/156",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122215104X00220261027/156",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122215104X00220261027_156&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122215104X00220261027&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Complement youth online safeguards with offline opportunities",
+      "issueFocus": [
+        "Complement youth online safeguards with offline opportunities"
+      ],
+      "instrument": "",
+      "kind": "Response",
+      "stage": "Government response · verbatim Diet record",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "JP-DIET-122215104X00220261027-155",
+      "group": "JP-DIET-122215104X00220261027",
+      "sourceLocator": "National Diet 222, 参議院 · 文教科学委員会 · 第2号 · turn 156 · 122215104X00220261027_156",
+      "span": "National Diet 222, 参議院 · 文教科学委員会 · 第2号 · turn 156 · 122215104X00220261027_156",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Complement youth online safeguards with offline opportunities"
+      ],
+      "proposition": "Complement youth online safeguards with offline opportunities",
+      "stance": "Supports expanding offline opportunities",
+      "positionRationale": "Endorsed experience programs and access support; no stance on the restriction itself."
+    },
+    {
+      "id": "JP-DIET-122115386X00220260401-84",
+      "market": "JP",
+      "date": "2026-04-01",
+      "speaker": "石井めぐみ",
+      "office": "参議院 · こども・子育て・若者活躍に関する特別委員会",
+      "role": "Legislator",
+      "title": "National strategy for age-appropriate social media safety",
+      "summary": "Ishii described risks from social media, including harassment, privacy loss and dependency. She asked how Japan would ensure safer use by minors given diverging international rules and concerns over domestic acceptance of strict restrictions.",
+      "url": "https://kokkai.ndl.go.jp/txt/122115386X00220260401/84",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122115386X00220260401/84",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122115386X00220260401_084&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122115386X00220260401&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age-appropriate protection and proportionate youth social media safeguards",
+      "issueFocus": [
+        "Age-appropriate protection and proportionate youth social media safeguards"
+      ],
+      "instrument": "JP-REVIEW-ACT75-2017",
+      "kind": "Question",
+      "stage": "Committee question",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "",
+      "group": "JP-DIET-122115386X00220260401",
+      "sourceLocator": "National Diet 221, 参議院 · こども・子育て・若者活躍に関する特別委員会 · 第2号 · turn 84 · 122115386X00220260401_084",
+      "span": "National Diet 221, 参議院 · こども・子育て・若者活躍に関する特別委員会 · 第2号 · turn 84 · 122115386X00220260401_084",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Age-appropriate protection and proportionate youth social media safeguards"
+      ]
+    },
+    {
+      "id": "JP-DIET-122115386X00220260401-85",
+      "market": "JP",
+      "date": "2026-04-01",
+      "speaker": "黄川田仁志",
+      "office": "内閣府特命担当大臣（沖縄及び北方対策・消費者及び食品安全・こども政策・少子化対策・若者活躍・男女共同参画・地方創生・アイヌ施策・共生・共助）",
+      "role": "Minister",
+      "title": "Government reply: National strategy for age-appropriate social media safety",
+      "summary": "Minister Kikawada said youth internet safety requires urgent action. The expert group had been examining age-appropriate measures by a wider set of stakeholders and digital literacy. He cited schools’ existing information ethics instruction and coordination led by the Children and Families Agency.",
+      "url": "https://kokkai.ndl.go.jp/txt/122115386X00220260401/85",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122115386X00220260401/85",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122115386X00220260401_085&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122115386X00220260401&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age-appropriate protection and proportionate youth social media safeguards",
+      "issueFocus": [
+        "Age-appropriate protection and proportionate youth social media safeguards"
+      ],
+      "instrument": "JP-REVIEW-ACT75-2017",
+      "kind": "Response",
+      "stage": "Government response · verbatim Diet record",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "JP-DIET-122115386X00220260401-84",
+      "group": "JP-DIET-122115386X00220260401",
+      "sourceLocator": "National Diet 221, 参議院 · こども・子育て・若者活躍に関する特別委員会 · 第2号 · turn 85 · 122115386X00220260401_085",
+      "span": "National Diet 221, 参議院 · こども・子育て・若者活躍に関する特別委員会 · 第2号 · turn 85 · 122115386X00220260401_085",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Age-appropriate protection and proportionate youth social media safeguards"
+      ],
+      "proposition": "Age-appropriate protection and proportionate youth social media safeguards",
+      "stance": "Supports age-appropriate child safeguards",
+      "positionRationale": "Called for age-appropriate online safety, education and broader stakeholder responsibilities."
+    },
+    {
+      "id": "JP-DIET-122115386X00220260401-86",
+      "market": "JP",
+      "date": "2026-04-01",
+      "speaker": "石井めぐみ",
+      "office": "参議院 · こども・子育て・若者活躍に関する特別委員会",
+      "role": "Legislator",
+      "title": "Default-off social media access and parental override for children aged 13 or younger",
+      "summary": "Ishii proposed default-disabled social media apps on devices purchased by children aged 13 or younger, alongside age-based time and content limits. Parents could choose to deactivate those settings at contract signing. She favored recommended defaults rather than compulsory restrictions.",
+      "url": "https://kokkai.ndl.go.jp/txt/122115386X00220260401/86",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122115386X00220260401/86",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122115386X00220260401_086&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122115386X00220260401&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age-appropriate device and app safety defaults",
+      "issueFocus": [
+        "Age-appropriate device and app safety defaults"
+      ],
+      "instrument": "JP-REVIEW-ACT75-2017",
+      "kind": "Debate",
+      "stage": "Explicit committee policy statement",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "",
+      "group": "JP-DIET-122115386X00220260401",
+      "sourceLocator": "National Diet 221, 参議院 · こども・子育て・若者活躍に関する特別委員会 · 第2号 · turn 86 · 122115386X00220260401_086",
+      "span": "National Diet 221, 参議院 · こども・子育て・若者活躍に関する特別委員会 · 第2号 · turn 86 · 122115386X00220260401_086",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Age-appropriate device and app safety defaults"
+      ],
+      "proposition": "Age-appropriate device and app safety defaults",
+      "stance": "Supports recommended defaults with parental override",
+      "positionRationale": "Proposed age-based default settings that parents could override rather than mandatory blanket restrictions."
+    },
+    {
+      "id": "JP-DIET-122115386X00220260401-87",
+      "market": "JP",
+      "date": "2026-04-01",
+      "speaker": "中村英正",
+      "office": "こども家庭庁成育局長",
+      "role": "Government official",
+      "title": "Government reply: default-off social media access and parental override for children aged 13 or younger",
+      "summary": "Nakamura said existing law requires mobile service providers to enable filtering measures. Some parental-control services were already available and should be promoted. He said the working group had heard app providers’ proposals and would coordinate with the communications ministry; the new defaults remained under review.",
+      "url": "https://kokkai.ndl.go.jp/txt/122115386X00220260401/87",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122115386X00220260401/87",
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122115386X00220260401_087&recordPacking=json",
+        "https://kokkai.ndl.go.jp/api/meeting?issueID=122115386X00220260401&maximumRecords=1&recordPacking=json"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age-appropriate device and app safety defaults",
+      "issueFocus": [
+        "Age-appropriate device and app safety defaults"
+      ],
+      "instrument": "JP-REVIEW-ACT75-2017",
+      "kind": "Response",
+      "stage": "Government response · verbatim Diet record",
+      "origin": "Historical review · original National Diet Library full meeting record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "JP-DIET-122115386X00220260401-86",
+      "group": "JP-DIET-122115386X00220260401",
+      "sourceLocator": "National Diet 221, 参議院 · こども・子育て・若者活躍に関する特別委員会 · 第2号 · turn 87 · 122115386X00220260401_087",
+      "span": "National Diet 221, 参議院 · こども・子育て・若者活躍に関する特別委員会 · 第2号 · turn 87 · 122115386X00220260401_087",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Age-appropriate device and app safety defaults"
+      ],
+      "proposition": "Age-appropriate device and app safety defaults",
+      "stance": "Supports promoting parental controls",
+      "positionRationale": "Endorsed wider availability and use of parental control services; did not commit to Ishii’s exact age cutoff."
+    },
+    {
+      "id": "TH-OVN-20260813-ROBLOX",
+      "market": "TH",
+      "date": "2026-08-13",
+      "speaker": "ไชยชนก ชิดชอบ",
+      "office": "Minister of Digital Economy and Society",
+      "role": "Minister",
+      "title": "Chidchob proposes joint Roblox age assurance and proactive content safety study",
+      "summary": "Chidchob proposed a joint study of Thai digital ID and age checks for Roblox, plus content prescreening, user-history analysis and AI risk assessment, subject to suitability and privacy safeguards. Roblox discussed age-based filtering, chat moderation and IARC ratings planned for 2027.",
+      "url": "https://www.mdes.go.th/news/detail/11419",
+      "citations": [
+        "https://www.mdes.go.th/news/detail/11419",
+        "https://www.thaigov.go.th/th/news/167596"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Proactive game safety and age assurance",
+      "issueFocus": [
+        "Proactive game safety and age assurance"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Ministerial meeting; proposals under study",
+      "origin": "Historical review · actual original ministry release; government mirror indexed",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "",
+      "sourceLocator": "Ministry article 11419, August 13, 2026",
+      "span": "Direct ministry release; government mirror has same attributed statement",
+      "cues": [
+        "Proactive game safety and age assurance"
+      ],
+      "proposition": "Child-specific game platform safety standards",
+      "stance": "Supports stronger game safety oversight",
+      "positionRationale": "Proposed a joint study of national digital identity and proactive game safety tools subject to privacy safeguards."
+    },
+    {
+      "id": "PK-OVN-20260907-MINOR-SOCIAL",
+      "market": "PK",
+      "date": "2026-09-07",
+      "title": "Interior Ministry reports committee preparing child social media proposals",
+      "summary": "At a Senate Interior Committee meeting, the ministry reported that a high-powered committee was developing proposals to regulate children’s social media use. The official account identifies no named speaker for this briefing, draft text or settled access threshold.",
+      "url": "https://senate.gov.pk/en/news_content.php?id=Nzg3MA%3D%3D",
+      "citations": [
+        "https://senate.gov.pk/en/news_content.php?id=Nzg3MA%3D%3D"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child social media access policy",
+      "issueFocus": [
+        "Child social media access policy"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Institutional briefing; proposals under development",
+      "origin": "Historical review · official Senate committee summary, not verbatim",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "",
+      "speaker": "",
+      "role": "",
+      "office": "Ministry of Interior · Senate Standing Committee on Interior and Narcotics Control",
+      "sourceLocator": "Event dated September 7, 2026; paragraph on child social media proposals"
     }
   ],
   "corrections": {
