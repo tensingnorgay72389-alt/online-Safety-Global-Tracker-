@@ -53,7 +53,7 @@ export function comparison(id: string, reviewed: Band) {
   if (id === 'IN')
     return 'The reference records enforcement. The review confirms intermediary duties but still needs enforcement evidence for the amended rules.'
   if (id === 'CA')
-    return 'The reference highlights a draft. The review also covers existing mandatory reporting duties, whose enforcement history needs checking.'
+    return 'The reference highlights a draft. Existing general privacy and internet-service reporting are tracked separately and do not alter the sector-specific category.'
   return 'Different evidence scope or enforcement coverage. No legal change inferred.'
 }
 export function useStartingView(

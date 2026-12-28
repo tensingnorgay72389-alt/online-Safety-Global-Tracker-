@@ -29,8 +29,14 @@ def run(width,height):
                 assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth+3'),(width,id)
             page.goto(base+'/explore/law/KR-GAME-7941-2006',wait_until='domcontentloaded')
             page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
-            assert page.locator('.expandedLaw li').count()==7
+            assert page.locator('.expandedLaw li').count()==10
             page.locator('.expandedLaw').get_by_text('Future version, effective 21 April 2027',exact=False).wait_for(timeout=10000)
+            page.goto(base+'/explore/timeline?market=KR',wait_until='domcontentloaded')
+            future=page.locator('article.entry').filter(has_text='Future amended version · not yet operative').first
+            future.get_by_text('Future amendment obligations / provisions',exact=False).wait_for(timeout=20000)
+            assert future.locator('.inline-obligations li:visible').count()>=8
+            assert 'Art.28(1)(7-2)' in future.locator('.inline-obligations').inner_text()
+            assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth+3'),(width,'KR future')
             for id,count in [('NP-SOCIAL-2080',9),('TH-DPS-2565',10),('PH-RA-11930',6),('US-COPPA-RULE-2025',8),('CA-C34-2026',8),('AE-CR-106-2026',9),('JP-ACT58-2026',4),('LA-DEC143-2017',6),('MY-GAMING-SUBCODE-2026',9),('ID-REVIEW-GAME-2-2024',9),('MX-IEPS-5772359',6),('BR-DEC-12880-2026',10),('US-CA-SB1119-2026',10),('US-NY-S9051B-2026',5),('US-CA-SB867-2026',3),('MX-EDS-2026',10),('KR-YOUTH-2024',7),('TH-GAMES-HEARING-2568',5),('VN-AI-134-2025',9),('VN-AI-142-2026',9),('VN-DECREE-116-2026',7),('VN-DECREE-174-2026',8),('VN-CYBER-330-2026',6),('VN-CYBER-333-2026',8),('VN-CYBER-116-2025',7),('VN-DECREE-98-2026',5),('VN-DECREE-56-2017',7),('CA-PIPEDA-2000',9),('CA-QC-PRIVATE-1993',9),('CA-C36-2026',9),('CA-OPC-CHILD-CODE-2026',8),('MY-CPC-2026',10),('MY-RMC-2026',10),('MY-CMCF-INFLUENCER-2026',9),('MY-CONTENT-CODE-4-2026',10),('MY-CMCF-OCC-2-2026',8),('PH-HB11566-2026',10),('PH-HB12020-2026',10),('PH-HB11464-2026',10),('PH-HB09964-2026',7),('PH-HB10486-2026',6),('PH-EO131-2026',6),('PH-NPC-AI-2024-04',7),('PH-HB12014-2026',10),('PH-HB12024-2026',7),('PH-HB10362-2026',8),('PH-HB00013-2025',6),('PH-HB00057-2025',6),('PH-HB02738-2025',5),('PH-HB11300-2026',3),('BR-MJSP-1048-2025',7),('BR-MCI-12975-2026',8),('BR-WOMEN-12976-2026',8),('BR-ANPD-SCOPE-2026',7),('BR-ANPD-AGE-2026',6),('BR-ANPD-226-2026',5),('KR-BILL-2221679-2026',4),('KR-BILL-2221711-2026',3),('KR-BILL-2217734-2026',5),('KR-BILL-2224274-2026',2)]:
                 page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
                 page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
@@ -131,7 +137,7 @@ def run(width,height):
                 assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth+3'),(width,id)
             page.goto(base+'/explore/markets/JP',wait_until='domcontentloaded')
             page.get_by_role('heading',name='Japan',exact=True).wait_for(timeout=10000)
-            page.get_by_text('AI Research, Development and Utilization Promotion Act · Act 53 of 2025',exact=True).first.wait_for(timeout=10000)
+            page.get_by_role('link',name='AI Research, Development and Utilization Promotion Act · Act 53 of 2025',exact=True).first.wait_for(timeout=10000)
             page.goto(base+'/explore/consultations?market=JP&open=1',wait_until='domcontentloaded')
             page.get_by_text('Intellectual Property Promotion Plan 2027 · consultation opens',exact=True).first.wait_for(timeout=10000)
             page.goto(base+'/explore/people/'+urllib.parse.quote('JP~Person~宮崎勝'),wait_until='domcontentloaded')

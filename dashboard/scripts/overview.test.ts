@@ -10,8 +10,8 @@ import world from '../public/maps/world.json' with { type: 'json' }
 const shapes = new Set(world.features.map((f) => f.properties.name))
 const expected = {
   world: [
-    [0, 5, 4, 3, 0, 127],
-    [12, 5, 7, 0, 1, 114],
+    [0, 5, 0, 4, 0, 130],
+    [5, 12, 3, 1, 1, 117],
   ],
   us: [
     [0, 1, 0, 0, 0, 50],
@@ -37,6 +37,8 @@ for (const area of Object.keys(expected) as Area[]) {
       if (r.review) {
         assert(r.url?.startsWith('https://') && r.title, r.id)
         assert(r.review.why && r.review.gap && r.review.date && r.review.scope)
+        assert.equal(r.review.eligibility.eligible,true)
+        assert(r.other.every(x=>x.item.eligibility.eligible))
         if (r.band === 'red') assert(r.review.evidence)
       } else assert.equal(r.band, 'none')
     }
@@ -52,14 +54,14 @@ for (const lens of ['ai', 'safety'] as const) {
   assert.equal(all.filter((r) => r.shared).length, 20)
   assert(all.every((r) => r.historical?.source_url))
   const india = markets('world', lens).find((r) => r.id === 'IN')!
-  assert.equal(india.band, 'purple')
+  assert.equal(india.band, 'amber')
   assert(india.other.some((x) => x.item.band === 'teal'))
 }
 assert.deepEqual(markets('world', 'ai', ['AI companions']).map(r=>r.id), ['PH'])
 assert.equal(markets('world', 'safety', ['AI companions']).find(r=>r.id==='PH')?.band,'teal')
-assert.equal(markets('world', 'safety', ['Video games']).find(r=>r.id==='PH')?.band,'red')
-assert.equal(markets('world', 'ai').find(r=>r.id==='PH')?.review?.ref,'PH-EO131-2026')
-assert.ok(markets('world', 'ai').find(r=>r.id==='PH')?.title?.includes('Executive Order'))
+assert.equal(markets('world', 'safety', ['Video games']).find(r=>r.id==='PH')?.band,'teal')
+assert.equal(markets('world', 'ai').find(r=>r.id==='PH')?.review?.ref,'PH-HB12014-2026')
+assert.ok(markets('world', 'ai').find(r=>r.id==='PH')?.contextual.some(r=>r.item.ref==='PH-EO131-2026'))
 assert.deepEqual(
   markets('us', 'safety', ['AI companions']).map((r) => r.id),
   ['US-CA', 'US-NY'],
@@ -71,7 +73,7 @@ assert(!markets('world', 'safety', ['Video games']).some((x) => x.id === 'SG'))
 assert.equal(
   markets('world', 'safety', ['AI companions']).find((x) => x.id === 'IN')
     ?.band,
-  'teal',
+  undefined,
 )
 assert(
   !markets('world', 'safety', ['General / other']).some((x) => x.id === 'KP'),
@@ -137,19 +139,56 @@ assert.match(comparison('IN', 'purple'), /amended/)
 console.log('Reference reconciliation passed')
 assert.equal(markets('world','safety').find(x=>x.id==='MX')?.band,'amber')
 assert.equal(starting('MX'),'amber')
-assert.equal(markets('world','safety').find(x=>x.id==='CA')?.band,'red')
+assert.equal(markets('world','safety').find(x=>x.id==='CA')?.band,'teal')
 assert.equal(starting('CA'),'teal')
 assert.equal(markets('world','safety').find(x=>x.id==='MY')?.band,'amber')
 
-assert.equal(markets('world','safety',['Video games']).find(r=>r.id==='VN')?.band,'red')
+assert.equal(markets('world','safety',['Video games']).find(r=>r.id==='VN')?.band,'amber')
 assert.equal(markets('world','safety',['Social media']).find(r=>r.id==='VN')?.band,'amber')
 
 assert.equal(markets('world','safety',['Social media']).find(r=>r.id==='BR')?.band,'red')
 assert.equal(markets('world','safety',['Video games']).find(r=>r.id==='BR')?.band,'amber')
 
-assert.equal(markets('world','safety',['Video games']).find(x=>x.id==='KR')?.band,'red')
-assert.equal(markets('world','safety',['Social media']).find(x=>x.id==='KR')?.band,'red')
-assert.equal(markets('world','safety',['Video games']).find(x=>x.id==='JP')?.band,'red')
+assert.equal(markets('world','safety',['Video games']).find(x=>x.id==='KR')?.band,'amber')
+assert.equal(markets('world','safety',['Social media']).find(x=>x.id==='KR')?.band,'teal')
+assert.equal(markets('world','safety',['Video games']).find(x=>x.id==='JP')?.band,'teal')
 assert.equal(markets('world','safety',['Social media']).find(x=>x.id==='JP')?.band,'amber')
-assert.equal(markets('world','safety',['AI companions']).find(x=>x.id==='JP')?.band,'teal')
-assert.equal(markets('world','ai').find(x=>x.id==='JP')?.review?.ref,'JP-AI-ACT53-2025')
+assert.equal(markets('world','safety',['AI companions']).find(x=>x.id==='JP')?.band,undefined)
+assert.equal(markets('world','ai').find(x=>x.id==='JP')?.review?.ref,'JP-EGOV-095261000')
+
+// Heat-map decisions are separate from collection and historical baseline.
+import { eligibility } from '../src/overview/heatEligibility.ts'
+const canada = markets('world','safety').find(x=>x.id==='CA')!
+assert.equal(canada.review?.ref,'CA-C34-2026')
+assert.equal(canada.band,'teal')
+assert.deepEqual(canada.contextual.map(x=>x.item.ref),['CA-PIPEDA-2000','CA-C36-2026','CA-INTERNET-REPORT-2011'])
+assert(canada.contextual.every(x=>!x.item.eligibility.eligible && x.item.eligibility.reason))
+assert.match(canada.contextual.find(x=>x.item.ref==='CA-PIPEDA-2000')!.item.eligibility.reason,/privacy/i)
+assert.equal(markets('world','safety',['AI companions']).find(x=>x.id==='CA')?.band,'teal')
+assert.equal(markets('world','safety',['Video games']).find(x=>x.id==='CA'),undefined)
+for (const ref of ['CA-PIPEDA-2000','CA-C36-2026','KR-PIPA-2011','KR-PIPC-META-20241104','KR-PIPC-2K-20251210','KR-KFTC-NEXON-20240103','PH-NPC-SCO-20260922','JP-CAA-GUMI-SQUARE-20210628','ID-PSE-BLOCK-20220730','US-COPPA-RULE-2025','f11ce3e0727a3bdbce80cb72cdee4bff','D-1-GN-26-000981']) assert.equal(eligibility('safety',ref).eligible,false,ref)
+for (const ref of ['JP-AI-ACT53-2025','PH-EO131-2026','PH-NPC-AI-2024-04','0274f244bffd2d04f850685af651315d','1a4c69c7ff82f89e3fc2de27bb844099']) assert(!eligibility('ai',ref).eligible,ref)
+assert(!eligibility('ai','new-unknown-record').eligible)
+assert(!eligibility('safety','new-unknown-record').eligible)
+assert.equal(markets('world','safety').find(x=>x.id==='US')?.review?.ref,'US-TAKEITDOWN-2025')
+assert.equal(markets('world','safety').find(x=>x.id==='US')?.band,'amber')
+assert.equal(markets('us','safety',['Social media']).find(x=>x.id==='US-TX')?.review?.ref,'US-TX-HB-18')
+assert.equal(markets('us','safety',['Video games']).find(x=>x.id==='US-TX'),undefined)
+assert.equal(markets('world','safety',['Video games']).find(x=>x.id==='KR')?.review?.ref,'KR-GAME-7941-2006')
+assert.equal(markets('world','safety',['Video games']).find(x=>x.id==='ID')?.band,'amber')
+assert.equal(markets('world','safety',['Social media']).find(x=>x.id==='ID')?.band,'red')
+assert.equal(starting('KR'),'red')
+assert.equal(starting('US'),'red')
+assert.equal(starting('PH'),'teal')
+assert.equal(starting('CA'),'teal')
+assert.equal(starting('NZ'),'teal')
+assert.equal(starting('ZA'),'amber')
+assert.equal(starting('LA'),'purple')
+assert.equal(markets('world','safety').find(x=>x.id==='LA')?.band,'none')
+// A law missing sector-specific evidence does not become "unregulated" grey.
+assert.equal(markets('world','ai').find(x=>x.id==='MY')?.band,'none')
+console.log('Sector-specific heat-map eligibility checks passed')
+
+assert.equal(markets('world','safety').find(x=>x.id==='PH')?.review?.ref,'RA 11930')
+assert.equal(markets('world','safety',['Social media']).find(x=>x.id==='PH')?.band,'amber')
+assert.match(eligibility('safety','CA-INTERNET-REPORT-2011').reason,/reporting statute/)

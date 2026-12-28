@@ -37,6 +37,8 @@ import {
 import Inbox from './Inbox'
 import Coverage from './Coverage'
 import { detailedLaws, politics, verifiedGovernmentLinks, wordCount } from './reviewedSummaries'
+import InlineObligations from './InlineObligations'
+import { firstObligationCard } from './obligationModel'
 import './explore.css'
 
 const titles: Record<string, string> = {
@@ -50,6 +52,7 @@ const titles: Record<string, string> = {
   timeline: 'Policy timeline',
   law: 'Instrument',
 }
+const roleLabel = (role: string) => role === 'Government ministers / executive officials' ? 'Government ministers / minister-level equivalents' : role
 const path = (view: string, id = '') =>
   '/explore/' + view + (id ? '/' + encodeURIComponent(id) : '')
 function Go({ view, id, label }: { view: string; id: string; label?: string }) {
@@ -328,7 +331,7 @@ function Instrument({ id, rows }: { id: string; rows: Item[] }) {
     </section>
   )
 }
-function Entry({ e, deadline = false }: { e: Item; deadline?: boolean }) {
+function Entry({ e, deadline = false, expandObligations = false }: { e: Item; deadline?: boolean; expandObligations?: boolean }) {
   const links = related(e)
   const digest = politics[e.id]
   const note = reviewedNotes[e.id]
@@ -357,6 +360,7 @@ function Entry({ e, deadline = false }: { e: Item; deadline?: boolean }) {
           </p>
         )}
         {political ? <section className="politicalDigest"><small>{isGovResponse(e)?(isNamedStakeholder(people.get(e.actor))?'Government response':'Government response · institutional attribution'):isNamedStakeholder(people.get(e.actor))?'Stakeholder commentary':'Institutional statement / record'} · {digest?digest.basis:'Initial summary · expansion pending'}</small><p>{digest?.text || e.summary || 'No verified description yet.'}</p>{digest && <Source url={digest.source} label="Reviewed source"/>}</section> : e.summary && !note?.points?.length && <p>{e.summary}</p>}
+        {!deadline && <InlineObligations event={e} expanded={expandObligations}/> }
         {note && <section className="reply"><p>{note.text}</p>{note.url&&<Source url={note.url}/>}<ul>{note.points?.map(t=><li key={t}>{t}</li>)}</ul></section>}
         {e.citations && (
           <details>
@@ -566,6 +570,7 @@ export default function Explorer() {
         ),
       )
     : selected
+  const expandedObligations = firstObligationCard(shown.filter(x => !x.deadline).map(x => x.e))
   const select = (
     key: string,
     label: string,
@@ -695,7 +700,7 @@ export default function Explorer() {
           {law && <Instrument id={id} rows={base} />}
           {actor && (
             <section className="box">
-              <Go view="markets" id={actor.market} /> · {actorCategory(actor)} · Tenure
+              <Go view="markets" id={actor.market} /> · {roleLabel(actorCategory(actor))} · Tenure
               boundaries unknown
               <h3>Recorded roles</h3>
               <small>
@@ -704,12 +709,12 @@ export default function Explorer() {
               </small>
               {unique(
                 actor.roles.map((r) =>
-                  [categoryForRole(r, actor.market), r.role, r.office, r.party].filter(Boolean).join(' · '),
+                  [roleLabel(categoryForRole(r, actor.market)), r.role, r.office, r.party].filter(Boolean).join(' · '),
                 ),
               ).map((s) => {
                 const history = actor.roles.filter(
                   (r) =>
-                    [categoryForRole(r, actor.market), r.role, r.office, r.party].filter(Boolean).join(' · ') ===
+                    [roleLabel(categoryForRole(r, actor.market)), r.role, r.office, r.party].filter(Boolean).join(' · ') ===
                     s,
                 )
                 return (
@@ -868,7 +873,7 @@ export default function Explorer() {
                 {select(
                   'type',
                   'Stakeholder role',
-                  [...actorCategories],
+                  actorCategories.map(c => [c, roleLabel(c)]),
                 )}
                 {select(
                   'party',
@@ -880,11 +885,11 @@ export default function Explorer() {
                   ),
                 )}
               </div>
-              <p className="stakeholderNote">Named people only. Institutions and legislative chambers remain in source attribution and linked government responses. Roles are based on dated source observations, not confirmed current tenure.</p>
+              <p className="stakeholderNote">Named people only. Institutions and legislative chambers remain in source attribution and linked government responses. Minister-level equivalents (such as European Commissioners) are grouped with government ministers; other appointed officials are listed separately. Roles reflect dated source observations, not confirmed current tenure.</p>
               {actorCategories.map(category => {
                 const group = actors.filter(a => (actorCategories.includes(f.type as typeof actorCategories[number]) ? f.type : actorCategory(a)) === category)
                 return group.length ? <details className="stakeholderGroup" key={category} open>
-                  <summary><strong>{category}</strong> · {group.length}</summary>
+                  <summary><strong>{roleLabel(category)}</strong> · {group.length}</summary>
                   <div className="roster">
                 {group.map((a) => (
                   <Link
@@ -934,7 +939,7 @@ export default function Explorer() {
                     )}
                   </h3>
                 )}
-              <Entry e={e} deadline={deadline} />
+              <Entry e={e} deadline={deadline} expandObligations={expandedObligations.has(e.id)} />
             </div>
           ))}
           {!shown.length && (
