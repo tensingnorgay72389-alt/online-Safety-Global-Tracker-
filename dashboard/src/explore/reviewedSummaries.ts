@@ -2577,10 +2577,10 @@ export const detailedLaws: Record<string,DetailedLaw> = {
    ]
  },
  'LA-CYBER61-2015':{
-   "source": "https://www.laotradeportal.gov.la/upload/files/Legal_1557473539lo_LA.pdf",
+   "source": "https://na.gov.la/wp-content/uploads/2021/11/53.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%95%E0%BB%89%E0%BA%B2%E0%BA%99-%E0%BB%81%E0%BA%A5%E0%BA%B0-%E0%BA%AA%E0%BA%B0%E0%BA%81%E0%BA%B1%E0%BA%94%E0%BA%81%E0%BA%B1%E0%BB%89%E0%BA%99%E0%BA%AD%E0%BA%B2%E0%BA%8A%E0%BA%B0%E0%BA%8D%E0%BA%B2%E0%BA%81%E0%BA%B3%E0%BA%97%E0%BA%B2%E0%BA%87%E0%BA%A5%E0%BA%B0%E0%BA%9A%E0%BA%BB%E0%BA%9A%E0%BA%84%E0%BA%AD%E0%BA%A1%E0%BA%9E%E0%BA%B4%E0%BA%A7%E0%BB%80%E0%BA%95%E0%BA%B5.pdf",
    "scope": "2015 cybercrime baseline; applies domestic/foreign computer-system users and defined service providers; 2026 amendment separately tracked.",
    "authority": "Ministry of Post and Telecommunications (now MTC) and competent law enforcement",
-   "tierNote": "Provider-specific duties; no blanket child access, game monetization or current 2026 obligation inferred.",
+   "tierNote": "Provider-specific duties. Promulgated August 28, 2015 and published November 17, 2015; Art. 64 sets commencement 15 days after Gazette publication. No blanket child access or game monetization duty inferred.",
    "points": [
      {
        "sector": "Social media",
@@ -2608,46 +2608,172 @@ export const detailedLaws: Record<string,DetailedLaw> = {
        "text": "Upon qualifying preservation order, service providers/data managers preserve data and traffic information in good condition until cybercrime proceedings conclude."
      }
    ],
-   "supplemental": [
+   "supplemental": [{"title":"Official Gazette publication record","url":"https://laoofficialgazette.gov.la/index.php?id=861&r=site%2Fdisplay"},
      {
        "title": "Actual English text mirror",
        "url": "https://database.cyberpolicyportal.org/api/files/1664278713423bwhuo38brgi.pdf"
      }
    ]
  },
+ 'LA-ICT02-2016':{
+  "source": "https://na.gov.la/wp-content/uploads/2021/11/55.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BB%80%E0%BA%95%E0%BA%B1%E0%BA%81%E0%BB%82%E0%BA%99%E0%BB%82%E0%BA%A5%E0%BA%8A%E0%BA%B5-%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%AA%E0%BA%B7%E0%BB%88%E0%BA%AA%E0%BA%B2%E0%BA%99-%E0%BA%82%E0%BB%8D%E0%BB%89%E0%BA%A1%E0%BA%B9%E0%BA%99%E0%BA%82%E0%BB%88%E0%BA%B2%E0%BA%A7%E0%BA%AA%E0%BA%B2%E0%BA%99-2016.pdf",
+  "scope": "General ICT law covering ICT use, service providers and website management. Not a standalone child-safety statute.",
+  "authority": "Technology and communications sector",
+  "tierNote": "No age or product risk-tier scheme. Duties depend on whether the entity is a website operator or covered ICT service provider.",
+  "points": [
+    {
+      "sector": "Social media",
+      "provision": "Art. 15 (PDF p. 9)",
+      "text": "Website operators manage content and must ensure information accuracy, user safety and convenient access in accordance with law."
+    },
+    {
+      "sector": "Social media",
+      "provision": "Arts. 40 to 41 (PDF pp. 16 to 17)",
+      "text": "Covered ICT providers may suspend service for unlawful use; they must cooperate in monitoring, inspecting and preventing activity that harms national security, public order or social culture."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Art. 41 (PDF pp. 16 to 17)",
+      "text": "Provide quality, fair and accessible services; maintain a recovery plan, report urgent disasters or emergencies, and maintain plans to prevent, report and respond to ICT attacks."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Art. 71 (PDF p. 27)",
+      "text": "Commencement follows presidential promulgation and 15 days after official Gazette publication. The Gazette confirms February 21, 2017 publication."
+    }
+  ],
+  "supplemental": [
+    {
+      "title": "Official Gazette catalogue record",
+      "url": "https://laoofficialgazette.gov.la/index.php?id=1136&r=site%2Fdisplay"
+    }
+  ]
+},
+ 'LA-TELECOM05-2021':{
+  "source": "https://na.gov.la/wp-content/uploads/2021/11/22.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BB%82%E0%BA%97%E0%BA%A5%E0%BA%B0%E0%BA%84%E0%BA%BB%E0%BA%A1%E0%BA%A1%E0%BA%B0%E0%BA%99%E0%BA%B2%E0%BA%84%E0%BA%BB%E0%BA%A1-2021.pdf",
+  "scope": "Contextual telecommunications and internet access-provider law; not a social media, game or AI companion statute.",
+  "authority": "Ministry of Technology and Communications",
+  "tierNote": "License and network service obligations; no general platform child-safety or service risk tiers.",
+  "points": [
+    {
+      "sector": "General / other",
+      "provision": "Arts. 29 to 34 (PDF pp. 11 to 12)",
+      "text": "Telecommunications businesses require authorization; the law sets application, license duration, suspension and cancellation mechanisms."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Art. 36 (PDF pp. 13 to 14)",
+      "text": "Covered providers ensure interoperability and continuous service, maintain recovery plans, cooperate with competent authorities and receive and resolve service-user complaints."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Art. 36 (PDF p. 13)",
+      "text": "Provide services in Lao and other languages, accessible 24 hours a day, and maintain quality, transparency and accuracy."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Art. 89 (PDF p. 21)",
+      "text": "Replaces Law 09/NA of December 21, 2011. The signed statute specifies commencement 15 days after Gazette publication."
+    }
+  ],
+  "supplemental": [
+    {
+      "title": "Official Gazette catalogue record",
+      "url": "https://laoofficialgazette.gov.la/index.php?id=1852&r=site%2Fdisplay"
+    }
+  ]
+},
+ 'LA-CHILD43-2023':{
+  "source": "https://na.gov.la/wp-content/uploads/2021/11/22.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%9B%E0%BA%BB%E0%BA%81%E0%BA%9B%E0%BB%89%E0%BA%AD%E0%BA%87%E0%BA%AA%E0%BA%B4%E0%BA%94-%E0%BB%81%E0%BA%A5%E0%BA%B0-%E0%BA%9C%E0%BA%BB%E0%BA%99%E0%BA%9B%E0%BA%B0%E0%BB%82%E0%BA%AB%E0%BA%8D%E0%BA%94%E0%BA%82%E0%BA%AD%E0%BA%87%E0%BB%80%E0%BA%94%E0%BA%B1%E0%BA%81-2023.pdf",
+  "scope": "General child protection framework. Contextual gaming and online abuse provisions, not a standalone platform access regime.",
+  "authority": "Ministry of Labor and Social Welfare and competent child protection committees",
+  "tierNote": "The signed law establishes child protection institutions, not risk tiers for platforms. Signed Art. 82 states December 27, 2023; UNICEF reports December 4. The discrepancy is disclosed.",
+  "points": [
+    {
+      "sector": "Social media",
+      "provision": "Art. 66(3) (PDF p. 23)",
+      "text": "Village child protection networks conduct public education on online sexual exploitation and abuse, alongside other forms of violence and neglect. This is a public-authority duty, not a platform reporting mandate."
+    },
+    {
+      "sector": "Video games",
+      "provision": "Art. 58(5) to (6) (PDF p. 19)",
+      "text": "Children must not play games outside school curriculum during school attendance or engage in gambling. The text does not impose general game publisher age assurance, spending limits or loot-box rules."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Arts. 57 to 58 (PDF pp. 18 to 19)",
+      "text": "Prohibitions address specified exploitation, harmful conduct and access to certain physical entertainment and gambling venues."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Art. 59 (PDF p. 19)",
+      "text": "Establishes child protection committees at national, provincial and district levels and village networks."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Art. 82 (PDF p. 30)",
+      "text": "States December 27, 2023 commencement following promulgation and Gazette publication; replaces the December 27, 2006 law. UNICEF gives a different date."
+    }
+  ],
+  "supplemental": [
+    {
+      "title": "Official Gazette catalogue record",
+      "url": "https://laoofficialgazette.gov.la/index.php?id=2138&r=site%2Fdisplay"
+    },
+    {
+      "title": "UNICEF report (date differs from signed law)",
+      "url": "https://www.unicef.org/laos/press-releases/amended-law-marks-breakthrough-stronger-protection-childrens-rights-lao-pdr"
+    }
+  ]
+},
  'LA-CYBER87-2025':{
-   "source": "https://www.laoofficialgazette.gov.la/kcfinder/upload/files/87.25.6.2025_0001.pdf",
-   "scope": "Cybersecurity law for national critical information infrastructure and cybersecurity-related services; detailed full scope needs original text.",
-   "authority": "Ministry of Technology and Communications",
-   "tierNote": "Critical national information infrastructure versus regulated cybersecurity services; full official PDF access failed, only indexed primary excerpts/official legislative reports.",
-   "points": [
-     {
-       "sector": "General / other",
-       "provision": "Indexed Art. 20",
-       "text": "Critical infrastructure cybersecurity reporting/alert systems and immediate emergency reporting to competent cybersecurity department on threats."
-     },
-     {
-       "sector": "General / other",
-       "provision": "Indexed Art. 53",
-       "text": "Cybersecurity business license holders operate within authorized service scope and protect customer data confidentially for cybersecurity service purposes."
-     },
-     {
-       "sector": "General / other",
-       "provision": "Indexed Art. 61 fragment",
-       "text": "Written notification to MTC of specified registered contract changes within 15 days; verify complete registration scope and procedure prior to compliance advice."
-     }
-   ],
-   "supplemental": [
-     {
-       "title": "KPL approval",
-       "url": "https://kpl.gov.la/detail.aspx?id=92163"
-     },
-     {
-       "title": "Publication date reported by legal analysis",
-       "url": "https://www.asiaiplaw.com/sector/ip-management/laos-publishes-new-law-on-cybersecurity"
-     }
-   ]
- },
+  "source": "https://na.gov.la/wp-content/uploads/2021/11/79.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%84%E0%BA%A7%E0%BA%B2%E0%BA%A1%E0%BA%9B%E0%BA%AD%E0%BA%94%E0%BB%84%E0%BA%9E%E0%BB%84%E0%BA%8A%E0%BB%80%E0%BA%9A%E0%BA%B5-2025.pdf",
+  "scope": "National critical-information infrastructure, cybersecurity businesses and defined registrable information and service providers.",
+  "authority": "Ministry of Technology and Communications",
+  "tierNote": "Separate critical-infrastructure obligations, cybersecurity business licensing and registration classes. Signed Art. 79 states September 1, 2025 after promulgation and publication; Gazette publication is March 20, 2026, and law is listed current. Do not infer retroactive compliance.",
+  "points": [
+    {
+      "sector": "General / other",
+      "provision": "Art. 20 (PDF p. 9)",
+      "text": "Critical information infrastructure entities maintain reporting, alert and evaluation mechanisms, including immediate emergency reporting for threats."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Arts. 53 to 58 (PDF pp. 15 to 19)",
+      "text": "Cybersecurity business license holders operate within authorized scope, protect user data, cooperate with authorities and report annually. Suspension and revocation provisions apply."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Arts. 59 to 60 (PDF p. 19)",
+      "text": "Register specified internet information services, including noncommercial database and cybersecurity systems, website hosting, digital payment and telecom services; no blanket all-platform mandate stated."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Arts. 61 to 62 (PDF p. 20)",
+      "text": "Submit name/address, security contact, storage and processing information and service types. MTC considers certificates within 30 days; missing information and registered changes are subject to 15-day periods."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Art. 76 (PDF p. 26)",
+      "text": "Violations can attract warnings, discipline, fines, compensation or criminal sanctions under applicable law."
+    },
+    {
+      "sector": "General / other",
+      "provision": "Art. 79 (PDF p. 26)",
+      "text": "Signed text specifies September 1, 2025; actual Gazette publication on March 20, 2026 makes the precise earlier legal effect uncertain."
+    }
+  ],
+  "supplemental": [
+    {
+      "title": "Official Gazette listing (current)",
+      "url": "https://laoofficialgazette.gov.la/index.php?id=2537&r=site%2Fdisplay"
+    },
+    {
+      "title": "Assembly approval report",
+      "url": "https://kpl.gov.la/detail.aspx?id=92163"
+    }
+  ]
+},
  'LA-CYBER-AMEND-2026':{
   "source": "https://na.gov.la/%e0%ba%9b%e0%ba%b1%e0%ba%9a%e0%ba%9b%e0%ba%b8%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2%e0%ba%8d%e0%bb%83%e0%ba%ab%e0%bb%89%e0%bb%80%e0%ba%82%e0%ba%b1%e0%bb%89%e0%ba%a1%e0%bb%81%e0%ba%82/",
   "scope": "Assembly-approved amendment to the 2015 cybercrime law, distinct from Law 87/NA on cybersecurity. Official parliamentary reports, not final signed law.",
