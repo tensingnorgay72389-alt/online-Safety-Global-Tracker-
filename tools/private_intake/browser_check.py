@@ -137,7 +137,7 @@ def run(width,height):
                 assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth+3'),(width,id)
             page.goto(base+'/explore/markets/JP',wait_until='domcontentloaded')
             page.get_by_role('heading',name='Japan',exact=True).wait_for(timeout=10000)
-            page.get_by_text('AI Research, Development and Utilization Promotion Act · Act 53 of 2025',exact=True).first.wait_for(timeout=10000)
+            page.get_by_role('link',name='AI Research, Development and Utilization Promotion Act · Act 53 of 2025',exact=True).first.wait_for(timeout=10000)
             page.goto(base+'/explore/consultations?market=JP&open=1',wait_until='domcontentloaded')
             page.get_by_text('Intellectual Property Promotion Plan 2027 · consultation opens',exact=True).first.wait_for(timeout=10000)
             page.goto(base+'/explore/people/'+urllib.parse.quote('JP~Person~宮崎勝'),wait_until='domcontentloaded')
