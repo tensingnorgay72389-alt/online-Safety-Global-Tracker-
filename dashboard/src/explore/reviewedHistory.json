@@ -10025,6 +10025,34 @@
       "evidence": "Official signed 41-page decision retrieved in full, including formula and payment annex; ministry metadata lists the instrument in force.",
       "alert": false,
       "historical_not_new": true
+    },
+    {
+      "id": "PE-CHILD-DIGITAL-498-819-825-2026",
+      "market": "PE",
+      "title": "Child digital safety proposals 498, 819 and 825 (2026)",
+      "status": "Committee report approved December 7, 2026; awaiting plenary agenda as of December 23. Not enacted.",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "sources": [
+        "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-para-fortalecer-la-proteccion-de-ninas-ninos-y-adolescentes-en-los-entornos-digitales/",
+        "https://comunicaciones.congreso.gob.pe/noticias/comision-de-defensa-del-consumidor-tres-dictamenes-para-proteger-los-derechos-de-consumidores-y-usuarios/",
+        "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE0Njcw/pdf",
+        "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2MTAx/pdf"
+      ],
+      "points": [
+        "Require foreign providers to appoint a local representative; bar accounts below age 16, subject to public-content access and a free age-error appeal.",
+        "Exclude primarily educational, health, public and interpersonal messaging services unless used to evade duties. Offer a viable non-ID verification method; ages 16 to 17 receive private profiles, contact controls and geolocation disabled by default.",
+        "Prohibit behavior-based advertising to minors; assess and mitigate recommendation, autoplay, infinite scroll, persistent notification and reward risks. Prevent provider AI systems from exploiting child vulnerabilities.",
+        "Free parental controls, age-appropriate complaint channels, timely response and evidence preservation; annual public aggregate reports and reporting to the digital government secretariat.",
+        "Expressly proposes prohibiting loot-box mechanisms in video games. The initial text does not specify an adult exemption, definition or implementation details; survival in committee substitute unverified."
+      ],
+      "context": [
+        "Social media providers serving users in Peru; the Lavado draft expressly mentions video game loot boxes. Provisions below are drawn from the original proposed texts, not a consolidated committee version.",
+        "Not enacted. Lavado draft: under-16 account restriction, ages 16 to 17 protected defaults; Buitrón draft: under-15 account restriction. The December 7 committee report awaits plenary scheduling; final substitute text and precise thresholds remain unverified."
+      ],
+      "evidence": "Both official filed proposal PDFs retrieved in full (11 and 12 pages); two official Congress committee articles retrieved. Final combined report text not recovered; no claim that all original provisions survived.",
+      "alert": false,
+      "historical_not_new": true
     }
   ],
   "items": [
@@ -22838,8 +22866,11 @@
       "stage": "Plenary debate · tax reform motion",
       "title": "House debate · foreign game publisher registration and game taxation",
       "summary": "The Bangkok MP proposed registration of foreign game publishers, studying a 2 to 6% digital equalization levy, enhanced deductions for Thai creative employment, lower withholding tax for local publishers, refundable development tax credits and a fund supported by foreign-platform excise revenue. He opposed indiscriminate blocking. These were proposals, not adopted policy.",
-      "url": "https://www.parliament.go.th/view/1/รายงานการประชุม_PDF_สส/TH-TH",
+      "url": "https://taepras.github.io/mptracker/meeting/2026-05-29/",
       "citations": [
+        "https://taepras.github.io/mptracker/meeting/2026-05-29/",
+        "https://asrs.parliament.go.th/video/2026/75/74",
+        "https://taepras.github.io/mptracker/api/meeting/2026-05-29/speeches.json",
         "https://www.parliament.go.th/view/1/รายงานการประชุม_PDF_สส/TH-TH"
       ],
       "sectors": [
@@ -22847,7 +22878,7 @@
       ],
       "topic": "Game industry · monetisation and taxation",
       "priority": true,
-      "origin": "Historical review · official House report 27th House, sitting 18, 29 May 2026, printed pp.162–165 (PDF pp.257–260); retrieved via public report form, fileid 12256",
+      "origin": "Historical review: official House report, sitting 18, printed pages 162 to 165 (PDF pages 257 to 260); earlier PDF form retrieval, file 12256. Independent ASRS transcript reproduction, clip 74 at 15:02:22, corroborates proposal; original clip currently inaccessible.",
       "historical_not_new": true,
       "alert": false,
       "deadline": "",
@@ -68659,6 +68690,297 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "PE-CHILD-DIGITAL-498-819-825-2026@2026-12-07",
+      "market": "PE",
+      "instrument": "PE-CHILD-DIGITAL-498-819-825-2026",
+      "date": "2026-12-07",
+      "title": "Child digital safety proposals 498, 819 and 825 (2026)",
+      "kind": "Legislation",
+      "stage": "Committee report approved; awaiting plenary agenda",
+      "summary": "The Consumer Defense Committee approved the report combining three child digital safety proposals with 13 votes in favor and one abstention, subject to wording changes. Original drafts propose age limits of 15 or 16; Lavado explicitly proposes a loot-box ban. The final combined text and plenary passage are not verified. Congress confirmed pending plenary scheduling on December 23.",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-para-fortalecer-la-proteccion-de-ninas-ninos-y-adolescentes-en-los-entornos-digitales/",
+      "citations": [
+        "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-para-fortalecer-la-proteccion-de-ninas-ninos-y-adolescentes-en-los-entornos-digitales/",
+        "https://comunicaciones.congreso.gob.pe/noticias/comision-de-defensa-del-consumidor-tres-dictamenes-para-proteger-los-derechos-de-consumidores-y-usuarios/",
+        "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE0Njcw/pdf",
+        "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2MTAx/pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child online safety and game monetization",
+      "priority": true,
+      "origin": "Historical review · official committee report and original drafts",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-NA-RESOLUTION-DIGITAL-GBV-20260701",
+      "market": "NP",
+      "instrument": "",
+      "date": "2026-07-01",
+      "title": "Renu Chand: technology-enabled gender-based violence resolution",
+      "kind": "Statement",
+      "stage": "Resolution adopted unanimously",
+      "summary": "Chand introduced a resolution calling for implementation of policy, legal and institutional measures against technology-enabled gender-based violence, protection of women’s rights, and access to justice. Eighteen members co-supported the motion, which passed unanimously. The resolution does not itself enact provider duties.",
+      "url": "https://radionepalonline.com/en/2026/07/01/431985.html",
+      "citations": [
+        "https://radionepalonline.com/en/2026/07/01/431985.html",
+        "https://hr.parliament.gov.np/uploads/attachments/8hlui1f9us78apsd.pdf#page=14"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Digital violence and platform accountability",
+      "priority": true,
+      "origin": "Historical review · official publisher",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Renu Chand",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Proposed institutional and legal measures against technology-enabled gender-based violence",
+      "proposition": "Chand introduced a resolution calling for implementation of policy, legal and institutional measures against technology-enabled gender-based violence, protection of women’s rights, and access to justice. Eighteen members co-supported the motion, which passed unanimously. The resolution does not itself enact provider duties.",
+      "target": ""
+    },
+    {
+      "id": "NP-NA-RESOLUTION-DIGITAL-GBV-20260701-CHAIR",
+      "market": "NP",
+      "instrument": "",
+      "date": "2026-07-01",
+      "title": "Narayan Prasad Dahal: implementation oversight",
+      "kind": "Statement",
+      "stage": "Chair directs government reporting",
+      "summary": "Following unanimous adoption of the resolution, National Assembly Chair Narayan Prasad Dahal directed the government to submit implementation progress every three months and instructed the relevant committee to monitor progress. This is a parliamentary oversight direction, not a government response.",
+      "url": "https://radionepalonline.com/en/2026/07/01/431985.html",
+      "citations": [
+        "https://radionepalonline.com/en/2026/07/01/431985.html",
+        "https://hr.parliament.gov.np/uploads/attachments/8hlui1f9us78apsd.pdf#page=14"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Digital violence and parliamentary oversight",
+      "priority": true,
+      "origin": "Historical review · official publisher",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Narayan Prasad Dahal",
+      "role": "Legislator",
+      "office": "National Assembly chair",
+      "stance": "Requested quarterly implementation reporting and committee oversight",
+      "proposition": "Following unanimous adoption of the resolution, National Assembly Chair Narayan Prasad Dahal directed the government to submit implementation progress every three months and instructed the relevant committee to monitor progress. This is a parliamentary oversight direction, not a government response.",
+      "target": ""
+    },
+    {
+      "id": "KH-WAICO-RATIFICATION-20261130",
+      "market": "KH",
+      "instrument": "",
+      "date": "2026-11-30",
+      "title": "National Assembly approves WAICO agreement ratification bill",
+      "kind": "Legislation",
+      "stage": "Lower-house approval; subsequent status unverified",
+      "summary": "The National Assembly approved the three-article draft ratifying the agreement establishing the World Artificial Intelligence Cooperation Organization, in an extraordinary sitting chaired by Khuon Sudary. This is treaty implementation context; it establishes no standalone platform or AI-provider obligation. Senate passage and final promulgation remain unverified.",
+      "url": "https://www.information.gov.kh/articles/207930",
+      "citations": [
+        "https://www.information.gov.kh/articles/207930",
+        "https://akp.gov.kh/post/detail/388238"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "International AI governance",
+      "priority": true,
+      "origin": "Historical review · official indexed state news body",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AE-ARAB-PARL-DIGITAL-GBV-20261224-SHARHAN",
+      "market": "AE",
+      "instrument": "",
+      "date": "2026-12-24",
+      "title": "Naama Abdullah Al Sharhan: regional digital violence initiative",
+      "kind": "Statement",
+      "stage": "Arab Parliament committee discussion",
+      "summary": "Al Sharhan reported that the Social Affairs Committee discussed an Arab parliamentary initiative on digital violence and AI-related crimes against women, children and families. Her report identifies the committee agenda rather than a personal position on specific provider duties. No UAE domestic bill or government reply was identified.",
+      "url": "https://www.wam.ae/ar/article/c3wvnyf-%25D8%25A7%25D9%2584%25D9%2588%25D8%25B7%25D9%2586%25D9%258A-%25D8%25A7%25D9%2584%25D8%25A7%25D8%25AA%25D8%25AD%25D8%25A7%25D8%25AF%25D9%258A-%25D9%258A%25D8%25B4%25D8%25A7%25D8%25B1%25D9%2583-%25D8%25A7%25D8%25AC%25D8%25AA%25D9%2585%25D8%25A7%25D8%25B9%25D8%25A7%25D8%25AA-%25D9%2584%25D8%25AC%25D8%25A7%25D9%2586-%25D8%25A7%25D9%2584%25D8%25A8%25D8%25B1%25D9%2584%25D9%2585%25D8%25A7%25D9%2586",
+      "citations": [
+        "https://www.wam.ae/ar/article/c3wvnyf-%25D8%25A7%25D9%2584%25D9%2588%25D8%25B7%25D9%2586%25D9%258A-%25D8%25A7%25D9%2584%25D8%25A7%25D8%25AA%25D8%25AD%25D8%25A7%25D8%25AF%25D9%258A-%25D9%258A%25D8%25B4%25D8%25A7%25D8%25B1%25D9%2583-%25D8%25A7%25D8%25AC%25D8%25AA%25D9%2585%25D8%25A7%25D8%25B9%25D8%25A7%25D8%25AA-%25D9%2584%25D8%25AC%25D8%25A7%25D9%2586-%25D8%25A7%25D9%2584%25D8%25A8%25D8%25B1%25D9%2584%25D9%2585%25D8%25A7%25D9%2586",
+        "https://www.wam.ae/en/article/c3y2r31-fnc-group-participates-arab-parliament%E2%80%99s-second"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Digital violence and regional policy",
+      "priority": true,
+      "origin": "Historical review · official indexed state news body",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Naama Abdullah Al Sharhan",
+      "role": "Legislator",
+      "office": "Federal National Council",
+      "stance": "Reported committee discussion; specific position not stated",
+      "proposition": "Al Sharhan reported that the Social Affairs Committee discussed an Arab parliamentary initiative on digital violence and AI-related crimes against women, children and families. Her report identifies the committee agenda rather than a personal position on specific provider duties. No UAE domestic bill or government reply was identified.",
+      "target": ""
+    },
+    {
+      "id": "AE-ARAB-PARL-AI-MODEL-20261224-DHOHOURI",
+      "market": "AE",
+      "instrument": "",
+      "date": "2026-12-24",
+      "title": "Mohamed Hassan Al Dhohouri: Arab model AI law",
+      "kind": "Statement",
+      "stage": "Arab Parliament committee discussion",
+      "summary": "Al Dhohouri reported that the Finance Committee considered an updated Arab model AI law and implementing regulation. The report does not establish his personal support for specific obligations, the content of the model instrument, or UAE domestic enactment. No government response was recorded.",
+      "url": "https://www.wam.ae/ar/article/c3wvnyf-%25D8%25A7%25D9%2584%25D9%2588%25D8%25B7%25D9%2586%25D9%258A-%25D8%25A7%25D9%2584%25D8%25A7%25D8%25AA%25D8%25AD%25D8%25A7%25D8%25AF%25D9%258A-%25D9%258A%25D8%25B4%25D8%25A7%25D8%25B1%25D9%2583-%25D8%25A7%25D8%25AC%25D8%25AA%25D9%2585%25D8%25A7%25D8%25B9%25D8%25A7%25D8%25AA-%25D9%2584%25D8%25AC%25D8%25A7%25D9%2586-%25D8%25A7%25D9%2584%25D8%25A8%25D8%25B1%25D9%2584%25D9%2585%25D8%25A7%25D9%2586",
+      "citations": [
+        "https://www.wam.ae/ar/article/c3wvnyf-%25D8%25A7%25D9%2584%25D9%2588%25D8%25B7%25D9%2586%25D9%258A-%25D8%25A7%25D9%2584%25D8%25A7%25D8%25AA%25D8%25AD%25D8%25A7%25D8%25AF%25D9%258A-%25D9%258A%25D8%25B4%25D8%25A7%25D8%25B1%25D9%2583-%25D8%25A7%25D8%25AC%25D8%25AA%25D9%2585%25D8%25A7%25D8%25B9%25D8%25A7%25D8%25AA-%25D9%2584%25D8%25AC%25D8%25A7%25D9%2586-%25D8%25A7%25D9%2584%25D8%25A8%25D8%25B1%25D9%2584%25D9%2585%25D8%25A7%25D9%2586"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Regional AI legislation",
+      "priority": true,
+      "origin": "Historical review · official indexed state news body",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Mohamed Hassan Al Dhohouri",
+      "role": "Legislator",
+      "office": "Federal National Council",
+      "stance": "Reported committee agenda; personal legislative position not stated",
+      "proposition": "Al Dhohouri reported that the Finance Committee considered an updated Arab model AI law and implementing regulation. The report does not establish his personal support for specific obligations, the content of the model instrument, or UAE domestic enactment. No government response was recorded.",
+      "target": ""
+    },
+    {
+      "id": "AE-ARAB-PARL-DIGITAL-GBV-20261226",
+      "market": "AE",
+      "instrument": "",
+      "date": "2026-12-26",
+      "title": "Arab Parliament reviews digital violence initiative report",
+      "kind": "Milestone",
+      "stage": "Plenary review; no adoption verified",
+      "summary": "The Arab Parliament reviewed a committee report on the initiative to protect women, children and families against digital violence and AI-related crimes. The UAE delegation participated; no final adoption, domestic UAE bill, or individual position on a specific obligation was established.",
+      "url": "https://www.wam.ae/en/article/c3y2r31-fnc-group-participates-arab-parliament%E2%80%99s-second",
+      "citations": [
+        "https://www.wam.ae/en/article/c3y2r31-fnc-group-participates-arab-parliament%E2%80%99s-second",
+        "https://www.wam.ae/ar/article/c3wvnyf-%25D8%25A7%25D9%2584%25D9%2588%25D8%25B7%25D9%2586%25D9%258A-%25D8%25A7%25D9%2584%25D8%25A7%25D8%25AA%25D8%25AD%25D8%25A7%25D8%25AF%25D9%258A-%25D9%258A%25D8%25B4%25D8%25A7%25D8%25B1%25D9%2583-%25D8%25A7%25D8%25AC%25D8%25AA%25D9%2585%25D8%25A7%25D8%25B9%25D8%25A7%25D8%25AA-%25D9%2584%25D8%25AC%25D8%25A7%25D9%2586-%25D8%25A7%25D9%2584%25D8%25A8%25D8%25B1%25D9%2584%25D9%2585%25D8%25A7%25D9%2586"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Regional digital violence policy",
+      "priority": true,
+      "origin": "Historical review · official indexed state news body",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-HOUSE-20261126-LOANAPP-Q",
+      "market": "TH",
+      "instrument": "",
+      "date": "2026-11-26",
+      "title": "Karunphon Thiansuwan: illegal loan apps and platform oversight",
+      "kind": "Question",
+      "stage": "Oral parliamentary question",
+      "summary": "Thiansuwan urged proactive screening of impostor loan apps, controls to prevent removed apps reappearing under new names, limits on contact-list access and identity verification. He asked the ministry to coordinate with platforms and specify an implementation timetable and public-safety metrics.",
+      "url": "https://www.tpchannel.org/news/36662",
+      "citations": [
+        "https://www.tpchannel.org/news/36662",
+        "https://asrs.parliament.go.th/video/2026/123/35",
+        "https://taepras.github.io/mptracker/api/meeting/2026-11-26/speeches.json"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "App marketplace screening, fraud and digital platform oversight",
+      "priority": true,
+      "origin": "Historical review: official parliamentary broadcaster article, independently corroborated by ASRS machine transcript reproduction.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Karunphon Thiansuwan",
+      "office": "People’s Party, House of Representatives",
+      "role": "Legislator",
+      "target": "",
+      "stance": "Seeks proactive app screening, privacy safeguards and measurable results",
+      "proposition": "Proactive app-marketplace screening and Thailand’s planned platform regulation"
+    },
+    {
+      "id": "TH-HOUSE-20261126-LOANAPP-A",
+      "market": "TH",
+      "instrument": "",
+      "date": "2026-11-26",
+      "title": "Nan Boonthida Somchai: illegal loan apps and platform oversight",
+      "kind": "Response",
+      "stage": "Government oral response",
+      "summary": "Somchai said authorities were compiling licensed providers’ online channels for platform checks, coordinating verified website blocks and app removal. She described the platform-regulation bill as undergoing a second consultation and said the ministry planned submission next parliamentary session. No fixed deadline or enactment was established.",
+      "url": "https://www.tpchannel.org/news/36662",
+      "citations": [
+        "https://www.tpchannel.org/news/36662",
+        "https://asrs.parliament.go.th/video/2026/123/36",
+        "https://taepras.github.io/mptracker/api/meeting/2026-11-26/speeches.json"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "App marketplace screening, fraud and digital platform oversight",
+      "priority": true,
+      "origin": "Historical review: official parliamentary broadcaster article, independently corroborated by ASRS machine transcript reproduction.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Nan Boonthida Somchai",
+      "office": "Deputy Minister of Digital Economy and Society",
+      "role": "Minister / Government respondent",
+      "target": "TH-HOUSE-20261126-LOANAPP-Q",
+      "stance": "Supports verified platform takedowns and forthcoming oversight legislation",
+      "proposition": "Proactive app-marketplace screening and Thailand’s planned platform regulation"
+    },
+    {
+      "id": "TH-SENATE-ESPORTS-INTEGRITY-20260109",
+      "market": "TH",
+      "instrument": "",
+      "date": "2026-01-09",
+      "title": "Senate sports subcommittee: esports integrity and youth education",
+      "kind": "Statement",
+      "stage": "Subcommittee recommendations",
+      "summary": "The sports subcommittee member recommended improving esports athlete selection, coach and referee training, and the responsible use of video games to connect children and young people to education. He sought to address competition integrity and school disengagement through personnel development, rather than new platform-level penalties.",
+      "url": "https://www.tpchannel.org/news/32537",
+      "citations": [
+        "https://www.tpchannel.org/news/32537"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Esports governance and youth education",
+      "priority": true,
+      "origin": "Historical review: official parliamentary broadcaster article",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "นิทัศน์ อารีย์วงศ์สกุล",
+      "office": "Senate sports subcommittee member",
+      "role": "Legislator",
+      "target": "",
+      "stance": "Supports stronger esports selection, training and youth education",
+      "proposition": "Improve athlete selection and train coaches and referees."
     }
   ],
   "corrections": {

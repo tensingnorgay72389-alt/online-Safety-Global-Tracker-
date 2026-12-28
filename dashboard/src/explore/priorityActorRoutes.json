@@ -216,13 +216,61 @@
       "name": "Thai Government Public Relations Department international releases RSS",
       "url": "https://thailand.prd.go.th/en/content/category/xml/id/49",
       "result": "Mac official RSS HTTP 200 (34,436 bytes), 10 dated readable bodies November 19 to December 28, 2 December 22 to 28. Official JSON feed HTTP 200 and normal public archive first page HTTP 200 (344 reports / 35 pages); archive body path sample Mac HTTP 200. Cloud RSS and index HTTP 503. Native RSS extraction and date-scope gate; English international releases only, not complete domestic PM archive."
+    },
+    {
+      "market": "NP",
+      "name": "Rising Nepal government-owned newspaper archives",
+      "url": "https://risingnepaldaily.com/categories/nation",
+      "result": "Six of seven category archives reached dates before December 21; the national-news category returned HTTP 502 on page three after two successful pages (oldest December 26). All 148 distinct dated references returned actual article bodies and matched publication dates, totaling 378,340 characters. Includes 134 releases for December 21 to 27 and 14 on December 28 (partial day). Supplementary reporting, not original PMO releases or full parliamentary proceedings."
+    },
+    {
+      "market": "TH",
+      "name": "National Assembly Parliamentary Broadcasting Station",
+      "url": "https://www.tpchannel.org/news",
+      "result": "HTTP 200, 20 actual first-page article references and two named political article bodies. Native article extraction verifies publisher date, relative listing dates are not inferred. Scripted older pagination remains unverified; this is broadcaster reporting rather than verbatim proceedings."
+    },
+    {
+      "market": "KH",
+      "name": "Cambodia Senate public video feed",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCTi7Wvc8VTKa0FUfBCuUtaw",
+      "result": "HTTP 200; 15 dated video upload references. Metadata only, no verified full speech transcript or caption availability."
+    },
+    {
+      "market": "KH",
+      "name": "Cambodia Ministry of Information public video feed",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYTRIfXk45KKWrLpiCcmQ9A",
+      "result": "HTTP 200; 15 dated video upload references. Metadata only, no verified full speech transcript or caption availability."
+    },
+    {
+      "market": "KH",
+      "name": "Cambodia National Television public video feed",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCupDvu26QCG36ORfsCXRq6A",
+      "result": "HTTP 200; 15 dated video upload references. Metadata only, no verified full speech transcript or caption availability."
+    },
+    {
+      "market": "KH",
+      "name": "Cambodia National Assembly public video feed",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVh_HJL3LSD7pH9pjuorlzg",
+      "result": "HTTP 200; 15 dated video upload references. Metadata only, no verified full speech transcript or caption availability."
+    },
+    {
+      "market": "AE",
+      "name": "United Arab Emirates Federal National Council public video feed",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwaGaCN9RgUFc2rNHNVl68w",
+      "result": "HTTP 200; 15 dated video upload references. Metadata only, no verified full speech transcript or caption availability."
+    },
+    {
+      "market": "AE",
+      "name": "United Arab Emirates Ministry of Federal National Council Affairs public video feed",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIewS5Sh5o-6izRjf2Gk4EQ",
+      "result": "HTTP 200; 15 dated video upload references. Metadata only, no verified full speech transcript or caption availability."
     }
   ],
   "additionalMarketChecks": [
     {
       "market": "TH",
       "source": "https://msbis.parliament.go.th/ewtadmin/ewt/parliament_report/api_service/meeting_ss_3.php?yearno=27",
-      "note": "All six native term 26/27 minutes, vote, verbatim JSON indexes HTTP 200 (664 total references, 353 in window). Verified two actual PDF transfers via established public form: 84,290-byte minutes and 18,403,074-byte verbatim report; full PDF extraction not yet checked. Verbatim term 27 latest May29, minutes December 14; publication gaps remain."
+      "note": "All six native term 26/27 minutes, vote, verbatim JSON indexes HTTP 200 (664 total references, 353 in window). Verified two actual PDF transfers via established public form: 84,290-byte minutes and 18,403,074-byte verbatim report; full PDF extraction not yet checked. Verbatim term 27 latest May29, minutes December 14; publication gaps remain. Alternative official Gazette minute PDFs: 18 of 18 actual bodies transferred and extracted; 12 list questions. Corrected legacy Thai text extraction for searchable diacritics. The minutes do not reproduce verbatim speeches; native report form returned HTTP 503 in 11 bounded checks. May 29 minutes are not evidence for the game-tax speech. A public independent ASRS transcription reproduction delivered 232 ordered speech turns for May 29, including the previously reviewed game tax contribution at clip 74. It corroborates the earlier official report and is not official verbatim text. Known-positive House question 223 original eight-page PDF retrieved and OCR extracted. Nine of nine sampled date-specific independent ASRS corpora returned 3,769 ordered turns; the date index lists 64 dates from March 15 to December 14, 2026. This is machine transcription, not complete official verbatim coverage."
     },
     {
       "market": "PK",
@@ -232,12 +280,12 @@
     {
       "market": "NP",
       "source": "https://digital.parliament.gov.np/sitemap.xml",
-      "note": "Independent sitemap HTTP 200, 544 unique meeting detail references. Six actual sampled meeting bodies; three expose 27, 6 and 19 named contribution references. Additional metadata is not speech text; upper chamber verbatim index and API 503. Sitemap is historical-only to avoid repeated weekly downloads."
+      "note": "Independent sitemap HTTP 200, 544 unique meeting detail references. Six actual sampled meeting bodies; three expose 27, 6 and 19 named contribution references. Additional metadata is not speech text; upper chamber verbatim index and API 503. Sitemap is historical-only to avoid repeated weekly downloads. Independent Kagaj public GitHub corpus retrieved 64 of 70 recent translated verbatim candidate bodies (1,372 sections); five skipped and one failed, 379 older references remain. Machine-derived speech dates/attribution require original publisher verification; not full primary coverage. The mirror manifest publication dates run from April 29 to October 6, 2026. Some documents are overlapping session books; the count is documents rather than distinct sittings."
     },
     {
       "market": "KH",
       "source": "https://www.trc.gov.kh/en/media/news-releases/",
-      "note": "Telecom regulator listing and selected actual issue body HTTP 200. Senate index/report HTTP 200 returned rejected-request interstitial, not usable parliamentary evidence. Lower-house official summary retrieved, not verbatim. Mac Senate HTTP 200 also rejected-request interstitial, not evidence."
+      "note": "Telecom regulator listing and selected actual issue body HTTP 200. Senate index/report HTTP 200 returned rejected-request interstitial, not usable parliamentary evidence. Lower-house official summary retrieved, not verbatim. Mac Senate HTTP 200 also rejected-request interstitial, not evidence. Four official parliamentary and broadcaster video feeds returned HTTP 200 (15 upload metadata entries each); tested watch page did not expose captions. No verbatim text inferred."
     },
     {
       "market": "LA",
@@ -252,7 +300,7 @@
     {
       "market": "AE",
       "source": "https://tdra.gov.ae/en/media/press-release",
-      "note": "Official telecom regulator news index and article body HTTP 200; official Family Ministry detail retrieved. FNC ministry session list HTML shell loads scripted content, current entries not retrieved, direct FNC 503. No full 2026 transcript established. Mac FNC TLS EOF, coverage gap remains."
+      "note": "Official telecom regulator news index and article body HTTP 200; official Family Ministry detail retrieved. FNC ministry session list HTML shell loads scripted content, current entries not retrieved, direct FNC 503. No full 2026 transcript established. Mac FNC TLS EOF, coverage gap remains. Both official FNC and ministry video feeds returned HTTP 200, 15 upload records each; captions not established. A legacy official 313-page verbatim PDF was retrieved but dates to June 29, 2021, outside the two-year window."
     }
   ]
 }

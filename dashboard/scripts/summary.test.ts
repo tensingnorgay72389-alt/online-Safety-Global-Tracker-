@@ -13,7 +13,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,402);assert.equal(events.length,2615)
+assert.equal(historical.length,403);assert.equal(events.length,2625)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,137)
@@ -383,3 +383,6 @@ assert.ok(byID.get("NP-ESPORTS-20261201-POKHAREL")?.sectors.includes("Video game
 assert.equal(detailedLaws['LA-DEC3648-2025'].points.length,10)
 assert.ok(detailedLaws['TH-TAKEDOWN-2565'].points.some(p=>p.text.includes('14 hours')))
 assert.ok(detailedLaws['ID-SAMAN-522-2024'].points.some(p=>p.text.includes('IDR100,000')))
+assert.ok(detailedLaws['PE-CHILD-DIGITAL-498-819-825-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('loot-box')))
+assert.ok(related(byID.get('TH-HOUSE-20261126-LOANAPP-Q')!).some(x=>x.id==='TH-HOUSE-20261126-LOANAPP-A'))
+assert.ok(politics['TH-HOUSE-20261126-LOANAPP-A'].text.includes('second consultation'))

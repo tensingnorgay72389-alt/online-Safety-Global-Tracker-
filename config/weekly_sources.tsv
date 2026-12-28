@@ -427,3 +427,11 @@ la	ministerial_release	Lao Ministry of Technology and Communications	https://mtc
 ae	debates	UAE ministry Federal National Council session list	https://www.mfnca.gov.ae/ar/areas-of-focus/coordination-between-gov-and-fnc/government-council-sessions
 ae	regulator_newsroom	UAE TDRA official press releases	https://tdra.gov.ae/en/media/press-release
 ae	ministerial_release	UAE Family Ministry news	https://www.family.gov.ae/en/news/
+np	ministerial_release_mirror	Rising Nepal government-owned newspaper (politics)	https://risingnepaldaily.com/categories/politics
+np	ministerial_release_mirror	Rising Nepal government-owned newspaper (national news)	https://risingnepaldaily.com/categories/nation
+np	ministerial_release_mirror	Rising Nepal government-owned newspaper (science and technology)	https://risingnepaldaily.com/categories/science-tech
+np	ministerial_release_mirror	Rising Nepal government-owned newspaper (sports)	https://risingnepaldaily.com/categories/sports
+np	ministerial_release_mirror	Rising Nepal government-owned newspaper (business)	https://risingnepaldaily.com/categories/business
+np	ministerial_release_mirror	Rising Nepal government-owned newspaper (society)	https://risingnepaldaily.com/categories/society
+np	ministerial_release_mirror	Rising Nepal government-owned newspaper (main news)	https://risingnepaldaily.com/categories/main-news
+th	debates_mirror	National Assembly parliamentary broadcaster reporting archive	https://www.tpchannel.org/news

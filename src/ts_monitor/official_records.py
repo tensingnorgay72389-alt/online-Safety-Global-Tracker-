@@ -127,6 +127,9 @@ def pdf_text(data, market, *, force_ocr=False, vertical_jp=False):
         path.write_bytes(data)
         for number, page in enumerate(PdfReader(io.BytesIO(data)).pages, 1):
             body = page.extract_text() or ""
+            if market=="th":
+                from .th_house import normalize_thai_text
+                body=normalize_thai_text(body)
             if vertical_jp:
                 from .jp_sources import compact_vertical
                 body=compact_vertical(body)
@@ -157,6 +160,7 @@ def pdf_text(data, market, *, force_ocr=False, vertical_jp=False):
                     text = subprocess.check_output(cmd,input=image,timeout=90,stderr=subprocess.DEVNULL,
                                                    env=dict(os.environ,OMP_THREAD_LIMIT="1")).decode().strip()
                     body = "[OCR] " + text if text else "[OCR unresolved] " + body
+                    if market=="th":body=normalize_thai_text(body)
                 except (OSError, subprocess.SubprocessError, UnicodeError):
                     body = "[OCR unresolved] " + body
             pages.append(f"[page {number}]\n{body}")
@@ -1029,6 +1033,19 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             data=stream.read(24_000_001)
         if len(data)>24_000_000:
             raise ValueError("large_file")
+    if source.market=="th" and urlsplit(url).hostname=="www.tpchannel.org":
+        from .th_house import tp_news
+        parliamentary_news=tp_news(url,BeautifulSoup(data,"html.parser"),detail,listing_published)
+        if parliamentary_news is not None:
+            yield from parliamentary_news
+            return
+    if source.market=="np" and urlsplit(url).hostname=="risingnepaldaily.com":
+        from .np_public_news import detail as rising_detail, listing as rising_listing
+        newspaper=BeautifulSoup(data,"html.parser")
+        rising=rising_detail(url,newspaper,listing_published) if detail else rising_listing(url,newspaper,since)
+        if rising is not None:
+            yield from rising
+            return
     from .executive_releases import th_prd_response
     th_prd=th_prd_response(url,data,since,until)
     if th_prd is not None:

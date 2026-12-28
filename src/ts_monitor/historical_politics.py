@@ -95,6 +95,8 @@ def archive_indexed(url):
     if au_archive(url):return "OpenAustralia independent Hansard mirror, publisher-origin transcripts; all listed dated bodies preserve speech turns and proof status; direct official calendar/committee/written answer verification remains separate"
     from .np_parliament import SEED as np_digital
     if url==np_digital:return "Nepal Digital Parliament date-bounded four-chamber and committee catalogue; actual dates from detail JSON-LD; minutes, overviews and video segment metadata only where published"
+    from .np_public_news import CATS as np_news_categories
+    if url in np_news_categories:return "Government-owned newspaper dated archive, supplemental reporting rather than original PMO or parliamentary transcript; full body and date validation"
     from .executive_releases import PK as pmo_archive, ID as cabinet_archive
     if url=="https://www.pm.gov.au/media":return "Australian Prime Minister dated media archive with official speeches and joint releases; not all ministry releases"
     if url==pmo_archive:return "Pakistan PMO recent dated releases; capped index and unresolved month form coverage explicitly marked"
