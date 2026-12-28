@@ -1,3 +1,4 @@
+import AuditedSource from './SourceLink'
 import { useEffect, useState } from 'react'
 import { Link, useLocation, useParams, useSearchParams } from 'react-router-dom'
 import { bands, markets, lenses } from '../overview/assessments'
@@ -6,7 +7,6 @@ import {
   asOf,
   gameTopics,
   historyFor,
-  isPrimary,
   acceptsActor,
   actorCategories,
   actorCategory,
@@ -76,15 +76,7 @@ function Attribution({ e, venue = false }: { e: Item; venue?: boolean }) {
   const a = people.get(e.actor)
   return <>{isNamedStakeholder(a) ? <Go view="people" id={e.actor} /> : a ? <span>{a.name} · Institution / unnamed speaker</span> : <span>{e.venue || 'Speaker not identified'}</span>}{venue && e.venue && e.venue !== a?.name && <small> · Source / venue: {e.venue}</small>}</>
 }
-function Source({ url, label = 'Source' }: { url: string; label?: string }) {
-  return isPrimary(url) ? (
-    <a href={url} rel="noreferrer" target="_blank">
-      {label} ↗
-    </a>
-  ) : (
-    <small>Source needs review</small>
-  )
-}
+function Source({url,label='Source'}:{url:string;label?:string}) {return <AuditedSource url={url} label={label}/> }
 function Select({
   label,
   options,

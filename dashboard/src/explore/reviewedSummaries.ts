@@ -18884,3 +18884,833 @@ Object.assign(verifiedGovernmentLinks, {
     "AU-DEEP-H-2026-06-29-86-2"
   ]
 })
+
+// Human-readable evidence link repair; previous machine locators retained in event citations.
+const readableSourceRepairs: Record<string,{url:string;kind:string}> = {
+  "SG-V6-20260113-67-Q": {
+    "url": "https://www.meti.gov.sg/newsroom/written-reply-to-pq-on-avenues-of-recourse-for-consumers-facing-predatory-practices-by-blind-box-or-gacha-mechanism-service-providers/",
+    "kind": "document"
+  },
+  "SG-V6-20260113-67-A": {
+    "url": "https://www.meti.gov.sg/newsroom/written-reply-to-pq-on-avenues-of-recourse-for-consumers-facing-predatory-practices-by-blind-box-or-gacha-mechanism-service-providers/",
+    "kind": "document"
+  },
+  "SG-V6-20260304-4-SUP-Q": {
+    "url": "https://www.sgparliament.com/debate/32029",
+    "kind": "mirror"
+  },
+  "SG-V6-20260304-4-SUP-A": {
+    "url": "https://www.sgparliament.com/debate/32029",
+    "kind": "mirror"
+  },
+  "SG-V6-20251014-12-Q": {
+    "url": "https://www.moh.gov.sg/newsroom/social-media-and-gaming-addiction-among-youths/",
+    "kind": "document"
+  },
+  "SG-V6-20251014-12-A": {
+    "url": "https://www.moh.gov.sg/newsroom/social-media-and-gaming-addiction-among-youths/",
+    "kind": "document"
+  },
+  "SG-V6-20260212-12-Q": {
+    "url": "https://openhansard.sg/reports/oral-answer-4024",
+    "kind": "mirror"
+  },
+  "SG-V6-20260212-12-A": {
+    "url": "https://openhansard.sg/reports/oral-answer-4024",
+    "kind": "mirror"
+  },
+  "SG-V6-20260203-108-Q": {
+    "url": "https://openhansard.sg/reports/written-answer-na-21794",
+    "kind": "mirror"
+  },
+  "SG-V6-20260203-108-A": {
+    "url": "https://openhansard.sg/reports/written-answer-na-21794",
+    "kind": "mirror"
+  },
+  "SG-V6-20251105-TEO-OSA": {
+    "url": "https://www.mddi.gov.sg/newsroom/second-reading-opening-speech-by-minister-josephine-teo-on-the-online-safety--relief-and-accountability--bill/",
+    "kind": "document"
+  },
+  "SG-V6-20251105-JAAFAR-OSA": {
+    "url": "https://www.sgparliament.com/debate/30531",
+    "kind": "mirror"
+  },
+  "SG-V6-20251105-CHEN-OSA": {
+    "url": "https://www.sgparliament.com/debate/30534",
+    "kind": "mirror"
+  },
+  "VN-NA-CHILD-20261030-HUY": {
+    "url": "https://nxbcongthuong.vn/news/thoi-su/ky-hop-thu-hai-quoc-hoi-khoa-xvi-can-chuyen-tu-loi-khuyen-sang-hanh-dong-bao-ve-tre-em-tren-khong-gian-mang-64107.html",
+    "kind": "mirror"
+  },
+  "VN-NA-CHILD-20261109-HOA": {
+    "url": "https://vov.gov.vn/de-xuat-nghien-cuu-cam-tre-duoi-16-tuoi-dung-smartphone-siet-co-so-bao-ve-tre-dtnew-1173656?keyDevice=true",
+    "kind": "mirror"
+  },
+  "ID-DPR-20250807-RIZAL-ROBLOX": {
+    "url": "https://emedia.dpr.go.id/news/2025/08/08/roblox-disorot-syamsu-rizal-komdigi-harus-tindak-tegas-gim-mengandung-kekerasan",
+    "kind": "document"
+  },
+  "ID-DPR-20260316-FIKRI-TUNAS": {
+    "url": "https://emedia.dpr.go.id/news/2026/03/31/sekolah-perlu-sinkronkan-aturan-pembatasan-medsos-anak-demi-tangkis-algoritma-berbahaya",
+    "kind": "document"
+  },
+  "SA-V7-CYBERCHILD-20250708-KHOTAILA": {
+    "url": "https://www.spa.gov.sa/en/N2354239",
+    "kind": "document"
+  },
+  "UK-V7-51426452": {
+    "url": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety",
+    "kind": "debate"
+  },
+  "UK-V7-51426462": {
+    "url": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety",
+    "kind": "debate"
+  },
+  "UK-V7-51426467": {
+    "url": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety",
+    "kind": "debate"
+  },
+  "UK-V7-51426468": {
+    "url": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety",
+    "kind": "debate"
+  },
+  "UK-V7-51426469": {
+    "url": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety",
+    "kind": "debate"
+  },
+  "UK-V7-51426472": {
+    "url": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety",
+    "kind": "debate"
+  },
+  "UK-V7-51426474": {
+    "url": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety",
+    "kind": "debate"
+  },
+  "UK-V7-51426478": {
+    "url": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety",
+    "kind": "debate"
+  },
+  "UK-V7-51426481": {
+    "url": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety",
+    "kind": "debate"
+  },
+  "UK-V7-51426483": {
+    "url": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety",
+    "kind": "debate"
+  },
+  "UK-V7-51426486": {
+    "url": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety",
+    "kind": "debate"
+  },
+  "UK-V7-43324814": {
+    "url": "https://hansard.parliament.uk/Commons/2025-04-03/debates/7E641919-48F1-4F80-BF08-09DD5EF1549E/details",
+    "kind": "debate"
+  },
+  "UK-V7-43324815": {
+    "url": "https://hansard.parliament.uk/Commons/2025-04-03/debates/7E641919-48F1-4F80-BF08-09DD5EF1549E/details",
+    "kind": "debate"
+  },
+  "UK-V7-49519632": {
+    "url": "https://hansard.parliament.uk/Commons/2026-04-16/debates/8BE32B30-2C14-4FCC-B7D9-61C1FDB19918/details",
+    "kind": "debate"
+  },
+  "UK-V7-49519633": {
+    "url": "https://hansard.parliament.uk/Commons/2026-04-16/debates/8BE32B30-2C14-4FCC-B7D9-61C1FDB19918/details",
+    "kind": "debate"
+  },
+  "UK-V7-49519634": {
+    "url": "https://hansard.parliament.uk/Commons/2026-04-16/debates/8BE32B30-2C14-4FCC-B7D9-61C1FDB19918/details",
+    "kind": "debate"
+  },
+  "UK-V7-49519635": {
+    "url": "https://hansard.parliament.uk/Commons/2026-04-16/debates/8BE32B30-2C14-4FCC-B7D9-61C1FDB19918/details",
+    "kind": "debate"
+  },
+  "UK-V7-45405391": {
+    "url": "https://hansard.parliament.uk/Commons/2025-11-03/debates/C603C07C-1BB5-41EF-A3C1-1AE1FEBBB95D/details",
+    "kind": "debate"
+  },
+  "UK-V7-45405422": {
+    "url": "https://hansard.parliament.uk/Commons/2025-11-03/debates/C603C07C-1BB5-41EF-A3C1-1AE1FEBBB95D/details",
+    "kind": "debate"
+  },
+  "ID-DPR-20260108-SUKAMTA-GAME": {
+    "url": "https://emedia.dpr.go.id/news/2026/01/09/lindungi-anak-indonesia-dari-konten-kekerasan-pengembang-gim-daring-harus-patuhi-hukum-digital",
+    "kind": "document"
+  },
+  "ID-DPR-20261009-CINDY-TUNAS": {
+    "url": "https://emedia.dpr.go.id/news/2026/10/09/apresiasi-komdigi-tertibkan-jutaan-akun-anak-dorong-platform-perkuat-perlindungan-digital",
+    "kind": "document"
+  },
+  "ID-DPR-20260328-LESTARI-TUNAS": {
+    "url": "https://emedia.dpr.go.id/news/2026/03/31/pp-tunas-resmi-berlaku-lestari-moerdijat-ciptakan-ruang-digital-aman-untuk-anak",
+    "kind": "document"
+  },
+  "ID-DPR-20250812-LALU-ROBLOX": {
+    "url": "https://emedia.dpr.go.id/news/2025/08/12/dinilai-berbahaya-bagi-anak-anak-komisi-x-dukung-larangan-gim-roblox",
+    "kind": "document"
+  },
+  "ID-DPR-20251111-FIKRI-GAMES": {
+    "url": "https://emedia.dpr.go.id/news/2025/11/12/sambut-baik-wacana-batasi-game-online-dorong-sistem-pengawasan-internal-sekolah",
+    "kind": "document"
+  },
+  "ID-DPR-20260315-ATALIA-AI": {
+    "url": "https://emedia.dpr.go.id/news/2026/03/31/pembatasan-penggunaan-ai-instan-dan-medsos-bagi-anak-di-bawah-umur-langkah-progresif-lindungi-generasi-muda",
+    "kind": "document"
+  },
+  "ID-DPR-20260126-RIZAL-AI": {
+    "url": "https://emedia.dpr.go.id/news/2026/01/27/dorong-roadmap-ai-legislator-sebut-perlunya-pengaturan-terukur",
+    "kind": "document"
+  },
+  "ID-DPR-20260526-ABRAHAM-AI": {
+    "url": "https://emedia.dpr.go.id/news/2026/05/28/abraham-ketentuan-pidana-dalam-ruu-kks-harus-jadi-ultimum-remedium",
+    "kind": "document"
+  },
+  "ID-DPR-20261208-MELATI-CHILD": {
+    "url": "https://emedia.dpr.go.id/news/2026/12/09/tata-kelola-pengasuhan-hingga-ancaman-kejahatan-digital-jadi-perhatian-di-ruu-perlindungan-anak",
+    "kind": "document"
+  },
+  "ID-DPR-20261208-SELLY-CHILD": {
+    "url": "https://emedia.dpr.go.id/news/2026/12/09/ruu-perlindungan-anak-perkuat-perlindungan-korban-dan-keamanan-ruang-digital",
+    "kind": "document"
+  },
+  "ID-DPR-20260330-LESTARI-AI": {
+    "url": "https://emedia.dpr.go.id/news/2026/03/31/kehadiran-ai-harus-mampu-memperkuat-proses-berpikir-kritis-peserta-didik",
+    "kind": "document"
+  },
+  "ID-DPR-20261124-ONCE-AI": {
+    "url": "https://emedia.dpr.go.id/news/2026/11/26/ruu-hak-cipta-atur-tanda-ai-dan-sanksi-platform-digital",
+    "kind": "document"
+  },
+  "ID-DPR-20261028-PUAN-TUNAS": {
+    "url": "https://emedia.dpr.go.id/news/2026/10/28/puan-minta-implementasi-pp-tunas-dimaksimalkan-demi-atasi-perundungan-siber-pada-anak",
+    "kind": "document"
+  },
+  "ID-DPR-20250808-FIKRI-ROBLOX": {
+    "url": "https://emedia.dpr.go.id/news/2025/08/11/fikri-faqih-dukung-kebijakan-pembatasan-roblox-usulkan-verifikasi-konten-digital",
+    "kind": "document"
+  },
+  "ID-DPR-20250807-PUAN-ROBLOX": {
+    "url": "https://emedia.dpr.go.id/news/2025/08/11/larangan-game-roblox-harus-diiringi-reformasi-literasi-digital-anak",
+    "kind": "document"
+  },
+  "ID-DPR-20250808-HETIFAH-MONETISATION": {
+    "url": "https://emedia.dpr.go.id/news/2025/08/11/perlindungan-anak-di-dunia-digital-harus-sejalan-dengan-literasi-dan-kreativitas",
+    "kind": "document"
+  },
+  "ID-DPR-20251208-ANDINA-TUNAS": {
+    "url": "https://emedia.dpr.go.id/news/2025/12/09/butuh-regulasi-ketat-dan-literasi-digital-masif-untuk-lindungi-anak-di-ruang-siber",
+    "kind": "document"
+  },
+  "VN-NA-CYBER-20251031-DAN": {
+    "url": "https://daihoidang.baoquangninh.vn/thiet-lap-khong-gian-mang-an-toan-lanh-manh-trong-ky-nguyen-so-3384516.html",
+    "kind": "mirror"
+  },
+  "VN-NA-CYBER-20251031-THUY": {
+    "url": "https://hdndtuyenquang.gov.vn/tin-hoat-dong/doan-dai-bieu-quoc-hoi!/pho-truong-doan-dai-bieu-quoc-hoi-tinh-ma-thi-thuy-de-nghi-mo-rong-bao-ve-nhom-yeu-the-tren-khong-gian-mang-7661.html",
+    "kind": "mirror"
+  },
+  "AU-HR-20261124-0099-Q": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-11-24.47.2",
+    "kind": "mirror"
+  },
+  "AU-HR-20261124-0099-A": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-11-24.48.1",
+    "kind": "mirror"
+  },
+  "AU-HR-20261123-0389-Q": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-11-23.101.2",
+    "kind": "mirror"
+  },
+  "AU-HR-20261123-0389-A": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-11-23.101.1",
+    "kind": "mirror"
+  },
+  "AU-SEN-20261123-0025-GHOSH": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-11-23.16.1",
+    "kind": "mirror"
+  },
+  "AU-SEN-20261123-0020-HANSONYOUNG": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-11-23.11.1",
+    "kind": "mirror"
+  },
+  "AU-MIRROR-20250204-POCOCK-Q": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2025-02-04.77.2",
+    "kind": "mirror"
+  },
+  "AU-MIRROR-20250204-MCCARTHY-A": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2025-02-04.78.1",
+    "kind": "mirror"
+  },
+  "AU-MIRROR-20250205-HANSONYOUNG": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2025-02-05.5.3",
+    "kind": "mirror"
+  },
+  "AU-MIRROR-20250205-GROGAN": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2025-02-05.6.1",
+    "kind": "mirror"
+  },
+  "AU-MIRROR-20250205-DARMANIN": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2025-02-05.9.1",
+    "kind": "mirror"
+  },
+  "AU-MIRROR-20251029-RYAN": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2025-10-29.109.1",
+    "kind": "mirror"
+  },
+  "AU-MIRROR-20251029-REPACHOLI": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2025-10-29.113.1",
+    "kind": "mirror"
+  },
+  "AU-MIRROR-20251029-BRISKEY": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2025-10-29.115.1",
+    "kind": "mirror"
+  },
+  "AU-MIRROR-20260303-WILLCOX": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-03-03.147.2",
+    "kind": "mirror"
+  },
+  "AU-MIRROR-20260323-CHANEY": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-03-23.175.1",
+    "kind": "mirror"
+  },
+  "AU-MIRROR-20260326-HANSONYOUNG-Q": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-03-26.118.2",
+    "kind": "mirror"
+  },
+  "AU-MIRROR-20260326-FARRELL-A": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-03-26.119.1",
+    "kind": "mirror"
+  },
+  "AU-MIRROR-20260305-STEGGALL-Q": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-03-05.55.2",
+    "kind": "mirror"
+  },
+  "AU-MIRROR-20260305-ALBANESE-A": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-03-05.56.1",
+    "kind": "mirror"
+  },
+  "AU-MIRROR-20260305-WELLS-A": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-03-05.57.1",
+    "kind": "mirror"
+  },
+  "AU-MIRROR-20260326-WATT": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-03-26.13.2",
+    "kind": "mirror"
+  },
+  "AU-MIRROR-20260326-HENDERSON": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-03-26.16.1",
+    "kind": "mirror"
+  },
+  "AU-MIRROR-20260326-SHOEBRIDGE": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-03-26.17.1",
+    "kind": "mirror"
+  },
+  "AU-MIRROR-20250205-PAYMAN": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2025-02-05.171.1",
+    "kind": "mirror"
+  },
+  "AU-MIRROR-20250205-GREEN": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2025-02-05.173.1",
+    "kind": "mirror"
+  },
+  "AU-MIRROR-20250205-WATERS": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2025-02-05.174.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-10-27-125-3": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-27.125.3",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-09-14-64-2": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-09-14.64.2",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-09-14-65-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-09-14.65.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-06-30-122-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-06-30.122.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-11-23-19-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-11-23.19.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-10-27-106-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-27.106.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-10-27-111-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-27.111.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-06-30-67-2": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-06-30.67.2",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-06-30-68-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-06-30.68.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-11-23-38-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-11-23.38.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-09-16-80-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-09-16.80.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-09-16-81-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-09-16.81.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-09-14-79-2": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-09-14.79.2",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-09-14-80-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-09-14.80.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-09-08-156-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-09-08.156.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-10-15-56-4": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-15.56.4",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-10-15-57-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-15.57.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-02-10-40-2": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-02-10.40.2",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-02-10-41-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-02-10.41.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-11-23-17-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-11-23.17.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-11-23-36-2": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-11-23.36.2",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-03-03-204-2": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-03-03.204.2",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-11-24-194-4": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-11-24.194.4",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-09-08-154-3": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-09-08.154.3",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-08-12-149-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-08-12.149.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-09-09-19-3": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-09-09.19.3",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-08-12-133-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-08-12.133.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-03-04-43-2": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-03-04.43.2",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2025-02-05-10-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2025-02-05.10.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2025-02-05-192-2": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2025-02-05.192.2",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-10-13-118-2": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-13.118.2",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-09-15-20-2": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-09-15.20.2",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-11-23-107-2": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-11-23.107.2",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-08-19-17-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-08-19.17.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-04-01-25-2": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-04-01.25.2",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-08-19-380-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-08-19.380.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-08-19-380-3": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-08-19.380.3",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-08-19-380-5": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-08-19.380.5",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-11-25-26-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-11-25.26.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-11-25-21-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-11-25.21.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-06-30-22-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-06-30.22.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-S-2026-11-23-13-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-11-23.13.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-10-27-108-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-27.108.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-06-04-113-2": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-06-04.113.2",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-06-04-114-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-06-04.114.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-11-23-37-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-11-23.37.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-10-28-22-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-28.22.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-10-28-24-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-28.24.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-10-27-110-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-27.110.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-06-30-111-3": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-06-30.111.3",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-S-2026-11-23-12-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-11-23.12.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-S-2026-11-23-15-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-11-23.15.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-S-2026-11-19-182-3": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-11-19.182.3",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-10-27-102-3": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-27.102.3",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-10-27-104-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-27.104.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-10-27-109-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-27.109.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-10-27-113-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-27.113.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-10-27-115-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-27.115.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-10-12-88-2": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-12.88.2",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-10-12-89-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-12.89.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-S-2026-09-09-79-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-09-09.79.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-S-2026-09-09-80-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-09-09.80.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-09-08-40-2": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-09-08.40.2",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-09-08-41-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-09-08.41.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-07-01-22-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-07-01.22.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-S-2026-06-25-5-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-06-25.5.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-S-2026-06-25-7-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-06-25.7.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-11-26-53-2": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-11-26.53.2",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-11-24-102-2": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-11-24.102.2",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-S-2026-11-23-23-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-11-23.23.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-11-23-42-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-11-23.42.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-10-15-48-2": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-15.48.2",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-10-13-61-2": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-13.61.2",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-10-13-62-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-13.62.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-S-2026-09-09-201-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-09-09.201.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-09-09-105-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-09-09.105.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-S-2026-03-04-9-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-03-04.9.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-S-2026-09-08-40-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-09-08.40.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-S-2026-09-08-41-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-09-08.41.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-06-04-156-3": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-06-04.156.3",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-10-29-136-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-29.136.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-09-17-107-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-09-17.107.1",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-H-2026-05-28-43-2": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-05-28.43.2",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-S-2026-02-04-172-2": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-02-04.172.2",
+    "kind": "mirror"
+  },
+  "AU-AI-MIRROR-S-2025-08-26-23-2": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2025-08-26.23.2",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-04-01-195-2": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-04-01.195.2",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-06-30-112-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-06-30.112.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-06-30-118-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-06-30.118.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-07-01-23-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-07-01.23.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-09-09-198-3": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-09-09.198.3",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-09-10-17-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-09-10.17.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-09-10-18-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-09-10.18.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-03-31-59-2": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-03-31.59.2",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-03-31-60-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-03-31.60.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2025-09-01-81-2": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2025-09-01.81.2",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2025-09-01-82-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2025-09-01.82.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-06-29-86-2": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-06-29.86.2",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-06-29-87-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-06-29.87.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2025-07-29-139-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2025-07-29.139.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2025-07-29-142-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2025-07-29.142.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-10-27-126-1": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-27.126.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-H-2026-10-27-15-2": {
+    "url": "https://www.openaustralia.org.au/debates/?id=2026-10-27.15.2",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-11-23-21-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-11-23.21.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-11-23-20-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-11-23.20.1",
+    "kind": "mirror"
+  },
+  "AU-DEEP-S-2026-03-04-8-1": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-03-04.8.1",
+    "kind": "mirror"
+  },
+  "AU-ADULT-CYBER-ABUSE-BILL-2026-INTRO": {
+    "url": "https://www.openaustralia.org.au/senate/?id=2026-03-03.204.2",
+    "kind": "mirror"
+  }
+}
+for(const [id, repair] of Object.entries(readableSourceRepairs)){if(politics[id]){politics[id].source=repair.url; politics[id].basis += repair.kind === "mirror" ? " · readable source reproduction (original locator retained)" : repair.kind === "debate" ? " · complete official HTML debate (exact API turn retained)" : " · direct document link repaired"}}
+const readableLawRepairs: Record<string,{source:string;supplemental:{title:string;url:string}[]}> = {
+  "AU-FIX-FEEDS-2026": {
+    "source": "https://www.openaustralia.org.au/senate/?id=2026-04-01.195.2",
+    "supplemental": [
+      {
+        "title": "Official committee scrutiny report (document checked)",
+        "url": "https://static.aph.gov.au/-/media/Committees/scrb_ctte/reports/2026/Scrutiny_Digest_6_of_2026/section/Report_snapshot.pdf?rev=710649bc93454444a36fc7597412f246#page=13"
+      },
+      {
+        "title": "Official bill record (access unconfirmed)",
+        "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:%22legislation/billhome/s1491%22"
+      },
+      {
+        "title": "Official explanatory memorandum (access unconfirmed)",
+        "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:%22legislation/ems/s1491_ems_717e424d-a3f4-48a3-bccf-9c4d6d099bb8%22"
+      }
+    ]
+  },
+  "AU-ADULT-CYBER-ABUSE-BILL-2026": {
+    "source": "https://www.openaustralia.org.au/senate/?id=2026-03-03.204.2",
+    "supplemental": [
+      {
+        "title": "Official committee scrutiny report (document checked)",
+        "url": "https://static.aph.gov.au/-/media/Committees/pjchr_ctte/reports/2026/Report_3_of_2026/section/Report_snapshot.pdf?rev=d3ad904fdf414069b9c79bd3a7bb91d0#page=2"
+      },
+      {
+        "title": "Official bill record (access unconfirmed)",
+        "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:%22legislation/billhome/s1487%22"
+      },
+      {
+        "title": "Official explanatory memorandum (access unconfirmed)",
+        "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:%22legislation/ems/s1487_ems_0e9e9913-4c83-4507-bb11-458e1573bddd%22"
+      }
+    ]
+  }
+}
+for(const [id,r] of Object.entries(readableLawRepairs)){if(detailedLaws[id]){detailedLaws[id].source=r.source;detailedLaws[id].supplemental=[...r.supplemental,...(detailedLaws[id].supplemental||[])]}}
+
+if(detailedLaws["AU-FIX-FEEDS-2026"])detailedLaws["AU-FIX-FEEDS-2026"].supplemental!.push({title:"Official bill PDF (direct access unconfirmed)",url:"https://parlinfo.aph.gov.au/parlInfo/download/legislation/bills/s1491_first-senate/toc_pdf/26S0820.pdf;fileType=application%2Fpdf"})
+
+if(detailedLaws["AU-ADULT-CYBER-ABUSE-BILL-2026"])detailedLaws["AU-ADULT-CYBER-ABUSE-BILL-2026"].supplemental!.push({title:"Official bill PDF (direct access unconfirmed)",url:"https://parlinfo.aph.gov.au/parlInfo/download/legislation/bills/s1487_first-senate/toc_pdf/26S0320.pdf;fileType=application%2Fpdf"})
+
+const preciseContributionLinks: Record<string,string> = {
+  "BR-REVIEW-14852-2024@2024-05-06": "https://www2.camara.leg.br/legin/fed/lei/2024/lei-14852-3-maio-2024-795567-publicacaooriginal-171677-pl.html",
+  "CA-CHPC15-ALSOUD-GAMING": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-15/evidence#Int-13258426",
+  "CA-ETHI24-COOPER-CHATBOT": "https://www.ourcommons.ca/documentviewer/en/45-1/ETHI/meeting-24/evidence#Int-13314394",
+  "UK-V7-51426452": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-2C194B78-5BD4-477C-93FB-EB06B0ECAD0A",
+  "UK-V7-51426462": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-7C86E795-F564-4CF9-BED6-ECFE19288BE0",
+  "UK-V7-51426467": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-4ADC4943-B8DB-4B65-9A90-D30E2ED38B05",
+  "UK-V7-51426468": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-881147EB-8B03-4FD9-BCDB-3056E55B730A",
+  "UK-V7-51426469": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-F548D5F2-3264-4149-AC63-980572259B09",
+  "UK-V7-51426472": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-D0B931E2-2C70-43DA-97D2-A9FD85BB904C",
+  "UK-V7-51426474": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-08B9A2C1-698F-4DF3-8CA7-B59F64A0A79C",
+  "UK-V7-51426478": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-85FF3C99-E4E2-48B8-8580-F6722AE47366",
+  "UK-V7-51426481": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-B38F2B19-2DE6-4EE8-AEA7-798C3982BDFE",
+  "UK-V7-51426483": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-425CC0C9-BE2C-492A-BF73-55EF74BEFC80",
+  "UK-V7-51426486": "https://hansard.parliament.uk/Commons/2026-12-08/debates/CECB2ED9-D5F5-44A8-9FA4-078964BD6018/OnlineGamingPlatformsChildrensSafety#contribution-EF1F1548-FB42-493B-B78B-137E190F1C14",
+  "UK-V7-43324814": "https://hansard.parliament.uk/Commons/2025-04-03/debates/7E641919-48F1-4F80-BF08-09DD5EF1549E/details#contribution-2061B595-CF8E-4BB3-BF8C-056FBA886166",
+  "UK-V7-43324815": "https://hansard.parliament.uk/Commons/2025-04-03/debates/7E641919-48F1-4F80-BF08-09DD5EF1549E/details#contribution-98101D43-0B05-4E89-8015-AD0D11261B65",
+  "UK-V7-49519632": "https://hansard.parliament.uk/Commons/2026-04-16/debates/8BE32B30-2C14-4FCC-B7D9-61C1FDB19918/details#contribution-63E1DDC7-04FE-4644-8696-25C2A1B69951",
+  "UK-V7-49519633": "https://hansard.parliament.uk/Commons/2026-04-16/debates/8BE32B30-2C14-4FCC-B7D9-61C1FDB19918/details#contribution-C0B2065D-A9EA-4026-813E-4D6995FED650",
+  "UK-V7-49519634": "https://hansard.parliament.uk/Commons/2026-04-16/debates/8BE32B30-2C14-4FCC-B7D9-61C1FDB19918/details#contribution-791DBE1E-DE74-4538-82A5-62BB53D4ABFB",
+  "UK-V7-49519635": "https://hansard.parliament.uk/Commons/2026-04-16/debates/8BE32B30-2C14-4FCC-B7D9-61C1FDB19918/details#contribution-30AE6DA2-704C-455A-B5A4-C54B49F68D26",
+  "UK-V7-45405391": "https://hansard.parliament.uk/Commons/2025-11-03/debates/C603C07C-1BB5-41EF-A3C1-1AE1FEBBB95D/details#contribution-C79077EF-BB1F-48F1-8E36-98A68EF7FD91",
+  "UK-V7-45405422": "https://hansard.parliament.uk/Commons/2025-11-03/debates/C603C07C-1BB5-41EF-A3C1-1AE1FEBBB95D/details#contribution-66A6486C-D722-4EBB-9524-473919FA5862"
+}
+for(const [id,url] of Object.entries(preciseContributionLinks)){if(politics[id])politics[id].source=url}
+
+for(const [id,url] of Object.entries({"BR-REVIEW-14852-2024": "https://www2.camara.leg.br/legin/fed/lei/2024/lei-14852-3-maio-2024-795567-publicacaooriginal-171677-pl.html", "AE-CONSUMER15-2020": "https://uaelegislation.gov.ae/en/legislations/1455/download"})){if(detailedLaws[id]){const old=detailedLaws[id].source;detailedLaws[id].source=url;detailedLaws[id].supplemental=[{title:"Original publisher link (access unconfirmed)",url:old},...(detailedLaws[id].supplemental||[])]}}

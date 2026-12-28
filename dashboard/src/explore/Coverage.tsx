@@ -1,3 +1,4 @@
+import sourceAudit from './sourceLinkAudit.json'
 import {useState} from 'react'
 import {Link} from 'react-router-dom'
 import snapshot from './coverageSnapshot.json'
@@ -39,6 +40,7 @@ export default function Coverage(){
    <p>US state/DC political record coverage: {stateActorCoverage}/{stateMarkets.length} have at least one named actor linked to an event. Remaining states are not certified. Official routes are configured separately from actual retrieval and named evidence.</p>
    <details className="coverage-group"><summary>Additional verified executive and ministerial routes</summary><p>Eleven new or strengthened publisher routes tested; HTTP retrieval of an index is not complete ongoing collection.</p><ul>{actorRoutes.additionalOfficialChecks.map(r=><li key={r.url}>{r.market} · <a href={r.url} target="_blank" rel="noreferrer">{r.name}</a>: {r.result}</li>)}</ul></details>
    <details className="coverage-group"><summary>Seven priority-market alternative route checks</summary><ul>{actorRoutes.additionalMarketChecks.map(r=><li key={r.source}><b>{r.market}:</b> {r.note} <a href={r.source} target="_blank" rel="noreferrer">Official route ↗</a></li>)}</ul></details>
+   <details className="coverage-group"><summary>Document-link quality · {Object.values(sourceAudit.repairCounts).reduce((a,b)=>a+b,0)} repaired event links</summary><p>Checked {sourceAudit.checkedAt}. {sourceAudit.limitations}</p><p>{Object.entries(sourceAudit.repairCounts).map(([m,n])=>m+': '+n).join(' · ')}</p><p>Legal-profile probe: {sourceAudit.legalProfileProbe.retrieved}/{sourceAudit.legalProfileProbe.checked} publisher documents or matching pages retrieved; {sourceAudit.legalProfileProbe.restricted} restricted. {sourceAudit.legalProfileProbe.note}</p><p>Australian exact transcript-turn locators use readable Hansard reproduction instead of XML. Three earlier official-only contributions remain access-restricted and are not assigned substitute speech links.</p></details>
    <details className="coverage-group"><summary>Australia · actual source recheck and parliamentary fallback</summary><p>{actorRoutes.AU.note}</p><p>{actorRoutes.AU.mirror}</p><ul>{actorRoutes.AU.checks.map(r=><li key={r.url}><a href={r.url} target="_blank" rel="noreferrer">{r.name}</a>: {r.result}</li>)}</ul></details>
   </section>
   <section className="box">

@@ -322,3 +322,16 @@ assert.ok(historical.find(x=>x.id==='AU-FIX-FEEDS-2026')?.status.includes('enact
 assert.ok(detailedLaws['AU-SE-SMMA-2026'].tierNote.includes('Rejected'))
 assert.equal(reviewedCases['US-WV-MCCUSKEY-20260421'].subject,'Roblox')
 assert.equal(reviewedCases['US-OR-RAYFIELD-20261222'].subject,'Character.AI')
+
+// Display links must lead to human-readable evidence, not machine XML/JSON.
+const australianMirror=events.filter(x=>x.market==='AU'&&x.citations?.some(u=>u.includes('data.openaustralia.org.au/scrapedxml')))
+assert.ok(australianMirror.length>=127)
+assert.ok(australianMirror.every(x=>x.url.startsWith('https://www.openaustralia.org.au/')&&x.url.includes('?id=')))
+for(const e of australianMirror){if(politics[e.id])assert.equal(politics[e.id].source,e.url)}
+const ukDirect=events.filter(x=>x.id.startsWith('UK-V7-')&&x.citations?.some(u=>u.includes('hansard-api.parliament.uk/debates/debate/')))
+assert.equal(ukDirect.length,19)
+assert.ok(ukDirect.every(x=>x.url.startsWith('https://hansard.parliament.uk/')&&/#contribution-[0-9A-F-]{36}$/.test(x.url)&&politics[x.id].source===x.url))
+assert.ok(laws.find(x=>x.id==='AU-OSA-2024')?.source_url.includes('C2024A00127'))
+assert.ok(!events.some(x=>x.market==='ID'&&x.url.includes('new-origin-emedia.dpr.go.id')))
+assert.ok(detailedLaws['BR-REVIEW-14852-2024'].source.includes('camara.leg.br'))
+assert.ok(detailedLaws['AE-CONSUMER15-2020'].source.includes('/1455/download'))
