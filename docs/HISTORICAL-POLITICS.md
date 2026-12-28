@@ -301,3 +301,11 @@ turns across 1,009 meetings (379 gaming, 481 monetisation, 60 AI-companion,
 review or verified relevance count). Publisher coverage does not certify
 actual political completeness or an unrecorded reply; verify published
 versions, source excerpts and individual stances before promoting a finding.
+
+### Australia priority-scope correction (28 December 2026)
+
+Australia was inadvertently outside the earlier 21-market priority scope. It is now included in the same seven-day collector, the two-year historic plan and the private intake (22 national/region entries plus 51 U.S. states/DC). The original global baseline acquisition snapshot remains historical, with Australia included as it was at the time.
+
+Direct APH/Hansard and ParlInfo endpoints returned restricted responses on cloud; the Mac did not restore direct access. The separately published OpenAustralia parliamentary Hansard mirror exposes date-indexed XML for both chambers. Its native adapter preserves all ordered speech, continuation, interjection and context elements, provenance, proof status and source links, not just relevant keywords. It is fallback evidence, not a replacement for direct publisher completeness, parliamentary committee records, written questions/answers or an independent sitting calendar. No mirror corpus is published. Parallel official Prime Minister, ministry, regulator, committee and Parliament routes remain in scope. Source route failures remain explicit; a successful index does not prove all documents were acquired.
+
+Current priority-market role coverage is tested against all 22 national/regional entries. A role observation is not necessarily current tenure; named actors linked to reviewed positions are distinct from directory-only observations. The dashboard includes a live role and source-configuration audit and dated actual route probes. The earlier benchmark snapshot remains frozen; two Australia primary known-positive cases expand future checks.

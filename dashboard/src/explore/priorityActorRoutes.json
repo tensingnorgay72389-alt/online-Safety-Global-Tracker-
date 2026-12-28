@@ -1,0 +1,197 @@
+{
+  "asOf": "2026-12-28",
+  "configuredByMarket": {
+    "AU": 34,
+    "GB": 80,
+    "EU": 57,
+    "US": 61,
+    "US-CA": 10,
+    "US-NY": 6,
+    "US-TX": 9,
+    "US-MN": 11,
+    "US-VA": 5,
+    "CA": 45,
+    "IN": 41,
+    "SG": 27,
+    "MY": 39,
+    "ID": 22,
+    "JP": 28,
+    "KR": 35,
+    "BR": 38,
+    "MX": 25,
+    "AE": 20,
+    "PH": 35,
+    "TH": 34,
+    "VN": 23,
+    "KH": 15,
+    "LA": 12,
+    "NP": 28,
+    "PK": 18,
+    "US-AL": 5,
+    "US-AR": 4,
+    "US-CO": 4,
+    "US-CT": 5,
+    "US-FL": 6,
+    "US-GA": 3,
+    "US-IL": 4,
+    "US-LA": 3,
+    "US-MD": 3,
+    "US-MA": 4,
+    "US-MI": 3,
+    "US-MS": 3,
+    "US-NE": 3,
+    "US-NJ": 3,
+    "US-OH": 2,
+    "US-SC": 3,
+    "US-TN": 3,
+    "US-UT": 7,
+    "US-WA": 4,
+    "SA": 15,
+    "US-AK": 3,
+    "US-AZ": 4,
+    "US-DE": 5,
+    "US-HI": 3,
+    "US-ID": 3,
+    "US-IN": 3,
+    "US-IA": 3,
+    "US-KS": 3,
+    "US-KY": 4,
+    "US-ME": 4,
+    "US-MO": 4,
+    "US-MT": 3,
+    "US-NV": 3,
+    "US-NH": 3,
+    "US-NM": 3,
+    "US-NC": 3,
+    "US-ND": 3,
+    "US-OK": 3,
+    "US-OR": 4,
+    "US-PA": 5,
+    "US-RI": 3,
+    "US-SD": 3,
+    "US-VT": 3,
+    "US-WV": 5,
+    "US-WI": 3,
+    "US-WY": 3,
+    "US-DC": 4
+  },
+  "AU": {
+    "note": "Australia was absent from the previous rolling scope. Added to the priority source registry; all four role groups represented, with 17 newly reviewed named political records and two actual parliamentary Q&A pairs. Routes below show a bounded actual transport test, not a full sweep.",
+    "mirror": "Both mirrored 25 November 2026 chamber bodies retrieved: 292 House and 359 Senate speech, continuation and interjection elements. The mirror is an independent reproduction of published Hansard, not an official source, and these files are provisional proofs. Latest mirror sitting 26 November; committees and written answers require independent checking. Historical batch checkpoint: 75/201 listed in-window bodies stored privately (38 House, 37 Senate), 23,986 ordered speech elements. Further collection and review pending; no direct official census certification.",
+    "checks": [
+      {
+        "name": "Prime Minister media archive",
+        "url": "https://www.pm.gov.au/media",
+        "result": "Cloud HTTP 200 HTML"
+      },
+      {
+        "name": "Minister for Communications media releases",
+        "url": "https://minister.infrastructure.gov.au/wells/media-release",
+        "result": "Cloud HTTP 403; official indexed releases reviewed"
+      },
+      {
+        "name": "eSafety Commissioner media releases",
+        "url": "https://www.esafety.gov.au/newsroom/media-releases",
+        "result": "Cloud timeout; official indexed releases reviewed"
+      },
+      {
+        "name": "Australian Classification media and news",
+        "url": "https://www.classification.gov.au/about-us/media-and-news",
+        "result": "Cloud HTTP 403; official indexed publications available"
+      },
+      {
+        "name": "Parliament Hansard",
+        "url": "https://www.aph.gov.au/Parliamentary_Business/Hansard",
+        "result": "Cloud HTTP 403; Mac direct access not recovered"
+      },
+      {
+        "name": "ParlInfo parliamentary search",
+        "url": "https://parlinfo.aph.gov.au/parlInfo/search/search.w3p",
+        "result": "Cloud HTTP 403; Mac direct access not recovered"
+      },
+      {
+        "name": "ACCC news",
+        "url": "https://www.accc.gov.au/about-us/news",
+        "result": "Cloud HTTP 200 HTML"
+      },
+      {
+        "name": "OpenAustralia House transcripts",
+        "url": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/",
+        "result": "Independent public mirror directory HTTP 200; 108 dated in-window files indexed"
+      },
+      {
+        "name": "OpenAustralia Senate transcripts",
+        "url": "https://data.openaustralia.org.au/scrapedxml/senate_debates/",
+        "result": "Independent public mirror directory HTTP 200; 93 dated in-window files indexed"
+      }
+    ]
+  },
+  "additionalOfficialChecks": [
+    {
+      "market": "IN",
+      "name": "Prime Minister of India news and speeches",
+      "url": "https://www.pmindia.gov.in/en/news-updates/",
+      "result": "HTTP 200, actual news index"
+    },
+    {
+      "market": "NP",
+      "name": "Nepal Office of Prime Minister and Council of Ministers press releases",
+      "url": "https://opmcm.gov.np/category/press-release/",
+      "result": "HTTP 503, blocked/unavailable"
+    },
+    {
+      "market": "PK",
+      "name": "Pakistan Prime Minister Office press releases",
+      "url": "https://www.pmo.gov.pk/press_releases.php",
+      "result": "HTTP 503, blocked/unavailable"
+    },
+    {
+      "market": "TH",
+      "name": "Royal Thai Government Prime Minister Cabinet and statements",
+      "url": "https://www.thaigov.go.th/en/news",
+      "result": "HTTP 403, blocked/unavailable"
+    },
+    {
+      "market": "VN",
+      "name": "Vietnam Government Portal Prime Minister and President statements",
+      "url": "https://en.baochinhphu.vn/",
+      "result": "HTTP 200, actual government news index"
+    },
+    {
+      "market": "ID",
+      "name": "President of Indonesia press release index",
+      "url": "https://presidenri.go.id/siaran.pers/",
+      "result": "HTTP 403, blocked/unavailable"
+    },
+    {
+      "market": "EU",
+      "name": "European Commission President statements and speeches",
+      "url": "https://commission.europa.eu/about/organisation/president_en",
+      "result": "HTTP 200, actual President news/profile"
+    },
+    {
+      "market": "BR",
+      "name": "Brazil Presidency news releases",
+      "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias",
+      "result": "HTTP 200, actual news index (web access differs)"
+    },
+    {
+      "market": "KH",
+      "name": "Cambodia Council of Ministers press and quick reaction unit",
+      "url": "https://pressocm.gov.kh/en/archives/category/general-news",
+      "result": "HTTP 200, actual news index"
+    },
+    {
+      "market": "AU",
+      "name": "Australian Industry and Science Minister speeches and releases",
+      "url": "https://www.minister.industry.gov.au/t-ayres/media",
+      "result": "HTTP 403; indexed official media archive available"
+    },
+    {
+      "market": "AU",
+      "name": "Australian Information Commissioner media centre",
+      "url": "https://www.oaic.gov.au/news/media-centre",
+      "result": "HTTP 200, actual media centre"
+    }
+  ]
+}

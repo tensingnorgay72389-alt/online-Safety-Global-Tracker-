@@ -7,6 +7,8 @@ import globalBaseline from './globalBaselineSnapshot.json'
 import globalReview from './globalBaselineReview.json'
 import inventory from '../../data/markets.json'
 import reviewedHistory from './reviewedHistory.json'
+import {actorCategory, namedStakeholders, events, weeklyMarkets, directory} from './model'
+import actorRoutes from './priorityActorRoutes.json'
 import registry from '../../data/regulations.json'
 export default function Coverage(){
  const [query,setQuery]=useState('')
@@ -15,18 +17,32 @@ export default function Coverage(){
  const profileCounts=new Map<string,number>()
  for(const r of reviewedHistory.profiles){if(r.market in globalBaseline.markets)profileCounts.set(r.market,(profileCounts.get(r.market)||0)+1)}
  for(const r of registry.regulations){if(r.jurisdiction_id in globalBaseline.markets)profileCounts.set(r.jurisdiction_id,(profileCounts.get(r.jurisdiction_id)||0)+1)}
+ const people=namedStakeholders()
+ const roleGroups=['President / prime minister','Government ministers / equivalents','Politicians / legislators','Regulators'] as const
+ const actorsWithEvents=new Set(events.map(e=>e.actor).filter(Boolean))
+ const stateMarkets=[...weeklyMarkets].filter(m=>m.startsWith('US-'))
+ const stateActorCoverage=stateMarkets.filter(m=>people.some(a=>a.market===m&&actorsWithEvents.has(a.id))).length
+ const actorMarketRows=[...weeklyMarkets].filter(m=>!m.startsWith('US-')).sort().map(m=>({id:m,name:directory.get(m)||m,people:people.filter(a=>a.market===m)}))
  const list=Object.entries(snapshot.markets).filter(([k,m])=> (k+' '+m.name).toLowerCase().includes(query.toLowerCase()))
  return <section>
   <div className="box"><h2>Collection &amp; intake workflow</h2><p>See how official sources, private structured submissions, coverage checks, deduplication and verified review feed the dashboard.</p><a href={import.meta.env.BASE_URL+'diagrams/intake-flow.pdf'} target="_blank" rel="noreferrer">Open workflow flowchart (PDF) ↗</a> · <a href={import.meta.env.BASE_URL+'diagrams/intake-flow.svg'} target="_blank" rel="noreferrer">Scalable diagram ↗</a></div>
   <div className="box"><h2>Coverage is not certification</h2>
-   <p>Initial inventory completed for 21 priority markets. No market has full certification. A configured route is not a successful collection. The dated samples below come from the historical audit; incomplete extraction, blocked and unattempted sources do not establish an absence of developments.</p>
+   <p>Current scope: {actorMarketRows.length} priority markets and regions, including Australia, plus {stateMarkets.length} US jurisdictions. No market has full certification. A configured route is not a successful collection. The dated samples below come from the historical audit; incomplete extraction, blocked and unattempted sources do not establish an absence of developments.</p>
    <p>Snapshot: {snapshot.asOf} · audit {snapshot.runDate}. Separate future rolling seven-day monitoring from the historical register.</p>
    <p>158 original markets remain searchable. Only 61 exact original heat-map assignments were recoverable; remaining original assignments are unknown, not unregulated. AI regulation uses its own lens.</p>
    <label>Search coverage jurisdiction <input value={query} onChange={e=>setQuery(e.target.value)}/></label>
   </div>
   <section className="box">
+   <h2>Priority-market political coverage · live directory audit</h2>
+   <p>These are dated observed role profiles, including historical officeholders, not necessarily current incumbents or unique people across translations. Named actors with linked events are counted separately. The EU Commission President is included in the leadership column. All four role groups are now represented in each priority national/region market; this is not a complete parliamentary or source census.</p>
+   <div style={{overflowX:'auto'}}><table><thead><tr><th>Market</th><th>Named profiles</th><th>With linked events</th><th>Head of government / EU executive</th><th>Ministers</th><th>Legislators</th><th>Regulators</th><th>Current configured routes</th></tr></thead><tbody>{actorMarketRows.filter(m=>(m.id+' '+m.name).toLowerCase().includes(query.toLowerCase())).map(m=><tr key={m.id}><td><Link to={'/explore/markets/'+m.id}>{m.name}</Link></td><td>{m.people.length}</td><td>{m.people.filter(a=>actorsWithEvents.has(a.id)).length}</td>{roleGroups.map(role=><td key={role}>{m.people.filter(a=>actorCategory(a)===role).length||'Gap'}</td>)}<td>{(actorRoutes.configuredByMarket as Record<string,number>)[m.id]??0}</td></tr>)}</tbody></table></div>
+   <p>US state/DC political record coverage: {stateActorCoverage}/{stateMarkets.length} have at least one named actor linked to an event. Remaining states are not certified. Official routes are configured separately from actual retrieval and named evidence.</p>
+   <details className="coverage-group"><summary>Additional verified executive and ministerial routes</summary><p>Eleven new or strengthened publisher routes tested; HTTP retrieval of an index is not complete ongoing collection.</p><ul>{actorRoutes.additionalOfficialChecks.map(r=><li key={r.url}>{r.market} · <a href={r.url} target="_blank" rel="noreferrer">{r.name}</a>: {r.result}</li>)}</ul></details>
+   <details className="coverage-group"><summary>Australia · actual source recheck and parliamentary fallback</summary><p>{actorRoutes.AU.note}</p><p>{actorRoutes.AU.mirror}</p><ul>{actorRoutes.AU.checks.map(r=><li key={r.url}><a href={r.url} target="_blank" rel="noreferrer">{r.name}</a>: {r.result}</li>)}</ul></details>
+  </section>
+  <section className="box">
    <h2>Global regulatory baseline · remaining markets</h2>
-   <p>{globalBaseline.market_count} nonpriority country markets; {globalBaseline.attempted_routes}/{globalBaseline.configured_routes} configured public routes attempted in the first baseline batches. {globalBaseline.market_routes_missing.length} countries still lack configured routes. This is separate from the weekly political sweep; historic and draft instruments do not change the starter heat map automatically.</p>
+   <p>{globalBaseline.market_count} country markets in the original nonpriority baseline (Australia has since moved to priority monitoring); {globalBaseline.attempted_routes}/{globalBaseline.configured_routes} configured public routes attempted in the first baseline batches. {globalBaseline.market_routes_missing.length} countries still lack configured routes. This is separate from the weekly political sweep; historic and draft instruments do not change the starter heat map automatically.</p>
    <p>Acquisition outcomes: {Object.entries(globalBaseline.acquisition_status).map(([k,v])=>label(k)+': '+v).join(' · ')}. Actual retrieved HTML or PDFs require provision-level review. No market certified.</p>
    <p>Market-level evidence reviews or gap notes: {Object.keys(globalReview).length}/{globalBaseline.market_count}. Source-linked instrument profiles in {profileCounts.size} of these markets (including draft, contextual and partial-text records). A note or profile does not certify complete legal coverage.</p>
    <div style={{overflowX:'auto'}}><table><thead><tr><th>Market</th><th>Configured</th><th>Attempted</th><th>Acquisition and review</th></tr></thead><tbody>{Object.entries(globalBaseline.markets).filter(([id])=> (id+' '+(inventory.markets.find(m=>m.id===id)?.country||'')).toLowerCase().includes(query.toLowerCase())).map(([id,v])=>{

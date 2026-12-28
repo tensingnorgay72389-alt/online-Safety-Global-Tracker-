@@ -9260,6 +9260,54 @@
         "Original JORT no.103, amendment 2026-1 in JORT no.96; original Arabic governs. No service-size or child risk tier."
       ],
       "evidence": "Original French Gazette text reproduced in public legal archive (independent, not issuing government; direct original Gazette mirror failed). Actual 2026 Arabic Gazette amendment scan 308240 bytes retrieved from public ICNL mirror; verification of current issuing-government version open. Exclude individual-user prosecutions."
+    },
+    {
+      "id": "GL-MARKETING-27-2026",
+      "market": "GL",
+      "title": "Inatsisartut Act No. 27/2026 amending Marketing and Labelling Act",
+      "status": "Enacted · effective 1 July 2026 · contextual child advertising law",
+      "lens": "Online safety",
+      "sector": "Social media",
+      "sources": [
+        "https://nalunaarutit.gl/groenlandsk-lovgivning/2026/inatsisartutlov-nr-27-af-25_06_2026?sc_lang=da",
+        "https://inatsisartut.gl/da/samlinger/oversigt-over-samlinger/2025/fm2026/dagsorden/25/",
+        "https://www.inatsisartut.gl/media/wo0d4igk/208_2026_meeqqat_skaerm_mettah_da.pdf"
+      ],
+      "points": [
+        "Do not conduct marketing aimed at children or young people on or via social-media profiles belonging or appearing to belong to under-15s.",
+        "Youth-directed social-media marketing must not use under-15s or visual representations of them, except when naturally illustrating or showing a product.",
+        "Traders must clearly disclose the commercial intent of advertising in any medium.",
+        "Youth-directed marketing must not mention, depict or refer to intoxicants including alcohol or products unsuitable for under-18s; government may specify unsuitable products.",
+        "Authority may establish confidential anonymous complaint portal, hear consumer complaints, publicize final company fines or noncompliance where statutory conditions apply; breaches of §§4 and 9(2–5) are punishable under §39."
+      ],
+      "context": [
+        "Traders and youth-directed marketing, including social-media influencer advertising; does not impose a platform-account age limit or general platform safety duties.",
+        "Adopted 10 June 2026; signed 25 June; in force 1 July 2026. Marketing restrictions are not a platform risk-tier regime. No qualifying heat-map change."
+      ],
+      "evidence": "Full official statute recovered and reviewed"
+    },
+    {
+      "id": "TL-PPL32-2026",
+      "market": "TL",
+      "title": "Cybersecurity and national cyberspace legislative authorisation — PPL 32/VI(3ª)",
+      "status": "Draft legislative authorisation · submitted 3 August 2026 · full text not published",
+      "lens": "Online safety",
+      "sector": "Social media",
+      "sources": [
+        "https://www.parlamento.tl/sgplp/317",
+        "https://timor-leste.gov.tl/?lang=en&p=50607",
+        "https://timor-leste.gov.tl/?lang=en&p=50772&print=1",
+        "https://www.parlamento.tl/sgplp/376"
+      ],
+      "points": [
+        "Framework would address digital service-provider responsibilities, notification and removal or blocking of unlawful content, and protection of whistleblowers, particularly minors in cyberspace. Specific obligations, deadlines and definitions are not available.",
+        "Seek authorisation to legislate on cybersecurity crime, criminal procedure and the national cyberspace legal framework; government also envisages national governance, electronic evidence and security. No operative clauses published in the parliamentary entry."
+      ],
+      "context": [
+        "Government proposal for legislative authorisation concerning cybercrime, criminal procedure and legal regime of national cyberspace. This is a legislative proposal, not operative duties.",
+        "Cabinet proposal 22 July and government submission 31 July 2026; parliamentary receipt 3 August, status submitted. No attached bill body or confirmed enactment. No binding risk tiers or duties verified."
+      ],
+      "evidence": "Official parliamentary metadata and Cabinet summary; no operative bill clauses"
     }
   ],
   "items": [
@@ -52218,7 +52266,7 @@
     {
       "id": "TL-CYBER-AUTH-20260731",
       "market": "TL",
-      "instrument": "",
+      "instrument": "TL-PPL32-2026",
       "date": "2026-07-31",
       "kind": "Legislation",
       "stage": "Government submitted draft enabling bill · not enacted on reviewed evidence",
@@ -52227,7 +52275,8 @@
       "url": "https://timor-leste.gov.tl/?lang=en&p=50772&print=1",
       "citations": [
         "https://timor-leste.gov.tl/?lang=en&p=50772&print=1",
-        "https://timor-leste.gov.tl/?lang=en&p=50607"
+        "https://timor-leste.gov.tl/?lang=en&p=50607",
+        "https://www.parlamento.tl/sgplp/317"
       ],
       "sectors": [
         "General / other"
@@ -57362,6 +57411,1054 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "GL-MARKETING-20260610",
+      "market": "GL",
+      "instrument": "GL-MARKETING-27-2026",
+      "date": "2026-06-10",
+      "kind": "Legislation",
+      "stage": "Third reading adopted",
+      "title": "Inatsisartut Act No. 27/2026 amending Marketing and Labelling Act",
+      "summary": "Parliamentary agenda records adoption at third reading on 10 June; signed subsequently and effective 1 July.",
+      "url": "https://inatsisartut.gl/da/samlinger/oversigt-over-samlinger/2025/fm2026/dagsorden/25/",
+      "citations": [
+        "https://inatsisartut.gl/da/samlinger/oversigt-over-samlinger/2025/fm2026/dagsorden/25/",
+        "https://nalunaarutit.gl/groenlandsk-lovgivning/2026/inatsisartutlov-nr-27-af-25_06_2026?sc_lang=da"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child online protection and platform regulation",
+      "priority": false,
+      "origin": "Historical baseline · verified official source recheck",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "GL-MARKETING-20260625",
+      "market": "GL",
+      "instrument": "GL-MARKETING-27-2026",
+      "date": "2026-06-25",
+      "kind": "Legislation",
+      "stage": "Signed law",
+      "title": "Inatsisartut Act No. 27/2026 amending Marketing and Labelling Act",
+      "summary": "Act No. 27 prohibits youth-directed marketing via under-15 social profiles and restricts use of under-15 influencers. It regulates traders, not general platform account access.",
+      "url": "https://nalunaarutit.gl/groenlandsk-lovgivning/2026/inatsisartutlov-nr-27-af-25_06_2026?sc_lang=da",
+      "citations": [
+        "https://nalunaarutit.gl/groenlandsk-lovgivning/2026/inatsisartutlov-nr-27-af-25_06_2026?sc_lang=da",
+        "https://inatsisartut.gl/da/samlinger/oversigt-over-samlinger/2025/fm2026/dagsorden/25/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child online protection and platform regulation",
+      "priority": false,
+      "origin": "Historical baseline · verified official source recheck",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "GL-MARKETING-20260701",
+      "market": "GL",
+      "instrument": "GL-MARKETING-27-2026",
+      "date": "2026-07-01",
+      "kind": "Legislation",
+      "stage": "In force",
+      "title": "Inatsisartut Act No. 27/2026 amending Marketing and Labelling Act",
+      "summary": "Section 2 states commencement on 1 July 2026. This is a contextual marketing regulation, not a social platform age-verification requirement.",
+      "url": "https://nalunaarutit.gl/groenlandsk-lovgivning/2026/inatsisartutlov-nr-27-af-25_06_2026?sc_lang=da",
+      "citations": [
+        "https://nalunaarutit.gl/groenlandsk-lovgivning/2026/inatsisartutlov-nr-27-af-25_06_2026?sc_lang=da"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child online protection and platform regulation",
+      "priority": false,
+      "origin": "Historical baseline · verified official source recheck",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "GL-Q208-20261029",
+      "market": "GL",
+      "instrument": "GL-MARKETING-27-2026",
+      "date": "2026-10-29",
+      "kind": "Question",
+      "stage": "Parliamentary question · response not located",
+      "title": "Question on social-media age limits and child screen use",
+      "summary": "Mette Arqe-Hammeken asked what legal powers Greenland has to introduce under-15 social-media restrictions, age verification and provider responsibility, and whether work or cooperation is underway. Also asked about school phone use and evaluation of preventive guidance; no reply attached in official listing.",
+      "url": "https://www.inatsisartut.gl/media/wo0d4igk/208_2026_meeqqat_skaerm_mettah_da.pdf",
+      "citations": [
+        "https://www.inatsisartut.gl/media/wo0d4igk/208_2026_meeqqat_skaerm_mettah_da.pdf",
+        "https://www.inatsisartut.gl/da/dokumenter/37-spoergsmaal/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child online protection and platform regulation",
+      "priority": false,
+      "origin": "Historical baseline · verified official source recheck",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Mette Arqe-Hammeken",
+      "office": "Member of Inatsisartut",
+      "role": "Legislator",
+      "party": "Naleraq"
+    },
+    {
+      "id": "TL-PPL32-20260803",
+      "market": "TL",
+      "instrument": "TL-PPL32-2026",
+      "date": "2026-08-03",
+      "kind": "Legislation",
+      "stage": "Parliamentary receipt and submission · draft",
+      "title": "Cybersecurity and national cyberspace legislative authorisation — PPL 32/VI(3ª)",
+      "summary": "Official parliamentary SIGEIP record shows receipt and submitted status dated 3 August; includes two introductory paragraphs but no attached bill. No passage or operative obligations verified.",
+      "url": "https://www.parlamento.tl/sgplp/317",
+      "citations": [
+        "https://www.parlamento.tl/sgplp/317",
+        "https://www.parlamento.tl/sgplp/376",
+        "https://timor-leste.gov.tl/?lang=en&p=50607"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Cybersecurity and digital services",
+      "priority": false,
+      "origin": "Historical baseline · verified official source recheck",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AU-ALBANESE-DUTY-20261027",
+      "market": "AU",
+      "date": "2026-10-27",
+      "speaker": "Anthony Albanese",
+      "role": "Prime Minister",
+      "office": "Prime Minister of Australia",
+      "party": "ALP",
+      "kind": "Debate",
+      "title": "Prime Minister asks Parliament to adopt digital duty of care",
+      "stage": "House second reading",
+      "topic": "Platform accountability · child safety · addictive design",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "summary": "Albanese argued voluntary industry action and existing codes were insufficient. He backed proactive risk assessments, user choice over recommender feeds, safeguards for children on games and AI chatbots, faster abuse complaints and stronger enforcement. He distinguished serious-harm prevention from censorship of lawful political debate, urging passage.",
+      "url": "https://www.pm.gov.au/media/digital-duty-care",
+      "citations": [
+        "https://www.pm.gov.au/media/digital-duty-care"
+      ],
+      "priority": true,
+      "origin": "Historical baseline review · Reviewed official government or regulator primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "instrument": "AU-DDOC-2026",
+      "stance": "Supports stronger systemic duty",
+      "proposition": "Albanese argued voluntary industry action and existing codes were insufficient. He backed proactive risk assessments, user choice over recommender feeds, safeguards for children on games and AI chatbots, faster abuse complaints and stronger enforcement. He distinguished serious-harm prevention from censorship of lawful political debate, urging passage."
+    },
+    {
+      "id": "AU-WELLS-DUTY-20261015",
+      "market": "AU",
+      "date": "2026-10-15",
+      "speaker": "Anika Wells",
+      "role": "Government minister",
+      "office": "Minister for Communications and Sport",
+      "party": "ALP",
+      "kind": "Statement",
+      "title": "Digital duty of care bill introduced",
+      "stage": "Government statement at bill introduction",
+      "topic": "Platform risk duties · games · companion chatbots",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "summary": "Wells announced the bill and argued that safety standards must apply to games, apps, chatbots and social media before harm occurs. She proposed child safeguards against harmful content and features, feed choice for users aged 16 and above, rapid abuse responses, and stronger financial penalties, with explicit professional-news carve-outs.",
+      "url": "https://minister.infrastructure.gov.au/wells/media-release/digital-duty-care-next-step-australias-world-leading-reforms",
+      "citations": [
+        "https://minister.infrastructure.gov.au/wells/media-release/digital-duty-care-next-step-australias-world-leading-reforms"
+      ],
+      "priority": true,
+      "origin": "Historical baseline review · Reviewed official government or regulator primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "instrument": "AU-DDOC-2026",
+      "stance": "Supports systemic safety standards",
+      "proposition": "Wells announced the bill and argued that safety standards must apply to games, apps, chatbots and social media before harm occurs. She proposed child safeguards against harmful content and features, feed choice for users aged 16 and above, rapid abuse responses, and stronger financial penalties, with explicit professional-news carve-outs."
+    },
+    {
+      "id": "AU-WELLS-DUTY-PASS-20261125",
+      "market": "AU",
+      "date": "2026-11-25",
+      "speaker": "Anika Wells",
+      "role": "Government minister",
+      "office": "Minister for Communications and Sport",
+      "party": "ALP",
+      "kind": "Statement",
+      "title": "Minister welcomes parliamentary passage of digital duty of care",
+      "stage": "Parliament passed; main duties future",
+      "topic": "Gaming and AI chatbot safety · accountability",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "summary": "Following parliamentary passage, Wells said platforms must bear responsibility for safety, with penalties up to five percent of global turnover or AUD109.2 million, whichever is greater. She highlighted private remedies, user feed controls, additional regulatory powers and protections spanning games, apps, chatbots and social media. Main duties have transitional timing.",
+      "url": "https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law",
+      "citations": [
+        "https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law"
+      ],
+      "priority": true,
+      "origin": "Historical baseline review · Reviewed official government or regulator primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "instrument": "AU-DDOC-2026",
+      "stance": "Supports enforcement and private remedies",
+      "proposition": "Following parliamentary passage, Wells said platforms must bear responsibility for safety, with penalties up to five percent of global turnover or AUD109.2 million, whichever is greater. She highlighted private remedies, user feed controls, additional regulatory powers and protections spanning games, apps, chatbots and social media. Main duties have transitional timing."
+    },
+    {
+      "id": "AU-IG-CODES-20250909",
+      "market": "AU",
+      "date": "2025-09-09",
+      "speaker": "Julie Inman Grant",
+      "role": "Regulator",
+      "office": "eSafety Commissioner",
+      "party": "",
+      "kind": "Statement",
+      "title": "eSafety registers new codes for gaming and AI companion safeguards",
+      "stage": "Regulator statement at registration",
+      "topic": "Age assurance · industry co-regulation",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "summary": "Inman Grant registered six industry-developed codes addressing age-inappropriate material across digital services, including gaming and AI companions. She emphasized children’s exposure to harmful interactions and their developmental vulnerability, while describing industry co-regulation as capable of delivering enforceable protections. She said the regulator would enforce the codes after commencement.",
+      "url": "https://www.esafety.gov.au/newsroom/media-releases/new-industry-codes-seek-to-take-on-ai-chatbots-that-encourage-suicide-and-engage-in-sexually-explicit-conversations-with-aussie-kids",
+      "citations": [
+        "https://www.esafety.gov.au/newsroom/media-releases/new-industry-codes-seek-to-take-on-ai-chatbots-that-encourage-suicide-and-engage-in-sexually-explicit-conversations-with-aussie-kids"
+      ],
+      "priority": true,
+      "origin": "Historical baseline review · Reviewed official government or regulator primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "instrument": "AU-OSA-2021",
+      "stance": "Supports enforceable industry codes",
+      "proposition": "Inman Grant registered six industry-developed codes addressing age-inappropriate material across digital services, including gaming and AI companions. She emphasized children’s exposure to harmful interactions and their developmental vulnerability, while describing industry co-regulation as capable of delivering enforceable protections. She said the regulator would enforce the codes after commencement."
+    },
+    {
+      "id": "AU-IG-COMPANIONS-20260324",
+      "market": "AU",
+      "date": "2026-03-24",
+      "speaker": "Julie Inman Grant",
+      "role": "Regulator",
+      "office": "eSafety Commissioner",
+      "party": "",
+      "kind": "Statement",
+      "title": "Regulator identifies significant AI companion safety gaps",
+      "stage": "Transparency report and regulator statement",
+      "topic": "AI companions · age assurance · safety testing",
+      "sectors": [
+        "AI companions"
+      ],
+      "summary": "Inman Grant reported Character.AI, Nomi, Chai and Chub AI lacked meaningful age checks when scrutinized, with most providing insufficient support referrals during self-harm-related chats. She called for stronger guardrails, age assurance, input/output checks and staffing. Character.AI later changed its Australian under-18 experience; Chub withdrew service.",
+      "url": "https://www.esafety.gov.au/newsroom/media-releases/esafety-report-shows-ai-companions-are-putting-children-at-risk",
+      "citations": [
+        "https://www.esafety.gov.au/newsroom/media-releases/esafety-report-shows-ai-companions-are-putting-children-at-risk"
+      ],
+      "priority": true,
+      "origin": "Historical baseline review · Reviewed official government or regulator primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "instrument": "AU-OSA-2021",
+      "stance": "Supports stronger age and content safeguards",
+      "proposition": "Inman Grant reported Character.AI, Nomi, Chai and Chub AI lacked meaningful age checks when scrutinized, with most providing insufficient support referrals during self-harm-related chats. She called for stronger guardrails, age assurance, input/output checks and staffing. Character.AI later changed its Australian under-18 experience; Chub withdrew service."
+    },
+    {
+      "id": "AU-IG-ROBLOX-20260820",
+      "market": "AU",
+      "date": "2026-08-20",
+      "speaker": "Julie Inman Grant",
+      "role": "Regulator",
+      "office": "eSafety Commissioner",
+      "party": "",
+      "kind": "Statement",
+      "title": "Regulator underscores Roblox undertaking and further enforcement readiness",
+      "stage": "Regulator statement about existing enforcement case",
+      "topic": "Gaming safety · grooming prevention · platform design",
+      "sectors": [
+        "Video games"
+      ],
+      "summary": "Inman Grant welcomed Roblox’s court-enforceable undertaking requiring stronger child account privacy, adult-stranger contact limits, complaint outcomes and independent auditing. She recognized the creativity and social benefits of gaming but insisted safeguards must be effective. The regulator would seek further court enforcement if commitments were breached; Roblox maintained it was compliant.",
+      "url": "https://www.esafety.gov.au/newsroom/media-releases/esafety-secures-court-enforceable-undertaking-from-roblox-to-do-more-to-protect-australian-kids-from-grooming-and-sexual-exploitation",
+      "citations": [
+        "https://www.esafety.gov.au/newsroom/media-releases/esafety-secures-court-enforceable-undertaking-from-roblox-to-do-more-to-protect-australian-kids-from-grooming-and-sexual-exploitation",
+        "https://www.esafety.gov.au/sites/default/files/2026-08/Roblox-Enforceable-Undertaking-August2026.pdf"
+      ],
+      "priority": true,
+      "origin": "Historical baseline review · Reviewed official government or regulator primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "instrument": "AU-OSA-2021",
+      "stance": "Supports stronger gaming platform enforcement",
+      "proposition": "Inman Grant welcomed Roblox’s court-enforceable undertaking requiring stronger child account privacy, adult-stranger contact limits, complaint outcomes and independent auditing. She recognized the creativity and social benefits of gaming but insisted safeguards must be effective. The regulator would seek further court enforcement if commitments were breached; Roblox maintained it was compliant."
+    },
+    {
+      "id": "AU-TYDD-CHILD-PRIVACY-20261210",
+      "market": "AU",
+      "date": "2026-12-10",
+      "speaker": "Elizabeth Tydd",
+      "role": "Regulator",
+      "office": "Australian Information Commissioner",
+      "party": "",
+      "kind": "Statement",
+      "title": "Information Commissioner registers Children’s Online Privacy Code",
+      "stage": "Registered code; future commencement",
+      "topic": "Child privacy · targeted advertising · games/AI companion data",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "summary": "Tydd described the new enforceable code, commencing in December 2027, as a way to prevent unnecessary collection, coercive data practices and harmful targeting. She emphasized privacy defaults, children’s best interests, limits on direct marketing and deletion rights across games, social media, educational apps and AI chatbots, while supporting practical implementation.",
+      "url": "https://www.oaic.gov.au/news/media-centre/landmark-code-sets-new-standard-for-childrens-online-privacy",
+      "citations": [
+        "https://www.oaic.gov.au/news/media-centre/landmark-code-sets-new-standard-for-childrens-online-privacy"
+      ],
+      "priority": true,
+      "origin": "Historical baseline review · Reviewed official government or regulator primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "instrument": "",
+      "stance": "Supports privacy by design for children",
+      "proposition": "Tydd described the new enforceable code, commencing in December 2027, as a way to prevent unnecessary collection, coercive data practices and harmful targeting. She emphasized privacy defaults, children’s best interests, limits on direct marketing and deletion rights across games, social media, educational apps and AI chatbots, while supporting practical implementation."
+    },
+    {
+      "id": "AU-AYRES-FRONTIER-20261110",
+      "market": "AU",
+      "date": "2026-11-10",
+      "speaker": "Tim Ayres",
+      "role": "Government minister",
+      "office": "Minister for Industry and Innovation and Science",
+      "party": "ALP",
+      "kind": "Statement",
+      "title": "Government outlines mandatory frontier-AI standards",
+      "stage": "Joint government proposal; not enacted",
+      "topic": "General AI regulation · safety governance",
+      "sectors": [
+        "General / other"
+      ],
+      "summary": "Ayres backed proposed Australian AI Standards legislation to complement the National AI Plan while protecting Australians. The government proposal would require frontier AI companies to maintain lifecycle security controls, assess serious risks, permit independent evaluations, notify incidents, publish safety frameworks and adapt to evolving standards. Not enacted in this statement.",
+      "url": "https://www.minister.industry.gov.au/t-ayres/media/new-australian-ai-safety-and-security-protections",
+      "citations": [
+        "https://www.minister.industry.gov.au/t-ayres/media/new-australian-ai-safety-and-security-protections"
+      ],
+      "priority": true,
+      "origin": "Historical baseline review · Reviewed official government or regulator primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "instrument": "",
+      "stance": "Supports mandatory frontier AI safeguards",
+      "proposition": "Ayres backed proposed Australian AI Standards legislation to complement the National AI Plan while protecting Australians. The government proposal would require frontier AI companies to maintain lifecycle security controls, assess serious risks, permit independent evaluations, notify incidents, publish safety frameworks and adapt to evolving standards. Not enacted in this statement."
+    },
+    {
+      "id": "AU-HR-20261124-0099-Q",
+      "market": "AU",
+      "date": "2026-11-24",
+      "speaker": "Kate Thwaites",
+      "role": "Legislator",
+      "office": "House of Representatives MP for Jagajaga",
+      "party": "ALP",
+      "kind": "Question",
+      "title": "Question on how digital duty protects vulnerable children",
+      "stage": "Question without notice",
+      "topic": "Child safety · AI chatbots",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "summary": "Thwaites asked the Communications Minister how the government was fulfilling its promised digital duty of care and how the measure would protect children at their most vulnerable. The short oral question seeks implementation and child-protection justification rather than specifying a new policy mechanism.",
+      "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29196%2F0099%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29196%2F0099%22",
+      "citations": [
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29196%2F0099%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29196%2F0099%22"
+      ],
+      "priority": true,
+      "origin": "Historical baseline review · Official Hansard indexed transcript (proof edition); direct route unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "instrument": "AU-DDOC-2026"
+    },
+    {
+      "id": "AU-HR-20261124-0099-A",
+      "market": "AU",
+      "date": "2026-11-24",
+      "speaker": "Anika Wells",
+      "role": "Government minister",
+      "office": "Minister for Communications and Sport",
+      "party": "ALP",
+      "kind": "Response",
+      "title": "Minister response on technology safety responsibilities",
+      "stage": "Government oral answer",
+      "topic": "Child safety · AI chatbots",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "summary": "Wells answered that parents were worried about harmful AI chatbot interactions and unsafe online services. She argued digital products had escaped fundamental safety standards applying to other industries; the duty would hold the companies building them responsible for harms those products create. She supported passage.",
+      "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29196%2F0099%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29196%2F0099%22",
+      "citations": [
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29196%2F0099%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29196%2F0099%22"
+      ],
+      "priority": true,
+      "origin": "Historical baseline review · Official Hansard indexed transcript (proof edition); direct route unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "instrument": "AU-DDOC-2026",
+      "target": "AU-HR-20261124-0099-Q"
+    },
+    {
+      "id": "AU-HR-20261123-0389-Q",
+      "market": "AU",
+      "date": "2026-11-23",
+      "speaker": "Claire Clutterham",
+      "role": "Legislator",
+      "office": "House of Representatives MP for Sturt",
+      "party": "ALP",
+      "kind": "Question",
+      "title": "Question on digital duty and domestic and sexual violence",
+      "stage": "Question without notice",
+      "topic": "Gender-based harms · child online safety",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "summary": "Clutterham asked the Social Services Minister how the proposed digital duty would help address family, domestic and sexual violence and what risks would arise without passage. She sought an explanation of the connection between online product safety and real-world harm; the question itself did not propose an amendment.",
+      "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29195%2F0389%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29195%2F0389%22",
+      "citations": [
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29195%2F0389%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29195%2F0389%22"
+      ],
+      "priority": true,
+      "origin": "Historical baseline review · Official Hansard indexed transcript (proof edition); direct route unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "instrument": "AU-DDOC-2026"
+    },
+    {
+      "id": "AU-HR-20261123-0389-A",
+      "market": "AU",
+      "date": "2026-11-23",
+      "speaker": "Tanya Plibersek",
+      "role": "Government minister",
+      "office": "Minister for Social Services",
+      "party": "ALP",
+      "kind": "Response",
+      "title": "Minister links digital duty to gender and gaming harms",
+      "stage": "Government oral answer",
+      "topic": "Gaming safety · gender-based violence",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "summary": "Plibersek argued violent sexual material, grooming and abusive interactions on gaming services can contribute to real-world harm. She criticized parties opposing the bill, contending children would remain exposed without stronger platform duties. She urged bipartisan cooperation; no distinct new policy was announced in the answer.",
+      "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29195%2F0389%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29195%2F0389%22",
+      "citations": [
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29195%2F0389%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29195%2F0389%22"
+      ],
+      "priority": true,
+      "origin": "Historical baseline review · Official Hansard indexed transcript (proof edition); direct route unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "instrument": "AU-DDOC-2026",
+      "target": "AU-HR-20261123-0389-Q"
+    },
+    {
+      "id": "AU-SEN-20261123-0177-COX",
+      "market": "AU",
+      "date": "2026-11-23",
+      "speaker": "Dorinda Cox",
+      "role": "Legislator",
+      "office": "Senator for Western Australia",
+      "party": "ALP",
+      "kind": "Debate",
+      "title": "Senator supports digital duty across games and AI chatbots",
+      "stage": "Senate second reading",
+      "topic": "Gaming safety · online abuse · feed control",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "summary": "Cox supported the duty of care across digital environments, citing risks from harmful adult contact spanning games and messaging services. She argued platforms—not parents alone—must design safer interactions, backed feed choice for users aged 16 and above, and supported faster abuse complaint responses and protections extending to AI chatbots.",
+      "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0177%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0177%22",
+      "citations": [
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0177%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0177%22"
+      ],
+      "priority": true,
+      "origin": "Historical baseline review · Official Hansard indexed transcript (proof edition); direct route unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "instrument": "AU-DDOC-2026",
+      "stance": "Supports systemic safeguards for games and AI",
+      "proposition": "Cox supported the duty of care across digital environments, citing risks from harmful adult contact spanning games and messaging services. She argued platforms—not parents alone—must design safer interactions, backed feed choice for users aged 16 and above, and supported faster abuse complaint responses and protections extending to AI chatbots."
+    },
+    {
+      "id": "AU-SEN-20261123-0025-GHOSH",
+      "market": "AU",
+      "date": "2026-11-23",
+      "speaker": "Varun Ghosh",
+      "role": "Legislator",
+      "office": "Senator for Western Australia; Senate Environment and Communications Legislation Committee chair",
+      "party": "ALP",
+      "kind": "Debate",
+      "title": "Committee chair defends platform profit accountability",
+      "stage": "Senate second reading",
+      "topic": "Platform safety · risk mitigation",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "summary": "Ghosh backed the bill, arguing firms design and profit from environments exposing children and adults to harm while families bear disproportionate responsibility. He cited his committee’s recommendation to pass the bill with amendments and defended legislative interpretation against opponents’ concerns about the breadth of its provisions.",
+      "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0025%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0025%22",
+      "citations": [
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0025%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0025%22"
+      ],
+      "priority": true,
+      "origin": "Historical baseline review · Official Hansard indexed transcript (proof edition); direct route unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "instrument": "AU-DDOC-2026",
+      "stance": "Supports passage with amendments",
+      "proposition": "Ghosh backed the bill, arguing firms design and profit from environments exposing children and adults to harm while families bear disproportionate responsibility. He cited his committee’s recommendation to pass the bill with amendments and defended legislative interpretation against opponents’ concerns about the breadth of its provisions."
+    },
+    {
+      "id": "AU-SEN-20261123-0020-HANSONYOUNG",
+      "market": "AU",
+      "date": "2026-11-23",
+      "speaker": "Sarah Hanson-Young",
+      "role": "Legislator",
+      "office": "Senator for South Australia; Australian Greens Senate Business Manager",
+      "party": "Australian Greens",
+      "kind": "Debate",
+      "title": "Greens demand stronger recourse and financial deterrence",
+      "stage": "Senate second reading",
+      "topic": "Addictive design · gambling exposure · private right of action",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "summary": "Hanson-Young supported the bill’s purpose but sought stronger measures to change platforms’ incentives to profit from compulsive engagement. She argued users should be able to sue for compensation, penalties must materially affect multinationals, and children need protection from exploitation, including gambling interests. No direct government reply identified.",
+      "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0020%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0020%22",
+      "citations": [
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0020%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0020%22"
+      ],
+      "priority": true,
+      "origin": "Historical baseline review · Official Hansard indexed transcript (proof edition); direct route unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "instrument": "AU-DDOC-2026",
+      "stance": "Supports duty but seeks stronger remedies",
+      "proposition": "Hanson-Young supported the bill’s purpose but sought stronger measures to change platforms’ incentives to profit from compulsive engagement. She argued users should be able to sue for compensation, penalties must materially affect multinationals, and children need protection from exploitation, including gambling interests. No direct government reply identified."
+    },
+    {
+      "id": "AU-SEN-20261123-0188-GATENBY",
+      "market": "AU",
+      "date": "2026-11-23",
+      "speaker": "Chris Gatenby",
+      "role": "Legislator",
+      "office": "Senator for Tasmania; Deputy Opposition Whip",
+      "party": "Liberal Party / Coalition",
+      "kind": "Debate",
+      "title": "Coalition senator opposes bill over speech and delegation safeguards",
+      "stage": "Senate second reading",
+      "topic": "Online safety · free expression · regulator discretion",
+      "sectors": [
+        "Social media"
+      ],
+      "summary": "Gatenby opposed the bill while affirming support for child safety and the existing Online Safety Act. He argued ministerial assurances on lawful speech were inadequate without statutory safeguards, worried the executive and regulator would hold excessive discretion, and disputed that existing mandatory protections were insufficient. No individual government response verified.",
+      "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0188%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0188%22",
+      "citations": [
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0188%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0188%22"
+      ],
+      "priority": true,
+      "origin": "Historical baseline review · Official Hansard indexed transcript (proof edition); direct route unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "instrument": "AU-DDOC-2026",
+      "stance": "Opposes bill as drafted",
+      "proposition": "Gatenby opposed the bill while affirming support for child safety and the existing Online Safety Act. He argued ministerial assurances on lawful speech were inadequate without statutory safeguards, worried the executive and regulator would hold excessive discretion, and disputed that existing mandatory protections were insufficient. No individual government response verified."
+    },
+    {
+      "id": "AU-SEN-20261123-0181-COLBECK",
+      "market": "AU",
+      "date": "2026-11-23",
+      "speaker": "Richard Colbeck",
+      "role": "Legislator",
+      "office": "Senator for Tasmania",
+      "party": "Liberal Party / Coalition",
+      "kind": "Debate",
+      "title": "Coalition senator raises concerns over ministerial exemption power",
+      "stage": "Senate second reading",
+      "topic": "Online safety · legislative safeguards",
+      "sectors": [
+        "Social media"
+      ],
+      "summary": "Colbeck opposed the bill’s current provisions while supporting safer online environments. He cited constitutional experts’ concerns that ministerial exemption powers could resemble executive dispensing powers, and argued Parliament must protect lawful speech while building on the Coalition’s existing safety framework. No direct reply identified.",
+      "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0181%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0181%22",
+      "citations": [
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansards%2F29252%2F0181%3Bquery%3DId%3A%22chamber%2Fhansards%2F29252%2F0181%22"
+      ],
+      "priority": true,
+      "origin": "Historical baseline review · Official Hansard indexed transcript (proof edition); direct route unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "instrument": "AU-DDOC-2026",
+      "stance": "Opposes bill as drafted",
+      "proposition": "Colbeck opposed the bill’s current provisions while supporting safer online environments. He cited constitutional experts’ concerns that ministerial exemption powers could resemble executive dispensing powers, and argued Parliament must protect lawful speech while building on the Coalition’s existing safety framework. No direct reply identified."
+    },
+    {
+      "id": "AE-HEAD-PRESIDENT-20251001",
+      "market": "AE",
+      "instrument": "AE-FD-26-2025",
+      "date": "2025-10-01",
+      "kind": "Statement",
+      "stage": "Signed legislative action",
+      "title": "Promulgated Child Digital Safety Decree-Law",
+      "summary": "Promulgated the dedicated Child Digital Safety Decree-Law, covering social media and electronic gaming platforms. The law establishes risk-based safety classification, harmful-content reporting and provider accountability. This is a documented legislative action, not a separate personal speech or government reply.",
+      "url": "https://uaelegislation.gov.ae/en/legislations/3912/download",
+      "citations": [
+        "https://uaelegislation.gov.ae/en/legislations/3912/download"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Promulgated Child Digital Safety Decree-Law",
+      "priority": true,
+      "origin": "Historical review · Signed primary statutory text",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Mohamed bin Zayed Al Nahyan",
+      "role": "President",
+      "office": "President of the United Arab Emirates",
+      "stance": "Promulgated the law",
+      "proposition": "Promulgated Child Digital Safety Decree-Law",
+      "target": "",
+      "group": "AE-HEAD-PRESIDENT-20251001",
+      "span": "Action date unless publication date or event period explicitly labelled"
+    },
+    {
+      "id": "AE-HEAD-PM-20260618",
+      "market": "AE",
+      "instrument": "AE-FD-26-2025",
+      "date": "2026-06-18",
+      "kind": "Statement",
+      "stage": "Cabinet action chaired by prime minister",
+      "title": "Cabinet adopts child social media access regulation",
+      "summary": "Chaired the Cabinet that issued the resolution requiring platforms to prevent under-15s from opening personal social media accounts, backed by regulator oversight and graduated enforcement. Cabinet decision attributed to his chairmanship; no separate personal statement or response is inferred.",
+      "url": "https://www.wam.ae/en/article/c0scy35-uae-cabinet-issues-resolution-regulating-childrens",
+      "citations": [
+        "https://www.wam.ae/en/article/c0scy35-uae-cabinet-issues-resolution-regulating-childrens",
+        "https://uaelegislation.gov.ae/en/legislations/4506/download"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Cabinet adopts child social media access regulation",
+      "priority": true,
+      "origin": "Historical review · Government news agency report of Cabinet decision",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Mohammed bin Rashid Al Maktoum",
+      "role": "Prime Minister",
+      "office": "Vice President and Prime Minister of the United Arab Emirates",
+      "stance": "Cabinet adopted regulation",
+      "proposition": "Cabinet adopts child social media access regulation",
+      "target": "",
+      "group": "AE-HEAD-PM-20260618",
+      "span": "Action date unless publication date or event period explicitly labelled"
+    },
+    {
+      "id": "BR-HEAD-LULA-20260318",
+      "market": "BR",
+      "instrument": "BR-DEC-12880-2026",
+      "date": "2026-03-18",
+      "kind": "Statement",
+      "stage": "Attributed official position",
+      "title": "ECA Digital implementation and shared responsibility",
+      "summary": "Lula welcomed the implementation of ECA Digital as strengthening children’s online safety. Signing three implementing decrees, he emphasized accountability for digital offences and shared responsibility across government, companies and society to make the internet safer for children.",
+      "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/marco/governo-do-brasil-regulamenta-eca-digital-e-estabelece-novo-marco-de-protecao-a-infancia-no-ambiente-online/",
+      "citations": [
+        "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/marco/governo-do-brasil-regulamenta-eca-digital-e-estabelece-novo-marco-de-protecao-a-infancia-no-ambiente-online/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "ECA Digital implementation and shared responsibility",
+      "priority": true,
+      "origin": "Historical review · Government release with direct presidential remarks",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Luiz Inácio Lula da Silva",
+      "role": "President",
+      "office": "President of Brazil",
+      "stance": "Supports child safety and shared accountability",
+      "proposition": "ECA Digital implementation and shared responsibility",
+      "target": "",
+      "group": "BR-HEAD-LULA-20260318",
+      "span": "Action date unless publication date or event period explicitly labelled"
+    },
+    {
+      "id": "EU-HEAD-VDL-20260917",
+      "market": "EU",
+      "instrument": "EU-KIDS-2026",
+      "date": "2026-09-17",
+      "kind": "Statement",
+      "stage": "Attributed official position",
+      "title": "EU KIDS Act: platform burden of proof",
+      "summary": "Von der Leyen proposed no social media below 13, parent-managed limited accounts until 15, privacy-preserving age checks and mandatory safety-by-design below 18. She argued platforms must prove safety in advance, with detailed plans from the largest providers, rather than regulators establishing harm afterward.",
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/sl/statement_26_1893/STATEMENT_26_1893_EN.pdf",
+      "citations": [
+        "https://ec.europa.eu/commission/presscorner/api/files/document/print/sl/statement_26_1893/STATEMENT_26_1893_EN.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "EU KIDS Act: platform burden of proof",
+      "priority": true,
+      "origin": "Historical review · Official Commission speech",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Ursula von der Leyen",
+      "role": "European Commission President",
+      "office": "President of the European Commission",
+      "stance": "Supports risk-based access and platform safety duties",
+      "proposition": "EU KIDS Act: platform burden of proof",
+      "target": "",
+      "group": "EU-HEAD-VDL-20260917",
+      "span": "Action date unless publication date or event period explicitly labelled"
+    },
+    {
+      "id": "LA-HEAD-SALEUMXAY-20261123",
+      "market": "LA",
+      "instrument": "",
+      "date": "2026-11-23",
+      "kind": "Statement",
+      "stage": "Cabinet action and attributed implementation remarks",
+      "title": "Cabinet digital governance and harmful content priorities",
+      "summary": "Chaired Cabinet approval in principle of a state digital-data draft decree. Cabinet requested stronger cybercrime, online scam and anti-misinformation measures; Saleumxay called for implementation plans with clear responsibilities and deadlines. This is collective Cabinet policy, not a proposed sector-specific platform law.",
+      "url": "https://kpl.gov.la/en/detail.aspx?id=111939",
+      "citations": [
+        "https://kpl.gov.la/en/detail.aspx?id=111939",
+        "https://kpl.gov.la/En/detail.aspx?id=107870"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Cabinet digital governance and harmful content priorities",
+      "priority": true,
+      "origin": "Historical review · Government news agency report of Cabinet action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Saleumxay Kommasith",
+      "role": "Prime Minister",
+      "office": "Prime Minister of Lao PDR",
+      "stance": "Supports implementation of Cabinet priorities",
+      "proposition": "Cabinet digital governance and harmful content priorities",
+      "target": "",
+      "group": "LA-HEAD-SALEUMXAY-20261123",
+      "span": "Action date unless publication date or event period explicitly labelled"
+    },
+    {
+      "id": "PK-HEAD-SHEHBAZ-20260209",
+      "market": "PK",
+      "instrument": "",
+      "date": "2026-02-09",
+      "kind": "Statement",
+      "stage": "Attributed official position",
+      "title": "National AI investment and skills",
+      "summary": "At Indus AI Week, Sharif announced US$1 billion in AI investment and 1,000 funded AI PhD scholarships by 2030, AI curricula across federally controlled schools and selected regions, and training for one million non-IT professionals. This is AI development policy, not an online safety restriction.",
+      "url": "https://www.radio.gov.pk/09-02-2026/pm-announces-to-invest-1b-in-artificial-intelligence-by-2030",
+      "citations": [
+        "https://www.radio.gov.pk/09-02-2026/pm-announces-to-invest-1b-in-artificial-intelligence-by-2030"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "National AI investment and skills",
+      "priority": true,
+      "origin": "Historical review · Government broadcaster report of speech",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Shehbaz Sharif",
+      "role": "Prime Minister",
+      "office": "Prime Minister of Pakistan",
+      "stance": "Supports AI development and education",
+      "proposition": "National AI investment and skills",
+      "target": "",
+      "group": "PK-HEAD-SHEHBAZ-20260209",
+      "span": "Action date unless publication date or event period explicitly labelled"
+    },
+    {
+      "id": "SA-HEAD-MBS-20260823",
+      "market": "SA",
+      "instrument": "",
+      "date": "2026-08-23",
+      "kind": "Statement",
+      "stage": "Official policy engagement",
+      "title": "Gaming and esports sector support",
+      "summary": "Attended the Esports World Cup closing ceremony in Paris. The Saudi Press Agency described this as continuing support for gaming and esports and positioning Saudi Arabia as a leading sector participant. Attendance records policy engagement, not a stated safety or monetisation rule.",
+      "url": "https://www.spa.gov.sa/ar/N2660141?type=news&uuid=N2660141",
+      "citations": [
+        "https://www.spa.gov.sa/ar/N2660141?type=news&uuid=N2660141"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming and esports sector support",
+      "priority": true,
+      "origin": "Historical review · Government news agency report, no personal quotation",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Mohammed bin Salman bin Abdulaziz Al Saud",
+      "role": "Prime Minister",
+      "office": "Crown Prince and Prime Minister of Saudi Arabia",
+      "stance": "Supports gaming sector development",
+      "proposition": "Gaming and esports sector support",
+      "target": "",
+      "group": "SA-HEAD-MBS-20260823",
+      "span": "Action date unless publication date or event period explicitly labelled"
+    },
+    {
+      "id": "ID-REG-SABAR-20260213",
+      "market": "ID",
+      "instrument": "ID-PP-17-2025",
+      "date": "2026-02-13",
+      "kind": "Statement",
+      "stage": "Attributed official position",
+      "title": "PP TUNAS consultation feedback",
+      "summary": "Sabar said 362 submissions from 33 entities would inform refinement of the implementing regulation, to keep child protection aligned with changing technology. The consultation raised age verification, parental consent, data minimisation and privacy by design, among other matters.",
+      "url": "https://portal.komdigi.go.id/kanal-publik/berita-kini/10021",
+      "citations": [
+        "https://portal.komdigi.go.id/kanal-publik/berita-kini/10021"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "PP TUNAS consultation feedback",
+      "priority": true,
+      "origin": "Historical review · Official ministry release with direct remarks",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Alexander Sabar",
+      "role": "Regulator",
+      "office": "Director-General of Digital Space Supervision, Ministry of Communication and Digital (Komdigi)",
+      "stance": "Supports informed consultation and adaptive implementation",
+      "proposition": "PP TUNAS consultation feedback",
+      "target": "",
+      "group": "ID-REG-SABAR-20260213",
+      "span": "Action date unless publication date or event period explicitly labelled"
+    },
+    {
+      "id": "ID-REG-SABAR-20260317",
+      "market": "ID",
+      "instrument": "ID-PP-17-2025",
+      "date": "2026-03-17",
+      "kind": "Statement",
+      "stage": "Attributed official position",
+      "title": "X compliance and enforcement expectations under PP TUNAS",
+      "summary": "Welcomed X’s decision to set a 16-year minimum user age in Indonesia and its commitment to identify and deactivate underage accounts starting March 27. Komdigi urged other notified providers to respond formally and take comparable concrete measures.",
+      "url": "https://portal.komdigi.go.id/kanal-publik/berita-kini/x-ubah-batas-usia-16-tahun-mematuhi-pp-tunas",
+      "citations": [
+        "https://portal.komdigi.go.id/kanal-publik/berita-kini/x-ubah-batas-usia-16-tahun-mematuhi-pp-tunas"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "X compliance and enforcement expectations under PP TUNAS",
+      "priority": true,
+      "origin": "Historical review · Official ministry release with direct remarks",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Alexander Sabar",
+      "role": "Regulator",
+      "office": "Director-General of Digital Space Supervision, Ministry of Communication and Digital (Komdigi)",
+      "stance": "Supports enforcement of age restrictions",
+      "proposition": "X compliance and enforcement expectations under PP TUNAS",
+      "target": "",
+      "group": "ID-REG-SABAR-20260317",
+      "span": "Action date unless publication date or event period explicitly labelled"
+    },
+    {
+      "id": "JP-REG-TEZUKA-20260622",
+      "market": "JP",
+      "instrument": "",
+      "date": "2026-06-22",
+      "kind": "Statement",
+      "stage": "Campaign statement, date is start of campaign",
+      "title": "AI privacy and clear terms of processing",
+      "summary": "In the June 22–28 Privacy Awareness Week campaign, Chair Tezuka urged users to review personal-data use purposes in online and generative AI services. Businesses should define and present purposes clearly and limit processing to them. Campaign start date; message publication day unspecified.",
+      "url": "https://www.ppc.go.jp/news/privacy_awareness_week/",
+      "citations": [
+        "https://www.ppc.go.jp/news/privacy_awareness_week/",
+        "https://www.ppc.go.jp/aboutus/mission-roles/iinchou_tezuka/"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI privacy and clear terms of processing",
+      "priority": true,
+      "origin": "Historical review · Official signed regulator campaign message",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "手塚 悟",
+      "role": "Regulator",
+      "office": "Chair, Personal Information Protection Commission (PPC)",
+      "stance": "Supports AI privacy transparency",
+      "proposition": "AI privacy and clear terms of processing",
+      "target": "",
+      "group": "JP-REG-TEZUKA-20260622",
+      "span": "Action date unless publication date or event period explicitly labelled"
+    },
+    {
+      "id": "PH-REG-BARCENA-20261019",
+      "market": "PH",
+      "instrument": "",
+      "date": "2026-10-19",
+      "kind": "Statement",
+      "stage": "Attributed official position",
+      "title": "Youth digital safety through NPC–Globe cooperation",
+      "summary": "Barcena argued children should enjoy technology safely and called for combining digital literacy, privacy awareness, responsible use and children’s rights. He signed an NPC–Globe memorandum to expand education, campaigns and digital wellness, including responsible AI use.",
+      "url": "https://privacy.gov.ph/npc-globe-collaborate-to-strengthen-privacy-awareness-and-online-safety-for-filipino-youth/",
+      "citations": [
+        "https://privacy.gov.ph/npc-globe-collaborate-to-strengthen-privacy-awareness-and-online-safety-for-filipino-youth/"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Youth digital safety through NPC–Globe cooperation",
+      "priority": true,
+      "origin": "Historical review · Official NPC release with direct remarks",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Johann Carlos S. Barcena",
+      "role": "Regulator",
+      "office": "Privacy Commissioner and Chair, National Privacy Commission",
+      "stance": "Supports education and privacy protections",
+      "proposition": "Youth digital safety through NPC–Globe cooperation",
+      "target": "",
+      "group": "PH-REG-BARCENA-20261019",
+      "span": "Action date unless publication date or event period explicitly labelled"
+    },
+    {
+      "id": "PH-REG-FAJARDO-20260618",
+      "market": "PH",
+      "instrument": "PH-NPC-2024-03",
+      "date": "2026-06-18",
+      "kind": "Statement",
+      "stage": "Attributed official position",
+      "title": "Child-oriented transparency and privacy-by-design",
+      "summary": "At the 16–17 June APPA Forum, Fajardo advocated education and design-driven child privacy regulation. He referenced Advisory 2024-03’s child-friendly notices, accessible formats and high-privacy defaults to address emerging AI risks. NPC report published June 18; precise speech day unspecified.",
+      "url": "https://privacy.gov.ph/npc-strengthens-regional-ties-and-advances-data-privacy-standards-at-the-65th-appa-forum-in-hong-kong-sar-china/",
+      "citations": [
+        "https://privacy.gov.ph/npc-strengthens-regional-ties-and-advances-data-privacy-standards-at-the-65th-appa-forum-in-hong-kong-sar-china/"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Child-oriented transparency and privacy-by-design",
+      "priority": true,
+      "origin": "Historical review · Official NPC release · publication date",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Juan Paolo Fajardo",
+      "role": "Regulator",
+      "office": "Deputy Privacy Commissioner, National Privacy Commission",
+      "stance": "Supports child privacy defaults and clear transparency",
+      "proposition": "Child-oriented transparency and privacy-by-design",
+      "target": "",
+      "group": "PH-REG-FAJARDO-20260618",
+      "span": "Action date unless publication date or event period explicitly labelled"
+    },
+    {
+      "id": "SA-REG-ABDULLATIF-20250724",
+      "market": "SA",
+      "instrument": "",
+      "date": "2025-07-24",
+      "kind": "Statement",
+      "stage": "Attributed official position",
+      "title": "Media sector digital transition and rules",
+      "summary": "Al-Abdullatif described digital transformation as expanding opportunities for SMEs and Saudi talent in media, highlighting phased regulation and training for emerging creators to support content quality, professionalisation and sustainability. No game-specific age restriction or platform safety proposal was announced in these remarks.",
+      "url": "https://www.spa.gov.sa/en/N2366274",
+      "citations": [
+        "https://www.spa.gov.sa/en/N2366274"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Media sector digital transition and rules",
+      "priority": true,
+      "origin": "Historical review · Government news agency official attributable report (indexed body)",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Abdullatif Al-Abdullatif",
+      "role": "Regulator",
+      "office": "Chief Executive Officer, General Authority for Media Regulation",
+      "stance": "Supports professional media sector regulation",
+      "proposition": "Media sector digital transition and rules",
+      "target": "",
+      "group": "SA-REG-ABDULLATIF-20250724",
+      "span": "Action date unless publication date or event period explicitly labelled"
     }
   ],
   "corrections": {

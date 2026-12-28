@@ -1029,6 +1029,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             data=stream.read(24_000_001)
         if len(data)>24_000_000:
             raise ValueError("large_file")
+    from .au_hansard import response as au_hansard_response
+    au_hansard=au_hansard_response(url,data,since,until) if source.market=="au" else None
+    if au_hansard is not None:
+        # Apply exact archive discovery date boundaries.
+        yield from au_hansard
+        return
     from .np_parliament import catalogue as np_catalogue
     np_list=np_catalogue(url,data)
     if np_list is not None:

@@ -375,7 +375,8 @@
     "status": "Official CMC 28-page PDF text indexed by article/page (3,5,6,8,9,13,15,16,17,18,24,25,26,27,28); actual direct PDF URL remains inaccessible in cloud. Official board announcement + dated contemporaneous report; current exact first publication date unknown. Previous generic event should merge into new profile."
   },
   "TL": {
-    "status": "Official indexed government submission; direct body access pending. Bill body not obtained; proposal only."
+    "status": "Official indexed government submission; direct body access pending. Bill body not obtained; proposal only.",
+    "macRecheck_2026-12-28": "Mac: both parliamentary listings 317 and 376 returned HTTP 200 and identify PPL 32/VI(3ª), submitted 3 August 2026, zero attachments. Cabinet summary describes intended scope; no operative clauses or enactment."
   },
   "DO": {
     "actual": "5 native SIL JSON data routes direct 200, complete deposited 47-page PDF and committee acknowledgment direct 200; public client-disclosed download base; 7 history rows, 2 document ids, 2 proponents, 1 committee.",
@@ -407,7 +408,8 @@
   },
   "GL": {
     "actual": "Primary consolidated telecommunications law direct HTTP200 includes telecom contracts and provider duties, but no general social/game/AI platform rules. Official 2011 Greenland gambling Act direct full PDF + current Danish Gambling Authority Greenland licensing page direct HTTP200. Gambling law covers specified staked chance products, age 18 and no under-18 ads (ss2,15,17); no evidence ordinary videogame loot boxes are covered.",
-    "gap": "Check Greenland parliamentary child safety proposal and any Danish implementing royal order extending intermediary regime; Denmark 2026 draft excludes Greenland; October Nordic manifesto nonbinding; no provider enforcement or Greenland-specific ordinary game/AI companion platform obligations verified."
+    "gap": "Check Greenland parliamentary child safety proposal and any Danish implementing royal order extending intermediary regime; Denmark 2026 draft excludes Greenland; October Nordic manifesto nonbinding; no provider enforcement or Greenland-specific ordinary game/AI companion platform obligations verified.",
+    "macRecheck_2026-12-28": "Mac: retrieved full official enacted Act No. 27/2026 and legislative-history record. Youth-targeted commercial marketing through under-15 profiles is restricted; no general provider age restriction. Separate Q208 asks about possible future rules, no reply linked. No qualifying color change."
   },
   "HN": {
     "actual": "Original Gazette 37,148 government PDF Decree 84/2026 and official e-commerce act body retrieved; network-provider record and judicial data obligations verified.",
@@ -540,21 +542,24 @@
     "body": "Actual official 2014 cybercrime statute, 2017 TRA regulation and 2025 press law. Cybercrime procedural duties only; press law narrow publisher licensing, not broad platform. No verified platform enforcement."
   },
   "AF": {
-    "status": "Official indexed regulator report, date 28 April 2024 verified English portal metadata and Dari source date; direct origin did not return body. Underlying signed directive and current status pending."
+    "status": "Official indexed regulator report, date 28 April 2024 verified English portal metadata and Dari source date; direct origin did not return body. Underlying signed directive and current status pending.",
+    "macRecheck_2026-12-28": "Mac: regulator homepage HTTPS 200 but under-construction placeholder; ministry announcement and justice websites failed TLS. Existing archived regulator report remains historical context, not signed directive."
   },
   "KW": {
     "status": "Actual CITRA block/unblock service procedure, binding authority and primary individual platform case unresolved. News reports cite Roblox Aug21 2025 block and Oct28 lifting, not included as verified cases without primary decision.",
     "body": "Actual official 84KB Decision73 HTML plus official Law37 Arabic 561KB and English 358KB PDFs. Exact issue/effect 24 Apr 2025. Roblox platform action still only contemporaneous press quoting regulator; no signed case located."
   },
   "KP": {
-    "status": "ROK Ministry of Government Legislation Unification Law Database publishes archived DPRK 2011 computer network law; official Korean public archived source and NIS 2022 legislation compendium retrieved in indexed text. Network/security/control laws, not verified platform safety rules. DPRK issuing authority source inaccessible; no current platform/provider obligations certified."
+    "status": "ROK Ministry of Government Legislation Unification Law Database publishes archived DPRK 2011 computer network law; official Korean public archived source and NIS 2022 legislation compendium retrieved in indexed text. Network/security/control laws, not verified platform safety rules. DPRK issuing authority source inaccessible; no current platform/provider obligations certified.",
+    "macRecheck_2026-12-28": "Mac: recovered official news homepage HTTP 200 after prior cloud failure; no current relevant law text linked. Archived ROK source remains contextual."
   },
   "TJ": {
     "status": "Official ADLIA indexed child law amendments, consolidated 2025 revisions; actual body direct timed out, primary platform duties not independently confirmed. Law 2196 dated Oct1 2025 appears child info protection, follow-up required.",
     "body": "Actual bilingual 26KB ADLIA current amendment text from mmih.tj alternative domain route, exact effective date. No implementing rules or detailed platform duty verified; do not classify broad law as fully operational platform safety."
   },
   "YE": {
-    "status": "Official Saba news agency actual page body and exact dates (Sep17, Oct21), draft status confirmed. No text or binding platform statute; scope of internationally recognized government only."
+    "status": "Official Saba news agency actual page body and exact dates (Sep17, Oct21), draft status confirmed. No text or binding platform statute; scope of internationally recognized government only.",
+    "macRecheck_2026-12-28": "Mac: ministry expired TLS certificate; parliamentary site HTTP 403; Saba alternative 406. No underlying bill body or binding provision recovered."
   },
   "UG": {
     "status": "Partial official intermediary-law review; not certified",
@@ -706,7 +711,8 @@
       "1998 Communications Proclamation official Gazette already in parent ledger; ITU reproduction https://www.itu.int/ITU-D/treg/Legislation/Eritrea/proclam.html",
       "Eritrea government 2nd periodic report to ACERWC retrieved 786612-byte PDF at https://www.acerwc.africa/sites/default/files/2025-10/Eritrea%202nd%20Periodic%20Report.pdf para66/175: govt claims strict directive requiring internet outlets/cafés to forbid online exploitation/pornographic websites, prohibit assisting exploitation/selling illicit products, sanctions up to licence suspension/closure; 2005 ICT education policy contextual."
     ],
-    "certified": false
+    "certified": false,
+    "macRecheck_2026-12-28": "Mac: government news site failed TLS; no original internet-café directive text recovered. Government report remains corroboration only."
   },
   "TN": {
     "status": "Partial primary-text reproduction review; not certified",

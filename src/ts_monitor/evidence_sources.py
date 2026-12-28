@@ -73,6 +73,10 @@ def people():
     ranked = json.loads((ROOT / "data/ranked_stakeholders.json").read_text())
     for row in ranked["stakeholders"]:
         market, name = row["market_id"], row["person_name"]
+        # Reviewed legacy report mix-up: a British committee chair was attributed
+        # to an unrelated Japan article. Retain source record but exclude from roster.
+        if market == "jp" and name == "Baroness Keeley":
+            continue
         if market in SCOPE and name and name not in {"Major General", "Home Office"} and row["article_url"]:
             yield stakeholder(market, name, row["office"], row["organisation"], row["report_date"],
                               row["article_url"], "Historical report")

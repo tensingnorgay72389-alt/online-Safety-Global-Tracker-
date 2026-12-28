@@ -384,3 +384,24 @@ gb	debates	Commons whole-day and committee Hansard PDF archive	https://hansard-a
 gb	debates	Lords whole-day and committee Hansard PDF archive	https://hansard-api.parliament.uk/overview/calendar.json?house=Lords
 us	debates	GovInfo Congressional Record full chamber PDFs	https://www.govinfo.gov/sitemap/CREC_2026_sitemap.xml
 pk	questions	Senate oral questions and replies official PDFs	https://senate.gov.pk/en/questions.php
+au	ministerial_release	Prime Minister media archive	https://www.pm.gov.au/media
+au	ministerial_release	Minister for Communications media releases	https://minister.infrastructure.gov.au/wells/media-release
+au	regulator_newsroom	eSafety Commissioner releases	https://www.esafety.gov.au/newsroom/media-releases
+au	regulator_newsroom	Australian Classification media and news	https://www.classification.gov.au/about-us/media-and-news
+au	debates	Australian Parliament Hansard	https://www.aph.gov.au/Parliamentary_Business/Hansard
+au	committee	Australian Parliamentary Committees	https://www.aph.gov.au/Parliamentary_Business/Committees
+au	debates	ParlInfo parliamentary records search	https://parlinfo.aph.gov.au/parlInfo/search/search.w3p
+au	regulator_newsroom	Australian Competition and Consumer Commission news	https://www.accc.gov.au/about-us/news
+au	debates_mirror	OpenAustralia independent parliamentary Hansard reproduction	https://data.openaustralia.org.au/scrapedxml/representatives_debates/
+au	debates_mirror	OpenAustralia independent parliamentary Hansard reproduction	https://data.openaustralia.org.au/scrapedxml/senate_debates/
+in	ministerial_release	Prime Minister of India news and speeches	https://www.pmindia.gov.in/en/news-updates/
+np	ministerial_release	Nepal Office of Prime Minister and Council of Ministers press releases	https://opmcm.gov.np/category/press-release/
+pk	ministerial_release	Pakistan Prime Minister Office press releases	https://www.pmo.gov.pk/press_releases.php
+th	ministerial_release	Royal Thai Government Prime Minister Cabinet and statements	https://www.thaigov.go.th/en/news
+vn	ministerial_release	Vietnam Government Portal Prime Minister and President statements	https://en.baochinhphu.vn/
+id	ministerial_release	President of Indonesia press release index	https://presidenri.go.id/siaran.pers/
+eu	ministerial_release	European Commission President statements and speeches	https://commission.europa.eu/about/organisation/president_en
+br	ministerial_release	Brazil Presidency news releases	https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias
+kh	ministerial_release	Cambodia Council of Ministers press and quick reaction unit	https://pressocm.gov.kh/en/archives/category/general-news
+au	ministerial_release	Australian Industry and Science Minister speeches and releases	https://www.minister.industry.gov.au/t-ayres/media
+au	regulator_newsroom	Australian Information Commissioner media centre	https://www.oaic.gov.au/news/media-centre

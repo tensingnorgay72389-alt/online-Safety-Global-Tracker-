@@ -205,6 +205,8 @@ export function categoryForRole(r: Role, market: string): ActorCategory {
   // The words "president" and "chair" alone are not enough to infer national leadership.
   if (/\b(?:prime minister|first minister|head of government)\b/.test(description) && !/deputy (?:prime|first) minister/.test(description))
     return 'President / prime minister'
+  if (market === 'EU' && /(?:president of the european commission|european commission president)/.test(description) && !/vice-president/.test(description))
+    return 'President / prime minister'
   if (market !== 'EU' && (office === 'president' || role === 'president' || /president of (?:the )?(?:philippines|united states|indonesia|korea|mexico)/.test(description)))
     return 'President / prime minister'
   if (/\b(?:minister|secretary of state|secretary for|secretary of information and communications technology|parliamentary secretary|education secretary|culture secretary|technology secretary|home secretary|defence secretary)\b/.test(description) && !/spokesperson|joint secretary|assistant secretary/.test(description))
@@ -213,7 +215,7 @@ export function categoryForRole(r: Role, market: string): ActorCategory {
     return 'Government ministers / equivalents'
   if (/\b(?:politician|party leader|legislator|senator|senate president|mp|mep|member of the legislative assembly|assemblymember|committee questioner|committee member|committee chair|shura council member|shura committee chair|representative|liberal democrat spokesperson|national assembly vice president|questioner)\b/.test(description) || /house of lords|dewan rakyat|governor|mayor/.test(description) && (market.startsWith('US') || /house of lords|dewan rakyat/.test(description)))
     return 'Politicians / legislators'
-  if (/\b(?:regulator|ofcom|anpd|anatel|etda|privacy commissioner|data protection authority|federal trade commission|telecommunications authority|telecom regulatory authority|media and communications commission|multimedia commission|fair trade commission|personal information protection commission|national media authority|press council|infocomm media development authority|european ai office|national human rights commission|national commission on the rights of child)\b/.test(authority))
+  if (/\b(?:regulator|ofcom|anpd|anatel|etda|privacy commissioner|data protection authority|federal trade commission|telecommunications authority|telecom regulatory authority|media and communications commission|multimedia commission|fair trade commission|personal information protection commission|national media authority|press council|infocomm media development authority|european ai office|national human rights commission|national commission on the rights of child|national internet center|esafety commissioner|national privacy commission|personal information protection commission)\b/.test(authority))
     return 'Regulators'
   if (/\b(?:civil society|academic|research witness|witness|un special rapporteur|centre for countering digital hate|center for countering digital hate|nspcc|hateaid|global disinformation index)\b/.test(description))
     return 'Other named stakeholders'

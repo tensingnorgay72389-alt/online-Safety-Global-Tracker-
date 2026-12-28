@@ -211,8 +211,8 @@ assert.ok(
 )
 
 import { weeklyMarkets, tags } from '../src/explore/model.ts'
-assert.equal(weeklyMarkets.size, 72)
-for (const id of ['NP', 'TH']) {
+assert.equal(weeklyMarkets.size, 73)
+for (const id of ['NP', 'TH', 'AU']) {
   assert.ok(weeklyMarkets.has(id) && directory.has(id))
   const entry = {
     ...q,
@@ -225,7 +225,7 @@ for (const id of ['NP', 'TH']) {
   assert.ok(!weekly({ ...entry, date: '2026-12-18' }))
   assert.ok(!weekly({ ...entry, origin: 'Preview' }))
 }
-assert.ok(!weeklyMarkets.has('AU'))
+assert.ok(weeklyMarkets.has('AU'))
 assert.ok(tags('อุตสาหกรรมเกม').includes('Video games'))
 assert.ok(tags('भिडियो गेम').includes('Video games'))
 assert.ok(!tags('คาสิโน เกมออนไลน์').includes('Video games'))

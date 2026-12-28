@@ -3,6 +3,7 @@
   "runDate": "2026-12-25",
   "priorityMarkets": [
     "AE",
+    "AU",
     "BR",
     "CA",
     "EU",
@@ -1733,7 +1734,7 @@
       "errorsAccess": 6
     },
     "US": {
-      "name": "United States \u00b7 Federal",
+      "name": "United States · Federal",
       "gates": 22,
       "health": {
         "failed": 35,
@@ -3509,6 +3510,15 @@
         "empty_or_unparsed": 17,
         "unsupported_api": 4
       },
+      "positions": 0,
+      "errorsAccess": 0
+    },
+    "AU": {
+      "name": "Australia",
+      "gates": 22,
+      "health": {},
+      "channels": {},
+      "errors": {},
       "positions": 0,
       "errorsAccess": 0
     }
