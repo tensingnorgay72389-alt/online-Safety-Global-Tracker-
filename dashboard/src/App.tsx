@@ -109,7 +109,7 @@ function Header() {
         </nav>
         {lastUpdated && (
           <span className="sr-only">
-            Register refreshed {formatDate(lastUpdated)}
+            Original register source refreshed {formatDate(lastUpdated)}
           </span>
         )}
       </div>

@@ -5,7 +5,7 @@ import { canonical, directory, instruments, isNamedStakeholder, people, places, 
 import { politics, verifiedGovernmentLinks } from './reviewedSummaries'
 import {
   periods, developmentKinds, developmentWindow, developmentCutoff, evidenceOf, filterDevelopments,
-  groupDevelopments, prepareDevelopments, distinctDevelopmentCount, type Development, type DevelopmentGroup, type Period,
+  groupDevelopments, prepareDevelopments, distinctDevelopmentCount, reviewedCurrentDay, type Development, type DevelopmentGroup, type Period,
 } from './developmentModel'
 import InlineObligations from './InlineObligations'
 import { firstObligationCard } from './obligationModel'
@@ -27,10 +27,10 @@ function DevelopmentRow({ d, groupIDs, expandObligations }: { d: Development; gr
   const digest = politics[e.id]
   const annotation = reviewedNotes[e.id]
   const actor = e.actor ? people.get(e.actor) : undefined
-  const government = e.kind === 'Question' ? related(e).filter(x =>
-    x.kind === 'Response' && !groupIDs.has(x.id) && !!evidenceOf(x) && x.date < developmentCutoff &&
+  const government = related(e).filter(x =>
+    !groupIDs.has(x.id) && !!evidenceOf(x) && x.date < developmentCutoff &&
     (!!verifiedGovernmentLinks[x.id]?.includes(e.id) ||
-      /government respondent|minister|secretary of state|government|parliamentary secretary/i.test(x.role) && !/witness/i.test(x.role))) : []
+      (e.kind==='Question'&&x.kind==='Response'&&/government respondent|minister|secretary of state|government|parliamentary secretary/i.test(x.role) && !/witness/i.test(x.role))))
   const unverifiedDeadline = /reported deadline|deadline unconfirmed|deadline.*unverified|deadline.*unavailable/i.test(e.stage + ' ' + e.summary)
   return (
     <article className="development-row">
@@ -52,7 +52,7 @@ function DevelopmentRow({ d, groupIDs, expandObligations }: { d: Development; gr
           {actor && e.venue && e.venue !== actor.name && ' · Source / venue: ' + e.venue}
         </p>}
         {digest?.text || annotation?.text || e.summary ? <p className="development-summary">{displayPolicyText(digest?.text || annotation?.text || e.summary)}</p> : null}
-        <InlineObligations event={e} expanded={expandObligations}/>
+        {expandObligations&&<InlineObligations event={e} expanded/>}
         {annotation?.points?.length ? <ul className="development-points">{annotation.points.map(text => <li key={text}>{displayPolicyText(text)}</li>)}</ul> : null}
         {government.length > 0 && <section className="development-linked-response">
           <h4>Government reply</h4>
@@ -124,6 +124,7 @@ export default function Developments() {
   const inWindow = useMemo(() => filterDevelopments(prepared, { period, includeHistory }), [period, includeHistory])
   const filtered = useMemo(() => filterDevelopments(inWindow, { period, includeHistory, kind, market, sector, search }), [inWindow, period, includeHistory, kind, market, sector, search])
   const groups = useMemo(() => groupDevelopments(filtered), [filtered])
+  const partialDay = useMemo(()=>reviewedCurrentDay(prepared,{period,includeHistory,kind,market,sector,search}),[period,includeHistory,kind,market,sector,search])
   const marketCount = new Set(filtered.map(d => d.event.market)).size
 
   return (
@@ -182,6 +183,11 @@ export default function Developments() {
         </div>
       </section>
 
+      {partialDay.length>0&&<details className="development-context">
+        <summary>Verified same-day additions · {distinctDevelopmentCount(partialDay)}</summary>
+        <p>Targeted source-reviewed updates from the current incomplete UTC day. These are separate from the completed reporting-period totals; collection remains in progress.</p>
+        {groupDevelopments(partialDay).map(g=><GroupCard key={'today-'+g.key} group={g}/>)}
+      </details>}
       <div className="development-results">
         <h2>{groups.length} policy thread{groups.length === 1 ? '' : 's'} · {distinctDevelopmentCount(filtered)} distinct event{distinctDevelopmentCount(filtered) === 1 ? '' : 's'}</h2>
         <p>Latest event first.</p>

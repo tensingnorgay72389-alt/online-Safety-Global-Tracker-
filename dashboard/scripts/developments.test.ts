@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { events, asOf, byID, reviewedCases, type Item } from '../src/explore/model.ts'
 import {
-  developmentWindow, developmentCutoff, evidenceOf, isDuplicateDevelopment,
+  developmentWindow, developmentCutoff, evidenceOf, isDuplicateDevelopment, reviewedCurrentDay,
   prepareDevelopments, filterDevelopments, groupDevelopments, distinctDevelopmentCount,
 } from '../src/explore/developmentModel.ts'
 
@@ -33,6 +33,7 @@ const incomplete = {...consultation,id:'incomplete',deadline:''}
 
 assert.ok(isDuplicateDevelopment(first,reprint))
 assert.ok(!isDuplicateDevelopment(first,second))
+assert.ok(!isDuplicateDevelopment(first,{...first,id:"distinct-amendment",date:"2026-12-24",url:"https://www.gov.uk/official-amendment",summary:"Distinct substantive replacement provisions"}))
 assert.ok(isDuplicateDevelopment(consultation,alternate))
 assert.ok(!isDuplicateDevelopment(consultation,extension))
 assert.ok(!isDuplicateDevelopment(consultation,deadlineChanged))
@@ -118,3 +119,8 @@ assert.ok(coalition.length>=9)
 assert.equal(distinctDevelopmentCount(coalition),1)
 assert.equal(groupDevelopments(coalition).length,1)
 assert.equal(groupDevelopments(coalition)[0].market,'US')
+
+const late=reviewedCurrentDay(all,{period:'week',includeHistory:true})
+assert.ok(late.length>=2)
+assert.ok(late.every(d=>d.event.date===developmentCutoff&&d.evidence==='Current sweep'))
+assert.ok(!late.some(d=>actual('week').some(x=>x.event.id===d.event.id)))
