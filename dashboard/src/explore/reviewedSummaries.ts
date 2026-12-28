@@ -24591,3 +24591,85 @@ if (detailedLaws["EU-AIA-2024"]) { const v=detailedLaws["EU-AIA-2024"]; const pr
 if (detailedLaws["EU-KIDS-2026"]) { const v=detailedLaws["EU-KIDS-2026"]; const previous=v.source; v.source="https://publications.europa.eu/resource/cellar/a9ea9e22-b271-11f1-b9e5-01aa75ed71a1.0001.02/DOC_1"; v.supplemental=[...(v.supplemental||[]),{title:"Canonical legislative locator",url:previous}]; }
 
 if (detailedLaws["EU-DFA-2026"]) { const v=detailedLaws["EU-DFA-2026"]; v.supplemental=[...(v.supplemental||[]),{title:"Separate accompanying Simplification Directive proposal (COM 2026 1110)",url:"https://publications.europa.eu/resource/cellar/bf26f07a-de86-11f1-ba80-01aa75ed71a1.0001.02/DOC_1"}]; }
+
+Object.assign(detailedLaws, {
+  "NP-NA-FILM-2081": {
+    "source": "https://na.parliament.gov.np/uploads/attachments/8ntnzc8jtygtgzmo.pdf",
+    "scope": "Persons or organizations displaying films or film-related content through digital platforms; the registered definition names OTT, YouTube and Twitter. Committee text broadens the definition; the Bill does not establish general social network, game or AI-companion obligations.",
+    "authority": "Film Development Board; Ministry of Communications and Information Technology; proposed Classification and Certification Committee",
+    "tierNote": "Not enacted. National Assembly passed February 11, 2026; House committee review continued December 7. Committee proposed commencement on the 31st day after authentication. No authenticated Act or operative deadline.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Sections 2(h), 17(1) to (2)",
+        "text": "Obtain a Board license to display films or film-related material via digital platforms. Original covers platforms, individuals and bodies; committee substitutes persons or organizations and requires an application to the Board."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Sections 17(3), 51 (committee)",
+        "text": "License fees, royalties, other charges and application format to be specified by implementing rules; committee relocates these matters to section 51."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Sections 27 to 30",
+        "text": "Public exhibition requires screening and certification; proposed criteria allow unconditional, edited or age-restricted release. Committee adds violence, sexuality, nudity, drugs and child/adolescent psychological health to age classification, and permits restrictions to specified audience classes or venues."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Section 43(3)(b), (4) to (5), section 44",
+        "text": "Unlicensed digital film exhibition could attract a Board fine; original NPR1 million ceiling, committee NPR500,000. Authorities may stop exhibition; an opportunity to be heard precedes sanctions, with High Court appeal within 35 days."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Sections 18, 28, 30 (committee)",
+        "text": "The Board may develop a digital hub and data center; a reconstituted certification committee would supervise film classification. Monitoring may include Board and committee representatives."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official registration and legislative stage",
+        "url": "https://na.parliament.gov.np/np/bills/b3feN0Fa"
+      },
+      {
+        "title": "National Assembly committee amendment report",
+        "url": "https://na.parliament.gov.np/uploads/attachments/tvxlqngsitqbh4ut.pdf#page=145"
+      },
+      {
+        "title": "House committee proceedings reported December 7",
+        "url": "https://radionepalonline.com/en/2026/12/07/439715.html"
+      }
+    ]
+  }
+})
+Object.assign(politics, {
+  "NP-FILM-SHAKYA-20250623": {
+    "text": "Supported updating the film law but said regulation, censorship and taxes for content released through OTT services, Netflix and YouTube remained unclear. Called for explicit licensing, registration, taxation and screening arrangements for digital distribution. She also advocated clearer responsibilities across Nepal’s federal levels.",
+    "source": "https://na.parliament.gov.np/uploads/attachments/l25br2uagx5zca5b.pdf#page=34",
+    "basis": "Reviewed primary source"
+  },
+  "NP-FILM-GURUNG-20250623": {
+    "text": "Argued that digital platforms and OTT distribution made the existing film-law framework outdated. Supported retaining film policy within the communications ministry, modernizing distribution, screening and revenue arrangements, and developing a technology-compatible industry. His collective reply did not specify how individual digital-platform licensing or taxation questions would be implemented.",
+    "source": "https://na.parliament.gov.np/uploads/attachments/l25br2uagx5zca5b.pdf#page=50",
+    "basis": "Reviewed primary source"
+  },
+  "NP-NA-KOIRALA-20250223": {
+    "text": "Argued that social networks needed regulation to address abusive language, false reports, manipulated images and cybercrime. She associated these harms with public anxiety and risks to the next generation. Supported further committee discussion and eventual passage of legislation, without identifying a specific platform-design or verification requirement.",
+    "source": "https://na.parliament.gov.np/uploads/attachments/wxetbeceanbzraqx.pdf#page=7",
+    "basis": "Reviewed primary source"
+  },
+  "NP-NA-JHA-20260803": {
+    "text": "Called on the government to restrict violent and hateful content distributed through social media and strengthen longer-term social cohesion and public safety. Framed the problem as a security and rule-of-law concern. She did not propose a specified platform licensing or moderation mechanism in this intervention.",
+    "source": "https://na.parliament.gov.np/uploads/attachments/t3m9n28wt8ttynxd.pdf#page=29",
+    "basis": "Reviewed primary source"
+  },
+  "NP-NA-DANGAL-20260909": {
+    "text": "Defended the previous government’s registration policy as regulation rather than prohibition, acknowledging unsuccessful communication. Expressed concern about algorithms and AI in political information flows. Did not propose a new platform law or substantiate his allegations in the cited remarks.",
+    "source": "https://na.parliament.gov.np/uploads/attachments/xriegbd44fwmgz5x.pdf#page=15",
+    "basis": "Reviewed primary source"
+  },
+  "NP-NA-PARIYAR-20260909": {
+    "text": "Described the social-media platform ban as a trigger for broader youth dissatisfaction, rather than the sole cause. Argued that the government should listen to citizens and address underlying socioeconomic and governance concerns. No explicit position on a replacement law or particular platform duty was stated.",
+    "source": "https://na.parliament.gov.np/uploads/attachments/xriegbd44fwmgz5x.pdf#page=7",
+    "basis": "Reviewed primary source"
+  }
+})

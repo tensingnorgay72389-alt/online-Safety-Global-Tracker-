@@ -10347,6 +10347,29 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "NP-NA-FILM-2081",
+      "market": "NP",
+      "title": "Film Bill, 2081 (proposed amended title 2082)",
+      "status": "National Assembly passed February 11, 2026; under House committee review December 7, 2026; not enacted",
+      "lens": "Online safety",
+      "sector": "Social media / Digital audiovisual distribution",
+      "sources": [
+        "https://na.parliament.gov.np/np/bills/b3feN0Fa",
+        "https://na.parliament.gov.np/uploads/attachments/8ntnzc8jtygtgzmo.pdf",
+        "https://na.parliament.gov.np/uploads/attachments/tvxlqngsitqbh4ut.pdf#page=145",
+        "https://english.himalayatimes.com.np/2026/02/96281/na-passes-film-bill/",
+        "https://radionepalonline.com/en/2026/12/07/439715.html",
+        "https://na.parliament.gov.np/np/videos/chalphal-1750670675"
+      ],
+      "points": [],
+      "context": [
+        "Registered April 27, 2025; tabled May 19; general discussion June 23; referred to committee July 29. National Assembly passed February 11, 2026. The original bill register does not contain an authenticated Act; House committee discussed the proposal on December 7.",
+        "The Legislation Management Committee recommended a broader Internet-platform definition, digital exhibition licensing, classification criteria and a lower penalty ceiling. The separate House committee may change the text."
+      ],
+      "evidence": "Official register and complete original 43-page registered bill retrieved, with amendment provisions reviewed against the National Assembly committee report and passage corroborated by local reporting. House committee process independently reported by Radio Nepal. No final authenticated text or operative duty.",
+      "deadline": null
     }
   ],
   "items": [
@@ -49661,7 +49684,7 @@
       "alert": false,
       "deadline": "",
       "priority": true,
-      "instrument": "",
+      "instrument": "NP-NA-FILM-2081",
       "proposition": "Online audiovisual content regulation",
       "span": ""
     },
@@ -71086,6 +71109,328 @@
       "target": "EU-INDEP-20260122-BENIFEI-Q",
       "stance": "Supports existing framework enforcement and age-verification work",
       "proposition": "Child safeguards for AI companion services"
+    },
+    {
+      "id": "NP-FILM-REGISTERED-20250427",
+      "market": "NP",
+      "instrument": "NP-NA-FILM-2081",
+      "date": "2025-04-27",
+      "kind": "Legislation",
+      "stage": "Registered",
+      "title": "Film Bill · registered in National Assembly",
+      "summary": "Introduced by Communications Minister Prithvi Subba Gurung. The registered bill includes digital-platform film exhibition licensing in section 17; it explicitly names OTT services, YouTube and Twitter in the original definition.",
+      "url": "https://na.parliament.gov.np/np/bills/b3feN0Fa",
+      "citations": [
+        "https://na.parliament.gov.np/np/bills/b3feN0Fa",
+        "https://na.parliament.gov.np/uploads/attachments/8ntnzc8jtygtgzmo.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Film distribution licensing",
+      "priority": true,
+      "origin": "Historical review · source-confirmed public record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "",
+      "role": "",
+      "office": "",
+      "stance": "",
+      "proposition": "",
+      "span": "",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "NP-FILM-TABLED-20250519",
+      "market": "NP",
+      "instrument": "NP-NA-FILM-2081",
+      "date": "2025-05-19",
+      "kind": "Legislation",
+      "stage": "Tabled",
+      "title": "Film Bill · presented to National Assembly",
+      "summary": "The official bill register records presentation on May 19, 2025. The draft would replace the existing 1969 film law and cover digital exhibition alongside conventional distribution.",
+      "url": "https://na.parliament.gov.np/np/bills/b3feN0Fa",
+      "citations": [
+        "https://na.parliament.gov.np/np/bills/b3feN0Fa",
+        "https://na.parliament.gov.np/uploads/attachments/8ntnzc8jtygtgzmo.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Film distribution licensing",
+      "priority": true,
+      "origin": "Historical review · source-confirmed public record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "",
+      "role": "",
+      "office": "",
+      "stance": "",
+      "proposition": "",
+      "span": "",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "NP-FILM-REFERRAL-20250729",
+      "market": "NP",
+      "instrument": "NP-NA-FILM-2081",
+      "date": "2025-07-29",
+      "kind": "Legislation",
+      "stage": "Committee referral",
+      "title": "Film Bill · referral for clause-by-clause review",
+      "summary": "Referred to the National Assembly Legislation Management Committee after general debate. Recommendations subsequently included a revised definition of digital platform and changes to licensing and film classification.",
+      "url": "https://na.parliament.gov.np/np/bills/b3feN0Fa",
+      "citations": [
+        "https://na.parliament.gov.np/np/bills/b3feN0Fa",
+        "https://na.parliament.gov.np/uploads/attachments/tvxlqngsitqbh4ut.pdf#page=145"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Film distribution licensing",
+      "priority": true,
+      "origin": "Historical review · source-confirmed public record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "",
+      "role": "",
+      "office": "",
+      "stance": "",
+      "proposition": "",
+      "span": "",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "NP-FILM-NA-PASSAGE-20260211",
+      "market": "NP",
+      "instrument": "NP-NA-FILM-2081",
+      "date": "2026-02-11",
+      "kind": "Legislation",
+      "stage": "Passed National Assembly; not enacted",
+      "title": "Film Bill · National Assembly passage",
+      "summary": "The Assembly passed the proposal; Minister Shraddha Shrestha presented the motion for Prime Minister Sushila Karki. House passage and authentication remain outstanding in the reviewed sources.",
+      "url": "https://na.parliament.gov.np/np/bills/b3feN0Fa",
+      "citations": [
+        "https://na.parliament.gov.np/np/bills/b3feN0Fa",
+        "https://english.himalayatimes.com.np/2026/02/96281/na-passes-film-bill/",
+        "https://radionepalonline.com/en/2026/02/14/424894.html"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Film distribution licensing",
+      "priority": true,
+      "origin": "Historical review · source-confirmed public record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "",
+      "role": "",
+      "office": "",
+      "stance": "",
+      "proposition": "",
+      "span": "",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "NP-FILM-SHAKYA-20250623",
+      "market": "NP",
+      "instrument": "NP-NA-FILM-2081",
+      "date": "2025-06-23",
+      "kind": "Statement",
+      "stage": "Parliamentary intervention · original transcript",
+      "title": "Anjan Shakya · digital film distribution licensing",
+      "summary": "Supported updating the film law but said regulation, censorship and taxes for content released through OTT services, Netflix and YouTube remained unclear. Called for explicit licensing, registration, taxation and screening arrangements for digital distribution. She also advocated clearer responsibilities across Nepal’s federal levels.",
+      "url": "https://na.parliament.gov.np/uploads/attachments/l25br2uagx5zca5b.pdf#page=34",
+      "citations": [
+        "https://na.parliament.gov.np/uploads/attachments/l25br2uagx5zca5b.pdf#page=34",
+        "https://na.parliament.gov.np/np/videos/chalphal-1750670675"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Film distribution licensing",
+      "priority": true,
+      "origin": "Historical review · source-confirmed public record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Anjan Shakya",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Supports clearer obligations for digital film distribution",
+      "proposition": "Clarify digital film licensing, registration, taxes and content screening",
+      "span": "18th session, meeting 22; pages 34 to 35, 15:03. Ministerial general debate reply at pages 48 to 53, not a question-specific commitment.",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "NP-FILM-GURUNG-20250623",
+      "market": "NP",
+      "instrument": "NP-NA-FILM-2081",
+      "date": "2025-06-23",
+      "kind": "Statement",
+      "stage": "Government reply to general debate · original transcript",
+      "title": "Prithvi Subba Gurung · response to Film Bill general debate",
+      "summary": "Argued that digital platforms and OTT distribution made the existing film-law framework outdated. Supported retaining film policy within the communications ministry, modernizing distribution, screening and revenue arrangements, and developing a technology-compatible industry. His collective reply did not specify how individual digital-platform licensing or taxation questions would be implemented.",
+      "url": "https://na.parliament.gov.np/uploads/attachments/l25br2uagx5zca5b.pdf#page=50",
+      "citations": [
+        "https://na.parliament.gov.np/uploads/attachments/l25br2uagx5zca5b.pdf#page=50",
+        "https://na.parliament.gov.np/np/videos/chalphal-1750670675"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Film distribution licensing",
+      "priority": true,
+      "origin": "Historical review · source-confirmed public record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Prithvi Subba Gurung",
+      "role": "Government minister",
+      "office": "Minister for Communications and Information Technology",
+      "stance": "Supports updating film law to cover digital distribution",
+      "proposition": "Modernize film law for digital distribution and OTT services",
+      "span": "18th session, meeting 22, general debate ministerial reply at 15:46; pages 48 to 53; no specific answer promised on Shakya’s licensing or tax requests.",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "NP-NA-KOIRALA-20250223",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2025-02-23",
+      "kind": "Statement",
+      "stage": "Parliamentary intervention · original transcript",
+      "title": "Rukmini Koirala · supports legislating online harms",
+      "summary": "Argued that social networks needed regulation to address abusive language, false reports, manipulated images and cybercrime. She associated these harms with public anxiety and risks to the next generation. Supported further committee discussion and eventual passage of legislation, without identifying a specific platform-design or verification requirement.",
+      "url": "https://na.parliament.gov.np/uploads/attachments/wxetbeceanbzraqx.pdf#page=7",
+      "citations": [
+        "https://na.parliament.gov.np/uploads/attachments/wxetbeceanbzraqx.pdf#page=7",
+        "https://na.parliament.gov.np/uploads/attachments/snse5prctfmlz9bk.pdf#page=1"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media content regulation",
+      "priority": true,
+      "origin": "Historical review · source-confirmed public record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Rukmini Koirala",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Supports social media regulation and further legislative discussion",
+      "proposition": "Adopt legislation regulating harmful social media content",
+      "span": "17th session, meeting 8; pages 6 to 7, 13:30. No direct government response identified.",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "NP-NA-JHA-20260803",
+      "market": "NP",
+      "instrument": "",
+      "date": "2026-08-03",
+      "kind": "Statement",
+      "stage": "Parliamentary intervention · original transcript",
+      "title": "Rekha Kumari Jha · calls for control of hateful online content",
+      "summary": "Called on the government to restrict violent and hateful content distributed through social media and strengthen longer-term social cohesion and public safety. Framed the problem as a security and rule-of-law concern. She did not propose a specified platform licensing or moderation mechanism in this intervention.",
+      "url": "https://na.parliament.gov.np/uploads/attachments/t3m9n28wt8ttynxd.pdf#page=29",
+      "citations": [
+        "https://na.parliament.gov.np/uploads/attachments/t3m9n28wt8ttynxd.pdf#page=29",
+        "https://na.parliament.gov.np/index.php/en/videos/Bisesh-samaya-1785743482"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Violent and hateful online content",
+      "priority": true,
+      "origin": "Historical review · source-confirmed public record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Rekha Kumari Jha",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Supports stronger controls on violent and hateful online content",
+      "proposition": "Strengthen control of violent and hateful social media content",
+      "span": "21st session, meeting 35; page 29, 14:50. No direct government answer identified.",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "NP-NA-DANGAL-20260909",
+      "market": "NP",
+      "instrument": "",
+      "date": "2026-09-09",
+      "kind": "Statement",
+      "stage": "Parliamentary intervention · original transcript",
+      "title": "Prem Prasad Dangal · defends prior registration rationale",
+      "summary": "Defended the previous government’s registration policy as regulation rather than prohibition, acknowledging unsuccessful communication. Expressed concern about algorithms and AI in political information flows. Did not propose a new platform law or substantiate his allegations in the cited remarks.",
+      "url": "https://na.parliament.gov.np/uploads/attachments/xriegbd44fwmgz5x.pdf#page=15",
+      "citations": [
+        "https://na.parliament.gov.np/uploads/attachments/xriegbd44fwmgz5x.pdf#page=15",
+        "https://na.parliament.gov.np/uploads/attachments/xriegbd44fwmgz5x.pdf#page=18",
+        "https://nepalipatro.com.np/en/calendar/bs/2083-05-24/panchanga"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform registration and political information",
+      "priority": true,
+      "origin": "Historical review · source-confirmed public record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Prem Prasad Dangal",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Supports registration as regulatory approach",
+      "proposition": "Registration as a regulatory alternative to platform prohibition",
+      "span": "21st session, meeting 44; pages 15 and 18, 14:04. Calendar cross-check: 24 Bhadra 2083 = September 9, 2026. No direct response established.",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "NP-NA-PARIYAR-20260909",
+      "market": "NP",
+      "instrument": "",
+      "date": "2026-09-09",
+      "kind": "Statement",
+      "stage": "Parliamentary intervention · original transcript",
+      "title": "Padam Bahadur Pariyar · platform ban and policy legitimacy",
+      "summary": "Described the social-media platform ban as a trigger for broader youth dissatisfaction, rather than the sole cause. Argued that the government should listen to citizens and address underlying socioeconomic and governance concerns. No explicit position on a replacement law or particular platform duty was stated.",
+      "url": "https://na.parliament.gov.np/uploads/attachments/xriegbd44fwmgz5x.pdf#page=7",
+      "citations": [
+        "https://na.parliament.gov.np/uploads/attachments/xriegbd44fwmgz5x.pdf#page=7",
+        "https://nepalipatro.com.np/en/calendar/bs/2083-05-24/panchanga"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform blocking and policy legitimacy",
+      "priority": true,
+      "origin": "Historical review · source-confirmed public record",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Padam Bahadur Pariyar",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "",
+      "proposition": "Government response to concerns over social-media access",
+      "span": "21st session, meeting 44; page 7, 13:40. No direct government answer identified. Calendar: 24 Bhadra 2083 = September 9, 2026.",
+      "target": "",
+      "group": ""
     }
   ],
   "corrections": {
