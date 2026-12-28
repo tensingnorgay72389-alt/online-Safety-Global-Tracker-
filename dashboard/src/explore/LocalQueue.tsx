@@ -25,6 +25,7 @@ export default function Inbox(){
  const available=source?.status==='retrieved'
  const matches=Object.entries(row?.matches||{})
  const agent=row?.agent,material=agent?.material
+ const priorEvidence=row?.relatedEvidence?.prior,responseEvidence=row?.relatedEvidence?.response
  const fresh=()=>{setURL('');setNote('');setMarket('');setRetry('');setRow(null);setDraft({});verify(false);confirmMaterial(false);confirmResponse(false);say('')}
  const change=(k,v)=>{setDraft(prev=>({...prev,[k]:v,...(k==='market'?{instrument:'',person:''}:{})}));verify(false);confirmMaterial(false);confirmResponse(false)}
  async function refresh(){setQueue(await call({action:'list'}))}
@@ -37,7 +38,7 @@ export default function Inbox(){
  }
  async function act(action,id=row?.id){
   if(busy)return
-  setBusy(true);say(action==='add'||action==='retry'?'Checking the source and matching existing records…':'')
+  setBusy(true);say(['add','retry','retrieve_prior','retrieve_response'].includes(action)?'Checking the source and matching existing records…':'')
   try{
    const v=await call({action,id,revision:row?.revision,fields:draft,verified,materialVerified,responseVerified,...(action==='add'?{market,url,note}:action==='retry'?{url:retry}:{})})
    if(action==='export'){
@@ -102,6 +103,13 @@ export default function Inbox(){
     <small>Observed {row.observed} · {row.window}</small>
     {matches.length>0&&<div className="evidence warn"><strong>Duplicate review</strong>{matches.map(([id,label])=><p key={id}>{label} · {id}</p>)}<small>Existing records are preserved. No new alert.</small></div>}
     {agent&&<div className="evidence"><strong>Agent proposal · {agent.producer}</strong><p>Public evidence locator: {agent.citationLocator||'not supplied'}</p>{agent.actorName&&<p>Proposed actor · {agent.actorName}{agent.actorRole?' · '+agent.actorRole:''}</p>}{agent.legalRef&&<p>Legal reference · {agent.legalRef}</p>}{agent.responseURL&&<p>Government response source · <a href={agent.responseURL} target="_blank" rel="noopener noreferrer">Review public response</a>{agent.responseLocator?' · '+agent.responseLocator:''}</p>}{material&&<><p><strong>Proposed material change · {material.dimension}</strong></p><p>Previous: {material.before}</p><p>Proposed: {material.after}</p><p>Predecessor: {material.prior} · <a href={material.priorURL} target="_blank" rel="noopener noreferrer">Review prior source</a></p><small>{row.lineage?'Predecessor matched; verify both sources and the actual change.':'Prior lineage unresolved; approval blocked.'}</small></>}</div>}
+    {agent&&[['prior',material?.priorURL,priorEvidence],['response',agent.responseURL,responseEvidence]].filter(([,url])=>url).map(([kind,url,evidence])=><div key={kind} className={'evidence '+(evidence?.status==='retrieved'?'':'warn')}>
+     <strong>{kind==='prior'?'Predecessor':'Government response'} evidence · {evidence?.status||'not retrieved'}</strong>
+     <p><a href={url} target="_blank" rel="noopener noreferrer">Original public source</a></p>
+     {evidence?.reason&&<small>{evidence.reason}</small>}
+     {evidence?.status==='retrieved'&&<details><summary>Retrieved excerpt · untrusted text</summary><p className="excerpt">{evidence.text}</p><small>SHA-256 · {evidence.digest}</small></details>}
+     {!closed&&<button disabled={busy} onClick={()=>act('retrieve_'+kind)}>Retrieve {kind==='prior'?'predecessor':'government response'} evidence</button>}
+    </div>)}
     {row.note&&<details><summary>Private note</summary><p>{row.note}</p></details>}
     <div className={'evidence '+(available?'':'warn')}>
       <strong>Source · {source.status}</strong>
@@ -133,11 +141,11 @@ export default function Inbox(){
     </div>
     {!closed&&<>
       {available&&!matches.length&&<label className="affirm"><input type="checkbox" checked={verified} onChange={e=>verify(e.target.checked)}/>I checked the primary source, original date and status. No position or duty is inferred.</label>}
-      {available&&material&&row.lineage&&<label className="affirm"><input type="checkbox" checked={materialVerified} onChange={e=>confirmMaterial(e.target.checked)}/>I verified both sources and confirmed a material change, not a restatement.</label>}
-      {available&&agent&&draft.governmentResponse&&<label className="affirm"><input type="checkbox" checked={responseVerified} onChange={e=>confirmResponse(e.target.checked)}/>I checked the separate linked government response; this is an actual reply.</label>}
+      {available&&material&&row.lineage&&priorEvidence?.status==='retrieved'&&<label className="affirm"><input type="checkbox" checked={materialVerified} onChange={e=>confirmMaterial(e.target.checked)}/>I verified both sources and confirmed a material change, not a restatement.</label>}
+      {available&&agent&&draft.governmentResponse&&responseEvidence?.status==='retrieved'&&<label className="affirm"><input type="checkbox" checked={responseVerified} onChange={e=>confirmResponse(e.target.checked)}/>I checked the separate linked government response; this is an actual reply.</label>}
       <div className="choices">
       <button disabled={source.status==='suppressed'} onClick={()=>act('edit')}>Save review</button>
-      <button className="primary" disabled={!verified||!available||matches.length>0||(material&&(!row.lineage||!materialVerified))||(agent&&draft.governmentResponse&&!responseVerified)} onClick={()=>act('approve')}>Approve locally</button>
+      <button className="primary" disabled={!verified||!available||matches.length>0||(material&&(!row.lineage||!materialVerified||priorEvidence?.status!=='retrieved'))||(agent&&draft.governmentResponse&&(!responseVerified||responseEvidence?.status!=='retrieved'))} onClick={()=>act('approve')}>Approve locally</button>
       <button onClick={()=>act('reject')}>Reject</button>
       </div>
     </>}

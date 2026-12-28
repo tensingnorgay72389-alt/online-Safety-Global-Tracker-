@@ -71,15 +71,15 @@ provider billing.
 
 The example is fictional, for contract illustration, not source evidence.
 Required fields: public URL; producer; market ID as used by the dashboard;
-title, issuer, original action date (YYYY-MM-DD), stage. Unknown fields
+title, issuer, original action date (YYYY-MM-DD), recognized stage, and a specific
+source passage locator. Unknown fields
 are rejected. Each batch contains 1–20 signals, with a local HTTP request
 limit of 256 KiB. Use smaller batches and wait for each receipt. All schema
 and URL checks run before any queue writes; a malformed batch creates no
 candidates. No source requests or model calls occur on import.
 
 Optional fields: deadline, legalRef (stable official instrument/docket
-reference, preferably jurisdiction and session/year qualified), citationLocator
-(section, page, timestamp, debate question ID), lens, sector, issue, instrument
+reference, preferably jurisdiction and session/year qualified), lens, sector, issue, instrument
 (existing dashboard instrument ID), person (existing stakeholder ID), actorName
 (new or existing named official), actorRole (Politician, Government minister,
 President / prime minister, Regulator, Other public official), obligations
@@ -88,7 +88,7 @@ President / prime minister, Regulator, Other public official), obligations
 stakeholderSummary (50 words), governmentResponse (50 words), responseURL
 (required if governmentResponse is supplied), responseLocator. Response URL may
 equal the primary URL if the official answer is on the same record; the locator
-helps distinguish speaker from government reply. Do not infer an answer or actor
+helps distinguish speaker from government reply. Use comma-separated recognized sectors (Social media, Video games, AI companions, General AI, General / other) and lenses (Online safety, AI). Political statements and stakeholder summaries must identify a real named person and role (or linked stakeholder); no general chamber or generic office. Do not infer an answer or actor
 role if unavailable. Leave unknown fields absent. Never copy confidential or
 credential-bearing links, full source excerpts, personal data or private notes
 into proposed public summary fields.
@@ -108,7 +108,7 @@ milestone does not establish a new legislative development. Official Mexico DOF/
 note-ID URLs and Japan public-comment e-Gov case-ID paths are canonicalized
 only on their recognized official domains. Distinct named speakers in a shared
 parliament record remain separate candidates when a political stage and specific
-passage locator are supplied; identical speaker/milestone submissions are reused.
+passage locator are supplied; identical speaker/milestone submissions are reused. Very similar titles (same market and normalized stage, within 31 days, without conflicting instrument or numeric identifier) are conservatively held as a **possible reprint** candidate for review, not silently discarded. Primary source action-date and publication-date discrepancies are flagged, never automatically resolved.
 
 For material revisions, add the `material` object to the signal:
 
@@ -142,9 +142,7 @@ duplicate matches blocks approval.
    using the existing restricted transport. Review original evidence,
    date, legal stage, citations and the proposed fields. Retrieval never
    automatically approves, and model suggestions remain visible for comparison.
-3. If a government reply is proposed, check the linked reply independently.
-   If a material change is proposed, inspect both old and new authoritative
-   records and explicitly confirm that it is substantive.
+3. If a government reply is proposed, separately select **Retrieve government response evidence** (API action `retrieve_response`). A material change requires **Retrieve predecessor evidence** (`retrieve_prior`). Both actions take candidate id and current revision, fetch only the previously supplied public source, and store retrieval status and digest. Failed/empty retrieval blocks approval. Inspect both actual excerpts/source passages independently and confirm that the response or change is substantive. Retrieval is not semantic verification; same-URL revisions may require comparing preserved prior content.
 4. Save review or approve locally. Approved candidates can be exported as the
    existing `local-staged-signal-v1` JSON with public-source provenance and
    material change metadata. No private notes, raw source excerpts, provider

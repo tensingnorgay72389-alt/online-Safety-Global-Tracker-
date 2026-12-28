@@ -145,6 +145,7 @@ def identify(data,idx,others):
         elif keys and keys & identities(title+' '+link,m):match(ref,'Existing docket')
         elif m==f['market'] and agent.get('legalRef') and norm(agent['legalRef']) in {norm(ref),norm(legal[0]) if legal else ''}:match(ref,'Existing legal identity')
         elif m==f['market'] and len(title)>10 and norm(title)==norm(f['title']):match(ref,'Existing title')
+        elif agent and len(legal)>1 and agent_batch.possible_reprint(f,dict(market=m,title=title,date=day,instrument=legal[0],stage=legal[1]),norm):match(ref,'Possible reprint · check distinct action')
     for r in others:
         if r['id']==data['id']:continue
         if agent_batch.distinct_queued_statement(data,r,norm):continue
@@ -155,6 +156,7 @@ def identify(data,idx,others):
         if f['instrument'] and f['date'] and all(f[k]==r['fields'][k] for k in ('instrument','date','stage')):match(r['id'],'Same legal milestone')
         if agent and f['instrument'] and f['instrument']==r['fields']['instrument'] and agent_batch.stage(f['stage'],norm)==agent_batch.stage(r['fields']['stage'],norm) and agent_batch.stage(f['stage'],norm) in agent_batch.LEGAL_MILESTONES and (not f['deadline'] or f['deadline']==r['fields']['deadline']):match(r['id'],'Same legal stage; verify a material revision')
         if agent and r.get('agent') and agent_batch.fingerprint(data,norm,keyurl)==agent_batch.fingerprint(r,norm,keyurl):match(r['id'],'Same proposed milestone')
+        if agent and agent_batch.possible_reprint(f,r['fields'],norm):match(r['id'],'Possible reprint · check distinct action')
     data.pop('lineage',None)
     material=agent.get('material')
     if material:
@@ -188,9 +190,10 @@ def save(db,row,rev):
 def staged_event(row):
     f=row['fields']
     src=row['source']
-    terms=norm(f['stage'])
-    kind=next((k for k,rx in [('Consultation','consultation|call for evidence'),('Legislation','legislation|bill|act passed|final rule|enacted|proposal|amendment'),('Guidance','guidance|advisory'),('Enforcement','enforcement|investigation|penalty|sanction|fine|blocking order'),('Statement','statement|speech|question|reply|answer|debate|testimony|commentary') ] if re.search(rx,terms)),'Review')
-    if agent_batch.political(row):kind='Statement'
+    terms=agent_batch.stage(f['stage'],norm)
+    kind=next((k for k,rx in [('Consultation','consultation|call for evidence'),('Legislation','legislation|bill|passed|final rule|enact|introduc|effective|adopt|withdraw|lapse|publication|proposal|amend|refer'),('Guidance','guidance|advisory'),('Enforcement','enforcement|investigation|penalty|sanction|fine|blocking order'),('Statement','statement|speech|question|reply|answer|debate|testimony|commentary') ] if re.search(rx,terms)),'Review')
+    if agent_batch.political(row):
+        kind='Response' if re.search(r'answer|response|reply',terms) else 'Question' if 'question' in terms else 'Statement'
     sectors={'social media':'Social media','video games':'Video games','ai companions':'AI companions','general ai':'General / other','general / other':'General / other'}
     selected=sorted({sectors[x.strip()] for x in norm(f['sector']).split(',') if x.strip() in sectors})
     return dict(id='manual-'+row['id'],market=f['market'],date=f['date'],deadline=f['deadline'],observed=row['observed'],
@@ -226,7 +229,7 @@ def process(db,req,idx,retrieve=fetch):
             if exact:
                 receipts.append(dict(id=exact['id'],title=f['title'],disposition='reused',matches={exact['id']:'Already queued'}))
                 continue
-            if row['matches'] and not row['agent'].get('material'):
+            if row['matches'] and not row['agent'].get('material') and all(not reason.startswith('Possible reprint') for reason in row['matches'].values()):
                 receipts.append(dict(id=None,title=f['title'],disposition='duplicate',matches=row['matches']))
                 continue
             row['status']='duplicate' if row['matches'] else 'pending'
@@ -250,13 +253,22 @@ def process(db,req,idx,retrieve=fetch):
         require(req.get('revision')==row['revision'],'Record changed. Reload the queue.')
         if action=='export':
             require(row['status']=='approved','Only approved records can be exported')
-            return dict(schema='local-staged-signal-v1',event=staged_event(row), provenance=({'producer':row['agent']['producer'],'legalRef':row['agent']['legalRef'],'citationLocator':row['agent']['citationLocator'],'responseURL':row['agent']['responseURL'],'responseLocator':row['agent'].get('responseLocator',''),'actorName':row['agent'].get('actorName',''),'actorRole':row['agent'].get('actorRole',''),'material':row['agent']['material']} if row.get('agent') else None),id=row['id'],fields=row['fields'],citation=row['source']['final'],observed=row['observed'],
+            return dict(schema='local-staged-signal-v1',event=staged_event(row), provenance=({'producer':row['agent']['producer'],'legalRef':row['agent']['legalRef'],'citationLocator':row['agent']['citationLocator'],'responseURL':row['agent']['responseURL'],'responseLocator':row['agent'].get('responseLocator',''),'actorName':row['agent'].get('actorName',''),'actorRole':row['agent'].get('actorRole',''),'material':row['agent']['material'],'relatedEvidence':{k:{'url':v.get('final',''),'digest':v.get('digest',''),'observed':v.get('observed','')} for k,v in row.get('relatedEvidence',{}).items() if v.get('status')=='retrieved'}} if row.get('agent') else None),id=row['id'],fields=row['fields'],citation=row['source']['final'],observed=row['observed'],
                         reviewed=row['updated'],digest=row['source']['digest'],keys=row['keys'],revision=row['revision'],publish=False,alert=False)
         if action=='reject':
             require(row['status'] not in ('rejected','approved'),'Closed record')
             row['status']='rejected'
             return save(db,row,row['revision'])
         require(row['status'] not in ('approved','rejected'),'Closed record')
+    if action in ('retrieve_prior','retrieve_response'):
+        require(row.get('agent'),'Related retrieval requires an agent proposal')
+        relation='prior' if action=='retrieve_prior' else 'response'
+        a=row['agent']
+        url=(a.get('material') or {}).get('priorURL') if relation=='prior' else a.get('responseURL')
+        require(bool(url),'No related source specified')
+        checked=retrieve(validate(url))
+        row.setdefault('relatedEvidence',{})[relation]=dict(checked,requested=url,observed=now().isoformat())
+        return save(db,row,row['revision'])
     if action in ('add','retry'):
         raw=field(req,'url',2048)
         url=validate(raw) if raw else ''
@@ -278,6 +290,10 @@ def process(db,req,idx,retrieve=fetch):
             row['source']=dict(status='suppressed',reason='Previously alerted. No new retrieval.')
         else:row['source']=retrieve(url) if url else dict(status='note')
         row['suggestion']=suggest(row,idx)
+        if row.get('agent') and row['source']['status']=='retrieved':
+            hint=iso(row['source'].get('dateHint',''))
+            if hint and hint!=row['fields']['date']:
+                row['suggestion']['dateBasis']+=' · publication metadata differs from claimed action date; inspect source passage'
         if not row.get('agent'):row['fields']=dict(row['suggestion']['fields'])
         identify(row,idx,rows)
         if not row.get('agent'):
@@ -296,6 +312,8 @@ def process(db,req,idx,retrieve=fetch):
         require(not f['market'] or f['market'] in idx['markets'],'Unknown market')
         for k,group in [('instrument','laws'),('person','people')]:
             require(not f[k] or any(a==f[k] and c==f['market'] for a,b,c in idx[group]),'Check linked '+k)
+        if row.get('agent'):
+            agent_batch.validate_fields(f,row['agent'],require,iso,norm)
         row['fields']=f
         identify(row,idx,rows)
         if row['source']['status']=='suppressed':raise Invalid('Prior notification preserved')
@@ -305,8 +323,8 @@ def process(db,req,idx,retrieve=fetch):
             require(row['source']['status']=='retrieved' and req.get('verified') is True,'Check a primary source before approval')
             require(all(f[k] for k in ('market','title','issuer','date','stage')),'Title, market, issuer, original date and stage required')
             if row.get('agent'):
-                require(not row['agent'].get('material') or (row.get('lineage') and req.get('materialVerified') is True),'Verify the prior evidence and material change')
-                require(not f['governmentResponse'] or (row['agent']['responseURL'] and req.get('responseVerified') is True),'Check the separate government response source')
+                require(not row['agent'].get('material') or (row.get('lineage') and req.get('materialVerified') is True and row.get('relatedEvidence',{}).get('prior',{}).get('status')=='retrieved'),'Retrieve and verify the prior evidence and material change')
+                require(not f['governmentResponse'] or (row['agent']['responseURL'] and req.get('responseVerified') is True and row.get('relatedEvidence',{}).get('response',{}).get('status')=='retrieved'),'Retrieve and check the separate government response source')
             row['status']='approved'
     else:raise Invalid('Unknown operation')
     row['window']=window(row['fields']['date'])

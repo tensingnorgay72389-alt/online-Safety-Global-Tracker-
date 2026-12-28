@@ -18,6 +18,7 @@ WAREHOUSE = "https://msbis.parliament.go.th/ewtadmin/ewt/parliament_report/main_
 BASE = ROOT + "/view/1/"
 DEBATES = BASE + "รายงานการประชุม_PDF_สส/TH-TH"
 ANSWERS = BASE + "กระทู้ถามที่ตอบในราชกิจจานุเบกษา/TH-TH"
+ORAL = BASE + "กระทู้ถามสด/TH-TH"
 CATEGORIES = {
     55: BASE + "กระทู้ถามทั่วไปที่ขอให้ตอบในราชกิจจานุเบกษา/TH-TH",
     56: BASE + "กระทู้ถามทั่วไปที่ขอให้ตอบในที่ประชุมสภาที่ต้องดำเนินการตอบในราชกิจจานุเบกษา_ตามข้อ_166_วรรคสาม/TH-TH",
@@ -39,6 +40,9 @@ def params(category, term="0"):
     if category == 7 and term.isdecimal() and 1 <= int(term) <= 99:
         return {**PARAMETERS, "catid": "7", "stylenews": "70", "pagesize": "10",
                 "yearno": term, "meettype": "3"}
+    if category == 53 and term == "0":
+        return {**PARAMETERS, "catid": "53", "stylenews": "56", "pagesize": "15",
+                "yearno": "0", "meettype": "0"}
     if category in CATEGORIES and term == "0":
         return {**PARAMETERS, "catid": str(category), "stylenews": "31", "pagesize": "15",
                 "yearno": "0", "meettype": "0"}
@@ -48,6 +52,16 @@ def params(category, term="0"):
 def loader_url(category, term="0"):
     p = params(category, term)
     return LOADER + "?" + urlencode({"page": "1", **p}) if p else ""
+
+
+def windows(url,since,until):
+    # Independently retrieved publisher catalogue for term 26 and current
+    # term 27. Do not assume older/future term numbers or a full transcript.
+    if url==DEBATES and since<="2025-10-29" and until<="2026-12-27":
+        return [loader_url(7,"26")]+([loader_url(7,"27")] if until>"2025-10-29" else [])
+    if url==ORAL:
+        return [loader_url(53)]
+    return None
 
 
 def loader_key(url):
@@ -112,7 +126,7 @@ def listing(url, soup):
         if links != set(CATEGORIES.values()):
             raise ValueError("index_layout_changed")
         return [("page", link, "", "", "") for link in CATEGORIES.values()]
-    cat = 7 if page == DEBATES else next((c for c, link in CATEGORIES.items() if page == link), None)
+    cat = 7 if page == DEBATES else 53 if page==ORAL else next((c for c, link in CATEGORIES.items() if page == link), None)
     if cat is None:
         return None
     # Do not execute JS or use arbitrary endpoint strings. Verify exact public
@@ -157,6 +171,33 @@ def safe_question_url(link):
     return u.geturl()
 
 
+def oral_detail_url(link, newsid=None):
+    if not isinstance(link,str):return ""
+    u=urlsplit(urljoin(ROOT,link)); raw=unquote(u.path)
+    if u.scheme!="https" or u.netloc!="www.parliament.go.th" or u.query or u.fragment:
+        return ""
+    match=re.fullmatch(r"/view/1/รายละเอียด/ระเบียบวาระกระทู้ถามสดด้วยวาจา[^/]*/([0-9]+)/TH-TH",raw)
+    if not match or newsid is not None and match[1]!=newsid:return ""
+    return u.geturl()
+
+
+def oral_detail(url,soup,listed_title,listed_date):
+    if not oral_detail_url(url):return None
+    if not listed_date or not listed_title:raise ValueError("missing_publication_date")
+    links=[]
+    for a in soup.select("a[href]"):
+        if a.get_text(" ",strip=True)=="ดาวน์โหลดกระทู้ถามสดด้วยวาจา":
+            pdf=safe_question_url(a["href"])
+            if pdf and pdf not in links:links.append(pdf)
+    result=[("metadata",url,listed_title,listed_date,""),
+            ("scope_gap",url,"Pre-filed agenda only; actual question and government reply require separate record",listed_date,"")]
+    if not links:
+        result.append(("scope_gap",url,"No validated public oral agenda attachment",listed_date,""))
+    else:
+        result.extend(("doc",x,listed_title,listed_date,"") for x in links)
+    return result
+
+
 def response(url, data, since=None):
     key = loader_key(url)
     if key is None:
@@ -171,14 +212,19 @@ def response(url, data, since=None):
         raise ValueError("index_layout_changed")
     if not total:
         return [("empty", url, "", "", "")]
-    result, seen = [], set()
+    result, seen = [], {}
     for row in values:
         if not isinstance(row, dict):
             raise ValueError("index_layout_changed")
         id, title = row.get("NewsID"), row.get("Title")
-        if not isinstance(id,str) or not id.isdecimal() or id in seen or not isinstance(title, str) or not title.strip():
+        if type(id) is int and id>0:id=str(id)
+        if not isinstance(id,str) or not id.isdecimal() or not isinstance(title, str) or not title.strip():
             raise ValueError("index_layout_changed")
-        seen.add(id)
+        # Older House terms can list multiple distinct PDF parts under one
+        # meeting NewsID. Preserve each verified fileid and check title consistency.
+        if id in seen and (key["catid"] != "7" or seen[id] != title):
+            raise ValueError("index_layout_changed")
+        seen[id]=title
         if key["catid"] == "7":
             # Do not interpret loader's current-day PublishDate as actual posting.
             stamp = sitting_date(title)
@@ -191,6 +237,15 @@ def response(url, data, since=None):
             target = WAREHOUSE+"?"+urlencode(dict(fileid=q["fileid"][0],mid=id))
             if not report_key(target):
                 raise ValueError("index_layout_changed")
+        elif key["catid"] == "53":
+            # This catalogue is an agenda for proposed oral questions; not
+            # evidence the questions were actually asked or that replies exist.
+            stamp=sitting_date(title)
+            target=oral_detail_url(row.get("link"),id)
+            if not stamp or not target:
+                result.append(("scope_gap",url+"#oral-"+id,title+" | unresolved oral agenda date or link",stamp,""))
+                continue
+            title="Pre-filed oral question agenda (not actual question/reply) · "+title
         else:
             # Portal posted date can be newer than the Gazette date in the
             # title. Capture that new posted source without redating the law.

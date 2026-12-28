@@ -1,5 +1,7 @@
 """Untrusted machine-proposed public-source signal contract, no provider calls."""
 import re
+import difflib
+from datetime import date
 SCHEMA='policy-signal-batch-v1'
 LEGAL_MILESTONES={'introduced','passed','enacted','effective','final rule','consultation opened','consultation closed','adopted','withdrawn','lapsed','publication'}
 FIELDS=('title','issuer','market','date','deadline','stage','lens','sector','issue',
@@ -9,11 +11,56 @@ STAGE_ALIASES={
     'consultation':'consultation opened','public consultation':'consultation opened',
     'act passed':'passed','signed into law':'enacted','final rule amendments':'final rule',
     'in force':'effective','commenced':'effective','in effect':'effective',
+    'public consultation opened':'consultation opened','consultation launched':'consultation opened',
+    'published':'publication','signed':'enacted','adopted into law':'enacted',
 }
 
 def stage(value,norm):
     val=norm(value)
     return STAGE_ALIASES.get(val,val)
+
+POLITICAL_STAGE=re.compile(r'question|answer|response|reply|debate|speech|statement|commentary|remark|testimony|position',re.I)
+STAGE_WORDS=re.compile(r'consultation|call for evidence|bill|draft|proposal|proposed|introduc|pass|enact|adopt|effective|in force|commenc|final rule|guidance|guideline|advisory|investigat|enforc|penalty|sanction|fine|order|withdraw|laps|publication|publish|refer|hear|committee|amend|court|judg|ruling|decision|deadline|review|suspend|appeal|block',re.I)
+SECTORS={'social media','video games','ai companions','general ai','general / other'}
+LENSES={'online safety','ai'}
+ACTOR_GENERIC=re.compile(r'(?:the )?(?:senate|house(?: of representatives| of commons| of lords)?|parliament|national assembly|congress|government|cabinet|committee|regulator|minister|president|prime minister|speaker|unknown|anonymous|n/a)(?:\s+(?:committee|members?|officials?|spokesperson))?',re.I)
+
+def validate_fields(fields,agent,require,iso,norm):
+    require(all(fields[k] for k in ('market','title','issuer','date','stage')),'Market, title, issuer, original date and stage required')
+    require(bool(agent.get('citationLocator')),'A source passage locator is required for an AI-proposed signal')
+    require(bool(STAGE_WORDS.search(fields['stage']) or POLITICAL_STAGE.search(fields['stage'])),'Unsupported action stage')
+    for column,allowed in (('lens',LENSES),('sector',SECTORS)):
+        raw=fields[column]
+        require(not raw or all(norm(x) in allowed for x in raw.split(',')),'Unsupported '+column+' classification')
+    actor=agent.get('actorName','')
+    require(not actor or not ACTOR_GENERIC.fullmatch(norm(actor)),'Supply a named actor, not a chamber or generic office')
+    if POLITICAL_STAGE.search(fields['stage']) or fields['stakeholderSummary']:
+        require(bool(actor or fields['person']),'Political records require a named actor or linked person')
+        require(bool(fields['person'] or agent.get('actorRole')),'A new named political actor requires an explicit role')
+    if fields['deadline']:
+        require(iso(fields['deadline']),'Invalid deadline')
+        if stage(fields['stage'],norm)=='consultation opened':
+            require(fields['deadline']>=fields['date'],'Open consultation deadline cannot precede the original action date')
+    require(not fields['governmentResponse'] or bool(agent.get('responseURL')),'Government response requires its own public response URL')
+
+def title_tokens(title,norm):
+    # Ignore punctuation only; preserve Unicode words, digits and casefolded script.
+    return ' '.join(re.findall(r'[^\W_]+',norm(title),re.UNICODE))
+
+def possible_reprint(fields,other,norm):
+    """Conservative suspicion only; never assert a duplicate from fuzzy prose."""
+    if fields['market']!=other['market'] or not fields['date'] or not other['date']:return False
+    if fields.get('instrument') and other.get('instrument') and fields['instrument']!=other['instrument']:return False
+    if POLITICAL_STAGE.search(fields['stage']) or POLITICAL_STAGE.search(other['stage']):return False
+    if stage(fields['stage'],norm)!=stage(other['stage'],norm):return False
+    try:
+        if abs((date.fromisoformat(fields['date'])-date.fromisoformat(other['date'])).days)>31:return False
+    except ValueError:return False
+    a,b=title_tokens(fields['title'],norm),title_tokens(other['title'],norm)
+    if min(len(a),len(b))<24:return False
+    # Numbers in titles often distinguish bill or case numbers. Do not infer equivalence.
+    if set(re.findall(r'\d+',a))!=set(re.findall(r'\d+',b)):return False
+    return difflib.SequenceMatcher(None,a,b,autojunk=False).ratio()>=0.88
 
 def parse(req,idx,field,require,iso,validate,norm):
     envelope=req.get('batch')
@@ -63,13 +110,15 @@ def parse(req,idx,field,require,iso,validate,norm):
             if material['dimension']=='obligation':
                 require(norm(material['after']) in norm(fields['obligations']) and bool(locator),'Obligation change text must appear in proposed obligations, with a section/article reference')
             require(bool(locator),'Material changes require a source locator')
-        result.append(dict(url=url,fields=fields,agent=dict(producer=producer,citationLocator=locator,responseURL=response,legalRef=legal,actorName=actor_name,actorRole=actor_role,responseLocator=response_locator,material=material)))
+        agent=dict(producer=producer,citationLocator=locator,responseURL=response,legalRef=legal,actorName=actor_name,actorRole=actor_role,responseLocator=response_locator,material=material)
+        validate_fields(fields,agent,require,iso,norm)
+        result.append(dict(url=url,fields=fields,agent=agent))
     return result
 
 def political(row):
     a=row.get('agent',{});f=row['fields']
     return bool(a and a.get('citationLocator') and (f.get('person') or a.get('actorName'))
-                and re.search(r'question|answer|reply|debate|speech|statement|commentary|remark|testimony|position',f.get('stage',''),re.I))
+                and re.search(r'question|answer|response|reply|debate|speech|statement|commentary|remark|testimony|position',f.get('stage',''),re.I))
 
 def different_actor(row,actor_id,actor_name,norm):
     if not political(row):return False

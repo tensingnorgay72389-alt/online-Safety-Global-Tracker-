@@ -65,6 +65,9 @@ def fetch(url):
     headers={"User-Agent": "OnlineSafetyPolicyMonitor/1.0 (weekly research)"}
     if urlsplit(url).hostname=="sidof.segob.gob.mx" and urlsplit(url).path.startswith("/dof/sidof/notas"):
         headers["Accept"]="*/*"  # documented JSON service rejects application/json Accept on actual notes endpoints
+    from .np_parliament import key as np_meeting_key
+    if np_meeting_key(url) is not None:
+        headers.update({"Accept":"application/json","X-Requested-With":"XMLHttpRequest","Referer":"https://digital.parliament.gov.np/baithak"})
     if th_senate_index:
         headers.update({"Accept":"application/json","Referer":"https://lis.senate.go.th/dashboards/internet2s"})
     elif urlsplit(url).netloc=="lis.senate.go.th" and urlsplit(url).path.startswith(("/api/download/2/","/api/download-int-followup/")):
@@ -218,6 +221,12 @@ def index_urls(source, since, until):
             result.append(u._replace(query=urlencode(dict(day=current.day,month=current.month,year=current.year,edicion=ed))).geturl())
             current-=timedelta(days=1)
         return result
+    from .th_house import windows as th_house_windows
+    th_house_seeds=th_house_windows(source.url,since,until)
+    if th_house_seeds is not None:return th_house_seeds
+    from .np_parliament import windows as np_parliament_windows
+    np_meetings=np_parliament_windows(source.url,since,until)
+    if np_meetings is not None:return np_meetings
     from .us_crec_daily import windows as crec_windows
     crec=crec_windows(source.url,since,until)
     if crec is not None:return crec
@@ -1020,6 +1029,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             data=stream.read(24_000_001)
         if len(data)>24_000_000:
             raise ValueError("large_file")
+    from .np_parliament import catalogue as np_catalogue
+    np_list=np_catalogue(url,data)
+    if np_list is not None:
+        yield from np_list
+        return
     from .us_crec_daily import applicable as crec_api,response as crec_response
     if crec_api(url):
         yield from crec_response(url,data,since,until)
@@ -1081,7 +1095,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             yield from pk_senate
             return
         title, stamp=sansad_question_header(url,body)
-        from .th_house import report_key, sitting_date
+        from .th_house import ORAL, safe_question_url, report_key, sitting_date
+        if source.url==ORAL and safe_question_url(url):
+            if not listing_published:raise ValueError("missing_publication_date")
+            yield "body",url,listing_title,listing_published,("[Pre-filed oral question agenda; not actual oral question or government response]\n"+body)
+            return
         if report_key(url):
             verified=sitting_date(body[:10000])
             if verified and listing_published and verified!=listing_published:
@@ -1180,6 +1198,21 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         return
     soup = BeautifulSoup(data, "html.parser")
     host = urlsplit(url).hostname
+    from .th_house import oral_detail as th_oral_detail
+    oral=th_oral_detail(url,soup,listing_title,listing_published) if detail else None
+    if oral is not None:
+        yield from oral
+        return
+    from .np_parliament import detail as np_meeting_detail
+    np_detail=np_meeting_detail(url,soup,listing_published)
+    if np_detail is not None:
+        yield from np_detail
+        return
+    from .id_dpr import parse as dpr_parse
+    dpr=dpr_parse(url,soup,detail,since,until,listing_published)
+    if dpr is not None:
+        yield from dpr
+        return
     if detail and host=="sidof.segob.gob.mx" and re.fullmatch(r"/notas/docFuente/\d+",urlsplit(url).path):
         if not listing_published:raise ValueError("missing_publication_date")
         for tag in soup.select("script,style,noscript,iframe"):tag.decompose()

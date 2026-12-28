@@ -4568,6 +4568,191 @@
       "evidence": "Actual Senate-passed text and official LEGISinfo action history; pending House, not binding.",
       "alert": false,
       "historical_not_new": true
+    },
+    {
+      "id": "UK-OSA-SI919-2025",
+      "market": "GB",
+      "title": "Online Safety Super-Complaints (Eligibility and Procedural Matters) Regulations 2025 · SI 919",
+      "status": "Made · effective 31 December 2025",
+      "lens": "Online safety",
+      "sector": "Social media / Video games / General",
+      "points": [
+        "Eligible bodies represent users or the public, act independently of regulated services, contribute expert knowledge to public online-safety discussion, and have due regard to Ofcom guidance.",
+        "Provide supporting evidence of representation, independence and expertise; identify a lead entity for joint complaints. Eligible entities within five years may certify unchanged information.",
+        "Submit complaints in writing identifying the service, provider, conduct or feature, statutory ground and current objective supporting evidence; explain particular importance or large impact for single-provider cases.",
+        "Ofcom must reject ineligible, out-of-scope, inadmissible single-provider or premature repeat complaints; may reject duplicative or insufficiently evidenced matters and those before courts or regulators.",
+        "Entities may withdraw before a response; Ofcom must promptly acknowledge receipt and specify the receipt date.",
+        "Ofcom must assess eligibility within 30 days, or 15 for qualifying unchanged prior eligibility, subject to time extensions for requested information.",
+        "Ofcom must respond with reasons and publish a summary within the following 90 days, subject to information-related extensions.",
+        "Generally one complaint per six months, with exceptions for replacement of an unresolved complaint, concluded proceedings elsewhere, and non-lead joint complainants.",
+        "Regulations in force 31 December 2025 across the UK; these are regulator and complainant procedures, not new platform design obligations."
+      ],
+      "context": [
+        "Procedural instrument under sections 169 and 170 of the OSA, not a new standalone product restriction.",
+        "Draft laid 9 June 2025; made text verified and in force 31 December 2025."
+      ],
+      "sources": [
+        "https://www.legislation.gov.uk/uksi/2025/919/made",
+        "https://questions-statements.parliament.uk/written-statements/detail/2025-06-09/HLWS684"
+      ],
+      "evidence": "Original made statutory instrument full CLML and ministerial statement.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "UK-OSA-GROWING-UP-2026",
+      "market": "GB",
+      "title": "Growing up in the online world · national consultation (CP 1528; outcome CP 1643)",
+      "status": "Closed 26 May 2026; initial response 15 June; final response 15 July 2026 · policy proposals, not themselves law",
+      "lens": "Online safety",
+      "sector": "Social media / Video games / AI companions",
+      "points": [
+        "Proposed minimum social-media access age of 16, with rigorous age checks.",
+        "Proposed default overnight curfews and persuasive-design restrictions (including autoplay and personalised feeds) for 16- and 17-year-olds.",
+        "Proposed platform responsibility to detect and prevent age-assurance circumvention, including VPN use by under-16s; no general VPN ban.",
+        "Proposed under-16 restrictions on risky functions on other online services including games; not a blanket ban on gaming.",
+        "Proposed barring under-18s from chatbot services primarily offering sexualised content and restricting sexualised features on other chatbot services.",
+        "Proposed mandatory under-18 chatbot breaks and further health-regulator work on potentially harmful therapy chatbots; implementation details unresolved.",
+        "Consulted on digital age of consent, effective age assurance, school mobile-phone guidance and parental support.",
+        "Proposed additional educational resources and support through the Kids Online Safety Hub."
+      ],
+      "context": [
+        "Opened 2 March 2026 at 10:30 UK, closed 26 May at 23:59 UK. Government published initial response on 15 June and full response on 15 July.",
+        "Subsequent statutory instruments have separate legal status; consultation and response do not themselves introduce binding duties."
+      ],
+      "sources": [
+        "https://www.gov.uk/government/consultations/growing-up-in-the-online-world-a-national-consultation",
+        "https://www.gov.uk/government/consultations/growing-up-in-the-online-world-a-national-consultation/outcome/growing-up-in-the-online-world-government-response-july-2026",
+        "https://questions-statements.parliament.uk/written-statements/detail/2026-03-02/HCWS1370",
+        "https://questions-statements.parliament.uk/written-statements/detail/2026-07-15/HCWS254"
+      ],
+      "evidence": "Official GOV.UK consultation API metadata and published outcome, actual ministerial statements.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "VN-EID-43-2026",
+      "market": "VN",
+      "title": "Law 43/2026/QH16 on Electronic Identification and Authentication",
+      "status": "Enacted 2026-11-20 · generally effective 2027-07-01",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "sources": [
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat43dinhdanhvaxacthucdientu.signed.pdf",
+        "https://vanban.chinhphu.vn/?docid=220656&orggroupid=1&pageid=27160",
+        "https://congbao.chinhphu.vn/van-ban/luat-so-43-2026-qh16-472137.htm"
+      ],
+      "points": [
+        "Art.23(5): Authenticate electronic transaction accounts used for online transactions on social networks against national electronic identity and link those accounts to that identity.",
+        "Art.23(5): Apply the same national identity authentication and linkage requirement to online electronic game transaction accounts.",
+        "Art.23(5)–(7): Also covers securities, telecoms, banking, postal services, e-commerce, healthcare, payment intermediaries, wallets, digital assets, domain services and other high-risk or legally significant transactions. Sectoral ministers specify additional transactions; Government sets process and rollout.",
+        "Art.24(1)–(3): Centralised/intermediary authentication requests state identifier, purpose, identity information and assurance level. Authentication organisations receive requests and supply results; collect only required authentication information.",
+        "Art.25(1): Level 1: one authentication factor; Level 2: two factors from knowledge and possession groups; Level 3: at least two factors including at least one inherent characteristic.",
+        "Art.25(2)–(3): Sectoral ministers specify authentication levels for regulated transactions/procedures; otherwise service users select the appropriate level.",
+        "Art.26(1)–(2): Match means of authentication to assurance level and model (centralised, intermediary or independent); protect subject control, support disabling lost/compromised means, prevent copying and forgery, and ensure usability.",
+        "Art.26(3)(a): Collect only authentication factors needed for the transaction’s required assurance level.",
+        "Arts.44–45: Existing electronic identities remain valid without recollection or recreation; suspension, restoration, termination and cancellation follow the new law."
+      ],
+      "context": [
+        "Adopted 20 Nov 2026. Art.44: general commencement 1 July 2027; national authority public digital signature certificates from 1 March 2027. Art.23(7) delegates account-linkage procedure and implementation timetable to Government. Art.25 levels are authentication assurance, not platform risk tiers.",
+        "Agencies, organisations and individuals using electronic transaction accounts in listed sectors; authentication service users and providers. Explicit coverage of social networks and online games. Not a minimum age ban."
+      ],
+      "evidence": "Official signed final 30-page PDF checked visually pp.14–15 and 30; government register and Gazette corroborate. No enacted implementation timetable evidenced.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KR-BILL-2211564-2025",
+      "market": "KR",
+      "title": "Bill 2211564 · All-ages game identity and guardian-consent exemption",
+      "status": "Introduced and referred · not operative",
+      "lens": "Online safety",
+      "sector": "Video games",
+      "sources": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2211564/detailRP"
+      ],
+      "points": [
+        "Art.12-3: Exempt all-ages games from personal identity authentication and legal guardian consent when minors register.",
+        "Art.12-3 proposal: Allow government support to self-regulatory organisations undertaking prevention of youth excessive game use."
+      ],
+      "context": [
+        "Proposed targeted changes, not universal repeal of youth safeguards.",
+        "Online games rated suitable for all ages; existing youth excessive-play prevention framework."
+      ],
+      "evidence": "Official bill portal indexed proposal explanation and status; current enactment not established. Direct page transient access barriers. Draft provisions only.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KR-BILL-2220876-2026",
+      "market": "KR",
+      "title": "Bill 2220876 · Game prize promotions and prior submission",
+      "status": "Introduced and referred · not operative",
+      "lens": "Online safety",
+      "sector": "Video games",
+      "sources": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2220876/detailRP"
+      ],
+      "points": [
+        "Art.28(1),(3)–(5): Permit eligible game businesses to offer specifically listed promotional prizes subject to prior submission requirements designed to prevent gambling.",
+        "Art.28(3)–(5): Provide corrective orders for violations of the proposed safeguards."
+      ],
+      "context": [
+        "Draft prize exceptions, not permission for all forms of gambling.",
+        "Game business operators other than general game-provision businesses, subject to prescribed prize-promotion conditions."
+      ],
+      "evidence": "Official bill portal indexed proposal explanation and status; current enactment not established. Direct page transient access barriers. Draft provisions only.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KR-BILL-2217224-2026",
+      "market": "KR",
+      "title": "Bill 2217224 · Game-service closure and transfer of user data",
+      "status": "Introduced and referred · not operative",
+      "lens": "Online safety",
+      "sector": "Video games",
+      "sources": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2217224/detailRP"
+      ],
+      "points": [
+        "Proposed Art.14-2: Establish protection measures for user information, including accumulated game records, in cases of service closure or termination of agreements.",
+        "Proposed Art.14-2: Enable agreed transfer of game user information through developer/distributor cooperation subject to user consent."
+      ],
+      "context": [
+        "Draft, user consent remains a condition.",
+        "Game developer and distributor service continuity and user information; service cessation or termination of relevant agreements."
+      ],
+      "evidence": "Official bill portal indexed proposal explanation and status; current enactment not established. Direct page transient access barriers. Draft provisions only.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KR-BILL-2221001-2026",
+      "market": "KR",
+      "title": "Bill 2221001 · Generative AI suicide-risk recognition and counselling referrals",
+      "status": "Introduced and referred · not operative",
+      "lens": "Online safety",
+      "sector": "AI companions",
+      "sources": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221001/detailRP?yType=I",
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out?blockStartPage=66&pageIndex=72"
+      ],
+      "points": [
+        "Proposed Art.19-6: Require providers to build systems immediately detecting users’ entered suicide-related content and directing them to counselling and support."
+      ],
+      "context": [
+        "Proposal referred to Health and Welfare Committee; no operative duty established.",
+        "Generative AI service providers; not limited to companion products."
+      ],
+      "evidence": "Official bill portal indexed proposal explanation and status; current enactment not established. Direct page transient access barriers. Draft provisions only.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "items": [
@@ -13973,7 +14158,8 @@
       "url": "https://radionepalonline.com/en/2026/09/30/436990.html",
       "citations": [
         "https://radionepalonline.com/en/2026/09/30/436990.html",
-        "https://radionepalonline.com/2026/09/30/739417.html"
+        "https://radionepalonline.com/2026/09/30/739417.html",
+        "https://digital.parliament.gov.np/baithak-detail/02d3d4a2-93dc-4681-800b-0d287387550a"
       ],
       "sectors": [
         "Social media",
@@ -13990,7 +14176,8 @@
       "role": "Minister",
       "target": "",
       "stance": "Supports legal reforms and separate social media framework",
-      "proposition": "Social media regulation, fraud and online betting"
+      "proposition": "Social media regulation, fraud and online betting",
+      "span": "Official House meeting 66, 2026-09-30, debate entry a596776a-f5bf-44cd-a261-927c5d2c60aa, named response category. Existing broadcaster supplies substantive answer; questioners still unidentified."
     },
     {
       "id": "TH-DPE-DRAFT-2569-20261116",
@@ -29540,8 +29727,9 @@
       "stage": "Public policy statement",
       "title": "Rizal · demands stronger Roblox/game controls",
       "summary": "Called on Komdigi to tighten game oversight, act proactively against harmful age-inappropriate content, and block or sanction developers and distributors that violate rules. Emphasised parental digital literacy and extended the request to all digital platforms. His comments were to Parliamentaria, not a committee question.",
-      "url": "https://emedia.dpr.go.id/news/2025/08/08/roblox-disorot-syamsu-rizal-komdigi-harus-tindak-tegas-gim-mengandung-kekerasan",
+      "url": "https://new-origin-emedia.dpr.go.id/news/2025/08/08/roblox-disorot-syamsu-rizal-komdigi-harus-tindak-tegas-gim-mengandung-kekerasan",
       "citations": [
+        "https://new-origin-emedia.dpr.go.id/news/2025/08/08/roblox-disorot-syamsu-rizal-komdigi-harus-tindak-tegas-gim-mengandung-kekerasan",
         "https://emedia.dpr.go.id/news/2025/08/08/roblox-disorot-syamsu-rizal-komdigi-harus-tindak-tegas-gim-mengandung-kekerasan"
       ],
       "sectors": [
@@ -29549,7 +29737,7 @@
       ],
       "topic": "Game age ratings, moderation and sanctions",
       "priority": true,
-      "origin": "Historical review · Official DPR Parliamentaria named statement/report; not full hearing transcript",
+      "origin": "Historical review · Direct full official DPR Parliamentaria named report; alternate official host confirms identical original canonical URL; not a full parliamentary transcript",
       "historical_not_new": true,
       "alert": false,
       "deadline": "",
@@ -29770,8 +29958,9 @@
       "stage": "Public policy statement",
       "title": "Faqih · urges schools to align with PP TUNAS safeguards",
       "summary": "Supported PP TUNAS implementation and urged schools to integrate digital safety and counselling into teaching. Called for training educators, strengthening school counselling on digital conflict and cyberbullying, and helping students become responsible content creators rather than passive consumers of engagement algorithms.",
-      "url": "https://emedia.dpr.go.id/news/2026/03/31/sekolah-perlu-sinkronkan-aturan-pembatasan-medsos-anak-demi-tangkis-algoritma-berbahaya",
+      "url": "https://new-origin-emedia.dpr.go.id/news/2026/03/31/sekolah-perlu-sinkronkan-aturan-pembatasan-medsos-anak-demi-tangkis-algoritma-berbahaya",
       "citations": [
+        "https://new-origin-emedia.dpr.go.id/news/2026/03/31/sekolah-perlu-sinkronkan-aturan-pembatasan-medsos-anak-demi-tangkis-algoritma-berbahaya",
         "https://emedia.dpr.go.id/news/2026/03/31/sekolah-perlu-sinkronkan-aturan-pembatasan-medsos-anak-demi-tangkis-algoritma-berbahaya"
       ],
       "sectors": [
@@ -29780,7 +29969,7 @@
       ],
       "topic": "Age restrictions, gaming and digital literacy",
       "priority": true,
-      "origin": "Historical review · Official DPR Parliamentaria named statement/report; not full hearing transcript",
+      "origin": "Historical review · Direct full official DPR Parliamentaria named report; alternate official host confirms identical original canonical URL; not a full parliamentary transcript",
       "historical_not_new": true,
       "alert": false,
       "deadline": "",
@@ -40141,6 +40330,3611 @@
       "origin": "Historical review · official LEGISinfo action history",
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "CA-V8-SUP-CHPC55-CHAMPOUX",
+      "market": "CA",
+      "date": "2026-11-24",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "C-34 · Roblox and game-platform contact safety",
+      "topic": "Gaming interactions and platform inclusion",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "game regulation"
+      ],
+      "priority": true,
+      "origin": "Historical review · primary parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Martin Champoux",
+      "role": "Legislator",
+      "office": "House of Commons Canadian Heritage Committee",
+      "instrument": "CA-C34-2026",
+      "citations": [
+        "https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-55/evidence#Int-13729276"
+      ],
+      "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-55/evidence#Int-13729276",
+      "summary": "Champoux highlighted risks to children arising from game platform interactions, citing Roblox and questionable contacts with young users, and asked a witness for views on the issue. The answer came from a non-government witness; no government reply is inferred.",
+      "span": "CHPC meeting 55, intervention 13729276"
+    },
+    {
+      "id": "CA-V8-SUP-CHPC59-THOMAS",
+      "market": "CA",
+      "date": "2026-12-08",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "C-34/C-36 · preserve independent privacy consultation",
+      "topic": "Age assurance advice and regulatory independence",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "priority": true,
+      "origin": "Historical review · primary parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Rachael Thomas",
+      "role": "Legislator",
+      "office": "House of Commons Canadian Heritage Committee",
+      "instrument": "CA-C34-2026",
+      "citations": [
+        "https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-59/evidence#Int-13771141"
+      ],
+      "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-59/evidence#Int-13771141",
+      "summary": "Thomas raised a potential institutional gap: C-34 requires consultation with the Privacy Commissioner, while C-36 proposes removing private-sector privacy authority from that office. She asked whether the future digital safety commission consulting on its own privacy functions would create concerns.",
+      "span": "CHPC meeting 59, intervention 13771141"
+    },
+    {
+      "id": "CA-V8-SUP-CHPC59-DUFRESNE-C36",
+      "market": "CA",
+      "date": "2026-12-08",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "C-34/C-36 · preserve independent privacy consultation",
+      "topic": "Age assurance advice and regulatory independence",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "priority": true,
+      "origin": "Historical review · primary parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Philippe Dufresne",
+      "role": "Regulator",
+      "office": "Privacy Commissioner of Canada",
+      "instrument": "CA-C34-2026",
+      "citations": [
+        "https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-59/evidence#Int-13771145"
+      ],
+      "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-59/evidence#Int-13771145",
+      "summary": "Dufresne said proposed section 122’s age-verification consultation with his office and reporting guidance consultation with the RCMP were important. He recommended keeping the privacy consultation obligation even if C-36 restricted his mandate to public-sector privacy, stressing the critical value of these consultations.",
+      "span": "CHPC meeting 59, intervention 13771145",
+      "target": "CA-V8-SUP-CHPC59-THOMAS"
+    },
+    {
+      "id": "CA-V8-SUP-CHPC59-HARDY",
+      "market": "CA",
+      "date": "2026-12-08",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "C-34 · parental safeguards at device setup",
+      "topic": "Safety by default, device-level settings and parental involvement",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "priority": true,
+      "origin": "Historical review · primary parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Gabriel Hardy",
+      "role": "Legislator",
+      "office": "House of Commons Canadian Heritage Committee",
+      "instrument": "CA-C34-2026",
+      "citations": [
+        "https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-59/evidence#Int-13771999"
+      ],
+      "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-59/evidence#Int-13771999",
+      "summary": "Hardy suggested child-friendly settings should be established earlier, when parents purchase, set up or activate children’s devices, rather than relying on later controls within individual services. He asked whether necessary protections should apply from the outset to phones and tablets used by children.",
+      "span": "CHPC meeting 59, intervention 13771999"
+    },
+    {
+      "id": "CA-V8-SUP-CHPC59-DUFRESNE-DEFAULT",
+      "market": "CA",
+      "date": "2026-12-08",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "C-34 · parental safeguards at device setup",
+      "topic": "Privacy by default, location tracking and proportional age assurance",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "priority": true,
+      "origin": "Historical review · primary parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Philippe Dufresne",
+      "role": "Regulator",
+      "office": "Privacy Commissioner of Canada",
+      "instrument": "CA-C34-2026",
+      "citations": [
+        "https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-59/evidence#Int-13772013"
+      ],
+      "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-59/evidence#Int-13772013",
+      "summary": "Dufresne agreed privacy should be protected by default, citing the youth privacy code. Child-directed or likely child-accessed sites should avoid data collection and location tracking by default. Children should take action to share more, not less; the commission could promote best practices with industry.",
+      "span": "CHPC meeting 59, intervention 13772013",
+      "target": "CA-V8-SUP-CHPC59-HARDY"
+    },
+    {
+      "id": "UK-V8-WS-HCWS598",
+      "market": "GB",
+      "instrument": "UK-OSA-2023",
+      "date": "2025-04-24",
+      "kind": "Statement",
+      "stage": "Written ministerial statement",
+      "title": "Child-safety codes laid before Parliament",
+      "summary": "Kyle described Ofcom’s draft child-safety codes as a foundation, not the final limit of online safety protection. He said providers had three months for child-risk assessment, expected robust enforcement, and committed government to updating legislation if safeguards fell short. The code’s subsequent legal status is separate.",
+      "url": "https://questions-statements.parliament.uk/written-statements/detail/2025-04-24/HCWS598",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-statements/detail/2025-04-24/HCWS598"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Protection of children and risk assessment",
+      "priority": true,
+      "origin": "Historical review · official written ministerial statement",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Peter Kyle",
+      "role": "Minister",
+      "office": "Secretary of State for Science, Innovation and Technology",
+      "deadline": ""
+    },
+    {
+      "id": "UK-V8-WS-HCWS623",
+      "market": "GB",
+      "instrument": "UK-OSA-2023",
+      "date": "2025-05-08",
+      "kind": "Statement",
+      "stage": "Written ministerial statement",
+      "title": "Draft strategic priorities for Ofcom",
+      "summary": "Kyle laid draft priorities covering safety by design, accountability, agile regulation, resilience and innovation. His stated intention was designation under section 172 after the statutory scrutiny period, unless Parliament objected. He prioritised children’s safety, but acknowledged Ofcom’s independent regulatory role.",
+      "url": "https://questions-statements.parliament.uk/written-statements/detail/2025-05-08/HCWS623",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-statements/detail/2025-05-08/HCWS623"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Regulatory strategic priorities",
+      "priority": true,
+      "origin": "Historical review · official written ministerial statement",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Peter Kyle",
+      "role": "Minister",
+      "office": "Secretary of State for Science, Innovation and Technology",
+      "deadline": ""
+    },
+    {
+      "id": "UK-V8-WS-HCWS769",
+      "market": "GB",
+      "instrument": "UK-OSA-2023",
+      "date": "2025-07-02",
+      "kind": "Statement",
+      "stage": "Written ministerial statement",
+      "title": "Strategic priorities designated under OSA s.172",
+      "summary": "Kyle confirmed designation of the statement after scrutiny: Ofcom must have regard to the government’s priorities, publish planned actions within 40 days and review implementation annually. He reiterated a willingness to build on existing legislation where children and public safety require further action.",
+      "url": "https://questions-statements.parliament.uk/written-statements/detail/2025-07-02/HCWS769",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-statements/detail/2025-07-02/HCWS769"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Regulatory strategic priorities",
+      "priority": true,
+      "origin": "Historical review · official written ministerial statement",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Peter Kyle",
+      "role": "Minister",
+      "office": "Secretary of State for Science, Innovation and Technology",
+      "deadline": ""
+    },
+    {
+      "id": "UK-V8-WS-HLWS684",
+      "market": "GB",
+      "instrument": "UK-OSA-SI919-2025",
+      "date": "2025-06-09",
+      "kind": "Statement",
+      "stage": "Written ministerial statement",
+      "title": "Draft super-complaints regulations laid",
+      "summary": "Jones described the proposed mechanism as a way for qualified independent bodies to highlight systemic online-safety harms, including matters affecting children. Ofcom would determine eligibility and respond within statutory periods, allowing it to focus enforcement resources and identify systemic failings.",
+      "url": "https://questions-statements.parliament.uk/written-statements/detail/2025-06-09/HLWS684",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-statements/detail/2025-06-09/HLWS684",
+        "https://www.legislation.gov.uk/uksi/2025/919/made"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Super-complaint mechanism",
+      "priority": true,
+      "origin": "Historical review · official written ministerial statement",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Jones of Whitchurch",
+      "role": "Minister",
+      "office": "Parliamentary Under-Secretary of State for the Future Digital Economy and Online Safety",
+      "deadline": ""
+    },
+    {
+      "id": "UK-OSA-SI919-2025@2025-12-31",
+      "market": "GB",
+      "instrument": "UK-OSA-SI919-2025",
+      "date": "2025-12-31",
+      "kind": "Legislation",
+      "stage": "Effective",
+      "title": "Super-Complaints Regulations in force",
+      "summary": "Introduces Ofcom procedures and eligibility for systemic complaints; not an additional platform safety-by-design duty.",
+      "url": "https://www.legislation.gov.uk/uksi/2025/919/made",
+      "citations": [
+        "https://www.legislation.gov.uk/uksi/2025/919/made"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Super-complaint mechanism",
+      "priority": true,
+      "origin": "Historical review · official made statutory instrument",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "UK-V8-WS-HCWS974",
+      "market": "GB",
+      "instrument": "UK-OSA-2023",
+      "date": "2025-10-21",
+      "kind": "Statement",
+      "stage": "Written ministerial statement",
+      "title": "Draft priority offences regulations laid",
+      "summary": "Narayan proposed adding cyberflashing and encouragement or assistance of serious self-harm to Schedule 7. He framed the change as requiring regulated services to prioritise these risks, reduce exposure and prevent facilitation under the Act; this statement describes the draft’s intent, not its later status.",
+      "url": "https://questions-statements.parliament.uk/written-statements/detail/2025-10-21/HCWS974",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-statements/detail/2025-10-21/HCWS974"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Priority offences and illegal content",
+      "priority": true,
+      "origin": "Historical review · official written ministerial statement",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "role": "Minister",
+      "office": "Parliamentary Under-Secretary of State for AI and Online Safety",
+      "deadline": ""
+    },
+    {
+      "id": "UK-V8-WS-HCWS1370",
+      "market": "GB",
+      "instrument": "UK-OSA-GROWING-UP-2026",
+      "date": "2026-03-02",
+      "kind": "Consultation",
+      "stage": "Closed 26 May 2026 · government subsequently published outcome",
+      "title": "Growing up in the online world — consultation opens",
+      "summary": "Kendall opened consultation on social media minimum ages, risky features including gaming and messaging, chatbot usage, age assurance, digital consent and parental support. She emphasised evidence gathering and industry responsibility for default safety rather than assuming the consultation would lead to one specific intervention.",
+      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-03-02/HCWS1370",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-statements/detail/2026-03-02/HCWS1370",
+        "https://www.gov.uk/government/consultations/growing-up-in-the-online-world-a-national-consultation"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Social media minimum age and risky design",
+      "priority": true,
+      "origin": "Historical review · official written ministerial statement",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Liz Kendall",
+      "role": "Minister",
+      "office": "Secretary of State for Science, Innovation and Technology",
+      "deadline": "2026-05-26"
+    },
+    {
+      "id": "UK-OSA-GROWING-UP-2026@2026-06-15",
+      "market": "GB",
+      "instrument": "UK-OSA-GROWING-UP-2026",
+      "date": "2026-06-15",
+      "kind": "Milestone",
+      "stage": "Initial consultation response",
+      "title": "Initial response: plans for under-16 online safeguards",
+      "summary": "Government proposed under-16 social media access restriction and restrictions on harmful functionalities for other online services including games; planned chatbot protections and rigorous age checks. These are policy commitments, not operative law.",
+      "url": "https://www.gov.uk/government/consultations/growing-up-in-the-online-world-a-national-consultation",
+      "citations": [
+        "https://www.gov.uk/government/consultations/growing-up-in-the-online-world-a-national-consultation"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Consultation policy outcome",
+      "priority": true,
+      "origin": "Historical review · official consultation outcome",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "UK-V8-WS-HCWS254",
+      "market": "GB",
+      "instrument": "UK-OSA-GROWING-UP-2026",
+      "date": "2026-07-15",
+      "kind": "Statement",
+      "stage": "Final consultation response · proposals",
+      "title": "Growing up in the online world — final response",
+      "summary": "Kendall committed to default curfews and limits on persuasive social media features for 16- and 17-year-olds, mandatory breaks for chatbot users under 18 and platform responsibility to mitigate age-check circumvention. She ruled out general VPN age-gating and noted potential further measures for unsafe therapy chatbots.",
+      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-07-15/HCWS254",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-statements/detail/2026-07-15/HCWS254",
+        "https://www.gov.uk/government/consultations/growing-up-in-the-online-world-a-national-consultation/outcome/growing-up-in-the-online-world-government-response-july-2026"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Default age-appropriate design and chatbot breaks",
+      "priority": true,
+      "origin": "Historical review · official written ministerial statement",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Liz Kendall",
+      "role": "Minister",
+      "office": "Secretary of State for Science, Innovation and Technology",
+      "deadline": ""
+    },
+    {
+      "id": "UK-V8-WS-HCWS70",
+      "market": "GB",
+      "instrument": "UK-OSA-2023",
+      "date": "2026-06-01",
+      "kind": "Statement",
+      "stage": "Written ministerial statement",
+      "title": "Draft illegal-content code amendment laid",
+      "summary": "Narayan laid a targeted draft amendment recommending perceptual hash matching or equivalent tools to prevent recirculation of known non-consensual intimate images, including synthetic images. He emphasised proactive detection beyond reports and explained that measures would apply after parliamentary scrutiny and issuance; the statement is not evidence of issuance.",
+      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-06-01/HCWS70",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-statements/detail/2026-06-01/HCWS70"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proactive intimate-image abuse detection",
+      "priority": true,
+      "origin": "Historical review · official written ministerial statement",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "role": "Minister",
+      "office": "Parliamentary Under-Secretary of State for AI and Online Safety",
+      "deadline": ""
+    },
+    {
+      "id": "UK-V8-WS-HCWS124",
+      "market": "GB",
+      "instrument": "UK-OSA-2023",
+      "date": "2026-06-18",
+      "kind": "Statement",
+      "stage": "Written ministerial statement",
+      "title": "Draft crisis-response code amendments laid",
+      "summary": "Narayan laid draft updates designed to strengthen crisis response for relevant regulated services, including arrangements for risk mitigation and cooperation with law enforcement where public safety is at risk. He distinguished existing duties from proposed code measures, which were subject to parliamentary scrutiny and later issuance.",
+      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-06-18/HCWS124",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-statements/detail/2026-06-18/HCWS124"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Crisis response and platform accountability",
+      "priority": true,
+      "origin": "Historical review · official written ministerial statement",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "role": "Minister",
+      "office": "Parliamentary Under-Secretary of State for AI and Online Safety",
+      "deadline": ""
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-15/HL9525",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-07-15/HL9525"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Discontinued online games and consumer rights",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "HL9525",
+      "id": "UK-V8-WQ-1823790",
+      "date": "2025-07-15",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Lord Stevenson of Balmacara · Discontinued online games and consumer rights",
+      "summary": "Lord Stevenson asked whether consumer law would be amended to prevent publishers disabling sold games without recourse for customers to retain or repair them.",
+      "speaker": "Lord Stevenson of Balmacara",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-15/HL9525",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-07-15/HL9525"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Discontinued online games and consumer rights",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "HL9525",
+      "id": "UK-V8-WQ-1823790-A",
+      "date": "2025-07-29",
+      "kind": "Response",
+      "stage": "Actual written government response",
+      "title": "Baroness Twycross · Discontinued online games and consumer rights",
+      "summary": "Twycross recognised concerns about continued access to online-only and licensed games, but confirmed no plans to amend existing consumer law. Sellers must give clear advice under the Consumer Rights Act and Digital Markets, Competition and Consumers Act, without hiding or obscuring material information.",
+      "speaker": "Baroness Twycross",
+      "office": "UK Government · Department for Culture, Media and Sport",
+      "role": "Minister",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/HL6469",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/HL6469"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Parental controls and game messaging restrictions",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "HL6469",
+      "id": "UK-V8-WQ-1970628",
+      "date": "2026-12-09",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Lord Taylor of Warwick · Parental controls and game messaging restrictions",
+      "summary": "Lord Taylor asked what guidance parents receive on existing game parental controls and whether government plans restrictions on in-game messaging features. The official detail had no answer date or text at the review snapshot.",
+      "speaker": "Lord Taylor of Warwick",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "party": "Non-affiliated"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-01-29/27092",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-01-29/27092"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gambling advertising inside games",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "27092",
+      "id": "UK-V8-WQ-1759818",
+      "date": "2025-01-29",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Sir Iain Duncan Smith · Gambling advertising inside games",
+      "summary": "Duncan Smith asked whether ministers would assess a ban on gambling ads in games rated PEGI 18 and below.",
+      "speaker": "Sir Iain Duncan Smith",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "party": "Conservative"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-01-29/27092",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-01-29/27092"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gambling advertising inside games",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "27092",
+      "id": "UK-V8-WQ-1759818-A",
+      "date": "2025-02-10",
+      "kind": "Response",
+      "stage": "Actual written government response",
+      "title": "Stephanie Peacock · Gambling advertising inside games",
+      "summary": "Peacock cited age-targeting and 25% child-audience restrictions, ASA enforcement and Gambling Commission licence conditions. Officials discuss random-item purchasing disclosures with ASA; CAP was considering further action on misleading in-game purchase advertising. She did not commit to the requested ban.",
+      "speaker": "Stephanie Peacock",
+      "office": "UK Government · Department for Culture, Media and Sport",
+      "role": "Minister",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-01-29/27136",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-01-29/27136"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game age ratings and sexualised portrayals of children",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "27136",
+      "id": "UK-V8-WQ-1759793",
+      "date": "2025-01-29",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Mark Pritchard · Game age ratings and sexualised portrayals of children",
+      "summary": "Pritchard asked ministers to engage the Games Rating Authority on classification and measures against sexualised portrayals of children in video games.",
+      "speaker": "Mark Pritchard",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "party": "Conservative"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-01-29/27136",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-01-29/27136"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game age ratings and sexualised portrayals of children",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "27136",
+      "id": "UK-V8-WQ-1759793-A",
+      "date": "2025-02-06",
+      "kind": "Response",
+      "stage": "Actual written government response",
+      "title": "Chris Bryant · Game age ratings and sexualised portrayals of children",
+      "summary": "Bryant stressed GRA’s independent decisions. GRA researches PEGI criteria, can require changes or apply age ratings, and can refuse classification on grounds of harm, including sexualised or abusive portrayals of children, even where material does not breach a specific law.",
+      "speaker": "Chris Bryant",
+      "office": "UK Government · Department for Culture, Media and Sport",
+      "role": "Minister",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-27/108897",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-01-27/108897"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Dedicated games regulator proposal",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "108897",
+      "id": "UK-V8-WQ-1875602",
+      "date": "2026-01-27",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Maureen Burke · Dedicated games regulator proposal",
+      "summary": "Burke asked whether government had considered a dedicated video games industry regulator.",
+      "speaker": "Maureen Burke",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-27/108897",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-01-27/108897"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Dedicated games regulator proposal",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "108897",
+      "id": "UK-V8-WQ-1875602-A",
+      "date": "2026-02-06",
+      "kind": "Response",
+      "stage": "Actual written government response",
+      "title": "Ian Murray · Dedicated games regulator proposal",
+      "summary": "Murray confirmed it had not. He cited the GRA’s age-rating role, Ofcom’s Online Safety Act jurisdiction over in-scope games with user interaction, ASA/CAP rules on microtransaction and loot-box advertising, and Gambling Commission enforcement against unlicensed gambling products.",
+      "speaker": "Ian Murray",
+      "office": "UK Government · Department for Culture, Media and Sport",
+      "role": "Minister",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-05-06/50356",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-05-06/50356"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Loot-box guidance implementation evidence",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "50356",
+      "id": "UK-V8-WQ-1800163",
+      "date": "2025-05-06",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Jonathan Davies · Loot-box guidance implementation evidence",
+      "summary": "Davies followed up an earlier government gambling answer, requesting the number of game companies adopting industry-led loot-box guidance and the publication timetable for independent research on effectiveness.",
+      "speaker": "Jonathan Davies",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-05-06/50356",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-05-06/50356"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Loot-box guidance implementation evidence",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "50356",
+      "id": "UK-V8-WQ-1800163-A",
+      "date": "2025-05-14",
+      "kind": "Response",
+      "stage": "Actual written government response",
+      "title": "Chris Bryant · Loot-box guidance implementation evidence",
+      "summary": "Bryant confirmed independent research assessing implementation and player protection was underway. Government did not have the precise number of companies requested and committed to publishing findings in due course, without specifying a date.",
+      "speaker": "Chris Bryant",
+      "office": "UK Government · Department for Culture, Media and Sport",
+      "role": "Minister",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-04-24/47867",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-04-24/47867",
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-04-24/47866",
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-04-24/47864"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game studio growth finance and UK Games Fund",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "47867, 47866, 47864",
+      "id": "UK-V8-WQ-1796925",
+      "date": "2025-04-24",
+      "kind": "Question",
+      "stage": "Written parliamentary questions (same reply)",
+      "title": "Liz Jarvis · Game studio growth finance and UK Games Fund",
+      "summary": "Jarvis submitted three questions about access to finance for game developers, the UK Games Fund’s effectiveness for long-term growth and competitiveness, and barriers to accessing finance.",
+      "speaker": "Liz Jarvis",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "party": "Liberal Democrat"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-04-24/47867",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-04-24/47867",
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-04-24/47866",
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-04-24/47864"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game studio growth finance and UK Games Fund",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "47867, 47866, 47864",
+      "id": "UK-V8-WQ-1796925-A",
+      "date": "2025-05-01",
+      "kind": "Response",
+      "stage": "Actual written government response (shared)",
+      "title": "Chris Bryant · Game studio growth finance and UK Games Fund",
+      "summary": "Bryant cited £5.5 million for the 2025–26 Games Fund, grants for prototypes and new intellectual property, graduate development and a further independent evaluation. Companies could also use expenditure credits and other creative-sector funding; the British Business Bank was expanding creative-industry support.",
+      "speaker": "Chris Bryant",
+      "office": "UK Government · Department for Culture, Media and Sport",
+      "role": "Minister",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-05-01/49896",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-05-01/49896"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game tax credit for smaller projects",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "49896",
+      "id": "UK-V8-WQ-1799494",
+      "date": "2025-05-01",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Tristan Osborne · Game tax credit for smaller projects",
+      "summary": "Osborne asked whether the government would review the Video Games Expenditure Credit for projects costing £10 million or less.",
+      "speaker": "Tristan Osborne",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-05-01/49896",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-05-01/49896"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game tax credit for smaller projects",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "49896",
+      "id": "UK-V8-WQ-1799494-A",
+      "date": "2025-05-12",
+      "kind": "Response",
+      "stage": "Actual written government response",
+      "title": "James Murray · Game tax credit for smaller projects",
+      "summary": "James Murray cited the existing 34% UK development-cost credit and £5.5 million Games Fund for 2025–26. He said new tax relief decisions must balance fiscal position and tax complexity, without promising a smaller-project review.",
+      "speaker": "James Murray",
+      "office": "UK Government · Treasury",
+      "role": "Minister",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-14/18919",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-07-14/18919"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Electronic Arts acquisition and sector employment",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "18919",
+      "id": "UK-V8-WQ-1927908",
+      "date": "2026-07-14",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Zöe Franklin · Electronic Arts acquisition and sector employment",
+      "summary": "Franklin sought the government’s assessment of the proposed Electronic Arts acquisition’s potential effects on employment in games.",
+      "speaker": "Zöe Franklin",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "party": "Liberal Democrat"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-14/18919",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-07-14/18919"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Electronic Arts acquisition and sector employment",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "18919",
+      "id": "UK-V8-WQ-1927908-A",
+      "date": "2026-07-16",
+      "kind": "Response",
+      "stage": "Actual written government response",
+      "title": "Ian Murray · Electronic Arts acquisition and sector employment",
+      "summary": "Ian Murray cited the £30 million Games Growth Package and the independent Competition and Markets Authority’s responsibility for merger scrutiny. He did not provide a specific employment-impact assessment or conclude that a CMA investigation had begun.",
+      "speaker": "Ian Murray",
+      "office": "UK Government · Department for Culture, Media and Sport",
+      "role": "Minister",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-05/HL11685",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-11-05/HL11685"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "AI-game research collaboration and skilled employment",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "HL11685",
+      "id": "UK-V8-WQ-1849222",
+      "date": "2025-11-05",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Lord Taylor of Warwick · AI-game research collaboration and skilled employment",
+      "summary": "Lord Taylor asked how the government was supporting AI researcher and game developer collaboration to increase innovation and highly skilled jobs.",
+      "speaker": "Lord Taylor of Warwick",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "party": "Non-affiliated"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-05/HL11685",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-11-05/HL11685"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "AI-game research collaboration and skilled employment",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "HL11685",
+      "id": "UK-V8-WQ-1849222-A",
+      "date": "2025-11-25",
+      "kind": "Response",
+      "stage": "Actual written government response",
+      "title": "Baroness Twycross · AI-game research collaboration and skilled employment",
+      "summary": "Twycross cited UKRI’s Intelligent Games and Game Intelligence doctoral centre, over 60 graduates, £100 million for creative R&D clusters and planned industry engagement on responsible AI. She presented AI as supporting creativity, efficiency and accessibility in development.",
+      "speaker": "Baroness Twycross",
+      "office": "UK Government · Department for Culture, Media and Sport",
+      "role": "Minister",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-10/HL11774",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-11-10/HL11774"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Generative AI skills in the games industry",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "HL11774",
+      "id": "UK-V8-WQ-1850469",
+      "date": "2025-11-10",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Lord Taylor of Warwick · Generative AI skills in the games industry",
+      "summary": "Lord Taylor sought innovation funding and training programmes developed with game industry partners for generative AI.",
+      "speaker": "Lord Taylor of Warwick",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "party": "Non-affiliated"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-10/HL11774",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-11-10/HL11774"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Generative AI skills in the games industry",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "HL11774",
+      "id": "UK-V8-WQ-1850469-A",
+      "date": "2025-11-24",
+      "kind": "Response",
+      "stage": "Actual written government response",
+      "title": "Baroness Twycross · Generative AI skills in the games industry",
+      "summary": "Twycross cited AI skills training partnerships aiming at 7.5 million workers, Skills England analysis, proposed short courses funded through the Growth and Skills Levy, and continued industry engagement on responsible AI use. She did not announce a game-specific mandatory AI measure.",
+      "speaker": "Baroness Twycross",
+      "office": "UK Government · Department for Culture, Media and Sport",
+      "role": "Minister",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76673",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76673"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "UK Games Fund support and growth package",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "76673",
+      "id": "UK-V8-WQ-1834527",
+      "date": "2025-09-11",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Max Wilkinson · UK Games Fund support and growth package",
+      "summary": "Wilkinson asked how many video game studios the UK Games Fund had supported.",
+      "speaker": "Max Wilkinson",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "party": "Liberal Democrat"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76673",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76673"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "UK Games Fund support and growth package",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "76673",
+      "id": "UK-V8-WQ-1834527-A",
+      "date": "2025-09-19",
+      "kind": "Response",
+      "stage": "Actual written government response",
+      "title": "Ian Murray · UK Games Fund support and growth package",
+      "summary": "Ian Murray said the fund had provided grants to 440 companies and development support to over 200 teams since 2015. The £30 million Games Growth Package would expand the fund, alongside other creative-business support.",
+      "speaker": "Ian Murray",
+      "office": "UK Government · Department for Culture, Media and Sport",
+      "role": "Minister",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76668",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76668"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Games tax relief transition",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "76668",
+      "id": "UK-V8-WQ-1834522",
+      "date": "2025-09-11",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Max Wilkinson · Games tax relief transition",
+      "summary": "Wilkinson asked how many studios had received Video Games Tax Relief and its replacement expenditure credit.",
+      "speaker": "Max Wilkinson",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "party": "Liberal Democrat"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76668",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76668"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Games tax relief transition",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "76668",
+      "id": "UK-V8-WQ-1834522-A",
+      "date": "2025-09-19",
+      "kind": "Response",
+      "stage": "Actual written government response",
+      "title": "Dan Tomlinson · Games tax relief transition",
+      "summary": "Tomlinson cited the 34% UK development-cost expenditure credit introduced on 1 January 2024. New games must claim the new credit from April 2025 and the previous relief expires in April 2027. He referred to HMRC statistics rather than supplying recipient counts.",
+      "speaker": "Dan Tomlinson",
+      "office": "UK Government · Treasury",
+      "role": "Minister",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76670",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76670"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Evaluation of games expenditure credit",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "76670",
+      "id": "UK-V8-WQ-1834524",
+      "date": "2025-09-11",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Max Wilkinson · Evaluation of games expenditure credit",
+      "summary": "Wilkinson requested assessment of the tax credit’s effects on employment, investment, studio formation and intellectual property development.",
+      "speaker": "Max Wilkinson",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "party": "Liberal Democrat"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76670",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76670"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Evaluation of games expenditure credit",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "76670",
+      "id": "UK-V8-WQ-1834524-A",
+      "date": "2025-09-19",
+      "kind": "Response",
+      "stage": "Actual written government response",
+      "title": "Dan Tomlinson · Evaluation of games expenditure credit",
+      "summary": "Tomlinson said the credit introduced in January 2024 was too recent to assess because accounting and tax filing create a lag. Government would monitor effectiveness with industry; he cited the previous relief’s 2017 evaluation.",
+      "speaker": "Dan Tomlinson",
+      "office": "UK Government · Treasury",
+      "role": "Minister",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14163",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14163",
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14162"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Proposed increases to games tax credit",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "14163, 14162",
+      "id": "UK-V8-WQ-1921953",
+      "date": "2026-06-29",
+      "kind": "Question",
+      "stage": "Written parliamentary questions (same reply)",
+      "title": "Ben Goldsborough · Proposed increases to games tax credit",
+      "summary": "Goldsborough asked separately about raising qualifying expenditure from 80% to 100% and increasing the Video Games Expenditure Credit rate to 53%.",
+      "speaker": "Ben Goldsborough",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14163",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14163",
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14162"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Proposed increases to games tax credit",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "14163, 14162",
+      "id": "UK-V8-WQ-1921953-A",
+      "date": "2026-07-07",
+      "kind": "Response",
+      "stage": "Actual written government response (shared)",
+      "title": "Dan Tomlinson · Proposed increases to games tax credit",
+      "summary": "Tomlinson cited the existing 34% credit, £327 million in corporation tax relief in 2023–24 and the £30 million Games Growth Package. He expressly said neither a higher rate nor qualifying expenditure limits were currently being considered.",
+      "speaker": "Dan Tomlinson",
+      "office": "UK Government · Treasury",
+      "role": "Minister",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14155",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14155"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Games and esports industrial classification",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "14155",
+      "id": "UK-V8-WQ-1921858",
+      "date": "2026-06-29",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Ben Goldsborough · Games and esports industrial classification",
+      "summary": "Goldsborough asked whether government would review the effectiveness of updated industrial classification codes for video games after implementation.",
+      "speaker": "Ben Goldsborough",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14155",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14155"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Games and esports industrial classification",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "14155",
+      "id": "UK-V8-WQ-1921858-A",
+      "date": "2026-07-06",
+      "kind": "Response",
+      "stage": "Actual written government response",
+      "title": "Ian Murray · Games and esports industrial classification",
+      "summary": "Ian Murray said the 2026 framework would introduce a dedicated four-digit game development code alongside game publishing and new activity such as esports. Government would work with the Video Games Council and monitor official economic statistics.",
+      "speaker": "Ian Murray",
+      "office": "UK Government · Department for Culture, Media and Sport",
+      "role": "Minister",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14164",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14164",
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14160",
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14158",
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14154",
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14152"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Games industry sustainability, regional growth and inclusion",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "14164, 14160, 14158, 14154, 14152",
+      "id": "UK-V8-WQ-1921954",
+      "date": "2026-06-29",
+      "kind": "Question",
+      "stage": "Written parliamentary questions (same reply)",
+      "title": "Ben Goldsborough · Games industry sustainability, regional growth and inclusion",
+      "summary": "Goldsborough submitted five questions on studio closures, South Norfolk and East of England growth, support for early-stage studios, and gender diversity in games.",
+      "speaker": "Ben Goldsborough",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14164",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14164",
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14160",
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14158",
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14154",
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14152"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Games industry sustainability, regional growth and inclusion",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "14164, 14160, 14158, 14154, 14152",
+      "id": "UK-V8-WQ-1921954-A",
+      "date": "2026-07-06",
+      "kind": "Response",
+      "stage": "Actual written government response (shared)",
+      "title": "Ian Murray · Games industry sustainability, regional growth and inclusion",
+      "summary": "Ian Murray described the April £30 million package, expanded Games Fund, London Games Festival inward investment and up to £20,000 Entry Track grants for first titles. He cited the 34% expenditure credit and industry-led inclusion initiatives, including a shadow council pending wider standards authority coverage.",
+      "speaker": "Ian Murray",
+      "office": "UK Government · Department for Culture, Media and Sport",
+      "role": "Minister",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14161",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14161"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Bank finance for game developers",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "14161",
+      "id": "UK-V8-WQ-1921951",
+      "date": "2026-06-29",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Ben Goldsborough · Bank finance for game developers",
+      "summary": "Goldsborough asked how government would encourage bank financial support at every stage of game development.",
+      "speaker": "Ben Goldsborough",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14161",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/14161"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Bank finance for game developers",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "14161",
+      "id": "UK-V8-WQ-1921951-A",
+      "date": "2026-07-06",
+      "kind": "Response",
+      "stage": "Actual written government response",
+      "title": "Ian Murray · Bank finance for game developers",
+      "summary": "Ian Murray cited investment schemes extended through 2035, British Business Bank’s increased financing capacity, a £32 million Haatch partnership and Games Angels investment. The £30 million growth package included £20,000–£250,000 grants for new intellectual property and private investment.",
+      "speaker": "Ian Murray",
+      "office": "UK Government · Department for Culture, Media and Sport",
+      "role": "Minister",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-16/77736",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-09-16/77736"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Games industry skills strategy",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "77736",
+      "id": "UK-V8-WQ-1835990",
+      "date": "2025-09-16",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Liz Jarvis · Games industry skills strategy",
+      "summary": "Jarvis requested the publication timetable for the video games skills strategy promised in the Creative Industries Sector Plan.",
+      "speaker": "Liz Jarvis",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "party": "Liberal Democrat"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-16/77736",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-09-16/77736"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Games industry skills strategy",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "77736",
+      "id": "UK-V8-WQ-1835990-A",
+      "date": "2025-10-20",
+      "kind": "Response",
+      "stage": "Actual written government response",
+      "title": "Ian Murray · Games industry skills strategy",
+      "summary": "Ian Murray said the industry-led UK Games Skills Network was developing the strategy for publication later in 2025, informed by the Creative Industries Council Skills Audit. This was a forward timetable in the answer, not proof of publication.",
+      "speaker": "Ian Murray",
+      "office": "UK Government · Department for Culture, Media and Sport",
+      "role": "Minister",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-03-11/37419",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-03-11/37419"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "AI-generated content, game jobs and skills",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "37419",
+      "id": "UK-V8-WQ-1783524",
+      "date": "2025-03-11",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Luke Myer · AI-generated content, game jobs and skills",
+      "summary": "Myer asked how government would protect creative, gaming and animation industries from AI-generated content’s effects on employment and education.",
+      "speaker": "Luke Myer",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "party": "Labour"
+    },
+    {
+      "market": "GB",
+      "instrument": "",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-03-11/37419",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-03-11/37419"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "AI-generated content, game jobs and skills",
+      "priority": true,
+      "origin": "Historical review · official complete written question detail",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "37419",
+      "id": "UK-V8-WQ-1783524-A",
+      "date": "2025-03-19",
+      "kind": "Response",
+      "stage": "Actual written government response",
+      "title": "Chris Bryant · AI-generated content, game jobs and skills",
+      "summary": "Bryant cited the closed AI copyright consultation with over 10,000 responses, and said no decisions would be made until government had a workable plan. He highlighted skills policy, the growth and skills levy and existing AI use in game development.",
+      "speaker": "Chris Bryant",
+      "office": "UK Government · Department for Culture, Media and Sport",
+      "role": "Minister",
+      "party": "Labour"
+    },
+    {
+      "id": "US-V8-CREC-20250910-BLACKBURN",
+      "market": "US",
+      "instrument": "",
+      "date": "2025-09-10",
+      "kind": "Debate",
+      "stage": "Named floor contribution",
+      "title": "Blackburn · Meta whistleblower evidence and platform duty of care",
+      "summary": "Blackburn cited whistleblower testimony alleging suppression of research into child safety in virtual reality. She urged passage of KOSA’s platform duty of care, parental safeguards and transparency, including risks from AI chatbots and recommendation systems. Her claims were allegations, not a regulator’s findings.",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-09-10/pdf/CREC-2025-09-10-senate.pdf#page=20",
+      "citations": [
+        "https://www.govinfo.gov/content/pkg/CREC-2025-09-10/pdf/CREC-2025-09-10-senate.pdf#page=20",
+        "https://www.govinfo.gov/content/pkg/CREC-2025-09-10/pdf/CREC-2025-09-10-senate.pdf#page=21"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Meta whistleblower evidence and platform duty of care",
+      "priority": true,
+      "origin": "Historical review · official full Congressional Record, named contribution",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Marsha Blackburn",
+      "role": "Legislator",
+      "office": "US Senate",
+      "party": "Republican",
+      "stance": "Supports platform duty of care and transparency",
+      "proposition": "Meta whistleblower evidence and platform duty of care",
+      "target": "",
+      "group": "",
+      "span": "S6530–S6531; PDF page 20–21"
+    },
+    {
+      "id": "US-V8-CREC-20260112-BIGGS",
+      "market": "US",
+      "instrument": "",
+      "date": "2026-01-12",
+      "kind": "Debate",
+      "stage": "Named floor contribution",
+      "title": "Biggs · Coercion of children through gaming and social platforms",
+      "summary": "Biggs cited online networks targeting vulnerable minors on social media and games, including Roblox and Discord. He supported the CSAFE Act, H.R. 6732, to strengthen criminal-law tools against people coercing children. The bill targets offender conduct, rather than creating new platform design obligations.",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-01-12/pdf/CREC-2026-01-12-house.pdf#page=16",
+      "citations": [
+        "https://www.govinfo.gov/content/pkg/CREC-2026-01-12/pdf/CREC-2026-01-12-house.pdf#page=16",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-01-12/pdf/CREC-2026-01-12-house.pdf#page=17"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Coercion of children through gaming and social platforms",
+      "priority": true,
+      "origin": "Historical review · official full Congressional Record, named contribution",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Andy Biggs",
+      "role": "Legislator",
+      "office": "US House",
+      "party": "Republican",
+      "stance": "Supports targeted criminal-law reform",
+      "proposition": "Coercion of children through gaming and social platforms",
+      "target": "",
+      "group": "",
+      "span": "H632–H633; PDF page 16–17"
+    },
+    {
+      "id": "US-V8-CREC-20260112-RASKIN",
+      "market": "US",
+      "instrument": "",
+      "date": "2026-01-12",
+      "kind": "Debate",
+      "stage": "Named floor contribution",
+      "title": "Raskin · Coercion of children through gaming and social platforms",
+      "summary": "Raskin supported H.R. 6732 after working with the chair on constitutional concerns. He argued federal criminal law did not adequately address coercion and extortion of children on online platforms, and that the amended bill would improve prosecution of offenders.",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-01-12/pdf/CREC-2026-01-12-house.pdf#page=17",
+      "citations": [
+        "https://www.govinfo.gov/content/pkg/CREC-2026-01-12/pdf/CREC-2026-01-12-house.pdf#page=17"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Coercion of children through gaming and social platforms",
+      "priority": true,
+      "origin": "Historical review · official full Congressional Record, named contribution",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Jamie Raskin",
+      "role": "Legislator",
+      "office": "US House",
+      "party": "Democrat",
+      "stance": "Supports amended coercion bill",
+      "proposition": "Coercion of children through gaming and social platforms",
+      "target": "",
+      "group": "",
+      "span": "H633; PDF page 17"
+    },
+    {
+      "id": "US-V8-CREC-20260112-LEE",
+      "market": "US",
+      "instrument": "",
+      "date": "2026-01-12",
+      "kind": "Debate",
+      "stage": "Named floor contribution",
+      "title": "Lee · Coercion of children through gaming and social platforms",
+      "summary": "Lee said organized online abuse had outpaced existing federal law and supported H.R. 6732 to clearly criminalize coercion of minors into self-harm or abusive conduct. She framed it as a targeted criminal-law response, not a new platform design rule.",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-01-12/pdf/CREC-2026-01-12-house.pdf#page=17",
+      "citations": [
+        "https://www.govinfo.gov/content/pkg/CREC-2026-01-12/pdf/CREC-2026-01-12-house.pdf#page=17"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Coercion of children through gaming and social platforms",
+      "priority": true,
+      "origin": "Historical review · official full Congressional Record, named contribution",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Laurel Lee",
+      "role": "Legislator",
+      "office": "US House",
+      "party": "Republican",
+      "stance": "Supports targeted criminal-law reform",
+      "proposition": "Coercion of children through gaming and social platforms",
+      "target": "",
+      "group": "",
+      "span": "H633; PDF page 17"
+    },
+    {
+      "id": "US-V8-CREC-20260112-MCBATH",
+      "market": "US",
+      "instrument": "",
+      "date": "2026-01-12",
+      "kind": "Debate",
+      "stage": "Named floor contribution",
+      "title": "McBath · Coercion of children through gaming and social platforms",
+      "summary": "McBath supported H.R. 6732, citing alleged online coercion on Roblox as an illustration of risks even on platforms she described as having comparatively strong safeguards. She argued criminal statutes must address perpetrators as online threats become more sophisticated.",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-01-12/pdf/CREC-2026-01-12-house.pdf#page=17",
+      "citations": [
+        "https://www.govinfo.gov/content/pkg/CREC-2026-01-12/pdf/CREC-2026-01-12-house.pdf#page=17",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-01-12/pdf/CREC-2026-01-12-house.pdf#page=18"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Coercion of children through gaming and social platforms",
+      "priority": true,
+      "origin": "Historical review · official full Congressional Record, named contribution",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Lucy McBath",
+      "role": "Legislator",
+      "office": "US House",
+      "party": "Democrat",
+      "stance": "Supports targeted criminal-law reform",
+      "proposition": "Coercion of children through gaming and social platforms",
+      "target": "",
+      "group": "",
+      "span": "H633–H634; PDF page 17–18"
+    },
+    {
+      "id": "US-V8-CREC-20260112-HARRIS",
+      "market": "US",
+      "instrument": "",
+      "date": "2026-01-12",
+      "kind": "Debate",
+      "stage": "Named floor contribution",
+      "title": "Harris · Coercion of children through gaming and social platforms",
+      "summary": "Harris backed H.R. 6732 to hold individuals accountable for intentionally compelling children to harm themselves or engage in degrading acts, arguing prosecutors need appropriate tools. He did not propose a separate provider liability or platform design rule in this contribution.",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-01-12/pdf/CREC-2026-01-12-house.pdf#page=18",
+      "citations": [
+        "https://www.govinfo.gov/content/pkg/CREC-2026-01-12/pdf/CREC-2026-01-12-house.pdf#page=18"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Coercion of children through gaming and social platforms",
+      "priority": true,
+      "origin": "Historical review · official full Congressional Record, named contribution",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Mark Harris",
+      "role": "Legislator",
+      "office": "US House",
+      "party": "Republican",
+      "stance": "Supports targeted criminal-law reform",
+      "proposition": "Coercion of children through gaming and social platforms",
+      "target": "",
+      "group": "",
+      "span": "H634; PDF page 18"
+    },
+    {
+      "id": "US-V8-CREC-20260929-WARNER",
+      "market": "US",
+      "instrument": "",
+      "date": "2026-09-29",
+      "kind": "Debate",
+      "stage": "Named floor contribution",
+      "title": "Warner · Mandatory AI safety oversight and chatbot risks",
+      "summary": "Warner raised child relationships with chatbots and AI-agent liability as part of a broader agenda. He proposed a narrower immediate federal safety regime hosted at NIST, with pre-release testing, secure testing environments, baseline safety policies and incident reporting. The speech did not announce enactment.",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-09-29/pdf/CREC-2026-09-29-senate.pdf#page=5",
+      "citations": [
+        "https://www.govinfo.gov/content/pkg/CREC-2026-09-29/pdf/CREC-2026-09-29-senate.pdf#page=5"
+      ],
+      "sectors": [
+        "AI companions",
+        "AI regulation"
+      ],
+      "topic": "Mandatory AI safety oversight and chatbot risks",
+      "priority": true,
+      "origin": "Historical review · official full Congressional Record, named contribution",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Mark Warner",
+      "role": "Legislator",
+      "office": "US Senate",
+      "party": "Democrat",
+      "stance": "Supports mandatory AI safety oversight",
+      "proposition": "Mandatory AI safety oversight and chatbot risks",
+      "target": "",
+      "group": "",
+      "span": "S5135; PDF page 5"
+    },
+    {
+      "id": "US-V8-CREC-20260929-SCHATZ",
+      "market": "US",
+      "instrument": "",
+      "date": "2026-09-29",
+      "kind": "Debate",
+      "stage": "Named floor contribution",
+      "title": "Schatz · Mandatory federal AI safety oversight",
+      "summary": "Schatz argued serious public safety risks require mandatory federal statutory safeguards instead of voluntary industry self-regulation or fragmented state action. He supported a narrowly focused immediate AI safety approach rather than attempting comprehensive regulation all at once.",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-09-29/pdf/CREC-2026-09-29-senate.pdf#page=5",
+      "citations": [
+        "https://www.govinfo.gov/content/pkg/CREC-2026-09-29/pdf/CREC-2026-09-29-senate.pdf#page=5",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-09-29/pdf/CREC-2026-09-29-senate.pdf#page=6"
+      ],
+      "sectors": [
+        "AI regulation"
+      ],
+      "topic": "Mandatory federal AI safety oversight",
+      "priority": true,
+      "origin": "Historical review · official full Congressional Record, named contribution",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Brian Schatz",
+      "role": "Legislator",
+      "office": "US Senate",
+      "party": "Democrat",
+      "stance": "Supports mandatory federal oversight",
+      "proposition": "Mandatory federal AI safety oversight",
+      "target": "",
+      "group": "",
+      "span": "S5135–S5136; PDF page 5–6"
+    },
+    {
+      "id": "US-V8-CREC-20260929-KIM",
+      "market": "US",
+      "instrument": "",
+      "date": "2026-09-29",
+      "kind": "Debate",
+      "stage": "Named floor contribution",
+      "title": "Kim · Mandatory AI safety oversight and incident documentation",
+      "summary": "Kim argued voluntary commitments would not provide adequate oversight, highlighting limited knowledge of AI safety incidents. He advocated a safety board, secure testing environments and standards to preserve human control, describing the proposal as a first step rather than a comprehensive solution.",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-09-29/pdf/CREC-2026-09-29-senate.pdf#page=6",
+      "citations": [
+        "https://www.govinfo.gov/content/pkg/CREC-2026-09-29/pdf/CREC-2026-09-29-senate.pdf#page=6"
+      ],
+      "sectors": [
+        "AI regulation"
+      ],
+      "topic": "Mandatory AI safety oversight and incident documentation",
+      "priority": true,
+      "origin": "Historical review · official full Congressional Record, named contribution",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Andy Kim",
+      "role": "Legislator",
+      "office": "US Senate",
+      "party": "Democrat",
+      "stance": "Supports mandatory AI safety oversight",
+      "proposition": "Mandatory AI safety oversight and incident documentation",
+      "target": "",
+      "group": "",
+      "span": "S5136; PDF page 6"
+    },
+    {
+      "id": "VN-EID-43-2026-2026-11-20",
+      "market": "VN",
+      "instrument": "VN-EID-43-2026",
+      "date": "2026-11-20",
+      "kind": "Legislation",
+      "stage": "Adopted · future commencement",
+      "title": "Law 43/2026/QH16 on Electronic Identification and Authentication",
+      "summary": "National Assembly adopted Law 43. Article 23(5) expressly includes online games and social networks; identity-linkage rollout delegated to government. General effect July 1 2027.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat43dinhdanhvaxacthucdientu.signed.pdf",
+      "citations": [
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat43dinhdanhvaxacthucdientu.signed.pdf",
+        "https://vanban.chinhphu.vn/?docid=220656&orggroupid=1&pageid=27160",
+        "https://congbao.chinhphu.vn/van-ban/luat-so-43-2026-qh16-472137.htm"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Law 43/2026/QH16 on Electronic Identification and Authentication",
+      "priority": true,
+      "origin": "Historical legal review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KR-BILL-2211564-2025-2025-07-18",
+      "market": "KR",
+      "instrument": "KR-BILL-2211564-2025",
+      "date": "2025-07-18",
+      "kind": "Legislation",
+      "stage": "Introduced · proposal only",
+      "title": "Bill 2211564 · All-ages game identity and guardian-consent exemption",
+      "summary": "All-ages game identity and guardian-consent exemption; no enactment verified.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2211564/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2211564/detailRP"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Bill 2211564 · All-ages game identity and guardian-consent exemption",
+      "priority": true,
+      "origin": "Historical legal review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KR-BILL-2211564-2025-2025-07-21",
+      "market": "KR",
+      "instrument": "KR-BILL-2211564-2025",
+      "date": "2025-07-21",
+      "kind": "Legislation",
+      "stage": "Referred to committee · proposal only",
+      "title": "Bill 2211564 · All-ages game identity and guardian-consent exemption",
+      "summary": "Official National Assembly bill status records referral; no enactment verified.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2211564/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2211564/detailRP"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Bill 2211564 · All-ages game identity and guardian-consent exemption",
+      "priority": true,
+      "origin": "Historical legal review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KR-BILL-2211564-2025-2025-08-21",
+      "market": "KR",
+      "instrument": "KR-BILL-2211564-2025",
+      "date": "2025-08-21",
+      "kind": "Legislation",
+      "stage": "Committee discussion · subcommittee referral",
+      "title": "Bill 2211564 · All-ages game identity and guardian-consent exemption",
+      "summary": "Committee explanation, review and general discussion; referred to subcommittee. No government answer or passage inferred.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2211564/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2211564/detailRP"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Bill 2211564 · All-ages game identity and guardian-consent exemption",
+      "priority": true,
+      "origin": "Historical legal review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KR-BILL-2220876-2026-2026-08-28",
+      "market": "KR",
+      "instrument": "KR-BILL-2220876-2026",
+      "date": "2026-08-28",
+      "kind": "Legislation",
+      "stage": "Introduced · proposal only",
+      "title": "Bill 2220876 · Game prize promotions and prior submission",
+      "summary": "Game prize promotions and prior submission; no enactment verified.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2220876/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2220876/detailRP"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Bill 2220876 · Game prize promotions and prior submission",
+      "priority": true,
+      "origin": "Historical legal review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KR-BILL-2220876-2026-2026-08-31",
+      "market": "KR",
+      "instrument": "KR-BILL-2220876-2026",
+      "date": "2026-08-31",
+      "kind": "Legislation",
+      "stage": "Referred to committee · proposal only",
+      "title": "Bill 2220876 · Game prize promotions and prior submission",
+      "summary": "Official National Assembly bill status records referral; no enactment verified.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2220876/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2220876/detailRP"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Bill 2220876 · Game prize promotions and prior submission",
+      "priority": true,
+      "origin": "Historical legal review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KR-BILL-2217224-2026-2026-03-04",
+      "market": "KR",
+      "instrument": "KR-BILL-2217224-2026",
+      "date": "2026-03-04",
+      "kind": "Legislation",
+      "stage": "Introduced · proposal only",
+      "title": "Bill 2217224 · Game-service closure and transfer of user data",
+      "summary": "Game-service closure and transfer of user data; no enactment verified.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2217224/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2217224/detailRP"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Bill 2217224 · Game-service closure and transfer of user data",
+      "priority": true,
+      "origin": "Historical legal review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KR-BILL-2217224-2026-2026-03-05",
+      "market": "KR",
+      "instrument": "KR-BILL-2217224-2026",
+      "date": "2026-03-05",
+      "kind": "Legislation",
+      "stage": "Referred to committee · proposal only",
+      "title": "Bill 2217224 · Game-service closure and transfer of user data",
+      "summary": "Official National Assembly bill status records referral; no enactment verified.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2217224/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2217224/detailRP"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Bill 2217224 · Game-service closure and transfer of user data",
+      "priority": true,
+      "origin": "Historical legal review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KR-BILL-2221001-2026-2026-09-01",
+      "market": "KR",
+      "instrument": "KR-BILL-2221001-2026",
+      "date": "2026-09-01",
+      "kind": "Legislation",
+      "stage": "Introduced · proposal only",
+      "title": "Bill 2221001 · Generative AI suicide-risk recognition and counselling referrals",
+      "summary": "Generative AI suicide-risk recognition and counselling referrals; no enactment verified.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221001/detailRP?yType=I",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221001/detailRP?yType=I",
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out?blockStartPage=66&pageIndex=72"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Bill 2221001 · Generative AI suicide-risk recognition and counselling referrals",
+      "priority": true,
+      "origin": "Historical legal review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KR-BILL-2221001-2026-2026-09-02",
+      "market": "KR",
+      "instrument": "KR-BILL-2221001-2026",
+      "date": "2026-09-02",
+      "kind": "Legislation",
+      "stage": "Referred to committee · proposal only",
+      "title": "Bill 2221001 · Generative AI suicide-risk recognition and counselling referrals",
+      "summary": "Official National Assembly bill status records referral; no enactment verified.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221001/detailRP?yType=I",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221001/detailRP?yType=I",
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out?blockStartPage=66&pageIndex=72"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Bill 2221001 · Generative AI suicide-risk recognition and counselling referrals",
+      "priority": true,
+      "origin": "Historical legal review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "ID-DPR-20260108-SUKAMTA-GAME",
+      "market": "ID",
+      "kind": "Statement",
+      "date": "2026-01-08",
+      "title": "Sukamta · enforce mandatory game classification",
+      "topic": "Game age classification and provider moderation",
+      "summary": "Urged game developers to comply with ITE Law Articles 16A and 40(2d), PP TUNAS Article 5 risk assessments and Regulation 2/2024 Article 5 classifications for ages 3, 7, 13, 15 and 18. Called for stronger government oversight and prevention of children’s exposure to harmful content.",
+      "url": "https://new-origin-emedia.dpr.go.id/news/2026/01/09/lindungi-anak-indonesia-dari-konten-kekerasan-pengembang-gim-daring-harus-patuhi-hukum-digital",
+      "citations": [
+        "https://new-origin-emedia.dpr.go.id/news/2026/01/09/lindungi-anak-indonesia-dari-konten-kekerasan-pengembang-gim-daring-harus-patuhi-hukum-digital",
+        "https://emedia.dpr.go.id/news/2026/01/09/lindungi-anak-indonesia-dari-konten-kekerasan-pengembang-gim-daring-harus-patuhi-hukum-digital"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "span": "Named interview 8 January; published 9 January",
+      "stance": "Supports enforcement and age classification",
+      "instrument": "ID-REVIEW-GAME-2-2024",
+      "office": "Deputy Chair, Commission I, DPR RI",
+      "party": "PKS",
+      "stage": "Public policy statement",
+      "role": "Legislator",
+      "speaker": "Sukamta",
+      "priority": true,
+      "origin": "Historical review · Direct full official DPR Parliamentaria named report; alternate official host confirms identical original canonical URL; not a full parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "proposition": "Game age classification and provider moderation",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "ID-DPR-20261009-CINDY-TUNAS",
+      "market": "ID",
+      "kind": "Statement",
+      "date": "2026-10-09",
+      "title": "Monica · strengthen high-risk platform design",
+      "topic": "Stranger contact, screen time and parental supervision",
+      "summary": "Welcomed Komdigi’s deactivation of children’s accounts under PP TUNAS. Called on high-risk providers to change product design, limit contact with strangers, manage screen time and provide stronger parental supervision tools. Argued that child protection cannot rest on parents alone and implementation requires periodic evaluation.",
+      "url": "https://new-origin-emedia.dpr.go.id/news/2026/10/09/apresiasi-komdigi-tertibkan-jutaan-akun-anak-dorong-platform-perkuat-perlindungan-digital",
+      "citations": [
+        "https://new-origin-emedia.dpr.go.id/news/2026/10/09/apresiasi-komdigi-tertibkan-jutaan-akun-anak-dorong-platform-perkuat-perlindungan-digital",
+        "https://emedia.dpr.go.id/news/2026/10/09/apresiasi-komdigi-tertibkan-jutaan-akun-anak-dorong-platform-perkuat-perlindungan-digital"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "span": "Written statement received and published 9 October",
+      "stance": "Supports compliance and stronger safety-by-design",
+      "instrument": "ID-PP-17-2025",
+      "office": "Commission I, DPR RI",
+      "party": "NasDem",
+      "stage": "Public policy statement",
+      "role": "Legislator",
+      "speaker": "Cindy Monica",
+      "priority": true,
+      "origin": "Historical review · Direct full official DPR Parliamentaria named report; alternate official host confirms identical original canonical URL; not a full parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "proposition": "Stranger contact, screen time and parental supervision",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "ID-DPR-20260328-LESTARI-TUNAS",
+      "market": "ID",
+      "kind": "Statement",
+      "date": "2026-03-28",
+      "title": "Moerdijat · PP TUNAS requires shared responsibility",
+      "topic": "Child digital safety and implementation",
+      "summary": "Supported PP TUNAS implementation and emphasised that regulation alone would not protect children. Urged digital literacy in families, parental guidance and coordination among schools and communities. Called for firm, consistent and accountable action by all stakeholders.",
+      "url": "https://new-origin-emedia.dpr.go.id/news/2026/03/31/pp-tunas-resmi-berlaku-lestari-moerdijat-ciptakan-ruang-digital-aman-untuk-anak",
+      "citations": [
+        "https://new-origin-emedia.dpr.go.id/news/2026/03/31/pp-tunas-resmi-berlaku-lestari-moerdijat-ciptakan-ruang-digital-aman-untuk-anak",
+        "https://emedia.dpr.go.id/news/2026/03/31/pp-tunas-resmi-berlaku-lestari-moerdijat-ciptakan-ruang-digital-aman-untuk-anak"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "span": "Written statement 28 March; published 31 March",
+      "stance": "Supports consistent implementation and literacy",
+      "instrument": "ID-PP-17-2025",
+      "office": "Commission X, DPR RI; Deputy Chair MPR RI",
+      "party": "NasDem",
+      "stage": "Public policy statement",
+      "role": "Legislator",
+      "speaker": "Lestari Moerdijat",
+      "priority": true,
+      "origin": "Historical review · Direct full official DPR Parliamentaria named report; alternate official host confirms identical original canonical URL; not a full parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "proposition": "Child digital safety and implementation",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "ID-DPR-20250812-LALU-ROBLOX",
+      "market": "ID",
+      "kind": "Statement",
+      "date": "2025-08-11",
+      "title": "Irfani · supports Roblox restrictions and digital literacy",
+      "topic": "Game user-generated content and child safety",
+      "summary": "Supported restricting Roblox for children, citing inadequate filtering of user-generated material and developmental risks. Called for a national digital-literacy curriculum covering manipulative algorithms, privacy, age-appropriate content, screen time and critical assessment, developed with educators, psychologists, digital communities and children themselves.",
+      "url": "https://new-origin-emedia.dpr.go.id/news/2025/08/12/dinilai-berbahaya-bagi-anak-anak-komisi-x-dukung-larangan-gim-roblox",
+      "citations": [
+        "https://new-origin-emedia.dpr.go.id/news/2025/08/12/dinilai-berbahaya-bagi-anak-anak-komisi-x-dukung-larangan-gim-roblox",
+        "https://emedia.dpr.go.id/news/2025/08/12/dinilai-berbahaya-bagi-anak-anak-komisi-x-dukung-larangan-gim-roblox",
+        "https://new-origin-emedia.dpr.go.id/news/2025/08/12/komisi-x-dorong-literasi-digital-masuk-kurikulum-sebagai-pendidikan-karakter-anak",
+        "https://emedia.dpr.go.id/news/2025/08/12/komisi-x-dorong-literasi-digital-masuk-kurikulum-sebagai-pendidikan-karakter-anak"
+      ],
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "span": "Written statement received August 11 with parallel report August 12; same subject",
+      "stance": "Supports restrictions and literacy",
+      "instrument": "ID-PP-17-2025",
+      "office": "Deputy Chair, Commission X, DPR RI",
+      "party": "PKB",
+      "stage": "Public policy statement",
+      "role": "Legislator",
+      "speaker": "Lalu Hadrian Irfani",
+      "priority": true,
+      "origin": "Historical review · Direct full official DPR Parliamentaria named report; alternate official host confirms identical original canonical URL; not a full parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "proposition": "Game user-generated content and child safety",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "ID-DPR-20251111-FIKRI-GAMES",
+      "market": "ID",
+      "kind": "Statement",
+      "date": "2025-11-11",
+      "title": "Faqih · welcomes potential game restrictions",
+      "topic": "Gaming harm, school oversight and digital literacy",
+      "summary": "Welcomed consideration of restrictions on violent online games but argued administrative oversight alone was insufficient. Called for coordinated action by schools, parents and government, greater digital literacy for teachers and students, and stronger internal school safeguarding and locally adapted curricula.",
+      "url": "https://new-origin-emedia.dpr.go.id/news/2025/11/12/sambut-baik-wacana-batasi-game-online-dorong-sistem-pengawasan-internal-sekolah",
+      "citations": [
+        "https://new-origin-emedia.dpr.go.id/news/2025/11/12/sambut-baik-wacana-batasi-game-online-dorong-sistem-pengawasan-internal-sekolah",
+        "https://emedia.dpr.go.id/news/2025/11/12/sambut-baik-wacana-batasi-game-online-dorong-sistem-pengawasan-internal-sekolah"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "span": "Written statement received 11 November; published 12 November",
+      "stance": "Supports restrictions plus school safeguards",
+      "instrument": "ID-PP-17-2025",
+      "office": "Commission X, DPR RI",
+      "party": "PKS",
+      "stage": "Public policy statement",
+      "role": "Legislator",
+      "speaker": "Abdul Fikri Faqih",
+      "priority": true,
+      "origin": "Historical review · Direct full official DPR Parliamentaria named report; alternate official host confirms identical original canonical URL; not a full parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "proposition": "Gaming harm, school oversight and digital literacy",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "ID-DPR-20260315-ATALIA-AI",
+      "market": "ID",
+      "kind": "Statement",
+      "date": "2026-03-15",
+      "title": "Praratya · supports child safeguards on generative AI and social media",
+      "topic": "Age-appropriate AI and social use in education",
+      "summary": "Supported seven ministers’ education guidance limiting instant generative AI for younger students, alongside Regulation 9/2026 implementing PP TUNAS. Called for developmentally appropriate technology use, teacher and parent guidance, and preservation of independent thinking and healthy development while students learn digital skills.",
+      "url": "https://new-origin-emedia.dpr.go.id/news/2026/03/31/pembatasan-penggunaan-ai-instan-dan-medsos-bagi-anak-di-bawah-umur-langkah-progresif-lindungi-generasi-muda",
+      "citations": [
+        "https://new-origin-emedia.dpr.go.id/news/2026/03/31/pembatasan-penggunaan-ai-instan-dan-medsos-bagi-anak-di-bawah-umur-langkah-progresif-lindungi-generasi-muda",
+        "https://emedia.dpr.go.id/news/2026/03/31/pembatasan-penggunaan-ai-instan-dan-medsos-bagi-anak-di-bawah-umur-langkah-progresif-lindungi-generasi-muda"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "span": "Written statement 15 March; published 31 March",
+      "stance": "Supports age-appropriate limits and guidance",
+      "instrument": "ID-PERMEN-9-2026",
+      "office": "Commission VIII, DPR RI",
+      "party": "",
+      "stage": "Public policy statement",
+      "role": "Legislator",
+      "speaker": "Atalia Praratya",
+      "priority": true,
+      "origin": "Historical review · Direct full official DPR Parliamentaria named report; alternate official host confirms identical original canonical URL; not a full parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "proposition": "Age-appropriate AI and social use in education",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "ID-DPR-20260126-RIZAL-AI",
+      "market": "ID",
+      "kind": "Statement",
+      "date": "2026-01-26",
+      "title": "Rizal · advocates measured AI regulation",
+      "topic": "Adaptive AI governance and content identification",
+      "summary": "Supported development of a national AI roadmap and proportionate, adaptable AI regulation, including clear identification of AI-generated content. Called for rules that facilitate beneficial innovation while addressing risks, rather than broadly suppressing technology. The remarks followed a working meeting with the digital minister.",
+      "url": "https://new-origin-emedia.dpr.go.id/news/2026/01/27/dorong-roadmap-ai-legislator-sebut-perlunya-pengaturan-terukur",
+      "citations": [
+        "https://new-origin-emedia.dpr.go.id/news/2026/01/27/dorong-roadmap-ai-legislator-sebut-perlunya-pengaturan-terukur",
+        "https://emedia.dpr.go.id/news/2026/01/27/dorong-roadmap-ai-legislator-sebut-perlunya-pengaturan-terukur"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "span": "Remarks alongside Commission I working meeting 26 January; published 27 January",
+      "stance": "Supports proportionate AI regulation",
+      "instrument": "",
+      "office": "Commission I, DPR RI",
+      "party": "PKB",
+      "stage": "Public policy statement",
+      "role": "Legislator",
+      "speaker": "Syamsu Rizal",
+      "priority": true,
+      "origin": "Historical review · Direct full official DPR Parliamentaria named report; alternate official host confirms identical original canonical URL; not a full parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "proposition": "Adaptive AI governance and content identification",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "ID-DPR-20260526-ABRAHAM-AI",
+      "market": "ID",
+      "kind": "Debate",
+      "date": "2026-05-26",
+      "title": "Sridjaja · calls for human review and AI risk assessment",
+      "topic": "Cybersecurity Bill AI product accountability",
+      "summary": "At a Commission I hearing with experts, questioned Article 35 of the Cybersecurity and Resilience Bill, including possible human review and assessments of AI products. Sought clear agency authority, limits on internet-traffic monitoring, graded administrative sanctions and criminal penalties only as a last resort.",
+      "url": "https://new-origin-emedia.dpr.go.id/news/2026/05/28/abraham-ketentuan-pidana-dalam-ruu-kks-harus-jadi-ultimum-remedium",
+      "citations": [
+        "https://new-origin-emedia.dpr.go.id/news/2026/05/28/abraham-ketentuan-pidana-dalam-ruu-kks-harus-jadi-ultimum-remedium",
+        "https://emedia.dpr.go.id/news/2026/05/28/abraham-ketentuan-pidana-dalam-ruu-kks-harus-jadi-ultimum-remedium"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "span": "Official report of Commission I RDPU 26 May; published 28 May",
+      "stance": "Supports AI assessments and proportionate enforcement",
+      "instrument": "",
+      "office": "Commission I, DPR RI",
+      "party": "Golkar",
+      "stage": "Committee hearing · named intervention",
+      "role": "Legislator",
+      "speaker": "Abraham Sridjaja",
+      "priority": true,
+      "origin": "Historical review · Direct full official DPR Parliamentaria named report; alternate official host confirms identical original canonical URL; not a full parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "proposition": "Cybersecurity Bill AI product accountability",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "ID-DPR-20261208-MELATI-CHILD",
+      "market": "ID",
+      "kind": "Debate",
+      "date": "2026-12-08",
+      "title": "Melati · submits Gerindra child-protection faction position",
+      "topic": "Statutory social age limits and AI-related child exploitation",
+      "summary": "Submitted Gerindra’s written faction position supporting the child-protection amendment as a DPR initiative. The faction called for stronger statutory grounding for minors’ social access restrictions, privacy, digital literacy and safeguards against AI-enabled exploitation and coercion, along with effective oversight, prevention, enforcement and recovery.",
+      "url": "https://new-origin-emedia.dpr.go.id/news/2026/12/09/tata-kelola-pengasuhan-hingga-ancaman-kejahatan-digital-jadi-perhatian-di-ruu-perlindungan-anak",
+      "citations": [
+        "https://new-origin-emedia.dpr.go.id/news/2026/12/09/tata-kelola-pengasuhan-hingga-ancaman-kejahatan-digital-jadi-perhatian-di-ruu-perlindungan-anak",
+        "https://emedia.dpr.go.id/news/2026/12/09/tata-kelola-pengasuhan-hingga-ancaman-kejahatan-digital-jadi-perhatian-di-ruu-perlindungan-anak"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "span": "Written faction view submitted in plenary 8 December; published 9 December",
+      "stance": "Represents faction support for amendment",
+      "instrument": "",
+      "office": "DPR RI",
+      "party": "Gerindra",
+      "stage": "Plenary · written faction submission",
+      "role": "Legislator",
+      "speaker": "Melati",
+      "priority": true,
+      "origin": "Historical review · Direct full official DPR Parliamentaria named report; alternate official host confirms identical original canonical URL; not a full parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "proposition": "Statutory social age limits and AI-related child exploitation",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "ID-DPR-20261208-SELLY-CHILD",
+      "market": "ID",
+      "kind": "Debate",
+      "date": "2026-12-08",
+      "title": "Gantina · submits PDI-P provider accountability position",
+      "topic": "Child platform safety, privacy and content duties",
+      "summary": "Submitted the PDI-P written faction view supporting further deliberation of the child-protection amendment. The faction advocated obligations on electronic-system operators for service safety, children’s personal data and prevention and response to harmful content, backed by oversight and sanctions, including stronger safeguards against AI-enabled exploitation.",
+      "url": "https://new-origin-emedia.dpr.go.id/news/2026/12/09/ruu-perlindungan-anak-perkuat-perlindungan-korban-dan-keamanan-ruang-digital",
+      "citations": [
+        "https://new-origin-emedia.dpr.go.id/news/2026/12/09/ruu-perlindungan-anak-perkuat-perlindungan-korban-dan-keamanan-ruang-digital",
+        "https://emedia.dpr.go.id/news/2026/12/09/ruu-perlindungan-anak-perkuat-perlindungan-korban-dan-keamanan-ruang-digital"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "span": "Written faction view submitted in plenary 8 December; published 9 December",
+      "stance": "Represents faction support for provider duties",
+      "instrument": "",
+      "office": "Legislation Body, DPR RI",
+      "party": "PDI-P",
+      "stage": "Plenary · written faction submission",
+      "role": "Legislator",
+      "speaker": "Selly Andriany Gantina",
+      "priority": true,
+      "origin": "Historical review · Direct full official DPR Parliamentaria named report; alternate official host confirms identical original canonical URL; not a full parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "proposition": "Child platform safety, privacy and content duties",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "ID-DPR-20260330-LESTARI-AI",
+      "market": "ID",
+      "kind": "Statement",
+      "date": "2026-03-30",
+      "title": "Moerdijat · AI education should strengthen critical thinking",
+      "topic": "AI literacy, teacher supervision and policy evaluation",
+      "summary": "Supported seven ministers’ AI education guidance but warned technology should strengthen, not replace, independent thinking. Called for digital and ethical literacy at all educational levels, teachers equipped to guide students, and periodic evaluation of implementation to prevent dependency and falling learning quality.",
+      "url": "https://new-origin-emedia.dpr.go.id/news/2026/03/31/kehadiran-ai-harus-mampu-memperkuat-proses-berpikir-kritis-peserta-didik",
+      "citations": [
+        "https://new-origin-emedia.dpr.go.id/news/2026/03/31/kehadiran-ai-harus-mampu-memperkuat-proses-berpikir-kritis-peserta-didik",
+        "https://emedia.dpr.go.id/news/2026/03/31/kehadiran-ai-harus-mampu-memperkuat-proses-berpikir-kritis-peserta-didik"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "span": "Written statement 30 March; published 31 March",
+      "stance": "Supports AI safeguards and guided use",
+      "instrument": "",
+      "office": "Commission X, DPR RI; Deputy Chair MPR RI",
+      "party": "NasDem",
+      "stage": "Public policy statement",
+      "role": "Legislator",
+      "speaker": "Lestari Moerdijat",
+      "priority": true,
+      "origin": "Historical review · Direct full official DPR Parliamentaria named report; alternate official host confirms identical original canonical URL; not a full parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "proposition": "AI literacy, teacher supervision and policy evaluation",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "ID-DPR-20261124-ONCE-AI",
+      "market": "ID",
+      "kind": "Statement",
+      "date": "2026-11-24",
+      "title": "Mekel · AI watermarking and platform copyright duties",
+      "topic": "AI content provenance and platform accountability",
+      "summary": "Following Copyright Bill working-group discussion, called for marking AI-generated creative works, protecting human creators and requiring digital platforms to identify copyright violations and AI content. Argued that existing copyright law needed updating to address AI-assisted creation and safeguard creators’ rights.",
+      "url": "https://new-origin-emedia.dpr.go.id/news/2026/11/26/ruu-hak-cipta-atur-tanda-ai-dan-sanksi-platform-digital",
+      "citations": [
+        "https://new-origin-emedia.dpr.go.id/news/2026/11/26/ruu-hak-cipta-atur-tanda-ai-dan-sanksi-platform-digital",
+        "https://emedia.dpr.go.id/news/2026/11/26/ruu-hak-cipta-atur-tanda-ai-dan-sanksi-platform-digital"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "span": "Post-working-group remarks 24 November; published 26 November",
+      "stance": "Supports AI labelling and platform accountability",
+      "instrument": "",
+      "office": "Copyright Bill Working Group, DPR RI",
+      "party": "",
+      "stage": "Post-committee policy statement",
+      "role": "Legislator",
+      "speaker": "Once Mekel",
+      "priority": true,
+      "origin": "Historical review · Direct full official DPR Parliamentaria named report; alternate official host confirms identical original canonical URL; not a full parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "proposition": "AI content provenance and platform accountability",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "PH-CR-20-20260727-DY-SOCIAL",
+      "market": "PH",
+      "kind": "Debate",
+      "date": "2026-07-27",
+      "title": "Dy · asks Congress to prioritise children’s social media safety",
+      "topic": "Social media age restriction and legislative prioritisation",
+      "summary": "In his opening-session address, called for prioritising House Bill 9965, a proposed Children’s Social Media Safety Act to restrict access for children under 13, and sought its inclusion in the Legislative Executive Development Advisory Council common agenda. Framed the proposal as complementary to earlier child safety legislation.",
+      "url": "https://docs.congress.hrep.online/legisdocs/congrec/20th/2nd/20CRS2RS-VOL1-20260728.pdf#page=2",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/congrec/20th/2nd/20CRS2RS-VOL1-20260728.pdf#page=2"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "span": "Congressional Record Vol. 1, R1, pages 1–2; file dated July 28 but actual sitting July 27",
+      "stance": "Supports priority passage and age restrictions",
+      "instrument": "",
+      "office": "Speaker, House of Representatives",
+      "party": "",
+      "stage": "Plenary · opening-session address",
+      "role": "Legislator",
+      "speaker": "Faustino Dy III",
+      "priority": true,
+      "origin": "Historical review · Direct official House verbatim Congressional Record, sitting date confirmed from body and page reference",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "proposition": "Social media age restriction and legislative prioritisation",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "ID-DPR-20261028-PUAN-TUNAS",
+      "market": "ID",
+      "kind": "Statement",
+      "date": "2026-10-28",
+      "title": "Maharani · calls for effective PP TUNAS implementation",
+      "topic": "Gaming and social cyberbullying, reporting and redress",
+      "summary": "Called for effective, firm implementation of PP TUNAS against cyberbullying across games and social media. Urged accessible help for affected children, reliable referral pathways for families, connected local and national services, and effective safeguards that let children benefit from digital technology safely.",
+      "url": "https://new-origin-emedia.dpr.go.id/news/2026/10/28/puan-minta-implementasi-pp-tunas-dimaksimalkan-demi-atasi-perundungan-siber-pada-anak",
+      "citations": [
+        "https://new-origin-emedia.dpr.go.id/news/2026/10/28/puan-minta-implementasi-pp-tunas-dimaksimalkan-demi-atasi-perundungan-siber-pada-anak",
+        "https://emedia.dpr.go.id/news/2026/10/28/puan-minta-implementasi-pp-tunas-dimaksimalkan-demi-atasi-perundungan-siber-pada-anak"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "span": "Written press statement 28 October",
+      "stance": "Supports enforcement and integrated child support",
+      "instrument": "ID-PP-17-2025",
+      "office": "Speaker, DPR RI",
+      "party": "PDI-P",
+      "stage": "Public policy statement",
+      "role": "Legislator",
+      "speaker": "Puan Maharani",
+      "priority": true,
+      "origin": "Historical review · Direct full official DPR Parliamentaria named report; alternate official host confirms identical original canonical URL; not a full parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "proposition": "Gaming and social cyberbullying, reporting and redress",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "ID-DPR-20250808-FIKRI-ROBLOX",
+      "market": "ID",
+      "kind": "Statement",
+      "date": "2025-08-08",
+      "title": "Faqih · advocates game restrictions and content-verification team",
+      "topic": "Game content classification and education safety",
+      "summary": "Welcomed proposed restrictions on Roblox use by students and suggested the education ministry establish a dedicated team to verify child-appropriate digital content. Emphasised technology ethics, teachers’ role as guides and restriction of platforms deemed harmful rather than a blanket rejection of technology.",
+      "url": "https://new-origin-emedia.dpr.go.id/news/2025/08/11/fikri-faqih-dukung-kebijakan-pembatasan-roblox-usulkan-verifikasi-konten-digital",
+      "citations": [
+        "https://new-origin-emedia.dpr.go.id/news/2025/08/11/fikri-faqih-dukung-kebijakan-pembatasan-roblox-usulkan-verifikasi-konten-digital",
+        "https://emedia.dpr.go.id/news/2025/08/11/fikri-faqih-dukung-kebijakan-pembatasan-roblox-usulkan-verifikasi-konten-digital"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "span": "Written statement received 8 August; reported 11 August",
+      "stance": "Supports game restrictions and specialist content review",
+      "instrument": "ID-REVIEW-GAME-2-2024",
+      "office": "Commission X, DPR RI",
+      "party": "PKS",
+      "stage": "Public policy statement",
+      "role": "Legislator",
+      "speaker": "Abdul Fikri Faqih",
+      "priority": true,
+      "origin": "Historical review · Direct full official DPR Parliamentaria named report; alternate official host confirms identical original canonical URL; not a full parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "proposition": "Game content classification and education safety",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "ID-DPR-20250807-PUAN-ROBLOX",
+      "market": "ID",
+      "kind": "Statement",
+      "date": "2025-08-07",
+      "title": "Maharani · calls for game restriction with national literacy reform",
+      "topic": "Roblox safety and whole-of-government literacy",
+      "summary": "Supported child protection underlying proposed Roblox restrictions but called for sustained digital literacy reform involving children, parents and educators. Urged the education and digital ministries, child-protection commission and technology industry to develop comprehensive national guidance; pledged parliamentary legislative and budgetary support.",
+      "url": "https://new-origin-emedia.dpr.go.id/news/2025/08/11/larangan-game-roblox-harus-diiringi-reformasi-literasi-digital-anak",
+      "citations": [
+        "https://new-origin-emedia.dpr.go.id/news/2025/08/11/larangan-game-roblox-harus-diiringi-reformasi-literasi-digital-anak",
+        "https://emedia.dpr.go.id/news/2025/08/11/larangan-game-roblox-harus-diiringi-reformasi-literasi-digital-anak"
+      ],
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "span": "Press statement 7 August; published 11 August",
+      "stance": "Supports targeted restrictions plus literacy reform",
+      "instrument": "ID-PP-17-2025",
+      "office": "Speaker, DPR RI",
+      "party": "PDI-P",
+      "stage": "Public policy statement",
+      "role": "Legislator",
+      "speaker": "Puan Maharani",
+      "priority": true,
+      "origin": "Historical review · Direct full official DPR Parliamentaria named report; alternate official host confirms identical original canonical URL; not a full parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "proposition": "Roblox safety and whole-of-government literacy",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "ID-DPR-20250808-HETIFAH-MONETISATION",
+      "market": "ID",
+      "kind": "Statement",
+      "date": "2025-08-08",
+      "title": "Sjaifudian · warns against uncontrolled in-game purchases",
+      "topic": "Game monetisation, moderation and proportionate blocking",
+      "summary": "Warned that Roblox combines creativity and educational benefits with harmful content, unsafe interactions and uncontrolled paid-item purchases. Urged stronger oversight, age verification, feature restrictions and parental education before blocking, which should be a last resort for noncompliance or inability to protect children. Called for proactive game filtering.",
+      "url": "https://new-origin-emedia.dpr.go.id/news/2025/08/11/perlindungan-anak-di-dunia-digital-harus-sejalan-dengan-literasi-dan-kreativitas",
+      "citations": [
+        "https://new-origin-emedia.dpr.go.id/news/2025/08/11/perlindungan-anak-di-dunia-digital-harus-sejalan-dengan-literasi-dan-kreativitas",
+        "https://emedia.dpr.go.id/news/2025/08/11/perlindungan-anak-di-dunia-digital-harus-sejalan-dengan-literasi-dan-kreativitas"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "span": "Written statement 8 August; published 11 August",
+      "stance": "Supports targeted safeguards; blocking as last resort",
+      "instrument": "",
+      "office": "Chair, Commission X, DPR RI",
+      "party": "Golkar",
+      "stage": "Public policy statement",
+      "role": "Legislator",
+      "speaker": "Hetifah Sjaifudian",
+      "priority": true,
+      "origin": "Historical review · Direct full official DPR Parliamentaria named report; alternate official host confirms identical original canonical URL; not a full parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "proposition": "Game monetisation, moderation and proportionate blocking",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "ID-DPR-20251208-ANDINA-TUNAS",
+      "market": "ID",
+      "kind": "Debate",
+      "date": "2025-12-08",
+      "title": "Narang · challenges self-declared platform age safeguards",
+      "topic": "Age controls, provider sanctions and child privacy",
+      "summary": "At a working meeting with the digital minister, questioned whether PP TUNAS’s self-declared safeguards should shift to stronger platform-enforced protections. Urged consideration of international age restrictions, clear sanctions for noncompliant providers and wider privacy and digital-literacy education. A direct ministerial reply was not in the report.",
+      "url": "https://new-origin-emedia.dpr.go.id/news/2025/12/09/butuh-regulasi-ketat-dan-literasi-digital-masif-untuk-lindungi-anak-di-ruang-siber",
+      "citations": [
+        "https://new-origin-emedia.dpr.go.id/news/2025/12/09/butuh-regulasi-ketat-dan-literasi-digital-masif-untuk-lindungi-anak-di-ruang-siber",
+        "https://emedia.dpr.go.id/news/2025/12/09/butuh-regulasi-ketat-dan-literasi-digital-masif-untuk-lindungi-anak-di-ruang-siber"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "span": "Commission I working meeting with Minister Komdigi, 8 December; published 9 December",
+      "stance": "Supports stronger platform-enforced age controls and sanctions",
+      "instrument": "ID-PP-17-2025",
+      "office": "Commission I, DPR RI",
+      "party": "NasDem",
+      "stage": "Committee working meeting · named intervention",
+      "role": "Legislator",
+      "speaker": "Andina Thresia Narang",
+      "priority": true,
+      "origin": "Historical review · Direct full official DPR Parliamentaria named report; alternate official host confirms identical original canonical URL; not a full parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "proposition": "Age controls, provider sanctions and child privacy",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "KR-BILL-2211564-2025-SPONSOR",
+      "market": "KR",
+      "instrument": "KR-BILL-2211564-2025",
+      "date": "2025-07-18",
+      "kind": "Statement",
+      "stage": "Bill sponsor position",
+      "title": "All-ages game registration and safeguards",
+      "summary": "Proposed exempting all-ages games from personal identity authentication and guardian consent when minors register. Also proposed government assistance for self-regulatory youth excessive-play prevention organisations. Committee considered the bill on 21 August and referred it to subcommittee. No enactment or government reply verified.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2211564/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2211564/detailRP"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "All-ages game registration and safeguards",
+      "priority": true,
+      "origin": "Historical review · primary source · Official National Assembly bill proposal explanation (indexed body)",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "강대식",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Supports targeted exemptions",
+      "proposition": "All-ages game registration and safeguards",
+      "target": "",
+      "group": "KR-BILL-2211564-2025-SPONSOR",
+      "span": "Official National Assembly bill proposal explanation (indexed body)"
+    },
+    {
+      "id": "KR-BILL-2220876-2026-SPONSOR",
+      "market": "KR",
+      "instrument": "KR-BILL-2220876-2026",
+      "date": "2026-08-28",
+      "kind": "Statement",
+      "stage": "Bill sponsor position",
+      "title": "Game promotions and prize safeguards",
+      "summary": "Proposed allowing game businesses, except general game-provision businesses, to offer specified promotional prizes subject to prior submission requirements aimed at preventing gambling. The draft also provides corrective orders for noncompliance. This is a proposed conditional exception, not a general authorisation of gambling or prize promotions.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2220876/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2220876/detailRP"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game promotions and prize safeguards",
+      "priority": true,
+      "origin": "Historical review · primary source · Official National Assembly bill proposal explanation (indexed body)",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "김재원",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Supports conditional prizes",
+      "proposition": "Game promotions and prize safeguards",
+      "target": "",
+      "group": "KR-BILL-2220876-2026-SPONSOR",
+      "span": "Official National Assembly bill proposal explanation (indexed body)"
+    },
+    {
+      "id": "KR-BILL-2217224-2026-SPONSOR",
+      "market": "KR",
+      "instrument": "KR-BILL-2217224-2026",
+      "date": "2026-03-04",
+      "kind": "Statement",
+      "stage": "Bill sponsor position",
+      "title": "Game-service continuity and player data",
+      "summary": "Proposed protecting game user information when services cease or developer-distributor agreements end, including players’ accumulated game records. The amendment would enable information transfer through cooperation between companies subject to users’ consent, addressing the harm associated with interrupted services.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2217224/detailRP",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2217224/detailRP"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game-service continuity and player data",
+      "priority": true,
+      "origin": "Historical review · primary source · Official National Assembly bill proposal explanation (indexed body)",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "김성원",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Supports player protection",
+      "proposition": "Game-service continuity and player data",
+      "target": "",
+      "group": "KR-BILL-2217224-2026-SPONSOR",
+      "span": "Official National Assembly bill proposal explanation (indexed body)"
+    },
+    {
+      "id": "KR-BILL-2221001-2026-SPONSOR",
+      "market": "KR",
+      "instrument": "KR-BILL-2221001-2026",
+      "date": "2026-09-01",
+      "kind": "Statement",
+      "stage": "Bill sponsor position",
+      "title": "AI suicide prevention and support referral",
+      "summary": "Proposed requiring generative AI service providers to implement a system promptly identifying suicide-related content entered by users and directing them to counselling and support services. The initiative addresses AI-related suicide prevention and is not limited to companion products. No enactment verified.",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221001/detailRP?yType=I",
+      "citations": [
+        "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2221001/detailRP?yType=I"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI suicide prevention and support referral",
+      "priority": true,
+      "origin": "Historical review · primary source · Official National Assembly bill proposal explanation (indexed body)",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "안상훈",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Supports safety intervention",
+      "proposition": "AI suicide prevention and support referral",
+      "target": "",
+      "group": "KR-BILL-2221001-2026-SPONSOR",
+      "span": "Official National Assembly bill proposal explanation (indexed body)"
+    },
+    {
+      "id": "KR-MOGEF-AICHAT-20261015-YOON",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-10-15",
+      "kind": "Statement",
+      "stage": "Official ministry statement",
+      "title": "AI character chatbot youth safeguards",
+      "summary": "Urged providers to improve youth safeguards proactively and sustain ongoing management. The ministry requested voluntary adult-verification restrictions on unsuitable characters and prevention of seriously harmful generated replies regardless of user age. These are ministry improvement requests, not a new binding AI-companion regime.",
+      "url": "https://www.mogef.go.kr/nw/rpd/nw_rpd_s001d.do?bbtSn=711473&mid=news405",
+      "citations": [
+        "https://www.mogef.go.kr/nw/rpd/nw_rpd_s001d.do?bbtSn=711473&mid=news405"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI character chatbot youth safeguards",
+      "priority": true,
+      "origin": "Historical review · primary source · Official ministry release",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "윤세진",
+      "role": "Government official",
+      "office": "Ministry of Gender Equality and Family · youth policy director",
+      "stance": "Supports proactive safeguards",
+      "proposition": "AI character chatbot youth safeguards",
+      "target": "",
+      "group": "KR-MOGEF-AICHAT-20261015-YOON",
+      "span": "Official ministry release"
+    },
+    {
+      "id": "KR-MOGEF-AICHAT-20261015-LEE",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-10-15",
+      "kind": "Statement",
+      "stage": "Official ministry statement",
+      "title": "AI chatbot safeguards beyond character labels",
+      "summary": "Stressed that youth protection should address the content actually generated during conversations rather than merely character profiles and settings. The ministry’s programme checks chatbot outputs and requests voluntary provider improvements; this statement does not establish a binding statutory duty.",
+      "url": "https://www.mogef.go.kr/nw/rpd/nw_rpd_s001d.do?bbtSn=711473&mid=news405",
+      "citations": [
+        "https://www.mogef.go.kr/nw/rpd/nw_rpd_s001d.do?bbtSn=711473&mid=news405"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI chatbot safeguards beyond character labels",
+      "priority": true,
+      "origin": "Historical review · primary source · Official ministry release",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "이창호",
+      "role": "Government official",
+      "office": "Youth media environment protection centre · director",
+      "stance": "Supports output-based protection",
+      "proposition": "AI chatbot safeguards beyond character labels",
+      "target": "",
+      "group": "KR-MOGEF-AICHAT-20261015-LEE",
+      "span": "Official ministry release"
+    },
+    {
+      "id": "KR-KMCC-GROK-20260114-KIM",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-01-14",
+      "kind": "Statement",
+      "stage": "Official regulator statement",
+      "title": "Grok youth protection and illegal sexual content",
+      "summary": "Called for proportionate regulatory responses to AI services disseminating illegal sexual content and stronger youth protection. The commission requested X/Grok’s youth protection plans and measures limiting minor access. Distinguish regulator requests and prospective action from a final sanction or newly enacted companion law.",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148957968",
+      "citations": [
+        "https://www.korea.kr/news/policyNewsView.do?newsId=148957968"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Grok youth protection and illegal sexual content",
+      "priority": true,
+      "origin": "Historical review · primary source · Government official news",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "김종철",
+      "role": "Regulator",
+      "office": "Korea Media and Communications Commission · chair",
+      "stance": "Supports stronger safeguards",
+      "proposition": "Grok youth protection and illegal sexual content",
+      "target": "",
+      "group": "KR-KMCC-GROK-20260114-KIM",
+      "span": "Government official news"
+    },
+    {
+      "id": "KR-KMCC-YOUTH-20260716-CHOI",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-07-16",
+      "kind": "Statement",
+      "stage": "Official policy briefing transcript",
+      "title": "Age checks and addictive design",
+      "summary": "Explained the commission’s legislative policy toward stronger identity and age checks, parental supervision functions, and restrictions on addictive design including infinite scrolling and autoplay without guardian consent. Described preparations to pursue legislative sponsorship; the proposals are not current enacted requirements.",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=156771074",
+      "citations": [
+        "https://www.korea.kr/news/policyNewsView.do?newsId=156771074"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age checks and addictive design",
+      "priority": true,
+      "origin": "Historical review · primary source · Official government briefing transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "최선경",
+      "role": "Regulator",
+      "office": "Korea Media and Communications Commission · user policy division head",
+      "stance": "Supports stricter youth defaults",
+      "proposition": "Age checks and addictive design",
+      "target": "",
+      "group": "KR-KMCC-YOUTH-20260716-CHOI",
+      "span": "Official government briefing transcript"
+    },
+    {
+      "id": "KR-KMCC-YOUTH-20261222-KIM",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-12-22",
+      "kind": "Statement",
+      "stage": "Official regulator policy forum",
+      "title": "Youth social media regulatory options",
+      "summary": "Discussed age verification, account enrolment and engagement restrictions while weighing youth participation benefits and protection. The forum examined domestic and overseas approaches; no final choice of access restriction or new enacted rule was announced.",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794978",
+      "citations": [
+        "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794978",
+        "https://www.kmcc.go.kr/download.do?fileSeq=73057"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Youth social media regulatory options",
+      "priority": true,
+      "origin": "Historical review · primary source · Official regulator press release",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "김종철",
+      "role": "Regulator",
+      "office": "Korea Media and Communications Commission · chair",
+      "stance": "Supports considering youth controls",
+      "proposition": "Youth social media regulatory options",
+      "target": "",
+      "group": "KR-KMCC-YOUTH-20261222-KIM",
+      "span": "Official regulator press release"
+    },
+    {
+      "id": "VN-NA-CYBER-20251031-DAN",
+      "market": "VN",
+      "instrument": "VN-CYBER-116-2025",
+      "date": "2025-10-31",
+      "kind": "Statement",
+      "stage": "Parliamentary group debate",
+      "title": "Child addictive design and commercial exploitation",
+      "summary": "Proposed explicit prohibitions on addictive design, behavioural manipulation and collecting children’s data for commercial advertising or inappropriate consumption. Cited online games, educational applications and social media as environments warranting protections. This is an amendment suggestion during deliberations, not necessarily final law. No individual government reply located.",
+      "url": "https://quochoi.vn/tintuc/Pages/tin-doan-dai-bieu-quoc-hoi.aspx?ItemID=96536",
+      "citations": [
+        "https://quochoi.vn/tintuc/Pages/tin-doan-dai-bieu-quoc-hoi.aspx?ItemID=96536",
+        "https://daihoidang.baoquangninh.vn/thiet-lap-khong-gian-mang-an-toan-lanh-manh-trong-ky-nguyen-so-3384516.html"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child addictive design and commercial exploitation",
+      "priority": true,
+      "origin": "Historical review · primary source · Official National Assembly group debate report",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Nguyễn Hữu Đàn",
+      "role": "Legislator",
+      "office": "National Assembly · Quảng Trị",
+      "stance": "Supports stricter child design controls",
+      "proposition": "Child addictive design and commercial exploitation",
+      "target": "",
+      "group": "VN-NA-CYBER-20251031-DAN",
+      "span": "Official National Assembly group debate report"
+    },
+    {
+      "id": "VN-NA-CYBER-20251031-NGOC",
+      "market": "VN",
+      "instrument": "VN-CYBER-116-2025",
+      "date": "2025-10-31",
+      "kind": "Statement",
+      "stage": "Parliamentary group debate",
+      "title": "Deepfake misuse and identity impersonation",
+      "summary": "Proposed addressing AI and deepfake misuse in the draft cybersecurity law, including identity impersonation, dissemination of false information and fraudulent activities. Supported clearer prohibited conduct to address technological threats. No individually linked government answer was located.",
+      "url": "https://quochoi.vn/tintuc/Pages/tin-doan-dai-bieu-quoc-hoi.aspx?ItemID=96536",
+      "citations": [
+        "https://quochoi.vn/tintuc/Pages/tin-doan-dai-bieu-quoc-hoi.aspx?ItemID=96536"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Deepfake misuse and identity impersonation",
+      "priority": true,
+      "origin": "Historical review · primary source · Official National Assembly group debate report",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Nguyễn Thị Thúy Ngọc",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Supports AI misuse prohibitions",
+      "proposition": "Deepfake misuse and identity impersonation",
+      "target": "",
+      "group": "VN-NA-CYBER-20251031-NGOC",
+      "span": "Official National Assembly group debate report"
+    },
+    {
+      "id": "VN-NA-CYBER-20251031-THUY",
+      "market": "VN",
+      "instrument": "VN-CYBER-116-2025",
+      "date": "2025-10-31",
+      "kind": "Statement",
+      "stage": "Parliamentary group debate",
+      "title": "Vulnerable users and platform warnings",
+      "summary": "Proposed clearer responsibilities for state agencies, organisations, businesses and individuals protecting vulnerable groups online. Called for platforms to recognise relevant risks, issue warnings and provide timely assistance to those users. No individual government response was located.",
+      "url": "https://quochoi.vn/hoatdongdbqh/Pages/home.aspx?ItemID=96522",
+      "citations": [
+        "https://quochoi.vn/hoatdongdbqh/Pages/home.aspx?ItemID=96522"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Vulnerable users and platform warnings",
+      "priority": true,
+      "origin": "Historical review · primary source · Official National Assembly group debate report",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Ma Thị Thúy",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Supports platform responsibility",
+      "proposition": "Vulnerable users and platform warnings",
+      "target": "",
+      "group": "VN-NA-CYBER-20251031-THUY",
+      "span": "Official National Assembly group debate report"
+    },
+    {
+      "id": "VN-NA-CYBER-20251107-PHUONG",
+      "market": "VN",
+      "instrument": "VN-CYBER-116-2025",
+      "date": "2025-11-07",
+      "kind": "Statement",
+      "stage": "Parliamentary plenary debate",
+      "title": "Risk-tiered platform safety obligations",
+      "summary": "Proposed risk- and size-based duties: large higher-risk social platforms should filter and block harmful content and report promptly; medium-risk services face lighter requirements; small educational/community providers need minimal duties and longer transition. Also proposed data minimisation, clear harmful-content definitions, rapid appeals and transparency.",
+      "url": "https://daibieunhandan.vn/du-thao-luat-an-ninh-mang-thiet-lap-khong-gian-mang-lanh-manh-an-toan-hon-10394880.html",
+      "citations": [
+        "https://daibieunhandan.vn/du-thao-luat-an-ninh-mang-thiet-lap-khong-gian-mang-lanh-manh-an-toan-hon-10394880.html"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Risk-tiered platform safety obligations",
+      "priority": true,
+      "origin": "Historical review · primary source · National Assembly Office newspaper · plenary debate",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Hà Ánh Phượng",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Supports risk-tiering",
+      "proposition": "Risk-tiered platform safety obligations",
+      "target": "",
+      "group": "VN-NA-CYBER-20251107-PHUONG",
+      "span": "National Assembly Office newspaper · plenary debate"
+    },
+    {
+      "id": "VN-NA-CYBER-20251107-LAM",
+      "market": "VN",
+      "instrument": "VN-CYBER-116-2025",
+      "date": "2025-11-07",
+      "kind": "Statement",
+      "stage": "Parliamentary plenary debate",
+      "title": "Deepfakes and vulnerable user protections",
+      "summary": "Proposed banning AI-driven impersonation and deepfake fraud. Together with Lê Thị Ngọc Linh, advocated wider vulnerable-group protections and platform warning, detection and response mechanisms. The joint recommendations are attributed collectively; no individual government reply verified.",
+      "url": "https://daibieunhandan.vn/du-thao-luat-an-ninh-mang-thiet-lap-khong-gian-mang-lanh-manh-an-toan-hon-10394880.html",
+      "citations": [
+        "https://daibieunhandan.vn/du-thao-luat-an-ninh-mang-thiet-lap-khong-gian-mang-lanh-manh-an-toan-hon-10394880.html"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Deepfakes and vulnerable user protections",
+      "priority": true,
+      "origin": "Historical review · primary source · National Assembly Office newspaper · plenary debate",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Lê Thị Thanh Lam",
+      "role": "Legislator",
+      "office": "National Assembly · Cần Thơ",
+      "stance": "Supports AI and vulnerable-group safeguards",
+      "proposition": "Deepfakes and vulnerable user protections",
+      "target": "",
+      "group": "VN-NA-CYBER-20251107-LAM",
+      "span": "National Assembly Office newspaper · plenary debate"
+    },
+    {
+      "id": "VN-NA-CYBER-20251107-LINH",
+      "market": "VN",
+      "instrument": "VN-CYBER-116-2025",
+      "date": "2025-11-07",
+      "kind": "Statement",
+      "stage": "Parliamentary plenary debate",
+      "title": "Vulnerable user safeguards",
+      "summary": "Jointly with Lê Thị Thanh Lam called for widening protections for vulnerable users and strengthening platform responsibilities for warnings, detection and response. The report attributes these requests jointly; no individually linked government answer located.",
+      "url": "https://daibieunhandan.vn/du-thao-luat-an-ninh-mang-thiet-lap-khong-gian-mang-lanh-manh-an-toan-hon-10394880.html",
+      "citations": [
+        "https://daibieunhandan.vn/du-thao-luat-an-ninh-mang-thiet-lap-khong-gian-mang-lanh-manh-an-toan-hon-10394880.html"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Vulnerable user safeguards",
+      "priority": true,
+      "origin": "Historical review · primary source · National Assembly Office newspaper · plenary debate",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Lê Thị Ngọc Linh",
+      "role": "Legislator",
+      "office": "National Assembly · Cà Mau",
+      "stance": "Supports broader vulnerable-group protection",
+      "proposition": "Vulnerable user safeguards",
+      "target": "",
+      "group": "VN-NA-CYBER-20251107-LINH",
+      "span": "National Assembly Office newspaper · plenary debate"
+    },
+    {
+      "id": "VN-NA-CYBER-20251210-MINISTER",
+      "market": "VN",
+      "instrument": "VN-CYBER-116-2025",
+      "date": "2025-12-10",
+      "kind": "Response",
+      "stage": "Collective government explanation before adoption",
+      "title": "Cybersecurity law final explanation",
+      "summary": "Reported on the government’s response to legislative deliberations, including 85 oral and five written contributions. Explained consolidation of pre-existing cybersecurity and information-security laws and inclusion of vulnerable-group protections. This collective explanation does not establish acceptance of a particular legislator’s proposed risk tiers or addictive-design ban.",
+      "url": "https://baochinhphu.vn/quoc-hoi-thong-qua-luat-an-ninh-mang-sua-doi-tang-cuong-bao-ve-khong-gian-mang-va-nhom-yeu-the-102251210125412744.htm",
+      "citations": [
+        "https://baochinhphu.vn/quoc-hoi-thong-qua-luat-an-ninh-mang-sua-doi-tang-cuong-bao-ve-khong-gian-mang-va-nhom-yeu-the-102251210125412744.htm"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Cybersecurity law final explanation",
+      "priority": true,
+      "origin": "Historical review · primary source · Official government report · collective legislative response",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Lương Tam Quang",
+      "role": "Government minister",
+      "office": "Minister of Public Security",
+      "stance": "Explains final government approach",
+      "proposition": "Cybersecurity law final explanation",
+      "target": "",
+      "group": "VN-NA-CYBER-20251210-MINISTER",
+      "span": "Official government report · collective legislative response"
+    },
+    {
+      "id": "VN-NA-EID-20261104-ANH",
+      "market": "VN",
+      "instrument": "VN-EID-43-2026",
+      "date": "2026-11-04",
+      "kind": "Statement",
+      "stage": "Parliamentary plenary debate",
+      "title": "Identity tracing and oversight",
+      "summary": "Supported the bill but distinguished identity tracing from authentication: tracing reveals broader history and connections. Requested explicit rules identifying who can request, approve and conduct tracing to ensure lawful scope. Also proposed clearer divisions of authority to avoid duplicate traceability infrastructure.",
+      "url": "https://baochinhphu.vn/dinh-danh-dien-tu-phai-gan-voi-bao-ve-quyen-rieng-tu-102261104123727184.htm",
+      "citations": [
+        "https://baochinhphu.vn/dinh-danh-dien-tu-phai-gan-voi-bao-ve-quyen-rieng-tu-102261104123727184.htm"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Identity tracing and oversight",
+      "priority": true,
+      "origin": "Historical review · primary source · Official government report · plenary debate",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Phạm Thế Anh",
+      "role": "Legislator",
+      "office": "National Assembly · Thanh Hóa",
+      "stance": "Supports safeguards and defined powers",
+      "proposition": "Identity tracing and oversight",
+      "target": "",
+      "group": "VN-NA-EID-20261104",
+      "span": "Official government report · plenary debate"
+    },
+    {
+      "id": "VN-NA-EID-20261104-DIEM",
+      "market": "VN",
+      "instrument": "VN-EID-43-2026",
+      "date": "2026-11-04",
+      "kind": "Statement",
+      "stage": "Parliamentary plenary debate",
+      "title": "Deepfake authentication fraud and audit logs",
+      "summary": "Proposed prohibiting misuse of authentication factors and tools that falsify biometrics. Advocated emergency suspension of compromised identities, complete technical authentication logs, timely synchronisation and digital signatures/timestamps for evidence integrity. These are draft amendments, not all confirmed final duties.",
+      "url": "https://baochinhphu.vn/dinh-danh-dien-tu-phai-gan-voi-bao-ve-quyen-rieng-tu-102261104123727184.htm",
+      "citations": [
+        "https://baochinhphu.vn/dinh-danh-dien-tu-phai-gan-voi-bao-ve-quyen-rieng-tu-102261104123727184.htm"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Deepfake authentication fraud and audit logs",
+      "priority": true,
+      "origin": "Historical review · primary source · Official government report · plenary debate",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Triệu Thị Ngọc Diễm",
+      "role": "Legislator",
+      "office": "National Assembly · Cần Thơ",
+      "stance": "Supports anti-fraud and audit safeguards",
+      "proposition": "Deepfake authentication fraud and audit logs",
+      "target": "",
+      "group": "VN-NA-EID-20261104",
+      "span": "Official government report · plenary debate"
+    },
+    {
+      "id": "VN-NA-EID-20261104-MINISTER",
+      "market": "VN",
+      "instrument": "VN-EID-43-2026",
+      "date": "2026-11-04",
+      "kind": "Response",
+      "stage": "Collective government explanation",
+      "title": "Identity authentication and privacy",
+      "summary": "Explained reuse of existing reliable data, consent, data minimisation and restricted sharing of authentication results. Draft Article 23(5) linked accounts to national identity for specified transactions, explicitly including online games. Government would develop detailed implementation rules. Collective plenary response; no individual tracing or log proposal directly answered.",
+      "url": "https://baochinhphu.vn/dinh-danh-dien-tu-phai-gan-voi-bao-ve-quyen-rieng-tu-102261104123727184.htm",
+      "citations": [
+        "https://baochinhphu.vn/dinh-danh-dien-tu-phai-gan-voi-bao-ve-quyen-rieng-tu-102261104123727184.htm"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Identity authentication and privacy",
+      "priority": true,
+      "origin": "Historical review · primary source · Official government report · collective plenary response",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Lương Tam Quang",
+      "role": "Government minister",
+      "office": "Minister of Public Security",
+      "stance": "Supports identity linkage with safeguards",
+      "proposition": "Identity authentication and privacy",
+      "target": "",
+      "group": "VN-NA-EID-20261104",
+      "span": "Official government report · collective plenary response"
+    },
+    {
+      "id": "VN-NA-CULTURE-20251029-THANH",
+      "market": "VN",
+      "instrument": "",
+      "date": "2025-10-29",
+      "kind": "Statement",
+      "stage": "Parliamentary plenary debate",
+      "title": "Cultural industries and game investment",
+      "summary": "Identified electronic games among expanding cultural industries, but noted limited infrastructure, investment incentives and intellectual-property protection. Proposed recognising cultural industries as a key economic sector, incorporating growth targets into economic planning, investing in creative infrastructure and skills, and encouraging provincial creative-industry strategies.",
+      "url": "https://daibieunhandan.vn/on-dinh-kinh-te-vi-mo-tao-nen-tang-vung-chac-de-dat-tang-truong-2-con-so-10393512.html",
+      "citations": [
+        "https://daibieunhandan.vn/on-dinh-kinh-te-vi-mo-tao-nen-tang-vung-chac-de-dat-tang-truong-2-con-so-10393512.html"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Cultural industries and game investment",
+      "priority": true,
+      "origin": "Historical review · primary source · National Assembly Office newspaper · plenary debate",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Trần Thị Hồng Thanh",
+      "role": "Legislator",
+      "office": "National Assembly · Ninh Bình",
+      "stance": "Supports creative industry development",
+      "proposition": "Cultural industries and game investment",
+      "target": "",
+      "group": "VN-NA-CULTURE-20251029",
+      "span": "National Assembly Office newspaper · plenary debate"
+    },
+    {
+      "id": "VN-NA-CULTURE-20251029-HUNG",
+      "market": "VN",
+      "instrument": "",
+      "date": "2025-10-29",
+      "kind": "Response",
+      "stage": "Collective government explanation",
+      "title": "Cultural industries strategy and legislation",
+      "summary": "Responded to legislators’ cultural-industry concerns: ministry submitted a revised strategy to the Prime Minister retaining 12 industries but prioritising selected comparative advantages. Government would propose a cultural-industry law. Gaming-specific funding or prioritisation was not promised.",
+      "url": "https://daibieunhandan.vn/on-dinh-kinh-te-vi-mo-tao-nen-tang-vung-chac-de-dat-tang-truong-2-con-so-10393512.html",
+      "citations": [
+        "https://daibieunhandan.vn/on-dinh-kinh-te-vi-mo-tao-nen-tang-vung-chac-de-dat-tang-truong-2-con-so-10393512.html"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Cultural industries strategy and legislation",
+      "priority": true,
+      "origin": "Historical review · primary source · National Assembly Office newspaper · contemporaneous ministerial answer",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Nguyễn Văn Hùng",
+      "role": "Government minister",
+      "office": "Minister of Culture, Sports and Tourism",
+      "stance": "Supports cultural industry strategy",
+      "proposition": "Cultural industries strategy and legislation",
+      "target": "",
+      "group": "VN-NA-CULTURE-20251029",
+      "span": "National Assembly Office newspaper · contemporaneous ministerial answer"
+    },
+    {
+      "id": "VN-NA-CHILD-20261109-MINISTER",
+      "market": "VN",
+      "instrument": "VN-54-2026-QH16",
+      "date": "2026-11-09",
+      "kind": "Response",
+      "stage": "Collective government explanation",
+      "title": "Child online protection and law consistency",
+      "summary": "Explained that the Children’s Law amendments were drafted consistently with existing Cybersecurity Law Article 16 on preventing child abuse online. Also referenced the UN cybercrime convention. This is the collective response to the debate, not an answer accepting or rejecting the separate proposed smartphone age restriction.",
+      "url": "https://baochinhphu.vn/bo-truong-bo-y-te-minh-bach-gia-thuoc-thiet-bi-y-te-tranh-tang-gia-day-gia-102261109184402063.htm",
+      "citations": [
+        "https://baochinhphu.vn/bo-truong-bo-y-te-minh-bach-gia-thuoc-thiet-bi-y-te-tranh-tang-gia-day-gia-102261109184402063.htm"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child online protection and law consistency",
+      "priority": true,
+      "origin": "Historical review · primary source · Official government report · collective plenary response",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Đào Hồng Lan",
+      "role": "Government minister",
+      "office": "Minister of Health",
+      "stance": "Supports consistency with existing safeguards",
+      "proposition": "Child online protection and law consistency",
+      "target": "",
+      "group": "VN-NA-CHILD-20261109",
+      "span": "Official government report · collective plenary response"
+    },
+    {
+      "id": "TH-HOUSE-ORAL-20251002-JUTI-Q",
+      "market": "TH",
+      "date": "2025-10-02",
+      "kind": "Question",
+      "title": "Juti Krairiksh · youth online gambling and prevention",
+      "summary": "MP Juti Krairiksh described online gambling as a growing crisis affecting young people and families. Asked the prime minister for prevention, enforcement and budget plans. Proposed a reporting hotline, youth councils and volunteer networks, stronger child-development funding and continuous enforcement rather than periodic campaigns.",
+      "url": "https://www.tpchannel.org/news/31379",
+      "citations": [
+        "https://www.tpchannel.org/news/31379"
+      ],
+      "speaker": "จุติ ไกรฤกษ์",
+      "role": "Legislator",
+      "office": "House of Representatives · United Thai Nation party",
+      "stance": "Calls for sustained prevention and enforcement",
+      "topic": "Youth online gambling harms",
+      "sectors": [
+        "General / other"
+      ],
+      "target": "",
+      "group": "TH-HOUSE-ORAL-20251002-JUTI",
+      "stage": "Oral question · actual response reported",
+      "origin": "Official National Assembly parliamentary broadcaster report of actual House oral question and reply · not verbatim Hansard",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "priority": true,
+      "instrument": "",
+      "proposition": "Youth online gambling harms",
+      "span": "October 2 oral question, TPChannel report lines 19–21"
+    },
+    {
+      "id": "TH-HOUSE-ORAL-20251002-JUTI-A",
+      "market": "TH",
+      "date": "2025-10-02",
+      "kind": "Response",
+      "title": "Deputy PM Sophon Sarum · online gambling prevention and enforcement",
+      "summary": "Deputy PM Sophon Sarum answered on the prime minister’s behalf. Supported a hotline and coordination of dispersed ministry budgets. Called for stronger enforcement by digital ministry agencies and police, and decisive action against complicit officials. No new platform obligations or specific gambling budget were announced.",
+      "url": "https://www.tpchannel.org/news/31379",
+      "citations": [
+        "https://www.tpchannel.org/news/31379"
+      ],
+      "speaker": "โสภณ ซารัมย์",
+      "role": "Deputy Prime Minister",
+      "office": "Office of the Prime Minister",
+      "stance": "Supports hotline and stronger enforcement",
+      "topic": "Youth online gambling harms",
+      "sectors": [
+        "General / other"
+      ],
+      "target": "TH-HOUSE-ORAL-20251002-JUTI-Q",
+      "group": "TH-HOUSE-ORAL-20251002-JUTI",
+      "stage": "Actual oral government reply · delegated by prime minister",
+      "origin": "Official National Assembly parliamentary broadcaster report of actual House oral question and reply · not verbatim Hansard",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "priority": true,
+      "instrument": "",
+      "proposition": "Youth online gambling harms",
+      "span": "October 2 reported reply, lines 22–24"
+    },
+    {
+      "id": "TH-SENATE-20261027-NIFARID",
+      "market": "TH",
+      "date": "2026-10-27",
+      "kind": "Statement",
+      "title": "Senator Nifarid · AI literacy and harmful online content",
+      "summary": "Senator Nifarid proposed AI to simplify laws, identify outdated rules and filter misinformation, inappropriate advertising and harmful online content affecting youth. Advocated legal oversight alongside technological safeguards and AI literacy across ages, extending education from primary through university. The intervention discussed a committee report, not a new law.",
+      "url": "https://www.tpchannel.org/news/36100",
+      "citations": [
+        "https://www.tpchannel.org/news/36100"
+      ],
+      "speaker": "นิฟาริด ระเด่นอาหมัด",
+      "role": "Legislator",
+      "office": "Senate",
+      "stance": "Supports AI-assisted content filtering and legal safeguards",
+      "topic": "AI literacy and online harms",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "target": "",
+      "group": "",
+      "stage": "Senate debate on Open Law Data report",
+      "origin": "Official National Assembly parliamentary broadcaster · report of debate, not verbatim Hansard",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "priority": true,
+      "instrument": "",
+      "proposition": "AI literacy and online harms",
+      "span": ""
+    },
+    {
+      "id": "TH-SENATE-20250328-SUWIT",
+      "market": "TH",
+      "date": "2025-03-28",
+      "kind": "Statement",
+      "title": "Senator Suwit · dedicated AI oversight and modern digital legislation",
+      "summary": "Senator Suwit Khaodi argued that Thailand should establish legal frameworks and a dedicated institution for overseeing AI and digital economy development. Linked modern regulation to economic competitiveness and cybercrime prevention. Proposed Senate committee studies and expert exchanges to develop suitable technology laws. No legislative text or adoption was reported.",
+      "url": "https://tpchannel.org/news/29224",
+      "citations": [
+        "https://tpchannel.org/news/29224"
+      ],
+      "speaker": "สุวิทย์ ขาวดี",
+      "role": "Legislator",
+      "office": "Senate ICT committee · deputy secretary",
+      "stance": "Supports dedicated AI oversight and appropriate legislation",
+      "topic": "AI governance",
+      "sectors": [
+        "General / other"
+      ],
+      "target": "",
+      "group": "",
+      "stage": "Public policy interview · not parliamentary debate",
+      "origin": "Official National Assembly parliamentary broadcaster, Law Talk interview report",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "priority": true,
+      "instrument": "",
+      "proposition": "AI governance",
+      "span": ""
+    },
+    {
+      "id": "TH-PHEUTHai-20260108-ESPORTS",
+      "market": "TH",
+      "date": "2026-01-08",
+      "kind": "Statement",
+      "title": "Pongkawin · game and esports industry development",
+      "summary": "Pheu Thai deputy leader Pongkawin discussed advancing game and esports legislation prepared under the preceding government. Supported cooperation between associations and state enterprises for resources, funding, financial transparency and international competitions. The association separately proposed an esports law and athlete protection; these were not adopted government commitments.",
+      "url": "https://www.tpchannel.org/news/32520",
+      "citations": [
+        "https://www.tpchannel.org/news/32520"
+      ],
+      "speaker": "พงศ์กวิน จึงรุ่งเรืองกิจ",
+      "role": "Politician",
+      "office": "Pheu Thai · deputy party leader",
+      "stance": "Supports advancing game and esports legislation",
+      "topic": "Game and esports development",
+      "sectors": [
+        "Video games"
+      ],
+      "target": "",
+      "group": "",
+      "stage": "Party policy meeting · publication date",
+      "origin": "Official parliamentary broadcaster report citing party’s own account; not a parliamentary debate",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "priority": true,
+      "instrument": "",
+      "proposition": "Game and esports development",
+      "span": ""
+    },
+    {
+      "id": "TH-SENATE-20260925-CHANNARONG",
+      "market": "TH",
+      "date": "2026-09-25",
+      "kind": "Statement",
+      "title": "Senator Channarong · AI sovereignty, creator rights and child digital wellbeing",
+      "summary": "Senator Channarong argued for domestic AI development, ethical governance and intellectual-property reform. Described committee studies of copyright protection and proposed art registration and institutional support for creators. Warned that AI is double-edged, encouraged critical thinking rather than reliance on AI and cautioned against excessive screen exposure among children.",
+      "url": "https://tpchannel.org/news/35678",
+      "citations": [
+        "https://tpchannel.org/news/35678"
+      ],
+      "speaker": "ชาญณรงค์ พรรุ่งโรจน์",
+      "role": "Legislator",
+      "office": "Senate creative arts subcommittee chair",
+      "stance": "Supports responsible AI, child digital wellbeing and rights protection",
+      "topic": "AI governance and child digital wellbeing",
+      "sectors": [
+        "General / other"
+      ],
+      "target": "",
+      "group": "",
+      "stage": "Public policy interview · not parliamentary debate",
+      "origin": "Official National Assembly parliamentary broadcaster, Law Talk interview report",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "priority": true,
+      "instrument": "",
+      "proposition": "AI governance and child digital wellbeing",
+      "span": ""
+    },
+    {
+      "id": "NP-NA-CYBER-COMMITTEE-20260423",
+      "market": "NP",
+      "date": "2026-04-23",
+      "kind": "Statement",
+      "title": "National Assembly committee · foreign social network registration and cybercrime reform",
+      "summary": "Committee meeting 325 directed government to update cybercrime laws and introduce a bill, arrange registration and local contact offices for foreign-operated social networks, pursue cross-border legal-assistance agreements and strengthen digital forensics. The decision followed a discussion of cyberbullying with Home Ministry and security officials. It is not an enacted law.",
+      "url": "https://na.parliament.gov.np/uploads/attachments/culd6pnypgaarhon.pdf#page=1",
+      "citations": [
+        "https://na.parliament.gov.np/uploads/attachments/culd6pnypgaarhon.pdf#page=1",
+        "https://na.parliament.gov.np/uploads/attachments/bdpfakqpqrfiqs4r.pdf#page=29",
+        "https://hr.parliament.gov.np/uploads/attachments/8hlui1f9us78apsd.pdf#page=74"
+      ],
+      "speaker": "",
+      "role": "",
+      "office": "",
+      "stance": "",
+      "topic": "Social network registration and cyberbullying",
+      "sectors": [
+        "Social media"
+      ],
+      "target": "",
+      "group": "",
+      "stage": "Official collective committee direction · no individual position attributed",
+      "origin": "Official National Assembly committee minutes 325; 2083/01/10 = Thursday 23 April 2026, independently crosschecked",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "priority": true,
+      "instrument": "",
+      "proposition": "Social network registration and cyberbullying",
+      "span": "Committee 325 decision, paragraphs 1,3 and following. Chair Jayanti Devi Rai presided; no personal stance inferred."
+    },
+    {
+      "id": "NP-HOME-ARYAL-20260125",
+      "market": "NP",
+      "date": "2026-01-25",
+      "kind": "Statement",
+      "title": "Home Minister Aryal · election misinformation enforcement priority",
+      "summary": "Home Minister Aryal called for swift investigation of unlawful and misleading social-media material before the House election. Told Cyber Bureau personnel they need not seek senior approval to investigate legal violations. Called for heightened monitoring of indecent, prohibited and fabricated content. No provider-specific enforcement order was identified.",
+      "url": "https://radionepalonline.com/en/2026/01/25/423845.html",
+      "citations": [
+        "https://radionepalonline.com/en/2026/01/25/423845.html"
+      ],
+      "speaker": "Om Prakash Aryal",
+      "role": "Minister",
+      "office": "Ministry of Home Affairs",
+      "stance": "Prioritises rapid misinformation enforcement",
+      "topic": "Social media misinformation",
+      "sectors": [
+        "Social media"
+      ],
+      "target": "",
+      "group": "",
+      "stage": "Ministerial visit statement · not a parliamentary reply",
+      "origin": "Official government public-service broadcaster report of minister’s remarks",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "priority": true,
+      "instrument": "",
+      "proposition": "Social media misinformation",
+      "span": ""
+    },
+    {
+      "id": "NP-HR-20261207-SHRESTHA-ONLINE-FILM",
+      "market": "NP",
+      "date": "2026-12-07",
+      "kind": "Statement",
+      "title": "MP Khusbu Sarkar Shrestha · inclusion of online audiovisual content in proposed law",
+      "summary": "Khusbu Sarkar Shrestha proposed broadening the Film Bill definition to include OTT platforms, animation, short films and audiovisual content circulated through social media during clause-by-clause committee discussion. The committee formed a subcommittee to review amendments. The reported government response concerned investment and film-sector growth, not Shrestha’s specific scope proposal.",
+      "url": "https://radionepalonline.com/en/2026/12/07/439715.html",
+      "citations": [
+        "https://radionepalonline.com/en/2026/12/07/439715.html"
+      ],
+      "speaker": "Khusbu Sarkar Shrestha",
+      "role": "Legislator",
+      "office": "House Education, Health and Information Technology Committee",
+      "stance": "Advocates extending regulatory scope to online content",
+      "topic": "Online audiovisual content regulation",
+      "sectors": [
+        "Social media"
+      ],
+      "target": "",
+      "group": "",
+      "stage": "Committee debate · public broadcaster account",
+      "origin": "Official public-service broadcaster reports named committee intervention; no question-specific response established",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "priority": true,
+      "instrument": "",
+      "proposition": "Online audiovisual content regulation",
+      "span": ""
     }
   ],
   "corrections": {

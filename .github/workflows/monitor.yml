@@ -30,11 +30,10 @@ jobs:
           node-version: "22"
       - run: pip install -e ".[dev]"
       - run: pytest
-      - run: |
-          node --experimental-strip-types dashboard/scripts/signal-view.test.ts
-          node --experimental-strip-types dashboard/scripts/review-queue.test.ts
-          node --experimental-strip-types dashboard/scripts/decision-log.test.ts
-      - run: npm ci && npm run build
+      - name: Validate private intake and weekly replay fixtures
+        run: pytest tools/private_intake
+      - name: Validate all dashboard regression contracts and build
+        run: npm ci && npm test && npm run build
         working-directory: dashboard
 
   collect:

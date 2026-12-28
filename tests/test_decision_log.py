@@ -280,7 +280,9 @@ def test_private_files_are_gitignored_and_the_command_does_not_shell_out():
     assert "git " not in source
     assert "os.system" not in source
     workflow = (ROOT / ".github" / "workflows" / "monitor.yml").read_text(encoding="utf-8")
-    assert "dashboard/scripts/decision-log.test.ts" in workflow
+    scripts = json.loads((ROOT / "dashboard" / "package.json").read_text(encoding="utf-8"))["scripts"]
+    assert "npm test" in workflow and "npm run test:review" in scripts["test"]
+    assert "scripts/decision-log.test.ts" in scripts["test:review"]
     assert "contents: write" not in workflow
     assert "git add ." not in workflow
     assert "git add -A" not in workflow

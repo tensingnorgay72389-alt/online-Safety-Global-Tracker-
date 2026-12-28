@@ -16,6 +16,7 @@ from .gnews import fetch_gnews
 from .game_policy import classify as game_topics
 from .weekly_markets import MARKETS, WEEKLY_LOOKBACK_DAYS
 from .sweep_report import report as source_sweep_report
+from .collection_gate import evaluate as evaluate_collection
 
 PRIVATE = DB.parent
 PUBLIC = ROOT / "dashboard/data"
@@ -96,16 +97,63 @@ def crawl():
         temp.write_bytes(cipher().encrypt(zlib.compress(DB.read_bytes())))
         temp.replace(BUNDLE)
     db = connect()
-    health = source_sweep_report(db, sweep)
+    health = source_sweep_report(db, sweep, expected_sources=sources)
     db.close()
     metrics = health["totals"]
     count = metrics.get("routes_with_documents", 0)
     print(f"{count}/{len(sources)} sources returned records in this invocation")
     print("Source sweep coverage:", json.dumps(metrics, sort_keys=True))
     print("Source counts are not certification.")
-    if not count:
-        raise RuntimeError("No official records retrieved")
+    print_collection_gate(health["release_gate"])
+    if not count and not health["release_gate"]["local_export_ready"]:
+        raise RuntimeError("No official records retrieved; absence of developments is unverified")
 
+
+def print_collection_gate(gate):
+    """Only aggregate diagnostics belong in workflow logs; private route IDs
+    and review material remain in the encrypted archive / offline report."""
+    print("Collection release gate:", json.dumps(dict(
+        status=gate["status"], issues=gate["issues"],
+        unresolved_routes=len({r["source"] for r in gate["route_issues"]}),
+        regression_routes=len(gate["regressions"]),
+        baseline={k:v for k,v in (gate["baseline"] or {}).items() if k != "sweep"},
+        zero_signal_claim_allowed=False,
+        automatic_publication_allowed=False, automatic_alert_allowed=False),
+        sort_keys=True))
+    if not gate["local_export_ready"]:
+        print("Partial or unverified collection: retain archive, repair/review gaps; "
+              "independently verified positive developments remain eligible for manual review.")
+
+
+def export_preflight(db, decisions, *, allow_partial_review=False, expected_sources=None):
+    """Explicit local-export guard. Never authorizes a public push or alert.
+
+    A partial acquisition can still yield genuinely verified developments.
+    An operator may explicitly export reviewed positives, but not uncertain
+    dispositions or a zero-positive 'nothing happened' update. Earlier
+    archived/reviewed records are retained by export.
+    """
+    gate = evaluate_collection(db, expected_sources=expected_sources)
+    if gate["local_export_ready"]:
+        return gate
+    if not allow_partial_review:
+        raise RuntimeError("Collection quality gate holds local export; inspect the private "
+                           "sweep report. Use explicit --allow-partial-review only for verified positives.")
+    if not any(d.get("disposition") == "relevant" and d.get("events") for d in decisions):
+        raise RuntimeError("Partial collection does not support a zero-positive export")
+    if any(d.get("disposition") == "uncertain" for d in decisions):
+        raise RuntimeError("Keep uncertain decisions private during partial-review export")
+    return gate
+
+
+def public_collection_quality(gate):
+    """Bounded aggregate status only; no private source, evidence or log data."""
+    return dict(status=("route acquisition observed; recall unverified" if gate["local_export_ready"]
+                       else "partial collection; manually reviewed positive developments only"),
+                cutoff=gate["cutoff"], certification="not established",
+                unresolved_routes=len({r["source"] for r in gate["route_issues"]}),
+                regression_routes=len(gate["regressions"]),
+                collection_complete=False, zero_signal_claim_allowed=False)
 
 def pending(db, reviewed):
     for row in db.execute("""SELECT p.id,p.market,p.content,d.url,d.published,d.observed,d.title,
@@ -160,10 +208,11 @@ def validate(item, event):
         raise ValueError("Use an individual role for named speakers")
 
 
-def export(db, decisions):
+def export(db, decisions, *, collection_gate=None):
     feed = json.loads(FEED.read_text())
     queue = json.loads(QUEUE.read_text())
     events = {r["id"]:r for r in feed["events"]}
+    initial_event_count = len(events)
     reviewed = set(feed["reviewed"])
     requested = {r["id"]:r for r in decisions}
     if len(requested) != len(decisions):
@@ -202,6 +251,8 @@ def export(db, decisions):
         reviewed.add(pid)
     if requested:
         raise ValueError("Unknown or already reviewed passage")
+    if collection_gate is not None and not collection_gate["local_export_ready"] and len(events) == initial_event_count:
+        raise RuntimeError("Partial-review export has no distinct verified positive development")
     status = {r["id"]:dict(r) for r in db.execute("SELECT * FROM sources")}
     coverage = []
     examples = {(r["market"], r["url"]):r for r in feed.get("coverage",[])}
@@ -219,6 +270,8 @@ def export(db, decisions):
     feed.update(archive=BUNDLE.exists() or feed.get("archive",False), as_of=TODAY, pending=remaining,
                 reviewed=sorted(reviewed), coverage=coverage,
                 events=sorted(events.values(),key=lambda r:r["published"] or r["observed"],reverse=True))
+    if collection_gate is not None:
+        feed["collection_quality"] = public_collection_quality(collection_gate)
     write(QUEUE, queue)
     write(FEED, feed)
     print(len(reviewed), "reviewed,", len(events), "events,", remaining, "pending")
@@ -227,14 +280,25 @@ def export(db, decisions):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("command", choices=["crawl","prepare","export"])
+    parser.add_argument("--allow-partial-review", action="store_true",
+                        help="Explicit local export of independently verified positive developments only")
     args = parser.parse_args()
+    if args.allow_partial_review and args.command != "export":
+        parser.error("--allow-partial-review is only for export")
     if args.command == "crawl":
         crawl()
     elif args.command == "prepare":
         unpack()
-        prepare(connect())
+        with connect() as db:
+            print_collection_gate(evaluate_collection(db, expected_sources=registry()))
+            prepare(db)
     else:
-        export(connect(), json.loads((PRIVATE / "decisions.json").read_text()))
+        decisions = json.loads((PRIVATE / "decisions.json").read_text())
+        with connect() as db:
+            gate = export_preflight(db, decisions, allow_partial_review=args.allow_partial_review,
+                                    expected_sources=registry())
+            print_collection_gate(gate)
+            export(db, decisions, collection_gate=gate)
 
 
 if __name__ == "__main__":

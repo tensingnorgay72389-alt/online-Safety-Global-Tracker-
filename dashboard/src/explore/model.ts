@@ -7,6 +7,11 @@ import reviewedHistory from './reviewedHistory.json' with { type: 'json' }
 import { markets, sectors, members } from '../overview/assessments.ts'
 
 export const asOf = archive.as_of
+// A gate report is optional for the legacy retained feed. Never infer completeness from absence.
+export const weeklyCollectionQuality = (archive as unknown as {collection_quality?: {
+  status: string; cutoff: string | null; certification: string; unresolved_routes: number;
+  regression_routes: number; collection_complete: false; zero_signal_claim_allowed: false
+}}).collection_quality
 export const directory = new Map(
   ['inventory', 'eu', 'world', 'us']
     .flatMap((a) => markets(a as 'inventory', 'safety'))
@@ -206,7 +211,7 @@ export function categoryForRole(r: Role, market: string): ActorCategory {
     return 'Government ministers / equivalents'
   if (market === 'EU' && /\b(?:executive vice-president|european commissioner|commissioner \| vice-president)\b/.test(description))
     return 'Government ministers / equivalents'
-  if (/\b(?:legislator|senator|senate president|mp|mep|member of the legislative assembly|assemblymember|committee questioner|committee member|committee chair|shura council member|shura committee chair|representative|liberal democrat spokesperson|national assembly vice president|questioner)\b/.test(description) || /house of lords|dewan rakyat|governor|mayor/.test(description) && (market.startsWith('US') || /house of lords|dewan rakyat/.test(description)))
+  if (/\b(?:politician|party leader|legislator|senator|senate president|mp|mep|member of the legislative assembly|assemblymember|committee questioner|committee member|committee chair|shura council member|shura committee chair|representative|liberal democrat spokesperson|national assembly vice president|questioner)\b/.test(description) || /house of lords|dewan rakyat|governor|mayor/.test(description) && (market.startsWith('US') || /house of lords|dewan rakyat/.test(description)))
     return 'Politicians / legislators'
   if (/\b(?:regulator|ofcom|anpd|anatel|etda|privacy commissioner|data protection authority|federal trade commission|telecommunications authority|telecom regulatory authority|media and communications commission|multimedia commission|fair trade commission|personal information protection commission|national media authority|press council|infocomm media development authority|european ai office|national human rights commission|national commission on the rights of child)\b/.test(authority))
     return 'Regulators'

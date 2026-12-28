@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { asOf, canonical, directory, instruments, isNamedStakeholder, people, places, related, reviewedNotes } from './model'
+import { asOf, canonical, directory, instruments, isNamedStakeholder, people, places, related, reviewedNotes, weeklyCollectionQuality } from './model'
 import { politics, verifiedGovernmentLinks } from './reviewedSummaries'
 import {
   periods, developmentKinds, developmentWindow, developmentCutoff, evidenceOf, filterDevelopments,
@@ -154,6 +154,7 @@ export default function Developments() {
           <span><strong>Include verified historical records</strong><small>Shows evidence-backed backfills by their original occurrence date. Turn off for collected archive and current-sweep signals only. Historical reviews are not new alerts.</small></span>
         </label>
         <p>The recurring collection covers the preceding seven days in priority markets. The retained weekly collection archive has its own cutoff of {formatDay(asOf)}, 00:00 UTC; the reviewed snapshot may include more recent evidence. Month and year views draw on both the retained archive and reviewed baseline. Coverage is not complete; lack of a recorded event does not mean no activity. <Link to="/explore/coverage">Coverage audit →</Link></p>
+        {weeklyCollectionQuality ? <p><strong>Collection quality:</strong> {weeklyCollectionQuality.status}. {weeklyCollectionQuality.unresolved_routes} unresolved routes; {weeklyCollectionQuality.regression_routes} detected regressions. Certification: not established.</p> : <p><strong>Collection quality:</strong> The retained archive predates the new gate; no full-coverage or zero-signal conclusion is supported.</p>}
       </section>
 
       <div className="development-metrics" aria-label="Results summary" aria-live="polite">
