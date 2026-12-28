@@ -15,7 +15,7 @@ def examples():
           (dict(stage='consultation opened',legal='TEST-CALL'),'mock only'),
           (dict(stage='enacted'),'mock only')]
     for status in ['failed','partial','blocked','empty','missing']:rows.append((dict(coverage=status),'source '+status))
-    for m,k in [('JP','141000252'),('KR','2026-199'),('NP','13258'),('NP','13259'),('EU',EU),*(('IN',i) for i in INDIA)]:
+    for m,k in [('JP','141000252'),('JP','095261020'),('KR','2026-199'),('NP','13258'),('NP','13259'),('EU',EU),*(('IN',i) for i in INDIA)]:
         rows.append((dict(market=m,legal=k,stage='consultation opened'),'already reported'))
     for k in sorted(KNOWN):
         rows.append((dict(legal='alias',market='EU' if k==EU else k[:2] if k not in INDIA else 'IN',

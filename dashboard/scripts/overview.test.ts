@@ -11,7 +11,7 @@ const shapes = new Set(world.features.map((f) => f.properties.name))
 const expected = {
   world: [
     [0, 5, 4, 3, 0, 127],
-    [11, 5, 7, 0, 1, 115],
+    [12, 5, 7, 0, 1, 114],
   ],
   us: [
     [0, 1, 0, 0, 0, 50],
@@ -149,3 +149,7 @@ assert.equal(markets('world','safety',['Video games']).find(r=>r.id==='BR')?.ban
 
 assert.equal(markets('world','safety',['Video games']).find(x=>x.id==='KR')?.band,'red')
 assert.equal(markets('world','safety',['Social media']).find(x=>x.id==='KR')?.band,'red')
+assert.equal(markets('world','safety',['Video games']).find(x=>x.id==='JP')?.band,'red')
+assert.equal(markets('world','safety',['Social media']).find(x=>x.id==='JP')?.band,'amber')
+assert.equal(markets('world','safety',['AI companions']).find(x=>x.id==='JP')?.band,'teal')
+assert.equal(markets('world','ai').find(x=>x.id==='JP')?.review?.ref,'JP-AI-ACT53-2025')

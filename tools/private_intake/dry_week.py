@@ -14,16 +14,17 @@ ARCH_IDS={r['id'] for r in ARCH}
 assert len(ARCH_IDS)==332
 URLS={keyurl(r['url']):r['id'] for r in ARCH if keyurl(r['url'])}
 JP='JP:e-Gov:141000252'
+JP_IP='JP:e-Gov:095261020'
 KR='KR-MOGEF-2026-199'
 NP='NP-MASS-13259'
 EU='1c8eb8de736afaae74175f3bf6be575a'
 INDIA=['f11ce3e0727a3bdbce80cb72cdee4bff','5fc58ac6e986205cbc6ca2fbe16ea939','70383be5657cdf8d16d39138a21b123e']
-KNOWN={JP,KR,NP,EU,*INDIA}
+KNOWN={JP,JP_IP,KR,NP,EU,*INDIA}
 for key,urls in read('alert_aliases.json').items():
     if key in KNOWN:
         for u in urls:URLS[keyurl(u)]=key
 DEADLINES={r['id']:r['deadline'] for r in ARCH if iso(r['deadline'])}
-DEADLINES.update({JP:'2027-01-21',KR:'2027-02-01',**dict(zip(INDIA,['2027-01-20','2027-01-31','2027-01-31']))})
+DEADLINES.update({JP:'2027-01-21',JP_IP:'2027-01-25',KR:'2027-02-01',**dict(zip(INDIA,['2027-01-20','2027-01-31','2027-01-31']))})
 
 def window(raw,end,zone=None):
     if not end.utcoffset()==timedelta(0):raise ValueError('UTC cutoff required')

@@ -197,7 +197,7 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
         title = title or ''
         if game_topics(title,official_action=True):
             return 2
-        if re.search(r"social media|digital platforms?|online safety|child(?:ren)?(?:'s)? (?:privacy|personal data|safety)|student privacy|data protection|deepfake|(?:artificial intelligence|ai[- ]generated|ai companion)|misinformation|cyber(?:security|crime| safety)|온라인|인공지능|딥페이크|청소년|디지털|아동",title,re.I):
+        if re.search(r"social media|digital platforms?|online safety|child(?:ren)?(?:'s)? (?:privacy|personal data|safety)|student privacy|data protection|deepfake|(?:artificial intelligence|ai[- ]generated|ai companion)|misinformation|cyber(?:security|crime| safety)|온라인|인공지능|딥페이크|청소년|디지털|아동|ＳＮＳ|SNS|青少年|子ども|こどもの生命|人工知能|生成ＡＩ|生成AI|デジタルプラットフォーム|インターネット|消せない広告|偽情報|誹謗中傷|知的財産|情報流通|個人情報|デジタルガバナンス",title,re.I):
             return 1
         return 0
     db.create_function('retrieval_priority',1,retrieval_priority,deterministic=True)
@@ -216,14 +216,14 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
     # A structured parliamentary list can enumerate hundreds of dates in one
     # page. Enumerate its pagination before draining truncated-detail tasks,
     # avoiding a single large first answer page starving the remaining indexes.
-    prefer_pages = "lis.senate.go.th/link_menu051.php" in source.url or "/written-questions/questions" in source.url or "/ls/questions/questions-and-answers" in source.url or "/rs/questions/questions-and-answers" in source.url or "กระทู้ถามที่ตอบในราชกิจจานุเบกษา" in source.url or "mcst.go.kr/site/s_notice/press/" in source.url or "pipc.go.kr/np/default/agenda.do" in source.url or "pipc.go.kr/np/cop/bbs/" in source.url or "korea.kr/briefing/pressReleaseList.do" in source.url or "questions-statements-api.parliament.uk" in source.url or len(indexes)>1 or "congbao.chinhphu.vn/cong-bao.htm" in source.url
+    prefer_pages = "lis.senate.go.th/link_menu051.php" in source.url or "/written-questions/questions" in source.url or "/ls/questions/questions-and-answers" in source.url or "/rs/questions/questions-and-answers" in source.url or "กระทู้ถามที่ตอบในราชกิจจานุเบกษา" in source.url or "mcst.go.kr/site/s_notice/press/" in source.url or "pipc.go.kr/np/default/agenda.do" in source.url or "pipc.go.kr/np/cop/bbs/" in source.url or "korea.kr/briefing/pressReleaseList.do" in source.url or "questions-statements-api.parliament.uk" in source.url or "itdb_shitsumon.nsf" in source.url.lower() or "/kousei/syuisyo/" in source.url or "itdb_kouhou.nsf" in source.url.lower() or "public-comment.e-gov.go.jp/pcm/list" in source.url or len(indexes)>1 or "congbao.chinhphu.vn/cong-bao.htm" in source.url
     while time.monotonic() < deadline:
         task = db.execute("""SELECT * FROM tasks WHERE source=? AND attempted<>?
                           ORDER BY (url=?) DESC, CASE WHEN ? THEN (kind='page') ELSE 0 END DESC,
                           (kind='doc' AND published<>'') DESC, (kind='page') DESC,
                           CASE WHEN ? AND kind='doc' THEN retrieval_priority(title) ELSE 0 END DESC,
                           attempted, rowid LIMIT 1""",
-                          (source.id, run, index, prefer_pages, 'lis.senate.go.th/link_menu051.php' in source.url or '/written-questions/questions' in source.url or '/ls/questions/' in source.url or '/rs/questions/' in source.url or 'mcst.go.kr/site/s_notice/press/' in source.url or 'pipc.go.kr/np/cop/bbs/' in source.url or 'korea.kr/briefing/pressReleaseList.do' in source.url)).fetchone()
+                          (source.id, run, index, prefer_pages, 'lis.senate.go.th/link_menu051.php' in source.url or '/written-questions/questions' in source.url or '/ls/questions/' in source.url or '/rs/questions/' in source.url or 'mcst.go.kr/site/s_notice/press/' in source.url or 'pipc.go.kr/np/cop/bbs/' in source.url or 'korea.kr/briefing/pressReleaseList.do' in source.url or 'itdb_shitsumon.nsf' in source.url.lower() or '/kousei/syuisyo/' in source.url or 'public-comment.e-gov.go.jp/pcm/list' in source.url)).fetchone()
         if not task:
             break
         url = task["url"]
@@ -369,6 +369,8 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                         r[0] in {"body","doc","missing"} and publication(r[3] or task["published"],cutoff)[1] in body_states
                         for r in records):
                         candidate(url,task["published"],next(iter(body_states)))
+                    elif source.market=="jp" and any(r[0]=="metadata" for r in records) and not any(r[0] in {"undated","missing","scope_gap"} for r in records):
+                        candidate(url,task["published"],"metadata_retrieved")
                     else:
                         candidate(url,task["published"],"attachment_or_date_pending")
                 if data.startswith(b"%PDF") and any("[OCR unresolved]" in row[4] for row in records):

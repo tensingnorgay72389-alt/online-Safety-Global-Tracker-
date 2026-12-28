@@ -51,7 +51,8 @@ def fetch(url):
     except Exception:return dict(status='failed',reason='Transport unavailable')
 def identities(text,market):
     out=set()
-    if re.search(r'(?<!\d)141000252(?!\d)',text):out.add('JP:e-Gov:141000252')
+    for ref in ('141000252','095261020'):
+        if re.search(r'(?<!\d)'+ref+r'(?!\d)',text):out.add('JP:e-Gov:'+ref)
     if re.search('2026[-–]199(?![0-9])',text) and (market=='KR' or re.search('MOGEF|Korea|청소년',text,re.I)):out.add('KR-MOGEF-2026-199')
     if re.search(r'\b222[- ]3152\b',text):out.add('US:FTC:222-3152')
     for number in re.findall(r'\b(?:H\.?\s*R\.?\s*|hr)(\d{3,6})\b',text,re.I):

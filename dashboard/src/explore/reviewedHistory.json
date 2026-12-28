@@ -3633,6 +3633,109 @@
       ],
       "evidence": "Official e-Gov dated notice and complete original Japanese draft PDF retrieved; source-reviewed proposal, not current law.",
       "deadline": "2027-01-12"
+    },
+    {
+      "id": "JP-AI-ACT53-2025",
+      "market": "JP",
+      "title": "AI Research, Development and Utilization Promotion Act · Act 53 of 2025",
+      "status": "Enacted · partially effective 4 June 2025 · fully effective 1 September 2025",
+      "lens": "AI",
+      "sector": "General AI",
+      "sources": [
+        "https://laws.e-gov.go.jp/law/507AC0000000053",
+        "https://www8.cao.go.jp/cstp/ai/ai_act/ai_act.html",
+        "https://laws.e-gov.go.jp/api/2/law_data/507AC0000000053?law_full_text_format=xml"
+      ],
+      "points": [],
+      "context": [
+        "Promulgated 4 June 2025; Chapter III, IV and specified supplemental provisions fully effective 1 September. Official e-Gov current revision confirms full commencement.",
+        "Article 7 cooperation is mandatory; separate voluntary guidelines and proposed later sanction regime must not be treated as existing sanctions."
+      ],
+      "evidence": "Original primary-source legal text or policy document retrieved and reviewed.",
+      "archive_event_ids": [
+        "b23666a9e0f990c5691d15dd809371be"
+      ]
+    },
+    {
+      "id": "JP-AI-BASIC-PLAN",
+      "market": "JP",
+      "title": "AI Basic Plan · first plan and July 2026 revision",
+      "status": "Cabinet policy adopted 23 December 2025 · revised 14 July 2026",
+      "lens": "AI",
+      "sector": "General AI / AI companions",
+      "sources": [
+        "https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_20260714.pdf",
+        "https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_20251223.pdf",
+        "https://www8.cao.go.jp/cstp/ai/ai_plan/ai_plan.html"
+      ],
+      "points": [],
+      "context": [
+        "First plan under AI Act Art.18 adopted 23 December 2025; revised 14 July 2026. This is national policy, not a new provider sanction law."
+      ],
+      "evidence": "Original primary-source legal text or policy document retrieved and reviewed."
+    },
+    {
+      "id": "JP-AI-ART13-GUIDANCE-2025",
+      "market": "JP",
+      "title": "AI Act Article 13 · guidelines for appropriate development and utilization",
+      "status": "Strategy Headquarters decision · 19 December 2025 · voluntary guidance",
+      "lens": "AI",
+      "sector": "General AI / AI companions",
+      "sources": [
+        "https://www8.cao.go.jp/cstp/ai/ai_guideline/ai_gl_2025.pdf",
+        "https://www8.cao.go.jp/cstp/ai/ai_guideline/ai_guideline.html"
+      ],
+      "points": [],
+      "context": [
+        "Issued 19 December 2025 under Article 13 after 5–11 December 2025 consultation. Guidelines encourage voluntary risk-proportionate action, not fixed legal risk tiers."
+      ],
+      "evidence": "Original primary-source legal text or policy document retrieved and reviewed."
+    },
+    {
+      "id": "JP-PREMIUMS-ACT134-1962",
+      "market": "JP",
+      "title": "Act against Unjustifiable Premiums and Misleading Representations · Act 134 of 1962; complete gacha interpretation",
+      "status": "Binding statute · current consolidated revision effective 21 May 2026",
+      "lens": "Online safety",
+      "sector": "Video games / Digital commerce",
+      "sources": [
+        "https://laws.e-gov.go.jp/law/337AC0000000134",
+        "https://www.caa.go.jp/policies/policy/representation/fair_labeling/public_notice/pdf/100121premiums_8.pdf",
+        "https://www.caa.go.jp/policies/policy/representation/fair_labeling/guideline/pdf/120702premiums_1.pdf",
+        "https://www.caa.go.jp/policies/policy/representation/fair_labeling/guideline/pdf/120518premiums_1.pdf",
+        "https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/card/",
+        "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000134?law_full_text_format=xml"
+      ],
+      "points": [],
+      "context": [
+        "Original law promulgated 15 May 1962. Current e-Gov revision 20260521. Complete gacha interpretation announced 18 May 2012; operative CAA circular effective 1 July 2012.",
+        "General advertising and prize law; not blanket ban on ordinary paid loot boxes. Enforcement examples distinguish misleading representation from complete-gacha prohibition."
+      ],
+      "evidence": "Original primary-source legal text or policy document retrieved and reviewed."
+    },
+    {
+      "id": "JP-EGOV-095261020",
+      "market": "JP",
+      "title": "Intellectual Property Promotion Plan 2027 · preparatory public consultation",
+      "status": "Public consultation open · policy-plan preparation, no draft binding text",
+      "lens": "AI",
+      "sector": "General AI / Video games",
+      "sources": [
+        "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&id=095261020&Mode=0",
+        "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326088",
+        "https://www.cas.go.jp/jp/seisakukaigi/titeki2/suisinkeikaku2027/pdf/ikenboshu.pdf",
+        "https://www.kantei.go.jp/jp/105/actions/202606/12chizai.html",
+        "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/bunkakai/76/"
+      ],
+      "points": [
+        "The Cabinet Office requests views on revisions to its 2026 IP plan and possible measures for the 2027 plan. No specific proposed law, binding duty or new draft provision was attached."
+      ],
+      "context": [
+        "Opened 25 December 2026 00:00 JST; closing 25 January 2027 23:59 JST.",
+        "Relevance: preceding government strategy addresses generative AI training, infringement, rights remedies and content-industry competitiveness including games; the new notice is broad and does not specifically propose game safety obligations."
+      ],
+      "evidence": "Official dated e-Gov notice and original two-page consultation instructions retrieved. Prior plan full PDF link returned 404; government indexed remarks and Culture Agency proceedings corroborate broad AI and game industry context.",
+      "deadline": "2027-01-25"
     }
   ],
   "items": [
@@ -18649,6 +18752,905 @@
       "origin": "Historical review · primary public source",
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "JP-AI-ACT53-2025@2025-06-04",
+      "market": "JP",
+      "instrument": "JP-AI-ACT53-2025",
+      "date": "2025-06-04",
+      "kind": "Legislation",
+      "stage": "Promulgated · initial commencement",
+      "title": "AI Act 53/2025 promulgated and partially commenced",
+      "summary": "The official current law and supplemental commencement clause establish initial operation on 4 June 2025; full commencement on 1 September 2025 is recorded in the original archive.",
+      "url": "https://laws.e-gov.go.jp/law/507AC0000000053",
+      "citations": [
+        "https://laws.e-gov.go.jp/law/507AC0000000053",
+        "https://www8.cao.go.jp/cstp/ai/ai_act/ai_act.html"
+      ],
+      "sectors": [],
+      "topic": "AI Act 53/2025 promulgated and partially commenced",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "JP-AI-BASIC-PLAN@2025-12-23",
+      "market": "JP",
+      "instrument": "JP-AI-BASIC-PLAN",
+      "date": "2025-12-23",
+      "kind": "Legislation",
+      "stage": "Cabinet approved · first national plan",
+      "title": "First statutory AI Basic Plan",
+      "summary": "Cabinet adopted the first national plan under Article 18: promotion and risk management, government-led adoption, research capability and international coordination.",
+      "url": "https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_20251223.pdf",
+      "citations": [
+        "https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_20251223.pdf",
+        "https://www8.cao.go.jp/cstp/ai/ai_plan/ai_plan.html"
+      ],
+      "sectors": [],
+      "topic": "First statutory AI Basic Plan",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "JP-AI-BASIC-PLAN@2026-07-14",
+      "market": "JP",
+      "instrument": "JP-AI-BASIC-PLAN",
+      "date": "2026-07-14",
+      "kind": "Legislation",
+      "stage": "Cabinet approved · revised plan",
+      "title": "Revised AI Basic Plan",
+      "summary": "The revised plan strengthens AI adoption and capability, coordination of AI risks and safety evaluation, child-safe AI use and complaint channels. It is policy rather than a binding new private-provider regime.",
+      "url": "https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_20260714.pdf",
+      "citations": [
+        "https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_20260714.pdf"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Revised AI Basic Plan",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "JP-AI-ART13-GUIDANCE-2025@2025-12-19",
+      "market": "JP",
+      "instrument": "JP-AI-ART13-GUIDANCE-2025",
+      "date": "2025-12-19",
+      "kind": "Milestone",
+      "stage": "Guidelines adopted · nonbinding",
+      "title": "AI appropriate-use guidance adopted",
+      "summary": "National guidance under Art.13 promotes voluntary risk-sensitive governance, transparency, safety, privacy and stakeholder protection.",
+      "url": "https://www8.cao.go.jp/cstp/ai/ai_guideline/ai_gl_2025.pdf",
+      "citations": [
+        "https://www8.cao.go.jp/cstp/ai/ai_guideline/ai_gl_2025.pdf"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI appropriate-use guidance adopted",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "JP-PREMIUMS-ACT134-1962@1962-05-15",
+      "market": "JP",
+      "instrument": "JP-PREMIUMS-ACT134-1962",
+      "date": "1962-05-15",
+      "kind": "Legislation",
+      "stage": "Promulgated",
+      "title": "Unjustifiable Premiums and Misleading Representations Act",
+      "summary": "Original Act 134 was promulgated on 15 May 1962. The current consolidated version is separately dated; the original law was not specific to digital games.",
+      "url": "https://laws.e-gov.go.jp/law/337AC0000000134",
+      "citations": [
+        "https://laws.e-gov.go.jp/law/337AC0000000134"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Unjustifiable Premiums and Misleading Representations Act",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "JP-PREMIUMS-ACT134-1962@2012-05-18",
+      "market": "JP",
+      "instrument": "JP-PREMIUMS-ACT134-1962",
+      "date": "2012-05-18",
+      "kind": "Milestone",
+      "stage": "CAA interpretation announced",
+      "title": "Complete gacha clarified under existing prize regulation",
+      "summary": "CAA explained that paid random acquisition plus separate reward for collecting a specified combination of different items can constitute prohibited card matching. Ordinary paid gacha itself is not automatically a promotional prize.",
+      "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/guideline/pdf/120518premiums_1.pdf",
+      "citations": [
+        "https://www.caa.go.jp/policies/policy/representation/fair_labeling/guideline/pdf/120518premiums_1.pdf",
+        "https://www.caa.go.jp/policies/policy/representation/fair_labeling/public_notice/pdf/100121premiums_8.pdf",
+        "https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/card/"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Complete gacha clarified under existing prize regulation",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "JP-PREMIUMS-ACT134-1962@2012-07-01",
+      "market": "JP",
+      "instrument": "JP-PREMIUMS-ACT134-1962",
+      "date": "2012-07-01",
+      "kind": "Milestone",
+      "stage": "Interpretive circular effective",
+      "title": "CAA complete-gacha operating standard effective",
+      "summary": "The 28 June circular took effect on 1 July; section 4 expressly identifies the prohibited online game combination, while certain selectable/same-type/point-based schemes are not card matching but may remain subject to other prize restrictions.",
+      "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/guideline/pdf/120702premiums_1.pdf",
+      "citations": [
+        "https://www.caa.go.jp/policies/policy/representation/fair_labeling/guideline/pdf/120702premiums_1.pdf"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "CAA complete-gacha operating standard effective",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "JP-PREMIUMS-ACT134-1962@2026-05-21",
+      "market": "JP",
+      "instrument": "JP-PREMIUMS-ACT134-1962",
+      "date": "2026-05-21",
+      "kind": "Milestone",
+      "stage": "Current consolidated revision effective",
+      "title": "Current consumer representation statute revision",
+      "summary": "The e-Gov current record identifies the 21 May 2026 consolidated revision. Its general consumer duties apply according to facts; older enforcement uses the law in force at the time.",
+      "url": "https://laws.e-gov.go.jp/law/337AC0000000134",
+      "citations": [
+        "https://laws.e-gov.go.jp/law/337AC0000000134"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Current consumer representation statute revision",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "JP-CAA-GREE-20170719",
+      "market": "JP",
+      "instrument": "JP-PREMIUMS-ACT134-1962",
+      "date": "2017-07-19",
+      "kind": "Enforcement",
+      "stage": "Corrective order",
+      "title": "GREE · game monetisation enforcement",
+      "summary": "CAA found a game-item license promotion advertised more prizes than actually supplied, including advertised prize quantities. Official consolidated decisions list records order; direct individual order PDF returned 403.",
+      "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/pdf/fair_labeling_180423_0001.pdf",
+      "citations": [
+        "https://www.caa.go.jp/policies/policy/representation/fair_labeling/pdf/fair_labeling_180423_0001.pdf",
+        "https://www.caa.go.jp/policies/policy/representation/fair_labeling/pdf/fair_labeling_170719_0001.pdf",
+        "https://www.caa.go.jp/policies/policy/consumer_research/white_paper/pdf/2018_whitepaper_0006.pdf"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming monetisation · misleading prizes or representations",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "JP-CAA-GUNGHO-20170719",
+      "market": "JP",
+      "instrument": "JP-PREMIUMS-ACT134-1962",
+      "date": "2017-07-19",
+      "kind": "Enforcement",
+      "stage": "Corrective order",
+      "title": "GungHo Online Entertainment · game monetisation enforcement",
+      "summary": "CAA found Puzzle & Dragons advertised all 13 monsters from a particular rare gacha as eligible for ultimate evolution; only two qualified. Official consolidated decisions ledger confirms corrective order; direct original order PDF inaccessible.",
+      "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/pdf/fair_labeling_180423_0001.pdf",
+      "citations": [
+        "https://www.caa.go.jp/policies/policy/representation/fair_labeling/pdf/fair_labeling_180423_0001.pdf",
+        "https://www.caa.go.jp/policies/policy/representation/fair_labeling/pdf/fair_labeling_170719_0002.pdf"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming monetisation · misleading prizes or representations",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "JP-CAA-GUNGHO-20180328",
+      "market": "JP",
+      "instrument": "JP-PREMIUMS-ACT134-1962",
+      "date": "2018-03-28",
+      "kind": "Enforcement",
+      "stage": "Surcharge payment order · JPY1.69m",
+      "title": "GungHo Online Entertainment · game monetisation enforcement",
+      "summary": "CAA imposed JPY1.69m surcharge in same Puzzle & Dragons misleading gacha specification matter. Official annual enforcement decision table and white paper corroborate; payment/appeal outcome and direct decision PDF unverified.",
+      "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/pdf/fair_labeling_180423_0001.pdf",
+      "citations": [
+        "https://www.caa.go.jp/policies/policy/representation/fair_labeling/pdf/fair_labeling_180423_0001.pdf",
+        "https://www.caa.go.jp/policies/policy/representation/fair_labeling/pdf/fair_labeling_180328_0002.pdf",
+        "https://www.caa.go.jp/policies/policy/consumer_research/white_paper/pdf/2018_whitepaper_0006.pdf"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming monetisation · misleading prizes or representations",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "JP-CAA-GUMI-SQUARE-20210628",
+      "market": "JP",
+      "instrument": "JP-PREMIUMS-ACT134-1962",
+      "date": "2021-06-28",
+      "kind": "Enforcement",
+      "stage": "Two corrective orders · joint public decision release",
+      "title": "gumi and Square Enix · game monetisation enforcement",
+      "summary": "CAA issued separate orders under Art.7 to the co-providers of War of the Visions Final Fantasy Brave Exvius for five misleading gacha representations: advertised per-slot draws differed from constrained actual combinations. Both ordered public correction and recurrence prevention; no fine asserted.",
+      "url": "https://www.caa.go.jp/notice/assets/representation_210629_03.pdf",
+      "citations": [
+        "https://www.caa.go.jp/notice/assets/representation_210629_03.pdf",
+        "https://www.caa.go.jp/notice/entry/024759/"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming monetisation · misleading prizes or representations",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "JP-DIET-20261208-120",
+      "market": "JP",
+      "instrument": "JP-ACT58-2026",
+      "date": "2026-12-08",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "Election information integrity · platform measures",
+      "summary": "Asked how the ministry would make election-integrity duties effective when guidance lists recommended steps but leaves implementation to providers, including monetization changes, synthetic content handling, identity and location verification, boosting trusted information and countering artificial amplification.",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/120",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00520261208/120"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Election information integrity · platform measures",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "宮崎勝",
+      "office": "House of Councillors · General Affairs Committee",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "JP-DIET-20261208-121",
+      "market": "JP",
+      "instrument": "JP-ACT58-2026",
+      "date": "2026-12-08",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "Election information integrity · platform measures",
+      "summary": "MIC said the law mandates mitigation but leaves specifics to providers to protect free expression. Public reporting and a standardized comparison format should drive accountability; the ministry will maintain close dialogue to encourage adequate and understandable measures.",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/121",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00520261208/121"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Election information integrity · platform measures",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "渋谷闘志彦",
+      "office": "総務省大臣官房総括審議官",
+      "role": "Official",
+      "target": "JP-DIET-20261208-120"
+    },
+    {
+      "id": "JP-DIET-20261208-122",
+      "market": "JP",
+      "instrument": "JP-ACT58-2026",
+      "date": "2026-12-08",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "Election platform annual reporting date",
+      "summary": "Asked when large platforms must first disclose election-integrity measures after the amendment commences on 1 March 2027.",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/122",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00520261208/122"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Election platform annual reporting date",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "宮崎勝",
+      "office": "House of Councillors · General Affairs Committee",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "JP-DIET-20261208-123",
+      "market": "JP",
+      "instrument": "JP-ACT58-2026",
+      "date": "2026-12-08",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "Election platform annual reporting date",
+      "summary": "MIC confirmed Article 28 requires annual publication by end-May: the first report will cover measures taken from 1–31 March 2027 and must be published by 31 May 2027.",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/123",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00520261208/123"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Election platform annual reporting date",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "渋谷闘志彦",
+      "office": "総務省大臣官房総括審議官",
+      "role": "Official",
+      "target": "JP-DIET-20261208-122"
+    },
+    {
+      "id": "JP-DIET-20261208-124",
+      "market": "JP",
+      "instrument": "JP-ACT58-2026",
+      "date": "2026-12-08",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "Pre-commencement disclosure of election safety measures",
+      "summary": "Urged platforms to publish their planned safeguards before March commencement and the April local elections, so users, experts and authorities can compare and assess measures in advance.",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/124",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00520261208/124"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Pre-commencement disclosure of election safety measures",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "宮崎勝",
+      "office": "House of Councillors · General Affairs Committee",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "JP-DIET-20261208-125",
+      "market": "JP",
+      "instrument": "JP-ACT58-2026",
+      "date": "2026-12-08",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "Pre-commencement disclosure of election safety measures",
+      "summary": "MIC said advance publication before commencement remains voluntary, but is important for transparency and freedom of expression; the draft guidance encourages it and the ministry will promote proactive voluntary disclosure.",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/125",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00520261208/125"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Pre-commencement disclosure of election safety measures",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "渋谷闘志彦",
+      "office": "総務省大臣官房総括審議官",
+      "role": "Official",
+      "target": "JP-DIET-20261208-124"
+    },
+    {
+      "id": "JP-DIET-20261208-126",
+      "market": "JP",
+      "instrument": "JP-ACT58-2026",
+      "date": "2026-12-08",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "Election misinformation and freedom of expression",
+      "summary": "Argued that suppressing political content uniformly would undermine freedom of expression. Favoured transparency about funding and coordinated amplification, advertising and impersonation rather than restricting ordinary political opinions. Asked the minister how guidance balances election integrity and free expression.",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/126",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00520261208/126"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Election misinformation and freedom of expression",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "宮崎勝",
+      "office": "House of Councillors · General Affairs Committee",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "JP-DIET-20261208-127",
+      "market": "JP",
+      "instrument": "JP-ACT58-2026",
+      "date": "2026-12-08",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "Election misinformation and freedom of expression",
+      "summary": "The minister said the amendment reflects cross-party agreement and draft guidance combines recommended mitigations with safeguards against chilling expression. MIC will encourage proportionate, diverse measures that protect expression while safeguarding election fairness.",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/127",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00520261208/127"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Election misinformation and freedom of expression",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "藤井比早之",
+      "office": "総務大臣・内閣府特命担当大臣（地方創生）",
+      "role": "Minister",
+      "target": "JP-DIET-20261208-126"
+    },
+    {
+      "id": "JP-DIET-20261208-128",
+      "market": "JP",
+      "instrument": "JP-ACT58-2026",
+      "date": "2026-12-08",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "Ongoing evaluation of election safety measures",
+      "summary": "Called for timely evidence of platform mitigations during elections, including responses to false information, AI-generated materials and mass amplification, rather than only retrospective annual reporting.",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/128",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00520261208/128"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Ongoing evaluation of election safety measures",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "宮崎勝",
+      "office": "House of Councillors · General Affairs Committee",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "JP-DIET-20261208-129",
+      "market": "JP",
+      "instrument": "JP-ACT58-2026",
+      "date": "2026-12-08",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "Ongoing evaluation of election safety measures",
+      "summary": "The minister supported timely understanding and ongoing evaluation through mandatory annual reports and ad hoc checks as needed. Guidance changes would follow discussion in the cross-party election-campaign forum; MIC will gather evidence to support that process.",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/129",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00520261208/129"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Ongoing evaluation of election safety measures",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "藤井比早之",
+      "office": "総務大臣・内閣府特命担当大臣（地方創生）",
+      "role": "Minister",
+      "target": "JP-DIET-20261208-128"
+    },
+    {
+      "id": "JP-DIET-20261208-130",
+      "market": "JP",
+      "instrument": "JP-ACT58-2026",
+      "date": "2026-12-08",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "Political advertising · foreign funding transparency",
+      "summary": "Raised risks that foreign-funded advertising or influencers can use domestic accounts, making location labels insufficient. Requested transparency on actual sponsors and sources of funds, and asked how government views opaque foreign financing and coordinated amplification.",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/130",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00520261208/130"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Political advertising · foreign funding transparency",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "宮崎勝",
+      "office": "House of Councillors · General Affairs Committee",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "JP-DIET-20261208-131",
+      "market": "JP",
+      "instrument": "JP-ACT58-2026",
+      "date": "2026-12-08",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "Political advertising · foreign funding transparency",
+      "summary": "The election bureau acknowledged foreign influence as a threat and referenced cross-agency coordination, platform-law implementation and literacy. Paid internet advertising transparency remains for cross-party consideration; the July amendment resolution called for further examination, not an enacted new funding disclosure duty.",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/131",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00520261208/131"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Political advertising · foreign funding transparency",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "島田勝則",
+      "office": "総務省自治行政局選挙部長",
+      "role": "Official",
+      "target": "JP-DIET-20261208-130"
+    },
+    {
+      "id": "JP-DIET-20261208-141",
+      "market": "JP",
+      "instrument": "JP-ACT58-2026",
+      "date": "2026-12-08",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "Paid influencer disclosure · election activity",
+      "summary": "Asked whether parties paying influencers for undisclosed political posts face rules comparable to commercial stealth-marketing restrictions, including payment for favorable or defamatory posts. Requested clarification of existing election-law limits.",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/141",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00520261208/141"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Paid influencer disclosure · election activity",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "神谷宗幣",
+      "office": "House of Councillors · General Affairs Committee",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "JP-DIET-20261208-142",
+      "market": "JP",
+      "instrument": "JP-ACT58-2026",
+      "date": "2026-12-08",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "Paid influencer disclosure · election activity",
+      "summary": "The election bureau said election law has no general requirement to disclose requested SNS posts. Reasonable pay for ordinary political activity is not automatically prohibited, while paid election campaigning is generally restricted apart from specified roles and may trigger bribery provisions.",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/142",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00520261208/142"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Paid influencer disclosure · election activity",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "島田勝則",
+      "office": "総務省自治行政局選挙部長",
+      "role": "Official",
+      "target": "JP-DIET-20261208-141"
+    },
+    {
+      "id": "JP-DIET-20261208-149",
+      "market": "JP",
+      "instrument": "JP-ACT58-2026",
+      "date": "2026-12-08",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "Digital election fairness and social platforms",
+      "summary": "Asked the minister how election fairness should be preserved where influential online creators rival traditional media and digital campaign practices outpace legacy rules.",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/149",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00520261208/149"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Digital election fairness and social platforms",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "神谷宗幣",
+      "office": "House of Councillors · General Affairs Committee",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "JP-DIET-20261208-150",
+      "market": "JP",
+      "instrument": "JP-ACT58-2026",
+      "date": "2026-12-08",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "Digital election fairness and social platforms",
+      "summary": "The minister emphasized balancing campaign freedom against financial influence, cited July 2026 legislation requiring disclosure of AI-created or modified images in covered campaign materials, and said further election and political-finance rules should be debated by parties.",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/150",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00520261208/150"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Digital election fairness and social platforms",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "藤井比早之",
+      "office": "総務大臣・内閣府特命担当大臣（地方創生）",
+      "role": "Minister",
+      "target": "JP-DIET-20261208-149"
+    },
+    {
+      "id": "JP-DIET-20261208-174",
+      "market": "JP",
+      "instrument": "JP-AI-BASIC-PLAN",
+      "date": "2026-12-08",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "Government AI chatbot governance",
+      "summary": "Urged the minister to explore converting Govbot from scripted FAQ responses to generative AI, arguing that agentic AI could improve government and municipal services.",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/174",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00520261208/174"
+      ],
+      "sectors": [],
+      "topic": "Government AI chatbot governance",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "安野貴博",
+      "office": "House of Councillors · General Affairs Committee",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "JP-DIET-20261208-175",
+      "market": "JP",
+      "instrument": "JP-AI-BASIC-PLAN",
+      "date": "2026-12-08",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "Government AI chatbot governance",
+      "summary": "The minister said MIC had considered generating FAQ updates with AI and would study direct, web-based generative responses with the Digital Agency to improve convenience and reduce administrative workloads. No rollout date or private AI companion regulation was announced.",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/175",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00520261208/175"
+      ],
+      "sectors": [],
+      "topic": "Government AI chatbot governance",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "藤井比早之",
+      "office": "総務大臣・内閣府特命担当大臣（地方創生）",
+      "role": "Minister",
+      "target": "JP-DIET-20261208-174"
+    },
+    {
+      "id": "JP-DIET-222-52-Q",
+      "market": "JP",
+      "instrument": "JP-PREMIUMS-ACT134-1962",
+      "date": "2026-12-18",
+      "kind": "Question",
+      "stage": "Written question · reply delayed to 5 January 2027",
+      "title": "Uncloseable online ads and dark patterns",
+      "summary": "Yamamoto asked whether existing consumer law covers forced ad viewing and deceptive close buttons, whether planned dark-pattern regulation or a 2027 bill will address these practices, and whether ad networks, apps, websites and platforms should face pre-screening, removal, accessibility and common close-button standards.",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_shitsumon_pdf_s.nsf/html/shitsumon/pdfS/a222052.pdf/$File/a222052.pdf",
+      "citations": [
+        "https://www.shugiin.go.jp/Internet/itdb_shitsumon_pdf_s.nsf/html/shitsumon/pdfS/a222052.pdf/$File/a222052.pdf",
+        "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/222052.htm"
+      ],
+      "sectors": [],
+      "topic": "Uncloseable online ads and dark patterns",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2027-01-05",
+      "speaker": "山本 ジョージ",
+      "office": "House of Representatives",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "JP-DIET-222-52-DELAY",
+      "market": "JP",
+      "instrument": "JP-PREMIUMS-ACT134-1962",
+      "date": "2026-12-25",
+      "kind": "Milestone",
+      "stage": "Procedural notice · no substantive government answer",
+      "title": "Written question 222-52 · delayed government response",
+      "summary": "House progress record: filed 18 December, forwarded to Cabinet 23 December, extension received 25 December, answer deadline 5 January 2027. No answer received or published.",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/222052.htm",
+      "citations": [
+        "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/222052.htm",
+        "https://www.shugiin.go.jp/Internet/itdb_shitsumon_pdf_s.nsf/html/shitsumon/pdfS/a222052.pdf/$File/a222052.pdf"
+      ],
+      "sectors": [],
+      "topic": "Dark patterns · written question status",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2027-01-05",
+      "target": "JP-DIET-222-52-Q"
+    },
+    {
+      "id": "JP-SENATE-222-117-Q",
+      "market": "JP",
+      "instrument": "JP-EGOV-141000252",
+      "date": "2026-12-23",
+      "kind": "Question",
+      "stage": "Written question · reply delayed to 8 January 2027",
+      "title": "Youth Internet safety · age assurance, risky contact and legal reform",
+      "summary": "Makiyama welcomed the youth-safety review but urged stronger legal protections. Asked about narrowly limiting communications secrecy to protect children in grave danger, privacy-preserving age verification and circumvention prevention, AI-assisted detection of risky direct-message contact, and platform responsibilities coordinated with police and local authorities.",
+      "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syup/s222117.pdf",
+      "citations": [
+        "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syup/s222117.pdf",
+        "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222117.htm"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Youth Internet safety · age assurance, risky contact and legal reform",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2027-01-08",
+      "speaker": "牧山 ひろえ",
+      "office": "House of Councillors",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "JP-SENATE-222-117-DELAY",
+      "market": "JP",
+      "instrument": "JP-EGOV-141000252",
+      "date": "2026-12-25",
+      "kind": "Milestone",
+      "stage": "Procedural notice · no substantive government answer",
+      "title": "Senate question 222-117 · delayed government response",
+      "summary": "Senate progress record: filed 23 December, notice of extension received 25 December; reply due by 8 January 2027. Original question PDF reviewed via vertical Japanese OCR; no substantive government response published.",
+      "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222117.htm",
+      "citations": [
+        "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222117.htm",
+        "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syup/s222117.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Youth internet safety · written question status",
+      "priority": true,
+      "origin": "Historical review · primary public source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2027-01-08",
+      "target": "JP-SENATE-222-117-Q"
+    },
+    {
+      "id": "JP-EGOV-095261020@2026-12-25",
+      "market": "JP",
+      "instrument": "JP-EGOV-095261020",
+      "date": "2026-12-25",
+      "kind": "Consultation",
+      "stage": "Public consultation open · preparatory plan, not draft law",
+      "url": "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&id=095261020&Mode=0",
+      "title": "Intellectual Property Promotion Plan 2027 · consultation opens",
+      "summary": "Cabinet Office seeks suggestions on changes to the 2026 IP plan and new measures for 2027. Relevant to generative AI and content/gaming because the prior strategy addresses these areas. No draft law or proposed binding obligation attached; closing 25 January 23:59 JST.",
+      "topic": "AI copyright, transparency and content industry strategy",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "public consultation",
+        "AI governance",
+        "gaming industry",
+        "copyright"
+      ],
+      "citations": [
+        "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&id=095261020&Mode=0",
+        "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326088",
+        "https://www.cas.go.jp/jp/seisakukaigi/titeki2/suisinkeikaku2027/pdf/ikenboshu.pdf",
+        "https://www.kantei.go.jp/jp/105/actions/202606/12chizai.html",
+        "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/bunkakai/76/"
+      ],
+      "deadline": "2027-01-25",
+      "priority": true,
+      "origin": "Verified public consultation · user notified 28 Dec",
+      "historical_not_new": false,
+      "alert": false
     }
   ],
   "corrections": {
@@ -20166,6 +21168,30 @@
       "decision": "include",
       "subject": "Online betting site and app operators (aggregate claim)",
       "jurisdiction": "NP"
+    },
+    "JP-CAA-GREE-20170719": {
+      "decision": "include",
+      "subject": "GREE",
+      "jurisdiction": "JP",
+      "reason": "Verified official provider enforcement; historical action under consumer law, not complete-gacha prosecution or individual/Broadcast TV case."
+    },
+    "JP-CAA-GUNGHO-20170719": {
+      "decision": "include",
+      "subject": "GungHo Online Entertainment",
+      "jurisdiction": "JP",
+      "reason": "Verified official provider enforcement; historical action under consumer law, not complete-gacha prosecution or individual/Broadcast TV case."
+    },
+    "JP-CAA-GUNGHO-20180328": {
+      "decision": "include",
+      "subject": "GungHo Online Entertainment",
+      "jurisdiction": "JP",
+      "reason": "Verified official provider enforcement; historical action under consumer law, not complete-gacha prosecution or individual/Broadcast TV case."
+    },
+    "JP-CAA-GUMI-SQUARE-20210628": {
+      "decision": "include",
+      "subject": "gumi and Square Enix",
+      "jurisdiction": "JP",
+      "reason": "Verified official provider enforcement; historical action under consumer law, not complete-gacha prosecution or individual/Broadcast TV case."
     }
   },
   "annotations": {

@@ -124,6 +124,18 @@ def run(width,height):
             page.get_by_text('Miller said a regulator should formulate',exact=False).first.wait_for(timeout=10000)
             page.goto(base+'/explore/consultations?market=CA&open=1',wait_until='domcontentloaded')
             page.get_by_role('heading',name='Children’s Privacy Code · feedback on published guidance').first.wait_for(timeout=10000)
+            for id,count in [('JP-AI-ACT53-2025',6),('JP-PREMIUMS-ACT134-1962',7),('JP-EGOV-141000252',6)]:
+                page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
+                page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=10000)
+                assert page.locator('.expandedLaw li').count()==count
+                assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth+3'),(width,id)
+            page.goto(base+'/explore/markets/JP',wait_until='domcontentloaded')
+            page.get_by_role('heading',name='Japan',exact=True).wait_for(timeout=10000)
+            page.get_by_text('AI Research, Development and Utilization Promotion Act · Act 53 of 2025',exact=True).first.wait_for(timeout=10000)
+            page.goto(base+'/explore/consultations?market=JP&open=1',wait_until='domcontentloaded')
+            page.get_by_text('Intellectual Property Promotion Plan 2027 · consultation opens',exact=True).first.wait_for(timeout=10000)
+            page.goto(base+'/explore/people/'+urllib.parse.quote('JP~Person~宮崎勝'),wait_until='domcontentloaded')
+            page.get_by_text('MIC confirmed Article 28',exact=False).first.wait_for(timeout=10000)
             page.goto(base+'/explore/inbox',wait_until='domcontentloaded')
             page.get_by_role('heading',name='Submit a source or short update').wait_for(timeout=10000)
             page.get_by_label('Public source URL').fill('https://example.org/fixture')

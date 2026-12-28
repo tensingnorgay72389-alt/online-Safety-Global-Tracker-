@@ -117,7 +117,7 @@ def parse(source, raw, adapter, meta, members):
     elif adapter=='kokkai':
         payload=json.loads(raw)
         if payload['numberOfRecords']==0 and not payload.get('meetingRecord'):
-            doc.status='confirmed_empty'
+            doc.status='partial'  # no published transcripts; independent chamber evidence required
         for meeting in payload.get('meetingRecord') or []:
             doc.sections.append(dict(id=meeting['issueID'],title=meeting['nameOfMeeting']))
             for x in meeting['speechRecord']:

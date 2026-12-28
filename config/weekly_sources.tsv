@@ -370,3 +370,6 @@ kr	regulator	GRAC chance-based item redress centre public archive	https://item.g
 kr	enforcement	PIPC public Commission decisions - decision-date lookback and actual publication dates	https://pipc.go.kr/np/default/agenda.do?mCode=E030010000
 my	debates	Official Digital Hansard Dewan Rakyat complete sitting catalogue	https://hansard.parlimen.gov.my/katalog/dewan-rakyat
 my	debates	Official Digital Hansard Dewan Negara sitting catalogue (publication lag monitored)	https://hansard.parlimen.gov.my/katalog/dewan-negara
+jp	written_questions	House of Representatives current written questions and responses	https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/menu_m.htm
+jp	written_questions	House of Councillors current written questions and responses	https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/current/syuisyo.htm
+jp	chamber_index	House of Representatives dated procedural bulletins (not full transcript)	https://www.shugiin.go.jp/Internet/itdb_kouhou.nsf/html/kouhou/kaiji_m.htm

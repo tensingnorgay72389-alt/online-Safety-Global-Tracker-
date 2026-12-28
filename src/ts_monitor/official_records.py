@@ -97,7 +97,17 @@ def ocr_languages():
     return {v.strip() for v in lines if re.fullmatch(r"[a-zA-Z0-9_/-]+",v.strip())}
 
 
-def pdf_text(data, market, *, force_ocr=False):
+def blank_pgm(image):
+    # Poppler emits a binary P5 PGM with a tiny ASCII header. A near-white
+    # raster can establish a truly blank scanned page, unlike empty OCR text.
+    match=re.match(rb"P5\s+(\d+)\s+(\d+)\s+255\s",image)
+    if not match:return False
+    pixels=image[match.end():]
+    if len(pixels)!=int(match[1])*int(match[2]):return False
+    return len(pixels.translate(None,bytes(range(200,256))))<=len(pixels)*0.0001
+
+
+def pdf_text(data, market, *, force_ocr=False, vertical_jp=False):
     pages = []
     available=None
     with tempfile.TemporaryDirectory() as tmp:
@@ -105,6 +115,9 @@ def pdf_text(data, market, *, force_ocr=False):
         path.write_bytes(data)
         for number, page in enumerate(PdfReader(io.BytesIO(data)).pages, 1):
             body = page.extract_text() or ""
+            if vertical_jp:
+                from .jp_sources import compact_vertical
+                body=compact_vertical(body)
             # Thai Gazette and Philippine House journal legacy fonts can
             # extract control characters and corrupt English. OCR those pages.
             controls = len(re.findall(r"[\x00-\x08\x0b\x0e-\x1f]", body))
@@ -117,16 +130,25 @@ def pdf_text(data, market, *, force_ocr=False):
                         available=ocr_languages()
                     if lang not in available or "eng" not in available:
                         raise OSError("OCR language unavailable")
-                    image = subprocess.check_output(["pdftoppm", "-f", str(number), "-l", str(number),
-                                                     "-singlefile", "-r", "160", "-png", str(path)], timeout=45)
-                    text = subprocess.check_output(["tesseract", "stdin", "stdout", "-l", lang + "+eng" if lang!="eng" else "eng"],
-                                                   input=image, timeout=90, stderr=subprocess.DEVNULL,
+                    if vertical_jp:
+                        image=subprocess.check_output(["pdftoppm","-f",str(number),"-l",str(number),
+                            "-singlefile","-r","230","-gray",str(path)],timeout=45)
+                        if blank_pgm(image):
+                            pages.append(f"[page {number}]\n[Blank page verified from raster]")
+                            continue
+                        if "jpn_vert" not in available:raise OSError("Vertical Japanese OCR unavailable")
+                        cmd=["tesseract","stdin","stdout","-l","jpn_vert","--psm","5"]
+                    else:
+                        image = subprocess.check_output(["pdftoppm", "-f", str(number), "-l", str(number),
+                                                         "-singlefile", "-r", "160", "-png", str(path)], timeout=45)
+                        cmd=["tesseract", "stdin", "stdout", "-l", lang + "+eng" if lang!="eng" else "eng"]
+                    text = subprocess.check_output(cmd,input=image,timeout=90,stderr=subprocess.DEVNULL,
                                                    env=dict(os.environ,OMP_THREAD_LIMIT="1")).decode().strip()
                     body = "[OCR] " + text if text else "[OCR unresolved] " + body
                 except (OSError, subprocess.SubprocessError, UnicodeError):
                     body = "[OCR unresolved] " + body
             pages.append(f"[page {number}]\n{body}")
-    if not any("[OCR unresolved]" not in page for page in pages):
+    if not any("[OCR unresolved]" not in page and "[Blank page verified from raster]" not in page for page in pages):
         raise ValueError("unreadable_page")
     return "\n".join(pages)
 
@@ -187,6 +209,9 @@ def index_urls(source, since, until):
             result.append(u._replace(query=urlencode(dict(day=current.day,month=current.month,year=current.year,edicion=ed))).geturl())
             current-=timedelta(days=1)
         return result
+    from .jp_sources import egov_windows
+    jp_egov=egov_windows(source.url,since,until)
+    if jp_egov is not None:return jp_egov
     from .ph_sources import lawphil_windows
     ph_mirror=lawphil_windows(source.url,since,until)
     if ph_mirror is not None:return ph_mirror
@@ -456,10 +481,27 @@ def api_records(url, data, until=None):
         else:
             raise ValueError("unsupported_api")
     elif "kokkai.ndl.go.jp/api/meeting" in url:
-        for meeting in payload.get("meetingRecord") or []:
-            for speech in meeting.get("speechRecord") or []:
-                yield "body", speech["speechURL"], meeting["nameOfMeeting"], meeting["date"], (
-                    f"{speech.get('speaker') or ''} {speech.get('speakerPosition') or ''}\n{speech['speech']}")
+        rows=payload.get("meetingRecord") or []
+        total=payload.get("numberOfRecords")
+        returned=payload.get("numberOfReturn")
+        if type(total) is not int or type(returned) is not int or returned!=len(rows) or total<returned:
+            raise ValueError("index_layout_changed")
+        if not rows:
+            if total!=0 or payload.get("nextRecordPosition"):raise ValueError("index_layout_changed")
+            # Empty publication corpus is not absence of sittings. The
+            # December 23 publisher bulletin independently proved this gap.
+            stamp=parse_qs(urlsplit(url).query).get("from",[""])[0] or until
+            yield "scope_gap",url,"No published NDL transcripts in window; verify independent House/Senate sitting records",stamp,""
+        seen=set()
+        for meeting in rows:
+            speeches=meeting.get("speechRecord")
+            if not isinstance(speeches,list) or not speeches:raise ValueError("missing_speech_records")
+            for speech in speeches:
+                if speech["speechID"] in seen:raise ValueError("index_layout_changed")
+                seen.add(speech["speechID"])
+                title=f"{meeting.get('nameOfHouse') or ''} · {meeting['nameOfMeeting']} · {speech.get('speaker') or ''}"
+                yield "body",speech["speechURL"],title,meeting["date"],(
+                    f"{speech.get('speaker') or ''} {speech.get('speakerPosition') or ''} {speech.get('speakerGroup') or ''}\n{speech['speech']}")
         if payload.get("nextRecordPosition"):
             yield "page", url.split("&startRecord=")[0] + "&startRecord=" + str(payload["nextRecordPosition"]), "", "", ""
     elif "hansard-api.parliament.uk/search/" in url:
@@ -954,6 +996,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             data=stream.read(24_000_001)
         if len(data)>24_000_000:
             raise ValueError("large_file")
+    from .jp_sources import egov_attachment,egov_docx
+    if egov_attachment(url) and data.startswith(b"PK"):
+        if not listing_published:raise ValueError("missing_attachment_date")
+        yield "body",url,listing_title,listing_published,egov_docx(data)
+        return
     from .np_press import image_notice as press_image
     if detail and source.market=="np" and press_image(url) and mime in {"image/jpeg","image/png"}:
         # Use only the observed primary image attached to a public notice.
@@ -970,7 +1017,13 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         return
     if mime == "application/pdf" or data.startswith(b"%PDF"):
         press_legacy = (urlsplit(url).hostname=="www.presscouncilnepal.gov.np" and urlsplit(url).path.endswith(("/pcn-act-2048.pdf","/Online-Suchikaran-ko-Mapdanda-2078.pdf","/Press_Council_Monitoring_Report_2083_Final.pdf")))
-        body=pdf_text(data, source.market, force_ocr=True) if press_legacy else pdf_text(data, source.market)
+        from .jp_sources import question_pdf,question_stamp
+        jp_question=question_pdf(url)
+        body=pdf_text(data, source.market, force_ocr=True) if press_legacy else (
+            pdf_text(data,source.market,vertical_jp=True) if jp_question else pdf_text(data, source.market))
+        if jp_question:
+            yield "body",url,listing_title,question_stamp(url,body,listing_published),body
+            return
         title, stamp=sansad_question_header(url,body)
         from .th_house import report_key, sitting_date
         if report_key(url):
@@ -1066,6 +1119,18 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         return
     soup = BeautifulSoup(data, "html.parser")
     host = urlsplit(url).hostname
+    from .jp_sources import egov_listing,egov_detail
+    egov=egov_detail(url,soup,listing_title,listing_published) if detail else egov_listing(url,soup,since)
+    if egov is not None:
+        yield from egov
+        return
+    from .jp_sources import listing as jp_listing,progress as jp_progress,bulletin as jp_bulletin,question_body as jp_body
+    jp=jp_body(url,soup,listing_published,listing_title) if detail else jp_listing(url,soup,since)
+    if jp is None and detail:jp=jp_progress(url,soup)
+    if jp is None:jp=jp_bulletin(url,soup,listing_published)
+    if jp is not None:
+        yield from jp
+        return
     from .np_press import listing as press_listing, detail as press_detail
     press=press_detail(url,soup) if detail else press_listing(url,soup)
     if press is not None:

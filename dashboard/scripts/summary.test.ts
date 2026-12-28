@@ -13,10 +13,10 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,148);assert.equal(events.length,1098)
+assert.equal(historical.length,153);assert.equal(events.length,1133)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
-assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,83)
+assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,87)
 assert.ok(politics['ece4f904827bfb72e9a0bee8d8e6e8ca'].text.includes('PEGI'))
 console.log('Expanded source-reviewed profiles:',Object.keys(detailedLaws).length,'political records:',Object.keys(politics).length)
 assert.ok(detailedLaws['MX-EDS-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('expressly')))
@@ -191,3 +191,9 @@ assert.ok(historical.find(p=>p.id==="PH-EO131-2026")?.status.includes("12 Novemb
 assert.ok(detailedLaws["PH-HB12024-2026"].tierNote.includes("Small providers"))
 assert.equal(byID.get("PH-HB02738-2025-FILED")?.date,"2025-07-30")
 assert.equal(byID.get("PH-HB11300-2026-FILED")?.date,"2026-09-14")
+
+assert.ok(detailedLaws['JP-PREMIUMS-ACT134-1962'].tierNote.includes('No blanket prohibition'))
+assert.ok(related(byID.get('JP-DIET-20261208-122')!).some(x=>x.id==='JP-DIET-20261208-123'))
+assert.ok(byID.get('JP-SENATE-222-117-Q')?.stage.includes('delayed'))
+
+assert.equal(byID.get('b23666a9e0f990c5691d15dd809371be')?.instrument,'JP-AI-ACT53-2025')

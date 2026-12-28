@@ -584,7 +584,7 @@ for (const p of historical) {
   // the original archive ID, source, date, summary or version.
   for (const id of p.archive_event_ids || []) {
     const e = events.find(x => x.id === id)
-    if (!e || e.market !== p.market || !e.origin.startsWith('Archive') ||
+    if (!e || e.market !== p.market || !(e.origin.startsWith('Archive') || (e.origin.startsWith('Historical correction') && !!corrections[id])) ||
         !p.sources.some(u => canonical(u) === canonical(e.url)) ||
         laws.some(l => l.id === e.instrument)) throw Error('Invalid archive profile link')
     const prior = e.instrument
