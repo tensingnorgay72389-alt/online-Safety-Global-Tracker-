@@ -9,8 +9,11 @@
     "lint": "eslint .",
     "test:signals": "node --experimental-strip-types scripts/signal-view.test.ts",
     "test:review": "node --experimental-strip-types scripts/review-queue.test.ts && node --experimental-strip-types scripts/decision-log.test.ts",
-    "test": "npm run test:signals && npm run test:review",
-    "preview": "vite preview"
+    "test:overview": "node --experimental-strip-types scripts/overview.test.ts",
+    "test": "npm run test:signals && npm run test:review && npm run test:overview && npm run test:explore && npm run test:summary",
+    "preview": "vite preview",
+    "test:explore": "node --experimental-strip-types scripts/explore.test.ts",
+    "test:summary": "node --experimental-strip-types scripts/summary.test.ts"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.1",

@@ -1,0 +1,114 @@
+from datetime import datetime,timezone
+import json
+import pytest
+from bs4 import BeautifulSoup
+from ts_monitor import th_house as h
+from ts_monitor.official_records import parse_page
+from ts_monitor.evidence_sources import Source
+
+def mock_script(category, term="0"):
+    p=h.params(category,term)
+    names={"langid":"langid", "catid":"catid","tag":"tagnews","pub_date":"datenews","pagesize":"itemsPerPage",
+           "pagenews":"pagenews","stylenews":"stylenews","langcode":"langcode","portal":"portal","showpage":"showpage",
+           "yearno":"yearNO","meettype":"meetType","startdate_news":"startdate_news"}
+    return ("<script>let allData123 = [];\n"+"".join(f"let {var}123 = '{p[k]}';\n" for k,var in names.items())+
+            f'$.ajax({{url: "{h.LOADER}?page=" + page, method:"POST"}})</script>')
+
+def rows(cat,data,term="0"):
+    url=h.loader_url(cat,term)
+    return h.response(url,json.dumps(data,ensure_ascii=False).encode())
+
+def test_parent_full_answer_families():
+    payload="".join(f'<input value="อ่านทั้งหมด" onclick="location.href=\'{u}\'">' for u in h.CATEGORIES.values())
+    result=h.listing(h.ANSWERS,BeautifulSoup(payload,"html.parser"))
+    assert [r[1] for r in result]==list(h.CATEGORIES.values())
+    with pytest.raises(ValueError,match="index_layout_changed"):
+        h.listing(h.ANSWERS,BeautifulSoup("", "html.parser"))
+    for k,u in h.CATEGORIES.items():
+        assert h.listing(u,BeautifulSoup(mock_script(k),"html.parser"))[0][1]==h.loader_url(k)
+    assert h.listing(h.DEBATES,BeautifulSoup(mock_script(7,"27"),"html.parser"))[0][1]==h.loader_url(7,"27")
+
+def test_date_from_meeting_not_dynamic_publish_date():
+    data={"total":1,"arrdata":[{"NewsID":"4724","Title":"รายงานการประชุม วันศุกร์ที่ 29 พฤษภาคม 2569 เวลา 10.32", "link":h.WAREHOUSE+"?fileid=12256","PublishDate":"2026-12-28"}]}
+    item,=rows(7,data,"27")
+    assert item[3]=="2026-05-29"
+    assert h.report_key(item[1])=={"aid":"12256","mid":"4724"}
+    assert h.sitting_date("วันศุกร์ที่ ๒๙ พฤษภาคม พุทธศักราช ๒๕๖๙")=="2026-05-29"
+
+def test_posted_date_distinguished_from_gazette():
+    data={"total":1,"arrdata":[{"NewsID":"1","Title":"กระทู้ถามที่ 095 ร. (ราชกิจจานุเบกษา วันที่ 18 พฤศจิกายน 2569)","link":"/assets/portals/1/fileups/82/files/คำตอบ 095 ร.pdf","PublishDate":"2026-12-24"}]}
+    item,=rows(55,data)
+    assert item[3]=="2026-12-24" and "18 พฤศจิกายน" in item[2]
+    assert h.safe_question_url("https://evil.test/assets/portals/1/fileups/82/x.pdf")==""
+    assert h.safe_question_url("/assets/portals/1/fileups/82/%2e%2e/x.pdf")==""
+    with pytest.raises(ValueError,match="index_layout_changed"):
+        rows(55,{**data,"total":2})
+
+def test_special_posts_strict_read_route():
+    class Fake:
+        headers={}
+        def __enter__(self):return self
+        def __exit__(self,*args):pass
+        def geturl(self):return self.url
+        def read(self,n):return self.body
+    def op(req,timeout):
+        f=Fake();f.url=req.full_url
+        assert req.get_method()=="POST"
+        if f.url==h.LOADER+"?page=1":
+            assert b"catid=55" in req.data
+            f.body=b'{"total":0,"arrdata":[]}'
+        else:
+            assert req.full_url==h.WAREHOUSE and req.data==b"aid=12256&mid=4724"
+            f.body=b"%PDF-test"
+        return f
+    assert h.special_fetch(h.loader_url(55),op)[2]=="application/json"
+    key=h.WAREHOUSE+"?fileid=12256&mid=4724"
+    assert h.special_fetch(key,op)==(key,b"%PDF-test","application/pdf")
+    assert h.special_fetch(h.loader_url(55)+"&tag=anything",op) is None
+    assert h.special_fetch(h.WAREHOUSE+"?fileid=12256&mid=outside",op) is None
+
+def test_parse_json_and_html_discovery():
+    src=Source("th","questions","Thai House",h.ANSWERS)
+    payload=mock_script(55).encode()
+    r=list(parse_page(h.CATEGORIES[55],payload,"text/html",src))
+    assert r==[("page",h.loader_url(55),"","","")]
+    assert list(parse_page(h.loader_url(55),b'{"total":0,"arrdata":[]}',"application/json",src))==[("empty",h.loader_url(55),"","","")]
+
+def test_invalid_count_or_duplicates():
+    r={"NewsID":"1","Title":"question","link":"/assets/portals/1/fileups/82/files/x.pdf","PublishDate":"2026-12-24"}
+    with pytest.raises(ValueError,match="index_layout_changed"):
+        rows(55,{"total":2,"arrdata":[r,r]})
+
+def test_old_sitting_metadata_is_retained_but_current_coverage_not_certified(tmp_path):
+    from ts_monitor import archive
+    import time
+    src=Source("th","debates","Thai House",h.DEBATES)
+    index=h.loader_url(7,"27")
+    payload={"total":1,"arrdata":[{"NewsID":"4724","Title":"รายงานการประชุม วันศุกร์ที่ 29 พฤษภาคม 2569", "link":h.WAREHOUSE+"?fileid=12256","PublishDate":"2026-12-28"}]}
+    def getter(u):
+        if u==h.DEBATES:return u,mock_script(7,"27").encode(),"text/html"
+        assert u==index
+        return u,json.dumps(payload,ensure_ascii=False).encode(),"application/json"
+    path=tmp_path/"audit.db";db=archive.connect(path);db.close()
+    r=archive.collect_source(src,time.monotonic()+10,path,getter,cutoff=datetime(2026,12,27,22,tzinfo=timezone.utc))
+    assert r["documents"]==0 and r["attempted"]==2 and "scope gaps" in r["outcome"]
+    db=archive.connect(path)
+    assert tuple(db.execute("select published,state from source_candidates where state='older'").fetchone())==("2026-05-29","older")
+    db.close()
+
+def test_legacy_thai_glyphs_require_ocr(monkeypatch):
+    from ts_monitor import official_records as rec
+    from types import SimpleNamespace
+    broken="\x0f\x19\x1b\x0f" * 20 + "ข่าว"
+    monkeypatch.setattr(rec,"PdfReader",lambda *_: SimpleNamespace(pages=[SimpleNamespace(extract_text=lambda:broken)]))
+    monkeypatch.setattr(rec,"ocr_languages",lambda:{"tha","eng"})
+    commands=[]
+    def fake(cmd,**kw):
+        commands.append(cmd)
+        return "สภาผู้แทนราษฎร คำตอบเรื่องการป้องกันภัยออนไลน์".encode() if cmd[0]=="tesseract" else b"image"
+    monkeypatch.setattr(rec.subprocess,"check_output",fake)
+    assert "[OCR]" in rec.pdf_text(b"%PDF","th")
+    assert [c[0] for c in commands]==["pdftoppm","tesseract"]
+    monkeypatch.setattr(rec,"ocr_languages",lambda:{"eng"})
+    with pytest.raises(ValueError,match="unreadable_page"):
+        rec.pdf_text(b"%PDF","th")

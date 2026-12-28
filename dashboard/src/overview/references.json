@@ -1,0 +1,198 @@
+[
+  {
+    "lens": "ai",
+    "market": "KH",
+    "title": "ASEAN generative AI guide consultation",
+    "status": "Historical",
+    "url": "https://mptc.gov.kh/pubcon-genai/"
+  },
+  {
+    "lens": "ai",
+    "market": "CA",
+    "title": "Federal public service AI strategy",
+    "status": "Policy",
+    "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/gc-ai-strategy-overview.html"
+  },
+  {
+    "lens": "ai",
+    "market": "IN",
+    "title": "AI governance guidelines",
+    "status": "Guidance",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2186639&lang=2&reg=48"
+  },
+  {
+    "lens": "ai",
+    "market": "JP",
+    "title": "AI governance review",
+    "status": "Needs verification",
+    "url": "https://www8.cao.go.jp/cstp/stmain/20261218ai/seido_wg_2612_draft.pdf"
+  },
+  {
+    "lens": "ai",
+    "market": "LA",
+    "title": "National AI strategy development",
+    "status": "Needs verification",
+    "url": "https://kpl.gov.la/En/detail.aspx/detail.aspx?id=96675"
+  },
+  {
+    "lens": "ai",
+    "market": "MY",
+    "title": "National AI governance and ethics guidelines",
+    "status": "Guidance",
+    "url": "https://www.malaysia.gov.my/en/my-initiative/whole-government-digital-services/tadbir-urus/garis-panduan-tadbir-urus-dan-etika-kecerdasan-buatan-aige"
+  },
+  {
+    "lens": "ai",
+    "market": "PK",
+    "title": "National AI policy",
+    "status": "Policy",
+    "url": "https://moitt.gov.pk/SiteImage/Misc/files/National%20AI%20Policy.pdf"
+  },
+  {
+    "lens": "ai",
+    "market": "SA",
+    "title": "AI ethics principles",
+    "status": "Guidance",
+    "url": "https://dgp.sdaia.gov.sa/wps/wcm/connect/4c56ed1c-1b82-447d-ac29-638f5f99c12e/ai-principles-EN.pdf?CACHEID=ROOTWORKSPACE-4c56ed1c-1b82-447d-ac29-638f5f99c12e-p3k51U9&CONVERT_TO=url&MOD=AJPERES"
+  },
+  {
+    "lens": "ai",
+    "market": "SG",
+    "title": "Model framework for agentic AI",
+    "status": "Guidance",
+    "url": "https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf"
+  },
+  {
+    "lens": "ai",
+    "market": "KR",
+    "title": "Act 22076 · later amendment",
+    "status": "Future commencement",
+    "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EB%B0%9C%EC%A0%84%EA%B3%BC%EC%8B%A0%EB%A2%B0%EA%B8%B0%EB%B0%98%EC%A1%B0%EC%84%B1%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B8%B0%EB%B3%B8%EB%B2%95/%2822076%2C20261020%29"
+  },
+  {
+    "lens": "ai",
+    "market": "TH",
+    "title": "Generative AI governance for organisations",
+    "status": "Guidance",
+    "url": "https://www.etda.or.th/getattachment/6050a4b7-defd-4dba-8cbc-ff6a444a3d08/20240910_GenerativeAIGovernanceGuideline_Vol1_AIGC.pdf.aspx"
+  },
+  {
+    "lens": "ai",
+    "market": "AE",
+    "title": "National position on AI policy",
+    "status": "Policy",
+    "url": "https://ai.gov.ae/wp-content/uploads/2024/10/UAE-Guiding-on-ai-policy-EN-V3.pdf"
+  },
+  {
+    "lens": "ai",
+    "market": "US",
+    "title": "Critical infrastructure memorandum",
+    "status": "Needs verification",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+  },
+  {
+    "lens": "ai",
+    "market": "IT",
+    "title": "Consumer protection inquiry into AI subscriptions",
+    "status": "Needs verification",
+    "url": "https://en.agcm.it/en/media/press-releases/2026/12/PS13224-PS13238"
+  },
+  {
+    "lens": "safety",
+    "market": "DE",
+    "title": "Digital Services Coordinator information request",
+    "status": "Needs verification",
+    "url": "https://bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2026/20261222_DSC_twitch.html"
+  },
+  {
+    "lens": "safety",
+    "market": "IN",
+    "title": "Online safety consultation paper",
+    "status": "Needs verification",
+    "url": "https://static.mygov.in/innovateindia/2026/12/24/mygov-999999999228200913.pdf"
+  },
+  {
+    "lens": "safety",
+    "market": "MY",
+    "title": "Age verification announcement",
+    "status": "Needs verification",
+    "url": "https://www.mcmc.gov.my/en/media/press-releases/multi-layered-age-verification-for-under-16-users"
+  },
+  {
+    "lens": "safety",
+    "market": "SG",
+    "title": "Online Safety Commission launch",
+    "status": "Historical",
+    "url": "https://www.osc.gov.sg/newsroom/the-online-safety-commission-begins-operations-on-29-june-2026"
+  },
+  {
+    "lens": "safety",
+    "market": "GB",
+    "title": "Consultation on chatbot illegal content duties",
+    "status": "Consultation",
+    "url": "https://assets.publishing.service.gov.uk/media/6b16e8984a06f5749bebde33/E03725333_CP_1706_AI_Chatbots_Accessible.pdf"
+  },
+  {
+    "lens": "safety",
+    "market": "GB",
+    "title": "Consultation on age limits for social media",
+    "status": "Consultation",
+    "url": "https://www.ofcom.org.uk/siteassets/resources/documents/consultations/category-3-4-weeks/consultation-guidance-for-social-media-services-on-new-duties-to-raise-the-age-for-accounts-to-16/consultation-on-restriction-on-access-to-services-for-children-under-16.pdf"
+  },
+  {
+    "lens": "safety",
+    "market": "US-MI",
+    "title": "Social media complaint",
+    "status": "Needs verification",
+    "url": "https://www.michigan.gov/ag/-/media/Project/Websites/AG/releases/2026/December/TikTok-Complaint-Redacted.pdf"
+  },
+  {
+    "lens": "ai",
+    "market": "MX",
+    "title": "National AI law initiative · 11 February 2026",
+    "status": "Assessed",
+    "url": "https://infosen.senado.gob.mx/sgsp/gaceta/66/2/2026-02-11-1/assets/documentos/Ini_Morena_Sen_Karina_Ruiz_Expide_Ley_Nacional_de_Inteligencia_Artificial.pdf"
+  },
+  {
+    "lens": "ai",
+    "market": "VN",
+    "title": "Law 134/2025/QH15",
+    "status": "Assessed",
+    "url": "https://vanban.chinhphu.vn/?classid=1&docid=216334&pageid=27160"
+  },
+  {
+    "lens": "safety",
+    "market": "EG",
+    "title": "Joint child protection resolution",
+    "status": "Assessed",
+    "url": "https://mcit.gov.eg/en/Media_Center/Latest_News/News/117496"
+  },
+  {
+    "lens": "safety",
+    "market": "ID",
+    "title": "Ministerial Regulation 9 of 2026",
+    "status": "Assessed",
+    "url": "https://jdih.komdigi.go.id/produk_hukum/katalog/1007"
+  },
+  {
+    "lens": "safety",
+    "market": "US-TX",
+    "title": "Agreed final judgment on child safety",
+    "status": "Assessed",
+    "url": "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+  },
+  {
+    "lens": "ai",
+    "market": "KR",
+    "title": "AI Basic Act · Article 31",
+    "status": "Assessed",
+    "url": "https://www.msit.go.kr/eng/bbs/view.do?bbsSeqNo=42&nttSeqNo=1215&sCode=eng"
+  },
+  {
+    "lens": "safety",
+    "market": "US-SC",
+    "title": "Act 237 of 2026 · H.4591",
+    "status": "Assessed",
+    "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4591"
+  }
+]

@@ -54,7 +54,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y poppler-utils tesseract-ocr
-          for lang in jpn kor tha vie por spa ara lao khm urd msa ind fra hin; do
+          for lang in jpn jpn-vert kor tha vie por spa ara lao khm urd msa ind fra hin; do
             sudo apt-get install -y "tesseract-ocr-$lang" || echo "::warning::Missing OCR language $lang"
           done
       - name: Restore encrypted checkpoint when available

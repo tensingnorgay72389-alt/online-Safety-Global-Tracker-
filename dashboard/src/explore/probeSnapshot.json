@@ -1,0 +1,2311 @@
+{
+  "as_of": "2026-12-28",
+  "checked_at": "2026-12-27T17:02:21.697505+00:00",
+  "mode": "Bounded direct collector-transport/parser tests of public anchors; not a live weekly sweep or classification audit.",
+  "initial": {
+    "checked_at": "2026-12-27T16:55:38.090699+00:00",
+    "unique_anchor_urls": 43,
+    "cases": 45,
+    "transport": {
+      "retrieved": 33,
+      "HTTP 503": 9,
+      "TimeoutError": 1,
+      "HTTP 403": 2
+    },
+    "parser": {
+      "extracted": 30,
+      "partial_pdf_sample": 3,
+      "not_evaluated": 12
+    },
+    "cue_status": {
+      "all_match": 30,
+      "not_all_match": 2,
+      "not_evaluated": 12,
+      "not_specified": 1
+    },
+    "publication_dates": {
+      "not_comparable": 39,
+      "match": 4,
+      "not_extracted": 2
+    }
+  },
+  "rechecks": {
+    "checked_at": "2026-12-27T17:00:20.359607+00:00",
+    "unique_anchor_urls": 4,
+    "cases": 5,
+    "transport": {
+      "retrieved": 5
+    },
+    "parser": {
+      "extracted": 5
+    },
+    "cue_status": {
+      "all_match": 5
+    },
+    "publication_dates": {
+      "not_comparable": 4,
+      "match": 1
+    }
+  },
+  "alternates": {
+    "checked_at": "2026-12-27T17:02:21.697505+00:00",
+    "unique_anchor_urls": 5,
+    "cases": 5,
+    "transport": {
+      "retrieved": 3,
+      "HTTP 503": 2
+    },
+    "parser": {
+      "extracted": 3,
+      "not_evaluated": 2
+    },
+    "cue_status": {
+      "all_match": 3,
+      "not_evaluated": 2
+    },
+    "publication_dates": {
+      "not_comparable": 5
+    }
+  },
+  "outcomes": {
+    "full extraction and cues match": 35,
+    "partial PDF sample": 3,
+    "not retrieved": 7
+  },
+  "cases": [
+    {
+      "id": "JP-ACT58-2026@2026-07-17",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717058.htm",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 15780,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 4068,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "JP-DIET-217-116-Q",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a217116.htm",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 12145,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 2870,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "JP-DIET-217-116-A",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/b217116.htm",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 12410,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 2927,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "JP-DIET-217-123-Q",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a217123.htm",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 10443,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 2033,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "JP-DIET-217-123-A",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/b217123.htm",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 10979,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 2259,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "KR-GAME-7941-2006@22085",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291207",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 150722,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 1354,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "SG-PQ-20260505-38-Q",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-holding-gaming-platforms-accountable-for-addictive-algorithmic-design-targeting-minors-and-mandating-reporting-on-usage-data-and-duty-of-care-obligations/",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 235192,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 2509,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "SG-PQ-20260505-38-A",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-holding-gaming-platforms-accountable-for-addictive-algorithmic-design-targeting-minors-and-mandating-reporting-on-usage-data-and-duty-of-care-obligations/",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 235192,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 2509,
+          "extracted_dates": [],
+          "cue_status": "not_all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "recheck",
+          "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-holding-gaming-platforms-accountable-for-addictive-algorithmic-design-targeting-minors-and-mandating-reporting-on-usage-data-and-duty-of-care-obligations/",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 235192,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 2509,
+          "extracted_dates": [
+            "2026-05-05"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "SG-APP-STORE-CODE",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/codes-of-practice/code-of-practice-app-distribution-services/code-of-practice-for-online-safety-app-distribution-services.pdf",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 193496,
+          "redirected": false,
+          "pdf_pages": 7,
+          "parser": "extracted",
+          "text_characters": 17463,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "MY-GAMING-DRAFT",
+      "status": "partial PDF sample",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://contentforum.my/wp-content/uploads/2026/09/PC-Paper-Draft-Gaming-Subcode.pdf",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 990647,
+          "redirected": false,
+          "pdf_pages": 69,
+          "parser": "partial_pdf_sample",
+          "text_characters": 74633,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "VN-DECREE-147-2024@published",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=211654&pageid=27160",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 85810,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 394,
+          "extracted_dates": [
+            "2024-11-09"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "VN-218-QD-XPVPHC-2022",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://game.gov.vn/tin-tuc/quang-cao-tro-choi-dien-tu-g1-khi-chua-duoc-cap-phep-cong-ty-tepaylink-bi-phat-k8t4",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 72755,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 1186,
+          "extracted_dates": [
+            "2026-05-02"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "VN-GAME-284-20261221",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://game.gov.vn/tin-tuc/288-trang-thong-tin-dien-tu-co-dau-hieu-vi-pham-phap-luat-p3zi",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 79821,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 2260,
+          "extracted_dates": [
+            "2026-12-21"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "match"
+        }
+      ]
+    },
+    {
+      "id": "PH-RA-11930@2022-07-30",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://elibrary.judiciary.gov.ph//thebookshelf//showdocs/2/95572",
+          "transport": "HTTP 503",
+          "text_characters": 0,
+          "extracted_dates": [],
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "alternative official source",
+          "url": "https://unifast.gov.ph/assets/pdf/gad/RA-11930.pdf",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 288536,
+          "redirected": false,
+          "pdf_pages": 23,
+          "parser": "extracted",
+          "text_characters": 69614,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "PH-NPC-SCO-20260922",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://privacy.gov.ph/statement-of-the-national-privacy-commission-on-intensified-oversight-of-digital-platforms-to-protect-childrens-privacy/",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 91357,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 3413,
+          "extracted_dates": [
+            "2026-09-22"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "match"
+        }
+      ]
+    },
+    {
+      "id": "IN-PROG-ACT",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://indiacode.gov.in/server/api/core/bitstreams/c39f46f8-689e-4de5-ab32-5f827499a04c/content",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 337281,
+          "redirected": false,
+          "pdf_pages": 13,
+          "parser": "extracted",
+          "text_characters": 32337,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-NCPCR-DRAFT",
+      "status": "partial PDF sample",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://ncpcr.gov.in/public/viewPdf/17975890186b25081ac891f_draft-guidelines-social-media-gaming.pdf",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 1137195,
+          "redirected": false,
+          "pdf_pages": 33,
+          "parser": "partial_pdf_sample",
+          "text_characters": 49213,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-MEITY-OSA",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://innovateindia.mygov.in/online-safety/",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 37996,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 2337,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-MEITY-AI",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://innovateindia.mygov.in/ai-consultation/",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 38317,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 2652,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "BR-DEC12880-2026",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm",
+          "transport": "HTTP 503",
+          "text_characters": 0,
+          "extracted_dates": [],
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "alternative official source",
+          "url": "https://legis.senado.gov.br/norma/42908005/publicacao/42908281",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 170503,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 55950,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "MX-IEPS-5772359@2025-12-31",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://sidof.segob.gob.mx/notas/docFuente/5777650",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 21746,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 8792,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "EU-DSA-2065",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://eur-lex.europa.eu/eli/reg/2022/2065",
+          "transport": "TimeoutError",
+          "text_characters": 0,
+          "extracted_dates": [],
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "alternative official source",
+          "url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 1102760,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 417896,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "GB-CW-01315-07-25-confirmation_decision",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://www.ofcom.org.uk/online-safety/protecting-children/investigation-into-kick-online-entertainment-s.as-compliance-with-the-duty-to-prevent-children-from-encountering-pornographic-content-through-the-use-of-age-assurance",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 87126,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 6784,
+          "extracted_dates": [
+            "2026-03-31"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "GB-GAME-Q49320",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49320",
+          "transport": "HTTP 403",
+          "text_characters": 0,
+          "extracted_dates": [],
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "recheck",
+          "url": "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1968120?expandMember=true",
+          "transport": "retrieved",
+          "mime": "application/json",
+          "bytes": 2610,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 1731,
+          "extracted_dates": [
+            "2026-12-03",
+            "2026-12-22"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "GB-GAME-A49320",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49320",
+          "transport": "HTTP 403",
+          "text_characters": 0,
+          "extracted_dates": [],
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "recheck",
+          "url": "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1968120?expandMember=true",
+          "transport": "retrieved",
+          "mime": "application/json",
+          "bytes": 2610,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 1731,
+          "extracted_dates": [
+            "2026-12-03",
+            "2026-12-22"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "ID-REVIEW-GAME-2-2024@2024-01-24",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://jdih.komdigi.go.id/produk_hukum/unduh/id/890/t/peraturan%2Bmenteri%2Bkomunikasi%2Bdan%2Binformatika%2Bnomor%2B2%2Btahun%2B2024",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 180793,
+          "redirected": false,
+          "pdf_pages": 13,
+          "parser": "extracted",
+          "text_characters": 27840,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "AE-CR106",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://uaelegislation.gov.ae/en/legislations/4506",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 698303,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 898,
+          "extracted_dates": [],
+          "cue_status": "not_all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "recheck",
+          "url": "https://uaelegislation.gov.ae/en/legislations/4506/download",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 104999,
+          "redirected": false,
+          "pdf_pages": 9,
+          "parser": "extracted",
+          "text_characters": 15642,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "SA-AI-ETHICS",
+      "status": "not retrieved",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://dgp.sdaia.gov.sa/wps/wcm/connect/4c56ed1c-1b82-447d-ac29-638f5f99c12e/ai-principles-EN.pdf?MOD=AJPERES",
+          "transport": "HTTP 503",
+          "text_characters": 0,
+          "extracted_dates": [],
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "TH-GAMES-HEARING-2568",
+      "status": "not retrieved",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://www.prd.go.th/th/content/category/detail/id/33/iid/354330",
+          "transport": "HTTP 503",
+          "text_characters": 0,
+          "extracted_dates": [],
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "TH-MDES-11939",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://mdes.go.th/news/detail/11939-ดีอี-แจงกรณีปิดกั้น-ResearchGate-ย้ำดำเนินการตามคำสั่งศาล-เร่งประสานแพลตฟอร์มแก้ไข-ลดผลกระทบนักวิจัย",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 46969,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 1193,
+          "extracted_dates": [
+            "2026-12-22"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "match"
+        }
+      ]
+    },
+    {
+      "id": "TH-MDES-11945",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://www.mdes.go.th/news/detail/11945-ดีอี-เผย-ResearchGate-ถอดเนื้อหาผิดกฎหมายออกจากแพลตฟอร์ม-พร้อมประสาน-ISP-ยกเลิกระงับการเข้าถึงแล้ว",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 45617,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 815,
+          "extracted_dates": [
+            "2026-12-23"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "match"
+        }
+      ]
+    },
+    {
+      "id": "NP-MASS-13259",
+      "status": "not retrieved",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://moic.gov.np/content/13258/notice-requesting-opinions-suggestions-on-the-draft-bill/",
+          "transport": "HTTP 503",
+          "text_characters": 0,
+          "extracted_dates": [],
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_extracted"
+        }
+      ]
+    },
+    {
+      "id": "NP-SOCIAL-2080@2023-11-27",
+      "status": "not retrieved",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://dop.gov.np/content/13752/2080-73-sankhya-39-2080-8-11-part-1/",
+          "transport": "HTTP 503",
+          "text_characters": 0,
+          "extracted_dates": [],
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "alternative official source",
+          "url": "https://mocit.gov.np/content/8361/8361-directives-for-managing-the-us/",
+          "transport": "HTTP 503",
+          "text_characters": 0,
+          "extracted_dates": [],
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "NP-NA-JCC7TZJz",
+      "status": "not retrieved",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://na.parliament.gov.np/np/bills/JCC7TZJz",
+          "transport": "HTTP 503",
+          "text_characters": 0,
+          "extracted_dates": [],
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "NP-HR-njBRB4qb",
+      "status": "not retrieved",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://hr.parliament.gov.np/np/bills/njBRB4qb",
+          "transport": "HTTP 503",
+          "text_characters": 0,
+          "extracted_dates": [],
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "NP-NTA-20820402",
+      "status": "partial PDF sample",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://www.nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=77",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 3381068,
+          "redirected": false,
+          "pdf_pages": 86,
+          "parser": "partial_pdf_sample",
+          "text_characters": 43540,
+          "extracted_dates": [],
+          "cue_status": "not_specified",
+          "publication_date_status": "not_comparable"
+        }
+      ],
+      "manual_page_verification": "The 86-page original government report was retrieved again; PDF pages 77 and 82 visually reviewed. Telegram docket 082-WO-0182 corrects indexed OCR 082-WO-0162. PUBG cases 075-WO-1047 and 075-WO-1122 each dismissed with directive orders. Original bounded first-25-pages result remains partial and distinct; visual evidence does not verify court order dates or final status beyond report."
+    },
+    {
+      "id": "PK-REVIEW-PECA-II-2025@2025-01-29",
+      "status": "not retrieved",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://na.gov.pk/uploads/documents/679b243193585_457.pdf",
+          "transport": "HTTP 503",
+          "text_characters": 0,
+          "extracted_dates": [],
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "alternative official source",
+          "url": "https://library.lhc.gov.pk/pdf/WhatsNew/ThePreventionofElectonicCrimes%28Amendment%29Act%2C2025%28ActNo.IIof2025%29_compressed_2178.pdf",
+          "transport": "HTTP 503",
+          "text_characters": 0,
+          "extracted_dates": [],
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "KH-REVIEW-ECOM-2019@2019-11-02",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://www.khmersme.gov.kh/wp-content/uploads/2022/06/Law-on-E-commerce-EN.pdf",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 568270,
+          "redirected": false,
+          "pdf_pages": 24,
+          "parser": "extracted",
+          "text_characters": 55191,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "LA-DEC143-2017@2017-01-20",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://www.laotradeportal.gov.la/en-gb/site/display/1159",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 108090,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 18711,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "US-COPPA-AMENDMENT",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2025-04-22/html/2025-05904.htm",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 598701,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 592453,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_extracted"
+        },
+        {
+          "mode": "recheck",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2025-04-22/html/2025-05904.htm",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 598701,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 592453,
+          "extracted_dates": [
+            "2025-04-22"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "match"
+        }
+      ]
+    },
+    {
+      "id": "CA-C34-FIRSTR",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-34/first-reading",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 667602,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 150885,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "CA-OPC-2025-003",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2025/pipeda-2025-003/",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 240948,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 142243,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "US-CA-SB1119-2026@2026-09-10",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1119",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 126746,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 38034,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "US-NY-S9051B-2026@2026-10-28",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/S9051",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 201557,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 625,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "US-NY-S9408A-2026@2026-11-24",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/S9408",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 133324,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 539,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-LS187-4191-Q",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 263288,
+          "redirected": false,
+          "pdf_pages": 2,
+          "parser": "extracted",
+          "text_characters": 3977,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals",
+          "transport": "timeout",
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_evaluated"
+        },
+        {
+          "mode": "date retry",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 263288,
+          "redirected": false,
+          "pdf_pages": 2,
+          "parser": "extracted",
+          "text_characters": 3977,
+          "extracted_dates": [
+            "2026-03-18"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-LS187-4191-A",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 263288,
+          "redirected": false,
+          "pdf_pages": 2,
+          "parser": "extracted",
+          "text_characters": 3977,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals",
+          "transport": "timeout",
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_evaluated"
+        },
+        {
+          "mode": "date retry",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4191_stmzFo.pdf?source=pqals",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 263288,
+          "redirected": false,
+          "pdf_pages": 2,
+          "parser": "extracted",
+          "text_characters": 3977,
+          "extracted_dates": [
+            "2026-03-18"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-LS187-5615-Q1",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 112159,
+          "redirected": false,
+          "pdf_pages": 3,
+          "parser": "extracted",
+          "text_characters": 7508,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 112159,
+          "redirected": false,
+          "pdf_pages": 3,
+          "parser": "extracted",
+          "text_characters": 7508,
+          "extracted_dates": [
+            "2026-03-27"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-LS187-5615-A",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 112159,
+          "redirected": false,
+          "pdf_pages": 3,
+          "parser": "extracted",
+          "text_characters": 7508,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5615_CiS0qr.pdf?source=lsapps",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 112159,
+          "redirected": false,
+          "pdf_pages": 3,
+          "parser": "extracted",
+          "text_characters": 7508,
+          "extracted_dates": [
+            "2026-03-27"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-RS267-2466-Q",
+      "status": "partial OCR · matching cues",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/annex/267/AU2466_iYL0Rc.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 290839,
+          "redirected": false,
+          "pdf_pages": 3,
+          "parser": "partial_ocr",
+          "text_characters": 4890,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/annex/267/AU2466_iYL0Rc.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 290839,
+          "redirected": false,
+          "pdf_pages": 3,
+          "parser": "partial_ocr",
+          "text_characters": 4890,
+          "extracted_dates": [
+            "2025-03-21"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-RS267-2466-A",
+      "status": "partial OCR · matching cues",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/annex/267/AU2466_iYL0Rc.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 290839,
+          "redirected": false,
+          "pdf_pages": 3,
+          "parser": "partial_ocr",
+          "text_characters": 4890,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/annex/267/AU2466_iYL0Rc.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 290839,
+          "redirected": false,
+          "pdf_pages": 3,
+          "parser": "partial_ocr",
+          "text_characters": 4890,
+          "extracted_dates": [
+            "2025-03-21"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-RS269-2227-Q",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/annex/269/AU2227_m880Zr.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 361903,
+          "redirected": false,
+          "pdf_pages": 1,
+          "parser": "extracted",
+          "text_characters": 1352,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/annex/269/AU2227_m880Zr.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 361903,
+          "redirected": false,
+          "pdf_pages": 1,
+          "parser": "extracted",
+          "text_characters": 1352,
+          "extracted_dates": [
+            "2025-12-18"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-RS269-2227-A",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/annex/269/AU2227_m880Zr.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 361903,
+          "redirected": false,
+          "pdf_pages": 1,
+          "parser": "extracted",
+          "text_characters": 1352,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/annex/269/AU2227_m880Zr.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 361903,
+          "redirected": false,
+          "pdf_pages": 1,
+          "parser": "extracted",
+          "text_characters": 1352,
+          "extracted_dates": [
+            "2025-12-18"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-RS265-1334-Q",
+      "status": "partial OCR · matching cues",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/annex/265/AU1334_haTq4V.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 280971,
+          "redirected": false,
+          "pdf_pages": 2,
+          "parser": "partial_ocr",
+          "text_characters": 2161,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/annex/265/AU1334_haTq4V.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 280971,
+          "redirected": false,
+          "pdf_pages": 2,
+          "parser": "partial_ocr",
+          "text_characters": 2161,
+          "extracted_dates": [
+            "2024-08-02"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-RS265-1334-A",
+      "status": "partial OCR · matching cues",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/annex/265/AU1334_haTq4V.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 280971,
+          "redirected": false,
+          "pdf_pages": 2,
+          "parser": "partial_ocr",
+          "text_characters": 2161,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/annex/265/AU1334_haTq4V.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 280971,
+          "redirected": false,
+          "pdf_pages": 2,
+          "parser": "partial_ocr",
+          "text_characters": 2161,
+          "extracted_dates": [
+            "2024-08-02"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-RS269-633-Q",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/annex/269/AU633_FvlEPu.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 62680,
+          "redirected": false,
+          "pdf_pages": 1,
+          "parser": "extracted",
+          "text_characters": 1525,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/annex/269/AU633_FvlEPu.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 62680,
+          "redirected": false,
+          "pdf_pages": 1,
+          "parser": "extracted",
+          "text_characters": 1525,
+          "extracted_dates": [
+            "2025-12-04"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "IN-PQ-RS269-633-A",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://sansad.in/getFile/annex/269/AU633_FvlEPu.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 62680,
+          "redirected": false,
+          "pdf_pages": 1,
+          "parser": "extracted",
+          "text_characters": 1525,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://sansad.in/getFile/annex/269/AU633_FvlEPu.pdf?source=pqars",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 62680,
+          "redirected": false,
+          "pdf_pages": 1,
+          "parser": "extracted",
+          "text_characters": 1525,
+          "extracted_dates": [
+            "2025-12-04"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "MX-EDS-2026-MS-1",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5801237&fecha=14%2F10%2F2026",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 93828,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 16281,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "date-extraction repair",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5801237&fecha=14%2F10%2F2026",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 93828,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 16281,
+          "extracted_dates": [
+            "2026-10-14"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "TH-GAMES-WG-25691106",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 2",
+          "url": "https://www.depa.or.th/storage/app/media/scan.pdf/th/article-view/20261106_01",
+          "transport": "HTTP 403",
+          "text_characters": 0,
+          "extracted_dates": [],
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "official newsroom card destination",
+          "url": "https://depa.or.th/th/article-view/20261106_01",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 204269,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 7516,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "CA-PIPEDA-2000@2000-04-13",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/pipeda_r/pipeda_r_201305/",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 88036,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 49295,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "CA-OPC-CHILD-CODE-2026@2026-10-20",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261020/",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 23128,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 4084,
+          "extracted_dates": [
+            "2026-10-20"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "match"
+        }
+      ]
+    },
+    {
+      "id": "CA-OPC-AA-2026@2026-05-04",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260504",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 23907,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 5410,
+          "extracted_dates": [
+            "2026-05-04"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "match"
+        }
+      ]
+    },
+    {
+      "id": "CA-OPC-C34-20261208",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261208/",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 21064,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 4094,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "CA-QC-PRIVATE-1993@2023-09-22",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.cai.gouv.qc.ca/actualites/dispositions-loi-25-entrent-en-vigueur-aujourdhui",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 103701,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 862,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "CA-C36-2026@2026-06-15",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-36/first-reading",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 785127,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 188222,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "CA-HOC152-C34-Q1",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 854377,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 287248,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "CA-HOC152-C34-A1",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 854377,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 287248,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "CA-INTERNET-REPORT-2011@2011-12-08",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.canada.ca/en/news/archive/2011/12/legislation-protecting-children-line-sexual-exploitation-comes-into-force.html",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 26491,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 179,
+          "extracted_dates": [],
+          "cue_status": "not_all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "scoped archive extraction attempt",
+          "url": "https://www.canada.ca/en/news/archive/2011/12/legislation-protecting-children-line-sexual-exploitation-comes-into-force.html",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 26491,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 179,
+          "extracted_dates": [],
+          "cue_status": "not_all_match",
+          "publication_date_status": "not_comparable"
+        },
+        {
+          "mode": "pre-navigation archived article extraction repair",
+          "url": "https://www.canada.ca/en/news/archive/2011/12/legislation-protecting-children-line-sexual-exploitation-comes-into-force.html",
+          "transport": "retrieved",
+          "mime": "text/html",
+          "bytes": 26491,
+          "redirected": false,
+          "parser": "extracted",
+          "text_characters": 3375,
+          "extracted_dates": [
+            "2011-12-08"
+          ],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "VN-AI-134-2025@2026-01-22",
+      "status": "full extraction and cues match",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/26/l134signed-176941401701024378539.pdf",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 502586,
+          "redirected": false,
+          "pdf_pages": 20,
+          "parser": "extracted",
+          "text_characters": 50565,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "VN-AI-142-2026@2026-05-18",
+      "status": "partial PDF sample",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/5/18/469480-1778814202_v1_1779067280_signed.pdf",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 1827087,
+          "redirected": false,
+          "pdf_pages": 97,
+          "parser": "partial_pdf_sample",
+          "sample_pages": 25,
+          "text_characters": 68341,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "VN-DECREE-116-2026@2026-04-08",
+      "status": "partial PDF sample",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/116-ndcp.signed.pdf",
+          "transport": "retrieved",
+          "mime": "application/pdf",
+          "bytes": 1060256,
+          "redirected": false,
+          "pdf_pages": 27,
+          "parser": "partial_pdf_sample",
+          "sample_pages": 25,
+          "sample_ocr_unresolved": 0,
+          "text_characters": 47453,
+          "extracted_dates": [],
+          "cue_status": "all_match",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "MY-RMC-2026-PUBLISHED",
+      "status": "not retrieved",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf",
+          "transport": "HTTP 403",
+          "text_characters": 0,
+          "extracted_dates": [],
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    },
+    {
+      "id": "MY-CODES-2026-CONSULT",
+      "status": "not retrieved",
+      "attempts": [
+        {
+          "mode": "initial cohort 3",
+          "url": "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf",
+          "transport": "HTTP 403",
+          "text_characters": 0,
+          "extracted_dates": [],
+          "cue_status": "not_evaluated",
+          "publication_date_status": "not_comparable"
+        }
+      ]
+    }
+  ],
+  "index_repairs": [
+    {
+      "market": "MY",
+      "source": "https://contentforum.my/content-code/",
+      "result": "Live generic parser returned 31 links, only 1 dated; the gaming draft/report were both undated. Targeted adapter now returns 7 consultation documents (6 dated openings; report date intentionally unresolved) and the gaming paper is linked to 9 September opening, 24 October close."
+    },
+    {
+      "market": "GB",
+      "source": "https://questions-statements-api.parliament.uk/api/writtenquestions/questions",
+      "result": "Website returned HTTP 403. Official answered-date API returned 410 listings for 22 December; the known 49320 item appeared in the first 100, queued because listing answer was truncated. Detail retrieved the full separately dated 3 December question and 22 December answer with older question context."
+    },
+    {
+      "market": "SG",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-holding-gaming-platforms-accountable-for-addictive-algorithmic-design-targeting-minors-and-mandating-reporting-on-usage-data-and-duty-of-care-obligations/",
+      "result": "Header date was missing from generic output. Source-specific article header parsing recovered 5 May 2026; full Q/A body preserved."
+    },
+    {
+      "market": "US",
+      "source": "https://www.govinfo.gov/content/pkg/FR-2025-04-22/html/2025-05904.htm",
+      "result": "Federal Register issue date previously missing; official dated package ID now yields 22 April 2025."
+    },
+    {
+      "market": "NP",
+      "source": "https://moic.gov.np/category/243",
+      "result": "Exact configured index and notice detail returned HTTP 503; indexed official notice/draft remains independently known, but source recovery incomplete. Do not infer absence or date the consultation report from the crawl date."
+    },
+    {
+      "market": "IN",
+      "source": "https://sansad.in/ls/questions/questions-and-answers",
+      "result": "Both chambers’ generic pages yielded two navigation links and no parliamentary records; now marked JavaScript required rather than successfully empty. Six public question/answer PDFs retrieved; explicit header answer dates recovered for all six (two PDFs have unresolved OCR pages). Broad current index discovery remains unverified."
+    },
+    {
+      "market": "MX",
+      "source": "https://dof.gob.mx/index.php?edicion=VES",
+      "result": "Generic old index returned 40 links including navigation. Official date/edition index yielded all three 14 October evening documents, including decree 5801237; morning edition has 15 documents. A 20 December morning issue explicitly reported no data. Pre-queue both editions for every date; exact DOF issue date recovered from decree header."
+    },
+    {
+      "market": "TH",
+      "source": "https://depa.or.th/th/all-news/news",
+      "result": "Generic parser missed click-card destinations; new adapter returned 12 dated cards. Official canonical link to 6 November drafting meeting retrieved all required short cues after prior alternate URL HTTP 403. Older unseen pages remain a coverage gate if the index has not crossed the date window."
+    },
+    {
+      "market": "PK",
+      "source": "https://pakistancode.gov.pk/pdffiles/administrator6a061efe0ed5bd153fa8b79b8eb4cba7.pdf",
+      "result": "Pakistan Code consolidated 2016 PECA as amended retrieved as 25-page partial sample, both short cues matched. Corroborating consolidated source only; original 2025 amendment document/date anchor still unretrieved, excluded from exact retrieval count."
+    },
+    {
+      "market": "VN",
+      "source": "https://congbao.chinhphu.vn/cong-bao.htm",
+      "result": "Official gazette issue index returned 17 dated issues from 19–26 December HKT; issue 661 on 26 December enumerated six law links, not navigation. Issue-specific detail selects printed gazette publication date and official PDF data-href, separately preserving adoption and effective dates. The 20-page AI Law gazette PDF retrieved native text (50,374 characters); independently recovered signed scan with 20/20 page Vietnamese OCR."
+    },
+    {
+      "market": "VN",
+      "source": "https://vanban.chinhphu.vn/?docid=217549&orggroupid=2&pageid=27160",
+      "result": "Previously official legal metadata returned without linked PDF. New scoped detail attachment adapter recovered signed Decree 116, all 27 scanned pages OCR locally with Vietnamese model; separate bounded probe checked 25/27 pages with matching cues. Decree 142 full 97-page legal PDF native text retrieved; benchmark still labelled partial sample."
+    },
+    {
+      "market": "CA",
+      "source": "https://www.priv.gc.ca/en/rss/news/",
+      "result": "Official public RSS news/advice/findings/business guidance/submissions links validated: 680/242/175/44/50 records respectively, all with feed dates. Two-digit RFC feed years previously rejected; normalized with timezone. Bounded historical Oct21 replay collected known Oct20 code consultation in two network requests; one in-window, 658 older, 21 newer deferred; no request failures. Current Dec27 news feed entries all older than seven-day window."
+    },
+    {
+      "market": "CA",
+      "source": "https://www.canada.ca/en/news/archive/2011/12/legislation-protecting-children-line-sexual-exploitation-comes-into-force.html",
+      "result": "Initial generic detail returned only 179 characters of generic title/related keyword widget; actual archived release content was in scoped MWS sections within an aside. New extractor returned 3,375 characters, both expected cues and 8 December 2011 dateline."
+    },
+    {
+      "market": "MY",
+      "source": "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf",
+      "result": "Official announcement independently indexed and reviewed, confirms publication 22 May and commencement 1 June, consultation 12 February–31 March. Direct official code, announcement and FAQ routes HTTP403; full operative clauses and grace periods not directly recovered."
+    },
+    {
+      "market": "NP",
+      "source": "https://www.nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=77",
+      "result": "Original 86-page NTA report retrieved; manually inspected PDF pp77 and82. Telegram docket printed 082-WO-0182 (indexed OCR misread 0162); no interim order. PUBG two petitions dismissed with directive orders. Court dates/directive terms not verified. Prior first-25-page probe remains partial. This reinforces checking image-based source evidence, not trusting indexed OCR or native legacy text blindly. Subsequent single-download targeted replay forced Nepali OCR on exactly pp77 and82; both page-specific topical cues matched, no dates extracted, not a full report OCR result."
+    },
+    {
+      "market": "VN",
+      "source": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-330-2026-nd-cp-470339.htm",
+      "result": "Six scoped official gazette attachments recovered native full text: Children Decree 56 (54 pages), child sanctions Decree 98 (42), Cybersecurity Law 116 (37), Decrees 330 (104) and 333 (39), game sanctions Decree 174 (139). Original signed Decree 330 exceeded 24MB cap, other government signed PDFs scans; public gazette equivalents directly recovered without relaxing caps. Dates separately verified. Child Law 41-page December consolidation and 24-page omnibus amendment separately retrieved; future changes labelled."
+    },
+    {
+      "market": "VN",
+      "source": "https://game.gov.vn/tin-tuc",
+      "result": "Existing scoped game-news parser was not registered in the combined weekly catalogue. Registered actual regulator game portal news; current window replay 20–26 Dec: page1 24 story cards (1 in-window, 19 older, 4 undated) and next page; page2 24 cards (20 older, 4 undated). New descending regular-card boundary stopped further older pages; all eight undated featured cards plus one in-window detail retrieved (eight older dates recovered, 21 December 284-site advertising warning confirmed). No new legislation or consultation, no alert. Direct retrospective Tepaylink and app-store reports also retrieved with exact topical cues and 2 May 2026 publication dates, distinct historical enforcement dates."
+    },
+    {
+      "market": "TH",
+      "source": "https://www.etda.or.th/th/newsevents/pr-news/Digital-Platform-Services.aspx",
+      "result": "Actual category card layout and shortened Buddhist-era dates; two in-window detail bodies recovered (21 and 22 December), older pages stopped at dated boundary. New route registered. Fee and platform terms guidance, not new legislation."
+    },
+    {
+      "market": "TH",
+      "source": "https://www.mdes.go.th/law",
+      "result": "New statutory consultation panel enumerated ten linked notices/reports. First live replay one request failure and four undated exceptions; precision date follow-up correctly extracts explicit consultation openings 16 November (Digital Platform Economy Act draft) and 30 November (technology crime review), not legal years mentioned in reports. Both actual PDFs recovered; current dates outside rolling opening window; deadline 29 December tracked separately."
+    },
+    {
+      "market": "NP",
+      "source": "https://radionepalonline.com/2026/12/23/758520.html",
+      "result": "Actual government public broadcaster hosted the primary 18-page Mass Communication draft; direct Ministry routes remain inaccessible. Draft fields and section references verified via mirror. Not a broad social-media platform instrument; submission deadline remains unverified."
+    },
+    {
+      "market": "IN",
+      "source": "https://sansad.in/rs/questions/questions-and-answers",
+      "result": "Actual anonymous official modern-session date search; 91 listed sessions, newest two searched: session 272 returned 700 distinct question and PDF references, 175 each 21–24 Dec; session 271 explicit empty. 180-second native replay recovered 77 actual PDFs (76 text, one partial OCR), 623 unattempted and one partial OCR retry. Q472 retrieved. Session date-helper 401; earlier sessions not certified. Actual Q224 PDF printed 22 Dec 2025 vs official 22 Dec 2026 listing: date-conflict control prevents current ingestion; source remains unresolved."
+    },
+    {
+      "market": "IN",
+      "source": "https://ncpcr.gov.in/public/viewPdf/17975890186b25081ac891f_draft-guidelines-social-media-gaming.pdf",
+      "result": "Actual full 33-page consultation PDF, one blank page, all substantive text reviewed; originally benchmarked as partial sample only. Original 18 Dec consultation date and 20 Jan deadline preserved, not a new opening. Full draft safeguards added; undefined third-tier reference and no final issue date explicitly flagged. Q472 confirms consultation and stakeholder categories."
+    },
+    {
+      "market": "CA",
+      "source": "https://sencanada.ca/en/in-the-chamber/debates/",
+      "result": "Registered actual Senate debate, journals and order-paper calendars; date titles and backslash-link normalization validated. 20–26 Dec live replay three scoped empty calendars, three requests, zero failures; Dec16 actual journal/debate confirms adjournment to Feb2 2027. 10–16 Dec historical replay all 12 complete official detail documents from four sitting dates, 15 requests, zero failures. No claim about committee or unofficial activity."
+    },
+    {
+      "market": "TH",
+      "source": "https://lis.senate.go.th/dashboards/internet2s",
+      "result": "Native live replay 303 current-period question references, 34 dated answer references; 4 current PDFs, 3 associated undated documents, 7 missing attachment leads and one prior-period scope gap. Actual source dates and current-period publication limits are not complete recall."
+    },
+    {
+      "market": "MY",
+      "source": "https://hansard.parlimen.gov.my/katalog/dewan-rakyat",
+      "result": "Official server-rendered catalogue and complete speech-turn transcript recovered. House catalogue latest 8 Dec; 23–26 Nov historical window native replay retrieved all four full provisional sitting transcripts. Senate catalogue stops 4 Aug; official December calendar indicates sittings through 22 Dec, so current scope is not certified."
+    },
+    {
+      "market": "MY",
+      "source": "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/ONSA-Child-Protection-Code_1.pdf",
+      "result": "Direct MCMC source remains HTTP 403. Public archive of original regulator PDF dated 21 July recovered and fully extracted; same-day archive of Risk Mitigation Code and CPC FAQ also recovered. No inference about subsequent amendments."
+    }
+  ],
+  "supplemental": {
+    "cases": 14,
+    "unique_primary_documents": 8,
+    "retrieved": 14,
+    "full_extraction": 10,
+    "partial_ocr": 4,
+    "answer_or_issue_dates_recovered": 13,
+    "dated_official_index_match": 1,
+    "checked_at": "2026-12-27T17:21:34.797499+00:00",
+    "notes": "Six distinct India question/answer PDFs, one Mexican gazette decree and one Thailand government statement. Two India PDFs had unresolved OCR pages despite matching both question and answer cues. India dates are answer/sitting dates, not question-filing dates. Thai date verified on official newsroom card."
+  },
+  "third": {
+    "cases": 14,
+    "unique_primary_documents": 12,
+    "retrieved": 12,
+    "full_extraction": 10,
+    "partial_pdf_sample": 2,
+    "not_retrieved": 2,
+    "checked_at": "2026-12-27T17:59:05.340603+00:00",
+    "notes": "Nine Canada cases across eight distinct sources, three Vietnamese instruments, two Malaysian publication/consultation checks sharing one official announcement. Canadian archival release recovered after extracting actual MWS content before navigation removal. The Malaysian MCMC announcement is independently indexed but direct HTTP403 remains. Vietnamese Decree 116 partial sample 25/27 pages used Vietnamese OCR, zero unresolved sample pages; full 27-page OCR separately read for law profile. Decree 142 partial 25/97 page native sample; full text layer separately reviewed."
+  },
+  "targeted_pdf_recheck": {
+    "checked_at": "2026-12-27T18:12:19.771106+00:00",
+    "mode": "Direct public benchmark retrieval with collector transport/parser; no index-discovery or live weekly sweep",
+    "unique_anchor_urls": 1,
+    "cases": 2,
+    "transport": {
+      "retrieved": 2
+    },
+    "parser": {
+      "partial_pdf_anchor": 2
+    },
+    "cue_status": {
+      "all_match": 2
+    },
+    "publication_dates": {
+      "not_comparable": 2
+    },
+    "results": [
+      {
+        "url": "https://www.nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=77",
+        "transport": "retrieved",
+        "mime": "application/pdf",
+        "bytes": 3381068,
+        "redirected": false,
+        "pdf_pages": 86,
+        "parser": "partial_pdf_anchor",
+        "anchor_page": 77,
+        "anchor_extraction": "ocr",
+        "sample_pages": 2,
+        "sample_page_numbers": [
+          77,
+          82
+        ],
+        "id": "NP-NTA-20820402",
+        "market": "NP",
+        "channel": "regulator_report",
+        "text_characters": 2178,
+        "extracted_dates": [],
+        "cue_status": "all_match",
+        "publication_date_status": "not_comparable"
+      },
+      {
+        "url": "https://www.nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=82",
+        "transport": "retrieved",
+        "mime": "application/pdf",
+        "bytes": 3381068,
+        "redirected": false,
+        "pdf_pages": 86,
+        "parser": "partial_pdf_anchor",
+        "anchor_page": 82,
+        "anchor_extraction": "ocr",
+        "sample_pages": 2,
+        "sample_page_numbers": [
+          77,
+          82
+        ],
+        "id": "NP-NTA-GAME-2076-DISPOSITION",
+        "market": "NP",
+        "channel": "regulator_report",
+        "text_characters": 1808,
+        "extracted_dates": [],
+        "cue_status": "all_match",
+        "publication_date_status": "not_comparable"
+      }
+    ],
+    "notes": "One actual downloaded 86-page PDF, only pages 77 and 82 OCR-sampled for their independent topical cues (Telegram and PUBG); exact court docket digits require separate visual confirmation. Not counted as new cohort coverage or full-document extraction."
+  },
+  "fair_replays": {
+    "three_routes": {
+      "routes": 3,
+      "seconds": 225,
+      "discovery_requests": 31,
+      "drain_requests": 86,
+      "documents": 75,
+      "pdf_text": 73,
+      "partial_ocr": 2,
+      "unattempted": 939,
+      "explicit_empty_routes": 1
+    },
+    "thailand": {
+      "routes": 2,
+      "requests": 19,
+      "documents": 2,
+      "failed": 1,
+      "undated": 4
+    }
+  },
+  "rajya_sabha": {
+    "session_listed": 91,
+    "session": 272,
+    "previous_session": 271,
+    "indexed_questions": 700,
+    "answer_dates": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24"
+    ],
+    "per_date": 175,
+    "bounded_seconds": 180,
+    "requests": 80,
+    "documents": 77,
+    "pdf_text": 76,
+    "partial_ocr": 1,
+    "unattempted": 623,
+    "q472_recovered": true,
+    "date_conflict_q224": true
+  },
+  "canada_senate": {
+    "routes": 3,
+    "current_requests": 3,
+    "current_documents": 0,
+    "explicit_empty": 3,
+    "historic_requests": 15,
+    "historic_documents": 12,
+    "failures": 0,
+    "last_sitting": "2026-12-16",
+    "next_scheduled": "2027-02-02"
+  },
+  "korea_regulators": {
+    "routes": 8,
+    "requests": 54,
+    "discovery_requests": 49,
+    "drain_requests": 5,
+    "documents": 30,
+    "pdf_text": 19,
+    "detail_body": 10,
+    "partial_ocr": 1,
+    "failures": 1,
+    "queued": 1,
+    "press_releases": 7,
+    "kftc_releases": 9,
+    "explicit_older_routes": 3,
+    "grac_routes": 2,
+    "grac_current_requests": 3,
+    "grac_current_documents": 0,
+    "grac_historic_requests": 6,
+    "grac_historic_documents": 3,
+    "dark_patterns_consultation": true,
+    "decision_register": {
+      "metadata_refs": 36,
+      "pages": 4,
+      "requests": 48,
+      "documents": 11,
+      "detail_body": 3,
+      "pdf_text": 8,
+      "initial_failed_details": 2,
+      "older_rechecked": 2,
+      "decision_lookback_days": 45
+    }
+  },
+  "nepal_broadcaster": {
+    "routes": 2,
+    "requests": 19,
+    "date_start": "2026-12-20",
+    "date_end": "2026-12-26",
+    "full_articles": 554,
+    "pdf_text": 3,
+    "documents": 557,
+    "scope_gaps": 1,
+    "queued": 0,
+    "initial_unreadable_pdf": 1,
+    "ocr_recheck_recovered": 1,
+    "public_court_dockets": 4
+  },
+  "nepal_press": {
+    "routes": 1,
+    "initial_requests": 4,
+    "initial_pdf_text": 1,
+    "initial_image_gap": 1,
+    "requests": 5,
+    "documents": 2,
+    "pdf_text": 1,
+    "image_ocr": 1,
+    "failures": 0,
+    "queued": 0,
+    "undated": 0,
+    "month_refs": 7,
+    "historical_pagination_refs": 17
+  },
+  "th_house": {
+    "answer_metadata": 235,
+    "current_posted": 19,
+    "requests": 26,
+    "pdf_text": 19,
+    "older_metadata": 216,
+    "queued": 0,
+    "failed": 0,
+    "sitting_metadata": 18,
+    "sitting_requests": 2,
+    "sitting_scope_gaps": 1
+  },
+  "th_senate": {
+    "question_metadata": 303,
+    "answer_date_metadata": 34,
+    "current_date_records": 10,
+    "requests": 24,
+    "pdf_text": 4,
+    "undated_attachments": 3,
+    "missing_attachment": 7,
+    "prior_period_scope_gap": 1,
+    "queued": 0
+  },
+  "my_hansard": {
+    "routes": 2,
+    "current_requests": 2,
+    "historical_metadata": 430,
+    "scope_gaps": 3,
+    "house_latest": "2026-12-08",
+    "senate_latest": "2026-08-04",
+    "historic_requests": 5,
+    "historic_documents": 4,
+    "historic_failures": 0,
+    "historical_turn_counts": {
+      "2026-10-29": 937,
+      "2026-11-26": 809,
+      "2026-12-02": 499,
+      "2026-12-03": 564
+    }
+  },
+  "my_codes": {
+    "direct_403": 2,
+    "archived_full_codes": 2,
+    "archived_faq": 1,
+    "cpc_pages": 9,
+    "rmc_pages": 12,
+    "archive_date": "2026-07-21"
+  },
+  "my_cmcf": {
+    "routes": 2,
+    "index_refs": 15,
+    "hub_refs": 29,
+    "index_dated": 6,
+    "index_undated": 9,
+    "hub_undated": 29,
+    "targeted_primary_pdfs": 2,
+    "code_registration": "2026-10-29",
+    "influencer_release": "2026-12-01"
+  },
+  "ph_gaming": {
+    "primary_bill_pdfs": 5,
+    "primary_bill_pages": 68,
+    "as_filed_ocr_pdfs": 3,
+    "third_reading_ocr_pdfs": 1,
+    "born_digital_pdf": 1,
+    "senate_journal_pages": 74,
+    "senate_dated_pages": 71,
+    "senate_undated_pages": 3,
+    "house_journal_pages": 80,
+    "house_targeted_ocr_pages": 2,
+    "plenary_adjournment_from": "2026-12-19",
+    "plenary_adjournment_to": "2027-01-17",
+    "primary_calendar_pages": 2,
+    "pids_list_refs": 15,
+    "pids_current_requests": 2,
+    "pids_current_documents": 1,
+    "pids_current_failures": 0,
+    "pids_historic_requests": 3,
+    "pids_historic_documents": 2,
+    "pids_future_deferred": 2,
+    "house_ocr_pages": 54,
+    "house_dated_pages": 78,
+    "house_undated_pages": 2,
+    "house_ocr_unresolved": 0
+  },
+  "ph_ai": {
+    "mirror_eo_refs": 15,
+    "mirror_ra_refs": 13,
+    "mirror_eo_latest": "2026-09-08",
+    "mirror_ra_latest": "2026-09-04",
+    "stale_scope_gaps": 2,
+    "eo_mirror_text_chars": 13494,
+    "official_eo_direct_403": 1,
+    "npc_direct_403": 3,
+    "npc_indexed_full_pages": 5,
+    "additional_bill_pdfs": 7,
+    "additional_bill_pdf_pages": 169,
+    "game_inquiry_pdf_pages": 2,
+    "mirror_current_requests": 2,
+    "mirror_current_documents": 0,
+    "mirror_transport_failures": 0
+  },
+  "jp_audit": {
+    "window": "20–26 December 2026",
+    "house_questions": 53,
+    "senate_questions": 119,
+    "metadata_requests_ok": 172,
+    "house_native_requests": 54,
+    "house_procedural_documents": 21,
+    "house_missing_replies": 3,
+    "senate_native_requests": 167,
+    "senate_documents": 71,
+    "senate_body": 25,
+    "senate_pdf_text": 45,
+    "senate_pdf_partial": 1,
+    "senate_missing_reply": 1,
+    "senate_partial_retry": 1,
+    "bulletin_requests": 76,
+    "bulletin_documents": 72,
+    "ndl_current_gaps": 1,
+    "ndl_old_meetings": 4,
+    "ndl_old_speech_turns": 492,
+    "egov_open_unique": 97,
+    "egov_results_unique": 98,
+    "egov_open_current": 52,
+    "egov_results_current": 78,
+    "egov_native_requests": 93,
+    "egov_native_detail_bodies": 91,
+    "egov_queue": 293,
+    "egov_unattempted": 287,
+    "egov_prior_full_pdfs": 12,
+    "egov_prior_pdf_pages": 216,
+    "configured_routes": 884
+  }
+}

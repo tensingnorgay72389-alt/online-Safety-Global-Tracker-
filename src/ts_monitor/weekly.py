@@ -13,7 +13,9 @@ from cryptography.fernet import Fernet
 from .archive import DB, TODAY, RUN_AT, collect, connect, publication, save
 from .evidence_sources import ROOT, Source, identity, registry
 from .gnews import fetch_gnews
+from .game_policy import classify as game_topics
 from .weekly_markets import MARKETS, WEEKLY_LOOKBACK_DAYS
+from .sweep_report import report as source_sweep_report
 
 PRIVATE = DB.parent
 PUBLIC = ROOT / "dashboard/data"
@@ -27,11 +29,15 @@ EVENTS = {"Debate", "Question", "Statement", "Legislation", "Consultation", "Gui
 PRIORITY = re.compile(
     r"online safety|child.{0,30}(online|platform)|age.assur|age.verif|social media|chatbot|deepfake|"
     r"artificial intelligence|\bAI\b|cyberbull|online harm|consultation|enforcement|"
+    r"सामाजिक सञ्जाल|सामाजिक संजाल|सामाजिक नेटवर्क|बालबालिका|अनलाइन सुरक्षा|डिजिटल सुरक्षा|साइबर सुरक्षा|डिपफेक|कृत्रिम बुद्धिमत्ता|आर्टिफिसियल ईन्टेलिजेन्स|कृत्रिम बौद्धिकता|एआई|आमसञ्चार विधेयक|डिजिटल प्लेटफर्म|मिडिया काउन्सिल|"
+    r"สื่อสังคมออนไลน์|ความปลอดภัยออนไลน์|ยืนยันอายุ|รับฟังความคิดเห็น|"
     r"人工知能|生成AI|青少年|인공지능|청소년|kecerdasan|anak|keselamatan dalam talian|"
     r"trí tuệ nhân tạo|trẻ em|बुद्धिमत्ता|बच्चों|intelig[eê]ncia artificial|menores|redes sociais|"
-    r"redes sociales|intelligence artificielle|الذكاء الاصطناعي|الأطفال|ปัญญาประดิษฐ์|เด็ก|"
+    r"\bECA Digital\b|Marco Civil da Internet|aferi[cç][aã]o (?:de idade|et[aá]ria)|prote[cç][aã]o (?:de|das) crian[cç]as|seguran[cç]a digital|ambiente digital seguro|companheiros? de IA|dever de preven[cç][aã]o|relat[oó]rios? de transpar[eê]ncia|redes sociales|intelligence artificielle|الذكاء الاصطناعي|الأطفال|حماية الطفل|المنصات الرقمية|التحقق من (?:العمر|أعمار)|بيئات اجتماعية غير معروفة|السلامة الرقمية|شبكات التواصل الاجتماعي|ปัญญาประดิษฐ์|เด็ก|"
     r"مصنوعی ذہانت|កុមារ|បញ្ញាសិប្បនិម្មិត|ເດັກ|ປັນຍາປະດິດ", re.I)
 
+
+KR_ONLINE_PRIORITY = re.compile(r"사회관계망서비스|소셜미디어|개인맞춤형\s*(?:정보)?추천|청소년.{0,35}(?:온라인|플랫폼|알고리즘)|마약류.{0,35}(?:정보|게시물)|국내대리인.{0,45}시정")
 
 def write(path, value):
     temp = path.with_suffix(".tmp")
@@ -54,7 +60,7 @@ def unpack():
 def news(db):
     markets = json.loads((ROOT / "data/official_sources.json").read_text())["sources"]
     names = {r["market_id"]:r["market_name"] for r in markets if r["market_id"] in MARKETS}
-    names.update(gb="UK|Britain|United Kingdom", us="US|USA|United States", eu="EU|European Union",
+    names.update(np="Nepal|Nepalese|Nepali", th="Thailand|Thai", gb="UK|Britain|United Kingdom", us="US|USA|United States", eu="EU|European Union",
                  kr="Korea", ae="UAE|United Arab Emirates", vn="Vietnam|Viet Nam")
     since = RUN_AT - timedelta(days=WEEKLY_LOOKBACK_DAYS)
     fmt = "%Y-%m-%dT%H:%M:%SZ"
@@ -64,7 +70,8 @@ def news(db):
             continue
         content = item["title"] + "\n" + item["description"]
         for market, name in names.items():
-            if name and re.search(r"\b(?:" + name + r")\b", content, 0 if market == "us" else re.I):
+            local = {"np":"नेपाल","th":"ประเทศไทย"}.get(market)
+            if (local and local in content) or (name and re.search(r"\b(?:" + name + r")\b", content, 0 if market == "us" else re.I)):
                 source = Source(market,"news",item["source"]["name"],item["url"])
                 db.execute("INSERT OR IGNORE INTO sources(id,details,status) VALUES(?,?,'Secondary lead')",
                            (source.id, json.dumps(vars(source))))
@@ -83,14 +90,19 @@ def crawl():
     news(db)
     db.close()
     try:
-        collect(sources)
+        sweep = collect(sources)
     finally:
         temp = BUNDLE.with_suffix(".tmp")
         temp.write_bytes(cipher().encrypt(zlib.compress(DB.read_bytes())))
         temp.replace(BUNDLE)
     db = connect()
-    count = db.execute("SELECT count(*) FROM sources WHERE checked=? AND documents>0", (TODAY,)).fetchone()[0]
-    print(f"{count}/{len(sources)} sources returned records")
+    health = source_sweep_report(db, sweep)
+    db.close()
+    metrics = health["totals"]
+    count = metrics.get("routes_with_documents", 0)
+    print(f"{count}/{len(sources)} sources returned records in this invocation")
+    print("Source sweep coverage:", json.dumps(metrics, sort_keys=True))
+    print("Source counts are not certification.")
     if not count:
         raise RuntimeError("No official records retrieved")
 
@@ -106,6 +118,8 @@ def pending(db, reviewed):
         details = json.loads(item.pop("details"))
         item.update(kind=details["kind"], institution=details["institution"])
         item["priority"] = 2 * bool(PRIORITY.search(item["title"])) + bool(PRIORITY.search(item["content"]))
+        if (item["market"]=="kr" and KR_ONLINE_PRIORITY.search(item["title"]+" "+item["content"])) or game_topics(item["title"] + " " + item["content"], official_action=True):
+            item["priority"] = 3
         yield item
 
 
