@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,417);assert.equal(events.length,2716+positionEvidence.length)
+assert.equal(historical.length,417);assert.equal(events.length,2722+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,137)
@@ -430,3 +430,7 @@ assert.ok(detailedLaws['LA-CYBER87-2025'].tierNote.includes('March 20, 2026'))
 assert.ok(detailedLaws['LA-CHILD43-2023'].tierNote.includes('December 4'))
 assert.ok(detailedLaws['LA-CHILD43-2023'].points.some(x=>x.sector==='Video games'&&x.text.includes('does not impose')))
 assert.equal(byID.get('LA-CYBER87-2025@2026-03-20')?.stage,'Gazette publication')
+
+assert.ok(byID.get('KH-NA-SUDARY-COP-20261105')?.summary.includes('parliamentary roundtable'))
+assert.equal(related(byID.get('KH-NA-SUDARY-COP-20261105')!).length,0)
+assert.ok(byID.get('KH-NA-VANNARITH-AI-20261027')?.summary.includes('human judgment'))

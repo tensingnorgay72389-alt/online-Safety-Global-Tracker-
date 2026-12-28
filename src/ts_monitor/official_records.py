@@ -56,6 +56,9 @@ def fetch(url):
     from .ca_questions import special_fetch as ca_fetch
     canadian=ca_fetch(url)
     if canadian is not None:return canadian
+    from .kh_assembly import special_fetch as kh_assembly_fetch, article_alias as kh_article_alias
+    kh_assembly = kh_assembly_fetch(url)
+    if kh_assembly is not None:return kh_assembly
     from .ae_kh_la import uae_public_list
     special=uae_public_list(url)
     if special is not None:
@@ -83,6 +86,7 @@ def fetch(url):
     if np_verbatim and np_verbatim[1] == verbatim_api:
         headers["Accept"] = "application/json"
     alias=pakistan_senate_alias(url)
+    kh_alias=kh_article_alias(url)
     current=url
     for attempt in range(3):
         try:
@@ -96,6 +100,10 @@ def fetch(url):
                 if alias and current==alias:
                     final=urlsplit(response.geturl());expected=urlsplit(url)
                     if final.hostname not in ('senate.gov.pk','www.senate.gov.pk') or final.path!=expected.path or final.query or not data.startswith(b"%PDF"):
+                        raise ValueError("index_layout_changed")
+                if kh_alias and current==kh_alias:
+                    final=urlsplit(response.geturl());expected=urlsplit(url)
+                    if final.hostname not in ("en.nac.org.kh","www.en.nac.org.kh") or final.path!=expected.path or final.query or response.headers.get_content_type()!="text/html":
                         raise ValueError("index_layout_changed")
                 if np_verbatim and verbatim_key(response.geturl()) != verbatim_key(current):
                     raise ValueError("index_layout_changed")
@@ -118,6 +126,7 @@ def fetch(url):
             # Verified same publisher alias for transient service failure only;
             # never retry another host on 401/403/429 or unrelated record paths.
             if alias and exc.code in (500,502,503,504):current=alias if current==url else url
+            if kh_alias and exc.code in (500,502,503,504):current=kh_alias if current==url else url
             if np_alias and exc.code in (500,502,503,504):
                 current = np_alias if current == url else url
                 headers["Accept"] = "text/html" if current == np_alias else "application/json"
@@ -1083,6 +1092,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
     if th_prd is not None:
         yield from th_prd
         return
+    if source.market == 'kh':
+        from .kh_assembly import listing as kh_assembly_list, detail as kh_assembly_detail
+        kh = kh_assembly_detail(url, BeautifulSoup(data,'html.parser'),listing_published,listing_title) if detail else kh_assembly_list(url,data,since,until)
+        if kh is not None:
+            yield from kh
+            return
     from .priority_alternatives import parse_th,parse_np,parse_la
     extra=(parse_th(url,data,since,until) if source.market=="th" else parse_np(url,data) if source.market=="np" else parse_la(url,data,since,until) if source.market=="la" else None)
     if extra is not None:
