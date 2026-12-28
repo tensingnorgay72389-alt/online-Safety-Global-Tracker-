@@ -72103,6 +72103,192 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "KH-NA-SUDARY-COP-20261105",
+      "market": "KH",
+      "instrument": "KH-NVAC-2025-2030",
+      "date": "2026-11-05",
+      "kind": "Statement",
+      "stage": "Attributed Assembly statement; no government response identified",
+      "title": "Khuon Sudary on prevention of online child abuse",
+      "summary": "Sudary identified online grooming, sexual exploitation and cybercrime targeting minors as priorities for prevention, law enforcement and public awareness. She proposed a parliamentary roundtable with relevant commissions and experts, and emphasized constituency-level outreach by lawmakers. No new statutory platform obligation or formal consultation was announced.",
+      "url": "https://en.nac.org.kh/article/470",
+      "citations": [
+        "https://en.nac.org.kh/article/470"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child online protection and prevention of online grooming",
+      "priority": true,
+      "origin": "Historical review · original National Assembly report",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Khuon Sudary",
+      "role": "Legislator",
+      "office": "President, National Assembly",
+      "stance": "Supports stronger child online protection",
+      "proposition": "Child online protection and prevention of online grooming",
+      "span": "Meeting November 5, 2026; Assembly published November 10, 2026.",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "KH-NA-VANNARITH-AI-20261027",
+      "market": "KH",
+      "instrument": "",
+      "date": "2026-10-27",
+      "kind": "Statement",
+      "stage": "Attributed Assembly statement; no government response identified",
+      "title": "Chheang Vannarith on AI oversight and privacy safeguards",
+      "summary": "Vannarith favored responsible AI use in parliament, with human judgment retained to verify information and accuracy. He called for stronger institutional capability in cybersecurity and data privacy, and for digital development to protect personal information and human rights. His remarks concern public-sector administration, not a new AI law.",
+      "url": "https://en.nac.org.kh/article/467",
+      "citations": [
+        "https://en.nac.org.kh/article/467"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Human oversight and privacy safeguards in public-sector AI",
+      "priority": true,
+      "origin": "Historical review · original National Assembly report",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Chheang Vannarith",
+      "role": "Parliamentary official",
+      "office": "Deputy Secretary-General and Chair, National Assembly Advisory Council",
+      "stance": "Supports responsible AI use with human oversight",
+      "proposition": "Human oversight and privacy safeguards in public-sector AI",
+      "span": "Meeting October 27, 2026; Assembly published November 9, 2026.",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "KH-NA-SUDARY-AI-20260604",
+      "market": "KH",
+      "instrument": "",
+      "date": "2026-06-04",
+      "kind": "Statement",
+      "stage": "Attributed Assembly statement; no government response identified",
+      "title": "Khuon Sudary on responsible AI in public administration",
+      "summary": "Sudary identified e-Parliament, e-Government and the digital economy as part of Cambodia’s institutional modernization. She supported responsible and effective use of AI to improve governance, public services and institutional responsiveness. The discussion did not establish a specific model-provider duty or a legislative proposal.",
+      "url": "https://en.nac.org.kh/article/402",
+      "citations": [
+        "https://en.nac.org.kh/article/402"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Responsible AI in public-sector governance",
+      "priority": true,
+      "origin": "Historical review · original National Assembly report",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Khuon Sudary",
+      "role": "Legislator",
+      "office": "President, National Assembly",
+      "stance": "Supports responsible use of AI in public administration",
+      "proposition": "Responsible AI in public-sector governance",
+      "span": "Meeting and Assembly publication June 4, 2026.",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "KH-NA-SUDARY-SCAM-20260728",
+      "market": "KH",
+      "instrument": "",
+      "date": "2026-07-28",
+      "kind": "Statement",
+      "stage": "Attributed Assembly statement; no government response identified",
+      "title": "Khuon Sudary on regional anti-scam cooperation",
+      "summary": "Sudary reaffirmed support for Cambodia and Vietnam working together against cybercrime and online fraud. She cited the National Assembly’s efforts to strengthen the legal framework for addressing online scams. The official record does not identify new statutory platform duties or an individual legislative vote.",
+      "url": "https://www.en.nac.org.kh/article/423",
+      "citations": [
+        "https://www.en.nac.org.kh/article/423"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Regional cooperation against cybercrime and online fraud",
+      "priority": true,
+      "origin": "Historical review · original National Assembly report",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Khuon Sudary",
+      "role": "Legislator",
+      "office": "President, National Assembly",
+      "stance": "Supports regional anti-scam cooperation",
+      "proposition": "Regional cooperation against cybercrime and online fraud",
+      "span": "Meeting July 28, 2026; Assembly published August 5, 2026.",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "KH-NA-DAVITH-AI-20261019",
+      "market": "KH",
+      "instrument": "",
+      "date": "2026-10-19",
+      "kind": "Statement",
+      "stage": "Attributed Assembly statement; no government response identified",
+      "title": "Khuon Davith on parliamentary AI and cybersecurity",
+      "summary": "Davith described plans to strengthen cybersecurity and digital skills for parliamentary officials. He identified a planned National Assembly AI assistant for legislative research, document analysis and translation. The consultation concerns an institutional digital system, not a proposal for general AI regulation.",
+      "url": "https://www.en.nac.org.kh/article/462",
+      "citations": [
+        "https://www.en.nac.org.kh/article/462"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Cybersecurity and responsible digital parliamentary systems",
+      "priority": true,
+      "origin": "Historical review · original National Assembly report",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Khuon Davith",
+      "role": "Parliamentary official",
+      "office": "Deputy Secretary-General and Permanent Vice Chair, e-Parliament Working Group",
+      "stance": "Supports cybersecurity and institutional AI capability",
+      "proposition": "Cybersecurity and responsible digital parliamentary systems",
+      "span": "Workshop and Assembly publication October 19, 2026.",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "KH-NA-SAUTH-DATA-20261019",
+      "market": "KH",
+      "instrument": "",
+      "date": "2026-10-19",
+      "kind": "Statement",
+      "stage": "Attributed Assembly statement; no government response identified",
+      "title": "Vong Sauth on e-Parliament access controls",
+      "summary": "Sauth called for common data management standards and clearer responsibilities across departments. He emphasized cybersecurity, data protection and appropriate access controls, including separating public information from confidential parliamentary records. His remarks relate to government information systems rather than platform access rules for children.",
+      "url": "https://www.en.nac.org.kh/article/463",
+      "citations": [
+        "https://www.en.nac.org.kh/article/463"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Data security and access controls in public administration",
+      "priority": true,
+      "origin": "Historical review · original National Assembly report",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Vong Sauth",
+      "role": "Legislator",
+      "office": "Second Vice President, National Assembly",
+      "stance": "Supports cybersecurity and controlled access to parliamentary records",
+      "proposition": "Data security and access controls in public administration",
+      "span": "Workshop and Assembly publication October 19, 2026.",
+      "target": "",
+      "group": ""
     }
   ],
   "corrections": {

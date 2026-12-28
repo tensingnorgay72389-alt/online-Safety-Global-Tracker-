@@ -23,7 +23,7 @@
     "PH": 35,
     "TH": 40,
     "VN": 23,
-    "KH": 18,
+    "KH": 19,
     "LA": 14,
     "NP": 30,
     "PK": 21,
@@ -285,7 +285,7 @@
     {
       "market": "KH",
       "source": "https://www.trc.gov.kh/en/media/news-releases/",
-      "note": "Original 84-page Ministry/UNICEF industry child-protection guideline and original 29-page June 2025 draft AI strategy retrieved; national action plan and government publications reviewed. Senate returns rejection interstitial; lower-house new public JS page exposes connection-error component, no accessible record bodies. Speaker-level parliamentary coverage incomplete."
+      "note": "Original 84-page Ministry/UNICEF industry child-protection guideline and original 29-page June 2025 draft AI strategy retrieved; national action plan and government publications reviewed. Senate returns rejection interstitial; lower-house new public JS page exposes connection-error component, no accessible record bodies. Speaker-level parliamentary coverage incomplete. Official English National Assembly daily report archive recovered at en.nac.org.kh/group-article/51; native public pagination returned 16 of 35 advertised pages before crossing the two-year publication boundary, 160 unique dated links, 151 in-window. Original body retrieval: 60 succeeded, 90 HTTP 500 and one timeout; verified same-publisher www alias and one timeout retry recovered 44 more. Total 104/151 exact title and publication-date matched substantive bodies (303,246 characters), 47 persistent HTTP 500, 18 lexical policy candidates. Separate exact seven-day source replay at December 28, 2026 07:33:51 UTC: six published article bodies, seven logical requests, zero failures or queued requests. The articles were published December 21 to 23, with November event dates. No full verbatim transcript or written government-response archive established."
     },
     {
       "market": "LA",
