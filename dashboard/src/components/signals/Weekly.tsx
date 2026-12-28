@@ -1,4 +1,6 @@
 import { useState } from 'react'
+import { displayStage, displayPolicyText, formatUSDate } from '../../explore/presentation'
+import { Link } from 'react-router-dom'
 import feed from '../../../data/weekly.json'
 import roster from '../../../data/stakeholders.json'
 import jurisdictions from '../../../data/jurisdictions.json'
@@ -37,12 +39,11 @@ export default function Weekly() {
   const sources = feed.coverage.filter(s => matches(s) && (!gaps || needsCheck(s)))
   const offices = people.filter(matches)
   const count = tab === 'Coverage' ? sources.length : tab === 'Stakeholders' ? offices.length : events.length
-  const sample = !feed.archive
   return <section className="space-y-4">
     <header className="rounded-xl bg-slate-900 p-6 text-white">
       <h2 className="text-2xl font-semibold">AI and online safety</h2>
-      <p className="mt-2 text-sm text-slate-200">{sample ? 'Initial review sample' : 'Weekly evidence'} · {feed.as_of} · {feed.pending} passages pending · {feed.coverage.length} registered sources</p>
-      <p className="mt-1 text-sm text-amber-200">{feed.coverage.filter(s => needsCheck(s)).length} sources need checks or have incomplete coverage.</p>
+      <p className="mt-2 text-sm text-slate-200">Weekly monitoring · {formatUSDate(feed.as_of)}</p>
+      <Link className="mt-1 text-sm text-slate-200 underline" to="/explore/coverage">Coverage &amp; source quality →</Link>
     </header>
     <div className="flex flex-wrap gap-2">{tabs.map(label =>
       <button key={label} aria-pressed={tab === label} onClick={() => { setTab(label); setRole(''); setKind(''); setLimit(40) }}
@@ -66,24 +67,24 @@ export default function Weekly() {
     {tab === 'Coverage' ? sources.slice(0,limit).map(s =>
       <div key={s.market+s.url} className="flex flex-wrap justify-between gap-2 border-b border-slate-200 py-2 text-sm">
         <a className={link} href={s.url}>{marketName(s.market)} · {s.institution} · {s.kind}</a>
-        <span>{s.status || 'Awaiting first check'} · {s.documents == null ? s.records + ' index entries' : s.documents + ' documents'} · {s.checked || '—'}</span>
+        <span>{s.status || 'Awaiting first check'} · {s.documents == null ? s.records + ' index entries' : s.documents + ' documents'} · {formatUSDate(s.checked) || 'Unknown'}</span>
         {s.example?.startsWith('https://') && <a className={link} href={s.example}>{s.latest || 'Example link'} ↗</a>}
       </div>) : tab === 'Stakeholders' ? offices.slice(0,limit).map((p,i) =>
       <div key={i} className="rounded-lg border border-slate-200 bg-white p-4">
         <button className={link + ' font-semibold'} onClick={() => {setSearch(p.name); setTab('Signals')}}>{p.name}</button>
         <p>{marketName(p.market)} · {p.office} {p.institution}</p>
-        <a className={link + ' text-sm'} href={p.url}>{p.basis} · {p.observed}</a>
+        <a className={link + ' text-sm'} href={p.url}>Source · {formatUSDate(p.observed)}</a>
       </div>) : events.slice(0,limit).map(e =>
       <article key={e.id} className="rounded-lg border border-slate-200 bg-white p-5">
         <div className="flex flex-wrap justify-between gap-2 text-sm text-slate-600">
-          <span>{e.market === 'us' ? 'United States (federal)' : marketName(e.market)} · {e.venue} · {e.event} · {e.published || 'Date unknown'}</span>
+          <span>{e.market === 'us' ? 'United States (federal)' : marketName(e.market)} · {e.venue} · {e.event} · {formatUSDate(e.published) || 'Date unknown'}</span>
           {e.urgent && <strong className="text-red-700">Urgent</strong>}
-          {e.deadline && <strong className="text-amber-800">Due {e.deadline}</strong>}
+          {e.deadline && <strong className="text-amber-800">Due {formatUSDate(e.deadline)}</strong>}
         </div>
-        <h3 className="mt-2 text-lg font-semibold">{e.topic} {e.stage && '· ' + e.stage}</h3>
+        <h3 className="mt-2 text-lg font-semibold">{e.topic} {e.stage && '· ' + displayStage(e.stage)}</h3>
         <p className="mt-1 text-sm text-blue-800">{e.role} · {e.actor || e.institution} {e.office && '· ' + e.office}</p>
-        <p className="my-2">{e.summary}</p>
-        {e.disposition === 'uncertain' && <strong>Needs review</strong>}
+        <p className="my-2">{displayPolicyText(e.summary)}</p>
+        {e.disposition === 'uncertain' && <strong>Status unconfirmed</strong>}
         <blockquote className="mb-2 border-l-2 border-blue-300 pl-3 text-sm text-slate-600">{e.quote}</blockquote>
         <a className={link + ' text-sm'} href={e.url}>{e.title} ↗</a>
       </article>)}

@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import { displayPolicyText, displayProse } from '../explore/presentation'
 import { useData } from '../context/DataContext'
 import { verifiedRegisterCounts } from '../data/dataset'
 import type { NewsItem, Regulation, RegulationStatus } from '../types'
@@ -14,7 +15,7 @@ function formatWhen(iso: string | undefined) {
   if (!iso) return ''
   const date = new Date(iso)
   if (Number.isNaN(date.getTime())) return iso.slice(0, 10)
-  return date.toLocaleDateString('en-GB', {
+  return date.toLocaleDateString('en-US', {
     day: 'numeric',
     month: 'long',
     year: 'numeric',
@@ -257,7 +258,7 @@ function InstrumentRow({
           {reg.official_title && (
             <p className="text-sm text-slate-600 pt-3">{reg.official_title}</p>
           )}
-          <p className="text-sm text-slate-700 whitespace-pre-wrap leading-relaxed">{reg.summary}</p>
+          <p className="text-sm text-slate-700 whitespace-pre-wrap leading-relaxed">{displayPolicyText(reg.summary)}</p>
           <div className="flex flex-wrap gap-1.5">
             {reg.service_type_ids.map((id) => (
               <ServiceTypeTag key={id} id={id as keyof typeof SERVICE_TYPE_META} />
@@ -274,10 +275,10 @@ function InstrumentRow({
               {reg.obligations.map((ob) => (
                 <div key={ob.id} className="text-sm text-slate-700">
                   <ObligationTag type={ob.type} thresholdLabel={ob.threshold_label} />
-                  <span className="ml-2">{ob.description}</span>
+                  <span className="ml-2">{displayPolicyText(ob.description)}</span>
                 </div>
               ))}
-              {reg.obligations.length === 0 && <p className="text-xs text-slate-400">No itemised obligation text on this record.</p>}
+              {reg.obligations.length === 0 && <p className="text-xs text-slate-400">Obligation details unavailable.</p>}
             </div>
           </div>
           <div>
@@ -290,8 +291,8 @@ function InstrumentRow({
                   <span className="text-slate-500">{formatWhen(ms.date) || 'Date not recorded'}</span>
                   {' · '}
                   <span className="font-medium">{humanise(ms.type)}</span>
-                  {' — '}
-                  {ms.description}
+                  {': '}
+                  {displayPolicyText(ms.description)}
                 </li>
               ))}
               {reg.milestones.length === 0 && <li className="text-xs text-slate-400">No milestones recorded.</li>}
@@ -303,8 +304,8 @@ function InstrumentRow({
               <ul className="space-y-1">
                 {reg.litigations.map((item) => (
                   <li key={item.id} className="text-sm text-slate-700">
-                    {item.name} · {humanise(item.status)}
-                    {item.description ? ` — ${item.description}` : ''}
+                    {item.name} · {displayProse(humanise(item.status))}
+                    {item.description ? `: ${displayPolicyText(item.description)}` : ''}
                   </li>
                 ))}
               </ul>
@@ -350,7 +351,7 @@ function NewsCard({ item, onShowInstrument }: { item: NewsItem; onShowInstrument
       <p className="text-xs text-slate-500">{item.source}</p>
       <p className="text-sm text-slate-700">{item.snippet}</p>
       {classification?.summary && (
-        <p className="text-sm text-slate-600">{classification.summary}</p>
+        <p className="text-sm text-slate-600">{displayPolicyText(classification.summary)}</p>
       )}
       <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
         {classification?.action_type && <span className="rounded-full bg-slate-100 px-2 py-0.5">{humanise(classification.action_type)}</span>}

@@ -4,8 +4,6 @@ import {
   actorLabel,
   actorName,
   displayText,
-  formatReportDate,
-  formatWeight,
   signals,
   signalsAsOf,
   type RegulatorySignal,
@@ -18,6 +16,7 @@ import {
   type PlacedSignal,
 } from '../data/signalView'
 import ApprovedInBrowser from '../components/signals/ApprovedInBrowser'
+import { formatUSDate as formatReportDate, displayProse } from '../explore/presentation'
 
 type Placed = PlacedSignal<RegulatorySignal>
 type Section = CountrySection<RegulatorySignal>
@@ -84,7 +83,7 @@ function officeLine(signal: RegulatorySignal): string {
 }
 
 function focusLine(signal: RegulatorySignal): string {
-  return displayText(recordedFocus(signal)) || 'No focus recorded'
+  return displayProse(displayText(recordedFocus(signal))) || 'No focus recorded'
 }
 
 function countLabel(count: number, singular: string, plural: string): string {
@@ -142,14 +141,10 @@ export default function SignalsPage() {
       <div className="max-w-3xl space-y-3">
         <h2 className="text-xl font-bold text-slate-900">Signals</h2>
         <p className="text-sm text-slate-600">
-          Each country has one section. Open a recent entry to read the recorded extract.
-          A signal that names more than one market is listed under each of those markets.
+          Select a market to view recorded statements and developments.
         </p>
         <p className="text-sm text-slate-600">
-          As of {asOfLabel}, an entry opens only when its article date falls on or between {windowLabel} and {asOfLabel}.
-          The date used for this window is the article date recorded on the signal. An open entry also shows the monitoring report date.
-          A signal with no full calendar article date is marked undated and stays closed.
-          These records do not change a market score and are not added to the instrument list.
+          {windowLabel} to {asOfLabel}.
         </p>
         <p className="text-sm font-medium text-slate-800">
           {model.countries.length} countries and recorded markets. {model.countriesWithRecent} have a recent entry. {model.summaryOnlyCountries} have earlier signals only.
@@ -362,15 +357,9 @@ function RecentEntry({ item, open, onToggle, panelId }: { item: Placed, open: bo
         <div id={panelDomId} className="px-3 pb-4 space-y-2 bg-slate-50">
           <p className="text-sm text-slate-800 whitespace-pre-wrap leading-relaxed">{displayText(signal.evidence_extract)}</p>
           <p className="text-xs text-slate-500">
-            Article date {dateLabel}. Weight {formatWeight(signal.weight)} ({signal.weight_band}).
+            Article date: {dateLabel}.
           </p>
-          {signal.weight_rule.trim() && (
-            <p className="text-xs text-slate-500">{displayText(signal.weight_rule)}</p>
-          )}
-          <p className="text-xs text-slate-500">
-            Monitoring report {signal.source_file}. Report date {formatReportDate(signal.report_date)}.
-            {signal.article_outlet.trim() ? ` Outlet ${displayText(signal.article_outlet)}.` : ''}
-          </p>
+          {signal.article_outlet.trim() && <p className="text-xs text-slate-500">{displayText(signal.article_outlet)}</p>}
           {signal.article_url.trim() && (
             <a href={signal.article_url} target="_blank" rel="noreferrer" className="block text-sm text-blue-700 hover:text-blue-900 [overflow-wrap:break-word]">
               {displayText(signal.article_title.trim() || 'Source article')}
@@ -387,13 +376,13 @@ function UndatedList({ items }: { items: Placed[] }) {
     <div data-testid="undated-signals">
       <h4 className="text-xs font-semibold uppercase tracking-wide text-slate-500">Undated signals</h4>
       <p className="mt-1 text-sm text-slate-700">
-        These signals have no reliable article date. They are not opened and they are not part of the earlier summary.
+        Publication date not established.
       </p>
       <ul className="mt-2 space-y-1">
         {items.map((item) => {
           const raw = item.signal.article_date.trim()
           const dateNote = raw
-            ? `Article date on file is not a full calendar date: ${displayText(raw)}.`
+            ? `Publication date not established: ${displayText(raw)}.`
             : 'Article date not recorded.'
           return (
             <li key={item.signal.id} className="text-sm text-slate-700">

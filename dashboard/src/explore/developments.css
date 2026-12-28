@@ -18,7 +18,7 @@
 .development-context input{accent-color:#0052d9;width:18px;height:18px;flex:0 0 18px;margin-top:2px}
 .development-context small{display:block;color:#405974;font-size:12px;font-weight:500}
 .development-context p{font-size:12px;color:#405974;margin:8px 0 0 28px}
-.development-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 18px}
+.development-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 18px}
 .development-metrics>div{border:1px solid #d8e3ee;background:white;border-radius:11px;padding:13px 16px}
 .development-metrics strong{display:block;font-size:26px;line-height:1.15;letter-spacing:-.04em;font-weight:670}
 .development-metrics span{display:block;font-size:12px;font-weight:600;color:#51637a;margin-top:6px}
