@@ -229,12 +229,12 @@ export function groupDevelopments(records: Development[]): DevelopmentGroup[] {
     const linkKey = e.kind === 'Question' ? e.id : question?.id || e.target
     const ownKey = canonical(e.url) + '|' + e.date + '|' + normal(e.title)
     const id = e.instrument ? 'instrument:' + e.instrument : e.group ? 'thread:' + e.group : linkKey ? 'question:' + linkKey : 'record:' + ownKey
-    const key = e.market + '|' + id
+    const key = e.sharedDevelopment ? 'shared:' + e.sharedDevelopment : e.market + '|' + id
     let group = groups.get(key)
     if (!group) {
       group = {
-        key, market: e.market,
-        title: instruments.get(e.instrument)?.name || question?.title || e.title.replace(/\s+/g,' ').trim(),
+        key, market: e.sharedDevelopment && e.market.startsWith('US-') ? 'US' : e.market,
+        title: e.sharedDevelopmentTitle || instruments.get(e.instrument)?.name || question?.title || e.title.replace(/\s+/g,' ').trim(),
         instrument: e.instrument, date: e.date,
         items: [],
       }
@@ -245,3 +245,5 @@ export function groupDevelopments(records: Development[]): DevelopmentGroup[] {
   }
   return [...groups.values()].sort((a,b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title))
 }
+
+export function distinctDevelopmentCount(records:Development[]) {return new Set(records.map(r=>r.event.sharedDevelopment||r.event.id)).size}

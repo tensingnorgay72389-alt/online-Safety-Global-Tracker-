@@ -4025,8 +4025,9 @@
         "No risk tiers; proposed categorical under-16 threshold for designated social services."
       ],
       "sources": [
-        "https://senate.gov.pk/uploads/documents/1753245303_175.pdf",
+        "https://senate.gov.pk/uploads/documents/1756730996_183.pdf#page=3",
         "https://senate.gov.pk/en/billsummary.php?bid=1682",
+        "https://senate.gov.pk/uploads/documents/1753245303_175.pdf",
         "https://senate.gov.pk/uploads/documents/debates/1755674320_136.pdf#page=17"
       ],
       "status": "Withdrawn 18 August 2025 · never enacted",
@@ -9749,6 +9750,145 @@
         "Ch587 signed 10 Oct 2025, effective 1 Jan 2026."
       ],
       "evidence": "Original official statutory text and legislative history; distinguish later amendments and litigation"
+    },
+    {
+      "id": "US-MA-S3315-2026",
+      "market": "US-MA",
+      "title": "Massachusetts S3315 · Chapter 93M Online Protection",
+      "status": "Legislature enacted 10 Dec, signed 17 Dec 2026; platform duties 1 Jan 2028. Session law chapter number unverified.",
+      "lens": "Online safety",
+      "sector": "Social media / Video games / General / other",
+      "sources": [
+        "https://malegislature.gov/Bills/194/S3315.pdf",
+        "https://malegislature.gov/Bills/194/S3315/BillHistory",
+        "https://www.mass.gov/info-details/on-the-governors-desk"
+      ],
+      "points": [
+        "Under14 accounts prohibited only if platform has addictive feed, notifications/autoplay/infinite scroll and ≥10% covered-minor DAUs average ≥1h/day.",
+        "Require ≥14 attestation; actual knowledge under14 terminate with reasons, 30-day dispute/decision, restore within seven days if no actual knowledge; delete data subject to law.",
+        "Reasonable/feasible age assurance, conspicuous opt-out; default safety for known minors and unverified/opted-out users.",
+        "Disable addictive feed, 12am–6am notifications, autoplay/continuous advancement, infinite scroll and location sharing; acknowledge after cumulative one hour/24h then every30min.",
+        "Known minor profile/content visibility, sharing and messages restricted to connected accounts, account findability retained.",
+        "No changing defaults without adult assurance; no degraded service or increased price.",
+        "Interactive/virtual games and user-upload game creation services excluded from conditional account ban subsection only.",
+        "Rules must permit anonymous non-ID/non-biometric method, minimise/delete age data except result, purpose limit, appeal; AG may require implemented OS signal.",
+        "Quarterly deidentified usage, ages, default changes, harms, complaints/moderation and engagement design metrics; AG public reports and resource exemption.",
+        "Exclusive AG ch93A enforcement up to $5k/account, $1m/day reporting breach. Separate school-phone policy deadlines June/September 2027; not platform ban."
+      ],
+      "context": [
+        "Covered social media with addictive design and teen usage thresholds; interactive/virtual games and upload-to-create-game services excluded from under14-account subsection only, not blanket exemption from all provisions.",
+        "Signed 17 Dec 2026; principal platform duty/regulations 1 Jan 2028. Under14 conditional account bar and default protection for minors or unverified/opt-out users. School phone restrictions separate."
+      ],
+      "evidence": "Source-reviewed enacted text and status history"
+    },
+    {
+      "id": "US-IN-HEA1408-2026",
+      "market": "US-IN",
+      "title": "Indiana HEA1408 · Social Media Safety for Adolescents",
+      "status": "P.L.100-2026 signed 4 Mar 2026; §§13–14 operative 1 Jan 2027, separate education provisions July 2026. Challenge reported, injunction unverified.",
+      "lens": "Online safety",
+      "sector": "Social media / General / other",
+      "sources": [
+        "https://legiscan.com/IN/text/HB1408/id/3379395/Indiana-2026-HB1408-Enrolled.pdf",
+        "https://www.in.gov/gov/newsroom/2026-bill-watch/",
+        "https://iga.in.gov/legislative/2026/bills/house/1408/details"
+      ],
+      "points": [
+        "Apply UGC/usage/algorithm/addictive-feature and $1bn group-revenue threshold; functional service exclusions.",
+        "Reasonable age/residency check at creation; under16 Indiana accounts require verified parent consent.",
+        "Prohibit bypass; incoming direct messages and search visibility restricted to linked accounts.",
+        "Prohibit usage-pattern content/recommendations/ad targeting, infinite/seamless feeds, interaction metrics, autoplay/live streams.",
+        "Offer separate parental password for time monitoring/daily/weekly/schedule limits and account access.",
+        "Age estimation in 14 days after 25h within six months, repeat 50h, each further100h and new demographic data; ten-year continuous exception.",
+        "Notice identified under16 without consent in seven days; thirty-day dispute/consent, determination within thirty; terminate unremedied account.",
+        "Use consent data only for registration; delete immediately unless law requires retention.",
+        "AG enforcement as deceptive acts under IC24-5-0.5."
+      ],
+      "context": [
+        "IC24-16 scope primarily UGC, ≥10% under16 US DAUs average ≥2h/day, algorithmic selection/addictive feature and group revenues ≥$1bn in ≥1 of previous three years; private messaging-only, device/app stores, telecom excluded. No automatic games coverage.",
+        "Actual assent 4 Mar 2026; ceremony 1 Apr distinct. Platform provisions 1 Jan 2027, under16 adolescents excluding emancipated. Litigation reported, no injunction inferred."
+      ],
+      "evidence": "Source-reviewed enacted text and status history"
+    },
+    {
+      "id": "US-LA-ACT185-2026",
+      "market": "US-LA",
+      "title": "Louisiana Act185/HB977 · App Store Accountability",
+      "status": "Signed 15 May 2026; immediately replaces old non-operative Act481; substantive revised duties 1 Jul 2027.",
+      "lens": "Online safety",
+      "sector": "Social media / Video games / General / other",
+      "sources": [
+        "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1475238",
+        "https://legis.la.gov/legis/BillInfo.aspx?b=HB977&s=26RS&sbi=y"
+      ],
+      "points": [
+        "Verify Louisiana account age category with commercial reasonable accuracy; parental attestation plus ordinary data allowed for minors.",
+        "Link minor to verified adult; affirmative consent for download, purchase, nonessential preloaded app access or enabling in-app purchases.",
+        "Disclose rating/content where held, data collection/sharing/protection, obtain fresh consent for material changes including monetisation and ads.",
+        "Share authorized age band and consent/revocation signal with developers, minimise data and encrypt transmission.",
+        "Developer checks age/consent, notifies changes, applies restrictions and safety defaults.",
+        "Request signal at download, purchase, material change and compliance; optional annual, misuse/new-account verification.",
+        "Use accurate age signals; internal more accurate known data or lower age when applicable; prior statutory responsibility retained.",
+        "No unauthorized minor contract enforcement, misrepresentation or sale of age data. Qualifying family-account exceptions, other duties remain.",
+        "Limited good-faith compliance protection; AG up to $10k/violation, 45-day notice/cure; up to $5k/order violation."
+      ],
+      "context": [
+        "Third-party app stores including phones, computers, consoles and VR; age categories under13,13–15,16–17,18+, excludes emancipated/married minors.",
+        "§§1,5 immediately nullified earlier Act481; §§2–4,6 operative 1 Jul 2027. No current operative revised platform duties."
+      ],
+      "evidence": "Source-reviewed enacted text and status history"
+    },
+    {
+      "id": "US-NH-HB143-2025",
+      "market": "US-NH",
+      "title": "New Hampshire HB143 · Responsive generative communications with children",
+      "status": "Chapter270 signed 1 Aug 2025; effective 1 Jan 2026.",
+      "lens": "Online safety",
+      "sector": "Video games / AI companions / General / other",
+      "sources": [
+        "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?id=339&sy=2025&txtFormat=html",
+        "https://gc.nh.gov/rsa/html/LII/507/507-mrg.htm",
+        "https://gc.nh.gov/rsa/html/lxii/639/639-3.htm",
+        "https://gc.nh.gov/bill_status/billinfo.aspx?id=339&inflect=2"
+      ],
+      "points": [
+        "Exclude AI integral or incidental to a video game or other specified interactive experience; cloud/telecom third-party-content exclusions.",
+        "Owner/operator of sole-purpose responsive generative AI service commits applicable offence and civil violation when knowingly directing communications to child intending imminent enumerated harmful conduct.",
+        "Specified sexual harm, illicit substance use, self-harm/suicide and violence categories; narrow intentional-inducement liability, not general age assurance.",
+        "AG sole civil action; written notice/factual basis and 90-day cure assurance; no action where satisfactory cure provided.",
+        "Damages proximately caused to child, parent or next friend, minimum $1,000 per violation; appropriate injunctive relief."
+      ],
+      "context": [
+        "Owners/operators of services whose sole purpose is responsive open-ended generative AI communication; deliberate/knowing conduct threshold. Cloud/telecommunications third-party-content and incidental/integral game/TV/interactive AI exclusions.",
+        "Signed Aug1 2025; effective Jan1 2026. Prohibits specified intentional inducement toward imminent harms to known children; narrow scope, no blanket access restriction or audit/report requirement."
+      ],
+      "evidence": "Source-reviewed enacted text and status history"
+    },
+    {
+      "id": "US-RI-S2195-2026",
+      "market": "US-RI",
+      "title": "Rhode Island AI Companion Chatbots Act · S2195 Chapter376",
+      "status": "Enacted 22 Jun 2026, effective 1 Jan 2027; reporting begins 1 Jul 2027. Companion Chapters 375/376 same law lineage.",
+      "lens": "Online safety",
+      "sector": "AI companions / General / other",
+      "sources": [
+        "https://webserver.rilegislature.gov/PublicLaws/law26/law26376.htm",
+        "https://webserver.rilegislature.gov/Lawrevision/plshort/pl2026bil.htm",
+        "https://webserver.rilegislature.gov/Statutes/TITLE6/6-64/6-64-1.htm"
+      ],
+      "points": [
+        "Apply sustained human-like relationships scope and listed functional-tool exclusions.",
+        "Maintain protocols detecting expressions of possible suicidal ideation/self-harm and physical harm to others.",
+        "Immediately upon detection notify and refer user to suitable crisis service.",
+        "Conspicuous audio/written nonhuman notice at interaction start and every three hours during continuations.",
+        "Annual AG reports beginning July1 2027 on protocol activation and metrics; AG publishes aggregate data.",
+        "AG investigation, enforcement action, injunction and civil penalty up to $15,000/day, proceeds for suicide prevention."
+      ],
+      "context": [
+        "All RI users; operators of chatbots simulating sustained human-like relationships via retained interactions/preferences, unsolicited emotional questions and dialogue. Excludes customer service, efficiency/research/technical assistance and internal productivity.",
+        "Final Chapter376 and codified §§6-64-1–5, not draft numbering 6-63. Enacted 22 Jun; effect Jan1 2027. No financial harm category in final. No age tiers or mandatory general minor access ban."
+      ],
+      "evidence": "Source-reviewed enacted text and status history"
     }
   ],
   "items": [
@@ -38543,12 +38683,13 @@
       "office": "Senate of Pakistan",
       "instrument": "PK-SOCIAL-AGE-RESTRICTED-BILL-2025",
       "citations": [
-        "https://senate.gov.pk/uploads/documents/debates/1755674320_136.pdf#page=17",
-        "https://senate.gov.pk/en/billsummary.php?bid=1682"
+        "https://senate.gov.pk/uploads/documents/1756730996_183.pdf#page=3",
+        "https://senate.gov.pk/en/billsummary.php?bid=1682",
+        "https://senate.gov.pk/uploads/documents/debates/1755674320_136.pdf#page=17"
       ],
       "summary": "Ali moved withdrawal of the social media age-restriction bill on behalf of co-sponsor Syed Masroor Ahsan. The Senate granted leave; both motions were recorded and the bill stood withdrawn. The record provides no reason for withdrawal or executive policy response.",
-      "url": "https://senate.gov.pk/uploads/documents/debates/1755674320_136.pdf#page=17",
-      "span": "Official report 18 August, printed pp. 14–15"
+      "url": "https://senate.gov.pk/uploads/documents/1756730996_183.pdf#page=3",
+      "span": "Official Senate proceedings, 18 August 2025, p.3, Bills Withdrawn, Rule 115"
     },
     {
       "id": "PK-V7-PECA-20250127-CHAIR",
@@ -63862,7 +64003,9 @@
       "proposition": "Character.AI sale safety and privacy protections",
       "target": "",
       "group": "US-CHARACTERAI-SALE-20261217",
-      "span": "Event date unless publication date expressly marked"
+      "span": "Event date unless publication date expressly marked",
+      "sharedDevelopment": "US-AG-CHARACTER-SALE-20261217",
+      "sharedDevelopmentTitle": "Multistate Character.AI acquisition safeguards"
     },
     {
       "id": "US-WA-BROWN-20261014",
@@ -63893,7 +64036,9 @@
       "proposition": "Character.AI bankruptcy safeguards sought",
       "target": "",
       "group": "US-CHARACTERAI-BANKRUPTCY-20261014",
-      "span": "Event date unless publication date expressly marked"
+      "span": "Event date unless publication date expressly marked",
+      "sharedDevelopment": "US-AG-CHARACTER-NOTICE-20261014",
+      "sharedDevelopmentTitle": "Multistate Character.AI bankruptcy safeguards sought"
     },
     {
       "id": "US-DC-SCHWALB-20260826",
@@ -64019,7 +64164,10 @@
       "proposition": "Federal KIDS Act state-authority objections",
       "target": "",
       "group": "US-HI-LOPEZ-20260527",
-      "span": "Event date unless publication date expressly marked"
+      "span": "Event date unless publication date expressly marked",
+      "sharedDevelopment": "US-AG-KIDS-20260526",
+      "sharedDevelopmentTitle": "44 attorneys general oppose federal KIDS Act as drafted",
+      "relatedInstrument": "US-HR-7757-2026"
     },
     {
       "id": "US-IL-RAOUL-20261217",
@@ -64050,7 +64198,9 @@
       "proposition": "Character.AI acquisition safety protections",
       "target": "",
       "group": "US-CHARACTERAI-SALE-20261217",
-      "span": "Event date unless publication date expressly marked"
+      "span": "Event date unless publication date expressly marked",
+      "sharedDevelopment": "US-AG-CHARACTER-SALE-20261217",
+      "sharedDevelopmentTitle": "Multistate Character.AI acquisition safeguards"
     },
     {
       "id": "US-OR-RAYFIELD-20261222",
@@ -66266,6 +66416,1422 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "US-OK-AG-KIDS-LETTER-20260526",
+      "market": "US-OK",
+      "instrument": "",
+      "date": "2026-05-26",
+      "kind": "Statement",
+      "stage": "Signed coalition advocacy · no government response recorded",
+      "title": "Gentner Drummond · coalition opposition to federal KIDS Act",
+      "summary": "Co-signed opposition to H.R.7757 over preemption of stronger state law, weak safety duties and incidental-chatbot loopholes. Supports meaningful child safeguards and preserving state enforcement across social media, games and AI chatbots; coalition signature, not a separate speech.",
+      "url": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf",
+      "citations": [
+        "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Gentner Drummond · coalition opposition to federal KIDS Act",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Gentner Drummond",
+      "office": "Attorney General of OK",
+      "role": "Attorney General",
+      "proposition": "Passage/adoption of H.R.7757 as drafted",
+      "stance": "Opposes bill",
+      "group": "US-AG-KIDS-20260526",
+      "target": "",
+      "relatedInstrument": "US-HR-7757-2026",
+      "sharedDevelopment": "US-AG-KIDS-20260526",
+      "sharedDevelopmentTitle": "44 attorneys general oppose federal KIDS Act as drafted",
+      "addressee": "US congressional leadership",
+      "requestedAction": "Reject H.R.7757 as drafted; preserve stronger state protections."
+    },
+    {
+      "id": "US-RI-AG-KIDS-LETTER-20260526",
+      "market": "US-RI",
+      "instrument": "",
+      "date": "2026-05-26",
+      "kind": "Statement",
+      "stage": "Signed coalition advocacy · no government response recorded",
+      "title": "Peter F. Neronha · coalition opposition to federal KIDS Act",
+      "summary": "Co-signed opposition to H.R.7757 over preemption of stronger state law, weak safety duties and incidental-chatbot loopholes. Supports meaningful child safeguards and preserving state enforcement across social media, games and AI chatbots; coalition signature, not a separate speech.",
+      "url": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf",
+      "citations": [
+        "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Peter F. Neronha · coalition opposition to federal KIDS Act",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Peter F. Neronha",
+      "office": "Attorney General of RI",
+      "role": "Attorney General",
+      "proposition": "Passage/adoption of H.R.7757 as drafted",
+      "stance": "Opposes bill",
+      "group": "US-AG-KIDS-20260526",
+      "target": "",
+      "relatedInstrument": "US-HR-7757-2026",
+      "sharedDevelopment": "US-AG-KIDS-20260526",
+      "sharedDevelopmentTitle": "44 attorneys general oppose federal KIDS Act as drafted",
+      "addressee": "US congressional leadership",
+      "requestedAction": "Reject H.R.7757 as drafted; preserve stronger state protections."
+    },
+    {
+      "id": "US-SD-AG-KIDS-LETTER-20260526",
+      "market": "US-SD",
+      "instrument": "",
+      "date": "2026-05-26",
+      "kind": "Statement",
+      "stage": "Signed coalition advocacy · no government response recorded",
+      "title": "Marty Jackley · coalition opposition to federal KIDS Act",
+      "summary": "Co-signed opposition to H.R.7757 over preemption of stronger state law, weak safety duties and incidental-chatbot loopholes. Supports meaningful child safeguards and preserving state enforcement across social media, games and AI chatbots; coalition signature, not a separate speech.",
+      "url": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf",
+      "citations": [
+        "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Marty Jackley · coalition opposition to federal KIDS Act",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Marty Jackley",
+      "office": "Attorney General of SD",
+      "role": "Attorney General",
+      "proposition": "Passage/adoption of H.R.7757 as drafted",
+      "stance": "Opposes bill",
+      "group": "US-AG-KIDS-20260526",
+      "target": "",
+      "relatedInstrument": "US-HR-7757-2026",
+      "sharedDevelopment": "US-AG-KIDS-20260526",
+      "sharedDevelopmentTitle": "44 attorneys general oppose federal KIDS Act as drafted",
+      "addressee": "US congressional leadership",
+      "requestedAction": "Reject H.R.7757 as drafted; preserve stronger state protections."
+    },
+    {
+      "id": "US-VA-AG-KIDS-LETTER-20260526",
+      "market": "US-VA",
+      "instrument": "",
+      "date": "2026-05-26",
+      "kind": "Statement",
+      "stage": "Signed coalition advocacy · no government response recorded",
+      "title": "Jay Jones · coalition opposition to federal KIDS Act",
+      "summary": "Co-signed opposition to H.R.7757 over preemption of stronger state law, weak safety duties and incidental-chatbot loopholes. Supports meaningful child safeguards and preserving state enforcement across social media, games and AI chatbots; coalition signature, not a separate speech.",
+      "url": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf",
+      "citations": [
+        "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Jay Jones · coalition opposition to federal KIDS Act",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Jay Jones",
+      "office": "Attorney General of VA",
+      "role": "Attorney General",
+      "proposition": "Passage/adoption of H.R.7757 as drafted",
+      "stance": "Opposes bill",
+      "group": "US-AG-KIDS-20260526",
+      "target": "",
+      "relatedInstrument": "US-HR-7757-2026",
+      "sharedDevelopment": "US-AG-KIDS-20260526",
+      "sharedDevelopmentTitle": "44 attorneys general oppose federal KIDS Act as drafted",
+      "addressee": "US congressional leadership",
+      "requestedAction": "Reject H.R.7757 as drafted; preserve stronger state protections."
+    },
+    {
+      "id": "US-WI-AG-KIDS-LETTER-20260526",
+      "market": "US-WI",
+      "instrument": "",
+      "date": "2026-05-26",
+      "kind": "Statement",
+      "stage": "Signed coalition advocacy · no government response recorded",
+      "title": "Josh Kaul · coalition opposition to federal KIDS Act",
+      "summary": "Co-signed opposition to H.R.7757 over preemption of stronger state law, weak safety duties and incidental-chatbot loopholes. Supports meaningful child safeguards and preserving state enforcement across social media, games and AI chatbots; coalition signature, not a separate speech.",
+      "url": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf",
+      "citations": [
+        "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Josh Kaul · coalition opposition to federal KIDS Act",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Josh Kaul",
+      "office": "Attorney General of WI",
+      "role": "Attorney General",
+      "proposition": "Passage/adoption of H.R.7757 as drafted",
+      "stance": "Opposes bill",
+      "group": "US-AG-KIDS-20260526",
+      "target": "",
+      "relatedInstrument": "US-HR-7757-2026",
+      "sharedDevelopment": "US-AG-KIDS-20260526",
+      "sharedDevelopmentTitle": "44 attorneys general oppose federal KIDS Act as drafted",
+      "addressee": "US congressional leadership",
+      "requestedAction": "Reject H.R.7757 as drafted; preserve stronger state protections."
+    },
+    {
+      "id": "US-WY-AG-KIDS-LETTER-20260526",
+      "market": "US-WY",
+      "instrument": "",
+      "date": "2026-05-26",
+      "kind": "Statement",
+      "stage": "Signed coalition advocacy · no government response recorded",
+      "title": "Keith Kautz · coalition opposition to federal KIDS Act",
+      "summary": "Co-signed opposition to H.R.7757 over preemption of stronger state law, weak safety duties and incidental-chatbot loopholes. Supports meaningful child safeguards and preserving state enforcement across social media, games and AI chatbots; coalition signature, not a separate speech.",
+      "url": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf",
+      "citations": [
+        "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Keith Kautz · coalition opposition to federal KIDS Act",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Keith Kautz",
+      "office": "Attorney General of WY",
+      "role": "Attorney General",
+      "proposition": "Passage/adoption of H.R.7757 as drafted",
+      "stance": "Opposes bill",
+      "group": "US-AG-KIDS-20260526",
+      "target": "",
+      "relatedInstrument": "US-HR-7757-2026",
+      "sharedDevelopment": "US-AG-KIDS-20260526",
+      "sharedDevelopmentTitle": "44 attorneys general oppose federal KIDS Act as drafted",
+      "addressee": "US congressional leadership",
+      "requestedAction": "Reject H.R.7757 as drafted; preserve stronger state protections."
+    },
+    {
+      "id": "US-NH-AG-KIDS-LETTER-20260526",
+      "market": "US-NH",
+      "instrument": "",
+      "date": "2026-05-26",
+      "kind": "Statement",
+      "stage": "Signed coalition advocacy · no government response recorded",
+      "title": "John Formella · coalition opposition to federal KIDS Act",
+      "summary": "Co-signed opposition to H.R.7757 over preemption of stronger state law, weak safety duties and incidental-chatbot loopholes. Supports meaningful child safeguards and preserving state enforcement across social media, games and AI chatbots; coalition signature, not a separate speech.",
+      "url": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf",
+      "citations": [
+        "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "John Formella · coalition opposition to federal KIDS Act",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "John Formella",
+      "office": "Attorney General of NH",
+      "role": "Attorney General",
+      "proposition": "Passage/adoption of H.R.7757 as drafted",
+      "stance": "Opposes bill",
+      "group": "US-AG-KIDS-20260526",
+      "target": "",
+      "relatedInstrument": "US-HR-7757-2026",
+      "sharedDevelopment": "US-AG-KIDS-20260526",
+      "sharedDevelopmentTitle": "44 attorneys general oppose federal KIDS Act as drafted",
+      "addressee": "US congressional leadership",
+      "requestedAction": "Reject H.R.7757 as drafted; preserve stronger state protections."
+    },
+    {
+      "id": "US-ND-AG-KIDS-LETTER-20260526",
+      "market": "US-ND",
+      "instrument": "",
+      "date": "2026-05-26",
+      "kind": "Statement",
+      "stage": "Signed coalition advocacy · no government response recorded",
+      "title": "Drew Wrigley · coalition opposition to federal KIDS Act",
+      "summary": "Co-signed opposition to H.R.7757 over preemption of stronger state law, weak safety duties and incidental-chatbot loopholes. Supports meaningful child safeguards and preserving state enforcement across social media, games and AI chatbots; coalition signature, not a separate speech.",
+      "url": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf",
+      "citations": [
+        "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/may/KIDS%20Act%20_%20FINAL.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Drew Wrigley · coalition opposition to federal KIDS Act",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Drew Wrigley",
+      "office": "Attorney General of ND",
+      "role": "Attorney General",
+      "proposition": "Passage/adoption of H.R.7757 as drafted",
+      "stance": "Opposes bill",
+      "group": "US-AG-KIDS-20260526",
+      "target": "",
+      "relatedInstrument": "US-HR-7757-2026",
+      "sharedDevelopment": "US-AG-KIDS-20260526",
+      "sharedDevelopmentTitle": "44 attorneys general oppose federal KIDS Act as drafted",
+      "addressee": "US congressional leadership",
+      "requestedAction": "Reject H.R.7757 as drafted; preserve stronger state protections."
+    },
+    {
+      "id": "US-NC-JACKSON-KIDS-20260603",
+      "market": "US-NC",
+      "instrument": "",
+      "date": "2026-06-03",
+      "kind": "Statement",
+      "stage": "Public statement on signed coalition letter",
+      "title": "Jeff Jackson · federal KIDS Act objections",
+      "summary": "Opposed H.R.7757 because of preemption, weakened platform obligations/age assurance and incidental-chatbot loopholes; joined co-signed coalition, supported stronger state protections across social media, games and AI chatbots.",
+      "url": "https://ncdoj.gov/attorney-general-jeff-jackson-opposes-federal-bill-that-would-tell-tech-companies-they-have-no-duty-to-protect-kids-online/",
+      "citations": [
+        "https://ncdoj.gov/attorney-general-jeff-jackson-opposes-federal-bill-that-would-tell-tech-companies-they-have-no-duty-to-protect-kids-online/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Jeff Jackson · federal KIDS Act objections",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Jeff Jackson",
+      "office": "Attorney General of NC",
+      "role": "Attorney General",
+      "proposition": "Passage/adoption of H.R.7757 as drafted",
+      "stance": "Opposes bill",
+      "group": "US-AG-KIDS-20260526",
+      "target": "",
+      "relatedInstrument": "US-HR-7757-2026",
+      "sharedDevelopment": "US-AG-KIDS-20260526",
+      "sharedDevelopmentTitle": "44 attorneys general oppose federal KIDS Act as drafted",
+      "addressee": "US congressional leadership",
+      "requestedAction": "Reject federal preemption and preserve stronger state child safety protections."
+    },
+    {
+      "id": "US-OK-AG-CHATBOT-LETTER-20250825",
+      "market": "US-OK",
+      "instrument": "",
+      "date": "2025-08-25",
+      "kind": "Statement",
+      "stage": "Signed coalition advocacy",
+      "title": "Gentner Drummond · coalition AI chatbot child safety",
+      "summary": "Co-signed letter asking twelve AI providers to prevent sexualized or romantic interactions with children, prioritize child safety, strengthen protective controls and accept accountability. Coalition advocacy; no verified individual speech or company reply.",
+      "url": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2025/august/AI%20Chatbot_FINAL.pdf",
+      "citations": [
+        "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2025/august/AI%20Chatbot_FINAL.pdf"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Gentner Drummond · coalition AI chatbot child safety",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Gentner Drummond",
+      "office": "Attorney General of OK",
+      "role": "Attorney General",
+      "proposition": "AI child safety safeguards",
+      "stance": "Supports stronger child safeguards",
+      "group": "US-AG-AI-20250825",
+      "target": "",
+      "sharedDevelopment": "US-AG-AI-20250825",
+      "sharedDevelopmentTitle": "Multistate attorneys general urge AI chatbot child safety safeguards",
+      "addressee": "Twelve major AI chatbot providers",
+      "requestedAction": "Strengthen child-facing AI safeguards and prevent sexualized or romantic interactions with minors."
+    },
+    {
+      "id": "US-RI-AG-CHATBOT-LETTER-20250825",
+      "market": "US-RI",
+      "instrument": "",
+      "date": "2025-08-25",
+      "kind": "Statement",
+      "stage": "Signed coalition advocacy",
+      "title": "Peter F. Neronha · coalition AI chatbot child safety",
+      "summary": "Co-signed letter asking twelve AI providers to prevent sexualized or romantic interactions with children, prioritize child safety, strengthen protective controls and accept accountability. Coalition advocacy; no verified individual speech or company reply.",
+      "url": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2025/august/AI%20Chatbot_FINAL.pdf",
+      "citations": [
+        "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2025/august/AI%20Chatbot_FINAL.pdf"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Peter F. Neronha · coalition AI chatbot child safety",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Peter F. Neronha",
+      "office": "Attorney General of RI",
+      "role": "Attorney General",
+      "proposition": "AI child safety safeguards",
+      "stance": "Supports stronger child safeguards",
+      "group": "US-AG-AI-20250825",
+      "target": "",
+      "sharedDevelopment": "US-AG-AI-20250825",
+      "sharedDevelopmentTitle": "Multistate attorneys general urge AI chatbot child safety safeguards",
+      "addressee": "Twelve major AI chatbot providers",
+      "requestedAction": "Strengthen child-facing AI safeguards and prevent sexualized or romantic interactions with minors."
+    },
+    {
+      "id": "US-SD-AG-CHATBOT-LETTER-20250825",
+      "market": "US-SD",
+      "instrument": "",
+      "date": "2025-08-25",
+      "kind": "Statement",
+      "stage": "Signed coalition advocacy",
+      "title": "Marty Jackley · coalition AI chatbot child safety",
+      "summary": "Co-signed letter asking twelve AI providers to prevent sexualized or romantic interactions with children, prioritize child safety, strengthen protective controls and accept accountability. Coalition advocacy; no verified individual speech or company reply.",
+      "url": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2025/august/AI%20Chatbot_FINAL.pdf",
+      "citations": [
+        "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2025/august/AI%20Chatbot_FINAL.pdf"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Marty Jackley · coalition AI chatbot child safety",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Marty Jackley",
+      "office": "Attorney General of SD",
+      "role": "Attorney General",
+      "proposition": "AI child safety safeguards",
+      "stance": "Supports stronger child safeguards",
+      "group": "US-AG-AI-20250825",
+      "target": "",
+      "sharedDevelopment": "US-AG-AI-20250825",
+      "sharedDevelopmentTitle": "Multistate attorneys general urge AI chatbot child safety safeguards",
+      "addressee": "Twelve major AI chatbot providers",
+      "requestedAction": "Strengthen child-facing AI safeguards and prevent sexualized or romantic interactions with minors."
+    },
+    {
+      "id": "US-VA-AG-CHATBOT-LETTER-20250825",
+      "market": "US-VA",
+      "instrument": "",
+      "date": "2025-08-25",
+      "kind": "Statement",
+      "stage": "Signed coalition advocacy",
+      "title": "Jason S. Miyares · coalition AI chatbot child safety",
+      "summary": "Co-signed letter asking twelve AI providers to prevent sexualized or romantic interactions with children, prioritize child safety, strengthen protective controls and accept accountability. Coalition advocacy; no verified individual speech or company reply.",
+      "url": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2025/august/AI%20Chatbot_FINAL.pdf",
+      "citations": [
+        "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2025/august/AI%20Chatbot_FINAL.pdf"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Jason S. Miyares · coalition AI chatbot child safety",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Jason S. Miyares",
+      "office": "Attorney General of VA",
+      "role": "Attorney General",
+      "proposition": "AI child safety safeguards",
+      "stance": "Supports stronger child safeguards",
+      "group": "US-AG-AI-20250825",
+      "target": "",
+      "sharedDevelopment": "US-AG-AI-20250825",
+      "sharedDevelopmentTitle": "Multistate attorneys general urge AI chatbot child safety safeguards",
+      "addressee": "Twelve major AI chatbot providers",
+      "requestedAction": "Strengthen child-facing AI safeguards and prevent sexualized or romantic interactions with minors."
+    },
+    {
+      "id": "US-WY-AG-CHATBOT-LETTER-20250825",
+      "market": "US-WY",
+      "instrument": "",
+      "date": "2025-08-25",
+      "kind": "Statement",
+      "stage": "Signed coalition advocacy",
+      "title": "Keith Kautz · coalition AI chatbot child safety",
+      "summary": "Co-signed letter asking twelve AI providers to prevent sexualized or romantic interactions with children, prioritize child safety, strengthen protective controls and accept accountability. Coalition advocacy; no verified individual speech or company reply.",
+      "url": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2025/august/AI%20Chatbot_FINAL.pdf",
+      "citations": [
+        "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2025/august/AI%20Chatbot_FINAL.pdf"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Keith Kautz · coalition AI chatbot child safety",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Keith Kautz",
+      "office": "Attorney General of WY",
+      "role": "Attorney General",
+      "proposition": "AI child safety safeguards",
+      "stance": "Supports stronger child safeguards",
+      "group": "US-AG-AI-20250825",
+      "target": "",
+      "sharedDevelopment": "US-AG-AI-20250825",
+      "sharedDevelopmentTitle": "Multistate attorneys general urge AI chatbot child safety safeguards",
+      "addressee": "Twelve major AI chatbot providers",
+      "requestedAction": "Strengthen child-facing AI safeguards and prevent sexualized or romantic interactions with minors."
+    },
+    {
+      "id": "US-AK-TAYLOR-META-20250527",
+      "market": "US-AK",
+      "instrument": "",
+      "date": "2025-05-27",
+      "kind": "Question",
+      "stage": "Official multistate inquiry · answer not verified",
+      "title": "Treg Taylor · Meta AI safety inquiries",
+      "summary": "Joined 28 attorneys general seeking explanation of reported sexualized chatbot interactions involving minors, whether safeguards had been removed and whether sexual role-play would be halted. Urged swift action and sought a response by June 10.",
+      "url": "https://www.law.alaska.gov/press/releases/2025/052725-MetaAI.html",
+      "citations": [
+        "https://www.law.alaska.gov/press/releases/2025/052725-MetaAI.html"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Treg Taylor · Meta AI safety inquiries",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Treg Taylor",
+      "office": "Attorney General of AK",
+      "role": "Attorney General",
+      "proposition": "AI companion child safeguards",
+      "stance": "",
+      "group": "US-AG-META-20250527",
+      "target": "",
+      "sharedDevelopment": "US-AG-META-20250527",
+      "sharedDevelopmentTitle": "Multistate attorneys general demand Meta AI safeguards clarification",
+      "addressee": "Meta",
+      "requestedAction": "Explain reported unsafe interactions, any removed safeguards and whether sexual role-play will be halted."
+    },
+    {
+      "id": "US-AL-MARSHALL-META-20250528",
+      "market": "US-AL",
+      "instrument": "",
+      "date": "2025-05-28",
+      "kind": "Statement",
+      "stage": "Source-reviewed public statement",
+      "title": "Steve Marshall · Meta AI child safeguards",
+      "summary": "Criticised Meta AI companion protections and urged prioritizing children over revenue, including cooperation with parents and law enforcement. Published position on same multistate inquiry rather than a separate national action.",
+      "url": "https://www.alabamaag.gov/attorney-general-marshall-demands-meta-halt-ai-role-playing-feature-used-to-groom-and-exploit-children/",
+      "citations": [
+        "https://www.alabamaag.gov/attorney-general-marshall-demands-meta-halt-ai-role-playing-feature-used-to-groom-and-exploit-children/"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Steve Marshall · Meta AI child safeguards",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Steve Marshall",
+      "office": "Attorney General of AL",
+      "role": "Attorney General",
+      "proposition": "AI companion child safeguards",
+      "stance": "Supports stronger safeguards",
+      "group": "US-AG-META-20250527",
+      "target": "",
+      "sharedDevelopment": "US-AG-META-20250527",
+      "sharedDevelopmentTitle": "Multistate attorneys general demand Meta AI safeguards clarification",
+      "addressee": "Meta",
+      "requestedAction": "Prioritize child safety and halt harmful role-play features."
+    },
+    {
+      "id": "US-AK-MILLS-KOSA-20261105",
+      "market": "US-AK",
+      "instrument": "",
+      "date": "2026-11-05",
+      "kind": "Statement",
+      "stage": "Official position on federal bill",
+      "title": "Cori Mills · support for Senate KOSA",
+      "summary": "Supported Senate KOSA S.1748 establishing nationwide social media and gaming child safety standards while retaining state authority, emphasising prevention rather than compensation after harm.",
+      "url": "https://www.law.alaska.gov/press/releases/2026/110526-KOSA.html",
+      "citations": [
+        "https://www.law.alaska.gov/press/releases/2026/110526-KOSA.html"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Cori Mills · support for Senate KOSA",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Cori Mills",
+      "office": "Acting Attorney General of AK",
+      "role": "Acting Attorney General",
+      "proposition": "Pass Senate KOSA S.1748",
+      "stance": "Supports bill",
+      "group": "US-AK-MILLS-KOSA-20261105",
+      "target": ""
+    },
+    {
+      "id": "US-AR-GRIFFIN-ROBLOX-DISCORD-20260611",
+      "market": "US-AR",
+      "instrument": "",
+      "date": "2026-06-11",
+      "kind": "Enforcement",
+      "stage": "Provider lawsuit filed · allegations",
+      "title": "Arkansas sues Roblox and Discord",
+      "summary": "Filed provider complaint alleging deceptive safety representations and unsafe interconnected gaming/chat design. Seeks injunction, damages and recovery of profits under state law. Allegations not adjudicated.",
+      "url": "https://media.ark.org/ag/2026.06.11-Complaint.pdf#page=1",
+      "citations": [
+        "https://media.ark.org/ag/2026.06.11-Complaint.pdf#page=1"
+      ],
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "topic": "Arkansas sues Roblox and Discord",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Tim Griffin",
+      "office": "Attorney General of AR",
+      "role": "Attorney General",
+      "proposition": "Gaming and chat safety",
+      "stance": "Seeks platform accountability",
+      "group": "US-AR-GRIFFIN-ROBLOX-DISCORD-20260611",
+      "target": ""
+    },
+    {
+      "id": "US-GA-CARR-ROBLOX-20260217",
+      "market": "US-GA",
+      "instrument": "",
+      "date": "2026-02-17",
+      "kind": "Enforcement",
+      "stage": "Investigation announced · no findings",
+      "title": "Georgia investigates Roblox",
+      "summary": "Opened consumer-protection investigation of Roblox child safety risks and representations, including platform handling of child exploitation reports. Called for accountability if child harm occurs; not a finding.",
+      "url": "https://law.georgia.gov/press-releases/2026-02-17/carr-investigates-roblox-reports-child-exploitation",
+      "citations": [
+        "https://law.georgia.gov/press-releases/2026-02-17/carr-investigates-roblox-reports-child-exploitation"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Georgia investigates Roblox",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Chris Carr",
+      "office": "Attorney General of GA",
+      "role": "Attorney General",
+      "proposition": "Gaming child safeguards",
+      "stance": "Seeks platform accountability",
+      "group": "US-GA-CARR-ROBLOX-20260217",
+      "target": ""
+    },
+    {
+      "id": "US-IA-BIRD-ROBLOX-20251216",
+      "market": "US-IA",
+      "instrument": "",
+      "date": "2025-12-16",
+      "kind": "Enforcement",
+      "stage": "Provider lawsuit announced · allegations",
+      "title": "Iowa sues Roblox",
+      "summary": "Announced provider lawsuit alleging insufficient basic safeguards and deceptive representations to parents. Called for safe gaming or exit from Iowa; allegations not adjudicated.",
+      "url": "https://www.iowaattorneygeneral.gov/newsroom/attorney-general-brenna-bird-sues-roblox-for-endangering-iowa-children",
+      "citations": [
+        "https://www.iowaattorneygeneral.gov/newsroom/attorney-general-brenna-bird-sues-roblox-for-endangering-iowa-children"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Iowa sues Roblox",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Brenna Bird",
+      "office": "Attorney General of IA",
+      "role": "Attorney General",
+      "proposition": "Gaming child safeguards",
+      "stance": "Seeks platform accountability",
+      "group": "US-IA-BIRD-ROBLOX-20251216",
+      "target": ""
+    },
+    {
+      "id": "US-IA-BIRD-ROBLOX-20260514",
+      "market": "US-IA",
+      "instrument": "",
+      "date": "2026-05-14",
+      "kind": "Enforcement",
+      "stage": "Motion to dismiss denied in part · no merits ruling",
+      "title": "Iowa Roblox case proceeds",
+      "summary": "Welcomed May 13 decision denying dismissal of core deception/unfair practice claims including adult–child chat defaults, currency and parental controls. Case proceeds; not a merits judgment.",
+      "url": "https://www.iowaattorneygeneral.gov/newsroom/attorney-general-brenna-bird-celebrates-victory-in-fight-to-protect-iowa-children",
+      "citations": [
+        "https://www.iowaattorneygeneral.gov/newsroom/attorney-general-brenna-bird-celebrates-victory-in-fight-to-protect-iowa-children"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Iowa Roblox case proceeds",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Brenna Bird",
+      "office": "Attorney General of IA",
+      "role": "Attorney General",
+      "proposition": "Gaming child safeguards",
+      "stance": "Supports continuing enforcement",
+      "group": "US-IA-BIRD-ROBLOX-20260514",
+      "target": ""
+    },
+    {
+      "id": "US-IN-RAATZ-HEA1408-20260227",
+      "market": "US-IN",
+      "instrument": "US-IN-HEA1408-2026",
+      "date": "2026-02-27",
+      "kind": "Statement",
+      "stage": "Source-reviewed public statement",
+      "title": "Jeff Raatz · HEA1408 child protections",
+      "summary": "Supported HEA1408 as a step toward limiting addictive design and requiring parent consent for under16 accounts; Senate passage, awaiting governor at statement date.",
+      "url": "https://www.indianasenaterepublicans.com/raatz-bill-to-protect-kids-from-harms-of-social-media-heads-to-governor",
+      "citations": [
+        "https://www.indianasenaterepublicans.com/raatz-bill-to-protect-kids-from-harms-of-social-media-heads-to-governor"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Jeff Raatz · HEA1408 child protections",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Jeff Raatz",
+      "office": "State Senator · IN",
+      "role": "State Senator",
+      "proposition": "Passage/adoption of HEA1408",
+      "stance": "Supports bill",
+      "group": "US-IN-RAATZ-HEA1408-20260227",
+      "target": ""
+    },
+    {
+      "id": "US-IN-BEHNING-HEA1408-20260401",
+      "market": "US-IN",
+      "instrument": "US-IN-HEA1408-2026",
+      "date": "2026-04-01",
+      "kind": "Statement",
+      "stage": "Source-reviewed public statement",
+      "title": "Bob Behning · HEA1408 parental oversight",
+      "summary": "Argued child mental health evidence justifies parental consent, limiting platform manipulation and unsafe interaction. Ceremonial signing date is distinct from legal assent on March 4.",
+      "url": "https://www.indianahouserepublicans.com/news/press-releases/governor-ceremonially-signs-mcnamara-behning-bills-to-strengthen-protections-for-young-hoosiers/",
+      "citations": [
+        "https://www.indianahouserepublicans.com/news/press-releases/governor-ceremonially-signs-mcnamara-behning-bills-to-strengthen-protections-for-young-hoosiers/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Bob Behning · HEA1408 parental oversight",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Bob Behning",
+      "office": "State Representative · IN",
+      "role": "State Representative",
+      "proposition": "Passage/adoption of HEA1408",
+      "stance": "Supports bill",
+      "group": "US-IN-BEHNING-HEA1408-20260401",
+      "target": ""
+    },
+    {
+      "id": "US-LA-LANDRY-HB977-20260515",
+      "market": "US-LA",
+      "instrument": "US-LA-ACT185-2026",
+      "date": "2026-05-15",
+      "kind": "Legislation",
+      "stage": "Governor assent · signed action, not a speech",
+      "title": "Louisiana Act185 · signed app-store law",
+      "summary": "Signed HB977 replacing the 2025 law before its commencement, providing revised future age-category, parent consent and game/in-app purchase controls from July 2027. Signed action, no personal statement inferred.",
+      "url": "https://legis.la.gov/legis/BillInfo.aspx?b=HB977&s=26RS&sbi=y",
+      "citations": [
+        "https://legis.la.gov/legis/BillInfo.aspx?b=HB977&s=26RS&sbi=y"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Louisiana Act185 · signed app-store law",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Jeff Landry",
+      "office": "Governor of LA",
+      "role": "Governor",
+      "proposition": "Louisiana Act185 · signed app-store law",
+      "stance": "",
+      "group": "US-LA-LANDRY-HB977-20260515",
+      "target": ""
+    },
+    {
+      "id": "US-MA-HEALEY-S3315-20261217",
+      "market": "US-MA",
+      "instrument": "US-MA-S3315-2026",
+      "date": "2026-12-17",
+      "kind": "Legislation",
+      "stage": "Signed law and attributed public remarks",
+      "title": "Maura Healey · signed youth online protection law",
+      "summary": "Signed and publicly supported the under14 account restrictions and teen addictive-design safeguards, citing social media pressures, mental health and platform accountability. Principal platform duties scheduled January 2028.",
+      "url": "https://www.mass.gov/news/governor-healey-signs-legislation-implementing-school-cell-phone-ban-strengthening-social-media-protections-for-young-people",
+      "citations": [
+        "https://www.mass.gov/news/governor-healey-signs-legislation-implementing-school-cell-phone-ban-strengthening-social-media-protections-for-young-people"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Maura Healey · signed youth online protection law",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Maura Healey",
+      "office": "Governor of MA",
+      "role": "Governor",
+      "proposition": "Passage/adoption of S3315",
+      "stance": "Supports bill",
+      "group": "US-MA-HEALEY-S3315-20261217",
+      "target": ""
+    },
+    {
+      "id": "US-MA-CREEM-S3315-20261217",
+      "market": "US-MA",
+      "instrument": "US-MA-S3315-2026",
+      "date": "2026-12-17",
+      "kind": "Statement",
+      "stage": "Source-reviewed public statement",
+      "title": "Cindy Creem · Massachusetts youth safety law",
+      "summary": "Lead sponsor supported measures reducing addictive features and profit incentives affecting minors.",
+      "url": "https://www.mass.gov/news/governor-healey-signs-legislation-implementing-school-cell-phone-ban-strengthening-social-media-protections-for-young-people",
+      "citations": [
+        "https://www.mass.gov/news/governor-healey-signs-legislation-implementing-school-cell-phone-ban-strengthening-social-media-protections-for-young-people"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Cindy Creem · Massachusetts youth safety law",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Cindy Creem",
+      "office": "State Senator · MA",
+      "role": "State Senator",
+      "proposition": "Passage/adoption of S3315",
+      "stance": "Supports bill",
+      "group": "US-MA-CREEM-S3315-20261217",
+      "target": ""
+    },
+    {
+      "id": "US-MA-MARIANO-S3315-20261217",
+      "market": "US-MA",
+      "instrument": "US-MA-S3315-2026",
+      "date": "2026-12-17",
+      "kind": "Statement",
+      "stage": "Source-reviewed public statement",
+      "title": "Ronald Mariano · Massachusetts youth safety law",
+      "summary": "Supported under14 account restrictions and safeguards reducing addictive algorithms.",
+      "url": "https://www.mass.gov/news/governor-healey-signs-legislation-implementing-school-cell-phone-ban-strengthening-social-media-protections-for-young-people",
+      "citations": [
+        "https://www.mass.gov/news/governor-healey-signs-legislation-implementing-school-cell-phone-ban-strengthening-social-media-protections-for-young-people"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Ronald Mariano · Massachusetts youth safety law",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Ronald Mariano",
+      "office": "House Speaker · MA",
+      "role": "House Speaker",
+      "proposition": "Passage/adoption of S3315",
+      "stance": "Supports bill",
+      "group": "US-MA-MARIANO-S3315-20261217",
+      "target": ""
+    },
+    {
+      "id": "US-MD-MOORE-AI-20260922",
+      "market": "US-MD",
+      "instrument": "",
+      "date": "2026-09-22",
+      "kind": "Statement",
+      "stage": "Source-reviewed public statement",
+      "title": "Wes Moore · proposed AI safety framework",
+      "summary": "Called for stronger unsafe chatbot protections, restrictions on addictive social-media AI/algorithm design for under16, frontier-model audit/report proposals and school crisis protocols. Policy proposal, not enacted legislation.",
+      "url": "https://governor.maryland.gov/news/press-releases/governor-moore-outlines-ai-framework-protect-marylanders",
+      "citations": [
+        "https://governor.maryland.gov/news/press-releases/governor-moore-outlines-ai-framework-protect-marylanders"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Wes Moore · proposed AI safety framework",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Wes Moore",
+      "office": "Governor of MD",
+      "role": "Governor",
+      "proposition": "Proposed Maryland AI safety framework",
+      "stance": "Supports stronger AI safeguards",
+      "group": "US-MD-MOORE-AI-20260922",
+      "target": ""
+    },
+    {
+      "id": "US-ND-SCHNEIDER-CHATBOT-20261020",
+      "market": "US-ND",
+      "instrument": "",
+      "date": "2026-10-20",
+      "kind": "Statement",
+      "stage": "Committee motion failed · not an introduced law",
+      "title": "Mary Schneider · companion chatbot proposal",
+      "summary": "Moved to recommend draft AI companion protections with amendment excluding only non-child-marketed services; motion failed for lack of second. No opponents identified from lack of second.",
+      "url": "https://ndlegis.gov/assembly/69-2025/interim/27-5212-03000-meeting-minutes.pdf#page=2",
+      "citations": [
+        "https://ndlegis.gov/assembly/69-2025/interim/27-5212-03000-meeting-minutes.pdf#page=2"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Mary Schneider · companion chatbot proposal",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Mary Schneider",
+      "office": "State Representative · ND",
+      "role": "State Representative",
+      "proposition": "Draft companion chatbot scope",
+      "stance": "Supports proposed amendment",
+      "group": "US-ND-SCHNEIDER-CHATBOT-20261020",
+      "target": ""
+    },
+    {
+      "id": "US-OH-WILSON-PARENTAL-20260618",
+      "market": "US-OH",
+      "instrument": "",
+      "date": "2026-06-18",
+      "kind": "Statement",
+      "stage": "Source-reviewed public statement",
+      "title": "Andy Wilson · parental oversight and court ruling",
+      "summary": "Welcomed Sixth Circuit ruling in NetChoice v Yost, arguing parents rather than platform operators should oversee children’s social media use. Official public statement, court merits/status distinct.",
+      "url": "https://www.ohioattorneygeneral.gov/Media/News-Releases/June-2026/Statement-From-AG-Wilson-on-Ruling-in-Social-Media",
+      "citations": [
+        "https://www.ohioattorneygeneral.gov/Media/News-Releases/June-2026/Statement-From-AG-Wilson-on-Ruling-in-Social-Media"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Andy Wilson · parental oversight and court ruling",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Andy Wilson",
+      "office": "Attorney General of OH",
+      "role": "Attorney General",
+      "proposition": "Parental oversight of child accounts",
+      "stance": "Supports parental oversight",
+      "group": "US-OH-WILSON-PARENTAL-20260618",
+      "target": ""
+    },
+    {
+      "id": "US-MS-FITCH-ROBLOX-20260622",
+      "market": "US-MS",
+      "instrument": "",
+      "date": "2026-06-22",
+      "kind": "Enforcement",
+      "stage": "Provider settlement · distinct compliance terms",
+      "title": "Mississippi Roblox settlement",
+      "summary": "Announced provider agreement on age assurance, consent, age-appropriate content, night notifications and currency-transfer parent controls. Said platforms should prioritize safety and child wellbeing over profits; $9m digital literacy and $5m liquidated compliance damages.",
+      "url": "https://attorneygenerallynnfitch.com/wp-content/uploads/2026/06/Roblox-Settlement.pdf#page=1",
+      "citations": [
+        "https://attorneygenerallynnfitch.com/wp-content/uploads/2026/06/Roblox-Settlement.pdf#page=1"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Mississippi Roblox settlement",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Lynn Fitch",
+      "office": "Attorney General of MS",
+      "role": "Attorney General",
+      "proposition": "Gaming child safeguards",
+      "stance": "Supports platform safety obligations",
+      "group": "US-MS-FITCH-ROBLOX-20260622",
+      "target": ""
+    },
+    {
+      "id": "US-NH-AYOTTE-HB143-20250801",
+      "market": "US-NH",
+      "instrument": "US-NH-HB143-2025",
+      "date": "2025-08-01",
+      "kind": "Legislation",
+      "stage": "Governor assent · signed action",
+      "title": "New Hampshire HB143 · signed generative messaging law",
+      "summary": "Signed Chapter270, effective January 1 2026, addressing provider knowing/intentionally inducing children toward statutory harms through responsive generative messages. Excludes incidental/integral game AI. Signed action, not a separate personal policy speech.",
+      "url": "https://gc.nh.gov/bill_status/pdf.aspx?id=17004&q=billVersion#page=1",
+      "citations": [
+        "https://gc.nh.gov/bill_status/pdf.aspx?id=17004&q=billVersion#page=1"
+      ],
+      "sectors": [
+        "AI companions",
+        "Video games"
+      ],
+      "topic": "New Hampshire HB143 · signed generative messaging law",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Kelly Ayotte",
+      "office": "Governor of NH",
+      "role": "Governor",
+      "proposition": "New Hampshire HB143 · signed generative messaging law",
+      "stance": "",
+      "group": "US-NH-AYOTTE-HB143-20250801",
+      "target": ""
+    },
+    {
+      "id": "US-WI-GOEBEN-20260220",
+      "market": "US-WI",
+      "instrument": "",
+      "date": "2026-02-20",
+      "kind": "Statement",
+      "stage": "Official statement after Assembly passage · proposals not enacted",
+      "title": "Joy Goeben · youth safety bills",
+      "summary": "Supported AB961/962/963 package for parent oversight, transparency and large-platform/distributor accountability, citing predatory contacts in game chat and social algorithms. Assembly passage reported; later legislative history mirrors indicate the three bills failed to concur March 23.",
+      "url": "https://legis.wisconsin.gov/assembly/05/Goeben/media/mhbp4bek/22026_taskforcebills.pdf",
+      "citations": [
+        "https://legis.wisconsin.gov/assembly/05/Goeben/media/mhbp4bek/22026_taskforcebills.pdf",
+        "https://legiscan.com/WI/bill/AB961/2025",
+        "https://legiscan.com/WI/bill/AB962/2025",
+        "https://legiscan.com/WI/research/AB963/2025"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Joy Goeben · youth safety bills",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Joy Goeben",
+      "office": "State Representative · WI",
+      "role": "State Representative",
+      "proposition": "AB961/962/963 package",
+      "stance": "Supports bills",
+      "group": "US-WI-GOEBEN-20260220",
+      "target": ""
+    },
+    {
+      "id": "US-OK-DRUMMOND-ROBLOX-20260514",
+      "market": "US-OK",
+      "instrument": "",
+      "date": "2026-05-14",
+      "kind": "Enforcement",
+      "stage": "Provider lawsuit filed · allegations",
+      "title": "Oklahoma sues Roblox",
+      "summary": "Filed lawsuit alleging inadequate age/account/contact safeguards and deceptive safety marketing, prioritising engagement over protection. Seeks consumer protection penalties and injunction; allegations not adjudicated.",
+      "url": "https://oklahoma.gov/oag/news/newsroom/2026/may/drummond-files-lawsuit-against-roblox-for-endangering-children-and-deceiving-parents.html",
+      "citations": [
+        "https://oklahoma.gov/oag/news/newsroom/2026/may/drummond-files-lawsuit-against-roblox-for-endangering-children-and-deceiving-parents.html"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Oklahoma sues Roblox",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Gentner Drummond",
+      "office": "Attorney General of OK",
+      "role": "Attorney General",
+      "proposition": "Gaming child safeguards",
+      "stance": "Seeks platform accountability",
+      "group": "US-OK-DRUMMOND-ROBLOX-20260514",
+      "target": ""
+    },
+    {
+      "id": "US-SD-JACKLEY-CHARACTERAI-20261221",
+      "market": "US-SD",
+      "instrument": "",
+      "date": "2026-12-21",
+      "kind": "Statement",
+      "stage": "Multistate asset-sale agreement announcement",
+      "title": "South Dakota · Character.AI acquisition safeguards",
+      "summary": "Announced 48-AG agreement on child safety and privacy protections in Character.AI asset-sale proceedings. Distinguish multistate agreement from later court-approved sale order; no finding of liability.",
+      "url": "https://news.sd.gov/news?id=news_kb_article_view&sys_id=5ca4e6e597d51710ca9139b0f053af1c",
+      "citations": [
+        "https://news.sd.gov/news?id=news_kb_article_view&sys_id=5ca4e6e597d51710ca9139b0f053af1c"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "South Dakota · Character.AI acquisition safeguards",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Marty Jackley",
+      "office": "Attorney General of SD",
+      "role": "Attorney General",
+      "proposition": "Character.AI acquisition protections",
+      "stance": "Supports safety and privacy safeguards",
+      "group": "US-AG-CHARACTER-SALE-20261217",
+      "target": "",
+      "sharedDevelopment": "US-AG-CHARACTER-SALE-20261217",
+      "sharedDevelopmentTitle": "Multistate Character.AI acquisition safeguards"
+    },
+    {
+      "id": "US-VA-JONES-CHARACTERAI-20261015",
+      "market": "US-VA",
+      "instrument": "",
+      "date": "2026-10-15",
+      "kind": "Statement",
+      "stage": "Multistate bankruptcy filing",
+      "title": "Virginia · Character.AI court notice",
+      "summary": "Raised concerns about chatbot mental-health representations and possible reversal of voluntary child restrictions. Joined bankruptcy filing seeking data privacy and child safeguards for any asset sale; no adjudication.",
+      "url": "https://oag.state.va.us/media-center/news-releases/3140-attorney-general-jones-puts-character-ai-on-notice-with-bankruptcy-court-filing",
+      "citations": [
+        "https://oag.state.va.us/media-center/news-releases/3140-attorney-general-jones-puts-character-ai-on-notice-with-bankruptcy-court-filing"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Virginia · Character.AI court notice",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Jay Jones",
+      "office": "Attorney General of VA",
+      "role": "Attorney General",
+      "proposition": "Character.AI acquisition protections",
+      "stance": "Seeks child and privacy protections",
+      "group": "US-AG-CHARACTER-NOTICE-20261014",
+      "target": "",
+      "sharedDevelopment": "US-AG-CHARACTER-NOTICE-20261014",
+      "sharedDevelopmentTitle": "Multistate Character.AI bankruptcy safeguards sought"
+    },
+    {
+      "id": "US-RI-URSO-S2195-20260123",
+      "market": "US-RI",
+      "instrument": "US-RI-S2195-2026",
+      "date": "2026-01-23",
+      "kind": "Legislation",
+      "stage": "Bill sponsorship · documented action",
+      "title": "Lori Urso · companion chatbot bill sponsorship",
+      "summary": "Sponsored S2195 proposing companion chatbot safeguards, later enacted in amended form. Sponsorship establishes support for introduction, not a separately attributed speech or agreement to each final clause.",
+      "url": "https://webserver.rilegislature.gov/BillText/BillText26/SenateText26/S2195Aaa.pdf",
+      "citations": [
+        "https://webserver.rilegislature.gov/BillText/BillText26/SenateText26/S2195Aaa.pdf"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Lori Urso · companion chatbot bill sponsorship",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Lori Urso",
+      "office": "State Senator · RI",
+      "role": "State Senator",
+      "proposition": "Introduction of S2195",
+      "stance": "Supports introduction",
+      "group": "US-RI-URSO-S2195-20260123",
+      "target": ""
+    },
+    {
+      "id": "US-WY-HARSHMAN-HB19-20250102",
+      "market": "US-WY",
+      "instrument": "",
+      "date": "2025-01-02",
+      "kind": "Statement",
+      "stage": "Documented sponsorship of proposal · not introduced",
+      "title": "Steve Harshman · social media parental-consent proposal",
+      "summary": "Listed sponsor of parental-consent proposal HB0019 received January 2; legislature did not consider introduction February 3. Sponsorship only, not enacted or introduced legislation.",
+      "url": "https://www.wyoleg.gov/2025/Digest/HB0019.pdf",
+      "citations": [
+        "https://www.wyoleg.gov/2025/Digest/HB0019.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Steve Harshman · social media parental-consent proposal",
+      "priority": true,
+      "origin": "Historical review · official source-reviewed named action",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Steve Harshman",
+      "office": "State Representative · WY",
+      "role": "State Representative",
+      "proposition": "Consideration of HB0019",
+      "stance": "Supports proposal",
+      "group": "US-WY-HARSHMAN-HB19-20250102",
+      "target": ""
+    },
+    {
+      "id": "US-MA-S3315-2026-EFFECTIVE",
+      "market": "US-MA",
+      "instrument": "US-MA-S3315-2026",
+      "date": "2028-01-01",
+      "kind": "Legislation",
+      "stage": "Future operative date",
+      "title": "Massachusetts S3315 · Chapter 93M Online Protection",
+      "summary": "Statutory platform provisions operative on recorded date; consult profile for scope.",
+      "url": "https://malegislature.gov/Bills/194/S3315.pdf",
+      "citations": [
+        "https://malegislature.gov/Bills/194/S3315.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "priority": true,
+      "topic": "Statutory commencement",
+      "origin": "Historical review · enacted text and status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-IN-HEA1408-2026-SIGNED",
+      "market": "US-IN",
+      "instrument": "US-IN-HEA1408-2026",
+      "date": "2026-03-04",
+      "kind": "Legislation",
+      "stage": "Signed",
+      "title": "Indiana HEA1408 · Social Media Safety for Adolescents",
+      "summary": "Actual assent 4 Mar 2026; ceremony 1 Apr distinct. Platform provisions 1 Jan 2027, under16 adolescents excluding emancipated. Litigation reported, no injunction inferred.",
+      "url": "https://legiscan.com/IN/text/HB1408/id/3379395/Indiana-2026-HB1408-Enrolled.pdf",
+      "citations": [
+        "https://legiscan.com/IN/text/HB1408/id/3379395/Indiana-2026-HB1408-Enrolled.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "priority": true,
+      "topic": "Verified statute",
+      "origin": "Historical review · enacted text and status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-IN-HEA1408-2026-EFFECTIVE",
+      "market": "US-IN",
+      "instrument": "US-IN-HEA1408-2026",
+      "date": "2027-01-01",
+      "kind": "Legislation",
+      "stage": "Future operative date",
+      "title": "Indiana HEA1408 · Social Media Safety for Adolescents",
+      "summary": "Statutory platform provisions operative on recorded date; consult profile for scope.",
+      "url": "https://legiscan.com/IN/text/HB1408/id/3379395/Indiana-2026-HB1408-Enrolled.pdf",
+      "citations": [
+        "https://legiscan.com/IN/text/HB1408/id/3379395/Indiana-2026-HB1408-Enrolled.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "priority": true,
+      "topic": "Statutory commencement",
+      "origin": "Historical review · enacted text and status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-LA-ACT185-2026-EFFECTIVE",
+      "market": "US-LA",
+      "instrument": "US-LA-ACT185-2026",
+      "date": "2027-07-01",
+      "kind": "Legislation",
+      "stage": "Future operative date",
+      "title": "Louisiana Act185/HB977 · App Store Accountability",
+      "summary": "Statutory platform provisions operative on recorded date; consult profile for scope.",
+      "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1475238",
+      "citations": [
+        "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1475238"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "priority": true,
+      "topic": "Statutory commencement",
+      "origin": "Historical review · enacted text and status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-NH-HB143-2025-EFFECTIVE",
+      "market": "US-NH",
+      "instrument": "US-NH-HB143-2025",
+      "date": "2026-01-01",
+      "kind": "Legislation",
+      "stage": "Effective",
+      "title": "New Hampshire HB143 · Responsive generative communications with children",
+      "summary": "Statutory platform provisions operative on recorded date; consult profile for scope.",
+      "url": "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?id=339&sy=2025&txtFormat=html",
+      "citations": [
+        "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?id=339&sy=2025&txtFormat=html"
+      ],
+      "sectors": [
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "priority": true,
+      "topic": "Statutory commencement",
+      "origin": "Historical review · enacted text and status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-RI-S2195-2026-SIGNED",
+      "market": "US-RI",
+      "instrument": "US-RI-S2195-2026",
+      "date": "2026-06-22",
+      "kind": "Legislation",
+      "stage": "Signed",
+      "title": "Rhode Island AI Companion Chatbots Act · S2195 Chapter376",
+      "summary": "Final Chapter376 and codified §§6-64-1–5, not draft numbering 6-63. Enacted 22 Jun; effect Jan1 2027. No financial harm category in final. No age tiers or mandatory general minor access ban.",
+      "url": "https://webserver.rilegislature.gov/PublicLaws/law26/law26376.htm",
+      "citations": [
+        "https://webserver.rilegislature.gov/PublicLaws/law26/law26376.htm"
+      ],
+      "sectors": [
+        "AI companions",
+        "General / other"
+      ],
+      "priority": true,
+      "topic": "Verified statute",
+      "origin": "Historical review · enacted text and status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-RI-S2195-2026-EFFECTIVE",
+      "market": "US-RI",
+      "instrument": "US-RI-S2195-2026",
+      "date": "2027-01-01",
+      "kind": "Legislation",
+      "stage": "Future operative date",
+      "title": "Rhode Island AI Companion Chatbots Act · S2195 Chapter376",
+      "summary": "Statutory platform provisions operative on recorded date; consult profile for scope.",
+      "url": "https://webserver.rilegislature.gov/PublicLaws/law26/law26376.htm",
+      "citations": [
+        "https://webserver.rilegislature.gov/PublicLaws/law26/law26376.htm"
+      ],
+      "sectors": [
+        "AI companions",
+        "General / other"
+      ],
+      "priority": true,
+      "topic": "Statutory commencement",
+      "origin": "Historical review · enacted text and status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
     }
   ],
   "corrections": {
@@ -68150,6 +69716,42 @@
       "subject": "OpenAI",
       "jurisdiction": "US-NE",
       "reason": "Official Attorney General provider complaint; allegations, not liability finding."
+    },
+    "US-AR-GRIFFIN-ROBLOX-DISCORD-20260611": {
+      "decision": "include",
+      "subject": "Roblox; Discord",
+      "jurisdiction": "US-AR",
+      "reason": "Platform provider action, not individual-level enforcement. Provider lawsuit filed · allegations"
+    },
+    "US-GA-CARR-ROBLOX-20260217": {
+      "decision": "include",
+      "subject": "Roblox",
+      "jurisdiction": "US-GA",
+      "reason": "Platform provider action, not individual-level enforcement. Investigation announced · no findings"
+    },
+    "US-IA-BIRD-ROBLOX-20251216": {
+      "decision": "include",
+      "subject": "Roblox",
+      "jurisdiction": "US-IA",
+      "reason": "Platform provider action, not individual-level enforcement. Provider lawsuit announced · allegations"
+    },
+    "US-IA-BIRD-ROBLOX-20260514": {
+      "decision": "include",
+      "subject": "Roblox",
+      "jurisdiction": "US-IA",
+      "reason": "Platform provider action, not individual-level enforcement. Motion to dismiss denied in part · no merits ruling"
+    },
+    "US-MS-FITCH-ROBLOX-20260622": {
+      "decision": "include",
+      "subject": "Roblox",
+      "jurisdiction": "US-MS",
+      "reason": "Platform provider action, not individual-level enforcement. Provider settlement · distinct compliance terms"
+    },
+    "US-OK-DRUMMOND-ROBLOX-20260514": {
+      "decision": "include",
+      "subject": "Roblox",
+      "jurisdiction": "US-OK",
+      "reason": "Platform provider action, not individual-level enforcement. Provider lawsuit filed · allegations"
     }
   },
   "annotations": {

@@ -5,7 +5,7 @@ import { asOf, canonical, directory, instruments, isNamedStakeholder, people, pl
 import { politics, verifiedGovernmentLinks } from './reviewedSummaries'
 import {
   periods, developmentKinds, developmentWindow, developmentCutoff, evidenceOf, filterDevelopments,
-  groupDevelopments, prepareDevelopments, type Development, type DevelopmentGroup, type Period,
+  groupDevelopments, prepareDevelopments, distinctDevelopmentCount, type Development, type DevelopmentGroup, type Period,
 } from './developmentModel'
 import InlineObligations from './InlineObligations'
 import { firstObligationCard } from './obligationModel'
@@ -98,7 +98,7 @@ function GroupCard({ group }: { group: DevelopmentGroup }) {
       </header>
       {group.items.slice(0, 4).map(d => <DevelopmentRow key={d.event.id} d={d} groupIDs={groupIDs} expandObligations={expandedObligations.has(d.event.id)} />)}
       {group.items.length > 4 && <details className="development-more-in-group">
-        <summary>See {group.items.length - 4} more distinct developments</summary>
+        <summary>See {group.items.length - 4} more attributed records</summary>
         {group.items.slice(4).map(d => <DevelopmentRow key={d.event.id} d={d} groupIDs={groupIDs} expandObligations={expandedObligations.has(d.event.id)} />)}
       </details>}
     </section>
@@ -159,7 +159,7 @@ export default function Developments() {
       </section>
 
       <div className="development-metrics" aria-label="Results summary" aria-live="polite">
-        <div><strong>{filtered.length}</strong><span>Distinct developments</span></div>
+        <div><strong>{distinctDevelopmentCount(filtered)}</strong><span>Distinct developments</span></div>
         <div><strong>{marketCount}</strong><span>Markets represented</span></div>
         <div><strong>{retroCount}</strong><span>Historical backfills</span></div>
         <div><strong>{duplicateCount}</strong><span>Duplicate records consolidated</span></div>
@@ -168,7 +168,7 @@ export default function Developments() {
       <section className="development-filters" aria-label="Filter developments">
         <div className="development-categories" role="group" aria-label="Development type">
           {['', ...developmentKinds].map(k => <button type="button" key={k} aria-pressed={k === kind} onClick={() => filter('kind',k)}>
-            {k || 'All developments'} <span>{k ? inWindow.filter(d => d.kind === k).length : inWindow.length}</span>
+            {k || 'All developments'} <span>{distinctDevelopmentCount(k ? inWindow.filter(d => d.kind === k) : inWindow)}</span>
           </button>)}
         </div>
         <div className="development-fields">
@@ -192,7 +192,7 @@ export default function Developments() {
       </section>
 
       <div className="development-results">
-        <h2>{groups.length} policy thread{groups.length === 1 ? '' : 's'} · {filtered.length} distinct event{filtered.length === 1 ? '' : 's'}</h2>
+        <h2>{groups.length} policy thread{groups.length === 1 ? '' : 's'} · {distinctDevelopmentCount(filtered)} distinct event{distinctDevelopmentCount(filtered) === 1 ? '' : 's'}</h2>
         <p>Latest occurrence first. Related records share a thread where known. Different legislative stages, new deadlines, provider actions and distinct stakeholder positions are retained; reprints of the same event are consolidated.</p>
       </div>
       {groups.length === 0 ? <section className="development-empty">

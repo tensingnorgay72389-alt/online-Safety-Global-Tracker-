@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { events, asOf, byID, reviewedCases, type Item } from '../src/explore/model.ts'
 import {
   developmentWindow, developmentCutoff, evidenceOf, isDuplicateDevelopment,
-  prepareDevelopments, filterDevelopments, groupDevelopments,
+  prepareDevelopments, filterDevelopments, groupDevelopments, distinctDevelopmentCount,
 } from '../src/explore/developmentModel.ts'
 
 const fixture = (patch: Partial<Item> = {}): Item => ({
@@ -112,3 +112,9 @@ assert.ok(dpdp.items.some(x=>x.event.kind==='Response'))
 assert.ok(events.some(e=>e.date>=asOf && e.kind==='Deadline'))
 assert.ok(actual('year').every(d=>byID.has(d.event.id)))
 console.log('Development checks passed:',ranges.map(p=>p+': '+actual(p).length+' ('+actual(p,false).length+' collected)').join(', '))
+// One multistate letter, multiple distinct named signatories and roles.
+const coalition=all.filter(d=>d.event.sharedDevelopment==='US-AG-KIDS-20260526')
+assert.ok(coalition.length>=9)
+assert.equal(distinctDevelopmentCount(coalition),1)
+assert.equal(groupDevelopments(coalition).length,1)
+assert.equal(groupDevelopments(coalition)[0].market,'US')

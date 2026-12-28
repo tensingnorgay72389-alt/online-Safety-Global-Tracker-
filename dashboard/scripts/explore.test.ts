@@ -261,3 +261,7 @@ assert.ok(unnamedGovReply)
 assert.ok(!isNamedStakeholder(people.get(unnamedGovReply.actor)))
 assert.ok(unnamedGovReply.venue)
 console.log('Named stakeholder checks passed', named.length, 'named people in', actorCategories.length, 'role groups')
+// Every monitored US state/DC has at least one named source-linked actor event;
+// cohort role existence is not a claim that every source or role is covered.
+const linkedActors = new Set(events.filter(e=>e.url.startsWith('https://')).map(e=>e.actor))
+assert.equal([...weeklyMarkets].filter(m=>m.startsWith('US-')&&named.some(a=>a.market===m&&linkedActors.has(a.id))).length,51)
