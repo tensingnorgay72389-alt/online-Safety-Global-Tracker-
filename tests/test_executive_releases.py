@@ -88,3 +88,20 @@ def test_th_prd_public_feed_full_bodies_and_missing_window():
     assert [r[0] for r in rows]==['body','body','scope_gap','scope_gap']
     with pytest.raises(ValueError,match='index_layout_changed'):
         list(parse_page(TH_PRD,b'<html>blocked</html>','text/html',src,since='2026-12-22',until='2026-12-28'))
+
+
+def test_pid_listing_and_embargo_predecessor_are_explicit():
+    from bs4 import BeautifulSoup
+    from ts_monitor.executive_releases import pid_listing,pid_detail
+    root='https://pid.gov.pk/site/press/'
+    target='https://pid.gov.pk/site/press_detail/35441'
+    soup=BeautifulSoup(f'<div class="panel-body list-group"><a class="custom-list-group-item" href="{target}">Official statement</a><a class="custom-list-group-item" href="{target}">2026-12-27, 16:47:53</a></div>','html.parser')
+    rows=pid_listing(root,soup,'2026-12-21','2026-12-28')
+    assert rows[0][0]=='doc' and rows[0][3]=='2026-12-27'
+    assert rows[1][0]=='scope_gap'
+    detail=BeautifulSoup('<h2 class="photo_h2">Embargoed Not to be published before 27 December 2026.<br>PR No. 392<br>Public statement from minister<br>Islamabad: December 26, 2026</h2><p class="photo_p">A substantive official public statement that is long enough to pass content validation.</p><a class="single_previous" href="https://pid.gov.pk/site/press_detail/35440">Previous</a>','html.parser')
+    result=pid_detail(target,detail,'2026-12-21','2026-12-28')
+    assert result[0][0]=='body' and result[0][3]=='2026-12-27'
+    assert 'dated 2026-12-26' in result[0][4]
+    assert any(r[0]=='scope_gap' for r in result)
+    assert any(r[0]=='page' and r[1].endswith('/35440') for r in result)

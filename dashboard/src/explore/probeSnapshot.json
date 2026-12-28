@@ -2941,5 +2941,35 @@
         }
       }
     }
+  },
+  "latest_weekly_sweep": {
+    "cutoff": "2026-12-28T07:35:13Z",
+    "run_started": "2026-12-28T07:35:21Z",
+    "run_finished": "2026-12-28T09:36:06Z",
+    "configured_routes": 955,
+    "attempted_routes": 955,
+    "body_routes": 141,
+    "failure_routes": 701,
+    "pending_or_undated_routes": 873,
+    "logical_requests": 20592,
+    "failure_records": 2304,
+    "route_body_captures": 4346,
+    "detail_bodies": 3313,
+    "listing_bodies": 392,
+    "pdf_text": 634,
+    "partial_ocr": 7,
+    "cumulative_documents": 36764,
+    "cumulative_passages": 62767,
+    "undated": 12928,
+    "queued_tasks": 26668,
+    "actionable_last_slice": 24068,
+    "dated_pending": 2625,
+    "private_baseline": {
+      "reference_pairs": 5580,
+      "retrieved_source_versions": 41,
+      "market_codes": 23,
+      "claim_links": 162,
+      "restore_verified": true
+    }
   }
 }

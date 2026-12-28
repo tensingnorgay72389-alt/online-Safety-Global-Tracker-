@@ -152,9 +152,29 @@ def blank_pgm(image):
     return len(pixels.translate(None,bytes(range(200,256))))<=len(pixels)*0.0001
 
 
+def pakistan_native_urdu_fragmented(value):
+    """Quality heuristic, not proof of corruption: flag fragmented Arabic-script words.
+
+    Actual Dec 1, 2026 Pakistani National Assembly native extraction contains
+    disconnected words and ~38 to 52% short tokens, compared with 21.5% in a
+    readable official Urdu HTML statement. Conservative >=44% boundary plus
+    min token/letter counts reduces OCR on short/healthy Urdu passages.
+    """
+    import unicodedata
+    normalized=unicodedata.normalize("NFKC",value)
+    normalized="".join(c for c in normalized if unicodedata.category(c) not in ("Mn","Me","Cf"))
+    words=re.findall(r"[\u0621-\u064a\u066e-\u06d3\u06fa-\u06fc]+",normalized)
+    letters=sum(map(len,words))
+    return len(words)>=50 and letters>=100 and sum(len(w)<=2 for w in words)/len(words)>=.44
+
+
 def pdf_text(data, market, *, force_ocr=False, vertical_jp=False):
     pages = []
     available=None
+    # At most three NEW native-Urdu quality OCR attempts per PDF. Existing
+    # scanned-image/replacement/empty-page OCR remains unchanged. The cap
+    # bounds extra work to 3 * (20s raster + 35s OCR), excluding overhead.
+    pk_extra_attempts=0
     with tempfile.TemporaryDirectory() as tmp:
         path = Path(tmp) / "source.pdf"
         path.write_bytes(data)
@@ -174,13 +194,19 @@ def pdf_text(data, market, *, force_ocr=False, vertical_jp=False):
             from .sa_pk import pakistan_image_ocr_needed
             pk_image=market=="pk" and pakistan_image_ocr_needed(page)
             pk_corrupt=market=="pk" and body.count("\ufffd")>=4 and body.count("\ufffd")>=len(body)*.01
-            if force_ocr or corrupt_legacy or pk_image or pk_corrupt or len(body.strip()) < 20:
+            pk_urdu=market=="pk" and pakistan_native_urdu_fragmented(body)
+            pk_extra=pk_urdu and not (force_ocr or pk_image or pk_corrupt or len(body.strip())<20)
+            if pk_extra and pk_extra_attempts>=3:
+                pages.append(f"[page {number}]\n[OCR unresolved] Native Urdu fragmentation; bounded quality OCR pending.\n{body}")
+                continue
+            if force_ocr or corrupt_legacy or pk_image or pk_corrupt or pk_urdu or len(body.strip()) < 20:
                 try:
                     lang = LANG.get(market,"eng")
                     if available is None:
                         available=ocr_languages()
                     if lang not in available or "eng" not in available:
                         raise OSError("OCR language unavailable")
+                    if pk_extra:pk_extra_attempts+=1
                     if vertical_jp:
                         image=subprocess.check_output(["pdftoppm","-f",str(number),"-l",str(number),
                             "-singlefile","-r","230","-gray",str(path)],timeout=45)
@@ -191,11 +217,18 @@ def pdf_text(data, market, *, force_ocr=False, vertical_jp=False):
                         cmd=["tesseract","stdin","stdout","-l","jpn_vert","--psm","5"]
                     else:
                         image = subprocess.check_output(["pdftoppm", "-f", str(number), "-l", str(number),
-                                                         "-singlefile", "-r", "250" if pk_image or pk_corrupt else "160", "-png", str(path)], timeout=45)
+                                                         "-singlefile", "-r", "250" if pk_image or pk_corrupt or pk_urdu else "160", "-png", str(path)], timeout=20 if pk_extra else 45)
                         cmd=["tesseract", "stdin", "stdout", "-l", lang + "+eng" if lang!="eng" else "eng"]
-                    text = subprocess.check_output(cmd,input=image,timeout=90,stderr=subprocess.DEVNULL,
+                    text = subprocess.check_output(cmd,input=image,timeout=35 if pk_extra else 90,stderr=subprocess.DEVNULL,
                                                    env=dict(os.environ,OMP_THREAD_LIMIT="1")).decode().strip()
-                    if (pk_image or pk_corrupt) and len(body.strip())>=20:
+                    if pk_extra:
+                        # Avoid duplicate native/OCR text in the classifier.
+                        # Keep the native layer marked unresolved if OCR lacks
+                        # a meaningful amount of Arabic-script output or
+                        # continues to trigger the fragmentation heuristic.
+                        sufficient=len(re.findall(r"[\u0621-\u064a\u066e-\u06d3\u06fa-\u06fc]",text))>=40
+                        body = "[OCR] "+text if sufficient and not pakistan_native_urdu_fragmented(text) else "[OCR unresolved] "+body
+                    elif (pk_image or pk_corrupt) and len(body.strip())>=20:
                         # Mixed page: keep native question and separately OCR
                         # scanned reply; a failed or short scan stays a gap.
                         body += "\n[OCR supplement] " + text if len(text.strip())>=20 else "\n[OCR unresolved] " + text
@@ -1198,8 +1231,8 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         if jp_question:
             yield "body",url,listing_title,question_stamp(url,body,listing_published),body
             return
-        from .sa_pk import pakistan_senate_pdf,na_question_pdf
-        pk_na=na_question_pdf(url,body,listing_title,listing_published)
+        from .sa_pk import pakistan_senate_pdf,na_question_pdf,na_debate_pdf
+        pk_na=na_question_pdf(url,body,listing_title,listing_published) or na_debate_pdf(url,body,listing_title,listing_published)
         if pk_na is not None:
             yield from pk_na
             return
@@ -1327,7 +1360,7 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         yield from executive
         return
     from .sa_pk import na_questions_listing
-    pk_na=na_questions_listing(url,soup,since) if not detail else None
+    pk_na=na_questions_listing(url,soup,since,debates=urlsplit(source.url).path.rstrip("/") == "/en/debates.php") if not detail else None
     if pk_na is not None:
         yield from pk_na
         return

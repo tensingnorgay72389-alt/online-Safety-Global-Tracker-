@@ -182,3 +182,43 @@ def test_pk_scanned_legacy_mislinked_1992_sitting_rejected():
     assert pakistan_debate_header(u,header)[1]=='1992-02-25'
     with pytest.raises(ValueError,match='publication_date_conflict'):
         pakistan_senate_pdf(u,header,'Official debate','2025-02-25')
+
+
+def test_pk_na_debate_joint_budget_session_and_sitting_date():
+    from ts_monitor.sa_pk import na_questions_listing, na_debate_pdf
+    year_url = "https://www.na.gov.pk/en/includes/getpartlimentyears.php?Tenure_ID=21&ParYear_id=74"
+    options = b('<option value="520">6th Joint Sitting</option><option value="524">28th Session (Budget Session)</option><option value="528">31st Session</option>')
+    rows = na_questions_listing(year_url, options, '2026-12-20', debates=True)
+    assert len(rows) == 3 and rows[2][1].endswith('/getdebates.php?tenureid=21&py_id=74&select_session=528')
+    table = b('<tr><td>1</td><td>Tuesday, 1st December, 2026</td><td><a href="../uploads/documents/6b1f933aef4b9_144.pdf">Download</a></td></tr>')
+    docs = na_questions_listing(rows[2][1], table, '2026-12-01', debates=True)
+    header = 'NATIONAL ASSEMBLY OF PAKISTAN\nTuesday, the 1st December, 2026'
+    assert docs[0][0] == 'doc' and docs[0][3] == '2026-12-01'
+    body = na_debate_pdf(docs[0][1], header, docs[0][2], docs[0][3])
+    assert body[0][0] == 'body' and body[0][3] == '2026-12-01'
+    with pytest.raises(ValueError, match='publication_date_conflict'):
+        na_debate_pdf(docs[0][1], header.replace('1st December','2nd December'), docs[0][2], docs[0][3])
+
+
+def test_pk_native_urdu_quality_ocr_bounded_and_no_duplicate(monkeypatch):
+    from ts_monitor import official_records as records
+    healthy='پاکستان کی حکومت شہریوں کے تحفظ اور ڈیجیٹل خدمات کو بہتر بنانے کے لیے ذمہ دارانہ اصلاحات متعارف کروا رہی ہے۔ '*20
+    fragmented='پا ک اس ت ا ن حک و مت کے ذری ع ے ڈی ج ٹ ل ر ی گو لی شن '*20
+    assert not records.pakistan_native_urdu_fragmented(healthy)
+    assert records.pakistan_native_urdu_fragmented(fragmented)
+    class Page:
+        def __init__(self,value): self.value=value
+        def extract_text(self): return self.value
+    from ts_monitor import sa_pk
+    monkeypatch.setattr(sa_pk,'pakistan_image_ocr_needed',lambda page: False)
+    monkeypatch.setattr(records,'PdfReader',lambda x:type('Reader',(),{'pages':[Page(healthy)]+[Page(fragmented) for _ in range(6)]})())
+    monkeypatch.setattr(records,'ocr_languages',lambda:{'eng','urd'})
+    calls=[]
+    def runner(args, **kwargs):
+        calls.append((args[0],kwargs['timeout']))
+        return b'Raster' if args[0]=='pdftoppm' else healthy.encode()
+    monkeypatch.setattr(records.subprocess,'check_output',runner)
+    body=records.pdf_text(b'%PDF','pk')
+    assert body.count('[OCR]')==3 and body.count('[OCR unresolved]')==3
+    assert calls==[('pdftoppm',20),('tesseract',35)]*3
+    assert body.count(fragmented.strip())==3

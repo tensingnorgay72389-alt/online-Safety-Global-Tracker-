@@ -9,6 +9,7 @@ import re
 from urllib.parse import urlsplit, urljoin
 
 PK = 'https://www.pmo.gov.pk/press_releases.php'
+PID = 'https://pid.gov.pk/site/press/'
 ID = 'https://setkab.go.id'
 ID_ARCHIVE = re.compile(r'/en/category/(news|speech-transcript)(?:/page/(\d+))?/?')
 ID_SLUG = re.compile(r'/en/[a-z0-9][a-z0-9-]*/?')
@@ -131,6 +132,9 @@ def parse(url,soup,detail,since,until,listing_date='',listing_title=''):
     if p.hostname in ('www.pmo.gov.pk','pmo.gov.pk'):
         if p.path=='/press_releases.php' and not p.query:return pk_listing(url,soup,since,until)
         if detail and _pk_link(url):return pk_detail(url,soup,listing_date,listing_title)
+    if p.hostname in ('pid.gov.pk','www.pid.gov.pk'):
+        if p.path.rstrip('/')=='/site/press' and not p.query:return pid_listing(url,soup,since,until)
+        if _pid_link(url):return pid_detail(url,soup,since,until,listing_date,listing_title)
     if p.hostname=='www.pm.gov.au':
         if p.path=='/media':return au_listing(url,soup,since,until)
         if detail and _au_link(url):return au_detail(url,soup,listing_date)
@@ -250,3 +254,81 @@ def th_prd_response(url,data,since,until):
     if until and max(dates)<until:
         rows.append(('scope_gap',url+'#newer-boundary','Latest RSS publication '+max(dates)+'; publication lag/no releases not independently verified',until,''))
     return rows
+
+
+def _pid_link(url):
+    p=urlsplit(url)
+    return p.scheme=='https' and p.hostname in ('pid.gov.pk','www.pid.gov.pk') and bool(re.fullmatch(r'/site/press_detail/\d+',p.path)) and not p.query and not p.fragment
+
+
+def _pid_canonical(url):return urlsplit(url)._replace(netloc='pid.gov.pk').geturl()
+
+
+def pid_listing(url,soup,since,until):
+    records=[];seen=set()
+    for box in soup.select('.panel-body.list-group'):
+        links=box.select('a.custom-list-group-item[href]')
+        if not links:continue
+        if len(links)!=2:raise ValueError('index_layout_changed')
+        target=urljoin(url,links[0]['href'])
+        if not _pid_link(target) or _pid_canonical(target)!=_pid_canonical(urljoin(url,links[1]['href'])):raise ValueError('index_layout_changed')
+        stamp=txt(links[1]);title=txt(links[0])
+        if not re.fullmatch(r'\d{4}-\d\d-\d\d,\s*\d\d:\d\d:\d\d',stamp) or not title:raise ValueError('index_layout_changed')
+        stamp=datetime.strptime(stamp,'%Y-%m-%d, %H:%M:%S').date().isoformat()
+        target=_pid_canonical(target)
+        if target in seen:raise ValueError('duplicate_index_record')
+        seen.add(target);records.append(('doc',target,title,stamp,''))
+    if not records:raise ValueError('index_layout_changed')
+    if [r[3] for r in records]!=sorted((r[3] for r in records),reverse=True):raise ValueError('index_layout_changed')
+    # Capped recent list. Previous article navigation is advertised on each
+    # body; the window is not certified just from these eight cards.
+    if since and min(r[3] for r in records)>=since:
+        records.append(('scope_gap',url+'#capped-index','PID latest-list boundary; traverse actual predecessor links for older dates',since,''))
+    return records
+
+
+def pid_detail(url,soup,since,until,listing_date='',listing_title=''):
+    hs=soup.select('h2.photo_h2');bs=soup.select('p.photo_p')
+    if len(hs)!=1 or len(bs)!=1:raise ValueError('index_layout_changed')
+    lines=[' '.join(x.split()) for x in hs[0].get_text('\n',strip=True).splitlines() if x.strip()]
+    stamps=[];embargo=[];title=[]
+    for line in lines:
+        # Distinguish a dated statement from website timestamp. Some releases
+        # are embargoed to a later date, e.g. Dec26 printed, Dec27 earliest public.
+        m=re.fullmatch(r'[A-Za-z][A-Za-z .,-]*:\s*([A-Za-z]+ \d{1,2}, \d{4})',line)
+        if m and day(m[1]):stamps.append(day(m[1]));continue
+        if re.match(r'(?i)embargoed',line):
+            for token in re.findall(r'(?i)\d{1,2} [A-Za-z]+ \d{4}|[A-Za-z]+ \d{1,2}, \d{4}',line):
+                if day(token):embargo.append(day(token))
+            if not embargo:raise ValueError('missing_publication_date')
+            continue
+        if not re.fullmatch(r'PR No\.?\s*\d+',line,re.I):title.append(line)
+    if len(set(stamps))!=1:raise ValueError('missing_publication_date')
+    dateline=stamps[0]
+    release=max([dateline,*embargo])
+    # Listing date is actual publisher upload date; detail header provides
+    # statement date. Do not silently overwrite either or treat a date printed
+    # before an embargo as confirmed public release.
+    if listing_date and listing_date<release:
+        raise ValueError('publication_date_conflict')
+    stamp=listing_date or release
+    body=bs[0]
+    for tag in body.select('script,style,noscript,iframe'):tag.decompose()
+    content=body.get_text('\n',strip=True)
+    if len(content)<60:raise ValueError('empty_or_unparsed')
+    heading=' '.join(title) or listing_title or 'PID press release '+urlsplit(url).path.rsplit('/',1)[-1]
+    metadata=f'[Official statement dated {dateline}; '+(f'archive publication date {listing_date}' if listing_date else 'archive publication timestamp not independently verified')+(' ; embargo release not before '+max(embargo) if embargo else '')+']\n'
+    out=[('body',_pid_canonical(url),heading,stamp,metadata+content)]
+    if not listing_date:
+        out.append(('scope_gap',_pid_canonical(url)+'#publication','Official statement date established; archive publication timestamp unresolved',stamp,''))
+    # Previous link is normal publisher navigation, never guessed numerical IDs.
+    # Use page kind, not attached document: this is adjacent content, not a child attachment.
+    if not since or stamp>=since:
+        prev=soup.select_one('a.single_previous[href]')
+        if prev:
+            target=urljoin(url,prev['href'])
+            if not _pid_link(target) or _pid_canonical(target)==_pid_canonical(url):raise ValueError('index_layout_changed')
+            out.append(('page',_pid_canonical(target),'','',''))
+        elif since:
+            out.append(('scope_gap',url+'#previous','PID predecessor link missing before lower date boundary',stamp,''))
+    return out
