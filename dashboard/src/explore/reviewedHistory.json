@@ -2310,7 +2310,8 @@
       "sources": [
         "https://data.opendevelopmentcambodia.net/km/dataset/c1ae576a-7b40-4336-876f-35bf617a760a/resource/93c6e4d1-b7c0-4494-bd8c-a4c2fde57ce5/download/law_on_online_scams_khm__06.04.2026.pdf",
         "https://data.opendevelopmentcambodia.net/km/dataset/c1ae576a-7b40-4336-876f-35bf617a760a/resource/cb7fef2d-d01f-46bf-9f19-43a99d6e12ee/download/law_on_online_scams_en__06.04.2026.pdf",
-        "https://www.akp.gov.kh/kh/post/detail/371041"
+        "https://www.akp.gov.kh/kh/post/detail/371041",
+        "https://nac.org.kh/article/9608"
       ],
       "points": [
         "Criminalizes technology-enabled scams and malicious collection of identity documents/data for creating fraud accounts, with legal-entity liability where statutory elements proven.",
@@ -10638,6 +10639,33 @@
       "evidence": "Official indexed legislative pages and session synopsis. Direct original PDF retrieval unavailable (HTTP 503); selected provisions reviewed, not full-text certification.",
       "deadline": null,
       "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "VN-CIRCULAR-177-2026",
+      "market": "VN",
+      "title": "Circular 177/2026/TT-BTC: online video game content appraisal fee administration",
+      "status": "Issued December 10, 2026; gazetted December 24; effective February 1, 2027",
+      "lens": "Online safety",
+      "sector": "Video games",
+      "scope": "Administration of existing fees for official appraisal of online video game content and scenarios under Circular 290/2016/TT-BTC. Covers applicants paying those fees and the competent state appraisal and collection authority. Other sectors addressed by Circular 177 are outside this gaming summary.",
+      "sources": [
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/24/472119-1798017766_v1_1798075130_signed.pdf#page=4",
+        "https://congbao.chinhphu.vn/van-ban/thong-tu-so-177-2026-tt-btc-472119/72108.htm",
+        "https://vanban.chinhphu.vn/default.aspx?docid=188426&pageid=27160"
+      ],
+      "points": [
+        "The state authority competent to appraise online video game content and scenarios acts as the fee collector under Circular 290/2016/TT-BTC.",
+        "Fee payers use a payment method prescribed by Decree 362/2025/ND-CP, Article 3(1).",
+        "The collecting authority remits all collected fees and related interest to the state budget, with expenditure allocated in its budget; declaration, payment and settlement follow Decree 362/2025/ND-CP Article 3(3).",
+        "Repeals Article 6 of Circular 290/2016/TT-BTC. The existing appraisal fee rates remain outside this amendment.",
+        "The circular takes effect February 1, 2027; implementing queries may be raised with the Ministry of Finance."
+      ],
+      "context": [
+        "Article 3 revises existing fee collection, payment and remittance provisions; Article 4 of the underlying Circular 290 sets the existing rate. Article 7 sets February 1, 2027 commencement."
+      ],
+      "evidence": "Official signed eight-page Gazette PDF, Article 3 page 4 and Article 7 page 7; government register corroborates issue and effective dates.",
+      "historical_not_new": false,
       "alert": false
     }
   ],
@@ -37417,7 +37445,8 @@
       "summary": "Presented the government’s rationale for the bill to the National Assembly, arguing that cross-border technology-enabled fraud required stronger legislation protecting digital security and citizens. The chamber passed the draft unanimously; the report does not identify individual parliamentary questions or attributed answers.",
       "url": "https://akp.gov.kh/post/detail/366277",
       "citations": [
-        "https://akp.gov.kh/post/detail/366277"
+        "https://akp.gov.kh/post/detail/366277",
+        "https://nac.org.kh/article/9608"
       ],
       "sectors": [
         "Social media"
@@ -74738,6 +74767,488 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "PK-NA-20261223-Q281",
+      "market": "PK",
+      "date": "2026-12-23",
+      "title": "Syeda Amnah Batool: AI policy and youth training implementation",
+      "kind": "Question",
+      "summary": "Batool asked the IT minister to explain implementation of the 2025 National AI Policy, youth training targets and participation, the National Digital Stack for young developers and cooperation with higher education institutions on international IT curriculum standards.",
+      "url": "https://www.na.gov.pk/uploads/documents/questions/6b2b77b7243f4_553.pdf#page=13",
+      "citations": [
+        "https://www.na.gov.pk/uploads/documents/questions/6b2b77b7243f4_553.pdf#page=1",
+        "https://www.na.gov.pk/uploads/documents/questions/6b2b77b7243f4_553.pdf#page=13"
+      ],
+      "instrument": "PK-REVIEW-AI-POLICY-2025",
+      "sectors": [
+        "Video games",
+        "General / other"
+      ],
+      "topic": "AI governance and gaming industry skills",
+      "cues": [],
+      "priority": true,
+      "origin": "Historical review · publisher original recovered on local network",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Syeda Amnah Batool",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stage": "Parliamentary question",
+      "issueFocus": [
+        "AI policy implementation",
+        "Gaming industry training",
+        "Youth skills",
+        "Digital infrastructure"
+      ],
+      "requestedAction": "Provide implementation progress, youth skill targets, training outcomes and details of digital stack and curriculum changes.",
+      "addressee": "Minister for Information Technology and Telecommunication",
+      "span": "National Assembly question 281, December 23, 2026, PDF page 13"
+    },
+    {
+      "id": "PK-NA-20261223-Q281-A",
+      "market": "PK",
+      "date": "2026-12-23",
+      "title": "Shaza Fatima Khawaja: AI policy implementation and gaming skills",
+      "kind": "Response",
+      "summary": "Khawaja confirmed six AI policy pillars, including a secure AI ecosystem, a proposed PKR283 billion funding package and a target of one million AI professionals. Gaming and animation centers aim to train 10,000 people through October 2030; 2,401 had completed training. Allocations remain proposed.",
+      "url": "https://www.na.gov.pk/uploads/documents/questions/6b2b77b7243f4_553.pdf#page=14",
+      "citations": [
+        "https://www.na.gov.pk/uploads/documents/questions/6b2b77b7243f4_553.pdf#page=14",
+        "https://www.na.gov.pk/uploads/documents/questions/6b2b77b7243f4_553.pdf#page=15",
+        "https://www.na.gov.pk/uploads/documents/questions/6b2b77b7243f4_553.pdf#page=16",
+        "https://www.na.gov.pk/uploads/documents/questions/6b2b77b7243f4_553.pdf#page=17"
+      ],
+      "instrument": "PK-REVIEW-AI-POLICY-2025",
+      "sectors": [
+        "Video games",
+        "General / other"
+      ],
+      "topic": "AI policy, gaming and animation skills",
+      "cues": [],
+      "priority": true,
+      "origin": "Historical review · publisher original recovered on local network",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Shaza Fatima Khawaja",
+      "role": "Government minister",
+      "office": "Ministry of Information Technology and Telecommunication",
+      "stage": "Government written response",
+      "issueFocus": [
+        "AI policy implementation",
+        "Gaming and animation training",
+        "Proposed investment",
+        "Secure AI ecosystem"
+      ],
+      "span": "National Assembly question 281, December 23, 2026, PDF pages 14 to 17",
+      "target": "PK-NA-20261223-Q281"
+    },
+    {
+      "id": "PK-PID-20261221-35348",
+      "market": "PK",
+      "date": "2026-12-21",
+      "title": "Danyal Chaudhary: Digital misinformation and AI media literacy",
+      "kind": "Statement",
+      "summary": "Parliamentary Secretary Chaudhry called for stronger laws protecting expression while addressing misinformation and hate content. He emphasized harmful synthetic media, fact-checking, accountable digital platforms and media literacy for young people, speaking at Bahria University’s information-disorder conference.",
+      "url": "https://pid.gov.pk/site/press_detail/35348",
+      "citations": [
+        "https://pid.gov.pk/site/press_detail/35348"
+      ],
+      "instrument": "",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Synthetic content, misinformation and media literacy",
+      "cues": [],
+      "priority": true,
+      "origin": "Historical review · publisher original recovered on local network",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Danyal Chaudhary",
+      "role": "Politician",
+      "office": "Parliamentary Secretary for Information and Broadcasting",
+      "stage": "Official public statement",
+      "issueFocus": [
+        "Misinformation",
+        "AI-generated media",
+        "Fact-checking",
+        "Platform accountability",
+        "Media literacy"
+      ],
+      "span": "PID PR No. 299, dated Islamabad December 21, 2026",
+      "stance": "Supports",
+      "proposition": "Accountability for digital misinformation and media literacy"
+    },
+    {
+      "id": "PK-PID-20261124-34943",
+      "market": "PK",
+      "date": "2026-11-24",
+      "title": "Azam Nazeer Tarar: PECA, platform regulation and constitutional safeguards",
+      "kind": "Statement",
+      "summary": "Tarar argued that platform accountability should balance expression and information with privacy, reputation and dignity. He cited 18 months of consultations underpinning PECA reform and the social media authority, and urged immediate removal of plainly false or reputation- and privacy-harming material.",
+      "url": "https://pid.gov.pk/site/press_detail/34943",
+      "citations": [
+        "https://pid.gov.pk/site/press_detail/34943"
+      ],
+      "instrument": "PK-REVIEW-PECA-II-2025",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "PECA reform, regulatory authority and constitutional rights",
+      "cues": [],
+      "priority": true,
+      "origin": "Historical review · publisher original recovered on local network",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Azam Nazeer Tarar",
+      "role": "Government minister",
+      "office": "Ministry of Law and Justice",
+      "stage": "Official public statement",
+      "issueFocus": [
+        "PECA reform",
+        "Platform accountability",
+        "Rights safeguards",
+        "Child online safety"
+      ],
+      "span": "PID PR No. 318, dated Islamabad November 24, 2026",
+      "stance": "Supports",
+      "proposition": "PECA platform accountability and constitutional safeguards"
+    },
+    {
+      "id": "SA-SHURA-20260701-ALTAWI",
+      "market": "SA",
+      "date": "2026-07-01",
+      "speaker": "Abdullah Al Tawi",
+      "role": "Legislator",
+      "office": "Shura Council Human Resources and Social Development Committee (Chair)",
+      "title": "Abdullah Al Tawi: Family online safety awareness and cybercrime education",
+      "topic": "Family online safety awareness and cybercrime education",
+      "proposition": "Family online safety awareness and cybercrime education",
+      "summary": "Al Tawi presented the committee’s collective response to members’ comments. The Council adopted recommendations for the Family Affairs Council to include family cybercrime prevention in curriculum standards and support child digital safety awareness. The record attributes the recommendation to the committee and Council.",
+      "url": "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/16-01-1448-01",
+      "citations": [
+        "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/16-01-1448-01"
+      ],
+      "stage": "Committee presentation and adopted Shura recommendation",
+      "sectors": [
+        "General / other"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "instrument": "",
+      "stance": "",
+      "origin": "Historical review · primary source"
+    },
+    {
+      "id": "KH-NA-20260702-LORK-KHENG",
+      "market": "KH",
+      "date": "2026-07-02",
+      "speaker": "Lork Kheng",
+      "role": "Legislator",
+      "office": "National Assembly Commission 8 Chair",
+      "title": "Lork Kheng: Technology-based fraud enforcement and community education",
+      "topic": "Technology-based fraud enforcement and community education",
+      "proposition": "Technology-based fraud enforcement and community education",
+      "summary": "Kheng endorsed the government’s technology-based fraud enforcement measures and encouraged women leaders to explain relevant laws to local communities. She supported continued efforts to eliminate online scams and protect the public’s safety and property.",
+      "url": "https://nac.org.kh/article/10142",
+      "citations": [
+        "https://nac.org.kh/article/10142"
+      ],
+      "stage": "Parliamentary commission chair’s public policy meeting; published July 5",
+      "sectors": [
+        "General / other"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "instrument": "KH-SCAM6-2026",
+      "stance": "Supports anti-fraud enforcement",
+      "origin": "Historical review · official indexed National Assembly body; direct HTTP 500"
+    },
+    {
+      "id": "KH-NA-20261021-VANNARITH",
+      "market": "KH",
+      "date": "2026-10-21",
+      "speaker": "Chheang Vannarith",
+      "role": "Government official",
+      "office": "Deputy Secretary-General and head of National Assembly advisory group",
+      "title": "Chheang Vannarith: Human-centered AI governance",
+      "topic": "Human-centered AI governance",
+      "proposition": "Human-centered AI governance",
+      "summary": "Vannarith advocated human-centered AI development to strengthen individual capabilities and socioeconomic resilience. He encouraged reviewing international practices to design technology governance suited to innovation. The advisory group collectively discussed regulatory sandboxes and guidelines.",
+      "url": "https://nac.org.kh/article/10909",
+      "citations": [
+        "https://nac.org.kh/article/10909"
+      ],
+      "stage": "Official parliamentary secretariat policy seminar; no government reply",
+      "sectors": [
+        "General / other"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "instrument": "",
+      "stance": "Supports human-centered AI governance",
+      "origin": "Historical review · official indexed National Assembly body; direct HTTP 500"
+    },
+    {
+      "id": "VN-EID-43-2026-GAZETTE-20261226",
+      "market": "VN",
+      "instrument": "VN-EID-43-2026",
+      "date": "2026-12-26",
+      "kind": "Legislation",
+      "title": "Electronic Identification and Authentication Law published in Official Gazette No. 661",
+      "stage": "Publication",
+      "summary": "Gazette No. 661 published Law 43/2026/QH16, adopted November 20. Article 23(5) covers users of online video games and social networks engaging in electronic transactions: authenticate transaction accounts and link them to national electronic identity. Government will specify the implementation roadmap. General commencement is July 1, 2027.",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-43-2026-qh16-472137.htm",
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/luat-so-43-2026-qh16-472137.htm",
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat43dinhdanhvaxacthucdientu.signed.pdf#page=14"
+      ],
+      "topic": "Electronic identity and account linkage",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false
+    },
+    {
+      "id": "VN-CIRCULAR-177-2026-ISSUED",
+      "market": "VN",
+      "date": "2026-12-10",
+      "title": "Circular 177/2026/TT-BTC: online video game content appraisal fee administration",
+      "kind": "Legislation",
+      "stage": "Issued",
+      "summary": "The Ministry of Finance issued Circular 177, which amends several fees and levies, including administration of online game content and scenario appraisal fees under Article 3.",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/24/472119-1798017766_v1_1798075130_signed.pdf#page=4",
+      "citations": [
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/24/472119-1798017766_v1_1798075130_signed.pdf#page=4"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game licensing and appraisal fees",
+      "instrument": "VN-CIRCULAR-177-2026",
+      "priority": true,
+      "origin": "Historical review · verified source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "VN-CIRCULAR-177-2026-GAZETTE",
+      "market": "VN",
+      "date": "2026-12-24",
+      "title": "Circular 177/2026/TT-BTC: online video game content appraisal fee administration",
+      "kind": "Legislation",
+      "stage": "Publication",
+      "summary": "Official Gazette No. 656 published Circular 177/2026/TT-BTC. Article 3 identifies the state appraisal authority as collector, changes payment and settlement and directs all collected appraisal fees to the state budget. The instrument takes effect February 1, 2027.",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/24/472119-1798017766_v1_1798075130_signed.pdf#page=4",
+      "citations": [
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/24/472119-1798017766_v1_1798075130_signed.pdf#page=4"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game licensing and appraisal fees",
+      "instrument": "VN-CIRCULAR-177-2026",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false
+    },
+    {
+      "id": "VN-CIRCULAR-177-2026-EFFECT",
+      "market": "VN",
+      "date": "2027-02-01",
+      "title": "Circular 177/2026/TT-BTC: online video game content appraisal fee administration",
+      "kind": "Legislation",
+      "stage": "Scheduled effective date",
+      "summary": "The revised fee collection, payment and settlement provisions take effect February 1, 2027. The underlying appraisal fee amounts remain unchanged by Article 3.",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/24/472119-1798017766_v1_1798075130_signed.pdf#page=4",
+      "citations": [
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/24/472119-1798017766_v1_1798075130_signed.pdf#page=4"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game licensing and appraisal fees",
+      "instrument": "VN-CIRCULAR-177-2026",
+      "priority": true,
+      "origin": "Historical review · verified source",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "GB-HL6664-Q",
+      "market": "GB",
+      "date": "2026-12-15",
+      "title": "Lord Taylor of Warwick: effectiveness of under-16 social media restrictions",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "summary": "Taylor asked what steps the government would take to ensure the planned social media age restrictions effectively reduce access to covered platforms.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/HL6664",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/HL6664"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age assurance and anti-circumvention",
+      "instrument": "UK-OSA-UNDER16-DRAFT-2027",
+      "priority": true,
+      "origin": "Historical review · verified source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Taylor of Warwick",
+      "role": "Legislator",
+      "office": "UK Parliament",
+      "addressee": "Department for Digital, Culture, Media and Sport"
+    },
+    {
+      "id": "GB-HL6664-A",
+      "market": "GB",
+      "date": "2026-12-23",
+      "title": "Baroness Lloyd of Effra: age assurance and Ofcom enforcement",
+      "kind": "Response",
+      "stage": "Written government response",
+      "summary": "Lloyd confirmed that the proposed account restriction would require highly effective age assurance, with measures against circumvention. Self-declared dates of birth would be inadequate, and the government regards Ofcom enforcement as a priority. The draft remains subject to approval.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/HL6664#answer",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/HL6664#answer"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age assurance and anti-circumvention",
+      "instrument": "UK-OSA-UNDER16-DRAFT-2027",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "speaker": "Baroness Lloyd of Effra",
+      "role": "Minister",
+      "office": "UK Government · Department for Digital, Culture, Media and Sport",
+      "target": "GB-HL6664-Q"
+    },
+    {
+      "id": "GB-PM-AI-CABINET-20261221",
+      "market": "GB",
+      "date": "2026-12-21",
+      "title": "Andy Burnham: AI guardrails and cabinet security priorities",
+      "kind": "Statement",
+      "stage": "Cabinet meeting; official release December 22",
+      "summary": "Burnham chaired the first AI Cabinet Committee and called for guardrails accompanying AI adoption. He directed ministers to accelerate cybersecurity resilience in government departments and critical infrastructure and identified the UK G20 presidency as an opportunity to build international agreement on AI safety.",
+      "url": "https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december",
+      "citations": [
+        "https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI security and international standards",
+      "instrument": "",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "speaker": "Andy Burnham",
+      "role": "Prime Minister",
+      "office": "Prime Minister of the United Kingdom at event date",
+      "stance": "Supports",
+      "proposition": "AI safety guardrails and international agreement"
+    },
+    {
+      "id": "NP-MAYOR-DANGOL-20261227",
+      "market": "NP",
+      "date": "2026-12-27",
+      "title": "Sunita Dangol: child cyber safety, games and parental oversight",
+      "kind": "Statement",
+      "stage": "Official public broadcaster account",
+      "summary": "Dangol called for shared responsibility in protecting children from cyber harms. She highlighted inappropriate-age games and apps, excessive social media use, digital literacy, parental guidance and accessible complaint support. Her remarks identify municipal and community priorities.",
+      "url": "https://radionepalonline.com/2026/12/27/759516.html",
+      "citations": [
+        "https://radionepalonline.com/2026/12/27/759516.html"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Age-appropriate games, digital literacy and child safety",
+      "instrument": "",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "speaker": "Sunita Dangol",
+      "role": "Politician",
+      "office": "Acting Mayor of Kathmandu Metropolitan City",
+      "stance": "Supports",
+      "proposition": "Child digital literacy and parental oversight"
+    },
+    {
+      "id": "TH-MDES-CHOMPHAREE-20261222",
+      "market": "TH",
+      "date": "2026-12-22",
+      "title": "ชมภารี ชมภูรัตน์: interagency child online protection",
+      "kind": "Statement",
+      "stage": "Ministry coordination meeting",
+      "summary": "Chompharee chaired discussions with the Children and Youth Council on coordinated prevention, response and support for children affected by online harms. The agenda emphasized agency collaboration, awareness and participation by schools and communities.",
+      "url": "https://mdes.go.th/news/detail/11936-%E0%B8%94%E0%B8%B5%E0%B8%AD%E0%B8%B5---%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%80%E0%B8%A2%E0%B8%B2%E0%B8%A7%E0%B8%8A%E0%B8%99%E0%B8%AF-%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%81%E0%B8%99%E0%B8%A7%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%B8%E0%B9%89%E0%B8%A1%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%A0%E0%B8%B1%E0%B8%A2%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C",
+      "citations": [
+        "https://mdes.go.th/news/detail/11936-%E0%B8%94%E0%B8%B5%E0%B8%AD%E0%B8%B5---%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%80%E0%B8%A2%E0%B8%B2%E0%B8%A7%E0%B8%8A%E0%B8%99%E0%B8%AF-%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%81%E0%B8%99%E0%B8%A7%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%B8%E0%B9%89%E0%B8%A1%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%A0%E0%B8%B1%E0%B8%A2%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Child online harm prevention and response",
+      "instrument": "",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "speaker": "ชมภารี ชมภูรัตน์",
+      "role": "Government official",
+      "office": "Ministry of Digital Economy and Society (Deputy Permanent Secretary)",
+      "stance": "Supports",
+      "proposition": "Cross-agency child online safety measures"
+    },
+    {
+      "id": "VN-EDU-3754-2026-HANDBOOK",
+      "market": "VN",
+      "date": "2026-12-26",
+      "title": "Ministry of Education publishes school child protection handbook",
+      "kind": "Guidance",
+      "stage": "Approved December 23; published December 26",
+      "summary": "Decision 3754/QD-BGDDT approves professional guidance for school administrators, teachers and staff on preventing, identifying and responding to child violence and abuse offline and online. It covers reporting, referral, privacy, recovery and coordination according to existing legal powers. Nonbinding professional guidance; no independent platform compliance duty.",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-so-tay-huong-dan-bao-ve-tre-em-phong-chong-bao-luc-xam-hai-tre-em-119261226182332107.htm",
+      "citations": [
+        "https://xaydungchinhsach.chinhphu.vn/toan-van-so-tay-huong-dan-bao-ve-tre-em-phong-chong-bao-luc-xam-hai-tre-em-119261226182332107.htm"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "School child safety and abuse response",
+      "instrument": "",
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false
     }
   ],
   "corrections": {

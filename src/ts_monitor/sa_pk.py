@@ -263,6 +263,8 @@ def pakistan_image_ocr_needed(page):
 NA_HOSTS=('na.gov.pk','www.na.gov.pk')
 NA_QUESTIONS='/en/questions.php'
 NA_SELECT='/en/includes/getpartlimentyears.php'
+NA_DEBATES='/en/debates.php'
+NA_DEBATE_SELECT='/en/includes/getdebates.php'
 
 
 def na_question_url(url):
@@ -275,7 +277,7 @@ def na_question_day(value):
     return local_day(f'{match[2]} {match[1]}, {match[3]}') if match else ''
 
 
-def na_questions_listing(url,soup,since):
+def na_questions_listing(url,soup,since,*,debates=False):
     """Official public session selector and downloadable written Q&A tables.
 
     Default no-question display is an unselected form, not an empty sitting.
@@ -285,7 +287,7 @@ def na_questions_listing(url,soup,since):
     p=urlsplit(url);host=p.hostname
     if p.scheme!='https' or host not in NA_HOSTS:return None
     root=f'https://{host}'
-    if p.path==NA_QUESTIONS and not p.query:
+    if p.path==(NA_DEBATES if debates else NA_QUESTIONS) and not p.query:
         tenure=soup.select_one('select#tenure_id,select[name=tenure_id]');years=soup.select_one('select#py_id')
         if not tenure or not years:raise ValueError('index_layout_changed')
         opts=[o for o in tenure.select('option[value]') if o['value'].strip()=='21']
@@ -296,7 +298,7 @@ def na_questions_listing(url,soup,since):
             # normal public AJAX first-level option endpoint, not guessed IDs.
             return [('page',root+NA_SELECT+'?tenure_id=21','','','')]
         return _na_years(root,year_opts)
-    if p.path!=NA_SELECT:return None
+    if p.path not in ((NA_SELECT,NA_DEBATE_SELECT) if debates else (NA_SELECT,)):return None
     args=parse_qs(p.query)
     if any(len(v)!=1 for v in args.values()):raise ValueError('index_layout_changed')
     if args=={'tenure_id':['21']}:
@@ -306,11 +308,16 @@ def na_questions_listing(url,soup,since):
         for o in soup.select('option[value]'):
             val=o['value'].strip();label=text(o)
             if not val:continue
-            if not val.isdigit() or not re.fullmatch(r'\d+(?:st|nd|rd|th) Session',label,re.I) or val in seen:raise ValueError('index_layout_changed')
-            seen.add(val);out.append(('page',root+NA_SELECT+f'?tenureid=21&py_id={year}&session_id={val}',label,'',''))
+            # Actual publisher options include Joint Sitting and Budget Session.
+            if not val.isdigit() or not re.fullmatch(r'\d+(?:st|nd|rd|th) (?:Session(?: \(Budget Session\))?|Joint Sitting)',label,re.I) or val in seen:raise ValueError('index_layout_changed')
+            seen.add(val)
+            endpoint=NA_DEBATE_SELECT if debates else NA_SELECT
+            key='select_session' if debates else 'session_id'
+            out.append(('page',root+endpoint+f'?tenureid=21&py_id={year}&{key}={val}',label,'',''))
         if not out:raise ValueError('index_layout_changed')
         return out
-    if set(args)!={'tenureid','py_id','session_id'} or args['tenureid']!=['21'] or not all(args[k][0].isdigit() for k in ('py_id','session_id')):raise ValueError('index_layout_changed')
+    key='select_session' if debates else 'session_id'
+    if p.path!=(NA_DEBATE_SELECT if debates else NA_SELECT) or set(args)!={'tenureid','py_id',key} or args['tenureid']!=['21'] or not all(args[k][0].isdigit() for k in ('py_id',key)):raise ValueError('index_layout_changed')
     records=[];empty=[];seen=set()
     for tr in soup.select('tr'):
         cells=tr.find_all('td',recursive=False)
@@ -320,13 +327,14 @@ def na_questions_listing(url,soup,since):
         if len(cells)!=3 or not text(cells[0]).isdigit():raise ValueError('index_layout_changed')
         a=cells[2].select_one('a[href]');stamp=na_question_day(text(cells[1]))
         link=urljoin(root+NA_QUESTIONS,a['href']) if a else ''
-        if not na_question_url(link) or not stamp:raise ValueError('index_layout_changed')
-        key=(urlsplit(link).path,stamp)
-        if key in seen:continue
-        seen.add(key)
+        if not (na_debate_url(link) if debates else na_question_url(link)) or not stamp:raise ValueError('index_layout_changed')
+        record_key=(urlsplit(link).path,stamp)
+        if record_key in seen:continue
+        seen.add(record_key)
         # Preserve publisher year/session IDs in title and original query path;
         # dates are sitting dates, not a claim of having fetched the body.
-        records.append(('doc',link,f'National Assembly questions · year {args["py_id"][0]} · session {args["session_id"][0]} · {stamp}',stamp,''))
+        label='National Assembly debates' if debates else 'National Assembly questions'
+        records.append(('doc',link,f'{label} · year {args["py_id"][0]} · session {args[key][0]} · {stamp}',stamp,''))
     if empty and not records and len(empty)==1:return [('empty',url,'Publisher explicitly lists no questions for selected session','','')]
     if not records or empty:raise ValueError('index_layout_changed')
     return records
@@ -353,4 +361,24 @@ def na_question_pdf(url,body,title,listed):
     canonical=urlsplit(url)._replace(netloc='na.gov.pk').geturl()
     rows=[('body',canonical,title or 'National Assembly questions',listed,body)]
     if not stamp:rows.append(('scope_gap',canonical,'Question volume sitting date verified from index only; document header unresolved',listed,''))
+    return rows
+
+
+def na_debate_url(url):
+    p=urlsplit(url)
+    return p.scheme=='https' and p.hostname in NA_HOSTS and not p.query and not p.fragment and bool(re.fullmatch(r'/uploads/documents/[a-f0-9]+_\d+\.pdf',p.path,re.I))
+
+
+def na_debate_pdf(url,body,title,listed):
+    # Do not identify unrelated Assembly PDFs (orders of day, minutes, bills)
+    # as debates just because they use the same file naming pattern.
+    if not na_debate_url(url) or not listed or not title.startswith('National Assembly debates'):return None
+    header=re.sub(r'[\u200e\u200f\u202a-\u202e\u2066-\u2069]','',body[:4500])
+    if not re.search(r'NATIONAL\s+ASSEMBLY\s+OF\s+PAKISTAN',header,re.I):raise ValueError('index_layout_changed')
+    match=re.search(r'((?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+(?:the\s+)?\d{1,2}(?:st|nd|rd|th)?\s+[A-Za-z]+,?\s+\d{4})',header,re.I)
+    stamp=na_question_day(match[1]) if match else ''
+    if stamp and stamp!=listed:raise ValueError('publication_date_conflict')
+    canonical=urlsplit(url)._replace(netloc='na.gov.pk').geturl()
+    rows=[('body',canonical,title,listed,body)]
+    if not stamp:rows.append(('scope_gap',canonical,'Debate sitting date verified from index only; document header unresolved',listed,''))
     return rows

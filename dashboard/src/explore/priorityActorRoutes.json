@@ -14,19 +14,19 @@
     "IN": 41,
     "SG": 27,
     "MY": 39,
-    "ID": 22,
+    "ID": 24,
     "JP": 28,
     "KR": 35,
     "BR": 38,
     "MX": 25,
     "AE": 23,
     "PH": 35,
-    "TH": 40,
+    "TH": 42,
     "VN": 23,
     "KH": 19,
     "LA": 14,
-    "NP": 30,
-    "PK": 21,
+    "NP": 37,
+    "PK": 22,
     "US-AL": 5,
     "US-AR": 4,
     "US-CO": 4,
@@ -264,6 +264,12 @@
       "name": "United Arab Emirates Ministry of Federal National Council Affairs public video feed",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIewS5Sh5o-6izRjf2Gk4EQ",
       "result": "HTTP 200; 15 dated video upload references. Metadata only, no verified full speech transcript or caption availability."
+    },
+    {
+      "market": "PK",
+      "name": "Pakistan Press Information Department press releases",
+      "url": "https://pid.gov.pk/site/press/",
+      "result": "Cloud HTTP 503; Mac HTTP 200 actual eight dated listing records and four actual article bodies, including December 21 and November 24. Native parser follows publisher predecessor links and distinguishes dateline, archive date and embargo. Complete publication archive remains unverified."
     }
   ],
   "additionalMarketChecks": [
@@ -285,7 +291,7 @@
     {
       "market": "KH",
       "source": "https://www.trc.gov.kh/en/media/news-releases/",
-      "note": "Original 84-page Ministry/UNICEF industry child-protection guideline and original 29-page June 2025 draft AI strategy retrieved; national action plan and government publications reviewed. Senate returns rejection interstitial; lower-house new public JS page exposes connection-error component, no accessible record bodies. Speaker-level parliamentary coverage incomplete. Official English National Assembly daily report archive recovered at en.nac.org.kh/group-article/51; native public pagination returned 16 of 35 advertised pages before crossing the two-year publication boundary, 160 unique dated links, 151 in-window. Original body retrieval: 60 succeeded, 90 HTTP 500 and one timeout; verified same-publisher www alias and one timeout retry recovered 44 more. Total 104/151 exact title and publication-date matched substantive bodies (303,246 characters), 47 persistent HTTP 500, 18 lexical policy candidates. Separate exact seven-day source replay at December 28, 2026 07:33:51 UTC: six published article bodies, seven logical requests, zero failures or queued requests. The articles were published December 21 to 23, with November event dates. No full verbatim transcript or written government-response archive established."
+      "note": "Original 84-page Ministry/UNICEF industry child-protection guideline and original 29-page June 2025 draft AI strategy retrieved; national action plan and government publications reviewed. Senate returns rejection interstitial; lower-house new public JS page exposes connection-error component, no accessible record bodies. Speaker-level parliamentary coverage incomplete. Official English National Assembly daily report archive recovered at en.nac.org.kh/group-article/51; native public pagination returned 16 of 35 advertised pages before crossing the two-year publication boundary, 160 unique dated links, 151 in-window. Original body retrieval: 60 succeeded, 90 HTTP 500 and one timeout; verified same-publisher www alias and one timeout retry recovered 44 more. Total 104/151 exact title and publication-date matched substantive bodies (303,246 characters), 47 persistent HTTP 500, 18 lexical policy candidates. Separate exact seven-day source replay at December 28, 2026 07:33:51 UTC: six published article bodies, seven logical requests, zero failures or queued requests. The articles were published December 21 to 23, with November event dates. No full verbatim transcript or written government-response archive established. Targeted native Khmer review retrieved five genuine listing pages from 13 tested endpoints; direct body requests on three material National Assembly records returned HTTP 500, but exact official Khmer indexed bodies were available. Senate remains a rejected-request interstitial despite HTTP 200."
     },
     {
       "market": "LA",
@@ -295,7 +301,7 @@
     {
       "market": "SA",
       "source": "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/News/",
-      "note": "Eight official Shura listing pages returned 96 date/title/link references; two detailed sitting summaries (May 20 and June 15) retrieved in this audit, alongside earlier three. Official annual retrospective reports 46 sittings, 1,461 contributions and 555 decisions; published news is not equivalent to full debate. SPA remains manual-only because publisher terms restrict automated extraction. No complete parliamentary corpus."
+      "note": "All 20 advertised Shura Council archive pages yielded 240 date/title/link references and 52 distinct sitting summaries. All 52 actual summary bodies were retrieved after two normal HTTP 503 retries. One publisher Gregorian/Hijri date conflicts and remains unresolved. Visible archive starts roughly September 2025; earlier two-year coverage and full verbatim debate remain gaps. SPA remains manual-only under publisher terms."
     },
     {
       "market": "AE",
@@ -315,7 +321,7 @@
     {
       "market": "PK",
       "source": "https://www.na.gov.pk/en/questions.php",
-      "note": "Public form and normal AJAX session route recovered on Mac; 39 session tables examined, 105 distinct dated document identities in the two-year window. One full original PDF and Q49 pages verified. Full archival extraction pending."
+      "note": "Native lower-house form and distinct question/debate AJAX routes recovered on Mac. Earlier 39 session tables identified 105 dated question PDF references; current session 31 lists 11 question volumes December 4 to 24 and five debate reports. Actual Q281 December 23 75-page PDF and Dec 1 23-page debate recovered; Q281 exact ministerial answer linked. Joint/budget sittings supported; Urdu OCR uses bounded quality-based checks. The historical corpus remains incomplete."
     },
     {
       "market": "MX",

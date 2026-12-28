@@ -337,7 +337,7 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                             form = 'image_ocr'
                         else:
                             from .np_broadcaster import key as radio_bulk_key
-                            form = 'detail_body' if task["kind"] == "doc" or radio_bulk_key(final) is not None else 'listing_body'
+                            form = 'detail_body' if task["kind"] == "doc" or radio_bulk_key(final) is not None or (final_url.hostname in ('pid.gov.pk','www.pid.gov.pk') and re.fullmatch(r'/site/press_detail/\d+',final_url.path)) else 'listing_body'
                         doc_id = save(db, source, link, title or task["title"] or source.institution,
                                       timestamp, body, attempt=attempt, raw_published=raw, extraction_status=form)
                         documents.add(doc_id)

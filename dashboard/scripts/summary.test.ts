@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,422);assert.equal(events.length,2799+positionEvidence.length)
+assert.equal(historical.length,423);assert.equal(events.length,2816+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,138)
@@ -467,3 +467,15 @@ assert.equal(byID.get('PK-POSITION-20261201-BATOOL')?.kind,'Procedural motion')
 assert.equal(related(byID.get('PK-POSITION-20261201-FARUQUI')!).length,0)
 assert.ok(byID.get('PK-POSITION-20260901-SARAH')?.summary.includes('nonbinding'))
 assert.ok(byID.get('SA-POSITION-20261117-ALFAADHEL')?.venue.includes('speaking capacity'))
+
+assert.equal(related(byID.get('PK-NA-20261223-Q281')!).find(e=>e.kind==='Response')?.id,'PK-NA-20261223-Q281-A')
+assert.ok(politics['PK-NA-20261223-Q281-A'].text.includes('2,401'))
+assert.equal(byID.get('SA-SHURA-20260701-ALTAWI')?.stance,'')
+assert.equal(related(byID.get('SA-SHURA-20260701-ALTAWI')!).length,0)
+
+assert.equal(byID.get('VN-EID-43-2026-GAZETTE-20261226')?.instrument,'VN-EID-43-2026')
+assert.equal(byID.get('VN-EID-43-2026-GAZETTE-20261226')?.stage,'Publication')
+
+assert.ok(detailedLaws['VN-CIRCULAR-177-2026'].tierNote.includes('February 1, 2027'))
+assert.equal(byID.get('VN-CIRCULAR-177-2026-GAZETTE')?.date,'2026-12-24')
+assert.equal(related(byID.get('GB-HL6664-Q')!).find(e=>e.kind==='Response')?.id,'GB-HL6664-A')
