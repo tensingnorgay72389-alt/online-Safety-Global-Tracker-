@@ -42,7 +42,7 @@ export default function StakeholderSpectrum({market}: {market: string}) {
           <option value="">All instruments and unlinked issues</option>{instrumentOptions.map(([id,name])=><option key={id} value={id}>{name}</option>)}
         </select></label>
         <label>Policy proposition<select disabled={!proposition} value={proposition?.id || ''} onChange={e => {setChoice(e.target.value); setSelectedBand('')}}>
-          {!proposition && <option value="">No classified proposition</option>}{options.map(p => <option value={p.id} key={p.id}>{short(displayProse(p.label))}{p.mode === 'exact' && p.instrument ? ' · '+short(instruments.get(p.instrument)?.name || p.instrument) : ''} ({p.actorCount} people; {p.evidenceCount} records)</option>)}
+          {!proposition && <option value="">No classified proposition</option>}{options.map(p => <option value={p.id} key={p.id}>{short(displayProse(p.label))}{p.mode === 'exact' && p.instrument ? ' · '+short(instruments.get(p.instrument)?.name || p.instrument) : ''} ({p.actorCount} {p.actorCount===1?"person":"people"}; {p.evidenceCount} {p.evidenceCount===1?"record":"records"})</option>)}
         </select></label>
         <label>Stakeholder role<select value={role} onChange={e => { setRole(e.target.value); setSelectedBand('') }}>
           <option value="">All named roles</option>{actorCategories.map(x => <option key={x}>{x}</option>)}
@@ -103,7 +103,7 @@ function IssueFocus({actors,rows,market,selectedInstrument}:{actors:Actor[];rows
       <label className="spectrum-checkbox"><input type="checkbox" checked={onlyQuestions} onChange={e=>setOnlyQuestions(e.target.checked)}/> Questions only</label>
     </div>
     {grouped.map(({actor,items})=><details key={actor.id} className="spectrum-focus-actor">
-      <summary><strong>{actor.name}</strong> · {actorCategory(actor)} · {items.length} records · {items.filter(x=>x.kind==='Question').length} questions
+      <summary><strong>{actor.name}</strong> · {actorCategory(actor)} · {items.length} {items.length===1?"record":"records"} · {items.filter(x=>x.kind==='Question').length} {items.filter(x=>x.kind==='Question').length===1?"question":"questions"}
         <span className="spectrum-issue-preview">{[...new Set(items.map(e=>e.topic || e.issue || e.proposition).filter(Boolean))].slice(0,3).map(issue=><span key={issue}>{short(displayProse(issue))}</span>)}</span>
       </summary>
       <Link to={'/explore/people/'+encodeURIComponent(actor.id)} state={{back:loc.pathname+loc.search,parent:loc.state}}>Full stakeholder profile →</Link>

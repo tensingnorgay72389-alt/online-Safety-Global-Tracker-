@@ -4,6 +4,7 @@ import {
 } from './model.ts'
 import { politics } from './reviewedSummaries.ts'
 import coverage from './coverageSnapshot.json' with { type: 'json' }
+import reviewSnapshot from './developmentReviewSnapshot.json' with {type:'json'}
 
 export const periods = {
   week: { label: 'Week', days: 7 },
@@ -26,7 +27,7 @@ function validDate(raw: string) {
 
 // The reviewed evidence cutoff can be newer than the rolling archive. Advance
 // with the later recorded snapshot; never infer coverage from the wall clock.
-export const developmentCutoff = [asOf, coverage.asOf].filter(validDate).sort().at(-1) || asOf
+export const developmentCutoff = [asOf, coverage.asOf, reviewSnapshot.completedUtcCutoff].filter(validDate).sort().at(-1) || asOf
 
 /** Use a recorded UTC midnight cutoff, not the visitor's wall clock.
  *  No future dates, scheduled deadlines, or incomplete current UTC day are counted. */
@@ -137,8 +138,8 @@ export function isDuplicateDevelopment(a: Item, b: Item): boolean {
   // A reprint using the same canonical stable source and same status/title
   // can have a later discovery/publication date; preserve the original row.
   if (sameSource && (title || summary) && (instrument || !a.instrument || !b.instrument)) return true
-  // Same bill + unique milestone + same title, even when reprinted days later.
-  if (kind === 'Legislation' && instrument && title && ['introduced','entry into force','publication'].includes(stageOf(a))) return true
+  // A generic title repeated across amendment dates is not sufficient evidence
+  // of duplicate action. Keep separately sourced, differently dated milestones.
   return false
 }
 
@@ -215,6 +216,15 @@ export function filterDevelopments(all: Development[], f: DevelopmentFilters) {
           people.get(x.actor)?.name, politics[x.id]?.text]),
       ].join(' ')).includes(q))
   })
+}
+
+/** Show confirmed targeted updates during the incomplete UTC day separately.
+ * They are never counted as a completed weekly sweep or future deadline. */
+export function reviewedCurrentDay(all:Development[],f:Omit<DevelopmentFilters,'cutoff'>){
+  const day=reviewSnapshot.reviewedDayUtc
+  if(!validDate(day)||day!==developmentCutoff)return []
+  const next=isoDate(Date.parse(day)+msDay)
+  return filterDevelopments(all,{...f,cutoff:next}).filter(d=>d.event.date===day&&d.evidence==='Current sweep')
 }
 
 export type DevelopmentGroup = { key: string; market: string; title: string; instrument: string; date: string; items: Development[] }

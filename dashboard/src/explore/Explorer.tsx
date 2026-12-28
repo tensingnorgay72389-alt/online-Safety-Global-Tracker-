@@ -47,6 +47,7 @@ import { detailedLaws, politics, verifiedGovernmentLinks, versionedLawDuties } f
 import InlineObligations from './InlineObligations'
 import { firstObligationCard } from './obligationModel'
 import {groupRegulatoryRows,type PresentationGroup} from './instrumentViews'
+import reviewSnapshot from './developmentReviewSnapshot.json'
 import { displayStage, displayPolicyText, displayTierNote, displayProse, formatUSDate, legalQualifications } from './presentation'
 import './explore.css'
 
@@ -692,7 +693,7 @@ export default function Explorer() {
           : 'Global regulation'}
       </div>
       <h1>{title}</h1>
-      {view !== 'coverage' && <p className="monitoring">As of {formatUSDate(asOf)} · <Link to="/explore/coverage">Coverage &amp; source quality</Link></p>}
+      {view !== 'coverage' && <p className="monitoring">Weekly archive cutoff {formatUSDate(asOf)} · Targeted reviews through {formatUSDate(reviewSnapshot.reviewedDayUtc)} · <Link to="/explore/coverage">Coverage &amp; source quality</Link></p>}
       {view==='enforcement'&&<p className="monitoring">Platform/provider actions only · Investigations and interim measures included; individual cases and broadcast television excluded.</p>}
       {view === 'coverage' ? <Coverage/> : view === 'inbox' ? (
         <Inbox />
