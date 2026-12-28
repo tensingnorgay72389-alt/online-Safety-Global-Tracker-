@@ -22339,3 +22339,616 @@ Object.assign(detailedLaws,{
     ]
   }
 })
+
+Object.assign(detailedLaws,{
+  "JP-MIC-GL-2026": {
+    "source": "https://www.soumu.go.jp/main_content/001106451.pdf",
+    "scope": "Finalised election-fairness guidelines for designated large information distribution platform providers under separate Act58/2026. Not standalone law; service-adapted measures.",
+    "authority": "Japan Ministry of Internal Affairs and Communications",
+    "tierNote": "Draft opened 24 Oct 2026, closed 24 Nov JST; finalised text announced 15 Dec following 6,132 opinions; formal gazette/notification date unverified. Scheduled effect 1 Mar 2027. Distinguish underlying Act58 future binding duties from concrete guideline recommendations.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Guideline",
+        "text": "Strengthen operational resources and regular design, algorithm and terms review for election fairness."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Guideline",
+        "text": "Remove/prevent transmission of actionable illegal or election-harming content while safeguarding expression, remedies, appeals and impartiality."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Guideline",
+        "text": "Tighten monetisation eligibility/screening and disclosure; redesign incentives and suspend monetisation for problematic content."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Guideline",
+        "text": "AI-generated content rules, labelling tools, detection and warnings."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Guideline",
+        "text": "Appropriate identity verification status and location information display."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Guideline",
+        "text": "Prioritise credible election information, downrank harmful election material, warn on terms breaches."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Guideline",
+        "text": "Address artificial amplification; cooperate with election bodies, diverse stakeholders and researchers."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Act58 Arts27-2,28",
+        "text": "Underlying designated-provider obligations to implement service-adapted mitigation and annual publication, scheduled 1 Mar 2027."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Final announced response report",
+        "url": "https://www.soumu.go.jp/main_content/001106450.pdf"
+      },
+      {
+        "title": "Final revised ordinance",
+        "url": "https://www.soumu.go.jp/main_content/001106452.pdf"
+      },
+      {
+        "title": "MIC 15 December release",
+        "url": "https://www.soumu.go.jp/menu_news/s-news/01ryutsu02_02000505.html"
+      },
+      {
+        "title": "Underlying Act58",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717058.htm"
+      }
+    ]
+  },
+  "SG-PDPA-2012": {
+    "source": "https://sso.agc.gov.sg/Act/PDPA2012",
+    "scope": "General data protection law applying organisations including qualifying platform and games services; child-specific digital advisory guidance separate. Privacy context, no general children’s access ban.",
+    "authority": "Personal Data Protection Commission",
+    "tierNote": "Core data provisions from 2 Jul 2014; later amendments including breach notification. Child digital advisory 28 Mar 2024 is interpretive guidance, not standalone sector duties.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "ss13–14",
+        "text": "Consent/deemed consent or statutory exception; informed consent not excessive as service condition."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ss18,20",
+        "text": "Reasonable specified purpose and notice; restrict processing to legitimate purposes."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s16",
+        "text": "Allow withdrawal and cease relevant processing absent another legal basis."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ss21–22",
+        "text": "Access/correction subject to statutory exceptions."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s24",
+        "text": "Reasonable data security arrangements."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s25",
+        "text": "Delete/de-identify when purpose and legal/business retention needs end."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s26",
+        "text": "Comparable protection for overseas transfers."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ss26B–D",
+        "text": "Assess reportable breaches, notify PDPC within three calendar days of assessment; notify affected persons where significant harm criteria apply."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s11",
+        "text": "Designate accountability lead."
+      },
+      {
+        "sector": "General / other",
+        "provision": "PDPC child advisory §§3–5",
+        "text": "Encourage impacts assessment, child-friendly notices, high privacy defaults and proportionate age assurance; valid 13–17 consent if understood, parent where under13 or insufficient understanding. Guidance only."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Child digital advisory reproduction",
+        "url": "https://www.dataguidance.com/sites/default/files/advisory_guidelines_on_the_pdpa_for_childrens_personal_data_in_the_digital_environment_mar24.pdf"
+      }
+    ]
+  },
+  "TH-AI-PRINCIPLES-2568": {
+    "source": "https://www.etda.or.th/th/pr-news/law_ai.aspx",
+    "scope": "ETDA draft AI law principles consultation announcement, not promulgated law or introduced bill; no precise article-level draft recovered.",
+    "authority": "ETDA and proposed sector regulators",
+    "tierNote": "Announcement 11 Jun 2025; feedback deadline 24 Jun; elapsed. Proposed multi-level tools (guidelines, soft law, hard law), proportionate to issues; no confirmed specific binding risk categories, penalty schedule or operator obligations.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Issuer proposed principles",
+        "text": "Remove legal obstacles to AI development and adoption; consider funding, tax reductions and incentives."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Issuer proposed principles",
+        "text": "Facilitate text/data mining and regulatory sandboxes."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Issuer proposed principles",
+        "text": "Risk-based control focusing on high-risk rights, liberty and safety impacts."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Issuer proposed principles",
+        "text": "Responsible AI use, transparency, accountability and rights protection."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Issuer proposed principles",
+        "text": "Empower sector regulators to adapt measures to their context and designate supporting bodies for any future law."
+      }
+    ],
+    "supplemental": []
+  },
+  "SG-REVIEW-AGENTIC-V1": {
+    "source": "https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf",
+    "scope": "Voluntary agentic AI deployment governance for organisations using in-house or third-party agents; not companion regulation.",
+    "authority": "IMDA / AI Verify Foundation",
+    "tierNote": "Model AI Governance Framework for Agentic AI v1.0 released 22 Jan 2026. Four governance dimensions, not binding regulatory tiers, no statutory penalty.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "§2.1.1",
+        "text": "Assess action scope, autonomy/reversibility, sensitive data/external access and likelihood/severity."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§2.1.2",
+        "text": "Limit scope and permissions; identity and traceability."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§2.2.1",
+        "text": "Assign responsibilities across internal staff and third parties."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§2.2.2",
+        "text": "Meaningful approval checkpoints for significant/irreversible actions; audit oversight effectiveness."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§2.3.1",
+        "text": "Secure reasoning, planning and tool controls."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§2.3.2",
+        "text": "Predeployment safety, execution accuracy, policy adherence and tool-use testing."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§2.3.3",
+        "text": "Gradual rollout and continual systemic/emergent risk monitoring."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§2.4",
+        "text": "Disclose agent capabilities/data access/user responsibility; employee education and retain core skills."
+      }
+    ],
+    "supplemental": []
+  },
+  "MY-AIGE-2024": {
+    "source": "https://www.mosti.gov.my/wp-content/uploads/2024/09/NATIONAL-GUIDELINES-OF-AIGE-20241118.pdf#page=9",
+    "scope": "National AI governance/ethics guidance for government, developers, industry and users; no binding duties or companion-specific requirements.",
+    "authority": "Malaysia MOSTI",
+    "tierNote": "Launched 20 Sep 2024; seven voluntary principles, not statutory tiers. No map change.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Principle 1",
+        "text": "Fair, nondiscriminatory AI."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Principle 2",
+        "text": "Reliability, safety and human control."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Principle 3",
+        "text": "Personal-data privacy and security."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Principle 4",
+        "text": "Inclusiveness and accessibility."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Principle 5",
+        "text": "Transparency to affected users."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Principle 6",
+        "text": "Accountability across lifecycle actors."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Principle 7",
+        "text": "Human benefit and wellbeing."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official launch",
+        "url": "https://mastic.mosti.gov.my/event/majlis-peluncuran-garis-panduan-tadbir-urus-etika-kecerdasan-buatan-negara/"
+      }
+    ]
+  },
+  "PK-REVIEW-AI-POLICY-2025": {
+    "source": "https://moitt.gov.pk/SiteImage/Misc/files/National%20AI%20Policy.pdf",
+    "scope": "Approved National AI Policy; policy goals/framework, not enacted operator-specific risk or companion legislation.",
+    "authority": "Pakistan Ministry of IT and Telecom; planned AI Council and Directorate",
+    "tierNote": "Cabinet announcement 30 Jul 2025; ministry approved register 31 Jul. High-impact references, no enacted numerical tiers or statutory obligations from policy itself.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "§1",
+        "text": "Innovation fund/centres, research support and data standards."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§2",
+        "text": "Training target 200,000 annually, public servant AI/data protection training by 2027 and IP reform."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§3.1",
+        "text": "Cybersecurity guidelines, threat detection and lifecycle security."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§3.2",
+        "text": "Plan oversight for critical/high-risk use, public AI register, lifecycle impact assessments, audit/redress and future penalties framework."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§3.3–6",
+        "text": "National data-security policy, access/privacy standards, controlled open-source sharing/audits."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§3.7",
+        "text": "Directorate plans GenAI guidelines for misinformation, privacy, copyright/licensed datasets, attribution and verification."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§3.8",
+        "text": "Sandbox aim at least 20 enterprises by 2027."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§4–6",
+        "text": "Sector transformation, compute/data infrastructure and international cooperation; implementation via Council/Directorate."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Approved policy register",
+        "url": "https://moitt.gov.pk/policies"
+      }
+    ]
+  }
+})
+
+Object.assign(detailedLaws,{
+  "US-CA-AB56-2025": {
+    "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB56",
+    "scope": "Addictive social platforms under §27000.5; commerce, email, cloud, private-DM-only and internal coordination exclusions.",
+    "authority": "California competent enforcement authorities",
+    "tierNote": "Ch671 signed 13 Oct 2025, operative 1 Jan 2027. NetChoice v Bonta filed Oct 2026; no final PI order verified. Users reasonably established over17 exempt. No risk tiers.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "H&S §§28001–02",
+        "text": "Daily first access prescribed black-on-white warning for at least 10 seconds and 25% screen or express X dismissal."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§§28001–02",
+        "text": "After cumulative three active hours then each hour, unskippable warning at least 30 seconds covering 75% screen."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§§28001–02",
+        "text": "Both warnings exempt when user reasonably determined over17."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§28001–02",
+        "text": "Warning/dismissal no defence to other claims; no new private action."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Court docket, challenge pending",
+        "url": "https://dockets.justia.com/docket/california/cacdce/2%3A2026cv12370/1044646"
+      }
+    ]
+  },
+  "US-CA-AB621-2025": {
+    "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB621",
+    "scope": "Civil remedies involving nonconsensual digital sexual depictions and services enabling them; not general games access or AI companion statute.",
+    "authority": "California courts and public prosecutors",
+    "tierNote": "Ch673 signed 13 Oct 2025; effective 1 Jan 2026. No verified substantive amendment.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Civ §1708.86",
+        "text": "Civil liability for intentional disclosure where person knows/should know there is no consent or depicted person minor on creation."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§1708.86",
+        "text": "Knowing facilitator or reckless aider liable; qualifying deepfake service presumed creation/disclosure and knowledge absent express written consent."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "§1708.86",
+        "text": "Enabling provider presumed culpable after qualifying evidence and no cessation within 30 days; court may extend for investigation."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§1708.86",
+        "text": "Public-interest/constitutional/law enforcement exemptions; disclaimer not defence."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§1708.86",
+        "text": "Private damages, gain recovery, injunction; $1,500–50,000/work or $250,000 malicious."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§1708.86",
+        "text": "Prosecutor may sue without proof of actual harm; $25,000 violation or $50,000 malicious; three-year discovery limitation; preserve federal protections and mere ISP transit exemption."
+      }
+    ],
+    "supplemental": []
+  },
+  "US-CA-AB656-2025": {
+    "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB656",
+    "scope": "Social media platforms with over $100m annual gross revenue. Account deletion and consumer privacy context; not standalone safety-by-design regulation.",
+    "authority": "California competent authorities / CCPA framework",
+    "tierNote": "Ch464 signed 8 Oct 2025, effective 1 Jan 2026.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Civ §§3273.90–91",
+        "text": "Immediately visible delete-account button in settings, accessible across app/browser and formats."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§3273.91",
+        "text": "Click supplies account/data-deletion steps; verification easy and low-cost via specified existing channels."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§3273.91",
+        "text": "No dark patterns or obstruction. Request constitutes CCPA deletion request, existing exceptions apply; login alone not cancellation."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§3273.91",
+        "text": "Waiver void."
+      }
+    ],
+    "supplemental": []
+  },
+  "US-CA-AB489-2025": {
+    "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB489",
+    "scope": "Developers/deployers of AI or GenAI using protected health-professional terms in advertisements or functionality. May cover therapy and chatbot products, no blanket AI companion law.",
+    "authority": "California health-professional boards/agencies",
+    "tierNote": "Ch615 signed 11 Oct 2025, effective 1 Jan 2026.",
+    "points": [
+      {
+        "sector": "AI companions",
+        "provision": "Bus & Prof §§4999.8–9",
+        "text": "Do not use protected terms/letters/phrases implying AI advice, care, reports or assessments supplied by licensed humans."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§4999.8–9",
+        "text": "Licensing boards/agencies have jurisdiction, injunctive and other remedies; each prohibited use separate violation."
+      }
+    ],
+    "supplemental": []
+  },
+  "US-CA-SB942-2024": {
+    "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+    "scope": "Publicly accessible California GenAI producers; former >1m-user threshold removed. Exclusively non-user-generated video games exempt; primarily assistive AI deferred to Jan1 2029; separate large-platform >2m unique monthly user tier.",
+    "authority": "California Attorney General and local civil enforcement",
+    "tierNote": "SB942 Ch291 signed 19 Sep 2024; AB853 Ch674 signed 13 Oct 2025, general operation Aug2 2026; SB1000 Ch861 urgency Sep30 2026; AB2713 Ch856 also Sep30, large-platform duties Jan1 2027; capture-device Jan1 2028; primarily assistive AI Jan1 2029.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§22757.3.1 as amended AB2713",
+        "text": "From Jan1 2027 covered large social/file-sharing/mass messaging/search platforms detect/display interoperable provenance, allow inspection/download/link; do not knowingly strip where feasible."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§22757.3.2",
+        "text": "From Jan1 2027 hosting platforms must not knowingly offer noncompliant GenAI."
+      },
+      {
+        "sector": "Video games",
+        "provision": "§§22757.1,5",
+        "text": "Exclusively non-user-generated videogames exempt; no general game-specific rule."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "§22757.2",
+        "text": "Free public verification tool for generated/altered image/video/audio excluding minor edits, support uploads/URL/API and feedback; licensed compatible tools accessible."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "§22757.2(c)",
+        "text": "Limit data retention/use to compliance necessity; express contact consent exception."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "§22757.3(a)",
+        "text": "Feasible latent tamper-resistant interoperable provider, system/version, time, identifier and generated/altered provenance; former manifest-label option removed."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "§22757.3(b)",
+        "text": "Notify licensees; known noncompliant modification terminate or notify in72h, licensee remediate/cease and report in96h; escalate to AG if unresolved; no proactive monitoring mandate."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§22757.3.3",
+        "text": "From Jan1 2028 new capture devices default latent manufacturer/model/time provenance where feasible."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§22757.3(d),4,4.1",
+        "text": "AG/local civil penalties $5,000/day; false assistive classification $50,000/day until Jan1 2029."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Original SB942",
+        "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB942"
+      },
+      {
+        "title": "AB853 chapter amendment",
+        "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB853"
+      },
+      {
+        "title": "AB2713 large-platform amendment",
+        "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2713"
+      }
+    ]
+  },
+  "US-CA-SB53-2025": {
+    "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
+    "scope": "Frontier foundation model >10^26 training operations incl material modification; enhanced duties for large developer >$500m aggregate gross revenue. General AI governance, no companion-specific duties.",
+    "authority": "California Attorney General, Office of Emergency Services, California Department of Technology",
+    "tierNote": "Ch138 signed 29 Sep 2025, effective 1 Jan 2026. Frontier/large developer tiers, framework can set additional thresholds; no fixed statutory subtiers.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "§22757.11",
+        "text": "Defines frontier-model computation threshold and large-developer revenue tier."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§22757.12(a–b)",
+        "text": "Large developers publish and comply with catastrophic risk framework covering mitigation, deployment, independent evaluation, model-weight security and internal governance; annual review, material updates 30 days."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§22757.12(c)",
+        "text": "All disclose new/substantially modified model contacts, languages/modalities, intended use/restrictions at deployment; large disclose evaluations and third-party involvement."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§22757.12(d)",
+        "text": "Large submit internal risk summaries to OES quarterly or specified alternative reasonable schedule."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§22757.12(e–f)",
+        "text": "No materially false/misleading risk claims; narrow redactions, explain rationale and retain unredacted five years."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§22757.13",
+        "text": "Report critical incidents within15 days; imminent death/serious injury within24h to appropriate authority."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Labor §1107.1",
+        "text": "Whistleblower nonretaliation and notice; large anonymous reporting, monthly updates and quarterly board sharing."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§22757.15",
+        "text": "AG-only civil penalties up to $1m per violation for large developers, severity dependent."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§22757.14; §5(f)",
+        "text": "CDT annual threshold recommendation Jan1 2027; preempt local catastrophic-risk frontier rules adopted from Jan1 2025, preserve federal preemption."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "CDT annual report",
+        "url": "https://www.cdt.ca.gov/wp-content/uploads/2026/11/CDT-TFAIA-Annual-Report-2027.pdf"
+      }
+    ]
+  },
+  "US-CA-AB316-2025": {
+    "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB316",
+    "scope": "Contextual civil liability rule for developer/modifier/user of AI; not a new standalone platform duty.",
+    "authority": "California civil courts",
+    "tierNote": "Ch672 signed 13 Oct 2025, effective 1 Jan 2026.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Civ §1714.46",
+        "text": "Defendant in civil action cannot assert autonomous AI causation as defence; other affirmative defences, causation, foreseeability and comparative fault preserved."
+      }
+    ],
+    "supplemental": []
+  },
+  "US-CA-SB524-2025": {
+    "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB524",
+    "scope": "Public-sector police reporting and contracted vendor context; not general AI platform regulation.",
+    "authority": "California law enforcement agencies/courts",
+    "tierNote": "Ch587 signed 10 Oct 2025, effective 1 Jan 2026.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Penal §13663",
+        "text": "Identify AI programs and disclose AI-generated official report, human signature verifies facts/review."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§13663",
+        "text": "Retain first draft and audit trail for final report retention term; identify user/audio-video basis; nonfinal drafts not officer statement."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§13663",
+        "text": "Contracted vendor cannot share/sell/use data other than agency purposes or court order; limited troubleshooting/bias/accuracy refinement access permitted."
+      }
+    ],
+    "supplemental": []
+  }
+})
+
+detailedLaws['UK-CHILDRENS-CODE-2021'].supplemental=[{title:'ICO published full code (HTML)',url:'https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/age-appropriate-design-a-code-of-practice-for-online-services/'}]
+
+for(const [id,url] of Object.entries({"PH-REMULLA-SOCIAL-20260919": "https://balita.com/dilg-chief-seeks-collab-in-limiting-internet-access-for-minors/", "PH-CICC-PARAISO-20260820": "https://balita.com/gaming-community-tips-seen-aiding-fight-vs-online-extremism/"})){if(politics[id]){politics[id].source=url;politics[id].basis+=" · verified PNA syndicated reproduction; former publisher URL retained"}}
+
+politics["PH-CWC-TAPALES-20260604"].source="https://pageone.ph/cwc-taps-tech-giants-to-change-online-safety-systems-for-children/"; politics["PH-CWC-TAPALES-20260604"].basis+=" · verified PNA syndicated reproduction; original interview date retained"

@@ -1,3 +1,4 @@
+import {legalReviewDispositions} from './legalReviewDispositions.ts'
 import { duties, historical, isPrimary, laws, reviewedCorrections, type Item } from './model.ts'
 import { detailedLaws, versionedLawDuties } from './reviewedSummaries.ts'
 
@@ -50,6 +51,7 @@ export function inlineObligations(e: Item): InlineObligations | null {
       ].filter(s => isPrimary(s.url)),
     }
   }
+  if(legalReviewDispositions[id]) {const gap=legalReviewDispositions[id];return {label:gap.label,status,tierNote:gap.note,versionNote:'No binding provision summary asserted.',points:[],sources:[{url:gap.source,title:'Official evidence'}]}}
   if (h?.points.length && h.sources.some(isPrimary)) return {
     label: 'Selected reviewed provisions · partial coverage',
     status,

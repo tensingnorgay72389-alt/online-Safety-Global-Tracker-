@@ -140,10 +140,14 @@ const aliases: Record<string, string> = {
 export const canonicalInstrumentID = (id:string) => aliases[id] || id
 export const historyFor = (id: string) =>
   register.regulations.filter((x) => (aliases[x.id] || x.id) === id)
-export const laws = register.regulations.filter((r) => !aliases[r.id])
+export const contextualBundles:Record<string,string[]> = {
+ 'US-CA-2025-PACKAGE':['US-CA-SB243-2025','US-CA-AB1043-2025','US-CA-AB56-2025','US-CA-AB621-2025','US-CA-AB656-2025','US-CA-AB489-2025','US-CA-SB942-2024','US-CA-SB53-2025','US-CA-AB316-2025','US-CA-SB524-2025']
+}
+export const laws = register.regulations.filter((r) => !aliases[r.id] && !contextualBundles[r.id])
 export const instruments = new Map<string, { name: string; market: string }>()
 for (const r of laws)
   instruments.set(r.id, { name: r.name, market: r.jurisdiction_id })
+for(const r of register.regulations){if(contextualBundles[r.id])instruments.set(r.id,{name:r.name,market:r.jurisdiction_id})}
 // Historical canonical instruments may have legacy register aliases. Seed only
 // exact reviewed targets before constructing legacy milestones, not duplicate cards.
 const seededHistoryAliases=new Set<string>()

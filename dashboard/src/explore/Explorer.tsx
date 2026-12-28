@@ -1,3 +1,4 @@
+import {legalReviewDispositions} from './legalReviewDispositions'
 import StakeholderSpectrum from './StakeholderSpectrum'
 import AuditedSource from './SourceLink'
 import { useEffect, useState } from 'react'
@@ -15,6 +16,7 @@ import {
   isNamedStakeholder,
   namedStakeholders,
   canonicalInstrumentID,
+  contextualBundles,
   directory,
   duties,
   events,
@@ -211,6 +213,7 @@ function InstrumentLineage({id}:{id:string}) {
   </section>
 }
 function Instrument({ id, rows }: { id: string; rows: Item[] }) {
+  if(contextualBundles[id]) return <section className="box"><h2>Legacy collection · not a distinct law</h2><p>The original California package entry combined separate bills with different operative dates. The confirmed instruments are now separately reviewed, without counting the old package as a law. AB853, SB1000 and AB2713 are amendments of the SB942 parent Act. AB979 is contextual public-sector cybersecurity; signed status is reported, detailed official text remains unverified.</p><ul>{contextualBundles[id].map(target=><li key={target}><Go view="law" id={target}/></li>)}</ul></section>
   const h = historical.find((x) => x.id === id)
   const correction = reviewedCorrections[id]
   if (h)
@@ -226,8 +229,8 @@ function Instrument({ id, rows }: { id: string; rows: Item[] }) {
           Status, dates and service applicability are limited to the cited evidence. Unlisted dates and unresolved amendments remain unknown.
         </p>
         {detailedLaws[id] ? <ExpandedLaw id={id}/> : <>
-          <h3>{h.points.length ? 'Selected requirements · further provision review needed' : 'Scope and evidence'}</h3>
-          <ol>{h.points.slice(0,10).map(t=><li key={t}>{t}</li>)}</ol>
+          <h3>{legalReviewDispositions[id]?.label || (h.points.length ? 'Selected requirements · further provision review needed' : 'Scope and evidence')}</h3>{legalReviewDispositions[id]&&<p>{legalReviewDispositions[id].note} <Source url={legalReviewDispositions[id].source} label="Official evidence"/></p>}
+          {legalReviewDispositions[id]&&h.points.length>0&&<small>Previously recorded scope / context only, not reviewed binding provisions.</small>}<ol>{h.points.slice(0,10).map(t=><li key={t}>{t}</li>)}</ol>
         </>}
         <InstrumentLineage id={id}/>
         {historyFor(id).length>0&&<details><summary>Consolidated legacy register names</summary>{historyFor(id).map(r=><p key={r.id}>{r.name} · original register reference{r.source_url&&<> · <Source url={r.source_url} label="Original reference"/></>}</p>)}</details>}

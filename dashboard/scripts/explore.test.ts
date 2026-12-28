@@ -27,7 +27,7 @@ assert.equal(
   51,
 )
 assert.equal(register.regulations.length, 79)
-assert.equal(laws.length, 73)
+assert.equal(laws.length, 72)
 assert.equal(byID.size, events.length)
 assert.equal(archive.events.length, 332)
 assert.ok(archive.events.every((x) => byID.has(x.id)))

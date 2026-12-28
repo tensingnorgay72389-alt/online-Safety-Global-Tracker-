@@ -1276,7 +1276,7 @@
     },
     "https://minister.infrastructure.gov.au/wells/media-release/digital-duty-care-next-step-australias-world-leading-reforms": {
       "state": "access_unconfirmed",
-      "note": "Direct cloud check restricted or timed out; not proof that public document is missing."
+      "note": "Direct cloud check restricted or timed out; not proof that public document is missing. Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
     },
     "https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law": {
       "state": "access_unconfirmed",
@@ -1300,7 +1300,7 @@
     },
     "https://www.minister.industry.gov.au/t-ayres/media/new-australian-ai-safety-and-security-protections": {
       "state": "access_unconfirmed",
-      "note": "Direct cloud check restricted or timed out; not proof that public document is missing."
+      "note": "Direct cloud check restricted or timed out; not proof that public document is missing. Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
     },
     "https://www.legislation.gov.au/F2023L01424/asmade/2023-10-27/text/original/epub/OEBPS/document_1/document_1.html": {
       "state": "retrieved",
@@ -1324,11 +1324,11 @@
     },
     "https://www.ags.gov.au/sites/default/files/lwip195.pdf": {
       "state": "access_unconfirmed",
-      "note": "Direct cloud check restricted or timed out; not proof that public document is missing."
+      "note": "Direct cloud check restricted or timed out; not proof that public document is missing. Direct cloud probe network_error; body inaccessible, restricted or incomplete; not proof the source is absent."
     },
     "https://www.ags.gov.au/sites/default/files/lwip198.pdf": {
       "state": "access_unconfirmed",
-      "note": "Direct cloud check restricted or timed out; not proof that public document is missing."
+      "note": "Direct cloud check restricted or timed out; not proof that public document is missing. Direct cloud probe network_error; body inaccessible, restricted or incomplete; not proof the source is absent."
     },
     "https://www.legislation.gov.au/F2025N00628/asmade/2025-07-30/text/original/pdf": {
       "state": "retrieved",
@@ -1645,6 +1645,446 @@
     "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0356%28COD%29": {
       "state": "verified_document",
       "note": "Official legislative procedure file; preparatory phase, no enactment."
+    },
+    "https://www.europarl.europa.eu/news/de/press-room/20260622IPR45906/combating-child-sexual-abuse-agreement-on-updated-rules": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://japantoday.com/category/politics/japan-unveils-draft-social-media-guidelines-to-curb-election-misinformation": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.businesstoday.com.my/2026/09/09/cmcf-seeks-public-feedback-on-new-gaming-safeguards-for-children-loot-boxes-and-in-game-spending/": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://assembly.ny.gov/2026budget/2026_bills/enacted/A10008c.pdf?v=1779794433": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://arkleg.state.ar.us/Home/FTPDocument?path=/ACTS/2023R/Public/ACT689.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.tn.gov/attorneygeneral/news/2026/12/22/pr26-55.html": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://malegislature.gov/Laws/SessionLaws/Acts/2024/Chapter140": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://dojmt.gov/attorney-general-knudsen-announces-11-million-settlement-with-a-video-game-developer-for-harming-minors/": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.dswd.gov.ph/news-room-press-release/": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.prd.go.th/th/content/category/detail/id/33/iid/354330": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://dop.gov.np/content/13752/2080-73-sankhya-39-2080-8-11-part-1/": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://nic.gov.np/files/new_files/the-privacy-act-2075-2018.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.na.gov.pk/uploads/documents/questions/6b2b77b7243f4_553.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://na.gov.pk/uploads/documents/679b243193585_457.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=FLiC196-DdvCHekFC-4": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://dgp.sdaia.gov.sa/wps/wcm/connect/4c56ed1c-1b82-447d-ac29-638f5f99c12e/ai-principles-EN.pdf?MOD=AJPERES": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.komdigi.go.id/berita/siaran-pers/detail/siaran-pers-no-311-hm-kominfo-08-2022-tentang-paypal-steam-cs-go-dota-dan-yahoo-telah-dinormalisasi-dibuka-aksesnya": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://wasdig.komdigi.go.id/kemkomdigi-rumuskan-denda-6-persen-pendapatan-global-bagi-platform-pelanggar-pp-tunas": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://eppid.komdigi.go.id/berita/detail/kemkomdigi-apresiasi-kepatuhan-meta-pemberian-sanksi-bagi-platform-digital-lain": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2d3cb83a-0379-4cde-8e0b-a9a700f272bd/1": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://item.grac.or.kr/notice/952D5053A4FF11F1884EF220EFB54FAE": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 200; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://lordsbusiness.parliament.uk/ItemOfBusiness?businessPaperDate=2026-12-16&itemOfBusinessId=181530&sectionId=48": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://ldr.senate.gov.ph/executive-issuance/executive-order-no-131-s-2026": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://legacy.senate.gov.ph/lisdata/4768043700%21.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://jdih.dpr.go.id/berita/detail/id/60949/t/javascript%3B": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.mogef.go.kr/nw/rpd/nw_rpd_s001d.do?bbtSn=711473&mid=news405": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://asean.bernama.com/news.php?id=2605922": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 200; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.myfloridalegal.com/print/pdf/node/28064": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.ag.ks.gov/Home/Components/News/News/304/": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://governor.vermont.gov/press-release/action-taken-governor-phil-scott-legislation-june-12-2025": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://giwmscdntwo.gov.np/media/pdf_upload/National%20AI%20Policy-Final_uxc94vg.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.moj.go.jp/content/001451937.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://childrights.gov.np/_uploads/publication/4/a257b166b1194591a00e6e95dc0b7cac.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://repository.lawcommission.gov.np/np/documents/prevailing-law/statutes-acts/%E0%A4%AC%E0%A4%BE%E0%A4%B2%E0%A4%AC%E0%A4%BE%E0%A4%B2%E0%A4%BF%E0%A4%95%E0%A4%BE-%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A5%80-%E0%A4%90%E0%A4%A8-%E0%A5%A8%E0%A5%A6/%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A5%87%E0%A4%A6-%E0%A5%A8-%E0%A4%AC%E0%A4%BE%E0%A4%B2%E0%A4%AC%E0%A4%BE%E0%A4%B2%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%95%E0%A5%8B/": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://ncc-osaec-csaem.doj.gov.ph/Home/ViewPdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.laws-lois.justice.gc.ca/eng/acts/P-8.6/FullText.html": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.legisquebec.gouv.qc.ca/en/pdf/cs/P-39.1.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://database.cyberpolicyportal.org/api/files/1664278713423bwhuo38brgi.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe network_error; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://laoofficialgazette.gov.la/kcfinder/upload/files/0918570.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.cas.go.jp/jp/seisakukaigi/titeki2/suisinkeikaku2027/pdf/ikenboshu.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 404; not found in this access path; alternate publisher evidence may exist."
+    },
+    "https://www.kantei.go.jp/jp/105/actions/202606/12chizai.html": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 404; not found in this access path; alternate publisher evidence may exist."
+    },
+    "https://www.laoofficialgazette.gov.la/kcfinder/upload/files/87.25.6.2025_0001.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://cdn.ca9.uscourts.gov/datastore/opinions/2024/03/27/23-55181.pdf": {
+      "state": "superseded",
+      "note": "Mismatched/404 source for district injunction; correct 18 Sep 2023 court document and distinct 16 Aug 2024 appellate opinion linked."
+    },
+    "https://www.congress.gov/bill/119th-congress/house-bill/7757/all-actions": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://ago.vermont.gov/blog/2026/12/22/attorney-general-clark-announces-435800-data-broker-enforcement-settlements-and-releases-guidance": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.attorneygeneral.gov/taking-action/ag-sunday-joins-coalition-in-lawsuit-against-roblox-regarding-online-gaming-platforms-alleged-failure-to-protect-children-from-predators/": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.classification.gov.au/about-us/media-and-news/news/new-classifications-for-gambling-content-video-games": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://hr.parliament.gov.np/np/bills/njBRB4qb": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://elibrary.judiciary.gov.ph//thebookshelf//showdocs/2/95572": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://tepc.gov.np/assets/upload/acts/12the-electronic-transaction-act55.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://hr.parliament.gov.np/uploads/attachments/islm75pw7ptantee.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://elibrary.judiciary.gov.ph//thebookshelf//showdocs/2/97582": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://tepc.gov.np/uploads/files/12the-electronic-transaction-act55.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.cst.gov.sa/en/regulations-and-licenses/decisions/approval-of-regulations-for-providing-digital-content-platform-services": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://officialgazette.gov.ph/2026/11/12/executive-order-no-131-s-2026/": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.moet.gov.ae/en/-/ministry-of-economy-reviews-the-new-consumer-protection-law-and-its-implementing-regulation": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.cst.gov.sa/en/media-center/news/CITC-invites-the-public-to-submit-their-views-on-Competition-Regulations-for-Digital-Content-Platfor": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://pia.gov.ph/news/pbbm-vows-to-ban-violent-online-games-says-thorough-study-needed-on-minors-criminal-liability-issue/": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://daibieunhandan.vn/du-thao-luat-an-ninh-mang-thiet-lap-khong-gian-mang-lanh-manh-an-toan-hon-10394880.html": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://infopublik.id/kategori/siaran-pers/965849/index.html": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://infopublik.id/kategori/siaran-pers/990392/siaran-pers-menkomdigi-tegaskan-aturan-indonesia-kepada-ceo-roblox": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://ico.org.uk/media/for-organisations/guide-to-data-protection/ico-codes-of-practice/age-appropriate-design-a-code-of-practice-for-online-services-2-1.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 404; not found in this access path; alternate publisher evidence may exist."
+    },
+    "https://lawcommission.gov.np/content/12261/the-privacy-act-2075/": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://lawcommission.gov.np/content/13392/press-council-act--2048/": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB838.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.legislature.mi.gov/Search/ExecuteSearch?sessions=2025-2026&docTypes=House%20Bill": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.ag.state.mn.us/Office/Communications/2026/12/17_CharacterAI.asp": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.legislature.mi.gov/Search/ExecuteSearch?sessions=2025-2026&docTypes=Senate%20Bill": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB383.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.legislature.mi.gov/documents/2025-2026/billintroduced/Senate/pdf/2025-SIB-0760.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.ag.state.mn.us/Office/Communications/2024/02/01_EmergingTechReport.asp": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB504.pdf": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.depa.or.th/cn/article-view/20261106_01": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.ag.state.mn.us/Office/Communications/2025/02/04_EmergingTechReport.asp": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://quochoi.vn/vanphongquochoi/cocautochuc/Pages/trang-chu.aspx?ItemID=97070": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 200; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://quochoi.vn/pho-chu-tich/Pages/pct-nguyen-thi-thanh.aspx?ItemID=102787": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 200; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://likms.assembly.go.kr/record/mhs-10-040-0040.do?conferNum=054804&fileId=0000125404&deviceGubun=P&imsiYn=P": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://quochoi.vn/tintuc/Pages/tin-doan-dai-bieu-quoc-hoi.aspx?ItemID=96536": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 200; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.mcmc.gov.my/en/onsa/under-16": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://gmedia.gov.sa/en/age-classification": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://laws-lois.justice.gc.ca/eng/annualstatutes/2011_4/page-1.html?wbdisable=true": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14852.htm": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://gmedia.gov.sa/en/services/age-rating-for-video-games": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.pna.gov.ph/articles/1276610": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 404; not found in this access path; alternate publisher evidence may exist."
+    },
+    "https://www.pna.gov.ph/articles/1284408": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 404; not found in this access path; alternate publisher evidence may exist."
+    },
+    "https://peraturan.bpk.go.id/Details/282034/permenkominfo-no-2-tahun-2024": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.pna.gov.ph/index.php/articles/1282298": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 404; not found in this access path; alternate publisher evidence may exist."
+    },
+    "https://gmedia.gov.sa/en/services/electronic-game-covers": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://baochinhphu.vn/bo-truong-bo-y-te-minh-bach-gia-thuoc-thiet-bi-y-te-tranh-tang-gia-day-gia-102261109184402063.htm": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://www.congress.gov.ph/house-members/view/L106": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://portal.komdigi.go.id/kanal-publik/berita-kini/pertama-kali-di-dunia-roblox-patuh-pada-aturan-perlindungan-anak-lewat-pp-tunas": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://laws.e-gov.go.jp/law/507AC0000000053": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 200; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://congress.gov.ph/committees/committee/view/F501": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 403; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://laws.e-gov.go.jp/law/337AC0000000134": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 200; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://laws.e-gov.go.jp/law/420AC1000000079?occasion_date=20260330": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 200; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://moic.gov.np/content/13258/notice-requesting-opinions-suggestions-on-the-draft-bill/": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://moic.gov.np/content/13077/national-artifacial-intelligence--aci--policy--2082/": {
+      "state": "access_unconfirmed",
+      "note": "Direct cloud probe 503; body inaccessible, restricted or incomplete; not proof the source is absent."
+    },
+    "https://netchoice.org/wp-content/uploads/2023/09/NETCHOICE-v-BONTA-PRELIMINARY-INJUNCTION-GRANTED.pdf": {
+      "state": "mirror_verified",
+      "note": "Actual filed district court order, reproduced by litigant; document 74 filed 18 Sep 2023."
+    },
+    "https://cdn.ca9.uscourts.gov/datastore/opinions/2024/08/16/23-2969.pdf": {
+      "state": "verified_document",
+      "note": "Actual 16 Aug 2024 appellate opinion, not initial district order."
+    },
+    "https://balita.com/dilg-chief-seeks-collab-in-limiting-internet-access-for-minors/": {
+      "state": "mirror_verified",
+      "note": "Exact PNA byline and body verified on syndicated publication; former publisher locator retained."
+    },
+    "https://balita.com/gaming-community-tips-seen-aiding-fight-vs-online-extremism/": {
+      "state": "mirror_verified",
+      "note": "Exact PNA byline and body verified on syndicated publication; former publisher locator retained."
+    },
+    "https://pageone.ph/cwc-taps-tech-giants-to-change-online-safety-systems-for-children/": {
+      "state": "mirror_verified",
+      "note": "Publisher-attributed PNA reproduction of June 4 radio-interview article; republished June 5; original event date retained."
+    },
+    "https://japan.kantei.go.jp/105/actions/202606/12chizai.html": {
+      "state": "verified_document",
+      "note": "Exact official English counterpart to Japanese 12 June meeting, source body matched."
     }
   },
   "limitations": "Exact candidate locators are not all individually browser-verified. Access restrictions, official search portals, and incomplete evidence are distinct from broken links. This is a focused repair, not complete global URL certification.",
@@ -1653,5 +2093,23 @@
     "retrieved": 58,
     "restricted": 6,
     "note": "Non-Asian initial primary legal records; actual document or matching page retrieved. Gateway restrictions retained separately. Brazil and UAE recovered alternate official statute bodies."
+  },
+  "structuralAudit": {
+    "asOf": "2026-12-28",
+    "manifestUniqueEndpoints": 1700,
+    "processed": 501,
+    "counts": {
+      "restricted": 38,
+      "html_body_needs_semantic_review": 248,
+      "document_pdf_header": 99,
+      "http_failure": 52,
+      "generic_or_short_body": 8,
+      "network_error": 3,
+      "not_found": 7,
+      "machine_body": 9,
+      "not_attempted_after_restricted": 35,
+      "not_attempted_after_publisher_terms_manual_only": 2
+    },
+    "note": "Progressive bounded direct-link accessibility checks. A retrieved HTTP body or PDF header is not proof of matching content, and a restriction is not proof the public link is invalid. Publisher blocks stop further automatic checks on that host."
   }
 }
