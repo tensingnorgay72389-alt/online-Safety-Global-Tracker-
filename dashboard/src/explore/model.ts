@@ -491,7 +491,7 @@ for (const r of register.regulations) {
     )
 }
 import reviewedDates from './dateReview.json' with { type: 'json' }
-const corrections: Record<string, { date: string; basis: string }> =
+const corrections: Record<string, { date: string; basis: string; override?: boolean }> =
   reviewedDates
 for (const x of archive.events) {
   const correction = corrections[x.id]
@@ -502,7 +502,7 @@ for (const x of archive.events) {
   ].includes(x.id)
   const date = patched
     ? '2026-12-24'
-    : x.published?.slice(0, 10) || correction?.date || ''
+    : correction?.override ? correction.date : x.published?.slice(0, 10) || correction?.date || ''
   const role = x.actor ? x.role : 'Institution'
   const actor = person(
     market,
@@ -627,7 +627,7 @@ type HistoryProfile = {
 }
 declare const __HISTORY_PREVIEW__: {
   profiles: HistoryProfile[]
-  items: (Parameters<typeof put>[0] & { speaker?: string; office?: string })[]
+  items: (Parameters<typeof put>[0] & { speaker?: string; office?: string; party?: string })[]
 }
 const overlay =
   typeof __HISTORY_PREVIEW__ === 'undefined' ? (reviewedHistory as unknown as typeof __HISTORY_PREVIEW__) : __HISTORY_PREVIEW__
@@ -644,7 +644,7 @@ for (const p of historical) {
   // the original archive ID, source, date, summary or version.
   for (const id of p.archive_event_ids || []) {
     const e = events.find(x => x.id === id)
-    if (!e || e.market !== p.market || !(e.origin.startsWith('Archive') || (e.origin.startsWith('Historical correction') && !!corrections[id])) ||
+    if (!e || e.market !== p.market || !(e.origin.startsWith('Archive') || e.origin === 'Preview' || (e.origin.startsWith('Historical correction') && !!corrections[id])) ||
         !p.sources.some(u => canonical(u) === canonical(e.url)) ||
         laws.some(l => l.id === e.instrument)) throw Error('Invalid archive profile link')
     const prior = e.instrument
@@ -653,7 +653,7 @@ for (const p of historical) {
         !historical.some(x => x.id === prior)) instruments.delete(prior)
   }
 }
-for (const { speaker, office, ...entry } of overlay?.items ?? []) {
+for (const { speaker, office, party, ...entry } of overlay?.items ?? []) {
   if (events.some((e) => e.id === entry.id))
     throw Error('Historical event collision')
   put({
@@ -667,6 +667,7 @@ for (const { speaker, office, ...entry } of overlay?.items ?? []) {
           office || '',
           entry.date,
           entry.url,
+          party || '',
         )
       : '',
   })

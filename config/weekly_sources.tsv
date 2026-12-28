@@ -173,6 +173,8 @@ us	statements	FTC leadership	https://www.ftc.gov/about-ftc/commissioners
 jp	bills	House of Representatives current bills	https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/menu.htm
 jp	bills	House of Councillors legislation	https://www.sangiin.go.jp/japanese/joho1/kousei/gian/current/gian.htm
 gb	bills	Parliament bills API	https://bills-api.parliament.uk/api/v1/Bills
+gb	gazette	National Archives new legislation by publication day	https://www.legislation.gov.uk/new/data.feed
+gb	bills	National Archives new draft instruments by publication day	https://www.legislation.gov.uk/new/draft/data.feed
 gb	debates	Hansard search API	https://hansard-api.parliament.uk/search/debates.json
 ca	bills	LEGISinfo latest activity	https://www.parl.ca/LegisInfo/en/bills?sortby=latestactivity-desc
 br	bills	Câmara proposals API	https://dadosabertos.camara.leg.br/api/v2/proposicoes

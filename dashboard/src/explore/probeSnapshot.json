@@ -2306,7 +2306,7 @@
     "egov_unattempted": 266,
     "egov_prior_full_pdfs": 12,
     "egov_prior_pdf_pages": 216,
-    "configured_routes": 885,
+    "configured_routes": 887,
     "egov_native_pdfs": 45
   },
   "mx_audit": {
@@ -2321,5 +2321,86 @@
     "native_pending": 260,
     "native_failures": 0,
     "legislative_body_gap": "Direct SIL, Senate transparency and Chamber chronicle routes returned 503. Three official indexed floor summaries and two retrieved speaker-published PAN transcripts provide named positions; no complete chamber corpus or government reply established."
+  },
+  "uk_legislation_audit": {
+    "window": "20–26 December 2026",
+    "daily_indexes": 14,
+    "requests": 28,
+    "documents": 14,
+    "failures": 0,
+    "pending": 0,
+    "positive_controls": 2,
+    "note": "Official publication dates, not necessarily dates of assent/laying/making or commencement. Full original CLML where present; exact publisher PDFs and correction slips otherwise."
+  },
+  "historical_politics": {
+    "from": "2024-12-28",
+    "through": "2026-12-27",
+    "routes": 887,
+    "jobs": 2854,
+    "native_markets": 14,
+    "index_only": 841,
+    "date_addressable": 24,
+    "archive_indexed": 19,
+    "session_routed": 1,
+    "session_limited": 2,
+    "certified": 0,
+    "india": {
+      "ls_catalog_dates": 119,
+      "ls_completed_dates": 119,
+      "ls_pages": 333,
+      "ls_unique_question_refs": 26722,
+      "ls_explicit_empty_dates": 12,
+      "rs_verified_sessions": 4,
+      "rs_windows": 22,
+      "rs_unique_question_refs": 15566,
+      "lexical_shortlist": 51,
+      "retrieved_shortlist": 48,
+      "already_in_register": 3,
+      "outstanding_shortlist": 0,
+      "source_note": "Catalogued LS dates all queried; publisher returned exact metadata, including 12 explicit empty dates. RS official session resumes verified 267–270 only, 271–272 resume gaps. Metadata is not full speech or answer-body coverage; keyword titles are discovery only."
+    },
+    "japan": {
+      "native_week": "24–30 November 2025",
+      "native_requests": 4,
+      "native_turns": 3962,
+      "native_priorities": 158,
+      "keyword_queries": 44,
+      "keyword_calls": 65,
+      "keyword_unique_turns": 1752,
+      "keyword_meetings": 528,
+      "complete_meetings": 16,
+      "complete_meeting_turns": 2875,
+      "curated": 48,
+      "pairs": 24,
+      "note": "Independent full-week unfiltered native run and keyword discovery overlap; counts not additive. Historical full parliamentary chronology remains partial."
+    },
+    "korea": {
+      "full_committee_pdfs": 5,
+      "pages": 304,
+      "early2025_metadata_responses": 12,
+      "curated": 9,
+      "paired_replies": 1,
+      "note": "Early 2025 official archive retrieved, current modern system HTTP 503/other restrictions; no full two-year coverage."
+    },
+    "nepal_thailand": {
+      "new": 12,
+      "upgraded": 17,
+      "verified_reply_sets": 3,
+      "note": "Actual Nepal state parliamentary indexed full sitting 39 and withdrawal motion, 16 named interventions/collective ministerial reply; Thailand official Senate sitting report and signed question plus minister statements. Some direct transcript servers unavailable; broadcaster-only sources labelled."
+    },
+    "curated_new_political": 153,
+    "upgraded_political": 17,
+    "verified_reply_sets": 58,
+    "note": "Bounded initial backtracking only. Raw public corpus and local review decisions remain private. No historical alert, paid account, or production refresh. Whole two-year collection and public social-account monitoring remain incomplete.",
+    "brazil_canada": {
+      "brazil_named": 15,
+      "canada_named": 17,
+      "brazil_plenary_pages": 99,
+      "canada_full_senate_issues": 5,
+      "canada_house_committees": 3,
+      "canada_written_question_windows": 2,
+      "paired_replies": 8,
+      "note": "Brazil actual 20 Aug 2025 full plenary stenographic record, signed gaming/loot-box amendments and a signed ministerial written reply; ministerial hearing full transcript unavailable (504), two written requests lack substantive responses. Canada official Senate debates and House committee transcripts; actual Senate replies including chat-enabled gaming scope. Two written-question activity windows paginated, no in-scope replies verified there."
+    }
   }
 }

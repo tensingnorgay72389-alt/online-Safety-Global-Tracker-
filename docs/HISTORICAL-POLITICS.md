@@ -1,0 +1,127 @@
+# Historical parliamentary and political-intelligence backfill
+
+This separate opt-in tool supports the approved initial historical interval of
+**28 December 2024 through 27 December 2026** (730 completed UTC calendar days).
+The production weekly workflow, its seven-day lookback, published timeline, and
+its notification logic are untouched. This baseline has no paid provider calls,
+no X/LinkedIn login, no real alerts, no automatic legal approval, and no publication.
+The private database can be kept alongside the weekly archive without replacing
+or trimming it.
+
+## Dry-run first
+
+From the repository, using the same Python environment as the native collectors:
+
+```bash
+PYTHONPATH=src python -m ts_monitor.historical_politics
+PYTHONPATH=src python -m ts_monitor.historical_politics --market np --market th
+PYTHONPATH=src python -m ts_monitor.historical_politics --market gb --from 2025-01-01 --through 2025-01-14
+```
+
+Dry-run enumerates actual registered official publisher routes in all 21 priority
+markets/regions and US jurisdictions, without networking or writing private
+data. It gives exact route IDs, capability, reason, date-window jobs and
+uncovered routes. It never claims successful retrieval based on configuration.
+The requested inclusive interval is split into adjacent, non-overlapping
+seven-day windows (last shortened if necessary).
+
+- **Date-addressable:** native source adapters generate distinct seed URLs for
+  distinct historical periods. This covers some historical APIs, month/date
+  indexes and official notices, but is not proof of all sittings or all ministry
+  statements.
+- **Session-routed:** the native publisher session catalogue supports further
+  date-dependent queries. Lok Sabha uses literal published session `dates`
+  arrays, validates listed dates against stated periods (retains discrepancies),
+  queries only listed dates, and caches the actual catalogue snapshot across
+  historical windows. No 730-day fabricated enumeration.
+- **Session-limited:** Thai Senate period routing and independently verified
+  Rajya Sabha session-resume periods. The latter explicitly supports only
+  verified sessions 267–270, with source citations in the plan; 271–272 and
+  other dates are gaps until separately verified, not inferred. The ordinary
+  weekly Rajya Sabha adapter's latest-two-session rule is not used as historical
+  evidence.
+- **Archive-indexed:** the existing native adapter has an actual dated catalogue
+  or date-bearing pagination, but no distinct query seed. It is scheduled once
+  per requested interval to avoid repeatedly fetching the same archive. This
+  includes selected Thai House, Malaysian, Canadian, Japanese written-question,
+  Vietnamese gazette and Korean official board archives. A catalogue boundary,
+  missing report or unknown historical session remains a coverage gap.
+- **Index-only:** native seed does not demonstrate historical date selection.
+  These may show only current/session archive content or undated links. They
+  remain gaps; `--sample-index` explicitly allows one bounded sample of each,
+  never a fictitious weekly repetition or a completeness claim.
+- **Unsupported:** no valid native seed; requires historical adapter repair.
+
+The plan includes non-parliamentary official government, ministry, regulator,
+committee and legislative channels because political or enforcement commentary
+may appear outside parliamentary records. Independent historical sitting calendars,
+ministerial/public-office records, local-language news, official account archives
+and uncovered legislative sites require further source engineering. No social
+posts are collected by this mode until appropriate public, authorized adapters
+are supplied. A published source does not establish the full universe of actors
+or every intervention.
+
+## Execute a bounded private batch
+
+```bash
+PYTHONPATH=src python -m ts_monitor.historical_politics --market gb \
+  --from 2025-01-01 --through 2025-01-07 --execute --requests 20 --seconds 600
+
+# Resume the same window, optionally retry previous failures:
+PYTHONPATH=src python -m ts_monitor.historical_politics --market gb \
+  --from 2025-01-01 --through 2025-01-07 --execute --requests 20 --seconds 600 --retry-failed
+
+# Status across existing private corpus:
+PYTHONPATH=src python -m ts_monitor.historical_politics --status
+
+# Export only high-priority dated private review passages, never dashboard data:
+PYTHONPATH=src python -m ts_monitor.historical_politics --review 50
+
+# After actual human source verification:
+PYTHONPATH=src python -m ts_monitor.historical_politics --review-decision PASSAGE_ID confirmed
+```
+
+Explicit `--execute` and at least one market or exact dry-run source ID are
+required. Requests (1–100 per run) count logical task attempts, including cached
+session-page processing; native HTTP retries may make actual request counts
+higher. The CLI checks a 1–1800 second wall-clock batch budget, limits each
+native fetch/parse sequence to a maximum of 120 seconds, and uses a single
+private writer lock. Native PDF/OCR limits and source access restrictions still
+apply. Errors and missing/undated source records are gaps, not negative findings.
+The same source/date window resumes pending tasks; `--retry-failed` explicitly
+retries earlier failures once in the next batch. Never loop without reviewing
+source health or exceeding authorized access limits.
+
+Data and review exports only live in `out/private/historical-politics/`, an
+ignored, owner-only directory (0700; SQLite database 0600, unencrypted). Do not
+commit it or its downloaded content. Shared official corpus documents can be
+deduplicated by market, exact native URL (including speaker fragment), date and
+content; all per-window source/task occurrences are retained. The same URL with
+a distinct dated record or changed body remains a separate revision. Listing
+metadata and exact parsed bodies, out-of-window context, unknown dates, source
+failures and native fetched response bytes are all kept. The result cannot
+delete or alter the current weekly archive.
+
+The existing source adapters produce complete speaker turns when available
+(e.g. Japan Kokkai, UK Hansard and written official answers). For other sources,
+native parsed text and original fetched responses are retained, with unknown
+segmentation/partial transcripts explicitly requiring review. Local priority
+routing only selects policy-relevant and gaming/monetisation cues for high-priority
+human review. Low-priority text is kept, not discarded. Date-only publication
+labels use the publisher's calendar date, not an invented UTC timestamp; zoned
+timestamps are converted to UTC. Listing date and document date provenance are
+distinct; known conflicting official answer/PDF dates are held for verification.
+Evidence dated outside the requested interval or with unresolved dates is kept
+only as context, not a newly dated development. A dated older question or linked
+attachment discovered during a later reply is re-associated with a matching
+planned historical slice; it is not lost at the seven-day source window boundary.
+
+Review decisions are private `confirmed`, `irrelevant`, or `needs_evidence`;
+they suppress repeat review of an identical passage, but do not publish or
+approve a law. Confirmed historical evidence still needs normal dashboard
+integration and material-change deduplication, including separate question and
+government reply citations, named actor and office-at-date verification. Historical
+import must always carry `historical_not_new=true`; no notifications from this
+mode. A drained task queue never means that a source, market or period is
+certified. Compare against independent session calendars and complete source
+registers before reporting historical coverage.
