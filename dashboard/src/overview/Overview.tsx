@@ -1,5 +1,7 @@
 import {
   excluded,
+  mapColor,
+  activeMapped,
   displayMarkets,
   label,
   useStartingView,
@@ -55,17 +57,18 @@ function Details({
         <Comparison id={m.id} reviewed={a?.band || (m.baselineEvidence ? 'purple' : 'none')} unresolved={!a && !!m.baselineEvidence} />
       ) : (
         <span className="bandlabel">
-          <i className={m.band} style={{ backgroundColor: bands[m.band][1] }} />
+          <i className={m.band} style={{ backgroundColor: mapColor(m.band, seed) }} />
           {!a && m.baselineEvidence && !seed ? 'Uncertain: regulatory status not established' : label(m.band, seed)}
         </span>
       )}
       {m.shared && (
         <p>
-          This rating reflects EU-wide rules. Domestic laws and enforcement in {m.name} may differ. <Link to="/explore/markets/EU">EU profile →</Link>
+          {seed ? 'Participating EU members share a market category.' : 'This rating reflects EU-wide rules.'} Domestic laws and enforcement in {m.name} may differ. <Link to="/explore/markets/EU">EU profile →</Link>
         </p>
       )}
       {a ? (
         <>
+          {seed && <div className="eyebrow current-evidence-label">Current source-supported evidence</div>}
           <h4>{a.scope}</h4>
           <p>{displayPolicyText(a.why)}</p>
 
@@ -75,7 +78,7 @@ function Details({
             </a>
             {a.evidence && a.evidence !== m.url && (
               <a href={a.evidence} target="_blank" rel="noreferrer">
-                {m.band === 'red'
+                {a.band === 'red'
                   ? 'Enforcement record'
                   : 'Supporting evidence'}{' '}
                 ↗
@@ -190,7 +193,8 @@ export default function Overview() {
   const [id, setId] = useState('DE')
   const [sector, setSector] = useState<Sector[]>([])
   const [inventory, setInventory] = useState(false)
-  const [requested, setRequested] = useState(false)
+  const [activeOnly, setActiveOnly] = useState(true)
+  const [requested, setRequested] = useState(true)
   const seed = useStartingView(lens, area, sector, requested)
   function mode(value: boolean) {
     setRequested(value)
@@ -231,10 +235,14 @@ export default function Overview() {
     visible.find((r) => r.id === id) ||
     visible.find((r) => r.review) ||
     visible[0]
-  const directory = inventory
+  const directoryRows = inventory
     ? all.filter((r) => match(r) && (!filter || r.band === filter))
     : visible
+  const activeDirectory = seed && area==='world' && activeOnly && !query && !filter
+  const directory = activeDirectory ? directoryRows.filter(r=>r.band!=='none' && r.band!=='grey') : directoryRows
   const totals = counts(matches)
+  const categoryLegend = seed
+  const legendRows = categoryLegend ? totals.filter(({band}) => band !== 'none') : totals
   function switchArea(next: Area) {
     setInventory(false)
     setArea(next)
@@ -265,7 +273,7 @@ export default function Overview() {
           <h1>Regulation heat map</h1>
         </div>
         <span className="asof">
-          {seed ? '2026 baseline' : 'As of December 26, 2026'}
+          As of December 28, 2026
         </span>
       </div>
       <div className="lenses" role="group" aria-label="Regulatory lens">
@@ -288,13 +296,13 @@ export default function Overview() {
           <div
             className="regions"
             role="group"
-            aria-label="Online safety evidence"
+            aria-label="Online safety map mode"
           >
             <button aria-pressed={seed} onClick={() => mode(true)}>
-              2026 baseline
+              Current map
             </button>
             <button aria-pressed={!seed} onClick={() => mode(false)}>
-              Current assessment
+              Source-reviewed assessment
             </button>
           </div>
           <Link to="/explore/coverage">Coverage &amp; source quality →</Link>
@@ -302,7 +310,7 @@ export default function Overview() {
       )}
       <p className="scope">
         {seed
-          ? 'Historical baseline; current legal status may differ.'
+          ? '95 markets are assigned to active regulatory categories. The other 63 are N.A. and remain searchable. The source-reviewed assessment provides evidence and context separately.'
           : lens === 'ai'
             ? 'Binding AI obligations and statutory proposals. General privacy, procurement policy, and nonbinding guidance are context only.'
             : 'Sector-specific access controls, reporting, safety, and design duties for social media, video games, and AI companions.'}
@@ -364,18 +372,18 @@ export default function Overview() {
               {x}
             </button>
           ))}
-          <span>Match any sector. Markets without matching evidence remain visible.</span>
+          <span>{requested && lens === 'safety' ? 'Sector filters use source-reviewed evidence; clear sectors to return to the current map.' : 'Match any sector. Markets without matching evidence remain visible.'}</span>
         </div>
         <div className="legend-caption">
-          {seed ? 'Baseline markets' : 'Market assessments'} ·{' '}
+          {seed ? 'Current market categories' : 'Source-reviewed market assessments'} ·{' '}
           {area === 'world'
             ? '158 markets · EU rules shared'
             : area === 'us'
               ? '50 states and DC'
               : '27 members · EU law only'}
         </div>
-        <div className="legend" role="group" aria-label="Filter by assessment">
-          {totals.map(({ band, count }) => (
+        <div className={'legend' + (categoryLegend ? ' legend-reference' : '')} role="group" aria-label="Filter by assessment">
+          {legendRows.map(({ band, count }) => (
             <button
               key={band}
               title={seed ? label(band, true) : bands[band][2]}
@@ -385,7 +393,7 @@ export default function Overview() {
               <span>
                 <i
                   className={band}
-                  style={{ backgroundColor: bands[band][1] }}
+                  style={{ backgroundColor: mapColor(band, seed) }}
                 />
                 <b>{count}</b>
               </span>
@@ -403,9 +411,9 @@ export default function Overview() {
               : area === 'world'
                 ? 'markets'
                 : 'states and DC'}{' '}
-            · {visible.filter((r) => seed ? r.band !== 'none' : !!r.review).length}{' '}
+            · {visible.filter((r) => seed ? r.band !== 'none' && r.band !== 'grey' : !!r.review).length}{' '}
             {seed
-              ? 'assigned'
+              ? 'in active categories'
               : area === 'eu'
                 ? 'with EU coverage'
                 : 'source-supported assessments'}
@@ -429,6 +437,7 @@ export default function Overview() {
             key={area}
             area={area}
             rows={visible}
+            allRows={rows}
             selected={current?.id}
             choose={choose}
           />
@@ -448,35 +457,37 @@ export default function Overview() {
         </div>
         <details>
           <summary>How to read the map</summary>
-          {Object.entries(bands).map(([key, [name, , meaning]]) => (
-            <p key={key}><b>{seed && key === 'none' ? 'Baseline not established' : name}</b> · {seed && key === 'none' ? 'No country assignment in the reference.' : displayProse(meaning)}</p>
+          {Object.entries(bands).filter(([key])=>!seed||key!=='none').map(([key, [name, , meaning]]) => (
+            <p key={key}><b>{seed && key === 'grey' ? 'N.A.' : name}</b> · {seed && key === 'grey' ? 'Outside active market categorization. This does not establish an absence of relevant laws, enforcement or restrictions.' : displayProse(meaning)}</p>
           ))}
-          <p>Purple can also indicate unresolved regulatory status where qualifying evidence is unavailable. Red identifies documented provider-level enforcement. An action under a regime does not establish enforcement in every sector. Select a color to filter the map.</p>
+          <p>{seed ? 'Market categories are a planning view. The source-reviewed assessment separately identifies specific binding duties, statutory proposals and provider-level enforcement. N.A. does not mean unregulated.' : 'Purple can indicate unresolved regulatory status where qualifying evidence is unavailable. Red identifies documented provider-level enforcement; an action under a regime does not establish enforcement in every sector.'} Select a color to filter the map.</p>
           <Link to="/explore/coverage">Coverage and methodology →</Link>
         </details>
       </div>
       <section className="directory">
         <h2>Market directory</h2>
+        {seed && area==='world' && <div className="regions" role="group" aria-label="Market directory scope">
+          <button aria-pressed={activeOnly} onClick={()=>{setActiveOnly(true);setQuery('');setFilter(undefined)}}>Active markets ({activeMapped})</button>
+          <button aria-pressed={!activeOnly} onClick={()=>{setActiveOnly(false);setQuery('');setFilter(undefined)}}>All 158 markets</button>
+        </div>}
         {area !== 'world' && <div className="regions" role="group" aria-label="Directory scope">
           <button aria-pressed={!inventory} onClick={() => setInventory(false)}>
             Map selection
           </button>
           <button aria-pressed={inventory} onClick={() => setInventory(true)}>
-            158 baseline markets
+            158 markets
           </button>
         </div>}
         <p>
           {directory.length} results ·{' '}
-          {inventory
-            ? 'EU members share the EU-level assessment; domestic rules may differ.'
-            : 'Choose a market to inspect the evidence above.'}
+          {activeDirectory ? 'N.A. markets remain available through the all-markets view and search.' : inventory ? 'EU members share the EU-level assessment; domestic rules may differ.' : 'Choose a market to inspect the evidence above.'}
         </p>
         <div className="tablewrap">
           <table>
             <thead>
               <tr>
                 <th>Market</th>
-                <th>{seed ? '2026 baseline' : 'Assessment'}</th>
+                <th>{seed ? 'Market category' : 'Assessment'}</th>
                 <th>Regulatory scope</th>
                 <th>Evidence</th>
               </tr>
@@ -507,15 +518,10 @@ export default function Overview() {
                       <span className="bandlabel">
                         <i
                           className={r.band}
-                          style={{ backgroundColor: bands[r.band][1] }}
+                          style={{ backgroundColor: mapColor(r.band, seed) }}
                         />
-                        {seed && excluded.includes(r.id) ? 'Outside 2026 baseline' : !seed && !r.review && r.baselineEvidence ? 'Uncertain: regulatory status not established' : label(r.band, seed)}
+                        {seed && excluded.includes(r.id) ? 'N.A.' : !seed && !r.review && r.baselineEvidence ? 'Uncertain: regulatory status not established' : label(r.band, seed)}
                       </span>
-                      {seed && (
-                        <small>
-                          Assessment · {r.review ? bands[r.review.band][0] : 'Regulatory status not established'}
-                        </small>
-                      )}
                     </td>
                     <td>
                       {r.review?.scope || r.baselineEvidence?.title || r.related[0]?.status || 'Regulatory status not established'}

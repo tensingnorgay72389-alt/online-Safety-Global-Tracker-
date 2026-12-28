@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { getEchartsCountryName } from '../data/isoEchartsMap'
-import { bands, type Area, type Market } from './assessments'
-import { excluded, label } from './baseline'
+import { type Area, type Market } from './assessments'
+import { excluded, label, mapColor } from './baseline'
 import states from './states.json'
 
 type Polygon = [number, number][][]
@@ -47,6 +47,7 @@ function smallMarketPoint(feature: Feature): [number,number] | undefined {
 export default function Atlas({
   area,
   rows,
+  allRows,
   selected,
   choose,
   seed,
@@ -54,6 +55,7 @@ export default function Atlas({
   seed: boolean
   area: Area
   rows: Market[]
+  allRows: Market[]
   selected?: string
   choose: (id: string) => void
 }) {
@@ -88,6 +90,7 @@ export default function Atlas({
       r,
     ]),
   )
+  const fullNames = new Set(allRows.map(r=>area==='us'?r.name:getEchartsCountryName(r.id)||r.name))
   const items = shapes.map((s) => ({
     ...s,
     row: names.get(s.name),
@@ -113,7 +116,7 @@ export default function Atlas({
       </div>
       {tip && rows.includes(tip) && (
         <div className="maptip">
-          {tip.name} · {seed && excluded.includes(tip.id) ? 'Outside 2026 baseline' : !seed && tip.baselineEvidence ? 'Uncertain: regulatory status not established' : label(tip.band, seed)}
+          {tip.name} · {seed && excluded.includes(tip.id) ? 'N.A.' : !seed && tip.baselineEvidence ? 'Uncertain: regulatory status not established' : label(tip.band, seed)}
         </div>
       )}
       {error && area !== 'us' && (
@@ -134,10 +137,10 @@ export default function Atlas({
               patternUnits="userSpaceOnUse"
               patternTransform={`scale(${area === 'world' ? 0.32 : area === 'eu' ? 0.09 : 1.4})`}
             >
-              <rect width="6" height="6" fill="#dce8fb" />
+              <rect width="6" height="6" fill={seed ? "#e6e9ee" : "#dce8fb"} />
               <path
                 d="M-1 1L1 -1 M0 6L6 0 M5 7L7 5"
-                stroke="#b7cdeb"
+                stroke={seed ? "#cbd1d8" : "#b7cdeb"}
                 strokeWidth="1.25"
               />
             </pattern>
@@ -145,7 +148,7 @@ export default function Atlas({
           {items.map(({ name, path, row }, i) => (
             <path
               key={name + i}
-              aria-label={row ? row.name + ': ' + (seed && excluded.includes(row.id) ? 'Outside 2026 baseline' : !seed && row.baselineEvidence ? 'Uncertain: regulatory status not established' : label(row.band, seed)) : undefined}
+              aria-label={row ? row.name + ': ' + (seed && excluded.includes(row.id) ? 'N.A.' : !seed && row.baselineEvidence ? 'Uncertain: regulatory status not established' : label(row.band, seed)) : undefined}
               role={row ? 'button' : undefined}
               tabIndex={row ? 0 : undefined}
               onFocus={() => setTip(row)}
@@ -159,10 +162,10 @@ export default function Atlas({
               vectorEffect="non-scaling-stroke"
               fill={
                 !row
-                  ? '#fafcff'
-                  : row.band === 'none'
+                  ? seed && area !== 'us' && !fullNames.has(name) ? mapColor('grey',true) : '#fafcff'
+                  : row.band === 'none' && !seed
                     ? 'url(#unrated)'
-                    : bands[row.band][1]
+                    : mapColor(row.band,seed)
               }
               onMouseEnter={() => setTip(row)}
               onMouseLeave={() => setTip(undefined)}
@@ -174,7 +177,7 @@ export default function Atlas({
           {area === 'world' && items.filter(s=>s.point && s.row).map(({name,row,point})=>(
             <circle key={name+'-marker'} data-market-marker={row!.id} aria-hidden="true"
               cx={point![0]} cy={point![1]} r={0.9}
-              fill={row!.band==='none' ? 'url(#unrated)' : bands[row!.band][1]}
+              fill={row!.band==='none' && !seed ? 'url(#unrated)' : mapColor(row!.band,seed)}
               stroke={row!.id===selected ? '#00225A' : '#62748a'} strokeWidth={0.8} vectorEffect="non-scaling-stroke"
               onMouseEnter={()=>setTip(row)} onMouseLeave={()=>setTip(undefined)}
               onClick={()=>choose(row!.id)} style={{cursor:'pointer'}}>
@@ -194,7 +197,7 @@ export default function Atlas({
           ))}
         </svg>
       </div>
-      <span className="mapkey">Purple: uncertain or unresolved regulatory status. Pattern: baseline not established. White: outside current selection or market inventory.</span>
+      <span className="mapkey">{seed ? 'Gray: N.A. or outside the market inventory. White: excluded by the current filter.' : 'Purple: uncertain or unresolved regulatory status. White: outside current selection or market inventory.'}</span>
     </div>
   )
 }

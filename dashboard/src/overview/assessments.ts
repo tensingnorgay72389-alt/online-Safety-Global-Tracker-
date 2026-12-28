@@ -16,7 +16,7 @@ export const bands = {
   amber:['Regulation & No History of Enforcement Yet','#F4B542','Qualifying binding regulation in place. No qualifying provider enforcement verified in the sources reviewed.'],
   purple:['Uncertain / Unknown / Potential for Enforcement','#9263CA','Authority, implementation or the scope of enforcement is unclear.'],
   teal:['Draft Regulations','#12A69B','Proposed sector-specific statutory framework or bill. Nonbinding guidelines are excluded.'],
-  grey:['Minimal Rules / State-Controlled Internet','#C5CBD2','Verified minimal rules or state-controlled access. See the individual sublabel.'],
+  grey:['N.A.','#C5CBD2','Outside active categorization or documented state-controlled access. See the individual evidence; this is not a finding of no regulation.'],
   none:['Not assessed','#E0ECFF','No reviewed assessment for this lens.']
 } as const
 export type Band = keyof typeof bands
