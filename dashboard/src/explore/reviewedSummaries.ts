@@ -21800,7 +21800,7 @@ Object.assign(detailedLaws,{
     ]
   },
   "UK-CHILDRENS-CODE-2021": {
-    "source": "https://ico.org.uk/media/for-organisations/guide-to-data-protection/ico-codes-of-practice/age-appropriate-design-a-code-of-practice-for-online-services-2-1.pdf",
+    "source": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/age-appropriate-design-a-code-of-practice-for-online-services/",
     "scope": "Relevant information society services likely accessed by UK under18s: social media, games, websites, connected toys. Statutory data-protection code, not standalone criminal offence.",
     "authority": "Information Commissioner’s Office",
     "tierNote": "DPA2018 s123 statutory code effective 2 Sep 2020, transition ended 2 Sep 2021. Underlying GDPR/PECR enforceable; code conformity evidence, privacy context not automatic heat-map change.",
@@ -22947,7 +22947,7 @@ Object.assign(detailedLaws,{
   }
 })
 
-detailedLaws['UK-CHILDRENS-CODE-2021'].supplemental=[{title:'ICO published full code (HTML)',url:'https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/age-appropriate-design-a-code-of-practice-for-online-services/'}]
+detailedLaws['UK-CHILDRENS-CODE-2021'].supplemental=[{title:'Original PDF locator (direct access unconfirmed)',url:'https://ico.org.uk/media/for-organisations/guide-to-data-protection/ico-codes-of-practice/age-appropriate-design-a-code-of-practice-for-online-services-2-1.pdf'}]
 
 for(const [id,url] of Object.entries({"PH-REMULLA-SOCIAL-20260919": "https://balita.com/dilg-chief-seeks-collab-in-limiting-internet-access-for-minors/", "PH-CICC-PARAISO-20260820": "https://balita.com/gaming-community-tips-seen-aiding-fight-vs-online-extremism/"})){if(politics[id]){politics[id].source=url;politics[id].basis+=" · verified PNA syndicated reproduction; former publisher URL retained"}}
 
