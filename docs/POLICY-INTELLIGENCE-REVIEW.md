@@ -295,3 +295,13 @@ Snapshot after this tranche: 163 historical profiles, 28 supplements, 179 expand
 Additional actual historical source review: Brazil’s 99-page 20 August 2025 plenary debate, signed game-chat default and real-currency loot-box amendments, and minister-signed RIC response; Canada five official full Senate debate issues and three House committee transcripts, seven actual government Q&A links, including the government minister’s specific commentary about chat-enabled games in proposed youth restrictions. Two further Canadian written-question activity windows sampled; no in-scope answer verified there. 32 new named records across these markets (15 Brazil, 17 Canada); eight actual government reply links. The full two-year chamber corpus is not yet established.
 
 Final initial two-year backtracking tranche: 153 new political records and 17 existing source upgrades across Japan, Korea, India, Nepal, Thailand, Brazil and Canada (plus UK historical law corrections and one separately sourced named regret motion). 58 verified reply mappings added or directly source-upgraded, including collective responses explicitly labelled. Overall 1,307 timeline events, 534 named stakeholder profiles (636 raw attribution records), 369 political digests, 179 expanded laws. India initial 51-title lexical shortlist: 48 actual bodies retrieved and three previously source-linked; not exhaustive high-priority discovery. Full parliamentary body corpus remains incomplete.
+
+### Second two-year parliamentary backfill (28 December 2026 HKT)
+186 new dated political records, one existing source upgrade and 52 verified
+response-link sets across Singapore, Malaysia, Vietnam, Philippines, Mexico,
+Indonesia and the EU. EU written questions and responses are independently
+dated, and collective Commission responses explicitly labelled. Complete
+retrievable publisher sitting corpora are kept privately (EU 107/107 listed
+plenary PDFs, SG 56/56 Order Paper dates, Malaysia 151 and 58 full chamber
+reports); source publication gaps and provisional labels remain explicit.
+No heat-map category changed merely because of a political position.

@@ -5025,3 +5025,1114 @@ Object.assign(verifiedGovernmentLinks, {
   "CA-SEN62-CUZNER-BANS-Q"
  ]
 })
+
+// Second reviewed historical parliamentary tranche, responses linked only by actual records.
+Object.assign(politics, {
+ "SG-V6-20250923-LOOT-Q": {
+  "text": "Yong asked whether Singapore would consider probability disclosure and parental consent requirements for video-game loot boxes, citing developments abroad and the need to protect youth from chance-based monetisation risks.",
+  "source": "https://www.mha.gov.sg/media-room/newsroom/implementing-probability-disclosure-and-parental-consent-on-loot-boxes-in-video-games/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20250923-LOOT-A": {
+  "text": "Shanmugam said MHA and the Gambling Regulatory Authority would review both proposals to reduce gambling-inducement risks associated with loot boxes. This was a commitment to review, not adoption of an odds disclosure or parental-consent obligation.",
+  "source": "https://www.mha.gov.sg/media-room/newsroom/implementing-probability-disclosure-and-parental-consent-on-loot-boxes-in-video-games/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260113-47-Q": {
+  "text": "Tan asked whether IMDA’s family online safety framework could help parents address blind boxes and online gacha mechanics, and how the government intended to educate the public and parents.",
+  "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-educating-parents-on--set--think--report--and-engage---support--framework-in-context-of-blind-box-or-gacha-mechanisms-available-online/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260113-47-A": {
+  "text": "Teo said the framework applies to in-game purchases and online spending, backed by age-tailored resources, workshops and school guidance. The National Council on Problem Gambling provides parent and youth outreach on loot-box gambling inducement; no new purchase restriction was announced.",
+  "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-educating-parents-on--set--think--report--and-engage---support--framework-in-context-of-blind-box-or-gacha-mechanisms-available-online/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260113-67-Q": {
+  "text": "Tan asked what redress consumers have for unfair and predatory blind-box or gacha practices and how the Ministry would educate them about their consumer rights.",
+  "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=13-01-2026",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260113-67-A": {
+  "text": "Gan said blind box and gacha mechanisms are not themselves prohibited under fair-trading law, but misleading odds claims are unfair practices. Consumers can seek CASE mediation; serious cases may be referred to the competition and consumer regulator. Agencies conduct public education.",
+  "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=13-01-2026",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260212-ODDS-Q": {
+  "text": "Tan proposed mandatory, standardised disclosure of odds and probability ranges for blind boxes or gacha products sold in Singapore. The question did not specify that the proposed measure would cover in-game purchases.",
+  "source": "https://www.mha.gov.sg/media-room/newsroom/legislating-mandatory-disclosure-of-odds-and-probability-ranges-for-blind-box-or-gacha-products/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260212-ODDS-A": {
+  "text": "Shanmugam said MHA and GRA were drafting conditions for offering blind boxes to mitigate gambling inducement. Mandatory standardised odds disclosure would be considered. Scope and enforceable requirements were not yet stated, and no video-game-specific duty was announced.",
+  "source": "https://www.mha.gov.sg/media-room/newsroom/legislating-mandatory-disclosure-of-odds-and-probability-ranges-for-blind-box-or-gacha-products/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260302-BLIND-Q": {
+  "text": "Hazlina sought specifics on upcoming blind-box regulation, including safeguards against compulsive spending by minors, enforcement against retailers and penalties for breaches. The question concerns blind-box sales rather than a confirmed in-game scope.",
+  "source": "https://www.mha.gov.sg/media-room/newsroom/measures-penalties-and-enforcement-contained-in-upcoming-regulations-of-sale-of-blind-boxes/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260302-BLIND-A": {
+  "text": "Shanmugam said details would be shared when ready around mid-2026. Initial measures would aim to mitigate excessive spending and gambling inducement; age limits and odds disclosure required further study. No specific penalty, age limit or game-platform duty was announced.",
+  "source": "https://www.mha.gov.sg/media-room/newsroom/measures-penalties-and-enforcement-contained-in-upcoming-regulations-of-sale-of-blind-boxes/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260507-BLIND-Q": {
+  "text": "Tiong asked whether proposed blind-box regulations would cover sealed trading card packs, what measures were being considered, and whether retailers, collectors and youth organisations had been consulted. This concerned physical trading card products.",
+  "source": "https://www.mha.gov.sg/media-room/newsroom/principal-levers-in-proposed-blind-box-regulations/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260507-BLIND-A": {
+  "text": "Shanmugam confirmed planned blind-box rules would cover trading card games and industry engagement was underway. He ruled out requiring retailers to open sealed packs and sell individual cards, saying safeguards must be proportionate to gambling inducement risk. He did not specify video-game scope.",
+  "source": "https://www.mha.gov.sg/media-room/newsroom/principal-levers-in-proposed-blind-box-regulations/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260304-4-Q": {
+  "text": "Giam asked about community services for gaming disorder among young adults, foreign playtime and identity-verification rules, and direct measures for responsible gaming product features beyond public education.",
+  "source": "https://www.moh.gov.sg/newsroom/community-support-services-to-address-gaming-disorder-among-young-adults/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260304-4-A": {
+  "text": "Koh cited addiction counselling and the app store safety code, including age assurance by March 2026. Government would monitor foreign playtime and identity verification approaches and study further video-game safeguards. Specific product design mandates were not announced.",
+  "source": "https://www.moh.gov.sg/newsroom/community-support-services-to-address-gaming-disorder-among-young-adults/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260304-4-SUP-Q": {
+  "text": "In a supplementary question, Giam sought stricter industry regulation: ethical game design, real-world currency pricing, cooldown periods and controls on gacha and pay-to-win mechanics while protecting skills-based esports. He also proposed technical workshops to explain how addictive algorithmic features work.",
+  "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=04-03-2026",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260304-4-SUP-A": {
+  "text": "Koh referred design-specific regulation to MDDI and supported more consumer education and upstream age-appropriate safeguards. He emphasised balancing protection, adult autonomy, enforceability, evidence and unintended consequences. He did not endorse specific gacha, pay-to-win or currency measures.",
+  "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=04-03-2026",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20251014-12-Q": {
+  "text": "Nair asked whether MOH tracks social media or gaming addiction among youth, what measures are available, and in a supplementary question how parents could seek support for children unwilling to undergo treatment.",
+  "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=14-10-2025",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20251014-12-A": {
+  "text": "Koh said MOH did not track youth social-media or gaming addictions, but counselling and intervention programmes existed. It was reviewing medical evidence and community access. For parents, he recommended support resources and explained effective treatment requires voluntary engagement and trust.",
+  "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=14-10-2025",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260212-12-Q": {
+  "text": "Yip asked how ministries coordinate problematic gaming policy across mental health, education, student welfare and youth development, and whether prevention has become a shared strategic priority.",
+  "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=12-02-2026",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260212-12-A": {
+  "text": "Syed Harun outlined a cross-agency approach from Cyber Wellness lessons and school referrals, with parental consent where required, to community services and specialist addiction assessment. MOE, MSF and Health Promotion Board parenting resources support early prevention. No separate gaming-platform obligation was proposed.",
+  "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=12-02-2026",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260203-108-Q": {
+  "text": "Lee asked whether digital-break workshops could be embedded in co-curricular activities and how the Ministry measures cyber-wellness effectiveness against rising algorithmic content delivery and social media or gaming addiction.",
+  "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=03-02-2026",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260203-108-A": {
+  "text": "Lee cited cyber-wellness lessons teaching balanced gaming and social media use, screen-free programmes, and 2026 school-hours restrictions on smartphones and smartwatches. Internal reviews indicated relevant learning, but adolescent self-regulation develops over time, requiring continued school, family and community engagement.",
+  "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=03-02-2026",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260909-35-Q": {
+  "text": "Yip asked why high-risk AI companions and mental-health chatbots accessed directly online or without accounts have no equivalent point-of-access age assurance, and whether common minor-safe defaults and crisis escalation standards would cover every access channel.",
+  "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-extending-age-assurance-measures--minor-safe-defaults-and-crisis-escalation-standards-for-high-risk-ai-companion-and-mental-health-chatbots-across-access-channels/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260909-35-A": {
+  "text": "Teo outlined app store age assurance, content review and IMDA’s powers to disable egregious content. Because chatbot services may be accessed directly through websites, MDDI is studying further safeguards across access modes. She did not announce uniform crisis protocols or mandatory safe defaults.",
+  "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-extending-age-assurance-measures--minor-safe-defaults-and-crisis-escalation-standards-for-high-risk-ai-companion-and-mental-health-chatbots-across-access-channels/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260909-36-Q": {
+  "text": "Ong sought age-specific evidence on young gamers’ interactions with strangers, subsequent off-platform contact and the prevalence, nature and severity of harms.",
+  "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-assessment-of-interactions-with-strangers-subsequent-off-platform-contact-and-associated-harms-to-youths-by-age-from-online-gaming-platforms/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260909-36-A": {
+  "text": "Teo reported 14% of surveyed 10–18-year-olds communicated with strangers outside gaming; 17% of 13–18-year-olds experienced in-game bullying. Online Safety Commission redress is available for specified harms, and MDDI is monitoring games while studying further child protections.",
+  "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-assessment-of-interactions-with-strangers-subsequent-off-platform-contact-and-associated-harms-to-youths-by-age-from-online-gaming-platforms/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260707-35-Q": {
+  "text": "Chen asked whether designated app stores met their March 2026 age assurance deadline, how non-compliant stores would be penalised, and when equivalent requirements would extend to designated social media services.",
+  "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-app-stores--compliance-with-age-assurance-measures-and-enforcement-actions-against-non-compliant-stores/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260707-35-A": {
+  "text": "Teo confirmed all five designated app stores had fully implemented age assurance from April to prevent under-18 access to inappropriate apps. Engagement with designated social media services was underway, and the government would update further safeguards when ready. No penalties were specified.",
+  "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-app-stores--compliance-with-age-assurance-measures-and-enforcement-actions-against-non-compliant-stores/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260805-35-Q": {
+  "text": "He asked what social platforms must do to retain minors’ access, who will assess compliance, when restrictions might take effect and whether design features such as autoplay, direct messaging and infinite scroll would be covered.",
+  "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-establishing-frameworks-for-under-18-social-media-access-and-design-feature-safeguards/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260805-35-A": {
+  "text": "Teo said Singapore was studying a tiered approach excluding under-13s and requiring age-appropriate content, interactions and features for users aged 13–18. Non-compliant services could lose access to older minors; public and provider consultations continued. No implementation date or mandated feature list was announced.",
+  "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-establishing-frameworks-for-under-18-social-media-access-and-design-feature-safeguards/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260203-21-Q": {
+  "text": "Lee asked which safeguards IMDA required from Grok to protect children and other vulnerable users, how their effectiveness is assessed before and during deployment, and whether interim limits on exposure or scale would be imposed.",
+  "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-safeguards-to-prevent-harm-to-vulnerable-users-of-gen-ai-chatbot-app/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260203-21-A": {
+  "text": "Teo said IMDA was engaging X after harmful generated imagery and noted global mitigations. Existing online safety codes require moderation, reporting and annual transparency, while planned statutory redress would address specified harms. Government would monitor and engage X; no interim exposure limit was announced.",
+  "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-safeguards-to-prevent-harm-to-vulnerable-users-of-gen-ai-chatbot-app/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20261006-32-Q": {
+  "text": "Lam asked whether age assurance providers would be prohibited from retaining identity data longer than necessary, using it for advertising and profiling or transferring it to unrelated third parties.",
+  "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-prohibitions-on-misuse-of-identity-data-collected-by-social-media-age-assurance-providers-for-advertising-profiling-and-third-party-transfers/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20261006-32-A": {
+  "text": "Teo said identity data should no longer be retained when no longer needed for age assurance or legal or business purposes. Further use or disclosure for advertising, profiling or unrelated purposes must meet PDPA consent and notification rules, rather than a blanket prohibition.",
+  "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-prohibitions-on-misuse-of-identity-data-collected-by-social-media-age-assurance-providers-for-advertising-profiling-and-third-party-transfers/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260113-11-Q": {
+  "text": "Nair asked whether the government had completed its review of Australia’s under-16 social media prohibition and whether Singapore would consider similar legislation.",
+  "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-review-of-australia-s-social-media-minimum-age-regulations/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260113-11-A": {
+  "text": "Mahzam said Singapore was assessing effectiveness and engaging Australia, implementing designated app-store age assurance and consulting designated social media services. She stressed verification can be circumvented and parents need support; no Australian-style blanket prohibition was committed to at that point.",
+  "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-review-of-australia-s-social-media-minimum-age-regulations/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20251014-116-Q": {
+  "text": "Tan requested an update on Singapore’s study of whether mandatory social-media access age limits effectively protect children.",
+  "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-update-on-study-on-effectiveness-of-mandating-age-limits-for-social-media-access/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20251014-116-A": {
+  "text": "Teo noted age verification, estimation and inference can all be circumvented. Designated app stores were expected to ascertain under-18 status by 31 March 2026; engagement with designated social-media services would follow. The government would supplement age assurance with support for parents.",
+  "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-update-on-study-on-effectiveness-of-mandating-age-limits-for-social-media-access/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20250205-20-Q": {
+  "text": "Supaat asked whether regulators could review behind-the-scenes algorithms used to push content to users and whether such powers might be added to upcoming regulatory strengthening measures.",
+  "source": "https://www.mddi.gov.sg/newsroom/pq-on-powers-to-review-content-algorithms-of-social-media-companies/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20250205-20-A": {
+  "text": "Teo described Singapore’s outcome-based approach. Designated services must provide safety tools, restrict child exposure to detrimental content and submit annual accountability reports without mandated implementation methods. The government was monitoring emerging overseas algorithm-transparency requirements and would consider whether additional regulation was needed.",
+  "source": "https://www.mddi.gov.sg/newsroom/pq-on-powers-to-review-content-algorithms-of-social-media-companies/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20251105-97-Q": {
+  "text": "Chua asked whether the government would ban access or issue takedowns for content promoting self-harm or suicide across social media, online messaging services and online games.",
+  "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-on-pq-on-takedown-of-self-harm-and-suicidal-content-on-social-media-channels/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20251105-97-A": {
+  "text": "Teo said IMDA may direct social media services and app stores to disable access to content advocating or instructing self-harm, including gaming apps and open groups. Designated services must offer accessible reporting tools for harmful private messages; blocking/reporting remain available.",
+  "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-on-pq-on-takedown-of-self-harm-and-suicidal-content-on-social-media-channels/",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-20261124-AI-1-Q": {
+  "text": "Kurniawan asked for a firm government response to children becoming emotionally dependent on AI companions, including whether the forthcoming AI Governance Bill would impose developer liability and mandatory crisis protocols when systems detect self-harm or other exploitation.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-24",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-20261124-AI-1-A": {
+  "text": "Gobind said the proposed bill would assign developer/deployer duties by control and introduce AI incident reporting. Risk evidence could inform mandatory crisis-response protocols for high-risk AI. Existing ONSA and child protection laws and proposed AI Safety Institute would complement the approach; no specific duty was enacted.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-24",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-20261124-AI-2-Q": {
+  "text": "In a supplementary question, Kurniawan asked how the forthcoming AI bill could enforce age verification and access restrictions on international platforms such as ChatGPT and Gemini if providers failed to comply with Malaysian safety protocols.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-24",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-20261124-AI-2-A": {
+  "text": "Gobind said responsibility might be shared between developers creating harmful content and deployers distributing it. MCMC retains investigative and restriction powers under existing legislation; incident analysis could support standards and legislative strengthening. He did not commit to specific chatbot age verification or access restrictions.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-24",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-20261123-GAMES-Q": {
+  "text": "Afnan supported under-16 social media verification but questioned where identity data goes, and urged equivalent restrictions for games with chat and live voice conversations. He also asked about non-compliance, enforcement and the speed of child protection responses.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-23",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-20261123-GAMES-A": {
+  "text": "Teo described the MCMC/CMCF gaming risk study and 9 September–24 October gaming sub-code consultation, including operators, app stores, developers and safety experts. Future regulation would depend on evidence, risks, industry evolution and existing safeguards. No equivalent gaming restrictions were yet adopted.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-23",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-20260128-GAMES-Q": {
+  "text": "Shaharizukirnain asked the communications ministry for an update on proposed age verification for online games, and whether existing social accounts belonging to under-16 users would be removed after incoming age restrictions.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-28",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-20260128-GAMES-A": {
+  "text": "Teo said initial ONSA focus was social platforms exceeding eight million users, with gaming considered after evaluating effectiveness. She described possible MyDigital ID or identity-document methods to establish age 16, emphasising age confirmation rather than collecting the account holder’s name or identity.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-28",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-20251110-ESPORTS-Q": {
+  "text": "Jalaluddin asked how policy would develop rapidly growing esports into an economic activity rather than youth entertainment alone. The answer also responded to recent gaming safety concerns.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-10",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-20251110-ESPORTS-A": {
+  "text": "Yeoh said esports was a high-performance sport and a 2026–2030 strategy was being developed. She differentiated other online games and reported meeting Roblox on 28 October, where it pledged AI and human moderation, data-sharing cooperation and compliance with Malaysian rules.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-10",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-20251110-ESPORTS-SUP-Q": {
+  "text": "In a supplementary question Jalaluddin asked about esports jobs and economic opportunity, guidelines for children amid safety concerns involving online games, and whether competitive gaming should be actively promoted among primary and secondary students.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-10",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-20251110-ESPORTS-SUP-A": {
+  "text": "Yeoh said ministries would take a conservative approach to school esports because of device dependency. Education officials were drafting guidance: external tournaments recognised for school activity marks from 2026 would require approved game titles evaluated with health psychology expertise. Elite athlete and industry support continue.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-10",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-20251124-CHATBOT-Q": {
+  "text": "Roy asked what the Ministry was doing to ensure people use AI platforms rationally rather than being unduly influenced by chatbot-generated advice and recommendations.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-24",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-20251124-CHATBOT-A": {
+  "text": "Gobind highlighted cyber risk awareness programmes, national cyber ethics materials for schools, public campaigns and CyberSecurity Malaysia’s ongoing monitoring of emerging risks. He said users need to understand technology’s risks; no new chatbot-specific safety or liability rules were announced.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-24",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-20251124-AI-GOV-Q": {
+  "text": "Ahmad Fadhli argued voluntary AI ethics guidelines were insufficient and asked whether legislation would include mandatory watermarking, algorithm audits or timed deepfake takedowns. He requested a concrete timeline for the government’s study and legislation.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-24",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-20251124-AI-GOV-A": {
+  "text": "Gobind outlined four levels of intervention: issues needing no law, standards, regulation, and legislation. Institutional oversight and enforcement would also be considered. He hoped to present a framework in June 2026 after industry input; no specific watermarking or audit requirement was committed to.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-24",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-20251202-YEO": {
+  "text": "Yeo presented committee findings identifying low MCMC monitoring capacity, platform non-compliance and inadequate support for children’s mental health. She urged greater monitoring budgets and technical expertise, funding for addiction intervention and parent education including practical controls. These were committee recommendations, not government commitments.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-12-02",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260506-9-SUP-Q": {
+  "text": "Nair cited a US verdict concerning harmful social platform design and asked for stronger action, potentially a ban on youth access rather than relying on engagement with platforms and parental guidance.",
+  "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=06-05-2026",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20260506-9-SUP-A": {
+  "text": "Mahzam said the verdict contributed to evidence of harm. She favoured an outcomes-driven approach calibrated by age and targeted at specific harmful design features, arguing this was more durable and demanding than a blanket prohibition, which might not resolve the underlying harm.",
+  "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=06-05-2026",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20251105-TEO-OSA": {
+  "text": "In the second reading, Teo said app store age assurance was not enough on its own. She explained that similar requirements should extend to social media and government would explore better protections on online games, where children and young people spend significant time.",
+  "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20251105-JAAFAR-OSA": {
+  "text": "Jaafar warned that generative AI can itself create harmful content, potentially putting children and vulnerable users at risk. She suggested considering content-generating intermediaries under online safety law, with moderation, age assurance, transparency obligations and model training, data governance or safety-plan disclosures.",
+  "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "SG-V6-20251105-CHEN-OSA": {
+  "text": "Chen urged extending age assurance and privacy-by-design to gaming, messaging and other youth services, including limits on unsolicited messages, profile viewing and location sharing. She also called for age assurance and safety features in generative AI and chatbots, recognising children’s trust in these technologies.",
+  "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-DN-20251209-6-Q": {
+  "text": "Senator Norhasmimi asked what measures monitor people attempting to exploit minors through social media and online games, noting the channels can be used to approach children.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-09",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-DN-20251209-6-A": {
+  "text": "Teo distinguished police criminal enforcement from MCMC harmful-content oversight. Although gaming services were not a licensed category, illegal game content could still face takedown, investigation or blocking under existing law. Government would study gaming protections with stakeholders and finalise ONSA child safety codes.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-09",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-DN-20251209-6-SUP-Q": {
+  "text": "Senator Abdul Halim raised Roblox and adult game users while urging tighter child safeguards. He asked what immediate action could prevent children making unsupervised purchases on YouTube or Google without parents’ knowledge.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-09",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-DN-20251209-6-SUP-A": {
+  "text": "Teo cited Cabinet’s announced study of age and identity verification, including restricting under-16s’ harmful social-media exposure, and expanded safe-internet campaigns teaching parental controls. She did not announce transaction-specific limits or mandatory parental consent for gaming purchases.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-09",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-DN-20251202-WAN": {
+  "text": "Senator Wan Martina called for reassessing online game regulation after a reported child safety incident. She proposed a cross-ministry Child Digital Safety Council to assess platform risks, coordinate child-friendly app safety standards, promote family cyber-awareness and develop a national child digital safety index.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-02",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-DN-20251203-ROSNI": {
+  "text": "Senator Rosni linked bullying concerns to aggression and harmful behaviour in some gaming environments. Rather than relying on foreign platforms, she proposed local ethical game development, creative IP grants, public-industry partnerships and culturally grounded safe digital platforms for children.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-03",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "MY-V6-DN-20251210-FAHMI": {
+  "text": "Responding by name to Wan Martina and Rosni, Fahmi cited MCMC takedown powers for unlawful game content despite no gaming-service licensing category, stakeholder engagement and cross-ministry safety work. ONSA’s safety committee would advise on child protections and platform risk reduction, rather than a new dedicated council.",
+  "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-10",
+  "basis": "Primary-source review · official parliamentary record"
+ },
+ "VN-NA-AI-20251127-BINH": {
+  "text": "Called risk classification fundamental to the bill but warned broad high-risk categories lacked quantitative criteria. Requested focus on systems materially affecting rights, privacy, health, finance or public safety; flexible updating with specialist input, clarity on sensitive and children’s data, and data-impact assessment for high-risk AI.",
+  "source": "https://mst.gov.vn/quan-ly-ai-theo-muc-do-rui-ro-ton-trong-quyen-rieng-tu-va-lay-con-nguoi-lam-trung-tam-197251206121912094.htm",
+  "basis": "Reviewed primary source"
+ },
+ "VN-NA-AI-20251127-HUNG": {
+  "text": "Supported provider risk self-classification before marketing, with automated confirmation within 15 days for complete applications. Sought ethical-social impact assessments starting at high-risk system design, mandatory filing with market-entry documents, existing risk controls and logs, and safeguards against misuse of systemic-risk general-purpose AI.",
+  "source": "https://mst.gov.vn/quan-ly-ai-theo-muc-do-rui-ro-ton-trong-quyen-rieng-tu-va-lay-con-nguoi-lam-trung-tam-197251206121912094.htm",
+  "basis": "Reviewed primary source"
+ },
+ "VN-NA-AI-20251127-NGA": {
+  "text": "Supported dedicated AI legislation to address safety, security, ethical and legal concerns while preserving innovation and competitiveness. Favoured a flexible risk-based regime centred on human interests, privacy and compatibility with international standards, so protective requirements do not obstruct beneficial technological development.",
+  "source": "https://mst.gov.vn/quan-ly-ai-theo-muc-do-rui-ro-ton-trong-quyen-rieng-tu-va-lay-con-nguoi-lam-trung-tam-197251206121912094.htm",
+  "basis": "Reviewed primary source"
+ },
+ "VN-NA-AI-20251127-NGHIA": {
+  "text": "Argued AI rules should balance innovation, investment and national competitiveness with risk prevention and user protection. Requested comparative review of draft provisions and their feasibility, and incentives for Vietnamese-developed AI, especially procurement using public funds. Did not suggest a separate companion-specific prohibition.",
+  "source": "https://mst.gov.vn/quan-ly-ai-theo-muc-do-rui-ro-ton-trong-quyen-rieng-tu-va-lay-con-nguoi-lam-trung-tam-197251206121912094.htm",
+  "basis": "Reviewed primary source"
+ },
+ "VN-NA-AI-20251127-MINISTER": {
+  "text": "Responding collectively, the minister defended prompt AI legislation and output-focused risk management through assessment, independent testing, safety standards, post-market checks and sanctions. Emphasised human decision authority, disclosure of AI interaction, liability for damage and clear developer, provider, deployer and user responsibilities. No individual answer or child-specific commitment identified.",
+  "source": "https://mst.gov.vn/quan-ly-ai-theo-muc-do-rui-ro-ton-trong-quyen-rieng-tu-va-lay-con-nguoi-lam-trung-tam-197251206121912094.htm",
+  "basis": "Reviewed primary source"
+ },
+ "VN-NA-AI-20251121-LUYEN": {
+  "text": "Warned that proposed AI risk tiers did not adequately address children forming emotional attachments to AI or following its advice before sufficient maturity. Asked drafters to examine age restrictions, citing foreign approaches, and questioned whether the separate framework was premature. No specific minimum age or enacted restriction proposed.",
+  "source": "https://mst.gov.vn/du-thao-luat-tri-tue-nhan-tao-rui-ro-dao-duc-ai-va-bai-toan-can-bang-quan-ly-phat-trien-197251123212103302.htm",
+  "basis": "Reviewed primary source"
+ },
+ "VN-NA-AI-20251121-HAIANH": {
+  "text": "Supported a separate article setting prohibited AI practices. Proposed banning AI-driven information manipulation, distortions of public policy, synthetic sensitive images of children causing psychological harm, and use of models with uncontrolled training-data sources. These were amendments suggested in debate, not the enacted law.",
+  "source": "https://quochoi.vn/vanphongquochoi/cocautochuc/Pages/trang-chu.aspx?ItemID=97070",
+  "basis": "Reviewed primary source"
+ },
+ "VN-NA-AI-20251121-MAIHOA": {
+  "text": "Called for more thorough AI impact assessments addressing gender and children. Warned that rapid uptake without careful limits could affect independent reasoning, culture and ethics among young people. Advocated clear statutory restrictions for vulnerable groups, particularly children, without specifying an age threshold or companion-specific legal obligation.",
+  "source": "https://quochoi.vn/vanphongquochoi/cocautochuc/Pages/trang-chu.aspx?ItemID=97070",
+  "basis": "Reviewed primary source"
+ },
+ "VN-NA-AI-20251121-SUU": {
+  "text": "Criticised the draft national AI ethics framework as too general, without effective oversight, assessment or sanctions. Proposed public publication, a national ethics authority, binding compliance for high-risk developers or operators, clear legal consequences and civil-society participation. Also requested defined national infrastructure and training responsibilities.",
+  "source": "https://mst.gov.vn/tri-tue-nhan-tao-phai-hoat-dong-trong-gioi-han-phap-luat-va-khung-dao-duc-197251125153739719.htm",
+  "basis": "Reviewed primary source"
+ },
+ "VN-NA-AI-20251121-NGHIA": {
+  "text": "Requested consistency with science and innovation law, clearer technical terms and defined national AI committee responsibilities. Noted the draft lacked explicit forbidden practices, which he considered essential to protect human rights and competition. Asked for a clearer legal foundation alongside innovation policies.",
+  "source": "https://mst.gov.vn/tri-tue-nhan-tao-phai-hoat-dong-trong-gioi-han-phap-luat-va-khung-dao-duc-197251125153739719.htm",
+  "basis": "Reviewed primary source"
+ },
+ "VN-NA-AI-20251121-AN": {
+  "text": "Considered four risk tiers complex and burdensome for emerging AI businesses. Proposed two risk groups tied to outcomes and economic effects, clearer data and intellectual-property rules, and a shared regulatory framework rather than impractical military/civilian distinctions. Questioned whether separate national institutions and funds were necessary.",
+  "source": "https://mst.gov.vn/tri-tue-nhan-tao-phai-hoat-dong-trong-gioi-han-phap-luat-va-khung-dao-duc-197251125153739719.htm",
+  "basis": "Reviewed primary source"
+ },
+ "VN-NA-AI-20251121-THONG": {
+  "text": "Argued final decisions remain a human responsibility even when AI supplies information. Asked the draft to delineate which acts carry criminal versus administrative responsibility and distinguish obligations of developers, providers and users. Supported an ethics framework with clearer legal consequences rather than undifferentiated sanctions.",
+  "source": "https://mst.gov.vn/tri-tue-nhan-tao-phai-hoat-dong-trong-gioi-han-phap-luat-va-khung-dao-duc-197251125153739719.htm",
+  "basis": "Reviewed primary source"
+ },
+ "VN-NA-CULTURE-20260420-KIEN": {
+  "text": "In discussion of cultural-development policy, proposed distinguishing tax incentives for high-technology cultural products. Said only educational games or those promoting Vietnamese cultural values should receive relief, warning blanket benefits for purely entertainment or foreign-cultural games waste public resources. This is a proposed incentive criterion, not a new tax law.",
+  "source": "https://bvhttdl.gov.vn/chuyen-manh-tu-bao-ton-tinh-sang-bao-ton-song-dua-di-san-vao-dong-chay-cua-kinh-te-sang-tao-va-du-lich.htm",
+  "basis": "Reviewed primary source"
+ },
+ "VN-NA-CULTURE-20261029-LAM": {
+  "text": "Supported the proposed Cultural Industry Development Law; singled out video games and digital-content products as industries with meaningful market and intellectual-property value. Asked drafters to define cultural industry carefully, so support and incentives foster creativity, competitiveness and cultural value. No specific gaming safety or monetisation restriction proposed.",
+  "source": "https://bvhttdl.gov.vn/lam-sau-sac-hon-noi-ham-ban-chat-cua-cong-nghiep-van-hoa-20260228171220789.htm",
+  "basis": "Reviewed primary source"
+ },
+ "VN-NA-CULTURE-20261110-HOANGANH": {
+  "text": "Proposed government choose three or four cultural industry priorities every five years, beginning with games and digital content alongside film and music. Sought stronger IP enforcement, fast blocking of repeat-infringing domains, cutting advertising/payment flows to infringement sites and financing Vietnamese creative products against demonstrated spending and results.",
+  "source": "https://congthuong.vn/moi-nguoi-dan-moi-cong-dong-deu-co-the-la-chu-the-trong-cong-nghiep-van-hoa-480561.html",
+  "basis": "Reviewed primary source"
+ },
+ "VN-NA-CHILD-20261030-HUY": {
+  "text": "Argued families alone cannot protect children when platforms fail to prevent inappropriate stranger contact or remove harmful content. Welcomed the 2026–2030 online-child-protection programme but requested stronger statutory platform liability, proactive prevention and removal, complaint handling, regulator coordination and resources while preserving children’s beneficial digital access.",
+  "source": "https://quochoi.vn/vanphongquochoi/cocautochuc/Pages/trang-chu.aspx?ItemID=102606",
+  "basis": "Reviewed primary source"
+ },
+ "VN-NA-CHILD-20261109-HANG": {
+  "text": "During Children’s Law and health-related amendments debate, sought a national inter-agency coordination mechanism led by the Health Ministry with a clearly defined Public Security Ministry role in protecting children online and child-friendly justice. Warned overlapping or missing responsibilities could undermine protection and sought continuity of care.",
+  "source": "https://quochoi.vn/pho-chu-tich/Pages/pct-nguyen-thi-thanh.aspx?ItemID=102787",
+  "basis": "Reviewed primary source"
+ },
+ "VN-NA-CHILD-20261109-HOA": {
+  "text": "Asked the Government during Children’s Law amendments debate to study prohibiting smartphone use by children aged 16 and younger. Cited harms and possible international precedents. This was an individual legislative suggestion for study, not an enacted age restriction on social media, online games, or AI companions.",
+  "source": "https://quochoi.vn/pho-chu-tich/Pages/pct-nguyen-thi-thanh.aspx?ItemID=102787",
+  "basis": "Reviewed primary source"
+ },
+ "PH-HOUSE-SAFE-HERNANDEZ": {
+  "text": "At the South Cotabato LegisHear briefing, said he and Speaker Dy sought stronger safeguards for children accessing social media. Described legislative study of other countries’ age-based approaches. Consolidated proposal included local registration for social and gaming providers; the report does not attribute specific registration wording to Hernandez personally.",
+  "source": "https://congress.gov.ph/index.php/media/press-releases/10173",
+  "basis": "Reviewed primary source"
+ },
+ "PH-HOUSE-SAFE-ROMULO": {
+  "text": "As technical working group chair, explained differentiated safeguards for children facing risks at different ages. The reported consolidated bill would prohibit under-13 social accounts and restrict harmful or addictive features for ages 13–17; it would also require social and online gaming providers to register locally. Proposed framework, not law.",
+  "source": "https://congress.gov.ph/index.php/media/press-releases/10173",
+  "basis": "Reviewed primary source"
+ },
+ "PH-HOUSE-SAFE-ROMULO-FUNDING": {
+  "text": "Sought appropriations committee support for the budget of a proposed DICT office responsible for setting child safety standards. Presented efficient, effective implementation and enforcement as a major legislative concern. The panel approved funding provisions for the substitute social and gaming safety bill, not final enactment.",
+  "source": "https://www.congress.gov.ph/index.php/media/press-releases/10274",
+  "basis": "Reviewed primary source"
+ },
+ "PH-HOUSE-SAFE-VELOSO": {
+  "text": "Argued parents alone cannot guarantee online child safety. Sought adequate funding for a system compelling digital services to use age-appropriate protections, strengthen privacy and reduce bullying and harassment. Her position concerns a proposed system, not an assertion that new enforceable standards had already been enacted.",
+  "source": "https://www.congress.gov.ph/index.php/media/press-releases/10274",
+  "basis": "Reviewed primary source"
+ },
+ "PH-HOUSE-SAFE-DY": {
+  "text": "Speaking at the League of Municipalities conference, Dy stressed that child protection must extend to digital spaces. The official House report links his position to the substitute child-safety bill and need for effective implementation. This was a Speaker’s policy statement, not a ministerial response or final regulatory action.",
+  "source": "https://www.congress.gov.ph/index.php/media/press-releases/10274",
+  "basis": "Reviewed primary source"
+ },
+ "PH-AQUINO-SBN2299-20260630": {
+  "text": "Introduced Senate Bill 2299 proposing a minimum age of 15 for social-media access, with obligations on covered platforms to use reasonable age assurance while respecting privacy and fundamental rights. Cited excessive engagement design, harmful content and youth wellbeing. The explanatory note supports the proposal, not enacted law.",
+  "source": "https://senate.gov.ph/legacy/lis_bills/5019746059%21.pdf#page=1",
+  "basis": "Reviewed primary source"
+ },
+ "PH-HONTIVEROS-SRN67-20250812": {
+  "text": "Filed Senate Resolution 67 requesting investigation into AI-generated sexual abuse material targeting women and children. Argued existing online harassment and exploitation laws did not expressly address evolving AI-enabled harms and victims needed accessible protections and remedies. Pending committee referral recorded 13 August 2025; no enacted new prohibition.",
+  "source": "https://legacy.senate.gov.ph/lisdata/4768043700%21.pdf#page=1",
+  "basis": "Reviewed primary source"
+ },
+ "PH-CWC-TAPALES-20260604": {
+  "text": "Described collaboration with social-media and gaming services to make age-specific child safeguards automatic rather than dependent on families navigating optional settings. Asked platforms to design protection into native architecture and encouraged parental digital literacy. No specific enacted standard or named enforcement action was reported.",
+  "source": "https://www.pna.gov.ph/articles/1276610",
+  "basis": "Reviewed primary source"
+ },
+ "PH-MARCOS-GAMES-20260704": {
+  "text": "In a Canada-time interview, President Marcos said experts should assess potential effects of violent games on minors and supported prohibiting particular games or categories if evidence established harmful desensitisation. Called for further study on youth accountability and mental health. This was policy direction, not an independently verified game ban.",
+  "source": "https://pia.gov.ph/news/pbbm-vows-to-ban-violent-online-games-says-thorough-study-needed-on-minors-criminal-liability-issue/",
+  "basis": "Reviewed primary source"
+ },
+ "PH-ANGARA-GAMES-20260720": {
+  "text": "Supported stricter regulation and, if warranted by expert recommendations, prohibition of extremely violent online games to strengthen learner safety. Named a game meriting scrutiny, but did not announce a provider sanction or new statutory ban. Emphasised child protection from harmful content and school/family support.",
+  "source": "https://pia.gov.ph/news/angara-backs-tighter-rules-on-violent-online-games-to-strengthen-school-safety/",
+  "basis": "Reviewed primary source"
+ },
+ "PH-REMULLA-SOCIAL-20260919": {
+  "text": "Said DILG would seek discussions with DICT and Congress about limiting children’s social-media access, citing Australia as a precedent. Called for community, school and parental cooperation and access to appropriate mental healthcare. These were proposed policy directions, without a specified national minimum age or final law.",
+  "source": "https://www.pna.gov.ph/articles/1284408",
+  "basis": "Reviewed primary source"
+ },
+ "PH-CICC-PARAISO-20260820": {
+  "text": "Told a Senate child-protection committee hearing that members of gaming communities had reported harmful activity to authorities, and described CICC referral of information to law-enforcement partners. Suggested strengthening reporting incentives and cooperation. No individual legislator’s question, specific provider violation or new binding duty was identified.",
+  "source": "https://www.pna.gov.ph/index.php/articles/1282298",
+  "basis": "Reviewed primary source"
+ },
+ "VN-ABEI-DO-20250312": {
+  "text": "Reported cross-border social-media content removal activity, required account authentication and electronic complaint-handling tools under Decree 147, and planned to review administrative sanction provisions. Cited an aggregate removal rate; no named provider case or final penalty was established.",
+  "source": "https://bvhttdl.gov.vn/bo-truong-nguyen-van-hung-lam-viec-voi-cuc-phat-thanh-truyen-hinh-va-thong-tin-dien-tu-20250312151014738.htm",
+  "basis": "Reviewed primary source"
+ },
+ "VN-ABEI-DO-20251229": {
+  "text": "Asked agencies and businesses to review and update electronic-information procedures under Decree 147 and share information to prevent violations. Official training account highlighted decentralised G1–G4 game licensing and management and clarified social-platform procedures. This was implementation guidance, not a new enforceable obligation or provider enforcement action.",
+  "source": "https://bvhttdl.gov.vn/nang-cao-nhan-thuc-trach-nhiem-tuan-thu-phap-luat-trong-linh-vuc-thong-tin-dien-tu-20251229133311481.htm",
+  "basis": "Reviewed primary source"
+ },
+ "VN-ABEI-HUYEN-20260605": {
+  "text": "At a game-policy roundtable, described movement from regulation focused on gameplay problems toward flexible recognition of gaming as a digital-content and cultural industry. Reported ministry projects on creative industries and national branding. Supported games as a strategic cultural product; no specific new safety, spending or licensing obligation announced.",
+  "source": "https://game.gov.vn/tin-tuc/game-viet-duoc-dinh-vi-mui-nhon-kinh-te-so-khi-dinh-kien-nhuong-cho-cho-chien-luoc-quoc-gia-cefv",
+  "basis": "Reviewed primary source"
+ },
+ "MX-SEN-IEPS-20251028-MARTIN": {
+  "text": "Questioned creating a new tax on violent video games in the 2026 fiscal package, arguing that additional levies and expanded fiscal surveillance burden families and digital service users rather than improve growth. Opposed the fiscal proposals.",
+  "source": "https://www.pan.senado.gob.mx/2025/10/senador-juan-antonio-martin-del-campo-para-hablar-en-contra-de-la-miscelanea-fiscal-para-el-ano-2026/",
+  "basis": "Speaker-published parliamentary group intervention; full chamber transcript unavailable"
+ },
+ "MX-SEN-IEPS-20251028-MURGUIA": {
+  "text": "Opposed the 8% tax on games categorised as violent, extreme or adult. Argued excise taxes disproportionately affect lower-income consumers and questioned their stated health objective without mechanisms guaranteeing revenue reaches healthcare. Favoured prevention, educational programmes and more effective public spending instead.",
+  "source": "https://www.pan.senado.gob.mx/2025/10/senadora-guadalupe-murguia-gutierrez-para-hablar-en-contra-de-la-miscelanea-fiscal-2026/",
+  "basis": "Speaker-published parliamentary group intervention; full chamber transcript unavailable"
+ },
+ "MX-SEN-IEPS-20251028-ESQUIVEL": {
+  "text": "Opposed the fiscal package, including the levy on violent video games. Argued the government had not demonstrated that taxation would ameliorate insecurity or guarantee health expenditure, and that child protection required effective security, education and health services rather than using their welfare as a revenue rationale.",
+  "source": "https://www.pan.senado.gob.mx/2025/10/senadora-laura-esquivel-torres-para-hablar-en-contra-de-la-miscelanea-fiscal-para-el-ano-2026/",
+  "basis": "Speaker-published parliamentary group intervention; full chamber transcript unavailable"
+ },
+ "MX-SEN-IEPS-20251028-SANCHEZ": {
+  "text": "Criticised the proposed 8% IEPS on violent video games, questioning whether taxing game content would reduce real-world violence. Opposed it as part of broader increases in taxation on digital sales and household consumption, and argued that public security policy should address actual crime.",
+  "source": "https://www.pan.senado.gob.mx/2025/10/senador-gustavo-sanchez-vasquez-en-las-comisiones-unidas-de-hacienda-y-credito-publico/",
+  "basis": "Speaker-published parliamentary group intervention; full chamber transcript unavailable"
+ },
+ "MX-SEN-IEPS-20251028-COLOSIO": {
+  "text": "Opposed the violent-game IEPS, arguing the tax could discourage investment and technological development without reducing crime or recruitment of children. Questioned the evidence for a causal relationship between game use and real-world violence, and advocated supporting Mexico’s domestic games industry.",
+  "source": "https://sil.gobernacion.gob.mx/Calendario_Sesiones/MxM.php?CveSesion=4958562&Fecha=2025-10-28&Sesion=2&strTipoSesion1=Sesi%EF%BF%BDn+Ordinaria",
+  "basis": "Official SIL indexed session/document text; direct source returned HTTP 503; not a complete transcript"
+ },
+ "MX-SEN-IEPS-20251028-MICHER": {
+  "text": "Challenged the claim that violent-game consumption was unrelated to harm. Defended the 8% tax on violent games and referred to studies associating such content with aggressive behaviour. Her remarks represent a senator’s stated rationale, not verified scientific causation or a government response.",
+  "source": "https://sil.gobernacion.gob.mx/Calendario_Sesiones/MxM.php?CveSesion=4958562&Fecha=2025-10-28&Sesion=2&strTipoSesion1=Sesi%EF%BF%BDn+Ordinaria",
+  "basis": "Official SIL indexed session/document text; direct source returned HTTP 503; not a complete transcript"
+ },
+ "MX-SEN-IEPS-20251028-CAMINO": {
+  "text": "Supported the fiscal package and said the gaming levy targeted violent content rather than all games. Recognised that games affect users differently but argued violent games can produce anxiety and that taxation would discourage consumption of that content.",
+  "source": "https://sil.gobernacion.gob.mx/Calendario_Sesiones/MxM.php?CveSesion=4958562&Fecha=2025-10-28&Sesion=2&strTipoSesion1=Sesi%EF%BF%BDn+Ordinaria",
+  "basis": "Official SIL indexed session/document text; direct source returned HTTP 503; not a complete transcript"
+ },
+ "MX-SEN-IEPS-20251028-SAUCEDO": {
+  "text": "Supported higher IEPS on violent video games to discourage consumption and argued that youth mental health and preventing normalisation of violence warranted action. These were the senator’s policy claims, not an independently confirmed causal link between games and crime.",
+  "source": "https://sil.gobernacion.gob.mx/Calendario_Sesiones/MxM.php?CveSesion=4958562&Fecha=2025-10-28&Sesion=2&strTipoSesion1=Sesi%EF%BF%BDn+Ordinaria",
+  "basis": "Official SIL indexed session/document text; direct source returned HTTP 503; not a complete transcript"
+ },
+ "MX-SEN-IEPS-20251028-CORONA": {
+  "text": "Clarified during the IEPS debate that the increased game tax would apply only to video games with violent content. Emphasised that games without such content would not be affected. This was the senator’s description during debate, before the eventual fiscal credit eliminated the practical levy.",
+  "source": "https://sil.gobernacion.gob.mx/Calendario_Sesiones/MxM.php?CveSesion=4958562&Fecha=2025-10-28&Sesion=2&strTipoSesion1=Sesi%EF%BF%BDn+Ordinaria",
+  "basis": "Official SIL indexed session/document text; direct source returned HTTP 503; not a complete transcript"
+ },
+ "MX-PRES-IEPS-20251223-SHEINBAUM": {
+  "text": "Said the violent-game tax would not be collected, citing difficulty distinguishing violent content and deciding who would classify it. Acknowledged it remained in legislation despite requesting removal. Preferred youth education and anti-addiction campaigns; the subsequent 100% conditional fiscal credit was published separately, not statutory repeal.",
+  "source": "https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-23-de-diciembre-de-2025",
+  "basis": "Official Presidency full stenographic press-conference transcript; not a parliamentary response"
+ },
+ "MX-IEPS-20260114-REYES": {
+  "text": "Co-sponsored with Senator Colosio an initiative to repeal the 8% tax on qualifying physical video games and amend the 2026 revenue estimate. Argued a conditional fiscal credit did not remove the legal tax. The proposal was referred to the finance committee, not enacted.",
+  "source": "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/01/asun_5004273_20260113_1767898335.pdf",
+  "basis": "Official SIL indexed session/document text; direct source returned HTTP 503; not a complete transcript"
+ },
+ "MX-SEN-SOCIAL-20250218-DORANTES": {
+  "text": "Co-proposed prohibiting social media access below age 14, parental consent for teenagers, age verification, parental controls, maximum privacy settings, platform risk prevention and penalties. Said the proposal would protect children from online risks while retaining technology’s benefits.",
+  "source": "https://www.pan.senado.gob.mx/2025/02/senador-agustin-dorantes-lambarri-reforma-a-la-ley-general-de-los-derechos-de-ninas-ninos-y-adolescentes/",
+  "basis": "Speaker-published parliamentary group intervention; full chamber transcript unavailable"
+ },
+ "MX-SEN-SOCIAL-20250218-MURGUIA": {
+  "text": "Co-sponsored a federal bill with Dorantes to prevent registration by children under 14 and require parental permission for teenagers aged 14–17. Additionally proposed restricting digital telephone use during school classes, stressing children’s rights rather than partisan affiliation.",
+  "source": "https://www.pan.senado.gob.mx/2025/02/senadora-guadalupe-murguia-gutierrez-presenta-iniciativa-que-reforma-la-ley-general-de-los-derechos-de-ninas-ninos-y-adolescentes/",
+  "basis": "Speaker-published parliamentary group intervention; full chamber transcript unavailable"
+ },
+ "MX-SEN-SOCIAL-20260218-DORANTES": {
+  "text": "Presented a child-rights amendment explicitly rejecting a blanket social media prohibition. Proposed parental consent under 16, privacy by default, data minimisation, age-appropriate filters, removal procedures and platform penalties. This differed materially from his February 2025 proposal prohibiting access below 14.",
+  "source": "https://www.pan.senado.gob.mx/2026/02/presenta-agustin-dorantes-iniciativa-a-fin-de-fortalecer-marco-de-proteccion-de-redes-sociales-para-ninas-ninos-y-adolescentes/",
+  "basis": "Speaker-published parliamentary group intervention; full chamber transcript unavailable"
+ },
+ "MX-SEN-SOCIAL-20260414-ESQUIVEL": {
+  "text": "At the Senate youth forum, said her initiative would prohibit social media use by under-16s. Urged discussion of social media regulation alongside youth safety policy, acknowledging benefits of social networks while emphasising the need to protect younger users. This was a public legislative position, not enacted law.",
+  "source": "https://www.pan.senado.gob.mx/2026/04/senadora-laura-esquivel-torres-en-el-foro-juventudes-al-senado-realizado-en-el-auditorio-octavio-paz/",
+  "basis": "Speaker-published parliamentary group intervention; full chamber transcript unavailable"
+ },
+ "MX-CD-DIGITAL-20260428-FERNANDEZ": {
+  "text": "Presented a federal bill for child protection in digital environments, proposing under-13 social media restrictions, consent for ages 13–15, protective defaults, risk mitigation, AI operator duties and a national reporting system. Related versions and December referral appear in SIL; version identity requires further reconciliation.",
+  "source": "https://sil.gobernacion.gob.mx/ModulosSIL/index.php?CveSesion=5080742&Fecha=2026-04-28&Sesion=1&strTipoSesion1=%3Cb%3ESesi%EF%BF%BDn+Ordinaria+de+la+C%EF%BF%BDmara+de+Diputados%3C%2Fb%3E",
+  "basis": "Official SIL indexed session/document text; direct source returned HTTP 503; not a complete transcript"
+ },
+ "MX-CD-20260601-SAIDEN": {
+  "text": "Asked the public security ministry to strengthen prevention and responses to child risks in online games, particularly virtual kidnapping and digital extortion. Proposed education, agency coordination and more effective platform reporting, verification, parental controls and timely detection. A direct ministerial reply was not retrieved.",
+  "source": "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/06/asun_5099695_20260601_1780421128.pdf",
+  "basis": "Official SIL indexed session/document text; direct source returned HTTP 503; not a complete transcript"
+ },
+ "MX-PRES-20260728-SOCIAL": {
+  "text": "In response to press questions, said no legislation or restrictions had yet been drafted. Called for public consultation including children, parents, experts and Congress, emphasising corporate responsibility for addictive algorithmic design and infinite scrolling as well as parental guidance. Left the eventual extent of regulation open.",
+  "source": "https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-28-de-julio-de-2026",
+  "basis": "Official Presidency full stenographic press-conference transcript; not a parliamentary response"
+ },
+ "MX-PRES-20260817-SOCIAL": {
+  "text": "Discussed a phased national conversation following expert evidence: school device use first, then excessive use, unsolicited harmful content, unwanted adult contact and regulation of infinite scrolling. Framed the aim as safe platform access through informed families and broader social agreement, not an immediate unilateral government decision.",
+  "source": "https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-17-de-agosto-de-2026",
+  "basis": "Official Presidency full stenographic press-conference transcript; not a parliamentary response"
+ },
+ "MX-PRES-20261009-ALCALDE": {
+  "text": "Presented a forthcoming decree requiring platforms to prevent minors’ exposure to specified harmful content, remove offending accounts or content promptly, classify by age, offer parental supervision and reporting tools, set protective defaults, and establish permanent investigative contacts. Further regulatory discussions would follow.",
+  "source": "https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-09-de-octubre-de-2026",
+  "basis": "Official Presidency full stenographic press-conference transcript; not a parliamentary response"
+ },
+ "MX-PRES-20261014-ALCALDE": {
+  "text": "Reported discussions with Meta, Microsoft, Apple, TikTok, Google, X and Huawei, including agreement for platforms to document and report implementation within 30 days. Confirmed the decree covered everyone under 18 and characterised it as mandatory but non-punitive, with a possible further regulatory process.",
+  "source": "https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-14-de-octubre-de-2026",
+  "basis": "Official Presidency full stenographic press-conference transcript; not a parliamentary response"
+ },
+ "MX-PRES-20261014-SHEINBAUM": {
+  "text": "Said platforms agreed to develop required protections and sought a month for implementation; the digital agency would monitor compliance. In press answers she warned noncompliance could trigger subsequent legislation with specific sanctions and said platforms already have age-detection mechanisms. The decree itself was not punitive.",
+  "source": "https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-14-de-octubre-de-2026",
+  "basis": "Official Presidency full stenographic press-conference transcript; not a parliamentary response"
+ },
+ "ID-DPR-20250807-RIZAL-ROBLOX": {
+  "text": "Called on Komdigi to tighten game oversight, act proactively against harmful age-inappropriate content, and block or sanction developers and distributors that violate rules. Emphasised parental digital literacy and extended the request to all digital platforms. His comments were to Parliamentaria, not a committee question.",
+  "source": "https://emedia.dpr.go.id/news/2025/08/08/roblox-disorot-syamsu-rizal-komdigi-harus-tindak-tegas-gim-mengandung-kekerasan",
+  "basis": "Official DPR Parliamentaria named statement/report; not full hearing transcript"
+ },
+ "ID-DPR-20251114-JUNICO-PLATFORMS": {
+  "text": "Argued oversight should cover all digital platforms rather than games alone. Called for a registration and age-control system with consequences for platform noncompliance, and cited Australian age-restriction policy as a possible model. Opposed relying solely on automated filters or public exhortation.",
+  "source": "https://jdih.dpr.go.id/berita/detail/id/60949/t/javascript%3B",
+  "basis": "Official DPR indexed release; direct delivery blocked, not full transcript"
+ },
+ "ID-DPR-20260109-AMELIA-AI": {
+  "text": "Called for stronger provider and AI-service standards after reports of non-consensual synthetic intimate imagery. Urged prevention by design, transparent auditable moderation, effective reporting, rapid removal and preventing reuploads; asked authorities to combine administrative and criminal enforcement with clear accountability, indicators and deadlines.",
+  "source": "https://emedia.dpr.go.id/news/2026/01/12/amelia-anggraini-minta-pemerintah-cegah-penyalahgunaan-ai-untuk-konten-pornografi",
+  "basis": "Official DPR Parliamentaria named statement/report; not full hearing transcript"
+ },
+ "ID-DPR-20260113-ANDINA-AI": {
+  "text": "Welcomed Grok’s temporary restriction as a child-safety, data-protection and digital-sovereignty measure. Said every provider must follow Indonesian law, existing legal gaps needed strengthening, and she would seek Komdigi’s explanation of next steps at a hearing. Both official reports describe the same interview.",
+  "source": "https://emedia.dpr.go.id/news/2026/01/19/platform-ai-wajib-tunduk-terhadap-regulasi-nasional",
+  "basis": "Official DPR Parliamentaria named statement/report; not full hearing transcript"
+ },
+ "ID-KOMDIGI-20260110-MEUTYA-GROK": {
+  "text": "Announced temporary access restriction of Grok to protect women, children and users from non-consensual synthetic intimate imagery. Requested clarification from X and cited Article 9 of Private Electronic System Operator Regulation 5/2020 as the authority. This was an actual platform-level administrative measure, not an individual case.",
+  "source": "https://portal.komdigi.go.id/kanal-publik/berita-kini/pernyataan-resmi-menteri-komunikasi-dan-digital-ri",
+  "basis": "Official government release retrieved through indexed publisher text; direct source blocked"
+ },
+ "ID-KOMDIGI-20260227-MEUTYA-DARA": {
+  "text": "At the DARA launch, argued games can support creativity and that Indonesia should continue backing the games industry while protecting children from addiction. Promoted prevention and response assistance complementary to the Indonesian Game Rating System, including assessment, family guidance and counselling access.",
+  "source": "https://bpsdm.komdigi.go.id/berita-dara-perkuat-peran-keluarga-dalam-ekosistem-gim-yang-sehat-19-2346",
+  "basis": "Official Komdigi BPSDM report of named minister, directly retrieved"
+ },
+ "ID-KOMDIGI-20260306-MEUTYA-TUNAS": {
+  "text": "Announced that under-16s would no longer be allowed accounts on high-risk platforms under Regulation 9/2026. Identified a phased start on 28 March covering eight services including Roblox and major social media platforms; stressed government and provider responsibility rather than parents alone.",
+  "source": "https://www.setneg.go.id/baca/index/lindungi_anak_di_ranah_digital_kemkomdigi_terbitkan_aturan_teknis_pp_tunas",
+  "basis": "Official State Secretariat government release; direct retrieval successful"
+ },
+ "ID-DPR-20260316-FIKRI-TUNAS": {
+  "text": "Supported PP TUNAS implementation and urged schools to integrate digital safety and counselling into teaching. Called for training educators, strengthening school counselling on digital conflict and cyberbullying, and helping students become responsible content creators rather than passive consumers of engagement algorithms.",
+  "source": "https://emedia.dpr.go.id/news/2026/03/31/sekolah-perlu-sinkronkan-aturan-pembatasan-medsos-anak-demi-tangkis-algoritma-berbahaya",
+  "basis": "Official DPR Parliamentaria named statement/report; not full hearing transcript"
+ },
+ "ID-KOMDIGI-20260414-MEUTYA-ROBLOX": {
+  "text": "Reported initial implementation steps by Roblox, including settings and new safety features, but declined to accept its proposal as demonstrating compliance with PP TUNAS. Called on providers to show concrete, measurable implementation rather than relying on global changes alone. A later commitment was received on 30 April.",
+  "source": "https://infopublik.id/kategori/siaran-pers/965849/index.html",
+  "basis": "Official government release retrieved through indexed publisher text; direct source blocked"
+ },
+ "ID-ROBLOX-TUNAS-20260430": {
+  "text": "Hafid acknowledged Roblox’s compliance commitment following negotiations on game-specific characteristics. The ministry reported age verification, chat restrictions for unverified users, age-based catalogue and parental screen-time tools. The State Secretariat confirmed concrete reporting expectations; this commitment was not a fine, blanket game ban or complete certification.",
+  "source": "https://www.setneg.go.id/baca/index/perlindungan_anak_di_ruang_digital_kepatuhan_platform_terhadap_pp_tunas_meningkat_signifikan",
+  "basis": "Official State Secretariat government release; direct retrieval successful"
+ },
+ "ID-KOMDIGI-20260922-MEUTYA-ROBLOX": {
+  "text": "Met Roblox leadership and acknowledged age estimation, child communication restrictions and the introduction of Roblox Kids and Select. Asked for more accurate age assurance, stronger under-16 protection, limits on contact with strangers, preventing off-platform migration and earlier detection of risky conduct.",
+  "source": "https://infopublik.id/kategori/siaran-pers/990392/siaran-pers-menkomdigi-tegaskan-aturan-indonesia-kepada-ceo-roblox",
+  "basis": "Official government release retrieved through indexed publisher text; direct source blocked"
+ },
+ "ID-DPR-20261201-SARIFAH-BULLYING": {
+  "text": "Proposed aligning child-protection, juvenile justice and electronic information laws to address online bullying. Called on Komdigi to ensure platforms do not permit harmful content targeting children or the distribution of humiliating recordings. Emphasised coordinated prevention through families, schools and government.",
+  "source": "https://emedia.dpr.go.id/news/2026/12/02/selaraskan-dengan-uu-ite-penyebaran-konten-perundungan-diusulkan-masuk-pemberatan-pidana",
+  "basis": "Official DPR Parliamentaria named statement/report; not full hearing transcript"
+ },
+ "ID-DPR-20260525-JUNICO-AI": {
+  "text": "At the Digital Space working group’s public hearing with experts, worried that AI regulation could be obsolete before implementation. Called for all parliamentary factions to participate in adaptive AI governance, including dedicated committee work on AI conduct or an AI Act. A government reply was not part of this report.",
+  "source": "https://emedia.dpr.go.id/news/2026/05/26/potensi-usangnya-regulasi-dibandingkan-kecepatan-perkembangan-ai",
+  "basis": "Official DPR Parliamentaria named statement/report; not full hearing transcript"
+ },
+ "EU-V6-000032-Q1": {
+  "text": "Griset asked how much of the EU games market is supplied by European studios, whether EU funding could require studios to remain in Europe, and whether the Commission would create a European generative-AI training database for games. She argued foreign acquisitions and weak support threaten European competitiveness.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-000032/E-10-2025-000032_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-000032-A": {
+  "text": "Virkkunen said comparable market data were limited, outlined funding eligibility and permissible national state aid for cultural or educational games, and recognised AI’s value to game development. A dedicated European training database for games was not then planned.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-000032-ASW/E-10-2025-000032-ASW-FF_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-001010-Q1": {
+  "text": "Lexmann proposed privacy-preserving device or app-store age verification, with age signals shared with apps to avoid repetitive checks. She asked whether the Commission would support such approaches and whether gateway providers should face distinct recognition of risk under the DSA minor-protection guidelines.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-001010/E-10-2025-001010_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-001010-A": {
+  "text": "Virkkunen confirmed the EU digital identity wallet and interim harmonised age-verification work. App stores and separately in-scope apps must implement proportionate minor protections under DSA Article 28; age verification depends on service risk. The response did not announce a universal device-level mandate.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-001010-ASW/E-10-2025-001010-ASW-FF_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-003581-Q1": {
+  "text": "Bocheński raised consumer losses when publishers shut down online servers for purchased games and highlighted preservation of digital cultural heritage. He asked whether current licensing terms are compatible with EU consumer law and whether legislation could permit private servers after official support ends.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-003581/E-10-2025-003581_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-003581-A": {
+  "text": "McGrath said EU consumer law sets no universal supply duration but requires compliance with contractual terms and reasonable expectations. Early discontinuation may constitute nonconformity, with possible termination and partial refund. Game licences are not necessarily perpetual; the answer did not commit to a private-server mandate.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-003581-ASW/E-10-2025-003581-ASW_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-003793-Q1": {
+  "text": "Griset questioned whether stronger consumer regulation, including the proposed Digital Fairness Act, would undermine European games developers and investment. She urged a balance between minor protection and competitiveness and asked whether the Commission would favour self-regulation and investment support.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-003793/E-10-2025-003793_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-003793-A": {
+  "text": "McGrath emphasised games-sector funding, a planned EU video-games strategy and stakeholder consultation on in-game currencies. The DFA impact assessment would examine unfair commercial practices, prioritise protection of minors and simplification, and avoid duplicating existing digital law. No final game-specific duties were announced.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-003793-ASW/E-10-2025-003793-ASW_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-004826-Q1": {
+  "text": "Co-signed a question on whether ChatGPT’s search audience warranted DSA designation, interim safeguards and assessment of integrated conversational functions. The authors warned that limiting designation to search alone could leave emotional dependency, child access and other conversational risks outside effective oversight.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-004826/E-10-2025-004826_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-004826-Q2": {
+  "text": "Co-signed a question on whether ChatGPT’s search audience warranted DSA designation, interim safeguards and assessment of integrated conversational functions. The authors warned that limiting designation to search alone could leave emotional dependency, child access and other conversational risks outside effective oversight.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-004826/E-10-2025-004826_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-004826-Q3": {
+  "text": "Co-signed a question on whether ChatGPT’s search audience warranted DSA designation, interim safeguards and assessment of integrated conversational functions. The authors warned that limiting designation to search alone could leave emotional dependency, child access and other conversational risks outside effective oversight.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-004826/E-10-2025-004826_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-004826-Q4": {
+  "text": "Co-signed a question on whether ChatGPT’s search audience warranted DSA designation, interim safeguards and assessment of integrated conversational functions. The authors warned that limiting designation to search alone could leave emotional dependency, child access and other conversational risks outside effective oversight.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-004826/E-10-2025-004826_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-004826-Q5": {
+  "text": "Co-signed a question on whether ChatGPT’s search audience warranted DSA designation, interim safeguards and assessment of integrated conversational functions. The authors warned that limiting designation to search alone could leave emotional dependency, child access and other conversational risks outside effective oversight.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-004826/E-10-2025-004826_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-004826-A": {
+  "text": "Virkkunen explained the DSA designation assessment and then-expected first-quarter 2026 timing, without prejudging the outcome. Due-diligence duties applied in the interim; integrated intermediary functions require qualitative assessment and relevant obligations. Designation would not displace the AI Act or Digital Markets Act.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-004826-ASW/E-10-2025-004826-ASW_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-004987-Q1": {
+  "text": "Salla asked how the Digital Fairness Act could maintain strong consumer protection without disproportionate costs for smaller European game studios. She proposed considering sector-specific EU co-regulation within a horizontal framework and better enforcement of existing rules before introducing new obligations.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-004987/E-10-2025-004987_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-004987-A": {
+  "text": "McGrath said the DFA assessment would consider co-regulation and specific minor-protection measures. Enforcement under DSA Article 28 and consumer law remained a priority; the Commission sought complementary, simpler and more harmonised rules, and was exploring further initiatives for the games sector.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-004987-ASW/E-10-2025-004987-ASW_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-004963-Q1": {
+  "text": "Griset argued game virtual currencies bought with real money can manipulate minors and burden families. She asked why the EU should not prohibit harmful and addictive virtual currencies outright rather than rely on industry self-regulation or additional rules.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-004963/E-10-2025-004963_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-004963-A": {
+  "text": "Virkkunen cited DSA guidance on misleading economic techniques, the Article 25 prohibition on manipulative interfaces, and other consumer rules where games are not online platforms. The planned DFA was exploring problematic features across games, social media and commerce. No blanket virtual-currency ban was announced.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-004963-ASW/E-10-2025-004963-ASW_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-001715-Q1": {
+  "text": "Mandl cited a youth survey favouring a higher social-media minimum age and inconsistent checks. He asked the Commission to assess both potential benefits, including mental health and addiction prevention, and disadvantages, including restricted international contacts, creativity, innovation and circumvention.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-001715/E-10-2025-001715_de.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-001715-A": {
+  "text": "Virkkunen noted most current age-13 limits were platform-set and that DSA proceedings against major social services were examining addiction and youth harms. Minor-protection guidelines and wider child-safety initiatives were under development; the reply did not announce a common new age threshold.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-001715-ASW/E-10-2025-001715-ASW_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-000564-Q1": {
+  "text": "Sommen highlighted harmful recommendation systems and mental-health risks affecting young people and other vulnerable groups. She asked whether the Digital Fairness Act would address vulnerabilities and when the Commission expected a proposal.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-000564/E-10-2025-000564_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-000564-A": {
+  "text": "McGrath pointed to mental-health, equality and cyberbullying initiatives, DSA proportionate safeguards for platforms accessible to minors and systemic-risk duties for designated services. The Commission recognised online consumer vulnerability and would examine further protection through the planned Digital Fairness Act.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-000564-ASW/E-10-2025-000564-ASW-FF_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-004506-Q1": {
+  "text": "Co-signed a question about targeted advertising of unauthorised online gambling on social platforms, including possible exposure of minors. The authors asked whether such advertising breached the DSA, what corrective steps could be taken, and whether fines or controls were warranted.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-004506/E-10-2025-004506_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-004506-Q2": {
+  "text": "Co-signed a question about targeted advertising of unauthorised online gambling on social platforms, including possible exposure of minors. The authors asked whether such advertising breached the DSA, what corrective steps could be taken, and whether fines or controls were warranted.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-004506/E-10-2025-004506_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-004506-A": {
+  "text": "Virkkunen cited hosting-service notice-and-action duties, advertising transparency and large-platform advertising repositories. She noted preliminary findings on Meta’s reporting mechanisms and an ongoing investigation. The reply did not rule that every reported advertisement violated the DSA or announce a new penalty.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-004506-ASW/E-10-2025-004506-ASW_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-001454-Q1": {
+  "text": "Sommen asked for progress and expected completion dates in DSA investigations into major platforms’ recommender systems, child harms and electoral manipulation. She also sought clarification on procedural and legal obstacles to enforcement.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-001454/E-10-2025-001454_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-001454-A": {
+  "text": "Virkkunen said formal proceedings, information requests, retention orders, regulatory dialogue and expert engagement were being pursued as priorities. She declined to disclose confidential findings before decisions, citing due process and legal and technical complexity; no investigation completion timetable was given.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-001454-ASW/E-10-2025-001454-ASW-FF_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-002140-Q1": {
+  "text": "Cifrová Ostrihoňová asked how the EU age-verification app would be coordinated with Member States and Parliament, and why the initial design focused on proof of being over 18 rather than enabling age-appropriate safeguards for younger users.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-002140/E-10-2025-002140_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-002140-A": {
+  "text": "Virkkunen said a privacy-preserving harmonised app was being developed with Member States. Initially it would prove adulthood for restricted services such as gambling or adult content, with other thresholds technically possible and envisaged. Member States could customise the white-label implementation.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-002140-ASW/E-10-2025-002140-ASW-FF_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-003843-Q1": {
+  "text": "Jouvet raised discriminatory outputs from Grok and argued that integrated AI functions should be assessed under DSA systemic-risk duties. He asked what progress the Commission had made in investigating X and what action it would take following a referral from the French regulator.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-003843/E-10-2025-003843_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-003843-A": {
+  "text": "Virkkunen distinguished X’s December transparency fine from ongoing illegal-content and manipulation investigations. She confirmed that integrated generative-AI features of designated services require risk assessment and effective mitigation, and that Grok incidents were being closely monitored. This was not a separate final Grok infringement decision.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-003843-ASW/E-10-2025-003843-ASW_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-002018-Q1": {
+  "text": "Pietikäinen asked why the Commission had not mandated AI-based detection of newly created child sexual abuse material on social platforms, particularly where end-to-end encryption was not an obstacle. She sought stronger proactive detection beyond voluntary arrangements.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-002018/E-10-2025-002018_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-002018-A": {
+  "text": "Brunner said the proposed child sexual abuse regulation would require risk assessment and mitigation, with proportionate detection orders from judicial or independent authorities where prevention was insufficient. The proposal was technology-neutral and would allow compliant AI tools; it did not mandate one specific detection technology.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-002018-ASW/E-10-2025-002018-ASW-FF_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-004287-Q1": {
+  "text": "Jouvet questioned the substitution of automated chatbots for human complaint-handling, including among video-game companies. Citing DSA Articles 12 and 20, he asked whether platforms had been found in breach and what steps would ensure effective human-contact and complaint safeguards.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2025-004287/E-10-2025-004287_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-004287-A": {
+  "text": "Virkkunen said the DSA applies only where services meet relevant intermediary definitions, noting video-game services themselves do not. She cited monitoring of human communication and complaint requirements and AliExpress commitments; Member States supervise smaller in-scope providers. No blanket DSA game-company complaint duty was announced.",
+  "source": "https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2025-004287-ASW/E-10-2025-004287-ASW-FF_en.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-PL-20251125-SCHALDEMOSE": {
+  "text": "As rapporteur, Schaldemose called for age-appropriate design and safety-by-design law, parental consent below 16, banning loot boxes and manipulative randomised content, engagement-based recommender algorithms and harmful addictive features. She urged faster DSA enforcement alongside new legislation. These were recommendations, not operative duties.",
+  "source": "https://data.europarl.europa.eu/distribution/doc/CRE-10-2025-11-25_mul.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-PL-20251125-DAVID": {
+  "text": "Dávid supported banning profiling-based recommendations and gambling-like game features including loot boxes for minors, and harmful commercial content incentives. She favoured under-16 access to social media, video-sharing services and AI companions only with parental consent, alongside education and stronger enforcement.",
+  "source": "https://data.europarl.europa.eu/distribution/doc/CRE-10-2025-11-25_mul.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-PL-20251125-MCGRATH": {
+  "text": "McGrath’s closing response recognised urgency and committed to evaluating gaps through the Digital Fairness Act, especially harmful commercial practices affecting minors. He stressed complementarity with the DSA and evidence-based, enforceable rules, without immediately adopting the report’s proposed prohibitions.",
+  "source": "https://data.europarl.europa.eu/distribution/doc/CRE-10-2025-11-25_mul.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-PL-20251125-VIRKKUNEN": {
+  "text": "Virkkunen cited then-active DSA investigations and minor-protection guidelines as enforcement benchmarks, an open-source age-verification blueprint, AI Act safeguards and a forthcoming Digital Fairness Act. She said experts would advise on possible social-media restrictions; no specific new prohibition was announced at that point.",
+  "source": "https://data.europarl.europa.eu/distribution/doc/CRE-10-2025-11-25_mul.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-PL-20261006-VIRKKUNEN-OPEN": {
+  "text": "Virkkunen presented the proposed EU KIDS Act covering social media, games, video-sharing and AI companions. She described under-15 autonomous-account limits, supervised accounts from 13, under-18 safety-by-design, relationship-mimicking AI restrictions, age verification, pre-contact compliance plans and 90-day fast-track enforcement. These were proposed, not enacted.",
+  "source": "https://data.europarl.europa.eu/distribution/doc/CRE-10-2026-10-06_mul.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-PL-20261006-LENAERS": {
+  "text": "Lenaers supported enforceable EU-wide child protections, stronger platform accountability and digital services designed around children’s rights rather than commercial exploitation. He argued coordinated European action was necessary because child safety should not vary between Member States.",
+  "source": "https://data.europarl.europa.eu/distribution/doc/CRE-10-2026-10-06_mul.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-PL-20261006-AGIUS-SALIBA": {
+  "text": "Agius Saliba supported enforceable minimum ages on risky online services but stressed privacy-preserving age verification and anonymity, including zero-knowledge and third-party methods. He called for an ambitious Digital Fairness Act addressing addictive design, dark patterns and unfair consumer pricing beyond children.",
+  "source": "https://data.europarl.europa.eu/distribution/doc/CRE-10-2026-10-06_mul.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-PL-20261006-KANKO": {
+  "text": "Kanko welcomed the KIDS Act, citing concerns about addictive social-media algorithms and harmful aspects of some video games. She called for action at the source through digital platforms and regulators, rather than leaving child protection to parents alone.",
+  "source": "https://data.europarl.europa.eu/distribution/doc/CRE-10-2026-10-06_mul.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-PL-20261006-CIFROVA": {
+  "text": "Cifrová Ostrihoňová argued that stronger chatbot safeguards for children and preventing unwanted adult contact on social and gaming services need not undermine innovation or speech. She urged the KIDS Act to ensure platforms protect children proactively, citing serious risks from AI companions and Roblox.",
+  "source": "https://data.europarl.europa.eu/distribution/doc/CRE-10-2026-10-06_mul.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-PL-20261006-GREGOROVA": {
+  "text": "Gregorová questioned whether social-media age bans were effective and warned mandatory identity checks could endanger privacy. She instead advocated provider responsibility, safer defaults, privacy safeguards and neutral transparent algorithms, asking why these protections should not extend beyond minors.",
+  "source": "https://data.europarl.europa.eu/distribution/doc/CRE-10-2026-10-06_mul.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-PL-20261006-VIRKKUNEN-CLOSE": {
+  "text": "Virkkunen’s collective closing response acknowledged calls for comprehensive rules and said existing guidelines were implemented too slowly, motivating the proposed binding KIDS Act rules. She cited ongoing DSA preliminary findings on addictive design and unsafe accounts, and existing audiovisual and AI protections.",
+  "source": "https://data.europarl.europa.eu/distribution/doc/CRE-10-2026-10-06_mul.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-PL-20260521-UHRIK": {
+  "text": "Uhrík criticised aggressive video-game monetisation, including recurring microtransactions, pay-to-win mechanics and gambling-like loot boxes, and warned against shutting down servers after purchase. He called for fair treatment of players and protection against those monetisation and access practices.",
+  "source": "https://data.europarl.europa.eu/distribution/doc/CRE-10-2026-05-21_mul.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ },
+ "EU-V6-PL-20260521-TZITZIKOSTAS": {
+  "text": "Tzitzikostas thanked Members for the collective debate on the games-preservation citizens’ initiative, recognised the cross-policy complexity and said the Commission was preparing a response communication as soon as possible. He did not promise a specific measure on loot boxes or monetisation in this closing reply.",
+  "source": "https://data.europarl.europa.eu/distribution/doc/CRE-10-2026-05-21_mul.pdf",
+  "basis": "Reviewed primary European Parliament document"
+ }
+})
+Object.assign(verifiedGovernmentLinks, {
+ "SG-V6-20250923-LOOT-A": [
+  "SG-V6-20250923-LOOT-Q"
+ ],
+ "SG-V6-20260113-47-A": [
+  "SG-V6-20260113-47-Q"
+ ],
+ "SG-V6-20260113-67-A": [
+  "SG-V6-20260113-67-Q"
+ ],
+ "SG-V6-20260212-ODDS-A": [
+  "SG-V6-20260212-ODDS-Q"
+ ],
+ "SG-V6-20260302-BLIND-A": [
+  "SG-V6-20260302-BLIND-Q"
+ ],
+ "SG-V6-20260507-BLIND-A": [
+  "SG-V6-20260507-BLIND-Q"
+ ],
+ "SG-V6-20260304-4-A": [
+  "SG-V6-20260304-4-Q"
+ ],
+ "SG-V6-20260304-4-SUP-A": [
+  "SG-V6-20260304-4-SUP-Q"
+ ],
+ "SG-V6-20251014-12-A": [
+  "SG-V6-20251014-12-Q"
+ ],
+ "SG-V6-20260212-12-A": [
+  "SG-V6-20260212-12-Q"
+ ],
+ "SG-V6-20260203-108-A": [
+  "SG-V6-20260203-108-Q"
+ ],
+ "SG-V6-20260909-35-A": [
+  "SG-V6-20260909-35-Q"
+ ],
+ "SG-V6-20260909-36-A": [
+  "SG-V6-20260909-36-Q"
+ ],
+ "SG-V6-20260707-35-A": [
+  "SG-V6-20260707-35-Q"
+ ],
+ "SG-V6-20260805-35-A": [
+  "SG-V6-20260805-35-Q"
+ ],
+ "SG-V6-20260203-21-A": [
+  "SG-V6-20260203-21-Q"
+ ],
+ "SG-V6-20261006-32-A": [
+  "SG-V6-20261006-32-Q"
+ ],
+ "SG-V6-20260113-11-A": [
+  "SG-V6-20260113-11-Q"
+ ],
+ "SG-V6-20251014-116-A": [
+  "SG-V6-20251014-116-Q"
+ ],
+ "SG-V6-20250205-20-A": [
+  "SG-V6-20250205-20-Q"
+ ],
+ "SG-V6-20251105-97-A": [
+  "SG-V6-20251105-97-Q"
+ ],
+ "MY-V6-20261124-AI-1-A": [
+  "MY-V6-20261124-AI-1-Q"
+ ],
+ "MY-V6-20261124-AI-2-A": [
+  "MY-V6-20261124-AI-2-Q"
+ ],
+ "MY-V6-20261123-GAMES-A": [
+  "MY-V6-20261123-GAMES-Q"
+ ],
+ "MY-V6-20260128-GAMES-A": [
+  "MY-V6-20260128-GAMES-Q"
+ ],
+ "MY-V6-20251110-ESPORTS-A": [
+  "MY-V6-20251110-ESPORTS-Q"
+ ],
+ "MY-V6-20251110-ESPORTS-SUP-A": [
+  "MY-V6-20251110-ESPORTS-SUP-Q"
+ ],
+ "MY-V6-20251124-CHATBOT-A": [
+  "MY-V6-20251124-CHATBOT-Q"
+ ],
+ "MY-V6-20251124-AI-GOV-A": [
+  "MY-V6-20251124-AI-GOV-Q"
+ ],
+ "SG-V6-20260506-9-SUP-A": [
+  "SG-V6-20260506-9-SUP-Q"
+ ],
+ "MY-V6-DN-20251209-6-A": [
+  "MY-V6-DN-20251209-6-Q"
+ ],
+ "MY-V6-DN-20251209-6-SUP-A": [
+  "MY-V6-DN-20251209-6-SUP-Q"
+ ],
+ "MY-V6-DN-20251210-FAHMI": [
+  "MY-V6-DN-20251202-WAN",
+  "MY-V6-DN-20251203-ROSNI"
+ ],
+ "VN-NA-AI-20251127-MINISTER": [
+  "VN-NA-AI-20251127-BINH",
+  "VN-NA-AI-20251127-HUNG",
+  "VN-NA-AI-20251127-NGA",
+  "VN-NA-AI-20251127-NGHIA"
+ ],
+ "EU-V6-000032-A": [
+  "EU-V6-000032-Q1"
+ ],
+ "EU-V6-001010-A": [
+  "EU-V6-001010-Q1"
+ ],
+ "EU-V6-003581-A": [
+  "EU-V6-003581-Q1"
+ ],
+ "EU-V6-003793-A": [
+  "EU-V6-003793-Q1"
+ ],
+ "EU-V6-004826-A": [
+  "EU-V6-004826-Q1",
+  "EU-V6-004826-Q2",
+  "EU-V6-004826-Q3",
+  "EU-V6-004826-Q4",
+  "EU-V6-004826-Q5"
+ ],
+ "EU-V6-004987-A": [
+  "EU-V6-004987-Q1"
+ ],
+ "EU-V6-004963-A": [
+  "EU-V6-004963-Q1"
+ ],
+ "EU-V6-001715-A": [
+  "EU-V6-001715-Q1"
+ ],
+ "EU-V6-000564-A": [
+  "EU-V6-000564-Q1"
+ ],
+ "EU-V6-004506-A": [
+  "EU-V6-004506-Q1",
+  "EU-V6-004506-Q2"
+ ],
+ "EU-V6-001454-A": [
+  "EU-V6-001454-Q1"
+ ],
+ "EU-V6-002140-A": [
+  "EU-V6-002140-Q1"
+ ],
+ "EU-V6-003843-A": [
+  "EU-V6-003843-Q1"
+ ],
+ "EU-V6-002018-A": [
+  "EU-V6-002018-Q1"
+ ],
+ "EU-V6-004287-A": [
+  "EU-V6-004287-Q1"
+ ],
+ "EU-V6-PL-20251125-MCGRATH": [
+  "EU-V6-PL-20251125-SCHALDEMOSE",
+  "EU-V6-PL-20251125-DAVID"
+ ],
+ "EU-V6-PL-20261006-VIRKKUNEN-CLOSE": [
+  "EU-V6-PL-20261006-LENAERS",
+  "EU-V6-PL-20261006-AGIUS-SALIBA",
+  "EU-V6-PL-20261006-KANKO",
+  "EU-V6-PL-20261006-CIFROVA",
+  "EU-V6-PL-20261006-GREGOROVA"
+ ],
+ "EU-V6-PL-20260521-TZITZIKOSTAS": [
+  "EU-V6-PL-20260521-UHRIK"
+ ]
+})

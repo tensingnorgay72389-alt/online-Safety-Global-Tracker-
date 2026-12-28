@@ -125,3 +125,60 @@ import must always carry `historical_not_new=true`; no notifications from this
 mode. A drained task queue never means that a source, market or period is
 certified. Compare against independent session calendars and complete source
 registers before reporting historical coverage.
+
+## Second two-year tranche — Singapore, Malaysia, EU and other priority markets
+
+Validated on 28 December 2026 (HKT), historical window 28 Dec 2024–27 Dec
+2026. All counts describe retrieved publisher records, **not certification**.
+
+- **Singapore:** the [official Order Paper catalogue](https://www.parliament.gov.sg/parliamentary-business/order-paper)
+  exposes a complete server-rendered dataset (2,177 papers). 71 in-window
+  papers correspond to 56 unique sitting dates; all 56 full public SPRS
+  Hansard reports returned (6,022 speech/Q&A sections). One extra date probe
+  outside this census failed. The ordinary Votes and Proceedings UI's date
+  and pagination form was not validated; both attempted requests returned
+  the same initial ten records. The Order Paper catalogue ends on 4 November
+  2026; later sittings, attachments, vernacular materials and committees
+  remain gaps. The native adapter validates the catalogue count and exact
+  report metadata date, posts only the public read-only report
+  request, preserves every speech/question/reply section and identifies
+  missing attachments without exposing publisher server paths. It does
+  not infer a sitting from an agenda alone.
+- **Malaysia:** all 151 catalogue-listed Dewan Rakyat and 58 Dewan Negara
+  full digital Hansard sitting bodies retrieved (100,523 and 25,842 speaker
+  turns). Respect the publisher's provisional/final labels (one lower-house
+  final flag; 21 upper-house final flags); the Senate catalogue ends 4
+  August 2026, despite the later sitting calendar. Full archive private.
+- **EU:** the [official European Parliament Open Data API](https://data.europarl.europa.eu/en/developer-corner/opendata-api)
+  returned 53 2025 and 54 2026 dated plenary sitting references, with
+  explicit HTTP 204 on the exact final offsets. All 107 linked original
+  multilingual verbatim PDFs were retrieved and text-extracted, approximately
+  157 MB total. The separate 2024 and 2025 official annual question metadata
+  datasets returned 4 in-window and 4,854 question references; the 2026
+  question API year census yielded 5,022 distinct IDs in six pages. The 2026
+  IDs do not establish each question date/title or full answer. Fifteen
+  selected questions and separate actual Commission replies were retrieved
+  as 30 official PDFs (including an original German question). This is not
+  whole-corpus manual review. Committee proceedings and social-account
+  corpus remain separate gaps. The current weekly question feed is the
+  publisher's one-month update index; exact independent question/reply dates
+  gate the seven-day evidence archive, never infer answer dates from question
+  IDs. Historical collection uses annual question census once per selected
+  interval, not a repeated weekly enumeration.
+- **Philippines/Vietnam:** named official parliamentary and government source
+  reports, signed question/legislative documents and a verified collective
+  ministerial plenary response; full chamber indexes and individual replies
+  still incomplete.
+- **Mexico/Indonesia:** independently recovered opposition and coalition
+  parliamentary speech accounts, actual executive press-conference transcripts,
+  DPR and government source reports. Indexed-only primary text is explicitly
+  labelled. Government press conference responses are not represented as
+  replies to legislators; failed full debate/committee routes remain open.
+  An existing Roblox commitment milestone was enriched in place.
+
+This tranche adds 186 named source-reviewed political records and one
+existing source upgrade, including 52 explicit answer-to-question/debate
+link sets. The dashboard shows historical corrections on their original
+dates; the weekly alert and seven-day collection policy remain unchanged.
+No raw transcripts, personal account material, or private review exports are
+published. No X/LinkedIn account or paid provider was activated.

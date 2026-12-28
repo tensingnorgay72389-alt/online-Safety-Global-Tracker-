@@ -376,3 +376,6 @@ jp	written_questions	House of Representatives current written questions and resp
 jp	written_questions	House of Councillors current written questions and responses	https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/current/syuisyo.htm
 jp	chamber_index	House of Representatives dated procedural bulletins (not full transcript)	https://www.shugiin.go.jp/Internet/itdb_kouhou.nsf/html/kouhou/kaiji_m.htm
 mx	gazette	SIDOF official open-data all editions by publication date	https://sidof.segob.gob.mx/dof/sidof/notas
+eu	parliament	European Parliament official plenary meetings	https://data.europarl.europa.eu/api/v2/meetings
+eu	questions	European Parliament question and answer updates	https://data.europarl.europa.eu/api/v2/parliamentary-questions/feed
+sg	debates	Parliament order papers and full Hansard	https://www.parliament.gov.sg/parliamentary-business/order-paper
