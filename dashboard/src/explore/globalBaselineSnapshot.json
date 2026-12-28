@@ -1,0 +1,648 @@
+{
+  "market_count": 138,
+  "configured_routes": 519,
+  "market_routes_missing": [
+    "AD",
+    "AO",
+    "BF",
+    "CD",
+    "CF",
+    "CG",
+    "CM",
+    "DJ",
+    "EG",
+    "ER",
+    "ET",
+    "FJ",
+    "GA",
+    "GL",
+    "GN",
+    "GQ",
+    "KG",
+    "KZ",
+    "LR",
+    "LS",
+    "LY",
+    "MG",
+    "ML",
+    "MU",
+    "MW",
+    "MZ",
+    "NA",
+    "NE",
+    "PG",
+    "SD",
+    "SL",
+    "SO",
+    "SS",
+    "SZ",
+    "TD",
+    "TJ",
+    "TM",
+    "TN",
+    "ZW"
+  ],
+  "attempted_routes": 199,
+  "acquisition_status": {
+    "html_retrieved": 108,
+    "empty_or_interstitial": 20,
+    "http_error": 62,
+    "pdf_text": 5,
+    "failed": 3,
+    "pdf_scanned_or_unparsed": 1
+  },
+  "markets": {
+    "AU": {
+      "configured": 33,
+      "attempted": 2,
+      "http_error": 1,
+      "html_retrieved": 1
+    },
+    "DE": {
+      "configured": 18,
+      "attempted": 2,
+      "empty_or_interstitial": 1,
+      "http_error": 1
+    },
+    "FR": {
+      "configured": 17,
+      "attempted": 2,
+      "empty_or_interstitial": 1,
+      "html_retrieved": 1
+    },
+    "NL": {
+      "configured": 11,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "IE": {
+      "configured": 11,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "LT": {
+      "configured": 5,
+      "attempted": 2,
+      "http_error": 2
+    },
+    "DK": {
+      "configured": 7,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "http_error": 1
+    },
+    "SE": {
+      "configured": 7,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "empty_or_interstitial": 1
+    },
+    "FI": {
+      "configured": 6,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "IT": {
+      "configured": 11,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "ES": {
+      "configured": 12,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "AT": {
+      "configured": 9,
+      "attempted": 3,
+      "html_retrieved": 3
+    },
+    "PL": {
+      "configured": 7,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "http_error": 1
+    },
+    "NO": {
+      "configured": 6,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "GR": {
+      "configured": 9,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "PT": {
+      "configured": 6,
+      "attempted": 2,
+      "http_error": 1,
+      "html_retrieved": 1
+    },
+    "CZ": {
+      "configured": 7,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "empty_or_interstitial": 1
+    },
+    "HU": {
+      "configured": 5,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "RO": {
+      "configured": 7,
+      "attempted": 2,
+      "http_error": 1,
+      "html_retrieved": 1
+    },
+    "NZ": {
+      "configured": 10,
+      "attempted": 2,
+      "http_error": 1,
+      "html_retrieved": 1
+    },
+    "SK": {
+      "configured": 4,
+      "attempted": 2,
+      "http_error": 1,
+      "html_retrieved": 1
+    },
+    "BG": {
+      "configured": 6,
+      "attempted": 3,
+      "http_error": 1,
+      "empty_or_interstitial": 1,
+      "html_retrieved": 1
+    },
+    "HR": {
+      "configured": 5,
+      "attempted": 2,
+      "http_error": 1,
+      "html_retrieved": 1
+    },
+    "IL": {
+      "configured": 5,
+      "attempted": 2,
+      "empty_or_interstitial": 2
+    },
+    "CH": {
+      "configured": 5,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "http_error": 1
+    },
+    "TR": {
+      "configured": 14,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "pdf_text": 1
+    },
+    "ZA": {
+      "configured": 9,
+      "attempted": 2,
+      "http_error": 1,
+      "pdf_text": 1
+    },
+    "CL": {
+      "configured": 8,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "NG": {
+      "configured": 3,
+      "attempted": 2,
+      "http_error": 1,
+      "html_retrieved": 1
+    },
+    "EG": {},
+    "QA": {
+      "configured": 5,
+      "attempted": 2,
+      "empty_or_interstitial": 1,
+      "html_retrieved": 1
+    },
+    "UA": {
+      "configured": 6,
+      "attempted": 2,
+      "empty_or_interstitial": 1,
+      "html_retrieved": 1
+    },
+    "CR": {
+      "configured": 5,
+      "attempted": 2,
+      "failed": 1,
+      "http_error": 1
+    },
+    "CO": {
+      "configured": 8,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "http_error": 1
+    },
+    "PE": {
+      "configured": 6,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "AR": {
+      "configured": 7,
+      "attempted": 3,
+      "html_retrieved": 3
+    },
+    "EC": {
+      "configured": 5,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "DO": {
+      "configured": 4,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "KE": {
+      "configured": 3,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "pdf_text": 1
+    },
+    "GH": {
+      "configured": 2,
+      "attempted": 2,
+      "http_error": 1,
+      "html_retrieved": 1
+    },
+    "SV": {
+      "configured": 3,
+      "attempted": 2,
+      "http_error": 1,
+      "html_retrieved": 1
+    },
+    "KW": {
+      "configured": 4,
+      "attempted": 2,
+      "http_error": 1,
+      "html_retrieved": 1
+    },
+    "LK": {
+      "configured": 7,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "DZ": {
+      "configured": 1,
+      "attempted": 1,
+      "pdf_text": 1
+    },
+    "TN": {},
+    "LB": {
+      "configured": 3,
+      "attempted": 2,
+      "failed": 1,
+      "html_retrieved": 1
+    },
+    "BY": {
+      "configured": 6,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "http_error": 1
+    },
+    "AZ": {
+      "configured": 5,
+      "attempted": 3,
+      "empty_or_interstitial": 2,
+      "http_error": 1
+    },
+    "VE": {
+      "configured": 2,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "BB": {
+      "configured": 3,
+      "attempted": 3,
+      "html_retrieved": 2,
+      "http_error": 1
+    },
+    "AO": {},
+    "KZ": {},
+    "UZ": {
+      "configured": 1,
+      "attempted": 1,
+      "html_retrieved": 1
+    },
+    "MG": {},
+    "KP": {
+      "configured": 1,
+      "attempted": 1,
+      "http_error": 1
+    },
+    "IR": {
+      "configured": 4,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "http_error": 1
+    },
+    "RU": {
+      "configured": 5,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "MM": {
+      "configured": 4,
+      "attempted": 2,
+      "http_error": 1,
+      "html_retrieved": 1
+    },
+    "CU": {
+      "configured": 3,
+      "attempted": 2,
+      "http_error": 1,
+      "html_retrieved": 1
+    },
+    "GE": {
+      "configured": 4,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "http_error": 1
+    },
+    "JO": {
+      "configured": 6,
+      "attempted": 2,
+      "http_error": 2
+    },
+    "BD": {
+      "configured": 5,
+      "attempted": 3,
+      "empty_or_interstitial": 1,
+      "http_error": 2
+    },
+    "OM": {
+      "configured": 5,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "BH": {
+      "configured": 5,
+      "attempted": 2,
+      "http_error": 2
+    },
+    "ET": {},
+    "UG": {
+      "configured": 2,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "pdf_scanned_or_unparsed": 1
+    },
+    "ZW": {},
+    "TZ": {
+      "configured": 5,
+      "attempted": 2,
+      "empty_or_interstitial": 2
+    },
+    "RW": {
+      "configured": 2,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "pdf_text": 1
+    },
+    "CM": {},
+    "MA": {
+      "configured": 1,
+      "attempted": 1,
+      "http_error": 1
+    },
+    "SN": {
+      "configured": 2,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "http_error": 1
+    },
+    "BW": {
+      "configured": 2,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "CI": {
+      "configured": 1,
+      "attempted": 1,
+      "http_error": 1
+    },
+    "CD": {},
+    "NA": {},
+    "ML": {},
+    "BF": {},
+    "NE": {},
+    "TD": {},
+    "GA": {},
+    "CG": {},
+    "MZ": {},
+    "ZM": {
+      "configured": 3,
+      "attempted": 2,
+      "http_error": 2
+    },
+    "MW": {},
+    "LS": {},
+    "SZ": {},
+    "MU": {},
+    "GN": {},
+    "SL": {},
+    "LR": {},
+    "TG": {
+      "configured": 1,
+      "attempted": 1,
+      "html_retrieved": 1
+    },
+    "BJ": {
+      "configured": 1,
+      "attempted": 1,
+      "html_retrieved": 1
+    },
+    "MR": {
+      "configured": 1,
+      "attempted": 1,
+      "http_error": 1
+    },
+    "ER": {},
+    "DJ": {},
+    "CF": {},
+    "GQ": {},
+    "SO": {},
+    "SD": {},
+    "SS": {},
+    "LY": {},
+    "KG": {},
+    "TJ": {},
+    "TM": {},
+    "AM": {
+      "configured": 4,
+      "attempted": 3,
+      "html_retrieved": 3
+    },
+    "MN": {
+      "configured": 4,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "empty_or_interstitial": 1
+    },
+    "AF": {
+      "configured": 3,
+      "attempted": 3,
+      "empty_or_interstitial": 1,
+      "http_error": 2
+    },
+    "BT": {
+      "configured": 4,
+      "attempted": 2,
+      "http_error": 1,
+      "html_retrieved": 1
+    },
+    "BN": {
+      "configured": 4,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "PG": {},
+    "FJ": {},
+    "TL": {
+      "configured": 1,
+      "attempted": 1,
+      "html_retrieved": 1
+    },
+    "IQ": {
+      "configured": 4,
+      "attempted": 2,
+      "http_error": 2
+    },
+    "YE": {
+      "configured": 2,
+      "attempted": 2,
+      "http_error": 2
+    },
+    "SY": {
+      "configured": 3,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "empty_or_interstitial": 1
+    },
+    "IS": {
+      "configured": 5,
+      "attempted": 2,
+      "http_error": 1,
+      "html_retrieved": 1
+    },
+    "RS": {
+      "configured": 4,
+      "attempted": 2,
+      "http_error": 1,
+      "html_retrieved": 1
+    },
+    "AL": {
+      "configured": 4,
+      "attempted": 3,
+      "empty_or_interstitial": 1,
+      "html_retrieved": 2
+    },
+    "BA": {
+      "configured": 3,
+      "attempted": 3,
+      "html_retrieved": 1,
+      "http_error": 2
+    },
+    "MK": {
+      "configured": 5,
+      "attempted": 2,
+      "http_error": 1,
+      "html_retrieved": 1
+    },
+    "ME": {
+      "configured": 4,
+      "attempted": 2,
+      "empty_or_interstitial": 1,
+      "html_retrieved": 1
+    },
+    "MD": {
+      "configured": 5,
+      "attempted": 2,
+      "http_error": 2
+    },
+    "UY": {
+      "configured": 5,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "http_error": 1
+    },
+    "PY": {
+      "configured": 6,
+      "attempted": 2,
+      "failed": 1,
+      "http_error": 1
+    },
+    "BO": {
+      "configured": 5,
+      "attempted": 2,
+      "http_error": 1,
+      "html_retrieved": 1
+    },
+    "GY": {
+      "configured": 2,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "SR": {
+      "configured": 2,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "GT": {
+      "configured": 3,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "http_error": 1
+    },
+    "PA": {
+      "configured": 6,
+      "attempted": 2,
+      "empty_or_interstitial": 1,
+      "http_error": 1
+    },
+    "HN": {
+      "configured": 3,
+      "attempted": 2,
+      "http_error": 1,
+      "html_retrieved": 1
+    },
+    "NI": {
+      "configured": 3,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "JM": {
+      "configured": 5,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "TT": {
+      "configured": 3,
+      "attempted": 2,
+      "html_retrieved": 1,
+      "http_error": 1
+    },
+    "BZ": {
+      "configured": 2,
+      "attempted": 2,
+      "http_error": 1,
+      "html_retrieved": 1
+    },
+    "AD": {},
+    "LI": {
+      "configured": 3,
+      "attempted": 2,
+      "html_retrieved": 2
+    },
+    "GL": {}
+  },
+  "certified_markets": 0,
+  "note": "Bounded source acquisition only; HTML retrieval is not legislation body certification, and absent results do not establish absence of laws."
+}

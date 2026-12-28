@@ -1,0 +1,191 @@
+{
+  "NO": {
+    "status": "Partial actual-source review; not certification",
+    "actualBodies": [
+      "Age bill full official PDF 1.09MB and section HTML",
+      "DSA consultation 49-page PDF",
+      "AI Act consultation 63-page PDF plus 4-page omnibus",
+      "Loot-box 71-page report and consultation notice"
+    ],
+    "gaps": "No current sector-specific enforcement decision verified; general GDPR Meta 2023 order excluded from qualifying heatmap enforcement. DSA/AI EEA incorporation pending. Law catalogue and provider-level decisions not exhaustively checked."
+  },
+  "CH": {
+    "status": "Partial actual-source review; not certification",
+    "actualBodies": [
+      "Fedlex enacted AS2024/331 (14 pages), AS2024/332 (10 pages), direct static PDF",
+      "KomPG preliminary draft 16-page PDF",
+      "BSV phased implementation note; BAKOM policy and October 2026 decisions"
+    ],
+    "gaps": "Second phase commencement or binding industry declaration not verified; no provider-level qualifying enforcement case located. General AI draft still preparation, voluntary code not binding. No exhaustive cantonal review."
+  },
+  "UA": {
+    "status": "Partial verified primary source review",
+    "actualBodies": [
+      "Bill 11115 full 8-page draft and status; public download through site API headers",
+      "Official committee response PDF and government/regulator statutory summaries",
+      "Official AI working group report"
+    ],
+    "failures": [
+      "Current Media Law direct consolidated portal HTTP405/human verification; alternate summary official only"
+    ],
+    "gaps": "No full current Media Act consolidation; no verified platform-case enforcement or dedicated gaming/AI companion law. DSA draft lead not final law."
+  },
+  "RU": {
+    "status": "Partial statutory and court evidence",
+    "actualBodies": [
+      "RKN PDF indexed statutory body Art10.6 as at 9 Nov2024",
+      "Court official Telegram 2 Sep 2026 penalties and Roblox case docket"
+    ],
+    "failures": [
+      "RKN direct PDF 503",
+      "Roblox direct court docket open inaccessible; official index gave case metadata"
+    ],
+    "gaps": "2025–26 consolidation amendments, current published gaming/AI bills and full Roblox case reasoning unresolved. Cases relate statutory content access restrictions, not necessarily child online safety. No new color assignment."
+  },
+  "BY": {
+    "status": "Source access gap · not certified",
+    "actualBodies": [
+      "WIPO Lex deposited original 2008 Law 427-Z, not current amendment consolidation"
+    ],
+    "failures": [
+      "Official pravo.by consolidated law HTTP403",
+      "Official etalonline.by HTTP403"
+    ],
+    "gaps": "Media law Art30-1 internet-resource owner obligations located in secondary mirrors; current official body inaccessible, not promoted to reviewed law. Gaming/AI and public provider enforcement not verified."
+  },
+  "GE": {
+    "status": "Verified statutory scope/code and partial enforcement check",
+    "actualBodies": [
+      "Official Matsne consolidated English statutory sections 45⁴–45⁸ and Art56³",
+      "ComCom Georgian normative Resolution6 full code"
+    ],
+    "failures": [
+      "Matsne direct PDF delivered 200 access denied HTML; actual consolidated body via official indexed page"
+    ],
+    "gaps": "Most retrieved enforcement decisions applied to TV broadcasters, excluded. No qualifying video-sharing platform provider sanction verified. Gaming/AI companion and AI standalone law not certified."
+  },
+  "AU": {
+    "body": [
+      "current Act HTML 1.23MB",
+      "Digital Duty Act HTML 446KB"
+    ],
+    "regulator": "Enforcement register actual entries 9, including 3 named and 6 withheld; only provider-level. Codes/standards detailed body not yet fetched."
+  },
+  "TR": {
+    "body": [
+      "consolidated 31page PDF",
+      "original 7578 gazette HTML",
+      "child regulation official PDF fetched image-only; issuer-indexed pages reviewed"
+    ]
+  },
+  "KZ": {
+    "status": "Official government first-reading date of proposal; body pending, not enacted."
+  },
+  "LK": {
+    "body": [
+      "official enacted law 60page PDF",
+      "repeal bill 1page PDF",
+      "register HTML",
+      "official June23 minutes indexed"
+    ]
+  },
+  "BD": {
+    "body": [
+      "full Bengali ministry statute HTML",
+      "full amending statute HTML"
+    ]
+  },
+  "NZ": {
+    "status": "Official indexed primary text sections and complete explanatory note; direct origin 405, bill tracker actual; partial not full body. Distinguish safe harbour from binding universal duty, bill draft only."
+  },
+  "IL": {
+    "status": "Official index only, direct body challenge."
+  },
+  "QA": {
+    "status": "Official indexed original Arabic full law/Art21; direct challenge HTML. Arabic correct 90 days; English translation erroneously 19. Provider powers established, no enforcement checked."
+  },
+  "JO": {
+    "body": "Original NCSC Gazette 10 page PDF retrieved; text extraction glyph corruption; mirrored article text used for crosscheck, original OCR pending. No enforcement established."
+  },
+  "BN": {
+    "body": "Original AGC Gazette PDFs 2 and 7 pages retrieved, explicit operative date. No named provider enforcement."
+  },
+  "EG": {
+    "status": "Original Arabic intergovernmental WIPO body; national official law source pending."
+  },
+  "AR": {
+    "actual_and_gaps": "Original 2005 law plus government metadata direct 200. No current comprehensive status, implementation or provider case validated.",
+    "certification": "Not established"
+  },
+  "PE": {
+    "actual_and_gaps": "Original enabling law and gazetted implementing regulation directly retrieved; exact legal holiday commencement day and sector-specific cases unverified.",
+    "certification": "Not established"
+  },
+  "CO": {
+    "actual_and_gaps": "Three complete official MinTIC enacted law/decree HTML bodies, consultation notices plus DOCX and original/current first-debate AI bill texts directly acquired. Direct judiciary/gazette Senate alternative routes failed. No platform enforcement validated.",
+    "certification": "Not established"
+  },
+  "BO": {
+    "actual_and_gaps": "Enacted judicial gazette copy direct 200; official original Senate proposal and March/Nov 2026 digital violence bills directly fetched; later draft OCR/review pending. Gazette direct 503; no map change until platform case.",
+    "certification": "Not established"
+  },
+  "EC": {
+    "actual_and_gaps": "Direct assembly first-debate social bill and AI archive report recovered, plus 2026 official gazettes. Separate October recruitment law scanned; verify provider clauses before further profile. First-debate social bill later status and AI archival vote direct record pending.",
+    "certification": "Not established"
+  },
+  "CL": {
+    "actual_and_gaps": "Original gaming legislative history PDF 200; current law and Senate records indexed official source but primary current direct HTML/gazette 401/403. December 23 AI general Senate passage verified through official indexed text; not enacted; direct latest text pending.",
+    "certification": "Not established"
+  },
+  "ZA": {
+    "status": "Partial actual-source review; not certified",
+    "actualBodies": [
+      "2019 Gazette amendment (349KB)",
+      "2022 regulations (813KB)",
+      "FY2024/25 official report (4.3MB)"
+    ],
+    "gaps": "Current consolidated text route blocked; no complete case docket or verified recipient names."
+  },
+  "KE": {
+    "status": "Partial actual-source review; not certified",
+    "actualBodies": [
+      "CA industry COP guidelines PDF (358KB)"
+    ],
+    "gaps": "Current amendments, operative provisions, pending litigation and official platform enforcement still need separate review."
+  },
+  "AM": {
+    "status": "Partial official review",
+    "actualBodies": [
+      "ARLIS full Decision1888-N and future AI chapter; Audiovisual Media Act body reviewed for scope",
+      "Gov ministry AI framework development reports"
+    ],
+    "gaps": "No general private-sector AI bill or social/gaming platform-specific safety law verified; audiovisual editorial/broadcast rules excluded. Procurement AI rules not effective until 2029."
+  },
+  "IS": {
+    "status": "Partial official review",
+    "actualBodies": [
+      "Althingi consolidated Act62/2006, Bill285 full text and case history; EFTA DSA and AI Act incorporation factsheets"
+    ],
+    "gaps": "Social media bill explicitly parents only; game Act online scope/current amendment and provider case enforcement unverified. EU DSA/AI Act still under EEA scrutiny."
+  },
+  "RS": {
+    "status": "Partial official review",
+    "actualBodies": [
+      "REM English actual law and Rulebook; official legal register index 92/2023,51/2025,63/2026"
+    ],
+    "gaps": "Latest register direct browser shell; no relevant provider-level case or dedicated games/companions law verified. 2026 interpretation requires detailed check."
+  },
+  "AL": {
+    "status": "Partial official review",
+    "actualBodies": [
+      "AMA consolidated Act text and binding Dec2024 Rulebook; Cabinet Decision62 Gazette body and court Decision31 full judgment; official AMA annual report"
+    ],
+    "gaps": "No locally registered video-sharing platform reported in 2024, cooperation with TikTok then voluntary. Distinguish access restriction (later repealed, constitutional infringement) from sanction under VSP rulebook. Dedicated gaming/AI companion and domestic AI law not verified."
+  },
+  "AZ": {
+    "body": "Actual presidential original law 26KB retrieved, dated 30 June and posted 5 Aug 2026; future commencement (publication+12 months); Gazette date and historical existing law to check."
+  },
+  "MN": {
+    "body": "Official child protection law, implementing order and penalty amendment retrieved HTML; no actual enforcement established."
+  }
+}

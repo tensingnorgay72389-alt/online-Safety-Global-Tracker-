@@ -1681,7 +1681,7 @@
         "ai_service"
       ],
       "year": 2021,
-      "source_url": "https://www.legislation.gov.au/C2021A00076/2026-09-12/2026-09-12/text/original/pdf",
+      "source_url": "https://www.legislation.gov.au/C2021A00076/2026-12-03/2026-12-03/text/original/epub/OEBPS/document_1/document_1.html",
       "effective_date": null,
       "tags": [
         "verified-register-2026-11-27"
@@ -1694,13 +1694,13 @@
     },
     {
       "id": "AU-DDOC-2026",
-      "name": "Online Safety Amendment (Digital Duty of Care) Bill 2026",
-      "official_title": "Online Safety Amendment (Digital Duty of Care) Bill 2026 (bill homepage r7553)",
+      "name": "Online Safety Amendment (Digital Duty of Care) Act 2026",
+      "official_title": "Online Safety Amendment (Digital Duty of Care) Act 2026",
       "jurisdiction_id": "AU",
       "jurisdiction_name": "Australia",
-      "summary": "Government bill to amend the Online Safety Act 2021 to replace the industry-code and Basic Online Safety Expectations framework with a statutory digital duty of care and to expand eSafety's powers. The official bill homepage (r7553) recorded status Passed Both Houses on 25 November 2026, after the House agreed to the Senate amendments. Royal Assent was not listed. The instrument is not an Act and is not in force. A ministerial statement said the duty would come into effect in 12 months.",
-      "status": "passed",
-      "instrument_kind": "bill",
+      "summary": "Royal Assent 2 December 2026. Schedules 1 and 4 commence 3 December 2026; Schedules 2 and 3 (core digital duty of care) commence 2 December 2027. Primary text verified.",
+      "status": "enacted",
+      "instrument_kind": "law",
       "service_type_ids": [
         "social_media",
         "gaming",
@@ -1708,7 +1708,7 @@
         "ai_service"
       ],
       "year": 2026,
-      "source_url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:legislation/billhome/r7553",
+      "source_url": "https://www.legislation.gov.au/C2026A00117/asmade/2026-12-02/text/original/epub/OEBPS/document_1/document_1.html",
       "effective_date": null,
       "tags": [
         "verified-register-2026-11-27"
