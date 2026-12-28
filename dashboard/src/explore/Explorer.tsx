@@ -649,6 +649,10 @@ export default function Explorer() {
           .toLowerCase()
           .includes(f.q.toLowerCase())),
   )
+  // A register-only instrument may have no classified legislative timeline event.
+  // Keep its direct profile discoverable rather than inventing a milestone.
+  const displayedInstrumentIds=new Set(displayGroups.map(g=>g.instrument).filter(Boolean))
+  const otherRegisterProfiles=regs.filter(r=>!displayedInstrumentIds.has(canonicalInstrumentID(r.id)))
   const results = places.filter(([key, name]) =>
     (name + ' ' + key).toLowerCase().includes((f.q || '').toLowerCase()),
   )
@@ -858,6 +862,10 @@ export default function Explorer() {
               ))}
             </details>
           )}
+          {view==='legislation' && collapseInstruments && otherRegisterProfiles.length>0 && <details className="box">
+            <summary>Other register profiles · {otherRegisterProfiles.length}</summary>
+            {otherRegisterProfiles.map(r=><p key={r.id}><Go view="law" id={r.id}/> · {displayStage(r.status.replaceAll('_',' '))}</p>)}
+          </details>}
           {market && (place || (view==='people' && !actor)) && <><StakeholderRings key={'rings-'+market} market={market}/><StakeholderSpectrum key={market} market={market}/></>}
           {personList && (
             <section className="box">
