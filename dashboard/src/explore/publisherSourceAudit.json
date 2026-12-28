@@ -3,8 +3,8 @@
   "registered": 1035,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 159,
-  "http200": 105,
+  "countedProbeAttempts": 172,
+  "http200": 111,
   "rows": [
     {
       "market": "AE",
@@ -51,9 +51,9 @@
     {
       "market": "ID",
       "registered": 24,
-      "targetedProbes": 3,
-      "http200": 3,
-      "note": "State media current article verified; complete parliamentary corpus unavailable."
+      "targetedProbes": 16,
+      "http200": 9,
+      "note": "Six official Parliamentaria articles returned complete dated bodies on the child protection bill, including plenary initiative approval and faction submissions. Seven ministry or alternate parliamentary routes were HTTP 403. Full draft text and verbatim transcript remain unavailable."
     },
     {
       "market": "IN",

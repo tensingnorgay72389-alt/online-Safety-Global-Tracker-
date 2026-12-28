@@ -25671,3 +25671,71 @@ Object.assign(verifiedGovernmentLinks, {
     "SG-OVN-CHEN-20260909-SUP"
   ]
 })
+
+Object.assign(detailedLaws, {
+  "ID-CHILD-PROTECTION-3-2026": {
+    "source": "https://emedia.dpr.go.id/news/2026/12/08/ruu-perlindungan-anak-dan-ruu-sppa-akan-dibawa-ke-rapat-paripurna-puan-bullying-tak-boleh-terulang-lagi",
+    "scope": "Proposed revision of Indonesia’s general child protection law. Parliament’s summary covers family and public authority duties, age-based caregiving and crimes affecting children in digital environments. Specific platform duties, service thresholds and statutory language await review of the full draft.",
+    "authority": "DPR RI and government deliberation; proposed general child protection amendment",
+    "tierNote": "DPR approved the proposal as its legislative initiative on December 8, 2026. Government response and first-stage deliberations pending in the reports reviewed. Early 2027 is a working-group target, not a deadline or commencement. Summary is based on official parliamentary reporting; article text has not been located.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Parliamentary summary",
+        "text": "Expand definitions, rights and responsibilities in child protection, including responsibilities of central, regional and village governments."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Parliamentary summary",
+        "text": "Strengthen parental responsibilities for caring for children in digital environments and age-appropriate caregiving arrangements."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Parliamentary summary",
+        "text": "Add or revise prohibitions and criminal provisions involving children in online gambling, grooming, sexual extortion and AI-enabled exploitation."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Parliamentary summary",
+        "text": "Strengthen community involvement and child protection support. Specific reporting, access controls, provider sanctions and risk tiers require the draft text."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official plenary stage",
+        "url": "https://emedia.dpr.go.id/news/2026/12/09/ruu-perlindungan-anak-dan-ruu-sppa-resmi-jadi-inisiatif-dpr"
+      },
+      {
+        "title": "Working-group timetable",
+        "url": "https://emedia.dpr.go.id/news/2026/12/08/baleg-targetkan-dua-revisi-uu-tentang-anak-rampung-awal-2027-dimungkinkan-bahas-saat-reses"
+      }
+    ]
+  }
+})
+Object.assign(politics, {
+  "ID-OVN-20261207-PUAN-CHILD": {
+    "text": "Maharani called the revision urgent to prevent recurring bullying and violence affecting children. She said the DPR would consider the legislation as its initiative at the coming plenary.",
+    "source": "https://emedia.dpr.go.id/news/2026/12/08/ruu-perlindungan-anak-dan-ruu-sppa-akan-dibawa-ke-rapat-paripurna-puan-bullying-tak-boleh-terulang-lagi",
+    "basis": "Reviewed primary source"
+  },
+  "ID-OVN-20261207-DOLI-CHILD": {
+    "text": "Working-group chair Doli called for regulation addressing the digital environment and algorithms that shape children’s behavior, coordinated with child protection, education and criminal law reforms. He identified the influence of algorithms as a reason for specific rules on children’s digital use.",
+    "source": "https://emedia.dpr.go.id/news/2026/12/08/doli-kurnia-soroti-batas-usia-dan-tanggung-jawab-pidana-orang-tua",
+    "basis": "Reviewed primary source"
+  },
+  "ID-OVN-20261207-DOLI-TIMING": {
+    "text": "Doli identified early 2027 as the working group’s target to complete both child-protection and juvenile justice amendments. He said presidential correspondence and the government’s issue inventory would precede joint deliberation, with further expert hearings planned.",
+    "source": "https://emedia.dpr.go.id/news/2026/12/08/baleg-targetkan-dua-revisi-uu-tentang-anak-rampung-awal-2027-dimungkinkan-bahas-saat-reses",
+    "basis": "Reviewed primary source"
+  },
+  "ID-OVN-20261208-ATALIA-CHILD": {
+    "text": "Praratya submitted Golkar’s written support for advancing the bill. The faction proposed shared responsibility among government, families and electronic system operators, stronger child data protection, safe access, harmful-content handling, reporting channels and safeguards against AI-enabled exploitation.",
+    "source": "https://emedia.dpr.go.id/news/2026/12/09/ruu-perlindungan-anak-akan-perkuat-ekosistem-perlindungan-anak-dari-kejahatan-digital",
+    "basis": "Reviewed primary source"
+  },
+  "ID-OVN-20261208-RENI-CHILD": {
+    "text": "Astuti submitted PKS’s written support for advancing the bill. The faction proposed age-appropriate digital services, child data protection, limits on harmful content, explicit electronic system operator responsibilities, stronger provisions against digital exploitation and proportionate criminal penalties.",
+    "source": "https://emedia.dpr.go.id/news/2026/12/09/penguatan-keluarga-hingga-perlindungan-ruang-digital-jadi-hal-penting-dalam-ruu-perlindungan-anak",
+    "basis": "Reviewed primary source"
+  }
+})

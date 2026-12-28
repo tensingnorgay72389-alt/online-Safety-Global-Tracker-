@@ -11046,6 +11046,31 @@
       ],
       "evidence": "Full original official bill reviewed",
       "deadline": ""
+    },
+    {
+      "id": "ID-CHILD-PROTECTION-3-2026",
+      "market": "ID",
+      "title": "Third Amendment to Child Protection Law No. 23/2002",
+      "status": "Proposed; approved as DPR legislative initiative December 8, 2026",
+      "lens": "Online safety",
+      "sector": "Social media / Video games / General / other",
+      "sources": [
+        "https://emedia.dpr.go.id/news/2026/12/09/ruu-perlindungan-anak-dan-ruu-sppa-resmi-jadi-inisiatif-dpr",
+        "https://emedia.dpr.go.id/news/2026/12/08/ruu-perlindungan-anak-dan-ruu-sppa-akan-dibawa-ke-rapat-paripurna-puan-bullying-tak-boleh-terulang-lagi",
+        "https://emedia.dpr.go.id/news/2026/12/08/baleg-targetkan-dua-revisi-uu-tentang-anak-rampung-awal-2027-dimungkinkan-bahas-saat-reses"
+      ],
+      "scope": "Proposed revision of Indonesia’s general child protection law. Parliament’s summary covers family and public authority duties, age-based caregiving and crimes affecting children in digital environments. Specific platform duties, service thresholds and statutory language await review of the full draft.",
+      "points": [
+        "Expand definitions, rights and responsibilities in child protection, including responsibilities of central, regional and village governments.",
+        "Strengthen parental responsibilities for caring for children in digital environments and age-appropriate caregiving arrangements.",
+        "Add or revise prohibitions and criminal provisions involving children in online gambling, grooming, sexual extortion and AI-enabled exploitation.",
+        "Strengthen community involvement and child protection support. Specific reporting, access controls, provider sanctions and risk tiers require the draft text."
+      ],
+      "context": [
+        "Parliament approved the proposal as a DPR initiative. The working-group chair identified early 2027 as a target, pending the presidential letter and issue inventory."
+      ],
+      "evidence": "Official parliamentary stage and topic summaries reviewed; full draft text unavailable",
+      "deadline": ""
     }
   ],
   "items": [
@@ -49079,7 +49104,7 @@
       ],
       "span": "Written faction view submitted in plenary 8 December; published 9 December",
       "stance": "Represents faction support for amendment",
-      "instrument": "",
+      "instrument": "ID-CHILD-PROTECTION-3-2026",
       "office": "DPR RI",
       "party": "Gerindra",
       "stage": "Plenary · written faction submission",
@@ -49113,7 +49138,7 @@
       ],
       "span": "Written faction view submitted in plenary 8 December; published 9 December",
       "stance": "Represents faction support for provider duties",
-      "instrument": "",
+      "instrument": "ID-CHILD-PROTECTION-3-2026",
       "office": "Legislation Body, DPR RI",
       "party": "PDI-P",
       "stage": "Plenary · written faction submission",
@@ -71474,7 +71499,7 @@
     {
       "id": "ID-INDEP-20261203-AISYAH",
       "market": "ID",
-      "instrument": "",
+      "instrument": "ID-CHILD-PROTECTION-3-2026",
       "date": "2026-12-03",
       "title": "Siti Aisyah: Child protection bill · child digital content and exploitation",
       "kind": "Comment",
@@ -74112,7 +74137,7 @@
         "Child content monetization",
         "Digital exploitation"
       ],
-      "instrument": "",
+      "instrument": "ID-CHILD-PROTECTION-3-2026",
       "kind": "Statement",
       "stage": "Official statement",
       "origin": "Historical review · primary source",
@@ -85440,6 +85465,230 @@
         "Sector expansion of child protection design duties"
       ],
       "target": "SG-OVN-CHEN-20260909-SUP"
+    },
+    {
+      "id": "ID-CHILD-PROTECTION-3-2026@2026-12-08",
+      "market": "ID",
+      "date": "2026-12-08",
+      "kind": "Legislation",
+      "title": "Third Amendment to Child Protection Law No. 23/2002: DPR initiative approved",
+      "summary": "The plenary approved the third amendment proposal as a DPR legislative initiative. It now proceeds toward deliberation with the government; no enactment or effective date is established.",
+      "url": "https://emedia.dpr.go.id/news/2026/12/09/ruu-perlindungan-anak-dan-ruu-sppa-resmi-jadi-inisiatif-dpr",
+      "citations": [
+        "https://emedia.dpr.go.id/news/2026/12/09/ruu-perlindungan-anak-dan-ruu-sppa-resmi-jadi-inisiatif-dpr"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Legislative initiative approved",
+      "issueFocus": [
+        "Legislative initiative approved"
+      ],
+      "instrument": "ID-CHILD-PROTECTION-3-2026",
+      "stage": "DPR initiative approved",
+      "origin": "Historical review · Direct official Parliamentaria article, not a verbatim transcript",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "DPR Parliamentaria article: plenary-alt",
+      "span": "Official parliamentary reporting",
+      "cues": [
+        "Legislative initiative approved"
+      ]
+    },
+    {
+      "id": "ID-OVN-20261207-PUAN-CHILD",
+      "market": "ID",
+      "date": "2026-12-07",
+      "kind": "Statement",
+      "title": "Puan Maharani: advance child-protection legislation",
+      "summary": "Maharani called the revision urgent to prevent recurring bullying and violence affecting children. She said the DPR would consider the legislation as its initiative at the coming plenary.",
+      "url": "https://emedia.dpr.go.id/news/2026/12/08/ruu-perlindungan-anak-dan-ruu-sppa-akan-dibawa-ke-rapat-paripurna-puan-bullying-tak-boleh-terulang-lagi",
+      "citations": [
+        "https://emedia.dpr.go.id/news/2026/12/08/ruu-perlindungan-anak-dan-ruu-sppa-akan-dibawa-ke-rapat-paripurna-puan-bullying-tak-boleh-terulang-lagi"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Advance the Child Protection Law amendment",
+      "issueFocus": [
+        "Advance the Child Protection Law amendment"
+      ],
+      "instrument": "ID-CHILD-PROTECTION-3-2026",
+      "stage": "Official parliamentary statement",
+      "origin": "Historical review · Direct official Parliamentaria article, not a verbatim transcript",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "DPR Parliamentaria article: puanscope-alt",
+      "span": "Official parliamentary reporting",
+      "cues": [
+        "Advance the Child Protection Law amendment"
+      ],
+      "speaker": "Puan Maharani",
+      "role": "Legislator",
+      "office": "Speaker of DPR RI",
+      "party": "",
+      "stance": "Supports progression of the Child Protection Law amendment",
+      "proposition": "Advance the Child Protection Law amendment"
+    },
+    {
+      "id": "ID-OVN-20261207-DOLI-CHILD",
+      "market": "ID",
+      "date": "2026-12-07",
+      "kind": "Statement",
+      "title": "Ahmad Doli Kurnia Tandjung: integrated digital-use regulation",
+      "summary": "Working-group chair Doli called for regulation addressing the digital environment and algorithms that shape children’s behavior, coordinated with child protection, education and criminal law reforms. He identified the influence of algorithms as a reason for specific rules on children’s digital use.",
+      "url": "https://emedia.dpr.go.id/news/2026/12/08/doli-kurnia-soroti-batas-usia-dan-tanggung-jawab-pidana-orang-tua",
+      "citations": [
+        "https://emedia.dpr.go.id/news/2026/12/08/doli-kurnia-soroti-batas-usia-dan-tanggung-jawab-pidana-orang-tua"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Regulate children’s digital use and algorithmic influence",
+      "issueFocus": [
+        "Regulate children’s digital use and algorithmic influence"
+      ],
+      "instrument": "ID-CHILD-PROTECTION-3-2026",
+      "stage": "Official parliamentary statement",
+      "origin": "Historical review · Direct official Parliamentaria article, not a verbatim transcript",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "DPR Parliamentaria article: doli",
+      "span": "Official parliamentary reporting",
+      "cues": [
+        "Regulate children’s digital use and algorithmic influence"
+      ],
+      "speaker": "Ahmad Doli Kurnia Tandjung",
+      "role": "Legislator",
+      "office": "DPR RI working-group chair",
+      "party": "",
+      "stance": "Supports integrated regulation of children’s digital use",
+      "proposition": "Regulate children’s digital use and algorithmic influence"
+    },
+    {
+      "id": "ID-OVN-20261207-DOLI-TIMING",
+      "market": "ID",
+      "date": "2026-12-07",
+      "kind": "Statement",
+      "title": "Ahmad Doli Kurnia Tandjung: early 2027 deliberation target",
+      "summary": "Doli identified early 2027 as the working group’s target to complete both child-protection and juvenile justice amendments. He said presidential correspondence and the government’s issue inventory would precede joint deliberation, with further expert hearings planned.",
+      "url": "https://emedia.dpr.go.id/news/2026/12/08/baleg-targetkan-dua-revisi-uu-tentang-anak-rampung-awal-2027-dimungkinkan-bahas-saat-reses",
+      "citations": [
+        "https://emedia.dpr.go.id/news/2026/12/08/baleg-targetkan-dua-revisi-uu-tentang-anak-rampung-awal-2027-dimungkinkan-bahas-saat-reses",
+        "https://new-origin-emedia.dpr.go.id/news/2026/12/08/baleg-targetkan-dua-revisi-uu-tentang-anak-rampung-awal-2027-dimungkinkan-bahas-saat-reses"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Legislative timetable",
+      "issueFocus": [
+        "Legislative timetable"
+      ],
+      "instrument": "ID-CHILD-PROTECTION-3-2026",
+      "stage": "Official parliamentary statement",
+      "origin": "Historical review · Full official Parliamentaria article via alternate publisher host; canonical URL confirmed",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "DPR Parliamentaria article: dolideadline",
+      "span": "Official parliamentary reporting",
+      "cues": [
+        "Legislative timetable"
+      ],
+      "speaker": "Ahmad Doli Kurnia Tandjung",
+      "role": "Legislator",
+      "office": "DPR RI working-group chair",
+      "party": ""
+    },
+    {
+      "id": "ID-OVN-20261208-ATALIA-CHILD",
+      "market": "ID",
+      "date": "2026-12-08",
+      "kind": "Debate",
+      "title": "Atalia Praratya: Golkar child digital protection submission",
+      "summary": "Praratya submitted Golkar’s written support for advancing the bill. The faction proposed shared responsibility among government, families and electronic system operators, stronger child data protection, safe access, harmful-content handling, reporting channels and safeguards against AI-enabled exploitation.",
+      "url": "https://emedia.dpr.go.id/news/2026/12/09/ruu-perlindungan-anak-akan-perkuat-ekosistem-perlindungan-anak-dari-kejahatan-digital",
+      "citations": [
+        "https://emedia.dpr.go.id/news/2026/12/09/ruu-perlindungan-anak-akan-perkuat-ekosistem-perlindungan-anak-dari-kejahatan-digital"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Child platform safety, privacy and content duties",
+      "issueFocus": [
+        "Child platform safety, privacy and content duties"
+      ],
+      "instrument": "ID-CHILD-PROTECTION-3-2026",
+      "stage": "Plenary written faction submission",
+      "origin": "Historical review · Direct official Parliamentaria article, not a verbatim transcript",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "DPR Parliamentaria article: atalia",
+      "span": "Official parliamentary reporting",
+      "cues": [
+        "Child platform safety, privacy and content duties"
+      ],
+      "speaker": "Atalia Praratya",
+      "role": "Legislator",
+      "office": "Legislation Body, DPR RI",
+      "party": "Golkar",
+      "stance": "Represents faction support for child platform duties",
+      "proposition": "Child platform safety, privacy and content duties"
+    },
+    {
+      "id": "ID-OVN-20261208-RENI-CHILD",
+      "market": "ID",
+      "date": "2026-12-08",
+      "kind": "Debate",
+      "title": "Reni Astuti: PKS child digital protection submission",
+      "summary": "Astuti submitted PKS’s written support for advancing the bill. The faction proposed age-appropriate digital services, child data protection, limits on harmful content, explicit electronic system operator responsibilities, stronger provisions against digital exploitation and proportionate criminal penalties.",
+      "url": "https://emedia.dpr.go.id/news/2026/12/09/penguatan-keluarga-hingga-perlindungan-ruang-digital-jadi-hal-penting-dalam-ruu-perlindungan-anak",
+      "citations": [
+        "https://emedia.dpr.go.id/news/2026/12/09/penguatan-keluarga-hingga-perlindungan-ruang-digital-jadi-hal-penting-dalam-ruu-perlindungan-anak"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Child platform safety, privacy and content duties",
+      "issueFocus": [
+        "Child platform safety, privacy and content duties"
+      ],
+      "instrument": "ID-CHILD-PROTECTION-3-2026",
+      "stage": "Plenary written faction submission",
+      "origin": "Historical review · Direct official Parliamentaria article, not a verbatim transcript",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "DPR Parliamentaria article: reni",
+      "span": "Official parliamentary reporting",
+      "cues": [
+        "Child platform safety, privacy and content duties"
+      ],
+      "speaker": "Reni Astuti",
+      "role": "Legislator",
+      "office": "DPR RI",
+      "party": "PKS",
+      "stance": "Represents faction support for child platform duties",
+      "proposition": "Child platform safety, privacy and content duties"
     }
   ],
   "corrections": {
