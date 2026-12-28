@@ -77,7 +77,7 @@
   },
   "AU": {
     "note": "Australia was absent from prior weekly scope. All four role groups represented: 38 newly reviewed named political records across the two batches, five actual parliamentary Q&A exchanges (one with two responding officials), plus sourced role observations. This is not full political certification.",
-    "mirror": "All 201 in-window files listed by the independent public OpenAustralia reproduction of publisher Hansard acquired: 108 House and 93 Senate, 29,185 and 33,707 ordered speech, continuation and interjection elements (62,892 total); 45 House and 41 Senate explicitly provisional proofs. 5,581 high-priority candidate passages, not all reviewed. Latest mirror sitting 26 November 2026. Independent official calendars, committees and written answer retrieval remain separate gaps.",
+    "mirror": "All 201 in-window files listed by the independent public OpenAustralia reproduction of publisher Hansard acquired: 108 House and 93 Senate, 29,185 and 33,707 ordered speech, continuation and interjection elements (62,892 total); 45 House and 41 Senate explicitly provisional proofs. 5,581 high-priority candidate passages, not all reviewed. Latest mirror sitting 26 November 2026. Independent official calendars, committees and written answer retrieval remain separate gaps. Focused manual second-pass: all 127 distinct games/AI companion lexical hits across 67 games and 73 AI hits (13 overlap), yielding named material contributions, exact linked ministerial responses and rejected amendment milestones. This is not whole-corpus semantic review: broader social media candidates remain and provisional proof/final versions are distinguished.",
     "checks": [
       {
         "name": "Prime Minister media archive",
