@@ -1,0 +1,3351 @@
+{
+  "positions": {
+    "JP-POSITION-20261211-MORI": [
+      {
+        "instrument": "",
+        "proposition": "Blanket age-based social media access restrictions",
+        "stance": "Qualified opposition to blanket restrictions",
+        "rationale": "Favored restrictions on particular functions in place of prohibiting all social media use by age."
+      }
+    ],
+    "JP-POSITION-20261211-MORI-ASSURANCE": [
+      {
+        "instrument": "",
+        "proposition": "Privacy-preserving social media age assurance",
+        "stance": "Qualified support for age assurance",
+        "rationale": "Proposed stronger verification beyond self-declaration using limited disclosure of an age threshold."
+      }
+    ],
+    "JP-DIET-122114103X00620260601-176": [
+      {
+        "instrument": "",
+        "proposition": "Child digital literacy covering AI",
+        "stance": "Supports child AI literacy",
+        "rationale": "Argued children need accurate AI literacy to navigate validating conversational AI safely."
+      }
+    ],
+    "JP-DIET-122104536X00320260616-17": [
+      {
+        "instrument": "",
+        "proposition": "Child digital literacy covering AI",
+        "stance": "Supports practical digital literacy",
+        "rationale": "Argued that children need to understand risks and make informed choices across digital services, including AI."
+      }
+    ],
+    "JP-DIET-122114281X00220260518-61": [
+      {
+        "instrument": "JP-REVIEW-ACT75-2017",
+        "proposition": "Industry-led children’s gaming-use guidance",
+        "stance": "Supports communicating existing industry guidance",
+        "rationale": "METI favored communicating industry-led safe gaming guidance."
+      }
+    ],
+    "JP-DIET-121704376X02320250528-159": [
+      {
+        "instrument": "",
+        "proposition": "Audiovisual risk disclosures for in-game cryptoasset payments",
+        "stance": "Supports mandatory risk warnings before purchases",
+        "rationale": "Proposed that users receive audiovisual information about cryptoasset risk before progressing to in-game purchases; warned against solicitation through gameplay or repeated adverts."
+      }
+    ],
+    "JP-DIET-122115206X01620260618-97": [
+      {
+        "instrument": "",
+        "proposition": "AI companion provider duty of care and crisis safeguards",
+        "stance": "Supports preventive duty-of-care regulation",
+        "rationale": "Called for clear specific duties and preventive measures on service providers before harm or litigation occurs in Japan."
+      }
+    ],
+    "KR-BILL-2221679-2026-SPONSOR": [
+      {
+        "instrument": "KR-BILL-2221679-2026",
+        "proposition": "Social media provider age assurance",
+        "stance": "Supports age verification",
+        "rationale": "Explanatory proposal includes platform age checks and under-14 guardian consent."
+      },
+      {
+        "instrument": "KR-BILL-2221679-2026",
+        "proposition": "Restrictions on personalized recommendations for children",
+        "stance": "Supports recommendation limits",
+        "rationale": "Proposed a daily personalized-recommendation limit alongside other youth protections."
+      }
+    ],
+    "KR-BILL-2221711-2026-SPONSOR": [
+      {
+        "instrument": "KR-BILL-2221711-2026",
+        "proposition": "Restrictions on personalized recommendations for children",
+        "stance": "Supports recommendation restrictions",
+        "rationale": "Proposed limiting recommendation functionality for youth accounts."
+      },
+      {
+        "instrument": "KR-BILL-2221711-2026",
+        "proposition": "Social media provider age assurance",
+        "stance": "Supports age verification",
+        "rationale": "Proposed age checks for large social media providers."
+      }
+    ],
+    "KR-BILL-2217734-2026-SPONSOR": [
+      {
+        "instrument": "KR-BILL-2217734-2026",
+        "proposition": "Restrictions on personalized recommendations for children",
+        "stance": "Supports recommendation restrictions",
+        "rationale": "Proposed restricting algorithmic and engagement-driving defaults on youth accounts."
+      }
+    ],
+    "KR-KMCC-YOUTH-20260716-CHOI": [
+      {
+        "instrument": "",
+        "proposition": "Social media provider age assurance",
+        "stance": "Supports stronger age checks",
+        "rationale": "Explained legislative direction toward strengthened identity and age checks."
+      },
+      {
+        "instrument": "",
+        "proposition": "Restrictions on addictive features for children",
+        "stance": "Supports stricter youth defaults",
+        "rationale": "Supported parental supervision and restrictions on features such as infinite scrolling."
+      }
+    ],
+    "KR-POSITION-20261202-KIMNG": [
+      {
+        "instrument": "",
+        "proposition": "Social media provider age assurance",
+        "stance": "Supports age checks",
+        "rationale": "Jointly attributed press-conference statement called for legislation requiring age checks."
+      },
+      {
+        "instrument": "",
+        "proposition": "Restrictions on personalized recommendations for children",
+        "stance": "Supports limits on recommendations",
+        "rationale": "Jointly attributed press-conference statement called for limits on personalized recommendations for young users."
+      }
+    ],
+    "KR-POSITION-20261202-KIMTS": [
+      {
+        "instrument": "",
+        "proposition": "Social media provider age assurance",
+        "stance": "Supports age checks",
+        "rationale": "Jointly attributed press-conference statement called for legislation requiring age checks."
+      },
+      {
+        "instrument": "",
+        "proposition": "Restrictions on personalized recommendations for children",
+        "stance": "Supports limits on recommendations",
+        "rationale": "Jointly attributed press-conference statement called for limits on personalized recommendations for young users."
+      }
+    ],
+    "KR-POSITION-20261202-BAEK": [
+      {
+        "instrument": "",
+        "proposition": "Social media provider age assurance",
+        "stance": "Supports age checks",
+        "rationale": "Jointly attributed press-conference statement called for legislation requiring age checks."
+      },
+      {
+        "instrument": "",
+        "proposition": "Restrictions on personalized recommendations for children",
+        "stance": "Supports limits on recommendations",
+        "rationale": "Jointly attributed press-conference statement called for limits on personalized recommendations for young users."
+      }
+    ],
+    "KR-POSITION-20261202-YOON": [
+      {
+        "instrument": "",
+        "proposition": "Social media provider age assurance",
+        "stance": "Supports age checks",
+        "rationale": "Jointly attributed press-conference statement called for legislation requiring age checks."
+      },
+      {
+        "instrument": "",
+        "proposition": "Restrictions on personalized recommendations for children",
+        "stance": "Supports limits on recommendations",
+        "rationale": "Jointly attributed press-conference statement called for limits on personalized recommendations for young users."
+      }
+    ],
+    "KR-MOGEF-AICHAT-20261015-YOON": [
+      {
+        "instrument": "",
+        "proposition": "Child protection duties for AI character chatbots",
+        "stance": "Supports proactive age-appropriate chatbot safeguards",
+        "rationale": "Called on providers to improve and maintain youth protections."
+      }
+    ],
+    "KR-MOGEF-AICHAT-20261015-LEE": [
+      {
+        "instrument": "",
+        "proposition": "Child protection duties for AI character chatbots",
+        "stance": "Supports output-based child safeguards",
+        "rationale": "Argued safeguards must address actual conversational output rather than character labels alone."
+      }
+    ],
+    "KR-BILL-2221001-2026-SPONSOR": [
+      {
+        "instrument": "KR-BILL-2221001-2026",
+        "proposition": "AI services crisis detection and support referral",
+        "stance": "Supports crisis intervention and referral",
+        "rationale": "Proposed detection of suicide-related inputs and referral to counseling or support resources."
+      }
+    ],
+    "KR-BILL-2211564-2025-SPONSOR": [
+      {
+        "instrument": "KR-BILL-2211564-2025",
+        "proposition": "Mandatory identity checks and guardian consent for all-ages games",
+        "stance": "Opposes applying mandatory checks to all-ages games",
+        "rationale": "Proposed exemptions for minors registering for games classified suitable for all ages."
+      }
+    ],
+    "SG-V6-20251105-TEO-OSA": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Social media provider age assurance",
+        "stance": "Supports extending age assurance to social media",
+        "rationale": "Minister explicitly called for similar age assurance requirements beyond app stores."
+      },
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Passage of the Online Safety (Relief and Accountability) Bill",
+        "stance": "Supports passage of the bill",
+        "rationale": "Moved the bill’s second reading and defended the bill as providing relief for victims."
+      }
+    ],
+    "SG-V6-20251105-CHEN-OSA": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Age assurance for online games",
+        "stance": "Supports extending age assurance to online games",
+        "rationale": "Urged privacy-conscious age assurance and safety features for games and other youth services."
+      },
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Child protection duties for generative AI chatbots",
+        "stance": "Supports child safety safeguards",
+        "rationale": "Called for age assurance and safety protections in generative AI and chatbot services."
+      }
+    ],
+    "SG-V6-20251105-JAAFAR-OSA": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Child protection duties for generative AI chatbots",
+        "stance": "Qualified support for considering content-generator regulation",
+        "rationale": "Suggested bringing content-generating AI intermediaries within online safety rules, including age assurance and moderation."
+      }
+    ],
+    "MY-POSITION-20260506-TEO": [
+      {
+        "instrument": "MY-ONSA-2025",
+        "proposition": "Immediate inclusion of online games in social-media age restrictions",
+        "stance": "Qualified opposition to immediate inclusion",
+        "rationale": "Described immediate gaming inclusion as impractical while allowing later licensing if evidence warrants it."
+      }
+    ],
+    "MY-V6-DN-20251202-WAN": [
+      {
+        "instrument": "MY-ONSA-2025",
+        "proposition": "Child-specific game platform safety standards",
+        "stance": "Supports stronger game safety oversight",
+        "rationale": "Proposed a dedicated cross-ministry council assessing child risks and coordinating child-friendly app standards."
+      }
+    ],
+    "MY-DR-20261202-YEO-COMMITTEE": [
+      {
+        "instrument": "",
+        "proposition": "Regulator capacity for child online safety enforcement",
+        "stance": "Supports increasing regulator enforcement resources",
+        "rationale": "Urged doubling MCMC monitoring resources and adding specialists and technology."
+      }
+    ],
+    "MY-V6-20251202-YEO": [
+      {
+        "instrument": "",
+        "proposition": "Regulator capacity for child online safety enforcement",
+        "stance": "Supports increasing regulator enforcement resources",
+        "rationale": "Called for greater monitoring budgets and technical expertise, citing platform noncompliance."
+      }
+    ],
+    "MY-REG-ZULKARNAIN-20260911": [
+      {
+        "instrument": "",
+        "proposition": "Child-specific platform safety by design",
+        "stance": "Supports proactive child safety duties",
+        "rationale": "Called for service-level compliance, proactive child protection and design-focused safeguards."
+      }
+    ],
+    "MY-REG-ENENG-20260102": [
+      {
+        "instrument": "",
+        "proposition": "Child-specific platform safety by design",
+        "stance": "Supports proactive platform safeguards",
+        "rationale": "Called for proactive abuse identification and removal, platform safety plans and reporting channels."
+      }
+    ],
+    "VN-NA-AI-20251121-LUYEN": [
+      {
+        "instrument": "VN-AI-134-2025",
+        "proposition": "Statutory safeguards for children interacting with AI",
+        "stance": "Supports examining age safeguards for children interacting with AI",
+        "rationale": "Warned of emotional attachment and immature acceptance of AI advice; called for review of age safeguards, without proposing a specific threshold."
+      }
+    ],
+    "VN-NA-AI-20251121-MAIHOA": [
+      {
+        "instrument": "VN-AI-134-2025",
+        "proposition": "Statutory safeguards for children interacting with AI",
+        "stance": "Supports statutory safeguards and impact assessment",
+        "rationale": "Advocated clear restrictions protecting vulnerable groups and child-specific assessments, without specifying an age limit."
+      }
+    ],
+    "VN-NA-CYBER-20251031-DAN": [
+      {
+        "instrument": "VN-CYBER-116-2025",
+        "proposition": "Child-specific platform safety by design",
+        "stance": "Supports child-specific design controls",
+        "rationale": "Proposed explicit prohibitions on addictive design and behavioral manipulation."
+      }
+    ],
+    "VN-NA-CYBER-20251031-THUY": [
+      {
+        "instrument": "VN-CYBER-116-2025",
+        "proposition": "Clear platform responsibilities for protecting vulnerable users",
+        "stance": "Supports clearer platform responsibilities",
+        "rationale": "Proposed clearer responsibilities protecting vulnerable groups; does not specifically endorse design or age-access duties."
+      }
+    ],
+    "VN-NA-CHILD-20261030-HUY": [
+      {
+        "instrument": "",
+        "proposition": "Child-specific platform safety by design",
+        "stance": "Supports proactive provider duties",
+        "rationale": "Argued platforms must prevent harmful stranger contact and remove harmful material rather than relying on parents alone."
+      }
+    ],
+    "VN-NA-CULTURE-20260420-KIEN": [
+      {
+        "instrument": "",
+        "proposition": "Tax incentives for the video-game industry",
+        "stance": "Qualified support for targeted game tax incentives",
+        "rationale": "Favored preferential treatment limited to educational or Vietnamese cultural games."
+      }
+    ],
+    "VN-POSITION-20260420-HANH": [
+      {
+        "instrument": "",
+        "proposition": "Tax incentives for the video-game industry",
+        "stance": "Opposes including games in cultural tax support",
+        "rationale": "Proposed excluding online games because of potential harm to young people."
+      }
+    ],
+    "VN-POSITION-20260420-VAN": [
+      {
+        "instrument": "",
+        "proposition": "Tax incentives for the video-game industry",
+        "stance": "Qualified support for cultural game tax incentives",
+        "rationale": "Argued properly developed games can promote Vietnamese culture; proposed preferential treatment."
+      }
+    ],
+    "PH-HOUSE-SAFE-ROMULO": [
+      {
+        "instrument": "PH-HB11566-2026",
+        "proposition": "Age-tiered child protections on social media",
+        "stance": "Supports differentiated safeguards",
+        "rationale": "Explained age-tiered protections for different child risk levels in the consolidated proposal."
+      }
+    ],
+    "PH-HOUSE-SAFE-VELOSO": [
+      {
+        "instrument": "PH-HB11566-2026",
+        "proposition": "Child-specific platform safety by design",
+        "stance": "Supports age-appropriate design duties",
+        "rationale": "Argued parent controls alone are insufficient; sought compulsory age-appropriate safeguards, privacy and bullying protections."
+      }
+    ],
+    "PH-CWC-TAPALES-20260604": [
+      {
+        "instrument": "",
+        "proposition": "Child-specific platform safety by design",
+        "stance": "Supports automatic safeguards in digital products",
+        "rationale": "Advocated built-in age-specific safeguards across social media and gaming rather than relying on optional settings."
+      }
+    ],
+    "PH-AQUINO-SBN2299-20260630": [
+      {
+        "instrument": "",
+        "proposition": "Social media provider age assurance",
+        "stance": "Supports privacy-preserving age checks",
+        "rationale": "Explanatory proposal calls for reasonable age assurance protecting privacy and rights."
+      }
+    ],
+    "PH-POSITION-20260820-AQUINO": [
+      {
+        "instrument": "",
+        "proposition": "Blanket prohibition of video games for minors",
+        "stance": "Opposes blanket prohibition",
+        "rationale": "Rejected blanket prohibition and favored age-rated access controls."
+      },
+      {
+        "instrument": "",
+        "proposition": "Age-rating enforcement for video games",
+        "stance": "Supports stronger enforcement of ratings",
+        "rationale": "Advocated stronger age-rating enforcement, including consequences for children’s access to adult-rated games."
+      }
+    ],
+    "PH-POSITION-20260324-HONTIVEROS": [
+      {
+        "instrument": "",
+        "proposition": "Age assurance for online games",
+        "stance": "Supports mandatory age assurance",
+        "rationale": "Proposed mandatory age checks and safety standards as part of inquiry advocacy."
+      }
+    ],
+    "PH-POSITION-20260414-HONTIVEROS": [
+      {
+        "instrument": "",
+        "proposition": "Child-specific platform safety by design",
+        "stance": "Supports binding platform safety duties",
+        "rationale": "Called for gaming platforms to bear responsibility for child safety and rights-based protection standards."
+      }
+    ],
+    "PH-POSITION-20261009-HONTIVEROS": [
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Blanket under-18 social media access restrictions",
+        "stance": "Opposes blanket under-18 restrictions",
+        "rationale": "Opposed the Senate-approved restriction and proposed targeted safeguards, literacy and a possible age threshold of 15."
+      }
+    ],
+    "PH-MARCOS-GAMES-20260704": [
+      {
+        "instrument": "",
+        "proposition": "Restrictions on extremely violent games for children",
+        "stance": "Qualified support for evidence-based restrictions",
+        "rationale": "Supported prohibiting individual harmful games or categories only if experts establish harms."
+      }
+    ],
+    "PH-ANGARA-GAMES-20260720": [
+      {
+        "instrument": "",
+        "proposition": "Restrictions on extremely violent games for children",
+        "stance": "Qualified support for expert-led restrictions",
+        "rationale": "Supported stricter regulation or prohibition if expert recommendations warrant it."
+      }
+    ],
+    "IN-REG-NCPCR-PREMCHAND-20261219": [
+      {
+        "instrument": "",
+        "proposition": "Child-specific platform safety by design",
+        "stance": "Supports safety by default",
+        "rationale": "NCPCR chair called for default safety for under-18s across social media and games in the draft guidelines."
+      }
+    ],
+    "ID-DPR-20251114-JUNICO-PLATFORMS": [
+      {
+        "instrument": "ID-PP-17-2025",
+        "proposition": "Cross-platform age assurance and enforcement",
+        "stance": "Supports age controls and accountability",
+        "rationale": "Called for age controls across digital platforms, not only games, and consequences for noncompliance."
+      }
+    ],
+    "ID-DPR-20251208-ANDINA-TUNAS": [
+      {
+        "instrument": "ID-PP-17-2025",
+        "proposition": "Cross-platform age assurance and enforcement",
+        "stance": "Supports stronger platform-enforced age controls",
+        "rationale": "Called for meaningful provider enforcement and consideration of age-control measures, beyond self-declaration."
+      }
+    ],
+    "ID-DPR-20261009-CINDY-TUNAS": [
+      {
+        "instrument": "ID-PP-17-2025",
+        "proposition": "Child-specific platform safety by design",
+        "stance": "Supports child-specific design obligations",
+        "rationale": "Called for high-risk providers to redesign products, limit stranger contact, manage screen time and strengthen parental supervision."
+      }
+    ],
+    "ID-KOMDIGI-20260306-MEUTYA-TUNAS": [
+      {
+        "instrument": "ID-PERMEN-9-2026",
+        "proposition": "Under-16 restrictions on high-risk platforms",
+        "stance": "Supports phased under-16 restriction",
+        "rationale": "Announced staged implementation for eight high-risk services, including major social platforms and Roblox."
+      }
+    ],
+    "ID-POSITION-20260329-RAHMANIA": [
+      {
+        "instrument": "ID-PP-17-2025",
+        "proposition": "Under-16 restrictions on high-risk platforms",
+        "stance": "Supports under-16 restrictions",
+        "rationale": "Endorsed the PP TUNAS policy, citing child development and early social media exposure."
+      }
+    ],
+    "ID-DPR-20250808-HETIFAH-MONETISATION": [
+      {
+        "instrument": "",
+        "proposition": "Age-appropriate gaming safeguards and spending controls",
+        "stance": "Qualified support for targeted safeguards",
+        "rationale": "Called for age verification, feature restrictions and oversight of paid-item spending, with blocking as last resort."
+      }
+    ],
+    "ID-KOMDIGI-20260227-MEUTYA-DARA": [
+      {
+        "instrument": "ID-REVIEW-GAME-2-2024",
+        "proposition": "Addiction prevention safeguards for video games",
+        "stance": "Supports addiction prevention while supporting gaming industry",
+        "rationale": "Promoted child addiction prevention and response assistance while recognizing gaming’s creative value."
+      }
+    ],
+    "TH-PM-OFFICE-GAME-20250321": [
+      {
+        "instrument": "TH-GAMES-HEARING-2568",
+        "proposition": "Passage of the Game Industry Promotion Bill",
+        "stance": "Supports expedited passage of the bill",
+        "rationale": "Asked agencies to accelerate the draft bill for Cabinet consideration and effective game-sector regulation."
+      }
+    ],
+    "TH-MDES-GAME-20251017": [
+      {
+        "instrument": "TH-GAMES-HEARING-2568",
+        "proposition": "Passage of the Game Industry Promotion Bill",
+        "stance": "Supports enactment of the bill",
+        "rationale": "Endorsed enactment through stakeholder-designed measures reflecting sector needs."
+      }
+    ],
+    "TH-POSITION-20261028-CHOMPHAREE": [
+      {
+        "instrument": "",
+        "proposition": "Child-specific platform safety by design",
+        "stance": "Supports safety by design",
+        "rationale": "Called for design-focused safeguards, digital wellbeing and collaboration between government, industry and families."
+      }
+    ],
+    "KH-NA-SUDARY-COP-20261105": [
+      {
+        "instrument": "KH-NVAC-2025-2030",
+        "proposition": "National child online protection and prevention",
+        "stance": "Supports stronger prevention of child online harms",
+        "rationale": "Identified grooming, exploitation and cybercrime targeting minors as priorities for prevention, enforcement and public education."
+      }
+    ],
+    "KH-POSITION-20250723-MANET": [
+      {
+        "instrument": "",
+        "proposition": "National child online protection and prevention",
+        "stance": "Supports multi-stakeholder child protection",
+        "rationale": "Called for government, industry and civil society participation against child abuse."
+      }
+    ],
+    "KH-POSITION-20260601-MANET": [
+      {
+        "instrument": "",
+        "proposition": "National child online protection and prevention",
+        "stance": "Supports timely child online harm prevention and response",
+        "rationale": "Identified online safety as a government child-protection priority."
+      }
+    ],
+    "KH-POSITION-20261222-NOP": [
+      {
+        "instrument": "",
+        "proposition": "National child online protection and prevention",
+        "stance": "Supports timely prevention and referral",
+        "rationale": "Called for stronger social-service capacity to identify online child risks and refer affected children promptly."
+      }
+    ],
+    "KH-POSITION-20261028-SOPHEAP": [
+      {
+        "instrument": "",
+        "proposition": "Draft child protection law covering online abuse",
+        "stance": "Supports child protection legislation and coordination",
+        "rationale": "Confirmed preparation of child protection legislation covering exploitation and online abuse; called for company and enforcement coordination."
+      }
+    ],
+    "LA-CHILD-SAFETY-SIMMALAVONG-20250908": [
+      {
+        "instrument": "",
+        "proposition": "Coordinated child online protection and digital education",
+        "stance": "Supports a national coordinated child protection strategy",
+        "rationale": "Called for coordinated protection against online exploitation, grooming, bullying and abuse imagery."
+      }
+    ],
+    "LA-EDU-DIGITAL-WELLBEING-KEOUNKHAM-20261211": [
+      {
+        "instrument": "",
+        "proposition": "Coordinated child online protection and digital education",
+        "stance": "Supports collaborative digital education",
+        "rationale": "Supported school, partner, parent and community collaboration for safer youth digital environments."
+      }
+    ],
+    "PK-TELCO-CHILD-ZEHRI": [
+      {
+        "instrument": "PK-TELCO-CHILD-BILL-2026",
+        "proposition": "Child-specific platform safety by design",
+        "stance": "Supports child-safe defaults and parental controls",
+        "rationale": "Sponsor memorandum explicitly proposed child-safe settings and parental control obligations within telecom licensing."
+      }
+    ],
+    "PK-POSITION-20261028-FAROOQ": [
+      {
+        "instrument": "",
+        "proposition": "Blanket social media bans for children",
+        "stance": "Qualified opposition to outright bans",
+        "rationale": "Warned that outright bans can displace children onto less regulated products; favored targeted safeguards."
+      },
+      {
+        "instrument": "",
+        "proposition": "Child-specific platform safety by design",
+        "stance": "Supports targeted product safety duties",
+        "rationale": "Favored private defaults, limits on addictive features and prompt removal of inappropriate material."
+      }
+    ],
+    "PK-POSITION-20261028-ZAFAR": [
+      {
+        "instrument": "",
+        "proposition": "Child-specific platform safety by design",
+        "stance": "Supports platform design duties",
+        "rationale": "Advocated secure design, privacy safeguards and accountable reporting."
+      }
+    ],
+    "PK-POSITION-20260117-REHMAN": [
+      {
+        "instrument": "",
+        "proposition": "Blanket social media bans for children",
+        "stance": "Opposes broad bans",
+        "rationale": "Rejected broad restrictions and cited educational uses of social media."
+      }
+    ],
+    "PK-POSITION-20261028-KHAWAJA": [
+      {
+        "instrument": "",
+        "proposition": "Blanket social media bans for children",
+        "stance": "Qualified opposition to blanket bans",
+        "rationale": "Warned blanket restrictions can push children toward less regulated platforms."
+      }
+    ],
+    "PK-POSITION-20260901-SARAH": [
+      {
+        "instrument": "",
+        "proposition": "Under-16 social media access restrictions with parental consent",
+        "stance": "Supports under-16 restrictions and age verification",
+        "rationale": "Sponsored provincial recommendation explicitly calling for federal under-16 access limits, reliable age checks and parental or guardian consent."
+      }
+    ],
+    "PK-ESPORTS-20250728-MASHHOOD": [
+      {
+        "instrument": "PK-ESPORTS-POLICY-2026",
+        "proposition": "Responsible esports education and governance",
+        "stance": "Supports responsible gaming education",
+        "rationale": "Advocated formal governance, professional pathways and training in responsible participation."
+      }
+    ],
+    "PK-ESPORTS-20250730-SIDDIQUI": [
+      {
+        "instrument": "PK-ESPORTS-POLICY-2026",
+        "proposition": "Responsible esports education and governance",
+        "stance": "Supports structured esports and parental guidance",
+        "rationale": "Supported structured learning, parental involvement and healthy participation."
+      }
+    ],
+    "CA-HOC152-C34-GAMES": [
+      {
+        "instrument": "CA-C34-2026",
+        "proposition": "Extend child-safety platform duties to video-game communication services",
+        "stance": "Supports extending coverage",
+        "rationale": "Argued that children use gaming chat to interact with others and that excluding major gaming platforms leaves a safety gap."
+      }
+    ],
+    "CA-V8-HOC157-HARDY": [
+      {
+        "instrument": "CA-C34-2026",
+        "proposition": "Extend child-safety platform duties to video-game communication services",
+        "stance": "Supports extending coverage",
+        "rationale": "Argued that children use gaming chat to interact with others and that excluding major gaming platforms leaves a safety gap."
+      }
+    ],
+    "CA-V8-HOC157-CODY": [
+      {
+        "instrument": "CA-C34-2026",
+        "proposition": "Extend child-safety platform duties to video-game communication services",
+        "stance": "Supports extending coverage",
+        "rationale": "Cited migration to gaming and messaging services and argued safeguards should account for displacement."
+      }
+    ],
+    "CA-V8-HOC157-REMPEL": [
+      {
+        "instrument": "CA-C34-2026",
+        "proposition": "Specify platform scope and minimum-age coverage in primary legislation",
+        "stance": "Supports specifying statutory scope",
+        "rationale": "Criticized deferral of coverage to Cabinet regulations and advocated parliamentary scrutiny."
+      }
+    ],
+    "CA-HOC152-C34-MILLER": [
+      {
+        "instrument": "CA-C34-2026",
+        "proposition": "Under-16 social media accounts with safeguards-based exemptions",
+        "stance": "Supports age limits with exemptions",
+        "rationale": "Presented the bill’s under-16 restrictions as part of a preventive platform-accountability framework."
+      },
+      {
+        "instrument": "CA-C34-2026",
+        "proposition": "AI chatbot crisis-intervention duties",
+        "stance": "Supports chatbot intervention duties",
+        "rationale": "Presented protective chatbot intervention as a proposed requirement under the bill."
+      }
+    ],
+    "CA-HOC152-C34-A1": [
+      {
+        "instrument": "CA-C34-2026",
+        "proposition": "Independent regulator to determine safeguards for age-restriction exemptions",
+        "stance": "Supports regulatory safeguards standard",
+        "rationale": "Argued a regulator should set a demanding safeguards threshold; exact criteria remained open."
+      }
+    ],
+    "CA-OPC-C34-20261208": [
+      {
+        "instrument": "CA-C34-2026",
+        "proposition": "Privacy-preserving age assurance and data minimization",
+        "stance": "Supports privacy-preserving age assurance",
+        "rationale": "Recommended minimizing personal information and adopting age-assurance privacy best practices."
+      }
+    ],
+    "CA-V8-HOC157-LANTSMAN": [
+      {
+        "instrument": "CA-C34-2026",
+        "proposition": "AI chatbot crisis-intervention duties",
+        "stance": "Supports chatbot intervention duties",
+        "rationale": "Endorsed concrete protective duties routing young users experiencing a crisis toward human intervention or support services."
+      }
+    ],
+    "CA-V8-HOC158-GAHEER": [
+      {
+        "instrument": "CA-C34-2026",
+        "proposition": "AI chatbot crisis-intervention duties",
+        "stance": "Supports chatbot intervention duties",
+        "rationale": "Endorsed concrete protective duties routing young users experiencing a crisis toward human intervention or support services."
+      }
+    ],
+    "CA-V8-HOC157-KONANZ": [
+      {
+        "instrument": "CA-C34-2026",
+        "proposition": "Enforceable AI chatbot safety-by-design obligations",
+        "stance": "Supports enforceable chatbot safeguards",
+        "rationale": "Argued that unsafe attention-maximizing or relationship-simulating products require enforceable protections for young users."
+      }
+    ],
+    "CA-V8-HOC158-SARI": [
+      {
+        "instrument": "CA-C34-2026",
+        "proposition": "Enforceable AI chatbot safety-by-design obligations",
+        "stance": "Supports enforceable chatbot safeguards",
+        "rationale": "Argued that unsafe attention-maximizing or relationship-simulating products require enforceable protections for young users."
+      }
+    ],
+    "CA-V8-SUP-CHPC59-DUFRESNE-C36": [
+      {
+        "instrument": "CA-C34-2026",
+        "proposition": "Independent privacy regulator consultation on age-verification standards",
+        "stance": "Supports mandatory privacy consultation",
+        "rationale": "Recommended retaining the privacy regulator consultation duty even if its mandate otherwise changes."
+      }
+    ],
+    "CA-V8-SUP-CHPC59-DUFRESNE-DEFAULT": [
+      {
+        "instrument": "CA-C34-2026",
+        "proposition": "Privacy-protective defaults for services likely accessed by children",
+        "stance": "Supports child privacy defaults",
+        "rationale": "Explicitly advocated avoiding data collection and location tracking by default on services children use."
+      }
+    ],
+    "CA-POSITION-20261022-MILLER": [
+      {
+        "instrument": "CA-C34-2026",
+        "proposition": "Passage of Bill C-34",
+        "stance": "Conditional support for the bill",
+        "rationale": "Called for rapid implementation while remaining open to amendments; no exact implementation date promised."
+      }
+    ],
+    "CA-C34-20261208-PETITCLERC": [
+      {
+        "instrument": "CA-C34-2026",
+        "proposition": "Consistent deepfake transparency and risk-assessment rules",
+        "stance": "Supports stronger deepfake safeguards",
+        "rationale": "Urged earlier precautionary regulation after identifying gaps in the bill’s treatment of deepfakes."
+      }
+    ],
+    "CA-V8-HOC143-FALK": [
+      {
+        "instrument": "CA-S209-2025",
+        "proposition": "Effective age assurance for commercial pornography services",
+        "stance": "Supports mandatory age assurance",
+        "rationale": "Endorsed S-209 as a complementary targeted obligation covering commercial pornography services."
+      }
+    ],
+    "CA-SEN35-ATAULLAHJAN-CHATBOT": [
+      {
+        "instrument": "",
+        "proposition": "Enforceable AI chatbot risk assessment, monitoring and incident response",
+        "stance": "Supports risk-based chatbot company obligations",
+        "rationale": "Called for company risk testing, monitoring and prompt harm response alongside literacy and research."
+      }
+    ],
+    "CA-SEN57-HAY-AI-A": [
+      {
+        "instrument": "",
+        "proposition": "AI chatbot crisis-intervention duties",
+        "stance": "Supports stronger escalation protocols",
+        "rationale": "Said ministers sought direct RCMP contact and local support referral protocols; no legislation date promised."
+      }
+    ],
+    "CA-S252-20261203-MARTIN": [
+      {
+        "instrument": "CA-S252-2026",
+        "proposition": "Commercial intimate content age and consent verification and removal duties",
+        "stance": "Supports age and consent safeguards",
+        "rationale": "Explicitly endorsed verification, recordkeeping and meaningful removal protections for commercial intimate content."
+      }
+    ],
+    "CA-S252-20261203-MIVILLE": [
+      {
+        "instrument": "CA-S252-2026",
+        "proposition": "Commercial intimate content age and consent verification and removal duties",
+        "stance": "Supports age and consent safeguards",
+        "rationale": "Explicitly endorsed verification, recordkeeping and meaningful removal protections for commercial intimate content."
+      }
+    ],
+    "EU-V6-PL-20261006-VIRKKUNEN-OPEN": [
+      {
+        "instrument": "EU-KIDS-2026",
+        "proposition": "Under-15 autonomous social media accounts with supervised access from 13",
+        "stance": "Supports graduated minimum-age access",
+        "rationale": "Presented a graduated age-based access approach, with supervised accounts from 13 and autonomous access at 15."
+      },
+      {
+        "instrument": "EU-KIDS-2026",
+        "proposition": "Mandatory safety-by-design duties for services accessed by minors",
+        "stance": "Supports mandatory safety-by-design",
+        "rationale": "Presented proactive child-protection obligations and provider accountability before harm occurs."
+      }
+    ],
+    "EU-HEAD-VDL-20260917": [
+      {
+        "instrument": "EU-KIDS-2026",
+        "proposition": "Under-15 autonomous social media accounts with supervised access from 13",
+        "stance": "Supports graduated minimum-age access",
+        "rationale": "Presented a graduated age-based access approach, with supervised accounts from 13 and autonomous access at 15."
+      },
+      {
+        "instrument": "EU-KIDS-2026",
+        "proposition": "Mandatory safety-by-design duties for services accessed by minors",
+        "stance": "Supports mandatory safety-by-design",
+        "rationale": "Presented proactive child-protection obligations and provider accountability before harm occurs."
+      }
+    ],
+    "EU-V6-PL-20261006-LENAERS": [
+      {
+        "instrument": "EU-KIDS-2026",
+        "proposition": "Mandatory safety-by-design duties for services accessed by minors",
+        "stance": "Supports mandatory safety-by-design",
+        "rationale": "Called for enforceable platform accountability and protection at the source rather than relying only on parents."
+      }
+    ],
+    "EU-V6-PL-20261006-KANKO": [
+      {
+        "instrument": "EU-KIDS-2026",
+        "proposition": "Mandatory safety-by-design duties for services accessed by minors",
+        "stance": "Supports mandatory safety-by-design",
+        "rationale": "Called for enforceable platform accountability and protection at the source rather than relying only on parents."
+      }
+    ],
+    "EU-V6-PL-20261006-AGIUS-SALIBA": [
+      {
+        "instrument": "EU-KIDS-2026",
+        "proposition": "Privacy-preserving age assurance and anonymity protections",
+        "stance": "Supports privacy-preserving age assurance",
+        "rationale": "Backed minimum ages alongside privacy-preserving verification, including zero-knowledge and independent third-party methods."
+      },
+      {
+        "instrument": "EU-DFA-2026",
+        "proposition": "Restrict addictive design and dark patterns",
+        "stance": "Supports restrictions on addictive design",
+        "rationale": "Called for an ambitious DFA targeting addictive features, dark patterns and unfair commercial practices."
+      }
+    ],
+    "EU-V6-PL-20261006-CIFROVA": [
+      {
+        "instrument": "EU-KIDS-2026",
+        "proposition": "Mandatory child safety duties for AI companions and gaming/social contact features",
+        "stance": "Supports proactive child protection",
+        "rationale": "Urged platforms to prevent unwanted adult contact and protect children against unsafe chatbot interactions."
+      }
+    ],
+    "EU-V6-PL-20261006-GREGOROVA": [
+      {
+        "instrument": "EU-KIDS-2026",
+        "proposition": "Mandatory safety-by-design duties for services accessed by minors",
+        "stance": "Supports provider safety-by-design duties",
+        "rationale": "Advocated safer defaults, provider responsibility, privacy and transparent algorithms as alternatives to reliance on age bans."
+      }
+    ],
+    "EU-V6-PL-20251125-SCHALDEMOSE": [
+      {
+        "instrument": "",
+        "proposition": "Restrict gambling-like loot boxes and paid randomized content for minors",
+        "stance": "Supports restricting loot boxes for minors",
+        "rationale": "Called for bans on gambling-like randomized game content as part of child protection proposals."
+      },
+      {
+        "instrument": "",
+        "proposition": "Parental consent below 16 for access to covered online services",
+        "stance": "Supports parental consent below 16",
+        "rationale": "Explicitly advocated parental consent below 16 alongside child safety and design safeguards."
+      },
+      {
+        "instrument": "",
+        "proposition": "Restrict profiling or engagement-based recommender features for children",
+        "stance": "Supports recommender restrictions",
+        "rationale": "Advocated restrictions on profiling-based or engagement-maximizing recommendations in child-facing services."
+      }
+    ],
+    "EU-V6-PL-20251125-DAVID": [
+      {
+        "instrument": "",
+        "proposition": "Restrict gambling-like loot boxes and paid randomized content for minors",
+        "stance": "Supports restricting loot boxes for minors",
+        "rationale": "Called for bans on gambling-like randomized game content as part of child protection proposals."
+      },
+      {
+        "instrument": "",
+        "proposition": "Parental consent below 16 for access to covered online services",
+        "stance": "Supports parental consent below 16",
+        "rationale": "Explicitly advocated parental consent below 16 alongside child safety and design safeguards."
+      },
+      {
+        "instrument": "",
+        "proposition": "Restrict profiling or engagement-based recommender features for children",
+        "stance": "Supports recommender restrictions",
+        "rationale": "Advocated restrictions on profiling-based or engagement-maximizing recommendations in child-facing services."
+      }
+    ],
+    "EU-V6-PL-20251125-MCGRATH": [
+      {
+        "instrument": "EU-DFA-2026",
+        "proposition": "Assess and address unfair commercial practices affecting minors",
+        "stance": "Supports evidence-based DFA intervention",
+        "rationale": "Committed to examining gaps around harmful commercial practices through the DFA; no specific prohibition adopted."
+      }
+    ],
+    "EU-V6-PL-20260521-UHRIK": [
+      {
+        "instrument": "",
+        "proposition": "Restrict aggressive video-game monetization and gambling-like rewards",
+        "stance": "Supports player-protection monetization controls",
+        "rationale": "Criticized recurring microtransactions, pay-to-win mechanics and gambling-like loot boxes and called for fair treatment."
+      }
+    ],
+    "EU-REG-TALUS-20250212": [
+      {
+        "instrument": "",
+        "proposition": "Privacy-preserving age assurance and anonymity protections",
+        "stance": "Qualified support for age assurance",
+        "rationale": "Supported age assurance but called for least-intrusive verification and protection of children’s personal data."
+      }
+    ],
+    "EU-POSITION-20260726-RUOTOLO-AGE": [
+      {
+        "instrument": "",
+        "proposition": "Privacy-preserving age assurance and anonymity protections",
+        "stance": "Qualified support for age assurance",
+        "rationale": "Backed common thresholds as a basis for work, conditional on verification that avoids mass identity-document collection."
+      }
+    ],
+    "EU-POSITION-20260726-RUOTOLO-DESIGN": [
+      {
+        "instrument": "",
+        "proposition": "Restrict addictive design and dark patterns",
+        "stance": "Supports targeted restriction",
+        "rationale": "Called for eliminating or prohibiting the most harmful addictive practices directed at children."
+      }
+    ],
+    "AU-ALBANESE-DUTY-20261027": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Binding proactive systemic safety duties across digital services",
+        "stance": "Supports systemic safety duties",
+        "rationale": "Explicitly argued platforms should bear preventive safety responsibilities across social, gaming and chatbot services."
+      },
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "User choice over recommender feeds",
+        "stance": "Supports user feed controls",
+        "rationale": "Highlighted user feed controls as a component of the proposed or passed duty-of-care regime."
+      },
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Passage of the Digital Duty of Care bill",
+        "stance": "Supports passage",
+        "rationale": "Urged passage of the bill, arguing reactive measures were insufficient."
+      }
+    ],
+    "AU-WELLS-DUTY-20261015": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Binding proactive systemic safety duties across digital services",
+        "stance": "Supports systemic safety duties",
+        "rationale": "Explicitly argued platforms should bear preventive safety responsibilities across social, gaming and chatbot services."
+      },
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "User choice over recommender feeds",
+        "stance": "Supports user feed controls",
+        "rationale": "Highlighted user feed controls as a component of the proposed or passed duty-of-care regime."
+      }
+    ],
+    "AU-WELLS-DUTY-PASS-20261125": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Binding proactive systemic safety duties across digital services",
+        "stance": "Supports systemic safety duties",
+        "rationale": "Explicitly argued platforms should bear preventive safety responsibilities across social, gaming and chatbot services."
+      },
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "User choice over recommender feeds",
+        "stance": "Supports user feed controls",
+        "rationale": "Highlighted user feed controls as a component of the proposed or passed duty-of-care regime."
+      }
+    ],
+    "AU-SEN-20261123-0188-GATENBY": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Passage of the Digital Duty of Care bill",
+        "stance": "Opposes bill as drafted",
+        "rationale": "Explicitly opposed the current bill, emphasizing existing safeguards and concerns about lawful speech or executive discretion."
+      }
+    ],
+    "AU-SEN-20261123-0181-COLBECK": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Passage of the Digital Duty of Care bill",
+        "stance": "Opposes bill as drafted",
+        "rationale": "Explicitly opposed the current bill, emphasizing existing safeguards and concerns about lawful speech or executive discretion."
+      }
+    ],
+    "AU-MIRROR-20250204-MCCARTHY-A": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Binding proactive systemic safety duties across digital services",
+        "stance": "Supports systemic safety duties",
+        "rationale": "Reaffirmed government commitment to platform duty of care and increased penalties while consultation continued."
+      }
+    ],
+    "AU-IG-CODES-20250909": [
+      {
+        "instrument": "AU-OSA-2021",
+        "proposition": "Enforceable child safety codes for gaming and chatbot services",
+        "stance": "Supports enforceable industry codes",
+        "rationale": "Described industry co-regulation as capable of delivering enforceable child safeguards in gaming and AI companions."
+      }
+    ],
+    "AU-IG-COMPANIONS-20260324": [
+      {
+        "instrument": "AU-OSA-2021",
+        "proposition": "Age assurance and content-risk safeguards for AI companions",
+        "stance": "Supports stronger AI companion safeguards",
+        "rationale": "Called for meaningful age assurance, stronger guardrails and input/output checks on AI companion services."
+      }
+    ],
+    "AU-MIRROR-20251029-RYAN": [
+      {
+        "instrument": "AU-GAME-CLASS-2023",
+        "proposition": "Age classification for paid loot boxes and simulated gambling",
+        "stance": "Supports classification controls",
+        "rationale": "Defended classification changes for gambling-like game content as a safeguard for minors."
+      }
+    ],
+    "AU-MIRROR-20250205-GROGAN": [
+      {
+        "instrument": "AU-GAME-CLASS-2023",
+        "proposition": "Age classification for paid loot boxes and simulated gambling",
+        "stance": "Supports classification controls",
+        "rationale": "Defended classification changes for gambling-like game content as a safeguard for minors."
+      }
+    ],
+    "AU-MIRROR-20250205-DARMANIN": [
+      {
+        "instrument": "AU-GAME-CLASS-2023",
+        "proposition": "Age classification for paid loot boxes and simulated gambling",
+        "stance": "Supports classification controls",
+        "rationale": "Argued for evidence-based protections and cited classification of gambling-like game content as part of reform."
+      }
+    ],
+    "AU-SEN-20261123-0025-GHOSH": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Passage of the Digital Duty of Care bill",
+        "stance": "Conditional support for the bill",
+        "rationale": "Ghosh backed the bill, arguing firms design and profit from environments exposing children and adults to harm while families bear disproportionate responsibility."
+      },
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Passage of the Digital Duty of Care bill",
+        "stance": "Conditional support for the bill",
+        "rationale": "Backed passage with committee-recommended amendments."
+      }
+    ],
+    "AU-AI-MIRROR-S-2026-11-23-13-1": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Passage of the Digital Duty of Care bill",
+        "stance": "Supports bill",
+        "rationale": "Argued that children may increasingly confide in AI chatbots for private advice and emotional support."
+      }
+    ],
+    "AU-AI-MIRROR-S-2026-11-23-12-1": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Passage of the Digital Duty of Care bill",
+        "stance": "Opposes bill as drafted",
+        "rationale": "Opposed the duty bill despite supporting child protection."
+      }
+    ],
+    "AU-AI-MIRROR-S-2026-11-23-15-1": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Passage of the Digital Duty of Care bill",
+        "stance": "Opposes bill as drafted",
+        "rationale": "Opposed bill, pointing to existing chatbot safeguards, uncertain definitions and penalties; argued ministers and eSafety would hold excessive discretion over design controls and risk assessments, creating risks to expression and unnecessary regulatory burden."
+      }
+    ],
+    "AU-AI-MIRROR-H-2026-10-27-102-3": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Passage of the Digital Duty of Care bill",
+        "stance": "Supports bill",
+        "rationale": "Argued the duty of care should extend to apps, games and AI chatbots rather than social media alone."
+      }
+    ],
+    "AU-AI-MIRROR-H-2026-10-27-104-1": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Passage of the Digital Duty of Care bill",
+        "stance": "Supports bill",
+        "rationale": "Supported extending duty to gaming and AI chatbots, preventing harmful content and features for under-18s."
+      }
+    ],
+    "AU-AI-MIRROR-H-2026-10-27-109-1": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Passage of the Digital Duty of Care bill",
+        "stance": "Supports bill",
+        "rationale": "Supported mandatory annual risk assessments and preventative systems, emphasizing public discussion has lagged behind chatbot harms."
+      }
+    ],
+    "AU-AI-MIRROR-H-2026-10-27-113-1": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Passage of the Digital Duty of Care bill",
+        "stance": "Supports bill",
+        "rationale": "Supported safety standards that cover online games and AI chatbots, requiring providers to identify and prevent foreseeable harms to children and address them quickly, rather than putting profit ahead of protection."
+      }
+    ],
+    "AU-AI-MIRROR-H-2026-10-27-115-1": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Passage of the Digital Duty of Care bill",
+        "stance": "Supports bill",
+        "rationale": "Supported basic standards applying to social networks, games and AI chatbots; argued platforms must assess and prevent harm, protect young people, respond promptly to complaints and offer user choice rather than shifting the burden solely to parents."
+      }
+    ],
+    "AU-AI-MIRROR-H-2026-11-24-102-2": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Passage of the Digital Duty of Care bill",
+        "stance": "Supports bill",
+        "rationale": "Argued providers of games, apps and chatbots must protect under-18s from addictive design and harms affecting self-esteem."
+      }
+    ],
+    "AU-AI-MIRROR-H-2026-11-23-42-1": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Passage of the Digital Duty of Care bill",
+        "stance": "Supports bill",
+        "rationale": "Supported digital duty covering gaming platforms and chatbots."
+      }
+    ],
+    "AU-AI-MIRROR-H-2026-10-15-48-2": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Passage of the Digital Duty of Care bill",
+        "stance": "Supports bill",
+        "rationale": "Linked AI chatbot eating-disorder advice to risk for young users; called for bipartisan support for digital duty, including feed choice and protection from online harms."
+      }
+    ],
+    "AU-DEEP-H-2026-10-27-125-3": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Binding proactive systemic safety duties across digital services",
+        "stance": "Supports systemic safety duties",
+        "rationale": "Explicitly endorsed preventive or risk-based safety duties encompassing games, social networks or AI chatbots."
+      }
+    ],
+    "AU-DEEP-H-2026-06-30-122-1": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Binding proactive systemic safety duties across digital services",
+        "stance": "Supports systemic safety duties",
+        "rationale": "Explicitly endorsed preventive or risk-based safety duties encompassing games, social networks or AI chatbots."
+      }
+    ],
+    "AU-DEEP-H-2026-10-27-106-1": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Binding proactive systemic safety duties across digital services",
+        "stance": "Supports systemic safety duties",
+        "rationale": "Explicitly endorsed preventive or risk-based safety duties encompassing games, social networks or AI chatbots."
+      }
+    ],
+    "AU-DEEP-H-2026-10-27-111-1": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Binding proactive systemic safety duties across digital services",
+        "stance": "Supports systemic safety duties",
+        "rationale": "Explicitly endorsed preventive or risk-based safety duties encompassing games, social networks or AI chatbots."
+      }
+    ],
+    "AU-DEEP-H-2026-11-23-38-1": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Binding proactive systemic safety duties across digital services",
+        "stance": "Supports systemic safety duties",
+        "rationale": "Explicitly endorsed preventive or risk-based safety duties encompassing games, social networks or AI chatbots."
+      }
+    ],
+    "AU-DEEP-S-2026-11-23-19-1": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Mandatory periodic and material-change risk assessments",
+        "stance": "Supports mandatory risk assessment",
+        "rationale": "Endorsed annual written and material-change risk assessments, including gaming contact risks."
+      }
+    ],
+    "AU-HR-20261124-0099-A": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Binding proactive systemic safety duties across digital services",
+        "stance": "Supports systemic safety duties",
+        "rationale": "Argued that digital product companies should bear responsibility for preventing harm, including harmful interactions on games or chatbots."
+      }
+    ],
+    "AU-HR-20261123-0389-A": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Binding proactive systemic safety duties across digital services",
+        "stance": "Supports systemic safety duties",
+        "rationale": "Argued that digital product companies should bear responsibility for preventing harm, including harmful interactions on games or chatbots."
+      }
+    ],
+    "AU-MIRROR-20251029-REPACHOLI": [
+      {
+        "instrument": "AU-GAME-CLASS-2023",
+        "proposition": "Age classification for paid loot boxes and simulated gambling",
+        "stance": "Supports classification controls",
+        "rationale": "Endorsed M ratings for paid loot boxes and R18+ classification for simulated gambling, to inform parents and reduce harms."
+      }
+    ],
+    "AU-MIRROR-20251029-BRISKEY": [
+      {
+        "instrument": "AU-GAME-CLASS-2023",
+        "proposition": "Age classification for paid loot boxes and simulated gambling",
+        "stance": "Supports classification controls",
+        "rationale": "Endorsed M ratings for paid loot boxes and R18+ classification for simulated gambling, to inform parents and reduce harms."
+      }
+    ],
+    "AU-MIRROR-20260303-WILLCOX": [
+      {
+        "instrument": "AU-GAME-CLASS-2023",
+        "proposition": "Further restrictions on paid random rewards and in-game purchases involving minors",
+        "stance": "Supports stronger monetization safeguards",
+        "rationale": "Criticized paid random-reward microtransactions as predatory gambling-like mechanics and urged stronger child protection."
+      }
+    ],
+    "AU-MIRROR-20260323-CHANEY": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Binding proactive systemic safety duties across digital services",
+        "stance": "Supports digital duty for chatbots",
+        "rationale": "Called for a duty covering AI chatbots and safeguards against foreseeable psychological harm."
+      }
+    ],
+    "AU-IG-ROBLOX-20260820": [
+      {
+        "instrument": "AU-OSA-2021",
+        "proposition": "Enforceable gaming child contact limits, safer defaults and compliance auditing",
+        "stance": "Supports enforceable gaming safeguards",
+        "rationale": "Welcomed a court-enforceable undertaking requiring child account privacy, adult contact limitations and independent audit."
+      }
+    ],
+    "AU-INDEP-20261002-INMAN-GAMING": [
+      {
+        "instrument": "",
+        "proposition": "Enforceable gaming child contact limits, safer defaults and compliance auditing",
+        "stance": "Supports proactive game safeguards",
+        "rationale": "Called for proactive detection, continuous safety-by-design, effective age assurance and cooperation across gaming services."
+      }
+    ],
+    "BR-ECA-DEBATE-20250820-CIRILO": [
+      {
+        "instrument": "BR-ECA-2025",
+        "proposition": "Prohibit loot boxes in games directed at or likely accessed by minors",
+        "stance": "Supports loot box prohibition",
+        "rationale": "Explicitly endorsed the provision restricting loot boxes as child protection against gambling-like risks."
+      },
+      {
+        "instrument": "BR-ECA-2025",
+        "proposition": "Preventive age-appropriate design and parental safeguards",
+        "stance": "Supports proactive child safeguards",
+        "rationale": "Advocated parental tools and proactive design duties to protect children from harmful online interactions."
+      }
+    ],
+    "BR-POSITION-20250827-ARNS": [
+      {
+        "instrument": "BR-ECA-2025",
+        "proposition": "Prohibit loot boxes in games directed at or likely accessed by minors",
+        "stance": "Supports loot box prohibition",
+        "rationale": "Explicitly endorsed the provision restricting loot boxes as child protection against gambling-like risks."
+      }
+    ],
+    "BR-POSITION-20250827-BRITO": [
+      {
+        "instrument": "BR-ECA-2025",
+        "proposition": "Prohibit loot boxes in games directed at or likely accessed by minors",
+        "stance": "Supports loot box prohibition",
+        "rationale": "Explicitly endorsed the provision restricting loot boxes as child protection against gambling-like risks."
+      }
+    ],
+    "BR-ECA-DEBATE-20250820-KATAGUIRI": [
+      {
+        "instrument": "BR-ECA-2025",
+        "proposition": "Prohibit loot boxes in games directed at or likely accessed by minors",
+        "stance": "Opposes additional loot box regulation",
+        "rationale": "Argued existing game law already regulates risks and opposed broad new loot-box provisions."
+      },
+      {
+        "instrument": "BR-ECA-2025",
+        "proposition": "Coverage of services likely to be accessed by minors",
+        "stance": "Opposes broad likely-access scope",
+        "rationale": "Argued the broad likely-use threshold could cause regulatory overreach."
+      }
+    ],
+    "BR-V8-PL751-20260225-KATAGUIRI": [
+      {
+        "instrument": "BR-ECA-2025",
+        "proposition": "Prohibit loot boxes in games directed at or likely accessed by minors",
+        "stance": "Opposes loot box prohibition",
+        "rationale": "Advocated repeal of the enacted prohibition, favoring parental supervision and sectoral safeguards."
+      },
+      {
+        "instrument": "BR-PL751-2026",
+        "proposition": "Repeal the ECA Digital loot box prohibition",
+        "stance": "Supports repeal proposal",
+        "rationale": "Explicitly advocated removal of Article 20; the latter proposed a broader substitute repeal."
+      }
+    ],
+    "BR-V8-PL751-20261210-ZANATTA": [
+      {
+        "instrument": "BR-ECA-2025",
+        "proposition": "Prohibit loot boxes in games directed at or likely accessed by minors",
+        "stance": "Opposes loot box prohibition",
+        "rationale": "Advocated repeal of the enacted prohibition, favoring parental supervision and sectoral safeguards."
+      },
+      {
+        "instrument": "BR-PL751-2026",
+        "proposition": "Repeal the ECA Digital loot box prohibition",
+        "stance": "Supports repeal proposal",
+        "rationale": "Explicitly advocated removal of Article 20; the latter proposed a broader substitute repeal."
+      }
+    ],
+    "BR-ECA-EMC37-20250414-BILYNSKYJ": [
+      {
+        "instrument": "BR-ECA-2025",
+        "proposition": "Define regulated loot boxes as random items bought using legal currency",
+        "stance": "Supports narrower paid loot-box definition",
+        "rationale": "Proposed restricting the definition to random items acquired using Brazilian legal currency."
+      }
+    ],
+    "BR-ECA-DEBATE-20250820-ALENCAR": [
+      {
+        "instrument": "BR-ECA-2025",
+        "proposition": "Coverage of services likely to be accessed by minors",
+        "stance": "Supports likely-access scope",
+        "rationale": "Rejected limiting protection to child-directed services, citing use of general-audience networks and weak age checks."
+      }
+    ],
+    "BR-ANPD-COUTINHO-SCOPE": [
+      {
+        "instrument": "BR-ANPD-SCOPE-2026",
+        "proposition": "Coverage of services likely to be accessed by minors",
+        "stance": "Supports functional likely-access scope",
+        "rationale": "Argued actual game/reward/contact features and child risk matter more than adult-only marketing."
+      }
+    ],
+    "BR-ECA-DEBATE-20250820-ORLANDO": [
+      {
+        "instrument": "BR-ECA-2025",
+        "proposition": "Preventive age-appropriate design and parental safeguards",
+        "stance": "Supports proactive child safeguards",
+        "rationale": "Advocated parental tools and proactive design duties to protect children from harmful online interactions."
+      }
+    ],
+    "BR-ECA-EMP15-20250820-ROSARIO": [
+      {
+        "instrument": "BR-ECA-2025",
+        "proposition": "Default restriction on open communications and cross-age contact in games",
+        "stance": "Supports default game contact restrictions",
+        "rationale": "Proposed same-age interactions and disabling open communications for minors in covered game services."
+      }
+    ],
+    "BR-ECA-DEBATE-20250820-FERREIRA": [
+      {
+        "instrument": "BR-ECA-2025",
+        "proposition": "Passage of the ECA Digital bill",
+        "stance": "Conditional support for the bill",
+        "rationale": "Supported the negotiated bill following compromises addressing regulatory proportionality, notice or expression safeguards."
+      }
+    ],
+    "BR-ECA-DEBATE-20250820-KICIS": [
+      {
+        "instrument": "BR-ECA-2025",
+        "proposition": "Passage of the ECA Digital bill",
+        "stance": "Conditional support for the bill",
+        "rationale": "Supported the negotiated bill following compromises addressing regulatory proportionality, notice or expression safeguards."
+      }
+    ],
+    "BR-POSITION-20250827-GIRAO": [
+      {
+        "instrument": "BR-ECA-2025",
+        "proposition": "Passage of the ECA Digital bill",
+        "stance": "Opposes bill",
+        "rationale": "Voted against the bill, citing rushed consideration, speech risks and regulatory pressure on startups despite support for restricting addictive features."
+      }
+    ],
+    "BR-V8-COMMS-20260625-KICIS": [
+      {
+        "instrument": "BR-ECA-2025",
+        "proposition": "Blanket exclusion of children from digital networks",
+        "stance": "Opposes blanket exclusion",
+        "rationale": "Favored protected access and shared platform, government and parental responsibility rather than blanket exclusion."
+      }
+    ],
+    "MX-SEN-IEPS-20251028-MARTIN": [
+      {
+        "instrument": "MX-IEPS-5772359",
+        "proposition": "8% excise tax on violent or adult-rated video games",
+        "stance": "Opposes gaming excise",
+        "rationale": "Questioned creating a new tax on violent video games in the 2026 fiscal package, arguing that additional levies and expanded fiscal surveillance burden families and digital service users rather than improve growth."
+      }
+    ],
+    "MX-SEN-IEPS-20251028-MURGUIA": [
+      {
+        "instrument": "MX-IEPS-5772359",
+        "proposition": "8% excise tax on violent or adult-rated video games",
+        "stance": "Opposes gaming excise",
+        "rationale": "Opposed the 8% tax on games categorized as violent, extreme or adult."
+      }
+    ],
+    "MX-SEN-IEPS-20251028-ESQUIVEL": [
+      {
+        "instrument": "MX-IEPS-5772359",
+        "proposition": "8% excise tax on violent or adult-rated video games",
+        "stance": "Opposes gaming excise",
+        "rationale": "Opposed the fiscal package, including the levy on violent video games."
+      }
+    ],
+    "MX-SEN-IEPS-20251028-SANCHEZ": [
+      {
+        "instrument": "MX-IEPS-5772359",
+        "proposition": "8% excise tax on violent or adult-rated video games",
+        "stance": "Opposes gaming excise",
+        "rationale": "Criticized the proposed 8% IEPS on violent video games, questioning whether taxing game content would reduce real-world violence."
+      }
+    ],
+    "MX-SEN-IEPS-20251028-COLOSIO": [
+      {
+        "instrument": "MX-IEPS-5772359",
+        "proposition": "8% excise tax on violent or adult-rated video games",
+        "stance": "Opposes gaming excise",
+        "rationale": "Opposed the violent-game IEPS, arguing the tax could discourage investment and technological development without reducing crime or recruitment of children."
+      }
+    ],
+    "MX-SEN-IEPS-20251028-MICHER": [
+      {
+        "instrument": "MX-IEPS-5772359",
+        "proposition": "8% excise tax on violent or adult-rated video games",
+        "stance": "Supports gaming excise",
+        "rationale": "Challenged the claim that violent-game consumption was unrelated to harm."
+      }
+    ],
+    "MX-SEN-IEPS-20251028-CAMINO": [
+      {
+        "instrument": "MX-IEPS-5772359",
+        "proposition": "8% excise tax on violent or adult-rated video games",
+        "stance": "Supports gaming excise",
+        "rationale": "Supported the fiscal package and said the gaming levy targeted violent content rather than all games."
+      }
+    ],
+    "MX-SEN-IEPS-20251028-SAUCEDO": [
+      {
+        "instrument": "MX-IEPS-5772359",
+        "proposition": "8% excise tax on violent or adult-rated video games",
+        "stance": "Supports gaming excise",
+        "rationale": "Supported higher IEPS on violent video games to discourage consumption and argued that youth mental health and preventing normalization of violence warranted action."
+      }
+    ],
+    "MX-PRES-IEPS-20251223-SHEINBAUM": [
+      {
+        "instrument": "MX-IEPS-5772359",
+        "proposition": "Collect the enacted 8% excise tax on qualifying games",
+        "stance": "Opposes tax collection",
+        "rationale": "Called for non-collection due to classification difficulties and favored education; did not formally repeal the tax."
+      }
+    ],
+    "MX-IEPS-20260114-REYES": [
+      {
+        "instrument": "MX-IEPS-5772359",
+        "proposition": "Repeal the enacted 8% excise tax on qualifying games",
+        "stance": "Supports formal repeal",
+        "rationale": "Co-sponsored the explicit repeal initiative, distinguishing conditional fiscal credit from removal of the tax."
+      }
+    ],
+    "MX-SEN-SOCIAL-20250218-DORANTES": [
+      {
+        "instrument": "MX-LGDNNA-101BIS3",
+        "proposition": "Prohibit social media registration below 14 and require parental permission for teens",
+        "stance": "Supports age gate and parental consent",
+        "rationale": "Co-proposed the threshold below 14 with supervised accounts for older minors."
+      }
+    ],
+    "MX-SEN-SOCIAL-20250218-MURGUIA": [
+      {
+        "instrument": "MX-LGDNNA-101BIS3",
+        "proposition": "Prohibit social media registration below 14 and require parental permission for teens",
+        "stance": "Supports age gate and parental consent",
+        "rationale": "Co-proposed the threshold below 14 with supervised accounts for older minors."
+      }
+    ],
+    "MX-SEN-SOCIAL-20260218-DORANTES": [
+      {
+        "instrument": "MX-LGDNNA-101BIS3",
+        "proposition": "Require parental consent below 16 rather than blanket social media prohibition",
+        "stance": "Supports parental-consent model",
+        "rationale": "Explicitly rejected blanket prohibition in favor of parental consent, private defaults and age-appropriate filters."
+      }
+    ],
+    "MX-SEN-SOCIAL-20260414-ESQUIVEL": [
+      {
+        "instrument": "MX-LGDNNA-101BIS3",
+        "proposition": "Prohibit social media use below 16",
+        "stance": "Supports under-16 prohibition",
+        "rationale": "Described her own initiative to prohibit social media use by under-16s."
+      }
+    ],
+    "MX-PRES-20261009-ALCALDE": [
+      {
+        "instrument": "MX-EDS-2026",
+        "proposition": "Binding platform detection, removal and reporting duties to protect children",
+        "stance": "Supports proactive platform duties",
+        "rationale": "Called for mandatory prevention, detection, removal and reporting of harmful content involving minors."
+      }
+    ],
+    "MX-MIN-DELGADO-20261007": [
+      {
+        "instrument": "MX-EDS-2026",
+        "proposition": "Binding platform detection, removal and reporting duties to protect children",
+        "stance": "Supports proactive platform duties",
+        "rationale": "Called for mandatory prevention, detection, removal and reporting of harmful content involving minors."
+      }
+    ],
+    "MX-PRES-20261014-SHEINBAUM": [
+      {
+        "instrument": "MX-EDS-2026",
+        "proposition": "Escalate platform noncompliance to legislation and penalties",
+        "stance": "Conditional support for statutory enforcement",
+        "rationale": "Warned that failure to cooperate with the decree’s implementation could prompt legislation or penalties."
+      }
+    ],
+    "MX-POSITION-20261020-PEREZ": [
+      {
+        "instrument": "MX-GAME-CHILD-SAFETY-PEREZ-2026",
+        "proposition": "Prohibit paid randomized rewards for child game accounts",
+        "stance": "Supports child loot box prohibition",
+        "rationale": "Proposed a binding gaming regime prohibiting paid random rewards for minors and requiring default purchase restrictions."
+      },
+      {
+        "instrument": "MX-GAME-CHILD-SAFETY-PEREZ-2026",
+        "proposition": "Default purchase restrictions and parental safety tools for child game accounts",
+        "stance": "Supports gaming safeguards",
+        "rationale": "Proposed age-appropriate design, parental tools and default purchase controls."
+      }
+    ],
+    "MX-POSITION-20260303-VELAZCO": [
+      {
+        "instrument": "",
+        "proposition": "Mandatory visible game ratings and parental-control disclosures",
+        "stance": "Supports mandatory disclosure",
+        "rationale": "Proposed visible classification notices in digital/app stores plus parental-control information."
+      }
+    ],
+    "GB-HEAD-STARMER-20260615": [
+      {
+        "instrument": "UK-OSA-UNDER16-DRAFT-2027",
+        "proposition": "Under-16 social media account restriction",
+        "stance": "Supports under-16 restriction",
+        "rationale": "Announced or endorsed the proposed minimum account age on child safety grounds."
+      }
+    ],
+    "GB-HEAD-BURNHAM-20261207": [
+      {
+        "instrument": "UK-OSA-UNDER16-DRAFT-2027",
+        "proposition": "Under-16 social media account restriction",
+        "stance": "Supports under-16 restriction",
+        "rationale": "Announced or endorsed the proposed minimum account age on child safety grounds."
+      }
+    ],
+    "GB-HL6664-A": [
+      {
+        "instrument": "UK-OSA-UNDER16-DRAFT-2027",
+        "proposition": "Highly effective age assurance and controls against circumvention",
+        "stance": "Supports strong age assurance",
+        "rationale": "Confirmed highly effective age assurance would be required and self-declared birthdates inadequate, with Ofcom enforcement important."
+      }
+    ],
+    "GB-INDEP-20261217-MACKENZIE-A": [
+      {
+        "instrument": "",
+        "proposition": "Industry-led loot-box safeguards with monitoring and legislative escalation if ineffective",
+        "stance": "Conditional support for the industry-led approach",
+        "rationale": "Endorsed industry-led measures on informed parental permission, age assurance and transparency, subject to evidence and possible legislative escalation."
+      },
+      {
+        "instrument": "GB~dcms four-point plan",
+        "proposition": "Industry-led loot-box safeguards with monitoring and legislative escalation if ineffective",
+        "stance": "Conditional support for the industry-led approach",
+        "rationale": "Endorsed industry-led measures on informed parental permission, age assurance and transparency, subject to evidence and possible legislative escalation."
+      }
+    ],
+    "GB-INDEP-20261222-MURRAY-A": [
+      {
+        "instrument": "",
+        "proposition": "Industry-led loot-box safeguards with monitoring and legislative escalation if ineffective",
+        "stance": "Conditional support for the industry-led approach",
+        "rationale": "Endorsed industry-led measures on informed parental permission, age assurance and transparency, subject to evidence and possible legislative escalation."
+      },
+      {
+        "instrument": "GB~dcms four-point plan",
+        "proposition": "Industry-led loot-box safeguards with monitoring and legislative escalation if ineffective",
+        "stance": "Conditional support for the industry-led approach",
+        "rationale": "Endorsed industry-led measures on informed parental permission, age assurance and transparency, subject to evidence and possible legislative escalation."
+      }
+    ],
+    "UK-V7-51426452": [
+      {
+        "instrument": "",
+        "proposition": "Restrict stranger communication and livestream creation by under-16s across gaming services",
+        "stance": "Supports feature restrictions",
+        "rationale": "Welcomed the proposed stranger-contact and livestream restrictions while calling for greater enforcement."
+      }
+    ],
+    "UK-V7-51426467": [
+      {
+        "instrument": "",
+        "proposition": "Game safety incident reporting, prompt human review and escalation",
+        "stance": "Supports reporting and human safeguarding duties",
+        "rationale": "Advocated in-game/voice reporting, trained human review, immediate escalation, evidence preservation and common incident metrics."
+      }
+    ],
+    "UK-V7-51426468": [
+      {
+        "instrument": "",
+        "proposition": "Stronger controls on gambling-like loot boxes and virtual rewards",
+        "stance": "Supports stronger loot-box safeguards",
+        "rationale": "Challenged claims that rewards lack monetary value and called for greater attention to gambling-like mechanics."
+      }
+    ],
+    "UK-V7-51426469": [
+      {
+        "instrument": "",
+        "proposition": "Risk-specific restrictions on game communication without blanket multiplayer limits",
+        "stance": "Supports risk-specific game safety controls",
+        "rationale": "Favored maintaining matchmaking while limiting risky free-text or voice contact through appropriate controls."
+      }
+    ],
+    "UK-V7-51426472": [
+      {
+        "instrument": "",
+        "proposition": "Require game and chatbot developers to demonstrate child safety",
+        "stance": "Supports provider safety duties",
+        "rationale": "Explicitly advocated shifting the burden to developers and closing age-verification loopholes across gaming and chatbots."
+      }
+    ],
+    "UK-V7-51426474": [
+      {
+        "instrument": "",
+        "proposition": "Require game and chatbot developers to demonstrate child safety",
+        "stance": "Supports dedicated chatbot protections",
+        "rationale": "Called for specific safeguards covering standalone, social and game-integrated chatbots."
+      }
+    ],
+    "UK-V7-51426478": [
+      {
+        "instrument": "UK-OSA-UNDER16-DRAFT-2027",
+        "proposition": "Under-16 social media account restriction",
+        "stance": "Supports under-16 minimum age",
+        "rationale": "Endorsed the minimum age while warning feature-specific regulation could displace harms to gaming."
+      }
+    ],
+    "UK-V8-WS-HCWS254": [
+      {
+        "instrument": "UK-OSA-GROWING-UP-2026",
+        "proposition": "Mandatory breaks for chatbot users under 18",
+        "stance": "Supports mandatory chatbot breaks",
+        "rationale": "Committed to mandatory breaks for under-18 chatbot users in proposed policy measures."
+      },
+      {
+        "instrument": "UK-OSA-GROWING-UP-2026",
+        "proposition": "Default curfews and restrictions on persuasive social media design for 16- and 17-year-olds",
+        "stance": "Supports protective defaults",
+        "rationale": "Committed to curfews and restrictions on persuasive features for older teens."
+      }
+    ],
+    "US-HOUSE-20260629-GUTHRIE": [
+      {
+        "instrument": "US-HR-7757-2026",
+        "proposition": "Default safeguards and risky feature restrictions across gaming, chatbots and social media",
+        "stance": "Supports cross-sector child safeguards",
+        "rationale": "Explicitly endorsed integrated product protections, including default safety, risk-feature restrictions and cross-sector coverage."
+      }
+    ],
+    "US-HOUSE-20260629-PALLONE": [
+      {
+        "instrument": "US-HR-7757-2026",
+        "proposition": "Default safeguards and risky feature restrictions across gaming, chatbots and social media",
+        "stance": "Supports cross-sector child safeguards",
+        "rationale": "Explicitly endorsed integrated product protections, including default safety, risk-feature restrictions and cross-sector coverage."
+      }
+    ],
+    "US-HOUSE-20260629-TRAHAN": [
+      {
+        "instrument": "US-HR-7757-2026",
+        "proposition": "Passage of the negotiated KIDS Act package",
+        "stance": "Conditional support for the bill",
+        "rationale": "Supported the package while explicitly pursuing stronger or more comprehensive safeguards."
+      }
+    ],
+    "US-HOUSE-20260629-SCHRIER": [
+      {
+        "instrument": "US-HR-7757-2026",
+        "proposition": "Passage of the negotiated KIDS Act package",
+        "stance": "Conditional support for the bill",
+        "rationale": "Supported the package while explicitly pursuing stronger or more comprehensive safeguards."
+      },
+      {
+        "instrument": "US-HR-7757-2026",
+        "proposition": "Stronger statutory duty of care for children’s online safety",
+        "stance": "Supports stronger duty of care",
+        "rationale": "Urged Senate negotiations to strengthen mental health, addictive-design and platform-accountability duties."
+      }
+    ],
+    "US-SEN-20250916-BLUMENTHAL": [
+      {
+        "instrument": "",
+        "proposition": "Stronger statutory duty of care for children’s online safety",
+        "stance": "Supports duty of care",
+        "rationale": "Explicitly backed KOSA’s platform duty-of-care approach and product design accountability, including chatbot risks."
+      }
+    ],
+    "US-SEN-20250916-BLACKBURN": [
+      {
+        "instrument": "",
+        "proposition": "Stronger statutory duty of care for children’s online safety",
+        "stance": "Supports duty of care",
+        "rationale": "Explicitly backed KOSA’s platform duty-of-care approach and product design accountability, including chatbot risks."
+      }
+    ],
+    "US-CREC-20250108-BLACKBURN": [
+      {
+        "instrument": "",
+        "proposition": "Stronger statutory duty of care for children’s online safety",
+        "stance": "Supports duty of care",
+        "rationale": "Urged advancement of KOSA safeguards to hold platforms accountable and give parents protective tools."
+      }
+    ],
+    "US-V8-CREC-20250910-BLACKBURN": [
+      {
+        "instrument": "",
+        "proposition": "Stronger statutory duty of care for children’s online safety",
+        "stance": "Supports duty of care",
+        "rationale": "Urged advancement of KOSA safeguards to hold platforms accountable and give parents protective tools."
+      }
+    ],
+    "US-SEN-20260115-CRUZ": [
+      {
+        "instrument": "",
+        "proposition": "Minimum age 13 for social media and algorithmic recommendation limits for teens",
+        "stance": "Supports age and algorithm restrictions",
+        "rationale": "Promoted Kids Off Social Media Act, specifying age floor 13 and limiting addictive recommendation features."
+      }
+    ],
+    "US-CREC-20250211-BRITT": [
+      {
+        "instrument": "",
+        "proposition": "Minimum age 13 for social media and algorithmic recommendation limits for teens",
+        "stance": "Supports age and algorithm restrictions",
+        "rationale": "Promoted Kids Off Social Media Act, specifying age floor 13 and limiting addictive recommendation features."
+      }
+    ],
+    "US-SEN-20250916-HAWLEY": [
+      {
+        "instrument": "",
+        "proposition": "Enforceable AI companion design and accountability safeguards",
+        "stance": "Supports chatbot product accountability",
+        "rationale": "Argued that commercial engagement incentives conflict with child safety and called for accountability for harmful chatbot design."
+      }
+    ],
+    "US-HOUSE-20251118-HOUCHIN": [
+      {
+        "instrument": "",
+        "proposition": "Chatbot AI identity disclosure and safety standards",
+        "stance": "Supports identity disclosures and safety standards",
+        "rationale": "Called for consistent chatbot disclosures, product safety standards and FTC guidance for parents and educators."
+      }
+    ],
+    "US-SEN-20260805-CRUZ": [
+      {
+        "instrument": "US-S4407-2026",
+        "proposition": "Parental controls and crisis referrals for child chatbot users",
+        "stance": "Supports parental controls and crisis referrals",
+        "rationale": "Explicitly promoted the CHATBOT Act’s parental controls and crisis intervention provisions."
+      }
+    ],
+    "US-SEN-20261117-HAWLEY-ROBLOX": [
+      {
+        "instrument": "",
+        "proposition": "Preserve judicial access and prevent forced arbitration in child gaming accounts",
+        "stance": "Supports families’ litigation choice",
+        "rationale": "Advocated access to public courts and opposed restrictions on legal remedies associated with mandatory arbitration."
+      }
+    ],
+    "US-SEN-20261117-BRITT-ROBLOX": [
+      {
+        "instrument": "",
+        "proposition": "Preserve judicial access and prevent forced arbitration in child gaming accounts",
+        "stance": "Supports families’ litigation choice",
+        "rationale": "Advocated access to public courts and opposed restrictions on legal remedies associated with mandatory arbitration."
+      }
+    ],
+    "US-FTC-20250117-SLAUGHTER-LOOTBOX": [
+      {
+        "instrument": "",
+        "proposition": "Enforce consumer protection against misleading loot-box odds and pricing",
+        "stance": "Supports deceptive-practice enforcement",
+        "rationale": "Both supported enforcement involving misleading loot-box odds or prices in the Cognosphere matter."
+      },
+      {
+        "instrument": "",
+        "proposition": "Treat exploitative loot-box design as an unfair consumer practice",
+        "stance": "Supports unfair-practice enforcement",
+        "rationale": "Endorsed settlement safeguards and broader legal theories against exploitative loot-box mechanics."
+      }
+    ],
+    "US-FTC-20250117-FERGUSON-LOOTBOX": [
+      {
+        "instrument": "",
+        "proposition": "Enforce consumer protection against misleading loot-box odds and pricing",
+        "stance": "Supports deceptive-practice enforcement",
+        "rationale": "Both supported enforcement involving misleading loot-box odds or prices in the Cognosphere matter."
+      },
+      {
+        "instrument": "",
+        "proposition": "Treat exploitative loot-box design as an unfair consumer practice",
+        "stance": "Qualified opposition to unsupported unfairness theories",
+        "rationale": "Dissented from two unfairness counts, arguing evidence did not establish causation and parental controls could mitigate spending injury."
+      }
+    ],
+    "US-INDEP-20260623-CURTIS": [
+      {
+        "instrument": "US-S4855-2026",
+        "proposition": "Federal child chatbot safety, transparency and accountability duties",
+        "stance": "Supports child chatbot safeguards",
+        "rationale": "Publicly advocated the SAFE KIDS Act’s clear protections against unsafe chatbot outputs and child data risks."
+      }
+    ],
+    "US-INDEP-20260623-SCHIFF": [
+      {
+        "instrument": "US-S4855-2026",
+        "proposition": "Federal child chatbot safety, transparency and accountability duties",
+        "stance": "Supports child chatbot safeguards",
+        "rationale": "Publicly advocated the SAFE KIDS Act’s clear protections against unsafe chatbot outputs and child data risks."
+      }
+    ],
+    "US-INDEP-20260730-KIM": [
+      {
+        "instrument": "US-S5154-2026",
+        "proposition": "Risk-tiered AI chatbot safeguards and parental involvement",
+        "stance": "Supports risk-tiered chatbot safeguards",
+        "rationale": "Publicly advocated CHAT Act 2.0 guardrails prioritizing children’s safety and mental health."
+      }
+    ],
+    "US-POSITION-20260325-HAWLEY": [
+      {
+        "instrument": "US-S3062-2025",
+        "proposition": "Passage of the GUARD Act",
+        "stance": "Strongly supports passage",
+        "rationale": "Urged Congress to advance his child chatbot protection legislation quickly."
+      }
+    ],
+    "US-NY-20260526-JAMES-PREEMPT": [
+      {
+        "instrument": "US-HR-7757-2026",
+        "proposition": "Broad federal preemption of stronger state online safety laws",
+        "stance": "Opposes broad federal preemption",
+        "rationale": "Explicitly opposed preemption of stronger state protections across social media, gaming and AI chatbots."
+      }
+    ],
+    "US-HI-LOPEZ-20260527": [
+      {
+        "instrument": "US-HR-7757-2026",
+        "proposition": "Broad federal preemption of stronger state online safety laws",
+        "stance": "Opposes broad federal preemption",
+        "rationale": "Explicitly opposed preemption of stronger state protections across social media, gaming and AI chatbots."
+      }
+    ],
+    "US-OK-AG-KIDS-LETTER-20260526": [
+      {
+        "instrument": "US-HR-7757-2026",
+        "proposition": "Broad federal preemption of stronger state online safety laws",
+        "stance": "Opposes broad federal preemption",
+        "rationale": "Explicitly opposed preemption of stronger state protections across social media, gaming and AI chatbots."
+      }
+    ],
+    "US-RI-AG-KIDS-LETTER-20260526": [
+      {
+        "instrument": "US-HR-7757-2026",
+        "proposition": "Broad federal preemption of stronger state online safety laws",
+        "stance": "Opposes broad federal preemption",
+        "rationale": "Explicitly opposed preemption of stronger state protections across social media, gaming and AI chatbots."
+      }
+    ],
+    "US-SD-AG-KIDS-LETTER-20260526": [
+      {
+        "instrument": "US-HR-7757-2026",
+        "proposition": "Broad federal preemption of stronger state online safety laws",
+        "stance": "Opposes broad federal preemption",
+        "rationale": "Explicitly opposed preemption of stronger state protections across social media, gaming and AI chatbots."
+      }
+    ],
+    "US-VA-AG-KIDS-LETTER-20260526": [
+      {
+        "instrument": "US-HR-7757-2026",
+        "proposition": "Broad federal preemption of stronger state online safety laws",
+        "stance": "Opposes broad federal preemption",
+        "rationale": "Explicitly opposed preemption of stronger state protections across social media, gaming and AI chatbots."
+      }
+    ],
+    "US-WI-AG-KIDS-LETTER-20260526": [
+      {
+        "instrument": "US-HR-7757-2026",
+        "proposition": "Broad federal preemption of stronger state online safety laws",
+        "stance": "Opposes broad federal preemption",
+        "rationale": "Explicitly opposed preemption of stronger state protections across social media, gaming and AI chatbots."
+      }
+    ],
+    "US-WY-AG-KIDS-LETTER-20260526": [
+      {
+        "instrument": "US-HR-7757-2026",
+        "proposition": "Broad federal preemption of stronger state online safety laws",
+        "stance": "Opposes broad federal preemption",
+        "rationale": "Explicitly opposed preemption of stronger state protections across social media, gaming and AI chatbots."
+      }
+    ],
+    "US-NH-AG-KIDS-LETTER-20260526": [
+      {
+        "instrument": "US-HR-7757-2026",
+        "proposition": "Broad federal preemption of stronger state online safety laws",
+        "stance": "Opposes broad federal preemption",
+        "rationale": "Explicitly opposed preemption of stronger state protections across social media, gaming and AI chatbots."
+      }
+    ],
+    "US-ND-AG-KIDS-LETTER-20260526": [
+      {
+        "instrument": "US-HR-7757-2026",
+        "proposition": "Broad federal preemption of stronger state online safety laws",
+        "stance": "Opposes broad federal preemption",
+        "rationale": "Explicitly opposed preemption of stronger state protections across social media, gaming and AI chatbots."
+      }
+    ],
+    "US-NC-JACKSON-KIDS-20260603": [
+      {
+        "instrument": "US-HR-7757-2026",
+        "proposition": "Broad federal preemption of stronger state online safety laws",
+        "stance": "Opposes broad federal preemption",
+        "rationale": "Explicitly opposed preemption of stronger state protections across social media, gaming and AI chatbots."
+      }
+    ],
+    "US-OK-AG-CHATBOT-LETTER-20250825": [
+      {
+        "instrument": "",
+        "proposition": "Prevent sexualized or romantic chatbot interactions with minors",
+        "stance": "Supports stronger child chatbot safeguards",
+        "rationale": "Co-signed letter asking AI providers to prevent sexualized or romantic child interactions and strengthen protective controls."
+      }
+    ],
+    "US-RI-AG-CHATBOT-LETTER-20250825": [
+      {
+        "instrument": "",
+        "proposition": "Prevent sexualized or romantic chatbot interactions with minors",
+        "stance": "Supports stronger child chatbot safeguards",
+        "rationale": "Co-signed letter asking AI providers to prevent sexualized or romantic child interactions and strengthen protective controls."
+      }
+    ],
+    "US-SD-AG-CHATBOT-LETTER-20250825": [
+      {
+        "instrument": "",
+        "proposition": "Prevent sexualized or romantic chatbot interactions with minors",
+        "stance": "Supports stronger child chatbot safeguards",
+        "rationale": "Co-signed letter asking AI providers to prevent sexualized or romantic child interactions and strengthen protective controls."
+      }
+    ],
+    "US-VA-AG-CHATBOT-LETTER-20250825": [
+      {
+        "instrument": "",
+        "proposition": "Prevent sexualized or romantic chatbot interactions with minors",
+        "stance": "Supports stronger child chatbot safeguards",
+        "rationale": "Co-signed letter asking AI providers to prevent sexualized or romantic child interactions and strengthen protective controls."
+      }
+    ],
+    "US-WY-AG-CHATBOT-LETTER-20250825": [
+      {
+        "instrument": "",
+        "proposition": "Prevent sexualized or romantic chatbot interactions with minors",
+        "stance": "Supports stronger child chatbot safeguards",
+        "rationale": "Co-signed letter asking AI providers to prevent sexualized or romantic child interactions and strengthen protective controls."
+      }
+    ],
+    "US-CA-20250203-PADILLA": [
+      {
+        "instrument": "US-CA-SB243-2025",
+        "proposition": "Child-safe companion chatbot design and transparency duties",
+        "stance": "Supports design safeguards",
+        "rationale": "Called for protections addressing addictive and isolating designs and humanlike interaction risks."
+      }
+    ],
+    "US-CA-20260910-PADILLA": [
+      {
+        "instrument": "US-CA-SB1119-2026",
+        "proposition": "Stronger child chatbot design duties beyond SB 243",
+        "stance": "Supports stronger child chatbot protections",
+        "rationale": "Publicly endorsed stronger state protections as necessary for children exposed to unsafe AI technology."
+      }
+    ],
+    "US-CA-20260910-NEWSOM": [
+      {
+        "instrument": "US-CA-SB1119-2026",
+        "proposition": "Stronger child chatbot design duties beyond SB 243",
+        "stance": "Supports stronger child chatbot protections",
+        "rationale": "Publicly endorsed stronger state protections as necessary for children exposed to unsafe AI technology."
+      }
+    ],
+    "US-NY-20260105-HOCHUL": [
+      {
+        "instrument": "US-NY-GOV-PKG-2026",
+        "proposition": "Extend age assurance and child privacy defaults to messaging, gaming and social media",
+        "stance": "Supports cross-platform protective defaults",
+        "rationale": "Proposed broad under-18 protections and high default privacy settings across service categories."
+      }
+    ],
+    "US-NY-20260310-GONZALEZ": [
+      {
+        "instrument": "US-NY-S9051B-2026",
+        "proposition": "Prohibit harmful AI chatbot features and simulated inappropriate relationships for minors",
+        "stance": "Supports restricting unsafe chatbot features",
+        "rationale": "Publicly endorsed prohibiting unsafe prompts and relationship-simulating features in child-accessible chatbots."
+      }
+    ],
+    "US-NY-20260310-BORES": [
+      {
+        "instrument": "US-NY-S9051B-2026",
+        "proposition": "Prohibit harmful AI chatbot features and simulated inappropriate relationships for minors",
+        "stance": "Supports restricting unsafe chatbot features",
+        "rationale": "Publicly endorsed prohibiting unsafe prompts and relationship-simulating features in child-accessible chatbots."
+      }
+    ],
+    "US-NY-20260310-GOUNARDES": [
+      {
+        "instrument": "",
+        "proposition": "Restrict adult-stranger contact and strengthen parental controls in gaming/social services",
+        "stance": "Supports game contact safeguards",
+        "rationale": "Advocated stronger provider protections against unwanted contact and shifting safety responsibility away from families."
+      }
+    ],
+    "US-NY-20260310-ROZIC": [
+      {
+        "instrument": "",
+        "proposition": "Restrict adult-stranger contact and strengthen parental controls in gaming/social services",
+        "stance": "Supports game contact safeguards",
+        "rationale": "Advocated stronger provider protections against unwanted contact and shifting safety responsibility away from families."
+      }
+    ],
+    "US-NY-20260225-JAMES-VALVE": [
+      {
+        "instrument": "",
+        "proposition": "Enforce gambling law against paid randomized game rewards with transferable value",
+        "stance": "Supports gambling-law enforcement",
+        "rationale": "Sought to stop paid random rewards allegedly constituting illegal gambling; allegations are not a court finding."
+      }
+    ],
+    "US-WV-MCCUSKEY-20260421": [
+      {
+        "instrument": "",
+        "proposition": "Enforceable game safety-by-design controls, age assurance and adult-minor contact restrictions",
+        "stance": "Supports enforceable game safeguards",
+        "rationale": "Publicly welcomed settlement duties covering age verification, contact restrictions and child-safe defaults."
+      }
+    ],
+    "US-ME-GRAMLICH-20260217": [
+      {
+        "instrument": "",
+        "proposition": "Restrict minors’ access to unsafe AI companions",
+        "stance": "Supports child chatbot access restrictions",
+        "rationale": "Explicitly argued for restrictions in committee because adolescents increasingly seek emotional support and advice from chatbots."
+      }
+    ],
+    "US-KS-KOBACH-20260414": [
+      {
+        "instrument": "",
+        "proposition": "Enforceable AI companion design and accountability safeguards",
+        "stance": "Supports chatbot company accountability",
+        "rationale": "Called for AI companies to be legally responsible for child harms from emotionally engaging chatbots."
+      }
+    ],
+    "US-CT-TONG-20261217": [
+      {
+        "instrument": "",
+        "proposition": "Protect children’s private chatbot data and maintain minor access safeguards in asset transfers",
+        "stance": "Supports enforceable asset-sale safeguards",
+        "rationale": "Publicly advocated or welcomed court-backed safeguards for children’s data and chatbot users’ privacy in the Character.AI asset transfer."
+      }
+    ],
+    "US-IL-RAOUL-20261217": [
+      {
+        "instrument": "",
+        "proposition": "Protect children’s private chatbot data and maintain minor access safeguards in asset transfers",
+        "stance": "Supports enforceable asset-sale safeguards",
+        "rationale": "Publicly advocated or welcomed court-backed safeguards for children’s data and chatbot users’ privacy in the Character.AI asset transfer."
+      }
+    ],
+    "US-OR-RAYFIELD-20261222": [
+      {
+        "instrument": "",
+        "proposition": "Protect children’s private chatbot data and maintain minor access safeguards in asset transfers",
+        "stance": "Supports enforceable asset-sale safeguards",
+        "rationale": "Publicly advocated or welcomed court-backed safeguards for children’s data and chatbot users’ privacy in the Character.AI asset transfer."
+      }
+    ],
+    "US-SD-JACKLEY-CHARACTERAI-20261221": [
+      {
+        "instrument": "",
+        "proposition": "Protect children’s private chatbot data and maintain minor access safeguards in asset transfers",
+        "stance": "Supports enforceable asset-sale safeguards",
+        "rationale": "Publicly advocated or welcomed court-backed safeguards for children’s data and chatbot users’ privacy in the Character.AI asset transfer."
+      }
+    ],
+    "US-WA-BROWN-20261014": [
+      {
+        "instrument": "",
+        "proposition": "Protect children’s private chatbot data and maintain minor access safeguards in asset transfers",
+        "stance": "Supports binding asset-sale safeguards",
+        "rationale": "Explicitly sought protection for children and personal information against possible reversal of voluntary restrictions during an asset sale."
+      }
+    ],
+    "US-VA-JONES-CHARACTERAI-20261015": [
+      {
+        "instrument": "",
+        "proposition": "Protect children’s private chatbot data and maintain minor access safeguards in asset transfers",
+        "stance": "Supports binding asset-sale safeguards",
+        "rationale": "Explicitly sought protection for children and personal information against possible reversal of voluntary restrictions during an asset sale."
+      }
+    ],
+    "US-NY-20261014-JAMES-CHARACTER": [
+      {
+        "instrument": "",
+        "proposition": "Protect children’s private chatbot data and maintain minor access safeguards in asset transfers",
+        "stance": "Supports binding asset-sale safeguards",
+        "rationale": "Explicitly sought protection for children and personal information against possible reversal of voluntary restrictions during an asset sale."
+      }
+    ],
+    "US-IN-RAATZ-HEA1408-20260227": [
+      {
+        "instrument": "US-IN-HEA1408-2026",
+        "proposition": "Parental consent for under-16 social media accounts and addictive design limits",
+        "stance": "Supports parental consent and design safeguards",
+        "rationale": "Publicly endorsed child account parental consent and restrictions on addictive or manipulative features."
+      }
+    ],
+    "US-IN-BEHNING-HEA1408-20260401": [
+      {
+        "instrument": "US-IN-HEA1408-2026",
+        "proposition": "Parental consent for under-16 social media accounts and addictive design limits",
+        "stance": "Supports parental consent and design safeguards",
+        "rationale": "Publicly endorsed child account parental consent and restrictions on addictive or manipulative features."
+      }
+    ],
+    "US-MA-HEALEY-S3315-20261217": [
+      {
+        "instrument": "US-MA-S3315-2026",
+        "proposition": "Under-14 social media access restrictions and teen addictive-design safeguards",
+        "stance": "Supports child account and design safeguards",
+        "rationale": "Publicly endorsed a child-protection law restricting access or addictive platform features; specific provisions differ across quoted remarks."
+      }
+    ],
+    "US-MA-CREEM-S3315-20261217": [
+      {
+        "instrument": "US-MA-S3315-2026",
+        "proposition": "Under-14 social media access restrictions and teen addictive-design safeguards",
+        "stance": "Supports child account and design safeguards",
+        "rationale": "Publicly endorsed a child-protection law restricting access or addictive platform features; specific provisions differ across quoted remarks."
+      }
+    ],
+    "US-MA-MARIANO-S3315-20261217": [
+      {
+        "instrument": "US-MA-S3315-2026",
+        "proposition": "Under-14 social media access restrictions and teen addictive-design safeguards",
+        "stance": "Supports child account and design safeguards",
+        "rationale": "Publicly endorsed a child-protection law restricting access or addictive platform features; specific provisions differ across quoted remarks."
+      }
+    ],
+    "US-MD-MOORE-AI-20260922": [
+      {
+        "instrument": "",
+        "proposition": "Enforceable AI companion design and accountability safeguards",
+        "stance": "Supports stronger AI safeguards",
+        "rationale": "Called for protection against unsafe chatbots and addictive AI and algorithm design for children."
+      }
+    ],
+    "US-OH-WILSON-PARENTAL-20260618": [
+      {
+        "instrument": "",
+        "proposition": "Place parental oversight at the center of child social media access",
+        "stance": "Supports parental oversight",
+        "rationale": "Explicitly argued that parents rather than platforms should oversee minors’ social media use following court ruling."
+      }
+    ],
+    "US-MS-FITCH-ROBLOX-20260622": [
+      {
+        "instrument": "",
+        "proposition": "Enforceable game safety-by-design controls, age assurance and adult-minor contact restrictions",
+        "stance": "Supports enforceable game safeguards",
+        "rationale": "Publicly announced provider agreement requiring age assurance, consent, content protections and parent controls over currency transfers."
+      }
+    ],
+    "US-WI-GOEBEN-20260220": [
+      {
+        "instrument": "",
+        "proposition": "Parent oversight and transparency obligations for game/social platform operators",
+        "stance": "Supports parental oversight and accountability",
+        "rationale": "Publicly backed legislative package responding to predatory game contact and harmful social algorithms."
+      }
+    ],
+    "US-CT-INDEP-20260421-MARONEY": [
+      {
+        "instrument": "US-CT-PA26-15-2026",
+        "proposition": "State-led AI chatbot safety and operator accountability standards",
+        "stance": "Supports state-level chatbot safeguards",
+        "rationale": "Advocated state action without waiting for federal legislation and operator safeguards in SB5."
+      }
+    ],
+    "022f4298e22aecc7d28989cfa6556fb7": [
+      {
+        "instrument": "",
+        "proposition": "Protect children’s private chatbot data and maintain minor access safeguards in asset transfers",
+        "stance": "Supports enforceable asset-transfer safeguards",
+        "rationale": "Explicitly endorsed protection of private chatbot information, including children’s data, in the Character.AI asset sale. This is a case-specific agreement, not a general statutory ban."
+      }
+    ],
+    "bfc943e180fefc36d74ac5a70875da9b": [
+      {
+        "instrument": "",
+        "proposition": "Protect children’s private chatbot data and maintain minor access safeguards in asset transfers",
+        "stance": "Supports enforceable asset-transfer safeguards",
+        "rationale": "Explicitly endorsed protection of private chatbot information, including children’s data, in the Character.AI asset sale. This is a case-specific agreement, not a general statutory ban."
+      }
+    ],
+    "47f24aa3560d4a0c88460503a6fc6711": [
+      {
+        "instrument": "",
+        "proposition": "Protect children’s private chatbot data and maintain minor access safeguards in asset transfers",
+        "stance": "Supports enforceable asset-transfer safeguards",
+        "rationale": "Explicitly endorsed protection of private chatbot information, including children’s data, in the Character.AI asset sale. This is a case-specific agreement, not a general statutory ban."
+      }
+    ],
+    "93cf8184a9f0234a6591f8d4aa04d2ea": [
+      {
+        "instrument": "",
+        "proposition": "Protect children’s private chatbot data and maintain minor access safeguards in asset transfers",
+        "stance": "Supports enforceable asset-transfer safeguards",
+        "rationale": "Explicitly endorsed protection of private chatbot information, including children’s data, in the Character.AI asset sale. This is a case-specific agreement, not a general statutory ban."
+      }
+    ],
+    "96adba9b8c039a4e718a8d08789a6e16": [
+      {
+        "instrument": "",
+        "proposition": "Protect children’s private chatbot data and maintain minor access safeguards in asset transfers",
+        "stance": "Supports enforceable asset-transfer safeguards",
+        "rationale": "Explicitly endorsed protection of private chatbot information, including children’s data, in the Character.AI asset sale. This is a case-specific agreement, not a general statutory ban."
+      }
+    ],
+    "950b9ca2099cb5d4ebac7b288f75f3e6": [
+      {
+        "instrument": "",
+        "proposition": "Protect children’s private chatbot data and maintain minor access safeguards in asset transfers",
+        "stance": "Supports enforceable asset-transfer safeguards",
+        "rationale": "Explicitly endorsed protection of private chatbot information, including children’s data, in the Character.AI asset sale. This is a case-specific agreement, not a general statutory ban."
+      }
+    ],
+    "1025669a65b1e76fbd63351d7c0a3d75": [
+      {
+        "instrument": "",
+        "proposition": "Protect children’s private chatbot data and maintain minor access safeguards in asset transfers",
+        "stance": "Supports enforceable asset-transfer safeguards",
+        "rationale": "Explicitly endorsed protection of private chatbot information, including children’s data, in the Character.AI asset sale. This is a case-specific agreement, not a general statutory ban."
+      }
+    ],
+    "2e7dfddc838126b87696e944cf819626": [
+      {
+        "instrument": "",
+        "proposition": "Protect children’s private chatbot data and maintain minor access safeguards in asset transfers",
+        "stance": "Supports enforceable asset-transfer safeguards",
+        "rationale": "Explicitly endorsed protection of private chatbot information, including children’s data, in the Character.AI asset sale. This is a case-specific agreement, not a general statutory ban."
+      }
+    ],
+    "67c8c77cf519397ac25a016b7130143d": [
+      {
+        "instrument": "",
+        "proposition": "Enforceable game safety-by-design controls, age assurance and adult-minor contact restrictions",
+        "stance": "Supports enforceable game safeguards",
+        "rationale": "Welcomed Roblox taking accountability and correcting harms; settlement provides child-safe communications/content, age assurance and parental controls, pending court approval."
+      }
+    ],
+    "US-AZ-MAYES-20261016": [
+      {
+        "instrument": "",
+        "proposition": "Require transparency and accountability for gaming-platform child safety risks",
+        "stance": "Supports compulsory safety transparency",
+        "rationale": "Publicly argued companies interacting with children must disclose product risks and that regulators should be able to obtain safety data."
+      }
+    ],
+    "US-GA-CARR-ROBLOX-20260217": [
+      {
+        "instrument": "",
+        "proposition": "Require transparency and accountability for gaming-platform child safety risks",
+        "stance": "Supports platform accountability",
+        "rationale": "Explicitly said companies exposing children to harm must be held accountable, while investigation was ongoing."
+      }
+    ],
+    "US-NV-FORD-20250818": [
+      {
+        "instrument": "",
+        "proposition": "Require accountability for child-safety risks arising from anonymous messaging accounts",
+        "stance": "Supports platform accountability",
+        "rationale": "Explicitly criticized low-barrier anonymous access and deceptive safety claims; pledged to hold providers accountable. Allegations were unadjudicated."
+      }
+    ],
+    "a03fff760d6c10b656a853972aa214f9": [
+      {
+        "instrument": "",
+        "proposition": "Require transparency and accountability for gaming-platform child safety risks",
+        "stance": "Supports platform accountability",
+        "rationale": "Publicly criticized alleged mismatch between Roblox safety assurances and risks of adult stranger contact; this is an enforcement position, not a finding against the company."
+      }
+    ],
+    "04fe9e4bb147c5269fc266783d60059f": [
+      {
+        "instrument": "",
+        "proposition": "Require transparency and accountability for gaming-platform child safety risks",
+        "stance": "Supports platform accountability",
+        "rationale": "Publicly criticized alleged mismatch between Roblox safety assurances and risks of adult stranger contact; this is an enforcement position, not a finding against the company."
+      }
+    ],
+    "AE-V7-SOCIAL-20260215-ABDULLAH": [
+      {
+        "instrument": "AE-FD-26-2025",
+        "proposition": "Risk-based platform classification and proportionate duties",
+        "stance": "Supports phased risk-based regulation",
+        "rationale": "Expressly calls for evaluated phased risk-based framework prioritizing social networks and age-based access.",
+        "url": "https://www.wam.ae/en/article/byr4n2b-education-human-development-and-community"
+      },
+      {
+        "instrument": "AE-FD-26-2025",
+        "proposition": "Evaluate minimum age and age-appropriate safeguards for social media",
+        "stance": "Supports age-based access regulation",
+        "rationale": "Endorsed tailoring access to children’s developmental stages, without specifying an age.",
+        "url": "https://www.wam.ae/en/article/byr4n2b-education-human-development-and-community"
+      }
+    ],
+    "AE-V7-RISK-20260430-MARIAM": [
+      {
+        "instrument": "AE-FD-26-2025",
+        "proposition": "Risk-based platform classification and proportionate duties",
+        "stance": "Supports risk classification",
+        "rationale": "Urged proactive classification to mitigate risk while empowering children.",
+        "url": "https://www.wam.ae/en/article/17749n7-child-digital-safety-council-discusses-child"
+      }
+    ],
+    "AE-V7-SOCIAL-20260215-MARIAM": [
+      {
+        "instrument": "AE-FD-26-2025",
+        "proposition": "Family guidance and children’s digital literacy",
+        "stance": "Supports family guidance and early intervention",
+        "rationale": "Advocated family tools, screen time management and early healthy digital habits.",
+        "url": "https://www.wam.ae/en/article/byr4n2b-education-human-development-and-community"
+      }
+    ],
+    "AE-V7-SOCIAL-20260701-SUHAIL": [
+      {
+        "instrument": "AE-CR-106-2026",
+        "proposition": "Minimum social media account age of 15",
+        "stance": "Supports graduated age-based access safeguards",
+        "rationale": "Called the decision a milestone and endorsed graduated safeguards adapted to developmental needs.",
+        "url": "https://www.wam.ae/a/c103ld4"
+      },
+      {
+        "instrument": "AE-CR-106-2026",
+        "proposition": "Enhanced safeguards for 15-year-old social media users",
+        "stance": "Supports differentiated protective requirements",
+        "rationale": "Endorsed graduated safeguards and shared responsibility for children’s safe use.",
+        "url": "https://www.wam.ae/a/c103ld4"
+      }
+    ],
+    "AE-POSITION-20260608-TAHNOUN": [
+      {
+        "instrument": "AE-FD-26-2025",
+        "proposition": "Evaluate minimum age and age-appropriate safeguards for social media",
+        "stance": "Supports evaluating minimum age and stricter checks",
+        "rationale": "Asked for study of the age threshold and mechanisms, not specifically age 16.",
+        "url": "https://www.emaratalyoum.com/local-section/other/2026-06-08-1.2053175"
+      }
+    ],
+    "AE-POSITION-20260608-SHEHHI": [
+      {
+        "instrument": "AE-FD-26-2025",
+        "proposition": "Evaluate minimum age and age-appropriate safeguards for social media",
+        "stance": "Supports evaluating minimum age and parental supervision",
+        "rationale": "Called for evidence on a minimum age or parental supervision; no exact threshold backed.",
+        "url": "https://www.emaratalyoum.com/local-section/other/2026-06-08-1.2053175"
+      }
+    ],
+    "AE-POSITION-20260619-TAHNOUN": [
+      {
+        "instrument": "AE-CR-106-2026",
+        "proposition": "Minimum social media account age of 15",
+        "stance": "Supports the minimum age rule",
+        "rationale": "Welcomed the announced Cabinet child social media decision; no vote implied.",
+        "url": "https://www.emaratalyoum.com/local-section/other/2026-06-19-1.2056889"
+      }
+    ],
+    "AE-POSITION-20260619-SHEHHI": [
+      {
+        "instrument": "AE-CR-106-2026",
+        "proposition": "Minimum social media account age of 15",
+        "stance": "Supports the minimum age rule",
+        "rationale": "Welcomed the announced Cabinet child social media decision; no vote implied.",
+        "url": "https://www.emaratalyoum.com/local-section/other/2026-06-19-1.2056889"
+      }
+    ],
+    "AE-POSITION-20260224-TAHNOUN": [
+      {
+        "instrument": "AE-FD-26-2025",
+        "proposition": "Family guidance and children’s digital literacy",
+        "stance": "Supports parental supervision",
+        "rationale": "Urged supervision and stronger family communication.",
+        "url": "https://www.emaratalyoum.com/local-section/other/2026-02-24-1.2018667"
+      }
+    ],
+    "AE-V7-SOCIAL-20260701-RAND": [
+      {
+        "instrument": "AE-CR-106-2026",
+        "proposition": "Family guidance and children’s digital literacy",
+        "stance": "Supports healthy digital practices and family guidance",
+        "rationale": "Advocated tailored awareness and positive health and family support.",
+        "url": "https://www.wam.ae/a/c103ld4"
+      }
+    ],
+    "AE-CHILD-PARL-20260217-SHEHHI": [
+      {
+        "instrument": "AE-FD-26-2025",
+        "proposition": "Mandatory game age checks with global producers",
+        "stance": "Supports mandatory age checks",
+        "rationale": "Explicitly backed compulsory age checks and committed referral to technical authorities.",
+        "url": "https://www.albayan.ae/news/uae/society/1083864"
+      }
+    ],
+    "AE-CHILD-PARL-20260217-FALASI": [
+      {
+        "instrument": "AE-FD-26-2025",
+        "proposition": "Safe child access to digital knowledge and AI",
+        "stance": "Supports balanced access and safeguards",
+        "rationale": "Called for safe access and protection from harmful content, with planned AI-related initiatives.",
+        "url": "https://www.wam.ae/ar/article/bysbalm-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-%D9%84%D9%84%D8%B7%D9%81%D9%84-%D9%8A%D8%B9%D9%82%D8%AF-%D8%AC%D9%84%D8%B3%D8%A9-%D8%AA%D8%AD%D8%AA-%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A5%D8%B9%D9%84%D8%A7%D9%85"
+      }
+    ],
+    "SA-V7-GAME-20260617-DUGHAYTHER": [
+      {
+        "instrument": "",
+        "proposition": "Strict supervision of games and applications used by children",
+        "stance": "Supports stricter supervision",
+        "rationale": "Personally urged Family Affairs Council to expand strict supervisory controls over apps and games.",
+        "url": "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/02-01-1448-01"
+      }
+    ],
+    "SA-SHURA-20260615-QAHTANI": [
+      {
+        "instrument": "",
+        "proposition": "Development of age-appropriate child-directed content",
+        "stance": "Supports child-directed content development",
+        "rationale": "Called on CST to coordinate age-appropriate child-focused content and safeguards.",
+        "url": "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/29-12-1447-02"
+      }
+    ],
+    "SA-GAMR-20250904-TAWILI": [
+      {
+        "instrument": "",
+        "proposition": "Temporary restrictions on Roblox communications",
+        "stance": "Supports temporary safety restrictions",
+        "rationale": "Explained temporary chat restrictions as necessary to improve supervisory tools and player safety.",
+        "url": "https://ajel.sa/misc/gt4ke0zfu6"
+      }
+    ],
+    "SA-V7-CYBERCHILD-20250708-KHOTAILA": [
+      {
+        "instrument": "",
+        "proposition": "International child online safety cooperation",
+        "stance": "Supports coordinated protection",
+        "rationale": "Advocated global cooperation and technical assistance when presenting Saudi resolution.",
+        "url": "https://www.spa.gov.sa/en/N2354239"
+      }
+    ],
+    "SA-POSITION-20251001-MAZYED": [
+      {
+        "instrument": "",
+        "proposition": "International child online safety cooperation",
+        "stance": "Supports international coordination",
+        "rationale": "Supported coordination on children’s cybersecurity and technical capability.",
+        "url": "https://www.aleqt.com/2025/10/01/article_2767338.html",
+        "stanceEvidence": "media-report"
+      }
+    ],
+    "SA-POSITION-20261117-ALFAADHEL": [
+      {
+        "instrument": "",
+        "proposition": "Voluntary youth-informed game safety messaging",
+        "stance": "Supports youth-informed safety communications",
+        "rationale": "Endorsed voluntary gaming safety toolkit and dialogue with platforms and policymakers.",
+        "url": "https://www.weprotect.org/news/weprotect-global-alliance-and-global-cybersecurity-forum-gcf-launch-youth-informed-messaging-toolkit-to-strengthen-safety-in-online-gaming/"
+      }
+    ],
+    "SA-V7-GAME-20250904-GHAMLAS": [
+      {
+        "instrument": "",
+        "proposition": "Youth participation and capacity building through games",
+        "stance": "Supports youth empowerment through games",
+        "rationale": "Advocated best practices and exchange to enable youth to benefit from games, not a safety duty.",
+        "url": "https://www.spa.gov.sa/N2391095"
+      }
+    ],
+    "TR-20250507-URALOGLU": [
+      {
+        "instrument": "TR-LAW-7578-2026",
+        "proposition": "Age-based graduated social network access",
+        "stance": "Supports different age bands",
+        "rationale": "Described planning separate rules for under-13 users and ages 13 to 16; preliminary policy, not the later enacted threshold.",
+        "url": "https://www.uab.gov.tr/haberler/cocuklarimizi-dijital-duenyanin-risklerinden-koruyacagiz/"
+      }
+    ],
+    "TR-20251128-URALOGLU": [
+      {
+        "instrument": "TR-LAW-7578-2026",
+        "proposition": "Parental approval and supervision of children’s social network access",
+        "stance": "Supports consideration of parental approval",
+        "rationale": "Urged parental authorization and oversight for account creation and access, not yet final.",
+        "url": "https://www.uab.gov.tr/haberler/cocuklarin-dijital-haklari-sosyal-medyada-da-korunacak"
+      },
+      {
+        "instrument": "TR-LAW-7578-2026",
+        "proposition": "Social network provider child safety duties",
+        "stance": "Supports stronger platform accountability",
+        "rationale": "Called for stronger harmful-content supervision and platform responsibilities.",
+        "url": "https://www.uab.gov.tr/haberler/cocuklarin-dijital-haklari-sosyal-medyada-da-korunacak"
+      }
+    ],
+    "TR-20261117-KARAGOZOGLU": [
+      {
+        "instrument": "TR-LAW-7578-2026",
+        "proposition": "Social network provider child safety duties",
+        "stance": "Supports regulator and platform cooperation",
+        "rationale": "Urged access and content providers to collaborate with regulator on harmful content and child protection.",
+        "url": "https://btk.gov.tr/en/news/guvenli-internet-gunu-btk-da-duzenlendi"
+      }
+    ],
+    "TR-COM-20251203-GOKTAS-AI": [
+      {
+        "instrument": "",
+        "proposition": "Child-focused education and safer online content addressing parasocial AI risks",
+        "stance": "Supports safety education and child-friendly content",
+        "rationale": "Discussed unhealthy one-sided relationships with AI and committed to digital awareness and child-friendly content in family action plan. Not a proposed companion ban.",
+        "url": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5317#page=4"
+      }
+    ],
+    "TR-COM-20251203-CAM-AICOMP": [
+      {
+        "instrument": "",
+        "proposition": "Examine harms of AI companionship and informal AI counseling",
+        "stance": "Supports examination of AI relationship risks",
+        "rationale": "Identified uncontrolled psychological guidance as a major issue requiring examination; no specific product restriction endorsed.",
+        "url": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5317#page=12"
+      },
+      {
+        "instrument": "TR-LAW-7578-2026",
+        "proposition": "Age-appropriate parental software for children’s games",
+        "stance": "Supports considering mandatory parental software",
+        "rationale": "Explicitly suggested mandatory age-appropriate parental safety software might be suitable for certain age groups; not a categorical mandate.",
+        "url": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5317#page=12"
+      }
+    ],
+    "TR-COM-20260804-KANLIGOZ": [
+      {
+        "instrument": "TR-LAW-7578-2026",
+        "proposition": "Mandatory social network age verification and privacy safeguards",
+        "stance": "Supports risk-proportionate age assurance",
+        "rationale": "Proposed proportionate assurance methods and data minimization, recognizing more than one method.",
+        "url": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5443#page=11"
+      },
+      {
+        "instrument": "TR-YON-SAS-2026",
+        "proposition": "Private child accounts and restrictions on unsolicited contact",
+        "stance": "Supports protective default privacy and messaging settings",
+        "rationale": "Proposed highest protection on child-account creation, restricted profile visibility, messaging and data sharing.",
+        "url": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5443#page=11"
+      },
+      {
+        "instrument": "TR-LAW-7578-2026",
+        "proposition": "Data minimization and child-readable notices",
+        "stance": "Supports child data safeguards",
+        "rationale": "Called for data necessary to service, separation from gameplay, and age-appropriate clear notices.",
+        "url": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5443#page=11"
+      }
+    ],
+    "NP-PM-OLI-20250815": [
+      {
+        "instrument": "NP-SOCIAL-2080",
+        "proposition": "Platform registration and local accountable presence",
+        "stance": "Supports registration and domestic compliance",
+        "rationale": "Called for registration, taxes and legal compliance.",
+        "url": "https://radionepalonline.com/en/2025/08/15/414933.html"
+      }
+    ],
+    "NP-GURUNG-20250904": [
+      {
+        "instrument": "NP-SOCIAL-2080",
+        "proposition": "Platform registration and local accountable presence",
+        "stance": "Supports registration as condition of restoration",
+        "rationale": "Said access would resume after registration.",
+        "url": "https://radionepalonline.com/en/2025/09/04/416176.html"
+      },
+      {
+        "instrument": "NP-SOCIAL-2080",
+        "proposition": "Executive platform shutdown over nonregistration",
+        "stance": "Supports conditional blocking of unregistered platforms",
+        "rationale": "Explicitly announced deactivation following deadline, restoration on registration.",
+        "url": "https://radionepalonline.com/en/2025/09/04/416176.html"
+      }
+    ],
+    "NP-THAKUR-20250907": [
+      {
+        "instrument": "NP-SOCIAL-2080",
+        "proposition": "Platform registration and local accountable presence",
+        "stance": "Supports platform registration and local officers",
+        "rationale": "Reiterated registration, local contact, grievance and self-regulation officers.",
+        "url": "https://radionepalonline.com/en/2025/09/07/416338.html"
+      }
+    ],
+    "NP-POSITION-20251029-KHAREL": [
+      {
+        "instrument": "NP-SOCIAL-2080",
+        "proposition": "Executive platform shutdown over nonregistration",
+        "stance": "Opposes blanket social media shutdown",
+        "rationale": "Stated government had no plan to ban social media; favored recognition of digital outlets.",
+        "url": "https://english.khabarhub.com/2025/29/503334/"
+      }
+    ],
+    "NP-NA-DANGAL-20260909": [
+      {
+        "instrument": "NP-SOCIAL-2080",
+        "proposition": "Platform registration and local accountable presence",
+        "stance": "Supports registration rather than prohibition",
+        "rationale": "Defended registration policy as regulatory measure while acknowledging failed communication.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/xriegbd44fwmgz5x.pdf#page=15"
+      }
+    ],
+    "NP-MINISTER-SOCIAL-20260930": [
+      {
+        "instrument": "",
+        "proposition": "Evaluate and establish child social media age standards",
+        "stance": "Supports studying international age standards",
+        "rationale": "Said ministry would study other countries’ age restrictions to develop Nepal policy; does not establish support for fixed age.",
+        "url": "https://radionepalonline.com/en/2026/09/30/436990.html"
+      }
+    ],
+    "NP-POSITION-20260824-ARYAL": [
+      {
+        "instrument": "",
+        "proposition": "Evaluate and establish child social media age standards",
+        "stance": "Supports setting age limits and standards",
+        "rationale": "Asked government to specify age limits, invoked Australia and called for an explicit plan.",
+        "url": "https://techpana.com/padma-aryal-calls-for-age-limit-on-social-media-use-by-children/",
+        "stanceEvidence": "media-report"
+      }
+    ],
+    "NP-POSITION-20260423-KARKI": [
+      {
+        "instrument": "NP-SOCIAL-2080",
+        "proposition": "Platform registration and local accountable presence",
+        "stance": "Supports Nepal-based platform contact centers",
+        "rationale": "Identified absent registered local contact offices as an investigation obstacle.",
+        "url": "https://radionepalonline.com/en/2026/04/23/428634.html"
+      }
+    ],
+    "NP-NA-DEBATE-20250819-RIJAL": [
+      {
+        "instrument": "NP-NA-JCC7TZJz",
+        "proposition": "Independent adjudication and due process for platform sanctions",
+        "stance": "Supports independent oversight and due process",
+        "rationale": "Objected to criminalization of interactions with severe sanctions and judicial functions assigned to agencies.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32"
+      },
+      {
+        "instrument": "NP-NA-JCC7TZJz",
+        "proposition": "Safeguards for freedom of expression in social media legislation",
+        "stance": "Supports freedom-of-expression safeguards",
+        "rationale": "Criticized clauses restricting expression, ambiguous terms and punitive interaction rules.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32"
+      }
+    ],
+    "NP-NA-DEBATE-20250819-SHRESTHA": [
+      {
+        "instrument": "NP-NA-JCC7TZJz",
+        "proposition": "Independent adjudication and due process for platform sanctions",
+        "stance": "Supports independent oversight and due process",
+        "rationale": "Opposed ambiguous clauses and administrative power to impose court-equivalent sanctions.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32"
+      },
+      {
+        "instrument": "NP-NA-JCC7TZJz",
+        "proposition": "Safeguards for freedom of expression in social media legislation",
+        "stance": "Supports freedom-of-expression safeguards",
+        "rationale": "Warned restrictions could be abused and urged constitutional expression safeguards.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32"
+      }
+    ],
+    "NP-NA-DEBATE-20250819-BHUSAL": [
+      {
+        "instrument": "NP-NA-JCC7TZJz",
+        "proposition": "Independent adjudication and due process for platform sanctions",
+        "stance": "Supports independent oversight and due process",
+        "rationale": "Opposed administrative adjudication and control-oriented measures inconsistent with constitutional expression.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32"
+      },
+      {
+        "instrument": "NP-NA-JCC7TZJz",
+        "proposition": "Safeguards for freedom of expression in social media legislation",
+        "stance": "Supports freedom-of-expression safeguards",
+        "rationale": "Opposed the provisions as control-oriented and inconsistent with constitutional freedoms.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32"
+      }
+    ],
+    "NP-NA-DEBATE-20250819-SWAR": [
+      {
+        "instrument": "NP-NA-JCC7TZJz",
+        "proposition": "Independent adjudication and due process for platform sanctions",
+        "stance": "Supports independent oversight and due process",
+        "rationale": "Objected to broad agency discretion without effective redress.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32"
+      },
+      {
+        "instrument": "NP-NA-JCC7TZJz",
+        "proposition": "Safeguards for freedom of expression in social media legislation",
+        "stance": "Supports freedom-of-expression safeguards",
+        "rationale": "Objected to broad definitions enabling action against ordinary citizens.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32"
+      }
+    ],
+    "NP-NA-DEBATE-20250819-SAH": [
+      {
+        "instrument": "NP-NA-JCC7TZJz",
+        "proposition": "Independent adjudication and due process for platform sanctions",
+        "stance": "Supports independent oversight and due process",
+        "rationale": "Criticized administrative assumption of judicial powers and broad delegation.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32"
+      },
+      {
+        "instrument": "NP-NA-JCC7TZJz",
+        "proposition": "Safeguards for freedom of expression in social media legislation",
+        "stance": "Supports freedom-of-expression safeguards",
+        "rationale": "Called for reform consistent with rights, privacy and expression.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32"
+      }
+    ],
+    "NP-NA-DEBATE-20250819-DAHAL": [
+      {
+        "instrument": "NP-NA-JCC7TZJz",
+        "proposition": "Independent adjudication and due process for platform sanctions",
+        "stance": "Supports independent oversight and due process",
+        "rationale": "Called for independent oversight, reduced department discretion and proportional penalties.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32"
+      },
+      {
+        "instrument": "NP-NA-JCC7TZJz",
+        "proposition": "Safeguards for freedom of expression in social media legislation",
+        "stance": "Supports freedom-of-expression safeguards",
+        "rationale": "Urged protection of constitutional freedoms and independent oversight.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32"
+      },
+      {
+        "instrument": "NP-NA-JCC7TZJz",
+        "proposition": "Platform registration and local accountable presence",
+        "stance": "Supports effective registration and renewal",
+        "rationale": "Welcomed registration and renewal alongside independent oversight.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32"
+      }
+    ],
+    "NP-NA-DEBATE-20250819-ADHIKARI": [
+      {
+        "instrument": "NP-NA-JCC7TZJz",
+        "proposition": "Independent adjudication and due process for platform sanctions",
+        "stance": "Supports independent oversight and due process",
+        "rationale": "Opposed executive-only takedown and fine/account closure powers without court or independent review.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32"
+      },
+      {
+        "instrument": "NP-NA-JCC7TZJz",
+        "proposition": "Safeguards for freedom of expression in social media legislation",
+        "stance": "Supports freedom-of-expression safeguards",
+        "rationale": "Called for careful harm standards and protection of criticism and satire.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32"
+      }
+    ],
+    "NP-NA-DEBATE-20250819-SHAKYA": [
+      {
+        "instrument": "NP-NA-JCC7TZJz",
+        "proposition": "Safeguards for freedom of expression in social media legislation",
+        "stance": "Supports freedom-of-expression safeguards",
+        "rationale": "Urged responsible use without narrowing free expression and warned against control-oriented approach.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32"
+      }
+    ],
+    "NP-NA-DEBATE-20250819-ALEMAGAR": [
+      {
+        "instrument": "NP-NA-JCC7TZJz",
+        "proposition": "Safeguards for freedom of expression in social media legislation",
+        "stance": "Supports freedom-of-expression safeguards",
+        "rationale": "Warned broad powers could suppress critics and recommended refinement.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32"
+      }
+    ],
+    "NP-NA-DEBATE-20250819-GAUTAM": [
+      {
+        "instrument": "NP-NA-JCC7TZJz",
+        "proposition": "Safeguards for freedom of expression in social media legislation",
+        "stance": "Supports freedom-of-expression safeguards",
+        "rationale": "Endorsed protection of expression, precise definitions and harm prevention.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32"
+      }
+    ],
+    "NP-NA-DEBATE-20250819-SHARMA": [
+      {
+        "instrument": "NP-NA-JCC7TZJz",
+        "proposition": "Safeguards for freedom of expression in social media legislation",
+        "stance": "Supports freedom-of-expression safeguards",
+        "rationale": "Warned against impairing constitutionally protected opinions.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32"
+      }
+    ],
+    "NP-NA-DEBATE-20250819-GURUNG": [
+      {
+        "instrument": "NP-NA-JCC7TZJz",
+        "proposition": "Safeguards for freedom of expression in social media legislation",
+        "stance": "Supports freedom-of-expression safeguards",
+        "rationale": "Defended new rules while offering to remove ambiguous provisions or unfettered discretion and discuss excessive penalties.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32"
+      },
+      {
+        "instrument": "NP-NA-JCC7TZJz",
+        "proposition": "Platform registration and local accountable presence",
+        "stance": "Supports registration and local contact",
+        "rationale": "Defended registration and local contact to handle removal requests; collective government response.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32"
+      }
+    ],
+    "NP-POSITION-20260701-MECHE": [
+      {
+        "instrument": "",
+        "proposition": "Legal responsibility of social networks and ISPs",
+        "stance": "Supports express platform and ISP legal responsibility",
+        "rationale": "Explicitly advocated provider responsibility during technology-enabled gender-based violence debate.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/woxvwaijkqmj2uam.pdf"
+      }
+    ],
+    "NP-POSITION-20260701-GURUNG": [
+      {
+        "instrument": "",
+        "proposition": "Legal responsibility of social networks and ISPs",
+        "stance": "Supports express platform and ISP legal responsibility",
+        "rationale": "Explicitly advocated provider responsibility during technology-enabled gender-based violence debate.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/woxvwaijkqmj2uam.pdf"
+      }
+    ],
+    "NP-POSITION-20260701-DEVKOTA": [
+      {
+        "instrument": "",
+        "proposition": "Legal responsibility of social networks and ISPs",
+        "stance": "Supports clearer platform responsibility",
+        "rationale": "Called for explicit duties and prompt removal in digital violence debate.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/woxvwaijkqmj2uam.pdf"
+      },
+      {
+        "instrument": "",
+        "proposition": "24-hour platform removal of harmful or criminal content",
+        "stance": "Supports 24-hour removal requirement",
+        "rationale": "Explicitly advocated removal in 24 hours, not current binding law.",
+        "url": "https://na.parliament.gov.np/uploads/attachments/woxvwaijkqmj2uam.pdf"
+      }
+    ],
+    "NP-POSITION-20261201-UPRETI": [
+      {
+        "instrument": "",
+        "proposition": "Dedicated online safety legislation and regulator",
+        "stance": "Supports dedicated online safety authority",
+        "rationale": "Called for an Online Safety Act and regulator, citing Australian model.",
+        "url": "https://radionepalonline.com/en/2026/12/01/439470.html"
+      }
+    ],
+    "NP-HR-CYBER-20250813-GURUNG": [
+      {
+        "instrument": "",
+        "proposition": "Separate digital-platform and AI legislation",
+        "stance": "Supports distinct AI regulation",
+        "rationale": "During parliamentary collective response said AI requires separate law; no product-specific duties.",
+        "url": "https://radionepalonline.com/en/2025/08/13/414854.html"
+      }
+    ],
+    "NP-CHILD-GAMES-20261223-GHIMIRE": [
+      {
+        "instrument": "",
+        "proposition": "Child digital literacy and parental oversight",
+        "stance": "Supports family guidance and nonpunitive reporting",
+        "rationale": "Called for parental conversations about games, contacts, and safe use; no platform mandate.",
+        "url": "https://radionepalonline.com/2026/12/23/758606.html"
+      }
+    ],
+    "NP-MAYOR-DANGOL-20261227": [
+      {
+        "instrument": "",
+        "proposition": "Child digital literacy and parental oversight",
+        "stance": "Supports parental support and child digital literacy",
+        "rationale": "Emphasized inappropriate-age games and apps, accessible complaint support and guidance.",
+        "url": "https://radionepalonline.com/2026/12/27/759516.html"
+      }
+    ],
+    "SG-SPECTRUM-20251105-HE": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Pass Online Safety (Relief and Accountability) Bill with safeguards",
+        "stance": "Qualified support",
+        "rationale": "He Ting Ru supported tougher action on online harm and faster victim relief, seeking express coverage of material encouraging self-harm and sexual grooming of minors or vulnerable adults. Her amendments called for independent judicial oversight and greater transparency. She favored stronger protections alongside procedural safeguards."
+      }
+    ],
+    "SG-SPECTRUM-20251105-LOW": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Pass Online Safety (Relief and Accountability) Bill with safeguards",
+        "stance": "Qualified support",
+        "rationale": "Low backed protections for victims and urged a stronger evidentiary threshold for directions, express safeguards for public-interest and fair comment, and independent judicial appeals. His support for relief measures came with specific requests to protect legitimate expression and procedural fairness."
+      }
+    ],
+    "SG-SPECTRUM-20251105-CHONG": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Pass Online Safety (Relief and Accountability) Bill with safeguards",
+        "stance": "Qualified support",
+        "rationale": "Chong endorsed the Bill’s objective of prompt victim relief and sought qualified case officers, court oversight, and mandatory annual reporting on directions and trends. She supported identity disclosure in principle while requesting thresholds and safeguards that protect privacy and ensure accountability."
+      }
+    ],
+    "SG-SPECTRUM-20251105-PRITAM": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Pass Online Safety (Relief and Accountability) Bill with safeguards",
+        "stance": "Conditional support for the bill",
+        "rationale": "Singh confirmed the Workers’ Party would support the Bill and outlined amendments and clarifications sought by its members. He addressed education, procedural fairness, reasons for reconsideration decisions, and safeguards for disclosure of end-user identity. His position concerned the Bill and proposed safeguards."
+      }
+    ],
+    "IN-SPECTRUM-20260402-KAVYA": [
+      {
+        "instrument": "",
+        "proposition": "Prohibit social media access for under-16s nationally",
+        "stance": "Supports a national under-16 social media ban",
+        "rationale": "Kavya urged Parliament to prohibit social media use by children under 16 nationally, citing adverse effects on mental health, development and family relationships. She referred to action in some states. Her intervention advocated a national age restriction; it did not announce legislation or establish the status of state measures."
+      },
+      {
+        "instrument": "",
+        "proposition": "Establish a national minimum age for social media use",
+        "stance": "Supports age-based access restriction",
+        "rationale": "Explicitly advocated a national age threshold; specified age 16."
+      }
+    ],
+    "IN-SPECTRUM-20260204-LAVU": [
+      {
+        "instrument": "",
+        "proposition": "Require minimum age and age verification for social media",
+        "stance": "Supports national minimum age and verification",
+        "rationale": "Devarayalu called for a policy setting a minimum social media age, effective age verification, and strict deletion of children’s data. He said he had submitted a private member’s bill and cited Australia’s approach. The speech specified no domestic minimum age. Its reference to a bill is not proof of introduction."
+      },
+      {
+        "instrument": "",
+        "proposition": "Establish a national minimum age for social media use",
+        "stance": "Supports age-based access restriction",
+        "rationale": "Explicitly advocated a national age threshold; did not identify a precise threshold."
+      }
+    ],
+    "IN-SPECTRUM-20250319-JOTHIMANI-ORAL": [
+      {
+        "instrument": "",
+        "proposition": "National prohibition of harmful online money games",
+        "stance": "Supports national prohibition of harmful online money games",
+        "rationale": "Jothimani argued that Tamil Nadu’s restrictions could not address cross-border access and advertising without Union action. She sought a nationwide prohibition of harmful online gaming and a committee to study addiction data, distinguishing games of skill and chance. Her intervention concerned gambling-related harm, not a prohibition of all video games."
+      }
+    ],
+    "IN-SPECTRUM-20250326-MARAN-ORAL": [
+      {
+        "instrument": "",
+        "proposition": "National prohibition of harmful online money games",
+        "stance": "Supports national prohibition of harmful online money games",
+        "rationale": "Maran challenged whether taxing online gaming effectively addressed its harms and pressed the Union government to prohibit the harmful sites instead. He invoked existing state restrictions and questioned the national approach. His intervention occurred in a debate on gaming taxes and monetary regulation, rather than general non-money video games."
+      }
+    ],
+    "IN-PQ-LS187-4191-A": [
+      {
+        "instrument": "IN-PROGA-2025",
+        "proposition": "National prohibition of harmful online money games",
+        "stance": "Supports targeted money-game prohibition",
+        "rationale": "Described the prohibition on online money games and permitted social-game and esports categories in the official response."
+      }
+    ],
+    "IN-SPECTRUM-20250820-VAISHNAW": [
+      {
+        "instrument": "IN-PROGA-2025",
+        "proposition": "National prohibition of harmful online money games",
+        "stance": "Supports targeted national prohibition of online money games",
+        "rationale": "Vaishnaw formally moved the Bill to create national oversight of esports, educational and social games and prohibit online money games, including cross-border and foreign operations. The motion cited youth and vulnerable-user protection, financial integrity, public health and national regulatory consistency as grounds for adopting this approach."
+      }
+    ],
+    "EU-DFA-POSITION-20261111-MCGRATH": [
+      {
+        "instrument": "EU-DFA-2026",
+        "proposition": "Default disablement of paid virtual currencies for minors with parental approval",
+        "stance": "Supports default-off paid currencies for minors",
+        "rationale": "Defended default-off paid currencies with parental activation for minors."
+      },
+      {
+        "instrument": "EU-DFA-2026",
+        "proposition": "Prohibit paid random rewards and pay-to-win or pay-to-progress mechanics for minors",
+        "stance": "Supports prohibition for minors",
+        "rationale": "Explicitly stated that these paid mechanisms would be prohibited for minors while preserving adult consumer choice."
+      }
+    ],
+    "bedd48ea4b9ee97e8db0d67ac8a089b1": [
+      {
+        "instrument": "GB~dcms four-point plan",
+        "proposition": "Industry-led loot-box safeguards with monitoring and legislative escalation if ineffective",
+        "stance": "Supports stronger industry-led safeguards",
+        "rationale": "Called for informed parental permission, stronger age assurance, disclosure and monitoring, and pledged accountability; the December 4 plan was industry-led, not an enacted ban."
+      }
+    ],
+    "AE-20261228-SUHAIL-DIGITAL": [
+      {
+        "instrument": "AE-CR-106-2026",
+        "proposition": "Social media platform accountability and age-appropriate safeguards",
+        "stance": "Supports adapting regulation and platform accountability",
+        "rationale": "Suhail advocated adapting legislation to technological advances, protecting children’s privacy and ensuring platform accountability. The Council separately reviewed draft TDRA technical guidelines covering age verification, safe defaults, privacy and parental controls, examined a data-minimizing UAE PASS age-group model, and discussed platform implementation coordination."
+      }
+    ],
+    "AE-20260429-OLOMA-CHILDAI": [
+      {
+        "instrument": "",
+        "proposition": "Child-centered responsible AI frameworks",
+        "stance": "Supports proactive AI regulation and literacy",
+        "rationale": "At the second day of the child well-being AI retreat, Al Olama acknowledged AI-related addiction, mental health challenges and harmful content exposure. He called for proactive regulation and sustained AI literacy, emphasizing governments’ responsibility to ensure technological transformation benefits children. No specific companion restriction was announced."
+      },
+      {
+        "instrument": "",
+        "proposition": "Family-centered AI literacy and parental guidance",
+        "stance": "Supports sustained AI literacy",
+        "rationale": "Called for sustained AI literacy in connection with child-centered AI regulation."
+      }
+    ],
+    "AE-20260428-FALASI-CHILDAI": [
+      {
+        "instrument": "",
+        "proposition": "Child-centered responsible AI frameworks",
+        "stance": "Supports stronger responsible AI frameworks",
+        "rationale": "Al Falasi opened the UNICEF and Supreme Council retreat by noting AI’s role in children’s everyday access to knowledge. Citing the AI strategy, child digital safety law and digital well-being pact, she called for stronger tools and frameworks guiding responsible use."
+      }
+    ],
+    "AE-20261014-OLOMA-AGENTIC": [
+      {
+        "instrument": "",
+        "proposition": "Proactive AI safety standards and government AI accountability",
+        "stance": "Supports proactive safety standards and human oversight",
+        "rationale": "Al Olama called for proactive AI safety standards and stronger public-private governance. He described government agent monitoring through a control tower with human and automated audits and warned against deployments affecting human life or livelihoods. He did not personally address companion-specific safeguards in this report."
+      }
+    ],
+    "AE-20261126-OLOMA-PARENTS": [
+      {
+        "instrument": "",
+        "proposition": "Family-centered AI literacy and parental guidance",
+        "stance": "Supports family-centered AI literacy",
+        "rationale": "At publication of the parents’ AI education guide, Al Olama advocated accessible AI knowledge and preparation beginning in the family. The joint government guide encourages oversight of children’s AI tools, privacy protection, verification of generated content and healthy device limits. It is nonbinding guidance."
+      }
+    ],
+    "AE-20260608-MAJED-AGE": [
+      {
+        "instrument": "AE-FD-26-2025",
+        "proposition": "Evaluate minimum age and age-appropriate safeguards for social media",
+        "stance": "Supports restricting minors’ access",
+        "rationale": "Al Majed explicitly endorsed banning minors’ social media accounts or restricting access at younger ages. She warned that uncontrolled early use weakens family communication and recommended alternative social, cultural and sporting activities. She did not specify a minimum age or claim to speak for the entire NHRI."
+      }
+    ],
+    "AE-20260619-MAJED-AGE": [
+      {
+        "instrument": "AE-CR-106-2026",
+        "proposition": "Minimum social media account age of 15",
+        "stance": "Supports the announced decision",
+        "rationale": "Al Majed welcomed the Cabinet decision restricting children’s social media access and characterized it as balancing technology and family protection. She emphasized the risks of uncontrolled early use and the need for clear regulatory frameworks. The statement followed earlier support for restrictions; it records no legislative vote."
+      }
+    ],
+    "AE-20261122-SHOUMI-GAMECHAT": [
+      {
+        "instrument": "AE-FD-26-2025",
+        "proposition": "Restrictions on contact between children and strangers in games",
+        "stance": "Supports proactive contact safeguards and tested moderation",
+        "rationale": "Al Shoumi urged game companies to test safety tools across Arabic dialects before enabling children’s chat and assess protection by their ability to restrict contact between strangers and children. She supported age verification and AI-assisted prevention, alongside proactive action and parental supervision."
+      },
+      {
+        "instrument": "AE-FD-26-2025",
+        "proposition": "Game age assurance for safer contact features",
+        "stance": "Supports age verification",
+        "rationale": "Identified age verification and AI-assisted prevention as tools for reducing unsafe contact in games."
+      }
+    ],
+    "AE-20261027-DUBAIPOLICE-SHEHHI": [
+      {
+        "instrument": "AE-FD-26-2025",
+        "proposition": "Prompt reporting and family guidance for child online safety",
+        "stance": "Supports early reporting and platform cooperation",
+        "rationale": "Al Shehhi urged families to supervise games, educate children about unknown contacts and promptly report online exploitation. At a Dubai Police and Meta forum, he emphasized evidence preservation and cooperation between police, technology companies and families to prevent harms. No platform penalty or new legal duty was announced."
+      }
+    ],
+    "SA-20250929-DOSARI-ROBLOX": [
+      {
+        "instrument": "",
+        "proposition": "Temporary restrictions on Roblox communications",
+        "stance": "Supports temporary safety restrictions",
+        "rationale": "Al-Dosari defended action against serious Roblox content violations, citing meetings that resulted in chat suspension and restriction of over 300,000 games pending effective monitoring tools. He prioritized family supervision, parental controls and adherence to age ratings. The press briefing did not establish new action against another platform."
+      },
+      {
+        "instrument": "",
+        "proposition": "Parental supervision and age-appropriate gaming",
+        "stance": "Supports parental oversight and age-rating observance",
+        "rationale": "Emphasized family role beyond blocking, including parental controls and age classifications."
+      }
+    ],
+    "SA-20261220-RABDI-AI": [
+      {
+        "instrument": "",
+        "proposition": "Integrate human-rights considerations into AI governance",
+        "stance": "Supports rights-protective governance and risk assessment",
+        "rationale": "Al Rabdi urged protecting digital rights against technology risks while ensuring equitable access. He described Saudi privacy complaint mechanisms, AI ethics principles aligned with UNESCO, risk assessment tools and voluntary ethics labels. His parliamentary dialogue remarks addressed general rights-based AI governance, not a companion-specific duty."
+      }
+    ],
+    "SA-20261214-ALTUWAJIRI-AI": [
+      {
+        "instrument": "",
+        "proposition": "Integrate human-rights considerations into AI governance",
+        "stance": "Supports rights-by-design and proactive safeguards",
+        "rationale": "Al Tuwaijri advocated embedding human rights considerations throughout AI design, development, deployment and impact assessment. Highlighting new risks to children online, she called for adapting legal, regulatory, research and awareness measures to technological change. No dedicated AI companion law or binding technical requirement was announced."
+      }
+    ],
+    "SA-20261214-SHAALAN-AI": [
+      {
+        "instrument": "",
+        "proposition": "Integrate human-rights considerations into AI governance",
+        "stance": "Supports integrating rights considerations into AI governance",
+        "rationale": "Al Shaalan highlighted AI-related privacy, equality, discrimination, misinformation and education concerns. He argued for incorporating human rights considerations into AI policies and practices, alongside opportunities to improve realization of rights. The account identifies general AI governance priorities rather than a sector-specific child safety duty."
+      }
+    ],
+    "SA-20261214-NIZAMUDDIN-AI": [
+      {
+        "instrument": "",
+        "proposition": "Family-centered AI literacy and parental guidance",
+        "stance": "Supports stronger family guidance on AI use",
+        "rationale": "Nizam Al Din identified education, parenting, privacy, digital safety, harmful content and exploitation as child AI concerns. She reviewed Saudi and international approaches and called for strengthening families’ role in guiding safe and responsible use. No mandatory provider safeguard or specific age threshold was stated."
+      }
+    ],
+    "JP-DIET-122104601X01320260611-16": [
+      {
+        "instrument": "",
+        "proposition": "Effective, service-specific social media age assurance",
+        "stance": "Qualified support for age assurance",
+        "rationale": "Explicitly endorsed age checks as important while highlighting practical differences across providers and effective implementation."
+      }
+    ],
+    "JP-DIET-122104889X02620260715-57": [
+      {
+        "instrument": "JP-REVIEW-ACT75-2017",
+        "proposition": "Age-appropriate protection and proportionate youth social media safeguards",
+        "stance": "Supports age-appropriate safety measures",
+        "rationale": "Expressly described age-appropriate safe services as important. No support for a blanket age restriction inferred."
+      }
+    ],
+    "JP-DIET-122115104X00820260602-11": [
+      {
+        "instrument": "",
+        "proposition": "Child digital literacy and safe online participation",
+        "stance": "Supports stronger school digital literacy",
+        "rationale": "Explicitly requested more proactive information ethics education to protect students."
+      }
+    ],
+    "MY-DR-20261111-TEO-AGE-A": [
+      {
+        "instrument": "MY-ONSA-2025",
+        "proposition": "Social media provider age assurance",
+        "stance": "Supports effective age assurance implementation",
+        "rationale": "Confirmed active directions and commitment to effective implementation of licensed platform duties."
+      }
+    ],
+    "MY-DN-20261209-TEO-GAMES-A": [
+      {
+        "instrument": "MY-GAMING-SUBCODE-2026",
+        "proposition": "Special social-media-style licensing for online gaming",
+        "stance": "Qualified opposition to immediate special licensing",
+        "rationale": "Stated that special licensing requirements for gaming were outside current plans; safeguards and enforcement options remained under review."
+      }
+    ],
+    "KH-MPTC-20250814-CHANNAY-COP": [
+      {
+        "instrument": "",
+        "proposition": "National child online protection and prevention",
+        "stance": "Supports coordinated child online protection",
+        "rationale": "Explicitly called for reporting and case management to support adoption of COP guidance and inform policy."
+      }
+    ],
+    "KH-MPTC-20250801-VAT-SAFETY": [
+      {
+        "instrument": "",
+        "proposition": "National child online protection and prevention",
+        "stance": "Supports technical safety guidelines and collaboration",
+        "rationale": "Called on providers to implement technical safeguards and stakeholders to collaborate."
+      }
+    ],
+    "KH-MPTC-20260218-VANDETH-UN": [
+      {
+        "instrument": "",
+        "proposition": "National child online protection and prevention",
+        "stance": "Supports international child protection cooperation",
+        "rationale": "The government news account attributes reaffirmed cooperation on child online protection to both participants."
+      }
+    ],
+    "PH-DILG-20260825-REMULLA-ROBLOX": [
+      {
+        "instrument": "",
+        "proposition": "Restrictions on access to harmful or high-risk online games",
+        "stance": "Supports a Roblox-specific access ban",
+        "rationale": "Explicitly stated he would press for a national Roblox ban. Not a proposal to ban every game."
+      }
+    ],
+    "PH-PCO-20260623-CASTRO-GAMES": [
+      {
+        "instrument": "",
+        "proposition": "Restrictions on extremely violent games for children",
+        "stance": "Supports restricting harmful violent games",
+        "rationale": "Explicitly stated such violent apps should be prohibited and welcomed legislative proposals; no enacted ban asserted."
+      }
+    ],
+    "KR-MOGEF-20260305-WON-DIGISAFETY": [
+      {
+        "instrument": "",
+        "proposition": "Age-appropriate child online protection",
+        "stance": "Supports age-appropriate protection and youth participation",
+        "rationale": "Pledged to reflect youth input in a practical child protection framework; ministry plans include age-specific safeguards."
+      }
+    ],
+    "KR-MOGEF-20260122-WON-SAFETY": [
+      {
+        "instrument": "",
+        "proposition": "Age-appropriate child online protection",
+        "stance": "Supports strengthening youth protection systems",
+        "rationale": "Explicitly pledged continued strengthening of prevention and protection through agency and expert collaboration."
+      }
+    ],
+    "KR-MOGEF-KMCC-20260123-WON": [
+      {
+        "instrument": "",
+        "proposition": "Age-appropriate technical safeguards for AI services",
+        "stance": "Supports coordinated development of AI youth safeguards",
+        "rationale": "Named signatory personally pledged cooperation; the MOU explicitly plans age-appropriate AI technical duties and sanctions."
+      }
+    ],
+    "KR-MOGEF-KMCC-20260123-KIM": [
+      {
+        "instrument": "",
+        "proposition": "Age-appropriate technical safeguards for AI services",
+        "stance": "Supports coordinated development of AI youth safeguards",
+        "rationale": "Named signatory personally pledged cooperation; the MOU explicitly plans age-appropriate AI technical duties and sanctions."
+      }
+    ],
+    "KR-GRAC-20260428-SEO-LOOT": [
+      {
+        "instrument": "KR-GAME-7941-2006",
+        "proposition": "Consumer redress for chance-based item violations",
+        "stance": "Supports timely and fair consumer redress",
+        "rationale": "Explicit named statement supporting prompt fair relief, cross-checked against ministry announcements."
+      }
+    ]
+  },
+  "excluded": {
+    "SA-CHILD-ART12-ALAWAD": "Co-sponsorship, no separately attributable remarks. Keep sponsor role on timeline, do not infer personally scored stance.",
+    "SA-CHILD-ART12-ALJAWHARA": "Co-sponsorship only, no individual speech.",
+    "SA-CHILD-ART12-MADKHALI": "Co-sponsorship only, no individual speech.",
+    "SA-HEAD-MBS-20260823": "Attendance and publisher description of engagement, no individual statement.",
+    "SA-GAMR-20250420-TAWILI": "Reported procedures and cultural differences, no standalone explicit viewpoint on age rules.",
+    "AE-V7-SOCIAL-20260701-MESMAR": "Explained operational legal duties and transition, not independently stated personal preference.",
+    "AE-V7-SOCIAL-20260701-MARZOUQI": "Explained enforcement mechanism, no separately attributable normative preference.",
+    "TR-COM-20260701-ALTIN": "Criticized addiction risks but no explicit particular regulatory measure in summary.",
+    "TR-COM-20260604-SUNAT": "Questions to regulator; no endorsement independently stated.",
+    "TR-COM-20260804-SUNAT": "Legal questions and possible information sharing, no one-sided stance.",
+    "TR-Q-55063": "Written question, no expressed premise to score.",
+    "NP-NA-PARIYAR-20260909": "Describes prior conditions, no position on replacement law.",
+    "NP-UN-GOV-20260218": "Institutional response, not named individual actor.",
+    "NP-UN-RAPPORTEUR-20260309": "UN Special Rapporteur contextual criticism; not domestic policy actor or specific policy proposal.",
+    "NP-FNJ-DAHAL-20261223": "Requested commitment and protected expression; no individual legislative stance.",
+    "TR-AI-4182-FILED": "Filing/sponsorship of a bill; no separate personal speech in cited event. Preserve legal proposal and sponsor attribution; score only separately evidenced personal statements.",
+    "TR-AI-3358-FILED": "Filing/sponsorship of a bill; no separate personal speech in cited event. Preserve legal proposal and sponsor attribution; score only separately evidenced personal statements.",
+    "TR-AI-3404-FILED": "Filing/sponsorship of a bill; no separate personal speech in cited event. Preserve legal proposal and sponsor attribution; score only separately evidenced personal statements.",
+    "TR-CHILD-DIGITAL-3460-FILED": "Filing/sponsorship of a bill; no separate personal speech in cited event. Preserve legal proposal and sponsor attribution; score only separately evidenced personal statements.",
+    "TR-CHILD-DIGITAL-3913-REFILED": "Filing/sponsorship of a bill; no separate personal speech in cited event. Preserve legal proposal and sponsor attribution; score only separately evidenced personal statements.",
+    "TR-AGE-PRIVACY-4012-FILED": "Filing/sponsorship of a bill; no separate personal speech in cited event. Preserve legal proposal and sponsor attribution; score only separately evidenced personal statements.",
+    "TR-CHILD-DIGITAL-2466-FILED": "Filing/sponsorship of a bill; no separate personal speech in cited event. Preserve legal proposal and sponsor attribution; score only separately evidenced personal statements."
+  }
+}

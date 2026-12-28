@@ -17,6 +17,7 @@ import {
   isNamedStakeholder,
   namedStakeholders,
   canonicalInstrumentID,
+  canonicalActorID,
   contextualBundles,
   directory,
   duties,
@@ -42,7 +43,7 @@ import {
 } from './model'
 import Inbox from './Inbox'
 import Coverage from './Coverage'
-import { detailedLaws, politics, verifiedGovernmentLinks } from './reviewedSummaries'
+import { detailedLaws, politics, verifiedGovernmentLinks, versionedLawDuties } from './reviewedSummaries'
 import InlineObligations from './InlineObligations'
 import { firstObligationCard } from './obligationModel'
 import {groupRegulatoryRows,type PresentationGroup} from './instrumentViews'
@@ -335,22 +336,33 @@ function Instrument({ id, rows }: { id: string; rows: Item[] }) {
 function InstrumentGroup({ group }: {group:PresentationGroup}) {
   const id=group.instrument, h=historical.find(p=>p.id===id), l=laws.find(p=>p.id===id)
   const current = group.rows.find(r=>!r.deadline && r.date<=asOf) || group.rows[0]
+  const seenVersions=new Set<string>()
+  const seenDescriptions=new Set<string>()
   return <article className="entry instrumentGroup">
     <div className="when"><Go view="markets" id={current.e.market}/><small>One instrument</small><b>{group.rows.length} milestone{group.rows.length===1?'':'s'}</b></div>
     <div className="body"><h3><Go view="law" id={id}/></h3>
       <p>{displayStage(h?.status || l?.status.replaceAll('_',' ') || current.e.stage)}</p>
       {detailedLaws[id] ? <ExpandedLaw id={id}/> : <InlineObligations event={current.e} expanded/>}
       <details className="instrumentMilestones"><summary>Legislative timeline · {group.rows.length} dated record{group.rows.length===1?'':'s'}</summary>
-        <ol>{group.rows.map(({e,deadline,date})=><li key={e.id+String(deadline)}>
-          <b>{formatUSDate(date)||'Date unknown'}</b> · {deadline?'Response deadline':displayStage(e.stage)}
-          {e.summary && <p>{displayPolicyText(e.summary)}</p>}
-          <Source url={e.url} label="Milestone source"/>
-        </li>)}</ol>
+        <ol>{group.rows.map(({e,deadline,date})=>{
+          const version=versionedLawDuties[e.id]
+          const showVersion=!!version&&!deadline&&!seenVersions.has(version.source)
+          if(showVersion)seenVersions.add(version.source)
+          const description=displayPolicyText(e.summary)
+          const showDescription=!!description&&!seenDescriptions.has(description)
+          if(showDescription)seenDescriptions.add(description)
+          return <li key={e.id+String(deadline)}>
+            <b>{formatUSDate(date)||'Date unknown'}</b> · {deadline?'Response deadline':displayStage(e.stage)}
+            {showDescription && <p>{description}</p>}
+            <Source url={e.url} label="Milestone source"/>
+            {showVersion&&<details><summary>Version-specific provisions</summary><InlineObligations event={e} expanded/></details>}
+          </li>
+        })}</ol>
       </details><p><Go view="law" id={id} label="Full instrument history and related records →"/></p>
     </div>
   </article>
 }
-function Entry({ e, deadline = false, expandObligations = false, suppressObligations = false }: { e: Item; deadline?: boolean; expandObligations?: boolean; suppressObligations?: boolean }) {
+function Entry({ e, deadline = false, expandObligations = false, suppressObligations = false, showVersion = false }: { e: Item; deadline?: boolean; expandObligations?: boolean; suppressObligations?: boolean; showVersion?: boolean }) {
   const links = related(e)
   const digest = politics[e.id]
   const note = reviewedNotes[e.id]
@@ -379,6 +391,7 @@ function Entry({ e, deadline = false, expandObligations = false, suppressObligat
         )}
         {political ? <section className="politicalDigest"><small>{isGovResponse(e)?(isNamedStakeholder(people.get(e.actor))?'Government response':'Government response · institutional attribution'):isNamedStakeholder(people.get(e.actor))?'Stakeholder commentary':'Institutional statement / record'}</small><p>{displayPolicyText(digest?.text || e.summary) || 'No verified description available.'}</p>{digest && <Source url={digest.source} label="Source"/>}</section> : e.summary && !note?.points?.length && <p>{displayPolicyText(e.summary)}</p>}
         {!deadline && !suppressObligations && <InlineObligations event={e} expanded={expandObligations}/> }
+        {!deadline&&suppressObligations&&showVersion&&<details><summary>Version-specific provisions</summary><InlineObligations event={e} expanded/></details>}
         {note && <section className="reply"><p>{displayPolicyText(note.text)}</p>{note.url&&<Source url={note.url}/>}<ul>{note.points?.map(t=><li key={t}>{displayPolicyText(t)}</li>)}</ul></section>}
         {e.citations && (
           <details>
@@ -462,7 +475,7 @@ function Entry({ e, deadline = false, expandObligations = false, suppressObligat
 }
 export default function Explorer() {
   const { view = 'markets', id: rawID = '' } = useParams(),
-    loc = useLocation(), id = view==='law' ? canonicalInstrumentID(rawID) : rawID
+    loc = useLocation(), id = view==='law' ? canonicalInstrumentID(rawID) : view==='people'?canonicalActorID(rawID):rawID
   const [params, set] = useSearchParams(),
     f: Filters = Object.fromEntries(params)
   const [limit, more] = useState(24)
@@ -589,6 +602,7 @@ export default function Explorer() {
   const expandedObligations = firstObligationCard(shown.filter(x => !x.deadline).map(x => x.e))
   const collapseInstruments=!law && (view==='legislation'||view==='timeline'||!!place) && !f.milestones
   const displayGroups=groupRegulatoryRows(shown,collapseInstruments)
+  const uniqueVersionIds=new Set(shown.filter(x=>!x.deadline&&versionedLawDuties[x.e.id]&&expandedObligations.has(x.e.id)).map(x=>x.e.id))
 
   const select = (
     key: string,
@@ -928,7 +942,7 @@ export default function Explorer() {
               'Past seven completed days (UTC).'}
           </p>
           {collapseInstruments && <p>One profile per instrument. Distinct legislation, enforcement and political developments remain separate; expand an instrument timeline for its amendments and effective dates.</p>}
-          {displayGroups.slice(0,limit).map(g => g.instrument ? <InstrumentGroup key={g.key} group={g}/> : g.rows.map(({e,deadline})=><Entry key={e.id+String(deadline)} e={e} deadline={deadline} expandObligations={expandedObligations.has(e.id)} suppressObligations={!!law || !!f.milestones}/>))}
+          {displayGroups.slice(0,limit).map(g => g.instrument ? <InstrumentGroup key={g.key} group={g}/> : g.rows.map(({e,deadline})=><Entry key={e.id+String(deadline)} e={e} deadline={deadline} expandObligations={expandedObligations.has(e.id)} suppressObligations={!!law || !!f.milestones} showVersion={uniqueVersionIds.has(e.id)}/>))}
           {!shown.length && (
             <p className="box">
               No matching records.

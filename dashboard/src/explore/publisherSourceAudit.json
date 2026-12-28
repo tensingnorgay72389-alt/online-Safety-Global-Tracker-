@@ -559,56 +559,58 @@
       "class": "Secondary discovery",
       "title": "Philippine News Agency national news",
       "url": "https://www.pna.gov.ph/news/national",
-      "status": "Dated index and actual game article verified"
+      "status": "Dated index and actual game article verified Commercial use requires written consent; personal noncommercial limits apply. Candidate only; manual source verification.",
+      "termsUrl": "https://www.pna.gov.ph/terms-of-use"
     },
     {
       "market": "ID",
       "class": "Secondary discovery",
       "title": "ANTARA News current issue",
       "url": "https://en.antaranews.com/current-issue",
-      "status": "Index with dated safety article body verified"
+      "status": "Index with dated safety article body verified Candidate only; manual source verification."
     },
     {
       "market": "MY",
       "class": "Secondary discovery",
       "title": "Bernama general",
       "url": "https://www.bernama.com/en/general/",
-      "status": "Index retrieved; dated body required"
+      "status": "Index retrieved; dated body required Candidate only; manual source verification."
     },
     {
       "market": "MY",
       "class": "Secondary discovery",
       "title": "Bernama politics",
       "url": "https://www.bernama.com/en/politics/",
-      "status": "Index retrieved; dated body required"
+      "status": "Index retrieved; dated body required Candidate only; manual source verification."
     },
     {
       "market": "TH",
       "class": "Secondary discovery",
       "title": "Thai PBS World",
       "url": "https://www.thaipbsworld.com/",
-      "status": "Dated index retrieved; body verification required"
+      "status": "Dated index retrieved; body verification required Recurring professional use terms not established. Candidate only; manual source verification.",
+      "termsUrl": ""
     },
     {
       "market": "LA",
       "class": "Secondary discovery",
       "title": "Vientiane Times freely accessible headlines",
       "url": "https://www.vientianetimes.org.la/",
-      "status": "Dated homepage and free body retrieved; no subscriber paths"
+      "status": "Dated homepage and free body retrieved; no subscriber paths Candidate only; manual source verification."
     },
     {
       "market": "IN",
       "class": "Secondary discovery",
       "title": "PRS Bills Track",
       "url": "https://prsindia.org/billtrack",
-      "status": "Index retrieved; independent discovery only"
+      "status": "Index retrieved; independent discovery only Candidate only; manual source verification."
     },
     {
       "market": "KH",
       "class": "Secondary discovery",
       "title": "Open Development Cambodia legal mirror",
       "url": "https://data.opendevelopmentcambodia.net/laws_record",
-      "status": "Dated index retrieved; official issuing authority confirmation required"
+      "status": "Dated index retrieved; official issuing authority confirmation required Candidate only; manual source verification."
     },
     {
       "market": "KR",
@@ -622,21 +624,23 @@
       "class": "Secondary discovery",
       "title": "VNA Law RSS",
       "url": "https://vnanet.vn/en/rss/law-20.rss",
-      "status": "Actual XML with recent dated entries; verify item bodies"
+      "status": "Actual XML with recent dated entries; verify item bodies Publisher RSS terms specify individuals and nonprofit organizations; professional recurring collection held. Candidate only; manual source verification.",
+      "termsUrl": "https://vnanet.vn/en/rss/"
     },
     {
       "market": "VN",
       "class": "Secondary discovery",
       "title": "VNA Politics RSS",
       "url": "https://vnanet.vn/en/rss/politics-1004.rss",
-      "status": "Actual XML with recent dated entries; verify item bodies"
+      "status": "Actual XML with recent dated entries; verify item bodies Publisher RSS terms specify individuals and nonprofit organizations; professional recurring collection held. Candidate only; manual source verification.",
+      "termsUrl": "https://vnanet.vn/en/rss/"
     },
     {
       "market": "JP",
       "class": "Secondary discovery",
       "title": "Nippon.com news",
       "url": "https://www.nippon.com/en/news/",
-      "status": "Dated index December 29; verify article body"
+      "status": "Dated index December 29; verify article body Candidate only; manual source verification."
     },
     {
       "market": "EU",
@@ -706,56 +710,64 @@
       "class": "Secondary discovery",
       "title": "La Jornada public news RSS",
       "url": "https://www.jornada.com.mx/rss/edicion.xml",
-      "status": "90 dated feed entries sampled; metadata discovery only."
+      "status": "90 dated feed entries sampled; metadata discovery only. Public feed advertised; legal notice limits use to personal/private, noncommercial purposes. Candidate only; manual source verification.",
+      "termsUrl": "https://www.jornada.com.mx/pagina/aviso-legal"
     },
     {
       "market": "CA",
       "class": "Secondary discovery",
       "title": "Global News Canada public feed",
       "url": "https://globalnews.ca/feed/",
-      "status": "10 dated feed entries sampled; metadata discovery only."
+      "status": "10 dated feed entries sampled; metadata discovery only. No recurring professional automation permission established; parent publisher terms restrict commercial use. Candidate only; manual source verification.",
+      "termsUrl": "https://www.corusent.com/terms-of-use/"
     },
     {
       "market": "AU",
       "class": "Secondary discovery",
       "title": "Guardian Australia public feed",
       "url": "https://www.theguardian.com/au/rss",
-      "status": "126 dated feed entries sampled; metadata discovery only."
+      "status": "126 dated feed entries sampled; metadata discovery only. Publisher terms restrict automated aggregation, analysis and metadata use without written permission. Candidate only; manual source verification.",
+      "termsUrl": "https://www.theguardian.com/help/terms-of-service"
     },
     {
       "market": "GB",
       "class": "Secondary discovery",
       "title": "BBC technology public feed",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "status": "21 dated feed entries sampled; metadata discovery only."
+      "status": "21 dated feed entries sampled; metadata discovery only. Business feed use requires permission; metadata extraction restricted. Candidate only; manual source verification.",
+      "termsUrl": "https://downloads.bbc.co.uk/usingthebbc/bbc_terms_of_use_19September2022english.pdf#page=20"
     },
     {
       "market": "GB",
       "class": "Secondary discovery",
       "title": "Guardian technology public feed",
       "url": "https://www.theguardian.com/technology/rss",
-      "status": "32 dated feed entries sampled; metadata discovery only."
+      "status": "32 dated feed entries sampled; metadata discovery only. Publisher terms restrict automated aggregation, analysis and metadata use without written permission. Candidate only; manual source verification.",
+      "termsUrl": "https://www.theguardian.com/help/terms-of-service"
     },
     {
       "market": "AU",
       "class": "Secondary discovery",
       "title": "ABC Australia technology public feed",
       "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
-      "status": "25 dated feed entries sampled; metadata discovery only."
+      "status": "25 dated feed entries sampled; metadata discovery only. Publisher RSS terms limit use to personal and noncommercial purposes. Candidate only; manual source verification.",
+      "termsUrl": "https://www.abc.net.au/news/2004-09-13/sport-stories-by-rss/2687124"
     },
     {
       "market": "BR",
       "class": "Secondary discovery",
       "title": "Agência Brasil public feed",
       "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
-      "status": "10 dated feed entries sampled; metadata discovery only."
+      "status": "10 dated feed entries sampled; metadata discovery only. Journalistic reproduction terms distinguish commercial licensing; professional monitoring permission unconfirmed. Candidate only; manual source verification.",
+      "termsUrl": "https://agenciabrasil.ebc.com.br/sobre"
     },
     {
       "market": "US",
       "class": "Secondary discovery",
       "title": "NPR technology public feed",
       "url": "https://feeds.npr.org/1019/rss.xml",
-      "status": "10 dated feed entries sampled; metadata discovery only."
+      "status": "10 dated feed entries sampled; metadata discovery only. Archived terms indicate personal/nonprofit reuse; current terms and feed robots unresolved. Candidate only; manual source verification.",
+      "termsUrl": "https://webarchive-beta.loc.gov/playback-services/general/20240224010919mp_/https%3A/www.npr.org/about-npr/179876898/terms-of-use"
     },
     {
       "market": "TR",
@@ -769,21 +781,24 @@
       "class": "Secondary discovery",
       "title": "TRT Haber current affairs public RSS (discovery only)",
       "url": "https://www.trthaber.com/gundem_articles.rss",
-      "status": "verified RSS, relevant named Dec27 lead"
+      "status": "verified RSS, relevant named Dec27 lead Individual use terms restrict archiving and onward use; professional recurring collection held. Candidate only; manual source verification.",
+      "termsUrl": "https://www.trthaber.com/kullanim-sartlari.html"
     },
     {
       "market": "TR",
       "class": "Secondary discovery",
       "title": "TRT Haber science and technology public RSS (discovery only)",
       "url": "https://www.trthaber.com/bilim_teknoloji_articles.rss",
-      "status": "verified RSS"
+      "status": "verified RSS Individual use terms restrict archiving and onward use; professional recurring collection held. Candidate only; manual source verification.",
+      "termsUrl": "https://www.trthaber.com/kullanim-sartlari.html"
     },
     {
       "market": "TR",
       "class": "Secondary discovery",
       "title": "TRT Haber education public RSS (discovery only)",
       "url": "https://www.trthaber.com/egitim_articles.rss",
-      "status": "verified RSS"
+      "status": "verified RSS Individual use terms restrict archiving and onward use; professional recurring collection held. Candidate only; manual source verification.",
+      "termsUrl": "https://www.trthaber.com/kullanim-sartlari.html"
     },
     {
       "market": "KH",

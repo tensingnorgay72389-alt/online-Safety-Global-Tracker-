@@ -28,7 +28,10 @@ assert.equal(classifyExplicitStance('Supports bill but seeks stronger remedies')
 assert.equal(classifyExplicitStance('No position'),'Not classified')
 assert.equal(instrumentStance(event('x','A','Supports amendment')),'Not classified')
 assert.equal(instrumentStance(event('x','A','Supports stronger enforcement')),'Not classified')
-assert.ok(!options.some(p=>p.evidenceCount===0))
+assert.ok(!options.some(p=>p.evidenceCount===0||p.actorCount===0))
+assert.equal(whole.actorCount,4)
+assert.equal(exact.actorCount,5)
+assert.ok(options.every((p,i)=>i===0||options[i-1].actorCount>=p.actorCount))
 console.log('Stakeholder spectrum tests passed')
 
 assert.equal(classifyExplicitStance('Strongly supports passage of the GUARD Act'),'Strongly supportive')
@@ -91,3 +94,45 @@ assert.equal(trBand(trGames,'Rıdvan Uz'),'Not classified')
 assert.equal(new Set(trPositions.map(e=>e.id)).size,events.filter(e=>e.market==='TR').length)
 assert.ok(trBan.evidenceCount>=5)
 console.log('Turkey policy-specific spectrum regression passed')
+
+// A shared issue can be compared across laws, without transferring positions
+// between them or promoting a pro-provision stance to whole-bill support.
+const shared=[event('a','A','Supports restriction','Child account privacy','law1'),event('b','B','Opposes restriction','Child account privacy','law2')]
+const sharedOptions=availablePropositions(shared,new Set(['A','B']),names,safe)
+const cross=sharedOptions.find(x=>x.mode==='issue')!
+assert.equal(cross.actorCount,2)
+assert.deepEqual(spectrumRows(actors,shared,cross,safe).filter(x=>x.band!=='Not classified').map(x=>x.band),['Supportive','Opposed'])
+assert.equal(sharedOptions.filter(x=>x.mode==='exact').length,2)
+assert.equal(sharedOptions.filter(x=>x.mode==='instrument').length,0)
+
+import {reviewedPolicyPositions,excludedSpectrumEvents} from '../src/explore/reviewedPolicyPositions.ts'
+import {byID,canonical,weeklyMarkets} from '../src/explore/model.ts'
+import spectrumCoverage from '../src/explore/spectrumCoverage.json' with {type:'json'}
+const namedIds=new Set(namedStakeholders().map(a=>a.id))
+for(const [id,positions] of Object.entries(reviewedPolicyPositions)){
+ const item=byID.get(id)!
+ assert.ok(item&&namedIds.has(item.actor)&&item.kind!=='Question')
+ for(const p of positions){
+  assert.ok(!p.instrument||instruments.has(p.instrument))
+  assert.ok(p.proposition&&p.rationale&&classifyExplicitStance(p.stance)!=='Not classified')
+  assert.ok(spectrumSourceAccepted(p.url||item.url,{...item,stanceEvidence:p.stanceEvidence||item.stanceEvidence},isPrimary,canonical))
+ }
+}
+for(const id of Object.keys(excludedSpectrumEvents)){
+ assert.ok(byID.has(id))
+ assert.ok(positionItems([byID.get(id)!]).every(e=>!e.stance))
+}
+assert.equal(spectrumCoverage.rows.length,weeklyMarkets.size)
+assert.equal(spectrumCoverage.rows.filter(r=>r.classified>0).length,spectrumCoverage.withClassified)
+assert.equal(spectrumCoverage.rows.reduce((n,r)=>n+r.classified,0),spectrumCoverage.classified)
+assert.ok(spectrumCoverage.rows.every(r=>r.classified<=r.named))
+assert.equal(spectrumCoverage.rows.filter(r=>r.market.startsWith('US-')&&r.classified>0).length,51)
+import {buildSpectrumCoverage} from './spectrum-coverage.ts'
+import {canonicalActorID} from '../src/explore/model.ts'
+const metrics=buildSpectrumCoverage()
+assert.deepEqual(metrics.rows,spectrumCoverage.rows)
+assert.equal(metrics.classified,spectrumCoverage.classified)
+assert.equal(metrics.withClassified,74)
+assert.equal(canonicalActorID('KR~Person~김종철'),'KR~Person~kim jong-cheol')
+assert.equal(canonicalActorID('IN~Person~s. jothimani'),'IN~Person~s jothimani')
+assert.ok(!namedStakeholders().some(a=>a.id==='AE~Person~omar sultan al olama'))
