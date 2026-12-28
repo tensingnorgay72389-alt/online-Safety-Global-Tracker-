@@ -20973,3 +20973,1369 @@ Object.assign(detailedLaws,{
 })
 
 politics['US-CO-POLIS-20260529'].text='Polis signed HB26-1263. Chapter 208 took effect 12 August 2026; principal operator obligations begin 1 January 2027 and annual reporting 1 July 2027. His assent is a documented legal action, not a separately attributed speech.'
+
+Object.assign(detailedLaws,{
+  "US-CA-AB-2273": {
+    "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202120220AB2273",
+    "scope": "CCPA-defined businesses with online services likely accessed by children under18 (including audience/design indicators for games); not all services.",
+    "authority": "California Attorney General",
+    "tierNote": "Ch320 signed 15 Sep 2022; statutory operative 1 Jul 2024. Ninth Circuit 12 Mar 2026: DPIA injunction remains; §31(b)(1)–(4),(7) enjoined; rest of second PI vacated. Current partial enforceability; later severability unresolved.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§1798.99.31(a)(5)",
+        "text": "Risk-proportionate age estimates or child protections for all."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§31(a)(6–7)",
+        "text": "High default privacy unless compelling child-interest reason; age-appropriate terms/privacy/community standards."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§31(a)(8–10)",
+        "text": "Obvious monitoring signals, enforce published policies, provide responsive rights and reporting tools."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§31(b)(5–6)",
+        "text": "Precise location off by default except strictly necessary, clear active collection signal."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§31(b)(8)",
+        "text": "Age-estimation data purpose limited and retained only as necessary."
+      },
+      {
+        "sector": "Video games",
+        "provision": "§§30–31",
+        "text": "Coverage indicators include games likely accessed by children; no standalone games ban."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§31(a)(1–4),§33",
+        "text": "ENJOINED: pre-launch/existing-product DPIAs, biennial review, mitigation and AG rapid information requests."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§31(b)(1–4)",
+        "text": "ENJOINED: materially harmful data use ban, profiling default restrictions, minimal data and purpose limitation."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§31(b)(7)",
+        "text": "ENJOINED: dark patterns to extract excessive data, waive privacy or materially harmful actions."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§35",
+        "text": "AG-only injunction and $2,500 negligent/$7,500 intentional per child per violation; cure linked to enjoined DPIAs affected."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Ninth Circuit 12 Mar 2026",
+        "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/03/12/25-2366.pdf"
+      }
+    ]
+  },
+  "US-FL-HB-3": {
+    "source": "https://www.flsenate.gov/Session/Bill/2024/3/BillText/er/PDF",
+    "scope": "Covered social platforms meeting all statutory usage/algorithm/addictive-feature tests; private email/direct-message-only excluded. No game-specific rule unless service qualifies.",
+    "authority": "Florida Department of Legal Affairs; limited private action",
+    "tierNote": "Signed 25 Mar 2024, effective 1 Jan 2025. Eleventh Circuit vacated preliminary injunction 14 Oct 2026, litigation remains ongoing; not final merits. Separate Snap procedural case not merits. Ages under14 ban,14–15 parent consent.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§501.1736(1)",
+        "text": "Scope: UGC/viewing, at least 10% under16 daily active users averaging 2h/day, personalized algorithms and at least one listed addictive feature."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§501.1736(2)",
+        "text": "Prohibit accounts under14."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§501.1736(3)",
+        "text": "14–15-year-old accounts only with parent consent."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§501.1736(2–3)",
+        "text": "Terminate in-scope existing accounts including age-profiled users; allow 90-day dispute; minor request 5 business days, parent request 10."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§501.1736(2–3)",
+        "text": "Delete terminated account data except required legal retention."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§501.1736(4)",
+        "text": "Conditional fallback 14–15 ban only if consent provision enjoined; do not treat fallback operative after appellate vacatur."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§501.1736(5–6)",
+        "text": "Department up to $50k per knowing/reckless violation, punitive damages pattern, private minor damages up to $10k, one-year limit."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§501.1737",
+        "text": "Services knowingly distributing over one-third harmful sexual material verify adults and prevent minors; anonymous and standard verification; news/intermediary exceptions."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§501.1737–38",
+        "text": "Anonymous verification privacy safeguards; enforcement up to $50k per violation."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official bill history",
+        "url": "https://www.flsenate.gov/Session/Bill/2024/3"
+      },
+      {
+        "title": "Eleventh Circuit opinion",
+        "url": "https://media.ca11.uscourts.gov/opinions/pub/files/202511881.pdf"
+      },
+      {
+        "title": "Separate Snap appeal",
+        "url": "https://media.ca11.uscourts.gov/opinions/unpub/files/202512814.pdf"
+      }
+    ]
+  },
+  "US-TX-HB-18": {
+    "source": "https://capitol.texas.gov/tlodocs/88R/billtext/html/HB00018F.htm",
+    "scope": "SCOPE Act covers internet data-processing service with social interaction, public/semi-public profile and user posts, subject to exclusions; §057 wider scope.",
+    "authority": "Texas Attorney General, limited parent remedies",
+    "tierNote": "Signed 13 Jun 2023, Ch509 operative 1 Sep 2024. District injunctions Aug 2024/Feb 2025; July24 2026 panel disposition vacated Oct28 2026 en banc. Exact current enforcement of individual provisions must be checked against district orders; not fully enforceable.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§509.051",
+        "text": "Register age before account; known minor under18 including parent notice/dispute; reasonable age-change review."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§509.052",
+        "text": "Minimise data, purpose limit; no sharing/sale, precise location or targeted ads absent verified-parent alteration."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§509.054",
+        "text": "Parental tools manage privacy/account settings and alter §052 duties, monitor/limit time."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§§509.101–103",
+        "text": "Commercially verify parent identity/relationship; parent may review/download/delete minor data."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§509.053",
+        "text": "Filtering/monitoring strategy for harmful content, category disclosure, researcher algorithm access subject to trade secrets — challenged/enjoined."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§§509.055–056",
+        "text": "Prevent unlawful minor advertising, ranking must not interfere with §053, disclose algorithm inputs/function — challenged in part."
+      },
+      {
+        "sector": "Video games",
+        "provision": "§§509.052,054",
+        "text": "No known-minor purchases/financial transactions without verified parent permission; spending controls relevant if game service covered."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§509.057",
+        "text": "Services with over one-third harmful/obscene material verify 18+ before agreement — challenged."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§509.151–152",
+        "text": "AG deceptive-trade enforcement; affected parent declaratory/injunctive relief, no class action."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "En banc order vacating July panel disposition",
+        "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-50096-CV1.pdf"
+      }
+    ]
+  },
+  "US-UT-SMA-2024": {
+    "source": "https://le.utah.gov/~2024/bills/sbillenr/SB0194.pdf",
+    "scope": "2024 Utah Minor Protection in Social Media Act replaces repealed 2023 regime. Social public UGC profiles/interactions/posts; email/cloud/docs excluded. Separate HB464 private harm liability law not the same injunction.",
+    "authority": "Utah Division of Consumer Protection",
+    "tierNote": "SB194 Ch206 signed 13 Mar 2024; scheduled effective 1 Oct 2024. Entire chapter preliminarily enjoined 10 Sep 2024; appeal 24-4100 pending. All listed statutory obligations are enjoined, not current requirements.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§§13-71-101,201",
+        "text": "Identify current/prospective Utah minors with at least 95% age assurance; documentary appeal decision in 30 days; segregate verification data."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§202",
+        "text": "Maximum privacy default, sharing/messages connected accounts only, no search indexing/nonessential collection/sale; downloadable account file."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§202",
+        "text": "Encryption/security, clear data notice and deletion/removal on request subject to legal retention."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§202(5)",
+        "text": "Disable autoplay, endless scroll and engagement push alerts."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§203",
+        "text": "Minor can activate supervision tools for selected person: cross-device limits/breaks, view contacts/blocklists and settings, change notification."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§204",
+        "text": "Verified parent consent to change default privacy; presumed confidentiality with specified operational/legal exceptions."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§§301–302",
+        "text": "Division fines up to $2,500 violation, $5,000 violating order; approved age/consent system protections."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official bill history",
+        "url": "https://le.utah.gov/Session/2024/bills/static/SB0194.html"
+      },
+      {
+        "title": "Court preliminary injunction",
+        "url": "https://netchoice.org/wp-content/uploads/2024/09/NetChoice-v-Reyes-2024.09.10-ECF-86-ORDER-Granting-PI.pdf"
+      }
+    ]
+  },
+  "US-AR-SB396-2023": {
+    "source": "https://arkleg.state.ar.us/Home/FTPDocument?path=/ACTS/2023R/Public/ACT689.pdf",
+    "scope": "Original social media safety Act689, ≥$100m revenue and specified exclusions; successor Act900 (SB611) narrower definitions and additions.",
+    "authority": "Arkansas Attorney General/prosecutor and specified private remedies",
+    "tierNote": "Act689 signed 11 Apr 2023, scheduled effective 1 Sep 2023; permanently enjoined. Successor Act900 signed 21 Apr 2025, obligations scheduled 21 Apr 2026, preliminarily enjoined 20 Apr 2026; consolidated appeals pending. No current enforcement claim.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Act689 §4-88-1101",
+        "text": "Original covered services ≥$100m revenue, defined social media exclusions."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§1102",
+        "text": "Original under18 accounts require express parent consent; third-party reasonable age verification for account holders."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§§1103–04",
+        "text": "Original delete verification identifiers after access; prosecutor/AG enforcement, $2,500 individual/violation or damages."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Act900 §§1401–02",
+        "text": "Successor redefines exclusions and would prohibit addictive practices including notifications, recommendations, artificial accomplishments and humanlike bots."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§1402(d)",
+        "text": "Enjoined successor: default night alerts off 10pm–6am except safety/privacy; parent may change, highest safety/privacy defaults, quarterly addiction audits and parent dashboard."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§§1403,1405",
+        "text": "Enjoined successor: strict liability and parent action; written $10,000 penalty, each day separate; circumvention prevention for new accounts after 12 months."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Successor Act900",
+        "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=/ACTS/2025R/Public/ACT900.pdf"
+      },
+      {
+        "title": "2026 preliminary injunction",
+        "url": "https://www.govinfo.gov/content/pkg/USCOURTS-arwd-5_25-cv-05140/pdf/USCOURTS-arwd-5_25-cv-05140-1.pdf"
+      }
+    ]
+  },
+  "US-AR-HB1717-2025": {
+    "source": "https://webftp.blr.arkansas.gov/Home/FTPDocument?path=ACTS%2F2025R%2FPublic%2FACT952.pdf",
+    "scope": "Act952 covered for-profit services child/teen-directed or actual knowledge of collection. Children ≤12, teens 13–16, COPPA-compliant interactive game operators excluded. Privacy-law context, not new platform-access category.",
+    "authority": "Arkansas Attorney General",
+    "tierNote": "Approved 21 Apr 2025; effective 1 Jul 2026. No material Act952 injunction verified; separate social-media injunctions not applied here.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Act952 §§4-88-1501–1505",
+        "text": "Prohibit collection/third-party processing for targeted child/teen ads subject to contextual and retention exceptions."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Act952",
+        "text": "Collect context-appropriate/necessary or legally authorized data, retain only as necessary subject to security/legal exceptions."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Act952",
+        "text": "Prominent notice of data collected, uses, disclosure, rights and data/third-party categories."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Act952",
+        "text": "Obtain teen or parent consent except requested service, internal operations, security/fraud, legal and vital-interest exceptions; federal COPPA applies to children."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Act952",
+        "text": "Parents can delete child account/content, withdraw consent, access/correct; teens have deletion/access/correction rights."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Act952",
+        "text": "No conditioning child game/prize/activity participation on unnecessary disclosure; COPPA-compliant interactive gaming operators expressly exempt."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Act952",
+        "text": "Maintain reasonable confidentiality, integrity, accessibility and unauthorized-access safeguards."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Act952",
+        "text": "Do not discontinue services solely for deletion if service remains possible."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Act952",
+        "text": "AG exclusive civil enforcement including injunction, compliance, damages/restitution; no private action or new age-assurance duty."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official bill history",
+        "url": "https://www.arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2025%2F2025R&measureno=HB1717"
+      }
+    ]
+  },
+  "US-MD-AADC-2024": {
+    "source": "https://mgaleg.maryland.gov/2024RS/chapters_noln/Ch_461_hb0603T.pdf",
+    "scope": "Maryland online products reasonably likely accessed by under18s; original §§14-4601–4613 recodified §§14-4801–4813. No mandatory content monitoring or age gate.",
+    "authority": "Maryland Consumer Protection Division",
+    "tierNote": "HB603/SB571 Chapters461/460 signed 9 May 2024; effective 1 Oct 2024. Existing product DPIAs by 1 Apr 2026 if continuing after 1 Jul. NetChoice v Brown litigation, no injunction found; operative.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Ch461 design duty",
+        "text": "Prioritise child privacy, safety and wellbeing where commercial interests conflict."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Ch461 DPIA",
+        "text": "New product pre-public assessment; assess harmful contact, conduct, contracts, algorithms, autoplay, rewards, notifications, experiments, physical/financial/psychological harms, privacy and discrimination; mitigation documented."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Ch461 DPIA",
+        "text": "Retain assessment while likely child-accessed; review within 90 days after material processing change."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Ch461 design settings",
+        "text": "High privacy default unless compelling child-interest reason; clear age-appropriate terms, community rules and rights/report tools."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Ch461 profiling",
+        "text": "No default profiling without safeguards and necessary requested feature or compelling child-interest reason."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Ch461 data",
+        "text": "Necessary requested-product/original-purpose processing; minimise age/access-likelihood data."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Ch461 location",
+        "text": "Precise location off unless strictly necessary/time-limited; signal tracking, notify child/parent of third-party monitoring; parental monitoring permitted."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Ch461 dark patterns",
+        "text": "Ban disproportionate data extraction, safeguard circumvention or contrary best-interest design; evaluate gaming/time-spent incentives, no blanket loot-box ban."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Ch461 enforcement",
+        "text": "Supply DPIA list in five business days and assessments in seven; $2,500 negligent/$7,500 intentional per child; conditional 90-day cure, no private action."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "July 2026 court opinion",
+        "url": "https://www2.mdd.uscourts.gov/Opinions/Opinions/Mem.%20Op.%20and%20Order_NetChoice%20v.%20Brown%20%28RDB-25-0322%29.pdf"
+      }
+    ]
+  },
+  "US-MN-CH111-2026": {
+    "source": "https://www.revisor.mn.gov/laws/2026/0/Session%2BLaw/Chapter/111/",
+    "scope": "Child 15 or under; covered social platform ≥10k account holders or ≥$1bn worldwide revenue in prior three years; incidental interaction on non-UGC including video games excluded.",
+    "authority": "Minnesota Attorney General and private remedies",
+    "tierNote": "HF4138 signed 26 May 2026; both sections effective 1 Jul 2027, existing/new accounts. Not yet operative; age threshold 16 and usage-triggered assurance.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§325M.40",
+        "text": "Require birth month/year without defaults."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§325M.40",
+        "text": "At 25 hours in six months estimate within14 days, treat as child unless 80% confidence age16+; 50 hours reassess within14 days at 90%, then six-monthly or more often; ordinary-course data, seven-year continuous accounts exempt."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§325M.40",
+        "text": "Verifiable parental consent before child account creation/maintenance or terms changes; use consent data solely for consent, retain evidence."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§325M.40",
+        "text": "Highest privacy defaults, no child downgrade; parent daily/weekly/time-of-day restrictions and monitoring options."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§325M.40",
+        "text": "Prohibit child account information sale/transfer/disclosure except legal compliance."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§325M.40",
+        "text": "No addictive features or targeted paid ads in child accounts; includes infinite scroll, profile feeds, push, autoplay, metrics and usage rewards."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§325M.40",
+        "text": "Delete on child request ≤7 days, verified parent ≤14; misclassification 30-day dispute/consent and resolution 30 days after process."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§325M.33/.40",
+        "text": "Disclose estimation process and feed/interaction transparency."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§325M.40",
+        "text": "Noncompliant contracts void, rights nonwaivable; child/parent actual damages or $10k (higher) for reckless/knowing breach; AG and reasonable-efforts defense."
+      }
+    ],
+    "supplemental": []
+  },
+  "US-NY-SAFE-2024": {
+    "source": "https://www.nysenate.gov/legislation/bills/2023/A8148/amendment/original",
+    "scope": "Users physically NY under18, services with user-generated/shared media addictive feeds based on persistent data; final rule significant part ≥20% of time within chosen six months prior year; no blanket game exemption.",
+    "authority": "New York Attorney General",
+    "tierNote": "Ch120 signed 20 Jun 2024; final 13 NYCRR §§700.1–700.11 published 28 Jul 2026, effective 25 Jan 2027. Enforcement no earlier than 180 days later. Exemption <5m MAU OR <20k monthly active covered minors unless primary base minors. No injunction verified.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "GBL §1501; §700.1",
+        "text": "Apply scope/use test; loss of small-service exemption 180 days first, 30 days subsequently."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§1502",
+        "text": "No addictive feed absent verified adult age or verifiable parent consent; offer nonaddictive feed."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§§700.4–5",
+        "text": "Commercially reasonable age assurance meeting accuracy/certification standards; self-declaration alone insufficient."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§1502",
+        "text": "No addictive-feed notifications midnight–6am Eastern absent separate verifiable parent consent."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§§700.6–7",
+        "text": "Accessible informed child/parent consent, withdrawal and separate options; at least one non-ID option with limited exceptions, no account creation/purchase requirement."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§1504",
+        "text": "Restrict age/consent data use to purpose, delete immediately after attempt subject to legal retention exceptions."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§1505",
+        "text": "No discriminatory withholding, degradation or price increase except compliance necessity; no parental demand for extra account/data access."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Final rule",
+        "text": "Consent instructions and notices in NY’s 12 most commonly spoken languages."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§1508",
+        "text": "AG enforcement up to $5k/violation, injunction, restitution, disgorgement, damages and data destruction."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Final rule",
+        "url": "https://ag.ny.gov/safe-for-kids-act-final-rule"
+      },
+      {
+        "title": "Official effective date",
+        "url": "https://ag.ny.gov/resources/individuals/consumer-issues/technology/protecting-children-online"
+      }
+    ]
+  },
+  "US-VA-59.1-577.1": {
+    "source": "https://law.lis.virginia.gov/vacode/title59.1/chapter53/section59.1-577.1/",
+    "scope": "Social media platform duties for minors under16, per service/application.",
+    "authority": "Virginia Attorney General",
+    "tierNote": "Chapter703 SB854 scheduled effective 1 Jan 2026; preliminary injunction 27 Feb 2026 bars enforcement against NetChoice members only. Fourth Circuit appeal 26-1252; renewed stay denied Aug24, argument Oct28; no merits determination verified.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§59.1-577.1(A)",
+        "text": "Commercially reasonable age determination, e.g. neutral age screen; minor under16."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§59.1-577.1(A)",
+        "text": "One-hour daily limit per service/application; verifiable parent consent may increase or decrease."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§59.1-577.1(B)",
+        "text": "Age information used only for age determination and age-appropriate experiences."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§59.1-577.1(C)",
+        "text": "Treat user as minor where device/plugin/privacy settings or other mechanism signals minor status."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§59.1-577.1(D)",
+        "text": "No duty to provide consenting parent special account or data access/control."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§59.1-577.1(E)",
+        "text": "No withholding, degradation, quality reduction or price increase because statutory limit applies; exceptions for features requiring known-minor data and age-appropriate compliance offers."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Court preliminary injunction",
+        "url": "https://netchoice.org/wp-content/uploads/2026/02/Virginia-PI-Opinion_Granted.pdf"
+      },
+      {
+        "title": "Fourth Circuit argument schedule",
+        "url": "https://www.ca4.uscourts.gov/cal/internetcalOct272026.pdf#page=10"
+      }
+    ]
+  },
+  "SG-REVIEW-ACT-38-2022": {
+    "source": "https://sso.agc.gov.sg/Acts-Supp/38-2022/Published/20221221",
+    "scope": "Scheduled online communication services serving Singapore, initially social media. Designated regulated services of significant reach/impact must comply with applicable codes; app distribution code/designation separate.",
+    "authority": "IMDA",
+    "tierNote": "Passed 9 Nov, assent 24 Nov 2022; commenced 1 Feb 2023. Designated-service tier, not blanket game/companion age restriction. Broadcasting Act Part10A applies to online services, not TV-only.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "BA ss45A–D",
+        "text": "Protect users, prioritize age-related child protections; egregious content categories include harmful instructions, abuse, exploitation, violence and public-health/racial/religious harms."
+      },
+      {
+        "sector": "Social media",
+        "provision": "s45H",
+        "text": "IMDA may direct disabling content or stopping delivery to specified/all Singapore accounts within stated deadline."
+      },
+      {
+        "sector": "Social media",
+        "provision": "ss45I–J",
+        "text": "ISP blocking order for noncompliant service; provider takes all reasonably practicable compliance steps."
+      },
+      {
+        "sector": "Social media",
+        "provision": "ss45K–L",
+        "text": "Designations and codes can require safety systems, child-sensitive mitigation and accountability."
+      },
+      {
+        "sector": "Social media",
+        "provision": "s45L(3)",
+        "text": "Codes can require provider-funded audits, periodic/on-request safety reports, systemic risk assessments/mitigation and approved research cooperation."
+      },
+      {
+        "sector": "Social media",
+        "provision": "s45M",
+        "text": "Reasonably practicable compliance steps; provider must prove no better practicable alternative."
+      },
+      {
+        "sector": "Social media",
+        "provision": "ss45N–O",
+        "text": "Financial penalty up to S$1m or remedial direction; notice and at least 14 days for representations."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ss45E–F",
+        "text": "Noncompliance offence: service up to S$1m plus S$100k/day after conviction; ISP blocking up to S$20k/day capped S$500k."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ss45R–S",
+        "text": "Specified safe-harbour exclusions and information/document offences up to S$1m."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Current Part 10A",
+        "url": "https://sso.agc.gov.sg/Act/BA1994?ProvIds=P110A-"
+      },
+      {
+        "title": "Commencement",
+        "url": "https://www.mddi.gov.sg/newsroom/online-safety-act-takes-effect-on-1-february-2023/"
+      }
+    ]
+  },
+  "TH-DPS-18-2-MARKET-2568": {
+    "source": "https://ratchakitcha.soc.go.th/documents/75753.pdf",
+    "scope": "Designated high-risk online goods marketplaces under DPS ss18(2),20. E-commerce regulated-goods context, not blanket social media/game/AI companion access law.",
+    "authority": "ETDA with TISI and Thai FDA",
+    "tierNote": "Gazetted 4 Jul 2025, effective 31 Dec 2025. Official gazette retrieved but exact clause extraction unresolved due custom Thai font; points are issuer guidance/FAQ, not guessed clause numbers. Designated marketplaces only.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "DPS s20; FAQ1",
+        "text": "Assess/manage platform-specific risks including regulated goods sales/ads and illegal goods."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Issuer notification",
+        "text": "Disclose seller/product information; collect and validate merchant registration details."
+      },
+      {
+        "sector": "General / other",
+        "provision": "FAQ7–8",
+        "text": "Seller legal compliance declarations and registration details accessible on regulated product page."
+      },
+      {
+        "sector": "General / other",
+        "provision": "FAQ9–10",
+        "text": "Collect product-standard evidence, approvals, labels/QR; link to TISI/FDA verification."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Issuer notification",
+        "text": "Monitor regulated-goods sales/ads, warn merchants and remove/suspend/block noncompliant products."
+      },
+      {
+        "sector": "General / other",
+        "provision": "FAQ11",
+        "text": "Notice-and-takedown, notify seller, enable challenge; report result in three days after complete notice; verify and notify authorities."
+      },
+      {
+        "sector": "General / other",
+        "provision": "FAQ12",
+        "text": "Suspend listing activity up to 30 days for missing/inaccurate documents, reasons and contest rights, terminate if uncorrected, progressive repeat sanctions."
+      },
+      {
+        "sector": "General / other",
+        "provision": "FAQ2–3",
+        "text": "Annual compliance/risk report within 60 days of fiscal year-end; first submission 2027 for 2026, zero report if no regulated goods."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Issuer notification",
+        "text": "Provide appropriate consumer remediation."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "ETDA announcement",
+        "url": "https://www.etda.or.th/th/pr-news/announce_dpslaw18.aspx?feed=cb66f430-5546-4dd8-b279-3827e88d154b"
+      },
+      {
+        "title": "Detailed issuer FAQ",
+        "url": "https://www.etda.or.th/th/contact/faq/Digital-Platform_E-Commerce.aspx"
+      }
+    ]
+  }
+})
+
+Object.assign(detailedLaws,{
+  "EU-CONSUMER-SIMPLIFY-1110-2026": {
+    "source": "https://commission.europa.eu/document/download/f3b0c009-d27e-45e2-b253-e291f7d9254f_en?filename=Proposal+for+a+Simplification+Directive_0.pdf",
+    "scope": "COM(2026)1110 final; 2026/0357(COD), proposed amendments to Consumer Rights and ePrivacy Directives. Contextual transaction disclosure, distinct from DFA safety/monetisation restrictions.",
+    "authority": "EU Member State transposition and consumer authorities",
+    "tierNote": "Commission proposal 11 Nov 2026, not enacted. Art 4 entry 20 days after future OJ publication; proposed Art 3 transposition/application 12 months later. Defined microtransaction threshold €50 equivalent; does not itself authorize paid loot boxes.",
+    "points": [
+      {
+        "sector": "Video games",
+        "provision": "Art. 1(1)(b)",
+        "text": "Define qualifying microtransactions as intangible digital content within an existing digital-services contract, additional content/features and consideration no more than €50 or equivalent virtual currency."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art. 1(4)(a)(iv), (6)(a)–(b)",
+        "text": "Simplify precontract/order disclosure for qualifying microtransactions to essential characteristics and total price; retain applicable consumer protections."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 1(4)(a)",
+        "text": "Clarify withdrawal information and form exception where consumer agrees to immediate performance of digital content under existing conditions; streamline delivery information."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 1(6)(c)",
+        "text": "Confirm distance contracts on durable medium within reasonable time and no later than delivery or before service/digital supply begins."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 1(7),(9)–(10)",
+        "text": "Special one-month withdrawal period for qualifying audio/video subscriptions requested to start immediately; pay average monthly price and service continues through initial month."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 1(8),(11)–(12)",
+        "text": "Remove duplicate withdrawal-function provisions and cross-reference proposed DFA function for relevant online contracts."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 2",
+        "text": "Exclude consumer-directed trader marketing communications from ePrivacy Art 13, with consumer rules addressed in the new DFA framework."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "EUR-Lex proposal",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1110"
+      },
+      {
+        "title": "Separate Commission feedback window",
+        "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14622-Digital-Fairness-Act"
+      }
+    ]
+  }
+})
+Object.assign(verifiedGovernmentLinks,{'EU-DFA-TAKETWO-20261210-A':['EU-DFA-TAKETWO-20261210-Q']})
+
+Object.assign(detailedLaws,{
+  "EU-DSA-GL-2025": {
+    "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52025XC05519",
+    "scope": "DSA Art28(4) guidance for online platforms accessible to minors; micro/small excluded except designated VLOPs. Underlying Art28(1) binding, guidance recommendations are not standalone obligations.",
+    "authority": "European Commission and DSA competent authorities",
+    "tierNote": "Commission published 14 Jul 2025; OJ C/2025/5519 10 Oct 2025. Nonbinding guidance; proportional age and risk assessment, alternative measures permitted; no heat-map change.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Guidelines risk review",
+        "text": "Review service/design risks for children by age/capacity; update on material changes and adopt proportionate safeguards."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Guidelines privacy/contact",
+        "text": "Private-by-default child profiles, contact restrictions and deliberate contact-data sharing."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Guidelines recommenders",
+        "text": "Favour deliberate user choices, feedback/controls and prevent harmful recommendation rabbit holes."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Guidelines design",
+        "text": "Disable default streaks, autoplay, read receipts, ephemeral content and push alerts; avoid excessive-use design."
+      },
+      {
+        "sector": "Video games",
+        "provision": "§6.6 para.72(k)",
+        "text": "Prevent exposure to paid loot boxes and gambling-like/random goods, introduce purchase friction, prevent excessive/unwanted spending; not a statutory standalone ban."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "§6.4",
+        "text": "Assess chatbot risks pre-enable; off by default, easy opt-out, persistent age-appropriate AI/inaccuracy warnings; no commercial nudges or presenting bots as contacts."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Guidelines age assurance",
+        "text": "Proportionate privacy-preserving methods; robust verification for adult-restricted content, estimation where appropriate; self-declaration inadequate."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Guidelines moderation",
+        "text": "Child-friendly reports, blocking, moderation, complaint and feedback tools."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Guidelines guardian controls",
+        "text": "Respect evolving child capacity; transparent and accessible guardian controls/notices."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Guidelines governance",
+        "text": "Staff accountability, consult children, continuously evaluate safeguards."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Commission publication",
+        "url": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors"
+      }
+    ]
+  },
+  "UK-CHILDRENS-CODE-2021": {
+    "source": "https://ico.org.uk/media/for-organisations/guide-to-data-protection/ico-codes-of-practice/age-appropriate-design-a-code-of-practice-for-online-services-2-1.pdf",
+    "scope": "Relevant information society services likely accessed by UK under18s: social media, games, websites, connected toys. Statutory data-protection code, not standalone criminal offence.",
+    "authority": "Information Commissioner’s Office",
+    "tierNote": "DPA2018 s123 statutory code effective 2 Sep 2020, transition ended 2 Sep 2021. Underlying GDPR/PECR enforceable; code conformity evidence, privacy context not automatic heat-map change.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Standards 1–3",
+        "text": "Prioritise best interests and age/development; DPIA assess/mitigate data risk; age assurance proportionate or apply protections to all."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Standards 4–6",
+        "text": "Clear age-appropriate information/contextual notices and published standards, high default privacy unless compelling best-interest reason."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Standards 5,7",
+        "text": "Avoid detrimental use; minimum data/retention for actively used feature; separate feature choices."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Standard 8",
+        "text": "Share child data only for compelling best-interest grounds."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Standard 9",
+        "text": "Geolocation off by default, obvious tracking signal; visible-to-others setting off each session."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Standard 10",
+        "text": "Age-appropriate parental-control explanation; obvious signal when parental monitoring/location active."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Standards 11–12",
+        "text": "Profiling off by default unless compelling reason and effective safeguards; no nudges for unnecessary data/weaker privacy, including gaming interfaces; not general monetisation ban."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Standards 13–15",
+        "text": "Account for developmental stages, safeguard connected devices/toys and provide prominent accessible rights/report tools."
+      }
+    ],
+    "supplemental": []
+  }
+})
+
+Object.assign(detailedLaws,{
+  "GB-REVIEW-OFCOM-CHILD-2025": {
+    "source": "https://www.ofcom.org.uk/online-safety/protecting-children/protection-of-children-duties-under-the-online-safety-act",
+    "scope": "In-scope user-to-user and search services, including qualifying games and social products, likely accessed by UK children. Code measures recommended compliance route; OSA statutory duties apply.",
+    "authority": "Ofcom",
+    "tierNote": "Final Codes 24 Apr 2025; risk assessment deadline 24 Jul, duties/Codes from 25 Jul 2025. OSA ss49–50 compliance deeming for applicable Code measures; justified documented alternatives possible. Nonconformance alone not offence. Harm risk negligible/low/medium/high plus age-specific analysis.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Ofcom risk assessment",
+        "text": "Assess potential child access; if no child access, reassess at least annually."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Ofcom risk assessment",
+        "text": "Assess each harm, likelihood/impact, keep records current; new child-accessed service within three months and before significant changes."
+      },
+      {
+        "sector": "Social media",
+        "provision": "OSA primary priority harms",
+        "text": "Prevent child exposure on U2U and minimise on search; use highly effective age assurance where U2U allows such material to adults."
+      },
+      {
+        "sector": "Social media",
+        "provision": "OSA priority/non-designated harm",
+        "text": "Protect age groups at risk from priority harms; identify, mitigate and manage non-designated harm and impact; search minimise risk."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Ofcom recommender measures",
+        "text": "Medium/high harmful-content recommender risk: configure feeds to filter harmful content."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Ofcom moderation measures",
+        "text": "Prompt review/action on harmful content and proportionate moderation."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Ofcom eligible U2U services",
+        "text": "Child-appropriate controls on eligible games/social functionality, including rejecting group invites, block/mute, comment disabling and feedback; not loot-box-specific."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Ofcom reporting",
+        "text": "Accessible complaints and reporting, child-understandable terms and policies."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Ofcom governance",
+        "text": "Named accountable person and annual senior governance review among recommended measures."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Ofcom record-keeping",
+        "text": "Record applicable Code or alternative safety measures; U2U notify non-designated harms; assessments on request, applicable categorised-service transparency."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Codes announcement",
+        "url": "https://www.ofcom.org.uk/online-safety/protecting-children/new-rules-for-a-safer-generation-of-children-online"
+      },
+      {
+        "title": "OSA s49",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/50/section/49"
+      }
+    ]
+  },
+  "NP-ETA-2063-27": {
+    "source": "https://tepc.gov.np/assets/upload/acts/12the-electronic-transaction-act55.pdf#page=23",
+    "scope": "General electronic transaction/cyber statute, not sector-specific platform risk, age access, games or AI companion regime.",
+    "authority": "Nepal relevant licensing/public and judicial authorities",
+    "tierNote": "Authenticated/published 8 Dec 2006 (22 Mangsir 2063); English title 2008 inconsistent. s1(2) deemed commencing 24 Bhadra 2063 (printed Sept 2 2006; conversion unverified). General legal context, not new map category.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "s42",
+        "text": "Network intermediary duties derive from subscriber agreements, licence and prescribed requirements."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s43",
+        "text": "No civil/criminal liability merely allowing third-party information access; exception if knowingly facilitating Act/rule breach."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s47",
+        "text": "Electronic publication prohibited by existing law, contrary to public morality/decency or inciting hatred/communal discord is offence, up to NPR100k/five years or both."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ss44–46",
+        "text": "Prohibit intentional source-code interference, unauthorised access and malicious computer information damage."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s48",
+        "text": "Restrict unauthorised disclosure of confidential records obtained under statutory authority."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s51",
+        "text": "Timely prescribed reports/documents and secure statutory record retention."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Original statute title/date",
+        "url": "https://tepc.gov.np/assets/upload/acts/12the-electronic-transaction-act55.pdf#page=1"
+      }
+    ]
+  },
+  "NP-HR-njBRB4qb": {
+    "source": "https://hr.parliament.gov.np/uploads/attachments/islm75pw7ptantee.pdf",
+    "scope": "General data centre/cloud and cyber service provider bill; not standalone social, gaming or AI companion regime.",
+    "authority": "Proposed National Cybersecurity Centre and relevant authorities",
+    "tierNote": "Lapsed with House dissolution 12 Sep 2025; bill text proposed only, never effective. Status index body intermittently inaccessible; no binding new duties.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "ss2,64",
+        "text": "Would exempt passive access intermediaries subject to nonselection/nonalteration and prompt authority/court removal or disabling orders, regulator directions; unlawful information/aiding can defeat exemption."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s65",
+        "text": "Would require prescribed service-use information retention."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s61",
+        "text": "Would disclose purpose/obtain permission, limit use/sharing, destroy purpose-expired personal data within 35 days."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s62",
+        "text": "Would mandate security standards and prescribed encryption/in-country data for public, financial and health providers."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s43",
+        "text": "Would license domestic data centre/cloud services (private-use exempt); existing providers one year, annual updates and biennial renewals."
+      },
+      {
+        "sector": "General / other",
+        "provision": "ss50–53",
+        "text": "Would list cyber service providers, annual service registers; public bodies use listed providers."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s48",
+        "text": "Would permit National Cybersecurity Centre directions to critical infrastructure, licensed services and security auditors; noncompliance up to NPR100k."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Parliament bill status",
+        "url": "https://hr.parliament.gov.np/np/bills/njBRB4qb"
+      }
+    ]
+  }
+})
+
+Object.assign(detailedLaws,{
+  "NP-AI-POLICY-2082": {
+    "source": "https://giwmscdnone.gov.np/media/pdf_upload/National%20AI%20Policy-Final_uxc94vg.pdf#page=10",
+    "scope": "National AI strategy and planned legislation; nonbinding policy. No enacted risk classes, platform or AI companion-specific duties.",
+    "authority": "Nepal Ministry of Communications and Information Technology, planned AI bodies",
+    "tierNote": "Cabinet approved 11 Aug 2025. Further legislation required; risk tiers planned, not established. No map change.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "§§9.1–3",
+        "text": "Propose data-security and responsible AI laws and sectoral statute amendments."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§9.4–6",
+        "text": "Plan ethical data/algorithm standards, certification, benchmarks, AI Index and misinformation/IP/cyber safeguards."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§9.7–11",
+        "text": "Establish planned AI council, centre, excellence centres and regulatory sandbox."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§9.17–19",
+        "text": "Inclusive AI literacy/training, including children and marginalized communities."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§9.53–54",
+        "text": "Plan risk classification and secure data classification/storage; thresholds not specified."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§9.57–60",
+        "text": "Sensitive-data control, privacy/security, IP protection, deepfake, misinformation and bias mitigation."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§10.1–2",
+        "text": "Council standards, guidance/compliance testing; centre coordination, quality standards, reports/index and risk frameworks."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§11–13",
+        "text": "Further legislation needed; ministry leads policy implementation."
+      }
+    ],
+    "supplemental": []
+  },
+  "NP-CHILD-2075-23": {
+    "source": "https://childrights.gov.np/_uploads/publication/4/a257b166b1194591a00e6e95dc0b7cac.pdf#page=124",
+    "scope": "General child-rights statute and criminal protection; not independent sector-specific platform access, access-control or gaming/AI companion regime.",
+    "authority": "Nepal child protection authorities and courts",
+    "tierNote": "Authenticated and effective 18 Sep 2018, s1(2). English annex OCR numbering issue for s66; standalone reproduction cross-reference. Context only.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "s7(5)",
+        "text": "Protection from physical/mental violence, maltreatment, sexual abuse and exploitation."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s11(1)",
+        "text": "Privacy rights in physical, home, property, records, data, correspondence and character matters."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s11(2)",
+        "text": "Prohibit creating, collecting, publishing, selling, displaying or transmitting child details or images causing stigmatization, shame or harm."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s11(3)",
+        "text": "Court, police, guardians, caregivers and other bodies safeguard victim/accused child identifying details, subject to law."
+      },
+      {
+        "sector": "General / other",
+        "provision": "s66(3)",
+        "text": "Criminalises specified child sexual abuse material and exploitation, including actual or fictitious images/video and coercive production."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Standalone statutory reproduction",
+        "url": "https://ncflgforum.org/wp-content/uploads/2021/12/The-Act-Relating-to-Children-2075-2018_compressed.pdf"
+      }
+    ]
+  },
+  "NP-PRIVACY-RULES-2077": {
+    "source": "https://www.moljpa.gov.np/public/uploads/5ca14158-ccd5-4542-bb0b-4254f4a8971e.pdf",
+    "scope": "General implementing rules under Privacy Act s36, consolidated through Chaitra 2081. Privacy context only; no sector-specific age gating or game/companion controls.",
+    "authority": "Nepal competent government/public bodies",
+    "tierNote": "Gazette 2077/04/08 (23 Jul 2020), immediate commencement r1(2). No standalone platform safety classification change.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "r3",
+        "text": "Private records include ID, vital/family, financial/health records, signatures/e-signatures and electronic/personal information."
+      },
+      {
+        "sector": "General / other",
+        "provision": "r4",
+        "text": "Consent for another person’s electronic information; confidentiality and unauthorized access security."
+      },
+      {
+        "sector": "General / other",
+        "provision": "r5",
+        "text": "Electronic statistical data for collective statistical use only; written consent before disclosure, subject to Act s19."
+      },
+      {
+        "sector": "General / other",
+        "provision": "rr6–9",
+        "text": "Commercial CCTV permits, confidentiality/no commercial exploitation or intrusion; authorized investigative access; footage copy retained at least 30 days if repair/removal risks loss."
+      },
+      {
+        "sector": "General / other",
+        "provision": "r10",
+        "text": "Consent for data collection even with government permission, except specified official census/internal data collection."
+      },
+      {
+        "sector": "General / other",
+        "provision": "r11",
+        "text": "Advance purpose notice and purpose limitation except as otherwise provided by law."
+      },
+      {
+        "sector": "General / other",
+        "provision": "rr12–14",
+        "text": "Public-body inaccurate record correction application/evidence, review, correction/referral, notification and reasons."
+      }
+    ],
+    "supplemental": []
+  },
+  "US-NY-CDPA-2023": {
+    "source": "https://www.nysenate.gov/legislation/laws/GBS/A39-FF",
+    "scope": "Children and teens in New York, known minors or users of services/parts primarily directed to minors; apps, web and connected devices. Privacy context, distinct SAFE feed rules, no specific loot-box rule.",
+    "authority": "New York Attorney General",
+    "tierNote": "Ch121 S7695B/A8149A signed 20 Jun 2024, effective 20 Jun 2025; consolidation revised 27 Jun 2025. Under13 COPPA, ages13–17 strict necessity or informed consent. AG guidance identifies specific enforcement discretion; no final CDPA rules verified.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "§899-FF et seq.",
+        "text": "Process under13 data only as COPPA permits; ages13–17 only enumerated strict necessity or informed user consent."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§899-FF et seq.",
+        "text": "Strict necessity includes requested service, operations, security/fraud, debugging, legal/vital interests; excludes ads/marketing, R&D, third-party products and engagement nudges."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§899-FF et seq.",
+        "text": "Separate nonmanipulative optional consent, prominent refusal, withdrawal equally easy; no new request following calendar year after refusal/withdrawal."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§899-FF et seq.",
+        "text": "No degradation/price discrimination for missing consent unless strictly necessary feature; prohibit sale/purchase of covered data subject to statutory exception."
+      },
+      {
+        "sector": "Video games",
+        "provision": "§899-FF et seq.",
+        "text": "Requirements apply to qualifying games as to other covered products, not a particular monetisation or loot-box restriction."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§899-FF et seq.",
+        "text": "Within 30 days of identifying covered minor delete impermissible data, instruct processors, notify known third-party operators; disclose status before collection/disclosure."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§899-FF et seq.",
+        "text": "Written processor agreements, instructions, deletion/return, audits and subcontractor notice."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§899-FF et seq.",
+        "text": "Continue safeguards after aging out until fresh informed consent; respect qualifying device-age flags; ambiguous flags prompt consent request."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§899-FF et seq.",
+        "text": "AG injunction, restitution/disgorgement, data destruction, damages and civil penalty up to $5,000/violation."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Original bill",
+        "url": "https://www.nysenate.gov/legislation/bills/2023/S7695"
+      },
+      {
+        "title": "Official AG guidance",
+        "url": "https://ag.ny.gov/child-data-protection-act-guidance"
+      }
+    ]
+  },
+  "US-NY-GOV-PKG-2026": {
+    "source": "https://assembly.ny.gov/2026budget/2026_bills/enacted/A10008c.pdf?v=1779794433",
+    "scope": "Enacted SAFE by Design Act Part Y FY2027 Ch58, not proposed governor package. Covered NY under18 user public/semi profile + private messaging + UGC/reactions OR game creation/play with specified monetisation/currency. Separate proposed loot-box S10091.",
+    "authority": "New York Attorney General",
+    "tierNote": "Signed 26 May 2026; effective 1 Jan 2027 under §4, not yet operative. Under13 additional connection controls, under18 age assurance and default protections. No court case specific to Part Y verified.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "GBL §§1539–1540(1–2)",
+        "text": "Age assurance before private messages, full profiles, replies/downloads, tags/location; no self-declaration; multiple fallback methods including non-ID/anonymous, minimize retention/circumvention."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§1540(3–4)",
+        "text": "Default block unconnected adults from specified contact, profile, replies/downloads, tagging and location; no recommendation of minors to unconnected adults except synced contacts; safety exceptions."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§1540(5–6)",
+        "text": "Separate parent settings override/consent, notifications and connection constraints."
+      },
+      {
+        "sector": "Social media",
+        "provision": "§1540(8)",
+        "text": "Under13 parent approval of each new connection and viewing of connections; parents can view linked platforms for all minors."
+      },
+      {
+        "sector": "Video games",
+        "provision": "§1540(9)",
+        "text": "Age assurance before game in-app purchases/exchange; parent monthly spending limits/opt-out, extra spend with consent if mechanism offered, transaction history including counterparties and amounts."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "§1540(7); §1539(10)",
+        "text": "Age assurance before integrated companion access; under18 default off, separate parent override and notice. Excludes fictional-only game NPCs not discussing real life/emotions."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§1541–42",
+        "text": "No subversive design, discrimination or price increase due to compliance."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§§1544–46",
+        "text": "AG rulemaking, stronger defaults permitted, parent-control instructions in 12 most common NY languages."
+      },
+      {
+        "sector": "General / other",
+        "provision": "§1547",
+        "text": "AG injunction, restitution/disgorgement/damages and up to $5,000 per violation."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Enacted bill history",
+        "url": "https://www.nysenate.gov/legislation/bills/2025/S9008/amendment/C"
+      },
+      {
+        "title": "Separate proposed loot-box bill S10091",
+        "url": "https://www.nysenate.gov/legislation/bills/2025/S10091"
+      }
+    ]
+  }
+})
+
+Object.assign(detailedLaws,{
+  "VN-UNDER16-POST-2026": {
+    "source": "https://bvhttdl.gov.vn/uploads/pdf/2026/07/13/1-du-thao-nghi-dinh.pdf",
+    "scope": "Proposed amendments to Decree 147/2024/NĐ-CP; covers social media and G1–G4 online game provisions. July 2026 consultation draft; may change.",
+    "authority": "Vietnam Ministry of Culture, Sports and Tourism",
+    "tierNote": "July 2026 official 78-page draft consultation, now closed. November G-Star ministry statement still describes drafting; no final enactment verified. Draft proposes under16 and 00+/12+/16+/18+ game ratings; transitional deadline would run only after future commencement.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Draft Arts.9(1),12(2)",
+        "text": "Register under16 with parent/guardian details; guardian monitors age-appropriate content and time."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Draft Arts.9(1),12(2)",
+        "text": "Technical age identification and appropriate distribution; would prevent under16 posting/commenting/sharing/reactions; highest privacy defaults."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Draft Arts.9(1),12(2)",
+        "text": "Proactive detection/warnings/block harmful content, including gambling, violence, sexual material, dangerous challenges; cooperate with authorities on child abuse."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Draft Art.37(4)",
+        "text": "Close/disable identified existing under16 accounts within 120 days of future effective date; current deadline not set."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Draft Arts.25,28",
+        "text": "G1/G2 verify before play; guardian registered accounts under16 and 60 minutes/day across eligible games per provider; limited trial exception."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Draft Arts.25,28",
+        "text": "Display rating and health warning above 180 minutes/day, on entry and every 30 minutes (G1 10s/G2 15s), integrate lawful payments and transaction lookup."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Draft Art.24",
+        "text": "Age ratings 00+,12+,16+,18+ with age-specific criteria."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Draft Arts.25,28",
+        "text": "Prohibit specified casino/card simulations and banned material; G1 release/G2–4 notification; authorised esports under16 training/competition exception."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official draft consultation",
+        "url": "https://bvhttdl.gov.vn/y-kien-cho-van-ban-du-thao?dtid=7725"
+      },
+      {
+        "title": "July consultation workshop",
+        "url": "https://bvhttdl.gov.vn/sua-doi-bo-sung-mot-so-dieu-cua-nghi-dinh-so-1472024nd-cp-xay-dung-mot-khuon-kho-phap-ly-so-hien-dai-minh-bach-on-dinh.htm"
+      },
+      {
+        "title": "November drafting status",
+        "url": "https://bvhttdl.gov.vn/viet-nam-gioi-thieu-tiem-nang-co-hoi-hop-tac-phat-trien-nganh-game-tai-g-star-2026-20260228171221500.htm"
+      }
+    ]
+  }
+})

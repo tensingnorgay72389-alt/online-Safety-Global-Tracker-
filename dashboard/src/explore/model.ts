@@ -133,14 +133,27 @@ const aliases: Record<string, string> = {
   'REG-987b6725': 'CA-C34-2026',
   'REG-57410b2b': 'CA-C34-2026',
   'REG-168ef74d': 'EU-KIDS-2026',
+  'ID-DEC-140-2026': 'ID-DECREE-140-2026',
+  'ID-SOCIAL-2026': 'ID-DECREE-140-2026',
+  'MY-SOCIAL-2026': 'MY-CPC-2026',
 }
+export const canonicalInstrumentID = (id:string) => aliases[id] || id
 export const historyFor = (id: string) =>
   register.regulations.filter((x) => (aliases[x.id] || x.id) === id)
 export const laws = register.regulations.filter((r) => !aliases[r.id])
 export const instruments = new Map<string, { name: string; market: string }>()
 for (const r of laws)
   instruments.set(r.id, { name: r.name, market: r.jurisdiction_id })
+// Historical canonical instruments may have legacy register aliases. Seed only
+// exact reviewed targets before constructing legacy milestones, not duplicate cards.
+const seededHistoryAliases=new Set<string>()
+for(const p of reviewedHistory.profiles){
+ if(Object.values(aliases).includes(p.id)&&!instruments.has(p.id)){
+  instruments.set(p.id,{name:p.title,market:p.market});seededHistoryAliases.add(p.id)
+ }
+}
 function instrument(m: string, s: string) {
+  s=canonicalInstrumentID(s)
   if (!s) return ''
   if (instruments.has(s)) return s
   const known: Record<string, string> = {
@@ -323,6 +336,10 @@ export type Item = {
   observed: string
   group: string
   proposition: string
+  addressee?: string
+  requestedAction?: string
+  issueFocus?: string[]
+  positionRationale?: string
 }
 export const events: Item[] = []
 function put(
@@ -354,6 +371,7 @@ function put(
     issue: norm(x.proposition || x.topic || x.title),
     ...x,
   }
+  e.instrument=canonicalInstrumentID(e.instrument)
   if(e.sectors.includes("Video games")) e.priority = true
   events.push(e)
 }
@@ -396,6 +414,13 @@ for (const r of register.regulations) {
     })
   }
   for (const z of r.milestones) {
+    // Both date/status changes already have separately verified canonical
+    // milestones. Keep original register rows for provenance but avoid duplicate events.
+    if (['ID-SOCIAL-2026-MS-1','MY-SOCIAL-2026-MS-2'].includes(z.id)) continue
+    if (z.id==='ID-SOCIAL-2026-MS-2') {
+      milestone(z.id,z.date,'Reported ministerial implementation request · source review pending',z.description,z.source_url,'Milestone')
+      continue
+    }
     if (
       (id === 'EU-DSA-2022' && ['effective', 'enforced'].includes(z.type)) ||
       (id === 'EU-AIA-2024' && z.type === 'signed')
@@ -647,7 +672,7 @@ export const reviewedCases = reviewedHistory.cases as Record<string, {decision: 
 export const reviewedNotes = reviewedHistory.annotations as Record<string, {text?: string; url?: string; points?: string[]}>
 
 for (const p of historical) {
-  if (instruments.has(p.id)) throw Error('Instrument collision')
+  if (instruments.has(p.id) && !seededHistoryAliases.has(p.id)) throw Error('Instrument collision')
   instruments.set(p.id, { market: p.market, name: p.title })
   // Explicitly connect a primary-source expanded profile to an existing
   // archived event without creating a duplicate consultation or changing

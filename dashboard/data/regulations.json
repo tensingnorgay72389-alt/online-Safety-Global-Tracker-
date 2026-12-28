@@ -424,7 +424,7 @@
       "id": "US-CA-AB-2273",
       "name": "California Age-Appropriate Design Code Act (A.B. 2273)",
       "jurisdiction_id": "US-CA",
-      "summary": "California law requiring businesses to design products likely to be accessed by children with privacy and safety in mind. Includes age estimation requirements and data protection obligations for minors.\n\nVerified register (27 November 2026): California statute requiring businesses that provide online services likely to be accessed by children to complete impact assessments and apply age-appropriate design, high-privacy defaults and data-minimisation. Litigation has limited or delayed parts of the Act. The source Excel records a March 2026 Ninth Circuit decision restoring some duties and leaving others blocked.",
+      "summary": "California AADC partially enjoined; Ninth Circuit 12 March 2026 affirms injunction of §31(b)(1)–(4),(7), earlier DPIA injunction remains; remaining second PI vacated. Verify subsequent district order/merits.",
       "status": "challenged",
       "service_type_ids": [
         "social_media",
@@ -533,19 +533,20 @@
       "updated_at": "2026-11-27T03:52:00Z",
       "official_title": "California Age-Appropriate Design Code Act, A.B. 2273 (2022)",
       "instrument_kind": "in force",
-      "jurisdiction_name": "United States - California"
+      "jurisdiction_name": "United States - California",
+      "effective_date": "2024-07-01"
     },
     {
       "id": "US-FL-HB-3",
       "name": "Florida HB 3 — Social Media Use by Minors",
       "jurisdiction_id": "US-FL",
-      "summary": "Florida law prohibiting children under 14 from having social media accounts and requiring parental consent for 14-15 year olds. Platforms must terminate underage accounts and implement age verification.\n\nVerified register (27 November 2026): Florida statute recorded as banning under-13 use of covered social media, requiring parental consent for 14-15 year-olds, and targeting addictive design features. The source Excel records that the Eleventh Circuit allowed the law to be enforced from November 2025.",
-      "status": "enforced",
+      "summary": "Florida HB3 operative statutory date 1 January 2025; Eleventh Circuit 14 October 2026 vacated preliminary injunction; litigation ongoing, no final merits determination.",
+      "status": "challenged",
       "service_type_ids": [
         "social_media"
       ],
       "year": 2025,
-      "source_url": "https://www.flsenate.gov/Session/Bill/2024/3",
+      "source_url": "https://www.flsenate.gov/Session/Bill/2024/3/BillText/er/PDF",
       "tags": [
         "social_media_ban",
         "age_verification",
@@ -645,14 +646,15 @@
       "updated_at": "2026-11-27T03:52:00Z",
       "official_title": "Florida Committee/CS/HB 3 (2025) as cited in the source Excel and dashboard",
       "instrument_kind": "in force",
-      "jurisdiction_name": "United States - Florida"
+      "jurisdiction_name": "United States - Florida",
+      "effective_date": "2025-01-01"
     },
     {
       "id": "US-TX-HB-18",
       "name": "Texas SCOPE Act (H.B. 18)",
       "jurisdiction_id": "US-TX",
-      "summary": "Texas Securing Children Online through Parental Empowerment (SCOPE) Act requiring covered digital services to register user age, apply special duties toward known minors, provide parental tools, and prevent known minors' exposure to specified harmful content. It also separately requires 18+ age verification for services where more than one-third of content is harmful material or obscenity.\n\nVerified register (27 November 2026): Texas statute requiring age registration, parental consent and parental supervision tools for minors on covered digital services.",
-      "status": "enforced",
+      "summary": "Texas SCOPE Act statutory operative 1 September 2024. District injunctions cover specified provisions; July 2026 panel decision vacated for en banc rehearing 28 October. No full enforcement claim.",
+      "status": "challenged",
       "service_type_ids": [
         "social_media",
         "gaming",
@@ -746,9 +748,9 @@
           "id": "US-TX-HB-18-MS-4",
           "regulation_id": "US-TX-HB-18",
           "type": "effective",
-          "date": "2024-07-01",
-          "description": "Law took effect after court ruling allowed enforcement",
-          "source_url": null
+          "date": "2024-09-01",
+          "description": "Statutory operative date; specific provisions subject to litigation.",
+          "source_url": "https://capitol.texas.gov/tlodocs/88R/billtext/html/HB00018F.htm"
         }
       ],
       "litigations": [],
@@ -756,7 +758,8 @@
       "updated_at": "2026-11-27T03:52:00Z",
       "official_title": "Texas Securing Children Online through Parental Empowerment Act, H.B. 18 (2023)",
       "instrument_kind": "in force",
-      "jurisdiction_name": "United States - Texas"
+      "jurisdiction_name": "United States - Texas",
+      "effective_date": "2024-09-01"
     },
     {
       "id": "FR-SMA-2023",
@@ -905,15 +908,15 @@
     },
     {
       "id": "US-UT-SMA-2024",
-      "name": "Utah Social Media Regulation Act (SB 152 and HB 311)",
+      "name": "Utah Minor Protection in Social Media Act (SB194, 2024; replacement of 2023 law)",
       "jurisdiction_id": "US-UT",
-      "summary": "Utah's 2023 social media laws targeted minor social media accounts through age verification, parental oversight, and restrictions on certain features and interactions. The regime has been heavily litigated and later revised, so these obligations should be treated as historically specific rather than a clean current-state template.\n\nVerified register (27 November 2026): Utah statutes regulating social media use by minors, included from the dashboard dataset. Details were not re-verified against the official code in this update.",
-      "status": "effective",
+      "summary": "2023 Social Media Regulation Act repealed/replaced by 2024 SB194, whole chapter preliminarily enjoined 10 September 2024; appeal pending. HB464 private action separate.",
+      "status": "enjoined",
       "service_type_ids": [
         "social_media"
       ],
       "year": 2023,
-      "source_url": "https://le.utah.gov/~2023/bills/static/SB0152.html",
+      "source_url": "https://le.utah.gov/~2024/bills/sbillenr/SB0194.pdf",
       "tags": [
         "social_media_regulation",
         "parental_consent",
@@ -1004,7 +1007,8 @@
       "updated_at": "2026-11-27T03:52:00Z",
       "official_title": "Utah Social Media Regulation Act",
       "instrument_kind": "in force",
-      "jurisdiction_name": "United States - Utah"
+      "jurisdiction_name": "United States - Utah",
+      "effective_date": "2024-10-01"
     },
     {
       "id": "CN-PIPL-2021",
@@ -3228,15 +3232,15 @@
       "official_title": "Arkansas Children and Teens' Online Privacy Protection Act, HB 1717 (2025)",
       "jurisdiction_id": "US-AR",
       "jurisdiction_name": "United States - Arkansas",
-      "summary": "Arkansas statute recorded in the source Excel as banning targeted advertising to minors and imposing data-minimisation duties, and as being in force.",
+      "summary": "Act 952 child/teen privacy law approved 21 April 2025, effective 1 July 2026. COPPA-compliant interactive gaming operators expressly exempt. Contextual privacy legislation, not standalone platform-access law.",
       "status": "effective",
       "instrument_kind": "in force",
       "service_type_ids": [
         "social_media"
       ],
       "year": 2025,
-      "source_url": null,
-      "effective_date": null,
+      "source_url": "https://webftp.blr.arkansas.gov/Home/FTPDocument?path=ACTS%2F2025R%2FPublic%2FACT952.pdf",
+      "effective_date": "2026-07-01",
       "tags": [
         "verified-register-2026-11-27"
       ],
@@ -3252,15 +3256,15 @@
       "official_title": "Arkansas Social Media Safety Act, S.B. 396 (2023)",
       "jurisdiction_id": "US-AR",
       "jurisdiction_name": "United States - Arkansas",
-      "summary": "Arkansas statute on age verification and parental consent for social media, recorded in the source Excel as enjoined.",
+      "summary": "Act689 permanently enjoined; successor Act900 scheduled 21 April 2026, preliminary injunction 20 April, consolidated appeals pending. Do not treat either as operative.",
       "status": "enjoined",
       "instrument_kind": "enacted",
       "service_type_ids": [
         "social_media"
       ],
       "year": 2023,
-      "source_url": null,
-      "effective_date": null,
+      "source_url": "https://arkleg.state.ar.us/Home/FTPDocument?path=/ACTS/2023R/Public/ACT689.pdf",
+      "effective_date": "2023-09-01",
       "tags": [
         "verified-register-2026-11-27"
       ],
@@ -3387,15 +3391,15 @@
       "official_title": "Maryland Age-Appropriate Design Code Act (2024)",
       "jurisdiction_id": "US-MD",
       "jurisdiction_name": "United States - Maryland",
-      "summary": "Maryland age-appropriate design statute, recorded in the source Excel as facing legal challenges.",
+      "summary": "Maryland AADC Act effective 1 October 2024. Challenge pending, no injunction identified. Existing product assessments due April 2026 if continuing after July.",
       "status": "challenged",
       "instrument_kind": "in force",
       "service_type_ids": [
         "social_media"
       ],
       "year": 2024,
-      "source_url": null,
-      "effective_date": null,
+      "source_url": "https://mgaleg.maryland.gov/2024RS/chapters_noln/Ch_461_hb0603T.pdf",
+      "effective_date": "2024-10-01",
       "tags": [
         "verified-register-2026-11-27"
       ],
@@ -3418,7 +3422,7 @@
         "social_media"
       ],
       "year": 2026,
-      "source_url": "https://www.revisor.mn.gov/laws/2026/0/111/",
+      "source_url": "https://www.revisor.mn.gov/laws/2026/0/Session%2BLaw/Chapter/111/",
       "effective_date": "2027-07-01",
       "tags": [
         "verified-register-2026-11-27"
@@ -3533,15 +3537,15 @@
       "official_title": "New York Child Data Protection Act, S.7695B (2023)",
       "jurisdiction_id": "US-NY",
       "jurisdiction_name": "United States - New York",
-      "summary": "New York statute recorded in the source Excel as requiring data minimisation for under-18s.",
+      "summary": "Signed 20 June 2024; effective 20 June 2025, current version revised 27 June 2025. Child data protections distinct from SAFE feed requirements.",
       "status": "effective",
       "instrument_kind": "in force",
       "service_type_ids": [
         "social_media"
       ],
       "year": 2023,
-      "source_url": null,
-      "effective_date": null,
+      "source_url": "https://www.nysenate.gov/legislation/laws/GBS/A39-FF",
+      "effective_date": "2025-06-20",
       "tags": [
         "verified-register-2026-11-27"
       ],
@@ -3553,19 +3557,19 @@
     },
     {
       "id": "US-NY-GOV-PKG-2026",
-      "name": "New York Governor's January 2026 gaming and child-safety package (as cited in the source Excel)",
-      "official_title": null,
+      "name": "New York SAFE by Design Act · FY2027 Chapter 58 Part Y",
+      "official_title": "SAFE by Design Act, A10008C/S9008C, Chapter 58 Part Y",
       "jurisdiction_id": "US-NY",
       "jurisdiction_name": "United States - New York",
-      "summary": "New York Governor's January 2026 gaming and child-safety package, as cited in the June 2026 Excel (loot-box ban, parental controls and stranger-messaging blocks). Independent official confirmation that this package was enacted in the 2026 legislative session as a single instrument, or as a set of named chapter laws matching that description, was not obtained in this update.",
-      "status": "proposed",
+      "summary": "Enacted 26 May 2026, operative 1 January 2027. Age assurance before covered contact, gaming purchases/exchanges and integrated AI companion access; default safety and parental controls. No blanket loot-box ban; S10091 remains proposed.",
+      "status": "implementation_period",
       "instrument_kind": "other",
       "service_type_ids": [
         "gaming"
       ],
       "year": 2026,
-      "source_url": null,
-      "effective_date": null,
+      "source_url": "https://assembly.ny.gov/2026budget/2026_bills/enacted/A10008c.pdf?v=1779794433",
+      "effective_date": "2027-01-01",
       "tags": [
         "verified-register-2026-11-27"
       ],
@@ -3588,7 +3592,7 @@
         "social_media"
       ],
       "year": 2024,
-      "source_url": "https://www.governor.ny.gov/news/governor-hochul-and-attorney-general-james-announce-final-safe-kids-act-rules-protect-children",
+      "source_url": "https://www.nysenate.gov/legislation/bills/2023/A8148/amendment/original",
       "effective_date": "2027-01-25",
       "tags": [
         "verified-register-2026-11-27"
@@ -3599,9 +3603,9 @@
           "id": "US-NY-SAFE-2024-MS-1",
           "regulation_id": "US-NY-SAFE-2024",
           "type": "other",
-          "date": "2026-07-29",
-          "description": "Official announcement: final rules to be published in the State Register on 29 July 2026.",
-          "source_url": "https://www.governor.ny.gov/news/governor-hochul-and-attorney-general-james-announce-final-safe-kids-act-rules-protect-children"
+          "date": "2026-07-28",
+          "description": "Final rule published, operative 25 January 2027.",
+          "source_url": "https://ag.ny.gov/safe-for-kids-act-final-rule"
         },
         {
           "id": "US-NY-SAFE-2024-MS-2",
@@ -3704,15 +3708,15 @@
       "official_title": "Code of Virginia section 59.1-577.1, Social media platforms; responsibilities and prohibitions related to minors (2025, c. 703)",
       "jurisdiction_id": "US-VA",
       "jurisdiction_name": "United States - Virginia",
-      "summary": "Virginia Code section 59.1-577.1, added by 2025 Acts of Assembly chapter 703. A controller or processor that operates a social media platform must use commercially reasonable methods, such as a neutral age screen, to determine whether a user is a minor (under 16) and must limit a minor's use to one hour per day per service or application, unless a parent gives verifiable parental consent to change the limit. Age-determination data may not be used for other purposes. The official section text does not itself recite a commencement day, and this row does not invent one.",
-      "status": "effective",
+      "summary": "Virginia SB854 one-hour limit, effective 1 January 2026; preliminary injunction 27 February 2026 only bars enforcement against NetChoice members; appeals pending.",
+      "status": "challenged",
       "instrument_kind": "enacted",
       "service_type_ids": [
         "social_media"
       ],
       "year": 2025,
       "source_url": "https://law.lis.virginia.gov/vacode/title59.1/chapter53/section59.1-577.1/",
-      "effective_date": null,
+      "effective_date": "2026-01-01",
       "tags": [
         "verified-register-2026-11-27"
       ],
@@ -3748,18 +3752,19 @@
     },
     {
       "id": "VN-UNDER16-POST-2026",
-      "name": "Vietnam proposal to ban under-16s from posting on social media",
+      "name": "Draft amendment to Decree 147/2024/NĐ-CP (July 2026 consultation)",
       "official_title": null,
       "jurisdiction_id": "VN",
       "jurisdiction_name": "Vietnam",
-      "summary": "Policy proposal reported in July 2026 to prohibit under-16 users from posting on social media in Vietnam. Not verified as a bill or as enacted law.",
+      "summary": "July 2026 official draft includes under-16 social-media posting restrictions and revisions to online game age controls, daily time limits and ratings. Consultation closed; November ministry statement still describes drafting, final enactment not verified.",
       "status": "proposed",
       "instrument_kind": "other",
       "service_type_ids": [
-        "social_media"
+        "social_media",
+        "gaming"
       ],
       "year": 2026,
-      "source_url": null,
+      "source_url": "https://bvhttdl.gov.vn/uploads/pdf/2026/07/13/1-du-thao-nghi-dinh.pdf",
       "effective_date": null,
       "tags": [
         "verified-register-2026-11-27"
