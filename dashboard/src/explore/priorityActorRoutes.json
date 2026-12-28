@@ -137,19 +137,19 @@
       "market": "NP",
       "name": "Nepal Office of Prime Minister and Council of Ministers press releases",
       "url": "https://opmcm.gov.np/category/press-release/",
-      "result": "HTTP 503, blocked/unavailable"
+      "result": "Cloud HTTP 503; both Mac PMO domains and MOIC Cabinet index/detail TLS EOF. Indexed official results discovery only, actual bodies not recovered."
     },
     {
       "market": "PK",
       "name": "Pakistan Prime Minister Office press releases",
       "url": "https://www.pmo.gov.pk/press_releases.php",
-      "result": "HTTP 503, blocked/unavailable"
+      "result": "Cloud HTTP 503; Mac direct official index HTTP 200 (39,236 bytes), 100 dated releases December 1 to 28, all 18 December 22 to 28 article bodies retrieved, exact title/date match, 636 to 3,881 text characters. Recent-list coverage only; older monthly form dropdown stops at 2025, historical archive not certified. Native parser preserves scope gaps."
     },
     {
       "market": "TH",
       "name": "Royal Thai Government Prime Minister Cabinet and statements",
       "url": "https://www.thaigov.go.th/en/news",
-      "result": "HTTP 403, blocked/unavailable"
+      "result": "Cloud and Mac direct Thai government portals HTTP 403; official Public Relations Department alternate below is supplemental only."
     },
     {
       "market": "VN",
@@ -185,50 +185,74 @@
       "market": "AU",
       "name": "Australian Industry and Science Minister speeches and releases",
       "url": "https://www.minister.industry.gov.au/t-ayres/media",
-      "result": "HTTP 403; indexed official media archive available"
+      "result": "Cloud HTTP 403 and Mac timeout; PM official joint releases are useful alternate but not complete industry statements."
     },
     {
       "market": "AU",
       "name": "Australian Information Commissioner media centre",
       "url": "https://www.oaic.gov.au/news/media-centre",
       "result": "HTTP 200, actual media centre"
+    },
+    {
+      "market": "ID",
+      "name": "Indonesia Cabinet Secretariat news archive",
+      "url": "https://setkab.go.id/en/category/news/",
+      "result": "Mac and cloud HTTP 200; dated archive 10 rows December 21 to 23 and next page 10 rows December 14 to 20. Two actual child-protection reports February 17 and March 28, 2025 parsed 2,748/3,261 text characters. Latest December 23: publication lag remains; English translations not full Indonesian ministry corpus. Native weekly December 22 to 28 publisher list: 9/9 article bodies (1,386 to 4,154 chars), no date conflict."
+    },
+    {
+      "market": "ID",
+      "name": "Indonesia Cabinet Secretariat speech transcript archive",
+      "url": "https://setkab.go.id/en/category/speech-transcript/",
+      "result": "Cloud HTTP 200; 10 dated speeches December 2 to 14 and December 14 actual speech body 4,643 characters. No December 22 to 28 English speech listed; independent calendar/language coverage unresolved."
+    },
+    {
+      "market": "AU",
+      "name": "Australian Prime Minister media archive",
+      "url": "https://www.pm.gov.au/media",
+      "result": "Mac and cloud HTTP 200, 12 dated archive cards December 14 to 25; original joint AI safety release November 10 body parsed 5,167 text characters, including named Industry Minister remarks. Latest December 25; not all industry releases. Native weekly December 22 to 28 publisher list: 5/5 actual texts (1,185 to 24,816 chars)."
+    },
+    {
+      "market": "TH",
+      "name": "Thai Government Public Relations Department international releases RSS",
+      "url": "https://thailand.prd.go.th/en/content/category/xml/id/49",
+      "result": "Mac official RSS HTTP 200 (34,436 bytes), 10 dated readable bodies November 19 to December 28, 2 December 22 to 28. Official JSON feed HTTP 200 and normal public archive first page HTTP 200 (344 reports / 35 pages); archive body path sample Mac HTTP 200. Cloud RSS and index HTTP 503. Native RSS extraction and date-scope gate; English international releases only, not complete domestic PM archive."
     }
   ],
   "additionalMarketChecks": [
     {
       "market": "TH",
       "source": "https://msbis.parliament.go.th/ewtadmin/ewt/parliament_report/api_service/meeting_ss_3.php?yearno=27",
-      "note": "All six native term 26/27 minutes, vote, verbatim JSON indexes HTTP200 (664 total references, 353 in window). Verified two actual PDF transfers via established public form: 84,290-byte minutes and 18,403,074-byte verbatim report; full PDF extraction not yet checked. Verbatim term 27 latest May29, minutes Dec14; publication gaps remain."
+      "note": "All six native term 26/27 minutes, vote, verbatim JSON indexes HTTP 200 (664 total references, 353 in window). Verified two actual PDF transfers via established public form: 84,290-byte minutes and 18,403,074-byte verbatim report; full PDF extraction not yet checked. Verbatim term 27 latest May29, minutes December 14; publication gaps remain."
     },
     {
       "market": "PK",
       "source": "https://senate.gov.pk/en/debates.php",
-      "note": "Actual Senate archive HTTP200 and two recent original unedited reports downloaded and extracted: December 21 (109,225 text bytes) and December 18 (171,904). Urdu full OCR and House written-question archive remain gaps."
+      "note": "Actual Senate archive HTTP 200 and two recent original unedited reports downloaded and extracted: December 21 (109,225 text bytes) and December 18 (171,904). Urdu full OCR and House written-question archive remain gaps."
     },
     {
       "market": "NP",
       "source": "https://digital.parliament.gov.np/sitemap.xml",
-      "note": "Independent sitemap HTTP200, 544 unique meeting detail references. Six actual sampled meeting bodies; three expose 27, 6 and 19 named contribution references. Additional metadata is not speech text; upper chamber verbatim index and API 503. Sitemap is historical-only to avoid repeated weekly downloads."
+      "note": "Independent sitemap HTTP 200, 544 unique meeting detail references. Six actual sampled meeting bodies; three expose 27, 6 and 19 named contribution references. Additional metadata is not speech text; upper chamber verbatim index and API 503. Sitemap is historical-only to avoid repeated weekly downloads."
     },
     {
       "market": "KH",
       "source": "https://www.trc.gov.kh/en/media/news-releases/",
-      "note": "Telecom regulator listing and selected actual issue body HTTP200. Senate index/report HTTP200 returned rejected-request interstitial, not usable parliamentary evidence. Lower-house official summary retrieved, not verbatim."
+      "note": "Telecom regulator listing and selected actual issue body HTTP 200. Senate index/report HTTP 200 returned rejected-request interstitial, not usable parliamentary evidence. Lower-house official summary retrieved, not verbatim. Mac Senate HTTP 200 also rejected-request interstitial, not evidence."
     },
     {
       "market": "LA",
       "source": "https://na.gov.la/feed/",
-      "note": "Official RSS retrieved 20 dated articles with complete embedded body in native parser replay; ministry index and dated article actual HTTP200. Selected parliamentary news and speeches, not full verbatim sitting corpus."
+      "note": "Official RSS retrieved 20 dated articles with complete embedded body in native parser replay; ministry index and dated article actual HTTP 200. Selected parliamentary news and speeches, not full verbatim sitting corpus. Mac homepage HTTP 200 (346,941 bytes, 123 anchors), subsequent default-user-agent cloud access HTTP 403; public RSS remains preferred."
     },
     {
       "market": "SA",
       "source": "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/News/",
-      "note": "Three actual Shura sitting summaries returned HTTP200. Known-positive 11th sitting included already reviewed child-safety Article 12 proposal and named legislators. No duplicate alert; not complete official debate. SPA disallows automated extraction without prior written approval (https://spa.gov.sa/en/settings/terms-and-conditions), so retained as manual source only."
+      "note": "Three actual Shura sitting summaries returned HTTP 200. Known-positive 11th sitting included already reviewed child-safety Article 12 proposal and named legislators. No duplicate alert; not complete official debate. SPA disallows automated extraction without prior written approval (https://spa.gov.sa/en/settings/terms-and-conditions), so retained as manual source only. Mac Shura official index HTTP 200 (67,256 bytes)."
     },
     {
       "market": "AE",
       "source": "https://tdra.gov.ae/en/media/press-release",
-      "note": "Official telecom regulator news index and article body HTTP200; official Family Ministry detail retrieved. FNC ministry session list HTML shell loads scripted content, current entries not retrieved, direct FNC 503. No full 2026 transcript established."
+      "note": "Official telecom regulator news index and article body HTTP 200; official Family Ministry detail retrieved. FNC ministry session list HTML shell loads scripted content, current entries not retrieved, direct FNC 503. No full 2026 transcript established. Mac FNC TLS EOF, coverage gap remains."
     }
   ]
 }
