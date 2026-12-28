@@ -11,7 +11,7 @@
       "registered": 23,
       "targetedProbes": 5,
       "http200": 2,
-      "note": "Cabinet direct access blocked; FNC current verbatim and named Q&A unavailable."
+      "note": "Verified procedural steps in FNC child digital safety review (request April 29; Cabinet consent September 2; agenda October 21; referral November 24). Recent full sitting transcripts and substantive named ministerial replies still unavailable; Ministry session page renders form without dated entries."
     },
     {
       "market": "AU",
@@ -130,7 +130,7 @@
       "registered": 14,
       "targetedProbes": 4,
       "http200": 0,
-      "note": "Shura summaries, not verbatim; regulator archive access blocked."
+      "note": "52 of 52 advertised Shura sitting summary bodies retrieved previously; no equivalent complete public verbatim corpus established. Current open-data route unavailable; selected official clips and native-language summary discovery remain supplementary."
     },
     {
       "market": "SG",
@@ -827,6 +827,34 @@
       "title": "Presidential Office written briefings",
       "url": "https://www.korea.kr/briefing/presidentList.do",
       "status": "Nine dated rows and verified Dec28 AI briefing body; complete weekly collection not tested."
+    },
+    {
+      "market": "AE",
+      "class": "Official candidate",
+      "title": "Federal National Council primary website",
+      "url": "https://www.almajles.gov.ae/Pages/FNCHome.aspx",
+      "status": "Direct access unavailable. Current Ministry session form does not return dated records. Public verbatim coverage remains unresolved."
+    },
+    {
+      "market": "SA",
+      "class": "Official candidate",
+      "title": "Shura Council open data services",
+      "url": "https://www.shura.gov.sa/wps/portal/eservices/openData-Services/",
+      "status": "Direct access unavailable; 52 dated official sitting summary bodies are available from existing Shura summary archive, not verbatim transcripts."
+    },
+    {
+      "market": "AE",
+      "class": "Secondary discovery",
+      "title": "Independent parliamentary audiovisual archive assessment",
+      "url": "https://research.openparliament.tv/report/AE/",
+      "status": "Confirms public PDF archive coverage largely 2019 to 2021 and short official clips rather than current full sitting recordings. Manual coverage verification only."
+    },
+    {
+      "market": "SA",
+      "class": "Secondary discovery",
+      "title": "Independent parliamentary audiovisual archive assessment",
+      "url": "https://research.openparliament.tv/report/SA/",
+      "status": "Identifies short clips and summary outputs rather than complete public full-session records; use for coverage assessment only."
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."

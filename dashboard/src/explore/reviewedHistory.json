@@ -80726,6 +80726,1638 @@
         "Paid random item disclosure and consumer redress"
       ],
       "span": "Attributed agency statement; official mechanism corroborated"
+    },
+    {
+      "id": "SG-SPECTRUM-20260823-WONG-AGE",
+      "market": "SG",
+      "date": "2026-08-23",
+      "speaker": "Lawrence Wong",
+      "office": "Prime Minister",
+      "role": "Prime Minister",
+      "instrument": "SG-OSO-2024",
+      "topic": "Require reliable age assurance for social media",
+      "proposition": "Require reliable age assurance for social media",
+      "stance": "Supports reliable age verification",
+      "title": "Lawrence Wong · Require reliable age assurance for social media",
+      "summary": "Wong committed to requiring reliable age checks to enforce social media’s minimum age. He called for built-in safeguards for teenagers aged 13 and above, including measures addressing addictive features. Platforms with inadequate protections could face a higher access age. No blanket under-16 ban was announced.",
+      "url": "https://www.pmo.gov.sg/newsroom/ndr2026/",
+      "citations": [
+        "https://www.pmo.gov.sg/newsroom/ndr2026/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [
+        "Require reliable age assurance for social media"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "stage": "Public government or parliamentary statement",
+      "origin": "Historical review · source-reviewed named statement",
+      "span": "National Day Rally, online safety section, lines 144 to 149",
+      "issueFocus": [
+        "Require reliable age assurance for social media"
+      ],
+      "stanceEvidence": "official-transcript"
+    },
+    {
+      "id": "SG-SPECTRUM-20260531-WONG-ACCESS",
+      "market": "SG",
+      "date": "2026-05-31",
+      "speaker": "Lawrence Wong",
+      "office": "Prime Minister",
+      "role": "Prime Minister",
+      "instrument": "SG-OSO-2024",
+      "topic": "Strengthen social media access safeguards for minors",
+      "proposition": "Strengthen social media access safeguards for minors",
+      "stance": "Supports tighter access safeguards",
+      "title": "Lawrence Wong · Strengthen social media access safeguards for minors",
+      "summary": "Wong said the government planned to tighten access safeguards for children and teenagers. He framed addictive features and potentially harmful interactions as risks requiring a response, alongside practical support for parents. His speech did not identify a minimum age or mandate a specific technology.",
+      "url": "https://www.pmo.gov.sg/newsroom/pm-lawrence-wong-at-launch-of-the-national-family-festival-and-screen-smart-from-the-start-campaign/",
+      "citations": [
+        "https://www.pmo.gov.sg/newsroom/pm-lawrence-wong-at-launch-of-the-national-family-festival-and-screen-smart-from-the-start-campaign/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [
+        "Strengthen social media access safeguards for minors"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "stage": "Public government or parliamentary statement",
+      "origin": "Historical review · source-reviewed named statement",
+      "span": "National Family Festival speech",
+      "issueFocus": [
+        "Strengthen social media access safeguards for minors"
+      ],
+      "stanceEvidence": "official-transcript"
+    },
+    {
+      "id": "IN-SPECTRUM-20250820-THAROOR",
+      "market": "IN",
+      "date": "2025-08-20",
+      "speaker": "Shashi Tharoor",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "instrument": "IN-PROGA-2025",
+      "topic": "National prohibition of harmful online money games",
+      "proposition": "National prohibition of harmful online money games",
+      "stance": "Opposes national prohibition; favors regulation and taxation",
+      "title": "Shashi Tharoor · National prohibition of harmful online money games",
+      "summary": "Tharoor argued that prohibition of online money games could shift activity into underground markets and strengthen criminal networks. He advocated legalizing, regulating and taxing these activities, drawing on his earlier proposals. He also urged referral to a parliamentary committee to assess the consequences before the Bill became law.",
+      "url": "https://www.theweek.in/wire-updates/national/2025/08/20/del36-pol-online-gaming-tharoor.html",
+      "citations": [
+        "https://www.theweek.in/wire-updates/national/2025/08/20/del36-pol-online-gaming-tharoor.html",
+        "https://www.business-standard.com/amp/politics/tharoor-calls-for-regulation-and-taxation-instead-of-banning-online-gaming-125082000717_1.html"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "National prohibition of harmful online money games"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "stage": "Attributed public statement",
+      "origin": "Historical review · attributed media reporting",
+      "span": "PTI direct interview August 20",
+      "issueFocus": [
+        "National prohibition of harmful online money games"
+      ],
+      "stanceEvidence": "media-interview"
+    },
+    {
+      "id": "IN-SPECTRUM-20250820-KARTI",
+      "market": "IN",
+      "date": "2025-08-20",
+      "speaker": "Karti P Chidambaram",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "instrument": "IN-PROGA-2025",
+      "topic": "National prohibition of harmful online money games",
+      "proposition": "National prohibition of harmful online money games",
+      "stance": "Qualified opposition to the proposed approach",
+      "title": "Karti P Chidambaram · National prohibition of harmful online money games",
+      "summary": "Chidambaram criticized introduction of the online gaming bill without industry consultation and warned that prohibition could prove counterproductive. He asked the government to refer the bill to a select committee and conduct public hearings. He advocated regulation in place of pushing consumers toward offshore servers.",
+      "url": "https://www.ndtv.com/india-news/the-pros-and-cons-of-online-gaming-bill-2025-9122560",
+      "citations": [
+        "https://www.ndtv.com/india-news/the-pros-and-cons-of-online-gaming-bill-2025-9122560",
+        "https://www.moneycontrol.com/news/india/online-gaming-bill-2025-introduced-in-lok-sabha-13470911.html"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [
+        "National prohibition of harmful online money games"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "stage": "Attributed public statement",
+      "origin": "Historical review · attributed media reporting",
+      "span": "Dated NDTV report reproducing public X statement",
+      "issueFocus": [
+        "National prohibition of harmful online money games"
+      ],
+      "stanceEvidence": "media-report"
+    },
+    {
+      "id": "SG-SPECTRUM-20260227-KOH-CHATBOT-Q",
+      "market": "SG",
+      "date": "2026-02-27",
+      "speaker": "Charlene Chen",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "instrument": "",
+      "topic": "Use generative AI chatbots as substitutes for professional mental-health care",
+      "proposition": "",
+      "stance": "",
+      "title": "Charlene Chen · Use generative AI chatbots as substitutes for professional mental-health care",
+      "summary": "Asked about teenage and young-adult reliance on AI counselors, monitoring, access to qualified mental-health services and safeguards for vulnerable users. Oral follow-ups raised privacy, informed consent, chatbots affirming harmful beliefs, reduced help-seeking and research on mental-health outcomes. The questions identify concerns without establishing support for a blanket ban.",
+      "url": "https://www.moh.gov.sg/newsroom/use-of-ai-chatbots-for-counselling-and-mental-health-support-/",
+      "citations": [
+        "https://www.moh.gov.sg/newsroom/use-of-ai-chatbots-for-counselling-and-mental-health-support-/"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "cues": [
+        "Use generative AI chatbots as substitutes for professional mental-health care"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "origin": "Historical review · source-reviewed named statement",
+      "span": "Original question, Official MOH oral reply, question 1552; same-day supplementary transcript",
+      "issueFocus": [
+        "Use generative AI chatbots as substitutes for professional mental-health care"
+      ],
+      "stanceEvidence": "official-transcript",
+      "target": "SG-SPECTRUM-20260227-KOH-CHATBOT"
+    },
+    {
+      "id": "SG-SPECTRUM-20260227-KOH-CHATBOT",
+      "market": "SG",
+      "date": "2026-02-27",
+      "speaker": "Koh Poh Koon",
+      "office": "Senior Minister of State for Health",
+      "role": "Minister",
+      "instrument": "",
+      "topic": "Use generative AI chatbots as substitutes for professional mental-health care",
+      "proposition": "Use generative AI chatbots as substitutes for professional mental-health care",
+      "stance": "Opposes replacing professional care with general-purpose AI chatbots",
+      "title": "Koh Poh Koon · Use generative AI chatbots as substitutes for professional mental-health care",
+      "summary": "Koh opposed relying on general-purpose generative AI chatbots in place of qualified mental-health providers, citing unreliable advice and serious crisis risks. He supported clinician-validated, rule-based tools that supplement care and direct users to human services. He cited app-store age assurance and acknowledged limits to enforcement.",
+      "url": "https://www.moh.gov.sg/newsroom/use-of-ai-chatbots-for-counselling-and-mental-health-support-/",
+      "citations": [
+        "https://www.moh.gov.sg/newsroom/use-of-ai-chatbots-for-counselling-and-mental-health-support-/",
+        "https://www.sgparliament.com/debate/31878"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "cues": [
+        "Use generative AI chatbots as substitutes for professional mental-health care"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Response",
+      "stage": "Ministerial oral response",
+      "origin": "Historical review · source-reviewed named statement",
+      "span": "Official MOH oral reply, question 1552; same-day supplementary transcript",
+      "issueFocus": [
+        "Use generative AI chatbots as substitutes for professional mental-health care"
+      ],
+      "stanceEvidence": "official-transcript",
+      "target": "SG-SPECTRUM-20260227-KOH-CHATBOT-Q"
+    },
+    {
+      "id": "IN-SPECTRUM-20260311-VAISHNAW-TOYS-Q",
+      "market": "IN",
+      "date": "2026-03-11",
+      "speaker": "C. M. Ramesh",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "instrument": "",
+      "topic": "Strengthen safeguards for AI companions in connected toys",
+      "proposition": "",
+      "stance": "",
+      "title": "C. M. Ramesh · Strengthen safeguards for AI companions in connected toys",
+      "summary": "Asked about children’s psychological attachment to AI companion toys, harmful conversations and imported connected products. He sought details of rules governing imports, sale, parental controls and data collection, and asked whether ministries were coordinating further measures. His questions did not establish a position on a specific proposed AI access restriction.",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS266_tO9dQw.pdf?source=lsapps#page=1",
+      "citations": [
+        "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS266_tO9dQw.pdf?source=lsapps#page=1"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "cues": [
+        "Strengthen safeguards for AI companions in connected toys"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "origin": "Historical review · source-reviewed named statement",
+      "span": "Original question, Corrected Lok Sabha oral debate printed pages 55 to 56, lines 1271 to 1286",
+      "issueFocus": [
+        "Strengthen safeguards for AI companions in connected toys"
+      ],
+      "stanceEvidence": "official-transcript",
+      "target": "IN-SPECTRUM-20260311-VAISHNAW-TOYS"
+    },
+    {
+      "id": "IN-SPECTRUM-20260311-VAISHNAW-TOYS",
+      "market": "IN",
+      "date": "2026-03-11",
+      "speaker": "Ashwini Vaishnaw",
+      "office": "Minister of Electronics and Information Technology",
+      "role": "Minister",
+      "instrument": "",
+      "topic": "Strengthen safeguards for AI companions in connected toys",
+      "proposition": "Strengthen safeguards for AI companions in connected toys",
+      "stance": "Supports child safety measures for connected AI toys",
+      "title": "Ashwini Vaishnaw · Strengthen safeguards for AI companions in connected toys",
+      "summary": "Vaishnaw described connected AI toys as a serious child safety concern and said MeitY was coordinating with consumer affairs and home affairs ministries. He cited action on known incidents and existing synthetic-content and child-data protections. His oral reply did not commit to a new toy-specific regulation or access threshold.",
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/e8b52acc-187d-46a4-80a0-7d735bdaaff9/content#page=58",
+      "citations": [
+        "https://elibrary.sansad.in/server/api/core/bitstreams/e8b52acc-187d-46a4-80a0-7d735bdaaff9/content#page=58"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "cues": [
+        "Strengthen safeguards for AI companions in connected toys"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Response",
+      "stage": "Ministerial oral response",
+      "origin": "Historical review · source-reviewed named statement",
+      "span": "Corrected Lok Sabha oral debate printed pages 55 to 56, lines 1271 to 1286",
+      "issueFocus": [
+        "Strengthen safeguards for AI companions in connected toys"
+      ],
+      "stanceEvidence": "official-transcript",
+      "target": "IN-SPECTRUM-20260311-VAISHNAW-TOYS-Q"
+    },
+    {
+      "id": "IN-SPECTRUM-20261219-ODISHA-PATRA",
+      "market": "IN",
+      "date": "2026-12-19",
+      "speaker": "Babita Patra",
+      "office": "Chair, Odisha State Commission for Protection of Child Rights",
+      "role": "Regulator",
+      "instrument": "IN-NCPCR-DRAFT-2026",
+      "topic": "Adopt platform safety-by-design protections for minors",
+      "proposition": "Adopt platform safety-by-design protections for minors",
+      "stance": "Supports mandatory defaults for minor safety",
+      "title": "Babita Patra · Adopt platform safety-by-design protections for minors",
+      "summary": "Patra, chair of Odisha’s child-rights commission, supported making child safety settings compulsory by default. She argued that parents cannot oversee each interaction or app feature and that platform design encouraging prolonged use creates a responsibility for service providers. Her comments concerned the national draft, not a binding state measure.",
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/hooked-groomed-spending-ncpcrs-draft-would-switch-off-autoplay-infinite-scroll-and-ai-chatbots-for-young-teens-but-experts-flag-privacy-and-autonomy-risks/articleshow/136876456.cms",
+      "citations": [
+        "https://timesofindia.indiatimes.com/city/bhubaneswar/hooked-groomed-spending-ncpcrs-draft-would-switch-off-autoplay-infinite-scroll-and-ai-chatbots-for-young-teens-but-experts-flag-privacy-and-autonomy-risks/articleshow/136876456.cms"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "cues": [
+        "Adopt platform safety-by-design protections for minors"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "stage": "Attributed public statement",
+      "origin": "Historical review · attributed media reporting",
+      "span": "Times of India, Dec19 2026, direct attributed interview",
+      "issueFocus": [
+        "Adopt platform safety-by-design protections for minors"
+      ],
+      "stanceEvidence": "media-interview"
+    },
+    {
+      "id": "AE-FNC-CHILD-DIGITAL-POLICY-20260429",
+      "market": "AE",
+      "date": "2026-04-29",
+      "speaker": "",
+      "office": "Federal National Council / Cabinet",
+      "role": "Institution",
+      "instrument": "",
+      "topic": "Government policy review of child digital safety",
+      "proposition": "",
+      "stance": "",
+      "title": "FNC requests discussion of government child digital safety policy",
+      "summary": "The Federal National Council sent the Cabinet a request to discuss government policy on strengthening child digital safety. This is a procedural request for discussion, not a legislative proposal or completed merits debate.",
+      "url": "https://www.emaratalyoum.com/local-section/other/2026-04-29-1.2040884",
+      "citations": [
+        "https://www.emaratalyoum.com/local-section/other/2026-04-29-1.2040884"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "cues": [
+        "Parliamentary policy review"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Milestone",
+      "stage": "FNC requests Cabinet consent",
+      "origin": "Historical review · attributed source",
+      "span": "Dated published procedural summary"
+    },
+    {
+      "id": "AE-FNC-CHILD-DIGITAL-POLICY-20260902",
+      "market": "AE",
+      "date": "2026-09-02",
+      "speaker": "",
+      "office": "Federal National Council / Cabinet",
+      "role": "Institution",
+      "instrument": "",
+      "topic": "Government policy review of child digital safety",
+      "proposition": "",
+      "stance": "",
+      "title": "Cabinet approves FNC child digital safety policy discussion",
+      "summary": "The Cabinet approved the Federal National Council’s request to discuss government policy on strengthening children’s digital safety. Approval permits parliamentary review; it does not establish a new law, consultation opening or substantive ministerial position.",
+      "url": "https://uaecabinet.ae/ar/news/mohammed-bin-rashid-chairs-uae-cabinet-meeting-sets-out-three-messages-to-government-teams-as-new-season-begins",
+      "citations": [
+        "https://uaecabinet.ae/ar/news/mohammed-bin-rashid-chairs-uae-cabinet-meeting-sets-out-three-messages-to-government-teams-as-new-season-begins"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "cues": [
+        "Parliamentary policy review"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Milestone",
+      "stage": "Cabinet approves discussion request",
+      "origin": "Historical review · official source",
+      "span": "Dated published procedural summary"
+    },
+    {
+      "id": "AE-FNC-CHILD-DIGITAL-POLICY-20261021",
+      "market": "AE",
+      "date": "2026-10-21",
+      "speaker": "",
+      "office": "Federal National Council / Cabinet",
+      "role": "Institution",
+      "instrument": "",
+      "topic": "Government policy review of child digital safety",
+      "proposition": "",
+      "stance": "",
+      "title": "FNC committee includes child digital safety policy in work agenda",
+      "summary": "The Social Affairs Committee chaired by Mariam Majid bin Thania reviewed its fourth-session work agenda, including a report on child digital safety policy. The published summary establishes committee planning; a full debate or ministerial answer on the merits remains unavailable.",
+      "url": "https://www.wam.ae/ar/article/c2urwzi-%D9%84%D8%AC%D9%86%D8%A9-%D8%A8%D9%80%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B9%D8%AA%D9%85%D8%AF-%D8%AE%D8%B7%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%85%D9%88%D8%B6%D9%88%D8%B9-%D8%A7%D9%84%D8%AF%D8%B9%D9%85",
+      "citations": [
+        "https://www.wam.ae/ar/article/c2urwzi-%D9%84%D8%AC%D9%86%D8%A9-%D8%A8%D9%80%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B9%D8%AA%D9%85%D8%AF-%D8%AE%D8%B7%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%85%D9%88%D8%B6%D9%88%D8%B9-%D8%A7%D9%84%D8%AF%D8%B9%D9%85"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "cues": [
+        "Parliamentary policy review"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Milestone",
+      "stage": "Committee work agenda",
+      "origin": "Historical review · official source",
+      "span": "Dated published procedural summary"
+    },
+    {
+      "id": "AE-FNC-CHILD-DIGITAL-POLICY-20261124",
+      "market": "AE",
+      "date": "2026-11-24",
+      "speaker": "Abdulrahman Mohammed Al Owais",
+      "office": "Minister for FNC Affairs",
+      "role": "Government minister",
+      "instrument": "",
+      "topic": "Government policy review of child digital safety",
+      "proposition": "",
+      "stance": "",
+      "title": "FNC receives Cabinet consent and refers child digital safety policy",
+      "summary": "Minister for FNC Affairs Abdulrahman Mohammed Al Owais communicated Cabinet consent to the FNC discussion request. The Speaker referred the subject to relevant committees. The notice concerns procedure and does not provide a government response on the substantive child safety measures.",
+      "url": "https://www.wam.ae/ar/article/c3f0nzk-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9",
+      "citations": [
+        "https://www.wam.ae/ar/article/c3f0nzk-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "cues": [
+        "Parliamentary policy review"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Milestone",
+      "stage": "Formal communication and committee referral",
+      "origin": "Historical review · official source",
+      "span": "Dated published procedural summary"
+    },
+    {
+      "id": "UK-OVN-46850215",
+      "market": "GB",
+      "date": "2026-01-15",
+      "speaker": "Lord Butler of Brockwell",
+      "office": "House of Lords",
+      "role": "Legislator",
+      "title": "Lord Butler of Brockwell: loot-box regulation",
+      "summary": "Butler argued existing industry-led protections were ineffective and described loot boxes as a gambling-like activity that can be addictive for children. He requested government action on safe regulation. This was an oral intervention, not a vote or enacted policy.",
+      "url": "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-C66A415A-12AD-446D-A08C-20839D8401CD",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-C66A415A-12AD-446D-A08C-20839D8401CD",
+        "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren",
+        "https://hansard-api.parliament.uk/debates/debate/407F01B2-CA99-437F-B821-D42E87B7257C.json",
+        "https://hansard-api.parliament.uk/debates/debate/407F01B2-CA99-437F-B821-D42E87B7257C.json#46850215"
+      ],
+      "stance": "",
+      "proposition": "",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Loot box classification and regulation",
+      "issueFocus": [
+        "Loot box classification and regulation"
+      ],
+      "instrument": "",
+      "kind": "Question",
+      "stage": "Oral question; position not scored",
+      "origin": "Historical review · original source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Butler argued existing industry-led protections were ineffective and described loot boxes as a gambling-like activity that can be addictive for children. He requested government action on safe regulation. This was an oral intervention, not a vote or enacted policy.",
+      "party": "Crossbench",
+      "sourceLocator": "uk-loot-jan15-api; Hansard item 46850215",
+      "span": "Full original official Hansard JSON speaker turn reviewed",
+      "evidenceNote": "Raw official source transport hash retained privately: 46c44d59be04ab73553fcf81e7596abd09f901b2c1b1c8b0a6dec78d5f0d43cd",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Loot box classification and regulation"
+      ],
+      "target": ""
+    },
+    {
+      "id": "UK-OVN-46850216",
+      "market": "GB",
+      "date": "2026-01-15",
+      "speaker": "Baroness Twycross",
+      "office": "Parliamentary Under-Secretary of State, DCMS",
+      "role": "Minister",
+      "title": "Baroness Twycross: reply on loot-box legal classification",
+      "summary": "Twycross explained non-cashable loot boxes fall outside the existing legal gambling definition. She confirmed an independent implementation study had been received and promised publication alongside next steps, with possible legislative options under review. The government had made no commitment to classify loot boxes as gambling.",
+      "url": "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-081353B6-A7E3-451E-89DF-C6D5FE1EAEF3",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-081353B6-A7E3-451E-89DF-C6D5FE1EAEF3",
+        "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren",
+        "https://hansard-api.parliament.uk/debates/debate/407F01B2-CA99-437F-B821-D42E87B7257C.json",
+        "https://hansard-api.parliament.uk/debates/debate/407F01B2-CA99-437F-B821-D42E87B7257C.json#46850216"
+      ],
+      "stance": "Supports ongoing policy review",
+      "proposition": "Review industry-led loot-box protections and possible legislative action",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Loot boxes and legislative review",
+      "issueFocus": [
+        "Loot boxes and legislative review"
+      ],
+      "instrument": "",
+      "kind": "Response",
+      "stage": "Direct ministerial response",
+      "origin": "Historical review · original source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Twycross explained non-cashable loot boxes fall outside the existing legal gambling definition. She confirmed an independent implementation study had been received and promised publication alongside next steps, with possible legislative options under review. The government had made no commitment to classify loot boxes as gambling.",
+      "party": "Labour",
+      "target": "UK-OVN-46850215",
+      "sourceLocator": "uk-loot-jan15-api; Hansard item 46850216",
+      "span": "Full original official Hansard JSON speaker turn reviewed",
+      "evidenceNote": "Raw official source transport hash retained privately: 46c44d59be04ab73553fcf81e7596abd09f901b2c1b1c8b0a6dec78d5f0d43cd",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Loot boxes and legislative review"
+      ]
+    },
+    {
+      "id": "UK-OVN-46850217",
+      "market": "GB",
+      "date": "2026-01-15",
+      "speaker": "Baroness Bakewell of Hardington Mandeville",
+      "office": "House of Lords",
+      "role": "Legislator",
+      "title": "Baroness Bakewell: disclosure enforcement gap",
+      "summary": "Bakewell challenged weak compliance with loot-box disclosure rules and requested coordinated regulator enforcement, arguing informal advertising resolutions did not deter breaches. She asked the minister to clarify responsibility between the Gambling Commission and Advertising Standards Authority.",
+      "url": "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-24B7AD59-6C43-49F0-A875-C9E40CCC83A2",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-24B7AD59-6C43-49F0-A875-C9E40CCC83A2",
+        "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren",
+        "https://hansard-api.parliament.uk/debates/debate/407F01B2-CA99-437F-B821-D42E87B7257C.json",
+        "https://hansard-api.parliament.uk/debates/debate/407F01B2-CA99-437F-B821-D42E87B7257C.json#46850217"
+      ],
+      "stance": "",
+      "proposition": "",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Loot-box disclosure enforcement",
+      "issueFocus": [
+        "Loot-box disclosure enforcement"
+      ],
+      "instrument": "",
+      "kind": "Question",
+      "stage": "Oral question; position not scored",
+      "origin": "Historical review · original source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Bakewell challenged weak compliance with loot-box disclosure rules and requested coordinated regulator enforcement, arguing informal advertising resolutions did not deter breaches. She asked the minister to clarify responsibility between the Gambling Commission and Advertising Standards Authority.",
+      "party": "Liberal Democrat",
+      "sourceLocator": "uk-loot-jan15-api; Hansard item 46850217",
+      "span": "Full original official Hansard JSON speaker turn reviewed",
+      "evidenceNote": "Raw official source transport hash retained privately: 46c44d59be04ab73553fcf81e7596abd09f901b2c1b1c8b0a6dec78d5f0d43cd",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Loot-box disclosure enforcement"
+      ],
+      "target": ""
+    },
+    {
+      "id": "UK-OVN-46850218",
+      "market": "GB",
+      "date": "2026-01-15",
+      "speaker": "Baroness Twycross",
+      "office": "Parliamentary Under-Secretary of State, DCMS",
+      "role": "Minister",
+      "title": "Baroness Twycross: reply on regulator coordination",
+      "summary": "Twycross confirmed regular engagement with the Gambling Commission and Advertising Standards Authority. She committed to checking that both regulators coordinated on loot-box disclosures and was willing to raise members’ concerns again. She did not announce new penalties or a change in statutory responsibilities.",
+      "url": "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-74332941-8FAD-4128-BE23-38F85BE9B41F",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-74332941-8FAD-4128-BE23-38F85BE9B41F",
+        "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren",
+        "https://hansard-api.parliament.uk/debates/debate/407F01B2-CA99-437F-B821-D42E87B7257C.json",
+        "https://hansard-api.parliament.uk/debates/debate/407F01B2-CA99-437F-B821-D42E87B7257C.json#46850218"
+      ],
+      "stance": "Supports clearer regulator coordination",
+      "proposition": "Coordinated enforcement of loot-box disclosures",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Loot-box advertising enforcement",
+      "issueFocus": [
+        "Loot-box advertising enforcement"
+      ],
+      "instrument": "",
+      "kind": "Response",
+      "stage": "Direct ministerial response",
+      "origin": "Historical review · original source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Twycross confirmed regular engagement with the Gambling Commission and Advertising Standards Authority. She committed to checking that both regulators coordinated on loot-box disclosures and was willing to raise members’ concerns again. She did not announce new penalties or a change in statutory responsibilities.",
+      "party": "Labour",
+      "target": "UK-OVN-46850217",
+      "sourceLocator": "uk-loot-jan15-api; Hansard item 46850218",
+      "span": "Full original official Hansard JSON speaker turn reviewed",
+      "evidenceNote": "Raw official source transport hash retained privately: 46c44d59be04ab73553fcf81e7596abd09f901b2c1b1c8b0a6dec78d5f0d43cd",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Loot-box advertising enforcement"
+      ]
+    },
+    {
+      "id": "UK-OVN-46850221",
+      "market": "GB",
+      "date": "2026-01-15",
+      "speaker": "Baroness Gerada",
+      "office": "House of Lords",
+      "role": "Legislator",
+      "title": "Baroness Gerada: gambling treatment of paid randomized rewards",
+      "summary": "Gerada questioned whether products exchanging money for random rewards should be classified as gambling, disputing the distinction based on lack of cash-out because secondary markets exist. She argued gambling-like paid random rewards warrant child protection. The intervention sought clarification of legal treatment.",
+      "url": "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-665A9580-72C7-4B59-8948-F89ECBFCD132",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-665A9580-72C7-4B59-8948-F89ECBFCD132",
+        "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren",
+        "https://hansard-api.parliament.uk/debates/debate/407F01B2-CA99-437F-B821-D42E87B7257C.json",
+        "https://hansard-api.parliament.uk/debates/debate/407F01B2-CA99-437F-B821-D42E87B7257C.json#46850221"
+      ],
+      "stance": "",
+      "proposition": "",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Paid random rewards and secondary markets",
+      "issueFocus": [
+        "Paid random rewards and secondary markets"
+      ],
+      "instrument": "",
+      "kind": "Question",
+      "stage": "Oral question; position not scored",
+      "origin": "Historical review · original source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Gerada questioned whether products exchanging money for random rewards should be classified as gambling, disputing the distinction based on lack of cash-out because secondary markets exist. She argued gambling-like paid random rewards warrant child protection. The intervention sought clarification of legal treatment.",
+      "party": "Crossbench",
+      "sourceLocator": "uk-loot-jan15-api; Hansard item 46850221",
+      "span": "Full original official Hansard JSON speaker turn reviewed",
+      "evidenceNote": "Raw official source transport hash retained privately: 46c44d59be04ab73553fcf81e7596abd09f901b2c1b1c8b0a6dec78d5f0d43cd",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Paid random rewards and secondary markets"
+      ],
+      "target": ""
+    },
+    {
+      "id": "UK-OVN-46850222",
+      "market": "GB",
+      "date": "2026-01-15",
+      "speaker": "Baroness Twycross",
+      "office": "Parliamentary Under-Secretary of State, DCMS",
+      "role": "Minister",
+      "title": "Baroness Twycross: reply on gray-market loot-box cash-out",
+      "summary": "Twycross restated the existing legal position: loot boxes do not generally constitute gambling where purchases cannot be cashed out legally. She said the Gambling Commission and Advertising Standards Authority act on illegal gambling where appropriate. She did not decide on a change to classification.",
+      "url": "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-FF9A1A5D-BB2F-477C-B268-8E018DB1461F",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-FF9A1A5D-BB2F-477C-B268-8E018DB1461F",
+        "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren",
+        "https://hansard-api.parliament.uk/debates/debate/407F01B2-CA99-437F-B821-D42E87B7257C.json",
+        "https://hansard-api.parliament.uk/debates/debate/407F01B2-CA99-437F-B821-D42E87B7257C.json#46850222"
+      ],
+      "stance": "",
+      "proposition": "",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Loot-box legal classification",
+      "issueFocus": [
+        "Loot-box legal classification"
+      ],
+      "instrument": "",
+      "kind": "Response",
+      "stage": "Direct ministerial response",
+      "origin": "Historical review · original source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Twycross restated the existing legal position: loot boxes do not generally constitute gambling where purchases cannot be cashed out legally. She said the Gambling Commission and Advertising Standards Authority act on illegal gambling where appropriate. She did not decide on a change to classification.",
+      "party": "Labour",
+      "target": "UK-OVN-46850221",
+      "sourceLocator": "uk-loot-jan15-api; Hansard item 46850222",
+      "span": "Full original official Hansard JSON speaker turn reviewed",
+      "evidenceNote": "Raw official source transport hash retained privately: 46c44d59be04ab73553fcf81e7596abd09f901b2c1b1c8b0a6dec78d5f0d43cd",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Loot-box legal classification"
+      ]
+    },
+    {
+      "id": "UK-OVN-46850223",
+      "market": "GB",
+      "date": "2026-01-15",
+      "speaker": "Lord Addington",
+      "office": "House of Lords",
+      "role": "Legislator",
+      "title": "Lord Addington: compulsive gaming rewards",
+      "summary": "Addington argued that loot boxes are sufficiently close to gambling to warrant action against compulsive mechanisms being promoted to children. He called for action regardless of the technical definition. He did not propose a specific statutory wording.",
+      "url": "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-D7FA01CC-AA3B-4E80-8F4E-AB15F5770C80",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-D7FA01CC-AA3B-4E80-8F4E-AB15F5770C80",
+        "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren",
+        "https://hansard-api.parliament.uk/debates/debate/407F01B2-CA99-437F-B821-D42E87B7257C.json",
+        "https://hansard-api.parliament.uk/debates/debate/407F01B2-CA99-437F-B821-D42E87B7257C.json#46850223"
+      ],
+      "stance": "",
+      "proposition": "",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Compulsive reward design",
+      "issueFocus": [
+        "Compulsive reward design"
+      ],
+      "instrument": "",
+      "kind": "Question",
+      "stage": "Oral question; position not scored",
+      "origin": "Historical review · original source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Addington argued that loot boxes are sufficiently close to gambling to warrant action against compulsive mechanisms being promoted to children. He called for action regardless of the technical definition. He did not propose a specific statutory wording.",
+      "party": "Liberal Democrat",
+      "sourceLocator": "uk-loot-jan15-api; Hansard item 46850223",
+      "span": "Full original official Hansard JSON speaker turn reviewed",
+      "evidenceNote": "Raw official source transport hash retained privately: 46c44d59be04ab73553fcf81e7596abd09f901b2c1b1c8b0a6dec78d5f0d43cd",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Compulsive reward design"
+      ],
+      "target": ""
+    },
+    {
+      "id": "UK-OVN-46850224",
+      "market": "GB",
+      "date": "2026-01-15",
+      "speaker": "Baroness Twycross",
+      "office": "Parliamentary Under-Secretary of State, DCMS",
+      "role": "Minister",
+      "title": "Baroness Twycross: parental permission for loot-box purchases",
+      "summary": "Twycross reaffirmed that children should only be able to purchase loot boxes when a parent or guardian enables the feature. She supported spending controls and transparent information for all players and referred to independent research on the industry guidance. No new binding purchase rule was announced.",
+      "url": "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-6F8EDCC8-3AE7-4594-A083-D47647332DC4",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-6F8EDCC8-3AE7-4594-A083-D47647332DC4",
+        "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren",
+        "https://hansard-api.parliament.uk/debates/debate/407F01B2-CA99-437F-B821-D42E87B7257C.json",
+        "https://hansard-api.parliament.uk/debates/debate/407F01B2-CA99-437F-B821-D42E87B7257C.json#46850224"
+      ],
+      "stance": "Supports parental enablement and spending controls",
+      "proposition": "Require informed parental enablement before children purchase paid loot boxes",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Loot box parental consent",
+      "issueFocus": [
+        "Loot box parental consent"
+      ],
+      "instrument": "",
+      "kind": "Response",
+      "stage": "Direct ministerial response",
+      "origin": "Historical review · original source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Twycross reaffirmed that children should only be able to purchase loot boxes when a parent or guardian enables the feature. She supported spending controls and transparent information for all players and referred to independent research on the industry guidance. No new binding purchase rule was announced.",
+      "party": "Labour",
+      "target": "UK-OVN-46850223",
+      "sourceLocator": "uk-loot-jan15-api; Hansard item 46850224",
+      "span": "Full original official Hansard JSON speaker turn reviewed",
+      "evidenceNote": "Raw official source transport hash retained privately: 46c44d59be04ab73553fcf81e7596abd09f901b2c1b1c8b0a6dec78d5f0d43cd",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Loot box parental consent"
+      ]
+    },
+    {
+      "id": "UK-OVN-46850225",
+      "market": "GB",
+      "date": "2026-01-15",
+      "speaker": "Baroness Bennett of Manor Castle",
+      "office": "House of Lords",
+      "role": "Legislator",
+      "title": "Baroness Bennett: regulatory coverage of gambling-like gaming systems",
+      "summary": "Bennett raised emerging sweepstakes and coin-based randomized reward mechanisms. She warned a rule addressing loot boxes alone could be circumvented through new product designs and advocated considering legislation covering gambling-like systems in games more generally. Her intervention was a question to government.",
+      "url": "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-DF5E9EA6-568A-45B5-8A5F-F0DC59DBC5F9",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-DF5E9EA6-568A-45B5-8A5F-F0DC59DBC5F9",
+        "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren",
+        "https://hansard-api.parliament.uk/debates/debate/407F01B2-CA99-437F-B821-D42E87B7257C.json",
+        "https://hansard-api.parliament.uk/debates/debate/407F01B2-CA99-437F-B821-D42E87B7257C.json#46850225"
+      ],
+      "stance": "",
+      "proposition": "",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Emerging gambling-like virtual currency features",
+      "issueFocus": [
+        "Emerging gambling-like virtual currency features"
+      ],
+      "instrument": "",
+      "kind": "Question",
+      "stage": "Oral question; position not scored",
+      "origin": "Historical review · original source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Bennett raised emerging sweepstakes and coin-based randomized reward mechanisms. She warned a rule addressing loot boxes alone could be circumvented through new product designs and advocated considering legislation covering gambling-like systems in games more generally. Her intervention was a question to government.",
+      "party": "Green",
+      "sourceLocator": "uk-loot-jan15-api; Hansard item 46850225",
+      "span": "Full original official Hansard JSON speaker turn reviewed",
+      "evidenceNote": "Raw official source transport hash retained privately: 46c44d59be04ab73553fcf81e7596abd09f901b2c1b1c8b0a6dec78d5f0d43cd",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Emerging gambling-like virtual currency features"
+      ],
+      "target": ""
+    },
+    {
+      "id": "UK-OVN-46850226",
+      "market": "GB",
+      "date": "2026-01-15",
+      "speaker": "Baroness Twycross",
+      "office": "Parliamentary Under-Secretary of State, DCMS",
+      "role": "Minister",
+      "title": "Baroness Twycross: response on emerging gaming reward mechanisms",
+      "summary": "Twycross acknowledged that product developments can outpace policy discussion and cited Online Safety Act protections for interactive user-to-user services. She said the government would monitor developments and keep options under review, without committing to specific rules covering sweepstakes or all gambling-like mechanics.",
+      "url": "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-8A174537-9F36-412C-8192-0767CEE6C158",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-8A174537-9F36-412C-8192-0767CEE6C158",
+        "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren",
+        "https://hansard-api.parliament.uk/debates/debate/407F01B2-CA99-437F-B821-D42E87B7257C.json",
+        "https://hansard-api.parliament.uk/debates/debate/407F01B2-CA99-437F-B821-D42E87B7257C.json#46850226"
+      ],
+      "stance": "",
+      "proposition": "",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Emerging monetization regulation",
+      "issueFocus": [
+        "Emerging monetization regulation"
+      ],
+      "instrument": "",
+      "kind": "Response",
+      "stage": "Direct ministerial response",
+      "origin": "Historical review · original source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Twycross acknowledged that product developments can outpace policy discussion and cited Online Safety Act protections for interactive user-to-user services. She said the government would monitor developments and keep options under review, without committing to specific rules covering sweepstakes or all gambling-like mechanics.",
+      "party": "Labour",
+      "target": "UK-OVN-46850225",
+      "sourceLocator": "uk-loot-jan15-api; Hansard item 46850226",
+      "span": "Full original official Hansard JSON speaker turn reviewed",
+      "evidenceNote": "Raw official source transport hash retained privately: 46c44d59be04ab73553fcf81e7596abd09f901b2c1b1c8b0a6dec78d5f0d43cd",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Emerging monetization regulation"
+      ]
+    },
+    {
+      "id": "UK-OVN-49518536",
+      "market": "GB",
+      "date": "2026-05-19",
+      "speaker": "Lord Carlile of Berriew",
+      "office": "House of Lords",
+      "role": "Legislator",
+      "title": "Lord Carlile: classify all loot boxes as gambling",
+      "summary": "Carlile urged government to classify and regulate all loot boxes as gambling under Gambling Commission oversight. He advocated prohibiting under-18 access and targeted promotion, and extending the incoming PEGI protections to older games instead of applying them only prospectively. He distinguished controlled adult gambling from child protection.",
+      "url": "https://hansard.parliament.uk/Lords/2026-05-19/debates/9B9FB90B-6A43-4100-8BBD-BA2E33C169F9/KingsSpeech#contribution-06509B50-3F88-40CB-84CF-0C165BB5AA68",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-05-19/debates/9B9FB90B-6A43-4100-8BBD-BA2E33C169F9/KingsSpeech#contribution-06509B50-3F88-40CB-84CF-0C165BB5AA68",
+        "https://hansard.parliament.uk/Lords/2026-05-19/debates/9B9FB90B-6A43-4100-8BBD-BA2E33C169F9/KingsSpeech",
+        "https://hansard-api.parliament.uk/debates/debate/9B9FB90B-6A43-4100-8BBD-BA2E33C169F9.json",
+        "https://hansard-api.parliament.uk/debates/debate/9B9FB90B-6A43-4100-8BBD-BA2E33C169F9.json#49518536"
+      ],
+      "stance": "Supports classifying loot boxes as gambling",
+      "proposition": "Classify loot boxes under gambling law and prohibit access by minors",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gambling classification and backward applicability",
+      "issueFocus": [
+        "Gambling classification and backward applicability"
+      ],
+      "instrument": "",
+      "kind": "Debate",
+      "stage": "Named parliamentary contribution",
+      "origin": "Historical review · original source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Carlile urged government to classify and regulate all loot boxes as gambling under Gambling Commission oversight. He advocated prohibiting under-18 access and targeted promotion, and extending the incoming PEGI protections to older games instead of applying them only prospectively. He distinguished controlled adult gambling from child protection.",
+      "party": "Crossbench",
+      "sourceLocator": "uk-kings-may19-api; Hansard item 49518536",
+      "span": "Full original official Hansard JSON speaker turn reviewed",
+      "evidenceNote": "Raw official source transport hash retained privately: 0b7db2fd8a6eb8ae41ef3149ecbda5ce3a84806b7b53609fe0a7d27c2a623f08",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Gambling classification and backward applicability"
+      ],
+      "target": ""
+    },
+    {
+      "id": "UK-OVN-50754915",
+      "market": "GB",
+      "date": "2026-10-22",
+      "speaker": "Baroness Owen of Alderley Edge",
+      "office": "House of Lords",
+      "role": "Legislator",
+      "title": "Baroness Owen: qualified opposition to blanket social media access restriction",
+      "summary": "Owen warned a blanket under-16 restriction may be too blunt and could shift responsibility to parents while weakening platform incentives for safer design. She did not reject age limits categorically. She favored using the Online Safety Act to hold providers accountable and safe defaults, including algorithmic choice and notification controls.",
+      "url": "https://hansard.parliament.uk/Lords/2026-10-22/debates/4463AB3F-3798-487A-9E3B-F796E755B75D/AIScreenUsageAndSocialMediaEffectOnChildren#contribution-4A06BF39-A047-4877-ACB8-314B721C92AD",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-10-22/debates/4463AB3F-3798-487A-9E3B-F796E755B75D/AIScreenUsageAndSocialMediaEffectOnChildren#contribution-4A06BF39-A047-4877-ACB8-314B721C92AD",
+        "https://hansard.parliament.uk/Lords/2026-10-22/debates/4463AB3F-3798-487A-9E3B-F796E755B75D/AIScreenUsageAndSocialMediaEffectOnChildren",
+        "https://hansard-api.parliament.uk/debates/debate/4463AB3F-3798-487A-9E3B-F796E755B75D.json",
+        "https://hansard-api.parliament.uk/debates/debate/4463AB3F-3798-487A-9E3B-F796E755B75D.json#50754915"
+      ],
+      "stance": "Qualified opposition to blanket restriction",
+      "proposition": "Under-16 social media account restriction",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age restriction and safety-by-design",
+      "issueFocus": [
+        "Age restriction and safety-by-design"
+      ],
+      "instrument": "",
+      "kind": "Debate",
+      "stage": "Named parliamentary contribution",
+      "origin": "Historical review · original source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Owen warned a blanket under-16 restriction may be too blunt and could shift responsibility to parents while weakening platform incentives for safer design. She did not reject age limits categorically. She favored using the Online Safety Act to hold providers accountable and safe defaults, including algorithmic choice and notification controls.",
+      "party": "Conservative",
+      "sourceLocator": "uk-ai-oct22-api; Hansard item 50754915",
+      "span": "Full original official Hansard JSON speaker turn reviewed",
+      "evidenceNote": "Raw official source transport hash retained privately: 9db0aef589f58c540eb849a22313ba0947e688bc329b1e3d75262b2f136b2408",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Age restriction and safety-by-design"
+      ],
+      "target": ""
+    },
+    {
+      "id": "UK-OVN-50754922",
+      "market": "GB",
+      "date": "2026-10-22",
+      "speaker": "Lord Nagaraju",
+      "office": "House of Lords",
+      "role": "Legislator",
+      "title": "Lord Nagaraju: design against compulsive scrolling and chatbot dependency",
+      "summary": "Nagaraju advocated disabling autoplay by default, meaningful stopping points in endless feeds and limiting engagement-inducing notifications. He called for safeguards against chatbot emotional attachment, pressure to continue conversations and discouraging human support, with evaluation of whether regulation reduces compulsive use.",
+      "url": "https://hansard.parliament.uk/Lords/2026-10-22/debates/4463AB3F-3798-487A-9E3B-F796E755B75D/AIScreenUsageAndSocialMediaEffectOnChildren#contribution-0D9B56A8-D44C-4DC9-9001-8D7999E9F031",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-10-22/debates/4463AB3F-3798-487A-9E3B-F796E755B75D/AIScreenUsageAndSocialMediaEffectOnChildren#contribution-0D9B56A8-D44C-4DC9-9001-8D7999E9F031",
+        "https://hansard.parliament.uk/Lords/2026-10-22/debates/4463AB3F-3798-487A-9E3B-F796E755B75D/AIScreenUsageAndSocialMediaEffectOnChildren",
+        "https://hansard-api.parliament.uk/debates/debate/4463AB3F-3798-487A-9E3B-F796E755B75D.json",
+        "https://hansard-api.parliament.uk/debates/debate/4463AB3F-3798-487A-9E3B-F796E755B75D.json#50754922"
+      ],
+      "stance": "Supports proactive chatbot design duties",
+      "proposition": "Require proactive safety-by-design duties for child-accessible AI chatbots",
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Addictive features and emotional dependency",
+      "issueFocus": [
+        "Addictive features and emotional dependency"
+      ],
+      "instrument": "UK-OSA-2023",
+      "kind": "Debate",
+      "stage": "Named parliamentary contribution",
+      "origin": "Historical review · original source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Nagaraju advocated disabling autoplay by default, meaningful stopping points in endless feeds and limiting engagement-inducing notifications. He called for safeguards against chatbot emotional attachment, pressure to continue conversations and discouraging human support, with evaluation of whether regulation reduces compulsive use.",
+      "party": "Labour",
+      "sourceLocator": "uk-ai-oct22-api; Hansard item 50754922",
+      "span": "Full original official Hansard JSON speaker turn reviewed",
+      "evidenceNote": "Raw official source transport hash retained privately: 9db0aef589f58c540eb849a22313ba0947e688bc329b1e3d75262b2f136b2408",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Addictive features and emotional dependency"
+      ],
+      "target": ""
+    },
+    {
+      "id": "UK-OVN-50754926",
+      "market": "GB",
+      "date": "2026-10-22",
+      "speaker": "Lord Clement-Jones",
+      "office": "House of Lords",
+      "role": "Legislator",
+      "title": "Lord Clement-Jones: ratings and default AI safety design",
+      "summary": "Clement-Jones rejected reliance on blanket account limits, advocating independent film-style risk ratings, safer defaults and privacy-preserving age assurance. He considered proposed chatbot illegal-content duties and companion age limits too narrow. He proposed child algorithmic impact assessments, a statutory child AI design code, and safeguards against manipulative chatbot design.",
+      "url": "https://hansard.parliament.uk/Lords/2026-10-22/debates/4463AB3F-3798-487A-9E3B-F796E755B75D/AIScreenUsageAndSocialMediaEffectOnChildren#contribution-2A4C109D-E565-4AD2-ADD8-BD93A23C2DE0",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-10-22/debates/4463AB3F-3798-487A-9E3B-F796E755B75D/AIScreenUsageAndSocialMediaEffectOnChildren#contribution-2A4C109D-E565-4AD2-ADD8-BD93A23C2DE0",
+        "https://hansard.parliament.uk/Lords/2026-10-22/debates/4463AB3F-3798-487A-9E3B-F796E755B75D/AIScreenUsageAndSocialMediaEffectOnChildren",
+        "https://hansard-api.parliament.uk/debates/debate/4463AB3F-3798-487A-9E3B-F796E755B75D.json",
+        "https://hansard-api.parliament.uk/debates/debate/4463AB3F-3798-487A-9E3B-F796E755B75D.json#50754926"
+      ],
+      "stance": "Opposes blanket restriction in favor of risk-based ratings",
+      "proposition": "Under-16 social media account restriction",
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Risk-based social media access and chatbot safety",
+      "issueFocus": [
+        "Risk-based social media access and chatbot safety"
+      ],
+      "instrument": "",
+      "kind": "Debate",
+      "stage": "Named parliamentary contribution",
+      "origin": "Historical review · original source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Clement-Jones rejected reliance on blanket account limits, advocating independent film-style risk ratings, safer defaults and privacy-preserving age assurance. He considered proposed chatbot illegal-content duties and companion age limits too narrow. He proposed child algorithmic impact assessments, a statutory child AI design code, and safeguards against manipulative chatbot design.",
+      "party": "Liberal Democrat",
+      "sourceLocator": "uk-ai-oct22-api; Hansard item 50754926",
+      "span": "Full original official Hansard JSON speaker turn reviewed",
+      "evidenceNote": "Raw official source transport hash retained privately: 9db0aef589f58c540eb849a22313ba0947e688bc329b1e3d75262b2f136b2408",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Risk-based social media access and chatbot safety"
+      ],
+      "target": ""
+    },
+    {
+      "id": "UK-OVN-50754928",
+      "market": "GB",
+      "date": "2026-10-22",
+      "speaker": "Baroness Lloyd of Effra",
+      "office": "Parliamentary Under-Secretary of State",
+      "role": "Minister",
+      "title": "Baroness Lloyd of Effra: ministerial closing response on social media and chatbot protections",
+      "summary": "Lloyd reaffirmed the plan to restrict under-16 social media access and confirmed the proposed ban on chatbots offering sexualized content to under-18s, including general chatbot functionality, and mandatory usage breaks. She cited delegated powers to extend illegal-content duties. She committed to considering further action as evidence develops.",
+      "url": "https://hansard.parliament.uk/Lords/2026-10-22/debates/4463AB3F-3798-487A-9E3B-F796E755B75D/AIScreenUsageAndSocialMediaEffectOnChildren#contribution-56D2651D-25A5-4D77-87A5-AD0AACF925AC",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-10-22/debates/4463AB3F-3798-487A-9E3B-F796E755B75D/AIScreenUsageAndSocialMediaEffectOnChildren#contribution-56D2651D-25A5-4D77-87A5-AD0AACF925AC",
+        "https://hansard.parliament.uk/Lords/2026-10-22/debates/4463AB3F-3798-487A-9E3B-F796E755B75D/AIScreenUsageAndSocialMediaEffectOnChildren",
+        "https://hansard-api.parliament.uk/debates/debate/4463AB3F-3798-487A-9E3B-F796E755B75D.json",
+        "https://hansard-api.parliament.uk/debates/debate/4463AB3F-3798-487A-9E3B-F796E755B75D.json#50754928"
+      ],
+      "stance": "Supports under-16 account restriction",
+      "proposition": "Under-16 social media account restriction",
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Government response: access limits and chatbot safeguards",
+      "issueFocus": [
+        "Government response: access limits and chatbot safeguards"
+      ],
+      "instrument": "",
+      "kind": "Response",
+      "stage": "Direct ministerial response",
+      "origin": "Historical review · original source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Lloyd reaffirmed the plan to restrict under-16 social media access and confirmed the proposed ban on chatbots offering sexualized content to under-18s, including general chatbot functionality, and mandatory usage breaks. She cited delegated powers to extend illegal-content duties. She committed to considering further action as evidence develops.",
+      "party": "Labour",
+      "sourceLocator": "uk-ai-oct22-api; Hansard item 50754928",
+      "span": "Full original official Hansard JSON speaker turn reviewed",
+      "evidenceNote": "Raw official source transport hash retained privately: 9db0aef589f58c540eb849a22313ba0947e688bc329b1e3d75262b2f136b2408",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Government response: access limits and chatbot safeguards"
+      ],
+      "target": ""
+    },
+    {
+      "id": "UK-OVN-49608469",
+      "market": "GB",
+      "date": "2026-06-05",
+      "speaker": "Baroness Kidron",
+      "office": "House of Lords",
+      "role": "Legislator",
+      "title": "Baroness Kidron: bring chatbots under legal accountability",
+      "summary": "Kidron called for AI systems to undergo testing to prevent child sexual abuse and argued chatbots should be subject to ordinary legal accountability. She criticized government rejection of measures designed to secure democratic oversight and argued private commercial priorities should not override public welfare.",
+      "url": "https://hansard.parliament.uk/Lords/2026-06-05/debates/5F158ACF-F1C3-43BC-AB32-C1E7C182FE2E/ArtificialIntelligenceImpactOnHumanRelationshipsAndSociety#contribution-103BD131-3BC1-4D37-8C95-9AD556572E45",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-06-05/debates/5F158ACF-F1C3-43BC-AB32-C1E7C182FE2E/ArtificialIntelligenceImpactOnHumanRelationshipsAndSociety#contribution-103BD131-3BC1-4D37-8C95-9AD556572E45",
+        "https://hansard.parliament.uk/Lords/2026-06-05/debates/5F158ACF-F1C3-43BC-AB32-C1E7C182FE2E/ArtificialIntelligenceImpactOnHumanRelationshipsAndSociety",
+        "https://hansard-api.parliament.uk/debates/debate/5F158ACF-F1C3-43BC-AB32-C1E7C182FE2E.json",
+        "https://hansard-api.parliament.uk/debates/debate/5F158ACF-F1C3-43BC-AB32-C1E7C182FE2E.json#49608469"
+      ],
+      "stance": "Supports legal chatbot accountability",
+      "proposition": "Require chatbot legal accountability and child safety testing",
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI chatbot testing and accountability",
+      "issueFocus": [
+        "AI chatbot testing and accountability"
+      ],
+      "instrument": "UK-OSA-2023",
+      "kind": "Debate",
+      "stage": "Named parliamentary contribution",
+      "origin": "Historical review · original source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Kidron called for AI systems to undergo testing to prevent child sexual abuse and argued chatbots should be subject to ordinary legal accountability. She criticized government rejection of measures designed to secure democratic oversight and argued private commercial priorities should not override public welfare.",
+      "party": "Crossbench",
+      "sourceLocator": "uk-ai-jun5-api; Hansard item 49608469",
+      "span": "Full original official Hansard JSON speaker turn reviewed",
+      "evidenceNote": "Raw official source transport hash retained privately: 316178aa3ac8cfc051508cf02cfdadbcdb974d21c4a2e80544003cdd195ee867",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "AI chatbot testing and accountability"
+      ],
+      "target": ""
+    },
+    {
+      "id": "UK-OVN-49608466",
+      "market": "GB",
+      "date": "2026-06-05",
+      "speaker": "Lord Knight of Weymouth",
+      "office": "House of Lords",
+      "role": "Legislator",
+      "title": "Lord Knight: regulate addictive design and simulated intimacy",
+      "summary": "Knight advocated regulation of AI and specifically addressing addiction by design, warning that AI chatbots can simulate intimacy. He urged ministers to prioritize children and social cohesion, including when considering trade agreements. He emphasized beneficial AI should strengthen rather than displace human relationships.",
+      "url": "https://hansard.parliament.uk/Lords/2026-06-05/debates/5F158ACF-F1C3-43BC-AB32-C1E7C182FE2E/ArtificialIntelligenceImpactOnHumanRelationshipsAndSociety#contribution-819733A4-8203-4879-8A9D-B1015824401D",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-06-05/debates/5F158ACF-F1C3-43BC-AB32-C1E7C182FE2E/ArtificialIntelligenceImpactOnHumanRelationshipsAndSociety#contribution-819733A4-8203-4879-8A9D-B1015824401D",
+        "https://hansard.parliament.uk/Lords/2026-06-05/debates/5F158ACF-F1C3-43BC-AB32-C1E7C182FE2E/ArtificialIntelligenceImpactOnHumanRelationshipsAndSociety",
+        "https://hansard-api.parliament.uk/debates/debate/5F158ACF-F1C3-43BC-AB32-C1E7C182FE2E.json",
+        "https://hansard-api.parliament.uk/debates/debate/5F158ACF-F1C3-43BC-AB32-C1E7C182FE2E.json#49608466"
+      ],
+      "stance": "Supports stronger AI design safeguards",
+      "proposition": "Require proactive safety-by-design duties for child-accessible AI chatbots",
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI design and simulated intimacy",
+      "issueFocus": [
+        "AI design and simulated intimacy"
+      ],
+      "instrument": "UK-OSA-2023",
+      "kind": "Debate",
+      "stage": "Named parliamentary contribution",
+      "origin": "Historical review · original source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Knight advocated regulation of AI and specifically addressing addiction by design, warning that AI chatbots can simulate intimacy. He urged ministers to prioritize children and social cohesion, including when considering trade agreements. He emphasized beneficial AI should strengthen rather than displace human relationships.",
+      "party": "Labour",
+      "sourceLocator": "uk-ai-jun5-api; Hansard item 49608466",
+      "span": "Full original official Hansard JSON speaker turn reviewed",
+      "evidenceNote": "Raw official source transport hash retained privately: 316178aa3ac8cfc051508cf02cfdadbcdb974d21c4a2e80544003cdd195ee867",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "AI design and simulated intimacy"
+      ],
+      "target": ""
+    },
+    {
+      "id": "UK-OVN-49608509",
+      "market": "GB",
+      "date": "2026-06-05",
+      "speaker": "Baroness Lloyd of Effra",
+      "office": "Parliamentary Under-Secretary of State",
+      "role": "Minister",
+      "title": "Baroness Lloyd of Effra: government reply on chatbot illegal-content duties",
+      "summary": "Lloyd confirmed powers had been taken under the Crime and Policing Act to extend Online Safety Act illegal-content duties to currently unregulated chatbot services. Children’s chatbot use was under review through the Growing Up in the Online World consultation. She opposed replacing trained NHS professionals with chatbots.",
+      "url": "https://hansard.parliament.uk/Lords/2026-06-05/debates/5F158ACF-F1C3-43BC-AB32-C1E7C182FE2E/ArtificialIntelligenceImpactOnHumanRelationshipsAndSociety#contribution-0D7C8E6C-62CE-48CF-BBCD-E8584E176F68",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-06-05/debates/5F158ACF-F1C3-43BC-AB32-C1E7C182FE2E/ArtificialIntelligenceImpactOnHumanRelationshipsAndSociety#contribution-0D7C8E6C-62CE-48CF-BBCD-E8584E176F68",
+        "https://hansard.parliament.uk/Lords/2026-06-05/debates/5F158ACF-F1C3-43BC-AB32-C1E7C182FE2E/ArtificialIntelligenceImpactOnHumanRelationshipsAndSociety",
+        "https://hansard-api.parliament.uk/debates/debate/5F158ACF-F1C3-43BC-AB32-C1E7C182FE2E.json",
+        "https://hansard-api.parliament.uk/debates/debate/5F158ACF-F1C3-43BC-AB32-C1E7C182FE2E.json#49608509"
+      ],
+      "stance": "Supports extension of illegal-content duties",
+      "proposition": "Extend Online Safety Act illegal-content duties to currently unregulated AI chatbots",
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Government response: chatbot regulation",
+      "issueFocus": [
+        "Government response: chatbot regulation"
+      ],
+      "instrument": "UK-OSA-2023",
+      "kind": "Response",
+      "stage": "Direct ministerial response",
+      "origin": "Historical review · original source",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "In the collective government response, Lloyd confirmed powers had been taken under the Crime and Policing Act to extend Online Safety Act illegal-content duties to currently unregulated chatbot services. Children’s chatbot use was under review through the Growing Up in the Online World consultation. She opposed replacing trained NHS professionals with chatbots.",
+      "party": "Labour",
+      "sourceLocator": "uk-ai-jun5-api; Hansard item 49608509",
+      "span": "Full original official Hansard JSON speaker turn reviewed",
+      "evidenceNote": "Raw official source transport hash retained privately: 316178aa3ac8cfc051508cf02cfdadbcdb974d21c4a2e80544003cdd195ee867",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Government response: chatbot regulation"
+      ],
+      "target": ""
+    },
+    {
+      "id": "EU-OVN-RENEW-20261110-CIFROVA",
+      "market": "EU",
+      "date": "2026-11-10",
+      "speaker": "Veronika Cifrová Ostrihoňová",
+      "office": "European Parliament",
+      "role": "Legislator",
+      "title": "Cifrová Ostrihoňová: long-horizon chatbot safety tests",
+      "summary": "Cifrová Ostrihoňová called for evaluation of child chatbot interactions over weeks rather than isolated exchanges, particularly when emotional attachment develops. Her remarks at a Renew Europe seminar addressed gaps in protecting children from AI chatbot harms and the need to account for sustained use.",
+      "url": "https://www.reneweuropegroup.eu/news/2026-11-10/anni-hirvela-1309-13-minutes-ago-to-me-when-ai-chatbots-harm-children-who-is-responsible-renew-europe-seminar-exposes-gaps-in-eu-laws-protecting-children-online",
+      "citations": [
+        "https://www.reneweuropegroup.eu/news/2026-11-10/anni-hirvela-1309-13-minutes-ago-to-me-when-ai-chatbots-harm-children-who-is-responsible-renew-europe-seminar-exposes-gaps-in-eu-laws-protecting-children-online",
+        "https://www.reneweuropegroup.eu/events/2026-10-13/when-ai-chatbots-harm-children-who-is-responsible"
+      ],
+      "stance": "Supports child chatbot safeguards",
+      "proposition": "Child chatbot safeguards for emotional dependency risks",
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Long-horizon AI safety testing",
+      "issueFocus": [
+        "Long-horizon AI safety testing"
+      ],
+      "instrument": "EU-KIDS-2026",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · attributed political group statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Cifrová Ostrihoňová called for evaluation of child chatbot interactions over weeks rather than isolated exchanges, particularly when emotional attachment develops. Her remarks at a Renew Europe seminar addressed gaps in protecting children from AI chatbot harms and the need to account for sustained use.",
+      "party": "Renew Europe",
+      "stanceEvidence": "indexed-party-statement",
+      "sourceLocator": "Original group press statement indexed text reviewed; direct HTTP 403; raw body not retained",
+      "span": "Original group press statement indexed text reviewed; direct HTTP 403; raw body not retained",
+      "cues": [
+        "Long-horizon AI safety testing"
+      ],
+      "target": ""
+    },
+    {
+      "id": "EU-OVN-RENEW-20261110-MCNAMARA",
+      "market": "EU",
+      "date": "2026-11-10",
+      "speaker": "Michael McNamara",
+      "office": "European Parliament",
+      "role": "Legislator",
+      "title": "McNamara: AI designer accountability for child dependency risks",
+      "summary": "McNamara challenged chatbot designers to explain how systems are tested for risks associated with lonely or distressed children and how those risks are mitigated. His intervention focused on product testing and developer responsibility in the context of potential improvements to EU child-safety rules.",
+      "url": "https://www.reneweuropegroup.eu/news/2026-11-10/anni-hirvela-1309-13-minutes-ago-to-me-when-ai-chatbots-harm-children-who-is-responsible-renew-europe-seminar-exposes-gaps-in-eu-laws-protecting-children-online",
+      "citations": [
+        "https://www.reneweuropegroup.eu/news/2026-11-10/anni-hirvela-1309-13-minutes-ago-to-me-when-ai-chatbots-harm-children-who-is-responsible-renew-europe-seminar-exposes-gaps-in-eu-laws-protecting-children-online",
+        "https://www.reneweuropegroup.eu/events/2026-10-13/when-ai-chatbots-harm-children-who-is-responsible"
+      ],
+      "stance": "Supports child chatbot safeguards",
+      "proposition": "Child chatbot safeguards for emotional dependency risks",
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI emotional dependency and product testing",
+      "issueFocus": [
+        "AI emotional dependency and product testing"
+      ],
+      "instrument": "EU-KIDS-2026",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · attributed political group statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "McNamara challenged chatbot designers to explain how systems are tested for risks associated with lonely or distressed children and how those risks are mitigated. His intervention focused on product testing and developer responsibility in the context of potential improvements to EU child-safety rules.",
+      "party": "Renew Europe",
+      "stanceEvidence": "indexed-party-statement",
+      "sourceLocator": "Original group press statement indexed text reviewed; direct HTTP 403; raw body not retained",
+      "span": "Original group press statement indexed text reviewed; direct HTTP 403; raw body not retained",
+      "cues": [
+        "AI emotional dependency and product testing"
+      ],
+      "target": ""
+    },
+    {
+      "id": "EU-OVN-SD-DFA-20261022-SALIBA",
+      "market": "EU",
+      "date": "2026-10-22",
+      "speaker": "Alex Agius Saliba",
+      "office": "European Parliament",
+      "role": "Legislator",
+      "title": "Agius Saliba: protective defaults and accountable commercial design",
+      "summary": "Agius Saliba advocated fairness and safety by design and by default for digital services, including apps, social platforms and online marketplaces. He called for companies to be held accountable for manipulative and addictive design. The political group issued its position ahead of the Commission proposal.",
+      "url": "https://socialistsanddemocrats.eu/newsroom/digital-fairness-act-progressive-approach-protect-all-consumers-online",
+      "citations": [
+        "https://socialistsanddemocrats.eu/newsroom/digital-fairness-act-progressive-approach-protect-all-consumers-online"
+      ],
+      "stance": "Supports restrictions on addictive commercial design",
+      "proposition": "Restrict addictive commercial design for consumers of all ages",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Addictive commercial design and protective defaults",
+      "issueFocus": [
+        "Addictive commercial design and protective defaults"
+      ],
+      "instrument": "EU-DFA-2026",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · attributed political group statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Agius Saliba advocated fairness and safety by design and by default for digital services, including apps, social platforms and online marketplaces. He called for companies to be held accountable for manipulative and addictive design. The political group issued its position ahead of the Commission proposal.",
+      "party": "S&D",
+      "evidenceNote": "Raw official source transport hash retained privately: e1b071a3fbf93cf36c388bac5608f57533832c7a16bfd5d0a19caf088da48c42",
+      "stanceEvidence": "party-statement",
+      "sourceLocator": "Original political group publication text retrieved and reviewed; HTTP 200",
+      "span": "Original political group publication text retrieved and reviewed; HTTP 200",
+      "cues": [
+        "Addictive commercial design and protective defaults"
+      ],
+      "target": ""
+    },
+    {
+      "id": "EU-OVN-SD-DFA-20261022-BALLARIN",
+      "market": "EU",
+      "date": "2026-10-22",
+      "speaker": "Laura Ballarín Cereza",
+      "office": "European Parliament",
+      "role": "Legislator",
+      "title": "Ballarín Cereza: digital fairness protections for adults and children",
+      "summary": "Ballarín Cereza endorsed a Digital Fairness Act addressing unfair online commercial practices for consumers of all ages. She singled out addictive design and unfair pricing practices, arguing that adults as well as children need protection. The political group’s position preceded the Commission proposal.",
+      "url": "https://socialistsanddemocrats.eu/newsroom/digital-fairness-act-progressive-approach-protect-all-consumers-online",
+      "citations": [
+        "https://socialistsanddemocrats.eu/newsroom/digital-fairness-act-progressive-approach-protect-all-consumers-online"
+      ],
+      "stance": "Supports protections across age groups",
+      "proposition": "Restrict addictive commercial design for consumers of all ages",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Consumer protection and addictive design",
+      "issueFocus": [
+        "Consumer protection and addictive design"
+      ],
+      "instrument": "EU-DFA-2026",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "origin": "Historical review · attributed political group statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "positionRationale": "Ballarín Cereza endorsed a Digital Fairness Act addressing unfair online commercial practices for consumers of all ages. She singled out addictive design and unfair pricing practices, arguing that adults as well as children need protection. The political group’s position preceded the Commission proposal.",
+      "party": "S&D",
+      "evidenceNote": "Raw official source transport hash retained privately: e1b071a3fbf93cf36c388bac5608f57533832c7a16bfd5d0a19caf088da48c42",
+      "stanceEvidence": "party-statement",
+      "sourceLocator": "Original political group publication text retrieved and reviewed; HTTP 200",
+      "span": "Original political group publication text retrieved and reviewed; HTTP 200",
+      "cues": [
+        "Consumer protection and addictive design"
+      ],
+      "target": ""
+    },
+    {
+      "id": "EU-OVN-20251125-0383",
+      "market": "EU",
+      "date": "2025-11-25",
+      "speaker": "Kosma Złotowski",
+      "office": "European Parliament",
+      "role": "Legislator",
+      "kind": "Debate",
+      "stage": "Named parliamentary contribution",
+      "title": "Złotowski: oppose EU-level social media restrictions",
+      "summary": "Złotowski argued that EU-imposed social media bans violate subsidiarity. He favored decisions by individual member states, alongside parental responsibility and digital safety education.",
+      "url": "https://data.europarl.europa.eu/distribution/doc/CRE-10-2025-11-25_mul.pdf#page=183",
+      "citations": [
+        "https://data.europarl.europa.eu/distribution/doc/CRE-10-2025-11-25_mul.pdf#page=183",
+        "https://www.europarl.europa.eu/plenary/en/debate-details.html?date=20251125&detailBy=date"
+      ],
+      "origin": "Historical review · indexed official parliamentary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": "Opposes EU-wide restrictions",
+      "proposition": "EU-wide social media age restriction",
+      "topic": "Subsidiarity and digital age limits",
+      "issueFocus": [
+        "Subsidiarity and digital age limits"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "instrument": "",
+      "sourceLocator": "European Parliament verbatim transcript, November 25, 2025, contribution 2-0383-0000; Original official verbatim record indexed text reviewed; direct PDF transport HTTP 503, raw body unavailable",
+      "span": "Original official verbatim record indexed text reviewed; direct PDF transport HTTP 503, raw body unavailable",
+      "party": "ECR",
+      "stanceEvidence": "indexed-official-transcript",
+      "cues": [
+        "Subsidiarity and digital age limits"
+      ],
+      "target": ""
+    },
+    {
+      "id": "EU-OVN-20251125-0384",
+      "market": "EU",
+      "date": "2025-11-25",
+      "speaker": "Stéphanie Yon-Courtin",
+      "office": "European Parliament",
+      "role": "Legislator",
+      "kind": "Debate",
+      "stage": "Named parliamentary contribution",
+      "title": "Yon-Courtin: harmonized digital age limits",
+      "summary": "Yon-Courtin explicitly advocated an EU-wide digital age threshold for risky platforms, age checks and influencer regulation. She emphasized support for parents and child protection.",
+      "url": "https://data.europarl.europa.eu/distribution/doc/CRE-10-2025-11-25_mul.pdf#page=183",
+      "citations": [
+        "https://data.europarl.europa.eu/distribution/doc/CRE-10-2025-11-25_mul.pdf#page=183",
+        "https://www.europarl.europa.eu/plenary/en/debate-details.html?date=20251125&detailBy=date"
+      ],
+      "origin": "Historical review · indexed official parliamentary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": "Supports harmonized age threshold",
+      "proposition": "EU-wide social media age restriction",
+      "topic": "Digital age limits and age assurance",
+      "issueFocus": [
+        "Digital age limits and age assurance"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "instrument": "",
+      "sourceLocator": "European Parliament verbatim transcript, November 25, 2025, contribution 2-0384-0000; Original official verbatim record indexed text reviewed; direct PDF transport HTTP 503, raw body unavailable",
+      "span": "Original official verbatim record indexed text reviewed; direct PDF transport HTTP 503, raw body unavailable",
+      "party": "Renew Europe",
+      "stanceEvidence": "indexed-official-transcript",
+      "cues": [
+        "Digital age limits and age assurance"
+      ],
+      "target": ""
+    },
+    {
+      "id": "EU-OVN-20251125-0386",
+      "market": "EU",
+      "date": "2025-11-25",
+      "speaker": "Leila Chaibi",
+      "office": "European Parliament",
+      "role": "Legislator",
+      "kind": "Debate",
+      "stage": "Named parliamentary contribution",
+      "title": "Chaibi: shift from age bans toward platform design",
+      "summary": "Chaibi criticized under-15 bans as readily evaded and liable to dilute platform responsibility. She called for EU regulation of influencers and addictive features, citing loot-box mechanisms among harmful designs.",
+      "url": "https://data.europarl.europa.eu/distribution/doc/CRE-10-2025-11-25_mul.pdf#page=184",
+      "citations": [
+        "https://data.europarl.europa.eu/distribution/doc/CRE-10-2025-11-25_mul.pdf#page=184",
+        "https://www.europarl.europa.eu/plenary/en/debate-details.html?date=20251125&detailBy=date"
+      ],
+      "origin": "Historical review · indexed official parliamentary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": "Qualified opposition to reliance on age bans",
+      "proposition": "EU-wide social media age restriction",
+      "topic": "Platform accountability and addictive design",
+      "issueFocus": [
+        "Platform accountability and addictive design"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "instrument": "",
+      "sourceLocator": "European Parliament verbatim transcript, November 25, 2025, contribution 2-0386-0000; Original official verbatim record indexed text reviewed; direct PDF transport HTTP 503, raw body unavailable",
+      "span": "Original official verbatim record indexed text reviewed; direct PDF transport HTTP 503, raw body unavailable",
+      "party": "The Left",
+      "stanceEvidence": "indexed-official-transcript",
+      "cues": [
+        "Platform accountability and addictive design"
+      ],
+      "target": ""
+    },
+    {
+      "id": "EU-OVN-20251125-0409",
+      "market": "EU",
+      "date": "2025-11-25",
+      "speaker": "Regina Doherty",
+      "office": "European Parliament",
+      "role": "Legislator",
+      "kind": "Debate",
+      "stage": "Named parliamentary contribution",
+      "title": "Doherty: enforce meaningful safeguards on AI chatbots",
+      "summary": "Doherty urged effective age checks, safeguards and consequences for unsafe chatbot interactions, compulsive design and social media use without parental control. She favored platform accountability for child harms.",
+      "url": "https://data.europarl.europa.eu/distribution/doc/CRE-10-2025-11-25_mul.pdf#page=192",
+      "citations": [
+        "https://data.europarl.europa.eu/distribution/doc/CRE-10-2025-11-25_mul.pdf#page=192",
+        "https://www.europarl.europa.eu/plenary/en/debate-details.html?date=20251125&detailBy=date"
+      ],
+      "origin": "Historical review · indexed official parliamentary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": "Supports child chatbot safeguards",
+      "proposition": "Require child-accessible AI chatbot safeguards and meaningful enforcement",
+      "topic": "AI emotional exploitation and platform liability",
+      "issueFocus": [
+        "AI emotional exploitation and platform liability"
+      ],
+      "sectors": [
+        "AI companions",
+        "Social media"
+      ],
+      "instrument": "",
+      "sourceLocator": "European Parliament verbatim transcript, November 25, 2025, contribution 2-0409-0000; Original official verbatim record indexed text reviewed; direct PDF transport HTTP 503, raw body unavailable",
+      "span": "Original official verbatim record indexed text reviewed; direct PDF transport HTTP 503, raw body unavailable",
+      "party": "EPP",
+      "stanceEvidence": "indexed-official-transcript",
+      "cues": [
+        "AI emotional exploitation and platform liability"
+      ],
+      "target": ""
+    },
+    {
+      "id": "EU-OVN-20251125-0425",
+      "market": "EU",
+      "date": "2025-11-25",
+      "speaker": "Cynthia Ní Mhurchú",
+      "office": "European Parliament",
+      "role": "Legislator",
+      "kind": "Debate",
+      "stage": "Named parliamentary contribution",
+      "title": "Ní Mhurchú: restrictions on paid randomized gaming rewards",
+      "summary": "Ní Mhurchú called for age-appropriate design, secure age checks, restrictions on loot boxes and addictive features, and enforcement. She linked paid randomized rewards with gambling-like product design.",
+      "url": "https://data.europarl.europa.eu/distribution/doc/CRE-10-2025-11-25_mul.pdf#page=198",
+      "citations": [
+        "https://data.europarl.europa.eu/distribution/doc/CRE-10-2025-11-25_mul.pdf#page=198",
+        "https://www.europarl.europa.eu/plenary/en/debate-details.html?date=20251125&detailBy=date"
+      ],
+      "origin": "Historical review · indexed official parliamentary record",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "stance": "Supports restrictions on loot boxes",
+      "proposition": "Restrict loot boxes and addictive gaming features",
+      "topic": "Loot boxes and addictive design",
+      "issueFocus": [
+        "Loot boxes and addictive design"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "instrument": "",
+      "sourceLocator": "European Parliament verbatim transcript, November 25, 2025, contribution 2-0425-0000; Original official verbatim record indexed text reviewed; direct PDF transport HTTP 503, raw body unavailable",
+      "span": "Original official verbatim record indexed text reviewed; direct PDF transport HTTP 503, raw body unavailable",
+      "party": "Renew Europe",
+      "stanceEvidence": "indexed-official-transcript",
+      "cues": [
+        "Loot boxes and addictive design"
+      ],
+      "target": ""
     }
   ],
   "corrections": {
