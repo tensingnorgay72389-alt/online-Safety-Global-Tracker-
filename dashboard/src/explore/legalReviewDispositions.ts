@@ -1,4 +1,9 @@
 export const legalReviewDispositions:Record<string,{label:string;note:string;source:string}> = {
+  'PK-ESPORTS-POLICY-2026':{
+    label:"Approved esports policy · original text unavailable",
+    note:"Cabinet approval announced 8 July 2026; federation, youth wellbeing and industry aims reported, but exact clauses and duties are not verified. This is not a binding platform safety law.",
+    source:'https://www.urdupoint.com/en/pakistan/pakistan-unveils-landmark-e-sports-policy-to-2216581.html',
+  },
   'PH-SBN-20-2424':{
     label:'Senate bill text unavailable · conference pending',
     note:'Official Senate docket and committee report metadata establish the Senate version and pending conference (9 Nov 2026); the exact full third-reading bill was not retrieved. Do not infer final clauses or merge House/Senate versions. No binding duty asserted.',

@@ -220,13 +220,16 @@ export function categoryForRole(r: Role, market: string): ActorCategory {
   const description = role + ' ' + office
   const authority = description + ' ' + norm(r.institution || '')
   // The words "president" and "chair" alone are not enough to infer national leadership.
-  if (/\b(?:prime minister|first minister|head of government)\b/.test(description) && !/deputy (?:prime|first) minister/.test(description))
+  // An office affiliated with the prime minister is not the head-of-government role.
+  const headTitle = /\b(?:prime minister|first minister|head of government)\b/
+  const subordinateOffice = /(?:prime|first) minister[’']s|office of (?:the )?(?:prime|first) minister|(?:advisor|adviser|assistant|chair(?:man|person)?|secretary|spokesperson|minister) (?:to|for|at|in) (?:the )?(?:prime|first) minister/
+  if ((headTitle.test(role) && !subordinateOffice.test(role) || headTitle.test(office) && !subordinateOffice.test(office)) && !/deputy (?:prime|first) minister/.test(description))
     return 'President / prime minister'
   if (market === 'EU' && /(?:president of the european commission|european commission president)/.test(description) && !/vice-president/.test(description))
     return 'President / prime minister'
   if (market !== 'EU' && (office === 'president' || role === 'president' || /president of (?:the )?(?:philippines|united states|indonesia|korea|mexico)/.test(description)))
     return 'President / prime minister'
-  if (/\b(?:minister|secretary of state|secretary for|secretary of information and communications technology|parliamentary secretary|education secretary|culture secretary|technology secretary|home secretary|defence secretary)\b/.test(description) && !/spokesperson|joint secretary|assistant secretary/.test(description))
+  if (/\b(?:minister|secretary of state|secretary for|secretary of information and communications technology|parliamentary secretary|education secretary|culture secretary|technology secretary|home secretary|defence secretary)\b/.test(role + ' ' + (subordinateOffice.test(office) ? '' : office)) && !/spokesperson|joint secretary|assistant secretary/.test(description))
     return 'Government ministers / equivalents'
   if (market === 'EU' && /\b(?:executive vice-president|european commissioner|commissioner \| vice-president)\b/.test(description))
     return 'Government ministers / equivalents'

@@ -9891,6 +9891,40 @@
         "Final Chapter376 and codified §§6-64-1–5, not draft numbering 6-63. Enacted 22 Jun; effect Jan1 2027. No financial harm category in final. No age tiers or mandatory general minor access ban."
       ],
       "evidence": "Source-reviewed enacted text and status history"
+    },
+    {
+      "id": "PK-ESPORTS-POLICY-2026",
+      "market": "PK",
+      "title": "National E-sports Policy 2026",
+      "status": "Cabinet approval announced 8 July 2026; subsequent implementation and rollout statements; policy, not enacted platform-safety law.",
+      "sector": "Video games",
+      "lens": "Online safety",
+      "sources": [
+        "https://www.urdupoint.com/en/pakistan/pakistan-unveils-landmark-e-sports-policy-to-2216581.html",
+        "https://pmyp.gov.pk/press-release",
+        "https://pc.gov.pk/web/blog/getblog/20",
+        "https://pid.gov.pk/site/press_detail/29838",
+        "https://pid.gov.pk/site/press_detail/29843",
+        "https://pid.gov.pk/site/press_detail/29864",
+        "https://na.gov.pk/uploads/documents/6ae817d42a069_262.pdf#page=34",
+        "https://www.na.gov.pk/uploads/documents/questions/6b23b491e0622_150.pdf#page=15",
+        "https://www.na.gov.pk/uploads/documents/questions/6b23b491e0622_150.pdf#page=16",
+        "https://www.radio.gov.pk/18-11-2026/pakistans-first-ever-national-youth-policy-to-be-launched-soon-mashhood"
+      ],
+      "points": [
+        "Announced formal esports governance and a national federation; federation establishment status is not independently established.",
+        "Plans competitive pathways, training and public/private coordination for game development and digital skills.",
+        "Announced responsible gaming and young-player wellbeing measures; no exact operative clauses or enforceable operator duties verified."
+      ],
+      "context": [
+        "March 2025 policy development meeting; July 2025 task-force/ministerial discussions; approval announced 8 July 2026.",
+        "October 16 written parliamentary reply describes federal task force, planned federation and school systems. November 18 rollout announcement does not establish a second policy approval.",
+        "Separate parliamentary Q204 (Syeda Amnah Batool, p.15) and government response (p.16) confirm cabinet approval and sports-board recognition. Exact sitting date and full body inaccessible; retained as undated supporting evidence, not a fabricated timeline record.",
+        "Original approved policy text or implementing regulations not retrieved; do not infer youth platform obligations, loot-box restrictions or a heat-map category change."
+      ],
+      "evidence": "Official PMYP indexed release, government news agency report and indexed National Assembly question/answer; underlying policy text not retrieved.",
+      "alert": false,
+      "historical_not_new": true
     }
   ],
   "items": [
@@ -67836,6 +67870,419 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "PK-ESPORTS-20250312-MASHHOOD",
+      "market": "PK",
+      "date": "2025-03-12",
+      "kind": "Statement",
+      "stage": "Statement",
+      "title": "Rana Mashhood · esports governance and infrastructure",
+      "summary": "Mashhood called for committees to design esports regulation and infrastructure, aiming for formal recognition as a sport. He proposed university arenas, an academy, coaching and partnerships, and a six-month development milestone. The meeting also discussed dedicated gamer connectivity, scholarships and international competition.",
+      "url": "https://pid.gov.pk/site/press_detail/28283",
+      "citations": [
+        "https://pid.gov.pk/site/press_detail/28283"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Recognition, governance and infrastructure",
+      "cues": [
+        "gaming policy",
+        "esports"
+      ],
+      "priority": true,
+      "origin": "Historical review · Official indexed statement · direct retrieval unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Rana Mashhood Ahmad Khan",
+      "role": "Government official",
+      "office": "Chairman, Prime Minister’s Youth Programme (PMYP)",
+      "instrument": "PK-ESPORTS-POLICY-2026",
+      "stance": "Supports formal recognition and investment",
+      "proposition": "Formal esports recognition and development infrastructure",
+      "target": "",
+      "issueFocus": [
+        "Sport recognition",
+        "Training and venues",
+        "Connectivity"
+      ],
+      "requestedAction": "Form policy committees and establish training infrastructure",
+      "addressee": "Task force and participating institutions",
+      "span": ""
+    },
+    {
+      "id": "PK-ESPORTS-20250728-MASHHOOD",
+      "market": "PK",
+      "date": "2025-07-28",
+      "kind": "Statement",
+      "stage": "Statement",
+      "title": "Rana Mashhood · responsible gaming and esports policy",
+      "summary": "Mashhood advocated formal esports governance, professional pathways, infrastructure and education on responsible play to support participants’ mental health. He identified the Digital Youth Hub as a way to connect young people with training and work opportunities. This was a policy-development discussion, not an enacted duty.",
+      "url": "https://pid.gov.pk/site/press_detail/29838",
+      "citations": [
+        "https://pid.gov.pk/site/press_detail/29838"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Responsible gaming and youth wellbeing",
+      "cues": [
+        "gaming policy",
+        "esports"
+      ],
+      "priority": true,
+      "origin": "Historical review · Reviewed primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Rana Mashhood Ahmad Khan",
+      "role": "Government official",
+      "office": "Chairman, Prime Minister’s Youth Programme (PMYP)",
+      "instrument": "PK-ESPORTS-POLICY-2026",
+      "stance": "Supports responsible gaming education",
+      "proposition": "Responsible gaming education and youth wellbeing in national esports policy",
+      "target": "",
+      "issueFocus": [
+        "Responsible gaming",
+        "Mental health",
+        "Youth skills"
+      ],
+      "requestedAction": "Embed player wellbeing education and opportunities",
+      "addressee": "Esports task force",
+      "span": ""
+    },
+    {
+      "id": "PK-ESPORTS-20250729-KHAWAJA",
+      "market": "PK",
+      "date": "2025-07-29",
+      "kind": "Statement",
+      "stage": "Statement",
+      "title": "Shaza Fatima Khawaja · gaming industry commercialisation",
+      "summary": "Khawaja argued that domestic developers’ main obstacle was turning their talent into sustainable commercial activity. She prioritised specialised game-technology teaching, financing for youth employment and assistance to help studios sell internationally, while working toward a national esports federation and policy with international partners.",
+      "url": "https://pid.gov.pk/site/press_detail/29843",
+      "citations": [
+        "https://pid.gov.pk/site/press_detail/29843"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game development and market access",
+      "cues": [
+        "gaming policy",
+        "esports"
+      ],
+      "priority": true,
+      "origin": "Historical review · Official indexed statement · direct retrieval unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Shaza Fatima Khawaja",
+      "role": "Minister",
+      "office": "Minister for Information Technology and Telecommunications",
+      "instrument": "PK-ESPORTS-POLICY-2026",
+      "stance": "Supports commercialisation and skills measures",
+      "proposition": "Game-development skills, funding and international commercialisation",
+      "target": "",
+      "issueFocus": [
+        "Commercialisation",
+        "Developer skills",
+        "Funding"
+      ],
+      "requestedAction": "Help studios reach international markets",
+      "addressee": "International esports partners",
+      "span": ""
+    },
+    {
+      "id": "PK-ESPORTS-20250730-SIDDIQUI",
+      "market": "PK",
+      "date": "2025-07-30",
+      "kind": "Statement",
+      "stage": "Statement",
+      "title": "Khalid Maqbool Siddiqui · education and responsible esports",
+      "summary": "Siddiqui supported structured esports governance, learning programmes and parental involvement to encourage healthy participation. He discussed higher education curricula and planned pilot school and college competitions, as well as linking digital-game skills with jobs. No binding platform obligations were announced.",
+      "url": "https://pid.gov.pk/site/press_detail/29864",
+      "citations": [
+        "https://pid.gov.pk/site/press_detail/29864"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Education, parental guidance and youth participation",
+      "cues": [
+        "gaming policy",
+        "esports"
+      ],
+      "priority": true,
+      "origin": "Historical review · Official indexed statement · direct retrieval unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Khalid Maqbool Siddiqui",
+      "role": "Minister",
+      "office": "Minister for Federal Education and Professional Training",
+      "instrument": "PK-ESPORTS-POLICY-2026",
+      "stance": "Supports esports in education with parental guidance",
+      "proposition": "Esports education with parental guidance and structured governance",
+      "target": "",
+      "issueFocus": [
+        "Parental guidance",
+        "Curricula",
+        "School competitions"
+      ],
+      "requestedAction": "Develop esports curricula and pilot competitions",
+      "addressee": "Education and training institutions",
+      "span": ""
+    },
+    {
+      "id": "PK-ESPORTS-20260708-APPROVAL",
+      "market": "PK",
+      "date": "2026-07-08",
+      "kind": "Policy",
+      "stage": "Cabinet approval announced · nonbinding policy",
+      "title": "National E-sports Policy · cabinet approval announced",
+      "summary": "Cabinet approval was announced by PMYP and the government news agency. The policy envisages a national federation, player development, training, investment and responsible gaming safeguards. The full approved text and binding implementing instruments are not yet retrieved.",
+      "url": "https://www.urdupoint.com/en/pakistan/pakistan-unveils-landmark-e-sports-policy-to-2216581.html",
+      "citations": [
+        "https://www.urdupoint.com/en/pakistan/pakistan-unveils-landmark-e-sports-policy-to-2216581.html",
+        "https://pmyp.gov.pk/press-release",
+        "https://pc.gov.pk/web/blog/getblog/20"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Esports governance, responsible gaming and industry support",
+      "cues": [
+        "gaming policy",
+        "esports"
+      ],
+      "priority": true,
+      "origin": "Historical review · Government news agency · attributed report",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "",
+      "role": "",
+      "office": "",
+      "instrument": "PK-ESPORTS-POLICY-2026",
+      "stance": "",
+      "proposition": "",
+      "target": "",
+      "issueFocus": [
+        "Federation",
+        "Responsible gaming",
+        "Digital skills"
+      ],
+      "requestedAction": "",
+      "addressee": "",
+      "span": ""
+    },
+    {
+      "id": "PK-ESPORTS-20261016-Q82",
+      "market": "PK",
+      "date": "2026-10-16",
+      "kind": "Question",
+      "stage": "Parliamentary question · written answer tabled",
+      "title": "Muhammad Farooq Sattar · integration of esports into sports framework",
+      "summary": "Sattar sought an account of the Pakistan Sports Board’s work over the previous two years to integrate competitive gaming within the national sports framework. The starred question was tabled as a written question when Question Hour ended. No support or opposition to particular policy clauses is inferred.",
+      "url": "https://na.gov.pk/uploads/documents/6ae817d42a069_262.pdf#page=34",
+      "citations": [
+        "https://na.gov.pk/uploads/documents/6ae817d42a069_262.pdf#page=34",
+        "https://na.gov.pk/uploads/documents/6ae817d42a069_262.pdf#page=1"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Parliamentary scrutiny of esports implementation",
+      "cues": [
+        "gaming policy",
+        "esports"
+      ],
+      "priority": true,
+      "origin": "Historical review · Official indexed parliamentary record · exact linked question and response; direct retrieval unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Muhammad Farooq Sattar",
+      "role": "Legislator",
+      "office": "National Assembly of Pakistan",
+      "instrument": "PK-ESPORTS-POLICY-2026",
+      "stance": "",
+      "proposition": "",
+      "target": "",
+      "issueFocus": [
+        "Sport recognition",
+        "Government implementation"
+      ],
+      "requestedAction": "Explain the Sports Board’s work over two years",
+      "addressee": "Minister for Inter-Provincial Coordination",
+      "span": "National Assembly 16 Oct 2026, Q82, PDF p.34 (printed p.33)"
+    },
+    {
+      "id": "PK-ESPORTS-20261016-Q82-A",
+      "market": "PK",
+      "date": "2026-10-16",
+      "kind": "Response",
+      "stage": "Government written response · office only",
+      "title": "Government reply to Sattar · esports task force and schools",
+      "summary": "The ministry described the task force’s mandates: a national policy, federation and championship. It said the Sports Board supported events and supplied 20 gaming systems to five Islamabad public schools for PKR9.1 million. The reply describes government measures, rather than platform safety duties.",
+      "url": "https://na.gov.pk/uploads/documents/6ae817d42a069_262.pdf#page=34",
+      "citations": [
+        "https://na.gov.pk/uploads/documents/6ae817d42a069_262.pdf#page=34",
+        "https://na.gov.pk/uploads/documents/6ae817d42a069_262.pdf#page=1"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Government implementation of esports policy",
+      "cues": [
+        "gaming policy",
+        "esports"
+      ],
+      "priority": true,
+      "origin": "Historical review · Official indexed parliamentary record · exact linked question and response; direct retrieval unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "",
+      "role": "Minister",
+      "office": "Ministry of Inter-Provincial Coordination",
+      "instrument": "PK-ESPORTS-POLICY-2026",
+      "stance": "",
+      "proposition": "",
+      "target": "PK-ESPORTS-20261016-Q82",
+      "issueFocus": [
+        "Task force",
+        "Government investment",
+        "School gaming"
+      ],
+      "requestedAction": "",
+      "addressee": "",
+      "span": "National Assembly 16 Oct 2026, Q82, PDF p.34; no personal respondent named"
+    },
+    {
+      "id": "PK-ESPORTS-20261118-MASHHOOD",
+      "market": "PK",
+      "date": "2026-11-18",
+      "kind": "Statement",
+      "stage": "Statement",
+      "title": "Rana Mashhood · esports policy rollout",
+      "summary": "At the National Youth Summit, Mashhood said the esports policy would be introduced and highlighted game development as a major industry for youth employment. He also described entrepreneurship support. The July cabinet approval is documented separately; the November statement does not establish a new policy or binding rules.",
+      "url": "https://www.radio.gov.pk/18-11-2026/pakistans-first-ever-national-youth-policy-to-be-launched-soon-mashhood",
+      "citations": [
+        "https://www.radio.gov.pk/18-11-2026/pakistans-first-ever-national-youth-policy-to-be-launched-soon-mashhood"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Policy implementation and youth employment",
+      "cues": [
+        "gaming policy",
+        "esports"
+      ],
+      "priority": true,
+      "origin": "Historical review · Government public broadcaster · attributed statement",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Rana Mashhood Ahmad Khan",
+      "role": "Government official",
+      "office": "Chairman, Prime Minister’s Youth Programme (PMYP)",
+      "instrument": "PK-ESPORTS-POLICY-2026",
+      "stance": "Supports esports policy rollout and youth opportunities",
+      "proposition": "Esports policy implementation and youth career support",
+      "target": "",
+      "issueFocus": [
+        "Policy rollout",
+        "Youth employment"
+      ],
+      "requestedAction": "",
+      "addressee": "",
+      "span": ""
+    },
+    {
+      "id": "NP-ESPORTS-20261201-POKHAREL",
+      "market": "NP",
+      "date": "2026-12-01",
+      "kind": "Statement",
+      "stage": "Statement",
+      "title": "Sasmit Pokharel · national recognition of esports",
+      "summary": "Education and Sports Minister Pokharel welcomed competitive video gaming’s first inclusion in the National Games. He described PUBG Mobile and e-football as a meaningful start and expected more titles to follow. This is official sporting recognition for the event, not a general platform regulation or safety-law amendment.",
+      "url": "https://nepal.gov.np/updates/9a585a73-1def-4610-bcfd-78a572c54d52",
+      "citations": [
+        "https://nepal.gov.np/updates/9a585a73-1def-4610-bcfd-78a572c54d52",
+        "https://podium.nscnepal.org.np/games/38bee797-2abf-4a39-ad40-a5e03b05dd25/ce84afb7-3eca-4508-ad59-57b4c70aeb55/sports/2d1ddbba-11f7-404c-8ef1-bd947385aaad?day=2026-12-01&view=schedule"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Formal sporting recognition and gaming opportunities",
+      "cues": [
+        "gaming policy",
+        "esports"
+      ],
+      "priority": true,
+      "origin": "Historical review · Reviewed primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Sasmit Pokharel",
+      "role": "Minister",
+      "office": "Minister for Education and Sports",
+      "instrument": "",
+      "stance": "Supports competitive gaming in National Games",
+      "proposition": "Expand esports disciplines in the National Games",
+      "target": "",
+      "issueFocus": [
+        "Esports recognition",
+        "PUBG Mobile",
+        "Youth participation"
+      ],
+      "requestedAction": "",
+      "addressee": "",
+      "span": ""
+    },
+    {
+      "id": "TH-GAMES-20260615-ANUTIN",
+      "market": "TH",
+      "date": "2026-06-15",
+      "kind": "Statement",
+      "stage": "Prime minister’s position · attributed by official spokesperson",
+      "title": "Anutin Charnvirakul · game-industry economic development",
+      "summary": "The government spokesperson reported Anutin’s view that games offer high-value jobs and investment. He directed Digital Economy and Society Minister Chaichanok Chidchob to connect global studios with Thai developers, strengthen creative skills and support local businesses. This was an industrial development directive, not an endorsement of specific draft safety provisions.",
+      "url": "https://www.thaigov.go.th/th/news/165129",
+      "citations": [
+        "https://www.thaigov.go.th/th/news/165129"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game industry competitiveness and skills",
+      "cues": [
+        "gaming policy",
+        "esports"
+      ],
+      "priority": true,
+      "origin": "Historical review · Reviewed primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Anutin Charnvirakul",
+      "role": "Prime Minister",
+      "office": "Prime Minister of Thailand",
+      "instrument": "",
+      "stance": "Supports gaming-sector industrial development",
+      "proposition": "Develop Thailand’s game industry and creator ecosystem",
+      "target": "",
+      "issueFocus": [
+        "Game industry growth",
+        "Investment",
+        "Creative workforce"
+      ],
+      "requestedAction": "Accelerate game-industry ecosystem development",
+      "addressee": "Minister for Digital Economy and Society",
+      "span": ""
     }
   ],
   "corrections": {
