@@ -406,31 +406,53 @@
       "id": "KR-AI-FRAMEWORK-2025",
       "market": "KR",
       "title": "AI Framework Act",
-      "status": "Candidate · binding statute",
+      "status": "Binding statute: original Act 20676 generally effective January 22, 2026; specified Act 21311 amendments operative July 21; Act 22076 effective April 21, 2027.",
       "points": [
-        "Article 31 requires advance notice for products or services based on high-impact or generative AI. Mark generative outputs and clearly disclose realistic synthetic audio, images or video, subject to creative accommodations and decree exceptions.",
-        "Article 32 applies at the prescribed cumulative training compute threshold. Identify, assess and mitigate lifecycle risks, monitor and respond to safety incidents, and submit results to the Minister of Science and ICT."
+        "Disclose high-impact or generative AI use in advance, including companions. Exceptions cover obvious AI use, internal operations and designated cases.",
+        "Label generative outputs visibly or machine-readably with explanatory notice. Identify realistic synthetic media clearly; artistic works permit less intrusive disclosure.",
+        "Require lifecycle risk assessment, mitigation, incident monitoring, response and MSIT reporting where all tests met: ≥10^26 training FLOPs, frontier technology, potential widespread major life, safety or rights risks.",
+        "Assess high-impact classification before supply, including health, energy, water, nuclear, policing biometrics, employment, credit, transport, public services and school evaluation. Seek MSIT confirmation if needed.",
+        "Implement high-impact risk management, technically feasible explanations of outputs, criteria and training-data overview, user protections and human oversight.",
+        "Publish specified policy and oversight details, except trade secrets. Retain implementation records five years; implement committee-approved measures.",
+        "Prescribed equivalent measures may satisfy duties. Downstream providers without material functional changes may rely on upstream risk, explanation and user-protection measures.",
+        "Endeavor to assess fundamental-rights impacts before providing high-impact products; reflect vulnerable groups. Public institutions prioritize assessed products.",
+        "Offshore providers without Korean establishment must appoint and report representative if prior-year total revenue ≥KRW1 trillion, AI-service revenue ≥KRW10 billion, prior year-end quarter ≥1 million daily Korean users on average, or specified corrective-order fine.",
+        "MSIT investigates and may order cessation or correction. Failure to disclose AI use in advance, appoint representative or follow orders incurs fines up to KRW30 million."
       ],
       "context": [
-        "assembly passage · December 26, 2024",
-        "promulgation · January 21, 2025",
-        "effective · January 22, 2026",
-        "version 21311 effective · July 21, 2026",
-        "amendment 22076 promulgated · October 20, 2026",
-        "amendment 22076 effective · April 21, 2027",
-        "Amendment 22076 is future at cutoff. Threshold implementation, individual enforcement and companion-specific applicability unverified."
+        "National Assembly passage December 26, 2024; original promulgation January 21, 2025.",
+        "Act 21311 promulgated January 20, 2026; most provisions commenced January 22, 2026, with specified provisions July 21.",
+        "Operative decree No. 36580 effective August 20, 2026.",
+        "Act 22076 promulgated October 20, 2026, effective April 21, 2027. Future version separately identified."
       ],
       "sources": [
-        "https://cppb.go.kr/bbs/moj/165/498397/download.do#page=7",
-        "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031810715",
-        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031810739",
-        "https://www.law.go.kr/LSW/lsInfoP.do?ancNo=22076&ancYd=20261020&ancYnChk=0&chrClsCd=010202&efGubun=Y&efYd=20270421&listShowYn=N&lsiSeq=291229&nwJoYnInfo=N"
+        "https://www.law.go.kr/lsInfoP.do?lsiSeq=282791",
+        "https://www.law.go.kr/lsInfoP.do?lsiSeq=268543",
+        "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260122&lsiSeq=282791&urlMode=lsEfInfoR&viewCls=lsRvsDocInfoR",
+        "https://www.law.go.kr/lsInfoP.do?lsiSeq=288781",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=282879",
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031810747",
+        "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031810169",
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031809497",
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lspttninfSeq=198075",
+        "https://www.law.go.kr/lsLinkProc.do?joNo=003200&lsClsCd=L&lsNm=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%20%EB%B0%9C%EC%A0%84%EA%B3%BC%20%EC%8B%A0%EB%A2%B0%20%EA%B8%B0%EB%B0%98%20%EC%A1%B0%EC%84%B1%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B8%B0%EB%B3%B8%EB%B2%95&mode=4",
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=198077",
+        "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031810895",
+        "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031810809",
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lspttninfSeq=198081",
+        "https://www.law.go.kr/lsLinkProc.do?joNo=003500&lsClsCd=L&lsNm=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%20%EB%B0%9C%EC%A0%84%EA%B3%BC%20%EC%8B%A0%EB%A2%B0%20%EA%B8%B0%EB%B0%98%20%EC%A1%B0%EC%84%B1%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B8%B0%EB%B3%B8%EB%B2%95&mode=4",
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031809543",
+        "https://www.law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=198087",
+        "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031809539",
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031810867",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291229&viewCls=lsRvsDocInfoR"
       ],
-      "evidence": "",
+      "evidence": "Official original and amended law, article-level sources, operative decree and amendment commencement provisions reviewed.",
       "historical_not_new": true,
       "alert": false,
       "lens": "AI regulation",
-      "sector": "general AI"
+      "sector": "general AI",
+      "scope": "AI developers and businesses supplying AI-powered products or services, including overseas activity affecting Korean markets or users. Generative social media, game and companion features qualify by function. Specified exclusively defense or national-security AI is exempt."
     },
     {
       "id": "MY-AIGE-2024",
@@ -11452,19 +11474,17 @@
       "market": "KR",
       "instrument": "KR-AI-FRAMEWORK-2025",
       "date": "2026-01-22",
-      "url": "https://cppb.go.kr/bbs/moj/165/498397/download.do#page=7",
+      "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=268543",
       "citations": [
-        "https://cppb.go.kr/bbs/moj/165/498397/download.do#page=7",
-        "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031810715",
-        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031810739",
-        "https://www.law.go.kr/LSW/lsInfoP.do?ancNo=22076&ancYd=20261020&ancYnChk=0&chrClsCd=010202&efGubun=Y&efYd=20270421&listShowYn=N&lsiSeq=291229&nwJoYnInfo=N"
+        "https://www.law.go.kr/lsInfoP.do?lsiSeq=268543",
+        "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260122&lsiSeq=282791&urlMode=lsEfInfoR&viewCls=lsRvsDocInfoR"
       ],
       "kind": "Legislation",
       "title": "AI Framework Act",
-      "stage": "Entry into force",
-      "summary": "binding statute · Amendment 22076 is future at cutoff. Threshold implementation, individual enforcement and companion-specific applicability unverified.",
-      "origin": "Historical preview · candidate · partial coverage",
-      "priority": false,
+      "stage": "General entry into force",
+      "summary": "Act 20676 and most provisions of amendment 21311 commenced on January 22, 2026. The high-impact, generative AI and advanced-system duties follow the statutory criteria and implementing decree.",
+      "origin": "Historical review · official statute",
+      "priority": true,
       "topic": "AI regulation",
       "sectors": [
         "General / other"
@@ -73826,6 +73846,534 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "TH-POSITION-20260814-CHIDCHOB",
+      "market": "TH",
+      "date": "2026-08-14",
+      "speaker": "ไชยชนก ชิดชอบ",
+      "role": "Government minister",
+      "office": "Ministry of Digital Economy and Society",
+      "title": "ไชยชนก ชิดชอบ: Safe gaming industry policy",
+      "summary": "Chidchob told game businesses that the government seeks a safer sector through cooperation, digital skills and industry standards. He explicitly opposed banning or blocking game platforms as the policy objective, pointing to multiple influences on youth behavior.",
+      "url": "https://mdes.go.th/news/detail/11430-%E0%B8%94%E0%B8%B5%E0%B8%AD%E0%B8%B5-%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%B7%E0%B8%AD-%E0%B8%AA%E0%B8%A1%E0%B8%B2%E0%B8%84%E0%B8%A1%E0%B8%AD%E0%B8%B8%E0%B8%95%E0%B8%AA%E0%B8%B2%E0%B8%AB%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%8B%E0%B8%AD%E0%B8%9F%E0%B8%95%E0%B9%8C%E0%B9%81%E0%B8%A7%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B9%84%E0%B8%97%E0%B8%A2-%E0%B8%A2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%8A%E0%B8%B4%E0%B8%87%E0%B8%A3%E0%B8%B8%E0%B8%81%E0%B8%9B%E0%B8%81%E0%B8%9B%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81-%E0%B9%80%E0%B8%A2%E0%B8%B2%E0%B8%A7%E0%B8%8A%E0%B8%99-%E0%B8%94%E0%B8%B1%E0%B8%99%E0%B8%AD%E0%B8%B8%E0%B8%95%E0%B8%AA%E0%B8%B2%E0%B8%AB%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%B2%E0%B8%81%E0%B8%A5",
+      "citations": [
+        "https://mdes.go.th/news/detail/11430-%E0%B8%94%E0%B8%B5%E0%B8%AD%E0%B8%B5-%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%B7%E0%B8%AD-%E0%B8%AA%E0%B8%A1%E0%B8%B2%E0%B8%84%E0%B8%A1%E0%B8%AD%E0%B8%B8%E0%B8%95%E0%B8%AA%E0%B8%B2%E0%B8%AB%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%8B%E0%B8%AD%E0%B8%9F%E0%B8%95%E0%B9%8C%E0%B9%81%E0%B8%A7%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B9%84%E0%B8%97%E0%B8%A2-%E0%B8%A2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%8A%E0%B8%B4%E0%B8%87%E0%B8%A3%E0%B8%B8%E0%B8%81%E0%B8%9B%E0%B8%81%E0%B8%9B%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81-%E0%B9%80%E0%B8%A2%E0%B8%B2%E0%B8%A7%E0%B8%8A%E0%B8%99-%E0%B8%94%E0%B8%B1%E0%B8%99%E0%B8%AD%E0%B8%B8%E0%B8%95%E0%B8%AA%E0%B8%B2%E0%B8%AB%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%B2%E0%B8%81%E0%B8%A5"
+      ],
+      "stance": "Opposes",
+      "proposition": "Game-platform bans as policy objective",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming safety",
+      "issueFocus": [
+        "Gaming safety",
+        "Industry development",
+        "Access restriction"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Attributed official statement",
+      "origin": "Historical review · official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-POSITION-20261028-CHOMPHAREE",
+      "market": "TH",
+      "date": "2026-10-28",
+      "speaker": "ชมภารี ชมภูรัตน์",
+      "role": "Government official",
+      "office": "Ministry of Digital Economy and Society (Deputy Permanent Secretary)",
+      "title": "ชมภารี ชมภูรัตน์: Safety-by-design in games",
+      "summary": "Deputy Permanent Secretary Chompharee proposed balancing digital opportunities and child protection through safety-by-design, digital wellbeing, digital literacy and cooperation among government, industry and parents, at a Roblox roundtable following ministerial discussions.",
+      "url": "https://mdes.go.th/news/detail/11769-%E0%B8%94%E0%B8%B5%E0%B8%AD%E0%B8%B5-%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%87%E0%B8%B2%E0%B8%99--Roblox-in-Real-Life--%E0%B8%8A%E0%B8%B9%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B8%AD%E0%B8%94%E0%B8%A0%E0%B8%B1%E0%B8%A2-%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B9%81%E0%B8%A7%E0%B8%94%E0%B8%A5%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%94%E0%B8%B5%E0%B9%81%E0%B8%81%E0%B9%88%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%99%E0%B8%9A%E0%B8%99%E0%B9%81%E0%B8%9E%E0%B8%A5%E0%B8%95%E0%B8%9F%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1",
+      "citations": [
+        "https://mdes.go.th/news/detail/11769-%E0%B8%94%E0%B8%B5%E0%B8%AD%E0%B8%B5-%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%87%E0%B8%B2%E0%B8%99--Roblox-in-Real-Life--%E0%B8%8A%E0%B8%B9%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B8%AD%E0%B8%94%E0%B8%A0%E0%B8%B1%E0%B8%A2-%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B9%81%E0%B8%A7%E0%B8%94%E0%B8%A5%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%94%E0%B8%B5%E0%B9%81%E0%B8%81%E0%B9%88%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%99%E0%B8%9A%E0%B8%99%E0%B9%81%E0%B8%9E%E0%B8%A5%E0%B8%95%E0%B8%9F%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1"
+      ],
+      "stance": "Supports",
+      "proposition": "Safety-by-design in games",
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Safety by design",
+      "issueFocus": [
+        "Safety by design",
+        "Digital wellbeing",
+        "Gaming safety"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Attributed official statement",
+      "origin": "Historical review · official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-POSITION-20261111-LALIDA",
+      "market": "TH",
+      "date": "2026-11-11",
+      "speaker": "ลลิดา เพริศวิวัฒนา",
+      "role": "Government official",
+      "office": "Prime Minister’s Office (Deputy Spokesperson)",
+      "title": "ลลิดา เพริศวิวัฒนา: LINE OpenChat cyberbullying",
+      "summary": "Lalida warned against online harassment involving children on LINE OpenChat and distinguished platform reports from police complaints. She urged immediate official reporting of potentially criminal conduct, parental support and avoiding further disclosure of children’s identifying information.",
+      "url": "https://www.thaigov.go.th/th/news/171083",
+      "citations": [
+        "https://www.thaigov.go.th/th/news/171083"
+      ],
+      "stance": "Supports targeted reporting and safeguards",
+      "proposition": "LINE OpenChat cyberbullying",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Cyberbullying",
+      "issueFocus": [
+        "Cyberbullying",
+        "Content reporting",
+        "Child privacy"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Attributed official statement",
+      "origin": "Historical review · official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-POSITION-20261117-LALIDA",
+      "market": "TH",
+      "date": "2026-11-17",
+      "speaker": "ลลิดา เพริศวิวัฒนา",
+      "role": "Government official",
+      "office": "Prime Minister’s Office (Deputy Spokesperson)",
+      "title": "ลลิดา เพริศวิวัฒนา: Child online exploitation criminal law amendment",
+      "summary": "Lalida announced Cabinet approval of proposed Criminal Code amendments concerning online grooming, sextortion, inappropriate sexual communication with children, cyberstalking and cyberbullying. The government aims to prosecute the specified conduct and seeks enactment before the June 2027 Global Summit of Women.",
+      "url": "https://www.thaigov.go.th/th/news/171326",
+      "citations": [
+        "https://www.thaigov.go.th/th/news/171326"
+      ],
+      "stance": "Supports stronger criminal law",
+      "proposition": "Child online exploitation criminal law amendment",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Online child exploitation",
+      "issueFocus": [
+        "Online child exploitation",
+        "Cyberbullying",
+        "Criminal law"
+      ],
+      "instrument": "TH-CHILD-EXPLOITATION-CRIMINAL-DRAFT-2569",
+      "kind": "Statement",
+      "stage": "Cabinet approval announcement; enactment not established",
+      "origin": "Historical review · official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-POSITION-20260529-SUPAMAS",
+      "market": "TH",
+      "date": "2026-05-29",
+      "speaker": "ศุภมาส อิศรภักดี",
+      "role": "Government minister",
+      "office": "Prime Minister’s Office; Safe and Creative Media Fund chair",
+      "title": "ศุภมาส อิศรภักดี: Platform content accountability",
+      "summary": "Supamas instructed the Safe and Creative Media Fund to study foreign platform accountability laws and gaps in Thai law, develop policy proposals, and promote media literacy. She identified gambling promotions embedded in child content, AI deception, harassment and harmful livestreams as concerns.",
+      "url": "https://www.thaigov.go.th/th/news/164590",
+      "citations": [
+        "https://www.thaigov.go.th/th/news/164590"
+      ],
+      "stance": "Supports stronger platform responsibility",
+      "proposition": "Platform content accountability",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform accountability",
+      "issueFocus": [
+        "Platform accountability",
+        "Child content",
+        "Online gambling ads",
+        "AI deception"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Attributed official statement",
+      "origin": "Historical review · official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-POSITION-20260903-NAN",
+      "market": "TH",
+      "date": "2026-09-03",
+      "speaker": "แนน บุณย์ธิดา สมชัย",
+      "role": "Government minister",
+      "office": "Ministry of Digital Economy and Society (Deputy Minister)",
+      "title": "แนน บุณย์ธิดา สมชัย: Meta age-appropriate safety measures",
+      "summary": "Deputy Minister Nan asked Meta to strengthen account verification beyond email registration, provide age-appropriate content and identify generated AI content clearly. She instructed ETDA to develop parent guidance with Meta, including regional literacy efforts.",
+      "url": "https://www.thaigov.go.th/th/news/168483",
+      "citations": [
+        "https://www.thaigov.go.th/th/news/168483"
+      ],
+      "stance": "Supports stronger identity and AI transparency measures",
+      "proposition": "Meta age-appropriate safety measures",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Account verification",
+      "issueFocus": [
+        "Account verification",
+        "Age-appropriate design",
+        "AI content labeling"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Attributed official statement",
+      "origin": "Historical review · official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "TH-POSITION-20260526-PRASERT",
+      "market": "TH",
+      "date": "2026-05-26",
+      "speaker": "ประเสริฐ จันทรรวงทอง",
+      "role": "Government minister",
+      "office": "Ministry of Education",
+      "title": "ประเสริฐ จันทรรวงทอง: Age assurance and youth screen time",
+      "summary": "Education Minister Prasert proposed negotiating content filtering and age verification with social media services, school phone-use guidance and age-specific screen-time recommendations. He advocated shared platform and family responsibilities and AI literacy for older children.",
+      "url": "https://www.thaigov.go.th/th/news/164460",
+      "citations": [
+        "https://www.thaigov.go.th/th/news/164460"
+      ],
+      "stance": "Supports age-sensitive measures",
+      "proposition": "Age assurance and youth screen time",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age assurance",
+      "issueFocus": [
+        "Age assurance",
+        "Age-appropriate content",
+        "Screen time",
+        "Digital literacy"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Attributed official statement",
+      "origin": "Historical review · official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-POSITION-20260423-KARKI",
+      "market": "NP",
+      "date": "2026-04-23",
+      "speaker": "Dan Bahadur Karki",
+      "role": "Government official",
+      "office": "Nepal Police (Inspector General)",
+      "title": "Dan Bahadur Karki: Local platform contact registration",
+      "summary": "Karki told the National Assembly concerns committee that the absence of registered platform contact centers hindered cybercrime investigation. He identified misuse of Facebook, Instagram and WhatsApp and said police received roughly 80 to 90 cybercrime complaints daily.",
+      "url": "https://radionepalonline.com/en/2026/04/23/428634.html",
+      "citations": [
+        "https://radionepalonline.com/en/2026/04/23/428634.html"
+      ],
+      "stance": "Supports local contact centers",
+      "proposition": "Local platform contact registration",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform local representation",
+      "issueFocus": [
+        "Platform local representation",
+        "Cybercrime investigations"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Parliamentary committee briefing",
+      "origin": "Historical review · official indexed public broadcaster report; direct body unavailable",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-POSITION-20261201-UPRETI",
+      "market": "NP",
+      "date": "2026-12-01",
+      "speaker": "Amit Upreti",
+      "role": "Government official",
+      "office": "Supreme Court (Joint Registrar)",
+      "title": "Amit Upreti: Dedicated online safety legislation and regulator",
+      "summary": "Upreti called for an Online Safety Act and dedicated regulator to address technology-facilitated sexual violence. He cited Australia’s eSafety Commissioner as a possible institutional model and urged accountability for platforms alongside preventative measures.",
+      "url": "https://radionepalonline.com/en/2026/12/01/439470.html",
+      "citations": [
+        "https://radionepalonline.com/en/2026/12/01/439470.html"
+      ],
+      "stance": "Supports dedicated authority",
+      "proposition": "Dedicated online safety legislation and regulator",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Online Safety Act",
+      "issueFocus": [
+        "Online Safety Act",
+        "Dedicated regulator",
+        "Platform accountability"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Attributed official statement",
+      "origin": "Historical review · official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-POSITION-20261201-YADAV",
+      "market": "NP",
+      "date": "2026-12-01",
+      "speaker": "Rachita Chaudhary Yadav",
+      "role": "Government official",
+      "office": "Nepal Police Women, Children and Senior Citizens Directorate",
+      "title": "Rachita Chaudhary Yadav: AI-enabled online abuse prevention",
+      "summary": "Inspector Yadav identified AI-generated fake images and videos used for extortion as an enforcement challenge. She described direct reporting at local police offices and online channels to strengthen access to assistance.",
+      "url": "https://radionepalonline.com/en/2026/12/01/439470.html",
+      "citations": [
+        "https://radionepalonline.com/en/2026/12/01/439470.html"
+      ],
+      "stance": "Supports accessible reporting",
+      "proposition": "AI-enabled online abuse prevention",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Synthetic intimate content",
+      "issueFocus": [
+        "Synthetic intimate content",
+        "Cybercrime reporting"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Named police official public remarks",
+      "origin": "Historical review · official publisher",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-POSITION-20260701-BADI",
+      "market": "NP",
+      "date": "2026-07-01",
+      "speaker": "Sita Badi",
+      "role": "Government minister",
+      "office": "Ministry of Women, Children, Gender and Sexual Minorities and Social Security",
+      "title": "Sita Badi: Technology-enabled gender-based violence resolution",
+      "summary": "Answering the issues raised during the National Assembly’s debate, Badi confirmed that a concept paper for an integrated gender-based violence law includes digital violence prevention. The ministry sent the concept to the Ministry of Finance for consultation.",
+      "url": "https://radionepalonline.com/2026/07/01/716455.html",
+      "citations": [
+        "https://radionepalonline.com/2026/07/01/716455.html"
+      ],
+      "stance": "Supports integrated digital violence legislation",
+      "proposition": "Technology-enabled gender-based violence resolution",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Digital violence legislation",
+      "issueFocus": [
+        "Digital violence legislation",
+        "Legislative trajectory"
+      ],
+      "instrument": "",
+      "kind": "Response",
+      "stage": "Collective government reply to Assembly resolution debate",
+      "origin": "Historical review · official indexed public broadcaster debate account; direct body unavailable",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "NP-NA-RESOLUTION-DIGITAL-GBV-20260701"
+    },
+    {
+      "id": "NP-POSITION-20260203-ARYAL",
+      "market": "NP",
+      "date": "2026-02-03",
+      "speaker": "Om Prakash Aryal",
+      "role": "Government minister",
+      "office": "Home Ministry; Government spokesperson",
+      "title": "Om Prakash Aryal: Social Media Bill withdrawal",
+      "summary": "Aryal announced the interim cabinet’s decision to withdraw the Social Media Bill from Parliament. The bill was then under review by the National Assembly’s Legislation Management Committee; the announcement preceded the formal withdrawal motion.",
+      "url": "https://radionepalonline.com/en/2026/02/04/424328.html",
+      "citations": [
+        "https://radionepalonline.com/en/2026/02/04/424328.html"
+      ],
+      "stance": "Announces Cabinet withdrawal decision",
+      "proposition": "Social Media Bill withdrawal",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Legislative status",
+      "issueFocus": [
+        "Legislative status",
+        "Social media regulation"
+      ],
+      "instrument": "NP-NA-JCC7TZJz",
+      "kind": "Statement",
+      "stage": "Cabinet decision announced February 3; published February 4",
+      "origin": "Historical review · official indexed public broadcaster statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KR-AI-FRAMEWORK-2025-PROMULGATION",
+      "market": "KR",
+      "instrument": "KR-AI-FRAMEWORK-2025",
+      "date": "2025-01-21",
+      "title": "Original AI Framework Act promulgated",
+      "stage": "Promulgation",
+      "summary": "Original Act 20676 establishes the AI development and trust framework, with general commencement on January 22, 2026.",
+      "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=268543",
+      "citations": [
+        "https://www.law.go.kr/lsInfoP.do?lsiSeq=268543"
+      ],
+      "kind": "Legislation",
+      "topic": "AI Framework Act timeline",
+      "sectors": [
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · official statute",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KR-AI-FRAMEWORK-2025-21311-PROMULGATION",
+      "market": "KR",
+      "instrument": "KR-AI-FRAMEWORK-2025",
+      "date": "2026-01-20",
+      "title": "AI Framework Act amended by Act 21311",
+      "stage": "Amendment promulgated",
+      "summary": "Most amendments commence January 22, 2026; specified provisions take effect July 21, 2026.",
+      "url": "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260122&lsiSeq=282791&urlMode=lsEfInfoR&viewCls=lsRvsDocInfoR",
+      "citations": [
+        "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260122&lsiSeq=282791&urlMode=lsEfInfoR&viewCls=lsRvsDocInfoR"
+      ],
+      "kind": "Legislation",
+      "topic": "AI Framework Act timeline",
+      "sectors": [
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · official statute",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KR-AI-FRAMEWORK-2025-21311-PHASE",
+      "market": "KR",
+      "instrument": "KR-AI-FRAMEWORK-2025",
+      "date": "2026-07-21",
+      "title": "Specified AI Framework Act amendments commence",
+      "stage": "Effective date",
+      "summary": "The specified provisions scheduled for July 21 are operative, including the vulnerable-population clause in Article 35(1).",
+      "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=282791",
+      "citations": [
+        "https://www.law.go.kr/lsInfoP.do?lsiSeq=282791"
+      ],
+      "kind": "Legislation",
+      "topic": "AI Framework Act timeline",
+      "sectors": [
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · official statute",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KR-AI-FRAMEWORK-2025-DECREE-36580",
+      "market": "KR",
+      "instrument": "KR-AI-FRAMEWORK-2025",
+      "date": "2026-08-20",
+      "title": "AI Framework Act implementing decree No. 36580 takes effect",
+      "stage": "Effective date",
+      "summary": "The operative decree specifies disclosure exceptions, conditions for advanced-system safety obligations and criteria for domestic representative appointment.",
+      "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=288781",
+      "citations": [
+        "https://www.law.go.kr/lsInfoP.do?lsiSeq=288781"
+      ],
+      "kind": "Legislation",
+      "topic": "AI Framework Act timeline",
+      "sectors": [
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · official statute",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KR-AI-FRAMEWORK-2025-22076-PROMULGATION",
+      "market": "KR",
+      "instrument": "KR-AI-FRAMEWORK-2025",
+      "date": "2026-10-20",
+      "title": "Act 22076 promulgated",
+      "stage": "Future amendment promulgated",
+      "summary": "Act 22076 was promulgated October 20 and is scheduled to apply April 21, 2027. Existing obligations continue under the operative version.",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291229&viewCls=lsRvsDocInfoR",
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291229&viewCls=lsRvsDocInfoR"
+      ],
+      "kind": "Legislation",
+      "topic": "AI Framework Act timeline",
+      "sectors": [
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · official statute",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KR-AI-FRAMEWORK-2025-22076-EFFECT",
+      "market": "KR",
+      "instrument": "KR-AI-FRAMEWORK-2025",
+      "date": "2027-04-21",
+      "title": "Act 22076 scheduled to enter into force",
+      "stage": "Future amended version effective date",
+      "summary": "The statutory amendment is scheduled to take effect April 21, 2027. Version-specific changes require separate review.",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291229&viewCls=lsRvsDocInfoR",
+      "citations": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291229&viewCls=lsRvsDocInfoR"
+      ],
+      "kind": "Legislation",
+      "topic": "AI Framework Act timeline",
+      "sectors": [
+        "General / other"
+      ],
+      "priority": true,
+      "origin": "Historical review · official statute",
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "corrections": {

@@ -1966,5 +1966,41 @@
     "alert": false,
     "deadline": "",
     "stanceEvidence": "media-report"
+  },
+  {
+    "id": "NP-POSITION-20260824-ARYAL",
+    "market": "NP",
+    "date": "2026-08-24",
+    "speaker": "Padma Kumari Aryal",
+    "role": "Legislator",
+    "office": "House of Representatives",
+    "title": "Padma Kumari Aryal: Child social media access age limits",
+    "summary": "Aryal urged the government to specify age limits and standards for children’s social media use, citing Australia. She questioned the government’s plans and proposed cross-party cooperation on cybercrime, noting family and child safety concerns.",
+    "url": "https://techpana.com/padma-aryal-calls-for-age-limit-on-social-media-use-by-children/",
+    "citations": [
+      "https://techpana.com/padma-aryal-calls-for-age-limit-on-social-media-use-by-children/",
+      "https://hr.parliament.gov.np/np/videos/Bisesh-Samaya-1787563397",
+      "https://radionepalonline.com/2026/08/24/729639.html"
+    ],
+    "stance": "Supports age limits",
+    "proposition": "Child social media access age limits",
+    "sectors": [
+      "Social media"
+    ],
+    "topic": "Age assurance",
+    "issueFocus": [
+      "Age assurance",
+      "Child access restrictions",
+      "Cybercrime"
+    ],
+    "instrument": "",
+    "kind": "Statement",
+    "stage": "House special-time intervention; no reply established",
+    "origin": "Historical review · attributed media statement and official locator",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-report"
   }
 ]
