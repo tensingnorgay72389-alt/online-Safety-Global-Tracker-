@@ -30,3 +30,29 @@ def test_laos_full_rss_article_distinguished_from_transcript():
 def test_spa_automated_poll_disallowed_without_permission():
     assert not row_on_weekly_poll({'market_id':'sa','url':'https://spa.gov.sa/en','poll':True})
     assert row_on_weekly_poll({'market_id':'sa','url':'https://www.shura.gov.sa/','poll':True})
+
+
+def test_laos_rss_weekly_pagination_uses_body_only_inside_window_and_checks_self_url():
+    import pytest
+    from ts_monitor.priority_alternatives import la_feed_page
+    from ts_monitor.official_records import parse_page
+    def feed(url, dates):
+        rows=''.join(f'<item><title>Article {i}</title><link>https://na.gov.la/article-{i}</link><pubDate>{d}</pubDate><content:encoded><![CDATA[<p>{"Lao official article text "*8}</p>]]></content:encoded></item>' for i,d in enumerate(dates))
+        return (f'<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><atom:link href="{url}" rel="self"/>{rows}</channel></rss>').encode()
+    second=LA_RSS+'?paged=2'
+    first=feed(LA_RSS,['Sun, 27 Dec 2026 04:51:42 +0000','Wed, 23 Dec 2026 04:51:42 +0000'])
+    rows=list(parse_page(LA_RSS,first,'application/rss+xml',Source('la','debates','Lao Assembly',LA_RSS),since='2026-12-21',until='2026-12-27'))
+    assert rows[-1]==('page',second,'','','')
+    assert len([r for r in rows if r[0]=='body'])==2
+    rows=parse_la(second,feed(second,['Tue, 22 Dec 2026 04:51:42 +0000','Sun, 20 Dec 2026 04:51:42 +0000']),'2026-12-21','2026-12-27')
+    assert [x[0] for x in rows]==['metadata','body','metadata']
+    with pytest.raises(ValueError,match='index_layout_changed'):
+        parse_la(second,first,'2026-12-21','2026-12-27')
+    assert la_feed_page(LA_RSS+'?paged=2&other=2') is None
+    cap=LA_RSS+'?paged=100'
+    assert parse_la(cap,feed(cap,['Wed, 23 Dec 2026 04:51:42 +0000']),'2026-12-21','2026-12-27')[-1][0]=='scope_gap'
+
+    untitled = feed(LA_RSS,['Wed, 23 Dec 2026 04:51:42 +0000']).replace(b'<title>Article 0</title>',b'<title></title>')
+    rows=parse_la(LA_RSS,untitled,'2026-12-21','2026-12-27')
+    assert [r[0] for r in rows]==['scope_gap','metadata','body','page']
+    assert rows[2][2]=='Untitled official Assembly RSS article'

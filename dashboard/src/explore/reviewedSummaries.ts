@@ -2649,34 +2649,60 @@ export const detailedLaws: Record<string,DetailedLaw> = {
    ]
  },
  'LA-CYBER-AMEND-2026':{
-   "source": "https://kpl.gov.la/en/detail.aspx?id=110247",
-   "scope": "Proposed 2026 amendment to 2015 cybercrime law, distinct from 87/NA cybersecurity law; official report only.",
-   "authority": "MTC / Ministry of Public Security and related agencies",
-   "tierNote": "Approved at Assembly stage. Not verified final operative clauses or risk tiers.",
-   "points": [
-     {
-       "sector": "Social media",
-       "provision": "Official minister report",
-       "text": "Addresses new technology/social media risks, including AI scams, deepfakes and disinformation; final prohibited content scope unverified."
-     },
-     {
-       "sector": "General / other",
-       "provision": "Official minister report",
-       "text": "Proposed 24-hour emergency response center, coordination with law enforcement, banks and ISPs, freezing relevant accounts and blocking malicious data."
-     },
-     {
-       "sector": "General / other",
-       "provision": "Official vote report",
-       "text": "Assembly approved revised law. Await verified promulgation, final signed text and actual commencement before treating proposed duties as binding."
-     }
-   ],
-   "supplemental": [
-     {
-       "title": "Assembly closing report",
-       "url": "https://kpl.gov.la/En/Detail.aspx?id=110307"
-     }
-   ]
- },
+  "source": "https://na.gov.la/%e0%ba%9b%e0%ba%b1%e0%ba%9a%e0%ba%9b%e0%ba%b8%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2%e0%ba%8d%e0%bb%83%e0%ba%ab%e0%bb%89%e0%bb%80%e0%ba%82%e0%ba%b1%e0%bb%89%e0%ba%a1%e0%bb%81%e0%ba%82/",
+  "scope": "Assembly-approved amendment to the 2015 cybercrime law, distinct from Law 87/NA on cybersecurity. Official parliamentary reports, not final signed law.",
+  "authority": "Technology and Communications Ministry, Public Security Ministry and related agencies",
+  "tierNote": "Assembly approval confirmed by October 21, 2026. As of December 9, further drafting preceded signature and presidential promulgation. Final commencement and risk tiers remain unverified.",
+  "points": [
+    {
+      "sector": "Social media",
+      "provision": "October 20 minister presentation",
+      "text": "Addresses social media growth, AI fraud, deepfakes, disinformation, pornography and cyber-enabled violence against women and children. Final scope of prohibited content remains unverified."
+    },
+    {
+      "sector": "General / other",
+      "provision": "October 20 minister presentation",
+      "text": "Proposes a 24-hour emergency response center to coordinate law enforcement, banks and internet providers, including account freezing and malicious-data blocking."
+    },
+    {
+      "sector": "General / other",
+      "provision": "September 11 to 12 committee review",
+      "text": "Examined a proposed five-article national cybercrime committee section, criminal penalties, international cooperation and protections for officials acting in good faith."
+    },
+    {
+      "sector": "General / other",
+      "provision": "December 9 post-vote review",
+      "text": "The committee reviewed 82 points from 35 legislators across the title and 35 articles. Definitions, prohibited conduct, remedial procedures, the national committee and penalties remained subjects of further drafting."
+    },
+    {
+      "sector": "General / other",
+      "provision": "October 21 vote report",
+      "text": "The Assembly recorded 161 votes for, two against and one abstention. No final signed law, effective date or specific game or AI companion duties verified."
+    }
+  ],
+  "supplemental": [
+    {
+      "title": "Assembly vote report",
+      "url": "https://na.gov.la/%e0%ba%9c%e0%ba%bb%e0%ba%99%e0%ba%81%e0%ba%b2%e0%ba%99%e0%ba%ae%e0%ba%b1%e0%ba%9a%e0%ba%ae%e0%ba%ad%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2%e0%ba%8d-8-%e0%ba%aa%e0%ba%b0%e0%ba%9a/"
+    },
+    {
+      "title": "Post-vote drafting report",
+      "url": "https://na.gov.la/%e0%ba%ae%e0%ba%bd%e0%ba%9a%e0%ba%ae%e0%ba%bd%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2%e0%ba%8d%e0%ba%81%e0%ba%b2%e0%ba%99%e0%ba%95%e0%bb%89%e0%ba%b2%e0%ba%99-%e0%bb%81%e0%ba%a5%e0%ba%b0/"
+    },
+    {
+      "title": "Law and Justice Committee review",
+      "url": "https://na.gov.la/%e0%ba%81%e0%ba%a7%e0%ba%94%e0%ba%81%e0%ba%b2%e0%bb%80%e0%ba%99%e0%ba%b7%e0%bb%89%e0%ba%ad%e0%bb%83%e0%ba%99%e0%ba%ae%e0%bb%88%e0%ba%b2%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2/"
+    },
+    {
+      "title": "Economic and Finance Committee seminar",
+      "url": "https://na.gov.la/%e0%ba%aa%e0%bb%8d%e0%ba%b2%e0%ba%a1%e0%ba%b0%e0%ba%99%e0%ba%b2%e0%bb%80%e0%ba%99%e0%ba%b7%e0%bb%89%e0%ba%ad%e0%bb%83%e0%ba%99%e0%ba%ae%e0%bb%88%e0%ba%b2%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d/"
+    },
+    {
+      "title": "State news agency minister report",
+      "url": "https://kpl.gov.la/en/detail.aspx?id=110247"
+    }
+  ]
+},
  'LA-REVIEW-25-NA-2017':{
    "source": "https://www.laotradeportal.gov.la/upload/files/Legal_1557474430lo_LA.pdf",
    "scope": "Electronic data collection, storage, use and transfer by covered domestic/foreign entities.",

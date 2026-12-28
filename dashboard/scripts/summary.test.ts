@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,414);assert.equal(events.length,2695+positionEvidence.length)
+assert.equal(historical.length,414);assert.equal(events.length,2702+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,137)
@@ -417,3 +417,10 @@ assert.equal(byID.get('NP-HR-20261207-SHRESTHA-ONLINE-FILM')?.instrument,'NP-NA-
 assert.equal(related(byID.get('NP-FILM-SHAKYA-20250623')!).length,0)
 assert.ok(byID.get('NP-NA-PARIYAR-20260909')?.stance==='')
 for (const id of ['NP-FILM-SHAKYA-20250623','NP-FILM-GURUNG-20250623','NP-NA-KOIRALA-20250223','NP-NA-JHA-20260803','NP-NA-DANGAL-20260909','NP-NA-PARIYAR-20260909']) assert.ok(byID.has(id)&&!weekly(byID.get(id)!))
+
+// Original Lao National Assembly records confirm the vote and post-vote drafting, not promulgation.
+assert.ok(byID.get('LA-CYBER-AMEND-2026@2026-10-21')?.summary.includes('161 members'))
+assert.ok(detailedLaws['LA-CYBER-AMEND-2026'].tierNote.includes('December 9'))
+assert.ok(byID.get('LA-CYBER-AMEND-REVISION-20261209')?.summary.includes('35 legislators'))
+assert.equal(related(byID.get('LA-CYBER-AMEND-VONGPHACHAN-20261209')!).length,0)
+assert.equal(byID.get('LA-CYBER-AMEND-XAYSONGKHAM-20261021')?.stance,'')

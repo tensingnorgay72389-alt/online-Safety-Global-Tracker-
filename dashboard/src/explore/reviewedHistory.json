@@ -2385,10 +2385,15 @@
       "id": "LA-CYBER-AMEND-2026",
       "market": "LA",
       "title": "Amended Law on Prevention and Combating Cybercrime · October 2026",
-      "status": "Assembly approved draft amendment · final promulgation/effect unresolved",
+      "status": "Assembly approved; post-vote drafting confirmed December 9, 2026; promulgation unresolved",
       "sector": "Social media / AI / Digital services",
       "lens": "Online safety",
       "sources": [
+        "https://na.gov.la/%e0%ba%9b%e0%ba%b1%e0%ba%9a%e0%ba%9b%e0%ba%b8%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2%e0%ba%8d%e0%bb%83%e0%ba%ab%e0%bb%89%e0%bb%80%e0%ba%82%e0%ba%b1%e0%bb%89%e0%ba%a1%e0%bb%81%e0%ba%82/",
+        "https://na.gov.la/%e0%ba%9c%e0%ba%bb%e0%ba%99%e0%ba%81%e0%ba%b2%e0%ba%99%e0%ba%ae%e0%ba%b1%e0%ba%9a%e0%ba%ae%e0%ba%ad%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2%e0%ba%8d-8-%e0%ba%aa%e0%ba%b0%e0%ba%9a/",
+        "https://na.gov.la/%e0%ba%ae%e0%ba%bd%e0%ba%9a%e0%ba%ae%e0%ba%bd%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2%e0%ba%8d%e0%ba%81%e0%ba%b2%e0%ba%99%e0%ba%95%e0%bb%89%e0%ba%b2%e0%ba%99-%e0%bb%81%e0%ba%a5%e0%ba%b0/",
+        "https://na.gov.la/%e0%ba%81%e0%ba%a7%e0%ba%94%e0%ba%81%e0%ba%b2%e0%bb%80%e0%ba%99%e0%ba%b7%e0%bb%89%e0%ba%ad%e0%bb%83%e0%ba%99%e0%ba%ae%e0%bb%88%e0%ba%b2%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2/",
+        "https://na.gov.la/%e0%ba%aa%e0%bb%8d%e0%ba%b2%e0%ba%a1%e0%ba%b0%e0%ba%99%e0%ba%b2%e0%bb%80%e0%ba%99%e0%ba%b7%e0%bb%89%e0%ba%ad%e0%bb%83%e0%ba%99%e0%ba%ae%e0%bb%88%e0%ba%b2%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d/",
         "https://kpl.gov.la/en/detail.aspx?id=110247",
         "https://kpl.gov.la/En/Detail.aspx?id=110307"
       ],
@@ -2397,11 +2402,14 @@
         "Proposed 24-hour emergency response center and coordination with banks/ISPs, including malicious data blocking. No verified final clause-level duties."
       ],
       "context": [
-        "presented · October 20, 2026",
-        "Assembly session closed October 21, 2026 after approval of eight laws including cybercrime amendment",
-        "No final signed law/royal promulgation or effective date verified."
+        "September 11 to 12, 2026: Law and Justice Committee review",
+        "September 26, 2026: Economic and Finance Committee seminar",
+        "October 20, 2026: presented to the National Assembly",
+        "October 21, 2026: Assembly approval reported (161 votes for, two against, one abstention)",
+        "December 9, 2026: post-vote drafting workshop; Standing Committee report, Assembly president signature and presidential promulgation still contemplated",
+        "No final signed law or effective date verified."
       ],
-      "evidence": "Actual two state news agency articles retrieved, no final instrument text.",
+      "evidence": "Original National Assembly reports and state news agency coverage; the final signed instrument remains unverified.",
       "deadline": null,
       "historical_not_new": true,
       "alert": false
@@ -18089,9 +18097,10 @@
       "kind": "Legislation",
       "stage": "Presented",
       "title": "Amended Law on Prevention and Combating Cybercrime · October 2026",
-      "summary": "Minister presented amended cybercrime bill.",
-      "url": "https://kpl.gov.la/en/detail.aspx?id=110247",
+      "summary": "Technology and Communications Minister presented the amended cybercrime law to the 10th National Assembly.",
+      "url": "https://na.gov.la/%e0%ba%9b%e0%ba%b1%e0%ba%9a%e0%ba%9b%e0%ba%b8%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2%e0%ba%8d%e0%bb%83%e0%ba%ab%e0%bb%89%e0%bb%80%e0%ba%82%e0%ba%b1%e0%bb%89%e0%ba%a1%e0%bb%81%e0%ba%82/",
       "citations": [
+        "https://na.gov.la/%e0%ba%9b%e0%ba%b1%e0%ba%9a%e0%ba%9b%e0%ba%b8%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2%e0%ba%8d%e0%bb%83%e0%ba%ab%e0%bb%89%e0%bb%80%e0%ba%82%e0%ba%b1%e0%bb%89%e0%ba%a1%e0%bb%81%e0%ba%82/",
         "https://kpl.gov.la/en/detail.aspx?id=110247",
         "https://kpl.gov.la/En/Detail.aspx?id=110307"
       ],
@@ -18113,9 +18122,11 @@
       "kind": "Legislation",
       "stage": "Assembly approval reported",
       "title": "Amended Law on Prevention and Combating Cybercrime · October 2026",
-      "summary": "National Assembly closed session reporting adoption of revised cybercrime law; final formal promulgation not verified.",
-      "url": "https://kpl.gov.la/en/detail.aspx?id=110247",
+      "summary": "The Assembly approved the revised cybercrime law: 161 members voted in favor, two against and one abstained. Final drafting and presidential promulgation remained pending.",
+      "url": "https://na.gov.la/%e0%ba%9c%e0%ba%bb%e0%ba%99%e0%ba%81%e0%ba%b2%e0%ba%99%e0%ba%ae%e0%ba%b1%e0%ba%9a%e0%ba%ae%e0%ba%ad%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2%e0%ba%8d-8-%e0%ba%aa%e0%ba%b0%e0%ba%9a/",
       "citations": [
+        "https://na.gov.la/%e0%ba%9c%e0%ba%bb%e0%ba%99%e0%ba%81%e0%ba%b2%e0%ba%99%e0%ba%ae%e0%ba%b1%e0%ba%9a%e0%ba%ae%e0%ba%ad%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2%e0%ba%8d-8-%e0%ba%aa%e0%ba%b0%e0%ba%9a/",
+        "https://na.gov.la/%e0%ba%ae%e0%ba%bd%e0%ba%9a%e0%ba%ae%e0%ba%bd%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2%e0%ba%8d%e0%ba%81%e0%ba%b2%e0%ba%99%e0%ba%95%e0%bb%89%e0%ba%b2%e0%ba%99-%e0%bb%81%e0%ba%a5%e0%ba%b0/",
         "https://kpl.gov.la/en/detail.aspx?id=110247",
         "https://kpl.gov.la/En/Detail.aspx?id=110307"
       ],
@@ -18137,15 +18148,15 @@
       "kind": "Statement",
       "stage": "Attributed official position · no direct response",
       "title": "Amended Law on Prevention and Combating Cybercrime",
-      "summary": "Presented the revision as necessary to address AI-generated fraud and deepfakes, disinformation, data theft and new digital services. Proposed an emergency coordination mechanism involving banks, internet providers and law enforcement; final enacted provisions remain unverified.",
-      "url": "https://kpl.gov.la/en/detail.aspx?id=110247",
+      "summary": "Presented the revision as a response to social media growth, AI-enabled fraud, deepfakes and disinformation. Proposed cooperation between internet providers, banks and law enforcement, including malicious-data blocking. The final enacted clauses and any specific AI companion duties remain unverified.",
+      "url": "https://na.gov.la/%e0%ba%9b%e0%ba%b1%e0%ba%9a%e0%ba%9b%e0%ba%b8%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2%e0%ba%8d%e0%bb%83%e0%ba%ab%e0%bb%89%e0%bb%80%e0%ba%82%e0%ba%b1%e0%bb%89%e0%ba%a1%e0%bb%81%e0%ba%82/",
       "citations": [
+        "https://na.gov.la/%e0%ba%9b%e0%ba%b1%e0%ba%9a%e0%ba%9b%e0%ba%b8%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2%e0%ba%8d%e0%bb%83%e0%ba%ab%e0%bb%89%e0%bb%80%e0%ba%82%e0%ba%b1%e0%bb%89%e0%ba%a1%e0%bb%81%e0%ba%82/",
         "https://kpl.gov.la/en/detail.aspx?id=110247",
         "https://kpl.gov.la/En/Detail.aspx?id=110307"
       ],
       "sectors": [
-        "Social media",
-        "AI companions"
+        "Social media"
       ],
       "topic": "Cybercrime / deepfakes / disinformation",
       "priority": true,
@@ -71429,6 +71440,226 @@
       "stance": "",
       "proposition": "Government response to concerns over social-media access",
       "span": "21st session, meeting 44; page 7, 13:40. No direct government answer identified. Calendar: 24 Bhadra 2083 = September 9, 2026.",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "LA-CYBER-AMEND-REVIEW-20260911",
+      "market": "LA",
+      "instrument": "LA-CYBER-AMEND-2026",
+      "date": "2026-09-11",
+      "kind": "Legislation",
+      "stage": "Committee review",
+      "title": "Law and Justice Committee reviews cybercrime amendment",
+      "summary": "The September 11 to 12 review examined the proposed title, criminal penalties, a new five-article national committee section, international cooperation and protections for officials acting in good faith. Further deliberation was planned.",
+      "url": "https://na.gov.la/%e0%ba%81%e0%ba%a7%e0%ba%94%e0%ba%81%e0%ba%b2%e0%bb%80%e0%ba%99%e0%ba%b7%e0%bb%89%e0%ba%ad%e0%bb%83%e0%ba%99%e0%ba%ae%e0%bb%88%e0%ba%b2%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2/",
+      "citations": [
+        "https://na.gov.la/%e0%ba%81%e0%ba%a7%e0%ba%94%e0%ba%81%e0%ba%b2%e0%bb%80%e0%ba%99%e0%ba%b7%e0%bb%89%e0%ba%ad%e0%bb%83%e0%ba%99%e0%ba%ae%e0%bb%88%e0%ba%b2%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Cybercrime / online harms",
+      "priority": true,
+      "origin": "Historical review · original National Assembly report",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "",
+      "role": "",
+      "office": "",
+      "stance": "",
+      "proposition": "",
+      "span": "",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "LA-CYBER-AMEND-SEMINAR-20260926",
+      "market": "LA",
+      "instrument": "LA-CYBER-AMEND-2026",
+      "date": "2026-09-26",
+      "kind": "Legislation",
+      "stage": "Committee seminar",
+      "title": "Economic and Finance Committee reviews cybercrime amendment",
+      "summary": "The committee held a seminar with the Technology and Communications Ministry and external experts before the second ordinary Assembly session. Members discussed draft provisions and enforcement capacity.",
+      "url": "https://na.gov.la/%e0%ba%aa%e0%bb%8d%e0%ba%b2%e0%ba%a1%e0%ba%b0%e0%ba%99%e0%ba%b2%e0%bb%80%e0%ba%99%e0%ba%b7%e0%bb%89%e0%ba%ad%e0%bb%83%e0%ba%99%e0%ba%ae%e0%bb%88%e0%ba%b2%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d/",
+      "citations": [
+        "https://na.gov.la/%e0%ba%aa%e0%bb%8d%e0%ba%b2%e0%ba%a1%e0%ba%b0%e0%ba%99%e0%ba%b2%e0%bb%80%e0%ba%99%e0%ba%b7%e0%bb%89%e0%ba%ad%e0%bb%83%e0%ba%99%e0%ba%ae%e0%bb%88%e0%ba%b2%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Cybercrime / online harms",
+      "priority": true,
+      "origin": "Historical review · original National Assembly report",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "",
+      "role": "",
+      "office": "",
+      "stance": "",
+      "proposition": "",
+      "span": "",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "LA-CYBER-AMEND-REVISION-20261209",
+      "market": "LA",
+      "instrument": "LA-CYBER-AMEND-2026",
+      "date": "2026-12-09",
+      "kind": "Legislation",
+      "stage": "Post-vote drafting",
+      "title": "Law and Justice Committee revises approved cybercrime law",
+      "summary": "The committee reviewed 82 points raised by 35 legislators across the title and 35 articles. Definitions, prohibited conduct, remedies, the national committee and criminal measures remained under review before signature and presidential promulgation.",
+      "url": "https://na.gov.la/%e0%ba%ae%e0%ba%bd%e0%ba%9a%e0%ba%ae%e0%ba%bd%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2%e0%ba%8d%e0%ba%81%e0%ba%b2%e0%ba%99%e0%ba%95%e0%bb%89%e0%ba%b2%e0%ba%99-%e0%bb%81%e0%ba%a5%e0%ba%b0/",
+      "citations": [
+        "https://na.gov.la/%e0%ba%ae%e0%ba%bd%e0%ba%9a%e0%ba%ae%e0%ba%bd%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2%e0%ba%8d%e0%ba%81%e0%ba%b2%e0%ba%99%e0%ba%95%e0%bb%89%e0%ba%b2%e0%ba%99-%e0%bb%81%e0%ba%a5%e0%ba%b0/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Cybercrime / online harms",
+      "priority": true,
+      "origin": "Historical review · original National Assembly report",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "",
+      "role": "",
+      "office": "",
+      "stance": "",
+      "proposition": "",
+      "span": "",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "LA-CYBER-AMEND-VONGPHACHAN-20260911",
+      "market": "LA",
+      "instrument": "LA-CYBER-AMEND-2026",
+      "date": "2026-09-11",
+      "kind": "Statement",
+      "stage": "Committee chair remarks",
+      "title": "Thoummaly Vongphachan on the rationale for revision",
+      "summary": "Vongphachan argued that digital services, social media and financial transactions had accelerated the complexity and economic costs of cybercrime. After 11 years, several provisions of the existing law no longer matched practical conditions. She emphasized the need to update the law.",
+      "url": "https://na.gov.la/%e0%ba%81%e0%ba%a7%e0%ba%94%e0%ba%81%e0%ba%b2%e0%bb%80%e0%ba%99%e0%ba%b7%e0%bb%89%e0%ba%ad%e0%bb%83%e0%ba%99%e0%ba%ae%e0%bb%88%e0%ba%b2%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2/",
+      "citations": [
+        "https://na.gov.la/%e0%ba%81%e0%ba%a7%e0%ba%94%e0%ba%81%e0%ba%b2%e0%bb%80%e0%ba%99%e0%ba%b7%e0%bb%89%e0%ba%ad%e0%bb%83%e0%ba%99%e0%ba%ae%e0%bb%88%e0%ba%b2%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2/",
+        "https://kpl.gov.la/en/detail.aspx/detail.aspx?id=101324"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Cybercrime / online harms",
+      "priority": true,
+      "origin": "Historical review · original National Assembly report",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Thoummaly Vongphachan",
+      "role": "Legislator",
+      "office": "Chairperson, Law and Justice Committee",
+      "stance": "Supports amendment",
+      "proposition": "Amended Law on Prevention and Combating Cybercrime",
+      "span": "",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "LA-CYBER-AMEND-SOUKALOUN-20260926",
+      "market": "LA",
+      "instrument": "LA-CYBER-AMEND-2026",
+      "date": "2026-09-26",
+      "kind": "Statement",
+      "stage": "Committee chair remarks",
+      "title": "Chanthaboun Soukaloun on draft clarity",
+      "summary": "Soukaloun said the seminar should improve the draft’s clarity, completeness and precision before consideration by the National Assembly. He called for a well-prepared text; the report does not establish his position on any specific platform obligation or restriction.",
+      "url": "https://na.gov.la/%e0%ba%aa%e0%bb%8d%e0%ba%b2%e0%ba%a1%e0%ba%b0%e0%ba%99%e0%ba%b2%e0%bb%80%e0%ba%99%e0%ba%b7%e0%bb%89%e0%ba%ad%e0%bb%83%e0%ba%99%e0%ba%ae%e0%bb%88%e0%ba%b2%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d/",
+      "citations": [
+        "https://na.gov.la/%e0%ba%aa%e0%bb%8d%e0%ba%b2%e0%ba%a1%e0%ba%b0%e0%ba%99%e0%ba%b2%e0%bb%80%e0%ba%99%e0%ba%b7%e0%bb%89%e0%ba%ad%e0%bb%83%e0%ba%99%e0%ba%ae%e0%bb%88%e0%ba%b2%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d/",
+        "https://kpl.gov.la/en/detail.aspx/detail.aspx?id=97356"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Cybercrime / online harms",
+      "priority": true,
+      "origin": "Historical review · original National Assembly report",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Chanthaboun Soukaloun",
+      "role": "Legislator",
+      "office": "Chairperson, Economic and Finance Committee",
+      "stance": "",
+      "proposition": "Clarify draft cybercrime law before plenary deliberation",
+      "span": "",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "LA-CYBER-AMEND-XAYSONGKHAM-20261021",
+      "market": "LA",
+      "instrument": "LA-CYBER-AMEND-2026",
+      "date": "2026-10-21",
+      "kind": "Statement",
+      "stage": "Vice president reports vote",
+      "title": "Kongkeo Xaysongkham on Assembly approval",
+      "summary": "Xaysongkham reported the vote results and described the eight-law package as part of the 2026 legislative plan. He explained that committees would continue refining approved texts before submission for presidential promulgation. The official report does not identify his individual vote on the cybercrime amendment.",
+      "url": "https://na.gov.la/%e0%ba%9c%e0%ba%bb%e0%ba%99%e0%ba%81%e0%ba%b2%e0%ba%99%e0%ba%ae%e0%ba%b1%e0%ba%9a%e0%ba%ae%e0%ba%ad%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2%e0%ba%8d-8-%e0%ba%aa%e0%ba%b0%e0%ba%9a/",
+      "citations": [
+        "https://na.gov.la/%e0%ba%9c%e0%ba%bb%e0%ba%99%e0%ba%81%e0%ba%b2%e0%ba%99%e0%ba%ae%e0%ba%b1%e0%ba%9a%e0%ba%ae%e0%ba%ad%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2%e0%ba%8d-8-%e0%ba%aa%e0%ba%b0%e0%ba%9a/",
+        "https://kpl.gov.la/asean2024/En/detail.aspx?id=97597"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Cybercrime / online harms",
+      "priority": true,
+      "origin": "Historical review · original National Assembly report",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Kongkeo Xaysongkham",
+      "role": "Legislator",
+      "office": "Vice President, National Assembly",
+      "stance": "",
+      "proposition": "Amended Law on Prevention and Combating Cybercrime",
+      "span": "",
+      "target": "",
+      "group": ""
+    },
+    {
+      "id": "LA-CYBER-AMEND-VONGPHACHAN-20261209",
+      "market": "LA",
+      "instrument": "LA-CYBER-AMEND-2026",
+      "date": "2026-12-09",
+      "kind": "Statement",
+      "stage": "Post-vote committee chair remarks",
+      "title": "Thoummaly Vongphachan on unresolved drafting issues",
+      "summary": "Vongphachan identified 82 points raised by 35 legislators and outlined remaining work on definitions, cybercrime conduct, remedial procedures, the national committee and criminal penalties. She said the revised text would proceed through the Standing Committee and Assembly president before presidential promulgation.",
+      "url": "https://na.gov.la/%e0%ba%ae%e0%ba%bd%e0%ba%9a%e0%ba%ae%e0%ba%bd%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2%e0%ba%8d%e0%ba%81%e0%ba%b2%e0%ba%99%e0%ba%95%e0%bb%89%e0%ba%b2%e0%ba%99-%e0%bb%81%e0%ba%a5%e0%ba%b0/",
+      "citations": [
+        "https://na.gov.la/%e0%ba%ae%e0%ba%bd%e0%ba%9a%e0%ba%ae%e0%ba%bd%e0%ba%87%e0%ba%81%e0%ba%bb%e0%ba%94%e0%bb%9d%e0%ba%b2%e0%ba%8d%e0%ba%81%e0%ba%b2%e0%ba%99%e0%ba%95%e0%bb%89%e0%ba%b2%e0%ba%99-%e0%bb%81%e0%ba%a5%e0%ba%b0/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Cybercrime / online harms",
+      "priority": true,
+      "origin": "Historical review · original National Assembly report",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Thoummaly Vongphachan",
+      "role": "Legislator",
+      "office": "Chairperson, Law and Justice Committee",
+      "stance": "",
+      "proposition": "Finalize definitions and safeguards in the approved cybercrime amendment",
+      "span": "",
       "target": "",
       "group": ""
     }
