@@ -8,7 +8,7 @@ from ts_monitor.weekly_markets import MARKETS,STATES
 D=Path(__file__).resolve().parent
 read=lambda p:json.loads((D/p).read_text())
 SCOPE={m.upper() for m in MARKETS|STATES}
-assert len(MARKETS)==22 and len(STATES)==51
+assert len(MARKETS)==23 and len(STATES)==51
 ARCH=read('../../dashboard/data/weekly.json')['events']
 ARCH_IDS={r['id'] for r in ARCH}
 assert len(ARCH_IDS)==332

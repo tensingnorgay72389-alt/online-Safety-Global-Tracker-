@@ -38,6 +38,7 @@ PRIORITY = re.compile(
     r"人工知能|生成AI|青少年|인공지능|청소년|kecerdasan|anak|keselamatan dalam talian|"
     r"trí tuệ nhân tạo|trẻ em|बुद्धिमत्ता|बच्चों|intelig[eê]ncia artificial|menores|redes sociais|"
     r"\bECA Digital\b|Marco Civil da Internet|aferi[cç][aã]o (?:de idade|et[aá]ria)|prote[cç][aã]o (?:de|das) crian[cç]as|seguran[cç]a digital|ambiente digital seguro|companheiros? de IA|dever de preven[cç][aã]o|relat[oó]rios? de transpar[eê]ncia|redes sociales|intelligence artificielle|الذكاء الاصطناعي|الأطفال|حماية الطفل|المنصات الرقمية|التحقق من (?:العمر|أعمار)|بيئات اجتماعية غير معروفة|السلامة الرقمية|شبكات التواصل الاجتماعي|ปัญญาประดิษฐ์|เด็ก|"
+    r"sosyal (?:medya|ağ)|dijital (?:platform|güvenlik|içerik)|çevrim\s*içi güvenlik|çocuk.{0,30}(?:internet|dijital|çevrim\s*içi|sosyal ağ)|yaş (?:doğrula|teyit|güvencesi|sınır)|yapay zek[âa]|sohbet robotu|derin sahte|dijital oyun|video oyun|oyun platform|\b5651\b|siber güvenlik başkanlığı|"
     r"مصنوعی ذہانت|កុមារ|បញ្ញាសិប្បនិម្មិត|ເດັກ|ປັນຍາປະດິດ", re.I)
 
 
@@ -94,7 +95,7 @@ def news(db):
     markets = json.loads((ROOT / "data/official_sources.json").read_text())["sources"]
     names = {r["market_id"]:r["market_name"] for r in markets if r["market_id"] in MARKETS}
     names.update(np="Nepal|Nepalese|Nepali", th="Thailand|Thai", gb="UK|Britain|United Kingdom", us="US|USA|United States", eu="EU|European Union",
-                 kr="Korea", ae="UAE|United Arab Emirates", vn="Vietnam|Viet Nam")
+                 kr="Korea", ae="UAE|United Arab Emirates", vn="Vietnam|Viet Nam", tr="Turkey|Türkiye|Turkiye|Turkish")
     since = RUN_AT - timedelta(days=WEEKLY_LOOKBACK_DAYS)
     fmt = "%Y-%m-%dT%H:%M:%SZ"
     for item in fetch_gnews(since=since.strftime(fmt), until=RUN_AT.strftime(fmt)):

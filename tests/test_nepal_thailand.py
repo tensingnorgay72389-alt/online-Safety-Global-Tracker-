@@ -14,8 +14,8 @@ RUN = datetime(2026, 12, 28, 1, tzinfo=timezone.utc)
 
 
 def test_scope():
-    assert {'np','th','au'} <= MARKETS and len(MARKETS)==22
-    assert len(WEEKLY_OFFICIAL_MARKET_IDS)==73
+    assert {'np','th','au','tr'} <= MARKETS and len(MARKETS)==23
+    assert len(WEEKLY_OFFICIAL_MARKET_IDS)==74
     for m in ('np','th'):
         rows = [x for x in registry() if x.market==m]
         kinds = {x.kind for x in rows}

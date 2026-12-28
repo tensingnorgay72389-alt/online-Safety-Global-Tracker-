@@ -1200,6 +1200,70 @@
         "digital duty of care",
         "THWAITES"
       ]
+    },
+    {
+      "id": "TR-Q-40220",
+      "market": "TR",
+      "channel": "parliament_question",
+      "title": "Rıdvan Uz: Game platform regulation",
+      "urls": [
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/a0b4627c-c7a6-442d-aa7e-b3a20b023a11.pdf"
+      ],
+      "event_date": "2026-02-06",
+      "event_type": "Question",
+      "date_kind": "event",
+      "text_cues": [
+        "Rıdvan",
+        "oyun"
+      ]
+    },
+    {
+      "id": "TR-A-40220",
+      "market": "TR",
+      "channel": "government_response",
+      "title": "Abdulkadir Uraloğlu: Game platform regulation",
+      "urls": [
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/eb218a49-eb60-479f-a930-db782fb290ee.pdf"
+      ],
+      "event_date": "2026-04-07",
+      "event_type": "Response",
+      "date_kind": "event",
+      "text_cues": [
+        "Uraloğlu",
+        "Siber"
+      ]
+    },
+    {
+      "id": "TR-Q-40037",
+      "market": "TR",
+      "channel": "parliament_question",
+      "title": "Mustafa Bilici: Game platform regulation",
+      "urls": [
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/81567c7a-1e66-4274-8e11-66d70ae56148.pdf"
+      ],
+      "event_date": "2026-02-06",
+      "event_type": "Question",
+      "date_kind": "event",
+      "text_cues": [
+        "Mustafa",
+        "oyun"
+      ]
+    },
+    {
+      "id": "TR-A-40037",
+      "market": "TR",
+      "channel": "government_response",
+      "title": "Mahinur Özdemir Göktaş: Game platform regulation",
+      "urls": [
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/d1dc2870-5c33-4405-9fa9-500d786a138f.pdf"
+      ],
+      "event_date": "2026-09-14",
+      "event_type": "Response",
+      "date_kind": "event",
+      "text_cues": [
+        "Göktaş",
+        "oyun"
+      ]
     }
   ],
   "comparison_window": {

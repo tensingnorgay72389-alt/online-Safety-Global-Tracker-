@@ -439,3 +439,32 @@ kh	debates	National Assembly official English daily reports	https://en.nac.org.k
 ae	news	Emirates Today Arabic newspaper (secondary reporting)	https://www.emaratalyoum.com/arc/outboundfeeds/sitemap-index/?outputType=xml
 
 pk	ministerial_release	Pakistan Press Information Department official releases	https://pid.gov.pk/site/press/
+tr	debates	TBMM plenary transcript archive	https://www.tbmm.gov.tr/Tutanaklar/TutanakMetinleri
+tr	debates	TBMM latest verbatim sitting	https://www.tbmm.gov.tr/Tutanaklar/SonTutanak
+tr	bills	TBMM bills	https://www.tbmm.gov.tr/Yasama/Kanun-Teklifleri
+tr	questions	TBMM written questions and replies	https://www.tbmm.gov.tr/Denetim/Yazili-Soru-Onergeleri
+tr	legislation	Official Gazette	https://www.resmigazete.gov.tr/arsiv
+tr	regulator	BTK board decisions	https://www.btk.gov.tr/kurul-kararlari
+tr	ministry	Family and Social Services Ministry newsroom	https://www.aile.gov.tr/haberler/
+tr	ministry	Trade Ministry newsroom	https://ticaret.gov.tr/haberler
+tr	newsroom	Presidential statements	https://www.tccb.gov.tr/haberler/
+tr	enforcement	Constitutional Court decisions database	https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/BireyselBasvuru
+tr	committee	TBMM committee transcript archive	https://www.tbmm.gov.tr/Tutanaklar/KomisyonTutanaklari
+tr	committee	TBMM Digital Media committee minutes	https://www.tbmm.gov.tr/Tutanaklar/KomisyonTutanaklariDonemListele?Kodu=37&Tur=Ana
+tr	committee	TBMM Children digital risks investigation committee minutes	https://www.tbmm.gov.tr/Tutanaklar/KomisyonTutanaklariDonemListele?Kodu=1105&Tur=Ana
+tr	committee	TBMM Industry and Technology committee minutes	https://www.tbmm.gov.tr/Tutanaklar/KomisyonTutanaklariDonemListele?Kodu=36&Tur=Ana
+tr	committee	TBMM AI investigation committee minutes	https://www.tbmm.gov.tr/Tutanaklar/KomisyonTutanaklariDonemListele?Kodu=1094&Tur=Ana
+tr	committee	TBMM Health Family Labor and Social Affairs committee minutes	https://www.tbmm.gov.tr/Tutanaklar/KomisyonTutanaklariDonemListele?Kodu=32&Tur=Ana
+tr	committee	TBMM Justice committee minutes	https://www.tbmm.gov.tr/Tutanaklar/KomisyonTutanaklariDonemListele?Kodu=7&Tur=Ana
+tr	committee	TBMM Human Rights committee minutes	https://www.tbmm.gov.tr/Tutanaklar/KomisyonTutanaklariDonemListele?Kodu=14&Tur=Ana
+tr	committee	TBMM Education Culture Youth and Sports committee minutes	https://www.tbmm.gov.tr/Tutanaklar/KomisyonTutanaklariDonemListele?Kodu=16&Tur=Ana
+tr	committee	TBMM Planning and Budget committee minutes	https://www.tbmm.gov.tr/Tutanaklar/KomisyonTutanaklariDonemListele?Kodu=17&Tur=Ana
+tr	committee	TBMM EU Harmonization committee minutes	https://www.tbmm.gov.tr/Tutanaklar/KomisyonTutanaklariDonemListele?Kodu=401&Tur=Ana
+tr	committee	TBMM Public Works Zoning Transport Tourism committee minutes	https://www.tbmm.gov.tr/Tutanaklar/KomisyonTutanaklariDonemListele?Kodu=9&Tur=Ana
+tr	committee	TBMM Interior committee minutes	https://www.tbmm.gov.tr/Tutanaklar/KomisyonTutanaklariDonemListele?Kodu=13&Tur=Ana
+tr	committee	TBMM Equal Opportunity committee minutes	https://www.tbmm.gov.tr/Tutanaklar/KomisyonTutanaklariDonemListele?Kodu=865&Tur=Ana
+tr	committee	TBMM Child Violence Neglect and Abuse inquiry committee minutes	https://www.tbmm.gov.tr/Tutanaklar/KomisyonTutanaklariDonemListele?Kodu=1095&Tur=Ana
+tr	committee	TBMM Children drawn into crime inquiry committee minutes	https://www.tbmm.gov.tr/Tutanaklar/KomisyonTutanaklariDonemListele?Kodu=1104&Tur=Ana
+tr	legislative_record	TBMM incoming papers register	https://www.tbmm.gov.tr/Gundem/GelenKagitlarListe
+tr	regulator	Cybersecurity Presidency news and consultations	https://siberguvenlik.gov.tr/haberler
+tr	enforcement	Trade Ministry Advertising Board decision bulletins	https://www.ticaret.gov.tr/tuketici/ticari-reklamlar/reklam-kurulu-kararlari

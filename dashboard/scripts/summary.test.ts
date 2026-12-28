@@ -15,10 +15,10 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,423);assert.equal(events.length,2816+positionEvidence.length)
+assert.equal(historical.length,427);assert.equal(events.length,2855+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
-assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,138)
+assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,145)
 assert.ok(politics['ece4f904827bfb72e9a0bee8d8e6e8ca'].text.includes('PEGI'))
 console.log('Expanded source-reviewed profiles:',Object.keys(detailedLaws).length,'political records:',Object.keys(politics).length)
 assert.ok(detailedLaws['MX-EDS-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('expressly')))
@@ -408,7 +408,7 @@ assert.equal(pkAudit.rows.filter((r:{headerStatus:string})=>r.headerStatus==='co
 assert.equal(pkAudit.rows.reduce((n:number,r:{pages:number})=>n+r.pages,0),11183)
 
 const freshSearch=JSON.parse(readFileSync(new URL('../src/explore/priorityPoliticalSearch.json', import.meta.url),'utf8'))
-assert.equal(freshSearch.markets.filter((m:{market:string})=>m.market!=='US-state').length,22)
+assert.equal(freshSearch.markets.filter((m:{market:string})=>m.market!=='US-state').length,23)
 assert.ok(related(byID.get('MY-INDEP-20251103-JOHAN-Q')!).some(x=>x.id==='MY-INDEP-20251103-FAHMI-A'))
 assert.ok(related(byID.get('GB-INDEP-20261203-FOSTER-Q')!).some(x=>x.id==='GB-INDEP-20261217-MACKENZIE-A'))
 
@@ -479,3 +479,9 @@ assert.equal(byID.get('VN-EID-43-2026-GAZETTE-20261226')?.stage,'Publication')
 assert.ok(detailedLaws['VN-CIRCULAR-177-2026'].tierNote.includes('February 1, 2027'))
 assert.equal(byID.get('VN-CIRCULAR-177-2026-GAZETTE')?.date,'2026-12-24')
 assert.equal(related(byID.get('GB-HL6664-Q')!).find(e=>e.kind==='Response')?.id,'GB-HL6664-A')
+assert.ok(detailedLaws['TR-LAW-7578-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('parental approval')))
+assert.ok(detailedLaws['TR-YON-SAS-2026'].tierNote.includes('March 31, 2027'))
+assert.ok(historical.find(x=>x.id==='TR-AI-BILL-2-4182')?.status.includes('Proposed'))
+assert.equal(byID.get('TR-AI-4182-REFERRAL')?.date,'2026-12-24')
+assert.ok(related(byID.get('TR-Q-40220')!).some(x=>x.id==='TR-A-40220'))
+assert.ok(related(byID.get('TR-Q-40044')!).some(x=>x.id==='TR-A-40044'))

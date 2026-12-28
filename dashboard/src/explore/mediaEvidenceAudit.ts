@@ -4,7 +4,7 @@ import { classifyExplicitStance } from './spectrumModel.ts'
 // Scope recorded by two targeted public-media sweeps on December 28, 2026.
 // A searched market does not establish complete source coverage.
 export const mediaSearchDate = '2026-12-28'
-export const mediaSearchScope = ['AE','AU','BR','CA','EU','GB','ID','IN','JP','KH','KR','LA','MX','MY','NP','PH','PK','SA','SG','TH','US','VN'] as const
+export const mediaSearchScope = ['AE','AU','BR','CA','EU','GB','ID','IN','JP','KH','KR','LA','MX','MY','NP','PH','PK','SA','SG','TH','TR','US','VN'] as const
 const limits: Partial<Record<typeof mediaSearchScope[number],string>> = {
   AE:'Six additional classified, directly retrieved positions from two FNC members; one reported parliamentary question and one regulator explanation, without a verified individual answer.',
   KH:'Additional state news agency and an independently attributed ministry official statement on draft child protection legislation; full parliamentary records remain a gap.',
@@ -15,6 +15,7 @@ const limits: Partial<Record<typeof mediaSearchScope[number],string>> = {
   LA:'Prime minister’s position on online content verified. No additional game or AI companion position verified.',
   SA:'One named NCA Governor statement in media reporting on child cybersecurity; formal parliamentary and enforcement evidence remains limited.',
   VN:'One regulatory explanation did not establish a personal stance.',
+  TR:'An independently attributed interview with AI research committee chair Fatih Dönmez; full two-year political and media coverage remains open.',
   GB:'One consultation explanation did not establish a personal stance.',
 }
 const media = evidence.filter(e => e.stanceEvidence === 'media-interview' || e.stanceEvidence === 'media-report')

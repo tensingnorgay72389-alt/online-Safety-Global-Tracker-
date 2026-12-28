@@ -1110,6 +1110,14 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             data=stream.read(24_000_001)
         if len(data)>24_000_000:
             raise ValueError("large_file")
+    if source.market=="tr" and not data.startswith(b"%PDF") and mime!="application/pdf":
+        from .tr_parliament import index as tr_index, detail as tr_detail
+        tr_soup=BeautifulSoup(data,"html.parser")
+        tr_records=tr_detail(url,tr_soup,listing_title,listing_published)
+        if tr_records is None:tr_records=tr_index(url,tr_soup,since,until)
+        if tr_records is not None:
+            yield from tr_records
+            return
     if source.market=="ae" and urlsplit(url).hostname=="www.mfnca.gov.ae":
         from .ae_fnc import detail as fnc_detail, listing as fnc_listing
         fnc = fnc_detail(url, BeautifulSoup(data, "html.parser"), listing_published) if detail else fnc_listing(url,data,since,until)
@@ -1228,6 +1236,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         jp_question=question_pdf(url)
         body=pdf_text(data, source.market, force_ocr=True) if press_legacy else (
             pdf_text(data,source.market,vertical_jp=True) if jp_question else pdf_text(data, source.market))
+        if source.market=="tr":
+            from .tr_parliament import pdf_record as tr_pdf
+            tr_rows=tr_pdf(url,body,listing_title,listing_published)
+            if tr_rows is not None:
+                yield from tr_rows
+                return
         if jp_question:
             yield "body",url,listing_title,question_stamp(url,body,listing_published),body
             return
