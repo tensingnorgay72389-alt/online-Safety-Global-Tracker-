@@ -80,7 +80,7 @@ function Header() {
             width="34"
             height="34"
           />
-          Online Safety Analysis Dashboard
+          Global Trust &amp; Safety Dashboard
         </div>
         <details className="classic">
           <summary>Legacy tools</summary>
@@ -121,7 +121,7 @@ function Footer() {
     <footer className="bg-white border-t border-slate-200 mt-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
         <div className="flex flex-col sm:flex-row items-center justify-between gap-2 text-sm text-slate-500">
-          <p>Online Safety Analysis Dashboard</p>
+          <p>Global Trust &amp; Safety Dashboard</p>
           <p>
             158 markets · Global policy intelligence
           </p>

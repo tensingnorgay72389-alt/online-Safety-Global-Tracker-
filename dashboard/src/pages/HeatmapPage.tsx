@@ -152,7 +152,7 @@ export default function HeatmapPage() {
       <div className="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
         <div className="px-4 py-3 border-b border-slate-200">
           <h2 className="text-lg font-semibold text-slate-900">
-            Online Safety Analysis {METRIC_LABEL[metric]} heatmap
+            Global Trust &amp; Safety {METRIC_LABEL[metric]} heatmap
           </h2>
           <p className="text-sm text-slate-500">
             {metric === 'regulatory_severity'
