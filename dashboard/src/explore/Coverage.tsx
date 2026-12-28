@@ -3,6 +3,9 @@ import {Link} from 'react-router-dom'
 import snapshot from './coverageSnapshot.json'
 import benchmark from './benchmarkSnapshot.json'
 import probe from './probeSnapshot.json'
+import globalBaseline from './globalBaselineSnapshot.json'
+import globalReview from './globalBaselineReview.json'
+import inventory from '../../data/markets.json'
 export default function Coverage(){
  const [query,setQuery]=useState('')
  const b=benchmark.summary, w=benchmark.comparison_window
@@ -16,6 +19,17 @@ export default function Coverage(){
    <p>158 original markets remain searchable. Only 61 exact original heat-map assignments were recoverable; remaining original assignments are unknown, not unregulated. AI regulation uses its own lens.</p>
    <label>Search coverage jurisdiction <input value={query} onChange={e=>setQuery(e.target.value)}/></label>
   </div>
+  <section className="box">
+   <h2>Global regulatory baseline · remaining markets</h2>
+   <p>{globalBaseline.market_count} nonpriority country markets; {globalBaseline.attempted_routes}/{globalBaseline.configured_routes} configured public routes attempted in the first baseline batches. {globalBaseline.market_routes_missing.length} countries still lack configured routes. This is separate from the weekly political sweep; historic and draft instruments do not change the starter heat map automatically.</p>
+   <p>Acquisition outcomes: {Object.entries(globalBaseline.acquisition_status).map(([k,v])=>label(k)+': '+v).join(' · ')}. Actual retrieved HTML or PDFs require provision-level review. No market certified.</p>
+   <p>Market-level review entries: {Object.keys(globalReview).length}, including explicit leads and gaps; not all represent retrieved statutory bodies.</p>
+   <div style={{overflowX:'auto'}}><table><thead><tr><th>Market</th><th>Configured</th><th>Attempted</th><th>Acquisition and review</th></tr></thead><tbody>{Object.entries(globalBaseline.markets).filter(([id])=> (id+' '+(inventory.markets.find(m=>m.id===id)?.country||'')).toLowerCase().includes(query.toLowerCase())).map(([id,v])=>{
+    const counts=v as Record<string,number>;
+    const review=(globalReview as Record<string,unknown>)[id];
+    return <tr key={id}><td><Link to={'/explore/markets/'+id}>{inventory.markets.find(m=>m.id===id)?.country||id}</Link></td><td>{counts.configured||0}</td><td>{counts.attempted||0}</td><td>{Object.entries(counts).filter(([k])=>!['configured','attempted'].includes(k)).map(([k,n])=>label(k)+': '+n).join(' · ')||'No route attempted'}{!!review&&<details><summary>Evidence and open gaps</summary>{Object.entries(review as Record<string,unknown>).map(([k,value])=><p key={k}><b>{label(k)}:</b> {typeof value==='string'?value:Array.isArray(value)?value.join(' · '):JSON.stringify(value)}</p>)}</details>}</td></tr>
+   })}</tbody></table></div>
+  </section>
   <section className="box">
    <h2>Historical political intelligence · two-year backtracking</h2>
    <p>Requested historical window: {probe.historical_politics.from}–{probe.historical_politics.through}. Separate from the rolling seven-day update. {probe.historical_politics.curated_new_political} new source-reviewed political records and {probe.historical_politics.upgraded_political} source upgrades to date, with {probe.historical_politics.verified_reply_sets} verified government response link sets. No market fully certified.</p>
