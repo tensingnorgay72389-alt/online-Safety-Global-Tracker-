@@ -69907,7 +69907,7 @@
       "instrument": "",
       "date": "2026-11-24",
       "title": "Abdulrahman Mohammed Al Owais · Confirmation of policy discussion approval",
-      "summary": "The FNC received correspondence from Al Owais conveying Cabinet approval for policy discussions including child digital safety and data security. The Speaker referred the approved topics to the relevant committees. This advances parliamentary scrutiny but does not establish new legislative provisions.",
+      "summary": "The FNC received correspondence from Al Owais conveying Cabinet approval to discuss child digital safety and data security. The original ministry session agenda confirms both topics. The Speaker’s committee referrals advance parliamentary scrutiny but do not establish new legislation or a specific government answer.",
       "url": "https://www.wam.ae/ar/article/c3f0nzk-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9",
       "speaker": "Abdulrahman Mohammed Al Owais",
       "role": "Minister",
@@ -69921,12 +69921,13 @@
       "kind": "Statement",
       "citations": [
         "https://www.wam.ae/ar/article/c3f0nzk-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9",
-        "https://uaecabinet.ae/ar/news/mohammed-bin-rashid-chairs-uae-cabinet-meeting-sets-out-three-messages-to-government-teams-as-new-season-begins"
+        "https://uaecabinet.ae/ar/news/mohammed-bin-rashid-chairs-uae-cabinet-meeting-sets-out-three-messages-to-government-teams-as-new-season-begins",
+        "https://www.mfnca.gov.ae/ar/areas-of-focus/coordination-between-gov-and-fnc/government-council-sessions/24/11/2026/%D8%AC%D9%84%D8%B3%D8%A9-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-1-2"
       ],
       "stance": "Conveyed Cabinet approval",
       "proposition": "Child digital safety policy and parliamentary oversight",
       "priority": true,
-      "origin": "Historical review · complete indexed official WAM or Cabinet article; direct automated retrieval unconfirmed",
+      "origin": "Historical review · full indexed WAM report and directly retrieved ministry session agenda",
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
@@ -72337,12 +72338,13 @@
       "stage": "Reported answers to Council members",
       "kind": "Statement",
       "citations": [
-        "https://www.wam.ae/ar/article/37c2pnpf-%E2%80%9C%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A%E2%80%9D-%D9%8A%D8%AA%D8%A8%D9%86%D9%89-%D8%B9%D8%AF%D8%AF%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D8%A7%D8%AA-%D8%A8%D8%B4%D8%A3%D9%86-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9"
+        "https://www.wam.ae/ar/article/37c2pnpf-%E2%80%9C%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A%E2%80%9D-%D9%8A%D8%AA%D8%A8%D9%86%D9%89-%D8%B9%D8%AF%D8%AF%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D8%A7%D8%AA-%D8%A8%D8%B4%D8%A3%D9%86-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9",
+        "https://www.mfnca.gov.ae/ar/areas-of-focus/coordination-between-gov-and-fnc/government-council-sessions/16/4/2025/federal-national-council-session-no-8"
       ],
       "stance": "",
       "proposition": "",
       "priority": true,
-      "origin": "Historical review · full indexed WAM report; publisher article HTML requires client rendering",
+      "origin": "Historical review · full indexed WAM report and directly retrieved ministry session agenda",
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
