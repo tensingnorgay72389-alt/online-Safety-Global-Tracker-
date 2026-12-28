@@ -1270,5 +1270,255 @@
     "alert": false,
     "deadline": "",
     "stanceEvidence": "media-report"
+  },
+  {
+    "id": "AE-POSITION-20260608-TAHNOUN",
+    "market": "AE",
+    "date": "2026-06-08",
+    "speaker": "Mona Rashid Tahnoun",
+    "office": "Federal National Council member",
+    "role": "Legislator",
+    "title": "Mona Tahnoun: age assurance and a possible minimum social media age",
+    "summary": "Tahnoun backed stricter age checks, parental tools and age-appropriate safeguards. She called for examining a minimum account age, including the international age-16 model, without endorsing that exact threshold. She said she would consider submitting a parliamentary question; the interview does not establish that it was filed.",
+    "url": "https://www.emaratalyoum.com/local-section/other/2026-06-08-1.2053175",
+    "stance": "Supports evaluating age-based account restrictions",
+    "proposition": "Evaluate age-based social media account restrictions",
+    "sectors": [
+      "Social media"
+    ],
+    "topic": "Age assurance and child protection",
+    "instrument": "",
+    "kind": "Statement",
+    "stage": "Published interview",
+    "origin": "Historical review · directly retrieved attributed media reporting",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-interview",
+    "issueFocus": [
+      "Age verification",
+      "Parental controls",
+      "Minimum age research",
+      "Cyberbullying and exploitation"
+    ]
+  },
+  {
+    "id": "AE-POSITION-20260608-SHEHHI",
+    "market": "AE",
+    "date": "2026-06-08",
+    "speaker": "Moza Mohammed Al Shehhi",
+    "office": "Federal National Council member",
+    "role": "Legislator",
+    "title": "Moza Al Shehhi: examine stricter age rules and family supervision",
+    "summary": "Al Shehhi advocated studying international account restrictions and whether a uniform minimum age or stricter parental consent and supervision would protect younger users without excluding them from educational opportunities. She raised concerns about harmful content, bullying, privacy and excessive use.",
+    "url": "https://www.emaratalyoum.com/local-section/other/2026-06-08-1.2053175",
+    "stance": "Supports evaluating age-based account restrictions",
+    "proposition": "Evaluate age-based social media account restrictions",
+    "sectors": [
+      "Social media"
+    ],
+    "topic": "Age-based access and child well-being",
+    "instrument": "",
+    "kind": "Statement",
+    "stage": "Published interview",
+    "origin": "Historical review · directly retrieved attributed media reporting",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-interview",
+    "issueFocus": [
+      "Minimum age research",
+      "Parental consent and supervision",
+      "Privacy",
+      "Excessive use"
+    ]
+  },
+  {
+    "id": "AE-POSITION-20260619-TAHNOUN",
+    "market": "AE",
+    "date": "2026-06-19",
+    "speaker": "Mona Rashid Tahnoun",
+    "office": "Federal National Council member",
+    "role": "Legislator",
+    "title": "Mona Tahnoun: supports the Cabinet child social media resolution",
+    "summary": "Tahnoun welcomed the Cabinet decision establishing the minimum social media account age of 15. She connected it to her earlier advocacy for child protection standards and endorsed its balance between access to technology and protection from harmful content. This is a media statement, not a parliamentary vote.",
+    "url": "https://www.emaratalyoum.com/local-section/other/2026-06-19-1.2056889",
+    "stance": "Supports adoption of the child social media access resolution",
+    "proposition": "Cabinet Resolution 106/2026: under-15 account restriction",
+    "sectors": [
+      "Social media"
+    ],
+    "topic": "Child social media access regulation",
+    "instrument": "AE-CR-106-2026",
+    "kind": "Statement",
+    "stage": "Published interview",
+    "origin": "Historical review · directly retrieved attributed media reporting",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-interview",
+    "issueFocus": [
+      "Minimum account age",
+      "Harmful content",
+      "Child protection"
+    ]
+  },
+  {
+    "id": "AE-POSITION-20260619-SHEHHI",
+    "market": "AE",
+    "date": "2026-06-19",
+    "speaker": "Moza Mohammed Al Shehhi",
+    "office": "Federal National Council member",
+    "role": "Legislator",
+    "title": "Moza Al Shehhi: endorses the Cabinet child social media resolution",
+    "summary": "Al Shehhi welcomed the decision limiting children’s access to social media, presenting it as a way to strengthen parental supervision and protect children’s psychological and social well-being. The report records her support for the resolution after its announcement; it is not a parliamentary vote.",
+    "url": "https://www.emaratalyoum.com/local-section/other/2026-06-19-1.2056889",
+    "stance": "Supports adoption of the child social media access resolution",
+    "proposition": "Cabinet Resolution 106/2026: under-15 account restriction",
+    "sectors": [
+      "Social media"
+    ],
+    "topic": "Child social media access regulation",
+    "instrument": "AE-CR-106-2026",
+    "kind": "Statement",
+    "stage": "Published interview",
+    "origin": "Historical review · directly retrieved attributed media reporting",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-interview",
+    "issueFocus": [
+      "Family supervision",
+      "Minimum account age",
+      "Psychological and social well-being"
+    ]
+  },
+  {
+    "id": "AE-POSITION-20260224-TAHNOUN",
+    "market": "AE",
+    "date": "2026-02-24",
+    "speaker": "Mona Rashid Tahnoun",
+    "office": "Federal National Council member",
+    "role": "Legislator",
+    "title": "Mona Tahnoun: family oversight of children’s social media use",
+    "summary": "Tahnoun urged parents to supervise children’s social media use and protect them from content that could affect their behavior and values. She emphasized rebuilding family communication through listening and direct engagement. The article does not establish a position on a statutory age ban or a specific platform obligation.",
+    "url": "https://www.emaratalyoum.com/local-section/other/2026-02-24-1.2018667",
+    "stance": "Supports stronger parental supervision",
+    "proposition": "Strengthen parental supervision of social media use",
+    "sectors": [
+      "Social media"
+    ],
+    "topic": "Parental oversight and harmful content",
+    "instrument": "",
+    "kind": "Statement",
+    "stage": "Published interview",
+    "origin": "Historical review · directly retrieved attributed media reporting",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-interview",
+    "issueFocus": [
+      "Parental supervision",
+      "Harmful content",
+      "Family communication"
+    ]
+  },
+  {
+    "id": "AE-POSITION-20260503-TAHNOUN",
+    "market": "AE",
+    "date": "2026-05-03",
+    "speaker": "Mona Rashid Tahnoun",
+    "office": "Federal National Council member",
+    "role": "Legislator",
+    "title": "Mona Tahnoun: youth digital literacy and prevention of extremist recruitment",
+    "summary": "Tahnoun called for national awareness programs for children and adolescents and legislation supporting youth resilience against harmful online influence. She said she would study a possible parliamentary question. The article separately discusses game chat risks through an expert; it does not attribute a game-specific restriction to Tahnoun.",
+    "url": "https://www.emaratalyoum.com/local-section/other/2026-05-03-1.2041920",
+    "stance": "Supports legislative initiatives for youth awareness",
+    "proposition": "Support legislation for youth digital resilience and awareness",
+    "sectors": [
+      "Social media"
+    ],
+    "topic": "Online harmful influence and prevention",
+    "instrument": "",
+    "kind": "Statement",
+    "stage": "Published interview",
+    "origin": "Historical review · directly retrieved attributed media reporting",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-interview",
+    "issueFocus": [
+      "Youth awareness",
+      "Digital literacy",
+      "Potential parliamentary question"
+    ]
+  },
+  {
+    "id": "AE-POSITION-20260429-TAHNOUN-Q",
+    "market": "AE",
+    "date": "2026-04-29",
+    "speaker": "Mona Rashid Tahnoun",
+    "office": "Federal National Council member",
+    "role": "Legislator",
+    "title": "Mona Tahnoun: questions on Arabic digital content and creators",
+    "summary": "During the April 29 Council debate, Tahnoun asked about the government strategy for Arabic media and digital content, initiatives to improve quality, and support for Arabic-language creators. The newspaper published a regulator explanation in the same report; it does not establish a direct answer to her individual questions.",
+    "url": "https://www.emaratalyoum.com/local-section/education/2026-04-30-1.2041185",
+    "stance": "",
+    "proposition": "",
+    "sectors": [
+      "Social media"
+    ],
+    "topic": "Digital content and creator support",
+    "instrument": "",
+    "kind": "Question",
+    "stage": "Reported parliamentary question",
+    "origin": "Historical review · directly retrieved attributed media reporting",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-report",
+    "issueFocus": [
+      "Arabic-language content",
+      "Digital media policy",
+      "Creator support"
+    ]
+  },
+  {
+    "id": "AE-POSITION-20260429-KHADEM",
+    "market": "AE",
+    "date": "2026-04-29",
+    "speaker": "Ibrahim Ali Khadem",
+    "office": "National Media Authority, director of media licensing",
+    "role": "Regulator",
+    "title": "Ibrahim Ali Khadem: digital media rules and creator support",
+    "summary": "Khadem described media content standards, advertising regulation on social platforms, and initiatives supporting Emirati publishers and Arabic-language content. The newspaper reported his explanation alongside the April 29 parliamentary debate; it does not explicitly link this explanation as an answer to Tahnoun’s individual questions.",
+    "url": "https://www.emaratalyoum.com/local-section/education/2026-04-30-1.2041185",
+    "stance": "",
+    "proposition": "",
+    "sectors": [
+      "Social media"
+    ],
+    "topic": "Digital media regulation and creator support",
+    "instrument": "",
+    "kind": "Statement",
+    "stage": "Reported regulator explanation",
+    "origin": "Historical review · directly retrieved attributed media reporting",
+    "priority": true,
+    "historical_not_new": true,
+    "alert": false,
+    "deadline": "",
+    "stanceEvidence": "media-report",
+    "issueFocus": [
+      "Digital media content standards",
+      "Social media advertising",
+      "Arabic-language content"
+    ]
   }
 ]

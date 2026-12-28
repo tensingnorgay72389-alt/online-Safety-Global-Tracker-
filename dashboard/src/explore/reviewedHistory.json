@@ -72289,6 +72289,63 @@
       "span": "Workshop and Assembly publication October 19, 2026.",
       "target": "",
       "group": ""
+    },
+    {
+      "id": "AE-FNC-20260908-ZAABI",
+      "market": "AE",
+      "instrument": "",
+      "date": "2026-09-08",
+      "title": "Sultan Al Zaabi: parliamentary oversight of digital platforms and AI",
+      "summary": "Al Zaabi urged Gulf parliamentary cooperation and oversight of digital policy implementation. He advocated developing legislation for digital trade, electronic platforms and AI uses while protecting privacy and rights, supporting investment and building secure infrastructure. The seminar did not adopt a specific binding platform rule.",
+      "url": "https://www.wam.ae/ar/article/c256abp-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D9%8A%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D9%86%D8%AF%D9%88%D8%A9-%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%AD%D9%88%D9%84",
+      "speaker": "Sultan bin Yaqoub Al Zaabi",
+      "role": "Legislator",
+      "office": "Federal National Council delegation chair",
+      "topic": "Digital platform oversight and AI governance",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "stage": "Parliamentary statement",
+      "kind": "Statement",
+      "citations": [
+        "https://www.wam.ae/ar/article/c256abp-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D9%8A%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D9%86%D8%AF%D9%88%D8%A9-%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%AD%D9%88%D9%84"
+      ],
+      "stance": "Supports legislative development and parliamentary oversight",
+      "proposition": "Develop legislative oversight of digital platforms and AI",
+      "priority": true,
+      "origin": "Historical review · full indexed WAM report; publisher article HTML requires client rendering",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AE-FNC-20250416-ALHAMED",
+      "market": "AE",
+      "instrument": "",
+      "date": "2025-04-16",
+      "title": "Abdulla Al Hamed: platform monitoring, licensing and parental awareness",
+      "summary": "Replying to members during the government media policy debate, Al Hamed addressed regulator coordination, monitoring social platforms, parental supervision, and plans for the advertiser program and registration portal. The WAM report records answers to several questions without identifying the individual questioners.",
+      "url": "https://www.wam.ae/ar/article/37c2pnpf-%E2%80%9C%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A%E2%80%9D-%D9%8A%D8%AA%D8%A8%D9%86%D9%89-%D8%B9%D8%AF%D8%AF%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D8%A7%D8%AA-%D8%A8%D8%B4%D8%A3%D9%86-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9",
+      "speaker": "Abdulla bin Mohammed bin Butti Al Hamed",
+      "role": "Regulator",
+      "office": "Chair of National Media Office and UAE Media Council",
+      "topic": "Social media content oversight and creator licensing",
+      "sectors": [
+        "Social media"
+      ],
+      "stage": "Reported answers to Council members",
+      "kind": "Statement",
+      "citations": [
+        "https://www.wam.ae/ar/article/37c2pnpf-%E2%80%9C%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A%E2%80%9D-%D9%8A%D8%AA%D8%A8%D9%86%D9%89-%D8%B9%D8%AF%D8%AF%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D8%A7%D8%AA-%D8%A8%D8%B4%D8%A3%D9%86-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9"
+      ],
+      "stance": "",
+      "proposition": "",
+      "priority": true,
+      "origin": "Historical review · full indexed WAM report; publisher article HTML requires client rendering",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
     }
   ],
   "corrections": {
