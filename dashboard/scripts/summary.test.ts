@@ -13,10 +13,10 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,378);assert.equal(events.length,2359)
+assert.equal(historical.length,380);assert.equal(events.length,2486)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
-assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,120)
+assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,130)
 assert.ok(politics['ece4f904827bfb72e9a0bee8d8e6e8ca'].text.includes('PEGI'))
 console.log('Expanded source-reviewed profiles:',Object.keys(detailedLaws).length,'political records:',Object.keys(politics).length)
 assert.ok(detailedLaws['MX-EDS-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('expressly')))
@@ -313,3 +313,12 @@ for(const market of [...weeklyMarkets].filter(m=>!m.startsWith('US-'))){
   assert.ok(people.some(a=>actorCategory(a)===role&&linkedActors.has(a.id)),market+' missing dated source-linked '+role)
  }
 }
+
+// Historical deep review must remain outside the weekly intake.
+const deepAU=events.filter(x=>x.id.startsWith('AU-DEEP-'))
+assert.ok(deepAU.length===60)
+assert.ok(deepAU.every(x=>!weekly(x)))
+assert.ok(historical.find(x=>x.id==='AU-FIX-FEEDS-2026')?.status.includes('enactment not verified'))
+assert.ok(detailedLaws['AU-SE-SMMA-2026'].tierNote.includes('Rejected'))
+assert.equal(reviewedCases['US-WV-MCCUSKEY-20260421'].subject,'Roblox')
+assert.equal(reviewedCases['US-OR-RAYFIELD-20261222'].subject,'Character.AI')

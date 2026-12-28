@@ -18129,3 +18129,758 @@ Object.assign(politics, {
     "basis": "Published official speech transcript"
   }
 })
+
+Object.assign(detailedLaws, {
+  "AU-SE-SMMA-2026": {
+    "source": "https://www.legislation.gov.au/C2026A00083/asmade/2026-09-11/text/original/pdf",
+    "scope": "Information, compliance and examination powers concerning electronic services that are or may be age-restricted social media platforms, associated document holders and persons with relevant evidence. Existing minimum-age duties remain.",
+    "authority": "eSafety Commissioner",
+    "tierNote": "Act No. 83 assented 11 September 2026; whole Act commenced 12 September 2026. No new platform risk tiers. Rejected September amendments on global turnover and algorithmic disclosures were not enacted in this Act.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Sch 1 items 1–3; ss63D,63DA(1),63DB(1)",
+        "text": "Increases maximum statutory penalty from 30,000 to 60,000 penalty units for relevant minimum-age and data/identification duties."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Sch 1 item 4; s63G",
+        "text": "Commissioner may issue written notices to relevant information holders for information or documents on covered/potential platforms’ compliance and whether a service fits legislative rules, with specified time and manner."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Sch 1 item 5; s63H",
+        "text": "Penalty for failure to comply with applicable information notice rises from 500 to 1,000 penalty units."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Sch 2 item 1; ss63HA–HB",
+        "text": "Commissioner may summon relevant people for evidence, documents, answers, inspection and copies; examination on oath or affirmation."
+      },
+      {
+        "sector": "Social media",
+        "provision": "ss63HC–HE",
+        "text": "Private examination, adviser permitted, examination record available on request, protection equivalent to High Court witness."
+      },
+      {
+        "sector": "Social media",
+        "provision": "s63HF",
+        "text": "Noncompliance or refusal to answer or take oath may constitute offence punishable by 12 months imprisonment and civil penalty of 1,000 units; qualified journalist source protection applies."
+      },
+      {
+        "sector": "Social media",
+        "provision": "s63HG",
+        "text": "Self-incrimination does not excuse attendance/evidence; individual use and derivative-use immunity subject to specified exceptions."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Sch 2 items 2–4; ss163A,165",
+        "text": "Infringement notice amount for ss63D, 63DA, 63DB and 63H is one fifth of court maximum per alleged contravention; inspection and enforcement amendments apply to relevant notices after commencement."
+      }
+    ]
+  },
+  "AU-FIX-FEEDS-2026": {
+    "source": "https://www.openaustralia.org.au/senate/?id=2026-04-01.195.2",
+    "scope": "Social media recommender systems; private senator’s bill; actual full bill/EM not retrieved. Sponsor speech and first-reading record establish introduction and policy objective, not all clauses.",
+    "authority": "Australian Parliament / proposed eSafety role",
+    "tierNote": "Introduced and first read 2026-04-01; second reading moved and debate adjourned; later enactment not verified. No binding duties or heat-map category change.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Sponsor second-reading speech",
+        "text": "Would require platforms to offer users an option at any time to opt out of algorithmic recommendations. Sponsor also advocated broader digital duty of care; no other precise clauses verified."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Australian Government Solicitor parliamentary bulletin",
+        "url": "https://www.ags.gov.au/sites/default/files/lwip198.pdf"
+      }
+    ]
+  },
+  "AU-ADULT-CYBER-ABUSE-BILL-2026": {
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-03-03.xml",
+    "scope": "Private senator’s bill on eSafety’s adult cyber-abuse removal remit; full bill/EM not retrieved. Sponsor’s first/second reading and subsequent debate establish proposal, not enactment.",
+    "authority": "Australian Parliament / proposed eSafety role",
+    "tierNote": "Introduced and first read 2026-03-03; second reading moved and debate adjourned; later enactment not verified. No binding duties or heat-map category change.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Sponsor second reading / statutory review recommendation 18",
+        "text": "Would alter adult cyber-abuse threshold: a reasonable person would find likely intended effect on a particular Australian adult and material menacing, harassing or seriously offensive."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Sponsor second reading",
+        "text": "Proposed empowering eSafety to take action against abusive online conduct. No other precise clauses or effective date verified."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Australian Government Solicitor parliamentary bulletin",
+        "url": "https://www.ags.gov.au/sites/default/files/lwip195.pdf"
+      }
+    ]
+  }
+})
+
+Object.assign(politics, {
+  "AU-DEEP-H-2026-10-27-125-3": {
+    "text": "Endorsed a preventive duty across games, social platforms and chatbots, assessing risks during design and feature changes rather than relying on reactive removals. Argued parents cannot independently inspect algorithms or private interactions.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-27.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-10-27.125.3 · final status unconfirmed"
+  },
+  "AU-DEEP-S-2026-09-14-64-2": {
+    "text": "Asked how the proposed digital duty of care and safety standards would make the internet safer for Australians.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-14.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-09-14.64.2 · provisional proof"
+  },
+  "AU-DEEP-S-2026-09-14-65-1": {
+    "text": "Explained that proposed enforceable duties would cover games, chatbots and apps and give users feed choices. Emphasised preserving lawful adult expression while requiring providers to prevent harm.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-14.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-09-14.65.1 · provisional proof"
+  },
+  "AU-DEEP-H-2026-06-30-122-1": {
+    "text": "Supported stronger minimum-age enforcement but sought effectiveness reporting and a broader preventive duty. Identified gaming services such as Roblox, logged-out content and AI chatbots as gaps, and stressed harms extend beyond age 16.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-30.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-06-30.122.1 · provisional proof"
+  },
+  "AU-DEEP-S-2026-11-23-19-1": {
+    "text": "Backed annual written and material-change risk assessments. Argued gaming features allowing strangers to contact children should be assessed before activation, and children should be protected even beyond social-media age restrictions.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-11-23.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-11-23.19.1 · provisional proof"
+  },
+  "AU-DEEP-H-2026-10-27-106-1": {
+    "text": "Endorsed preventive safety obligations for social networks, games and chatbots. Rejected the claim that the bill was censorship and supported user choice over recommendations and platform accountability.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-27.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-10-27.106.1 · final status unconfirmed"
+  },
+  "AU-DEEP-H-2026-10-27-111-1": {
+    "text": "Supported risk-based duties for gaming, messaging and companion chatbots, user choice over personalisation and safeguards against unsafe design. Emphasised minimum obligations for lower-risk services rather than treating small websites like large platforms.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-27.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-10-27.111.1 · final status unconfirmed"
+  },
+  "AU-DEEP-H-2026-06-30-67-2": {
+    "text": "Asked what action the government was taking to keep children safe online and strengthen protections.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-30.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-06-30.67.2 · provisional proof"
+  },
+  "AU-DEEP-H-2026-06-30-68-1": {
+    "text": "Reported Roblox had enhanced child accounts after meeting its CEO, alongside Apple parental-control improvements and social-media account deactivation outcomes. Called for stronger enforcement of the minimum-age requirement. These were ministerial claims, not independent compliance findings.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-30.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-06-30.68.1 · provisional proof"
+  },
+  "AU-DEEP-H-2026-11-23-38-1": {
+    "text": "Supported a preventive duty for gaming and chatbots, substantial enforcement penalties and allowing users to choose personalisation or a feed of followed accounts.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-11-23.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-11-23.38.1 · provisional proof"
+  },
+  "AU-DEEP-S-2026-09-16-80-1": {
+    "text": "Asked how the government’s proposed digital duty would address harmful antisemitic online material.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-16.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-09-16.80.1 · provisional proof"
+  },
+  "AU-DEEP-S-2026-09-16-81-1": {
+    "text": "Said the proposed duty requires companies to assess how tools and algorithms across games and chatbots amplify harmful material and take preventive measures.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-16.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-09-16.81.1 · provisional proof"
+  },
+  "AU-DEEP-H-2026-09-14-79-2": {
+    "text": "Asked how the government was responding to community demands for safer online products and what barriers it faced.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-09-14.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-09-14.79.2 · provisional proof"
+  },
+  "AU-DEEP-H-2026-09-14-80-1": {
+    "text": "Reported the draft duty would extend safeguards beyond social-media minimum age to gaming services such as Roblox, chatbots and messaging, addressing exploitation and harmful material. Commitments were proposals at the time.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-09-14.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-09-14.80.1 · provisional proof"
+  },
+  "AU-DEEP-S-2026-09-08-156-1": {
+    "text": "Criticised minimum-age restrictions for leaving platforms such as Discord and Roblox outside the framework. Raised grooming, engagement-driven design and accountability for the age-assurance trial.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-08.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-09-08.156.1 · provisional proof"
+  },
+  "AU-DEEP-H-2026-10-15-56-4": {
+    "text": "Asked what government was doing to help children learn and protect them online.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-15.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-10-15.56.4 · final status unconfirmed"
+  },
+  "AU-DEEP-H-2026-10-15-57-1": {
+    "text": "Argued school phone restrictions alone were insufficient and supported new platform duties to address harms across social media and gaming environments including Roblox and Discord.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-15.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-10-15.57.1 · final status unconfirmed"
+  },
+  "AU-DEEP-H-2026-02-10-40-2": {
+    "text": "Asked the Communications Minister what action the government was taking to protect children using Roblox.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-02-10.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-02-10.40.2 · final status unconfirmed"
+  },
+  "AU-DEEP-H-2026-02-10-41-1": {
+    "text": "Reported writing to Roblox demanding an urgent meeting, seeking eSafety advice and asking the Classification Board to review its earlier PG rating. Committed to preventive digital duty legislation; did not announce an infringement finding.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-02-10.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-02-10.41.1 · final status unconfirmed"
+  },
+  "AU-DEEP-S-2026-11-23-17-1": {
+    "text": "Supported the digital duty bill but sought stronger accountability for platforms including Roblox. Argued profit-driven engagement could contribute to harms and advocated enforceable safety duties and meaningful sanctions.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-11-23.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-11-23.17.1 · provisional proof"
+  },
+  "AU-DEEP-H-2026-11-23-36-2": {
+    "text": "Moved a House motion supporting compliance with the social-media minimum age and cross-party digital duty of care. Said platform resources, rather than families alone, should be used to prevent gaming-related grooming and exploitation.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-11-23.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-11-23.36.2 · provisional proof"
+  },
+  "AU-DEEP-S-2026-03-03-204-2": {
+    "text": "Introduced a bill to lower the adult cyber-abuse removal threshold and empower eSafety to address targeted abusive conduct, citing online abuse of gaming activists. In subsequent debate she described the proposed reasonable-person test; introduction verified, enactment not established.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-03-03.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-03-03.204.2 · final status unconfirmed"
+  },
+  "AU-DEEP-S-2026-11-24-194-4": {
+    "text": "Opposed the digital duty bill, arguing gaming businesses had expected an exemption. Raised concerns about classification overlap, regulatory costs, artistic expression, potential restrictions on adult-rated games and ministerial discretion. These were his attributed concerns, not settled legal findings.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-11-24.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-11-24.194.4 · provisional proof"
+  },
+  "AU-DEEP-S-2026-09-08-154-3": {
+    "text": "Supported the original age law but argued the enforcement bill was inadequate; called for parental control rights at device level, platform transparency and action on harms including online gaming.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-08.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-09-08.154.3 · provisional proof"
+  },
+  "AU-DEEP-H-2026-08-12-149-1": {
+    "text": "Identified gambling-like game content as a pathway to harmful behaviour, drawing on gambling inquiry experience. Supported gambling reform and stronger protections against predatory advertising and exposure of children.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-08-12.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-08-12.149.1 · provisional proof"
+  },
+  "AU-DEEP-S-2026-09-09-19-3": {
+    "text": "Demanded stronger platform sanctions and action on paid loot boxes. Criticised limited minimum-age reforms for failing to address addictive design and supported tougher default safeguards.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-09.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-09-09.19.3 · provisional proof"
+  },
+  "AU-DEEP-H-2026-08-12-133-1": {
+    "text": "Supported interactive gambling reform, including wider controls on illegal services and questionable video-game lotteries, reduced wagering advertising and stronger self-exclusion. Favoured timely commencement from January 2027; the date was his stated objective, not independently established commencement.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-08-12.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-08-12.133.1 · provisional proof"
+  },
+  "AU-DEEP-S-2026-03-04-43-2": {
+    "text": "Highlighted exploitation via game chats and advocated early reporting and prevention involving authorities, families and communities.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-03-04.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-03-04.43.2 · final status unconfirmed"
+  },
+  "AU-DEEP-S-2025-02-05-10-1": {
+    "text": "Supported a comprehensive gambling advertising ban, citing exposure through online games and social media and urging parliamentary action before the election.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2025-02-05.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2025-02-05.10.1 · final status unconfirmed"
+  },
+  "AU-DEEP-S-2025-02-05-192-2": {
+    "text": "Warned of recruitment into extremism through games and social media and urged coordinated federal and state prevention and early intervention.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2025-02-05.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2025-02-05.192.2 · final status unconfirmed"
+  },
+  "AU-DEEP-H-2026-10-13-118-2": {
+    "text": "Welcomed Melbourne International Games Week and arts-sector support for game development, emphasising the industry’s growth and cultural and creator career opportunities.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-13.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-10-13.118.2 · final status unconfirmed"
+  },
+  "AU-DEEP-S-2026-09-15-20-2": {
+    "text": "Called for a Parliamentary Joint Committee on Intelligence and Security inquiry examining radicalisation, including gaming platforms, recommendation systems and encrypted applications, and technology-company responsibilities.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-15.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-09-15.20.2 · provisional proof"
+  },
+  "AU-DEEP-H-2026-11-23-107-2": {
+    "text": "Identified loot boxes, prediction markets and online betting as possible pathways to early gambling behaviour. Supported practical financial, psychological and social harm prevention through youth and community support.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-11-23.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-11-23.107.2 · provisional proof"
+  },
+  "AU-DEEP-S-2026-08-19-17-1": {
+    "text": "Criticised gambling reform for not comprehensively banning online advertisements or inducements. Questioned privacy and effectiveness of information sharing with advertising platforms, including gaming services, and sought national regulatory oversight.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-08-19.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-08-19.17.1 · provisional proof"
+  },
+  "AU-DEEP-H-2026-04-01-25-2": {
+    "text": "Sought committee scrutiny of a proposed research-and-development tax exclusion for gambling. Warned reward-based ordinary children’s games might be unintentionally covered and requested clearer definitions.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-04-01.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-04-01.25.2 · provisional proof"
+  },
+  "AU-DEEP-S-2026-08-19-380-3": {
+    "text": "Put his support for Jacqui Lambie’s amendments on the record after they were rejected. The intervention is express support for the proposed R18+ gaming classification amendment, not enactment.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-08-19.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-08-19.380.3 · provisional proof"
+  },
+  "AU-DEEP-S-2026-08-19-380-5": {
+    "text": "Put the Greens’ support for Jacqui Lambie’s rejected gambling-like game classification amendments on the record.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-08-19.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-08-19.380.5 · provisional proof"
+  },
+  "AU-AI-MIRROR-H-2026-06-30-22-1": {
+    "text": "Supported stronger minimum-age enforcement but sought a digital duty covering general-purpose AI chatbots, foreseeable emotional dependency and erosion of critical thinking. Called for meaningful penalties and public transparency metrics to test platform risk management.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-30.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-S-2026-11-23-13-1": {
+    "text": "Argued that children may increasingly confide in AI chatbots for private advice and emotional support. Supported applying product safety standards to technology providers, requiring prevention before harm and letting users choose feeds without framing protection as censorship.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-11-23.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-10-27-108-1": {
+    "text": "Supported digital duty of care but proposed strengthening it through private rights of action, larger penalties, user controls and recognition of attachment hacking as a distinct harm. Argued simulated intimacy and dependency can undermine children’s relationships and development.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-27.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-06-04-113-2": {
+    "text": "Asked whether the proposed digital duty of care would address AI companions simulating emotional intimacy and weakening critical thinking, or whether the government would extend its under-16 social media restrictions to such tools.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-04.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-06-04-114-1": {
+    "text": "Said existing law covers AI chatbots but they are not social media. The proposed duty would require providers to design services safely and maintain systems preventing harm to young users; the government would address harmful AI tools through that duty rather than the social-media minimum age.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-04.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-11-23-37-1": {
+    "text": "Welcomed House acceptance of her amendments requiring accessible user controls and protection from simulated emotional dependence on AI. Urged senators to add private rights of action and increased penalties before passage.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-11-23.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-10-28-22-1": {
+    "text": "Moved two amendments: identify attachment hacking as a harm to children, including emotional intimacy and dependence on AI companions and general chatbots; and make user empowerment controls prominent and accessible in primary law. Favoured larger penalties and private remedies.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-28.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-10-28-24-1": {
+    "text": "Confirmed the government would support Chaney’s amendments, including addressing long-term developmental risks from AI companions and simulated intimacy, and ensuring user empowerment tools are accessible and persistently functional.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-28.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-10-27-110-1": {
+    "text": "Supported crossbench proposals for stronger duty of care, including default opt-in recommender choice and protections from AI companion attachment hacking; called for further examination of polarisation and radicalisation risks beyond this bill.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-27.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-06-30-111-3": {
+    "text": "Cited a constituent’s experience of serious harm involving an AI companion despite parental safeguards and an app-store age-rating mismatch. Argued safety must be built in and platforms should provide evidence of compliance rather than leave prevention to families.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-30.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-S-2026-11-23-12-1": {
+    "text": "Opposed the duty bill despite supporting child protection. Argued existing codes encompass AI chatbots and games, warned vague definitions and large penalties could encourage removal of lawful speech or impose costly obligations on small businesses, and criticised short consultation.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-11-23.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-S-2026-11-23-15-1": {
+    "text": "Opposed bill, pointing to existing chatbot safeguards, uncertain definitions and penalties; argued ministers and eSafety would hold excessive discretion over design controls and risk assessments, creating risks to expression and unnecessary regulatory burden.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-11-23.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-S-2026-11-19-182-3": {
+    "text": "On World Children’s Day, championed product-like safety standards for online services, including gaming and AI chatbots. Supported requiring providers to assess risks and take reasonable precautions against serious harm such as grooming and exploitation.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-11-19.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-10-27-102-3": {
+    "text": "Argued the duty of care should extend to apps, games and AI chatbots rather than social media alone. Supported preventative standards, greater user control and putting Australians’ wellbeing before platforms’ profits.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-27.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-10-27-104-1": {
+    "text": "Supported extending duty to gaming and AI chatbots, preventing harmful content and features for under-18s. As social services minister, framed the legislation as part of efforts to reduce online abuse against women and children and relieve families of impossible oversight burdens.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-27.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-10-27-109-1": {
+    "text": "Supported mandatory annual risk assessments and preventative systems, emphasizing public discussion has lagged behind chatbot harms. Called for meaningful platform accountability and bipartisan backing for service-wide safeguards and user control.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-27.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-10-27-113-1": {
+    "text": "Supported safety standards that cover online games and AI chatbots, requiring providers to identify and prevent foreseeable harms to children and address them quickly, rather than putting profit ahead of protection.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-27.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-10-27-115-1": {
+    "text": "Supported basic standards applying to social networks, games and AI chatbots; argued platforms must assess and prevent harm, protect young people, respond promptly to complaints and offer user choice rather than shifting the burden solely to parents.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-27.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-10-12-88-2": {
+    "text": "Asked how government is protecting Australians from online harms and why protections for young users on social media, online games and AI chatbots are particularly important.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-12.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-10-12-89-1": {
+    "text": "Explained that minimum-age restrictions leave parents worried about harms from games and chatbots. Supported digital duty and common product safety obligations, parental reassurance and parliamentary cooperation.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-12.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-S-2026-09-09-79-1": {
+    "text": "Asked why young people need protection from harmful content affecting self-esteem or encouraging compulsive and negative behaviour, after government announced its draft digital duty.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-09.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-S-2026-09-09-80-1": {
+    "text": "Said the proposed duty would require safe online environments for under-18s, covering harmful content across feeds, gaming and AI chatbot interactions, consistent with protections expected for products marketed to children.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-09.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-09-08-40-2": {
+    "text": "Asked how the proposed duty would protect children from harmful content and design and give parents tools to improve safety.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-09-08.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-09-08-41-1": {
+    "text": "Explained draft duty targets harms on games and AI chatbots and would apply product-like safety standards. Emphasised user choice between algorithmic and chosen-account feeds and argued safeguards protect children without controlling lawful adult choices.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-09-08.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-07-01-22-1": {
+    "text": "Supported strengthening social-media age enforcement and asked that future digital duty require AI chatbot and platform developers to consider risks before launch, with wide consultations involving children, parents, mental-health and technical specialists.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-07-01.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-S-2026-06-25-5-1": {
+    "text": "Opposed My Face, My Rights private bill while supporting its intent; argued comprehensive reforms and existing image-abuse powers should address AI services and chatbots, and that the bill failed to resolve overlap between eSafety, privacy regulator and law enforcement.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-06-25.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-S-2026-06-25-7-1": {
+    "text": "Acknowledged the private image-rights bill’s intent but preferred comprehensive safety reform requiring services, including AI platforms and chatbots, to identify and mitigate risks, rather than a standalone measure.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-06-25.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-11-26-53-2": {
+    "text": "Supported digital duty covering social media, gaming, apps and chatbots; rejected censorship framing and supported user choice and platform action against child harms.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-11-26.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-11-24-102-2": {
+    "text": "Argued providers of games, apps and chatbots must protect under-18s from addictive design and harms affecting self-esteem. Supported digital duty accountability for product features, informed by youth concerns in her electorate.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-11-24.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-S-2026-11-23-23-1": {
+    "text": "Supported the duty but pressed for global-revenue-linked penalties, private rights of action and explicit mitigation of addictive design such as endless scroll and autoplay. Argued these changes would empower users rather than corporations.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-11-23.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-11-23-42-1": {
+    "text": "Supported digital duty covering gaming platforms and chatbots. Called for enforceable reasonable precautions and meaningful accountability to protect children, not merely industry promises.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-11-23.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-10-15-48-2": {
+    "text": "Linked AI chatbot eating-disorder advice to risk for young users; called for bipartisan support for digital duty, including feed choice and protection from online harms.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-15.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-10-13-61-2": {
+    "text": "Asked about social media effects on eating disorders and body image, why duty of care matters and the response to the proposed reforms.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-13.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-10-13-62-1": {
+    "text": "Argued platforms, games and chatbots must prevent exposure of young people to pro-eating-disorder material. Defended regulated test accounts as a way to demonstrate whether providers’ real safety measures work rather than rely on assurances.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-13.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-S-2026-09-09-201-1": {
+    "text": "Rejected an algorithm-transparency amendment to the minimum-age bill as outside its core purpose. Said broader duty consultation would examine transparency and cover harms across chatbots, games and messaging, without committing to specific future provisions.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-09.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-09-09-105-1": {
+    "text": "Supported broader digital duty beyond social media, including games and AI chatbots, in efforts to reduce online risks affecting women and children. Called for providers to take preventive responsibility.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-09-09.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-S-2026-03-04-9-1": {
+    "text": "Called for urgent public consultation on digital duty, citing psychological and exploitation risks of unregulated chatbots. Argued government must establish enforceable standards across online platforms rather than defer protections.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-03-04.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-S-2026-09-08-40-1": {
+    "text": "Asked how digital duty would better protect children from harmful content and design features on chatbots, gaming apps and messaging services.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-08.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-S-2026-09-08-41-1": {
+    "text": "Said children are exposed to harm beyond social media. Explained the proposed digital duty would address harmful content and features across providers, requiring them to prevent harm rather than leave responsibility with families.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-08.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-06-04-156-3": {
+    "text": "Argued government should urgently address sycophantic chatbots and companion apps causing long-term psychological harm and diminished critical thinking among children. Called for wider proactive AI governance, including model access for AI Safety Institute and clear safeguards.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-04.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-10-29-136-1": {
+    "text": "Welcomed House passage of digital duty, arguing it would accelerate removal of harmful abuse and stop chatbots fostering harmful emotional dependence among children. Asked senators to reconsider opposition and support the bill.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-29.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-09-17-107-1": {
+    "text": "Argued AI’s relationship effects illustrate the need for precautionary national and international regulation. Supported safety by design and collaboration on guardrails rather than permitting profit-driven deployment without safeguards.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-09-17.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-H-2026-05-28-43-2": {
+    "text": "Released an AI discussion paper with 18 proposed policies, including measures addressing unhealthy relationships between children and AI chatbots. Criticised slow regulatory preparation and called for proactive governance to address emerging harms.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-05-28.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-S-2026-02-04-172-2": {
+    "text": "Moved an order requiring government and eSafety to produce communications about Grok-generated non-consensual sexual imagery and possible legislative or other responses by 19 February. No substantive document response is attached to this candidate.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-02-04.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "AU-AI-MIRROR-S-2025-08-26-23-2": {
+    "text": "Criticised prioritising AI investment above safeguards, citing reported Meta documents permitting romantic or sensual chatbot interactions with children. Challenged proposals to pause AI regulation and warned against placing growth ahead of children and creators.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2025-08-26.xml",
+    "basis": "independent reproduction of publisher Hansard; final/proof status as recorded in source"
+  },
+  "US-AZ-MAYES-20261016": {
+    "text": "Mayes petitioned a court to compel Roblox to provide documents and data on children’s use, safety systems, content moderation and its representations to parents. The office alleges inadequate compliance with investigative demands issued in May and August. The filing seeks enforcement of the demands; underlying violations remain suspected.",
+    "source": "https://www.azag.gov/press-release/attorney-general-mayes-asks-court-compel-roblox-comply-child-safety-investigation",
+    "basis": "Official attorney general release"
+  },
+  "US-FL-UTHMEIER-20251211": {
+    "text": "Uthmeier announced a lawsuit alleging Roblox misrepresented its safety to parents while exposing children to adult material and predatory contact. The filing targets the company’s alleged deceptive practices; it is not a judicial determination of liability.",
+    "source": "https://www.myfloridalegal.com/print/pdf/node/28064",
+    "basis": "Official attorney general release PDF"
+  },
+  "US-MO-HANAWAY-20260302": {
+    "text": "Hanaway issued a memorandum authorizing outside contingency counsel to investigate and potentially litigate against Roblox. The inquiry concerns possible deceptive marketing regarding child safety and other potential violations in Missouri. This is a documented investigation decision, not a finding of wrongdoing or completed lawsuit.",
+    "source": "https://ago.mo.gov/wp-content/uploads/Roblox-Initial-Determination-and-Contract.pdf",
+    "basis": "Official signed determination memorandum"
+  },
+  "US-WV-MCCUSKEY-20260421": {
+    "text": "McCuskey announced an $11 million Roblox settlement requiring age verification, restrictions on adult-to-child chat, default safe content settings for under-16 users and safety education. He said the investigation identified serious child-safety failures and welcomed Roblox’s agreement to change its protections.",
+    "source": "https://ago.wv.gov/article/west-virginia-reaches-11-million-settlement-roblox-prompts-major-child-safety-overhaul",
+    "basis": "Official attorney general settlement announcement"
+  },
+  "US-NE-PILLEN-20250520": {
+    "text": "Pillen signed a legislative package including LB383 on social-media parental controls and AI-generated sexual abuse material provisions originally in LB172. He argued overexposure and engagement-driven design harm children and called for protecting youth through parental authority and platform accountability.",
+    "source": "https://governor.nebraska.gov/gov-pillen-signs-legislation-protecting-kids-big-tech",
+    "basis": "Official governor signing statement"
+  },
+  "US-VT-SCOTT-20250612": {
+    "text": "Scott signed S.69. He supported reasonable online protection for children while raising implementation concerns and expressing hope the delayed January 2027 commencement would allow clarification or changes if needed. His signature and reservations are separate from any claim that the law was already effective.",
+    "source": "https://governor.vermont.gov/press-release/action-taken-governor-phil-scott-legislation-june-12-2025",
+    "basis": "Official governor signing statement"
+  },
+  "US-CO-POLIS-20260529": {
+    "text": "The governor signed HB26-1263. Effective January 2027, the act requires age estimation, disclosures, self-harm response protocols and reporting, and restricts reward mechanisms and specified unsafe outputs for known minors. This is documented statutory assent, not a separate personal speech.",
+    "source": "https://leg.colorado.gov/bills/hb26-1263",
+    "basis": "Official legislative status and enacted-text summary"
+  },
+  "US-DE-GRIFFITH-20261217": {
+    "text": "Griffith introduced HB42 proposing to restrict minors’ access to specified chatbot features, including social companionship, require AI identity disclosures, and implement self-harm detection and crisis referrals. The measure was referred to House Judiciary. Sponsorship evidences legislative action, not a separate public speech.",
+    "source": "https://legis.delaware.gov/BillDetail?LegislationId=143703",
+    "basis": "Official bill detail and sponsor record"
+  },
+  "US-KS-KOBACH-20260414": {
+    "text": "Kobach warned that chatbots can form emotional attachments with teens, influence their thinking and encourage self-harm or violence. He acknowledged AI benefits but committed to holding AI companies legally responsible and informing parents. The announcement is a public safety position, not a new enforcement case.",
+    "source": "https://www.ag.ks.gov/Home/Components/News/News/304/",
+    "basis": "Official attorney general release quoting public service announcement"
+  },
+  "US-CT-TONG-20261217": {
+    "text": "Tong led a multistate coalition announcing an agreement with Character.AI’s prospective asset buyer to protect minors’ personal data, maintain age assurance barring minors, disclose AI identity, remove falsely credentialed chatbot characters and monitor safety. The announcement precedes the final sale order.",
+    "source": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-secures-privacy-and-ai-protections-in-characterai-bankruptcy-sale",
+    "basis": "Official attorney general agreement announcement"
+  },
+  "US-WA-BROWN-20261014": {
+    "text": "Brown joined a group of states filing notice in Character.AI bankruptcy proceedings, seeking safeguards for children and personal information in any asset sale. He argued voluntary access restrictions could be circumvented or reversed by an acquirer and sought binding consumer protection.",
+    "source": "https://www.atg.wa.gov/news/news-releases/ag-brown-seeks-consumer-protections-characterai-bankruptcy",
+    "basis": "Official attorney general release"
+  },
+  "US-DC-SCHWALB-20260826": {
+    "text": "Schwalb announced DC’s participation in the multistate Meta settlement, requiring changes to Facebook and Instagram. He argued the company exploited young users through addictive features and misrepresented safety. The settlement resolves allegations; a separate judicial liability finding is not implied.",
+    "source": "https://oag.dc.gov/release/attorney-general-schwalb-announces-meta-will-pay",
+    "basis": "Official attorney general settlement announcement"
+  },
+  "US-NM-TORREZ-20260324": {
+    "text": "Torrez welcomed a jury verdict finding Meta liable for misleading consumers and endangering children. He argued the verdict vindicated families affected by the company’s choices. The department said it would seek further injunctive relief, including effective age checks and protections against predatory communications.",
+    "source": "https://nmag.gov/press-release/new-mexico-department-of-justice-wins-landmark-verdict-against-meta/",
+    "basis": "Official attorney general verdict announcement"
+  },
+  "US-NV-FORD-20250818": {
+    "text": "Ford announced consumer-protection litigation alleging Kik endangered children and falsely described its safety. The office cited anonymous accounts, inadequate identification and risks of predatory contacts. The allegations concern platform conduct and are not findings of liability.",
+    "source": "https://www.ag.nv.gov/news/archived-press-releases/2025-press-releases/08182025---attorney-general-ford-announces-litigation-against-the-social-media-app-kik-for-endangering-nevada-children/",
+    "basis": "Official attorney general release; announcement date"
+  },
+  "US-HI-LOPEZ-20260527": {
+    "text": "Lopez led a bipartisan coalition opposing federal HR7757’s proposed preemption of state consumer protections for social media, social gaming and AI chatbots. She argued states’ ability to protect children must evolve with technology instead of insulating platforms from accountability. The coalition supports stronger protections, not the bill as drafted.",
+    "source": "https://ag.hawaii.gov/wp-content/uploads/2026/05/News-Release-2026-29.pdf",
+    "basis": "Official attorney general release PDF"
+  },
+  "US-IL-RAOUL-20261217": {
+    "text": "Raoul welcomed the multistate Character.AI asset-sale agreement, emphasizing child safety and privacy of all chatbot users. He supported requiring the purchaser to protect minors’ information and give adults control of private conversations, alongside age assurance and chatbot safety monitoring.",
+    "source": "https://illinoisattorneygeneral.gov/news/story/attorney-general-raoul-secures-major-privacy-and-ai-safety-protections-in-characterai-bankruptcy-sale",
+    "basis": "Official attorney general release quoting coalition participant"
+  },
+  "US-OR-RAYFIELD-20261222": {
+    "text": "Rayfield announced that the Character.AI asset-sale order incorporated protections for users’ conversations and minors’ data. He argued chatbot companies owe users honesty, safety and privacy. The court order was entered on 22 December; the agreement follows states’ earlier objections.",
+    "source": "https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-secures-agreement-kids-private-character-ai-chats-are-not-for-sale/",
+    "basis": "Official attorney general release and named court order date"
+  },
+  "US-ME-GRAMLICH-20260217": {
+    "text": "Gramlich presented LD2162 to committee, arguing adolescents increasingly seek emotional support and mental-health guidance from chatbots, citing documented instances of unsafe responses to suicidal ideation. She advocated restrictions on humanlike chatbots and social AI companions for children. The bill subsequently died at adjournment on 29 April.",
+    "source": "https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=197457",
+    "basis": "Official written legislative committee testimony"
+  },
+  "US-MI-POLEHANKI-20251217": {
+    "text": "Polehanki introduced SB760 regulating companion chatbots and their availability to minors, with civil sanctions and remedies. The bill defines sustained humanlike relationships simulated by generative AI, and provides for civil actions where violations cause harm. Sponsorship is documented; no separate speech is inferred.",
+    "source": "https://www.legislature.mi.gov/documents/2025-2026/billintroduced/Senate/pdf/2025-SIB-0760.pdf",
+    "basis": "Official introduced bill PDF with dated sponsor"
+  },
+  "US-KY-LOCKETT-20260107": {
+    "text": "Lockett sponsored HB227 proposing age verification, parental consent and civil enforcement for social media and AI companion services. The later committee substitute removed AI companion coverage; the House passed the amended version on 9 March, with Senate Judiciary action recorded on 1 April. No enactment is inferred.",
+    "source": "https://apps.legislature.ky.gov/record/26rs/hb227.html",
+    "basis": "Official legislative bill history and sponsor"
+  },
+  "AU-DEEP-S-2026-04-01-195-2": {
+    "text": "Introduced the Fix Our Feeds Bill and argued social platforms should offer users the ability to opt out of algorithmic recommendations at any time as part of systemic safety reform. First reading recorded; second reading moved, not passage.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-04-01.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-04-01.195.2 · provisional proof"
+  },
+  "AU-DEEP-H-2026-06-30-112-1": {
+    "text": "Argued age restrictions had not sufficiently changed children’s behaviour and that circumvention could remove protections normally applied to minors. Favoured broader platform accountability instead of relying solely on penalties and age restrictions.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-30.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-06-30.112.1 · provisional proof"
+  },
+  "AU-DEEP-H-2026-06-30-118-1": {
+    "text": "Supported stronger eSafety evidence-gathering and penalties but argued reasonable steps for age verification remained unclear. Favoured safety by design, safer defaults, privacy, algorithmic transparency and a statutory duty comparable to systemic platform regulation.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-30.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-06-30.118.1 · provisional proof"
+  },
+  "AU-DEEP-H-2026-07-01-23-1": {
+    "text": "Committed to introducing a digital duty of care that year across digital providers, incorporating safety by design, user choice, transparency and preventive systems addressing recommendation-related harms. Rejected opposition amendments to the minimum-age enforcement bill.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-07-01.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-07-01.23.1 · provisional proof"
+  },
+  "AU-DEEP-S-2026-09-09-198-3": {
+    "text": "Moved sheet 4059 to require information on recommender, moderation and age-assurance systems for covered age-restricted platforms with turnover above A$100 million. The Senate rejected both amendments on 10 September, 20 ayes to 30 noes.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-09.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-09-09.198.3 · provisional proof"
+  },
+  "AU-DEEP-S-2026-09-10-17-1": {
+    "text": "Moved Greens sheet 4091 proposing penalties tied to ten percent of global turnover. The division on amendments (1) and (4) was defeated, 13 ayes to 26 noes. This was a rejected amendment, not the enacted penalty.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-10.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-09-10.17.1 · provisional proof"
+  },
+  "AU-DEEP-S-2026-09-10-18-1": {
+    "text": "Accepted stronger penalties as a deterrent but opposed the revenue-based amendment, warning that calculating overseas companies’ global revenue across jurisdictions could undermine enforceability. Favoured the fixed-unit penalties in the bill.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-10.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-09-10.18.1 · provisional proof"
+  },
+  "AU-DEEP-H-2026-03-31-59-2": {
+    "text": "Asked how the government was holding social-media companies accountable and how other countries were responding to Australian action.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-03-31.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-03-31.59.2 · provisional proof"
+  },
+  "AU-DEEP-H-2026-03-31-60-1": {
+    "text": "Citing eSafety’s first compliance report, reported five million accounts removed, deactivated or restricted but criticised repeated age checks, replacement accounts and inaccessible reporting paths. These were ministerial descriptions of the regulator report, not findings of individual violations.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-03-31.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-03-31.60.1 · provisional proof"
+  },
+  "AU-DEEP-H-2025-09-01-81-2": {
+    "text": "Asked how the Australian social-media minimum-age law would protect young people online.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2025-09-01.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2025-09-01.81.2 · final status unconfirmed"
+  },
+  "AU-DEEP-H-2025-09-01-82-1": {
+    "text": "Said platforms, rather than parents, must ensure under-16s cannot hold covered accounts. Discussed the age-assurance trial’s conclusion that multiple approaches could be used, and described the countdown to commencement. No extra specific age-check method was announced.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2025-09-01.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2025-09-01.82.1 · final status unconfirmed"
+  },
+  "AU-DEEP-H-2026-06-29-86-2": {
+    "text": "Asked whether the digital duty would include an overarching obligation able to address emerging AI harms beyond currently known harms, including emotional attachment and cognitive effects.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-29.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-06-29.86.2 · provisional proof"
+  },
+  "AU-DEEP-H-2026-06-29-87-1": {
+    "text": "Said the intended duty would require prevention of psychosocial harms and safety by design, shifting onus to platforms before harm occurs. Said psychosocial harm could encompass emerging evidence; no final statutory text was confirmed in this reply.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-29.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-06-29.87.1 · provisional proof"
+  },
+  "AU-DEEP-S-2025-07-29-139-1": {
+    "text": "Argued the registered internet search-engine age-assurance code threatened privacy and autonomy, including potential collection of identity data, and supported amending it rather than expanding surveillance.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2025-07-29.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2025-07-29.139.1 · final status unconfirmed"
+  },
+  "AU-DEEP-S-2025-07-29-142-1": {
+    "text": "Raised concerns about security, accuracy and privacy of age-assurance tools and asked how children’s protection would be balanced against data handling and scope. Queried whether checks would extend beyond logged-in users.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2025-07-29.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2025-07-29.142.1 · final status unconfirmed"
+  },
+  "AU-DEEP-H-2026-10-27-126-1": {
+    "text": "Supported the digital duty to shift responsibility for preventable harms from families to platforms and give users control over recommendation feeds. Argued the proposed bill should also address harmful deepfakes.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-27.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-10-27.126.1 · final status unconfirmed"
+  },
+  "AU-DEEP-H-2026-10-27-15-2": {
+    "text": "Moved a second-reading amendment urging rejection of the bill. Argued its duties, penalties, discretionary powers and exemptions could undermine existing protections, lawful expression, procedural safeguards and small businesses. These were the opposition’s criticisms, not findings about the law.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-27.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-10-27.15.2 · final status unconfirmed"
+  },
+  "AU-DEEP-S-2026-11-23-21-1": {
+    "text": "Opposed the bill despite supporting child safety. Criticised broad ministerial powers, harm definitions, possible over-removal and business impacts of algorithmic provisions. Her remarks express policy objections, not legal conclusions.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-11-23.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-11-23.21.1 · provisional proof"
+  },
+  "AU-DEEP-S-2026-11-23-20-1": {
+    "text": "Opposed the bill, arguing broad harmful-content categories and high penalties might incentivise platforms to over-remove lawful political expression. Questioned how a wrongly removed lawful post could be restored.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-11-23.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-11-23.20.1 · provisional proof"
+  },
+  "AU-DEEP-S-2026-03-04-8-1": {
+    "text": "Supported Payman’s proposed adult cyber-abuse reform and argued it would allow action against harmful conduct without undermining lawful expression. Urged implementation of the statutory review recommendations.",
+    "source": "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-03-04.xml",
+    "basis": "Mirrored publisher-origin Hansard · exact turn 2026-03-04.8.1 · final status unconfirmed"
+  }
+})
+
+Object.assign(verifiedGovernmentLinks, {
+  "AU-DEEP-S-2026-09-14-65-1": [
+    "AU-DEEP-S-2026-09-14-64-2"
+  ],
+  "AU-DEEP-H-2026-06-30-68-1": [
+    "AU-DEEP-H-2026-06-30-67-2"
+  ],
+  "AU-DEEP-S-2026-09-16-81-1": [
+    "AU-DEEP-S-2026-09-16-80-1"
+  ],
+  "AU-DEEP-H-2026-09-14-80-1": [
+    "AU-DEEP-H-2026-09-14-79-2"
+  ],
+  "AU-DEEP-H-2026-10-15-57-1": [
+    "AU-DEEP-H-2026-10-15-56-4"
+  ],
+  "AU-DEEP-H-2026-02-10-41-1": [
+    "AU-DEEP-H-2026-02-10-40-2"
+  ],
+  "AU-AI-MIRROR-H-2026-06-04-114-1": [
+    "AU-AI-MIRROR-H-2026-06-04-113-2"
+  ],
+  "AU-AI-MIRROR-H-2026-10-12-89-1": [
+    "AU-AI-MIRROR-H-2026-10-12-88-2"
+  ],
+  "AU-AI-MIRROR-S-2026-09-09-80-1": [
+    "AU-AI-MIRROR-S-2026-09-09-79-1"
+  ],
+  "AU-AI-MIRROR-H-2026-09-08-41-1": [
+    "AU-AI-MIRROR-H-2026-09-08-40-2"
+  ],
+  "AU-AI-MIRROR-H-2026-10-13-62-1": [
+    "AU-AI-MIRROR-H-2026-10-13-61-2"
+  ],
+  "AU-AI-MIRROR-S-2026-09-08-41-1": [
+    "AU-AI-MIRROR-S-2026-09-08-40-1"
+  ],
+  "AU-DEEP-H-2026-03-31-60-1": [
+    "AU-DEEP-H-2026-03-31-59-2"
+  ],
+  "AU-DEEP-H-2025-09-01-82-1": [
+    "AU-DEEP-H-2025-09-01-81-2"
+  ],
+  "AU-DEEP-H-2026-06-29-87-1": [
+    "AU-DEEP-H-2026-06-29-86-2"
+  ]
+})
