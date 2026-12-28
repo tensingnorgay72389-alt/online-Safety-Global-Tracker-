@@ -13,7 +13,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,384);assert.equal(events.length,2528)
+assert.equal(historical.length,392);assert.equal(events.length,2550)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,131)
@@ -364,3 +364,8 @@ assert.equal(byID.get('MY-SOCIAL-2026-MS-1')?.instrument,'MY-CPC-2026')
 assert.ok(!byID.has('ID-SOCIAL-2026-MS-1')&&!byID.has('MY-SOCIAL-2026-MS-2'))
 
 assert.ok(active(byID.get("EU-DFA-2026-COM1100-FEEDBACK")!) && !weekly(byID.get("EU-DFA-2026-COM1100-FEEDBACK")!))
+assert.ok(detailedLaws['JP-MIC-GL-2026'].tierNote.includes('15 Dec'))
+assert.ok(detailedLaws['SG-PDPA-2012'].scope.includes('Privacy context'))
+assert.ok(detailedLaws['US-CA-SB942-2024'].tierNote.includes('SB1000'))
+assert.ok(!laws.some(x=>x.id==='US-CA-2025-PACKAGE'))
+assert.ok(historical.find(x=>x.id==='US-CA-AB56-2025'))

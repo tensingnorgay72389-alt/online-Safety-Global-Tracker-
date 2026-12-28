@@ -510,9 +510,9 @@
           "id": "US-CA-AB-2273-MS-4",
           "regulation_id": "US-CA-AB-2273",
           "type": "enjoined",
-          "date": "2023-09-29",
-          "description": "Federal court granted preliminary injunction in NetChoice v. Bonta",
-          "source_url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2024/03/27/23-55181.pdf"
+          "date": "2023-09-18",
+          "description": "District court granted preliminary injunction (document 74); subsequent appellate decisions separately recorded.",
+          "source_url": "https://netchoice.org/wp-content/uploads/2023/09/NETCHOICE-v-BONTA-PRELIMINARY-INJUNCTION-GRANTED.pdf"
         }
       ],
       "litigations": [
@@ -2315,19 +2315,19 @@
     },
     {
       "id": "JP-MIC-GL-2026",
-      "name": "Japan MIC draft guidelines on social media and election misinformation",
+      "name": "Japan MIC finalised election-fairness guidelines for large platforms",
       "official_title": "Draft guidelines of the Ministry of Internal Affairs and Communications on measures by specified social media operators in relation to election-related misinformation (as reported, official title not independently retrieved)",
       "jurisdiction_id": "JP",
       "jurisdiction_name": "Japan",
-      "summary": "Draft Japanese ministry guidelines, reported in October 2026, that would require specified social media operators to mitigate election-related misinformation, including monetisation, bot and labelling measures, with annual disclosure. Reported as going to public consultation and not yet formally adopted.",
-      "status": "proposed",
+      "summary": "Finalised text announced 15 December 2026 following public feedback; scheduled 1 March 2027. Formal notice date unverified. Nonbinding concrete guidance under binding future Act 58 obligations, not a separate enacted law.",
+      "status": "implementation_period",
       "instrument_kind": "consultation",
       "service_type_ids": [
         "social_media"
       ],
       "year": 2026,
-      "source_url": "https://japantoday.com/category/politics/japan-unveils-draft-social-media-guidelines-to-curb-election-misinformation",
-      "effective_date": null,
+      "source_url": "https://www.soumu.go.jp/main_content/001106451.pdf",
+      "effective_date": "2027-03-01",
       "tags": [
         "verified-register-2026-11-27"
       ],

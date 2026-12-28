@@ -891,10 +891,11 @@
         "Policy PDF returned 404. Recover the full question, date and latest implementation instruments before attributing a position."
       ],
       "sources": [
+        "https://moitt.gov.pk/SiteImage/Misc/files/National%20AI%20Policy.pdf",
         "https://www.na.gov.pk/uploads/documents/questions/6b2b77b7243f4_553.pdf#page=14",
         "https://www.radio.gov.pk/30-07-2025/federal-cabinet-approves-hajj-policy-2026-artificial-intelligence-policy-2025"
       ],
-      "status": "Historical candidate · Cabinet approval confirmed by parliamentary reply",
+      "status": "Approved national policy, 30 July cabinet announcement; approved ministry register 31 July 2025. Nonbinding.",
       "sector": "General / other",
       "lens": "AI governance",
       "evidence": "Historical review · see source documents",
@@ -941,7 +942,7 @@
       "sources": [
         "https://inspection.gov.kh/archives/25130"
       ],
-      "status": "Historical candidate · Draft discussed by government · adoption unverified",
+      "status": "Draft discussed 4 December 2026, adoption unverified; original strategy text unavailable.",
       "sector": "General / other",
       "lens": "AI governance",
       "evidence": "Historical review · see source documents",
@@ -3718,15 +3719,16 @@
       "id": "JP-EGOV-095261020",
       "market": "JP",
       "title": "Intellectual Property Promotion Plan 2027 · preparatory public consultation",
-      "status": "Public consultation open · policy-plan preparation, no draft binding text",
+      "status": "Preparatory IP Plan consultation 25 December 2026–25 January 2027 23:59 JST; no draft legally binding instrument.",
       "lens": "AI",
       "sector": "General AI / Video games",
       "sources": [
+        "https://www.cas.go.jp/jp/seisakukaigi/titeki2/suisinkeikaku2027/pdf/ikenboshu.pdf",
         "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&id=095261020&Mode=0",
         "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326088",
-        "https://www.cas.go.jp/jp/seisakukaigi/titeki2/suisinkeikaku2027/pdf/ikenboshu.pdf",
         "https://www.kantei.go.jp/jp/105/actions/202606/12chizai.html",
-        "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/bunkakai/76/"
+        "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/bunkakai/76/",
+        "https://japan.kantei.go.jp/105/actions/202606/12chizai.html"
       ],
       "points": [
         "The Cabinet Office requests views on revisions to its 2026 IP plan and possible measures for the 2027 plan. No specific proposed law, binding duty or new draft provision was attached."
@@ -9560,6 +9562,193 @@
         "Distinct proposal 2026/0357(COD); no heat-map change from proposal."
       ],
       "evidence": "Official Commission proposal and feedback portal"
+    },
+    {
+      "id": "US-CA-AB56-2025",
+      "market": "US-CA",
+      "title": "California Social Media Warning Law · AB56",
+      "status": "Enacted, implementation period; challenged · signed 2025-10-13; operative 2027-01-01",
+      "lens": "Online safety",
+      "sector": "Social media",
+      "sources": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB56",
+        "https://dockets.justia.com/docket/california/cacdce/2%3A2026cv12370/1044646"
+      ],
+      "points": [
+        "Daily first access prescribed black-on-white warning for at least 10 seconds and 25% screen or express X dismissal.",
+        "After cumulative three active hours then each hour, unskippable warning at least 30 seconds covering 75% screen.",
+        "Both warnings exempt when user reasonably determined over17.",
+        "Warning/dismissal no defence to other claims; no new private action."
+      ],
+      "context": [
+        "Addictive social platforms under §27000.5; commerce, email, cloud, private-DM-only and internal coordination exclusions.",
+        "Ch671 signed 13 Oct 2025, operative 1 Jan 2027. NetChoice v Bonta filed Oct 2026; no final PI order verified. Users reasonably established over17 exempt. No risk tiers."
+      ],
+      "evidence": "Original official statutory text and legislative history; distinguish later amendments and litigation"
+    },
+    {
+      "id": "US-CA-AB621-2025",
+      "market": "US-CA",
+      "title": "California nonconsensual sexual deepfake civil remedies · AB621",
+      "status": "Enacted · signed 2025-10-13; operative 2026-01-01",
+      "lens": "Online safety",
+      "sector": "Social media / AI companions",
+      "sources": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB621"
+      ],
+      "points": [
+        "Civil liability for intentional disclosure where person knows/should know there is no consent or depicted person minor on creation.",
+        "Knowing facilitator or reckless aider liable; qualifying deepfake service presumed creation/disclosure and knowledge absent express written consent.",
+        "Enabling provider presumed culpable after qualifying evidence and no cessation within 30 days; court may extend for investigation.",
+        "Public-interest/constitutional/law enforcement exemptions; disclaimer not defence.",
+        "Private damages, gain recovery, injunction; $1,500–50,000/work or $250,000 malicious.",
+        "Prosecutor may sue without proof of actual harm; $25,000 violation or $50,000 malicious; three-year discovery limitation; preserve federal protections and mere ISP transit exemption."
+      ],
+      "context": [
+        "Civil remedies involving nonconsensual digital sexual depictions and services enabling them; not general games access or AI companion statute.",
+        "Ch673 signed 13 Oct 2025; effective 1 Jan 2026. No verified substantive amendment."
+      ],
+      "evidence": "Original official statutory text and legislative history; distinguish later amendments and litigation"
+    },
+    {
+      "id": "US-CA-AB656-2025",
+      "market": "US-CA",
+      "title": "California social media account cancellation · AB656",
+      "status": "Enacted · signed 2025-10-08; operative 2026-01-01",
+      "lens": "Online safety",
+      "sector": "Social media",
+      "sources": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB656"
+      ],
+      "points": [
+        "Immediately visible delete-account button in settings, accessible across app/browser and formats.",
+        "Click supplies account/data-deletion steps; verification easy and low-cost via specified existing channels.",
+        "No dark patterns or obstruction. Request constitutes CCPA deletion request, existing exceptions apply; login alone not cancellation.",
+        "Waiver void."
+      ],
+      "context": [
+        "Social media platforms with over $100m annual gross revenue. Account deletion and consumer privacy context; not standalone safety-by-design regulation.",
+        "Ch464 signed 8 Oct 2025, effective 1 Jan 2026."
+      ],
+      "evidence": "Original official statutory text and legislative history; distinguish later amendments and litigation"
+    },
+    {
+      "id": "US-CA-AB489-2025",
+      "market": "US-CA",
+      "title": "California AI health-professional misrepresentation · AB489",
+      "status": "Enacted · signed 2025-10-11; operative 2026-01-01",
+      "lens": "AI",
+      "sector": "AI companions",
+      "sources": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB489"
+      ],
+      "points": [
+        "Do not use protected terms/letters/phrases implying AI advice, care, reports or assessments supplied by licensed humans.",
+        "Licensing boards/agencies have jurisdiction, injunctive and other remedies; each prohibited use separate violation."
+      ],
+      "context": [
+        "Developers/deployers of AI or GenAI using protected health-professional terms in advertisements or functionality. May cover therapy and chatbot products, no blanket AI companion law.",
+        "Ch615 signed 11 Oct 2025, effective 1 Jan 2026."
+      ],
+      "evidence": "Original official statutory text and legislative history; distinguish later amendments and litigation"
+    },
+    {
+      "id": "US-CA-SB942-2024",
+      "market": "US-CA",
+      "title": "California AI Transparency Act · SB942, as amended",
+      "status": "Enacted, phased and amended · signed 2024-09-19; operative 2026-08-02",
+      "lens": "Online safety",
+      "sector": "Social media / Video games / AI companions",
+      "sources": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB942",
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB853",
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2713"
+      ],
+      "points": [
+        "From Jan1 2027 covered large social/file-sharing/mass messaging/search platforms detect/display interoperable provenance, allow inspection/download/link; do not knowingly strip where feasible.",
+        "From Jan1 2027 hosting platforms must not knowingly offer noncompliant GenAI.",
+        "Exclusively non-user-generated videogames exempt; no general game-specific rule.",
+        "Free public verification tool for generated/altered image/video/audio excluding minor edits, support uploads/URL/API and feedback; licensed compatible tools accessible.",
+        "Limit data retention/use to compliance necessity; express contact consent exception.",
+        "Feasible latent tamper-resistant interoperable provider, system/version, time, identifier and generated/altered provenance; former manifest-label option removed.",
+        "Notify licensees; known noncompliant modification terminate or notify in72h, licensee remediate/cease and report in96h; escalate to AG if unresolved; no proactive monitoring mandate.",
+        "From Jan1 2028 new capture devices default latent manufacturer/model/time provenance where feasible.",
+        "AG/local civil penalties $5,000/day; false assistive classification $50,000/day until Jan1 2029."
+      ],
+      "context": [
+        "Publicly accessible California GenAI producers; former >1m-user threshold removed. Exclusively non-user-generated video games exempt; primarily assistive AI deferred to Jan1 2029; separate large-platform >2m unique monthly user tier.",
+        "SB942 Ch291 signed 19 Sep 2024; AB853 Ch674 signed 13 Oct 2025, general operation Aug2 2026; SB1000 Ch861 urgency Sep30 2026; AB2713 Ch856 also Sep30, large-platform duties Jan1 2027; capture-device Jan1 2028; primarily assistive AI Jan1 2029."
+      ],
+      "evidence": "Original official statutory text and legislative history; distinguish later amendments and litigation"
+    },
+    {
+      "id": "US-CA-SB53-2025",
+      "market": "US-CA",
+      "title": "California Transparency in Frontier AI Act · SB53",
+      "status": "Enacted · signed 2025-09-29; operative 2026-01-01",
+      "lens": "Online safety",
+      "sector": "General / other",
+      "sources": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
+        "https://www.cdt.ca.gov/wp-content/uploads/2026/11/CDT-TFAIA-Annual-Report-2027.pdf"
+      ],
+      "points": [
+        "Defines frontier-model computation threshold and large-developer revenue tier.",
+        "Large developers publish and comply with catastrophic risk framework covering mitigation, deployment, independent evaluation, model-weight security and internal governance; annual review, material updates 30 days.",
+        "All disclose new/substantially modified model contacts, languages/modalities, intended use/restrictions at deployment; large disclose evaluations and third-party involvement.",
+        "Large submit internal risk summaries to OES quarterly or specified alternative reasonable schedule.",
+        "No materially false/misleading risk claims; narrow redactions, explain rationale and retain unredacted five years.",
+        "Report critical incidents within15 days; imminent death/serious injury within24h to appropriate authority.",
+        "Whistleblower nonretaliation and notice; large anonymous reporting, monthly updates and quarterly board sharing.",
+        "AG-only civil penalties up to $1m per violation for large developers, severity dependent.",
+        "CDT annual threshold recommendation Jan1 2027; preempt local catastrophic-risk frontier rules adopted from Jan1 2025, preserve federal preemption."
+      ],
+      "context": [
+        "Frontier foundation model >10^26 training operations incl material modification; enhanced duties for large developer >$500m aggregate gross revenue. General AI governance, no companion-specific duties.",
+        "Ch138 signed 29 Sep 2025, effective 1 Jan 2026. Frontier/large developer tiers, framework can set additional thresholds; no fixed statutory subtiers."
+      ],
+      "evidence": "Original official statutory text and legislative history; distinguish later amendments and litigation"
+    },
+    {
+      "id": "US-CA-AB316-2025",
+      "market": "US-CA",
+      "title": "California AI autonomy defence limitation · AB316",
+      "status": "Enacted · signed 2025-10-13; operative 2026-01-01",
+      "lens": "Online safety",
+      "sector": "General / other",
+      "sources": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB316"
+      ],
+      "points": [
+        "Defendant in civil action cannot assert autonomous AI causation as defence; other affirmative defences, causation, foreseeability and comparative fault preserved."
+      ],
+      "context": [
+        "Contextual civil liability rule for developer/modifier/user of AI; not a new standalone platform duty.",
+        "Ch672 signed 13 Oct 2025, effective 1 Jan 2026."
+      ],
+      "evidence": "Original official statutory text and legislative history; distinguish later amendments and litigation"
+    },
+    {
+      "id": "US-CA-SB524-2025",
+      "market": "US-CA",
+      "title": "California AI-generated police report safeguards · SB524",
+      "status": "Enacted · signed 2025-10-10; operative 2026-01-01",
+      "lens": "Online safety",
+      "sector": "General / other",
+      "sources": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB524"
+      ],
+      "points": [
+        "Identify AI programs and disclose AI-generated official report, human signature verifies facts/review.",
+        "Retain first draft and audit trail for final report retention term; identify user/audio-video basis; nonfinal drafts not officer statement.",
+        "Contracted vendor cannot share/sell/use data other than agency purposes or court order; limited troubleshooting/bias/accuracy refinement access permitted."
+      ],
+      "context": [
+        "Public-sector police reporting and contracted vendor context; not general AI platform regulation.",
+        "Ch587 signed 10 Oct 2025, effective 1 Jan 2026."
+      ],
+      "evidence": "Original official statutory text and legislative history; distinguish later amendments and litigation"
     }
   ],
   "items": [
@@ -25517,7 +25706,8 @@
         "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326088",
         "https://www.cas.go.jp/jp/seisakukaigi/titeki2/suisinkeikaku2027/pdf/ikenboshu.pdf",
         "https://www.kantei.go.jp/jp/105/actions/202606/12chizai.html",
-        "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/bunkakai/76/"
+        "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/bunkakai/76/",
+        "https://japan.kantei.go.jp/105/actions/202606/12chizai.html"
       ],
       "deadline": "2027-01-25",
       "priority": true,
@@ -33593,8 +33783,9 @@
       "stage": "Named government official position · attributed official report",
       "title": "Undersecretary Tapales · age-specific safety-by-design",
       "summary": "Described collaboration with social-media and gaming services to make age-specific child safeguards automatic rather than dependent on families navigating optional settings. Asked platforms to design protection into native architecture and encouraged parental digital literacy. No specific enacted standard or named enforcement action was reported.",
-      "url": "https://www.pna.gov.ph/articles/1276610",
+      "url": "https://pageone.ph/cwc-taps-tech-giants-to-change-online-safety-systems-for-children/",
       "citations": [
+        "https://pageone.ph/cwc-taps-tech-giants-to-change-online-safety-systems-for-children/",
         "https://www.pna.gov.ph/articles/1276610"
       ],
       "sectors": [
@@ -33687,8 +33878,9 @@
       "stage": "Named government official position · attributed official report",
       "title": "Interior Secretary Remulla · youth social-media access regulation",
       "summary": "Said DILG would seek discussions with DICT and Congress about limiting children’s social-media access, citing Australia as a precedent. Called for community, school and parental cooperation and access to appropriate mental healthcare. These were proposed policy directions, without a specified national minimum age or final law.",
-      "url": "https://www.pna.gov.ph/articles/1284408",
+      "url": "https://balita.com/dilg-chief-seeks-collab-in-limiting-internet-access-for-minors/",
       "citations": [
+        "https://balita.com/dilg-chief-seeks-collab-in-limiting-internet-access-for-minors/",
         "https://www.pna.gov.ph/articles/1284408"
       ],
       "sectors": [
@@ -33718,8 +33910,9 @@
       "stage": "Named government official position · attributed official report",
       "title": "Undersecretary Paraiso · gaming communities and reporting abuse",
       "summary": "Told a Senate child-protection committee hearing that members of gaming communities had reported harmful activity to authorities, and described CICC referral of information to law-enforcement partners. Suggested strengthening reporting incentives and cooperation. No individual legislator’s question, specific provider violation or new binding duty was identified.",
-      "url": "https://www.pna.gov.ph/index.php/articles/1282298",
+      "url": "https://balita.com/gaming-community-tips-seen-aiding-fight-vs-online-extremism/",
       "citations": [
+        "https://balita.com/gaming-community-tips-seen-aiding-fight-vs-online-extremism/",
         "https://www.pna.gov.ph/index.php/articles/1282298"
       ],
       "sectors": [
@@ -65577,6 +65770,502 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "JP-MIC-GL-FINAL-20261215",
+      "market": "JP",
+      "instrument": "JP-MIC-GL-2026",
+      "date": "2026-12-15",
+      "kind": "Guidance",
+      "stage": "Finalised text announced · scheduled effect March 2027",
+      "title": "MIC election-fairness guidelines · revised text finalised",
+      "summary": "MIC announced finalised guideline text after 6,132 public comments, with revisions on remedies, appeal and impartiality; formal notice date unverified. Scheduled 1 March 2027 under Act58.",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01ryutsu02_02000505.html",
+      "citations": [
+        "https://www.soumu.go.jp/menu_news/s-news/01ryutsu02_02000505.html",
+        "https://www.soumu.go.jp/main_content/001106451.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Election misinformation, monetisation incentives, AI labels",
+      "priority": true,
+      "origin": "Historical review · official finalised guidance",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-AB56-2025-SIGNED",
+      "market": "US-CA",
+      "instrument": "US-CA-AB56-2025",
+      "date": "2025-10-13",
+      "kind": "Legislation",
+      "stage": "Signed",
+      "title": "California Social Media Warning Law · AB56",
+      "summary": "Ch671 signed 13 Oct 2025, operative 1 Jan 2027. NetChoice v Bonta filed Oct 2026; no final PI order verified. Users reasonably established over17 exempt. No risk tiers.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB56",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB56"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Official enacted statute",
+      "priority": true,
+      "origin": "Historical review · official enacted text",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-AB56-2025-EFFECTIVE",
+      "market": "US-CA",
+      "instrument": "US-CA-AB56-2025",
+      "date": "2027-01-01",
+      "kind": "Legislation",
+      "stage": "Future operative date",
+      "title": "California Social Media Warning Law · AB56",
+      "summary": "Statutory effective or operative date, consult instrument summary for scope and amendments.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB56",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB56"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Statutory commencement",
+      "priority": true,
+      "origin": "Historical review · official enacted text",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-AB621-2025-SIGNED",
+      "market": "US-CA",
+      "instrument": "US-CA-AB621-2025",
+      "date": "2025-10-13",
+      "kind": "Legislation",
+      "stage": "Signed",
+      "title": "California nonconsensual sexual deepfake civil remedies · AB621",
+      "summary": "Ch673 signed 13 Oct 2025; effective 1 Jan 2026. No verified substantive amendment.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB621",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB621"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Official enacted statute",
+      "priority": true,
+      "origin": "Historical review · official enacted text",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-AB621-2025-EFFECTIVE",
+      "market": "US-CA",
+      "instrument": "US-CA-AB621-2025",
+      "date": "2026-01-01",
+      "kind": "Legislation",
+      "stage": "Effective",
+      "title": "California nonconsensual sexual deepfake civil remedies · AB621",
+      "summary": "Statutory effective or operative date, consult instrument summary for scope and amendments.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB621",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB621"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Statutory commencement",
+      "priority": true,
+      "origin": "Historical review · official enacted text",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-AB656-2025-SIGNED",
+      "market": "US-CA",
+      "instrument": "US-CA-AB656-2025",
+      "date": "2025-10-08",
+      "kind": "Legislation",
+      "stage": "Signed",
+      "title": "California social media account cancellation · AB656",
+      "summary": "Ch464 signed 8 Oct 2025, effective 1 Jan 2026.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB656",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB656"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Official enacted statute",
+      "priority": true,
+      "origin": "Historical review · official enacted text",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-AB656-2025-EFFECTIVE",
+      "market": "US-CA",
+      "instrument": "US-CA-AB656-2025",
+      "date": "2026-01-01",
+      "kind": "Legislation",
+      "stage": "Effective",
+      "title": "California social media account cancellation · AB656",
+      "summary": "Statutory effective or operative date, consult instrument summary for scope and amendments.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB656",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB656"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Statutory commencement",
+      "priority": true,
+      "origin": "Historical review · official enacted text",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-AB489-2025-SIGNED",
+      "market": "US-CA",
+      "instrument": "US-CA-AB489-2025",
+      "date": "2025-10-11",
+      "kind": "Legislation",
+      "stage": "Signed",
+      "title": "California AI health-professional misrepresentation · AB489",
+      "summary": "Ch615 signed 11 Oct 2025, effective 1 Jan 2026.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB489",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB489"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Official enacted statute",
+      "priority": true,
+      "origin": "Historical review · official enacted text",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-AB489-2025-EFFECTIVE",
+      "market": "US-CA",
+      "instrument": "US-CA-AB489-2025",
+      "date": "2026-01-01",
+      "kind": "Legislation",
+      "stage": "Effective",
+      "title": "California AI health-professional misrepresentation · AB489",
+      "summary": "Statutory effective or operative date, consult instrument summary for scope and amendments.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB489",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB489"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Statutory commencement",
+      "priority": true,
+      "origin": "Historical review · official enacted text",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-SB942-2024-SIGNED",
+      "market": "US-CA",
+      "instrument": "US-CA-SB942-2024",
+      "date": "2024-09-19",
+      "kind": "Legislation",
+      "stage": "Signed",
+      "title": "California AI Transparency Act · SB942, as amended",
+      "summary": "SB942 Ch291 signed 19 Sep 2024; AB853 Ch674 signed 13 Oct 2025, general operation Aug2 2026; SB1000 Ch861 urgency Sep30 2026; AB2713 Ch856 also Sep30, large-platform duties Jan1 2027; capture-device Jan1 2028; primarily assistive AI Jan1 2029.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Official enacted statute",
+      "priority": true,
+      "origin": "Historical review · official enacted text",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-SB942-2024-EFFECTIVE",
+      "market": "US-CA",
+      "instrument": "US-CA-SB942-2024",
+      "date": "2026-08-02",
+      "kind": "Legislation",
+      "stage": "Effective",
+      "title": "California AI Transparency Act · SB942, as amended",
+      "summary": "Statutory effective or operative date, consult instrument summary for scope and amendments.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Statutory commencement",
+      "priority": true,
+      "origin": "Historical review · official enacted text",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-SB53-2025-SIGNED",
+      "market": "US-CA",
+      "instrument": "US-CA-SB53-2025",
+      "date": "2025-09-29",
+      "kind": "Legislation",
+      "stage": "Signed",
+      "title": "California Transparency in Frontier AI Act · SB53",
+      "summary": "Ch138 signed 29 Sep 2025, effective 1 Jan 2026. Frontier/large developer tiers, framework can set additional thresholds; no fixed statutory subtiers.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Official enacted statute",
+      "priority": true,
+      "origin": "Historical review · official enacted text",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-SB53-2025-EFFECTIVE",
+      "market": "US-CA",
+      "instrument": "US-CA-SB53-2025",
+      "date": "2026-01-01",
+      "kind": "Legislation",
+      "stage": "Effective",
+      "title": "California Transparency in Frontier AI Act · SB53",
+      "summary": "Statutory effective or operative date, consult instrument summary for scope and amendments.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Statutory commencement",
+      "priority": true,
+      "origin": "Historical review · official enacted text",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-AB316-2025-SIGNED",
+      "market": "US-CA",
+      "instrument": "US-CA-AB316-2025",
+      "date": "2025-10-13",
+      "kind": "Legislation",
+      "stage": "Signed",
+      "title": "California AI autonomy defence limitation · AB316",
+      "summary": "Ch672 signed 13 Oct 2025, effective 1 Jan 2026.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB316",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB316"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Official enacted statute",
+      "priority": true,
+      "origin": "Historical review · official enacted text",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-AB316-2025-EFFECTIVE",
+      "market": "US-CA",
+      "instrument": "US-CA-AB316-2025",
+      "date": "2026-01-01",
+      "kind": "Legislation",
+      "stage": "Effective",
+      "title": "California AI autonomy defence limitation · AB316",
+      "summary": "Statutory effective or operative date, consult instrument summary for scope and amendments.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB316",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB316"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Statutory commencement",
+      "priority": true,
+      "origin": "Historical review · official enacted text",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-SB524-2025-SIGNED",
+      "market": "US-CA",
+      "instrument": "US-CA-SB524-2025",
+      "date": "2025-10-10",
+      "kind": "Legislation",
+      "stage": "Signed",
+      "title": "California AI-generated police report safeguards · SB524",
+      "summary": "Ch587 signed 10 Oct 2025, effective 1 Jan 2026.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB524",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB524"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Official enacted statute",
+      "priority": true,
+      "origin": "Historical review · official enacted text",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-SB524-2025-EFFECTIVE",
+      "market": "US-CA",
+      "instrument": "US-CA-SB524-2025",
+      "date": "2026-01-01",
+      "kind": "Legislation",
+      "stage": "Effective",
+      "title": "California AI-generated police report safeguards · SB524",
+      "summary": "Statutory effective or operative date, consult instrument summary for scope and amendments.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB524",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB524"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Statutory commencement",
+      "priority": true,
+      "origin": "Historical review · official enacted text",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-SB942-AB853-AMEND",
+      "market": "US-CA",
+      "instrument": "US-CA-SB942-2024",
+      "date": "2025-10-13",
+      "kind": "Legislation",
+      "stage": "Amendment signed",
+      "title": "California AI Transparency Act · AB853",
+      "summary": "Chapter 674 delayed general operation to 2 August 2026.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB853",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB853"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "AI provenance / version history",
+      "priority": true,
+      "origin": "Historical review · official chapter amendment",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-SB942-SB1000-AMEND",
+      "market": "US-CA",
+      "instrument": "US-CA-SB942-2024",
+      "date": "2026-09-30",
+      "kind": "Legislation",
+      "stage": "Amendment signed",
+      "title": "California AI Transparency Act · SB1000",
+      "summary": "Urgency Chapter 861 rewrote provenance obligations and removed 1m-user threshold, manifest-label option; revised verification and game exemption.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "AI provenance / version history",
+      "priority": true,
+      "origin": "Historical review · official chapter amendment",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-SB942-AB2713-AMEND",
+      "market": "US-CA",
+      "instrument": "US-CA-SB942-2024",
+      "date": "2026-09-30",
+      "kind": "Legislation",
+      "stage": "Amendment signed",
+      "title": "California AI Transparency Act · AB2713",
+      "summary": "Chapter 856 rewrote large platform provenance rules operative 1 January 2027.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2713",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2713"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "AI provenance / version history",
+      "priority": true,
+      "origin": "Historical review · official chapter amendment",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-AADC-APPEAL-20240816",
+      "market": "US-CA",
+      "instrument": "US-CA-AB-2273",
+      "date": "2024-08-16",
+      "kind": "Litigation",
+      "stage": "First appeal · partial injunction affirmed, partial vacatur",
+      "title": "California AADC · Ninth Circuit first appeal",
+      "summary": "Court affirmed preliminary injunction of DPIA requirement and its inseverable provisions, vacated remainder of first injunction. Subsequent district and appellate orders separately recorded.",
+      "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2024/08/16/23-2969.pdf",
+      "citations": [
+        "https://cdn.ca9.uscourts.gov/datastore/opinions/2024/08/16/23-2969.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Historical court status",
+      "priority": true,
+      "origin": "Historical review · official court opinion",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
     }
   ],
   "corrections": {
@@ -67609,6 +68298,13 @@
       "type": "Amends",
       "source": "https://www.legislation.gov.au/C2026A00117/asmade/2026-12-02/text/original/epub/OEBPS/document_1/document_1.html",
       "note": "Separate commencement for the new duty of care."
+    },
+    {
+      "instrument": "JP-MIC-GL-2026",
+      "target": "JP-ACT58-2026",
+      "type": "Guidance under statutory amendment",
+      "source": "https://www.soumu.go.jp/menu_news/s-news/01ryutsu02_02000505.html",
+      "note": "Finalised guidance implements future Act58 duties; no separate binding standalone statute."
     }
   ]
 }
