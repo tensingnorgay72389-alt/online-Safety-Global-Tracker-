@@ -25455,3 +25455,219 @@ Object.assign(verifiedGovernmentLinks, {
     "JP-DIET-122115386X00220260401-86"
   ]
 })
+
+Object.assign(politics, {
+  "SG-OVN-KWEK": {
+    "text": "Kwek backed the Bill to accelerate removal of harmful content, restrict accounts and facilitate remedies against perpetrators. He questioned the proposed higher evidentiary threshold, scope of serious harms, victim support and the relationship between decisions of the Commission and courts.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-TAHA": {
+    "text": "Taha supported faster victim relief and proposed automatically offering guidance or counseling when a victim reports harm. He advocated coordinated support across education, social services and mental health, and sought sufficient time and resources for the Commission to develop its capabilities.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-YEOW": {
+    "text": "Yeo supported a centralized system for victims and urged takedown times measured in hours. She called for platform accountability, simpler reporting and coordination across agencies, alongside education and community support.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-VALERIE": {
+    "text": "Lee supported direct civil remedies for image-based child abuse, online impersonation and manipulated content. She sought clarification on whether right-of-reply directions complement existing defamation remedies and how the Commission would prioritize cases.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-ZHUL": {
+    "text": "Zhulkarnain backed the Bill and called for prompt, affordable and final remedies for victims. He cautioned against broad fair-comment and public-interest defenses and lengthy appeals that could expose victims to renewed trauma.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-CASS": {
+    "text": "Lee endorsed the Bill’s directions and civil remedies. She raised concerns about anonymity for victims, the identification of a person in AI-generated material and compensation for psychological harms; she consulted YouthTech SG, which expressed support for the Bill.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-LAM": {
+    "text": "Lam supported passage and called for clear guidance, a centralized reporting channel and assistance for young people, disabled users and people with lower incomes. His remarks stressed proportionate responses to online vigilantism and the importance of rehabilitation.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-TIN": {
+    "text": "Tin supported the Bill and questioned proposed public-interest and fair-comment exceptions. She argued that raising the evidentiary threshold and extending appeals could delay relief for harmed users, including people targeted by false allegations.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-ALEX": {
+    "text": "Yeo supported the Bill and requested child-specific reporting and remedies. He objected to adding the proposed fair-comment exception because it could require extra legal assessments by the Commission and delay victim relief.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-FOO": {
+    "text": "Foo backed the Bill, sought sufficient funding and powers for the Commission, and opposed the proposed mandatory annual report to Parliament during its initial development. He argued that early resources should concentrate on responding to harmful activity.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-WAN": {
+    "text": "Wan supported the Bill and urged early intervention, recovery assistance and service benchmarks. He sought clarification on how unions and professional bodies could report on behalf of members and on protections for identity information.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-HOE": {
+    "text": "Hoe supported passage and sought clear triage principles, indicative response times and sufficient staffing. He raised accessible legal assistance, trauma-informed communication and simplified reporting for victims facing financial obstacles.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-XIE": {
+    "text": "Xie supported the Bill while urging a measured operational rollout. He argued against definitive performance standards during the Commission’s initial establishment, proposing time for it to learn about workload and service demand before codifying benchmarks.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-NG": {
+    "text": "Ng supported platform accountability and sought faster responses for victims under 18, especially where harm continues. He proposed published service benchmarks, safeguards for victim identities and guidance distinguishing remedies under OSRA and the Protection from Harassment Act.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-CHOO": {
+    "text": "Choo supported the Bill and staged expansion of the harms covered by the Commission. She sought greater public awareness, clarification on when remaining harm categories would be added and stronger sanctions for noncompliance with Commission orders.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-CAI": {
+    "text": "Cai supported enforceable content takedowns and account restrictions. He requested clear investigation and urgent response timelines, guidance on notifying alleged perpetrators, and cooperation with victim-support organizations to improve trauma-informed case management.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-LEE": {
+    "text": "Lee supported civil remedies and platform duties. She sought clarification on warnings for potentially harmful materials, strict liability for selected offenses affecting children and enforcement against overseas platforms. She also raised access to affordable civil procedures.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-REPLY-ACCESS": {
+    "text": "Mahzam told Tin, Kwek, Choo, Lam and Chen that the Commission would coordinate with the police and other agencies to reduce repeated reports. She also acknowledged Hoe’s call for accessible reporting and said the process would be refined during implementation.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-REPLY-CAPACITY": {
+    "text": "Mahzam expected heavy initial workloads, using Australian experience and local Internet-use patterns for estimates. She said resources would be adjusted as case volume became clearer, addressing the concerns of Foo, Taha, Yeo, Xie, Hoe and Chen.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-REPLY-PLATFORMS": {
+    "text": "Mahzam acknowledged broader platform design and accountability concerns from Hoe, Yeo, Lee and Jaafar. She committed to continued work with major providers to strengthen safety measures, while explaining that serious cases could warrant immediate regulatory intervention.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-REPLY-APPEALS": {
+    "text": "In response to Zhulkarnain, Mahzam said the government was still developing the Appeal Committee’s implementation, including its power to confirm, revoke, vary or replace reconsidered decisions. She promised due consideration for each case.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-REPLY-INVESTIGATE": {
+    "text": "Mahzam responded to Cai that cases would be assessed according to the nature and severity of harm. Relevant parties would receive notice at appropriate stages; the Commission could require information and coordinate further investigation with other agencies.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-REPLY-DAMAGES": {
+    "text": "Tong told Hoe and Cassandra Lee that victims could seek damages for distress and humiliation. Courts could award compensation they considered just and equitable, subject to ordinary tort-law principles.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-REPLY-POHA": {
+    "text": "Tong explained to Ng and Tin that victims of harassment, doxxing and stalking should continue pursuing communicators under existing harassment law. OSRA would provide remedies against administrators and platforms.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-REPLY-RIGHT": {
+    "text": "Tong confirmed to Valerie Lee that right-of-reply directions complement civil defamation remedies. The two mechanisms serve different needs: correction and restoration of reputation, and compensation for loss.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-REPLY-AUTH": {
+    "text": "Mahzam told Wan Rizal that unions or professional bodies could report for members with written authorization. Victims could report directly; parents or guardians could file on behalf of victims under 18.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-CHUA-20250307": {
+    "text": "Chua cited explicit content, gaming addiction and harmful body standards. He argued that relying on access bans could push young users onto hidden or unregulated services, and called for safer digital environments that preserve opportunities to learn and create.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-03-2025",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-TAN-20260302": {
+    "text": "Tan proposed targeted requirements for high-risk or high-impact AI systems, explaining risks and safeguards without disclosing source code. She favored independent audits where potential harm is substantial, sector standards, sandboxes and practical guidance developed with industry.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=02-03-2026",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-FADLI-20260506": {
+    "text": "Fawzi warned that people may form emotional attachments to AI companions that simulate empathy without reciprocating it. He cautioned that dependence on such services could displace human friendships and weaken social relationships.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=06-05-2026",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-CHEN-20260909-Q": {
+    "text": "Chen asked whether Singapore would require online platforms to incorporate safety-by-design measures to prevent child sexual exploitation, and sought a timetable for mandatory safeguards.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=09-09-2026",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-CHEN-20260909-A": {
+    "text": "Mahzam said designated social media services and app stores must proactively detect and promptly remove child sexual exploitation and abuse, and mitigate harmful exposure. She cited IMDA’s March 31 assessment, letter of caution to X and enhanced supervision.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=09-09-2026",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-CHEN-20260909-SUP": {
+    "text": "Chen asked whether gaming services such as Roblox and Minecraft, messaging platforms and conversational AI companions would face designation and the same detection and reporting duties. She also asked whether the Commission might enforce safety-by-design standards.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=09-09-2026",
+    "basis": "Reviewed primary source"
+  },
+  "SG-OVN-CHEN-20260909-SUP-A": {
+    "text": "Mahzam confirmed the government was reviewing whether to extend online safety rules to AI chatbots, messaging and gaming services. IMDA oversees proactive safeguards for designated services; the Commission handles individual victim reports and directions. Details of any expansion remained pending.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=09-09-2026",
+    "basis": "Reviewed primary source"
+  }
+})
+
+Object.assign(verifiedGovernmentLinks, {
+  "SG-OVN-REPLY-ACCESS": [
+    "SG-OVN-TIN",
+    "SG-OVN-KWEK",
+    "SG-OVN-CHOO",
+    "SG-OVN-LAM",
+    "SG-OVN-HOE"
+  ],
+  "SG-OVN-REPLY-CAPACITY": [
+    "SG-OVN-FOO",
+    "SG-OVN-TAHA",
+    "SG-OVN-YEOW",
+    "SG-OVN-XIE",
+    "SG-OVN-HOE"
+  ],
+  "SG-OVN-REPLY-PLATFORMS": [
+    "SG-OVN-HOE",
+    "SG-OVN-YEOW",
+    "SG-OVN-LEE"
+  ],
+  "SG-OVN-REPLY-APPEALS": [
+    "SG-OVN-ZHUL"
+  ],
+  "SG-OVN-REPLY-INVESTIGATE": [
+    "SG-OVN-CAI"
+  ],
+  "SG-OVN-REPLY-DAMAGES": [
+    "SG-OVN-HOE",
+    "SG-OVN-CASS"
+  ],
+  "SG-OVN-REPLY-POHA": [
+    "SG-OVN-NG",
+    "SG-OVN-TIN"
+  ],
+  "SG-OVN-REPLY-RIGHT": [
+    "SG-OVN-VALERIE"
+  ],
+  "SG-OVN-REPLY-AUTH": [
+    "SG-OVN-WAN"
+  ],
+  "SG-OVN-CHEN-20260909-A": [
+    "SG-OVN-CHEN-20260909-Q"
+  ],
+  "SG-OVN-CHEN-20260909-SUP-A": [
+    "SG-OVN-CHEN-20260909-SUP"
+  ]
+})

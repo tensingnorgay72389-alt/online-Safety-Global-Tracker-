@@ -136,3 +136,18 @@ assert.equal(metrics.withClassified,74)
 assert.equal(canonicalActorID('KR~Person~김종철'),'KR~Person~kim jong-cheol')
 assert.equal(canonicalActorID('IN~Person~s. jothimani'),'IN~Person~s jothimani')
 assert.ok(!namedStakeholders().some(a=>a.id==='AE~Person~omar sultan al olama'))
+
+const sgActors=namedStakeholders().filter(a=>a.market==='SG')
+const sgPositions=positionItems(events.filter(e=>e.market==='SG'))
+const sgOptions=availablePropositions(sgPositions,new Set(sgActors.map(a=>a.id)),instruments,isPrimary)
+const sgAnnual=sgOptions.find(p=>p.proposition==='Mandatory annual Commission reporting to Parliament')!
+const sgThreshold=sgOptions.find(p=>p.proposition==='Raise direction threshold to reasonable grounds to believe')!
+const sgBenchmarks=sgOptions.find(p=>p.proposition==='Commission service benchmarks at launch')!
+assert.ok(sgAnnual&&sgThreshold&&sgBenchmarks)
+const sgBand=(prop:typeof sgAnnual,name:string)=>spectrumRows(sgActors,sgPositions,prop,isPrimary).find(r=>r.actor.name===name)?.band
+assert.equal(sgBand(sgAnnual,'He Ting Ru'),'Supportive')
+assert.equal(sgBand(sgAnnual,'Foo Cexiang'),'Opposed')
+assert.equal(sgBand(sgThreshold,'Tin Pei Ling'),'Opposed')
+assert.equal(sgBand(sgBenchmarks,'Xie Yao Quan'),'Opposed')
+assert.equal(sgBand(sgBenchmarks,'David Hoe'),'Supportive')
+assert.ok(!sgPositions.filter(e=>e.id.startsWith('SG-OVN-CHEN-')&&e.kind==='Question').some(e=>e.stance))

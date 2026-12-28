@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,436);assert.equal(events.length,3046+positionEvidence.length)
+assert.equal(historical.length,436);assert.equal(events.length,3079+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,145)
@@ -520,3 +520,10 @@ assert.equal(newJapanIDs.length,24)
 for(const id of newJapanIDs){assert.ok(byID.has(id)&&politics[id]);const row=byID.get(id)!;if(row.kind==="Response"){assert.ok(row.target&&related(byID.get(row.target)!).some(e=>e.id===id));}}
 assert.ok(byID.get("TH-OVN-20260813-ROBLOX")?.url.includes("11419"))
 assert.ok(!byID.get("PK-OVN-20260907-MINOR-SOCIAL")?.actor)
+
+const sgOvernight=events.filter(e=>e.id.startsWith("SG-OVN-"))
+assert.equal(sgOvernight.length,33)
+assert.equal(sgOvernight.filter(e=>e.kind==="Response"&&e.target&&related(byID.get(e.target)!).some(r=>r.id===e.id)).length,11)
+assert.ok(sgOvernight.every(e=>politics[e.id]&&e.url.startsWith("https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=")))
+assert.ok(related(byID.get("SG-OVN-XIE")!).some(r=>r.id==="SG-OVN-REPLY-CAPACITY"))
+assert.ok(related(byID.get("SG-OVN-CHEN-20260909-SUP")!).some(r=>r.id==="SG-OVN-CHEN-20260909-SUP-A"))

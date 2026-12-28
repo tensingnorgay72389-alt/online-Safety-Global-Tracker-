@@ -2973,6 +2973,30 @@
         "proposition": "Pass Online Safety (Relief and Accountability) Bill with safeguards",
         "stance": "Qualified support",
         "rationale": "He Ting Ru supported tougher action on online harm and faster victim relief, seeking express coverage of material encouraging self-harm and sexual grooming of minors or vulnerable adults. Her amendments called for independent judicial oversight and greater transparency. She favored stronger protections alongside procedural safeguards."
+      },
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Mandatory annual Commission reporting to Parliament",
+        "stance": "Supports mandatory annual reporting",
+        "rationale": "Tabled amendment for annual reporting on cases, orders, trends and safeguards.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Raise direction threshold to reasonable grounds to believe",
+        "stance": "Supports raising the threshold",
+        "rationale": "Tabled amendment replacing the lower threshold.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Express fair-comment exemption for public-interest speech",
+        "stance": "Supports adding express exemption",
+        "rationale": "Proposed fair-comment exception in specified clauses.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
       }
     ],
     "SG-SPECTRUM-20251105-LOW": [
@@ -2981,6 +3005,22 @@
         "proposition": "Pass Online Safety (Relief and Accountability) Bill with safeguards",
         "stance": "Qualified support",
         "rationale": "Low backed protections for victims and urged a stronger evidentiary threshold for directions, express safeguards for public-interest and fair comment, and independent judicial appeals. His support for relief measures came with specific requests to protect legitimate expression and procedural fairness."
+      },
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Raise direction threshold to reasonable grounds to believe",
+        "stance": "Supports raising the threshold",
+        "rationale": "Argued that an evidentiary threshold should distinguish inquiry from enforcement.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Express fair-comment exemption for public-interest speech",
+        "stance": "Supports adding express exemption",
+        "rationale": "Defended public-interest amendments.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
       }
     ],
     "SG-SPECTRUM-20251105-CHONG": [
@@ -2989,6 +3029,14 @@
         "proposition": "Pass Online Safety (Relief and Accountability) Bill with safeguards",
         "stance": "Qualified support",
         "rationale": "Chong endorsed the Bill’s objective of prompt victim relief and sought qualified case officers, court oversight, and mandatory annual reporting on directions and trends. She supported identity disclosure in principle while requesting thresholds and safeguards that protect privacy and ensure accountability."
+      },
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Mandatory annual Commission reporting to Parliament",
+        "stance": "Supports mandatory annual reporting",
+        "rationale": "Endorsed annual reporting amendment for accountability and transparency.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
       }
     ],
     "SG-SPECTRUM-20251105-PRITAM": [
@@ -3686,6 +3734,268 @@
         "stance": "Supports stronger game safety oversight",
         "rationale": "Proposed a joint study of national digital identity and proactive game safety tools subject to privacy safeguards.",
         "url": "https://www.mdes.go.th/news/detail/11419"
+      }
+    ],
+    "SG-OVN-KWEK": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Passage of the Online Safety (Relief and Accountability) Bill",
+        "stance": "Supports passage of the bill",
+        "rationale": "Henry Kwek expressly supported passage in the second reading debate.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "SG-OVN-TAHA": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Passage of the Online Safety (Relief and Accountability) Bill",
+        "stance": "Supports passage of the bill",
+        "rationale": "Sharael Taha expressly supported passage in the second reading debate.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "SG-OVN-YEOW": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Passage of the Online Safety (Relief and Accountability) Bill",
+        "stance": "Supports passage of the bill",
+        "rationale": "Yeo Wan Ling expressly supported passage in the second reading debate.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Commission service benchmarks at launch",
+        "stance": "Supports faster takedown benchmarks",
+        "rationale": "Urged takedown times measured in hours.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "SG-OVN-VALERIE": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Passage of the Online Safety (Relief and Accountability) Bill",
+        "stance": "Supports passage of the bill",
+        "rationale": "Valerie Lee expressly supported passage in the second reading debate.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "SG-OVN-ZHUL": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Passage of the Online Safety (Relief and Accountability) Bill",
+        "stance": "Supports passage of the bill",
+        "rationale": "Zhulkarnain Abdul Rahim expressly supported passage in the second reading debate.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "SG-OVN-CASS": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Passage of the Online Safety (Relief and Accountability) Bill",
+        "stance": "Supports passage of the bill",
+        "rationale": "Cassandra Lee expressly supported passage in the second reading debate.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "SG-OVN-LAM": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Passage of the Online Safety (Relief and Accountability) Bill",
+        "stance": "Supports passage of the bill",
+        "rationale": "Gabriel Lam expressly supported passage in the second reading debate.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "SG-OVN-TIN": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Passage of the Online Safety (Relief and Accountability) Bill",
+        "stance": "Supports passage of the bill",
+        "rationale": "Tin Pei Ling expressly supported passage in the second reading debate.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Raise direction threshold to reasonable grounds to believe",
+        "stance": "Opposes raising the threshold",
+        "rationale": "Expressed concern that the higher threshold would drag out victim protection.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "SG-OVN-ALEX": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Passage of the Online Safety (Relief and Accountability) Bill",
+        "stance": "Supports passage of the bill",
+        "rationale": "Alex Yeo expressly supported passage in the second reading debate.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Express fair-comment exemption for public-interest speech",
+        "stance": "Opposes adding the proposed exception",
+        "rationale": "Argued that the additional legal assessment could undermine swift victim relief.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "SG-OVN-FOO": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Passage of the Online Safety (Relief and Accountability) Bill",
+        "stance": "Supports passage of the bill",
+        "rationale": "Foo Cexiang expressly supported passage in the second reading debate.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Mandatory annual Commission reporting to Parliament",
+        "stance": "Opposes at launch",
+        "rationale": "Explicitly opposed the annual reporting amendment at this development stage.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "SG-OVN-WAN": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Passage of the Online Safety (Relief and Accountability) Bill",
+        "stance": "Supports passage of the bill",
+        "rationale": "Wan Rizal expressly supported passage in the second reading debate.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "SG-OVN-HOE": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Passage of the Online Safety (Relief and Accountability) Bill",
+        "stance": "Supports passage of the bill",
+        "rationale": "David Hoe expressly supported passage in the second reading debate.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Commission service benchmarks at launch",
+        "stance": "Supports published benchmarks",
+        "rationale": "Requested guidance on triage and indicative response times.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "SG-OVN-XIE": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Passage of the Online Safety (Relief and Accountability) Bill",
+        "stance": "Supports passage of the bill",
+        "rationale": "Xie Yao Quan expressly supported passage in the second reading debate.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Commission service benchmarks at launch",
+        "stance": "Opposes definitive benchmarks at launch",
+        "rationale": "Explicitly recommended postponing definitive performance standards until operational experience is established.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "SG-OVN-NG": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Passage of the Online Safety (Relief and Accountability) Bill",
+        "stance": "Supports passage of the bill",
+        "rationale": "Ng Shi Xuan expressly supported passage in the second reading debate.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Commission service benchmarks at launch",
+        "stance": "Supports published benchmarks",
+        "rationale": "Called for public service benchmarks.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Prioritize victims under 18 in Commission triage",
+        "stance": "Supports differentiated child protection",
+        "rationale": "Proposed tiered response protocols prioritizing victims under 18.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "SG-OVN-CHOO": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Passage of the Online Safety (Relief and Accountability) Bill",
+        "stance": "Supports passage of the bill",
+        "rationale": "Choo Pei Ling expressly supported passage in the second reading debate.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "SG-OVN-CAI": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Passage of the Online Safety (Relief and Accountability) Bill",
+        "stance": "Supports passage of the bill",
+        "rationale": "Cai Yinzhou expressly supported passage in the second reading debate.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Commission service benchmarks at launch",
+        "stance": "Supports indicative investigation timelines",
+        "rationale": "Requested published guidance on investigation and resolution timelines.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "SG-OVN-LEE": [
+      {
+        "instrument": "SG-OSRAA-2025",
+        "proposition": "Passage of the Online Safety (Relief and Accountability) Bill",
+        "stance": "Supports passage of the bill",
+        "rationale": "Lee Hui Ying expressly supported passage in the second reading debate.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "SG-OVN-CHUA-20250307": [
+      {
+        "instrument": "SG-OSO-2024",
+        "proposition": "Blanket social media access bans",
+        "stance": "Opposes bans as a standalone measure",
+        "rationale": "Warned that bans alone could displace young users to hidden services; favored balanced safety measures.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-03-2025",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "SG-OVN-TAN-20260302": [
+      {
+        "instrument": "SG-REVIEW-AGENTIC-V1",
+        "proposition": "Targeted requirements for high-risk or high-impact AI",
+        "stance": "Supports risk-tiered requirements",
+        "rationale": "Explicitly called for targeted requirements and independent audits where potential harm is substantial.",
+        "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=02-03-2026",
+        "stanceEvidence": "official-transcript"
       }
     ]
   },

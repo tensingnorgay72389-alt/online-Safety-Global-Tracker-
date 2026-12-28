@@ -3,8 +3,8 @@
   "registered": 1035,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 149,
-  "http200": 95,
+  "countedProbeAttempts": 159,
+  "http200": 105,
   "rows": [
     {
       "market": "AE",
@@ -135,9 +135,9 @@
     {
       "market": "SG",
       "registered": 27,
-      "targetedProbes": 2,
-      "http200": 2,
-      "note": "Press Centre rendered detail unavailable; Hansard separately covered."
+      "targetedProbes": 12,
+      "http200": 12,
+      "note": "Ten exact original Hansard sitting reports retrieved through the native public search endpoint; reviewed second-reading and Committee of Supply contributions, child safety-by-design questions and named ministerial replies. Dated speech locators checked; private source hashes retained, not full text redistribution. Full parliamentary census remains open."
     },
     {
       "market": "TH",
