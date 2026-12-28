@@ -5,6 +5,14 @@ export type DetailedLaw = { source: string; scope: string; authority: string; ti
 const p = (sector: DutyPoint['sector'], provision: string, text: string): DutyPoint => ({sector, provision, text})
 const S='Social media', G='Video games', A='AI companions', O='General / other'
 export const detailedLaws: Record<string,DetailedLaw> = {
+ "UK-OSA-IIA-TRANSPARENCY-DRAFT-2027":{"source": "https://www.legislation.gov.uk/ukdsi/2027/9780348290523/pdfs/ukdsi_9780348290523_en.pdf", "scope": "Category 1 user-to-user and Category 2A/2B providers subject to relevant OSA Schedule 8 transparency-report requirements.", "authority": "Ofcom", "tierNote": "Draft affirmative laid 15 Dec 2026; 21 days after making proposed commencement, no made date. Not a new in-force duty.", "points": [{"sector": "Social media", "provision": "Reg.2 / Schedule 8 para.5A", "text": "Enable Ofcom to require transparency reporting on systems for easy intimate image reports under OSA s.20A(1)."}, {"sector": "Social media", "provision": "Reg.2 / Schedule 8 para.6A", "text": "Report systems identifying and removing intimate image content and average removal time for reported and identified same/substantially same content under s.10(3A)."}, {"sector": "General / other", "provision": "Reg.2 / Schedule 8 paras.24A,25A", "text": "Search providers report s.31A reporting routes, systems identifying/minimising encounter risk, and average time to prevent encountering covered search content after report."}, {"sector": "General / other", "provision": "Reg.1(2)", "text": "Commences 21 days after making if approved; existing statutory 48-hour duties remain separate."}], "supplemental": [{"title": "Official supporting source", "url": "https://statutoryinstruments.parliament.uk/instrument/iT3rrlJe"}, {"title": "Official supporting source", "url": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/intimate-image-abuse-takedown"}]},
+ "UK-OFCOM-AGE16-GUIDANCE-2026":{"source": "https://www.ofcom.org.uk/online-safety/protecting-children/consultation-guidance-for-social-media-services-on-new-duties-to-raise-the-user-age-to-16", "scope": "Two draft guidance documents for providers potentially subject to under-16 account restrictions; not binding legislation.", "authority": "Ofcom", "tierNote": "Open 10 Dec 2026 to 27 Jan 2027 17:00 GMT. Draft guidance does not change heat-map category or itself commence legislative requirements.", "points": [{"sector": "Social media", "provision": "Self-assessment and notification guidance", "text": "Assess individual services against proposed restricted-service tests and exemptions; notify if >1m average active UK users and covered. Guidance explains written records, process and reviews."}, {"sector": "Social media", "provision": "HEAA guidance (marked-up proposal)", "text": "Potential highly effective methods at age 16 include photo ID, digital identity, bank information and facial age estimation; effectiveness assessed by technical accuracy, robustness, reliability and fairness."}, {"sector": "Social media", "provision": "Proposed HEAA anti-circumvention and review", "text": "Consults on measures to prevent under-16s circumventing age assurance and on suitable, regular effectiveness reviews; no final mandated method from this consultation."}, {"sector": "Video games", "provision": "Draft regulations Reg.5 referenced", "text": "Primary gaming services excluded from first draft; guidance does not create a game age restriction."}, {"sector": "General / other", "provision": "Next steps", "text": "Subject to parliamentary approval, notification by 29 April, list 7 May, restrictions 26 May 2027. Final guidance expected before duties begin."}], "supplemental": [{"title": "Official supporting source", "url": "https://www.ofcom.org.uk/siteassets/resources/documents/consultations/category-3-4-weeks/consultation-guidance-for-social-media-services-on-new-duties-to-raise-the-age-for-accounts-to-16/consultation-on-restriction-on-access-to-services-for-children-under-16.pdf?v=430246"}, {"title": "Official supporting source", "url": "https://www.legislation.gov.uk/ukdsi/2027/9780348289893/pdfs/ukdsi_9780348289893_en.pdf"}, {"title": "Official supporting source", "url": "https://api.parliament.uk/procedure-browser/work-packages/k4HP9bwQ"}]},
+ "UK-OSA-UNDER16-DRAFT-2027":{"source": "https://www.legislation.gov.uk/ukdsi/2027/9780348289893/pdfs/ukdsi_9780348289893_en.pdf", "scope": "Draft regulated UK user-to-user services likely accessed by children, main function encountering user content, condition A/B and non-exempt primary function. Not all internet, game or messaging services.", "authority": "Ofcom / Secretary of State", "tierNote": "Laid both Houses 8 Dec 2026; draft affirmative approval still pending in tracker. Scope and initial checks start day after making, proposed notification 29 Apr 2027 and enforcement from 26 May 2027; not yet operative.", "points": [{"sector": "Social media", "provision": "Regs.2,4", "text": "Restricted only where likely child access and a main user-content encounter function, with A: infinite account feed; or B: engagement metrics, recommender or time-limited content plus significant content interaction."}, {"sector": "Social media", "provision": "Reg.3(2)–(3)", "text": "Highly effective age verification or estimation to prevent under-16s normally accessing existing/new accounts; take all reasonable steps against circumvention and regularly review effectiveness."}, {"sector": "Social media", "provision": "Reg.3(4),(6)", "text": "Clear accessible terms detailing age-assurance measures applied consistently; preserve access needed to manage/access/delete child data. No mandatory account deletion."}, {"sector": "Social media", "provision": "Reg.9", "text": "Over one million average monthly UK active users: self-assess and, if restricted, notify Ofcom by proposed 29 April 2027; Ofcom publishes initial list by 7 May."}, {"sector": "Social media", "provision": "Regs.6–8, Schedule paras.2–4", "text": "Apply OSA complaints, expression/privacy and records duties; record methods, review results/evidence; >1m services promptly submit full and revised records to Ofcom."}, {"sector": "Social media", "provision": "Reg.8", "text": "Reg.3 enforceable under OSA including information, skilled reports, interviews and confirmation decisions. Proposed account and circumvention duty commencement 26 May 2027 if made."}, {"sector": "Video games", "provision": "Reg.5(1)(a)(ii)", "text": "Exempt service whose primary (single most important) function is playing video games; assess UK design, operation and use. Game-adjacent social service may be in scope if tests met. Separate future gaming-feature restrictions not laid here."}, {"sector": "General / other", "provision": "Reg.5, Reg.3(1)", "text": "Exempt primary messaging/calling, audio, maps, commerce, professional networking, collaboration, reference, education/health; internal business part excluded. Other OSA duties remain applicable."}], "supplemental": [{"title": "Official supporting source", "url": "https://api.parliament.uk/procedure-browser/work-packages/k4HP9bwQ"}, {"title": "Official supporting source", "url": "https://www.gov.uk/government/publications/raising-the-age-of-access-to-social-media-explanatory-memorandum/raising-the-age-of-access-to-social-media-explanatory-memorandum"}, {"title": "Official supporting source", "url": "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027"}, {"title": "Official supporting source", "url": "https://www.gov.uk/government/speeches/lisa-nandys-statement-on-social-media-regulations-to-raise-the-age-of-social-media-access-to-16"}]},
+ "UK-OFCOM-IIA-CODES-2026":{"source": "https://www.ofcom.org.uk/siteassets/resources/documents/consultations/category-1-10-weeks/intimate-image-abuse-takedown/main-docs/consultation-document-intimate-image-abuse-takedown.pdf?v=428838", "scope": "Ofcom proposed amendments to Illegal Content Codes for regulated user-to-user and search services and related guidance.", "authority": "Ofcom", "tierNote": "Open 25 November 2026 to 20 January 2027 17:00 GMT. Draft implementation measures, not final code. Statutory 48-hour requirement already in force from 29 June 2026.", "points": [{"sector": "Social media", "provision": "Consultation §3, ICU D1/D2; ICS D1/D2", "text": "Easy-to-find, accessible reporting for affected persons and users, including without an account. Explain qualifying report contents and 48-hour statutory route before submission."}, {"sector": "Social media", "provision": "§4, ICU C2A", "text": "Proposed dedicated moderation function for reported content and identified same/substantially same content as quickly as practicable and within statutory 48-hour maximum; flexibility on tools/technology."}, {"sector": "Social media", "provision": "§4, search moderation", "text": "Search providers would operate equivalent search moderation to prevent encountering the reported and identified matching content. Prioritise earliest practicable removal, not wait 48 hours."}, {"sector": "Social media", "provision": "§5, ICU D12A; ICS D11A", "text": "Expedited transparent complaint process; direct concerns to appropriate responsible person/team, set and record faster resolution targets than ordinary compliance complaints; no specified numerical complaint SLA."}, {"sector": "Social media", "provision": "§6", "text": "Proposed related updates to illegal content judgements guidance and explanations of statutory intimate-image content; existing hash-matching measures separate."}], "supplemental": [{"title": "Official supporting source", "url": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/intimate-image-abuse-takedown"}, {"title": "Official supporting source", "url": "https://www.legislation.gov.uk/ukpga/2026/20/section/100/2026-09-29"}]},
+ "UK-CPA-2026":{"source": "https://www.legislation.gov.uk/ukpga/2026/20/pdfs/ukpga_20260020_en.pdf", "scope": "Regulated user-to-user and search services under OSA 2023; separate enabling power over AI services.", "authority": "Ofcom / Secretary of State", "tierNote": "Sections 100–101 in force from 29 June 2026 by SI 2026/689 reg.2(1)(j). Existing OSA provider scope applies. AI service extension requires later regulations.", "points": [{"sector": "Social media", "provision": "S.100(2), OSA s.10(3A)–(3B)", "text": "Proportionate systems to remove qualifying reported non-consensual intimate content and identified same/substantially same copies as soon as reasonably practicable, no later than 48 hours. Exception if not intimate content or reporter not subject/representative."}, {"sector": "Social media", "provision": "S.100(3)–(4), OSA ss.20A,21", "text": "Easy reporting for users and affected persons, with report declaring content, subject/representative and good faith, sufficient identifier and contact details; expedited related complaints."}, {"sector": "Social media", "provision": "S.100(5)–(7), OSA ss.27,31A,32", "text": "Search providers must prevent encountering reported and identified same/substantially same search content within the same 48-hour maximum, and provide easy reporting and expedited complaints."}, {"sector": "Social media", "provision": "S.100(8)–(10), ss.59,133,138", "text": "Intimate image content means Sexual Offences Act s.66B(1)–(3) offences. Ofcom designates relevant confirmation-decision requirements; failure without reasonable excuse may be an offence."}, {"sector": "Video games", "provision": "S.100 / OSA Parts 3,7", "text": "Applies to gaming services insofar as a regulated user-to-user or search service; no new universal gaming-content duty or monetisation rule."}, {"sector": "AI companions", "provision": "S.248 / OSA s.216A", "text": "Enables future regulations extending illegal-content risk and safety, reporting, complaints, records, fraudulent-ad and CSEA reporting requirements to AI services; no standalone chatbot duties established merely by the power."}, {"sector": "AI companions", "provision": "S.249", "text": "Government must lay progress report by 31 December 2026 unless draft s.216A instrument already laid. Actual progress report laid 8 December; no new binding chatbot regulation inferred."}], "supplemental": [{"title": "Official supporting source", "url": "https://www.legislation.gov.uk/uksi/2026/689/pdfs/uksi_20260689_en.pdf"}, {"title": "Official supporting source", "url": "https://www.legislation.gov.uk/ukpga/2026/20/section/100/2026-09-29"}, {"title": "Official supporting source", "url": "https://www.gov.uk/government/publications/progress-report-illegal-ai-generated-harms"}]},
+ "UK-CWSA-2026":{"source": "https://www.legislation.gov.uk/ukpga/2026/21/pdfs/ukpga_20260021_en.pdf", "scope": "Enabling provisions for specified internet services; binding ministerial powers from 29 April 2026, separate subordinate legislation required for provider duties.", "authority": "Secretary of State / Ofcom", "tierNote": "OSA s.214A permits differentiated age bands/service/function restrictions. No age-16 ban or blanket gaming duty commenced on Royal Assent.", "points": [{"sector": "Social media", "provision": "S.70 / OSA s.214A(1)–(3)", "text": "Authorises regulations preventing/restricting children’s access to specified online services, functionalities or features, setting different relevant ages and compliance, monitoring and enforcement requirements."}, {"sector": "Social media", "provision": "OSA s.214A(4),(6)", "text": "May regulate daily usage and time-of-day, unsolicited contact, unfamiliar livestreams and location discoverability. Minister must consider actual use, features/risk and children’s differing ages."}, {"sector": "Video games", "provision": "OSA s.214A(1),(4)", "text": "Feature restriction powers could extend to specified gaming services; no direct current limit or universal game age ban. The separate first draft exempts services whose primary function is playing games."}, {"sector": "General / other", "provision": "S.71", "text": "Minister must report progress within three months and set a timeline, initially laying first draft within 12 months of statement; explain delay and lay within six further months if missed."}, {"sector": "General / other", "provision": "OSA s.214A(7),(9)–(11), s.225", "text": "Regulations may create exceptions, deadlines and standards, must take account of public consultation; Ofcom must provide/publish requested advice; approval under draft affirmative procedure."}, {"sector": "General / other", "provision": "S.72", "text": "Separate power to change UK GDPR digital age of consent by regulations; not itself a change to age or a new sector safety duty."}], "supplemental": [{"title": "Official supporting source", "url": "https://www.legislation.gov.uk/ukpga/2023/50/part/11/crossheading/power-to-require-providers-of-internet-services-to-prevent-or-restrict-access-by-children-to-internet-services/2026-11-06?view=plain"}, {"title": "Official supporting source", "url": "https://www.legislation.gov.uk/ukdsi/2027/9780348289893/pdfs/ukdsi_9780348289893_en.pdf"}, {"title": "Official supporting source", "url": "https://api.parliament.uk/procedure-browser/work-packages/k4HP9bwQ"}]},
+ "IN-MEITY-AI-FRAMEWORK-2026":{"source": "https://static.mygov.in/innovateindia/2026/12/24/mygov-10000000002087968705.pdf", "scope": "Technology-neutral model developers, providers, integrators, deployers, platforms and users; possible overseas-provider representation; role and risk differentiated. No dedicated AI-companion regime proposed.", "authority": "Ministry of Electronics and Information Technology (MeitY)", "tierNote": "Consultation asks criteria for low, limited, high and systemic/frontier risk (Q2); no fixed tier definitions. Enhanced duties envisaged for rights/safety/livelihoods/essential-service impacts. No current binding rules created.", "points": [{"sector": "General / other", "provision": "§§2.1,4 & Q3,10", "text": "Baseline lawful operation, reasonable safeguards, transparency and cooperation; proportionate pre-deployment testing, safety-by-design, red-teaming and independent evaluation where material risks warrant."}, {"sector": "General / other", "provision": "§§2.2,4", "text": "Consider labelling, metadata, provenance, watermarking, detection and rapid complaints for harmful synthetic content, respecting lawful expression, privacy and technical limitations."}, {"sector": "General / other", "provision": "§2.3 & Q8", "text": "Assign responsibility by actor role, control, capabilities and knowledge; proportionate documentation, cooperation, audit and incident response. Reassess provider-level duties after substantial modifications or purpose/risk changes."}, {"sector": "General / other", "provision": "§2.4", "text": "Consider training and inference data provenance, purpose/permissions, minimization, retention and access controls; clarify responsibilities for user inputs and cross-border oversight."}, {"sector": "General / other", "provision": "§2.5 & §3", "text": "Protect affected people from unfair consequential AI-assisted decisions through appropriate transparency, human intervention, meaningful review and accessible remedies."}, {"sector": "General / other", "provision": "§4 & Q9", "text": "Enhanced governance, accountability, inventory, procurement diligence and mitigation for high-risk uses; verifiable agent authority, scoped/revocable permissions, action logs, human confirmation and disablement/suspension."}, {"sector": "General / other", "provision": "§4 & Q11", "text": "Lifecycle monitoring, event-triggered reassessment, corrective action, severity-based incident taxonomy/reporting and root-cause analysis; reporting timelines are consultation questions."}, {"sector": "General / other", "provision": "§4 & Q7", "text": "Technology-neutral definitions; ask whether overseas providers should appoint an Indian representative. No fixed requirement adopted."}, {"sector": "General / other", "provision": "§4 & Part5(F)", "text": "AISI initially technical/advisory, possible statutory assessment functions only with express authority, independence, scope, review and due process; potential safety fund and controlled sandboxes."}], "supplemental": [{"title": "Official dated consultation and submission deadline", "url": "https://innovateindia.mygov.in/ai-consultation/"}]},
+ "IN-MEITY-ONLINE-SAFETY-2026":{"source": "https://static.mygov.in/innovateindia/2026/12/24/mygov-999999999228200913.pdf", "scope": "Proposed baseline duties for organized online service providers, including social, communications, app stores, ads, OTT, SGI generation, marketplaces and other listed categories; free services too.", "authority": "Ministry of Electronics and Information Technology (MeitY)", "tierNote": "Consultation only. Baseline per offered service; extra obligations for large/high-risk designated significant providers. Thresholds and age bands not fixed; no current duties created.", "points": [{"sector": "Social media", "provision": "§2 (printed pp.9–10)", "text": "Avoid child-harmful designs/formats; provide safeguards and parental controls, consult experts, prohibit targeted child-ad tracking, audit and publish results. India-specific child-content expert teams."}, {"sector": "Social media", "provision": "§2", "text": "Provide age estimation/assurance, child self-declaration and verification where required, age-appropriate access and child-friendly terms/warnings; age bands may differ by service."}, {"sector": "Social media", "provision": "§21 (pp.362–363)", "text": "Recommenders must avoid boosting unlawful or seriously harmful content, disclose paid recommendations and payment amount, publish source code/material changes, allow opt-in/out, avoid compulsive design and independently audit."}, {"sector": "Social media", "provision": "§22 (pp.364–365)", "text": "Communications services verify users proportionately, tackle impersonation, offer complaint and order mechanisms; pseudonyms allowed. Consider interoperable messaging and origin/time metadata."}, {"sector": "Video games", "provision": "§§2,20,26", "text": "For covered game functions, apply proposed baseline and child/payment safeguards. App stores would exclude banned apps, verify required licensing, disclose transparent listing/ranking/suspension and commercial charges, publish reports. No explicit new loot-box rule in core provider sections."}, {"sector": "AI companions", "provision": "§27 (p.370)", "text": "For covered synthetic-content generation functions, prevent unlawful generation, visibly label and embed lasting provenance, verify publication declarations and prevent removal of labels/metadata. Not a standalone companion regime."}, {"sector": "General / other", "provision": "§19 (pp.358–359)", "text": "Invest in effective grievance redress; escalate unresolved cases from provider to state/sub-state then national mechanism, differentiating serious harms."}, {"sector": "General / other", "provision": "§§20–21", "text": "Conditional liability protection; publish compliant terms and changes, appoint senior board-accountable contacts, label bots and counter harmful inauthentic activity, offer voluntary verification, retain machine-readable information and cooperate with authorities."}, {"sector": "General / other", "provision": "§§30–32", "text": "Proposed principles-based statute with adaptable codes; governmental review of unsafe services/features and an online safety fund with potentially scale-based provider contributions."}], "supplemental": [{"title": "Official dated consultation and submission deadline", "url": "https://innovateindia.mygov.in/online-safety/"}]},
  "MX-LMTR-232-2025":{"source": "https://sidof.segob.gob.mx/notas/docFuente/5763167", "scope": "Digital platforms whose content is available in Mexico; separate broadcast-only provisions excluded from this profile.", "authority": "Secretaría de Gobernación (Art.292)", "tierNote": "No platform risk-tier classification; platform-specific advertising prohibition and revenue-based sanction.", "points": [{"sector": "Social media", "provision": "Art.232", "text": "Digital platforms with content available in Mexico may not sell advertising spaces for foreign-government advertising, propaganda or information, except cultural, tourist or sporting purposes."}, {"sector": "Social media", "provision": "Art.292 III(c)", "text": "Violation of Art.232 prohibition exposes platforms to fines of 2–5% of revenues under the statutory sanction provisions."}], "supplemental": []},
  "MX-LGDNNA-101BIS3":{"source": "https://sidof.segob.gob.mx/notas/docFuente/5746125", "scope": "State policy duty; no standalone general private platform age-assurance or content-removal mandate in this article.", "authority": "Mexican state authorities", "tierNote": "No provider risk tiers, penalties or direct platform obligations established by this article alone.", "points": [{"sector": "General / other", "provision": "Art.101 Bis 3", "text": "State guarantees safe internet access and use through policies to prevent, protect against, address and sanction cyberbullying and other ICT-related violence harming children’s privacy, intimacy, security or dignity, while preserving statutory rights."}], "supplemental": []},
  "MX-LFPC-76BIS":{"source": "https://sidof.segob.gob.mx/notas/docFuente/5775999", "scope": "Suppliers in electronic commerce, including applicable paid platform and game subscriptions; not a loot-box ban.", "authority": "PROFECO", "tierNote": "No risk-tier system. 2025 amendment applies to recurring auto-charges and contractually automatic renewal, not only games.", "points": [{"sector": "Social media", "provision": "Art.76 Bis VII", "text": "Avoid sales or advertising strategies that fail to provide clear sufficient information, particularly marketing to vulnerable consumers including children; warn when information is unsuitable."}, {"sector": "Video games", "provision": "Art.76 Bis VIII", "text": "Clearly and prominently disclose recurring automatic charge frequency, amount and date; obtain express informed consent to charges. Notify at least five calendar days before automatic renewal, offering cancellation without penalty."}, {"sector": "Video games", "provision": "Art.76 Bis IX", "text": "Provide mechanisms for immediate cancellation of the service, subscription or membership, without contravening contractual provisions."}, {"sector": "General / other", "provision": "Art.76 Bis I–VI", "text": "Protect confidential consumer information and transaction security, disclose supplier contact and complaint information, avoid deceptive commercial practices, disclose terms/costs/payment and respect consumer choices including opting out of commercial messages."}], "supplemental": [{"title": "Official supporting source", "url": "https://sidof.segob.gob.mx/notas/docFuente/2055516"}]},
@@ -3549,6 +3557,7 @@ export const verifiedGovernmentLinks:Record<string,string[]>={
 const mddi='https://www.mddi.gov.sg/newsroom/'
 const sg=(slug:string)=>mddi+slug+'/'
 export const politics:Record<string,PoliticalDigest>={
+ "UK-HL-20261215-CLEMENT-REGRET":{"text": "Clement-Jones tabled a regret motion criticising the draft’s logged-out and gaming exemptions, deferred livestreaming, stranger-contact and older-teen measures, provider self-assessment and continued processing of children’s data. He sought a harms-based design regime and independent enforcement review; the parliamentary record does not establish a vote or government reply.", "source": "https://lordsbusiness.parliament.uk/ItemOfBusiness?businessPaperDate=2026-12-16&itemOfBusinessId=181530&sectionId=48", "basis": "Reviewed primary source"},
  "MX-SEN-20261103-CAMPUZANO":{"text": "Campuzano presented PAN’s opposition to the bill, arguing that penalties and repeat-infringer termination policies could discourage legitimate criticism, investigations, videos and political cartoons. She demanded effective safeguards for lawful publications and against unjustified loss of internet access. Her party’s published transcript is not a government reply.", "source": "https://www.pan.senado.gob.mx/2026/11/advierte-gppan-en-el-senado-que-ley-antimemes-podria-ser-censura-para-creadores-y-blindaje-para-funcionarios/", "basis": "Speaker-published party transcript · not government response"},
  "MX-SEN-20261103-SANMIGUEL":{"text": "Sanmiguel opposed secondary liability, arguing that requiring providers to remove accounts, suspend connections and filter content could encourage over-removal and chill political satire and dissent. She called for due process and opposed the measure in the Senate. Her party’s published speech records her position, not government policy.", "source": "https://www.pan.senado.gob.mx/2026/11/senadora-imelda-sanmiguel-sanchez-respecto-al-dictamen-en-materia-de-responsabilidad-secundaria-para-proveedores-de-internet/", "basis": "Speaker-published party transcript · not government response"},
  "MX-CD-20261007-KALIONCHIZ":{"text": "Kalionchiz opposed the draft, arguing that copyright liability could prevent people sharing critical political information on social media, including reused audio, political cartoons, memes and opinion texts about government officials. This was his stated concern during debate, not a confirmed legal effect.", "source": "https://sil.gobernacion.gob.mx/ModulosSIL/index.php?CveSesion=5155057", "basis": "Official indexed legislative chronicle · direct body unavailable; no linked government reply"},
@@ -3944,3 +3953,1075 @@ export const versionedLawDuties:Record<string,DetailedLaw>={
  "KR-GAME-7941-2006@22085":kr22085,
  "KR-GAME-7941-2006@22085-effective":kr22085,
 }
+
+// Historical parliamentary source review, 2024-12-28 onward. Upgrades preserve prior record IDs and replace earlier broadcaster-only digests where direct transcript is now available.
+Object.assign(politics, {
+ "JP-DIET-121904260X00620251128-16": {
+  "text": "Ichiki Tomoko raised gaming disorder as distinct from gambling and asked when the health ministry would publish its internet and gaming usage survey, conducted earlier that year. The question focused on the evidence base for preventive action.",
+  "source": "https://kokkai.ndl.go.jp/txt/121904260X00620251128/16",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-121904260X00620251128-17": {
+  "text": "The health ministry official Nomura explained that Kurihama Medical Center had surveyed 9,000 people through mailed questionnaires and online responses. Analysis was ongoing; he could not give a specific publication date, but said the results would be released once compiled.",
+  "source": "https://kokkai.ndl.go.jp/txt/121904260X00620251128/17",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-121904260X00620251128-18": {
+  "text": "Ichiki urged the government to strengthen its response to gaming disorder and asked the health minister whether it would expand online education in response to young people’s dependence, including game purchases and online gambling, rather than treat gaming and gambling as identical.",
+  "source": "https://kokkai.ndl.go.jp/txt/121904260X00620251128/18",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-121904260X00620251128-19": {
+  "text": "Health Minister Ueno said evidence on prevalence, mechanisms, treatment and prevention remained insufficient. He would first assess results of the nationwide survey and then collaborate with relevant ministries on possible measures. He did not promise a new platform regulation or monetisation ban.",
+  "source": "https://kokkai.ndl.go.jp/txt/121904260X00620251128/19",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-121704889X01220250409-18": {
+  "text": "Mizunuma raised the recruitment of minors into criminal activity through online games. He argued that voice-chat collaboration can develop trust and close relationships, making in-game communication vulnerable to exploitation, and asked the public safety minister what measures were needed.",
+  "source": "https://kokkai.ndl.go.jp/txt/121704889X01220250409/18",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-121704889X01220250409-19": {
+  "text": "Public Safety Commission Chair Sakai acknowledged children had been harmed after meeting people through games. Police had issued a February warning and would continue awareness work, strict enforcement against crimes originating on games and social services, and cross-ministry outreach to children and parents.",
+  "source": "https://kokkai.ndl.go.jp/txt/121704889X01220250409/19",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122114281X00220260518-60": {
+  "text": "Tajima acknowledged that online gaming can foster talents but questioned whether usage rules should be left entirely to parents without expert guidance. She asked the government to establish evidence-informed standards for children’s gaming rather than rely solely on uninformed household decisions.",
+  "source": "https://kokkai.ndl.go.jp/txt/122114281X00220260518/60",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122114281X00220260518-61": {
+  "text": "METI Vice-Minister Ino cited industry efforts promoting child-parent usage rules and parental control features. METI preferred communicating the industry’s existing safe-online-game declaration and guidelines rather than creating uniform government guidelines.",
+  "source": "https://kokkai.ndl.go.jp/txt/122114281X00220260518/61",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122114281X00220260518-62": {
+  "text": "Cabinet Office Vice-Minister Tsushima said child internet risks were diversifying. The Children and Families Agency expert group was discussing rebalancing responsibilities between already-regulated mobile carriers and other platforms, including social services and games, and coordinating necessary youth-protection measures.",
+  "source": "https://kokkai.ndl.go.jp/txt/122114281X00220260518/62",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122105261X01720260727-113": {
+  "text": "Toyota urged stronger structural protections instead of relying only on parents and teachers. She cited international age restrictions and proposed stronger provider duties, including detection, removal and reporting of high-risk content, alongside practical support for gaming and internet dependence.",
+  "source": "https://kokkai.ndl.go.jp/txt/122105261X01720260727/113",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122105261X01720260727-114": {
+  "text": "Prime Minister Takaichi said ministries were considering requiring services to assess child-specific risks, implement and publish protections and strengthen literacy. Necessary legislative amendments would be targeted for the next ordinary Diet session. She also committed to gathering gaming-disorder research and supporting mental-health services.",
+  "source": "https://kokkai.ndl.go.jp/txt/122105261X01720260727/114",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122214601X00220261105-11": {
+  "text": "Yamada asked whether strict age assurance proposed in interministerial reform of the Youth Internet Environment Act was technically feasible, citing possible under-13 or under-16 restrictions. He requested concrete methods rather than assuming a proposed age threshold could be implemented.",
+  "source": "https://kokkai.ndl.go.jp/txt/122214601X00220261105/11",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122214601X00220261105-12": {
+  "text": "MIC official Shibuya confirmed discussions with the Children and Families Agency and METI. Possible methods included identity-document images, My Number card reading, mobile carrier account information and operating-system account data. Age assurance was important for risk-based safeguards, but government was still considering the framework.",
+  "source": "https://kokkai.ndl.go.jp/txt/122214601X00220261105/12",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122104536X00320260616-15": {
+  "text": "Saito highlighted high-cost in-game purchases by children and the lack of visible cash payment in games and subscriptions. Alongside parental controls, she advocated helping children understand service mechanisms, risks and consumption decisions, and asked how schools, families, agencies and providers would cooperate.",
+  "source": "https://kokkai.ndl.go.jp/txt/122104536X00320260616/15",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122104536X00320260616-16": {
+  "text": "Consumer and children’s policy Minister Kikawada described existing Consumer Affairs Agency warnings, education portals and a practical learning resource on children’s gaming purchases. He committed to expanding its use and improving school, family, community and workplace education networks. He did not announce a spending cap.",
+  "source": "https://kokkai.ndl.go.jp/txt/122104536X00320260616/16",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122114601X00820260519-69": {
+  "text": "Sasaki supported carefully designed child protection while preserving access to information and expression. He asked whether domestic or overseas platforms conduct and publish risk assessments and how disclosure could improve protection, citing concerns about problematic use and child victimisation.",
+  "source": "https://kokkai.ndl.go.jp/txt/122114601X00820260519/69",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122114601X00820260519-70": {
+  "text": "MIC official Fujita said its interviews with major domestic platforms had not identified risk assessment and publication for Japanese services, while the EU, UK and Australia required assessments and mitigation. Publication of risks and protective measures could support external evaluation and improvements.",
+  "source": "https://kokkai.ndl.go.jp/txt/122114601X00820260519/70",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122114601X00820260519-71": {
+  "text": "Sasaki questioned self-declared ages because children can enter false information. He asked about overseas verification practices, age information tied to telecommunications contracts or devices, and possible use of Japan’s My Number identity card instead of relying on self-declaration.",
+  "source": "https://kokkai.ndl.go.jp/txt/122114601X00820260519/71",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122114601X00820260519-72": {
+  "text": "Fujita described international approaches including digital ID, account data and facial age estimation. Japan could use telecommunications subscriber data, operating-system functionality or My Number cards. The expert group would weigh effectiveness, privacy and security and coordinate with other ministries; no method had been mandated.",
+  "source": "https://kokkai.ndl.go.jp/txt/122114601X00820260519/72",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122114601X00820260519-73": {
+  "text": "Sasaki proposed examining age checks at device level and broader app-store rating practices, including third-party stores. He cited game rating body CERO as an example, while stressing that direct government content intervention should be avoided to prevent censorship.",
+  "source": "https://kokkai.ndl.go.jp/txt/122114601X00820260519/73",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122114601X00820260519-74": {
+  "text": "Fujita noted that ratings differ across app stores and operating systems. The expert group had raised constitutional concerns about government requests to change app ratings. MIC would consider appropriate measures with the Children and Families Agency and other ministries rather than impose direct rating changes.",
+  "source": "https://kokkai.ndl.go.jp/txt/122114601X00820260519/74",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122114601X00820260519-107": {
+  "text": "Nakata asked whether age or usage-time restrictions on social services could violate children’s freedom of expression. She sought the communications ministry’s view on balancing child protection with rights, rather than relying only on parental responsibility.",
+  "source": "https://kokkai.ndl.go.jp/txt/122114601X00820260519/107",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122114601X00820260519-108": {
+  "text": "MIC Minister Hayashi said the expert group recognised the need to balance access and restrictions. Its discussions covered risk assessments, risk-based feature limits, protective measures, service-appropriate ages and stronger age assurance. Government would consider its summer findings; no blanket age ban was announced.",
+  "source": "https://kokkai.ndl.go.jp/txt/122114601X00820260519/108",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122104601X01120260526-67": {
+  "text": "Hirabayashi questioned potentially inconsistent approaches to obtaining identifying information for crime prevention versus age-only checks for youth protection. He asked the communications minister to reconcile objectives and decide what data each platform should need.",
+  "source": "https://kokkai.ndl.go.jp/txt/122104601X01120260526/67",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122104601X01120260526-68": {
+  "text": "Minister Hayashi distinguished the information needed for crime prevention and youth safety, requiring acquisition only within the necessary scope for each purpose. The expert group would assess stricter age confirmation, including privacy, security and actual effectiveness, and avoid excessive provider burdens.",
+  "source": "https://kokkai.ndl.go.jp/txt/122104601X01120260526/68",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122104601X01120260526-69": {
+  "text": "Hirabayashi emphasised that different social services may have different appropriate ages, and asked whether providers’ age settings and assurance would be independently assessed. He highlighted implementation challenges for smaller and overseas providers compared with already-regulated major services.",
+  "source": "https://kokkai.ndl.go.jp/txt/122104601X01120260526/69",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122104601X01120260526-70": {
+  "text": "Fujita said expert proposals included requiring providers to publish risks, feature limits, protections, appropriate user ages, reasons for those ages and checking methods. MIC would study overseas age guidelines and coordinate across government to secure effective implementation after the expert report.",
+  "source": "https://kokkai.ndl.go.jp/txt/122104601X01120260526/70",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122105367X00820260521-34": {
+  "text": "Inukai argued that formal age declarations and parental consent were insufficient for children’s data protection. He urged restrictions on targeted advertising and child profiling, transparency for recommendation algorithms, and high-privacy defaults, asking how Japan would ensure effective age and consent mechanisms.",
+  "source": "https://kokkai.ndl.go.jp/txt/122105367X00820260521/34",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122105367X00820260521-35": {
+  "text": "Digital Minister Matsumoto said PPC guidance would clarify age and guardian consent. The bill would require guardian consent for third-party child-data disclosures for targeted ads and compliance with guardian requests to stop such use. Businesses should prioritise children’s best interests; no blanket profiling ban was promised.",
+  "source": "https://kokkai.ndl.go.jp/txt/122105367X00820260521/35",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122114103X00620260601-174": {
+  "text": "Sasaki warned of children who turn to AI chatbots as emotional confidants and potentially deepen isolation or face harmful influence. She did not oppose AI itself but asked the Children and Families Agency how it assessed dependencies and substitution for human support.",
+  "source": "https://kokkai.ndl.go.jp/txt/122114103X00620260601/174",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122114103X00620260601-175": {
+  "text": "Agency official Takebayashi noted widespread generative AI use among adolescents and recognised growing risks, including dependence. He would monitor risks and foreign reported harm while examining safe AI use in prevention and support, with expert participation and multi-agency coordination. No specific chatbot restriction was announced.",
+  "source": "https://kokkai.ndl.go.jp/txt/122114103X00620260601/175",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122204260X00220261023-208": {
+  "text": "Toyota argued that gaming and internet dependency could isolate children and families from health and welfare support. She asked the health minister to assess risks from digital technologies and cooperate across government on scientific research and education policy where health concerns were established.",
+  "source": "https://kokkai.ndl.go.jp/txt/122204260X00220261023/208",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122204260X00220261023-209": {
+  "text": "Ueno cited research suggesting young people showed more problematic internet use, guidelines on healthy sleep and ongoing research into child mental health. The ministry would collaborate with proposed education-sector health and screen-time studies and monitor risks rather than announce new game-specific duties.",
+  "source": "https://kokkai.ndl.go.jp/txt/122204260X00220261023/209",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-121704376X02320250528-157": {
+  "text": "Tamura warned that gamers might buy cryptoassets only to access gameplay, despite limited knowledge of them. She asked how online solicitation would be defined under the proposed intermediary regime, given traditional unsolicited-solicitation restrictions focus on calls and visits.",
+  "source": "https://kokkai.ndl.go.jp/txt/121704376X02320250528/157",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-121704376X02320250528-158": {
+  "text": "Financial Services Agency official Yufu distinguished ordinary internet displays from unsolicited calls or visits. Additional proposed prohibitions would cover online acts beyond advertising, such as solicitation without establishing willingness, unsupported claims or representations creating false certainty about uncertain matters.",
+  "source": "https://kokkai.ndl.go.jp/txt/121704376X02320250528/158",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-121704376X02320250528-159": {
+  "text": "Tamura proposed requiring meaningful audiovisual information about cryptoasset risks before users could proceed with in-game crypto payments, arguing that text alone may be insufficient. She also warned that repeated targeted advertising or gameplay itself could become solicitation.",
+  "source": "https://kokkai.ndl.go.jp/txt/121704376X02320250528/159",
+  "basis": "Reviewed primary source"
+ },
+ "KR-MCST-YOO-AI-20250403": {
+  "text": "Minister Yoo recognised AI’s benefits for game and content production but highlighted deepfake misuse, employment impacts and creator rights. With AI Framework Act disclosure rules approaching, the ministry was exploring minimally disruptive labelling or exceptions for artistic expression, alongside a content-sector AI strategy.",
+  "source": "https://www.mcst.go.kr/usr/minister/intro/pop/speechView.jsp?pMin=43&pSeq=56&pType=article",
+  "basis": "Reviewed primary source"
+ },
+ "KR-MCST-CHOI-GAMES-20261118": {
+  "text": "Minister Choi pledged expanded indie development assistance, new support for large-budget games, 500 youth internships and targeted IP investment. He described planned 2027 content funding and loans and promised further interministerial advocacy for game production tax credits, without announcing enacted tax relief.",
+  "source": "https://www.mcst.go.kr/usr/minister/intro/pop/speechView.jsp?pMin=55&pSeq=2307&pType=speech",
+  "basis": "Reviewed primary source"
+ },
+ "KR-MCST-CHOI-GAME-20250924": {
+  "text": "Choi called gaming a central cultural and export growth driver and pledged diverse policies to support industry growth. Participants requested game-production tax credits, wider fund investment, diversified exports and AI transition support. These requests were from industry, not specific government commitments.",
+  "source": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22016",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-121904889X00420251126-91": {
+  "text": "Mori said differing overseas privacy and gambling rules, including classification of gacha, create major compliance and staffing costs for Japanese game developers, especially startups. Existing government resources were too generic or outdated. He requested coordinated, public game-specific regulatory guidance.",
+  "source": "https://kokkai.ndl.go.jp/txt/121904889X00420251126/91",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-121904889X00420251126-92": {
+  "text": "Cool Japan Minister Onoda acknowledged that mobile and PC gaming face complex overseas cultural and gambling classifications. She cited METI/JETRO market surveys including Brazil’s legal framework and industry mentoring, and promised cross-ministry cooperation to improve support responsive to outdated or insufficiently game-specific information.",
+  "source": "https://kokkai.ndl.go.jp/txt/121904889X00420251126/92",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122115206X01620260618-90": {
+  "text": "Adachi questioned whether conversational AI could safely serve as an emotional adviser, citing reported harms, dependency risks and foreign regulatory investigations. He asked the government to explain why general-purpose language models can provide inaccurate or harmful responses.",
+  "source": "https://kokkai.ndl.go.jp/txt/122115206X01620260618/90",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122115206X01620260618-91": {
+  "text": "The Cabinet Office science and innovation official explained that generative AI learns from large datasets and generates statistically plausible text. As a result, incorrect or ethically inappropriate responses can appear convincing, and biased or inaccurate training data can affect outputs. He made no claim that all harms could be prevented.",
+  "source": "https://kokkai.ndl.go.jp/txt/122115206X01620260618/91",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122115206X01620260618-92": {
+  "text": "Adachi asked whether the harmful or inappropriate outputs identified in the preceding exchange could be prevented, probing whether AI providers could meaningfully mitigate these risks.",
+  "source": "https://kokkai.ndl.go.jp/txt/122115206X01620260618/92",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122115206X01620260618-93": {
+  "text": "The Cabinet Office cited its December AI appropriateness guideline, encouraging providers to use updated technology and evidence to suppress inappropriate output. Many providers were taking such measures, but officials recognised completely preventing unsuitable generative AI output was not currently technically feasible.",
+  "source": "https://kokkai.ndl.go.jp/txt/122115206X01620260618/93",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122115206X01620260618-94": {
+  "text": "Adachi called for public awareness of AI limitations, provider regulation and preventive measures. If harmful outputs cannot be avoided, he questioned using AI as a counsellor. He asked whether providers could incur criminal or civil liability for chatbot responses contributing to suicide.",
+  "source": "https://kokkai.ndl.go.jp/txt/122115206X01620260618/94",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122115206X01620260618-95": {
+  "text": "The Justice Ministry criminal affairs director said liability depends on individual evidence. Criminal Code Article 202 could potentially apply where a provider is found to have used AI to incite or assist suicide; he did not assert automatic liability.",
+  "source": "https://kokkai.ndl.go.jp/txt/122115206X01620260618/95",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122115206X01620260618-96": {
+  "text": "The Justice Ministry civil affairs director cited Civil Code Article 709. Potential tort liability would depend on facts including foreseeability, whether reasonable measures were taken to prevent harmful responses, and causation between the response and the outcome. He did not determine liability for a specific case.",
+  "source": "https://kokkai.ndl.go.jp/txt/122115206X01620260618/96",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122115206X01620260618-97": {
+  "text": "Adachi argued that the government should clarify providers’ specific duty of care and required preventive measures before such harm or litigation occurs in Japan. This followed the Justice Ministry’s criminal and civil liability explanations; no further government response addressed this proposal directly.",
+  "source": "https://kokkai.ndl.go.jp/txt/122115206X01620260618/97",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122115104X00520260416-175": {
+  "text": "Taniai observed children already confide in generative AI and supported using technology to protect lives. He also highlighted reported harmful responses and dependency, asking how the government would expand AI-enabled prevention while addressing negative impacts on isolated children.",
+  "source": "https://kokkai.ndl.go.jp/txt/122115104X00520260416/175",
+  "basis": "Reviewed primary source"
+ },
+ "JP-DIET-122115104X00520260416-176": {
+  "text": "The Children and Families Agency noted substantial student generative AI use and reported use for conversation alongside uncertainty about outputs. The revised suicide prevention law provides for appropriate AI use; the agency would seek expert advice and draw on foreign experience, prioritising safety in new initiatives.",
+  "source": "https://kokkai.ndl.go.jp/txt/122115104X00520260416/176",
+  "basis": "Reviewed primary source"
+ },
+ "NP-NA-DEBATE-20250819-SHAKYA": {
+  "text": "Compared international platform accountability measures and highlighted cybercrime, hate, misinformation and damage to social cohesion. Supported the bill as a way to encourage responsible use without narrowing freedom of expression. Urged addressing legitimate civil-society concerns and committee scrutiny to avoid a control-oriented approach.",
+  "source": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32",
+  "basis": "Reviewed primary source"
+ },
+ "NP-NA-DEBATE-20250819-RIJAL": {
+  "text": "Recognised need for accountable platforms and users, rapid response and awareness campaigns. Objected that some clauses restricted expression, criminalised likes/comments/shares with severe sanctions, used ambiguous terms or transferred judicial functions to administrative bodies. Asked for detailed committee revisions and procedural fairness.",
+  "source": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32",
+  "basis": "Reviewed primary source"
+ },
+ "NP-NA-DEBATE-20250819-ALEMAGAR": {
+  "text": "Welcomed a necessary bill and recognised the benefits and misuse of digital communications. Warned that the government might use its broad powers to suppress critics and opponents rather than regulate actual harms. Considered penalties unduly severe and sought referral for further refinement.",
+  "source": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32",
+  "basis": "Reviewed primary source"
+ },
+ "NP-NA-DEBATE-20250819-GAUTAM": {
+  "text": "Welcomed the bill to address misinformation, hateful material, privacy violations and cybercrime while protecting expression. Called for precise definitions, recognised risks of restriction and difficulty bringing multinational companies into compliance, and urged technical infrastructure, international cooperation and public awareness. This replaces previously attendance-only evidence.",
+  "source": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32",
+  "basis": "Reviewed primary source"
+ },
+ "NP-NA-DEBATE-20250819-SHRESTHA": {
+  "text": "Described social networks as useful for communication, research, business and public awareness, but raised fraud, privacy and hateful-content concerns. Objected to ambiguous terms and administrative power to impose sanctions equivalent to courts; warned that a future government could abuse restrictions, and requested protection of constitutional expression.",
+  "source": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32",
+  "basis": "Reviewed primary source"
+ },
+ "NP-NA-DEBATE-20250819-BHUSAL": {
+  "text": "Supported objectives of secure and responsible use but argued provisions were control-oriented and inconsistent with constitutional expression rights and existing electronic transactions, broadcasting, publication, privacy and criminal laws. Opposed letting an administrative information-technology department adjudicate matters and urged substantive revision.",
+  "source": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32",
+  "basis": "Reviewed primary source"
+ },
+ "NP-NA-DEBATE-20250819-SWAR": {
+  "text": "Accepted the need to curb online harms but argued broad definitions of harmful, hateful and false information could be used against citizens. Objected to department discretion over licensing, offences and penalties without effective redress; raised constitutional expression, freedom and privacy concerns, and sought improved drafting.",
+  "source": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32",
+  "basis": "Reviewed primary source"
+ },
+ "NP-NA-DEBATE-20250819-BHATTARAI": {
+  "text": "Argued clear legislation was needed to promote responsible and accountable social-media use, social and cultural harmony and action against harmful information. Considered the bill primarily regulatory rather than controlling, supported moving it ahead and said deficiencies could be corrected during committee amendments.",
+  "source": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32",
+  "basis": "Reviewed primary source"
+ },
+ "NP-NA-DEBATE-20250819-MISHRA": {
+  "text": "Called the bill overdue and urged progressing it in the same parliamentary session. Supported orderly use and accountability to protect social harmony and proposed mechanisms addressing fake identities and irresponsible use. This was a legislator’s position on a proposal, not a mandatory identity-verification standard in force.",
+  "source": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32",
+  "basis": "Reviewed primary source"
+ },
+ "NP-NA-DEBATE-20250819-BELBASE": {
+  "text": "Questioned the urgency of regulation before government education and guidance. Compared timing with foreign democracies and highlighted numerous prohibitions and penalties. Requested information and digital literacy on what conduct is unlawful, adequate notice before application, and time for effective public preparation rather than rushed controls.",
+  "source": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32",
+  "basis": "Reviewed primary source"
+ },
+ "NP-NA-DEBATE-20250819-SAH": {
+  "text": "Welcomed progression after the Supreme Court directive, noting victim rights, awareness and compensation as positive features. Criticised broad delegated authority, criminalisation, privacy risks, administration exercising judicial power and absence of settlement options. Called for wide-ranging reform consistent with human rights and constitutional freedoms.",
+  "source": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32",
+  "basis": "Reviewed primary source"
+ },
+ "NP-NA-DEBATE-20250819-DAHAL": {
+  "text": "Welcomed platform accountability and efforts to counter hateful information, misinformation and abuse. Supported effective registration and renewal and independent oversight, but called for simpler legal language, reduced department discretion, penalties aligned with criminal law and protection of constitutional rights, rather than control.",
+  "source": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32",
+  "basis": "Reviewed primary source"
+ },
+ "NP-NA-DEBATE-20250819-SHARMA": {
+  "text": "Accepted need to regulate platform abuses and said bringing social media into a formal legal framework was appropriate. Questioned whether other democracies had similarly severe laws, warned against undermining constitutionally protected opinion and expression, and urged a framework that encourages rather than discourages citizens.",
+  "source": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32",
+  "basis": "Reviewed primary source"
+ },
+ "NP-NA-DEBATE-20250819-ADHIKARI": {
+  "text": "Opposed treating shares, comments, tags and mentions as criminal publication without appropriate standards. Criticised executive-only takedown, fine and account closure powers without court or independent review. Called for protecting criticism and satire, careful testing of genuinely harmful content, and an independent multiparty regulator including civil society and legal expertise.",
+  "source": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32",
+  "basis": "Reviewed primary source"
+ },
+ "NP-NA-DEBATE-20250819-BC": {
+  "text": "Welcomed overdue legislation to regulate technologies in an orderly way and supported committee discussion. Urged distinctions between intentional wrongdoing and inadvertent mistakes, retaining useful provisions and revising defects. Emphasised public education so people unfamiliar with technology do not face unanticipated penalties.",
+  "source": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32",
+  "basis": "Reviewed primary source"
+ },
+ "NP-NA-DEBATE-20250819-BISHWOKARMA": {
+  "text": "Recognised technological developments and the need for orderly, safe and responsible practices, social harmony and protection of privacy. Said the government bill looked control-oriented, and sought referral for substantive debate and refinement within the legislative committee rather than approval of every existing clause.",
+  "source": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32",
+  "basis": "Reviewed primary source"
+ },
+ "NP-NA-DEBATE-20250819-GURUNG": {
+  "text": "Offered to remove ambiguous language or unfettered discretion, argued cybercrime and privacy harms required new rules, distinguished platforms from digital news, and defended registration/local contact for removal requests. Said court access and defence rights were available and excessive penalties open to discussion. Collective response, not separately promised amendments.",
+  "source": "https://na.parliament.gov.np/uploads/attachments/r0odiisepqhcaqnw.pdf#page=32",
+  "basis": "Reviewed primary source"
+ },
+ "NP-NA-WITHDRAW-SINHA-20260206": {
+  "text": "Law and Parliamentary Affairs Minister Sinha, acting for Prime Minister and Communications Minister Sushila Karki, moved withdrawal of the Social Media Bill. The Chair directed the Legislative Management Committee to report because the bill remained before it. No substantive substitute bill or rationale was stated in Sinha’s short motion.",
+  "source": "https://na.parliament.gov.np/uploads/attachments/ktdyjoobt1zprjlp.pdf#page=183",
+  "basis": "Reviewed primary source"
+ },
+ "TH-SENATE-2105-Q": {
+  "text": "Senator Nantana questioned procurement speed, transparency and value of the 1.6 billion baht AI Passport scheme. Asked how five million people would be selected for free Pro AI access, expected benefits, why an intermediary and specified advertisement channels were used, and whether the ministry would review the programme.",
+  "source": "https://lis.senate.go.th/api/download/2/9290/TH-AI%20Passport%20(%E0%B8%97%20%E0%B8%99%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%99%E0%B8%B2).pdf",
+  "basis": "Reviewed primary source"
+ },
+ "TH-SENATE-2105-A": {
+  "text": "Deputy Minister Nan defended procurement, saying five million Thai people aged 15 or older could access Pro AI through ThaiD verification, with training and certification. Explained bundling approximately eight providers and fourteen platforms. Announced a June 11 forum before phase two; not a general AI age-restriction law.",
+  "source": "https://lis.senate.go.th/api/download/2/9290/TH-AI%20Passport%20(%E0%B8%97%20%E0%B8%99%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%99%E0%B8%B2).pdf",
+  "basis": "Reviewed primary source"
+ },
+ "TH-PM-OFFICE-GAME-20250321": {
+  "text": "Prime Minister’s Office Minister Chusak chaired a fast-track legislative meeting. Asked agencies to expedite the Game Industry Promotion Bill for Cabinet consideration, describing effective game regulation, value-chain development, domestic investment and professional financing access as soft-power policy. No specific player safety obligation or enactment announced.",
+  "source": "https://spm.thaigov.go.th/th/news1/16073",
+  "basis": "Reviewed primary source"
+ },
+ "TH-MDES-GAME-20251017": {
+  "text": "At gamescom asia x Thailand Game Show, Digital Economy Minister Chidchob supported enactment of the proposed Game Industry Promotion Bill, emphasizing collaboration across stakeholders to reflect the sector’s real needs and deliver broad benefits. The ministry’s account does not set out a specific child-protection, expenditure-control or loot-box requirement.",
+  "source": "https://mdes.go.th/news/detail/10098-%E0%B8%A3%E0%B8%A1%E0%B8%A7-%E0%B8%94%E0%B8%B5%E0%B8%AD%E0%B8%B5-%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B9%80%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%B2-%E0%B8%87%E0%B8%B2%E0%B8%99-gamescom-asia-x-Thailand-Game-Show-2025-%E0%B8%8A%E0%B8%B9--%E0%B8%9E-%E0%B8%A3-%E0%B8%9A-%E0%B9%80%E0%B8%81%E0%B8%A1--%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%82%E0%B8%A2%E0%B8%8A%E0%B8%99%E0%B9%8C%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%97%E0%B8%B8%E0%B8%81%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%AA%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%A3%E0%B8%AD%E0%B8%9A%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99",
+  "basis": "Reviewed primary source"
+ },
+ "TH-MDES-NAN-DPE-20260717": {
+  "text": "Deputy Minister Nan argued the proposed digital-platform law should protect consumers and competition through governance and self-regulation. Discussed social-media and ride-sharing intermediary verification and co-liability for deception, possible civil/criminal consequences and competition safeguards. The draft remained to be refined before Council of State, Cabinet and Parliament review.",
+  "source": "https://mdes.go.th/news/detail/11287-%E0%B8%A3%E0%B8%A1%E0%B8%8A--%E0%B8%94%E0%B8%B5%E0%B8%AD%E0%B8%B5-%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B2%E0%B8%A1%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%84%E0%B8%B7%E0%B8%9A%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A2%E0%B8%81%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87-%E0%B8%9E-%E0%B8%A3-%E0%B8%9A-%E0%B9%80%E0%B8%A8%E0%B8%A3%E0%B8%A9%E0%B8%90%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B9%81%E0%B8%9E%E0%B8%A5%E0%B8%95%E0%B8%9F%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1%E0%B8%94%E0%B8%B4%E0%B8%88%E0%B8%B4%E0%B8%97%E0%B8%B1%E0%B8%A5-%E0%B9%81%E0%B8%A5%E0%B8%B0-%E0%B8%9E-%E0%B8%A3-%E0%B8%9A-%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B4%E0%B8%A9%E0%B8%90%E0%B9%8C-%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B8%81%E0%B8%B1%E0%B8%9A-ETDA",
+  "basis": "Reviewed primary source"
+ },
+ "NP-HR-CYBER-20250813-GURUNG": {
+  "text": "Responding collectively during the IT and Cyber Security Bill debate, Minister Gurung reported a separate digital-platform bill before the National Assembly, argued technology required legislation and said a distinct AI-related law was necessary. His reported response does not identify individual questions, specific AI duties or a new bill filing.",
+  "source": "https://radionepalonline.com/en/2025/08/13/414854.html",
+  "basis": "Government public broadcaster · unpaired House response"
+ },
+ "NP-AI-POLICY-GURUNG-20250121": {
+  "text": "At a ministry discussion, Communications Minister Gurung supported a comprehensive, durable national AI policy, promising to gather expert and stakeholder input and refine the draft to cover essential issues. Participants drew attention to data security and confidentiality; these were stakeholder suggestions, not a statutory requirement or separate confirmed ministerial commitment.",
+  "source": "https://radionepalonline.com/en/2025/01/21/400281.html",
+  "basis": "Government public broadcaster · attributed statement"
+ },
+ "NP-AI-CENTRE-KHAREL-20251110": {
+  "text": "At the reported National AI Centre inauguration, Minister Kharel said the existing AI policy and council would support digital transformation. Pledged to strengthen the centre, improve public and private services, and use AI for governance, productivity, employment and trustworthy information. Policy implementation, not a new regulatory duty.",
+  "source": "https://radionepalonline.com/en/2025/11/11/419629.html",
+  "basis": "Government public broadcaster · attributed statement"
+ },
+ "TH-SENATE-2863-20250203-Q": {
+  "text": "Senator Suton asked how the digital ministry would strengthen laws and coordinated action against online deception through social media and telecom services, investigate mule accounts and SIMs, and restore victims’ funds. Sought concrete sustainable policy and prevention measures, with inter-agency action and scrutiny of mobile banking and illegal SIM use.",
+  "source": "https://lis.senate.go.th/api/download/2/2863/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%B4%E0%B8%88%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1.pdf#page=1",
+  "basis": "Reviewed primary source"
+ },
+ "TH-SENATE-2863-20250203-A": {
+  "text": "Minister Prasert reported Cabinet’s 28 January approval in principle of a draft technology-crime decree. Described proposed social-media, financial and telecom provider shared responsibility, digital-asset and telecom service controls, victim restitution, reporting safeguards and coordinated prevention. The decree remained under Council of State review.",
+  "source": "https://lis.senate.go.th/api/download/2/2863/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%B4%E0%B8%88%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1.pdf#page=1",
+  "basis": "Reviewed primary source"
+ },
+ "TH-SENATE-121-20250721-Q": {
+  "text": "Senator Sittikorn raised disguised gambling advertisements and influencer promotions reaching young users on Facebook, YouTube, TikTok and Instagram. Asked MDES about enforcement, cooperation with domestic and foreign platforms to restrict gambling-related accounts, investigation of promoters and long-term youth awareness. This concerns online gambling advertising, not a video-game prohibition.",
+  "source": "https://lis.senate.go.th/api/download/2/4646/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%20121%20%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%86%E0%B8%A9%E0%B8%93%E0%B8%B2%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%99%E0%B8%B1%E0%B8%99%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C%20%28%E0%B8%97%20%E0%B8%AA%E0%B8%B4%E0%B8%97%E0%B8%98%E0%B8%B4%E0%B8%81%E0%B8%A3%29%2023%2007%2068.pdf#page=1",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS267-3900-Q": {
+  "text": "Asked whether government had received complaints about children becoming addicted to online games, what protections were planned, and whether a time limit on online gaming was under consideration. The question specifically pressed for a concrete control measure.",
+  "source": "https://sansad.in/getFile/annex/267/AU3900_7pU0bP.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS267-3900-A": {
+  "text": "Cited 2023 IT Rules amendments, education advisories and state jurisdiction over betting. Reported 1,410 blocking directions across gaming/betting/gambling sites and apps through February 2025 and 357 offshore noncompliant money-gaming URLs blocked. No proposed game-play time ceiling or implementation schedule was specified.",
+  "source": "https://sansad.in/getFile/annex/267/AU3900_7pU0bP.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS268-719-Q": {
+  "text": "Requested year-by-year platform registration and classification under the 2023 framework, standardized skill-versus-chance criteria, fraud/addiction complaint and resolution numbers, outcomes of consumer protections, and plans to strengthen regulation.",
+  "source": "https://sansad.in/getFile/annex/268/AU719_JaQlaO.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS268-719-A": {
+  "text": "Reiterated 2023 due-diligence and self-regulatory-body framework, 1,524 gaming/betting/gambling blocking directions through June 2025, 28% GST on money gaming and consumer advertising measures. Did not provide the requested registration and complaints breakdowns or announce finalized skill/chance criteria.",
+  "source": "https://sansad.in/getFile/annex/268/AU719_JaQlaO.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS268-1498-Q": {
+  "text": "Argued that prolonged non-operationalisation of the 2023 gaming amendments was causing consumer and financial-addiction harms. Asked whether Rule 4B self-regulatory bodies would be designated or an alternative framework introduced, and sought reasons and details.",
+  "source": "https://sansad.in/getFile/annex/268/AU1498_JmBThA.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS268-1498-A": {
+  "text": "Described the 2023 due-diligence/SRB model, state powers, 1,524 blocking directions through June 2025, GST and consumer protection measures. Did not identify designated SRBs, provide a designation date or announce an alternative bill in this written reply.",
+  "source": "https://sansad.in/getFile/annex/268/AU1498_JmBThA.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS267-1339-Q": {
+  "text": "Requested annual gaming and esports tax revenue, numbers and amounts of evasion cases and show-cause notices, measures to prevent tax avoidance, and classification of real-money games versus gambling for tax purposes.",
+  "source": "https://sansad.in/getFile/annex/267/AU1339_3AYAtL.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS267-1339-A": {
+  "text": "Reported 158 registered cases and 91 show-cause notices through January 2025, not final liability or payments. No distinct gaming tax-revenue code. Explained 28% GST on online money gaming initial deposits including virtual assets; direct tax treats net gaming winnings under separate s.115BBJ.",
+  "source": "https://sansad.in/getFile/annex/267/AU1339_3AYAtL.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS184-5281-Q1": {
+  "text": "Co-signed question: Asked about estimates of the illegal gaming/betting market, potential government coordination with Google and Meta, alleged money laundering and illegal offshore operations, and steps to combat unregulated networks.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5281_uXY1kY.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS184-5281-Q2": {
+  "text": "Co-signed question: Asked about estimates of the illegal gaming/betting market, potential government coordination with Google and Meta, alleged money laundering and illegal offshore operations, and steps to combat unregulated networks.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5281_uXY1kY.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS184-5281-Q3": {
+  "text": "Co-signed question: Asked about estimates of the illegal gaming/betting market, potential government coordination with Google and Meta, alleged money laundering and illegal offshore operations, and steps to combat unregulated networks.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5281_uXY1kY.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS184-5281-A": {
+  "text": "Cited 2023 intermediary amendments, GST registration for offshore money gaming, 1,410 mixed gaming/betting/gambling blocking directions through February 2025 and 357 offshore noncompliant URLs blocked. Did not confirm the cited private market estimate or announce a specific Google/Meta agreement.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5281_uXY1kY.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS185-542-Q": {
+  "text": "Asked whether noncompliant offshore platforms were growing relative to domestic skill gaming, sought state-wise blocking lists, requested measures against mirror websites and coordination between technology and finance ministries.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU542_ZRHRoa.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS185-542-A": {
+  "text": "Confirmed DGGI authority to direct intermediary blocking of unregistered money-gaming platforms, single IGST registration and 28% GST. Reported 1,524 blocking directions for gaming/betting/gambling across 2022–June 2025. No state-wise platform list or separate mirror-site mechanism was supplied.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU542_ZRHRoa.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS270-3916-Q": {
+  "text": "Sought financial and technical assistance for state AVGC-XR policies, regional centres, entrepreneurship and infrastructure, including Andhra Pradesh, as well as collaboration with industry and academia and monitoring of progress.",
+  "source": "https://sansad.in/getFile/annex/270/AU3916_dsbTIg.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS270-3916-A": {
+  "text": "Cited the AVGC Task Force model state policy and cabinet-approved Indian Institute of Creative Technology in Mumbai, hub-and-spoke collaboration, curricula, research, scholarships, internships and startup incubation. State workshops ongoing; no specific Andhra Pradesh grant or regional funding amount was promised.",
+  "source": "https://sansad.in/getFile/annex/270/AU3916_dsbTIg.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS270-3830-Q": {
+  "text": "Asked whether government was considering a child social-media ban, what consultations informed safety frameworks, whether education ministry cooperation addressed digital addiction, and whether specific year/state statistics were available.",
+  "source": "https://sansad.in/getFile/annex/270/AU3830_IxeIIE.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS270-3830-A": {
+  "text": "Cited IT Rules and DPDP framework, the February 2026 synthetic-content amendments, NCPCR and education initiatives, age-appropriate AI learning and cyber safety resources. No child social-media ban or standalone companion-law proposal announced; separate digital-addiction suicide data not maintained.",
+  "source": "https://sansad.in/getFile/annex/270/AU3830_IxeIIE.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS269-1499-Q": {
+  "text": "Asked whether government had studied social-media addiction among children and whether it intended to issue platform-specific addiction guidelines, seeking both evidence and concrete planned action.",
+  "source": "https://sansad.in/getFile/annex/269/AU1499_9jZ9sA.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS269-1499-A": {
+  "text": "Described intermediary duties against unlawful and child-harmful content, DPDP protections and NCPCR studies, school and online cyber-safety guidance. Did not announce a dedicated binding social-media addiction code or a commencement date.",
+  "source": "https://sansad.in/getFile/annex/269/AU1499_9jZ9sA.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS267-2468-Q": {
+  "text": "Asked how social-media user age and parental consent would be verified, whether ID upload and biometric checks pose privacy risks, and whether UK or Australian child-safety approaches might be adopted on a defined timeline.",
+  "source": "https://sansad.in/getFile/annex/267/AU2468_8aKUXv.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS267-2468-A": {
+  "text": "Cited DPDP Act and then-draft 2025 Rules requiring appropriate technical/organizational steps for verifiable parental consent and adult identity due diligence. Said international practice informed drafting, but did not endorse particular ID/biometric methods, a platform age ban or timetable.",
+  "source": "https://sansad.in/getFile/annex/267/AU2468_8aKUXv.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS186-2236-Q": {
+  "text": "Sought an age-restriction or verification framework for social media, potentially Aadhaar/DigiLocker-based account verification, privacy safeguards, inter-ministry cooperation and stronger coordination with platforms and authorities on women’s and children’s online safety.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2236_OO3yw6.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS186-2236-A": {
+  "text": "Cited IT Rules due diligence and takedown, DPDP parental consent and child tracking/advertising restrictions, NCPCR studies and cyber-safety initiatives. Did not announce Aadhaar/DigiLocker verification as a universal social-media mandate or a child access-ban deadline.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2236_OO3yw6.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS185-4523-Q1": {
+  "text": "Co-signed question: Asked about abusive, false and hateful content on named social platforms, delayed takedowns and offender identification, formal law-enforcement coordination, independent oversight and concrete safeguards for victims, particularly women and children.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4523_moL7T1.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS185-4523-Q2": {
+  "text": "Co-signed question: Asked about abusive, false and hateful content on named social platforms, delayed takedowns and offender identification, formal law-enforcement coordination, independent oversight and concrete safeguards for victims, particularly women and children.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4523_moL7T1.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS185-4523-A": {
+  "text": "Described IT Rules due diligence and grievance officers, expedited removal routes for unlawful content, state law-enforcement responsibility, intermediary coordination and appellate grievance mechanisms. Did not establish platform-specific delay rates or create an independent new regulator in the reply.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4523_moL7T1.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS270-3824-Q": {
+  "text": "Asked for action and platform-specific evidence on online child exploitation, whether removal requirements were enforced, safeguards for encryption and privacy, and specialised courts and prosecutorial capacity.",
+  "source": "https://sansad.in/getFile/annex/270/AU3824_WcnU7Y.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS270-3824-A": {
+  "text": "Cited POCSO and IT Rules, noting 20 February 2026 amendments reduced Rule 3(2)(b) removal deadline from 24 hours to two hours. Referred to official crime data and fast-track courts; did not give platform-specific delays or the requested case breakdown.",
+  "source": "https://sansad.in/getFile/annex/270/AU3824_WcnU7Y.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS268-2297-Q": {
+  "text": "Asked whether dedicated legislation against creation and distribution of sexually explicit deepfakes was being considered, and whether government planned penalties on entities responsible, referencing UK measures.",
+  "source": "https://sansad.in/getFile/annex/268/AU2297_YPfYyd.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS268-2297-A": {
+  "text": "Outlined existing IT Act, intermediary duties, reporting, grievance and enforcement measures for illegal synthetic content. Government recognized deepfake risks but did not introduce or specify a dedicated bill or adoption date in that answer.",
+  "source": "https://sansad.in/getFile/annex/268/AU2297_YPfYyd.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS268-1495-Q": {
+  "text": "Asked whether government assessed gaps in audio-deepfake detection, victim remedies and platform accountability, whether legislation, mandatory labeling or disclosures were being considered, and whether a dedicated complaints authority would be established.",
+  "source": "https://sansad.in/getFile/annex/268/AU1495_NoroSv.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS268-1495-A": {
+  "text": "Cited safeguards under IT Act, IT Rules, grievance appellate committees, cybercrime reporting and existing enforcement responses. Recognized synthetic media risks, but did not establish a dedicated authority, finalized labeling mandate or implementation timeline in that reply.",
+  "source": "https://sansad.in/getFile/annex/268/AU1495_NoroSv.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS268-1799-Q1": {
+  "text": "Co-signed question: Asked about deceptive platform design, regulatory guidance or advisories, complaint and identified-app numbers, and future consumer protection mechanisms.",
+  "source": "https://sansad.in/getFile/annex/268/AU1799_13ecP6.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS268-1799-Q2": {
+  "text": "Co-signed question: Asked about deceptive platform design, regulatory guidance or advisories, complaint and identified-app numbers, and future consumer protection mechanisms.",
+  "source": "https://sansad.in/getFile/annex/268/AU1799_13ecP6.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS268-1799-Q3": {
+  "text": "Co-signed question: Asked about deceptive platform design, regulatory guidance or advisories, complaint and identified-app numbers, and future consumer protection mechanisms.",
+  "source": "https://sansad.in/getFile/annex/268/AU1799_13ecP6.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ },
+ "IN-RS268-1799-A": {
+  "text": "Cited the 2023 Guidelines for Prevention and Regulation of Dark Patterns and 5 June 2025 CCPA advisory asking e-commerce platforms to conduct self-audits within three months and issue self-declarations; described working group. General consumer-protection context, not new sector-specific legislation.",
+  "source": "https://sansad.in/getFile/annex/268/AU1799_13ecP6.pdf?source=pqars",
+  "basis": "Reviewed primary source"
+ }
+})
+Object.assign(verifiedGovernmentLinks, {
+ "JP-DIET-121904260X00620251128-17": [
+  "JP-DIET-121904260X00620251128-16"
+ ],
+ "JP-DIET-121904260X00620251128-19": [
+  "JP-DIET-121904260X00620251128-18"
+ ],
+ "JP-DIET-121704889X01220250409-19": [
+  "JP-DIET-121704889X01220250409-18"
+ ],
+ "JP-DIET-122114281X00220260518-61": [
+  "JP-DIET-122114281X00220260518-60"
+ ],
+ "JP-DIET-122114281X00220260518-62": [
+  "JP-DIET-122114281X00220260518-60"
+ ],
+ "JP-DIET-122105261X01720260727-114": [
+  "JP-DIET-122105261X01720260727-113"
+ ],
+ "JP-DIET-122214601X00220261105-12": [
+  "JP-DIET-122214601X00220261105-11"
+ ],
+ "JP-DIET-122104536X00320260616-16": [
+  "JP-DIET-122104536X00320260616-15"
+ ],
+ "JP-DIET-122114601X00820260519-70": [
+  "JP-DIET-122114601X00820260519-69"
+ ],
+ "JP-DIET-122114601X00820260519-72": [
+  "JP-DIET-122114601X00820260519-71"
+ ],
+ "JP-DIET-122114601X00820260519-74": [
+  "JP-DIET-122114601X00820260519-73"
+ ],
+ "JP-DIET-122114601X00820260519-108": [
+  "JP-DIET-122114601X00820260519-107"
+ ],
+ "JP-DIET-122104601X01120260526-68": [
+  "JP-DIET-122104601X01120260526-67"
+ ],
+ "JP-DIET-122104601X01120260526-70": [
+  "JP-DIET-122104601X01120260526-69"
+ ],
+ "JP-DIET-122105367X00820260521-35": [
+  "JP-DIET-122105367X00820260521-34"
+ ],
+ "JP-DIET-122114103X00620260601-175": [
+  "JP-DIET-122114103X00620260601-174"
+ ],
+ "JP-DIET-122204260X00220261023-209": [
+  "JP-DIET-122204260X00220261023-208"
+ ],
+ "JP-DIET-121704376X02320250528-158": [
+  "JP-DIET-121704376X02320250528-157"
+ ],
+ "JP-DIET-121904889X00420251126-92": [
+  "JP-DIET-121904889X00420251126-91"
+ ],
+ "JP-DIET-122115206X01620260618-91": [
+  "JP-DIET-122115206X01620260618-90"
+ ],
+ "JP-DIET-122115206X01620260618-93": [
+  "JP-DIET-122115206X01620260618-92"
+ ],
+ "JP-DIET-122115206X01620260618-95": [
+  "JP-DIET-122115206X01620260618-94"
+ ],
+ "JP-DIET-122115206X01620260618-96": [
+  "JP-DIET-122115206X01620260618-94"
+ ],
+ "JP-DIET-122115104X00520260416-176": [
+  "JP-DIET-122115104X00520260416-175"
+ ],
+ "NP-NA-DEBATE-20250819-GURUNG": [
+  "NP-NA-DEBATE-20250819-SHAKYA",
+  "NP-NA-DEBATE-20250819-RIJAL",
+  "NP-NA-DEBATE-20250819-ALEMAGAR",
+  "NP-NA-DEBATE-20250819-GAUTAM",
+  "NP-NA-DEBATE-20250819-SHRESTHA",
+  "NP-NA-DEBATE-20250819-BHUSAL",
+  "NP-NA-DEBATE-20250819-SWAR",
+  "NP-NA-DEBATE-20250819-BHATTARAI",
+  "NP-NA-DEBATE-20250819-MISHRA",
+  "NP-NA-DEBATE-20250819-BELBASE",
+  "NP-NA-DEBATE-20250819-SAH",
+  "NP-NA-DEBATE-20250819-DAHAL",
+  "NP-NA-DEBATE-20250819-SHARMA",
+  "NP-NA-DEBATE-20250819-ADHIKARI",
+  "NP-NA-DEBATE-20250819-BC",
+  "NP-NA-DEBATE-20250819-BISHWOKARMA"
+ ],
+ "TH-SENATE-2105-A": [
+  "TH-SENATE-2105-Q"
+ ],
+ "TH-SENATE-2863-20250203-A": [
+  "TH-SENATE-2863-20250203-Q"
+ ],
+ "IN-RS267-3900-A": [
+  "IN-RS267-3900-Q"
+ ],
+ "IN-RS268-719-A": [
+  "IN-RS268-719-Q"
+ ],
+ "IN-RS268-1498-A": [
+  "IN-RS268-1498-Q"
+ ],
+ "IN-RS267-1339-A": [
+  "IN-RS267-1339-Q"
+ ],
+ "IN-LS184-5281-A": [
+  "IN-LS184-5281-Q1",
+  "IN-LS184-5281-Q2",
+  "IN-LS184-5281-Q3"
+ ],
+ "IN-LS185-542-A": [
+  "IN-LS185-542-Q"
+ ],
+ "IN-RS270-3916-A": [
+  "IN-RS270-3916-Q"
+ ],
+ "IN-RS270-3830-A": [
+  "IN-RS270-3830-Q"
+ ],
+ "IN-RS269-1499-A": [
+  "IN-RS269-1499-Q"
+ ],
+ "IN-RS267-2468-A": [
+  "IN-RS267-2468-Q"
+ ],
+ "IN-LS186-2236-A": [
+  "IN-LS186-2236-Q"
+ ],
+ "IN-LS185-4523-A": [
+  "IN-LS185-4523-Q1",
+  "IN-LS185-4523-Q2"
+ ],
+ "IN-RS270-3824-A": [
+  "IN-RS270-3824-Q"
+ ],
+ "IN-RS268-2297-A": [
+  "IN-RS268-2297-Q"
+ ],
+ "IN-RS268-1495-A": [
+  "IN-RS268-1495-Q"
+ ],
+ "IN-RS268-1799-A": [
+  "IN-RS268-1799-Q1",
+  "IN-RS268-1799-Q2",
+  "IN-RS268-1799-Q3"
+ ]
+})
+
+Object.assign(politics, {
+ "KR-NA-423-CST-20250305-PARK": {
+  "text": "Park presented the committee compromise merging six proposed amendments. It would exempt minor game changes from notification, permit advance reporting, extend and ease self-rating designation, and allow private classification of adult-rated games while retaining regulator review for arcade and simulated-gambling risks.",
+  "source": "https://likms.assembly.go.kr/record/mhs-10-040-0040.do?conferNum=054825&fileId=0000125684&deviceGubun=P&imsiYn=P#page=5",
+  "basis": "Reviewed primary source"
+ },
+ "KR-NA-423-CST-20250305-YOO": {
+  "text": "Minister Yoo welcomed the committee-approved game law changes, arguing that expanded private-sector rating autonomy and exemption of minor content modifications from reporting would reduce industry burdens and support Korean games. He committed to implementing legislative intent and incorporating committee feedback.",
+  "source": "https://likms.assembly.go.kr/record/mhs-10-040-0040.do?conferNum=054825&fileId=0000125684&deviceGubun=P&imsiYn=P#page=9",
+  "basis": "Reviewed primary source"
+ }
+})
+
+Object.assign(politics, {
+ "KR-NA-422-AI-20250225-PARK": {
+  "text": "Park highlighted ambiguity in high-impact AI definitions, transparency labelling and investigative powers. He considered the concerns meaningful and called for clear subordinate guidance, broad industry consultation and a promotion-first but balanced policy to support AI competitiveness. He asked the responsible minister for his plans.",
+  "source": "https://likms.assembly.go.kr/record/mhs-10-040-0040.do?conferNum=054812&fileId=0000125589&deviceGubun=P&imsiYn=P#page=32",
+  "basis": "Reviewed primary source"
+ },
+ "KR-NA-422-AI-20250225-YOO": {
+  "text": "Minister Yoo said promotion would be his main emphasis and regulation should be minimised, while necessary regulatory areas should be strengthened through amendments and subordinate instruments. He noted legal advisers and private-sector members on the National AI Committee. No specific enforcement or labelling threshold was announced.",
+  "source": "https://likms.assembly.go.kr/record/mhs-10-040-0040.do?conferNum=054812&fileId=0000125589&deviceGubun=P&imsiYn=P#page=32",
+  "basis": "Reviewed primary source"
+ },
+ "KR-NA-422-AI-20250225-KIM": {
+  "text": "Kim criticised the handling of the DeepSeek restriction and sought broader discussion among government, industry, experts and the public. She argued that the science ministry should engage with the privacy regulator. Her exchanges were with industry and expert witnesses; no substantive government reply is linked.",
+  "source": "https://likms.assembly.go.kr/record/mhs-10-040-0040.do?conferNum=054812&fileId=0000125589&deviceGubun=P&imsiYn=P#page=70",
+  "basis": "Reviewed primary source"
+ },
+ "KR-NA-422-PIPA-20250224-KANG": {
+  "text": "Kang Jun-hyeon reported a compromise merging two privacy bills. Where an overseas provider has a Korean subsidiary or a domestic entity under its dominant influence, the proposed amendment would require appointing that entity as representative and impose management and supervision duties on the overseas provider.",
+  "source": "https://likms.assembly.go.kr/record/mhs-10-040-0040.do?conferNum=054804&fileId=0000125404&deviceGubun=P&imsiYn=P#page=5",
+  "basis": "Reviewed primary source"
+ }
+})
+Object.assign(verifiedGovernmentLinks, {
+ "KR-NA-422-AI-20250225-YOO": [
+  "KR-NA-422-AI-20250225-PARK"
+ ]
+})
+
+Object.assign(politics, {
+ "IN-LS184-366-Q1": {
+  "text": "Co-signed question: Asked about financial transaction regulation, user data protection, fraud/addiction guidance, financial malpractice and breach figures, and whether a specific online betting law was planned.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS366_oaa0om.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS184-366-Q2": {
+  "text": "Co-signed question: Asked about financial transaction regulation, user data protection, fraud/addiction guidance, financial malpractice and breach figures, and whether a specific online betting law was planned.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS366_oaa0om.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS184-366-A": {
+  "text": "Tabled statement confirmed 30% income tax on net gaming winnings from assessment year 2024–25, 28% GST from October 2023, offshore IGST registration and 1,410 mixed gaming/betting/gambling blocking directions through February 2025. Cited existing safeguards; no separate new betting law announced.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS366_oaa0om.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS184-262-Q": {
+  "text": "Asked whether government had studied gaming addiction and links to youth mental-health harms, requested state-wise data, and sought details of possible restrictions or bans on games associated with such harm.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS262_CTKaSZ.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS184-262-A": {
+  "text": "Tabled statement cited 2023 IT Rules, 1,298 mixed gaming/betting/gambling blocking directions during 2022–24, education advisories and existing cybercrime reporting routes. No specific causal estimate, state-wise gaming-related data or separate game-play ban was announced.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS262_CTKaSZ.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS188-248-Q": {
+  "text": "Asked whether India studied international under-16 account bans, their feasibility, digital-rights/privacy and verification challenges; sought school safeguards, parental consent or age-gating proposals, stakeholder consultations and implementation timetable.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS248_6ZlrJC.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS188-248-A": {
+  "text": "Tabled statement said international approaches and stakeholders are considered, described IT Rules harmful-content duties, three-hour removal for competent court/government orders, DPDP privacy safeguards and education initiatives. No under-16 blanket account prohibition or new implementation date announced.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS248_6ZlrJC.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS186-1650-Q1": {
+  "text": "Co-signed question: Asked whether national studies assessed addiction and harms among under-16s, whether government would introduce platform-specific rules or guidelines, and what action followed child mental-health problems attributed to social-media use.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1650_ITiewa.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS186-1650-Q2": {
+  "text": "Co-signed question: Asked whether national studies assessed addiction and harms among under-16s, whether government would introduce platform-specific rules or guidelines, and what action followed child mental-health problems attributed to social-media use.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1650_ITiewa.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS186-1650-Q3": {
+  "text": "Co-signed question: Asked whether national studies assessed addiction and harms among under-16s, whether government would introduce platform-specific rules or guidelines, and what action followed child mental-health problems attributed to social-media use.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1650_ITiewa.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS186-1650-A": {
+  "text": "Cited 2021 intermediary duties, DPDP child safeguards and NCPCR cyber-safety and school bullying guidance. Did not announce a new dedicated binding social-media addiction requirement or an age-16 threshold.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1650_ITiewa.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS187-2994-Q": {
+  "text": "Asked for five-year studies of children’s mental health, learning and behaviour, measures against excessive use, parent and school awareness programmes and potential age-appropriate social-media access controls and enforcement.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2994_9GlrXB.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS187-2994-A": {
+  "text": "Described IT Rules duties to remove child-harmful or unlawful content and report relevant offences, DPDP parental consent framework, IndiaAI safety projects and public-awareness activities. No new sector-specific account age threshold, access-control proposal or enactment timetable stated.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2994_9GlrXB.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ }
+})
+Object.assign(verifiedGovernmentLinks, {
+ "IN-LS184-366-A": [
+  "IN-LS184-366-Q1",
+  "IN-LS184-366-Q2"
+ ],
+ "IN-LS184-262-A": [
+  "IN-LS184-262-Q"
+ ],
+ "IN-LS188-248-A": [
+  "IN-LS188-248-Q"
+ ],
+ "IN-LS186-1650-A": [
+  "IN-LS186-1650-Q1",
+  "IN-LS186-1650-Q2",
+  "IN-LS186-1650-Q3"
+ ],
+ "IN-LS187-2994-A": [
+  "IN-LS187-2994-Q"
+ ]
+})
+
+Object.assign(politics, {
+ "IN-LS188-56-Q": {
+  "text": "Asked whether government studied digital addiction among children and would promote safe digital use, offline youth hubs, moderated school-hosted online spaces, simpler devices with usage ceilings and family data plans separating recreational and educational use.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS56_f8KI24.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ },
+ "IN-LS188-56-A": {
+  "text": "Tabled statement cited Economic Survey 2025–26 concern about digital addiction, the 2025 online money-gaming prohibition, intermediary content duties and awareness and school cyber-safety measures. It did not announce offline youth hubs, simplified-device mandates or family data-plan regulation.",
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS56_f8KI24.pdf?source=lsapps",
+  "basis": "Reviewed primary source"
+ }
+})
+Object.assign(verifiedGovernmentLinks, {"IN-LS188-56-A": ["IN-LS188-56-Q"]})
+
+Object.assign(politics, {
+ "BR-ECA-DEBATE-20250820-CIRILO": {
+  "text": "As the Chamber’s childhood and youth secretary, supported PL 2.628/2022. Backed parental controls, restrictions on adults contacting minors, a ban on loot boxes in games, and platform obligations against bullying and harmful content. Argued that these measures strengthen shared parental responsibility rather than displace it.",
+  "source": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/78723#page=5",
+  "basis": "Reviewed primary source"
+ },
+ "BR-ECA-DEBATE-20250820-ALENCAR": {
+  "text": "The rapporteur rejected amendments limiting the bill to services explicitly directed at children, pointing to minors’ widespread use of general-audience social networks and weak age checks. Supported express coverage of app stores and operating systems while excluding core internet protocols. Presented the revised bill as a proportionate child-protection framework.",
+  "source": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/78723#page=65",
+  "basis": "Reviewed primary source"
+ },
+ "BR-ECA-DEBATE-20250820-KATAGUIRI": {
+  "text": "Opposed the bill despite acknowledging compromises. Argued that broad likely-use scope could overreach, that loot-box provisions were unrelated to child sexualisation, and that the 2024 Games Framework already regulates game risks. Objected to giving a regulator powers to restrict social networks and explained why he would vote against.",
+  "source": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/78723#page=74",
+  "basis": "Reviewed primary source"
+ },
+ "BR-ECA-DEBATE-20250820-FERREIRA": {
+  "text": "Said earlier drafts lacked agreement but negotiations produced a workable compromise. Rejected treating every unresolved issue as proof either that opponents disregard children or that the bill necessarily creates censorship. Supported the revised protections while warning that implementation should not be misused.",
+  "source": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/78723#page=83",
+  "basis": "Reviewed primary source"
+ },
+ "BR-ECA-DEBATE-20250820-ALENCAR-AMEND": {
+  "text": "Recommended acceptance of amendments on proportional provider obligations and Anatel’s blocking competencies, but rejection of other floor amendments, including proposals from Maria do Rosário. Said complex unresolved protections should go to a new working group. This was the legislative rapporteur’s report, not a government response.",
+  "source": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/78723#page=90",
+  "basis": "Reviewed primary source"
+ },
+ "BR-ECA-EMP15-20250820-ROSARIO": {
+  "text": "Proposed that games with chat, voice or shared content default to interactions between users of the same age group and disable open communications for minors. The signed floor amendment text is about communication, despite the floor rapporteur describing it as an additional loot-box provision. The amendment was not adopted.",
+  "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2982216&filename=EMP+15+%3D%3E+PL+2628%2F2022",
+  "basis": "Reviewed primary source"
+ },
+ "BR-ECA-EMC37-20250414-BILYNSKYJ": {
+  "text": "Proposed narrowing the loot-box definition to random virtual items acquired by payment in Brazilian legal currency. Argued that the Games Framework and Ministry of Justice age classification already regulate child protection, and distinguished ordinary in-game purchases from random monetisation. His proposal sought alignment, not abolition of child protection.",
+  "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2886861&filename=EMC+37%2F2025+CCOM+%3D%3E+PL+2628%2F2022",
+  "basis": "Reviewed primary source"
+ },
+ "BR-ECA-DEBATE-20250820-KICIS": {
+  "text": "Explained opposition support after agreement on a regulator created by law, clearly defined prohibited content and technical notice requirements. Backed parental account linkage up to 16 and limiting removal requests to victims or representatives, prosecutors and recognised child-protection entities, arguing this would prevent abusive mass reporting.",
+  "source": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/78723#page=67",
+  "basis": "Reviewed primary source"
+ },
+ "BR-ECA-DEBATE-20250820-CHICO": {
+  "text": "Supported the bill as a first step in online child protection, emphasising parental supervision, reward boxes, profiling, prevention and mitigation of abuse, content removal and age-appropriate product design. Rejected the censorship characterisation, arguing that clear rules support responsible expression and access.",
+  "source": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/78723#page=68",
+  "basis": "Reviewed primary source"
+ },
+ "BR-ECA-DEBATE-20250820-ORLANDO": {
+  "text": "Welcomed overdue social media legislation grounded in children’s best interests. Called for safety to be fundamental to application design and for parental-control mechanisms connecting children’s accounts with parents or guardians. Said the bill was a first step and that wider digital platform regulation remained necessary.",
+  "source": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/78723#page=76",
+  "basis": "Reviewed primary source"
+ },
+ "BR-ECA-GENERAL-20250820-EVARISTO": {
+  "text": "Urged Parliament to approve the bill following public dialogue. Argued that weak accountability enables impunity and harms children’s mental health and relationships, and that rules should prioritise the lives and rights of children over financial incentives. Emphasised the shared responsibility of families, the state and platforms.",
+  "source": "https://www.camara.leg.br/noticias/1191005-especialistas-pedem-aprovacao-de-projeto-sobre-protecao-de-criancas-em-ambiente-digital",
+  "basis": "Official Chamber report of minister’s statement; transcript page identified but full direct retrieval failed"
+ },
+ "BR-RIC6243-20250919-MANDEL": {
+  "text": "Requested information on government responses to exploitation of children online, including reporting and takedown procedures, enforcement data, resources, coordination, platform cooperation and monitoring. Asked for plans to improve rapid content removal and accountability, and sought disclosure of the actual supporting documents.",
+  "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3003309&filename=RIC+6243%2F2025",
+  "basis": "Reviewed primary source"
+ },
+ "BR-RIC6243-20251124-REPLY": {
+  "text": "The acting minister formally transmitted technical replies from public security, digital rights and police units. The Digital Rights Secretariat cited child-screen guidance, a 45-measure prevention strategy, age verification, cybercrime reporting and age-classification consultation. Security units distinguished operational support from responsibility for formal platform agreements.",
+  "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3051684&filename=Tramitacao-RIC+6243%2F2025",
+  "basis": "Reviewed primary source"
+ },
+ "BR-RIC134-20260206-TONIETTO": {
+  "text": "Asked the Justice Minister about risk studies, gaming-specific reporting protocols, delivery of a child-safety application, a reporting channel, parental guidance and ANPD supervision of platforms heavily used by minors. The Chamber docket records a reply received in May; the response substance was not yet reviewed.",
+  "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3079579",
+  "basis": "Reviewed primary source"
+ },
+ "BR-RIC1471-20260526-COSTA": {
+  "text": "Asked the Justice Ministry about prevention and investigation of crimes in social media, interactive services and private communities, especially Discord. Requested details on platform moderation, reporting, evidence preservation, cooperation with authorities, removal procedures and whether legislative changes were needed to strengthen digital platform accountability.",
+  "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3137252&filename=RIC+1471%2F2026",
+  "basis": "Reviewed primary source"
+ },
+ "CA-SEN35-ONLINE-HARM-Q": {
+  "text": "Asked why legislation to protect children online remained absent, and when mandatory age assurance and restrictions on harmful AI chatbots and dating applications would arrive. Pressed the Justice Minister to explain the content of forthcoming legislation, arguing that the urgency had increased with AI companions.",
+  "source": "https://sencanada.ca/en/content/sen/chamber/451/debates/035db_2025-11-19-e#36",
+  "basis": "Reviewed primary source"
+ },
+ "CA-SEN35-ONLINE-HARM-A": {
+  "text": "Said a forthcoming criminal justice bill would address online exploitation and child luring. Confirmed ministers responsible for culture and AI were considering complementary platform regulation, and argued platforms should be regulated to protect children rather than profit from harm. Did not give an age-assurance commitment.",
+  "source": "https://sencanada.ca/en/content/sen/chamber/451/debates/035db_2025-11-19-e#36",
+  "basis": "Reviewed primary source"
+ },
+ "CA-SEN35-ATAULLAHJAN-CHATBOT": {
+  "text": "Argued that persistent, personalised AI interactions and simulated empathy can harm vulnerable people while law lags behind technology. Called for rules requiring companies to test AI systems for risk, monitor and respond promptly to harms, expand research, and improve digital literacy for parents, teachers and young people.",
+  "source": "https://sencanada.ca/en/content/sen/chamber/451/debates/035db_2025-11-19-e#10",
+  "basis": "Reviewed primary source"
+ },
+ "CA-SEN49-MCPHEDRAN-AI-Q": {
+  "text": "Asked government to make protection of young people from addictive AI applications and assistance for affected youth a priority in its AI strategy. Highlighted research on the addictive design of applications, including services marketed for mental-health support.",
+  "source": "https://sencanada.ca/en/content/sen/chamber/451/debates/049db_2026-02-10-e#37",
+  "basis": "Reviewed primary source"
+ },
+ "CA-SEN49-MCPHEDRAN-AI-A": {
+  "text": "Said he could not speak on behalf of the government about the AI strategy. Undertook to convey the senator’s concerns to the responsible minister. He did not commit to a specific regulatory intervention, standard or timeline.",
+  "source": "https://sencanada.ca/en/content/sen/chamber/451/debates/049db_2026-02-10-e#37",
+  "basis": "Reviewed primary source"
+ },
+ "CA-SEN49-SIMONS-X-Q": {
+  "text": "Cited provincial and local governments leaving X over inadequate content safeguards and non-consensual AI-generated imagery. Asked whether the federal government would stop using the service for official public communications and consider alternatives such as Mastodon or Bluesky.",
+  "source": "https://sencanada.ca/en/content/sen/chamber/451/debates/049db_2026-02-10-e#35",
+  "basis": "Reviewed primary source"
+ },
+ "CA-SEN49-SIMONS-X-A": {
+  "text": "Said he had no information on a government decision about continuing to use X. Undertook to raise the issue with the government and return with information if a decision had been made. Did not announce a change in government communications policy.",
+  "source": "https://sencanada.ca/en/content/sen/chamber/451/debates/049db_2026-02-10-e#35",
+  "basis": "Reviewed primary source"
+ },
+ "CA-SEN57-HAY-AI-Q": {
+  "text": "Asked the Government Representative about national AI regulation and the timeline for enhanced accountability following concerns around chatbot safeguards. Argued that social media companies should also be accountable for algorithmic design, and sought an update on coordinated Canadian safety action.",
+  "source": "https://sencanada.ca/en/content/sen/chamber/451/debates/057db_2026-03-11-e#33",
+  "basis": "Reviewed primary source"
+ },
+ "CA-SEN57-HAY-AI-A": {
+  "text": "Said four ministers met OpenAI about safety and escalation, seeking direct RCMP contact and protocols directing distressed users to local support. Confirmed that legislation was among options being considered but declined to speculate on the timeline, pointing to the AI Minister’s upcoming Senate appearance.",
+  "source": "https://sencanada.ca/en/content/sen/chamber/451/debates/057db_2026-03-11-e#33",
+  "basis": "Reviewed primary source"
+ },
+ "CA-SEN57-BATTERS-TIKTOK-Q": {
+  "text": "Questioned the decision to allow TikTok’s Canadian investment to proceed, raising concerns about data security and whether the earlier prohibition on TikTok on government devices still applied. Repeated that her specific device-ban question had not been answered.",
+  "source": "https://sencanada.ca/en/content/sen/chamber/451/debates/057db_2026-03-11-e#35",
+  "basis": "Reviewed primary source"
+ },
+ "CA-SEN57-BATTERS-TIKTOK-A": {
+  "text": "Confirmed the national-security review permitted TikTok’s investment subject to new legally binding conditions designed to protect Canadian data and youth and support Canadian cultural content. Did not answer whether the government-device prohibition remained, despite the senator asking twice.",
+  "source": "https://sencanada.ca/en/content/sen/chamber/451/debates/057db_2026-03-11-e#35",
+  "basis": "Reviewed primary source"
+ },
+ "CA-SEN62-MUGGLI-AI-Q": {
+  "text": "Asked the AI Minister what Canada was doing to protect vulnerable youth against manipulation through AI chatbots and whether professionals would have tools to assess such risks. Emphasised the difficulty of detecting harmful online behaviour before adverse outcomes.",
+  "source": "https://sencanada.ca/Content/SEN/Chamber/451/debates/pdf/062db_2026-04-14-e.pdf#page=27",
+  "basis": "Reviewed primary source"
+ },
+ "CA-SEN62-MUGGLI-AI-A": {
+  "text": "Said AI safety underpins government policy, cited the AI Safety Institute and proposed deepfake criminalisation, and discussed stronger privacy rights including deletion of harmful synthetic imagery. Confirmed under-age social media restrictions and age assurance were under examination, including protecting data during verification; enforcement questions remained.",
+  "source": "https://sencanada.ca/Content/SEN/Chamber/451/debates/pdf/062db_2026-04-14-e.pdf#page=27",
+  "basis": "Reviewed primary source"
+ },
+ "CA-SEN62-CUZNER-BANS-Q": {
+  "text": "Referred to Liberal convention resolutions proposing under-16 restrictions on both AI chatbots and social media. Asked what a pragmatic balance between platform safety, privacy and deepfake controls would entail for children, rather than assuming the party resolutions constituted government policy.",
+  "source": "https://sencanada.ca/Content/SEN/Chamber/451/debates/pdf/062db_2026-04-14-e.pdf#page=32",
+  "basis": "Reviewed primary source"
+ },
+ "CA-SEN62-CUZNER-BANS-A": {
+  "text": "Confirmed government was examining AI chatbot and social media restrictions, transparency, age verification and enforcement. Warned that bans could harm isolated communities relying on online support. Explicitly raised whether chat-enabled video games would fall within scope and how restrictions might affect young people’s access to technology.",
+  "source": "https://sencanada.ca/Content/SEN/Chamber/451/debates/pdf/062db_2026-04-14-e.pdf#page=32",
+  "basis": "Reviewed primary source"
+ },
+ "CA-CHPC15-ALSOUD-GAMING": {
+  "text": "Raised the role of game lobbies alongside social media in young people’s digital lives and noted that young users frequently bypass age checks. Asked witnesses about protections against exploitative use of minors’ images, labour and data, and explored whether app stores should bear some age-verification responsibilities.",
+  "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-15/evidence#13258426",
+  "basis": "Reviewed primary source"
+ },
+ "CA-ETHI24-COOPER-CHATBOT": {
+  "text": "Asked whether youth chatbot use required regulation, whether comparable Canadian usage data existed, and what harms young people might face from AI companions. The questioning explored evidence for regulatory action rather than announcing a particular legislative requirement; the response was from a non-government witness.",
+  "source": "https://www.ourcommons.ca/documentviewer/en/45-1/ETHI/meeting-24/evidence#13314394",
+  "basis": "Reviewed primary source"
+ }
+})
+Object.assign(verifiedGovernmentLinks, {
+ "BR-RIC6243-20251124-REPLY": [
+  "BR-RIC6243-20250919-MANDEL"
+ ],
+ "CA-SEN35-ONLINE-HARM-A": [
+  "CA-SEN35-ONLINE-HARM-Q"
+ ],
+ "CA-SEN49-MCPHEDRAN-AI-A": [
+  "CA-SEN49-MCPHEDRAN-AI-Q"
+ ],
+ "CA-SEN49-SIMONS-X-A": [
+  "CA-SEN49-SIMONS-X-Q"
+ ],
+ "CA-SEN57-HAY-AI-A": [
+  "CA-SEN57-HAY-AI-Q"
+ ],
+ "CA-SEN57-BATTERS-TIKTOK-A": [
+  "CA-SEN57-BATTERS-TIKTOK-Q"
+ ],
+ "CA-SEN62-MUGGLI-AI-A": [
+  "CA-SEN62-MUGGLI-AI-Q"
+ ],
+ "CA-SEN62-CUZNER-BANS-A": [
+  "CA-SEN62-CUZNER-BANS-Q"
+ ]
+})

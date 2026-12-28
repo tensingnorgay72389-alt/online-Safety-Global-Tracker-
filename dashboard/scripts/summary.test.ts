@@ -13,7 +13,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,158);assert.equal(events.length,1149)
+assert.equal(historical.length,163);assert.equal(events.length,1307)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,87)
@@ -121,10 +121,10 @@ assert.equal(byID.get('NP-NTA-GAME-2076-DISPOSITION')?.date,'2024-11-28')
 assert.ok(byID.get('NP-NTA-TELEGRAM-20260120')?.summary.includes('not a final decision'))
 assert.equal(byID.get('NP-NTA-TIKTOK-20240906')?.date,'2024-09-06')
 assert.ok(historical.find(x=>x.id==='NP-NA-JCC7TZJz')?.status.includes('not binding'))
-assert.equal(verifiedGovernmentLinks['NP-NA-DEBATE-20250819-GURUNG'].length,15)
+assert.equal(verifiedGovernmentLinks['NP-NA-DEBATE-20250819-GURUNG'].length,16)
 assert.equal(related(byID.get('NP-NA-DEBATE-20250819-RIJAL')!).filter(x=>x.kind==='Response').length,1)
-assert.equal(related(byID.get('NP-NA-DEBATE-20250819-GAUTAM')!).length,0)
-assert.equal(politics['NP-NA-DEBATE-20250819-GAUTAM'],undefined)
+assert.equal(related(byID.get('NP-NA-DEBATE-20250819-GAUTAM')!).filter(x=>x.kind==='Response').length,1)
+assert.ok(politics['NP-NA-DEBATE-20250819-GAUTAM'].source.includes('na.parliament.gov.np'))
 assert.ok(detailedLaws['NP-NA-JCC7TZJz'].tierNote.includes('no legal force'))
 assert.equal(related(byID.get('NP-PC-REVIEW-20261222-ARYAL')!).find(e=>e.kind==='Response')?.id,'NP-PC-REVIEW-20261222-TIMILSINA')
 assert.ok(byID.get('NP-CHILD-GAMES-20261223-GHIMIRE')?.sectors.includes('Video games'))
@@ -232,3 +232,18 @@ for(const e of events){
   assert.ok(review.points.every((p,i)=>!i||!p.sector||order.indexOf(review.points[i-1].sector!)<=order.indexOf(p.sector)))
 }
 console.log('Inline legal-card summary contracts passed')
+
+assert.equal(byID.get('5fc58ac6e986205cbc6ca2fbe16ea939')?.instrument,'IN-MEITY-ONLINE-SAFETY-2026')
+assert.equal(byID.get('70383be5657cdf8d16d39138a21b123e')?.instrument,'IN-MEITY-AI-FRAMEWORK-2026')
+assert.equal(byID.get('7bd8d542754b12f97f640b1c1aa50628')?.instrument,'UK-OFCOM-AGE16-GUIDANCE-2026')
+assert.equal(byID.get('6dd77d85693e808ee4150c968c787abc')?.date,'2026-12-08')
+assert.ok(detailedLaws['UK-OSA-UNDER16-DRAFT-2027'].points.some(p=>p.sector==='Video games'&&p.text.includes('Exempt service')))
+assert.ok(detailedLaws['UK-OSA-IIA-TRANSPARENCY-DRAFT-2027'].tierNote.includes('no made date'))
+assert.ok(politics['UK-HL-20261215-CLEMENT-REGRET'].text.includes('does not establish a vote'))
+
+assert.equal(verifiedGovernmentLinks['IN-LS184-5281-A'].length,3)
+assert.equal(related(byID.get('IN-RS267-3900-Q')!).find(x=>x.kind==='Response')?.id,'IN-RS267-3900-A')
+assert.ok(politics['IN-RS267-3900-A'].text.includes('No proposed game-play time ceiling'))
+
+assert.equal(related(byID.get('CA-SEN62-CUZNER-BANS-Q')!).find(x=>x.kind==='Response')?.id,'CA-SEN62-CUZNER-BANS-A')
+assert.ok(politics['BR-ECA-EMP15-20250820-ROSARIO'].source.startsWith('https://'))

@@ -250,5 +250,10 @@
   "0a305b48fe04f37f838a71cbe97eff91": {
     "date": "2024-10-15",
     "basis": "Tender opening"
+  },
+  "6dd77d85693e808ee4150c968c787abc": {
+    "date": "2026-12-08",
+    "basis": "Official dated government statement on draft laying; proposed commencement date separate",
+    "override": true
   }
 }

@@ -54,6 +54,13 @@ def run(width,height):
                 page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=20000)
                 assert page.locator('.expandedLaw li').count()==count
                 assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth+3'),(width,id)
+            for id,count in [('IN-MEITY-ONLINE-SAFETY-2026',9),('IN-MEITY-AI-FRAMEWORK-2026',9),('UK-OSA-UNDER16-DRAFT-2027',8),('UK-OSA-IIA-TRANSPARENCY-DRAFT-2027',4)]:
+                page.goto(base+'/explore/law/'+id,wait_until='domcontentloaded')
+                page.get_by_role('heading',name='Key obligations',exact=True).wait_for(timeout=10000)
+                assert page.locator('.expandedLaw li').count()==count
+                assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth+3'),(width,id)
+            page.goto(base+'/explore/people/'+urllib.parse.quote('IN~Person~geeta alias chandraprabha'),wait_until='domcontentloaded')
+            page.get_by_text('No proposed game-play time ceiling',exact=False).first.wait_for(timeout=10000)
             page.goto(base+'/explore/people/'+urllib.parse.quote('IN~Person~rajathi'),wait_until='domcontentloaded')
             page.get_by_text('Thakur confirmed multiple stakeholder rounds',exact=False).first.wait_for(timeout=20000)
             page.goto(base+'/explore/consultations?market=IN&open=1',wait_until='domcontentloaded')
@@ -111,7 +118,7 @@ def run(width,height):
             page.goto(base+'/explore/markets/NP',wait_until='domcontentloaded')
             page.get_by_role('heading',name='Nepal',exact=True).wait_for(timeout=10000)
             page.goto(base+'/explore/people/'+urllib.parse.quote('NP~Person~ghanashyam rijal'),wait_until='domcontentloaded')
-            page.get_by_text('Answered the debate collectively',exact=False).first.wait_for(timeout=10000)
+            page.get_by_text('Collective response, not separately promised amendments',exact=False).first.wait_for(timeout=10000)
             page.get_by_text('Debate contributions · collective reply where verified',exact=True).first.wait_for(timeout=10000)
             page.goto(base+'/explore/consultations?market=NP&open=1',wait_until='domcontentloaded')
             page.get_by_role('heading',name='Draft bill to amend and consolidate mass communication law',exact=True).first.wait_for(timeout=10000)

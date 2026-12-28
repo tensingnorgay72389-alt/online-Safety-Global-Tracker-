@@ -211,6 +211,9 @@ def index_urls(source, since, until):
             result.append(u._replace(query=urlencode(dict(day=current.day,month=current.month,year=current.year,edicion=ed))).geturl())
             current-=timedelta(days=1)
         return result
+    from .uk_legislation import windows as uk_windows
+    uk=uk_windows(source.url,since,until)
+    if uk is not None:return uk
     from .mx_sources import windows as mx_windows
     mx_sidof=mx_windows(source.url,since,until)
     if mx_sidof is not None:return mx_sidof
@@ -1001,6 +1004,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             data=stream.read(24_000_001)
         if len(data)>24_000_000:
             raise ValueError("large_file")
+    from .uk_legislation import feed as uk_feed,body as uk_body
+    uk=uk_body(url,data,listing_title,listing_published) if detail else uk_feed(url,data)
+    if uk is not None:
+        yield from uk
+        return
     from .jp_sources import egov_attachment,egov_docx
     if egov_attachment(url) and data.startswith(b"PK"):
         if not listing_published:raise ValueError("missing_attachment_date")
