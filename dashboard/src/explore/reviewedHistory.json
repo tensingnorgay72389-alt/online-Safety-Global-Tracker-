@@ -92,11 +92,13 @@
         "https://na.parliament.gov.np/uploads/attachments/0qbicazidgmddi9n.pdf",
         "https://na.parliament.gov.np/uploads/attachments/n1ofy4u7guleok1p.pdf#page=3",
         "https://na.parliament.gov.np/uploads/attachments/i0mqs2rannkfb69d.pdf#page=3",
-        "https://na.parliament.gov.np/np/videos/--1755595844"
+        "https://na.parliament.gov.np/np/videos/--1755595844",
+        "https://na.parliament.gov.np/uploads/attachments/gurvd6r69cdxe6pq.pdf#page=1"
       ],
       "points": [],
       "context": [
-        "Original draft introduced January 28, 2025; tabled February 9, 2025. Consideration approved August 19; referred to committee August 29, 2025 (official minutes; committee report contains conflicting metadata table). No enactment."
+        "Original draft introduced January 28, 2025; tabled February 9, 2025. Consideration approved August 19; referred to committee August 29, 2025 (official minutes; committee report contains conflicting metadata table). No enactment.",
+        "Undated proposed Rule 108 amendments, not enacted: the Suresh Kumar Alemagar-led group proposed deleting blogs and AI tools from section 2(d). Beduram Bhusal and three co-sponsors, Goma Devi Timilsina, and Krishna Bahadur Rokaya and three co-sponsors proposed narrower social-network definitions. No filing date assigned."
       ],
       "evidence": "Original parliamentary document reviewed through its indexed bill text; direct PDF and parliamentary site return 503. Official indexed sitting minutes identify 16 speakers and government reply. Government public broadcaster independently reports attributed debate positions. Final bill withdrawal verified in official register; no enacted duties.",
       "deadline": null
@@ -1036,7 +1038,7 @@
       "id": "LA-DEC143-2017",
       "market": "LA",
       "title": "Decision 143/MPT · Software and Internet Content Center operation",
-      "status": "Historical candidate · signed January 20, 2017; current force and official Gazette publication date unverified",
+      "status": "Historical decision. Decision 3643/MTC (2025) expressly replaces it upon effect under Article 56; separate commencement date unfilled. Gazette lists 3643 current; operational dissemination verified.",
       "lens": "Online safety",
       "sector": "General / other",
       "points": [
@@ -1046,14 +1048,17 @@
       "context": [
         "Signed January 20, 2017. Article 27 links effectiveness to signing and 15 days after Gazette publication; exact Gazette date unresolved.",
         "Government-hosted unofficial English translation, linked original Lao text.",
-        "Later instruments and cross-border application not confirmed; not a standalone gaming or AI companion regulation."
+        "Article 56 of Decision 3643/MTC expressly replaces the 2017 decision on effect; exact commencement remains unresolved. No automatic retroactive change inferred."
       ],
       "sources": [
         "https://www.laotradeportal.gov.la/en-gb/site/display/1159",
         "https://www.laotradeportal.gov.la/upload/files/MPT_Decision-143_20012017-LA.pdf",
-        "https://www.laotradeportal.gov.la/upload/files/MPT_Decision-143_20012017-EN.pdf"
+        "https://www.laotradeportal.gov.la/upload/files/MPT_Decision-143_20012017-EN.pdf",
+        "https://www.mtc.gov.la/index.php?file=dm6dJnUYu8h2enfJoN9xzi%2F0ab9aafd7d6777a862a7a67b302d0f9a.pdf&r=site%2Fdownloadfile",
+        "https://laoofficialgazette.gov.la/index.php?id=2464&r=site%2Fdisplay",
+        "https://mtc.gov.la/index.php?id=2192&r=site%2Fdetail"
       ],
-      "evidence": "Government trade portal, Lao original and unofficial English translation. Current consolidated position remains pending.",
+      "evidence": "Original historical trade portal decision and later signed 24-page ministry decision. Gazette publication and implementation workshop verified; precise later commencement remains unresolved.",
       "alert": false,
       "historical_not_new": true
     },
@@ -10051,6 +10056,164 @@
         "Not enacted. Lavado draft: under-16 account restriction, ages 16 to 17 protected defaults; Buitrón draft: under-15 account restriction. The December 7 committee report awaits plenary scheduling; final substitute text and precise thresholds remain unverified."
       ],
       "evidence": "Both official filed proposal PDFs retrieved in full (11 and 12 pages); two official Congress committee articles retrieved. Final combined report text not recovered; no claim that all original provisions survived.",
+      "alert": false,
+      "historical_not_new": true
+    },
+    {
+      "id": "TH-CHILD-EXPLOITATION-CRIMINAL-DRAFT-2569",
+      "market": "TH",
+      "title": "Child online exploitation and harassment criminal-code amendment bills",
+      "status": "Draft · three related bills passed first reading November 25, 2026; Cabinet draft designated base, committee review; no enactment verified",
+      "sector": "Social media / Video games / General criminal law",
+      "lens": "Online safety",
+      "sources": [
+        "https://www.parliament.go.th/section77/manage/files/file_20260529075526_3_576.pdf",
+        "https://www.oja.go.th/2026/11/27/%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%AF-%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84/",
+        "https://taepras.github.io/mptracker/meeting/2026-11-25/"
+      ],
+      "points": [
+        "Proposed Criminal Code s284/5: intentional grooming of people aged 18 or younger by adults for sexual exploitation becomes a standalone offense; stronger penalties for victims aged 15 or younger and 13 or younger, regardless of consent.",
+        "Proposed s284/6: adults sending or forwarding sexual messages, imagery, sound or other communications to people aged 18 or younger for sexual exploitation commit an offense; enhanced penalties apply at younger ages.",
+        "Proposed s284/7: criminalizes sexually motivated threats to disclose intimate information or imagery, including concerning close relatives; stronger penalties for child victims.",
+        "Proposed s309/1: repeated or continuous unjustified monitoring, following or contacting that disrupts privacy or ordinary life constitutes stalking; increased penalties for fear or child victims.",
+        "Proposed s309/2: repeated or continuous bullying, intimidation or humiliation likely to cause harm becomes an offense; scope includes online conduct.",
+        "Proposed ss309/3 to 309/5: increased punishment for serious injury/death, abuse of authority and vulnerable victims.",
+        "Proposed ss285 and 285/2: expand aggravated sexual-offense penalties to specified circumstances involving power relationships or inability to protect oneself.",
+        "Proposed ss8(3), 8(7), 41(4), 93(10), 93(12): extend qualifying extraterritorial jurisdiction, habitual-offender detention and recidivism enhancements. Proposed s321: certain lower-severity offenses remain compoundable.",
+        "These points describe the Rudklao/Democrat private member draft, not the final Cabinet or committee text. No standalone binding social-media, game or AI-companion provider obligations are established."
+      ],
+      "context": [
+        "November 25, 2026 · First reading of three related drafts approved; Cabinet text selected as base",
+        "December 3, 2026 · first special committee meeting scheduled, not proof of later completion"
+      ],
+      "evidence": "Actual 11-page official parliamentary comparative draft (Rudklao) reviewed. OJA official indexed release and ASRS-derived transcript reproduction corroborate the first-reading milestone, but OJA direct transfer blocked and Cabinet base legislative text not yet retrieved. Contextual criminal law only; no map status change.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-DEC3643-2025",
+      "market": "LA",
+      "title": "Decision No. 3643/MTC on Digital Technology Business Operations",
+      "status": "Signed September 29, 2025. Gazette publication October 2, 2025; listed current. Article 56 leaves separate commencement date blank.",
+      "sector": "Digital technology / Artificial intelligence",
+      "lens": "AI regulation",
+      "sources": [
+        "https://www.mtc.gov.la/index.php?file=dm6dJnUYu8h2enfJoN9xzi%2F0ab9aafd7d6777a862a7a67b302d0f9a.pdf&r=site%2Fdownloadfile",
+        "https://laoofficialgazette.gov.la/index.php?id=2464&r=site%2Fdisplay",
+        "https://mtc.gov.la/index.php?id=2192&r=site%2Fdetail"
+      ],
+      "points": [
+        "Articles 5 and 10 include commercial AI design, development, improvement, retirement, sale and other services among regulated digital technology activities. Article 24 sets AI standards, model declaration, accuracy, user instructions, technical support and harm-prevention duties.",
+        "Article 25 separately sets requirements for digital information services, including platform declaration, reliable information, 90-day data retention and access to data stored abroad.",
+        "Articles 28 to 40 establish licensing, renewal, suspension and revocation. Article 56 expressly replaces earlier Decision 143/MPT when effective."
+      ],
+      "context": [
+        "The Gazette confirms current listing and publication. The ministry reported dissemination of the decision and online license system at its June 25, 2026 workshop; the pilot began October 7, 2025 and had over 100 companies using it.",
+        "The exact commencement date and application to offshore AI companion providers are not established. No qualifying named platform enforcement verified."
+      ],
+      "evidence": "Actual original 24-page signed ministry PDF retrieved, scanned Lao-language text extracted with OCR and article-level visual/text checks. Official Gazette record verifies publication; ministry workshop confirms implementation activity.",
+      "alert": false,
+      "historical_not_new": true
+    },
+    {
+      "id": "LA-ORDER664-2003",
+      "market": "LA",
+      "title": "Order No. 664 on Management, Inspection and Approval of All Types of Gaming",
+      "status": "Signed and effective October 22, 2003 under Article 10. Current consolidated force and scope of subsequent licensing restrictions unresolved.",
+      "sector": "Video games / Gaming venues",
+      "lens": "Online safety",
+      "sources": [
+        "https://www.laotradeportal.gov.la/upload/files/Provision%20on%20Management%2C%20Inpection%20and%20Permit%20all%20Games%20in%20Lao%20PDR.pdf",
+        "https://www.laotradeportal.gov.la/en-gb/site/display/866",
+        "https://www.laotradeportal.gov.la/upload/files/94._License_to_Operate_Gaming_Business.pdf"
+      ],
+      "points": [
+        "The original order separately identifies internet, controller, CD and educational games alongside paid coin-slot and casino games; its operative framework regulates imports and commercial gaming venues.",
+        "Requires permits, suitable premises, management, accounts and safety measures, restricts unauthorized paid venues and harmful game programs, and provides escalating sanctions.",
+        "Import permits last up to 15 days, venue licenses 12 months and local opening hours must protect study, work and rest."
+      ],
+      "context": [
+        "The Trade Portal business formality sheet, updated December 6, 2017, states that new license issuance was prohibited from 2008 but reports three licenses issued in 2016. The cited 2008 and 2014 notices concern casino and slot games; effect on ordinary game venues is not resolved.",
+        "The order applies to game imports and physical commercial gaming clubs. No general remote publisher or app-store duty, contemporary loot-box rule, age threshold or named qualifying enforcement verified."
+      ],
+      "evidence": "Six-page original Lao ministerial order retrieved directly from official Trade Portal; legacy font output verified with Lao OCR of rendered pages. Official licensing datasheet directly recovered.",
+      "alert": false,
+      "historical_not_new": true
+    },
+    {
+      "id": "KH-MPTC-COP-2023",
+      "market": "KH",
+      "title": "Cambodian Child Online Protection Guidelines for the Digital Technology Industry",
+      "status": "Ministerial foreword signed June 29, 2023; publicly launched July 6; full report publication August 2023. Nonbinding guidance.",
+      "sector": "Social media / Video games / Digital technology",
+      "lens": "Online safety",
+      "sources": [
+        "https://www.unicef.org/cambodia/media/8126/file/Full%20Final%20Guidelines_English.pdf",
+        "https://www.unicef.org/cambodia/press-releases/cambodia-launches-child-online-protection-guidelines-digital-industry-ensure-safety",
+        "https://www.unicef.org/cambodia/reports/cambodian-child-online-protection-guidelines"
+      ],
+      "points": [
+        "Encourages digital providers to establish child rights assessments, internal safeguarding policies, reporting mechanisms, age-appropriate settings and safety-by-design.",
+        "Explicitly identifies online game chat, sharing, grooming, bullying, loot boxes and in-game purchases as child risks. No prohibition, odds disclosure or spending cap enacted by the guidelines.",
+        "Recommends response to lawful removal notices, secure evidence preservation, child-friendly support and privacy/parental controls."
+      ],
+      "context": [
+        "Social media, messaging and online gaming platforms, internet/mobile operators, hosting, software, devices and smart toys within the Cambodian digital technology industry are included.",
+        "This is an industry guideline; it creates no standalone statutory offense, new general age gate or provider penalty. The underlying legal authority for any individual takedown must be assessed separately."
+      ],
+      "evidence": "Actual full ministry report directly retrieved via UNICEF, coauthor and official publishing partner; signed ministerial foreword and launch notice verified. Government mirror returned HTML.",
+      "alert": false,
+      "historical_not_new": true
+    },
+    {
+      "id": "KH-NVAC-2025-2030",
+      "market": "KH",
+      "title": "National Action Plan on Prevention and Response to Violence Against Children 2025 to 2030",
+      "status": "Council of Ministers approval July 18, 2025; PM endorsement July 30; public launch October 6. Nonbinding national action plan.",
+      "sector": "Social media / Digital child protection",
+      "lens": "Online safety",
+      "sources": [
+        "https://data.opendevelopmentcambodia.net/en/dataset/e8a76bfe-763b-4f26-871a-cdc79c2611f1/resource/81a7bb58-7c90-4bda-8e05-471f36cc9fb2/download/nvac-2025-2030-english-version.pdf.pdf",
+        "https://www.cncc.gov.kh/public/media/resource/1754529657_d5677a783e6964566b0b.pdf",
+        "https://www.unicef.org/cambodia/reports/cambodias-national-plan-end-violence-against-children"
+      ],
+      "points": [
+        "Government will promote reporting and child protection guidelines, online abuse hotlines and implementation of the MPTC digital industry guidelines.",
+        "The plan targets parliamentary passage of draft child protection and information technology crime legislation, including all forms of online child sexual exploitation.",
+        "The plan identifies limited implementation of child protection measures by ISPs and domestic digital technology companies."
+      ],
+      "context": [
+        "As of the November 4, 2026 prime ministerial discussion, the child protection law remained in drafting. The action plan does not create standalone new platform duties.",
+        "Cover and approval date verified in the original government plan; unofficial English translation."
+      ],
+      "evidence": "Full original government plan (unofficial English translation) directly recovered through public document archive; official CNCC indexed text and UNICEF publication verify approval and launch.",
+      "alert": false,
+      "historical_not_new": true
+    },
+    {
+      "id": "KH-AI-STRATEGY-V5-2025",
+      "market": "KH",
+      "title": "Draft National Artificial Intelligence Strategy 2025 to 2030, Version 5",
+      "status": "Consultation draft prepared June 2025; public comments June 1 to 20, 2025; workshop July 1 to 2. Separate updated 2026 to 2030 draft reported December 4, 2026; latest text unavailable.",
+      "sector": "General AI",
+      "lens": "AI regulation",
+      "sources": [
+        "https://data.opendevelopmentcambodia.net/en/dataset/5524b0b4-bb31-4cad-abf4-a36f8e82073d/resource/a35e29b9-3dbf-4a5d-92a9-4d3558ed3c03/download/nais-v5-en-for-consultation-clean.pdf",
+        "https://new.mptc.cloud/en/2025/06/announcement-on-progress-of-preparing-and-opening-public-consultation-on-draft-national-artificial-intelligence-strategy/",
+        "https://ai.gov.kh/press-release-on-process-of-artificial-intelligence-governance/",
+        "https://cadt.edu.kh/official-launching-of-the-artificial-intelligence-readiness-assessment-report-in-cambodia/"
+      ],
+      "points": [
+        "Draft Priority 5 proposes proportionate AI governance, a national framework, safety evaluation resources, sector risk assessment, a regulatory sandbox feasibility study and incident response studies.",
+        "Flagship activities include prospective regulation on manipulated and AI-generated content, AI governance and ethics guidance, and an AI observatory.",
+        "The information-sector proposal describes human supervision and clear indicators for AI-created content, with personal data protection. These remain draft policy measures."
+      ],
+      "context": [
+        "Version 5 cover dated June 2025, publicly shared for consultation; no adoption established for this version. The December 2026 draft record is a separate later version and remains unchanged.",
+        "No dedicated companion rules, risk-tier legislation, provider sanctions or binding AI labeling requirements are established by this draft."
+      ],
+      "evidence": "Actual 29-page original ministry consultation draft recovered from public document archive. Official ministry consultation notice and government AI portal confirm process; workshop co-organizer confirms dates.",
       "alert": false,
       "historical_not_new": true
     }
@@ -25413,8 +25576,9 @@
       "stage": "Parliamentary question",
       "title": "Election information integrity · platform measures",
       "summary": "Asked how the ministry would make election-integrity duties effective when guidance lists recommended steps but leaves implementation to providers, including monetization changes, synthetic content handling, identity and location verification, boosting trusted information and countering artificial amplification.",
-      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/120",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_120&recordPacking=json",
       "citations": [
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_120&recordPacking=json",
         "https://kokkai.ndl.go.jp/txt/122214601X00520261208/120"
       ],
       "sectors": [
@@ -25440,8 +25604,9 @@
       "stage": "Government response",
       "title": "Election information integrity · platform measures",
       "summary": "MIC said the law mandates mitigation but leaves specifics to providers to protect free expression. Public reporting and a standardized comparison format should drive accountability; the ministry will maintain close dialogue to encourage adequate and understandable measures.",
-      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/121",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_121&recordPacking=json",
       "citations": [
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_121&recordPacking=json",
         "https://kokkai.ndl.go.jp/txt/122214601X00520261208/121"
       ],
       "sectors": [
@@ -25467,8 +25632,9 @@
       "stage": "Parliamentary question",
       "title": "Election platform annual reporting date",
       "summary": "Asked when large platforms must first disclose election-integrity measures after the amendment commences on March 1, 2027.",
-      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/122",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_122&recordPacking=json",
       "citations": [
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_122&recordPacking=json",
         "https://kokkai.ndl.go.jp/txt/122214601X00520261208/122"
       ],
       "sectors": [
@@ -25494,8 +25660,9 @@
       "stage": "Government response",
       "title": "Election platform annual reporting date",
       "summary": "MIC confirmed Article 28 requires annual publication by end-May: the first report will cover measures taken from March 1 to 31, 2027 and must be published by May 31, 2027.",
-      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/123",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_123&recordPacking=json",
       "citations": [
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_123&recordPacking=json",
         "https://kokkai.ndl.go.jp/txt/122214601X00520261208/123"
       ],
       "sectors": [
@@ -25521,8 +25688,9 @@
       "stage": "Parliamentary question",
       "title": "Pre-commencement disclosure of election safety measures",
       "summary": "Urged platforms to publish their planned safeguards before March commencement and the April local elections, so users, experts and authorities can compare and assess measures in advance.",
-      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/124",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_124&recordPacking=json",
       "citations": [
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_124&recordPacking=json",
         "https://kokkai.ndl.go.jp/txt/122214601X00520261208/124"
       ],
       "sectors": [
@@ -25548,8 +25716,9 @@
       "stage": "Government response",
       "title": "Pre-commencement disclosure of election safety measures",
       "summary": "MIC said advance publication before commencement remains voluntary, but is important for transparency and freedom of expression; the draft guidance encourages it and the ministry will promote proactive voluntary disclosure.",
-      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/125",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_125&recordPacking=json",
       "citations": [
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_125&recordPacking=json",
         "https://kokkai.ndl.go.jp/txt/122214601X00520261208/125"
       ],
       "sectors": [
@@ -25575,8 +25744,9 @@
       "stage": "Parliamentary question",
       "title": "Election misinformation and freedom of expression",
       "summary": "Argued that suppressing political content uniformly would undermine freedom of expression. Favored transparency about funding and coordinated amplification, advertising and impersonation rather than restricting ordinary political opinions. Asked the minister how guidance balances election integrity and free expression.",
-      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/126",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_126&recordPacking=json",
       "citations": [
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_126&recordPacking=json",
         "https://kokkai.ndl.go.jp/txt/122214601X00520261208/126"
       ],
       "sectors": [
@@ -25602,8 +25772,9 @@
       "stage": "Government response",
       "title": "Election misinformation and freedom of expression",
       "summary": "The minister said the amendment reflects cross-party agreement and draft guidance combines recommended mitigations with safeguards against chilling expression. MIC will encourage proportionate, diverse measures that protect expression while safeguarding election fairness.",
-      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/127",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_127&recordPacking=json",
       "citations": [
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_127&recordPacking=json",
         "https://kokkai.ndl.go.jp/txt/122214601X00520261208/127"
       ],
       "sectors": [
@@ -25629,8 +25800,9 @@
       "stage": "Parliamentary question",
       "title": "Ongoing evaluation of election safety measures",
       "summary": "Called for timely evidence of platform mitigations during elections, including responses to false information, AI-generated materials and mass amplification, rather than only retrospective annual reporting.",
-      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/128",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_128&recordPacking=json",
       "citations": [
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_128&recordPacking=json",
         "https://kokkai.ndl.go.jp/txt/122214601X00520261208/128"
       ],
       "sectors": [
@@ -25656,8 +25828,9 @@
       "stage": "Government response",
       "title": "Ongoing evaluation of election safety measures",
       "summary": "The minister supported timely understanding and ongoing evaluation through mandatory annual reports and ad hoc checks as needed. Guidance changes would follow discussion in the cross-party election-campaign forum; MIC will gather evidence to support that process.",
-      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/129",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_129&recordPacking=json",
       "citations": [
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_129&recordPacking=json",
         "https://kokkai.ndl.go.jp/txt/122214601X00520261208/129"
       ],
       "sectors": [
@@ -25683,8 +25856,9 @@
       "stage": "Parliamentary question",
       "title": "Political advertising · foreign funding transparency",
       "summary": "Raised risks that foreign-funded advertising or influencers can use domestic accounts, making location labels insufficient. Requested transparency on actual sponsors and sources of funds, and asked how government views opaque foreign financing and coordinated amplification.",
-      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/130",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_130&recordPacking=json",
       "citations": [
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_130&recordPacking=json",
         "https://kokkai.ndl.go.jp/txt/122214601X00520261208/130"
       ],
       "sectors": [
@@ -25710,8 +25884,9 @@
       "stage": "Government response",
       "title": "Political advertising · foreign funding transparency",
       "summary": "The election bureau acknowledged foreign influence as a threat and referenced cross-agency coordination, platform-law implementation and literacy. Paid internet advertising transparency remains for cross-party consideration; the July amendment resolution called for further examination, not an enacted new funding disclosure duty.",
-      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/131",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_131&recordPacking=json",
       "citations": [
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_131&recordPacking=json",
         "https://kokkai.ndl.go.jp/txt/122214601X00520261208/131"
       ],
       "sectors": [
@@ -25737,8 +25912,9 @@
       "stage": "Parliamentary question",
       "title": "Paid influencer disclosure · election activity",
       "summary": "Asked whether parties paying influencers for undisclosed political posts face rules comparable to commercial stealth-marketing restrictions, including payment for favorable or defamatory posts. Requested clarification of existing election-law limits.",
-      "url": "https://kokkai.ndl.go.jp/txt/122214601X00520261208/141",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_141&recordPacking=json",
       "citations": [
+        "https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_141&recordPacking=json",
         "https://kokkai.ndl.go.jp/txt/122214601X00520261208/141"
       ],
       "sectors": [
@@ -39712,7 +39888,10 @@
       "office": "Minister for Information Technology and Telecommunications",
       "instrument": "",
       "citations": [
-        "https://senate.gov.pk/uploads/documents/questions/1771905942_700.pdf#page=59"
+        "https://senate.gov.pk/uploads/documents/questions/1771905942_700.pdf#page=59",
+        "https://senate.gov.pk/uploads/documents/questions/1771905942_700.pdf#page=60",
+        "https://senate.gov.pk/uploads/documents/questions/1771905942_700.pdf#page=61",
+        "https://senate.gov.pk/uploads/documents/questions/1771905942_700.pdf#page=62"
       ],
       "summary": "Khawaja confirmed no comprehensive impact assessment in the preceding three years. Platforms administer age verification, registration and parental controls themselves; PTA does not directly control those mechanisms. She cited content blocking, partnerships and safety training, but announced no dedicated new legislation in the reply.",
       "url": "https://senate.gov.pk/uploads/documents/questions/1771905942_700.pdf#page=59",
@@ -40044,7 +40223,8 @@
       "office": "Senate of Pakistan",
       "instrument": "",
       "citations": [
-        "https://senate.gov.pk/uploads/documents/debates/1793266658_261.pdf#page=20"
+        "https://senate.gov.pk/uploads/documents/debates/1793266658_261.pdf#page=20",
+        "https://senate.gov.pk/uploads/documents/debates/1793266658_261.pdf#page=21"
       ],
       "summary": "Rahman asked whether Pakistan had obtained tools to combat AI-enabled misinformation, propaganda and abuse, whether PECA intermediary liability protections should be reviewed, and whether government had engaged social media platforms internationally and domestically to address false and defamatory online content.",
       "url": "https://senate.gov.pk/uploads/documents/debates/1793266658_261.pdf#page=20",
@@ -40072,7 +40252,9 @@
       "office": "Federal Minister for Parliamentary Affairs",
       "instrument": "",
       "citations": [
-        "https://senate.gov.pk/uploads/documents/debates/1793266658_261.pdf#page=20"
+        "https://senate.gov.pk/uploads/documents/debates/1793266658_261.pdf#page=20",
+        "https://senate.gov.pk/uploads/documents/debates/1793266658_261.pdf#page=22",
+        "https://senate.gov.pk/uploads/documents/debates/1793266658_261.pdf#page=23"
       ],
       "summary": "Chaudhary directly acknowledged Rahman’s question and the risks of AI-mediated false news, defamation and blackmail. He cited the creation of an independent cybercrime investigation agency to address misuse and ongoing regulatory efforts. He did not specify a PECA intermediary-liability amendment or new mandatory platform duties.",
       "url": "https://senate.gov.pk/uploads/documents/debates/1793266658_261.pdf#page=20",
@@ -68981,6 +69163,954 @@
       "target": "",
       "stance": "Supports stronger esports selection, training and youth education",
       "proposition": "Improve athlete selection and train coaches and referees."
+    },
+    {
+      "market": "PK",
+      "date": "2026-04-02",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform accountability, unlawful content removal and intermediary liability",
+      "priority": true,
+      "origin": "Historical review · original parliamentary scanned question and reply, OCR reviewed",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "",
+      "cues": [],
+      "deadline": "",
+      "id": "PK-NA-20260402-Q49",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "Aliya Kamran · TikTok harmful content and platform accountability",
+      "summary": "Kamran asked the IT and telecommunications ministry to explain government action against unlawful material circulating on TikTok, including steps to address its dissemination and hold individuals and platforms accountable. The question sought clarification of enforcement measures and legal responsibility rather than constituting a new enforcement decision.",
+      "url": "https://na.gov.pk/uploads/documents/questions/69ce7f43653a7_383.pdf#page=51",
+      "citations": [
+        "https://na.gov.pk/uploads/documents/questions/69ce7f43653a7_383.pdf#page=51",
+        "https://na.gov.pk/uploads/documents/questions/69ce7f43653a7_383.pdf#page=52"
+      ],
+      "speaker": "Aliya Kamran",
+      "role": "Legislator",
+      "office": "National Assembly of Pakistan",
+      "addressee": "Minister for Information Technology and Telecommunication",
+      "span": "National Assembly, April 2, 2026, Q49, pages 51 to 52",
+      "requestedAction": "Explain content control and platform accountability measures."
+    },
+    {
+      "market": "PK",
+      "date": "2026-04-02",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform accountability, unlawful content removal and intermediary liability",
+      "priority": true,
+      "origin": "Historical review · original parliamentary scanned question and reply, OCR reviewed",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "",
+      "cues": [],
+      "deadline": "",
+      "id": "PK-NA-20260402-Q49-A",
+      "kind": "Response",
+      "stage": "Government written response",
+      "title": "Shaza Fatima Khawaja · TikTok content removal and legal platform responsibility",
+      "summary": "Khawaja reported NCCIA had identified and referred over 600 religious-offense URLs, 426 modesty and 1,695 dignity URLs for blocking. PTA combined monitoring, reports and platform channels. She said platforms then faced no criminal or civil liability, but the 2021 Rules required action against violating content.",
+      "url": "https://na.gov.pk/uploads/documents/questions/69ce7f43653a7_383.pdf#page=52",
+      "citations": [
+        "https://na.gov.pk/uploads/documents/questions/69ce7f43653a7_383.pdf#page=52",
+        "https://na.gov.pk/uploads/documents/questions/69ce7f43653a7_383.pdf#page=53",
+        "https://na.gov.pk/uploads/documents/questions/69ce7f43653a7_383.pdf#page=54"
+      ],
+      "speaker": "Shaza Fatima Khawaja",
+      "role": "Minister",
+      "office": "Ministry of Information Technology and Telecommunication",
+      "span": "National Assembly, April 2, 2026, Q49 actual written reply, pages 52 to 54",
+      "target": "PK-NA-20260402-Q49",
+      "stance": "Explains existing content-removal duties and legal liability",
+      "proposition": "Platform accountability, unlawful content removal and intermediary liability"
+    },
+    {
+      "id": "NP-NA-BHUSAL-20260123",
+      "market": "NP",
+      "instrument": "NP-NA-JCC7TZJz",
+      "date": "2026-01-23",
+      "kind": "Question",
+      "stage": "Parliamentary intervention and request to government; actual official transcript",
+      "title": "Beduram Bhusal · Opposes executive social-media bans; asks government to decide bill's future",
+      "summary": "Condemned the former government's executive social-media shutdown as unnecessarily restricting criticism. Favored amending and passing the pending bill through Parliament instead. Asked the current government for a prompt decision on withdrawal or further committee deliberation, with the relevant minister present and government position clarified.",
+      "url": "https://na.parliament.gov.np/uploads/attachments/zvkyxhmpjs9e6dci.pdf#page=1",
+      "citations": [
+        "https://na.parliament.gov.np/uploads/attachments/zvkyxhmpjs9e6dci.pdf#page=1",
+        "https://na.parliament.gov.np/uploads/attachments/k1iefaxhz0rom6ma.pdf#page=1",
+        "https://na.parliament.gov.np/np/videos/Baithak-2-1769158661"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Executive platform blocking, legislative due process",
+      "priority": true,
+      "origin": "Historical review · actual indexed original National Assembly transcript (323 lines), not machine translation. Direct access remains restricted.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Beduram Bhusal",
+      "role": "Legislator",
+      "office": "National Assembly",
+      "stance": "Opposes executive shutdown; favors revised statutory framework",
+      "proposition": "Executive platform blocking, legislative due process",
+      "target": "",
+      "group": "",
+      "span": "19th session meeting 2 / 9 Magh 2082 Friday / 13:32, source lines 43–67. Printed pages 9–13. No individually linked government answer; later Feb 6 withdrawal motion is outcome only."
+    },
+    {
+      "id": "TH-HOUSE-20261125-PARADORN",
+      "market": "TH",
+      "instrument": "TH-CHILD-EXPLOITATION-CRIMINAL-DRAFT-2569",
+      "date": "2026-11-25",
+      "title": "Paradorn Prissananantakul: online child protection criminal-code bills",
+      "kind": "Statement",
+      "stage": "Government bill introduction",
+      "summary": "Introduced the Cabinet’s criminal-code amendment covering early grooming, sexual messages to children aged 18 or younger, sextortion, repeated stalking and bullying, with enhanced penalties for vulnerable victims and repeated offending. He said online conduct exposed children to wider harm and existing offenses did not adequately address it.",
+      "url": "https://taepras.github.io/mptracker/meeting/2026-11-25/",
+      "citations": [
+        "https://taepras.github.io/mptracker/meeting/2026-11-25/",
+        "https://taepras.github.io/mptracker/api/meeting/2026-11-25/speeches.json",
+        "https://asrs.parliament.go.th/video/2026/122/63",
+        "https://www.oja.go.th/2026/11/27/%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%AF-%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Child online safety, grooming, deepfakes, cyberbullying and platform evidence",
+      "priority": true,
+      "origin": "Historical review · ASRS-derived public transcript reproduction; not independently checked against video. Official OJA corroborates sitting.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Paradorn Prissananantakul",
+      "office": "Minister attached to the Prime Minister’s Office",
+      "role": "Minister",
+      "target": "",
+      "stance": "Supports criminal-code extension for online child protection",
+      "proposition": "Criminal-code amendments on child exploitation and digital harassment"
+    },
+    {
+      "id": "TH-HOUSE-20261125-RUDKLAO",
+      "market": "TH",
+      "instrument": "TH-CHILD-EXPLOITATION-CRIMINAL-DRAFT-2569",
+      "date": "2026-11-25",
+      "title": "Rudklao Intawong Suwankiri: online child protection criminal-code bills",
+      "kind": "Comment",
+      "stage": "Private-member bill introduction",
+      "summary": "Argued existing law intervenes too late in grooming, including manipulation through video-game items and social media. Her bill would criminalize early grooming, sexting, sextortion, stalking and bullying, extend jurisdiction over offenses abroad, and strengthen repeat-offender measures. She urged House acceptance of the three bills.",
+      "url": "https://taepras.github.io/mptracker/meeting/2026-11-25/",
+      "citations": [
+        "https://www.parliament.go.th/section77/manage/files/file_20260529075526_3_576.pdf",
+        "https://taepras.github.io/mptracker/meeting/2026-11-25/",
+        "https://taepras.github.io/mptracker/api/meeting/2026-11-25/speeches.json",
+        "https://asrs.parliament.go.th/video/2026/122/64",
+        "https://www.oja.go.th/2026/11/27/%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%AF-%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Child online safety, grooming, deepfakes, cyberbullying and platform evidence",
+      "priority": true,
+      "origin": "Historical review · ASRS-derived public transcript reproduction; not independently checked against video. Official OJA corroborates sitting.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Rudklao Intawong Suwankiri",
+      "office": "Democrat Party list MP",
+      "role": "Legislator",
+      "target": "",
+      "stance": "Supports earlier intervention and criminalisation of online grooming",
+      "proposition": "Criminal-code amendments on child exploitation and digital harassment"
+    },
+    {
+      "id": "TH-HOUSE-20261125-SASINAN",
+      "market": "TH",
+      "instrument": "TH-CHILD-EXPLOITATION-CRIMINAL-DRAFT-2569",
+      "date": "2026-11-25",
+      "title": "Sasinan Thammanithinan: online child protection criminal-code bills",
+      "kind": "Comment",
+      "stage": "Private-member bill introduction",
+      "summary": "Proposed stronger protection than the Cabinet and Democrat drafts, citing grooming through games and social media and AI-manipulated intimate images. Her proposed offenses include grooming adults around children to gain access, nonconsensual image dissemination and AI-altered imagery, with stronger penalties for child victims.",
+      "url": "https://taepras.github.io/mptracker/meeting/2026-11-25/",
+      "citations": [
+        "https://taepras.github.io/mptracker/meeting/2026-11-25/",
+        "https://taepras.github.io/mptracker/api/meeting/2026-11-25/speeches.json",
+        "https://asrs.parliament.go.th/video/2026/122/68",
+        "https://www.oja.go.th/2026/11/27/%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%AF-%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Child online safety, grooming, deepfakes, cyberbullying and platform evidence",
+      "priority": true,
+      "origin": "Historical review · ASRS-derived public transcript reproduction; not independently checked against video. Official OJA corroborates sitting.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Sasinan Thammanithinan",
+      "office": "People’s Party MP, Bangkok Sai Mai",
+      "role": "Legislator",
+      "target": "",
+      "stance": "Supports expanded grooming and AI-image protections",
+      "proposition": "Criminal-code amendments on child exploitation and digital harassment"
+    },
+    {
+      "id": "TH-HOUSE-20261125-CHAT",
+      "market": "TH",
+      "instrument": "TH-CHILD-EXPLOITATION-CRIMINAL-DRAFT-2569",
+      "date": "2026-11-25",
+      "title": "Chat Supattanawanich: online child protection criminal-code bills",
+      "kind": "Comment",
+      "stage": "First-reading policy position",
+      "summary": "Supported the bills but urged proportionate responses to youth bullying, safeguards for good-faith criticism, standardized evidence collection, and urgent removal of harmful child imagery. He highlighted delays or refusals by foreign platforms and asked the committee to hear police, DSI and MDES on digital evidence access.",
+      "url": "https://taepras.github.io/mptracker/meeting/2026-11-25/",
+      "citations": [
+        "https://taepras.github.io/mptracker/meeting/2026-11-25/",
+        "https://taepras.github.io/mptracker/api/meeting/2026-11-25/speeches.json",
+        "https://asrs.parliament.go.th/video/2026/122/73",
+        "https://www.oja.go.th/2026/11/27/%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%AF-%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Child online safety, grooming, deepfakes, cyberbullying and platform evidence",
+      "priority": true,
+      "origin": "Historical review · ASRS-derived public transcript reproduction; not independently checked against video. Official OJA corroborates sitting.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Chat Supattanawanich",
+      "office": "People’s Party MP, Nakhon Ratchasima constituency 1",
+      "role": "Legislator",
+      "target": "",
+      "stance": "Supports child safety with evidence, proportionality and platform cooperation safeguards",
+      "proposition": "Criminal-code amendments on child exploitation and digital harassment"
+    },
+    {
+      "id": "TH-HOUSE-20261125-CHAIWAT",
+      "market": "TH",
+      "instrument": "TH-CHILD-EXPLOITATION-CRIMINAL-DRAFT-2569",
+      "date": "2026-11-25",
+      "title": "Chaiwat Rang Lek: online child protection criminal-code bills",
+      "kind": "Response",
+      "stage": "Government first-reading response",
+      "summary": "Acknowledged Chat’s recommendations on restorative justice, evidence and digital-data access, and welcomed Sasinan’s detailed draft. He said concerns would be conveyed to the committee and existing broad wording might encompass deepfakes, but committee review was needed for practical implementation. He did not promise specific platform duties.",
+      "url": "https://taepras.github.io/mptracker/meeting/2026-11-25/",
+      "citations": [
+        "https://taepras.github.io/mptracker/meeting/2026-11-25/",
+        "https://taepras.github.io/mptracker/api/meeting/2026-11-25/speeches.json",
+        "https://asrs.parliament.go.th/video/2026/122/89",
+        "https://www.oja.go.th/2026/11/27/%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%AF-%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Child online safety, grooming, deepfakes, cyberbullying and platform evidence",
+      "priority": true,
+      "origin": "Historical review · ASRS-derived public transcript reproduction; not independently checked against video. Official OJA corroborates sitting.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Chaiwat Rang Lek",
+      "office": "Office of Justice Affairs legal and justice-process adviser; Ministry of Justice representative",
+      "role": "Government respondent",
+      "target": "TH-HOUSE-20261125-CHAT",
+      "stance": "Welcomes committee scrutiny of digital evidence, deepfakes and youth proportionality",
+      "proposition": "Criminal-code amendments on child exploitation and digital harassment"
+    },
+    {
+      "id": "TH-HOUSE-20261125-FIRST-READING",
+      "market": "TH",
+      "instrument": "TH-CHILD-EXPLOITATION-CRIMINAL-DRAFT-2569",
+      "date": "2026-11-25",
+      "title": "Three criminal-code child online protection bills pass first reading",
+      "kind": "Legislation",
+      "stage": "First reading approved; committee scrutiny",
+      "summary": "The House accepted three related criminal-code drafts, chose the Cabinet bill as the base and established a 24-member committee. Official OJA release reports 426 votes for, none against, one abstention, three nonvoters; 15 days for amendments and first committee meeting on December 3. No final enactment verified.",
+      "url": "https://taepras.github.io/mptracker/meeting/2026-11-25/",
+      "citations": [
+        "https://taepras.github.io/mptracker/meeting/2026-11-25/",
+        "https://taepras.github.io/mptracker/api/meeting/2026-11-25/speeches.json",
+        "https://www.oja.go.th/2026/11/27/%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%AF-%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84/",
+        "https://www.parliament.go.th/section77/manage/files/file_20260529075526_3_576.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Child online safety and digital harassment",
+      "priority": true,
+      "origin": "Historical review · official indexed OJA publication and original private-member draft",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "",
+      "office": "",
+      "role": "",
+      "target": "",
+      "stance": ""
+    },
+    {
+      "id": "SA-SHURA-20260615-QAHTANI",
+      "market": "SA",
+      "instrument": "",
+      "date": "2026-06-15",
+      "title": "Muflih Al Qahtani · Child-directed digital content",
+      "summary": "Al Qahtani called on CST to work with relevant agencies to develop child-directed content that reflects national values and balances protection with digital development. The parliamentary committee requested more time to consider members’ comments; CST did not issue a response in this record.",
+      "url": "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/29-12-1447-02",
+      "speaker": "Muflih Al Qahtani",
+      "role": "Legislator",
+      "office": "Shura Council",
+      "topic": "Child-focused content and protection",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "stage": "36th sitting contribution",
+      "kind": "Comment",
+      "citations": [
+        "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/29-12-1447-02"
+      ],
+      "stance": "Supports child-directed content development",
+      "proposition": "Child-focused content and protection",
+      "priority": true,
+      "origin": "Historical review · official publisher document",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "SA-SHURA-20260615-ABDULKARIM",
+      "market": "SA",
+      "instrument": "",
+      "date": "2026-06-15",
+      "title": "Latifa Al Abdulkarim · Responsible government AI agents",
+      "summary": "Al Abdulkarim urged the Digital Government Authority to address the infrastructure and enabling conditions needed for responsible adoption of AI agents in public services. The committee requested more time to consider members’ comments. No regulator answer or private-sector AI duty was established.",
+      "url": "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/29-12-1447-02",
+      "speaker": "Latifa Al Abdulkarim",
+      "role": "Legislator",
+      "office": "Shura Council",
+      "topic": "Responsible AI use in government",
+      "sectors": [
+        "General / other"
+      ],
+      "stage": "36th sitting contribution",
+      "kind": "Comment",
+      "citations": [
+        "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/29-12-1447-02"
+      ],
+      "stance": "Supports responsible AI agents in public services",
+      "proposition": "Responsible AI use in government",
+      "priority": true,
+      "origin": "Historical review · official publisher document",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "SA-SHURA-20260520-SDAIA",
+      "market": "SA",
+      "instrument": "",
+      "date": "2026-05-20",
+      "title": "Shura recommendation · AI service licensing and unlawful AI uses",
+      "summary": "The Shura Council recommended faster AI and data licensing and coordination to monitor and counter unlawful AI use, particularly deepfakes and digital disinformation. Committee chair Issa Al Otaibi delivered the committee’s view. The recommendation is nonbinding; no regulator response or enactment was confirmed.",
+      "url": "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/03-12-1447-01",
+      "speaker": "Issa Al Otaibi",
+      "role": "Legislator",
+      "office": "Shura Council committee chair",
+      "topic": "AI licensing, deepfakes and disinformation",
+      "sectors": [
+        "General / other"
+      ],
+      "stage": "Recommendation · May 20 publication, May 19 sitting",
+      "kind": "Statement",
+      "citations": [
+        "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/03-12-1447-01"
+      ],
+      "stance": "Reported committee recommendation, not personal position",
+      "proposition": "AI licensing, deepfakes and disinformation",
+      "priority": true,
+      "origin": "Historical review · official publisher document",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AE-FNC-20260429-CHILD-SAFETY",
+      "market": "AE",
+      "instrument": "",
+      "date": "2026-04-29",
+      "title": "Saqr Ghobash · FNC child digital safety discussion request",
+      "summary": "The FNC, chaired by Ghobash, reviewed outgoing communications approving requests to discuss several policy matters, including child digital safety and data security. This records the Council’s institutional request, not the chair’s personal stance on provider duties.",
+      "url": "https://www.wam.ae/ar/article/bzyl2dk-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D9%8A%D9%88%D8%B5%D9%8A-%D8%A8%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D8%AC%D9%84%D8%B3-%D9%84%D9%84%D9%87%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9",
+      "speaker": "Saqr Ghobash",
+      "role": "Legislator",
+      "office": "Federal National Council speaker",
+      "topic": "Child digital safety policy and parliamentary oversight",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "stage": "Institutional policy discussion request",
+      "kind": "Statement",
+      "citations": [
+        "https://www.wam.ae/ar/article/bzyl2dk-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D9%8A%D9%88%D8%B5%D9%8A-%D8%A8%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D8%AC%D9%84%D8%B3-%D9%84%D9%84%D9%87%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9"
+      ],
+      "stance": "Chaired institutional discussion request",
+      "proposition": "Child digital safety policy and parliamentary oversight",
+      "priority": true,
+      "origin": "Historical review · complete indexed official WAM or Cabinet article; direct automated retrieval unconfirmed",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AE-CABINET-20260902-CHILD-SAFETY",
+      "market": "AE",
+      "instrument": "",
+      "date": "2026-09-02",
+      "title": "Mohammed bin Rashid Al Maktoum · Cabinet approves FNC discussion request",
+      "summary": "The Cabinet, chaired by Al Maktoum, approved the FNC’s requests to discuss government policy on enhancing child digital safety and data security and sovereignty. This is an institutional acknowledgment permitting policy scrutiny, not a substantive answer or new provider obligation.",
+      "url": "https://uaecabinet.ae/ar/news/mohammed-bin-rashid-chairs-uae-cabinet-meeting-sets-out-three-messages-to-government-teams-as-new-season-begins",
+      "speaker": "Mohammed bin Rashid Al Maktoum",
+      "role": "Prime Minister",
+      "office": "UAE Cabinet",
+      "topic": "Child digital safety policy and parliamentary oversight",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "stage": "Cabinet approval of policy discussion",
+      "kind": "Statement",
+      "citations": [
+        "https://uaecabinet.ae/ar/news/mohammed-bin-rashid-chairs-uae-cabinet-meeting-sets-out-three-messages-to-government-teams-as-new-season-begins",
+        "https://www.wam.ae/ar/article/c21los7-%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D9%86-%D8%B1%D8%A7%D8%B4%D8%AF-%D9%8A%D8%AA%D8%B1%D8%A3%D8%B3-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D8%A7-%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%88%D9%8A%D9%88%D8%AC%D9%87"
+      ],
+      "stance": "Chaired Cabinet approval of discussion request",
+      "proposition": "Child digital safety policy and parliamentary oversight",
+      "priority": true,
+      "origin": "Historical review · complete indexed official WAM or Cabinet article; direct automated retrieval unconfirmed",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AE-FNC-20261021-CHILD-SAFETY",
+      "market": "AE",
+      "instrument": "",
+      "date": "2026-10-21",
+      "title": "Mariam Majid bin Thania · FNC planned child safety review",
+      "summary": "The Social Affairs Committee chaired by bin Thania reviewed topics for study during the fourth ordinary session, including child digital safety. The study plan approved that day concerned low-income social support, not child digital safety. No individual position or government answer was recorded.",
+      "url": "https://www.wam.ae/ar/article/c2urwzi-%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B9%D8%AA%D9%85%D8%AF-%D8%AE%D8%B7%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%85%D9%88%D8%B6%D9%88%D8%B9-%D8%A7%D9%84%D8%AF%D8%B9%D9%85",
+      "speaker": "Mariam Majid bin Thania",
+      "role": "Legislator",
+      "office": "Federal National Council committee chair",
+      "topic": "Child digital safety policy and parliamentary oversight",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "stage": "Committee agenda",
+      "kind": "Statement",
+      "citations": [
+        "https://www.wam.ae/ar/article/c2urwzi-%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B9%D8%AA%D9%85%D8%AF-%D8%AE%D8%B7%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%85%D9%88%D8%B6%D9%88%D8%B9-%D8%A7%D9%84%D8%AF%D8%B9%D9%85"
+      ],
+      "stance": "Chaired committee agenda review",
+      "proposition": "Child digital safety policy and parliamentary oversight",
+      "priority": true,
+      "origin": "Historical review · complete indexed official WAM or Cabinet article; direct automated retrieval unconfirmed",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AE-FNC-20261124-CHILD-SAFETY",
+      "market": "AE",
+      "instrument": "",
+      "date": "2026-11-24",
+      "title": "Abdulrahman Mohammed Al Owais · Confirmation of policy discussion approval",
+      "summary": "The FNC received correspondence from Al Owais conveying Cabinet approval for policy discussions including child digital safety and data security. The Speaker referred the approved topics to the relevant committees. This advances parliamentary scrutiny but does not establish new legislative provisions.",
+      "url": "https://www.wam.ae/ar/article/c3f0nzk-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9",
+      "speaker": "Abdulrahman Mohammed Al Owais",
+      "role": "Minister",
+      "office": "Minister of State for Federal National Council Affairs",
+      "topic": "Child digital safety policy and parliamentary oversight",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "stage": "Ministerial correspondence and committee referral",
+      "kind": "Statement",
+      "citations": [
+        "https://www.wam.ae/ar/article/c3f0nzk-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9",
+        "https://uaecabinet.ae/ar/news/mohammed-bin-rashid-chairs-uae-cabinet-meeting-sets-out-three-messages-to-government-teams-as-new-season-begins"
+      ],
+      "stance": "Conveyed Cabinet approval",
+      "proposition": "Child digital safety policy and parliamentary oversight",
+      "priority": true,
+      "origin": "Historical review · complete indexed official WAM or Cabinet article; direct automated retrieval unconfirmed",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-DEC3643-2025@2025-09-29",
+      "market": "LA",
+      "instrument": "LA-DEC3643-2025",
+      "date": "2025-09-29",
+      "title": "Decision No. 3643/MTC on Digital Technology Business Operations",
+      "kind": "Legislation",
+      "stage": "Signed ministerial decision",
+      "summary": "The ministry signed digital business licensing and technical safety requirements. Article 24 establishes AI management, risk management, reliability and user support requirements. Article 56 specifies replacement of the 2017 software and internet-content decision on effect; separate commencement date remains blank.",
+      "url": "https://www.mtc.gov.la/index.php?file=dm6dJnUYu8h2enfJoN9xzi%2F0ab9aafd7d6777a862a7a67b302d0f9a.pdf&r=site%2Fdownloadfile",
+      "citations": [
+        "https://www.mtc.gov.la/index.php?file=dm6dJnUYu8h2enfJoN9xzi%2F0ab9aafd7d6777a862a7a67b302d0f9a.pdf&r=site%2Fdownloadfile",
+        "https://laoofficialgazette.gov.la/index.php?id=2464&r=site%2Fdisplay"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI service licensing and technical safeguards",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-DEC3643-2025@2025-10-02",
+      "market": "LA",
+      "instrument": "LA-DEC3643-2025",
+      "date": "2025-10-02",
+      "title": "Decision No. 3643/MTC published in the Official Gazette",
+      "kind": "Legislation",
+      "stage": "Official Gazette publication; exact commencement unresolved",
+      "summary": "Published October 2 and listed current in the Official Gazette. The separate effective date is blank in the signed text. Subsequent ministry dissemination confirms implementation activity, but not the specific commencement day.",
+      "url": "https://laoofficialgazette.gov.la/index.php?id=2464&r=site%2Fdisplay",
+      "citations": [
+        "https://laoofficialgazette.gov.la/index.php?id=2464&r=site%2Fdisplay",
+        "https://www.mtc.gov.la/index.php?file=dm6dJnUYu8h2enfJoN9xzi%2F0ab9aafd7d6777a862a7a67b302d0f9a.pdf&r=site%2Fdownloadfile",
+        "https://mtc.gov.la/index.php?id=2192&r=site%2Fdetail"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI service licensing and technical safeguards",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-ORDER664-2003@2003-10-22",
+      "market": "LA",
+      "instrument": "LA-ORDER664-2003",
+      "date": "2003-10-22",
+      "title": "Order No. 664 on Management, Inspection and Approval of All Types of Gaming",
+      "kind": "Legislation",
+      "stage": "Signed and effective as issued; current consolidation unresolved",
+      "summary": "The ministry established import and commercial gaming venue controls, distinguishing ordinary internet, controller, CD and educational games from casino games. Restrictions cover harmful programs, unauthorized venues and physical premises. Subsequent license restrictions remain unclear; no remote publisher-specific duty inferred.",
+      "url": "https://www.laotradeportal.gov.la/upload/files/Provision%20on%20Management%2C%20Inpection%20and%20Permit%20all%20Games%20in%20Lao%20PDR.pdf",
+      "citations": [
+        "https://www.laotradeportal.gov.la/upload/files/Provision%20on%20Management%2C%20Inpection%20and%20Permit%20all%20Games%20in%20Lao%20PDR.pdf",
+        "https://www.laotradeportal.gov.la/en-gb/site/display/866",
+        "https://www.laotradeportal.gov.la/upload/files/94._License_to_Operate_Gaming_Business.pdf"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game imports and commercial gaming venue safety",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KH-MPTC-COP-2023@2023-06-29",
+      "market": "KH",
+      "instrument": "KH-MPTC-COP-2023",
+      "date": "2023-06-29",
+      "title": "Minister signs child online protection industry guidelines foreword",
+      "kind": "Guidance",
+      "stage": "Ministerial endorsement; nonbinding",
+      "summary": "Minister Chea Vandeth endorsed technical guidance addressing risks to children in digital products and encouraged private companies to comply. The recommendations cover social and messaging services, online games, safety-by-design and child-friendly reporting.",
+      "url": "https://www.unicef.org/cambodia/media/8126/file/Full%20Final%20Guidelines_English.pdf#page=5",
+      "citations": [
+        "https://www.unicef.org/cambodia/media/8126/file/Full%20Final%20Guidelines_English.pdf#page=5",
+        "https://www.unicef.org/cambodia/media/8126/file/Full%20Final%20Guidelines_English.pdf",
+        "https://www.unicef.org/cambodia/press-releases/cambodia-launches-child-online-protection-guidelines-digital-industry-ensure-safety"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Child online protection industry guidelines",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KH-MPTC-COP-2023@2023-07-06",
+      "market": "KH",
+      "instrument": "KH-MPTC-COP-2023",
+      "date": "2023-07-06",
+      "title": "Launch of Cambodian child online protection industry guidelines",
+      "kind": "Guidance",
+      "stage": "Public launch; nonbinding",
+      "summary": "The ministry and UNICEF launched industry guidance promoting safeguarding policies, prevention and response to child exploitation, blocking and reporting tools, user assistance and child data privacy. No new standalone statutory offense or penalty arises from the guidelines.",
+      "url": "https://www.unicef.org/cambodia/press-releases/cambodia-launches-child-online-protection-guidelines-digital-industry-ensure-safety",
+      "citations": [
+        "https://www.unicef.org/cambodia/press-releases/cambodia-launches-child-online-protection-guidelines-digital-industry-ensure-safety",
+        "https://www.unicef.org/cambodia/media/8126/file/Full%20Final%20Guidelines_English.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Child online protection industry guidelines",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KH-NVAC-2025-2030@2025-07-18",
+      "market": "KH",
+      "instrument": "KH-NVAC-2025-2030",
+      "date": "2025-07-18",
+      "title": "National Action Plan on Prevention and Response to Violence Against Children 2025 to 2030",
+      "kind": "Policy",
+      "stage": "Council of Ministers approval",
+      "summary": "The Council of Ministers approved a national plan targeting online child protection, industry guideline implementation, hotlines, and passage of child protection and information technology crimes laws. The plan creates no standalone provider duty.",
+      "url": "https://data.opendevelopmentcambodia.net/en/dataset/e8a76bfe-763b-4f26-871a-cdc79c2611f1/resource/81a7bb58-7c90-4bda-8e05-471f36cc9fb2/download/nvac-2025-2030-english-version.pdf.pdf",
+      "citations": [
+        "https://data.opendevelopmentcambodia.net/en/dataset/e8a76bfe-763b-4f26-871a-cdc79c2611f1/resource/81a7bb58-7c90-4bda-8e05-471f36cc9fb2/download/nvac-2025-2030-english-version.pdf.pdf",
+        "https://www.cncc.gov.kh/public/media/resource/1754529657_d5677a783e6964566b0b.pdf",
+        "https://www.unicef.org/cambodia/reports/cambodias-national-plan-end-violence-against-children"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Online child protection policy and legislative roadmap",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KH-NVAC-2025-2030@2025-07-30",
+      "market": "KH",
+      "instrument": "KH-NVAC-2025-2030",
+      "date": "2025-07-30",
+      "title": "National Action Plan on Prevention and Response to Violence Against Children 2025 to 2030",
+      "kind": "Policy",
+      "stage": "Prime ministerial endorsement",
+      "summary": "The prime minister endorsed the 2025 to 2030 plan, which prioritizes online child exploitation prevention and passage of the Child Protection Law.",
+      "url": "https://www.unicef.org/cambodia/reports/cambodias-national-plan-end-violence-against-children",
+      "citations": [
+        "https://data.opendevelopmentcambodia.net/en/dataset/e8a76bfe-763b-4f26-871a-cdc79c2611f1/resource/81a7bb58-7c90-4bda-8e05-471f36cc9fb2/download/nvac-2025-2030-english-version.pdf.pdf",
+        "https://www.cncc.gov.kh/public/media/resource/1754529657_d5677a783e6964566b0b.pdf",
+        "https://www.unicef.org/cambodia/reports/cambodias-national-plan-end-violence-against-children"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Online child protection policy and legislative roadmap",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KH-NVAC-2025-2030@2025-10-06",
+      "market": "KH",
+      "instrument": "KH-NVAC-2025-2030",
+      "date": "2025-10-06",
+      "title": "National Action Plan on Prevention and Response to Violence Against Children 2025 to 2030",
+      "kind": "Policy",
+      "stage": "Public launch",
+      "summary": "The government launched the plan, emphasizing online child protection, prospective legislation, digital case reporting, cross-sector implementation and monitoring. It remains a national policy roadmap rather than a standalone platform law.",
+      "url": "https://www.unicef.org/cambodia/reports/cambodias-national-plan-end-violence-against-children",
+      "citations": [
+        "https://data.opendevelopmentcambodia.net/en/dataset/e8a76bfe-763b-4f26-871a-cdc79c2611f1/resource/81a7bb58-7c90-4bda-8e05-471f36cc9fb2/download/nvac-2025-2030-english-version.pdf.pdf",
+        "https://www.cncc.gov.kh/public/media/resource/1754529657_d5677a783e6964566b0b.pdf",
+        "https://www.unicef.org/cambodia/reports/cambodias-national-plan-end-violence-against-children"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Online child protection policy and legislative roadmap",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "KH-AI-STRATEGY-V5-2025@2025-06-01",
+      "market": "KH",
+      "instrument": "KH-AI-STRATEGY-V5-2025",
+      "date": "2025-06-01",
+      "title": "Public consultation on draft National Artificial Intelligence Strategy",
+      "kind": "Consultation",
+      "stage": "Opened June 1, 2025; closed June 20, 2025 at 23:59 local time",
+      "summary": "The ministry opened consultation on the draft national AI strategy following technical and inter-ministerial reviews. Version 5 proposes risk-based responsible AI policy, prospective regulation of harmful AI-generated content and further governance mechanisms.",
+      "url": "https://new.mptc.cloud/en/2025/06/announcement-on-progress-of-preparing-and-opening-public-consultation-on-draft-national-artificial-intelligence-strategy/",
+      "citations": [
+        "https://new.mptc.cloud/en/2025/06/announcement-on-progress-of-preparing-and-opening-public-consultation-on-draft-national-artificial-intelligence-strategy/",
+        "https://data.opendevelopmentcambodia.net/en/dataset/5524b0b4-bb31-4cad-abf4-a36f8e82073d/resource/a35e29b9-3dbf-4a5d-92a9-4d3558ed3c03/download/nais-v5-en-for-consultation-clean.pdf",
+        "https://ai.gov.kh/press-release-on-process-of-artificial-intelligence-governance/"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI strategy consultation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2025-06-20"
+    },
+    {
+      "id": "KH-AI-STRATEGY-V5-2025@2025-07-01",
+      "market": "KH",
+      "instrument": "KH-AI-STRATEGY-V5-2025",
+      "date": "2025-07-01",
+      "title": "National workshop on draft National Artificial Intelligence Strategy",
+      "kind": "Consultation",
+      "stage": "National workshop July 1 to 2, 2025; no adoption established",
+      "summary": "The ministry and government partners reviewed the draft strategy and launched Cambodia’s AI readiness assessment report. The workshop supports policy development; the draft remained distinct from an enacted AI law.",
+      "url": "https://cadt.edu.kh/official-launching-of-the-artificial-intelligence-readiness-assessment-report-in-cambodia/",
+      "citations": [
+        "https://cadt.edu.kh/official-launching-of-the-artificial-intelligence-readiness-assessment-report-in-cambodia/",
+        "https://data.opendevelopmentcambodia.net/en/dataset/5524b0b4-bb31-4cad-abf4-a36f8e82073d/resource/a35e29b9-3dbf-4a5d-92a9-4d3558ed3c03/download/nais-v5-en-for-consultation-clean.pdf"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "National AI strategy workshop",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "LA-AI-STRATEGY-SIMMALAVONG-20260127",
+      "market": "LA",
+      "instrument": "",
+      "date": "2026-01-27",
+      "title": "Santisouk Simmalavong · National AI strategy and ethics",
+      "kind": "Statement",
+      "stage": "Attributed official position; no government response identified",
+      "summary": "Announced that Laos’s national AI strategy would draw on UNESCO’s ethics readiness assessment. He emphasized domestic AI capabilities, cultural identity, global connectivity and narrowing the digital divide. The remarks support responsible and inclusive AI development, without announcing binding provider duties.",
+      "url": "https://kpl.gov.la/EN/detail.aspx?id=96675",
+      "citations": [
+        "https://kpl.gov.la/EN/detail.aspx?id=96675"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "National AI strategy and responsible AI",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Santisouk Simmalavong",
+      "role": "Minister",
+      "office": "Ministry of Technology and Communications",
+      "stance": "Supports responsible and inclusive AI development",
+      "proposition": "National AI strategy and responsible AI",
+      "target": "",
+      "group": "",
+      "span": "January 27 remarks; KPL report January 30, 2026"
+    },
+    {
+      "id": "LA-DIGITAL-LICENSING-INSIXIENGMAY-20260625",
+      "market": "LA",
+      "instrument": "LA-DEC3643-2025",
+      "date": "2026-06-25",
+      "title": "Xayleuxa Insixiengmay · Digital platform licensing rollout",
+      "kind": "Statement",
+      "stage": "Attributed official position; no government response identified",
+      "summary": "At the ministry’s dissemination workshop for digital business and platform decisions, the deputy minister urged businesses to use online licensing and public-private actors to cooperate on cybersecurity. The ministry reported a pilot operating since October 7, 2025 with more than 100 companies participating.",
+      "url": "https://mtc.gov.la/index.php?id=2192&r=site%2Fdetail",
+      "citations": [
+        "https://mtc.gov.la/index.php?id=2192&r=site%2Fdetail"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Digital platform and business licensing implementation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Xayleuxa Insixiengmay (ໄຊລືຊາ ອິນສີຊຽງໃໝ່)",
+      "role": "Deputy Minister",
+      "office": "Ministry of Technology and Communications",
+      "stance": "Supports online licensing uptake and secure digital service governance",
+      "proposition": "Digital platform and business licensing implementation",
+      "target": "",
+      "group": "",
+      "span": "Action date in source report"
+    },
+    {
+      "id": "LA-AI-STRATEGY-INSIXIENGMAY-20261116",
+      "market": "LA",
+      "instrument": "",
+      "date": "2026-11-16",
+      "title": "Xayleuxa Insixiengmay · National AI strategy and cybersecurity",
+      "kind": "Statement",
+      "stage": "Attributed official position; no government response identified",
+      "summary": "In the ministry’s November 16 account of FrancoTech, the deputy minister confirmed recent adoption of the national AI strategy for 2026 to 2035 and cybersecurity amendment. He described both as supporting trust in digital transformation and protecting citizens against cyber threats.",
+      "url": "https://mtc.gov.la/index.php?id=2304&r=site%2Fdetail",
+      "citations": [
+        "https://mtc.gov.la/index.php?id=2304&r=site%2Fdetail"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "National AI strategy adoption and digital security",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Xayleuxa Insixiengmay (ໄຊລືຊາ ອິນສີຊຽງໃໝ່)",
+      "role": "Deputy Minister",
+      "office": "Ministry of Technology and Communications",
+      "stance": "Supports governance and digital trust",
+      "proposition": "National AI strategy adoption and digital security",
+      "target": "",
+      "group": "",
+      "span": "Publication November 16, 2026; FrancoTech November 14 to 16; precise roundtable date not separately stated"
+    },
+    {
+      "id": "KH-AI-STRATEGY-SOTHIE-20250513",
+      "market": "KH",
+      "instrument": "KH-AI-STRATEGY-V5-2025",
+      "date": "2025-05-13",
+      "title": "Keo Sothie · National AI strategy inter-ministerial consultation",
+      "kind": "Statement",
+      "stage": "Attributed official position; no government response identified",
+      "summary": "Chaired two consultations gathering input from representatives of 25 ministries and institutions. Participants discussed sector priorities and AI adoption opportunities and agreed to provide written inputs to refine the draft. The source attributes these views to participants, not a separate personal legislative position.",
+      "url": "https://ai.gov.kh/%E1%9E%AF%E1%9E%80%E1%9E%A7%E1%9E%8F%E1%9F%92%E1%9E%8F%E1%9E%98%E1%9E%9A%E1%9E%8A%E1%9F%92%E1%9E%8B%E1%9E%9B%E1%9F%81%E1%9E%81%E1%9E%B6%E1%9E%92%E1%9E%B7%E1%9E%80%E1%9E%B6%E1%9E%9A-%E1%9E%80%E1%9F%82/",
+      "citations": [
+        "https://ai.gov.kh/%E1%9E%AF%E1%9E%80%E1%9E%A7%E1%9E%8F%E1%9F%92%E1%9E%8F%E1%9E%98%E1%9E%9A%E1%9E%8A%E1%9F%92%E1%9E%8B%E1%9E%9B%E1%9F%81%E1%9E%81%E1%9E%B6%E1%9E%92%E1%9E%B7%E1%9E%80%E1%9E%B6%E1%9E%9A-%E1%9E%80%E1%9F%82/"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Inter-ministerial AI strategy consultation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Keo Sothie",
+      "role": "Secretary of State",
+      "office": "Ministry of Post and Telecommunications",
+      "stance": "Chaired consultation; no distinct personal stance recorded",
+      "proposition": "Inter-ministerial AI strategy consultation",
+      "target": "",
+      "group": "",
+      "span": "Action date in source report"
+    },
+    {
+      "id": "KH-GAME-INDUSTRY-SOLEAK-20250905",
+      "market": "KH",
+      "instrument": "",
+      "date": "2025-09-05",
+      "title": "Seang Soleak · Creative industry and video game development",
+      "kind": "Statement",
+      "stage": "Attributed official position; no government response identified",
+      "summary": "At the ASEAN Digital Content Summit, the delegation head encouraged training Cambodian game designers and regional co-production. Cambodia proposed a co-production fund, creative talent exchange, accelerated intellectual property and licensing processes, and a regional distribution platform. These were industry-development proposals, not statutory obligations.",
+      "url": "https://www.khmersme.gov.kh/en/news/cambodia-commits-to-advancing-creative-industry-at-asean-digital-content-summit/",
+      "citations": [
+        "https://www.khmersme.gov.kh/en/news/cambodia-commits-to-advancing-creative-industry-at-asean-digital-content-summit/",
+        "https://www.akp.gov.kh/post/detail/347325"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Creative industry and video game development",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Seang Soleak",
+      "role": "Government adviser",
+      "office": "Ministry of Industry, Science, Technology and Innovation",
+      "stance": "Supports video game development and regional collaboration",
+      "proposition": "Creative industry and video game development",
+      "target": "",
+      "group": "",
+      "span": "AKP publication September 5, 2025; summit September 2 to 4; precise speaking day unverified"
+    },
+    {
+      "id": "KH-CHILD-PROTECTION-HUN-MANET-20261104",
+      "market": "KH",
+      "instrument": "KH-NVAC-2025-2030",
+      "date": "2026-11-04",
+      "title": "Hun Manet · Draft child protection law",
+      "kind": "Statement",
+      "stage": "Attributed official position; no government response identified",
+      "summary": "In a meeting with the UN special representative, the prime minister confirmed work on drafting a child protection law and described wider support for children and families. No passage, final legislative text or new platform duty was announced.",
+      "url": "https://akp.gov.kh/index.php/post/detail/385636",
+      "citations": [
+        "https://akp.gov.kh/index.php/post/detail/385636"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Draft child protection law",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Hun Manet",
+      "role": "Prime Minister",
+      "office": "Royal Government of Cambodia",
+      "stance": "Supports drafting child protection law",
+      "proposition": "Draft child protection law",
+      "target": "",
+      "group": "",
+      "span": "Action date in source report"
     }
   ],
   "corrections": {
@@ -71077,6 +72207,20 @@
       "type": "Implements",
       "source": "https://jdih.komdigi.go.id/produk_hukum/unduh/id/935/t/keputusan%2Bmenteri%2Bkomunikasi%2Bdan%2Binformatika%2Bnomor%2B522%2Btahun%2B2024",
       "note": "Administrative fine procedures under the private electronic system operator regime."
+    },
+    {
+      "instrument": "LA-DEC143-2017",
+      "target": "LA-DEC3643-2025",
+      "type": "Superseded upon effect under Article 56",
+      "source": "https://www.mtc.gov.la/index.php?file=dm6dJnUYu8h2enfJoN9xzi%2F0ab9aafd7d6777a862a7a67b302d0f9a.pdf&r=site%2Fdownloadfile",
+      "note": "Separate version and legal status preserved; no backdated change."
+    },
+    {
+      "instrument": "KH-AI-STRATEGY-V5-2025",
+      "target": "KH-REVIEW-AI-STRATEGY-2026",
+      "type": "Earlier separately reviewed draft version",
+      "source": "https://data.opendevelopmentcambodia.net/en/dataset/5524b0b4-bb31-4cad-abf4-a36f8e82073d/resource/a35e29b9-3dbf-4a5d-92a9-4d3558ed3c03/download/nais-v5-en-for-consultation-clean.pdf",
+      "note": "Separate version and legal status preserved; no backdated change."
     }
   ]
 }

@@ -61,6 +61,7 @@ const safety: Record<string, Eligibility> = {
   'SA-GAMR-GAME-RATING': allow('Mandatory sector-specific game age classification before market release.'),
   'KH-PRAKAS170-2018': allow('Social-media-specific unlawful content filtering and blocking directive, with current consolidated legal application uncertain.'),
   'KH-PDP-DRAFT-2026': context('Draft general personal data protection, not sector-specific platform safety legislation.'),
+  'LA-DEC3648-2025': allow('Signed digital platform-specific social network and game rules; separate commencement date blank, so uncertain rather than active.'),
   'LA-ECOM31-2022': context('General electronic transactions intermediary obligations; specific social-media/game/AI companion duties or binding application not established.'),
   'LA-CYBER-AMEND-2026': context('General cybercrime amendment proposal; sector-specific platform duties not established.'),
   'RA 11930': allow('Specific online child-exploitation safety statute. Sec. 3(p)(6) expressly includes participative-network and social media intermediaries; Sec. 9(a) mandates protective service terms, 24-hour takedown and DOJ reporting. Beyond general crime reporting, with no qualifying provider action established.'),
@@ -76,6 +77,7 @@ const safety: Record<string, Eligibility> = {
   KP: allow('Documented near-total public internet restriction; separate state-controlled access category, not an inference from missing regulation.'),
 }
 const ai: Record<string, Eligibility> = {
+  'LA-DEC3643-2025': allow('Signed dedicated digital business decision includes substantive AI licensing and safety requirements. Exact commencement date is unresolved.'),
   'Decree 115-2025-PCM': allow('Binding dedicated AI implementing regulations, not an ordinary privacy statute.'),
   'AI law': context('Only the commencement announcement has been reviewed. Substantive binding AI duties are not established by this evidence.'),
   'PL 2338/2023': allow('Proposed dedicated national AI regulatory framework.'),

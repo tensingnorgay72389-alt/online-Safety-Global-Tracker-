@@ -33,5 +33,5 @@ for(const [source,excluded] of [[explorer,['<small>{e.origin}</small>','Historic
   for(const message of excluded) assert.ok(!source.includes(message), 'Public page contains '+message)
 assert.match(coverage,/Instrument evidence and review notes/)
 assert.match(coverage,/Market-level assessment evidence and limitations/)
-assert.match(coverage,/Original reference totals and reconciliation/)
+assert.match(coverage,/Market category totals and reconciliation/)
 console.log('Dashboard presentation checks passed')

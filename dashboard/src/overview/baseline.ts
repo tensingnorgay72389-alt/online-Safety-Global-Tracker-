@@ -60,7 +60,7 @@ export const verifiedReference = totals.reduce((n,x)=>n+x.named+x.reconstructed,
 export const provisionalReference = totals.reduce((n,x)=>n+x.provisional,0)
 export const activeReferenceTotal = targets.red+targets.amber+targets.purple+targets.teal
 export const activeMapped = totals.filter(x=>x.band!=='grey').reduce((n,x)=>n+x.assigned,0)
-export const provenance = 'User-supplied 2026 baseline'
+export const provenance = 'Current map categorization'
 export function starting(id: string): Band {
   if (id === 'EU') return 'red' // display group only, never an extra country
   return totals.find((x) => assignments(x.band).includes(id))?.band ?? 'none'

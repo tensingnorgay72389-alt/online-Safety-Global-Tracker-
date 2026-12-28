@@ -270,37 +270,52 @@
     {
       "market": "TH",
       "source": "https://msbis.parliament.go.th/ewtadmin/ewt/parliament_report/api_service/meeting_ss_3.php?yearno=27",
-      "note": "All six native term 26/27 minutes, vote, verbatim JSON indexes HTTP 200 (664 total references, 353 in window). Verified two actual PDF transfers via established public form: 84,290-byte minutes and 18,403,074-byte verbatim report; full PDF extraction not yet checked. Verbatim term 27 latest May29, minutes December 14; publication gaps remain. Alternative official Gazette minute PDFs: 18 of 18 actual bodies transferred and extracted; 12 list questions. Corrected legacy Thai text extraction for searchable diacritics. The minutes do not reproduce verbatim speeches; native report form returned HTTP 503 in 11 bounded checks. May 29 minutes are not evidence for the game-tax speech. A public independent ASRS transcription reproduction delivered 232 ordered speech turns for May 29, including the previously reviewed game tax contribution at clip 74. It corroborates the earlier official report and is not official verbatim text. Known-positive House question 223 original eight-page PDF retrieved and OCR extracted. Nine of nine sampled date-specific independent ASRS corpora returned 3,769 ordered turns; the date index lists 64 dates from March 15 to December 14, 2026. This is machine transcription, not complete official verbatim coverage."
+      "note": "All six native term 26/27 indexes yielded 353 in-window references; 18/18 alternative official minute PDFs retrieved. All 64 available date-specific public ASRS reproduction datasets retrieved in prior audit (23,666 speech turns); November 25 corpus has 260 turns, and original 11-page private-member criminal-code bill retrieved. Reproduction is machine-derived, not official verbatim; official report form remains unreliable. No complete official transcript certification."
     },
     {
       "market": "PK",
       "source": "https://senate.gov.pk/en/debates.php",
-      "note": "Actual Senate archive HTTP 200 and two recent original unedited reports downloaded and extracted: December 21 (109,225 text bytes) and December 18 (171,904). Urdu full OCR and House written-question archive remain gaps."
+      "note": "All 174 distinct Senate PDF files in the two-year archive retrieved (54 question volumes and 120 debate reports), including four temporary service failures recovered via the official www alias and one oversized PDF transferred manually. 11,183 pages extracted; 2,252 weak-text pages and 1,918 corrupt-text pages overlap and require further OCR or review. Dates matched on 172/174 printed headers: all 54 question volumes and 118/120 debates. Two incorrect publisher date links are quarantined, including one file from 1992. Lower-house archive: 39/39 session tables, 105 dated question PDF identities, one original 487-page volume and Q49 answer reviewed. Full extraction and semantic coverage are not certified."
     },
     {
       "market": "NP",
       "source": "https://digital.parliament.gov.np/sitemap.xml",
-      "note": "Independent sitemap HTTP 200, 544 unique meeting detail references. Six actual sampled meeting bodies; three expose 27, 6 and 19 named contribution references. Additional metadata is not speech text; upper chamber verbatim index and API 503. Sitemap is historical-only to avoid repeated weekly downloads. Independent Kagaj public GitHub corpus retrieved 64 of 70 recent translated verbatim candidate bodies (1,372 sections); five skipped and one failed, 379 older references remain. Machine-derived speech dates/attribution require original publisher verification; not full primary coverage. The mirror manifest publication dates run from April 29 to October 6, 2026. Some documents are overlapping session books; the count is documents rather than distinct sittings."
+      "note": "Official parliamentary direct body routes still return 503. Independent sitemap previously yielded 544 meeting references, 148 government public broadcaster articles examined and original indexed National Assembly January 23 transcript reviewed. Official indexed amendment compilation contains 35 named proposers and 155 proposals. No exact filing date for amendments; question management index discovered, but actual answer bodies unavailable. Public-source coverage remains partial."
     },
     {
       "market": "KH",
       "source": "https://www.trc.gov.kh/en/media/news-releases/",
-      "note": "Telecom regulator listing and selected actual issue body HTTP 200. Senate index/report HTTP 200 returned rejected-request interstitial, not usable parliamentary evidence. Lower-house official summary retrieved, not verbatim. Mac Senate HTTP 200 also rejected-request interstitial, not evidence. Four official parliamentary and broadcaster video feeds returned HTTP 200 (15 upload metadata entries each); tested watch page did not expose captions. No verbatim text inferred."
+      "note": "Original 84-page Ministry/UNICEF industry child-protection guideline and original 29-page June 2025 draft AI strategy retrieved; national action plan and government publications reviewed. Senate returns rejection interstitial; lower-house new public JS page exposes connection-error component, no accessible record bodies. Speaker-level parliamentary coverage incomplete."
     },
     {
       "market": "LA",
       "source": "https://na.gov.la/feed/",
-      "note": "Official RSS retrieved 20 dated articles with complete embedded body in native parser replay; ministry index and dated article actual HTTP 200. Selected parliamentary news and speeches, not full verbatim sitting corpus. Mac homepage HTTP 200 (346,941 bytes, 123 anchors), subsequent default-user-agent cloud access HTTP 403; public RSS remains preferred."
+      "note": "Official RSS previously retrieved 20 dated articles. Signed original Decision 3643/MTC (24 pages) and gaming Order 664 (6 pages) recovered with Lao OCR and official Gazette/trade portal corroboration. General AI licensing requirements and historic game-venue controls now reviewed; exact decision commencement and current old game-license application need confirmation. Legislative transcript access remains incomplete."
     },
     {
       "market": "SA",
       "source": "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/News/",
-      "note": "Three actual Shura sitting summaries returned HTTP 200. Known-positive 11th sitting included already reviewed child-safety Article 12 proposal and named legislators. No duplicate alert; not complete official debate. SPA disallows automated extraction without prior written approval (https://spa.gov.sa/en/settings/terms-and-conditions), so retained as manual source only. Mac Shura official index HTTP 200 (67,256 bytes)."
+      "note": "Eight official Shura listing pages returned 96 date/title/link references; two detailed sitting summaries (May 20 and June 15) retrieved in this audit, alongside earlier three. Official annual retrospective reports 46 sittings, 1,461 contributions and 555 decisions; published news is not equivalent to full debate. SPA remains manual-only because publisher terms restrict automated extraction. No complete parliamentary corpus."
     },
     {
       "market": "AE",
       "source": "https://tdra.gov.ae/en/media/press-release",
-      "note": "Official telecom regulator news index and article body HTTP 200; official Family Ministry detail retrieved. FNC ministry session list HTML shell loads scripted content, current entries not retrieved, direct FNC 503. No full 2026 transcript established. Mac FNC TLS EOF, coverage gap remains. Both official FNC and ministry video feeds returned HTTP 200, 15 upload records each; captions not established. A legacy official 313-page verbatim PDF was retrieved but dates to June 29, 2021, outside the two-year window."
+      "note": "Official telecom and family ministry document recovery retained. Four complete indexed official WAM reports and Cabinet September 2 article verify the April 29 request, Cabinet approval, October committee agenda and November referral. Direct FNC 503 and incomplete ministry session shell persist; no full two-year transcript or individual response inferred."
+    },
+    {
+      "market": "JP",
+      "source": "https://kokkai.ndl.go.jp/api.html",
+      "note": "21/21 previously unconfirmed exact speech IDs returned matching speaker, date and original body via official NDL API. Three full meeting bodies retrieved (369 turns total). Human-readable text routes remain separate."
+    },
+    {
+      "market": "EU",
+      "source": "https://data.europarl.europa.eu/",
+      "note": "30/30 exact original written-question and reply PDFs (15 pairs) retrieved on Mac. All contain matching document numbers and extractable complete text; cloud access differs."
+    },
+    {
+      "market": "PK",
+      "source": "https://www.na.gov.pk/en/questions.php",
+      "note": "Public form and normal AJAX session route recovered on Mac; 39 session tables examined, 105 distinct dated document identities in the two-year window. One full original PDF and Q49 pages verified. Full archival extraction pending."
     }
   ]
 }

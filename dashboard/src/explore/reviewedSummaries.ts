@@ -1167,9 +1167,9 @@ export const detailedLaws: Record<string,DetailedLaw> = {
   ]},
  'LA-DEC143-2017':{
   source:'https://www.laotradeportal.gov.la/en-gb/site/display/1159',
-  scope:'Historical 2017 decision on software and internet content services, provision-level review from government-hosted unofficial English translation; Lao text controls. Current force, amendments and Gazette date remain unverified.',
+  scope:'Historical 2017 decision on software and internet content services, provision-level review from government-hosted unofficial English translation; Lao text controls. Article 56 of Decision 3643/MTC replaces this instrument upon effect; the later commencement date remains unresolved.',
   authority:'Post and Telecommunications sector, as named in historical text',
-  tierNote:"Function-specific licensing for software and internet content center operations in Laos; no verified risk tiers or automatic application to foreign game providers.",
+  tierNote:"Historical function-specific licensing; no verified risk tiers or automatic application to foreign game providers. Decision 3643/MTC expressly replaces it upon effect; exact commencement remains unresolved.",
   points:[
    p(S,'Art. 13(5)','Take responsibility for the operator’s information and ensure it does not harm others.'),
    p(S,'Art. 13(6)','Protect user personal data; do not disclose it except as requested by relevant authorities in the historical text. Check later data-protection law separately.'),
@@ -3563,19 +3563,19 @@ export const politics:Record<string,PoliticalDigest>={
  "MX-CD-20261007-KALIONCHIZ":{"text": "Kalionchiz opposed the draft, arguing that copyright liability could prevent people sharing critical political information on social media, including reused audio, political cartoons, memes and opinion texts about government officials. This was his stated concern during debate, not a confirmed legal effect.", "source": "https://sil.gobernacion.gob.mx/ModulosSIL/index.php?CveSesion=5155057", "basis": "Official indexed legislative chronicle · direct body unavailable; no linked government reply"},
  "MX-CD-20261007-VIDALES":{"text": "Vidales questioned the proposed sanctions on internet providers and digital platforms, focusing on measures that would lead them to impose consequences on users, including internet-service suspension. The official legislative chronicle records this criticism, not a government response or a finding about the final statute.", "source": "https://sil.gobernacion.gob.mx/ModulosSIL/index.php?CveSesion=5155057", "basis": "Official indexed legislative chronicle · direct body unavailable; no linked government reply"},
  "MX-CD-20261007-HERRERA":{"text": "Herrera defended the presidential initiative as an attempt to make internet-service providers responsible for the proper use of their services by users under the US-Mexico-Canada trade agreement’s copyright provisions. The official intervention summary frames his support around copyright protection and provider responsibility.", "source": "https://sil.gobernacion.gob.mx/Librerias/pp_Intervenciones.php?Asunto=5156358", "basis": "Official indexed legislative chronicle · direct body unavailable; no linked government reply"},
- "JP-DIET-20261208-120":d("Asked how the ministry would make election-integrity duties effective when guidance lists recommended steps but leaves implementation to providers, including monetization changes, synthetic content handling, identity and location verification, boosting trusted information and countering artificial amplification.","https://kokkai.ndl.go.jp/txt/122214601X00520261208/120"),
- "JP-DIET-20261208-121":d("MIC said the law mandates mitigation but leaves specifics to providers to protect free expression. Public reporting and a standardized comparison format should drive accountability; the ministry will maintain close dialogue to encourage adequate and understandable measures.","https://kokkai.ndl.go.jp/txt/122214601X00520261208/121"),
- "JP-DIET-20261208-122":d("Asked when large platforms must first disclose election-integrity measures after the amendment commences on March 1, 2027.","https://kokkai.ndl.go.jp/txt/122214601X00520261208/122"),
- "JP-DIET-20261208-123":d("MIC confirmed Article 28 requires annual publication by end-May: the first report will cover measures taken from March 1 to 31, 2027 and must be published by May 31, 2027.","https://kokkai.ndl.go.jp/txt/122214601X00520261208/123"),
- "JP-DIET-20261208-124":d("Urged platforms to publish their planned safeguards before March commencement and the April local elections, so users, experts and authorities can compare and assess measures in advance.","https://kokkai.ndl.go.jp/txt/122214601X00520261208/124"),
- "JP-DIET-20261208-125":d("MIC said advance publication before commencement remains voluntary, but is important for transparency and freedom of expression; the draft guidance encourages it and the ministry will promote proactive voluntary disclosure.","https://kokkai.ndl.go.jp/txt/122214601X00520261208/125"),
- "JP-DIET-20261208-126":d("Argued that suppressing political content uniformly would undermine freedom of expression. Favored transparency about funding and coordinated amplification, advertising and impersonation rather than restricting ordinary political opinions. Asked the minister how guidance balances election integrity and free expression.","https://kokkai.ndl.go.jp/txt/122214601X00520261208/126"),
- "JP-DIET-20261208-127":d("The minister said the amendment reflects cross-party agreement and draft guidance combines recommended mitigations with safeguards against chilling expression. MIC will encourage proportionate, diverse measures that protect expression while safeguarding election fairness.","https://kokkai.ndl.go.jp/txt/122214601X00520261208/127"),
- "JP-DIET-20261208-128":d("Called for timely evidence of platform mitigations during elections, including responses to false information, AI-generated materials and mass amplification, rather than only retrospective annual reporting.","https://kokkai.ndl.go.jp/txt/122214601X00520261208/128"),
- "JP-DIET-20261208-129":d("The minister supported timely understanding and ongoing evaluation through mandatory annual reports and ad hoc checks as needed. Guidance changes would follow discussion in the cross-party election-campaign forum; MIC will gather evidence to support that process.","https://kokkai.ndl.go.jp/txt/122214601X00520261208/129"),
- "JP-DIET-20261208-130":d("Raised risks that foreign-funded advertising or influencers can use domestic accounts, making location labels insufficient. Requested transparency on actual sponsors and sources of funds, and asked how government views opaque foreign financing and coordinated amplification.","https://kokkai.ndl.go.jp/txt/122214601X00520261208/130"),
- "JP-DIET-20261208-131":d("The election bureau acknowledged foreign influence as a threat and referenced cross-agency coordination, platform-law implementation and literacy. Paid internet advertising transparency remains for cross-party consideration; the July amendment resolution called for further examination, not an enacted new funding disclosure duty.","https://kokkai.ndl.go.jp/txt/122214601X00520261208/131"),
- "JP-DIET-20261208-141":d("Asked whether parties paying influencers for undisclosed political posts face rules comparable to commercial stealth-marketing restrictions, including payment for favorable or defamatory posts. Requested clarification of existing election-law limits.","https://kokkai.ndl.go.jp/txt/122214601X00520261208/141"),
+ "JP-DIET-20261208-120":d("Asked how the ministry would make election-integrity duties effective when guidance lists recommended steps but leaves implementation to providers, including monetization changes, synthetic content handling, identity and location verification, boosting trusted information and countering artificial amplification.","https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_120&recordPacking=json"),
+ "JP-DIET-20261208-121":d("MIC said the law mandates mitigation but leaves specifics to providers to protect free expression. Public reporting and a standardized comparison format should drive accountability; the ministry will maintain close dialogue to encourage adequate and understandable measures.","https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_121&recordPacking=json"),
+ "JP-DIET-20261208-122":d("Asked when large platforms must first disclose election-integrity measures after the amendment commences on March 1, 2027.","https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_122&recordPacking=json"),
+ "JP-DIET-20261208-123":d("MIC confirmed Article 28 requires annual publication by end-May: the first report will cover measures taken from March 1 to 31, 2027 and must be published by May 31, 2027.","https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_123&recordPacking=json"),
+ "JP-DIET-20261208-124":d("Urged platforms to publish their planned safeguards before March commencement and the April local elections, so users, experts and authorities can compare and assess measures in advance.","https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_124&recordPacking=json"),
+ "JP-DIET-20261208-125":d("MIC said advance publication before commencement remains voluntary, but is important for transparency and freedom of expression; the draft guidance encourages it and the ministry will promote proactive voluntary disclosure.","https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_125&recordPacking=json"),
+ "JP-DIET-20261208-126":d("Argued that suppressing political content uniformly would undermine freedom of expression. Favored transparency about funding and coordinated amplification, advertising and impersonation rather than restricting ordinary political opinions. Asked the minister how guidance balances election integrity and free expression.","https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_126&recordPacking=json"),
+ "JP-DIET-20261208-127":d("The minister said the amendment reflects cross-party agreement and draft guidance combines recommended mitigations with safeguards against chilling expression. MIC will encourage proportionate, diverse measures that protect expression while safeguarding election fairness.","https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_127&recordPacking=json"),
+ "JP-DIET-20261208-128":d("Called for timely evidence of platform mitigations during elections, including responses to false information, AI-generated materials and mass amplification, rather than only retrospective annual reporting.","https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_128&recordPacking=json"),
+ "JP-DIET-20261208-129":d("The minister supported timely understanding and ongoing evaluation through mandatory annual reports and ad hoc checks as needed. Guidance changes would follow discussion in the cross-party election-campaign forum; MIC will gather evidence to support that process.","https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_129&recordPacking=json"),
+ "JP-DIET-20261208-130":d("Raised risks that foreign-funded advertising or influencers can use domestic accounts, making location labels insufficient. Requested transparency on actual sponsors and sources of funds, and asked how government views opaque foreign financing and coordinated amplification.","https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_130&recordPacking=json"),
+ "JP-DIET-20261208-131":d("The election bureau acknowledged foreign influence as a threat and referenced cross-agency coordination, platform-law implementation and literacy. Paid internet advertising transparency remains for cross-party consideration; the July amendment resolution called for further examination, not an enacted new funding disclosure duty.","https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_131&recordPacking=json"),
+ "JP-DIET-20261208-141":d("Asked whether parties paying influencers for undisclosed political posts face rules comparable to commercial stealth-marketing restrictions, including payment for favorable or defamatory posts. Requested clarification of existing election-law limits.","https://kokkai.ndl.go.jp/api/speech?speechID=122214601X00520261208_141&recordPacking=json"),
  "JP-DIET-20261208-142":d("The election bureau said election law has no general requirement to disclose requested SNS posts. Reasonable pay for ordinary political activity is not automatically prohibited, while paid election campaigning is generally restricted apart from specified roles and may trigger bribery provisions.","https://kokkai.ndl.go.jp/txt/122214601X00520261208/142"),
  "JP-DIET-20261208-149":d("Asked the minister how election fairness should be preserved where influential online creators rival traditional media and digital campaign practices outpace legacy rules.","https://kokkai.ndl.go.jp/txt/122214601X00520261208/149"),
  "JP-DIET-20261208-150":d("The minister emphasized balancing campaign freedom against financial influence, cited July 2026 legislation requiring disclosure of AI-created or modified images in covered campaign materials, and said further election and political-finance rules should be debated by parties.","https://kokkai.ndl.go.jp/txt/122214601X00520261208/150"),
@@ -23798,5 +23798,420 @@ Object.assign(politics, {
   "TH-SENATE-ESPORTS-INTEGRITY-20260109": {
     "text": "The sports subcommittee member recommended improving esports athlete selection, coach and referee training, and the responsible use of video games to connect children and young people to education. He sought to address competition integrity and school disengagement through personnel development, rather than new platform-level penalties.",
     "source": "https://www.tpchannel.org/news/32537"
+  }
+})
+
+// Historical source recovery: precise source links; no weekly developments or alerts.
+Object.assign(detailedLaws, {
+  "TH-CHILD-EXPLOITATION-CRIMINAL-DRAFT-2569": {
+    "source": "https://www.parliament.go.th/section77/manage/files/file_20260529075526_3_576.pdf",
+    "scope": "Three related criminal-code bills passed first reading November 25, 2026. Points reflect the original Rudklao private-member text, not the designated Cabinet base or consolidated bill.",
+    "authority": "House of Representatives / Ministry of Justice",
+    "tierNote": "Proposed age tiers use 18 or younger, 15 or younger and 13 or younger. No binding standalone platform duties; no enactment verified.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Proposed sections 284/5 and 284/6",
+        "text": "Criminalize adult grooming for sexual exploitation and sending or forwarding sexual communications to children aged 18 or younger, with enhanced penalties for younger victims."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Proposed section 284/7",
+        "text": "Criminalize sexually motivated threats to disclose intimate material or information, with stronger penalties for child victims."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Proposed sections 309/1 and 309/2",
+        "text": "Criminalize repeated unjustified stalking and bullying, including online conduct."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Proposed sections 284/5 and 309/2",
+        "text": "Conduct-based offenses may reach grooming or bullying through game communications. The proposal does not establish standalone game publisher duties."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Proposed sections 309/3 to 309/5; 285 and 285/2",
+        "text": "Increase punishment for serious injury, death, abuse of authority or vulnerable victims, and aggravate specified sexual offenses."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Proposed sections 8(3), 8(7), 41(4), 93 and 321",
+        "text": "Extend qualifying extraterritorial jurisdiction and repeat-offender measures; certain lower-severity offenses remain compoundable."
+      }
+    ]
+  }
+})
+Object.assign(politics, {
+  "PK-NA-20260402-Q49": {
+    "text": "Kamran asked the IT and telecommunications ministry to explain government action against unlawful material circulating on TikTok, including steps to address its dissemination and hold individuals and platforms accountable. The question sought clarification of enforcement measures and legal responsibility rather than constituting a new enforcement decision.",
+    "source": "https://na.gov.pk/uploads/documents/questions/69ce7f43653a7_383.pdf#page=51"
+  },
+  "PK-NA-20260402-Q49-A": {
+    "text": "Khawaja reported NCCIA had identified and referred over 600 religious-offense URLs, 426 modesty and 1,695 dignity URLs for blocking. PTA combined monitoring, reports and platform channels. She said platforms then faced no criminal or civil liability, but the 2021 Rules required action against violating content.",
+    "source": "https://na.gov.pk/uploads/documents/questions/69ce7f43653a7_383.pdf#page=52"
+  },
+  "NP-NA-BHUSAL-20260123": {
+    "text": "Condemned the former government's executive social-media shutdown as unnecessarily restricting criticism. Favored amending and passing the pending bill through Parliament instead. Asked the current government for a prompt decision on withdrawal or further committee deliberation, with the relevant minister present and government position clarified.",
+    "source": "https://na.parliament.gov.np/uploads/attachments/zvkyxhmpjs9e6dci.pdf#page=1"
+  },
+  "TH-HOUSE-20261125-PARADORN": {
+    "text": "Introduced the Cabinet’s criminal-code amendment covering early grooming, sexual messages to children aged 18 or younger, sextortion, repeated stalking and bullying, with enhanced penalties for vulnerable victims and repeated offending. He said online conduct exposed children to wider harm and existing offenses did not adequately address it.",
+    "source": "https://taepras.github.io/mptracker/meeting/2026-11-25/"
+  },
+  "TH-HOUSE-20261125-RUDKLAO": {
+    "text": "Argued existing law intervenes too late in grooming, including manipulation through video-game items and social media. Her bill would criminalize early grooming, sexting, sextortion, stalking and bullying, extend jurisdiction over offenses abroad, and strengthen repeat-offender measures. She urged House acceptance of the three bills.",
+    "source": "https://taepras.github.io/mptracker/meeting/2026-11-25/"
+  },
+  "TH-HOUSE-20261125-SASINAN": {
+    "text": "Proposed stronger protection than the Cabinet and Democrat drafts, citing grooming through games and social media and AI-manipulated intimate images. Her proposed offenses include grooming adults around children to gain access, nonconsensual image dissemination and AI-altered imagery, with stronger penalties for child victims.",
+    "source": "https://taepras.github.io/mptracker/meeting/2026-11-25/"
+  },
+  "TH-HOUSE-20261125-CHAT": {
+    "text": "Supported the bills but urged proportionate responses to youth bullying, safeguards for good-faith criticism, standardized evidence collection, and urgent removal of harmful child imagery. He highlighted delays or refusals by foreign platforms and asked the committee to hear police, DSI and MDES on digital evidence access.",
+    "source": "https://taepras.github.io/mptracker/meeting/2026-11-25/"
+  },
+  "TH-HOUSE-20261125-CHAIWAT": {
+    "text": "Acknowledged Chat’s recommendations on restorative justice, evidence and digital-data access, and welcomed Sasinan’s detailed draft. He said concerns would be conveyed to the committee and existing broad wording might encompass deepfakes, but committee review was needed for practical implementation. No specific platform duty was promised.",
+    "source": "https://taepras.github.io/mptracker/meeting/2026-11-25/"
+  },
+  "SA-SHURA-20260615-QAHTANI": {
+    "text": "Al Qahtani called on CST to work with relevant agencies to develop child-directed content that reflects national values and balances protection with digital development. The parliamentary committee requested more time to consider members’ comments; CST did not issue a response in this record.",
+    "source": "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/29-12-1447-02"
+  },
+  "SA-SHURA-20260615-ABDULKARIM": {
+    "text": "Al Abdulkarim urged the Digital Government Authority to address the infrastructure and enabling conditions needed for responsible adoption of AI agents in public services. The committee requested more time to consider members’ comments. No regulator answer or private-sector AI duty was established.",
+    "source": "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/29-12-1447-02"
+  },
+  "SA-SHURA-20260520-SDAIA": {
+    "text": "The Shura Council recommended faster AI and data licensing and coordination to monitor and counter unlawful AI use, particularly deepfakes and digital disinformation. Committee chair Issa Al Otaibi delivered the committee’s view. The recommendation is nonbinding; no regulator response or enactment was confirmed.",
+    "source": "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/03-12-1447-01"
+  },
+  "AE-FNC-20260429-CHILD-SAFETY": {
+    "text": "The FNC, chaired by Ghobash, reviewed outgoing communications approving requests to discuss several policy matters, including child digital safety and data security. This records the Council’s institutional request, not the chair’s personal stance on provider duties.",
+    "source": "https://www.wam.ae/ar/article/bzyl2dk-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D9%8A%D9%88%D8%B5%D9%8A-%D8%A8%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D8%AC%D9%84%D8%B3-%D9%84%D9%84%D9%87%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9"
+  },
+  "AE-CABINET-20260902-CHILD-SAFETY": {
+    "text": "The Cabinet, chaired by Al Maktoum, approved the FNC’s requests to discuss government policy on enhancing child digital safety and data security and sovereignty. This is an institutional acknowledgment permitting policy scrutiny, not a substantive answer or new provider obligation.",
+    "source": "https://uaecabinet.ae/ar/news/mohammed-bin-rashid-chairs-uae-cabinet-meeting-sets-out-three-messages-to-government-teams-as-new-season-begins"
+  },
+  "AE-FNC-20261021-CHILD-SAFETY": {
+    "text": "The Social Affairs Committee chaired by bin Thania reviewed topics for study during the fourth ordinary session, including child digital safety. The study plan approved that day concerned low-income social support, not child digital safety. No individual position or government answer was recorded.",
+    "source": "https://www.wam.ae/ar/article/c2urwzi-%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B9%D8%AA%D9%85%D8%AF-%D8%AE%D8%B7%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%85%D9%88%D8%B6%D9%88%D8%B9-%D8%A7%D9%84%D8%AF%D8%B9%D9%85"
+  },
+  "AE-FNC-20261124-CHILD-SAFETY": {
+    "text": "The FNC received correspondence from Al Owais conveying Cabinet approval for policy discussions including child digital safety and data security. The Speaker referred the approved topics to the relevant committees. This advances parliamentary scrutiny but does not establish new legislative provisions.",
+    "source": "https://www.wam.ae/ar/article/c3f0nzk-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9"
+  }
+})
+Object.assign(verifiedGovernmentLinks, {
+  "PK-NA-20260402-Q49-A": [
+    "PK-NA-20260402-Q49"
+  ],
+  "TH-HOUSE-20261125-CHAIWAT": [
+    "TH-HOUSE-20261125-CHAT",
+    "TH-HOUSE-20261125-SASINAN",
+    "TH-HOUSE-20261125-RUDKLAO"
+  ]
+})
+
+// Original legal instruments and verified institutional records recovered from Laos and Cambodia.
+Object.assign(detailedLaws, {
+  "LA-DEC3643-2025": {
+    "source": "https://www.mtc.gov.la/index.php?file=dm6dJnUYu8h2enfJoN9xzi%2F0ab9aafd7d6777a862a7a67b302d0f9a.pdf&r=site%2Fdownloadfile",
+    "scope": "Covered digital technology businesses, expressly including AI and digital information services. The AI provisions are broad and do not establish a dedicated companion regime.",
+    "authority": "Ministry of Technology and Communications (Digital Technology Department and competent provincial offices).",
+    "tierNote": "No AI risk tiers. Listed current in Gazette; separate Article 56 commencement date is blank. Operational dissemination does not independently fix commencement.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Arts. 5, 10, 28; appendix",
+        "text": "Obtain applicable digital business authorization for AI design, creation, development, improvement, retirement, sale and other AI services. The national Digital Technology Department licenses AI businesses."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 24",
+        "text": "Conform to ISO/IEC 42001:2023 AI management systems, ISO/IEC 23053:2022 machine-learning framework and ISO/IEC 23894:2023 AI risk management, plus specified software standards."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 24",
+        "text": "Declare the platform and AI model used to create or provide services; ensure accuracy and reliability, provide a user guide and a technical assistance channel."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 24",
+        "text": "Ensure AI systems do not cause harm or negative societal impact. Protect against cyberattacks, malware and data leakage."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 25",
+        "text": "Digital information services must declare their platform, provide accurate and reliable information, store data locally or ensure timely access to offshore data, and maintain 90-day retention and recovery arrangements."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 29, 33 to 40",
+        "text": "Meet licensing conditions, permit regular inspections, hold a generally one-year renewable license and apply for renewal at least 30 days before expiry. Suspension and revocation procedures apply. Separate license durations cover certain infrastructure businesses."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 44, 48",
+        "text": "Cooperate with officials, protect confidential user data subject to lawful authority orders, remedy impacts and compensate damage, report service data regularly and avoid unlicensed or out-of-scope services."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 56",
+        "text": "Replaces Decisions 143/MPT (2017), 590/MPT (2016) and other listed instruments upon effect. Published October 2, 2025; a separate effective date remains blank."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official Gazette record",
+        "url": "https://laoofficialgazette.gov.la/index.php?id=2464&r=site%2Fdisplay"
+      },
+      {
+        "title": "Ministry dissemination and licensing system workshop, June 25, 2026",
+        "url": "https://mtc.gov.la/index.php?id=2192&r=site%2Fdetail"
+      }
+    ]
+  },
+  "LA-ORDER664-2003": {
+    "source": "https://www.laotradeportal.gov.la/upload/files/Provision%20on%20Management%2C%20Inpection%20and%20Permit%20all%20Games%20in%20Lao%20PDR.pdf",
+    "scope": "Import and operation of physical game equipment and licensed commercial gaming venues, explicitly including non-gambling games.",
+    "authority": "Ministry responsible for Information and Culture; provincial and district cultural authorities.",
+    "tierNote": "Article 10 commenced on signing. Later formality restrictions and current force need verification. Not a remote online publisher regime.",
+    "points": [
+      {
+        "sector": "Video games",
+        "provision": "Arts. 1 to 2",
+        "text": "Distinguishes internet, controller, CD and educational games from paid coin-slot and casino games. Restricts imports/use of violent, gambling, obscene and frightening programs and encourages educational games."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Arts. 3.1 to 3.3",
+        "text": "Obtain ministry permission for covered internet/controller game imports and major gaming clubs; provincial departments handle specified CD and intellectual games and medium/small venues; district offices inspect compliance."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Arts. 3.4 to 3.6",
+        "text": "Operate in suitable clean, ventilated premises with appropriate lighting and noise controls, responsible management, internal rules, accounts, trading registration, permits and tax compliance. Ensure health, property and public safety."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Arts. 4.2 to 4.4",
+        "text": "Do not import game equipment without authorized permission, operate gaming venues near schools and other listed sensitive premises, or provide unofficial paid gaming in homes or small drink shops."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art. 4.5",
+        "text": "Gaming venues must not use specified gambling, obscene, frightening or violent programs. No generalized loot-box or paid-reward requirement is established."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art. 5",
+        "text": "Import permit valid for up to 15 days; venue permission lasts 12 months and requires renewal. Local authorities set operating hours to avoid disrupting education, work and rest."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art. 7",
+        "text": "Escalating discipline: warning and recorded violation; LAK 5 million second breach; LAK 10 million third; confiscation, license withdrawal, closure and court referral fourth. No actual named case verified."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Art. 10; 2017 datasheet",
+        "text": "Effective on signing October 22, 2003. The later licensing datasheet reports a 2008 issuance restriction but also three licenses issued in 2016; current game-venue licensing remains unresolved."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official Trade Portal instrument record",
+        "url": "https://www.laotradeportal.gov.la/en-gb/site/display/866"
+      },
+      {
+        "title": "Official historical business licensing datasheet",
+        "url": "https://www.laotradeportal.gov.la/upload/files/94._License_to_Operate_Gaming_Business.pdf"
+      },
+      {
+        "title": "Trade Portal import permit measure",
+        "url": "https://www.laotradeportal.gov.la/en-gb/search-measure/view/503"
+      }
+    ]
+  },
+  "KH-MPTC-COP-2023": {
+    "source": "https://www.unicef.org/cambodia/media/8126/file/Full%20Final%20Guidelines_English.pdf",
+    "scope": "Digital technology industry, including social and messaging platforms, game platforms, ISPs, hosts, software, smart devices and toys operating within Cambodia.",
+    "authority": "Ministry of Post and Telecommunications (MPTC).",
+    "tierNote": "Nonbinding recommendations. Age-appropriate safeguards are encouraged, but no statutory age tiers or standalone penalties are created.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "pp. 48 to 54",
+        "text": "Conduct child rights impact assessments, publish transparent results and maintain internal safeguarding policies. Use age-appropriate design and safety-by-design for new products."
+      },
+      {
+        "sector": "Social media",
+        "provision": "pp. 55 to 61",
+        "text": "Provide accessible reporting and act on authorized law enforcement notices. Remove suspected harmful content from public access pending review, confirm removal of illegal abuse material and securely preserve evidence for investigations."
+      },
+      {
+        "sector": "Social media",
+        "provision": "pp. 62 to 64",
+        "text": "Create child-friendly referral mechanisms, assistance channels, appropriate parental controls and visible privacy instructions; support digital literacy."
+      },
+      {
+        "sector": "Video games",
+        "provision": "pp. 16, 35",
+        "text": "Online games fall within the industry scope. In-game chat and image sharing can expose minors to hate, bullying, grooming and inappropriate content. Loot boxes and purchases may exploit children financially. The guideline does not ban these mechanics."
+      },
+      {
+        "sector": "Video games",
+        "provision": "pp. 48 to 54",
+        "text": "Assess child rights and product risks across game development; incorporate appropriate privacy and parental settings, safeguarding policies, and age-appropriate information."
+      },
+      {
+        "sector": "General / other",
+        "provision": "pp. 51 to 54",
+        "text": "Encourage informed, age-appropriate consent and data protection; minimize risks from product design and data collection. No prescriptive age verification technology or mandatory child spending limit specified."
+      },
+      {
+        "sector": "General / other",
+        "provision": "pp. 60 to 61",
+        "text": "Preserve evidence only as necessary for investigation and authorized disclosure. The discussed 180-day retention period was part of a then-draft cybercrime law, not a current statutory duty created by this guideline."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Government and UNICEF launch notice, July 6, 2023",
+        "url": "https://www.unicef.org/cambodia/press-releases/cambodia-launches-child-online-protection-guidelines-digital-industry-ensure-safety"
+      },
+      {
+        "title": "Ministry and UNICEF full report publication record",
+        "url": "https://www.unicef.org/cambodia/reports/cambodian-child-online-protection-guidelines"
+      },
+      {
+        "title": "Signed ministerial foreword, June 29, 2023",
+        "url": "https://www.unicef.org/cambodia/media/8126/file/Full%20Final%20Guidelines_English.pdf#page=5"
+      },
+      {
+        "title": "Government mirror (direct retrieval returned HTML)",
+        "url": "https://wiki.ncct.gov.kh/_media/document%3Achild_traffick%3Aeng_full_final_guidelines_230323_option_a_v4_3_.pdf"
+      }
+    ]
+  },
+  "KH-NVAC-2025-2030": {
+    "source": "https://data.opendevelopmentcambodia.net/en/dataset/e8a76bfe-763b-4f26-871a-cdc79c2611f1/resource/81a7bb58-7c90-4bda-8e05-471f36cc9fb2/download/nvac-2025-2030-english-version.pdf.pdf",
+    "scope": "National child protection action plan including domestic technology businesses and internet providers as implementation partners.",
+    "authority": "Government of Cambodia, CNCC, MPTC and relevant ministries.",
+    "tierNote": "National policy roadmap only. No binding child platform age thresholds, new penalties or statute commencement.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Activities 3.1.9 to 3.1.12, pp. 27 to 28",
+        "text": "Develop guidance addressing illegal online child abuse content; promote implementation of MPTC child online protection guidelines, strengthen online hotlines and disseminate journalist child protection codes."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Strategic 4, Activities 4.1.1 to 4.1.8",
+        "text": "Target passage of draft child protection and information technology crimes legislation. Review the final draft child protection law to cover all forms of online child sexual exploitation."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Strategic 5",
+        "text": "Strengthen case data collection, monitoring, evaluation and institutional cooperation."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Policy challenges",
+        "text": "Government identifies limited implementation by domestic technology companies and internet providers. This is a policy finding, not an adjudicated provider violation."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Government plan PDF (CNCC; direct origin access unresolved)",
+        "url": "https://www.cncc.gov.kh/public/media/resource/1754529657_d5677a783e6964566b0b.pdf"
+      },
+      {
+        "title": "UNICEF timing and policy summary",
+        "url": "https://www.unicef.org/cambodia/reports/cambodias-national-plan-end-violence-against-children"
+      }
+    ]
+  },
+  "KH-AI-STRATEGY-V5-2025": {
+    "source": "https://data.opendevelopmentcambodia.net/en/dataset/5524b0b4-bb31-4cad-abf4-a36f8e82073d/resource/a35e29b9-3dbf-4a5d-92a9-4d3558ed3c03/download/nais-v5-en-for-consultation-clean.pdf",
+    "scope": "Draft national AI strategy, including proposed responsible AI use and information-sector governance. Not separate enacted AI legislation.",
+    "authority": "Ministry of Post and Telecommunications.",
+    "tierNote": "Draft policy; envisages proportionate supply-side measures and high-risk application oversight, but defines no binding risk tiers, provider duties or penalties.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Strategic Priority 5, pp. 15 to 16",
+        "text": "Proposes a light-touch, proportionate regulatory approach, building a framework through supply-side measures and high-risk application regulation."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Measures 5.1 to 5.3",
+        "text": "Prepare a national AI governance framework from government through enterprise levels, disseminate AI ethics guidance and develop technical resources and safety evaluation datasets."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Measures 5.4 to 5.7",
+        "text": "Prevent harm from AI-generated or altered content, promote sector risk assessments, study a regulatory sandbox and explore an AI incident response mechanism."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Priority 5 flagship activities",
+        "text": "MPTC and information/interior ministries would prepare new or updated rules for abuse of AI-generated or manipulated content; MPTC would develop a national AI observatory."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Information sector, p. 15",
+        "text": "Proposes human supervision of AI processes, indicators where AI creates content, privacy and security measures. Does not establish binding platform labeling or companion-specific protections."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Implementation plan",
+        "text": "Version 5 was prepared for 2025 consultation. A later draft covering 2026 to 2030 was discussed December 4, 2026; the original latest version and adoption remain unresolved."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Ministry public consultation notice, June 1 to 20, 2025",
+        "url": "https://new.mptc.cloud/en/2025/06/announcement-on-progress-of-preparing-and-opening-public-consultation-on-draft-national-artificial-intelligence-strategy/"
+      },
+      {
+        "title": "Official national AI governance process announcement",
+        "url": "https://ai.gov.kh/press-release-on-process-of-artificial-intelligence-governance/"
+      },
+      {
+        "title": "National strategy workshop, July 1 to 2, 2025",
+        "url": "https://cadt.edu.kh/official-launching-of-the-artificial-intelligence-readiness-assessment-report-in-cambodia/"
+      }
+    ]
+  }
+})
+Object.assign(politics, {
+  "LA-AI-STRATEGY-SIMMALAVONG-20260127": {
+    "text": "Announced that Laos’s national AI strategy would draw on UNESCO’s ethics readiness assessment. He emphasized domestic AI capabilities, cultural identity, global connectivity and narrowing the digital divide. The remarks support responsible and inclusive AI development, without announcing binding provider duties.",
+    "source": "https://kpl.gov.la/EN/detail.aspx?id=96675"
+  },
+  "LA-DIGITAL-LICENSING-INSIXIENGMAY-20260625": {
+    "text": "At the ministry’s dissemination workshop for digital business and platform decisions, the deputy minister urged businesses to use online licensing and public-private actors to cooperate on cybersecurity. The ministry reported a pilot operating since October 7, 2025 with more than 100 companies participating.",
+    "source": "https://mtc.gov.la/index.php?id=2192&r=site%2Fdetail"
+  },
+  "LA-AI-STRATEGY-INSIXIENGMAY-20261116": {
+    "text": "In the ministry’s November 16 account of FrancoTech, the deputy minister confirmed recent adoption of the national AI strategy for 2026 to 2035 and cybersecurity amendment. He described both as supporting trust in digital transformation and protecting citizens against cyber threats.",
+    "source": "https://mtc.gov.la/index.php?id=2304&r=site%2Fdetail"
+  },
+  "KH-AI-STRATEGY-SOTHIE-20250513": {
+    "text": "Chaired two consultations gathering input from representatives of 25 ministries and institutions. Participants discussed sector priorities and AI adoption opportunities and agreed to provide written inputs to refine the draft. The source attributes these views to participants, not a separate personal legislative position.",
+    "source": "https://ai.gov.kh/%E1%9E%AF%E1%9E%80%E1%9E%A7%E1%9E%8F%E1%9F%92%E1%9E%8F%E1%9E%98%E1%9E%9A%E1%9E%8A%E1%9F%92%E1%9E%8B%E1%9E%9B%E1%9F%81%E1%9E%81%E1%9E%B6%E1%9E%92%E1%9E%B7%E1%9E%80%E1%9E%B6%E1%9E%9A-%E1%9E%80%E1%9F%82/"
+  },
+  "KH-GAME-INDUSTRY-SOLEAK-20250905": {
+    "text": "At the ASEAN Digital Content Summit, the delegation head encouraged training Cambodian game designers and regional co-production. Cambodia proposed a co-production fund, creative talent exchange, accelerated intellectual property and licensing processes, and a regional distribution platform. These were industry-development proposals, not statutory obligations.",
+    "source": "https://www.khmersme.gov.kh/en/news/cambodia-commits-to-advancing-creative-industry-at-asean-digital-content-summit/"
+  },
+  "KH-CHILD-PROTECTION-HUN-MANET-20261104": {
+    "text": "In a meeting with the UN special representative, the prime minister confirmed work on drafting a child protection law and described wider support for children and families. No passage, final legislative text or new platform duty was announced.",
+    "source": "https://akp.gov.kh/index.php/post/detail/385636"
   }
 })
