@@ -81,3 +81,11 @@ def test_gazette_daily_seeds_exact_issue_and_article():
     d=html("<body><p>26 Aralık 2026 CUMARTESİ</p><p>Resmî Gazete Sayı : 33472</p><p>"+("MADDE 1. İçerik. "*20)+"</p></body>")
     assert detail(article,d,"Instrument","2026-12-26")[0][3]=="2026-12-26"
     assert pdf_record(pdf,"26 Aralık 2026 Resmî Gazete\nFull document","Decision","2026-12-26")[0][3]=="2026-12-26"
+def test_direct_bill_records_new_committee_decision_without_redating_filing():
+    u=ROOT+"/Yasama/KanunTeklifi/86c97923-604b-4d80-b075-01a29905d622"
+    doc=CDN+"/KKBSPublicFile/D28/Y5/T2/WebOnergeMetni/9900dfcb-45bb-4af9-a0e4-8f7d2dbb95bd.pdf"
+    s=html(f'<table><tr><td>Başkanlığa Geliş Tarihi</td><td>21/12/2026</td></tr><tr><td>Esas Numarası</td><td>2 / 4182</td></tr><tr><td><a href="{doc}">Kanun Teklifinin Metni</a></td></tr><tr><td>Esas Komisyon</td><td>Digital Media</td><td>24/12/2026</td><td>27/12/2026</td><td>Accepted by committee</td><td>26/12/2026</td></tr></table>')
+    records=detail(u,s,"","")
+    assert [r[3] for r in records]==["2026-12-21","2026-12-24","2026-12-26","2026-12-27"]
+    assert records[2][2].endswith("recorded committee action")
+    assert "not proof of enactment" in records[2][4]
