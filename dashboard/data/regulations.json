@@ -1998,7 +1998,7 @@
       "official_title": "Revision of Directive 2011/93/EU (political agreement of June 2026, formal adoption not verified as complete)",
       "jurisdiction_id": "EU",
       "jurisdiction_name": "European Union",
-      "summary": "Provisional political agreement between the European Parliament and the Council on updating EU criminal-law rules on child sexual abuse, including conduct involving AI systems designed to generate CSAM or deepfake abuse material. Formal adoption was not verified as complete at the research cutoff.",
+      "summary": "European Parliament adopted agreed first-reading recast directive text 15 December 2026; procedure ongoing, final Council enactment and OJ publication unverified. Member State criminal law, not proposed CSAM platform regulation.",
       "status": "proposed",
       "instrument_kind": "bill",
       "service_type_ids": [
@@ -2006,7 +2006,7 @@
         "ai_service"
       ],
       "year": 2026,
-      "source_url": "https://home-affairs.ec.europa.eu/news/commission-welcomes-political-agreement-criminal-law-rules-fight-child-sexual-abuse-2026-06-29_en",
+      "source_url": "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0419_en.pdf#page=3",
       "effective_date": null,
       "tags": [
         "verified-register-2026-11-27"
@@ -2645,7 +2645,7 @@
         "social_media"
       ],
       "year": 2023,
-      "source_url": "https://sso.agc.gov.sg/Act/OCHA2023",
+      "source_url": "https://sso.agc.gov.sg/Act/OCHA2023?WholeDoc=1",
       "effective_date": null,
       "tags": [
         "verified-register-2026-11-27"
@@ -3151,7 +3151,7 @@
         "adult_content"
       ],
       "year": 2026,
-      "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/7757",
+      "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7757rfs/xhtml/BILLS-119hr7757rfs.html",
       "effective_date": null,
       "tags": [
         "verified-register-2026-11-27"
@@ -3343,7 +3343,7 @@
       "official_title": "Digital Age Assurance Act (Title 1.81.9, Civil Code sections 1798.500 to 1798.505, added by AB 1043, Chapter 675, Statutes of 2025)",
       "jurisdiction_id": "US-CA",
       "jurisdiction_name": "United States - California",
-      "summary": "Chaptered on 13 October 2025 as Chapter 675 of the Statutes of 2025. The title is effective 1 January 2026 and operative 1 January 2027 (section 1798.505). Operating system providers must, at account setup, collect the user's birth date or age and provide developers with a real-time age-bracket signal (under 13, 13 to under 16, 16 to under 18, and 18 or over). Developers must request the signal when an application is downloaded and launched and must treat it as the primary age indicator unless they have clear and convincing internal information to the contrary. Civil penalties may be recovered only by the Attorney General, at up to 2,500 dollars per affected child for a negligent violation and 7,500 dollars for an intentional violation.",
+      "summary": "AB1043 as amended by AB1856 Chapter 184 (signed 10 September 2026). Main duties operative 1 January 2027; specified existing devices/apps transition 1 July 2027.",
       "status": "implementation_period",
       "instrument_kind": "enacted",
       "service_type_ids": [
@@ -3353,7 +3353,7 @@
         "ai_service"
       ],
       "year": 2025,
-      "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CIV&division=3.&title=1.81.9.&part=4.",
+      "source_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1856",
       "effective_date": "2027-01-01",
       "tags": [
         "verified-register-2026-11-27"
@@ -3452,15 +3452,15 @@
       "official_title": "Nebraska Age-Appropriate Online Design Code Act, LB 504 (2025)",
       "jurisdiction_id": "US-NE",
       "jurisdiction_name": "United States - Nebraska",
-      "summary": "Nebraska design-code statute recorded in the source Excel as addressing compulsive use, effective 1 July 2026.",
+      "summary": "Original LB504 operative 1 January 2026, civil-penalty eligibility 1 July. LB838 amendments operative 18 July 2026; new scope and design duties.",
       "status": "effective",
       "instrument_kind": "in force",
       "service_type_ids": [
         "social_media"
       ],
       "year": 2025,
-      "source_url": null,
-      "effective_date": "2026-07-01",
+      "source_url": "https://www.nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB838.pdf#page=1",
+      "effective_date": "2026-01-01",
       "tags": [
         "verified-register-2026-11-27"
       ],
@@ -3476,14 +3476,14 @@
       "official_title": "Nebraska Parental Rights in Social Media Act, LB 383 (2025)",
       "jurisdiction_id": "US-NE",
       "jurisdiction_name": "United States - Nebraska",
-      "summary": "Nebraska statute recorded in the source Excel as requiring age verification and parental consent, effective 1 July 2026.",
-      "status": "effective",
+      "summary": "Parental consent statute operative 1 July 2026. Partial preliminary injunction 27 June restrains AG enforcement of §§28(1)(a) and 28(2) only; remaining provisions may be enforced; cross-appeals pending.",
+      "status": "challenged",
       "instrument_kind": "in force",
       "service_type_ids": [
         "social_media"
       ],
       "year": 2025,
-      "source_url": null,
+      "source_url": "https://www.nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB383.pdf#page=1",
       "effective_date": "2026-07-01",
       "tags": [
         "verified-register-2026-11-27"
@@ -3622,15 +3622,15 @@
       "official_title": "Legislation S4505/A5346 requiring social media platforms with specified features to display warning labels",
       "jurisdiction_id": "US-NY",
       "jurisdiction_name": "United States - New York",
-      "summary": "The Governor of New York announced on 26 December 2025 that she had negotiated a chapter amendment and signed S4505/A5346. Under that announcement, social media platforms that offer addictive feeds, auto play or infinite scroll must display warning labels about the mental-health impact of those features on young users, including when a young user first uses the feature and periodically thereafter, and the warnings may not be bypassed or clicked through.",
-      "status": "enacted",
+      "summary": "Chapter 689 signed 19 December 2025; S8827 Chapter 85 amended 13 February 2026. Warnings for addictive features effective 1 January 2027; lawsuit filed November, no final decision verified.",
+      "status": "implementation_period",
       "instrument_kind": "enacted",
       "service_type_ids": [
         "social_media"
       ],
       "year": 2025,
-      "source_url": "https://www.governor.ny.gov/news/governor-hochul-signs-legislation-require-warning-labels-social-media-platforms",
-      "effective_date": null,
+      "source_url": "https://www.nysenate.gov/legislation/bills/2025/S8827",
+      "effective_date": "2027-01-01",
       "tags": [
         "verified-register-2026-11-27"
       ],
@@ -3640,9 +3640,9 @@
           "id": "US-NY-WARN-2025-MS-1",
           "regulation_id": "US-NY-WARN-2025",
           "type": "signed",
-          "date": "2025-12-26",
-          "description": "Official Governor's announcement that S4505/A5346 was signed, after a chapter amendment.",
-          "source_url": "https://www.governor.ny.gov/news/governor-hochul-signs-legislation-require-warning-labels-social-media-platforms"
+          "date": "2025-12-19",
+          "description": "S4505 chapter 689 signed and chaptered.",
+          "source_url": "https://www.nysenate.gov/legislation/bills/2025/S4505"
         }
       ],
       "litigations": [],
@@ -3655,7 +3655,7 @@
       "official_title": "Texas App Store Accountability Act, S.B. 2420 (2025)",
       "jurisdiction_id": "US-TX",
       "jurisdiction_name": "United States - Texas",
-      "summary": "Texas statute requiring app-store age verification and affiliation of minors' accounts with parents. After a district-court injunction, the Fifth Circuit allowed the law to take effect in June 2026. A July 2026 monitoring report recorded that the US Supreme Court declined to block it. Official docket confirmation was not re-fetched in this update.",
+      "summary": "Effective 1 January 2026; Fifth Circuit stayed preliminary injunction pending appeal June 4, permitting enforcement; Supreme Court denied vacatur July 6. Merits unresolved.",
       "status": "challenged",
       "instrument_kind": "in force",
       "service_type_ids": [
@@ -3663,8 +3663,8 @@
         "os_provider"
       ],
       "year": 2025,
-      "source_url": null,
-      "effective_date": null,
+      "source_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB02420F.htm",
+      "effective_date": "2026-01-01",
       "tags": [
         "verified-register-2026-11-27"
       ],
@@ -3680,14 +3680,14 @@
       "official_title": "Vermont Age-Appropriate Design Code (2025)",
       "jurisdiction_id": "US-VT",
       "jurisdiction_name": "United States - Vermont",
-      "summary": "Vermont age-appropriate design statute, recorded in the source Excel as requiring privacy by default, age verification and a duty of care, effective 1 January 2027.",
+      "summary": "Act 63 signed 12 June 2025; duties scheduled 1 January 2027. Rules approved 19 November 2026; challenge filed 24 November, no injunction grant verified.",
       "status": "implementation_period",
       "instrument_kind": "enacted",
       "service_type_ids": [
         "social_media"
       ],
       "year": 2025,
-      "source_url": null,
+      "source_url": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT063/ACT063%20As%20Enacted.pdf#page=19",
       "effective_date": "2027-01-01",
       "tags": [
         "verified-register-2026-11-27"

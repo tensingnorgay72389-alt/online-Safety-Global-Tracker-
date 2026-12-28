@@ -9453,6 +9453,93 @@
         "Introduced and first read 2026-03-03; second reading moved and debate adjourned; later enactment not verified. No binding duties or heat-map category change."
       ],
       "evidence": "Parliament Hansard reproduced by independent mirror and Australian Government Solicitor parliamentary bulletin; original bill body not retrieved"
+    },
+    {
+      "id": "US-CO-HB1263-2026",
+      "market": "US-CO",
+      "title": "HB26-1263 · Conversational Artificial Intelligence Service Operator Requirements",
+      "status": "Signed 29 May 2026; session law Chapter 208 effective 12 August 2026; main platform duties 1 January 2027, annual reporting from 1 July 2027.",
+      "lens": "Online safety",
+      "sector": "AI companions",
+      "sources": [
+        "https://leg.colorado.gov/bill_files/116851/download",
+        "https://leg.colorado.gov/bills/hb26-1263"
+      ],
+      "points": [
+        "Embedded features not designed for emotional companionship/dependence and not themselves conversational AI may be excluded, including social-media features.",
+        "Excludes game features whose dialogue is restricted to the game and cannot sustain discussion unrelated to it; not a blanket games exemption.",
+        "Use commercially reasonable or generally accepted age estimation for account holders and users; do not deliberately ignore compelling evidence of minority.",
+        "Clearly identify AI to minors and all users; minor disclosure formats include persistent display, recurrent audio or interaction start and three-hour cadence.",
+        "No unpredictable engagement-inducing points or similar rewards for known minors.",
+        "Apply feasible explicit-content safeguards, reasonable anti-dependence measures, and protocols preventing or ending explicit sexual interactions involving minors.",
+        "Protect minors’ data and provide child and parent tools for privacy/account settings, including retention/personalisation and training controls.",
+        "Crisis-response protocol must refer users to crisis providers, excluding law enforcement, and escalate repeated or severe warning indicators.",
+        "Do not claim output is supplied, endorsed by or equivalent to specified licensed medical, legal, mental-health or qualified dietary professionals.",
+        "From July 2027, annually report referral counts, protocols and efficacy metrics to the Attorney General without user identifiers; evidence-based measurement required."
+      ],
+      "context": [
+        "Public conversational AI operators. Under 18 is minor; narrow functional tools and certain embedded features are excluded, app stores/search engines not operators merely for access.",
+        "Signed 29 May 2026; session law Chapter 208 effective 12 August 2026; main platform duties 1 January 2027, annual reporting from 1 July 2027."
+      ],
+      "evidence": "Original publisher bill text and legislative status"
+    },
+    {
+      "id": "US-DE-HB42-2026",
+      "market": "US-DE",
+      "title": "House Bill 42 · Children and Chatbots",
+      "status": "Introduced 17 December 2026; referred to House Judiciary same day, not enacted. If enacted, effective six months afterward.",
+      "lens": "Online safety",
+      "sector": "AI companions",
+      "sources": [
+        "https://legis.delaware.gov/json/BillDetail/GenerateHtmlDocument?docTypeId=2&legislationId=143703&legislationName=HB42&legislationTypeId=1",
+        "https://legis.delaware.gov/BillDetail?LegislationId=143703"
+      ],
+      "points": [
+        "Prevent sexually explicit or suggestive minor interactions, manipulative engagement and human-like features; bar social AI companions for minors.",
+        "Prohibited engagement includes romantic bonding, emotional pressure, encouraging isolation/secrecy and relationship-conditioned gifts or in-app purchases.",
+        "Require reasonable age verification to block prohibited bots; may offer feature-restricted alternatives for minors and unverified users.",
+        "Therapy exception: disclaimer, no replacement claim, professional assessment/prescription/monitoring, independent peer-reviewed clinical evidence, transparency and accountability.",
+        "Disclose AI identity at conversation start and every three hours of continuing use; prevent claims or output contradicting that disclosure.",
+        "Detect suicidal ideation or self-harm including eating disorders, refer to appropriate crisis care and prevent encouraging or instructional harmful output.",
+        "Publish safeguards, crisis-response protocols and previous calendar-year referral count online and in relevant apps.",
+        "Detect, promptly respond to, report and mitigate emergencies with user safety as the priority.",
+        "Maintain reasonable data security measures and limit collection/retention to legitimate minimum needs.",
+        "Consumer-law violation; civil damages $100–750 per user/incident or greater actual damages, plus equitable remedies; six-month post-enactment commencement."
+      ],
+      "context": [
+        "Chatbots offered to Delaware residents including social companions; specified nonrelationship functional business bots excluded.",
+        "Introduced 17 December 2026; referred to House Judiciary same day, not enacted. If enacted, effective six months afterward."
+      ],
+      "evidence": "Original publisher bill text and legislative status"
+    },
+    {
+      "id": "US-KY-HB227-2026",
+      "market": "US-KY",
+      "title": "House Bill 227 · Addictive online platforms",
+      "status": "Introduced 7 January 2026; House passed changed version 9 March; returned to Senate Judiciary 1 April; enactment not verified.",
+      "lens": "Online safety",
+      "sector": "Social media",
+      "sources": [
+        "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb227/bill.pdf",
+        "https://apps.legislature.ky.gov/record/26rs/hb227.html"
+      ],
+      "points": [
+        "Estimate age within 14 days of 25-hour and 50-hour usage triggers in six months, with 80% and 90% confidence thresholds for over 15, respectively.",
+        "Refresh after every 100 additional hours or more frequent demographic analytics; use existing ordinary-course data; seven-year continuous accounts excluded.",
+        "Collect applicant birth date without defaults; require documented parental consent for child account creation, continuation or terms changes; limit and delete consent data.",
+        "Default child privacy to strongest setting; parental permission for privacy changes; offer parent password for time monitoring and daily/weekly/time-of-day limits.",
+        "No addictive features in child feed/display, including endless scrolling, profile feeds, autoplay, specified notifications, popularity metrics or usage rewards.",
+        "Prohibit personalised commercial advertising in child displays or feeds.",
+        "Terminate child accounts without consent, within seven days of child request or fourteen days of verified parent request; simplify requests.",
+        "Notice of intended termination within seven days with reason; allow 30-day dispute or consent period and determination/closure time limits.",
+        "Preserve parents’ content choices and search results; reasonable-efforts defence and nonwaivable protections.",
+        "Attorney General exclusive enforcement, 30-day notice/cure; up to $7,500 per continued violation. No private action in amended text."
+      ],
+      "context": [
+        "House-passed text covers Kentucky social-media account holders on services with at least $1bn global advertising revenue in one of previous three years. Original included AI companions; amended House text does not.",
+        "Introduced 7 January 2026; House passed changed version 9 March; returned to Senate Judiciary 1 April; enactment not verified."
+      ],
+      "evidence": "Original publisher bill text and legislative status"
     }
   ],
   "items": [
@@ -63418,12 +63505,12 @@
     {
       "id": "US-CO-POLIS-20260529",
       "market": "US-CO",
-      "instrument": "",
+      "instrument": "US-CO-HB1263-2026",
       "date": "2026-05-29",
-      "kind": "Statement",
+      "kind": "Legislation",
       "stage": "Signed legislative action",
       "title": "Conversational AI service operator requirements",
-      "summary": "The governor signed HB26-1263. Effective January 2027, the act requires age estimation, disclosures, self-harm response protocols and reporting, and restricts reward mechanisms and specified unsafe outputs for known minors. This is documented statutory assent, not a separate personal speech.",
+      "summary": "Governor signed HB26-1263. Chapter 208 became effective 12 August 2026; principal operator duties apply 1 January 2027 and reporting from 1 July 2027. Assent is a documented legal action, not a separate policy speech.",
       "url": "https://leg.colorado.gov/bills/hb26-1263",
       "citations": [
         "https://leg.colorado.gov/bills/hb26-1263"
@@ -63449,9 +63536,9 @@
     {
       "id": "US-DE-GRIFFITH-20261217",
       "market": "US-DE",
-      "instrument": "",
+      "instrument": "US-DE-HB42-2026",
       "date": "2026-12-17",
-      "kind": "Statement",
+      "kind": "Legislation",
       "stage": "Legislative sponsorship",
       "title": "Children and chatbot safeguards HB42",
       "summary": "Griffith introduced HB42 proposing to restrict minors’ access to specified chatbot features, including social companionship, require AI identity disclosures, and implement self-harm detection and crisis referrals. The measure was referred to House Judiciary. Sponsorship evidences legislative action, not a separate public speech.",
@@ -63826,9 +63913,9 @@
     {
       "id": "US-KY-LOCKETT-20260107",
       "market": "US-KY",
-      "instrument": "",
+      "instrument": "US-KY-HB227-2026",
       "date": "2026-01-07",
-      "kind": "Statement",
+      "kind": "Legislation",
       "stage": "Legislative sponsorship",
       "title": "Addictive online platforms HB227",
       "summary": "Lockett sponsored HB227 proposing age verification, parental consent and civil enforcement for social media and AI companion services. The later committee substitute removed AI companion coverage; the House passed the amended version on 9 March, with Senate Judiciary action recorded on 1 April. No enactment is inferred.",
@@ -64663,6 +64750,438 @@
       "topic": "Digital commercial fairness / consultation",
       "priority": true,
       "origin": "Historical review · official Commission proposal and impact assessment",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "EU-CSAM-DIR-2026-EP-FIRST-READING",
+      "market": "EU",
+      "instrument": "EU-CSAM-DIR-2026",
+      "date": "2026-12-15",
+      "kind": "Legislation",
+      "stage": "European Parliament first-reading adoption · not final enactment",
+      "title": "CSAM recast directive · first reading",
+      "summary": "Parliament adopted first-reading agreed text; EUR-Lex procedure remains ongoing. No final Council adoption or Official Journal publication verified. Member State criminal-law recast, distinct from CSAM Regulation.",
+      "url": "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0419_en.pdf#page=3",
+      "citations": [
+        "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0419_en.pdf#page=3"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Verified legislative status / legal history",
+      "priority": true,
+      "origin": "Historical review · source-reviewed legal status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-AB1043-AB1856-20260910",
+      "market": "US-CA",
+      "instrument": "US-CA-AB1043-2025",
+      "date": "2026-09-10",
+      "kind": "Legislation",
+      "stage": "Amendment signed · operative January 2027",
+      "title": "Digital Age Assurance Act · AB1856 amendment",
+      "summary": "Chapter 184 signed; revised age signal obligations for OS providers, stores and developers, including actual-knowledge rules and transition for existing devices/apps. Operative 1 January 2027.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1856",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1856"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Verified legislative status / legal history",
+      "priority": true,
+      "origin": "Historical review · source-reviewed legal status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-AB1043-TRANSITION-20270701",
+      "market": "US-CA",
+      "instrument": "US-CA-AB1043-2025",
+      "date": "2027-07-01",
+      "kind": "Legislation",
+      "stage": "Transition deadline",
+      "title": "Digital Age Assurance Act · existing device/app transition",
+      "summary": "Deadline for specified pre-2027 devices and qualifying previously downloaded apps to complete backlog age signal collection/request.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1856",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1856"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Verified legislative status / legal history",
+      "priority": true,
+      "origin": "Historical review · source-reviewed legal status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-NY-WARN-S8827-20260213",
+      "market": "US-NY",
+      "instrument": "US-NY-WARN-2025",
+      "date": "2026-02-13",
+      "kind": "Legislation",
+      "stage": "Chapter amendment signed",
+      "title": "New York warning-label act · S8827 amendment",
+      "summary": "Chapter 85 narrows covered addictive features, revises warning display and establishes 1 January 2027 commencement.",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S8827",
+      "citations": [
+        "https://www.nysenate.gov/legislation/bills/2025/S8827"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Verified legislative status / legal history",
+      "priority": true,
+      "origin": "Historical review · source-reviewed legal status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-NY-WARN-CHALLENGE-20261113",
+      "market": "US-NY",
+      "instrument": "US-NY-WARN-2025",
+      "date": "2026-11-13",
+      "kind": "Litigation",
+      "stage": "Complaint filed · no final ruling verified",
+      "title": "NetChoice v James · warning-label challenge",
+      "summary": "Complaint filed in SDNY, case 1:26-cv-09983; challenges restrictions before commencement. No final decision verified.",
+      "url": "https://netchoice.org/wp-content/uploads/2026/11/2026.11.13-001-Complaint.pdf",
+      "citations": [
+        "https://netchoice.org/wp-content/uploads/2026/11/2026.11.13-001-Complaint.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Verified legislative status / legal history",
+      "priority": true,
+      "origin": "Historical review · source-reviewed legal status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-TX-SB2420-SIGNED-20250527",
+      "market": "US-TX",
+      "instrument": "US-TX-SB-2420",
+      "date": "2025-05-27",
+      "kind": "Legislation",
+      "stage": "Signed",
+      "title": "Texas App Store Accountability Act · assent",
+      "summary": "Governor signed SB2420, effective 1 January 2026.",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?Bill=SB2420&LegSess=89R",
+      "citations": [
+        "https://capitol.texas.gov/BillLookup/History.aspx?Bill=SB2420&LegSess=89R"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Verified legislative status / legal history",
+      "priority": true,
+      "origin": "Historical review · source-reviewed legal status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-TX-SB2420-APPEAL-STAY-20260604",
+      "market": "US-TX",
+      "instrument": "US-TX-SB-2420",
+      "date": "2026-06-04",
+      "kind": "Litigation",
+      "stage": "Stay pending appeal · enforcement permitted",
+      "title": "Texas app-store statute · Fifth Circuit stay",
+      "summary": "Fifth Circuit stayed district court preliminary injunction pending appeal, allowing enforcement; merits unresolved.",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/26/26-50001-CV0.pdf",
+      "citations": [
+        "https://www.ca5.uscourts.gov/opinions/pub/26/26-50001-CV0.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Verified legislative status / legal history",
+      "priority": true,
+      "origin": "Historical review · source-reviewed legal status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-TX-SB2420-SCOTUS-20260706",
+      "market": "US-TX",
+      "instrument": "US-TX-SB-2420",
+      "date": "2026-07-06",
+      "kind": "Litigation",
+      "stage": "Vacatur application denied",
+      "title": "Texas app-store statute · Supreme Court application",
+      "summary": "Supreme Court denied application to vacate the Fifth Circuit stay; not a decision on merits.",
+      "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25a1389.html",
+      "citations": [
+        "https://www.supremecourt.gov/docket/docketfiles/html/public/25a1389.html"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Verified legislative status / legal history",
+      "priority": true,
+      "origin": "Historical review · source-reviewed legal status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-VT-AADC-RULES-20261119",
+      "market": "US-VT",
+      "instrument": "US-VT-AADC-2025",
+      "date": "2026-11-19",
+      "kind": "Legislation",
+      "stage": "Rules approved",
+      "title": "Vermont AADC · implementation rules",
+      "summary": "Rules approved ahead of statutory duties scheduled 1 January 2027.",
+      "url": "https://ago.vermont.gov/vermont-age-appropriate-design-code",
+      "citations": [
+        "https://ago.vermont.gov/vermont-age-appropriate-design-code"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Verified legislative status / legal history",
+      "priority": true,
+      "origin": "Historical review · source-reviewed legal status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-VT-AADC-CHALLENGE-20261124",
+      "market": "US-VT",
+      "instrument": "US-VT-AADC-2025",
+      "date": "2026-11-24",
+      "kind": "Litigation",
+      "stage": "Complaint filed · no injunction verified",
+      "title": "NetChoice v Clark · Vermont design code challenged",
+      "summary": "Complaint filed; preliminary-injunction motion followed December 15, no grant verified.",
+      "url": "https://netchoice.org/netchoice-v-clark-vermont/",
+      "citations": [
+        "https://netchoice.org/netchoice-v-clark-vermont/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Verified legislative status / legal history",
+      "priority": true,
+      "origin": "Historical review · source-reviewed legal status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-NE-LB383-PI-20260627",
+      "market": "US-NE",
+      "instrument": "US-NE-LB383-2025",
+      "date": "2026-06-27",
+      "kind": "Litigation",
+      "stage": "Partial preliminary injunction · AG enforcement only",
+      "title": "NetChoice v Hilgers · Nebraska parental consent",
+      "summary": "Court preliminarily enjoined Attorney General enforcement of sections 28(1)(a) and 28(2), leaving other duties including parental viewing enforceable. Cross-appeals pending.",
+      "url": "https://law.justia.com/cases/federal/district-courts/nebraska/nedce/4%3A2026cv03149/111385/33/",
+      "citations": [
+        "https://law.justia.com/cases/federal/district-courts/nebraska/nedce/4%3A2026cv03149/111385/33/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Verified legislative status / legal history",
+      "priority": true,
+      "origin": "Historical review · source-reviewed legal status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-NE-LB504-SIGNED-20250530",
+      "market": "US-NE",
+      "instrument": "US-NE-LB504-2025",
+      "date": "2025-05-30",
+      "kind": "Legislation",
+      "stage": "Signed",
+      "title": "Nebraska Age-Appropriate Online Design Code · assent",
+      "summary": "LB504 approved; operative 1 January 2026, civil penalties eligible from 1 July 2026.",
+      "url": "https://www.nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB504.pdf#page=2",
+      "citations": [
+        "https://www.nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB504.pdf#page=2"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Verified legislative status / legal history",
+      "priority": true,
+      "origin": "Historical review · source-reviewed legal status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-NE-LB504-LB838-20260414",
+      "market": "US-NE",
+      "instrument": "US-NE-LB504-2025",
+      "date": "2026-04-14",
+      "kind": "Legislation",
+      "stage": "Amendment signed",
+      "title": "Nebraska Age-Appropriate Online Design Code · LB838",
+      "summary": "Amendment broadens/changes covered entity definition, design and deletion features; operative 18 July 2026.",
+      "url": "https://www.nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB838.pdf#page=1",
+      "citations": [
+        "https://www.nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB838.pdf#page=1"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Verified legislative status / legal history",
+      "priority": true,
+      "origin": "Historical review · source-reviewed legal status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-NE-LB504-OPENAI-20261014",
+      "market": "US-NE",
+      "instrument": "US-NE-LB504-2025",
+      "date": "2026-10-14",
+      "kind": "Enforcement",
+      "stage": "Platform complaint filed · allegations",
+      "title": "Nebraska Attorney General · OpenAI complaint",
+      "summary": "Nebraska Attorney General brought provider-level allegations under current law. No judicial finding of liability established.",
+      "url": "https://ago.nebraska.gov/sites/default/files/doc/Court%20Filing_28.pdf#page=1",
+      "citations": [
+        "https://ago.nebraska.gov/sites/default/files/doc/Court%20Filing_28.pdf#page=1"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Verified legislative status / legal history",
+      "priority": true,
+      "origin": "Historical review · source-reviewed legal status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CO-HB1263-EFFECTIVE-20260812",
+      "market": "US-CO",
+      "instrument": "US-CO-HB1263-2026",
+      "date": "2026-08-12",
+      "kind": "Legislation",
+      "stage": "Chapter 208 effective · main duties future",
+      "title": "Colorado conversational AI Act · statutory commencement",
+      "summary": "Chapter 208 effective 12 August; principal obligations start 1 January 2027, annual reports from 1 July.",
+      "url": "https://leg.colorado.gov/bills/hb26-1263",
+      "citations": [
+        "https://leg.colorado.gov/bills/hb26-1263"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Verified legislative status / legal history",
+      "priority": true,
+      "origin": "Historical review · source-reviewed legal status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CO-HB1263-DUTIES-20270101",
+      "market": "US-CO",
+      "instrument": "US-CO-HB1263-2026",
+      "date": "2027-01-01",
+      "kind": "Legislation",
+      "stage": "Future operative duties",
+      "title": "Colorado conversational AI Act · operator duties",
+      "summary": "Age estimation, disclosures, minor safeguards and crisis protocols become applicable.",
+      "url": "https://leg.colorado.gov/bill_files/116851/download",
+      "citations": [
+        "https://leg.colorado.gov/bill_files/116851/download"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Verified legislative status / legal history",
+      "priority": true,
+      "origin": "Historical review · source-reviewed legal status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CO-HB1263-REPORT-20270701",
+      "market": "US-CO",
+      "instrument": "US-CO-HB1263-2026",
+      "date": "2027-07-01",
+      "kind": "Legislation",
+      "stage": "Future annual reporting starts",
+      "title": "Colorado conversational AI Act · annual reporting",
+      "summary": "Annual reporting requirement begins under s.6-1-1708(6).",
+      "url": "https://leg.colorado.gov/bill_files/116851/download",
+      "citations": [
+        "https://leg.colorado.gov/bill_files/116851/download"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Verified legislative status / legal history",
+      "priority": true,
+      "origin": "Historical review · source-reviewed legal status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-KY-HB227-HOUSE-20260309",
+      "market": "US-KY",
+      "instrument": "US-KY-HB227-2026",
+      "date": "2026-03-09",
+      "kind": "Legislation",
+      "stage": "House passed amended version · not enacted",
+      "title": "Kentucky HB227 · House passage",
+      "summary": "House passed 96–0 with Committee Substitute 1 and floor amendments 1 and 6; reference to AI companion platforms removed, Attorney General exclusive enforcement in amended text.",
+      "url": "https://apps.legislature.ky.gov/record/26rs/hb227.html",
+      "citations": [
+        "https://apps.legislature.ky.gov/record/26rs/hb227.html"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Verified legislative status / legal history",
+      "priority": true,
+      "origin": "Historical review · source-reviewed legal status",
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
@@ -66544,6 +67063,12 @@
       "subject": "Character.AI",
       "jurisdiction": "US-OR",
       "reason": "Named platform action; distinguish investigation, filing, verdict, agreement and court order in the source-reviewed stage."
+    },
+    "US-NE-LB504-OPENAI-20261014": {
+      "decision": "include",
+      "subject": "OpenAI",
+      "jurisdiction": "US-NE",
+      "reason": "Official Attorney General provider complaint; allegations, not liability finding."
     }
   },
   "annotations": {
