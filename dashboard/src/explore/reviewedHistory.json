@@ -84264,6 +84264,1182 @@
       "role": "",
       "office": "Ministry of Interior · Senate Standing Committee on Interior and Narcotics Control",
       "sourceLocator": "Event dated September 7, 2026; paragraph on child social media proposals"
+    },
+    {
+      "id": "SG-OVN-KWEK",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Henry Kwek",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "title": "Henry Kwek: swift relief and procedural safeguards",
+      "summary": "Kwek backed the Bill to accelerate removal of harmful content, restrict accounts and facilitate remedies against perpetrators. He questioned the proposed higher evidentiary threshold, scope of serious harms, victim support and the relationship between decisions of the Commission and courts.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Victim relief and enforcement threshold",
+      "issueFocus": [
+        "Victim relief and enforcement threshold"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Debate",
+      "stage": "Parliamentary debate",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 16 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 16 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Victim relief and enforcement threshold"
+      ]
+    },
+    {
+      "id": "SG-OVN-TAHA",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Sharael Taha",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "title": "Sharael Taha: trauma support and Commission capacity",
+      "summary": "Taha supported faster victim relief and proposed automatically offering guidance or counseling when a victim reports harm. He advocated coordinated support across education, social services and mental health, and sought sufficient time and resources for the Commission to develop its capabilities.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Victim assistance and Commission capacity",
+      "issueFocus": [
+        "Victim assistance and Commission capacity"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Debate",
+      "stage": "Parliamentary debate",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 20 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 20 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Victim assistance and Commission capacity"
+      ]
+    },
+    {
+      "id": "SG-OVN-YEOW",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Yeo Wan Ling",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "title": "Yeo Wan Ling: rapid platform takedowns and unified reporting",
+      "summary": "Yeo supported a centralized system for victims and urged takedown times measured in hours. She called for platform accountability, simpler reporting and coordination across agencies, alongside education and community support.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Takedown speed and platform accountability",
+      "issueFocus": [
+        "Takedown speed and platform accountability"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Debate",
+      "stage": "Parliamentary debate",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 24 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 24 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Takedown speed and platform accountability"
+      ]
+    },
+    {
+      "id": "SG-OVN-VALERIE",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Valerie Lee",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "title": "Valerie Lee: civil remedies for AI impersonation and abuse",
+      "summary": "Lee supported direct civil remedies for image-based child abuse, online impersonation and manipulated content. She sought clarification on whether right-of-reply directions complement existing defamation remedies and how the Commission would prioritize cases.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Civil remedies and AI impersonation",
+      "issueFocus": [
+        "Civil remedies and AI impersonation"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Debate",
+      "stage": "Parliamentary debate",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 28 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 28 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Civil remedies and AI impersonation"
+      ]
+    },
+    {
+      "id": "SG-OVN-ZHUL",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Zhulkarnain Abdul Rahim",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "title": "Zhulkarnain Abdul Rahim: accessible justice and appeals",
+      "summary": "Zhulkarnain backed the Bill and called for prompt, affordable and final remedies for victims. He cautioned against broad fair-comment and public-interest defenses and lengthy appeals that could expose victims to renewed trauma.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Appeals and public-interest exceptions",
+      "issueFocus": [
+        "Appeals and public-interest exceptions"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Debate",
+      "stage": "Parliamentary debate",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 34 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 34 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Appeals and public-interest exceptions"
+      ]
+    },
+    {
+      "id": "SG-OVN-CASS",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Cassandra Lee",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "title": "Cassandra Lee: youth safety, anonymity and AI-generated likeness",
+      "summary": "Lee endorsed the Bill’s directions and civil remedies. She raised concerns about anonymity for victims, the identification of a person in AI-generated material and compensation for psychological harms; she consulted YouthTech SG, which expressed support for the Bill.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "AI-generated impersonation and victim privacy",
+      "issueFocus": [
+        "AI-generated impersonation and victim privacy"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Debate",
+      "stage": "Parliamentary debate",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 36 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 36 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "AI-generated impersonation and victim privacy"
+      ]
+    },
+    {
+      "id": "SG-OVN-LAM",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Gabriel Lam",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "title": "Gabriel Lam: accessible reporting and proportional accountability",
+      "summary": "Lam supported passage and called for clear guidance, a centralized reporting channel and assistance for young people, disabled users and people with lower incomes. His remarks stressed proportionate responses to online vigilantism and the importance of rehabilitation.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Accessible reporting and proportionality",
+      "issueFocus": [
+        "Accessible reporting and proportionality"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Debate",
+      "stage": "Parliamentary debate",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 38 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 38 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Accessible reporting and proportionality"
+      ]
+    },
+    {
+      "id": "SG-OVN-TIN",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Tin Pei Ling",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "title": "Tin Pei Ling: timely victim relief and evidentiary threshold",
+      "summary": "Tin supported the Bill and questioned proposed public-interest and fair-comment exceptions. She argued that raising the evidentiary threshold and extending appeals could delay relief for harmed users, including people targeted by false allegations.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Evidentiary threshold for Commission directions",
+      "issueFocus": [
+        "Evidentiary threshold for Commission directions"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Debate",
+      "stage": "Parliamentary debate",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 40 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 40 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Evidentiary threshold for Commission directions"
+      ]
+    },
+    {
+      "id": "SG-OVN-ALEX",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Alex Yeo",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "title": "Alex Yeo: differentiated remedies for children and fair comment",
+      "summary": "Yeo supported the Bill and requested child-specific reporting and remedies. He objected to adding the proposed fair-comment exception because it could require extra legal assessments by the Commission and delay victim relief.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child-specific remedies and fair comment",
+      "issueFocus": [
+        "Child-specific remedies and fair comment"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Debate",
+      "stage": "Parliamentary debate",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 54 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 54 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Child-specific remedies and fair comment"
+      ]
+    },
+    {
+      "id": "SG-OVN-FOO",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Foo Cexiang",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "title": "Foo Cexiang: operational capacity before mandatory annual reports",
+      "summary": "Foo backed the Bill, sought sufficient funding and powers for the Commission, and opposed the proposed mandatory annual report to Parliament during its initial development. He argued that early resources should concentrate on responding to harmful activity.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Regulatory transparency and capacity",
+      "issueFocus": [
+        "Regulatory transparency and capacity"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Debate",
+      "stage": "Parliamentary debate",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 74 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 74 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Regulatory transparency and capacity"
+      ]
+    },
+    {
+      "id": "SG-OVN-WAN",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Wan Rizal",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "title": "Wan Rizal: victim assistance and service benchmarks",
+      "summary": "Wan supported the Bill and urged early intervention, recovery assistance and service benchmarks. He sought clarification on how unions and professional bodies could report on behalf of members and on protections for identity information.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Victim support and service benchmarks",
+      "issueFocus": [
+        "Victim support and service benchmarks"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Debate",
+      "stage": "Parliamentary debate",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 102 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 10, contribution 102 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Victim support and service benchmarks"
+      ]
+    },
+    {
+      "id": "SG-OVN-HOE",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "David Hoe",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "title": "David Hoe: operational benchmarks and trauma-informed relief",
+      "summary": "Hoe supported passage and sought clear triage principles, indicative response times and sufficient staffing. He raised accessible legal assistance, trauma-informed communication and simplified reporting for victims facing financial obstacles.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Commission service benchmarks",
+      "issueFocus": [
+        "Commission service benchmarks"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Debate",
+      "stage": "Parliamentary debate",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 3 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 3 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Commission service benchmarks"
+      ]
+    },
+    {
+      "id": "SG-OVN-XIE",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Xie Yao Quan",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "title": "Xie Yao Quan: phased service standards",
+      "summary": "Xie supported the Bill while urging a measured operational rollout. He argued against definitive performance standards during the Commission’s initial establishment, proposing time for it to learn about workload and service demand before codifying benchmarks.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Commission service benchmarks",
+      "issueFocus": [
+        "Commission service benchmarks"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Debate",
+      "stage": "Parliamentary debate",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 5 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 5 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Commission service benchmarks"
+      ]
+    },
+    {
+      "id": "SG-OVN-NG",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Ng Shi Xuan",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "title": "Ng Shi Xuan: priority response for victims under 18",
+      "summary": "Ng supported platform accountability and sought faster responses for victims under 18, especially where harm continues. He proposed published service benchmarks, safeguards for victim identities and guidance distinguishing remedies under OSRA and the Protection from Harassment Act.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child-specific remedies and service benchmarks",
+      "issueFocus": [
+        "Child-specific remedies and service benchmarks"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Debate",
+      "stage": "Parliamentary debate",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 7 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 7 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Child-specific remedies and service benchmarks"
+      ]
+    },
+    {
+      "id": "SG-OVN-CHOO",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Choo Pei Ling",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "title": "Choo Pei Ling: phased coverage and enforcement",
+      "summary": "Choo supported the Bill and staged expansion of the harms covered by the Commission. She sought greater public awareness, clarification on when remaining harm categories would be added and stronger sanctions for noncompliance with Commission orders.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Phased coverage and enforcement",
+      "issueFocus": [
+        "Phased coverage and enforcement"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Debate",
+      "stage": "Parliamentary debate",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 9 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 9 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Phased coverage and enforcement"
+      ]
+    },
+    {
+      "id": "SG-OVN-CAI",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Cai Yinzhou",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "title": "Cai Yinzhou: investigation transparency and victim care",
+      "summary": "Cai supported enforceable content takedowns and account restrictions. He requested clear investigation and urgent response timelines, guidance on notifying alleged perpetrators, and cooperation with victim-support organizations to improve trauma-informed case management.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Investigation transparency and victim care",
+      "issueFocus": [
+        "Investigation transparency and victim care"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Debate",
+      "stage": "Parliamentary debate",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 12 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 12 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Investigation transparency and victim care"
+      ]
+    },
+    {
+      "id": "SG-OVN-LEE",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Lee Hui Ying",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "title": "Lee Hui Ying: platform design, warnings and cross-border enforcement",
+      "summary": "Lee supported civil remedies and platform duties. She sought clarification on warnings for potentially harmful materials, strict liability for selected offenses affecting children and enforcement against overseas platforms. She also raised access to affordable civil procedures.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform design and cross-border enforcement",
+      "issueFocus": [
+        "Platform design and cross-border enforcement"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Debate",
+      "stage": "Parliamentary debate",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 14 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 14 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Platform design and cross-border enforcement"
+      ]
+    },
+    {
+      "id": "SG-OVN-REPLY-ACCESS",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Rahayu Mahzam",
+      "office": "Minister of State for Digital Development and Information",
+      "role": "Minister",
+      "title": "Government response: coordinated reporting and relief",
+      "summary": "Mahzam told Tin, Kwek, Choo, Lam and Chen that the Commission would coordinate with the police and other agencies to reduce repeated reports. She also acknowledged Hoe’s call for accessible reporting and said the process would be refined during implementation.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Accessible reporting",
+      "issueFocus": [
+        "Accessible reporting"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Response",
+      "stage": "Government response to parliamentary contribution",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 18 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 18 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Accessible reporting"
+      ],
+      "target": "SG-OVN-TIN"
+    },
+    {
+      "id": "SG-OVN-REPLY-CAPACITY",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Rahayu Mahzam",
+      "office": "Minister of State for Digital Development and Information",
+      "role": "Minister",
+      "title": "Government response: Commission workload and resources",
+      "summary": "Mahzam expected heavy initial workloads, using Australian experience and local Internet-use patterns for estimates. She said resources would be adjusted as case volume became clearer, addressing the concerns of Foo, Taha, Yeo, Xie, Hoe and Chen.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Commission capacity",
+      "issueFocus": [
+        "Commission capacity"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Response",
+      "stage": "Government response to parliamentary contribution",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 18 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 18 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Commission capacity"
+      ],
+      "target": "SG-OVN-FOO"
+    },
+    {
+      "id": "SG-OVN-REPLY-PLATFORMS",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Rahayu Mahzam",
+      "office": "Minister of State for Digital Development and Information",
+      "role": "Minister",
+      "title": "Government response: proactive platform safety",
+      "summary": "Mahzam acknowledged broader platform design and accountability concerns from Hoe, Yeo, Lee and Jaafar. She committed to continued work with major providers to strengthen safety measures, while explaining that serious cases could warrant immediate regulatory intervention.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform design and accountability",
+      "issueFocus": [
+        "Platform design and accountability"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Response",
+      "stage": "Government response to parliamentary contribution",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 18 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 18 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Platform design and accountability"
+      ],
+      "target": "SG-OVN-HOE"
+    },
+    {
+      "id": "SG-OVN-REPLY-APPEALS",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Rahayu Mahzam",
+      "office": "Minister of State for Digital Development and Information",
+      "role": "Minister",
+      "title": "Government response: appeal procedures",
+      "summary": "In response to Zhulkarnain, Mahzam said the government was still developing the Appeal Committee’s implementation, including its power to confirm, revoke, vary or replace reconsidered decisions. She promised due consideration for each case.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Appeals and review",
+      "issueFocus": [
+        "Appeals and review"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Response",
+      "stage": "Government response to parliamentary contribution",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 18 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 18 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Appeals and review"
+      ],
+      "target": "SG-OVN-ZHUL"
+    },
+    {
+      "id": "SG-OVN-REPLY-INVESTIGATE",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Rahayu Mahzam",
+      "office": "Minister of State for Digital Development and Information",
+      "role": "Minister",
+      "title": "Government response: investigation process and notice",
+      "summary": "Mahzam responded to Cai that cases would be assessed according to the nature and severity of harm. Relevant parties would receive notice at appropriate stages; the Commission could require information and coordinate further investigation with other agencies.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Investigation process",
+      "issueFocus": [
+        "Investigation process"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Response",
+      "stage": "Government response to parliamentary contribution",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 18 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 18 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Investigation process"
+      ],
+      "target": "SG-OVN-CAI"
+    },
+    {
+      "id": "SG-OVN-REPLY-DAMAGES",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Edwin Tong Chun Fai",
+      "office": "Minister for Law",
+      "role": "Minister",
+      "title": "Government response: damages for nonfinancial harms",
+      "summary": "Tong told Hoe and Cassandra Lee that victims could seek damages for distress and humiliation. Courts could award compensation they considered just and equitable, subject to ordinary tort-law principles.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Civil remedies",
+      "issueFocus": [
+        "Civil remedies"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Response",
+      "stage": "Government response to parliamentary contribution",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 20 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 20 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Civil remedies"
+      ],
+      "target": "SG-OVN-HOE"
+    },
+    {
+      "id": "SG-OVN-REPLY-POHA",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Edwin Tong Chun Fai",
+      "office": "Minister for Law",
+      "role": "Minister",
+      "title": "Government response: relationship between OSRA and harassment law",
+      "summary": "Tong explained to Ng and Tin that victims of harassment, doxxing and stalking should continue pursuing communicators under existing harassment law. OSRA would provide remedies against administrators and platforms.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Relationship between civil remedies",
+      "issueFocus": [
+        "Relationship between civil remedies"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Response",
+      "stage": "Government response to parliamentary contribution",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 20 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 20 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Relationship between civil remedies"
+      ],
+      "target": "SG-OVN-NG"
+    },
+    {
+      "id": "SG-OVN-REPLY-RIGHT",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Edwin Tong Chun Fai",
+      "office": "Minister for Law",
+      "role": "Minister",
+      "title": "Government response: right-of-reply directions",
+      "summary": "Tong confirmed to Valerie Lee that right-of-reply directions complement civil defamation remedies. The two mechanisms serve different needs: correction and restoration of reputation, and compensation for loss.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Civil remedies and correction",
+      "issueFocus": [
+        "Civil remedies and correction"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Response",
+      "stage": "Government response to parliamentary contribution",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 20 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 20 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Civil remedies and correction"
+      ],
+      "target": "SG-OVN-VALERIE"
+    },
+    {
+      "id": "SG-OVN-REPLY-AUTH",
+      "market": "SG",
+      "date": "2025-11-05",
+      "speaker": "Rahayu Mahzam",
+      "office": "Minister of State for Digital Development and Information",
+      "role": "Minister",
+      "title": "Government response: authorized third-party reports",
+      "summary": "Mahzam told Wan Rizal that unions or professional bodies could report for members with written authorization. Victims could report directly; parents or guardians could file on behalf of victims under 18.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-11-2025"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Authorized third-party reporting",
+      "issueFocus": [
+        "Authorized third-party reporting"
+      ],
+      "instrument": "SG-OSRAA-2025",
+      "kind": "Response",
+      "stage": "Government response to parliamentary contribution",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 18 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, November 5, 2025, Online Safety (Relief and Accountability) Bill, section 12, contribution 18 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Authorized third-party reporting"
+      ],
+      "target": "SG-OVN-WAN"
+    },
+    {
+      "id": "SG-OVN-CHUA-20250307",
+      "market": "SG",
+      "date": "2025-03-07",
+      "speaker": "Eric Chua",
+      "office": "Senior Parliamentary Secretary, Culture, Community and Youth; Social and Family Development (speaking as MP)",
+      "role": "Government official",
+      "title": "Eric Chua: opposition to access bans as sole child safety measure",
+      "summary": "Chua cited explicit content, gaming addiction and harmful body standards. He argued that relying on access bans could push young users onto hidden or unregulated services, and called for safer digital environments that preserve opportunities to learn and create.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-03-2025",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-03-2025"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child social media access restrictions",
+      "issueFocus": [
+        "Child social media access restrictions"
+      ],
+      "instrument": "SG-OSO-2024",
+      "kind": "Debate",
+      "stage": "Parliamentary debate",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, March 7, 2025, Committee of Supply – Head Q (Ministry of Digital Development and Information), section 7, contribution 11 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, March 7, 2025, Committee of Supply – Head Q (Ministry of Digital Development and Information), section 7, contribution 11 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Child social media access restrictions"
+      ]
+    },
+    {
+      "id": "SG-OVN-TAN-20260302",
+      "market": "SG",
+      "date": "2026-03-02",
+      "speaker": "Jessica Tan Soon Neo",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "title": "Jessica Tan Soon Neo: targeted AI risk requirements",
+      "summary": "Tan proposed targeted requirements for high-risk or high-impact AI systems, explaining risks and safeguards without disclosing source code. She favored independent audits where potential harm is substantial, sector standards, sandboxes and practical guidance developed with industry.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=02-03-2026",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=02-03-2026"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Risk-based AI regulation",
+      "issueFocus": [
+        "Risk-based AI regulation"
+      ],
+      "instrument": "",
+      "kind": "Debate",
+      "stage": "Parliamentary debate",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, March 2, 2026, Committee of Supply – Head Q (Ministry of Digital Development and Information), section 8, contribution 25 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, March 2, 2026, Committee of Supply – Head Q (Ministry of Digital Development and Information), section 8, contribution 25 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Risk-based AI regulation"
+      ]
+    },
+    {
+      "id": "SG-OVN-FADLI-20260506",
+      "market": "SG",
+      "date": "2026-05-06",
+      "speaker": "Fadli Fawzi",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "title": "Fadli Fawzi: emotional dependence on AI companions",
+      "summary": "Fawzi warned that people may form emotional attachments to AI companions that simulate empathy without reciprocating it. He cautioned that dependence on such services could displace human friendships and weaken social relationships.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=06-05-2026",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=06-05-2026"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI companion emotional dependence",
+      "issueFocus": [
+        "AI companion emotional dependence"
+      ],
+      "instrument": "",
+      "kind": "Statement",
+      "stage": "Parliamentary debate",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, May 6, 2026, An Artificial Intelligence (AI) Transition with No Jobless Growth, section 14, contribution 31 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, May 6, 2026, An Artificial Intelligence (AI) Transition with No Jobless Growth, section 14, contribution 31 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "AI companion emotional dependence"
+      ]
+    },
+    {
+      "id": "SG-OVN-CHEN-20260909-Q",
+      "market": "SG",
+      "date": "2026-09-09",
+      "speaker": "Elysa Chen",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "title": "Elysa Chen: mandatory child safety-by-design duties",
+      "summary": "Chen asked whether Singapore would require online platforms to incorporate safety-by-design measures to prevent child sexual exploitation, and sought a timetable for mandatory safeguards.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=09-09-2026",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=09-09-2026"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Mandatory child safety-by-design",
+      "issueFocus": [
+        "Mandatory child safety-by-design"
+      ],
+      "instrument": "SG-OSO-2024",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, September 9, 2026, Mandating Online Platforms in Singapore to Incorporate Safety-by-design Principles to Prevent Child Sexual Exploitation, section 6, contribution 1 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, September 9, 2026, Mandating Online Platforms in Singapore to Incorporate Safety-by-design Principles to Prevent Child Sexual Exploitation, section 6, contribution 1 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Mandatory child safety-by-design"
+      ]
+    },
+    {
+      "id": "SG-OVN-CHEN-20260909-A",
+      "market": "SG",
+      "date": "2026-09-09",
+      "speaker": "Rahayu Mahzam",
+      "office": "Minister of State for Digital Development and Information",
+      "role": "Minister",
+      "title": "Government response: child sexual exploitation safeguards and X supervision",
+      "summary": "Mahzam said designated social media services and app stores must proactively detect and promptly remove child sexual exploitation and abuse, and mitigate harmful exposure. She cited IMDA’s March 31 assessment, letter of caution to X and enhanced supervision.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=09-09-2026",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=09-09-2026"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Mandatory child safety-by-design",
+      "issueFocus": [
+        "Mandatory child safety-by-design"
+      ],
+      "instrument": "SG-OSO-2024",
+      "kind": "Response",
+      "stage": "Government response to parliamentary contribution",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, September 9, 2026, Mandating Online Platforms in Singapore to Incorporate Safety-by-design Principles to Prevent Child Sexual Exploitation, section 6, contribution 2 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, September 9, 2026, Mandating Online Platforms in Singapore to Incorporate Safety-by-design Principles to Prevent Child Sexual Exploitation, section 6, contribution 2 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Mandatory child safety-by-design"
+      ],
+      "target": "SG-OVN-CHEN-20260909-Q"
+    },
+    {
+      "id": "SG-OVN-CHEN-20260909-SUP",
+      "market": "SG",
+      "date": "2026-09-09",
+      "speaker": "Elysa Chen",
+      "office": "Member of Parliament",
+      "role": "Legislator",
+      "title": "Elysa Chen: extend safety duties to games, messaging and AI companions",
+      "summary": "Chen asked whether gaming services such as Roblox and Minecraft, messaging platforms and conversational AI companions would face designation and the same detection and reporting duties. She also asked whether the Commission might enforce safety-by-design standards.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=09-09-2026",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=09-09-2026"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Sector expansion of child protection design duties",
+      "issueFocus": [
+        "Sector expansion of child protection design duties"
+      ],
+      "instrument": "SG-OSO-2024",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, September 9, 2026, Mandating Online Platforms in Singapore to Incorporate Safety-by-design Principles to Prevent Child Sexual Exploitation, section 6, contributions 4 and 5 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, September 9, 2026, Mandating Online Platforms in Singapore to Incorporate Safety-by-design Principles to Prevent Child Sexual Exploitation, section 6, contributions 4 and 5 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Sector expansion of child protection design duties"
+      ]
+    },
+    {
+      "id": "SG-OVN-CHEN-20260909-SUP-A",
+      "market": "SG",
+      "date": "2026-09-09",
+      "speaker": "Rahayu Mahzam",
+      "office": "Minister of State for Digital Development and Information",
+      "role": "Minister",
+      "title": "Government response: review scope for games, messaging and AI companions",
+      "summary": "Mahzam confirmed the government was reviewing whether to extend online safety rules to AI chatbots, messaging and gaming services. IMDA oversees proactive safeguards for designated services; the Commission handles individual victim reports and directions. Details of any expansion remained pending.",
+      "url": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=09-09-2026",
+      "citations": [
+        "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=09-09-2026"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Sector expansion of child protection design duties",
+      "issueFocus": [
+        "Sector expansion of child protection design duties"
+      ],
+      "instrument": "SG-OSO-2024",
+      "kind": "Response",
+      "stage": "Government response to parliamentary contribution",
+      "origin": "Historical review · Singapore Parliament Official Report",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sourceLocator": "Singapore Parliament Official Report, September 9, 2026, Mandating Online Platforms in Singapore to Incorporate Safety-by-design Principles to Prevent Child Sexual Exploitation, section 6, contribution 6 (retrieval locator)",
+      "span": "Singapore Parliament Official Report, September 9, 2026, Mandating Online Platforms in Singapore to Incorporate Safety-by-design Principles to Prevent Child Sexual Exploitation, section 6, contribution 6 (retrieval locator)",
+      "stanceEvidence": "official-transcript",
+      "cues": [
+        "Sector expansion of child protection design duties"
+      ],
+      "target": "SG-OVN-CHEN-20260909-SUP"
     }
   ],
   "corrections": {
