@@ -3851,7 +3851,7 @@ export const politics:Record<string,PoliticalDigest>={
  "MY-DR-20261029-FAHMI-GAMES":d("Fahmi said MCMC and CMCF were reviewing game risks, including Roblox, child safety and user interactions, with international comparisons and stakeholder input for a gaming subcode. He also described regional discussions with platforms about default viewing breaks for children. These were ongoing work, not enacted age or time limits.","https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-10-29"),
  "TH-HOUSE-Q223-20260408":d("The MP argued that gaming and online gambling addiction were public-health problems, particularly in rural and semi-urban areas. She asked for a systematic prevention strategy, school screening, community treatment and rehabilitation, digital literacy for parents and teachers, and cross-agency cooperation to limit minors’ gambling access.","https://www.parliament.go.th/assets/portals/1/fileups/82/files/%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%88%E0%B8%B2%E0%B8%AF%20%E0%B8%8A%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B8%B5%E0%B9%88%2027/223%20%E0%B8%A3.pdf"),
  "TH-HOUSE-Q223-20260921-A":d("Health Minister Pattana cited school screening via HERO OBEC Care and SDQ, multidisciplinary treatment and community referral, digital literacy for families, the MOE Safety Center and interagency child mental-health safeguards. He described prevention and treatment measures, not new game publisher duties or a proposed universal playtime limit.","https://www.parliament.go.th/assets/portals/1/fileups/82/files/%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%88%E0%B8%B2%E0%B8%AF%20%E0%B8%8A%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B8%B5%E0%B9%88%2027/223%20%E0%B8%A3.pdf"),
- "TH-HOUSE-27-18-20260529-GAME-TAX":d("The Bangkok MP proposed registering foreign game publishers, studying a 2 to 6% digital equalization levy, enhanced deductions for Thai creative employment, lower withholding tax for local publishers, refundable development tax credits and a fund supported by foreign-platform excise revenue. He opposed indiscriminate blocking. These were proposals, not adopted policy.","https://www.parliament.go.th/view/1/รายงานการประชุม_PDF_สส/TH-TH"),
+ "TH-HOUSE-27-18-20260529-GAME-TAX":d("The Bangkok MP proposed registering foreign game publishers, studying a 2 to 6% digital equalization levy, enhanced deductions for Thai creative employment, lower withholding tax for local publishers, refundable development tax credits and a fund supported by foreign-platform excise revenue. He opposed indiscriminate blocking. These were proposals, not adopted policy.","https://taepras.github.io/mptracker/meeting/2026-05-29/"),
  "TH-MDES-GAME-20241009":d("Prasert and depa director Nuttapon announced a policy to strengthen Thai esports, games, animation and character industries through workforce development, industry ecosystem and updated regulation. The ministry expected the planned game industry promotion bill to apply in 2025. That was a historical target, not verified enactment.","https://mdes.go.th/news/detail/8741"),
  "TH-MDES-GAME-20261030":d("Chidchob said depa was advancing the Game Industry Promotion Bill to support the whole industry chain: technology, talent, Thai intellectual property, capital and market access. He stressed that growth must come with responsibility and confidence for businesses, players and families. No specific monetization prohibition or enactment date was announced.","https://mdes.go.th/news/detail/11774"),
  "TH-GAMES-WG-25691106":d("Chidchob supported publisher registration, consideration of developer registration, proportionate fines, varied incentives and study of physical/card games. He emphasized economic growth alongside user safety and personal-data protection. Depa would revise the draft and consult stakeholders.","https://depa.or.th/th/article-view/20261106_01"),
@@ -23706,5 +23706,97 @@ Object.assign(detailedLaws, {
         "text": "An approved extension generally allows up to 60 days from the warning; the minister may reset deadlines in specified circumstances. Late payment incurs additional penalties."
       }
     ]
+  }
+})
+
+// Peru child digital safety proposals; original versions distinguished.
+Object.assign(detailedLaws, {
+  "PE-CHILD-DIGITAL-498-819-825-2026": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE0Njcw/pdf",
+    "scope": "Social media providers serving users in Peru; the Lavado draft expressly mentions video game loot boxes. Provisions below are drawn from the original proposed texts, not a consolidated committee version.",
+    "authority": "Congress of Peru",
+    "tierNote": "Not enacted. Lavado draft: under-16 account restriction, ages 16 to 17 protected defaults; Buitrón draft: under-15 account restriction. The December 7 committee report awaits plenary scheduling; final substitute text and precise thresholds remain unverified.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Lavado Arts. 3, 5",
+        "text": "Require foreign providers to appoint a local representative; bar accounts below age 16, subject to public-content access and a free age-error appeal."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Lavado Arts. 6 to 8",
+        "text": "Exclude primarily educational, health, public and interpersonal messaging services unless used to evade duties. Offer a viable non-ID verification method; ages 16 to 17 receive private profiles, contact controls and geolocation disabled by default."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Lavado Art. 9",
+        "text": "Prohibit behavior-based advertising to minors; assess and mitigate recommendation, autoplay, infinite scroll, persistent notification and reward risks. Prevent provider AI systems from exploiting child vulnerabilities."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Lavado Arts. 10 to 11",
+        "text": "Free parental controls, age-appropriate complaint channels, timely response and evidence preservation; annual public aggregate reports and reporting to the digital government secretariat."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Lavado Art. 5.1",
+        "text": "Expressly proposes prohibiting loot-box mechanisms in video games. The initial text does not specify an adult exemption, definition or implementation details; survival in committee substitute unverified."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Buitrón Arts. 5 to 7",
+        "text": "Bar accounts below age 15, safely suspend underage accounts, notify guardians as appropriate, provide accessible reporting and correction, and publish periodic compliance information. Minimize age-verification data and prohibit its commercial reuse."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Lavado Arts. 12 to 13; Buitrón Art. 8",
+        "text": "Lavado assigns consumer enforcement to Indecopi and data oversight to ANPD. Buitrón proposes transport and communications ministry oversight in cooperation with sector and data authorities."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Final provisions",
+        "text": "Lavado proposes implementing regulations within 90 days and provider adaptation within nine months of regulations. Buitrón proposes provider adaptation within 180 days after the regulation enters into force."
+      }
+    ]
+  }
+})
+
+// Public parliamentary actions and committee reports.
+Object.assign(politics, {
+  "NP-NA-RESOLUTION-DIGITAL-GBV-20260701": {
+    "text": "Chand introduced a resolution calling for implementation of policy, legal and institutional measures against technology-enabled gender-based violence, protection of women’s rights, and access to justice. Eighteen members co-supported the motion, which passed unanimously. The resolution does not itself enact provider duties.",
+    "source": "https://radionepalonline.com/en/2026/07/01/431985.html"
+  },
+  "NP-NA-RESOLUTION-DIGITAL-GBV-20260701-CHAIR": {
+    "text": "Following unanimous adoption of the resolution, National Assembly Chair Narayan Prasad Dahal directed the government to submit implementation progress every three months and instructed the relevant committee to monitor progress. This is a parliamentary oversight direction, not a government response.",
+    "source": "https://radionepalonline.com/en/2026/07/01/431985.html"
+  },
+  "AE-ARAB-PARL-DIGITAL-GBV-20261224-SHARHAN": {
+    "text": "Al Sharhan reported that the Social Affairs Committee discussed an Arab parliamentary initiative on digital violence and AI-related crimes against women, children and families. Her report identifies the committee agenda rather than a personal position on specific provider duties. No UAE domestic bill or government reply was identified.",
+    "source": "https://www.wam.ae/ar/article/c3wvnyf-%25D8%25A7%25D9%2584%25D9%2588%25D8%25B7%25D9%2586%25D9%258A-%25D8%25A7%25D9%2584%25D8%25A7%25D8%25AA%25D8%25AD%25D8%25A7%25D8%25AF%25D9%258A-%25D9%258A%25D8%25B4%25D8%25A7%25D8%25B1%25D9%2583-%25D8%25A7%25D8%25AC%25D8%25AA%25D9%2585%25D8%25A7%25D8%25B9%25D8%25A7%25D8%25AA-%25D9%2584%25D8%25AC%25D8%25A7%25D9%2586-%25D8%25A7%25D9%2584%25D8%25A8%25D8%25B1%25D9%2584%25D9%2585%25D8%25A7%25D9%2586"
+  },
+  "AE-ARAB-PARL-AI-MODEL-20261224-DHOHOURI": {
+    "text": "Al Dhohouri reported that the Finance Committee considered an updated Arab model AI law and implementing regulation. The report does not establish his personal support for specific obligations, the content of the model instrument, or UAE domestic enactment. No government response was recorded.",
+    "source": "https://www.wam.ae/ar/article/c3wvnyf-%25D8%25A7%25D9%2584%25D9%2588%25D8%25B7%25D9%2586%25D9%258A-%25D8%25A7%25D9%2584%25D8%25A7%25D8%25AA%25D8%25AD%25D8%25A7%25D8%25AF%25D9%258A-%25D9%258A%25D8%25B4%25D8%25A7%25D8%25B1%25D9%2583-%25D8%25A7%25D8%25AC%25D8%25AA%25D9%2585%25D8%25A7%25D8%25B9%25D8%25A7%25D8%25AA-%25D9%2584%25D8%25AC%25D8%25A7%25D9%2586-%25D8%25A7%25D9%2584%25D8%25A8%25D8%25B1%25D9%2584%25D9%2585%25D8%25A7%25D9%2586"
+  }
+})
+
+// November 26 Thai oral question and government reply.
+Object.assign(politics, {
+  "TH-HOUSE-20261126-LOANAPP-Q": {
+    "text": "Thiansuwan urged proactive screening of impostor loan apps, controls to prevent removed apps reappearing under new names, limits on contact-list access and identity verification. He asked the ministry to coordinate with platforms and specify an implementation timetable and public-safety metrics.",
+    "source": "https://www.tpchannel.org/news/36662"
+  },
+  "TH-HOUSE-20261126-LOANAPP-A": {
+    "text": "Somchai said authorities were compiling licensed providers’ online channels for platform checks, coordinating verified website blocks and app removal. She described the platform-regulation bill as undergoing a second consultation and said the ministry planned submission next parliamentary session. No fixed deadline or enactment was established.",
+    "source": "https://www.tpchannel.org/news/36662"
+  }
+})
+Object.assign(verifiedGovernmentLinks, {"TH-HOUSE-20261126-LOANAPP-A": ["TH-HOUSE-20261126-LOANAPP-Q"]})
+
+Object.assign(politics, {
+  "TH-SENATE-ESPORTS-INTEGRITY-20260109": {
+    "text": "The sports subcommittee member recommended improving esports athlete selection, coach and referee training, and the responsible use of video games to connect children and young people to education. He sought to address competition integrity and school disengagement through personnel development, rather than new platform-level penalties.",
+    "source": "https://www.tpchannel.org/news/32537"
   }
 })

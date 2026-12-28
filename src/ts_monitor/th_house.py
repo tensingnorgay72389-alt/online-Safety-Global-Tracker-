@@ -269,3 +269,75 @@ def response(url, data, since=None):
         result.append(("scope_gap",url+"#sitting-window",
                        "Latest published report is older; current sitting calendar and delayed transcript coverage require separate verification",since,""))
     return result
+
+# Microsoft/NECTEC legacy Thai-font shaping variants. These are glyph
+# placement aliases, not distinct letters; never apply an arithmetic offset.
+# Mapping reference: https://www.linux.thai.net/~thep/th-otf/shaping.html
+_THAI_PUA = str.maketrans({
+    0xF700: 0x0E10, 0xF701: 0x0E34, 0xF702: 0x0E35,
+    0xF703: 0x0E36, 0xF704: 0x0E37, 0xF70F: 0x0E0D,
+    0xF710: 0x0E31, 0xF711: 0x0E4D, 0xF712: 0x0E47,
+    **{0xF705+i: 0x0E48+i for i in range(5)},
+    **{0xF70A+i: 0x0E48+i for i in range(5)},
+    **{0xF713+i: 0x0E48+i for i in range(5)},
+    0xF718: 0x0E38, 0xF719: 0x0E39, 0xF71A: 0x0E3A,
+})
+
+
+def normalize_thai_text(text):
+    """Recover known legacy Thai font variants without changing source bytes.
+
+    Recombine the common split SARA AM after the optional tone mark when
+    the source PDF emits NIKHAHIT plus SARA AA. No speculative correction
+    of arbitrary glyph order or OCR errors. Preserve page markers and
+    ordinary whitespace for evidence review.
+    """
+    text = text.translate(_THAI_PUA)
+    return re.sub(r"\u0e4d([\u0e48-\u0e4b]?)\u0e32", lambda m: m[1] + "\u0e33", text)
+
+# Parliamentary broadcaster supplemental article archive; article text is
+# reporting, not verbatim proceedings. Front-page relative dates are not
+# converted to event dates; fetch the exact dated article instead.
+TP_NEWS = "https://www.tpchannel.org/news"
+_TP_MONTHS = {"ม.ค.":1,"ก.พ.":2,"มี.ค.":3,"เม.ย.":4,"พ.ค.":5,"มิ.ย.":6,
+              "ก.ค.":7,"ส.ค.":8,"ก.ย.":9,"ต.ค.":10,"พ.ย.":11,"ธ.ค.":12}
+
+def tp_date(value):
+    m=re.fullmatch(r"\s*(\d{1,2})\s+(\S+)\s+(\d{4})(?:\s+\d{1,2}:\d{2}\s+น\.)?\s*",value)
+    if not m or m[2] not in _TP_MONTHS:
+        return ""
+    try:return date(int(m[3])-543 if int(m[3])>2400 else int(m[3]),_TP_MONTHS[m[2]],int(m[1])).isoformat()
+    except ValueError:return ""
+
+def tp_news(url,soup,detail=False,listed=""):
+    parsed=urlsplit(url)
+    if parsed.scheme!="https" or parsed.netloc!="www.tpchannel.org" or parsed.query or parsed.fragment:
+        return None
+    if not detail and url==TP_NEWS:
+        out=[]; seen=set()
+        for a in soup.select("a[href]"):
+            href=a["href"]
+            if not re.fullmatch(r"/news/[1-9]\d{0,9}",href):continue
+            dest=urljoin(url,href)
+            if dest in seen:continue
+            title=a.select_one("h4")
+            if not title:continue
+            date_node=a.select_one("p span.truncate")
+            d=tp_date(date_node.get_text(" ",strip=True)) if date_node else ""
+            title=title.get_text(" ",strip=True)
+            if title:
+                seen.add(dest);out.append(("doc",dest,title,d,""))
+        if not out:raise ValueError("index_layout_changed")
+        out.append(("scope_gap",url,"Parliamentary broadcaster front page only; scripted older pagination not established. Reporting rather than verbatim proceedings.","",""))
+        return out
+    if detail and re.fullmatch(r"/news/[1-9]\d{0,9}",parsed.path):
+        title=soup.select_one("h1");body=soup.select_one("article.font-sarabun")
+        dates={tp_date(n.get_text(" ",strip=True)) for n in soup.select("span") if re.fullmatch(r"\s*\d{1,2}\s+\S+\s+\d{4}\s+\d{1,2}:\d{2}\s+น\.\s*",n.get_text(" ",strip=True))}
+        dates.discard("")
+        if not title or not body or len(dates)!=1:raise ValueError("index_layout_changed")
+        stamp=dates.pop()
+        if listed and listed!=stamp:raise ValueError("publication_date_conflict")
+        text=body.get_text("\n",strip=True)
+        if len(text)<80:return [("scope_gap",url,"Article body not established",stamp,"")]
+        return [("body",url,title.get_text(" ",strip=True),stamp,"[Official parliamentary broadcaster reporting; not verbatim proceedings]\n"+text)]
+    return None

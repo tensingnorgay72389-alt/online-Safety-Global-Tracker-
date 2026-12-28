@@ -136,3 +136,21 @@ def test_oral_agenda_catalogue_and_document_are_not_actual_reply():
     assert [r[0] for r in detail]==["metadata","scope_gap","doc"]
     assert detail[-1][1].endswith("23042569.pdf")
     assert h.windows(h.ORAL,"2026-12-21","2026-12-27")==[h.loader_url(53)]
+
+
+def test_legacy_thai_pdf_glyphs_and_sara_am_are_normalized():
+    # Example fragments extracted from the public Thai Gazette minutes.
+    assert h.normalize_thai_text("สภาผู\uf70bแทนราษฎร  ป\uf702ที่ ๑\nกระทู\uf70bถาม") == "สภาผู้แทนราษฎร  ปีที่ ๑\nกระทู้ถาม"
+    assert h.normalize_thai_text("สําคัญ ดําเนินการ น้ํา") == "สำคัญ ดำเนินการ น้ำ"
+    assert h.normalize_thai_text("ญ\uf710\uf714 \uf700 \uf70f \uf718 \ue000") == "ญั้ ฐ ญ ุ \ue000"
+    assert h.normalize_thai_text(h.normalize_thai_text("สภาผู\uf70bแทนราษฎร")) == "สภาผู้แทนราษฎร"
+
+def test_tp_public_news_reporting_not_verbatim():
+    from bs4 import BeautifulSoup
+    from ts_monitor.th_house import tp_news, TP_NEWS
+    listing=BeautifulSoup('<a href="/news/36662"><h4>Question</h4><p><span class="truncate">26 พ.ย. 2569</span></p></a><a href="/news/37000"><h4>Other</h4><p><span class="truncate">5 นาทีที่แล้ว</span></p></a>',"html.parser")
+    rows=tp_news(TP_NEWS,listing)
+    assert rows[0][3]=='2026-11-26' and rows[1][3]=='' and rows[-1][0]=='scope_gap'
+    article=BeautifulSoup('<h1>Question</h1><span>26 พ.ย. 2569 14:43 น.</span><article class="font-sarabun"><p>'+'actual article content '*10+'</p></article>',"html.parser")
+    body=tp_news(TP_NEWS+'/36662',article,True,'2026-11-26')[0]
+    assert body[0]=='body' and 'not verbatim' in body[4]

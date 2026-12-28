@@ -2643,8 +2643,80 @@
       "note": "Official Royal Gazette PDF text and exact operative clauses verified via publisher-indexed body; cloud direct request returned HTTP 403. Public URL retained."
     },
     "https://jdih.komdigi.go.id/produk_hukum/unduh/id/935/t/keputusan%2Bmenteri%2Bkomunikasi%2Bdan%2Binformatika%2Bnomor%2B522%2Btahun%2B2024": {
-      "state": "verified",
+      "state": "retrieved",
       "note": "Official signed 41-page PDF retrieved in full (HTTP 200), including payment and penalty annex."
+    },
+    "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-para-fortalecer-la-proteccion-de-ninas-ninos-y-adolescentes-en-los-entornos-digitales/": {
+      "state": "retrieved",
+      "note": "Official Congress source retrieved with complete text (HTTP 200); original proposals distinguished from the committee report."
+    },
+    "https://comunicaciones.congreso.gob.pe/noticias/comision-de-defensa-del-consumidor-tres-dictamenes-para-proteger-los-derechos-de-consumidores-y-usuarios/": {
+      "state": "retrieved",
+      "note": "Official Congress source retrieved with complete text (HTTP 200); original proposals distinguished from the committee report."
+    },
+    "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE0Njcw/pdf": {
+      "state": "retrieved",
+      "note": "Official Congress source retrieved with complete text (HTTP 200); original proposals distinguished from the committee report."
+    },
+    "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2MTAx/pdf": {
+      "state": "retrieved",
+      "note": "Official Congress source retrieved with complete text (HTTP 200); original proposals distinguished from the committee report."
+    },
+    "https://radionepalonline.com/en/2026/07/01/431985.html": {
+      "state": "retrieved",
+      "note": "Public broadcaster article and official article API both retrieved in full; motion adoption and chair oversight confirmed."
+    },
+    "https://hr.parliament.gov.np/uploads/attachments/8hlui1f9us78apsd.pdf#page=14": {
+      "state": "verified_document",
+      "note": "Official parliamentary bulletin indexed page 14 confirms the motion, proposer, co-supporters and unanimous approval."
+    },
+    "https://www.information.gov.kh/articles/207930": {
+      "state": "access_unconfirmed",
+      "note": "Actual publisher-indexed or hosted official state news article body reviewed; direct automated full body not recovered."
+    },
+    "https://akp.gov.kh/post/detail/388238": {
+      "state": "access_unconfirmed",
+      "note": "Actual publisher-indexed or hosted official state news article body reviewed; direct automated full body not recovered."
+    },
+    "https://www.wam.ae/ar/article/c3wvnyf-%25D8%25A7%25D9%2584%25D9%2588%25D8%25B7%25D9%2586%25D9%258A-%25D8%25A7%25D9%2584%25D8%25A7%25D8%25AA%25D8%25AD%25D8%25A7%25D8%25AF%25D9%258A-%25D9%258A%25D8%25B4%25D8%25A7%25D8%25B1%25D9%2583-%25D8%25A7%25D8%25AC%25D8%25AA%25D9%2585%25D8%25A7%25D8%25B9%25D8%25A7%25D8%25AA-%25D9%2584%25D8%25AC%25D8%25A7%25D9%2586-%25D8%25A7%25D9%2584%25D8%25A8%25D8%25B1%25D9%2584%25D9%2585%25D8%25A7%25D9%2586": {
+      "state": "access_unconfirmed",
+      "note": "Actual publisher-indexed or hosted official state news article body reviewed; direct automated full body not recovered."
+    },
+    "https://www.wam.ae/en/article/c3y2r31-fnc-group-participates-arab-parliament%E2%80%99s-second": {
+      "state": "access_unconfirmed",
+      "note": "Actual publisher-indexed or hosted official state news article body reviewed; direct automated full body not recovered."
+    },
+    "https://taepras.github.io/mptracker/meeting/2026-05-29/": {
+      "state": "mirror_verified",
+      "note": "Actual independent reproduction of official ASRS machine transcript, sitting May 29, 2026, clip 74 at 15:02:22. Corroborates earlier reviewed House report; automatic transcription is fallible."
+    },
+    "https://taepras.github.io/mptracker/api/meeting/2026-05-29/speeches.json": {
+      "state": "machine",
+      "note": "HTTP 200, full 232-turn date-specific JSON from independent ASRS reproduction; not the official verbatim report."
+    },
+    "https://asrs.parliament.go.th/video/2026/75/74": {
+      "state": "access_unconfirmed",
+      "note": "Publisher-rendered clip link, clip 74 at 2:22.2; direct official clip returned HTTP 503. Independent transcript reproduction available."
+    },
+    "https://www.tpchannel.org/news/36662": {
+      "state": "retrieved",
+      "note": "Actual official parliamentary broadcaster article returned HTTP 200; named remarks verified against actual article text."
+    },
+    "https://taepras.github.io/mptracker/api/meeting/2026-11-26/speeches.json": {
+      "state": "machine",
+      "note": "Actual independent ASRS transcript reproduction for November 26; clip 35 question and clip 36 response; not an official verbatim report."
+    },
+    "https://asrs.parliament.go.th/video/2026/123/35": {
+      "state": "access_unconfirmed",
+      "note": "Exact official ASRS clip locator recovered from independent transcript reproduction; direct clip playback not verified."
+    },
+    "https://asrs.parliament.go.th/video/2026/123/36": {
+      "state": "access_unconfirmed",
+      "note": "Exact official ASRS clip locator recovered from independent transcript reproduction; direct clip playback not verified."
+    },
+    "https://www.tpchannel.org/news/32537": {
+      "state": "retrieved",
+      "note": "Actual official parliamentary broadcaster article returned HTTP 200; named remarks verified against actual article text."
     }
   },
   "limitations": "Exact candidate locators are not all individually browser-verified. Access restrictions, official search portals, and incomplete evidence are distinct from broken links. This is a focused repair, not complete global URL certification.",

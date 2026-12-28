@@ -13,6 +13,7 @@ type Decision = [market: string, ref: string, band: Band, sectors: Sector[], why
 // Deliberate, reference-specific decisions, not keyword classification. The
 // recorded status controls the category; collection volume never establishes law.
 const safety: Decision[] = [
+  ['PE','PE-CHILD-DIGITAL-498-819-825-2026','teal',[s,g],'The committee approved a child digital safety report; original proposals include account age checks and an explicit game loot-box prohibition.','Final consolidated text and parliamentary passage are not verified.'],
   ['NO','NO-SOME-PROP40-2026','teal',[s],'The introduced bill would set a minimum social media account age and require safeguards against exploitative design.','No passage established. The DSA incorporation bill remains proposed.'],
   ['NZ','NZ-ONLINE-SAFETY-339-2026','teal',[s],'Bill 339-1 would require age assurance, child risk assessments and safeguards on qualifying platforms.','An introduced bill, not binding law. General harmful communications host procedures are separate.'],
   ['IL','IL-MINORS-508-26-2026','teal',[s,g],'The bill proposes age checks and app access restrictions for minors, explicitly including online games.','Private member bill; no enactment verified.'],

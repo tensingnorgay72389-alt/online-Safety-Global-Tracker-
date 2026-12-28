@@ -11,7 +11,7 @@ const shapes = new Set(world.features.map((f) => f.properties.name))
 const expected = {
   world: [
     [0, 8, 124, 7, 0, 0],
-    [5, 33, 92, 8, 1, 0],
+    [5, 33, 91, 9, 1, 0],
   ],
   us: [
     [0, 1, 50, 0, 0, 0],
