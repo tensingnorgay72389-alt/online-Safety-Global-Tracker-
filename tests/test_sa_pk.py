@@ -40,3 +40,14 @@ def test_pk_debate_date_and_arabic_game_cues():
     assert "paid random rewards" in classify("تنظيم صناديق الغنائم في ألعاب الفيديو",official_action=True)
     assert "age assurance" in classify("تصنيف الألعاب الإلكترونية والتحقق من العمر",official_action=True)
     assert not classify("نتائج كرة القدم",official_action=True)
+
+def test_senate_questions_debates_index_and_header():
+    from bs4 import BeautifulSoup
+    from ts_monitor.sa_pk import pakistan_senate_pdf
+    table='<table id="example"><thead><tr><th>S. No.</th><th>Parliamentary Year</th><th>Session</th><th>Date</th><th>File</th></tr></thead><tbody><tr><td>1</td><td>2026</td><td>365 Session</td><td>December 24, 2026</td><td><a href="../uploads/documents/questions/1798086358_994.pdf">Question</a></td></tr></tbody></table>'
+    r=listing("https://senate.gov.pk/en/questions.php",BeautifulSoup(table,"html.parser"),"2026-12-21")
+    assert r[0][0]=="doc" and r[0][3]=="2026-12-24"
+    body="SENATE SECRETARIAT QUESTIONS FOR ORAL ANSWERS AND THEIR REPLIES to be asked at a sitting of the Senate to be held on Thursday, the 24th December, 2026"
+    assert len(pakistan_senate_pdf(r[0][1],body,r[0][2],r[0][3]))==1
+    import pytest
+    with pytest.raises(ValueError):pakistan_senate_pdf(r[0][1],body,r[0][2],"2026-12-23")

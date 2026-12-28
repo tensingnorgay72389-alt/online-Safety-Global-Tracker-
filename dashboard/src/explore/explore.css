@@ -269,3 +269,6 @@
 .explore .stakeholderGroup > summary { padding: 10px 0; cursor: pointer; border-bottom: 1px solid #dce3eb; }
 .explore .stakeholderGroup > .roster { margin-top: 8px; }
 .explore .stakeholderNote { color:#536477; font-size:.875rem; }
+.coverage-group{border-top:1px solid var(--line,#dce4ef);padding:.65rem 0}
+.coverage-group summary{cursor:pointer;font-weight:600;color:inherit}
+.coverage-group p{margin:.65rem 0 0 1.1rem;line-height:1.6}

@@ -379,3 +379,7 @@ mx	gazette	SIDOF official open-data all editions by publication date	https://sid
 eu	parliament	European Parliament official plenary meetings	https://data.europarl.europa.eu/api/v2/meetings
 eu	questions	European Parliament question and answer updates	https://data.europarl.europa.eu/api/v2/parliamentary-questions/feed
 sg	debates	Parliament order papers and full Hansard	https://www.parliament.gov.sg/parliamentary-business/order-paper
+gb	debates	Commons whole-day and committee Hansard PDF archive	https://hansard-api.parliament.uk/overview/calendar.json?house=Commons
+gb	debates	Lords whole-day and committee Hansard PDF archive	https://hansard-api.parliament.uk/overview/calendar.json?house=Lords
+us	debates	GovInfo Congressional Record full chamber PDFs	https://www.govinfo.gov/sitemap/CREC_2026_sitemap.xml
+pk	questions	Senate oral questions and replies official PDFs	https://senate.gov.pk/en/questions.php

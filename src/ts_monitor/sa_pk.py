@@ -45,6 +45,32 @@ def listing(url,soup,since):
                 if target.scheme=="https" and target.hostname==host and target.path.rstrip("/").lower()==SHURA_ROOT:
                     rows.append(("page",target.geturl(),"","",""))
         return rows
+    if host in ("senate.gov.pk","www.senate.gov.pk") and path in ("/en/debates.php","/en/questions.php"):
+        table=soup.select_one("table#example")
+        if not table or [text(x) for x in table.select("thead th")]!=["S. No.","Parliamentary Year","Session","Date","File"]:
+            raise ValueError("index_layout_changed")
+        folder="questions" if path.endswith("questions.php") else "debates"
+        rows=[];seen=set();undated=0
+        for tr in table.select("tbody tr"):
+            cells=tr.select(":scope > td")
+            if len(cells)!=5:raise ValueError("index_layout_changed")
+            day=local_day(text(cells[3]))
+            a=cells[4].select_one("a[href]")
+            dest=urlsplit(urljoin(url,a["href"])) if a else None
+            if not day:
+                undated+=1;continue
+            if since and day<since:continue
+            if not dest or dest.scheme!="https" or dest.hostname not in ("senate.gov.pk","www.senate.gov.pk") or not re.fullmatch(r"/uploads/documents/"+folder+r"/\d+_\d+\.pdf",dest.path):
+                rows.append(("scope_gap",url,"Senate "+folder+" entry missing verified PDF",day,""));continue
+            key=(day,dest.geturl())
+            if key in seen:continue
+            seen.add(key)
+            title="Senate "+folder+" · "+text(cells[2])+" · "+day
+            if "un-edited" in text(cells[4]).lower():title+=" · Un-edited"
+            rows.append(("doc",dest.geturl(),title,day,""))
+        if undated:rows.append(("scope_gap",url,f"{undated} Senate {folder} index entries have unresolved dates",since or "",""))
+        if not rows:rows.append(("scope_gap",url,"No listed Senate "+folder+" in window; independent sitting calendar needed",since or "",""))
+        return rows
     if host in ("senate.gov.pk","www.senate.gov.pk") and path=="/en/gbna.php":
         table=soup.select_one("table#example")
         if not table:
@@ -162,3 +188,22 @@ def pakistan_debate_header(url,body):
     match=re.search(r"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s+(?:the\s+)?([A-Za-z]+\s+\d{1,2},\s*\d{4})",header,re.I)
     day=local_day(" ".join(match[1].split())) if match else ""
     return ("Senate official report · "+day,day) if day else ("","")
+
+
+def pakistan_senate_pdf(url,body,listing_title,listing_published):
+    p=urlsplit(url)
+    if p.hostname not in ("senate.gov.pk","www.senate.gov.pk") or not re.fullmatch(r"/uploads/documents/(questions|debates)/\d+_\d+\.pdf",p.path):
+        return None
+    if not listing_published:
+        return None
+    if "/questions/" in p.path:
+        header=body[:2400]
+        match=re.search(r"(?:QUESTIONS FOR ORAL ANSWERS AND THEIR REPLIES|QUESTIONS AND ANSWERS).*?(?:held on|sitting on)\s+(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+(?:the\s+)?(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+),?\s*(\d{4})",header,re.I|re.S)
+        stamp=local_day(f"{match[2]} {match[1]}, {match[3]}") if match else ""
+    else:
+        _,stamp=pakistan_debate_header(url,body)
+    if stamp and stamp!=listing_published:raise ValueError("publication_date_conflict")
+    title=listing_title or "Senate sitting report"
+    out=[("body",url,title,listing_published,body)]
+    if not stamp:out.append(("scope_gap",url,"Senate report date verified from publisher index only; document header unresolved",listing_published,""))
+    return out
