@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,436);assert.equal(events.length,2886+positionEvidence.length)
+assert.equal(historical.length,436);assert.equal(events.length,2892+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,145)
@@ -387,8 +387,8 @@ assert.ok(detailedLaws['US-RI-S2195-2026'].tierNote.includes('6-64'))
 // Historical esports evidence: actual policy status, exact question-to-reply linkage and no invented date.
 assert.equal(related(byID.get("PK-ESPORTS-20261016-Q82")!)[0].id,"PK-ESPORTS-20261016-Q82-A")
 assert.equal(byID.get("PK-ESPORTS-20261016-Q82-A")?.actor,"")
-assert.ok(!detailedLaws["PK-ESPORTS-POLICY-2026"])
-assert.ok(historical.find(h=>h.id==="PK-ESPORTS-POLICY-2026")?.status.includes("not enacted"))
+assert.ok(detailedLaws["PK-ESPORTS-POLICY-2026"].points.some(p=>p.provision==="Government parliamentary response"))
+assert.ok(historical.find(h=>h.id==="PK-ESPORTS-POLICY-2026")?.status.includes("no binding platform safety law"))
 assert.ok(byID.get("NP-ESPORTS-20261201-POKHAREL")?.sectors.includes("Video games"))
 assert.equal(detailedLaws['LA-DEC3648-2025'].points.length,10)
 assert.ok(detailedLaws['TH-TAKEDOWN-2565'].points.some(p=>p.text.includes('14 hours')))

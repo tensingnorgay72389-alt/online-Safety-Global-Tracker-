@@ -41,14 +41,14 @@ export function inlineObligations(e: Item): InlineObligations | null {
   if (d) {
     const order = ['Social media', 'Video games', 'AI companions', 'General / other']
     return {
-      label: versioned ? (versionSpecificFuture ? 'Future amendment obligations / provisions · version-specific review' : 'Version-specific obligations / provisions · primary-source review') : 'Key obligations / provisions · primary-source review',
+      label: legalReviewDispositions[id]?.label || (versioned ? (versionSpecificFuture ? 'Future amendment obligations / provisions · version-specific review' : 'Version-specific obligations / provisions · primary-source review') : 'Key obligations / provisions · primary-source review'),
       status,
       scope: d.scope,
       tierNote: d.tierNote,
-      versionNote,
+      versionNote: legalReviewDispositions[id]?.note || versionNote,
       points: [...d.points].sort((a,b) => order.indexOf(a.sector) - order.indexOf(b.sector)).slice(0,10),
       sources: [
-        { url: d.source, title: 'Reviewed instrument' },
+        { url: d.source, title: legalReviewDispositions[id] ? 'Reviewed scope source' : 'Reviewed instrument' },
         ...(d.supplemental || []),
       ].filter(s => isPrimary(s.url)),
     }

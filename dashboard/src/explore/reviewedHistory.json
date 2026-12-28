@@ -773,23 +773,33 @@
       "market": "PH",
       "title": "SMART Kids Act · Senate Bill 2424",
       "points": [
-        "The proposal would establish a minimum age for social media use and impose access-related obligations on platforms."
+        "Social media: the Senate-approved bill would prohibit people under 18 from registering, accessing or maintaining accounts on designated high-risk digital services, including social networking functions.",
+        "Gaming: reporting on the passed version describes an exclusion for games that are not primarily used for social networking. Classification, not the label “game,” would determine coverage; no specific game has been formally designated.",
+        "Covered providers would implement age verification and remove, suspend or disable existing accounts identified as belonging to minors.",
+        "Parental or guardian consent would not override the under-18 restriction, according to the Senate President’s October 8 statement.",
+        "Legitimate educational services and designated low-risk services would be excluded; press reporting also identifies email, private messaging, news and professional collaboration services.",
+        "DICT would administer the regime and establish a way for the public to report violations, according to reporting on the approved bill.",
+        "Reported platform penalties are PHP5 million to PHP20 million per violation, with a PHP100,000 daily continuing fine. Exact statutory wording and calculation basis remain unverified."
       ],
       "context": [
-        "Filed August 25, 2026; official journal records September 7 committee-report interpellations on proposed under-16 age threshold and chat-enabled games.",
-        "Official indexed Senate docket lists third-reading copy filed October 13 and pending conference November 9. National news agency reported Senate-approved below-18 restriction and gaming exemption for games not chiefly social networking, but final original text not recovered.",
-        "House HB11566 third-reading version independently verified under-13 / 13 to 17 tier; not identical. Final reconciled law not verified."
+        "Filed August 25, 2026. Senate third-reading vote October 8: 16 in favor, one against, no abstentions; copy docketed October 13. House Journal No. 11 records conference arrangements; Senate docket lists conference pending November 9.",
+        "The earlier September 7 committee-stage proposal referred to an under-16 threshold. The Senate President later described a stricter under-18 version. House HB11566 separately proposes under-13 and ages 13 to 17 tiers. Neither proposed regime is enacted.",
+        "Source limitation: exact Senate third-reading attachment remains inaccessible (HTTP 403); the scope above is attributed to Senate President Gatchalian’s October 8 public statement and contemporaneous reporting, not verified article-level text."
       ],
       "sources": [
+        "https://wingatchalian.com/news/gatchalian-smart-kids-act-to-boost-online-safety-of-minors/",
+        "https://news.tv5.com.ph/national/read/senate-oks-bill-restricting-social-media-access-for-minors",
+        "https://docs.congress.hrep.online/legisdocs/journals_20/J11-2RS-20261012.pdf#page=33",
+        "https://newsbytes.ph/2026/10/09/hontiveros-opposes-under-18-social-media-ban-pushes-age-based-restrictions/",
         "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill",
         "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
         "https://www.pna.gov.ph/article/anti-scam-group-pushes-platform-fixes-over-social-media-ban-for-minors",
         "https://docs.congress.hrep.online/legisdocs/third_20/HBT11566.pdf"
       ],
-      "status": "Senate version · conference pending November 9, 2026; full third-reading text not recovered",
+      "status": "Senate approved October 8, 2026; conference pending November 9, 2026; not enacted.",
       "sector": "Social media / Video games",
       "lens": "Online safety",
-      "evidence": "Actual 74-page official Senate journal retrieved; committee-stage debate pp.28 to 33 reviewed. Senate third-reading attachment and full status page direct access blocked; indexed metadata and public broadcaster report are distinct evidence.",
+      "evidence": "Senate President original dated release establishes threshold, consent, account removal and verification. House journal confirms conference, indexed Senate docket establishes stage; contemporary reporting supplies additional attributed exemption/penalty details. Original third-reading text not recovered.",
       "alert": false,
       "historical_not_new": true
     },
@@ -957,20 +967,28 @@
       "market": "KH",
       "title": "National Strategy on Artificial Intelligence 2026–2030",
       "points": [
-        "The Ministry of Inspection reported review of a draft strategy alongside cloud and data governance proposals. No operator obligations established."
+        "Build AI literacy and specialist skills across the population and workforce to support participation in the digital economy.",
+        "Improve data availability, supporting infrastructure and key technologies; strengthen the national AI ecosystem through investment.",
+        "Promote AI development and adoption in digital government to improve public-sector efficiency.",
+        "Advance ethical and responsible AI; address AI risks through social, technical and regulatory measures.",
+        "Strengthen cooperation, research, development and innovation.",
+        "Promote AI development and use across sectors, improving productivity, competitiveness, growth and economic resilience.",
+        "Adapt existing foundation models into local specialized models or practical AI systems for Cambodian and regional needs; large-model development is not the sole objective."
       ],
       "context": [
-        "meeting · December 4, 2026",
-        "Unverified or inapplicable · adoption",
-        "Meeting evidence only. No public consultation or deadline established."
+        "Ministry of Inspection reported draft review December 4, 2026. Cabinet plenary approved the strategy December 25, 2026, as confirmed by the Office of the Council of Ministers.",
+        "Policy strategy sets national priorities, not legally binding operator duties. The official release summarizes five goals and six strategic priorities. Full approved text and any separate implementing instruments remain unavailable.",
+        "The 2025 to 2030 consultation version is a separate draft. Its detailed measures and timelines should not be treated as confirmed in the approved version."
       ],
       "sources": [
+        "https://pressocm.gov.kh/archives/129718",
+        "https://pressocm.gov.kh/archives/129708",
         "https://inspection.gov.kh/archives/25130"
       ],
-      "status": "Draft discussed December 4, 2026, adoption unverified; original strategy text unavailable.",
+      "status": "Cabinet approved December 25, 2026 · nonbinding national strategy; full approved text not retrieved.",
       "sector": "General / other",
       "lens": "AI governance",
-      "evidence": "Historical review · see source documents",
+      "evidence": "Official Khmer government announcement directly retrieved HTTP 200 and confirms approval and policy scope. Full final strategy not published in that announcement.",
       "alert": false,
       "historical_not_new": true
     },
@@ -3763,11 +3781,14 @@
       "id": "JP-EGOV-095261020",
       "market": "JP",
       "title": "Intellectual Property Promotion Plan 2027 · preparatory public consultation",
-      "status": "Preparatory IP Plan consultation December 25, 2026 to January 25, 2027 23:59 JST; no draft legally binding instrument.",
+      "status": "Open preparatory consultation December 25, 2026 to January 25, 2027, 23:59 JST; no draft legal provisions.",
       "lens": "AI",
       "sector": "General AI / Video games",
       "sources": [
         "https://www.cas.go.jp/jp/seisakukaigi/titeki2/suisinkeikaku2027/pdf/ikenboshu.pdf",
+        "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=095261020",
+        "https://www.cas.go.jp/jp/seisakukaigi/titeki2/260612/keikaku_all.pdf#page=119",
+        "https://www.cas.go.jp/jp/seisakukaigi/titeki2/260612/siryou2.pdf#page=2",
         "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&id=095261020&Mode=0",
         "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326088",
         "https://www.kantei.go.jp/jp/105/actions/202606/12chizai.html",
@@ -3777,13 +3798,17 @@
         "https://www.cao.go.jp/minister/2602_k_onoda/kaiken/20260616kaiken.html"
       ],
       "points": [
-        "The Cabinet Office requests views on revisions to its 2026 IP plan and possible measures for the 2027 plan. No specific proposed law, binding duty or new draft provision was attached."
+        "Invites public input on changes to the 2026 Intellectual Property Promotion Plan and new measures for the 2027 plan. It is an open preparatory exercise, not a consultation on defined legal clauses.",
+        "The existing 2026 plan covers AI and intellectual property rights, anti-piracy measures and related policy implementation. These are possible areas for public input, not new 2027 proposals.",
+        "Games: the existing plan promotes new IP development, reinvestment, advanced AI and XR production tools, and global competitiveness across mobile and PC games. Those existing industrial policies are context, not new access or safety obligations.",
+        "Submissions must be in Japanese. The main routes are e-Gov and post; email is reserved for submissions where the other routes are difficult.",
+        "The Secretariat normally publishes submissions excluding personal contact details; individual responses will not be provided. Closing time is January 25, 2027, 23:59 JST."
       ],
       "context": [
-        "Opened December 25, 2026 00:00 JST; closing January 25, 2027 23:59 JST.",
-        "Relevance: preceding government strategy addresses generative AI training, infringement, rights remedies and content-industry competitiveness including games; the new notice is broad and does not specifically propose game safety obligations."
+        "The notice opened December 25, 2026. e-Gov classifies the process as voluntary public comment and does not identify a draft order or statutory authority.",
+        "The existing June 12, 2026 plan is referenced in the official notice. Its indexed official sections cover AI and IP and game-sector competitiveness; full PDF direct retrieval returned HTTP 404. No 2027 draft plan or binding obligations identified."
       ],
-      "evidence": "Official dated e-Gov notice and original two-page consultation instructions retrieved. Prior plan full PDF link returned 404; government indexed remarks and Culture Agency proceedings corroborate broad AI and game industry context.",
+      "evidence": "Original two-page consultation instructions reviewed; official plan references and indexed prior-plan sections distinguish context from new proposals.",
       "deadline": "2027-01-25"
     },
     {
@@ -9940,35 +9965,38 @@
       "id": "PK-ESPORTS-POLICY-2026",
       "market": "PK",
       "title": "National E-sports Policy 2026",
-      "status": "Cabinet approval announced July 8, 2026; subsequent implementation and rollout statements; policy, not enacted platform-safety law.",
+      "status": "Cabinet approved July 8, 2026 · approved esports policy; no binding platform safety law established.",
       "sector": "Video games",
       "lens": "Online safety",
       "sources": [
+        "https://www.app.com.pk/national/pakistan-unveils-landmark-e-sports-policy-to-drive-digital-economy/",
+        "https://pc.gov.pk/web/blog/getblog/20",
+        "https://www.na.gov.pk/uploads/documents/questions/6b23b491e0622_150.pdf#page=16",
         "https://www.urdupoint.com/en/pakistan/pakistan-unveils-landmark-e-sports-policy-to-2216581.html",
         "https://pmyp.gov.pk/press-release",
-        "https://pc.gov.pk/web/blog/getblog/20",
         "https://pid.gov.pk/site/press_detail/29838",
         "https://pid.gov.pk/site/press_detail/29843",
         "https://pid.gov.pk/site/press_detail/29864",
         "https://na.gov.pk/uploads/documents/6ae817d42a069_262.pdf#page=34",
         "https://www.na.gov.pk/uploads/documents/questions/6b23b491e0622_150.pdf#page=15",
-        "https://www.na.gov.pk/uploads/documents/questions/6b23b491e0622_150.pdf#page=16",
         "https://www.radio.gov.pk/18-11-2026/pakistans-first-ever-national-youth-policy-to-be-launched-soon-mashhood",
         "https://www.na.gov.pk/uploads/documents/questions/6b23b491e0622_150.pdf#page=1",
         "https://www.na.gov.pk/uploads/documents/questions/6b23b491e0622_150.pdf#page=17"
       ],
       "points": [
-        "Announced formal esports governance and a national federation; federation establishment status is not independently established.",
-        "Plans competitive pathways, training and public/private coordination for game development and digital skills.",
-        "Announced responsible gaming and young-player wellbeing measures; no exact operative clauses or enforceable operator duties verified."
+        "Recognizes competitive gaming as a professional, educational and economic sector; plans national esports governance through the proposed Esports Federation of Pakistan.",
+        "Develop organized player pathways, competitive events and institutional support, alongside public and private sector cooperation.",
+        "Promote game development, animation, visual effects, digital skills and career training for young people.",
+        "Improve digital infrastructure and attract international partnerships and industry investment.",
+        "Promote responsible gaming and safeguard young players’ wellbeing. No specific age restriction, play-time limit, loot-box rule, operator reporting duty or enforcement penalty has been verified.",
+        "The government’s October 16 reply identified a national policy, federation and championship as task-force priorities. It reported supplying 20 gaming systems to five public schools.",
+        "A December 17 parliamentary reply confirmed cabinet approval and recognition of esports in the Sports Board Constitution. Proposed university esports arenas and training centers were deferred; the annual talent-hunt project awaited approval."
       ],
       "context": [
-        "March 2025 policy development meeting; July 2025 task-force/ministerial discussions; approval announced July 8, 2026.",
-        "October 16 written parliamentary reply describes federal task force, planned federation and school systems. November 18 rollout announcement does not establish a second policy approval.",
-        "Original approved policy text or implementing regulations not retrieved; do not infer youth platform obligations, loot-box restrictions or a heat-map category change.",
-        "On December 17, 2026, the ministry confirmed cabinet approval and esports recognition in the Pakistan Sports Board Constitution. The Central Development Working Party deferred the proposed university arenas and training centers to prioritize physical sports infrastructure."
+        "Cabinet approved the policy July 8, 2026. The Prime Minister’s Youth Programme and government news agency announced policy aims; an original policy document has not been made available through reviewed routes.",
+        "The October and December parliamentary replies provide implementation evidence, not additional statutory duties. The policy is not a binding platform online-safety regime; federation establishment and final implementing rules remain unverified."
       ],
-      "evidence": "National Assembly transcripts and written replies, the government news agency report, and the PMYP approval announcement. The original policy text remains unavailable.",
+      "evidence": "Government news agency original report, ministry planning analysis and official parliamentary responses reviewed. Approved policy text and implementing regulations not recovered.",
       "alert": false,
       "historical_not_new": true
     },
@@ -77989,6 +78017,233 @@
         "purchase safeguards"
       ],
       "addressee": "Minister of Family and Social Services"
+    },
+    {
+      "id": "KH-AI-STRATEGY-20261225-APPROVAL",
+      "market": "KH",
+      "date": "2026-12-25",
+      "kind": "Policy",
+      "stage": "Cabinet approved · nonbinding policy",
+      "title": "National Strategy on Artificial Intelligence 2026 to 2030 approved",
+      "summary": "The Cabinet approved the strategy on December 25. The official summary sets priorities for AI literacy, infrastructure, digital government, ethical and responsible AI, research, innovation and sector adoption. It promotes adapting existing models to Cambodian needs. The full approved strategy has yet to be retrieved.",
+      "url": "https://pressocm.gov.kh/archives/129718",
+      "citations": [
+        "https://pressocm.gov.kh/archives/129718",
+        "https://pressocm.gov.kh/archives/129708"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "National AI strategy and risk governance",
+      "cues": [
+        "AI policy",
+        "AI governance"
+      ],
+      "priority": true,
+      "origin": "Review · verified current sweep",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "speaker": "",
+      "role": "",
+      "office": "",
+      "instrument": "KH-REVIEW-AI-STRATEGY-2026",
+      "stance": "",
+      "proposition": "",
+      "target": "",
+      "issueFocus": [
+        "AI risk governance",
+        "Local AI models",
+        "AI skills",
+        "Digital government"
+      ],
+      "requestedAction": "",
+      "addressee": "",
+      "span": "Office of Council of Ministers, December 25, 2026, official summary paragraphs 1 to 3"
+    },
+    {
+      "id": "AE-CHILD-PARL-20260217-FALASI",
+      "market": "AE",
+      "date": "2026-02-17",
+      "speaker": "Al Reem bint Abdullah Al Falasi",
+      "role": "Government official",
+      "office": "Secretary-General, Supreme Council for Motherhood and Childhood",
+      "title": "Al Reem Al Falasi: Safe digital knowledge and children’s access to AI",
+      "topic": "Age-appropriate digital access and child safety",
+      "proposition": "Age-appropriate digital access and child safety",
+      "issueFocus": [
+        "Age-appropriate digital access and child safety"
+      ],
+      "summary": "Al Falasi called for a balanced approach that preserves children’s access to digital knowledge while protecting them from psychologically, mentally and physically harmful content. She announced planned initiatives with public and community partners to enable safe digital information access and responsible engagement with AI.",
+      "url": "https://www.wam.ae/ar/article/bysbalm-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-%D9%84%D9%84%D8%B7%D9%81%D9%84-%D9%8A%D8%B9%D9%82%D8%AF-%D8%AC%D9%84%D8%B3%D8%A9-%D8%AA%D8%AD%D8%AA-%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A5%D8%B9%D9%84%D8%A7%D9%85",
+      "citations": [
+        "https://www.wam.ae/ar/article/bysbalm-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-%D9%84%D9%84%D8%B7%D9%81%D9%84-%D9%8A%D8%B9%D9%82%D8%AF-%D8%AC%D9%84%D8%B3%D8%A9-%D8%AA%D8%AD%D8%AA-%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A5%D8%B9%D9%84%D8%A7%D9%85"
+      ],
+      "stage": "Child Parliament statement",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "instrument": "",
+      "stance": "",
+      "origin": "Historical review · attributed source",
+      "cues": [
+        "Age-appropriate digital access and child safety"
+      ],
+      "span": "Dated WAM full state news body; distinct youth consultation, not FNC plenary. No named individual question or companion-specific stance."
+    },
+    {
+      "id": "AE-CHILD-PARL-20260217-SHEHHI",
+      "market": "AE",
+      "date": "2026-02-17",
+      "speaker": "Mohammed Saeed Al Shehhi",
+      "role": "Regulator",
+      "office": "Vice Chairman, National Media Authority",
+      "title": "Mohammed Al Shehhi: Game licensing and proposed age verification",
+      "topic": "Age verification and child safety in games",
+      "proposition": "Age verification and child safety in games",
+      "issueFocus": [
+        "Age verification and child safety in games"
+      ],
+      "summary": "Responding to Child Parliament proposals, Al Shehhi backed mandatory age checks in cooperation with global game producers and committed to forwarding the proposal to technical authorities. He said the regulator checks games against national values before licensing and bars exploiting children to increase advertiser reach.",
+      "url": "https://www.albayan.ae/news/uae/society/1083864",
+      "citations": [
+        "https://www.albayan.ae/news/uae/society/1083864",
+        "https://www.albayan.ae/news/uae/abu-dhabi/1079702",
+        "https://www.emaratalyoum.com/local-section/other/2026-02-20-1.2017503?ot=ot.AMPPageLayout"
+      ],
+      "stage": "Regulator response to collective recommendations",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "instrument": "",
+      "stance": "Supportive",
+      "origin": "Historical review · attributed source",
+      "stanceEvidence": "media-report",
+      "cues": [
+        "Age verification and child safety in games"
+      ],
+      "span": "Al Bayan article dated February 20 reports February 17 sitting; WAM confirms session date. Actual response to collective youth proposal, not individual FNC question. No binding technical method asserted."
+    },
+    {
+      "id": "SA-GAMR-20250904-TAWILI",
+      "market": "SA",
+      "date": "2025-09-04",
+      "speaker": "Hattan Tawili",
+      "role": "Regulator",
+      "office": "Head of electronic games section, General Authority of Media Regulation",
+      "title": "Hattan Tawili: Temporary restrictions on Roblox communications",
+      "topic": "Roblox chat restrictions and content moderation",
+      "proposition": "Roblox chat restrictions and content moderation",
+      "issueFocus": [
+        "Roblox chat restrictions and content moderation"
+      ],
+      "summary": "Tawili described Saudi restrictions on Roblox voice and text chat as temporary, intended to improve supervisory tools and make gameplay safer. The regulator required the platform to suspend chat, restrict social hangout experiences and strengthen content oversight. The statement does not establish when chat would resume.",
+      "url": "https://ajel.sa/misc/gt4ke0zfu6",
+      "citations": [
+        "https://ajel.sa/misc/gt4ke0zfu6"
+      ],
+      "stage": "Regulator interview on platform restrictions",
+      "sectors": [
+        "Video games"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "instrument": "",
+      "stance": "Supportive",
+      "origin": "Historical review · attributed source",
+      "stanceEvidence": "media-report",
+      "cues": [
+        "Roblox chat restrictions and content moderation"
+      ],
+      "span": "Dated full Ajel report quotes Al Ekhbariya broadcast interview. Named regulatory explanation, no parliament reply. Distinct actor evidence from existing enforcement event if any; do not create duplicate enforcement action."
+    },
+    {
+      "id": "SA-GAMR-20250420-TAWILI",
+      "market": "SA",
+      "date": "2025-04-20",
+      "speaker": "Hattan Tawili",
+      "role": "Regulator",
+      "office": "Head of electronic games section, General Authority of Media Regulation",
+      "title": "Hattan Tawili: Age ratings and game market clearance",
+      "topic": "Game ratings and content clearance",
+      "proposition": "Game ratings and content clearance",
+      "issueFocus": [
+        "Game ratings and content clearance"
+      ],
+      "summary": "Tawili distinguished age classification from clearance, which entails specialist review of game content against local standards. He described testing final builds for five to 100 hours depending on complexity, noted that some publishers modify content for Saudi requirements, and discussed annual workshops for local developers.",
+      "url": "https://www.vga4a.com/archives/262472",
+      "citations": [
+        "https://www.vga4a.com/archives/262472",
+        "https://www.youtube.com/watch?v=j6Vn57ceNFA"
+      ],
+      "stage": "Regulator interview",
+      "sectors": [
+        "Video games"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "instrument": "",
+      "stance": "",
+      "origin": "Historical review · attributed source",
+      "stanceEvidence": "media-report",
+      "cues": [
+        "Game ratings and content clearance"
+      ],
+      "span": "Full dated industry media body reports Al Ekhbariya interview; original video indexed but not transcribed. No claim of new law or monetization rule."
+    },
+    {
+      "id": "SA-SDAIA-20261124-QAHTANI",
+      "market": "SA",
+      "date": "2026-11-24",
+      "speaker": "Al Jawhara Al Qahtani",
+      "role": "Regulator",
+      "office": "Personal Data Protection Law specialist, SDAIA",
+      "title": "Al Jawhara Al Qahtani: Child data safeguards in AI and emerging technology",
+      "topic": "Child privacy in AI and emerging technology",
+      "proposition": "Child privacy in AI and emerging technology",
+      "issueFocus": [
+        "Child privacy in AI and emerging technology"
+      ],
+      "summary": "Al Qahtani framed children’s data protection as a shared responsibility of regulators, processors and parents. She explained that Saudi privacy law provides for guardian consent, verification of legal guardianship, protection of the child’s interests and the child’s exercise of rights upon legal capacity.",
+      "url": "https://una-oic.org/all/2026/11/24/%D8%B3%D8%AF%D8%A7%D9%8A%D8%A7-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D8%B7%D9%81%D8%A7/",
+      "citations": [
+        "https://una-oic.org/all/2026/11/24/%D8%B3%D8%AF%D8%A7%D9%8A%D8%A7-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D8%B7%D9%81%D8%A7/"
+      ],
+      "stage": "Regulator specialist speech",
+      "sectors": [
+        "General / other"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "kind": "Statement",
+      "instrument": "",
+      "stance": "",
+      "origin": "Historical review · attributed source",
+      "stanceEvidence": "media-report",
+      "cues": [
+        "Child privacy in AI and emerging technology"
+      ],
+      "span": "Exact dated UNI-OIC indexed body; direct web reader failed. Official OIC event corroborates speaker and topic. Contextual privacy, no heatmap change or AI companion-specific duty."
     }
   ],
   "corrections": {

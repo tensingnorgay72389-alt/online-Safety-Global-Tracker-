@@ -1,0 +1,804 @@
+{
+  "date": "2026-12-29",
+  "registered": 1023,
+  "before": 1019,
+  "marketCount": 74,
+  "countedProbeAttempts": 114,
+  "http200": 66,
+  "rows": [
+    {
+      "market": "AE",
+      "registered": 23,
+      "targetedProbes": 5,
+      "http200": 2,
+      "note": "Cabinet direct access blocked; FNC current verbatim and named Q&A unavailable."
+    },
+    {
+      "market": "AU",
+      "registered": 34,
+      "targetedProbes": 6,
+      "http200": 2,
+      "note": "Consultation and written question portals blocked; public media feeds available."
+    },
+    {
+      "market": "BR",
+      "registered": 38,
+      "targetedProbes": 8,
+      "http200": 7,
+      "note": "Public Chamber speech data and Senate agenda confirmed; agenda is not speech text."
+    },
+    {
+      "market": "CA",
+      "registered": 45,
+      "targetedProbes": 4,
+      "http200": 3,
+      "note": "Official consultation CSV and Gazette index retrieved; complete corpus not certified."
+    },
+    {
+      "market": "EU",
+      "registered": 57,
+      "targetedProbes": 5,
+      "http200": 3,
+      "note": "Commission newsroom dated index retrieved; domestic and committee completeness remains open."
+    },
+    {
+      "market": "GB",
+      "registered": 80,
+      "targetedProbes": 6,
+      "http200": 6,
+      "note": "Public government search and committee data confirmed; exact document dates and bodies need verification."
+    },
+    {
+      "market": "ID",
+      "registered": 24,
+      "targetedProbes": 3,
+      "http200": 3,
+      "note": "State media current article verified; complete parliamentary corpus unavailable."
+    },
+    {
+      "market": "IN",
+      "registered": 41,
+      "targetedProbes": 2,
+      "http200": 1,
+      "note": "Independent bill track available; primary legal and question coverage separate."
+    },
+    {
+      "market": "JP",
+      "registered": 28,
+      "targetedProbes": 4,
+      "http200": 2,
+      "note": "Native PM speech route unavailable; Diet coverage distinct."
+    },
+    {
+      "market": "KH",
+      "registered": 19,
+      "targetedProbes": 3,
+      "http200": 2,
+      "note": "Official Cambodian Cabinet RSS and public API validated in a bounded query; approved strategy recovered. Full Senate transcripts remain unavailable."
+    },
+    {
+      "market": "KR",
+      "registered": 35,
+      "targetedProbes": 5,
+      "http200": 4,
+      "note": "All-ministry news, speeches and briefings dated; Assembly verbatim unavailable."
+    },
+    {
+      "market": "LA",
+      "registered": 14,
+      "targetedProbes": 3,
+      "http200": 3,
+      "note": "Public news body accessible, independent publication date not established."
+    },
+    {
+      "market": "MX",
+      "registered": 25,
+      "targetedProbes": 5,
+      "http200": 2,
+      "note": "Public RSS retrieved; new official archive candidates inaccessible."
+    },
+    {
+      "market": "MY",
+      "registered": 39,
+      "targetedProbes": 3,
+      "http200": 2,
+      "note": "PMO blocked; media index accessible, publication dates not certified."
+    },
+    {
+      "market": "NP",
+      "registered": 41,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "Two chamber notice archives and Q&A catalogues verified on alternate network; legacy encoding and complete verbatim retrieval unresolved. Four new routes registered. Nepal samples are not included in the other market HTTP totals."
+    },
+    {
+      "market": "PH",
+      "registered": 35,
+      "targetedProbes": 3,
+      "http200": 2,
+      "note": "State news access verified; primary executive and chamber transcripts remain gaps."
+    },
+    {
+      "market": "PK",
+      "registered": 22,
+      "targetedProbes": 5,
+      "http200": 1,
+      "note": "Government news index accessible; executive and parliament OCR gaps remain."
+    },
+    {
+      "market": "SA",
+      "registered": 14,
+      "targetedProbes": 4,
+      "http200": 0,
+      "note": "Shura summaries, not verbatim; regulator archive access blocked."
+    },
+    {
+      "market": "SG",
+      "registered": 27,
+      "targetedProbes": 2,
+      "http200": 2,
+      "note": "Press Centre rendered detail unavailable; Hansard separately covered."
+    },
+    {
+      "market": "TH",
+      "registered": 42,
+      "targetedProbes": 2,
+      "http200": 1,
+      "note": "Public news index accessible; complete official PDFs and OCR still required."
+    },
+    {
+      "market": "TR",
+      "registered": 50,
+      "targetedProbes": 11,
+      "http200": 7,
+      "note": "Dated Transport Ministry archive and three public media feeds available; some regulator and Gazette routes blocked."
+    },
+    {
+      "market": "US",
+      "registered": 61,
+      "targetedProbes": 3,
+      "http200": 3,
+      "note": "Federal Register public-inspection listing confirmed; prepublication is not final publication."
+    },
+    {
+      "market": "US-AK",
+      "registered": 3,
+      "targetedProbes": 2,
+      "http200": 0,
+      "note": "State-level inventory reviewed; representative public checks performed."
+    },
+    {
+      "market": "US-AL",
+      "registered": 5,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-AR",
+      "registered": 4,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-AZ",
+      "registered": 4,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-CA",
+      "registered": 10,
+      "targetedProbes": 1,
+      "http200": 1,
+      "note": "State-level inventory reviewed; representative public checks performed."
+    },
+    {
+      "market": "US-CO",
+      "registered": 4,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-CT",
+      "registered": 5,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-DC",
+      "registered": 4,
+      "targetedProbes": 1,
+      "http200": 0,
+      "note": "State-level inventory reviewed; representative public checks performed."
+    },
+    {
+      "market": "US-DE",
+      "registered": 5,
+      "targetedProbes": 1,
+      "http200": 0,
+      "note": "State-level inventory reviewed; representative public checks performed."
+    },
+    {
+      "market": "US-FL",
+      "registered": 6,
+      "targetedProbes": 1,
+      "http200": 0,
+      "note": "State-level inventory reviewed; representative public checks performed."
+    },
+    {
+      "market": "US-GA",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-HI",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-IA",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-ID",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-IL",
+      "registered": 4,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-IN",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-KS",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-KY",
+      "registered": 4,
+      "targetedProbes": 1,
+      "http200": 0,
+      "note": "State-level inventory reviewed; representative public checks performed."
+    },
+    {
+      "market": "US-LA",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-MA",
+      "registered": 4,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-MD",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-ME",
+      "registered": 4,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-MI",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-MN",
+      "registered": 11,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-MO",
+      "registered": 4,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-MS",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-MT",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-NC",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-ND",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-NE",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-NH",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-NJ",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-NM",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-NV",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-NY",
+      "registered": 6,
+      "targetedProbes": 3,
+      "http200": 1,
+      "note": "State-level inventory reviewed; representative public checks performed."
+    },
+    {
+      "market": "US-OH",
+      "registered": 2,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-OK",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-OR",
+      "registered": 4,
+      "targetedProbes": 1,
+      "http200": 0,
+      "note": "State-level inventory reviewed; representative public checks performed."
+    },
+    {
+      "market": "US-PA",
+      "registered": 5,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-RI",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-SC",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-SD",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-TN",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-TX",
+      "registered": 9,
+      "targetedProbes": 1,
+      "http200": 1,
+      "note": "State-level inventory reviewed; representative public checks performed."
+    },
+    {
+      "market": "US-UT",
+      "registered": 7,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-VA",
+      "registered": 5,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-VT",
+      "registered": 3,
+      "targetedProbes": 1,
+      "http200": 0,
+      "note": "State-level inventory reviewed; representative public checks performed."
+    },
+    {
+      "market": "US-WA",
+      "registered": 4,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-WI",
+      "registered": 3,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-WV",
+      "registered": 5,
+      "targetedProbes": 0,
+      "http200": 0,
+      "note": "State-level inventory reviewed; no new direct probe in this round."
+    },
+    {
+      "market": "US-WY",
+      "registered": 3,
+      "targetedProbes": 1,
+      "http200": 0,
+      "note": "State-level inventory reviewed; representative public checks performed."
+    },
+    {
+      "market": "VN",
+      "registered": 23,
+      "targetedProbes": 8,
+      "http200": 5,
+      "note": "Government native archive partial; legal and politics RSS current; full debates unavailable."
+    }
+  ],
+  "candidates": [
+    {
+      "market": "KR",
+      "class": "Official candidate",
+      "title": "Korea Policy Briefing complete ministry releases",
+      "url": "https://www.korea.kr/briefing/pressReleaseList.do",
+      "status": "Dated index and sample detail tested; new adapter required"
+    },
+    {
+      "market": "KR",
+      "class": "Official candidate",
+      "title": "Korea Policy Briefing official speeches",
+      "url": "https://www.korea.kr/briefing/speechList.do",
+      "status": "Dated index tested; detail required"
+    },
+    {
+      "market": "VN",
+      "class": "Official candidate",
+      "title": "Vietnam Government Vietnamese native news portal",
+      "url": "https://baochinhphu.vn/",
+      "status": "Native gzip detail list decoded; date/detail adapter required"
+    },
+    {
+      "market": "SG",
+      "class": "Official candidate",
+      "title": "SG Press Centre central government releases",
+      "url": "https://www.sgpc.gov.sg/",
+      "status": "Shell only; remain candidate, not certified"
+    },
+    {
+      "market": "PH",
+      "class": "Secondary discovery",
+      "title": "Philippine News Agency national news",
+      "url": "https://www.pna.gov.ph/news/national",
+      "status": "Dated index and actual game article verified"
+    },
+    {
+      "market": "ID",
+      "class": "Secondary discovery",
+      "title": "ANTARA News current issue",
+      "url": "https://en.antaranews.com/current-issue",
+      "status": "Index with dated safety article body verified"
+    },
+    {
+      "market": "MY",
+      "class": "Secondary discovery",
+      "title": "Bernama general",
+      "url": "https://www.bernama.com/en/general/",
+      "status": "Index retrieved; dated body required"
+    },
+    {
+      "market": "MY",
+      "class": "Secondary discovery",
+      "title": "Bernama politics",
+      "url": "https://www.bernama.com/en/politics/",
+      "status": "Index retrieved; dated body required"
+    },
+    {
+      "market": "TH",
+      "class": "Secondary discovery",
+      "title": "Thai PBS World",
+      "url": "https://www.thaipbsworld.com/",
+      "status": "Dated index retrieved; body verification required"
+    },
+    {
+      "market": "LA",
+      "class": "Secondary discovery",
+      "title": "Vientiane Times freely accessible headlines",
+      "url": "https://www.vientianetimes.org.la/",
+      "status": "Dated homepage and free body retrieved; no subscriber paths"
+    },
+    {
+      "market": "IN",
+      "class": "Secondary discovery",
+      "title": "PRS Bills Track",
+      "url": "https://prsindia.org/billtrack",
+      "status": "Index retrieved; independent discovery only"
+    },
+    {
+      "market": "KH",
+      "class": "Secondary discovery",
+      "title": "Open Development Cambodia legal mirror",
+      "url": "https://data.opendevelopmentcambodia.net/laws_record",
+      "status": "Dated index retrieved; official issuing authority confirmation required"
+    },
+    {
+      "market": "KR",
+      "class": "Official candidate",
+      "title": "Korea Policy Briefing official briefings",
+      "url": "https://www.korea.kr/briefing/briefingHomeList.do",
+      "status": "Dated index Dec28 tested; detail required"
+    },
+    {
+      "market": "VN",
+      "class": "Secondary discovery",
+      "title": "VNA Law RSS",
+      "url": "https://vnanet.vn/en/rss/law-20.rss",
+      "status": "Actual XML with recent dated entries; verify item bodies"
+    },
+    {
+      "market": "VN",
+      "class": "Secondary discovery",
+      "title": "VNA Politics RSS",
+      "url": "https://vnanet.vn/en/rss/politics-1004.rss",
+      "status": "Actual XML with recent dated entries; verify item bodies"
+    },
+    {
+      "market": "JP",
+      "class": "Secondary discovery",
+      "title": "Nippon.com news",
+      "url": "https://www.nippon.com/en/news/",
+      "status": "Dated index December 29; verify article body"
+    },
+    {
+      "market": "EU",
+      "class": "Official candidate",
+      "title": "Commission newsroom communications dates",
+      "url": "https://ec.europa.eu/newsroom/comm/items",
+      "status": "Verify dated detail extraction/relevance; scope before activation"
+    },
+    {
+      "market": "CA",
+      "class": "Official candidate",
+      "title": "Government of Canada consultations two-year CSV",
+      "url": "https://open.canada.ca/static/current_consultations_open.csv",
+      "status": "Native schema adapter required"
+    },
+    {
+      "market": "CA",
+      "class": "Official candidate",
+      "title": "Canada Gazette open government catalogue",
+      "url": "https://gazette.gc.ca/rp-pr/p1/2026/index-eng.html",
+      "status": "Verify dated detail extraction/relevance; scope before activation"
+    },
+    {
+      "market": "US",
+      "class": "Official candidate",
+      "title": "Federal Register open public inspection API",
+      "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+      "status": "Native schema adapter required"
+    },
+    {
+      "market": "US-CA",
+      "class": "Official candidate",
+      "title": "California attorney general press releases",
+      "url": "https://oag.ca.gov/news",
+      "status": "Verify dated detail extraction/relevance; scope before activation"
+    },
+    {
+      "market": "US-NY",
+      "class": "Official candidate",
+      "title": "New York governor news",
+      "url": "https://www.governor.ny.gov/news",
+      "status": "Verify dated detail extraction/relevance; scope before activation"
+    },
+    {
+      "market": "US-TX",
+      "class": "Official candidate",
+      "title": "Texas attorney general releases",
+      "url": "https://www.texasattorneygeneral.gov/news/releases",
+      "status": "Verify dated detail extraction/relevance; scope before activation"
+    },
+    {
+      "market": "BR",
+      "class": "Official candidate",
+      "title": "Câmara member speech native API (sample, dynamic member and date parameters)",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/deputados/204379/discursos?dataInicio=2026-12-01&dataFim=2026-12-28&itens=5",
+      "status": "Native adapter; enumerate member roster and stable source IDs, paginate, speech date and text, use current window not literal sample"
+    },
+    {
+      "market": "BR",
+      "class": "Official candidate",
+      "title": "Senate plenary agenda native API (sample, dynamic dates)",
+      "url": "https://legis.senado.leg.br/dadosabertos/plenario/agenda/cn/20261214/20261218",
+      "status": "Native XML adapter; agenda only not speech text; roll dates"
+    },
+    {
+      "market": "MX",
+      "class": "Secondary discovery",
+      "title": "La Jornada public news RSS",
+      "url": "https://www.jornada.com.mx/rss/edicion.xml",
+      "status": "90 dated feed entries sampled; metadata discovery only."
+    },
+    {
+      "market": "CA",
+      "class": "Secondary discovery",
+      "title": "Global News Canada public feed",
+      "url": "https://globalnews.ca/feed/",
+      "status": "10 dated feed entries sampled; metadata discovery only."
+    },
+    {
+      "market": "AU",
+      "class": "Secondary discovery",
+      "title": "Guardian Australia public feed",
+      "url": "https://www.theguardian.com/au/rss",
+      "status": "126 dated feed entries sampled; metadata discovery only."
+    },
+    {
+      "market": "GB",
+      "class": "Secondary discovery",
+      "title": "BBC technology public feed",
+      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "status": "21 dated feed entries sampled; metadata discovery only."
+    },
+    {
+      "market": "GB",
+      "class": "Secondary discovery",
+      "title": "Guardian technology public feed",
+      "url": "https://www.theguardian.com/technology/rss",
+      "status": "32 dated feed entries sampled; metadata discovery only."
+    },
+    {
+      "market": "AU",
+      "class": "Secondary discovery",
+      "title": "ABC Australia technology public feed",
+      "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+      "status": "25 dated feed entries sampled; metadata discovery only."
+    },
+    {
+      "market": "BR",
+      "class": "Secondary discovery",
+      "title": "Agência Brasil public feed",
+      "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
+      "status": "10 dated feed entries sampled; metadata discovery only."
+    },
+    {
+      "market": "US",
+      "class": "Secondary discovery",
+      "title": "NPR technology public feed",
+      "url": "https://feeds.npr.org/1019/rss.xml",
+      "status": "10 dated feed entries sampled; metadata discovery only."
+    },
+    {
+      "market": "TR",
+      "class": "Official candidate",
+      "title": "Transport and Infrastructure Ministry dated news archive",
+      "url": "https://www.uab.gov.tr/haberler",
+      "status": "verified dated index and two actual article bodies"
+    },
+    {
+      "market": "TR",
+      "class": "Secondary discovery",
+      "title": "TRT Haber current affairs public RSS (discovery only)",
+      "url": "https://www.trthaber.com/gundem_articles.rss",
+      "status": "verified RSS, relevant named Dec27 lead"
+    },
+    {
+      "market": "TR",
+      "class": "Secondary discovery",
+      "title": "TRT Haber science and technology public RSS (discovery only)",
+      "url": "https://www.trthaber.com/bilim_teknoloji_articles.rss",
+      "status": "verified RSS"
+    },
+    {
+      "market": "TR",
+      "class": "Secondary discovery",
+      "title": "TRT Haber education public RSS (discovery only)",
+      "url": "https://www.trthaber.com/egitim_articles.rss",
+      "status": "verified RSS"
+    },
+    {
+      "market": "KH",
+      "class": "Official candidate",
+      "title": "Cabinet PRU public WordPress archive",
+      "url": "https://pressocm.gov.kh/wp-json/wp/v2/posts",
+      "status": "Six published December 25 results; known positive AI strategy ID 129718. Adapter subject to publisher permission and runtime validation."
+    },
+    {
+      "market": "KH",
+      "class": "Official candidate",
+      "title": "Cabinet PRU public RSS",
+      "url": "https://pressocm.gov.kh/feed",
+      "status": "Ten dated items; limited recent listing."
+    }
+  ],
+  "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publicly advertised native APIs and RSS are investigated first. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."
+}
