@@ -90,6 +90,9 @@ def fetch(url):
         headers.update({"Accept":"application/json","Referer":"https://lis.senate.go.th/dashboards/internet2s"})
     elif urlsplit(url).netloc=="lis.senate.go.th" and urlsplit(url).path.startswith(("/api/download/2/","/api/download-int-followup/")):
         headers.update({"Referer":"https://lis.senate.go.th/dashboards/internet2s"})
+    from .my_kpwkm import fetch_headers as kpwkm_headers
+    kpwkm=kpwkm_headers(url)
+    if kpwkm is not None:headers.update(kpwkm)
     from .eu_cellar import fetch_headers as cellar_headers
     cellar=cellar_headers(url)
     if cellar is not None:headers.update(cellar)
@@ -1216,6 +1219,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             yield from ftc_rows
             return
     if source.market=="my":
+        from .my_kpwkm import response as kpwkm_response
+        kpwkm=kpwkm_response(url,data,source,detail,listing_title,listing_published,pdf_text,since,until)
+        if kpwkm is not None:
+            yield from kpwkm
+            return
         from .my_agc_onsa import response as my_onsa_response
         my_onsa=my_onsa_response(url,data,source,detail,listing_title,listing_published,pdf_text,since,until)
         if my_onsa is not None:

@@ -527,3 +527,7 @@ ca	ministerial_release	Canada.ca Canadian Heritage published news Atom feed	http
 ca	regulator	Canada.ca CRTC published news Atom feed	https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Radio-television+and+Telecommunications+Commission&dept=canadianradiotelevisionandtelecommunicationscommission&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate
 ca	ministerial_release	Canada.ca Department of Justice published news Atom feed	https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Department+of+Justice+Canada&dept=departmentjustice&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate
 ca	ministerial_release	Canada.ca Minister of AI and Digital Innovation published news Atom feed	https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Hon.+Evan+Solomon&format=atom&minister=honevansolomon&orderBy=desc&pick=100&publishedDate%3E=2021-10-25&sort=publishedDate
+my	ministerial_release	KPWKM official media statements catalogue	https://www.kpwkm.gov.my/portal-main/documents?type=kenyataan-media
+my	ministerial_release	KPWKM official media releases catalogue	https://www.kpwkm.gov.my/portal-main/documents?type=siaran-media
+my	ministerial_release	KPWKM official ministerial speech catalogue	https://www.kpwkm.gov.my/portal-main/documents?type=teks-ucapan-menteri
+my	questions	KPWKM prepared parliamentary answer archive (ministry only)	https://eparlimen.kpwkm.gov.my/arkib/arkib/cari-arkib

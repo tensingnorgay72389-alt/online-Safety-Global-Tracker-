@@ -16,7 +16,7 @@
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 85,
+  "fallbackMapped": 86,
   "rows": [
     {
       "market": "AE",
@@ -5463,7 +5463,12 @@
       "state": "reachable, date evidence absent",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://www.kpwkm.gov.my/portal-main/documents?type=kenyataan-media",
+        "label": "Official KPWKM document catalogues and ministry-prepared answers",
+        "scope": "Three actual publisher catalogues and original PDFs retrieved; 29 original House prepared Q&A PDFs validated. Ministry-specific coverage only; Senate and MCMC original press/codes remain separate gaps. Upload cues are not publication dates."
+      }
     },
     {
       "market": "MY",
