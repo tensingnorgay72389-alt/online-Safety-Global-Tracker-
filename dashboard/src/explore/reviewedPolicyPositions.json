@@ -4844,6 +4844,38 @@
         "stance": "Supports parental mediation and media literacy",
         "rationale": "Lahip stated that media content quality, context and guidance shape children’s experiences. She advocated child-friendly media, parental mediation, co-viewing and media literacy to help children identify harmful content and make informed decisions."
       }
+    ],
+    "MX-PRIVACY-MINORS-2026-HUERTA": [
+      {
+        "instrument": "MX-LFPDPPP-MINORS-2026",
+        "proposition": "Mandatory parental consent for child-data processing",
+        "stance": "Supports parental consent and child-data safeguards",
+        "rationale": "Presented the Senate committee text and identified the guardian consent duty."
+      }
+    ],
+    "MX-PRIVACY-MINORS-2026-MONREAL": [
+      {
+        "instrument": "MX-LFPDPPP-MINORS-2026",
+        "proposition": "Child privacy safeguards with continued access",
+        "stance": "Supports protective rules and continued access",
+        "rationale": "Expressly described the purpose as safe and responsible use, rather than exclusion from technology."
+      }
+    ],
+    "MX-PRIVACY-MINORS-2026-SANMIGUEL": [
+      {
+        "instrument": "MX-LFPDPPP-MINORS-2026",
+        "proposition": "Strengthened child privacy safeguards",
+        "stance": "Supports stronger protections",
+        "rationale": "Expressly endorsed strengthening child protection measures in this reform."
+      }
+    ],
+    "MX-PRIVACY-MINORS-2026-CORONA": [
+      {
+        "instrument": "MX-LFPDPPP-MINORS-2026",
+        "proposition": "Child digital identity and privacy safeguards",
+        "stance": "Supports age-sensitive privacy protections",
+        "rationale": "Specifically supported protection of digital identity and responsibilities suited to children."
+      }
     ]
   },
   "excluded": {

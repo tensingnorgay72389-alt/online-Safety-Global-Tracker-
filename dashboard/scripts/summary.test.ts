@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,450);assert.equal(events.length,3269+positionEvidence.length)
+assert.equal(historical.length,451);assert.equal(events.length,3275+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,150)
@@ -605,3 +605,7 @@ assert.ok(byID.get('PH-HOUSE-20261123-YATCO')?.origin.includes('not a government
 assert.ok(byID.get('PH-DOJ-20261215-DATO')?.summary.includes('not an enacted law'))
 assert.equal(byID.get('SA-TAIF-1762')?.date,'2026-12-07')
 assert.equal(byID.get('SA-TAIF-1782')?.date,'2026-12-14')
+assert.ok(detailedLaws['MX-LFPDPPP-MINORS-2026'].tierNote.includes('Pending Senate-approved proposal'))
+assert.ok(detailedLaws['MX-LFPDPPP-MINORS-2026'].points.some(p=>p.text.includes('automated profiling')))
+assert.equal(events.filter(e=>e.instrument==='MX-LFPDPPP-MINORS-2026'&&e.kind==='Statement').length,4)
+assert.equal(historical.filter(e=>e.id==='MX-LFPDPPP-MINORS-2026').length,1)
