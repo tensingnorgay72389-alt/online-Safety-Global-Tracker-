@@ -16,7 +16,7 @@
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 81,
+  "fallbackMapped": 82,
   "rows": [
     {
       "market": "AE",
@@ -2410,7 +2410,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://publications.europa.eu/webapi/rdf/sparql",
+        "label": "Publications Office official OJ verbatim report catalogue",
+        "scope": "53 date- and identifier-verified original historic transcripts, one minutes-only record. Latest sitting December 18, 2025. Actual publisher publication dates run through December 17, 2026; current Parliament debate and Q&A access is unresolved."
+      }
     },
     {
       "market": "EU",
@@ -10644,7 +10649,7 @@
       "weeklyBodySample": false
     }
   ],
-  "note": "GovInfo original Federal Register issue XML provides a functional independently published alternative to the failed proposals RSS. Australian Human Rights Commission president archive and three actual submissions strengthen rights-based policy evidence. Exact endpoint failure counts are unchanged.",
+  "note": "Publications Office Cellar provides an official delayed verbatim report corpus: 53 original transcripts and one minutes record. The latest sitting is December 18, 2025. Two Thai Gazette PDFs returned original bytes; the relevant text layer is fragmented. Exact national and state endpoint failure counts are unchanged.",
   "followupChecked": 55,
   "followupAdditional": 29,
   "nextFollowupChecked": 40,
