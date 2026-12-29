@@ -298,10 +298,10 @@ np	debates	House sitting and question recordings	https://hr.parliament.gov.np/en
 np	debates	Digital Parliament meeting catalogue and minutes	https://digital.parliament.gov.np/baithak
 np	bills	Digital Parliament original bill and amendment catalogue	https://digital.parliament.gov.np/bills
 np	questions	National Assembly sittings and ministerial reply recordings	https://na.parliament.gov.np/np/videos
-np	legislation	Ministry of Communication and Information Technology acts and laws	https://moic.gov.np/category/239
-np	ministry	Ministry of Communication and Information Technology policies	https://moic.gov.np/category/240
-np	consultation	Ministry of Communication and Information Technology notices and draft calls	https://moic.gov.np/category/243
-np	ministerial_release	Ministry of Communication and Information Technology press releases	https://moic.gov.np/category/242
+np	legislation	Ministry of Communication and Information Technology acts and laws	https://moic.gov.np/category/239/
+np	ministry	Ministry of Communication and Information Technology policies	https://moic.gov.np/category/240/
+np	consultation	Ministry of Communication and Information Technology notices and draft calls	https://moic.gov.np/category/243/
+np	ministerial_release	Ministry of Communication and Information Technology press releases	https://moic.gov.np/category/242/
 np	regulator	Press Council Nepal public monthly archive	https://www.presscouncilnepal.gov.np/np/
 np	public_broadcaster	Radio Nepal full publication archive (Nepali)	https://radionepalonline.com/wp-json/wp/v2/posts
 np	public_broadcaster	Radio Nepal full publication archive (English)	https://radionepalonline.com/en/wp-json/wp/v2/posts
@@ -508,3 +508,6 @@ gb	committee	UK Parliament public committee publications API	https://committees-
 gb	debates	UK Parliament public oral evidence transcripts API	https://committees-api.parliament.uk/api/OralEvidence
 gb	consultation	UK Parliament committee inquiry openings API	https://committees-api.parliament.uk/api/CommitteeBusiness
 in	committee	Sansad Parliamentary Committee Reports public repository	https://elibrary.sansad.in/server/api/discover/search/objects?scope=571cd23f-4973-410f-a639-dabb4cbd805b
+np	legislation	Nepal Law Commission official acts catalogue	https://lawcommission.gov.np/category/nepal-act-volume/
+np	ministerial_release	Nepal communications ministry official highlights	https://moic.gov.np/category/highlights-content/
+np	ministerial_release	Nepal Prime Minister office Cabinet decisions	https://www.opmcm.gov.np/category/cabinet-decision/

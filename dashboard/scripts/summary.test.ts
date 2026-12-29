@@ -351,7 +351,7 @@ assert.ok(detailedLaws['EU-DFA-2026'].tierNote.includes('parliamentary considera
 assert.equal(byID.get('EU-V6-003793-Q1')?.instrument,'EU-DFA-2026')
 assert.ok(related(byID.get('EU-V6-003793-Q1')!).some(x=>x.id==='EU-V6-003793-A'))
 assert.ok(!weekly(byID.get('EU-DFA-CONSULT-20250717')!))
-assert.ok(detailedLaws['EU-KIDS-2026'].tierNote.includes('begin at 15'))
+assert.ok(detailedLaws['EU-KIDS-2026'].tierNote.includes('from 15'))
 assert.ok(detailedLaws['EU-KIDS-2026'].points.some(x=>x.sector==='Video games'))
 assert.equal(detailedLaws['AU-OSA-2024'].points.length,10)
 assert.ok(detailedLaws['AU-OSA-2024'].source.includes('C2024A00127'))

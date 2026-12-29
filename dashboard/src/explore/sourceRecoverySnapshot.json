@@ -6,17 +6,17 @@
   "latestWeeklyIssueRoutes": 701,
   "overlap": 274,
   "rechecked": 721,
-  "retrieved": 490,
-  "unresolved": 231,
+  "retrieved": 494,
+  "unresolved": 227,
   "deferred": 9,
-  "dated": 94,
+  "dated": 96,
   "currentBodyParsed": 9,
   "originalEarlierStillUnreachable": 177,
   "macChecked": 406,
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 70,
+  "fallbackMapped": 73,
   "rows": [
     {
       "market": "AE",
@@ -5807,10 +5807,10 @@
       "url": "https://lawcommission.gov.np/",
       "previous": "Partial · 1 queued · URLError",
       "weeklyIssue": "Partial · 1 queued · URLError",
-      "cloud": "Not separately rechecked",
+      "cloud": "Transport retrieved",
       "mac": "Transport error",
-      "current": "Transport error",
-      "state": "unresolved",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
       "dated": 0,
       "currentParsedBody": false,
       "weeklyBodySample": false
@@ -5821,10 +5821,10 @@
       "url": "https://mocit.gov.np/",
       "previous": "Partial · 1 queued · URLError",
       "weeklyIssue": "Partial · 1 queued · URLError",
-      "cloud": "Not separately rechecked",
+      "cloud": "Transport retrieved",
       "mac": "Transport error",
-      "current": "Transport error",
-      "state": "unresolved",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
       "dated": 0,
       "currentParsedBody": false,
       "weeklyBodySample": false
@@ -5835,13 +5835,18 @@
       "url": "https://moic.gov.np/category/239",
       "previous": "Partial · 1 queued · URLError",
       "weeklyIssue": "Partial · 1 queued · URLError",
-      "cloud": "Not separately rechecked",
+      "cloud": "HTTP 503",
       "mac": "Transport error",
-      "current": "Transport error",
+      "current": "HTTP 503",
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://moic.gov.np/category/239/",
+        "label": "Official ministry canonical category",
+        "scope": "Actual native listing recovered. Original no-slash URL and linked PDF bodies remain inaccessible."
+      }
     },
     {
       "market": "NP",
@@ -5849,13 +5854,18 @@
       "url": "https://moic.gov.np/category/240",
       "previous": "Partial · 1 queued · URLError",
       "weeklyIssue": "Partial · 1 queued · URLError",
-      "cloud": "Not separately rechecked",
+      "cloud": "HTTP 503",
       "mac": "Transport error",
-      "current": "Transport error",
+      "current": "HTTP 503",
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://moic.gov.np/category/240/",
+        "label": "Official ministry canonical category",
+        "scope": "Actual native listing recovered. Original no-slash URL and linked PDF bodies remain inaccessible."
+      }
     },
     {
       "market": "NP",
@@ -5863,13 +5873,18 @@
       "url": "https://moic.gov.np/category/242",
       "previous": "Partial · 1 queued · URLError",
       "weeklyIssue": "Partial · 1 queued · URLError",
-      "cloud": "Not separately rechecked",
+      "cloud": "HTTP 503",
       "mac": "Transport error",
-      "current": "Transport error",
+      "current": "HTTP 503",
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://moic.gov.np/category/242/",
+        "label": "Official ministry canonical category",
+        "scope": "Actual native listing recovered. Original no-slash URL and linked PDF bodies remain inaccessible."
+      }
     },
     {
       "market": "NP",
@@ -5877,11 +5892,11 @@
       "url": "https://moic.gov.np/category/243",
       "previous": "Partial · 1 queued · URLError",
       "weeklyIssue": "Partial · 1 queued · URLError",
-      "cloud": "Not separately rechecked",
+      "cloud": "Transport retrieved",
       "mac": "Transport error",
-      "current": "Transport error",
-      "state": "unresolved",
-      "dated": 0,
+      "current": "Transport retrieved",
+      "state": "dated leads",
+      "dated": 6,
       "currentParsedBody": false,
       "weeklyBodySample": false
     },
@@ -6041,11 +6056,11 @@
       "url": "https://opmcm.gov.np/category/press-release/",
       "previous": "Partial · 1 queued · URLError",
       "weeklyIssue": "Partial · 1 queued · URLError",
-      "cloud": "Not separately rechecked",
+      "cloud": "Transport retrieved",
       "mac": "Transport error",
-      "current": "Transport error",
-      "state": "unresolved",
-      "dated": 0,
+      "current": "Transport retrieved",
+      "state": "dated leads",
+      "dated": 6,
       "currentParsedBody": false,
       "weeklyBodySample": false
     },
@@ -10589,7 +10604,7 @@
       "weeklyBodySample": false
     }
   ],
-  "note": "National priority route recovery: official India digital library committee report API validated, including full original body chain and reports presented to both Houses. UK committee documents and DICT originals recovered earlier. Exact inaccessible routes and partial alternatives tracked separately; US states deferred.",
+  "note": "National priority route recovery: Nepal ministry and Prime Minister office posting indexes recovered. Four exact previously inaccessible URLs restored and three canonical alternatives validated; linked PDF bodies remain unavailable. India digital library, UK committee and Philippine DICT originals previously validated. Exact URLs, alternatives and body coverage are tracked separately.",
   "followupChecked": 55,
   "followupAdditional": 29,
   "nextFollowupChecked": 40,

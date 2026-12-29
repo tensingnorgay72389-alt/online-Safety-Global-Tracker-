@@ -3542,7 +3542,7 @@ export const detailedLaws: Record<string,DetailedLaw> = {
  },
  "NP-MASS-13259": {
   "source": "https://radionepalonline.com/wp-content/uploads/2026/12/%E0%A4%86%E0%A4%AE%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0-%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE-%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A5%80-%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A5%87%E0%A4%AF%E0%A4%95-%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9-%E0%A4%AA%E0%A5%81%E0%A4%B7-%E0%A5%AC_ielykvp.pdf",
-  "scope": "Proposed rules for mass-media institutions and online news/digital media operators within Nepal, including online editions of print/electronic outlets and specific foreign online news content. Requires registration and editorial governance; self-employed media with fewer than five working journalists are exempt from the mandatory self-regulation committee. Not a blanket ordinary social media, video game or AI companion law. Proposal remains nonoperative; no enacted or consultation closing date verified.",
+  "scope": "Proposed rules for mass-media institutions and online news/digital media operators within Nepal, including online editions of print/electronic outlets and specific foreign online news content. Requires registration and editorial governance; self-employed media with fewer than five working journalists are exempt from the mandatory self-regulation committee. Not a blanket ordinary social media, video game or AI companion law. Proposal remains nonoperative. Media reported December 29 as the consultation deadline; exact issuer notice PDF and closing time remain unavailable.",
   "authority": "Department of Information and Broadcasting (proposed)",
   "tierNote": "No formal risk hierarchy. Self-employed media with fewer than five working journalists are excepted from mandatory self-regulation committee; other provisions depend on media category.",
   "points": [
@@ -3589,8 +3589,12 @@ export const detailedLaws: Record<string,DetailedLaw> = {
   ],
   "supplemental": [
    {
-    "title": "Supplementary evidence",
+    "title": "Ministry consultation posting (PDF unavailable)",
     "url": "https://moic.gov.np/content/13258/notice-requesting-opinions-suggestions-on-the-draft-bill/"
+   },
+   {
+    "title": "Ministry draft posting (PDF unavailable)",
+    "url": "https://moic.gov.np/content/13259/draft-bill-to-amend-and-consolidate-the/"
    },
    {
     "title": "Supplementary evidence",
@@ -20188,14 +20192,14 @@ detailedLaws['EU-DFA-2026'].supplemental!.push({title:'Official annexes — proh
 Object.assign(detailedLaws,{
   "EU-KIDS-2026": {
     "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=COM%3A2026%3A681%3AFIN",
-    "scope": "Proposed safeguards for under-18 users of EU-facing social networks, video-sharing, video games and gaming platforms, AI companions, general conversational chatbots, app stores and operating systems, including offshore providers. Autonomous social/video accounts begin at 15; guardian-controlled accounts may be allowed at ages 13 to 14, with a narrow age-appropriate video exception below 13. Games and AI have separate safety/design requirements, not that account age. Exclusions include nonprofit reference/repositories, qualifying educational services, sole-purpose research, specified public-authority services, qualifying open-source platforms, and specialized transactional, customer-service or support chatbots.",
+    "scope": "Proposed safeguards for under-18 users of EU-facing social networks, video-sharing, video games and gaming platforms, AI companions, general conversational chatbots, app stores and operating systems, including offshore providers. Risky social/video services: independent accounts from 15; limited guardian-created accounts may be allowed at ages 13 to 14, with a narrow child-focused video exception ages 3 to 12. Games and AI have separate safety/design requirements, not that account age. Exclusions include nonprofit reference/repositories, qualifying educational services, sole-purpose research, specified public-authority services, qualifying open-source platforms, and specialized transactional, customer-service or support chatbots.",
     "authority": "Art. 34: existing Digital Services Act and AI Act competent authorities.",
-    "tierNote": "Commission proposal COM/2026/681, September 17, 2026; 2026/0286(COD), pending adoption. Autonomous social and video accounts begin at 15; permitted guardian-controlled services may serve ages 13 to 14. Qualifying child-focused video exception ages 3 to 12, not a child-owned account. Commencement depends on adoption.",
+    "tierNote": "Commission proposal COM/2026/681, September 17, 2026; 2026/0286(COD), pending adoption. Risky social/video services: independent accounts from 15, limited guardian-created accounts ages 13 to 14, qualifying child-focused video ages 3 to 12 through a guardian-owned account. Commencement depends on adoption.",
     "points": [
       {
         "sector": "Social media",
         "provision": "Arts. 6 to 7",
-        "text": "Risky social/video services: independent accounts from 15; verified guardian-created accounts ages 13 to 14, at most one hour daily, mandatory controls and approved contacts. Ages 3 to 12: qualifying child-focused video through guardian-owned account, one-hour cap."
+        "text": "Risky social/video services: independent accounts from 15; verified guardian-created accounts ages 13 to 14, at most one hour daily, mandatory controls and approved contacts. Ages 3 to 12: child-focused video through guardian-owned account, one-hour cap; search and personalization off unless assessment demonstrates benefit and no adverse safety/privacy impact."
       },
       {
         "sector": "Social media",
@@ -20234,7 +20238,7 @@ Object.assign(detailedLaws,{
       },
       {
         "sector": "General / other",
-        "provision": "Arts. 29 to 32",
+        "provision": "Arts. 6(3)-(4), 26, 28",
         "text": "Verify account age and parental responsibility; check existing risky-service accounts within six months."
       },
       {

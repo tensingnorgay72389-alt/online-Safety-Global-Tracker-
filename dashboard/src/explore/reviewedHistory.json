@@ -4,12 +4,13 @@
       "id": "NP-MASS-13259",
       "market": "NP",
       "title": "Draft bill to amend and consolidate mass communication law",
-      "status": "Public consultation · draft reviewed; reported December 29 deadline (issuer notice unavailable)",
+      "status": "Public consultation · draft reviewed; reported December 29 deadline (issuer PDF unavailable)",
       "lens": "Online safety",
       "sector": "Digital mass media / Online news",
       "sources": [
         "https://radionepalonline.com/wp-content/uploads/2026/12/%E0%A4%86%E0%A4%AE%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0-%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE-%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A5%80-%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A5%87%E0%A4%AF%E0%A4%95-%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9-%E0%A4%AA%E0%A5%81%E0%A4%B7-%E0%A5%AC_ielykvp.pdf",
         "https://moic.gov.np/content/13258/notice-requesting-opinions-suggestions-on-the-draft-bill/",
+        "https://moic.gov.np/content/13259/draft-bill-to-amend-and-consolidate-the/",
         "https://radionepalonline.com/2026/12/23/758520.html",
         "https://moic.gov.np/category/243/",
         "https://gorkhapatraonline.com/index.php/news/233769",
@@ -26,10 +27,10 @@
         "Would commence on the 31st day after authentication, if enacted. No enactment; public feedback deadline reported by government newspaper, not independently verified against the issuer notice."
       ],
       "context": [
-        "Official ministry listing December 23, 2026 (8 Poush 2083); draft attachment on state broadcaster names Poush 6. The original ministry endpoints remain inaccessible.",
+        "Official ministry listing December 23, 2026 (8 Poush 2083); draft attachment on state broadcaster names Poush 6. Both original ministry posting pages retrieved; their linked original PDFs remain unavailable.",
         "State-owned Gorkhapatra and Online Khabar both report Poush 14 (Tuesday, December 29, 2026) deadline. Original ministry notice body remains inaccessible; exact closing time, changes and final status not verified."
       ],
-      "evidence": "Actual 18-page draft PDF linked from Radio Nepal’s December 23 government public-service report and cross-checked with ministry notice index. Draft applies to mass media and online news, not general social-media platforms, games or AI companions. State-owned newspaper and local media corroborate the reported deadline; primary issuer notice still unavailable.",
+      "evidence": "Actual 18-page draft PDF linked from Radio Nepal’s December 23 government public-service report and cross-checked with ministry notice index. Draft applies to mass media and online news, not general social-media platforms, games or AI companions. State-owned newspaper and local media corroborate the reported deadline; primary issuer notice PDF body still unavailable.",
       "deadline": "2026-12-29"
     },
     {
@@ -11292,12 +11293,13 @@
       "url": "https://moic.gov.np/content/13258/notice-requesting-opinions-suggestions-on-the-draft-bill/",
       "kind": "Consultation",
       "title": "Draft bill to amend and consolidate mass communication law",
-      "stage": "Public consultation open · reported deadline, issuer notice unavailable",
+      "stage": "Public consultation · reported deadline, issuer PDF unavailable",
       "deadline": "2026-12-29",
-      "summary": "Actual draft recovered from government public-service broadcaster. Sections 5 to 8 would register online mass media and permit targeted restriction of foreign news content; s.22 self-regulation and s.31 prohibited content. State-owned Gorkhapatra and Online Khabar report Poush 14 (December 29) deadline; original ministry notice body remains inaccessible, so deadline time and any changes are unconfirmed. Existing consultation was previously notified. Ministry told the public broadcaster it aimed for parliamentary registration within the current fiscal year; this is an objective, not an introduction or deadline.",
+      "summary": "Official ministry posting pages dated December 23 retrieved; draft recovered from government public-service broadcaster. Sections 5 to 8 would register online mass media and permit targeted restriction of foreign news content; s.22 self-regulation and s.31 prohibited content. State-owned Gorkhapatra and Online Khabar report Poush 14 (December 29) deadline; original ministry notice body remains inaccessible, so deadline time and any changes are unconfirmed. Existing consultation was previously notified. Ministry told the public broadcaster it aimed for parliamentary registration within the current fiscal year; this is an objective, not an introduction or deadline.",
       "citations": [
         "https://radionepalonline.com/wp-content/uploads/2026/12/%E0%A4%86%E0%A4%AE%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0-%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE-%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A5%80-%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A5%87%E0%A4%AF%E0%A4%95-%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9-%E0%A4%AA%E0%A5%81%E0%A4%B7-%E0%A5%AC_ielykvp.pdf",
         "https://moic.gov.np/content/13258/notice-requesting-opinions-suggestions-on-the-draft-bill/",
+        "https://moic.gov.np/content/13259/draft-bill-to-amend-and-consolidate-the/",
         "https://radionepalonline.com/2026/12/23/758520.html",
         "https://moic.gov.np/category/243/",
         "https://gorkhapatraonline.com/index.php/news/233769",

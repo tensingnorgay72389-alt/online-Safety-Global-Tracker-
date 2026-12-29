@@ -69,11 +69,11 @@ def test_nta_published_column_only():
 
 
 def test_moic_no_invented_date():
-    rows=listings('https://moic.gov.np/category/243/','''<div class="grid__card"><h3 class="card__title">
-      <a href="/content/13259/draft/">मस्यौदा</a></h3>८ पुष, २०८३</div>
-      <a href="?page=2">२</a><a href="https://example.org/?page=2">2</a>''')
-    assert [x[0] for x in rows]==['doc','page']
-    assert rows[0][3]=='' and rows[1][1]=='https://moic.gov.np/category/243/?page=2'
+    rows=listings('https://moic.gov.np/category/243/','''<div class="category-1-grid"><div class="grid__card"><h3 class="card__title">
+      <a href="/content/13259/draft/">मस्यौदा</a></h3>८ पुष, २०८३</div></div>
+      <div class="pagination"><a href="?page=2">२</a><a href="https://example.org/?page=2">2</a></div>''')
+    assert [x[0] for x in rows]==['metadata','undated','page','scope_gap']
+    assert rows[0][3]=='' and rows[2][1]=='https://moic.gov.np/category/243/?page=2'
 
 
 def test_section77_and_mdes():
@@ -123,11 +123,11 @@ def test_game_connected_gambling_keeps_game_scope():
 
 def test_ministry_time_and_related_cards():
     from ts_monitor.official_records import ministry_date
-    html = """<div class="grid__card"><h3 class="card__title"><a href="/content/13258/notice">Consult</a></h3>
-    <div class="post__meta"><div class="post__date">८ पुष, २०८३</div></div></div>"""
+    html = """<div class="category-1-grid"><div class="grid__card"><h3 class="card__title"><a href="/content/13258/notice">Consult</a></h3>
+    <div class="post__meta"><div class="post__date">८ पुष, २०८३</div></div></div></div>"""
     url = "https://moic.gov.np/category/243/"
     related = '<div class="detail__related-news">'+html.replace("13258","12345")+'</div>'
-    assert listings(url,html+related)==[("doc",url.split("category")[0]+"content/13258/notice","Consult","2026-12-23","")]
+    assert [(row[1],row[3]) for row in listings(url,html+related) if row[0]=="doc"]==[(url.split("category")[0]+"content/13258/notice","2026-12-23")]
     assert ministry_date("२९ मंसिर, २०८३")=="2026-12-15"
     assert ministry_date("१ पुष, २०८३")=="2026-12-16"
     assert ministry_date("३० पुष, २०८३")=="2027-01-14"

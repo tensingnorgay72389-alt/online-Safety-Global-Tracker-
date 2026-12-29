@@ -1244,6 +1244,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         # Apply exact archive discovery date boundaries.
         yield from au_hansard
         return
+    from .np_government_cms import response as np_cms_response
+    if source.market == "np":
+        np_cms = np_cms_response(url,data,source,detail,since,until,listing_title,listing_published,pdf_text)
+        if np_cms is not None:
+            yield from np_cms
+            return
     from .np_notices import source as np_notice_source, listing as np_notice_list, detail as np_notice_detail, pdf_body as np_notice_pdf
     if source.market == "np" and np_notice_source(source.url):
         if detail and data.startswith(b"%PDF"):
