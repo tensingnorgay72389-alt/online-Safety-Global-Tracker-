@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "registered": 1056,
+  "registered": 1058,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 668,
-  "http200": 432,
+  "countedProbeAttempts": 688,
+  "http200": 452,
   "rows": [
     {
       "market": "AE",
@@ -120,10 +120,10 @@
     },
     {
       "market": "PK",
-      "registered": 22,
-      "targetedProbes": 13,
-      "http200": 4,
-      "note": "Government news index accessible; executive and parliament OCR gaps remain. Three official Senate committee announcement bodies returned HTTP200; one confirmed a child social-media policy briefing without a named speaker. Others covered secure domestic messaging and online betting oversight, with no personal policy stance attributed. National Assembly committee reports, notices, directory and press archive alternate URLs returned HTTP 503; indexed results are leads only."
+      "registered": 24,
+      "targetedProbes": 33,
+      "http200": 24,
+      "note": "Government news index accessible; executive and parliament OCR gaps remain. Three official Senate committee announcement bodies returned HTTP200; one confirmed a child social-media policy briefing without a named speaker. Others covered secure domestic messaging and online betting oversight, with no personal policy stance attributed. National Assembly committee reports, notices, directory and press archive alternate URLs returned HTTP 503; indexed results are leads only. Ministry of IT and Telecommunications latest news lists 131 source-linked records including 74 in the retrospective window; three exact article bodies retrieved. NCRC official RSS exposes ten dated items, original detail bodies and public post metadata; current listed dates end November 20, feed update December 11 is not a new publication. NCRC and ministry routes activated; actual PTA and National Assembly gaps remain."
     },
     {
       "market": "SA",
@@ -1219,6 +1219,20 @@
       "title": "Secondary and special education news",
       "url": "https://dikmendiksus.kemendikdasmen.go.id/publikasi/berita",
       "status": "Eight dated current cards, linked recent article and June PP TUNAS explainer body retrieved. Department-level source only."
+    },
+    {
+      "market": "PK",
+      "class": "Official ministry dated news catalogue",
+      "title": "Ministry of IT and Telecommunications latest news",
+      "url": "https://moitt.gov.pk/LatestNews",
+      "status": "131 dated rows (74 in two-year window) and three exact official detail bodies checked. Native archive registered; no National Assembly or PTA archive certification."
+    },
+    {
+      "market": "PK",
+      "class": "Official commission RSS and article publications",
+      "title": "National Commission on the Rights of Child",
+      "url": "https://ncrc.gov.pk/feed/",
+      "status": "Ten dated items and exact original articles plus published-date metadata. Latest actual item November 20, 2026; feed modified date not a new publication. Native feed and detail parser."
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."

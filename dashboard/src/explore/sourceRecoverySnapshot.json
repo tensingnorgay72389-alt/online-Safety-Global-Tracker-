@@ -16,7 +16,7 @@
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 78,
+  "fallbackMapped": 79,
   "rows": [
     {
       "market": "AE",
@@ -6660,7 +6660,12 @@
       "state": "reachable, date evidence absent",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://moitt.gov.pk/LatestNews",
+        "label": "Official ministry current dated news register",
+        "scope": "131 dated records, 74 in retrospective window; three actual detail bodies. Departmental news only. Original root remains transport-only."
+      }
     },
     {
       "market": "PK",
@@ -10629,7 +10634,7 @@
       "weeklyBodySample": false
     }
   ],
-  "note": "Indonesia education directorate native archive verified, plus KPAI original policy reports and public broadcaster event evidence. KPAI indexes/RSS/API remain stale. Exact inaccessible URLs, partial alternatives and original body coverage remain distinct.",
+  "note": "Pakistan original ministry latest news and NCRC RSS/body pathways verified, along with Indonesia education directorate archive. Exact failure count remains separate from functional alternatives.",
   "followupChecked": 55,
   "followupAdditional": 29,
   "nextFollowupChecked": 40,
