@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "registered": 1050,
+  "registered": 1053,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 499,
-  "http200": 333,
+  "countedProbeAttempts": 541,
+  "http200": 355,
   "rows": [
     {
       "market": "AE",
@@ -106,10 +106,10 @@
     },
     {
       "market": "NP",
-      "registered": 43,
-      "targetedProbes": 18,
-      "http200": 14,
-      "note": "Official Digital Parliament bill and amendment catalogue added to recurring intake; 48 actual bill cards and original registered bill and amendment PDFs recovered. Two dated House sittings and one ministry collective reply recovered. Original legacy upper-house PDF/index and lower-house legacy bill list returned HTTP503; digital archive provides alternate catalogue, not complete verbatim transcripts."
+      "registered": 46,
+      "targetedProbes": 60,
+      "http200": 36,
+      "note": "Official Digital Parliament bill and amendment catalogue added to recurring intake; 48 actual bill cards and original registered bill and amendment PDFs recovered. Two dated House sittings and one ministry collective reply recovered. Original legacy upper-house PDF/index and lower-house legacy bill list returned HTTP503; digital archive provides alternate catalogue, not complete verbatim transcripts. Nepal communications ministry notices, press, policies and acts; Law Commission acts; and PMO cabinet and press listings retrieved. Four exact URLs restored, three canonical categories validated. Original consultation and cabinet PDF bodies remain unavailable; posting dates establish metadata only. Mac retries of both consultation and draft PDF links also failed with connection closure."
     },
     {
       "market": "PH",
@@ -1114,6 +1114,41 @@
       "title": "Acting eSafety Commissioner appointment",
       "url": "https://minister.infrastructure.gov.au/wells/media-release/appointment-acting-esafety-commissioner",
       "status": "Official indexed release verified; direct retrieval unavailable. Kathryn King begins January 16, 2027."
+    },
+    {
+      "market": "NP",
+      "class": "Official publisher metadata",
+      "title": "Communications ministry highlights",
+      "url": "https://moic.gov.np/category/highlights-content/",
+      "status": "Actual six native cards, five dated; original PDFs still unavailable."
+    },
+    {
+      "market": "NP",
+      "class": "Official publisher metadata",
+      "title": "Law Commission acts",
+      "url": "https://lawcommission.gov.np/category/nepal-act-volume/",
+      "status": "Six dated original publisher listings; posting dates, not enactment dates."
+    },
+    {
+      "market": "NP",
+      "class": "Official publisher metadata",
+      "title": "PMO cabinet decisions",
+      "url": "https://www.opmcm.gov.np/category/cabinet-decision/",
+      "status": "Six official dated postings; decisions themselves remain to review."
+    },
+    {
+      "market": "NP",
+      "class": "Official publisher metadata",
+      "title": "Communications ministry mass communication notice",
+      "url": "https://moic.gov.np/content/13258/notice-requesting-opinions-suggestions-on-the-draft-bill/",
+      "status": "Official issuer detail dated December 23 recovered; linked PDF body remains HTTP 503."
+    },
+    {
+      "market": "NP",
+      "class": "Official publisher metadata",
+      "title": "Communications ministry draft bill",
+      "url": "https://moic.gov.np/content/13259/draft-bill-to-amend-and-consolidate-the/",
+      "status": "Official issuer detail dated December 23 recovered; draft verified from existing government broadcaster PDF mirror."
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."

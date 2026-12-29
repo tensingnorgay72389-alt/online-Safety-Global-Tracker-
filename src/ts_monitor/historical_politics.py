@@ -98,6 +98,8 @@ def archive_indexed(url):
     from .np_notices import SEEDS as np_notice_sources, QUESTIONS as np_question_sources
     if url in np_notice_sources:return "Nepal official recent agenda and bulletin archive; printed sitting dates only, publication dates and verbatim coverage remain unresolved"
     if url in np_question_sources:return "Nepal official Q&A session publication catalogue; original PDF links retained, exact publication and per-question dates require historical review"
+    from .np_government_cms import is_source as np_cms_source
+    if np_cms_source(url):return "Nepal official publisher CMS posting dates and original attachment leads; original PDF and legal or meeting dates require independent confirmation"
     from .np_government_portal import SEED as np_government_feed
     if url==np_government_feed:return "Nepal official government approved updates feed; original post bodies and public PDF links, displayed posting timestamps, not complete PMO or ministry disclosure"
     from .np_public_news import CATS as np_news_categories
