@@ -4756,6 +4756,94 @@
         "stance": "Supports accessible AI education",
         "rationale": "Solomon announced a free bilingual AI literacy course for Canadians. It covers AI fundamentals, generated content, misinformation, privacy, digital safety and responsible use. The initiative includes separate educational and workforce streams to help Canadians evaluate and use AI safely."
       }
+    ],
+    "SA-TAIF-1762": [
+      {
+        "instrument": "",
+        "proposition": "Gaming safety literacy and parental guidance",
+        "stance": "Supports practical gaming safety literacy",
+        "rationale": "Al Ghamdi described training for counselors on risks in electronic games, personal-data protection, responsible decisions and cooperation between schools and families. The program combined gaming safety with evidence-based school interventions."
+      }
+    ],
+    "SA-TAIF-1782": [
+      {
+        "instrument": "",
+        "proposition": "Gaming safety literacy and parental guidance",
+        "stance": "Supports practical gaming safety literacy",
+        "rationale": "Al Ghamdi described a separate family-facing awareness session on gaming safety. He advocated discussing children’s gaming experiences, teaching personal-data protection and encouraging them to seek help when concerned."
+      }
+    ],
+    "PH-DSWD-20261009-DUMLAO": [
+      {
+        "instrument": "PH-HBN-9461-2026",
+        "proposition": "Enactment of the ratified Batang Ligtas Bill",
+        "stance": "Supports passage of the ratified bill",
+        "rationale": "Dumlao welcomed congressional ratification and highlighted age assurance for age-inappropriate content, provisions addressing online grooming and recruitment into violence, and coordination among schools, families, platforms and authorities. DSWD’s October 11 release still described the measure as awaiting presidential signature."
+      }
+    ],
+    "PH-DOJ-20261008-VIDA": [
+      {
+        "instrument": "PH-HBN-9461-2026",
+        "proposition": "Enactment of the ratified Batang Ligtas Bill",
+        "stance": "Supports passage of the ratified bill",
+        "rationale": "Vida welcomed ratification and urged timely enactment, stronger accountability and cooperation involving authorities, platforms and financial providers. He also emphasized parental vigilance and use of platform alerts during a related briefing. The statements preceded presidential consideration."
+      }
+    ],
+    "PH-DOJ-20261008-LAPUZ": [
+      {
+        "instrument": "PH-HBN-9461-2026",
+        "proposition": "Enactment of the ratified Batang Ligtas Bill",
+        "stance": "Supports passage of the ratified bill",
+        "rationale": "Lapuz welcomed the reconciliation of the bill and explained its wider scope, including technology-enabled grooming, recruitment of minors into violence and AI-related abuse. The report describes local platform representatives to receive legal notices. The bill was still a proposal."
+      }
+    ],
+    "PH-DOJ-20261215-DATO": [
+      {
+        "instrument": "PH-HBN-9461-2026",
+        "proposition": "Enactment of the ratified Batang Ligtas Bill",
+        "stance": "Supports platform safeguards and effective enforcement",
+        "rationale": "Dato highlighted proposed age verification, safeguards built into digital services and Philippine-based representatives for major foreign platforms. He also emphasized timely evidence preservation, international cooperation and rehabilitation for children recruited into violent networks. The report describes a ratified bill, not an enacted law."
+      }
+    ],
+    "PH-PNP-20261202-NARTATEZ": [
+      {
+        "instrument": "",
+        "proposition": "Platform cooperation on online child protection",
+        "stance": "Supports stronger reporting and information sharing",
+        "rationale": "Nartatez said police were reviewing reporting and information-sharing gaps with digital platforms to address online grooming and threats to minors. He called for improved safeguards and faster cooperation across games and communications services. The statement announces cooperation rather than a new regulatory duty."
+      }
+    ],
+    "PH-HOUSE-20261123-YATCO": [
+      {
+        "instrument": "PH-HBN-9461-2026",
+        "proposition": "Age-appropriate online access restrictions and platform accountability",
+        "stance": "Supports age-appropriate access and platform accountability",
+        "rationale": "Yatco called for more investment in programs combating online child exploitation. Responding to Gomez, she endorsed age-appropriate internet access restrictions and accountability for parents and platforms, noting approval of the Batang Ligtas conference report. She also emphasized family, community and school support."
+      }
+    ],
+    "PH-HOUSE-20261123-GOMEZ": [
+      {
+        "instrument": "PH-HBN-9461-2026",
+        "proposition": "Age-appropriate online access restrictions and platform accountability",
+        "stance": "Supports age-appropriate access and platform accountability",
+        "rationale": "Gomez proposed engaging Facebook, TikTok and YouTube to remove harmful content. He advocated restricting children’s access to sexually explicit and violent content, parental accountability and support for Yatco’s proposals."
+      }
+    ],
+    "PH-HOUSE-20261123-RODRIGUEZ": [
+      {
+        "instrument": "PH-HBN-9461-2026",
+        "proposition": "Parental accountability for online child exploitation",
+        "stance": "Supports stronger parental accountability",
+        "rationale": "Rodriguez highlighted the government’s obligations under the UN Convention on the Rights of the Child. He sought legislation addressing parental neglect and abuse, including accountability for parents involved in online sexual exploitation. Yatco agreed to discuss possible measures at committee hearings."
+      }
+    ],
+    "PH-PIDS-20261201-LAHIP": [
+      {
+        "instrument": "",
+        "proposition": "Child digital literacy and parental guidance",
+        "stance": "Supports parental mediation and media literacy",
+        "rationale": "Lahip stated that media content quality, context and guidance shape children’s experiences. She advocated child-friendly media, parental mediation, co-viewing and media literacy to help children identify harmful content and make informed decisions."
+      }
     ]
   },
   "excluded": {

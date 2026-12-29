@@ -90910,6 +90910,311 @@
       "office": "Secretary, Directorate General of Digital Space Supervision, Komdigi",
       "proposition": "Implementation of risk-based child safety duties",
       "stance": "Supports risk assessment and content enforcement"
+    },
+    {
+      "id": "SA-TAIF-1762",
+      "market": "SA",
+      "instrument": "",
+      "date": "2026-12-07",
+      "kind": "Statement",
+      "stage": "Regional education department statement",
+      "title": "Saeed bin Abdullah Al Ghamdi · Safe gaming education for school counselors",
+      "summary": "Al Ghamdi described training for counselors on risks in electronic games, personal-data protection, responsible decisions and cooperation between schools and families. The program combined gaming safety with evidence-based school interventions.",
+      "url": "https://sites.moe.gov.sa/Taif/news/news-1762/",
+      "citations": [
+        "https://sites.moe.gov.sa/Taif/news/news-1762/"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming safety education and privacy",
+      "priority": true,
+      "origin": "Actual original public article reviewed. Publisher ArticleStartDate 21:00 UTC converts to indicated Saudi local date; displayed publication label uses previous UTC day. Separate event date not independently established.",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Saeed bin Abdullah Al Ghamdi",
+      "role": "Government official",
+      "office": "Director General of Education, Taif",
+      "proposition": "Gaming safety literacy and parental guidance",
+      "stance": "Supports practical gaming safety literacy"
+    },
+    {
+      "id": "SA-TAIF-1782",
+      "market": "SA",
+      "instrument": "",
+      "date": "2026-12-14",
+      "kind": "Statement",
+      "stage": "Regional education department statement",
+      "title": "Saeed bin Abdullah Al Ghamdi · Safe gaming education for parents and students",
+      "summary": "Al Ghamdi described a separate family-facing awareness session on gaming safety. He advocated discussing children’s gaming experiences, teaching personal-data protection and encouraging them to seek help when concerned.",
+      "url": "https://sites.moe.gov.sa/Taif/news/news-1782/",
+      "citations": [
+        "https://sites.moe.gov.sa/Taif/news/news-1782/"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming safety education and privacy",
+      "priority": true,
+      "origin": "Actual original public article reviewed. Publisher ArticleStartDate 21:00 UTC converts to indicated Saudi local date; displayed publication label uses previous UTC day. Separate event date not independently established.",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Saeed bin Abdullah Al Ghamdi",
+      "role": "Government official",
+      "office": "Director General of Education, Taif",
+      "proposition": "Gaming safety literacy and parental guidance",
+      "stance": "Supports practical gaming safety literacy"
+    },
+    {
+      "id": "PH-DSWD-20261009-DUMLAO",
+      "market": "PH",
+      "instrument": "PH-HBN-9461-2026",
+      "date": "2026-10-09",
+      "kind": "Statement",
+      "stage": "Government spokesperson statement",
+      "title": "Irene Dumlao · Support for the ratified Batang Ligtas Bill",
+      "summary": "Dumlao welcomed congressional ratification and highlighted age assurance for age-inappropriate content, provisions addressing online grooming and recruitment into violence, and coordination among schools, families, platforms and authorities. DSWD’s October 11 release still described the measure as awaiting presidential signature.",
+      "url": "https://www.dswd.gov.ph/dswd-lauds-senates-approval-of-batang-ligtas-act-to-combat-online-exploitation-violent-recruitment-of-kids/",
+      "citations": [
+        "https://www.dswd.gov.ph/dswd-lauds-senates-approval-of-batang-ligtas-act-to-combat-online-exploitation-violent-recruitment-of-kids/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child online safety",
+      "priority": true,
+      "origin": "Actual full indexed original DSWD release, publication October 11; statement October 9. Historical proposal, no enactment inferred.",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Irene Dumlao",
+      "role": "Government official",
+      "office": "Assistant Secretary and spokesperson, DSWD",
+      "proposition": "Enactment of the ratified Batang Ligtas Bill",
+      "stance": "Supports passage of the ratified bill"
+    },
+    {
+      "id": "PH-DOJ-20261008-VIDA",
+      "market": "PH",
+      "instrument": "PH-HBN-9461-2026",
+      "date": "2026-10-08",
+      "kind": "Statement",
+      "stage": "Ministerial statement",
+      "title": "Fredderick Vida · Support for Batang Ligtas enactment",
+      "summary": "Vida welcomed ratification and urged timely enactment, stronger accountability and cooperation involving authorities, platforms and financial providers. He also emphasized parental vigilance and use of platform alerts during a related briefing. The statements preceded presidential consideration.",
+      "url": "https://pna.gov.ph/article/batang-ligtas-act-to-boost-govt-campaign-vs-online-abuse-doj/",
+      "citations": [
+        "https://pna.gov.ph/article/batang-ligtas-act-to-boost-govt-campaign-vs-online-abuse-doj/",
+        "https://manilastandard.net/news/doj-backs-expanded-protection-vs-online-child-abuse"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child online safety",
+      "priority": true,
+      "origin": "Attributed October 8 release reported October 9 by state news agency; separate Manila Standard reporting corroborates briefing. Original DOJ release not retrieved.",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Fredderick Vida",
+      "role": "Minister",
+      "office": "Secretary of Justice",
+      "proposition": "Enactment of the ratified Batang Ligtas Bill",
+      "stance": "Supports passage of the ratified bill"
+    },
+    {
+      "id": "PH-DOJ-20261008-LAPUZ",
+      "market": "PH",
+      "instrument": "PH-HBN-9461-2026",
+      "date": "2026-10-08",
+      "kind": "Statement",
+      "stage": "Government briefing",
+      "title": "Michelle Anne Lapuz · Expanded online child protection",
+      "summary": "Lapuz welcomed the reconciliation of the bill and explained its wider scope, including technology-enabled grooming, recruitment of minors into violence and AI-related abuse. The report describes local platform representatives to receive legal notices. The bill was still a proposal.",
+      "url": "https://manilastandard.net/news/doj-backs-expanded-protection-vs-online-child-abuse",
+      "citations": [
+        "https://manilastandard.net/news/doj-backs-expanded-protection-vs-online-child-abuse"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child online safety",
+      "priority": true,
+      "origin": "Attributed October 8 briefing reported October 9; full news article manually reviewed. No final enrolled text or enactment inferred.",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Michelle Anne Lapuz",
+      "role": "Government official",
+      "office": "Assistant Secretary, Department of Justice",
+      "proposition": "Enactment of the ratified Batang Ligtas Bill",
+      "stance": "Supports passage of the ratified bill"
+    },
+    {
+      "id": "PH-DOJ-20261215-DATO",
+      "market": "PH",
+      "instrument": "PH-HBN-9461-2026",
+      "date": "2026-12-15",
+      "kind": "Statement",
+      "stage": "Attributed government official statement",
+      "title": "Ian Norman Dato · Safety by design and platform cooperation",
+      "summary": "Dato highlighted proposed age verification, safeguards built into digital services and Philippine-based representatives for major foreign platforms. He also emphasized timely evidence preservation, international cooperation and rehabilitation for children recruited into violent networks. The report describes a ratified bill, not an enacted law.",
+      "url": "https://context.ph/2026/12/15/batang-ligtas-act-tightens-safeguards-for-children-online/",
+      "citations": [
+        "https://context.ph/2026/12/15/batang-ligtas-act-tightens-safeguards-for-children-online/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child online safety",
+      "priority": true,
+      "origin": "Full attributed news report published December 15; forum date not separately confirmed. Original transcript and final enrolled text unavailable.",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ian Norman Dato",
+      "role": "Government official",
+      "office": "Undersecretary, Department of Justice",
+      "proposition": "Enactment of the ratified Batang Ligtas Bill",
+      "stance": "Supports platform safeguards and effective enforcement"
+    },
+    {
+      "id": "PH-PNP-20261202-NARTATEZ",
+      "market": "PH",
+      "instrument": "",
+      "date": "2026-12-02",
+      "kind": "Statement",
+      "stage": "Attributed government statement",
+      "title": "Jose Melencio Nartatez Jr. · Police-platform safety cooperation",
+      "summary": "Nartatez said police were reviewing reporting and information-sharing gaps with digital platforms to address online grooming and threats to minors. He called for improved safeguards and faster cooperation across games and communications services. The statement announces cooperation rather than a new regulatory duty.",
+      "url": "https://www.pna.gov.ph/article/pnp-to-forge-closer-ties-with-digital-tech-platforms-to-track-online-predators",
+      "citations": [
+        "https://www.pna.gov.ph/article/pnp-to-forge-closer-ties-with-digital-tech-platforms-to-track-online-predators"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child online safety",
+      "priority": true,
+      "origin": "Full attributed government news agency report manually reviewed; original police statement not retrieved.",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Jose Melencio Nartatez Jr.",
+      "role": "Government official",
+      "office": "Chief, Philippine National Police",
+      "proposition": "Platform cooperation on online child protection",
+      "stance": "Supports stronger reporting and information sharing"
+    },
+    {
+      "id": "PH-HOUSE-20261123-YATCO",
+      "market": "PH",
+      "instrument": "PH-HBN-9461-2026",
+      "date": "2026-11-23",
+      "kind": "Statement",
+      "stage": "Legislative interpellation · legislator response",
+      "title": "Florabel C. Yatco · Age-appropriate safeguards and child protection investment",
+      "summary": "Yatco called for more investment in programs combating online child exploitation. Responding to Gomez, she endorsed age-appropriate internet access restrictions and accountability for parents and platforms, noting approval of the Batang Ligtas conference report. She also emphasized family, community and school support.",
+      "url": "https://docs.congress.hrep.online/legisdocs/journals_20/J14-2RS-20261123.pdf#page=25",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/journals_20/J14-2RS-20261123.pdf#page=25",
+        "https://www.congress.gov.ph/house-members/view/L021"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child online safety",
+      "priority": true,
+      "origin": "Original indexed House Journal 14, printed page 25, summary of November 23 interpellation. Legislator-to-legislator discussion, not a government response or verbatim transcript.",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Florabel C. Yatco",
+      "role": "Legislator",
+      "office": "House of Representatives",
+      "proposition": "Age-appropriate online access restrictions and platform accountability",
+      "stance": "Supports age-appropriate access and platform accountability"
+    },
+    {
+      "id": "PH-HOUSE-20261123-GOMEZ",
+      "market": "PH",
+      "instrument": "PH-HBN-9461-2026",
+      "date": "2026-11-23",
+      "kind": "Statement",
+      "stage": "Legislative interpellation · named position",
+      "title": "Richard I. Gomez · Platform cooperation and age-appropriate restrictions",
+      "summary": "Gomez proposed engaging Facebook, TikTok and YouTube to remove harmful content. He advocated restricting children’s access to sexually explicit and violent content, parental accountability and support for Yatco’s proposals.",
+      "url": "https://docs.congress.hrep.online/legisdocs/journals_20/J14-2RS-20261123.pdf#page=25",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/journals_20/J14-2RS-20261123.pdf#page=25"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child online safety",
+      "priority": true,
+      "origin": "Original indexed House Journal 14, printed page 25, summary of November 23 interpellation. Legislator-to-legislator discussion, not a government response or verbatim transcript.",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Richard I. Gomez",
+      "role": "Legislator",
+      "office": "House of Representatives",
+      "proposition": "Age-appropriate online access restrictions and platform accountability",
+      "stance": "Supports age-appropriate access and platform accountability"
+    },
+    {
+      "id": "PH-HOUSE-20261123-RODRIGUEZ",
+      "market": "PH",
+      "instrument": "PH-HBN-9461-2026",
+      "date": "2026-11-23",
+      "kind": "Statement",
+      "stage": "Legislative interpellation · named position",
+      "title": "Rufus B. Rodriguez · Stronger parental accountability and child protection",
+      "summary": "Rodriguez highlighted the government’s obligations under the UN Convention on the Rights of the Child. He sought legislation addressing parental neglect and abuse, including accountability for parents involved in online sexual exploitation. Yatco agreed to discuss possible measures at committee hearings.",
+      "url": "https://docs.congress.hrep.online/legisdocs/journals_20/J14-2RS-20261123.pdf#page=25",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/journals_20/J14-2RS-20261123.pdf#page=25"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child online safety",
+      "priority": true,
+      "origin": "Original indexed House Journal 14, printed page 25, summary of November 23 interpellation. Legislator-to-legislator discussion, not a government response or verbatim transcript.",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Rufus B. Rodriguez",
+      "role": "Legislator",
+      "office": "House of Representatives",
+      "proposition": "Parental accountability for online child exploitation",
+      "stance": "Supports stronger parental accountability"
+    },
+    {
+      "id": "PH-PIDS-20261201-LAHIP",
+      "market": "PH",
+      "instrument": "",
+      "date": "2026-12-01",
+      "kind": "Statement",
+      "stage": "Attributed government council representative statement",
+      "title": "Norabel Lahip · Child-friendly media and digital literacy",
+      "summary": "Lahip stated that media content quality, context and guidance shape children’s experiences. She advocated child-friendly media, parental mediation, co-viewing and media literacy to help children identify harmful content and make informed decisions.",
+      "url": "https://pids.gov.ph/details/news/press-releases/pids-partners-call-for-evidence-based-policies-to-address-children-s-online-risks",
+      "citations": [
+        "https://pids.gov.ph/details/news/press-releases/pids-partners-call-for-evidence-based-policies-to-address-children-s-online-risks"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child online safety",
+      "priority": true,
+      "origin": "Original PIDS press release dated December 1, describing earlier webinar. Event date not independently assigned.",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Norabel Lahip",
+      "role": "Government official",
+      "office": "National Council for Children’s Television",
+      "proposition": "Child digital literacy and parental guidance",
+      "stance": "Supports parental mediation and media literacy"
     }
   ],
   "corrections": {
