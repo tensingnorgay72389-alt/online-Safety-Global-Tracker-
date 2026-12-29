@@ -66007,6 +66007,7 @@
       "summary": "Supported stronger eSafety evidence-gathering and penalties but argued reasonable steps for age verification remained unclear. Favored safety by design, safer defaults, privacy, algorithmic transparency and a statutory duty comparable to systemic platform regulation.",
       "url": "https://www.openaustralia.org.au/debates/?id=2026-06-30.118.1",
       "citations": [
+        "https://www.zalisteggall.com.au/zali_steggall_mp_speaks_on_strengthening_enforcement_of_social_media_2",
         "https://www.openaustralia.org.au/debates/?id=2026-06-30.118.1",
         "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-30.xml",
         "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A30%2F6%2F2026;rec=0;resCount=Default"
@@ -66016,7 +66017,7 @@
       ],
       "topic": "Reasonable steps and systemic safety",
       "priority": true,
-      "origin": "Historical political review · independent reproduction of publisher Hansard; provisional proof",
+      "origin": "Actual first-person parliamentary speech published by Zali Steggall, cross-referenced to independent Hansard reproduction.",
       "historical_not_new": true,
       "alert": false,
       "deadline": "",
@@ -89823,6 +89824,241 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "AU-PM-20250730-ALBANESE-EDUCATION",
+      "market": "AU",
+      "instrument": "AU-OSA-2024",
+      "date": "2025-07-30",
+      "kind": "Statement",
+      "stage": "Official press conference",
+      "title": "Anthony Albanese · YouTube account restrictions and educational viewing",
+      "summary": "Albanese defended including YouTube in social media minimum-age rules. He explained that account restrictions preserve the ability of teachers and parents to show educational videos, while the government seeks to restrict harmful content. He described minimum-age rules as one component of broader child protection.",
+      "url": "https://www.pm.gov.au/media/press-conference-parliament-house-canberra-36",
+      "citations": [
+        "https://www.pm.gov.au/media/press-conference-parliament-house-canberra-36"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "YouTube account restrictions and educational access",
+      "priority": true,
+      "origin": "Actual Prime Minister official press conference transcript. Source: Licensed from the Commonwealth of Australia under a Creative Commons Attribution 4.0 International Licence.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Anthony Albanese",
+      "office": "Prime Minister of Australia",
+      "role": "Prime Minister",
+      "target": "",
+      "stance": "Supports account restrictions with continued educational viewing",
+      "proposition": "YouTube account restrictions and educational access"
+    },
+    {
+      "id": "AU-PM-20250730-WELLS-ASSURANCE",
+      "market": "AU",
+      "instrument": "AU-OSA-2024",
+      "date": "2025-07-30",
+      "kind": "Statement",
+      "stage": "Official press conference",
+      "title": "Anika Wells · risk features and age assurance under minimum-age rules",
+      "summary": "Wells supported including YouTube given its persuasive design and reported harms. She said platforms must provide an alternative to personal identification documents, and should work individually with eSafety on reasonable steps while final age-assurance trial recommendations were pending.",
+      "url": "https://www.pm.gov.au/media/press-conference-parliament-house-canberra-36",
+      "citations": [
+        "https://www.pm.gov.au/media/press-conference-parliament-house-canberra-36"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age assurance alternatives and risk-based platform accountability",
+      "priority": true,
+      "origin": "Actual Prime Minister official press conference transcript. Source: Licensed from the Commonwealth of Australia under a Creative Commons Attribution 4.0 International Licence.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Anika Wells",
+      "office": "Minister for Communications",
+      "role": "Minister",
+      "target": "",
+      "stance": "Supports privacy-preserving alternatives to personal ID checks",
+      "proposition": "Age assurance alternatives and risk-based platform accountability"
+    },
+    {
+      "id": "AU-PM-20260628-ALBANESE-ENFORCEMENT",
+      "market": "AU",
+      "instrument": "AU-SE-SMMA-2026",
+      "date": "2026-06-28",
+      "kind": "Statement",
+      "stage": "Official joint ministerial release",
+      "title": "Anthony Albanese · strengthened minimum-age enforcement",
+      "summary": "Albanese said social media companies were falling short of minimum-age compliance. The joint release proposed expanded information-gathering powers and higher penalties, including evidence requests to third parties. He framed these measures as a response to insufficient compliance with the existing law.",
+      "url": "https://www.pm.gov.au/media/stronger-powers-and-double-penalties-world-leading-social-media-law",
+      "citations": [
+        "https://www.pm.gov.au/media/stronger-powers-and-double-penalties-world-leading-social-media-law"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Minimum-age enforcement powers and penalties",
+      "priority": true,
+      "origin": "Actual joint Prime Minister and Communications Minister release, proposal at the time. Source: Licensed from the Commonwealth of Australia under a Creative Commons Attribution 4.0 International Licence.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Anthony Albanese",
+      "office": "Prime Minister of Australia",
+      "role": "Prime Minister",
+      "target": "",
+      "stance": "Supports stronger minimum-age enforcement",
+      "proposition": "Minimum-age enforcement powers and penalties"
+    },
+    {
+      "id": "AU-PM-20260628-WELLS-ENFORCEMENT",
+      "market": "AU",
+      "instrument": "AU-SE-SMMA-2026",
+      "date": "2026-06-28",
+      "kind": "Statement",
+      "stage": "Official joint ministerial release",
+      "title": "Anika Wells · stronger eSafety powers and penalties",
+      "summary": "Wells said platforms were doing too little to keep under-16s from accessing accounts. She announced stronger evidence-gathering powers and doubled penalties, as the joint statement described investigations into five named platforms. Investigations were not findings of noncompliance.",
+      "url": "https://www.pm.gov.au/media/stronger-powers-and-double-penalties-world-leading-social-media-law",
+      "citations": [
+        "https://www.pm.gov.au/media/stronger-powers-and-double-penalties-world-leading-social-media-law"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Minimum-age enforcement powers and penalties",
+      "priority": true,
+      "origin": "Actual joint Prime Minister and Communications Minister release, proposal at the time. Source: Licensed from the Commonwealth of Australia under a Creative Commons Attribution 4.0 International Licence.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Anika Wells",
+      "office": "Minister for Communications",
+      "role": "Minister",
+      "target": "",
+      "stance": "Supports stronger regulator powers and penalties",
+      "proposition": "Minimum-age enforcement powers and penalties"
+    },
+    {
+      "id": "AU-QA-20250730-SM-Q",
+      "market": "AU",
+      "instrument": "AU-OSA-2024",
+      "date": "2025-07-30",
+      "kind": "Question",
+      "stage": "House question without notice",
+      "title": "Jo Briskey · question on child social media safeguards",
+      "summary": "Briskey asked the Communications Minister how the government would protect younger Australians from social media harms and give families greater confidence. The question did not state a specific position on an alternative regulatory model.",
+      "url": "https://www.openaustralia.org.au/debates/?id=2025-07-30.70.1",
+      "citations": [
+        "https://www.openaustralia.org.au/debates/?id=2025-07-30.70.1"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media protection and minimum-age implementation",
+      "priority": true,
+      "origin": "Manually reviewed current mirrored transcript; independently matched to licensed derived question-answer metadata. Official publisher retrieval unavailable.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Jo Briskey",
+      "office": "House of Representatives, Member for Maribyrnong",
+      "role": "Legislator",
+      "target": "",
+      "stance": "",
+      "proposition": "Social media protection and minimum-age implementation"
+    },
+    {
+      "id": "AU-QA-20250730-SM-A",
+      "market": "AU",
+      "instrument": "AU-OSA-2024",
+      "date": "2025-07-30",
+      "kind": "Response",
+      "stage": "House oral government response",
+      "title": "Anika Wells · response on service exclusions and YouTube",
+      "summary": "Wells said the rules exclude health, education, messaging and games given different risks or legal regimes. She accepted eSafety’s recommendation to include YouTube, citing recorded harms and persuasive features including autoplay and recommendations. She reaffirmed the government’s minimum-age policy.",
+      "url": "https://www.openaustralia.org.au/debates/?id=2025-07-30.70.1",
+      "citations": [
+        "https://www.openaustralia.org.au/debates/?id=2025-07-30.70.1",
+        "https://www.pm.gov.au/media/press-conference-parliament-house-canberra-36"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Scope of minimum-age rules: YouTube and service exclusions",
+      "priority": true,
+      "origin": "Manually reviewed current mirrored question-and-answer transcript, matched to derived Q&A metadata. Same-day ministerial press conference also recovered.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Anika Wells",
+      "office": "Minister for Communications",
+      "role": "Minister",
+      "target": "AU-QA-20250730-SM-Q",
+      "stance": "Supports YouTube inclusion and service-specific exclusions",
+      "proposition": "Scope of minimum-age rules: YouTube and service exclusions"
+    },
+    {
+      "id": "AU-QA-20250904-AI-Q",
+      "market": "AU",
+      "instrument": "AU-OSA-2021",
+      "date": "2025-09-04",
+      "kind": "Question",
+      "stage": "House question without notice",
+      "title": "Kate Chaney · question on AI-generated child abuse material",
+      "summary": "Chaney asked the Attorney-General to implement the announced crackdown on harmful image-generation apps and support her private member’s bill to criminalize downloading AI tools specifically designed to generate child sexual abuse material.",
+      "url": "https://www.openaustralia.org.au/debates/?id=2025-09-04.84.1",
+      "citations": [
+        "https://www.openaustralia.org.au/debates/?id=2025-09-04.84.1",
+        "https://www.katechaney.com.au/question-ai-2025"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Criminal restrictions on AI tools designed to generate child abuse material",
+      "priority": true,
+      "origin": "Manually reviewed current mirrored transcript; original member video locator and derived Q&A metadata corroborate date and participants.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Kate Chaney",
+      "office": "House of Representatives, Member for Curtin",
+      "role": "Legislator",
+      "target": "",
+      "stance": "",
+      "proposition": "Criminal restrictions on AI tools designed to generate child abuse material"
+    },
+    {
+      "id": "AU-QA-20250904-AI-A",
+      "market": "AU",
+      "instrument": "AU-OSA-2021",
+      "date": "2025-09-04",
+      "kind": "Response",
+      "stage": "House oral government response",
+      "title": "Michelle Rowland · response on AI child-safety criminal sanctions",
+      "summary": "Rowland said the government was considering Chaney’s bill and had discussed possible criminal sanctions with state and territory attorneys-general. She reiterated planned action on harmful image-generation apps and the earlier statutory review of the Online Safety Act. She did not commit to passing Chaney’s proposal.",
+      "url": "https://www.openaustralia.org.au/debates/?id=2025-09-04.84.1",
+      "citations": [
+        "https://www.openaustralia.org.au/debates/?id=2025-09-04.84.1",
+        "https://www.katechaney.com.au/question-ai-2025"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Criminal restrictions on harmful AI applications",
+      "priority": true,
+      "origin": "Manually reviewed current mirrored question-and-answer transcript and derived Q&A metadata. Member video locator corroborates question; no official publisher transcript retrieval.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Michelle Rowland",
+      "office": "Attorney-General of Australia",
+      "role": "Minister",
+      "target": "AU-QA-20250904-AI-Q",
+      "stance": "Supports criminal safeguards for harmful AI applications",
+      "proposition": "Criminal restrictions on harmful AI applications"
     }
   ],
   "corrections": {
