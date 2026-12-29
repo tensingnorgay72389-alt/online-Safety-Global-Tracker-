@@ -4683,6 +4683,79 @@
         "rationale": "Rowland said the government was considering Chaney’s bill and had discussed possible criminal sanctions with state and territory attorneys-general. She reiterated planned action on harmful image-generation apps and the earlier statutory review of the Online Safety Act. She did not commit to passing Chaney’s proposal.",
         "stanceEvidence": "mirrored-transcript"
       }
+    ],
+    "AU-CHAN-20250728-CHANEY": [
+      {
+        "instrument": "",
+        "proposition": "Targeted criminal restrictions on AI tools designed to produce child abuse material",
+        "stance": "Supports targeted criminal restrictions",
+        "rationale": "Chaney introduced targeted criminal restrictions on AI tools designed to generate child abuse material. She called for wider prevention and education, greater technology-company responsibility for detection, and safety by design supported by a digital duty of care.",
+        "stanceEvidence": "mirrored-transcript"
+      },
+      {
+        "instrument": "AU-OSA-2021",
+        "proposition": "Safety by design and platform responsibility for child protection",
+        "stance": "Supports stronger platform detection and prevention duties",
+        "rationale": "Chaney called for broader prevention and education alongside stronger technology-company detection and prevention responsibilities, backed by safety by design and the promised digital duty of care.",
+        "stanceEvidence": "mirrored-transcript"
+      }
+    ],
+    "AU-CHAN-20250728-STEGGALL": [
+      {
+        "instrument": "",
+        "proposition": "Targeted criminal restrictions on AI tools designed to produce child abuse material",
+        "stance": "Supports targeted criminal restrictions",
+        "rationale": "Steggall seconded Chaney’s bill and urged prompt government action. She backed specific criminal restrictions on abusive AI tools and purposeful development data, arguing that the existing child exploitation framework needed to keep pace with emerging technologies.",
+        "stanceEvidence": "mirrored-transcript"
+      }
+    ],
+    "CA-NATIVE-20261130-MILLER": [
+      {
+        "instrument": "CA-C34-2026",
+        "proposition": "Federal, provincial and territorial coordination on children’s online safety",
+        "stance": "Supports age assurance, platform accountability and privacy safeguards",
+        "rationale": "Miller outlined federal and provincial discussions on the proposed Safe Social Media Act for social media and AI chatbots. He identified age assurance, platform accountability, privacy, expression and parental decision-making as priorities. He proposed an intergovernmental ministers’ group with public-services, health and education working groups."
+      }
+    ],
+    "CA-NATIVE-20261209-EATRIDES": [
+      {
+        "instrument": "",
+        "proposition": "Cross-regulator collaboration on digital markets and AI",
+        "stance": "Supports coordinated regulator expertise",
+        "rationale": "Eatrides described the value of combining the perspectives of Canada’s four digital regulators to address complex digital-policy issues. She supported continued work through the Canadian Digital Regulators Forum, including collaboration and stakeholder engagement. The statement announced no new binding obligations."
+      }
+    ],
+    "CA-NATIVE-20261209-OLSEN": [
+      {
+        "instrument": "",
+        "proposition": "Cross-regulator collaboration on digital markets and AI",
+        "stance": "Supports coordinated regulator expertise",
+        "rationale": "Olsen identified a priority for 2026–2027: turning shared understanding of AI and the digital policy landscape into stronger operational collaboration among Canada’s four digital regulators. He announced no specific platform requirement."
+      }
+    ],
+    "CA-NATIVE-20261209-PRATT": [
+      {
+        "instrument": "",
+        "proposition": "Cross-regulator collaboration on digital markets and AI",
+        "stance": "Supports coordinated regulator expertise",
+        "rationale": "Pratt emphasized collaboration between the four digital regulators as AI transforms digital markets. She committed the Competition Bureau to cooperation that promotes competition and informed consumer choices. Her remarks did not announce a specific enforcement action."
+      }
+    ],
+    "CA-NATIVE-20261209-DUFRESNE": [
+      {
+        "instrument": "",
+        "proposition": "Cross-regulator collaboration on digital markets and AI",
+        "stance": "Supports coordinated regulator expertise",
+        "rationale": "Dufresne said cooperation helps regulators address overlapping digital-market and AI issues. He emphasized protection of Canadians’ rights, safer online environments and responsible innovation. These remarks described regulatory cooperation rather than additional legal or compliance obligations."
+      }
+    ],
+    "CA-NATIVE-20261214-SOLOMON": [
+      {
+        "instrument": "",
+        "proposition": "AI literacy and responsible use",
+        "stance": "Supports accessible AI education",
+        "rationale": "Solomon announced a free bilingual AI literacy course for Canadians. It covers AI fundamentals, generated content, misinformation, privacy, digital safety and responsible use. The initiative includes separate educational and workforce streams to help Canadians evaluate and use AI safely."
+      }
     ]
   },
   "excluded": {

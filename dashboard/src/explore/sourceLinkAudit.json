@@ -3278,6 +3278,50 @@
     "https://www.zalisteggall.com.au/zali_steggall_mp_speaks_on_strengthening_enforcement_of_social_media_2": {
       "state": "retrieved",
       "note": "Actual first-person member-published speech, June 30, 2026. Parliamentary original remains inaccessible."
+    },
+    "https://assets.nationbuilder.com/katechaney/pages/5532/attachments/original/1754447023/AI_Bill.pdf?1754447023": {
+      "state": "access_unconfirmed",
+      "note": "Full as-introduced bill manually reviewed through indexed original PDF; direct retrieval not certified."
+    },
+    "https://assets.nationbuilder.com/katechaney/pages/5532/attachments/original/1754447034/ExMemo-Statement_of_Compatibility_FINAL.pdf?1754447034": {
+      "state": "access_unconfirmed",
+      "note": "Full original explanatory memorandum reviewed through indexed PDF."
+    },
+    "https://www.infrastructure.gov.au/sites/default/files/documents/foi-26-276_documents_released.pdf#page=187": {
+      "state": "access_unconfirmed",
+      "note": "Indexed government FOI PDF corroborates introduction July 28, 2025."
+    },
+    "https://assets.nationbuilder.com/katechaney/pages/6176/attachments/original/1785823744/250728-Kate-Chaney-MP-AI-tools-Criminal-Code-Media-Statement.pdf?1785823744": {
+      "state": "retrieved",
+      "note": "Actual MP media statement from July 28, 2025 retrieved with HTTP 200 in prior source check."
+    },
+    "https://opax.com.au/bill/au-federal-r7347": {
+      "state": "access_unconfirmed",
+      "note": "Independent registry manually reviewed; reported procedural removal not confirmed with original parliamentary paper."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2025-07-28.7.1": {
+      "state": "mirror_verified",
+      "note": "Manually reviewed current independent parliamentary transcript reproduction; original parliament access unavailable."
+    },
+    "https://www.openaustralia.org.au/debates/?id=2025-07-28.8.1": {
+      "state": "mirror_verified",
+      "note": "Manually reviewed current independent parliamentary transcript reproduction; original parliament access unavailable."
+    },
+    "https://www.canada.ca/en/canadian-heritage/news/2026/11/statement-by-minister-miller-on-protecting-children-in-the-digital-age.html": {
+      "state": "retrieved",
+      "note": "Actual original Canada.ca article retrieved HTTP 200; publication date verified independently of feed update cue."
+    },
+    "https://www.canada.ca/en/radio-television-telecommunications/news/2026/12/canadian-digital-regulators-forum-advances-shared-priorities-to-better-serve-canadians.html": {
+      "state": "retrieved",
+      "note": "Actual original Canada.ca article retrieved HTTP 200; publication date verified independently of feed update cue."
+    },
+    "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-launches-free-course-to-help-canadians-understand-and-use-ai-with-confidence.html": {
+      "state": "retrieved",
+      "note": "Actual original Canada.ca article retrieved HTTP 200; publication date verified independently of feed update cue."
+    },
+    "https://www.canada.ca/en/department-justice/news/2026/12/minister-of-justice-announces-changes-to-the-canadian-human-rights-commission.html": {
+      "state": "retrieved",
+      "note": "Actual original Canada.ca article retrieved HTTP 200; publication date verified independently of feed update cue."
     }
   },
   "limitations": "Exact primary document bodies, indexed original evidence, mirrors, candidate locators and access restrictions are reported separately. This focused audit does not establish complete global URL or parliamentary certification.",

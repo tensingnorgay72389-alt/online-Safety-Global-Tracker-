@@ -90059,6 +90059,273 @@
       "target": "AU-QA-20250904-AI-Q",
       "stance": "Supports criminal safeguards for harmful AI applications",
       "proposition": "Criminal restrictions on harmful AI applications"
+    },
+    {
+      "market": "AU",
+      "instrument": "",
+      "date": "2025-07-28",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sectors": [
+        "General / other"
+      ],
+      "id": "AU-CHAN-20250728-BILL",
+      "kind": "Legislation",
+      "stage": "Private member’s bill introduced; subsequent removal reported by independent registry",
+      "title": "Criminal Code Amendment (Using Technology to Generate Child Abuse Material) Bill 2025",
+      "summary": "The proposal would criminalize access to or provision of technology primarily designed to create child abuse material, and data collection or distribution intended to train or develop it. Narrow statutory public-interest defenses cover authorized research and lawful official duties. An independent registry reports removal from the Notice Paper on March 3, 2026. Parliamentary status has not been confirmed directly. General criminal-law proposal, not a sector-specific platform regime.",
+      "url": "https://assets.nationbuilder.com/katechaney/pages/5532/attachments/original/1754447023/AI_Bill.pdf?1754447023",
+      "citations": [
+        "https://assets.nationbuilder.com/katechaney/pages/5532/attachments/original/1754447023/AI_Bill.pdf?1754447023",
+        "https://assets.nationbuilder.com/katechaney/pages/5532/attachments/original/1754447034/ExMemo-Statement_of_Compatibility_FINAL.pdf?1754447034",
+        "https://www.infrastructure.gov.au/sites/default/files/documents/foi-26-276_documents_released.pdf#page=187",
+        "https://assets.nationbuilder.com/katechaney/pages/6176/attachments/original/1785823744/250728-Kate-Chaney-MP-AI-tools-Criminal-Code-Media-Statement.pdf?1785823744",
+        "https://opax.com.au/bill/au-federal-r7347"
+      ],
+      "topic": "Targeted criminal restrictions on AI tools designed to produce child abuse material",
+      "origin": "Full first-reading bill and explanatory memorandum reviewed via indexed original PDFs. Department FOI brief corroborates introduction. Independent OPAX registry provides secondary procedural status only. Direct bill retrieval not certified.",
+      "target": ""
+    },
+    {
+      "market": "AU",
+      "instrument": "",
+      "date": "2025-07-28",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sectors": [
+        "General / other"
+      ],
+      "id": "AU-CHAN-20250728-CHANEY",
+      "kind": "Debate",
+      "stage": "Second reading contribution · manually reviewed independent transcript",
+      "title": "Kate Chaney · Targeted criminal restrictions on AI tools designed to produce child abuse material",
+      "summary": "Chaney introduced targeted criminal restrictions on AI tools designed to generate child abuse material. She called for wider prevention and education, greater technology-company responsibility for detection, and safety by design supported by a digital duty of care.",
+      "url": "https://www.openaustralia.org.au/debates/?id=2025-07-28.7.1",
+      "citations": [
+        "https://www.openaustralia.org.au/debates/?id=2025-07-28.7.1",
+        "https://assets.nationbuilder.com/katechaney/pages/5532/attachments/original/1754447023/AI_Bill.pdf?1754447023",
+        "https://assets.nationbuilder.com/katechaney/pages/6176/attachments/original/1785823744/250728-Kate-Chaney-MP-AI-tools-Criminal-Code-Media-Statement.pdf?1785823744"
+      ],
+      "topic": "Targeted criminal restrictions on AI tools designed to produce child abuse material",
+      "origin": "Manually reviewed independent parliamentary transcript reproduction; member-published bill and statement corroborate proposal and date. Original parliamentary publisher retrieval unavailable.",
+      "speaker": "Kate Chaney",
+      "office": "House of Representatives, Member for Curtin",
+      "role": "Legislator",
+      "party": "Independent",
+      "proposition": "Targeted criminal restrictions on AI tools designed to produce child abuse material",
+      "stance": "Supports targeted criminal restrictions",
+      "target": ""
+    },
+    {
+      "market": "AU",
+      "instrument": "",
+      "date": "2025-07-28",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sectors": [
+        "General / other"
+      ],
+      "id": "AU-CHAN-20250728-STEGGALL",
+      "kind": "Debate",
+      "stage": "Second reading contribution · manually reviewed independent transcript",
+      "title": "Zali Steggall · Targeted criminal restrictions on AI tools designed to produce child abuse material",
+      "summary": "Steggall seconded Chaney’s bill and urged prompt government action. She backed specific criminal restrictions on abusive AI tools and purposeful development data, arguing that the existing child exploitation framework needed to keep pace with emerging technologies.",
+      "url": "https://www.openaustralia.org.au/debates/?id=2025-07-28.8.1",
+      "citations": [
+        "https://www.openaustralia.org.au/debates/?id=2025-07-28.8.1",
+        "https://assets.nationbuilder.com/katechaney/pages/5532/attachments/original/1754447023/AI_Bill.pdf?1754447023",
+        "https://assets.nationbuilder.com/katechaney/pages/6176/attachments/original/1785823744/250728-Kate-Chaney-MP-AI-tools-Criminal-Code-Media-Statement.pdf?1785823744"
+      ],
+      "topic": "Targeted criminal restrictions on AI tools designed to produce child abuse material",
+      "origin": "Manually reviewed independent parliamentary transcript reproduction; member-published bill and statement corroborate proposal and date. Original parliamentary publisher retrieval unavailable.",
+      "speaker": "Zali Steggall",
+      "office": "House of Representatives, Member for Warringah",
+      "role": "Legislator",
+      "party": "Independent",
+      "proposition": "Targeted criminal restrictions on AI tools designed to produce child abuse material",
+      "stance": "Supports targeted criminal restrictions",
+      "target": ""
+    },
+    {
+      "id": "CA-NATIVE-20261130-MILLER",
+      "market": "CA",
+      "instrument": "CA-C34-2026",
+      "date": "2026-11-30",
+      "kind": "Statement",
+      "stage": "Original government news release or statement",
+      "title": "Marc Miller · Federal, provincial and territorial coordination on children’s online safety",
+      "summary": "Miller outlined federal and provincial discussions on the proposed Safe Social Media Act for social media and AI chatbots. He identified age assurance, platform accountability, privacy, expression and parental decision-making as priorities. He proposed an intergovernmental ministers’ group with public-services, health and education working groups.",
+      "url": "https://www.canada.ca/en/canadian-heritage/news/2026/11/statement-by-minister-miller-on-protecting-children-in-the-digital-age.html",
+      "citations": [
+        "https://www.canada.ca/en/canadian-heritage/news/2026/11/statement-by-minister-miller-on-protecting-children-in-the-digital-age.html"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Federal, provincial and territorial coordination on children’s online safety",
+      "priority": true,
+      "origin": "Actual Canada.ca original body retrieved and publication date verified in NewsArticle metadata and printed dateline; historical review.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Marc Miller",
+      "office": "Minister of Canadian Identity and Culture",
+      "role": "Minister",
+      "target": "",
+      "proposition": "Federal, provincial and territorial coordination on children’s online safety",
+      "stance": "Supports age assurance, platform accountability and privacy safeguards"
+    },
+    {
+      "id": "CA-NATIVE-20261209-EATRIDES",
+      "market": "CA",
+      "instrument": "",
+      "date": "2026-12-09",
+      "kind": "Statement",
+      "stage": "Original government news release or statement",
+      "title": "Vicky Eatrides · Cross-regulator collaboration on digital markets and AI",
+      "summary": "Eatrides described the value of combining the perspectives of Canada’s four digital regulators to address complex digital-policy issues. She supported continued work through the Canadian Digital Regulators Forum, including collaboration and stakeholder engagement. The statement announced no new binding obligations.",
+      "url": "https://www.canada.ca/en/radio-television-telecommunications/news/2026/12/canadian-digital-regulators-forum-advances-shared-priorities-to-better-serve-canadians.html",
+      "citations": [
+        "https://www.canada.ca/en/radio-television-telecommunications/news/2026/12/canadian-digital-regulators-forum-advances-shared-priorities-to-better-serve-canadians.html"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Cross-regulator collaboration on digital markets and AI",
+      "priority": true,
+      "origin": "Actual Canada.ca original body retrieved and publication date verified in NewsArticle metadata and printed dateline; historical review.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Vicky Eatrides",
+      "office": "Chairperson and CEO, CRTC",
+      "role": "Regulator",
+      "target": "",
+      "proposition": "Cross-regulator collaboration on digital markets and AI",
+      "stance": "Supports coordinated regulator expertise"
+    },
+    {
+      "id": "CA-NATIVE-20261209-OLSEN",
+      "market": "CA",
+      "instrument": "",
+      "date": "2026-12-09",
+      "kind": "Statement",
+      "stage": "Original government news release or statement",
+      "title": "Drew Olsen · Cross-regulator collaboration on digital markets and AI",
+      "summary": "Olsen identified a priority for 2026–2027: turning shared understanding of AI and the digital policy landscape into stronger operational collaboration among Canada’s four digital regulators. He announced no specific platform requirement.",
+      "url": "https://www.canada.ca/en/radio-television-telecommunications/news/2026/12/canadian-digital-regulators-forum-advances-shared-priorities-to-better-serve-canadians.html",
+      "citations": [
+        "https://www.canada.ca/en/radio-television-telecommunications/news/2026/12/canadian-digital-regulators-forum-advances-shared-priorities-to-better-serve-canadians.html"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Cross-regulator collaboration on digital markets and AI",
+      "priority": true,
+      "origin": "Actual Canada.ca original body retrieved and publication date verified in NewsArticle metadata and printed dateline; historical review.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Drew Olsen",
+      "office": "Vice-Chair, Copyright Board of Canada; incoming CDRF chair",
+      "role": "Regulator",
+      "target": "",
+      "proposition": "Cross-regulator collaboration on digital markets and AI",
+      "stance": "Supports coordinated regulator expertise"
+    },
+    {
+      "id": "CA-NATIVE-20261209-PRATT",
+      "market": "CA",
+      "instrument": "",
+      "date": "2026-12-09",
+      "kind": "Statement",
+      "stage": "Original government news release or statement",
+      "title": "Jeanne Pratt · Cross-regulator collaboration on digital markets and AI",
+      "summary": "Pratt emphasized collaboration between the four digital regulators as AI transforms digital markets. She committed the Competition Bureau to cooperation that promotes competition and informed consumer choices. Her remarks did not announce a specific enforcement action.",
+      "url": "https://www.canada.ca/en/radio-television-telecommunications/news/2026/12/canadian-digital-regulators-forum-advances-shared-priorities-to-better-serve-canadians.html",
+      "citations": [
+        "https://www.canada.ca/en/radio-television-telecommunications/news/2026/12/canadian-digital-regulators-forum-advances-shared-priorities-to-better-serve-canadians.html"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Cross-regulator collaboration on digital markets and AI",
+      "priority": true,
+      "origin": "Actual Canada.ca original body retrieved and publication date verified in NewsArticle metadata and printed dateline; historical review.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Jeanne Pratt",
+      "office": "Interim Commissioner of Competition",
+      "role": "Regulator",
+      "target": "",
+      "proposition": "Cross-regulator collaboration on digital markets and AI",
+      "stance": "Supports coordinated regulator expertise"
+    },
+    {
+      "id": "CA-NATIVE-20261209-DUFRESNE",
+      "market": "CA",
+      "instrument": "",
+      "date": "2026-12-09",
+      "kind": "Statement",
+      "stage": "Original government news release or statement",
+      "title": "Philippe Dufresne · Cross-regulator collaboration on digital markets and AI",
+      "summary": "Dufresne said cooperation helps regulators address overlapping digital-market and AI issues. He emphasized protection of Canadians’ rights, safer online environments and responsible innovation. These remarks described regulatory cooperation rather than additional legal or compliance obligations.",
+      "url": "https://www.canada.ca/en/radio-television-telecommunications/news/2026/12/canadian-digital-regulators-forum-advances-shared-priorities-to-better-serve-canadians.html",
+      "citations": [
+        "https://www.canada.ca/en/radio-television-telecommunications/news/2026/12/canadian-digital-regulators-forum-advances-shared-priorities-to-better-serve-canadians.html"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Cross-regulator collaboration on digital markets and AI",
+      "priority": true,
+      "origin": "Actual Canada.ca original body retrieved and publication date verified in NewsArticle metadata and printed dateline; historical review.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Philippe Dufresne",
+      "office": "Privacy Commissioner of Canada",
+      "role": "Regulator",
+      "target": "",
+      "proposition": "Cross-regulator collaboration on digital markets and AI",
+      "stance": "Supports coordinated regulator expertise"
+    },
+    {
+      "id": "CA-NATIVE-20261214-SOLOMON",
+      "market": "CA",
+      "instrument": "",
+      "date": "2026-12-14",
+      "kind": "Statement",
+      "stage": "Original government news release or statement",
+      "title": "Evan Solomon · AI literacy and responsible use",
+      "summary": "Solomon announced a free bilingual AI literacy course for Canadians. It covers AI fundamentals, generated content, misinformation, privacy, digital safety and responsible use. The initiative includes separate educational and workforce streams to help Canadians evaluate and use AI safely.",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-launches-free-course-to-help-canadians-understand-and-use-ai-with-confidence.html",
+      "citations": [
+        "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-launches-free-course-to-help-canadians-understand-and-use-ai-with-confidence.html"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI literacy and responsible use",
+      "priority": true,
+      "origin": "Actual Canada.ca original body retrieved and publication date verified in NewsArticle metadata and printed dateline; historical review.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Evan Solomon",
+      "office": "Minister of Artificial Intelligence and Digital Innovation",
+      "role": "Minister",
+      "target": "",
+      "proposition": "AI literacy and responsible use",
+      "stance": "Supports accessible AI education"
     }
   ],
   "corrections": {
