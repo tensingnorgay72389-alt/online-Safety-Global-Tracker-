@@ -405,6 +405,13 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                         r[0] in {"body","doc","missing"} and publication(r[3] or task["published"],cutoff)[1] in body_states
                         for r in records):
                         candidate(url,task["published"],next(iter(body_states)))
+                    elif (source.url == "https://www.govinfo.gov/rss/crpt.xml"
+                          and re.fullmatch(r"/metadata/pkg/CRPT-\d{1,3}(?:hrpt|srpt|erpt)\d+(?:-pt\d+)?/mods\.xml", final_url.path)
+                          and records and all(r[0] in {"metadata","doc"} and publication(r[3],cutoff)[1]=="older" for r in records)):
+                        # RSS ingestion is not the committee report's issue date.
+                        # An older original discovered now is historical metadata,
+                        # not a failed current-window body or a new development.
+                        candidate(url,task["published"],"older")
                     elif source.market in {"jp","mx"} and any(r[0]=="metadata" for r in records) and not any(r[0] in {"undated","missing","scope_gap"} for r in records):
                         candidate(url,task["published"],"metadata_retrieved")
                     else:

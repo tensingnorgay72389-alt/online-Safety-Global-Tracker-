@@ -1,0 +1,38 @@
+import pytest
+from ts_monitor.us_crpt import rows, SEED
+from ts_monitor.id_bpsdm import parse as bpsdm, SEEDS as id_seeds
+from ts_monitor.us_judiciary import parse as judiciary, SEEDS as us_seeds
+
+def test_govinfo_report_ingest_date_is_not_issue():
+    pkg="CRPT-119srpt176"
+    root="https://www.govinfo.gov"
+    link=root+"/metadata/pkg/"+pkg+"/mods.xml"
+    raw=f'<rss><channel><item><guid>{pkg}</guid><pubDate>Tue, 22 Dec 2026 16:12:04 +0000</pubDate><description>&lt;a href="{link}"&gt;MODS&lt;/a&gt;</description></item></channel></rss>'.encode()
+    feed=rows(SEED,raw,"2026-12-21","2026-12-28")
+    assert feed[0][0]=="metadata" and "ingest" in feed[0][2]
+    assert feed[1][1]==link and feed[1][3]=="2026-12-22"
+    html=root+"/content/pkg/"+pkg+"/html/"+pkg+".htm"
+    mods=f'<mods xmlns="http://www.loc.gov/mods/v3"><recordInfo><recordIdentifier>{pkg}</recordIdentifier></recordInfo><titleInfo><title>Example report</title></titleInfo><originInfo><dateIssued>2026-12-03</dateIssued></originInfo><location><url displayLabel="HTML rendition">{html}</url></location></mods>'.encode()
+    result=rows(link,mods)
+    assert result[1]==("doc",html,"Example report","2026-12-03","")
+    body=rows(html,b'<pre>U.S. Government Publishing Office '+b'content '*50+b'</pre>',listing_title=result[1][2],listing_published=result[1][3])
+    assert body[0][3]=="2026-12-03"
+    with pytest.raises(ValueError):rows(link,mods.replace(pkg.encode(),b'CRPT-119srpt1'))
+    with pytest.raises(ValueError):rows(html,b'<html>not full body</html>',listing_title="Example",listing_published="2026-12-03")
+
+def test_bpsdm_dated_cards_and_dateline():
+    url=id_seeds[0]
+    d=b'<div><span class="date">24 Desember 2026</span><h2><a title="Berita: Test article" href="./berita-test-5-309">Test...</a></h2></div><a href="./?mod=berita&amp;cid=5&amp;page=2">Next</a>'
+    r=bpsdm(url,d,since="2026-12-21")
+    assert r[0][2:4]==("Test article","2026-12-24") and r[1][0]=="page"
+    body=b'<div class="site-cover"><div class="post-entry"><h1>Test article</h1></div></div><div class="post-content-body"><p>Medan, 23 Desember 2026 - '+b'body '*60+b'</p></div>'
+    assert bpsdm(r[0][1],body,"2026-12-24")[0][3]=="2026-12-24"
+    with pytest.raises(ValueError):bpsdm(r[0][1],body,"2026-12-22")
+    with pytest.raises(ValueError):bpsdm(url,b'<html>no article</html>')
+
+def test_judiciary_archives_separate_and_gap():
+    r=judiciary(us_seeds[1],b'<div class="ArticleBlock"><p class="Heading--time">12.15.2026</p><a class="ArticleBlockLink" href="/press/dem/releases/test">Example</a></div>',since="2026-12-21")
+    assert r[0][3]=="2026-12-15" and r[1][0]=="scope_gap"
+    body=b'<h1 class="Heading--h1">Example</h1><time class="Heading--time" datetime="December 15, 2026">12.15.2026</time><div class="PageContent"><div class="js-press-release">'+b'body '*50+b'</div></div>'
+    assert judiciary(r[0][1],body,listing_published="2026-12-15")[0][0]=="body"
+    with pytest.raises(ValueError):judiciary(r[0][1],body,listing_published="2026-12-16")

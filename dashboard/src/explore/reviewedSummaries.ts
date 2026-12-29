@@ -25922,3 +25922,217 @@ Object.assign(politics, {
     "basis": "Reviewed primary source"
   }
 })
+
+Object.assign(detailedLaws, {
+  "US-S1748-2025": {
+    "source": "https://www.govinfo.gov/content/pkg/BILLS-119s1748rs/html/BILLS-119s1748rs.htm",
+    "scope": "Title I covers internet-connected online platforms, video games (including educational games with qualifying uploads, microtransactions or communication), messaging apps and streaming services used or reasonably likely to be used by persons under 17. Email, specified direct messaging, qualifying video conferencing, schools, nonprofits and other listed services are excluded. Title II addresses opaque algorithmic ranking on qualifying online platforms.",
+    "authority": "United States Congress; proposed federal legislation",
+    "tierNote": "Known minors under 17; children under 13. Over 10 million U.S. monthly active users triggers faster reporting responses; predominantly user-generated-content services over that threshold face annual audits. Title I generally takes effect 18 months after enactment. Age-gating is not a mandatory duty (Sec.112).",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Secs. 102 to 103",
+        "text": "Exercise reasonable care over design features contributing to foreseeable specified harms. Provide protective defaults for communications, privacy, geolocation, personalized recommendations, compulsive use and time limits."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Secs. 103 to 104",
+        "text": "Provide parental account, spending and time controls, default-enabled for children. Obtain verifiable parental consent for under-13 registration or purchases as specified. Explain controls and recommendations."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Sec. 103",
+        "text": "Offer accessible harm reporting. Substantive response within 10 days for platforms above 10 million U.S. monthly users, 21 days otherwise, and promptly for imminent threats."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Secs. 103 to 104",
+        "text": "Prohibit specified drug, tobacco, cannabis, gambling and alcohol advertising to known minors and design intended to undermine safeguards. Clearly identify paid promotions."
+      },
+      {
+        "sector": "Video games",
+        "provision": "Secs. 101(4),(7),(11), 103",
+        "text": "Cover in-game purchases, chat and qualifying player content. Parental purchase restrictions apply. Microtransactions exclude earned-only currency and separate level purchases or overall expansions."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Sec. 105",
+        "text": "Large predominantly user-content platforms publish annual independent audit-based safety reports; provide necessary auditor access."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Sec. 106",
+        "text": "Prohibit market or product research on known under-13s; obtain verifiable consent for other known minors."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Secs. 107 to 109",
+        "text": "Commerce studies device-level age verification within one year; FTC guidance within 18 months. FTC enforcement and state attorney general actions under Sections 103 to 105."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Sec. 202",
+        "text": "For covered opaque rankings, disclose data use and key parameters and offer a readily accessible alternative without user-specific data."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Secs. 112, 301",
+        "text": "Preserve COPPA, student privacy laws and Section 230. State laws preempted only for conflict; stronger state protections permitted."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official legislative source",
+        "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt176/html/CRPT-119srpt176.htm"
+      },
+      {
+        "title": "Official legislative source",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgS6575-3.htm"
+      },
+      {
+        "title": "Official legislative source",
+        "url": "https://www.govinfo.gov/content/pkg/CCAL-119scal-2026-12-21/pdf/CCAL-119scal-2026-12-21-pt6.pdf"
+      }
+    ]
+  },
+  "US-S1885-2025": {
+    "source": "https://www.govinfo.gov/content/pkg/BILLS-119s1885rs/pdf/BILLS-119s1885rs.pdf",
+    "scope": "Public services primarily providing a community forum for user-generated content viewed, reshared or socially endorsed, focused on known users under 18. The reported substitute excludes email, incidental interaction, qualifying direct messaging, professional networking and services primarily used for gaming or other listed functions.",
+    "authority": "United States Congress; proposed federal legislation",
+    "tierNote": "Known minor below 18, actual or objectively implied knowledge. One year after enactment. The reported substitute sets a warning-label duty rather than a general age verification requirement.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Sec. 3",
+        "text": "Conspicuously display prescribed Surgeon General mental-health warning each day a known minor accesses the service and every three hours of continuous use. Include access to mental-health resources."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Sec. 3",
+        "text": "Keep warning visible until user affirmatively dismisses it or exits. Avoid hyperlink-only, terms-only, obscured or permanently disabled warnings."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Sec. 6",
+        "text": "When age data is voluntarily collected for compliance, restrict use and retention to compliance needs. No new age gating or compulsory additional age data."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Secs. 4 to 7",
+        "text": "FTC and state attorney general enforcement. Preserve stronger state protections; conflict-only preemption and no immunity for unrelated legal violations."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official legislative source",
+        "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt164/html/CRPT-119srpt164.htm"
+      },
+      {
+        "title": "Official legislative source",
+        "url": "https://www.govinfo.gov/content/pkg/CCAL-119scal-2026-12-21/pdf/CCAL-119scal-2026-12-21-pt6.pdf"
+      }
+    ]
+  },
+  "US-HR11558-2026": {
+    "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11558ih/html/BILLS-119hr11558ih.htm",
+    "scope": "Proposed amendment to Cybersecurity Enhancement Act Section 504, assigning NIST age assurance research and voluntary technical-standard development across online platforms, digital services and applications, including AI-enabled services.",
+    "authority": "United States Congress; proposed federal legislation",
+    "tierNote": "Government research and standards proposal; voluntary standards. No platform age threshold or new direct platform duty. Sunset December 31, 2032 if enacted.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Sec. 2(d)(1)",
+        "text": "NIST to support research and testing of commercially reasonable, technically feasible privacy-protective age assurance methods and voluntary consensus standards."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Sec. 2(d)(2) to (3)",
+        "text": "Conduct public, private and academic outreach and establish a task force for standards, implementation guidance and technical assistance to states. Do not prescribe specific technology products."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Sec. 2(d)(4) to (6)",
+        "text": "Report to specified congressional committees within a year of establishing task force. Authorize $5 million per fiscal year 2028 to 2032; sunset December 31, 2032."
+      }
+    ],
+    "supplemental": []
+  },
+  "US-S3618-2025": {
+    "source": "https://www.govinfo.gov/content/pkg/BILLS-119s3618es/html/BILLS-119s3618es.htm",
+    "scope": "FTC study regarding minors under 18 accessing fentanyl through public services primarily hosting user-generated content. Email, broadband and specified preselected-content services excluded, with study discretion for the latter. User-generated games may fall within the service definition.",
+    "authority": "United States Congress; proposed federal legislation",
+    "tierNote": "Government reporting proposal. No direct platform access-control or removal obligation in Senate-passed text.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Sec. 2(a)",
+        "text": "Require FTC, coordinating with FDA and DEA, to report publicly within one year of enactment on minors’ access, harms, platform use, service design, safeguards and their effectiveness."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Sec. 2(b)",
+        "text": "Consult parents, social media platforms, law enforcement, medical experts and researchers."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Sec. 2(c)",
+        "text": "Permit limited redaction of sensitive law enforcement information and make recommendations to Congress."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official legislative source",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-15/html/CREC-2026-12-15-pt1-PgS6564.htm"
+      }
+    ]
+  }
+})
+Object.assign(politics, {
+  "US-CREC-20261216-BLACKBURN-KOSA": {
+    "text": "Blackburn urged immediate passage of the reported KOSA substitute, arguing platforms monetize minors’ engagement and should take responsibility for foreseeable harms from product design. She pressed for safety-by-design standards and parental tools, criticizing technology-sector lobbying against the bill.",
+    "source": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgS6575-3.htm",
+    "basis": "Reviewed primary source"
+  },
+  "US-CREC-20261216-PAUL-KOSA": {
+    "text": "Paul objected to unanimous-consent passage. He argued that a duty of care targeting mental health harms would chill constitutionally protected expression, and criticized restrictions on advertisements for gambling and alcohol. He acknowledged the bill’s child protection objective while opposing its legal mechanism.",
+    "source": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgS6575-3.htm",
+    "basis": "Reviewed primary source"
+  },
+  "MY-DR-20261111-WONG-AGE-Q": {
+    "text": "Wong asked for the number of existing accounts verified and accounts belonging to under-16 users restricted, broken down by platform. She asked about action against providers failing verification requirements and the six-month transition. In a supplementary intervention, she queried the absence of figures and how MCMC would assess platform compliance.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-11",
+    "basis": "Reviewed actual official speaker turns"
+  },
+  "MY-DR-20261111-TEO-AGE-A": {
+    "text": "Teo confirmed Section 30 directions to Meta, TikTok and Google and Section 32 information notices. Platforms were expected to implement obligations in early January, with account figures after transition. Noncompliance risks Section 30 conviction fines up to RM1 million and Section 39 financial penalties up to RM10 million.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-11",
+    "basis": "Reviewed actual official speaker turns"
+  },
+  "MY-DR-20261111-TARMIZI-AGE-Q": {
+    "text": "Tarmizi asked whether the age verification mechanism and Risk Mitigation Code could address fake accounts, disinformation and hateful posts, including online hostility toward vulnerable communities.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-11",
+    "basis": "Reviewed primary source"
+  },
+  "MY-DR-20261111-TEO-AGE-IDENTITY-A": {
+    "text": "Teo said age checks establish that a user is at least 16 without providing account identity, so they would not reduce fake accounts. She clarified that hate speech is outside the Act’s specified online harms and identified separate identity verification as requiring further discussion.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-11",
+    "basis": "Reviewed primary source"
+  },
+  "ID-BPSDM-20261217-MEUTYA": {
+    "text": "Hafid called for a national child online safety campaign extending PP TUNAS implementation through provincial, municipal and district coordination. She defended delaying under-16 access to high-risk digital services, citing child development, and urged families, local authorities and communities to reinforce protections.",
+    "source": "https://bpsdm.komdigi.go.id/upt/medan/berita-menkomdigi-serukan-gerakan-nasional-jaga-layar-di-medan-ajak-keluarga-lindu-5-305",
+    "basis": "Reviewed primary source"
+  },
+  "ID-BPSDM-20261212-JUDITHA": {
+    "text": "Juditha emphasized that digital safety responsibilities extend to platform operators as well as families. She described age verification, risk assessment and mitigation, reporting and supervision under PP TUNAS and its implementing rules, emphasizing children’s best interests and age-appropriate, risk-based services.",
+    "source": "https://bpsdm.komdigi.go.id/upt/medan/berita-forum-genre-sumatera-utara-perkuat-literasi-digital-remaja-duta-genre-diaja-5-302",
+    "basis": "Reviewed primary source"
+  },
+  "ID-BPSDM-20261202-RIZKI": {
+    "text": "Ameliah described PP TUNAS as requiring age verification, personal data protection and parental supervision features. She emphasized cross-sector responsibility and digital literacy for children rather than access restrictions alone, pointing to an implementation agenda involving families, education providers and platforms.",
+    "source": "https://bpsdm.komdigi.go.id/upt/yogyakarta/berita-harmonisasi-ekosistem-perlindungan-anak-di-era-digital-blsdm-komdigi-yogyak-5-105",
+    "basis": "Reviewed primary source"
+  }
+})
+Object.assign(verifiedGovernmentLinks, {"MY-DR-20261111-TEO-AGE-IDENTITY-A":["MY-DR-20261111-TARMIZI-AGE-Q"]})

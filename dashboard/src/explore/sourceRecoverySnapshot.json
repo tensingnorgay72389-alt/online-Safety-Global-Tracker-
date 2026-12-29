@@ -16,7 +16,7 @@
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 56,
+  "fallbackMapped": 61,
   "rows": [
     {
       "market": "AE",
@@ -3116,7 +3116,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://bpsdm.komdigi.go.id/upt/medan/berita-berita-5.htm",
+        "label": "Official regional Komdigi news archive",
+        "scope": "Two regional official archives plus three actual dated bodies. Narrower coverage of local outreach and named government speakers; national press index remains blocked."
+      }
     },
     {
       "market": "ID",
@@ -3252,7 +3257,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://bpsdm.komdigi.go.id/upt/medan/berita-berita-5.htm",
+        "label": "Official regional Komdigi news archive",
+        "scope": "Two regional official archives plus three actual dated bodies. Narrower coverage of local outreach and named government speakers; national press index remains blocked."
+      }
     },
     {
       "market": "ID",
@@ -3266,7 +3276,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://bpsdm.komdigi.go.id/upt/medan/berita-berita-5.htm",
+        "label": "Official regional Komdigi news archive",
+        "scope": "Two regional official archives plus three actual dated bodies. Narrower coverage of local outreach and named government speakers; national press index remains blocked."
+      }
     },
     {
       "market": "ID",
@@ -5472,7 +5487,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-11",
+        "label": "Official Deputy Minister parliamentary reply",
+        "scope": "Actual oral answer confirms Sections 30 and 32 implementation orders and age-only verification for licensed platforms. Does not replace full MCMC FAQ, code or individual directions."
+      }
     },
     {
       "market": "MY",
@@ -8052,7 +8072,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://www.judiciary.senate.gov/press/majority",
+        "label": "Official majority and minority Judiciary press archives",
+        "scope": "20 dated cards on each archive; two historical original press bodies. Minority latest December 15; full period not certified."
+      }
     },
     {
       "market": "US",
@@ -10519,7 +10544,7 @@
       "weeklyBodySample": false
     }
   ],
-  "note": "Reconciles earlier transport failures and latest weekly route issues. Cloud and Mac checks are independent of document coverage. The EU Council public-register and press-release RSS alternatives returned dated records; original Council and Commission documents recovered. Exact blocked homepage routes remain separately unresolved.",
+  "note": "Reconciles earlier transport failures and weekly route issues. Official GovInfo reports feed, Judiciary majority/minority and regional Komdigi archives recovered. Full Malaysia November 11 provisional Hansard checked. Exact blocked national routes remain separately unresolved; alternatives cover narrower scopes.",
   "followupChecked": 55,
   "followupAdditional": 29,
   "nextFollowupChecked": 40,
