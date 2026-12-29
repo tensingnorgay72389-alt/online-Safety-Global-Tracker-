@@ -49726,11 +49726,12 @@
       "kind": "Statement",
       "stage": "Official regulator policy forum",
       "title": "Youth social media regulatory options",
-      "summary": "Discussed age verification, account enrollment and engagement restrictions while weighing youth participation benefits and protection. The forum examined domestic and overseas approaches; no final choice of access restriction or new enacted rule was announced.",
+      "summary": "Chair Kim Jong-cheol committed to assessing sign-up ages, age verification, usage-time limits and engagement features through public deliberation with the gender equality ministry. A survey of 500 youth and 500 guardians found parents prioritized account limits (41%) while youth prioritized design limits (31.6%). The forum selected no fixed age threshold.",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794978",
       "citations": [
         "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794978",
-        "https://www.kmcc.go.kr/download.do?fileSeq=73057"
+        "https://www.kmcc.go.kr/download.do?fileSeq=73057",
+        "https://www.kmcc.go.kr/user.do?boardId=1058&boardSeq=70084&mode=view&page=E04010000"
       ],
       "sectors": [
         "Social media"
@@ -86104,6 +86105,34 @@
       "role": "Legislator",
       "office": "House of Representatives",
       "target": ""
+    },
+    {
+      "id": "KR-PIPC-AGENTIC-20261228-GUIDANCE",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-12-28",
+      "kind": "Guidance",
+      "stage": "Nonbinding guidance and revised privacy risk model",
+      "title": "PIPC issues agentic AI privacy guidance and revised risk model",
+      "summary": "The PIPC published practical guidance under existing personal data protection law for organizations developing or deploying AI agents. It identifies who bears accountability, minimum necessary permissions and information, lawful processing grounds, transparency and user controls. The revised risk model addresses excessive agent autonomy, traceability, privacy testing and safeguards when agents access external content. The guides interpret existing law rather than create new statutory duties.",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762",
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12765",
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12764",
+        "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561874&fileSn=1&fileExtsn=pdf&cnvCnt=",
+        "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561874&fileSn=3&fileExtsn=pdf&cnvCnt=",
+        "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561874&fileSn=4&fileExtsn=pdf&cnvCnt="
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Agentic AI privacy governance and risk management",
+      "priority": true,
+      "origin": "Historical review · primary source and original PDFs; release date December 28 distinguished from post date December 24",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
     }
   ],
   "corrections": {

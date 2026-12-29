@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "registered": 1036,
+  "registered": 1037,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 221,
-  "http200": 136,
+  "countedProbeAttempts": 245,
+  "http200": 160,
   "rows": [
     {
       "market": "AE",
@@ -16,9 +16,9 @@
     {
       "market": "AU",
       "registered": 34,
-      "targetedProbes": 6,
-      "http200": 2,
-      "note": "Consultation and written question portals blocked; public media feeds available."
+      "targetedProbes": 7,
+      "http200": 3,
+      "note": "Federal Register original Digital Duty of Care Act retrieved. Selected official indexed releases available; full primary parliamentary collection remains inaccessible."
     },
     {
       "market": "BR",
@@ -78,10 +78,10 @@
     },
     {
       "market": "KR",
-      "registered": 38,
-      "targetedProbes": 5,
-      "http200": 4,
-      "note": "All-ministry news, speeches and briefings dated; Assembly verbatim unavailable."
+      "registered": 39,
+      "targetedProbes": 28,
+      "http200": 27,
+      "note": "Native KMCC Korean/English press boards, two pages each, full release samples and original PDFs; PIPC five article bodies and eight PDF transfers (including byte-identical mirrors). Assembly verbatim remains inaccessible."
     },
     {
       "market": "LA",
@@ -1058,6 +1058,34 @@
       "title": "September 7, 2026 Interior Committee briefing",
       "url": "https://senate.gov.pk/en/news_content.php?id=Nzg3MA%3D%3D",
       "status": "Actual official committee body HTTP200; institutional briefing only, no named merits attribution."
+    },
+    {
+      "market": "KR",
+      "class": "Native agency archive",
+      "title": "Korean KMCC press release board",
+      "url": "https://www.kmcc.go.kr/user.do?boardId=1113&page=A05030000&dc=K05030000",
+      "status": "HTTP 200: two real dated catalogue pages, original report bodies and linked PDF samples; native parser deployed."
+    },
+    {
+      "market": "KR",
+      "class": "Native agency archive",
+      "title": "English KMCC release board and December 22 forum",
+      "url": "https://www.kmcc.go.kr/user.do?boardId=1058&boardSeq=70084&mode=view&page=E04010000",
+      "status": "HTTP 200: original December 28 posting, full English article and survey figures. DOCX attachment remains unextracted."
+    },
+    {
+      "market": "KR",
+      "class": "Original agency publication",
+      "title": "PIPC agentic AI privacy guidance and revised risk model",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762",
+      "status": "HTTP 200: full source with December 28 release date and December 24 post metadata. Original 71-page and 120-page PDFs retrieved, mirrored copies hash matched."
+    },
+    {
+      "market": "AU",
+      "class": "Federal Register enacted law",
+      "title": "Online Safety Amendment (Digital Duty of Care) Act 2026",
+      "url": "https://www.legislation.gov.au/C2026A00117/asmade/2026-12-02/text/original/epub/OEBPS/document_1/document_1.html",
+      "status": "HTTP 200 exact original statute; assent December 2, 2026. Schedule 2 duty commences December 2, 2027. Parliamentary route remains inaccessible."
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."
