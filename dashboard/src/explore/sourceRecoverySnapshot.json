@@ -16,7 +16,7 @@
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 53,
+  "fallbackMapped": 56,
   "rows": [
     {
       "market": "AE",
@@ -2175,7 +2175,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://www.consilium.europa.eu/en/register/rss/LPD.xml",
+        "label": "Publisher-advertised public-register RSS",
+        "scope": "Actual XML and dated original public Council PDFs recovered; register update date differs from document issue date."
+      }
     },
     {
       "market": "EU",
@@ -2189,7 +2194,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://www.consilium.europa.eu/en/rss/pressreleases.ashx",
+        "label": "Publisher-advertised press-release RSS",
+        "scope": "Actual XML of 20 press releases, six dated December 21 to 28. Direct press page bodies remain inaccessible."
+      }
     },
     {
       "market": "EU",
@@ -2203,7 +2213,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://www.consilium.europa.eu/en/rss/pressreleases.ashx",
+        "label": "Publisher-advertised press-release RSS",
+        "scope": "Actual XML of 20 press releases, six dated December 21 to 28. Direct press page bodies remain inaccessible."
+      }
     },
     {
       "market": "EU",
@@ -10504,7 +10519,7 @@
       "weeklyBodySample": false
     }
   ],
-  "note": "Reconciles earlier transport failures and latest weekly route issues. Cloud and Mac checks are independent of document coverage. A further Philippines and Australia audit restored the NPC news hub and two native category routes. Official alternatives may cover a narrower scope; direct indexed source coverage remains separate.",
+  "note": "Reconciles earlier transport failures and latest weekly route issues. Cloud and Mac checks are independent of document coverage. The EU Council public-register and press-release RSS alternatives returned dated records; original Council and Commission documents recovered. Exact blocked homepage routes remain separately unresolved.",
   "followupChecked": 55,
   "followupAdditional": 29,
   "nextFollowupChecked": 40,

@@ -1279,6 +1279,16 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
     if sg is not None:
         yield from sg
         return
+    from .eu_council_rss import rss as council_rss, document as council_document, PUBLIC as council_public
+    council = council_rss(url, data, since, until)
+    if council is not None:
+        yield from council
+        return
+    if source.market == "eu" and source.url == council_public and detail:
+        if not data.startswith(b"%PDF"):
+            raise ValueError("index_layout_changed")
+        yield from council_document(url, pdf_text(data, source.market), listing_title)
+        return
     from .ep_politics import response as ep_response, recognized as ep_api, PDF_HOSTS as ep_pdf_hosts
     if ep_api(url):
         yield from ep_response(url,data,since,until)

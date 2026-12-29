@@ -4138,6 +4138,16 @@
         "stance": "Supports explicit AI-related coverage",
         "rationale": "Amendment 105 proposes replacing section 66(2)(ch) with express coverage of photographs, videos, privacy violations and reputational harm through print, electronic, digital, AI or social media channels."
       }
+    ],
+    "EU-KIDS-FR-LE-HENANFF-20261201": [
+      {
+        "instrument": "EU-KIDS-2026",
+        "proposition": "Protective AI regulation and technology provider accountability for user safety",
+        "stance": "Supports protective AI regulation",
+        "rationale": "Minister called for protective rules and responsibility for major technology companies, including protecting minors.",
+        "url": "https://www.vie-publique.fr/discours/305730-anne-le-henanff-01122026-numerique",
+        "stanceEvidence": "indexed-government-transcript"
+      }
     ]
   },
   "excluded": {

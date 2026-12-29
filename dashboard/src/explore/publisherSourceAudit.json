@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "registered": 1039,
+  "registered": 1041,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 279,
-  "http200": 174,
+  "countedProbeAttempts": 305,
+  "http200": 192,
   "rows": [
     {
       "market": "AE",
@@ -36,10 +36,10 @@
     },
     {
       "market": "EU",
-      "registered": 57,
-      "targetedProbes": 5,
-      "http200": 3,
-      "note": "Commission newsroom dated index retrieved; domestic and committee completeness remains open."
+      "registered": 59,
+      "targetedProbes": 31,
+      "http200": 21,
+      "note": "Council public register RSS: 500 metadata entries, 75 December 21 to 28 update cues; press RSS: 20 records, six in window. Nine public Council/Commission original PDFs and verified Commission enforcement register retrieved; document cover date verified separately from RSS update. European Parliament Q&A feed still HTTP 503; committee completeness open."
     },
     {
       "market": "GB",
