@@ -111,6 +111,8 @@ def archive_indexed(url):
     if dpr_archive(url):return "Indonesia DPR publisher news archive; canonical article identities and local dates; not full verbatim proceedings or a complete answer census"
     from .us_crec_daily import is_source as crec_source
     if crec_source(url):return "GovInfo annual Congressional Record issue sitemap and verified package MODS; full House/Senate chamber PDFs, distinct issue variants, not committee hearings"
+    from .india_sansad_library import is_source as sansad_library_source
+    if sansad_library_source(url):return "India Parliament digital library public DSpace committee report catalogue; issued dates and original PDFs; not full Rajya Sabha committee or verbatim coverage"
     from .uk_committees import SEEDS as uk_committee_sources
     if url in uk_committee_sources:return "UK Parliament date-filtered committee publications, oral evidence and inquiry openings; actual publisher document representations with distinct hearing and publication dates; older inquiries and omitted dates require separate review"
     from .uk_hansard_daily import is_source as uk_daily_source

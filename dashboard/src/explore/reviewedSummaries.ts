@@ -20190,12 +20190,12 @@ Object.assign(detailedLaws,{
     "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=COM%3A2026%3A681%3AFIN",
     "scope": "Proposed safeguards for under-18 users of EU-facing social networks, video-sharing, video games and gaming platforms, AI companions, general conversational chatbots, app stores and operating systems, including offshore providers. Autonomous social/video accounts begin at 15; guardian-controlled accounts may be allowed at ages 13 to 14, with a narrow age-appropriate video exception below 13. Games and AI have separate safety/design requirements, not that account age. Exclusions include nonprofit reference/repositories, qualifying educational services, sole-purpose research, specified public-authority services, qualifying open-source platforms, and specialized transactional, customer-service or support chatbots.",
     "authority": "Art. 34: existing Digital Services Act and AI Act competent authorities.",
-    "tierNote": "Commission proposal COM/2026/681, September 17, 2026; 2026/0286(COD), pending adoption. Autonomous social and video accounts begin at 15; permitted guardian-controlled services may serve ages 13 to 14. A narrow exception covers qualifying age-appropriate video services for under-13s. Commencement depends on adoption.",
+    "tierNote": "Commission proposal COM/2026/681, September 17, 2026; 2026/0286(COD), pending adoption. Autonomous social and video accounts begin at 15; permitted guardian-controlled services may serve ages 13 to 14. Qualifying child-focused video exception ages 3 to 12, not a child-owned account. Commencement depends on adoption.",
     "points": [
       {
         "sector": "Social media",
-        "provision": "Arts. 5 to 7",
-        "text": "Delay autonomous accounts until 15; guardian-controlled access within permitted criteria; narrow age-appropriate video exception for under 13."
+        "provision": "Arts. 6 to 7",
+        "text": "Risky social/video services: independent accounts from 15; verified guardian-created accounts ages 13 to 14, at most one hour daily, mandatory controls and approved contacts. Ages 3 to 12: qualifying child-focused video through guardian-owned account, one-hour cap."
       },
       {
         "sector": "Social media",
@@ -20205,7 +20205,7 @@ Object.assign(detailedLaws,{
       {
         "sector": "Social media",
         "provision": "Arts. 11 to 12",
-        "text": "Default privacy and safety settings; limit risky contact and disable unsafe features for minors."
+        "text": "Under 18: restrict uploads to accepted contacts by default, prohibit logged-out visibility, prevent downloads/screenshots, disable livestreaming by default and require prior approval for direct contact. Camera/microphone off by default; specified settings change only above 15 with informed consent."
       },
       {
         "sector": "Video games",
@@ -20235,7 +20235,7 @@ Object.assign(detailedLaws,{
       {
         "sector": "General / other",
         "provision": "Arts. 29 to 32",
-        "text": "Apply appropriate age-assurance measures, verification for account-age limits and measures for existing accounts."
+        "text": "Verify account age and parental responsibility; check existing risky-service accounts within six months."
       },
       {
         "sector": "General / other",
