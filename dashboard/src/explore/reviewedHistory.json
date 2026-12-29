@@ -90741,6 +90741,175 @@
       "alert": false,
       "deadline": "",
       "target": ""
+    },
+    {
+      "id": "ID-BATANG-20261229-MEUTYA",
+      "market": "ID",
+      "instrument": "ID-PP-17-2025",
+      "date": "2026-12-29",
+      "kind": "Statement",
+      "stage": "Official implementation statement",
+      "title": "Meutya Hafid · Local implementation and year-end PP TUNAS progress",
+      "summary": "Hafid called for local implementation involving schools, families and government. Komdigi reported 308 products, services and features from 118 private electronic system operators compliant by year-end, and approximately 28 million children protected. Tangerang training reached 1,000 educators on implementation and parental controls.",
+      "url": "https://berita.batangkab.go.id/detail/16605/pp-tunas-makin-mengakar-ke-daerah-dukungan-implementasi-dari-pemerintah-daerah-menguat",
+      "citations": [
+        "https://berita.batangkab.go.id/detail/16605/pp-tunas-makin-mengakar-ke-daerah-dukungan-implementasi-dari-pemerintah-daerah-menguat",
+        "https://www.komdigi.go.id/berita/siaran-pers/detail/pp-tunas-makin-mengakar-ke-daerah-dukungan-implementasi-dari-pemerintah-daerah-menguat",
+        "https://jogja.antaranews.com/berita/878093/kemkomdigi-bersama-kemendagri-perkuat-implementasi-pp-tunas-ke-daerah"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child safety and implementation of PP TUNAS",
+      "priority": true,
+      "origin": "Official Batang government republication of Komdigi material retrieved; printed and metadata publication dates agree. Original ministry indexed. Retrospective review, not a new obligation.",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Meutya Hafid",
+      "role": "Government minister",
+      "office": "Minister of Communication and Digital Affairs",
+      "proposition": "Implementation of risk-based child safety duties",
+      "stance": "Supports coordinated local implementation"
+    },
+    {
+      "id": "ID-BATANG-20261229-TITO",
+      "market": "ID",
+      "instrument": "ID-PP-17-2025",
+      "date": "2026-12-29",
+      "kind": "Statement",
+      "stage": "Official implementation statement",
+      "title": "Tito Karnavian · Local government planning and oversight",
+      "summary": "In remarks from an earlier workshop reported December 29, Karnavian committed the Home Affairs Ministry to guiding and overseeing local authorities implementing PP TUNAS. The ministry aims to embed child online safety into local development planning, policies, programs and budgets within local powers.",
+      "url": "https://berita.batangkab.go.id/detail/16605/pp-tunas-makin-mengakar-ke-daerah-dukungan-implementasi-dari-pemerintah-daerah-menguat",
+      "citations": [
+        "https://berita.batangkab.go.id/detail/16605/pp-tunas-makin-mengakar-ke-daerah-dukungan-implementasi-dari-pemerintah-daerah-menguat",
+        "https://www.komdigi.go.id/berita/siaran-pers/detail/pp-tunas-makin-mengakar-ke-daerah-dukungan-implementasi-dari-pemerintah-daerah-menguat",
+        "https://jogja.antaranews.com/berita/878093/kemkomdigi-bersama-kemendagri-perkuat-implementasi-pp-tunas-ke-daerah"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child safety and implementation of PP TUNAS",
+      "priority": true,
+      "origin": "Official Batang government republication of Komdigi material retrieved; printed and metadata publication dates agree. Original ministry indexed. Retrospective review, not a new obligation.",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Tito Karnavian",
+      "role": "Government minister",
+      "office": "Minister of Home Affairs",
+      "proposition": "Implementation of risk-based child safety duties",
+      "stance": "Supports local planning and supervision"
+    },
+    {
+      "id": "ID-BATANG-20261222-FIFI",
+      "market": "ID",
+      "instrument": "ID-PP-17-2025",
+      "date": "2026-12-22",
+      "kind": "Statement",
+      "stage": "Official implementation statement",
+      "title": "Fifi Aleyda Yahya · Family safety and online risks",
+      "summary": "Yahya framed family online safety as national resilience. She identified harmful content, exploitation and contact with strangers as child risks, alongside fraud, online gambling, AI-generated manipulation and misinformation. She linked the ministry’s protective role to PP TUNAS implementation.",
+      "url": "https://berita.batangkab.go.id/detail/16565/dirjen-kpm-fifi-menjaga-ruang-digital-yang-aman-bagi-keluarga-merupakan-bagian-dari-bela-negara",
+      "citations": [
+        "https://berita.batangkab.go.id/detail/16565/dirjen-kpm-fifi-menjaga-ruang-digital-yang-aman-bagi-keluarga-merupakan-bagian-dari-bela-negara"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child safety and implementation of PP TUNAS",
+      "priority": true,
+      "origin": "Official Batang government republication of Komdigi material retrieved; printed and metadata publication dates agree. Retrospective review, not a new obligation.",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Fifi Aleyda Yahya",
+      "role": "Government official",
+      "office": "Director General for Public Communication and Media, Komdigi",
+      "proposition": "Implementation of risk-based child safety duties",
+      "stance": "Supports child safety and digital literacy"
+    },
+    {
+      "id": "ID-BATANG-20261221-MEUTYA",
+      "market": "ID",
+      "instrument": "ID-PP-17-2025",
+      "date": "2026-12-21",
+      "kind": "Statement",
+      "stage": "Official implementation statement",
+      "title": "Meutya Hafid · Holiday monitoring and age-appropriate use",
+      "summary": "Hafid described continuous holiday monitoring using complaints and government detection, and urged families to supervise time, content and contacts. She encouraged children to delay social media until age 16, as part of the Jaga Layar campaign.",
+      "url": "https://berita.batangkab.go.id/detail/16558/cegah-risiko-kejahatan-digital-menkomdigi-ajak-keluarga-jaga-layar-anak",
+      "citations": [
+        "https://berita.batangkab.go.id/detail/16558/cegah-risiko-kejahatan-digital-menkomdigi-ajak-keluarga-jaga-layar-anak",
+        "https://portal.komdigi.go.id/kanal-publik/berita-kini/cegah-risiko-kejahatan-digital-menkomdigi-ajak-keluarga-jaga-layar-anak"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child safety and implementation of PP TUNAS",
+      "priority": true,
+      "origin": "Official Batang government republication of Komdigi material retrieved; printed and metadata publication dates agree. Original ministry indexed. Retrospective review, not a new obligation.",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Meutya Hafid",
+      "role": "Government minister",
+      "office": "Minister of Communication and Digital Affairs",
+      "proposition": "Under-16 access restrictions for high-risk digital platforms",
+      "stance": "Supports delaying social media access until 16"
+    },
+    {
+      "id": "ID-TUNAS-20260914-EVALUATION",
+      "market": "ID",
+      "instrument": "ID-PP-17-2025",
+      "date": "2026-09-14",
+      "kind": "Guidance",
+      "stage": "Official implementation progress report",
+      "title": "Komdigi · Six-month risk classification and compliance review",
+      "summary": "Komdigi reported 252 product, service and feature self-assessments from 94 operators, with 60 verified and 42 formally classified. Roblox moved approximately 23 million under-16 accounts into stronger safeguards. The ministry reiterated the December 31 self-assessment deadline and possible high-risk classification for noncompletion.",
+      "url": "https://infopublik.id/kategori/siaran-pers/989065/index.html",
+      "citations": [
+        "https://infopublik.id/kategori/siaran-pers/989065/index.html"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child safety and implementation of PP TUNAS",
+      "priority": true,
+      "origin": "Original ministry press release dated September 14, republished September 15 in the government InfoPublik portal; full indexed release reviewed. Direct InfoPublik robots request 503; no automated retrieval. Retrospective review.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "ID-TUNAS-20261228-LUSTARINI",
+      "market": "ID",
+      "instrument": "ID-PP-17-2025",
+      "date": "2026-12-28",
+      "kind": "Statement",
+      "stage": "Attributed implementation statement",
+      "title": "Mediodecci Lustarini · Risk self-assessment and cyber patrols",
+      "summary": "Lustarini reported 266 self-assessment reports from platforms and identified content as the leading risk. Komdigi handled 11,847 terrorism-related content cases across platforms through December 26, of which 46.6% were on Meta services. These figures concern different measures from the December 29 compliance totals.",
+      "url": "https://en.antaranews.com/amp/news/451793/indonesia-steps-up-cyber-patrols-protecting-children-online",
+      "citations": [
+        "https://en.antaranews.com/amp/news/451793/indonesia-steps-up-cyber-patrols-protecting-children-online",
+        "https://ambon.antaranews.com/berita/361031/komdigi-perkuat-patroli-siber-dan-aturan-anak-bersama-bnpt"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child safety and implementation of PP TUNAS",
+      "priority": true,
+      "origin": "Attributed December 28 statement reported December 29, full state news agency article indexed; no original government transcript verified. Retrospective review.",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Mediodecci Lustarini",
+      "role": "Government official",
+      "office": "Secretary, Directorate General of Digital Space Supervision, Komdigi",
+      "proposition": "Implementation of risk-based child safety duties",
+      "stance": "Supports risk assessment and content enforcement"
     }
   ],
   "corrections": {

@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "registered": 1075,
+  "registered": 1076,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 1141,
-  "http200": 846,
+  "countedProbeAttempts": 1151,
+  "http200": 853,
   "rows": [
     {
       "market": "AE",
@@ -50,10 +50,10 @@
     },
     {
       "market": "ID",
-      "registered": 27,
-      "targetedProbes": 59,
-      "http200": 32,
-      "note": "Two official regional Komdigi BPSDM news listings (ten dated cards each) and three dated article bodies retrieved. National ministry and legal database exact routes remain restricted; regional archives are narrower than the ministry-wide press feed. Explicitly indexed KemenPPPA child digital safety releases and native listing returned 403; original regulation mirror PDF 503. KPAI original annual report and summit PDF recovered, as well as two public broadcaster articles. Its publication index, RSS and documented public posts/media API returned only stale entries or zero relevant attachments; not certified as a current archive. Education department’s official listing has eight dated cards and verified current and historical article bodies; new native source registered. Education explainer does not substitute for legislation."
+      "registered": 28,
+      "targetedProbes": 69,
+      "http200": 39,
+      "note": "Two official regional Komdigi BPSDM news listings (ten dated cards each) and three dated article bodies retrieved. National ministry and legal database exact routes remain restricted; regional archives are narrower than the ministry-wide press feed. Explicitly indexed KemenPPPA child digital safety releases and native listing returned 403; original regulation mirror PDF 503. KPAI original annual report and summit PDF recovered, as well as two public broadcaster articles. Its publication index, RSS and documented public posts/media API returned only stale entries or zero relevant attachments; not certified as a current archive. Education department’s official listing has eight dated cards and verified current and historical article bodies; new native source registered. Education explainer does not substitute for legislation. Batang official municipal ministerial repostings: 9 selected front-page leads and 3 actual dated bodies. DJKPM robots 403, InfoPublik/GPR XML host robots 503; KemenPPPA robots reference-only. No full national archive certified."
     },
     {
       "market": "IN",
@@ -1436,6 +1436,20 @@
       "url": "https://www.govinfo.gov/rss/gpo-fcc.xml",
       "status": "46 issue discovery records; original MODS and complete 1,052-page volume 41 no. 5 PDF verified. Latest issue dated June 23, 2026. December ingest cues cannot establish current FCC coverage.",
       "class": "Official delayed archival discovery"
+    },
+    {
+      "market": "ID",
+      "title": "Batang official ministerial news republications",
+      "url": "https://berita.batangkab.go.id/tag/acara-mentri",
+      "status": "Official selected front page returned nine undated cards. Three actual original municipal republication bodies retrieved with printed date and article metadata matching December 21, 22 and 29. Original ministry publication independently indexed. No claim of comprehensive national release coverage.",
+      "class": "Official government syndication; verified article bodies"
+    },
+    {
+      "market": "ID",
+      "title": "InfoPublik PP TUNAS topic archive and Komdigi GPR public XML",
+      "url": "https://infopublik.id/kategori/pp-tunas",
+      "status": "Official indexed topic archive and September ministry release reviewed. InfoPublik and GPR XML host robots returned 503; DJKPM robots 403. KemenPPPA robots permits reference use only. No direct automation activated for these sources.",
+      "class": "Indexed discovery / reference only"
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."
