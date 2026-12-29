@@ -64,12 +64,6 @@ function Header() {
           'inbox',
         ][i],
     })),
-    { to: '/database', label: 'Database' },
-    { to: '/signals', label: 'Signals' },
-    { to: '/review', label: 'Review' },
-    { to: '/register', label: 'Register' },
-    { to: '/heatmap', label: 'Legacy map' },
-    { to: '/editor', label: 'Edit scores' },
   ]
   return (
     <header className="mast">
@@ -83,24 +77,8 @@ function Header() {
           />
           Global Trust &amp; Safety Dashboard
         </div>
-        <details className="classic">
-          <summary>Legacy tools</summary>
-          <div>
-            {links.slice(9).map(({ to, label }) => (
-              <NavLink
-                key={to}
-                to={to}
-                onClick={(e) =>
-                  e.currentTarget.closest('details')?.removeAttribute('open')
-                }
-              >
-                {label}
-              </NavLink>
-            ))}
-          </div>
-        </details>
         <nav aria-label="Main">
-          {links.slice(0, 9).map(({ to, label }) => (
+          {links.map(({ to, label }) => (
             <NavLink key={to} to={to} end={to === '/'}>
               {label}
             </NavLink>

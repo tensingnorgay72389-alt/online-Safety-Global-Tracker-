@@ -4094,6 +4094,50 @@
         "rationale": "Explicitly urged higher Philippine penalties for platforms capable of paying large fines abroad.",
         "url": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=33"
       }
+    ],
+    "NP-CHILD-AMEND-BADI-20260916": [
+      {
+        "instrument": "NP-CHILD-AMEND-2083",
+        "proposition": "Explicit coverage of digitally mediated child abuse offenses",
+        "stance": "Supports explicit digital coverage",
+        "rationale": "Explained that adding digital means brings social-media and other digitally mediated offenses within the statutory framework."
+      }
+    ],
+    "NP-CHILD-AMEND-BISHWAKARMA": [
+      {
+        "instrument": "NP-CHILD-AMEND-2083",
+        "proposition": "Explicit coverage of digitally mediated child abuse offenses",
+        "stance": "Supports express online sexual-abuse offense",
+        "rationale": "Amendment 103 proposes an additional offense in section 66(2) expressly addressing sexual abuse or exploitation of children via internet and online means. It is an individual amendment proposal, with filing date and adoption unverified."
+      }
+    ],
+    "NP-CHILD-AMEND-LIMBU": [
+      {
+        "instrument": "NP-CHILD-AMEND-2083",
+        "proposition": "Explicit coverage of digitally mediated child abuse offenses",
+        "stance": "Supports explicit cyberbullying and blackmail coverage",
+        "rationale": "Amendment 104 proposes replacing the draft’s general digital wording with explicit online or digital cyberbullying, blackmail, AI or digital technology. She seeks more specific recognition of technology-enabled harm."
+      },
+      {
+        "instrument": "NP-CHILD-AMEND-2083",
+        "proposition": "Explicit recognition of AI-related child abuse offenses",
+        "stance": "Supports explicit AI-related coverage",
+        "rationale": "Amendment 104 proposes replacing the draft’s general digital wording with explicit online or digital cyberbullying, blackmail, AI or digital technology. She seeks more specific recognition of technology-enabled harm."
+      }
+    ],
+    "NP-CHILD-AMEND-ADHIKARI": [
+      {
+        "instrument": "NP-CHILD-AMEND-2083",
+        "proposition": "Explicit coverage of digitally mediated child abuse offenses",
+        "stance": "Supports express digital privacy and image protections",
+        "rationale": "Amendment 105 proposes replacing section 66(2)(ch) with express coverage of photographs, videos, privacy violations and reputational harm through print, electronic, digital, AI or social media channels."
+      },
+      {
+        "instrument": "NP-CHILD-AMEND-2083",
+        "proposition": "Explicit recognition of AI-related child abuse offenses",
+        "stance": "Supports explicit AI-related coverage",
+        "rationale": "Amendment 105 proposes replacing section 66(2)(ch) with express coverage of photographs, videos, privacy violations and reputational harm through print, electronic, digital, AI or social media channels."
+      }
     ]
   },
   "excluded": {

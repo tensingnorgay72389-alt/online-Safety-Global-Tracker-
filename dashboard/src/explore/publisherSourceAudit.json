@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "registered": 1035,
+  "registered": 1036,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 191,
-  "http200": 116,
+  "countedProbeAttempts": 209,
+  "http200": 130,
   "rows": [
     {
       "market": "AE",
@@ -106,10 +106,10 @@
     },
     {
       "market": "NP",
-      "registered": 42,
-      "targetedProbes": 0,
-      "http200": 0,
-      "note": "Two chamber notice archives and Q&A catalogues verified on alternate network; legacy encoding and complete verbatim retrieval unresolved. Five new routes registered. Nepal samples are not included in the other market HTTP totals."
+      "registered": 43,
+      "targetedProbes": 18,
+      "http200": 14,
+      "note": "Official Digital Parliament bill and amendment catalogue added to recurring intake; 48 actual bill cards and original registered bill and amendment PDFs recovered. Two dated House sittings and one ministry collective reply recovered. Original legacy upper-house PDF/index and lower-house legacy bill list returned HTTP503; digital archive provides alternate catalogue, not complete verbatim transcripts."
     },
     {
       "market": "PH",
@@ -526,6 +526,48 @@
     }
   ],
   "candidates": [
+    {
+      "market": "NP",
+      "class": "Official source recovery",
+      "title": "House sitting 57 on September 21",
+      "url": "https://digital.parliament.gov.np/baithak-detail/b7c043b5-ec86-4e03-9aa1-e734d224fd53",
+      "status": "Actual HTTP200; date and referral agenda verified."
+    },
+    {
+      "market": "NP",
+      "class": "Official source recovery",
+      "title": "House sitting 55 on September 16",
+      "url": "https://digital.parliament.gov.np/baithak-detail/67606456-6866-4b20-83a3-2a701052b4d3",
+      "status": "Actual HTTP200; 25 named contribution entries, captions and video metadata, no verbatim text."
+    },
+    {
+      "market": "NP",
+      "class": "Official source recovery",
+      "title": "Badi’s ministerial reply on Children’s Act amendments",
+      "url": "https://nepal.gov.np/updates/409950a3-8ddf-4728-9162-be9761995be1",
+      "status": "Actual HTTP200 ministry article, date and substantive reply reviewed; no inferred individual pairing."
+    },
+    {
+      "market": "NP",
+      "class": "Official source recovery",
+      "title": "Children’s Act consolidated submitted amendments",
+      "url": "https://digitalsystem.parliament.gov.np/storage/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4/notice_of_amendment/oiHEKShtmXbOkWIHLvNEyf8VMq2pC0vsOLZG6QQe.pdf",
+      "status": "Actual official HTTP200 PDF (50 pages); named proposals 103 to 105 reviewed; individual submission dates unavailable."
+    },
+    {
+      "market": "NP",
+      "class": "Official source recovery",
+      "title": "Children’s Act amendment original bill",
+      "url": "https://digitalsystem.parliament.gov.np/storage/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4/bill_registration/cXi5BbhTDOxFANq4qq5GhbklqSjYryf8Y2I93Y5v.pdf",
+      "status": "Actual official HTTP200 PDF (48 pages); original clause 26 and explanatory memorandum verified."
+    },
+    {
+      "market": "NP",
+      "class": "Official source recovery",
+      "title": "Digital Parliament original bill and amendment catalogue",
+      "url": "https://digital.parliament.gov.np/bills",
+      "status": "Actual HTTP200; 48 bill cards, 47 independently convertible registration dates; native parser replay succeeds; added recurring route."
+    },
     {
       "market": "PH",
       "class": "Official original legislative document",

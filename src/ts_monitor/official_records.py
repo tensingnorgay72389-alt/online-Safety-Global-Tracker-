@@ -1225,6 +1225,18 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         yield from out
         return
     from .np_verbatims import catalogue as verbatim_catalogue, key as verbatim_key, attachment as verbatim_attachment
+    from .np_bills import SEED as np_bill_seed, index as np_bill_index, detail as np_bill_detail, pdf as np_bill_pdf, attachment as np_bill_attachment
+    if source.market == "np" and source.url == np_bill_seed:
+        if url == np_bill_seed and not detail:
+            yield from np_bill_index(data)
+        elif np_bill_attachment(url):
+            yield from np_bill_pdf(url, data, listing_published, listing_title, pdf_text)
+        else:
+            rows = np_bill_detail(url, data)
+            if rows is None:
+                raise ValueError("index_layout_changed")
+            yield from rows
+        return
     if source.market == "np" and verbatim_key(source.url):
         if not detail:
             rows = verbatim_catalogue(url, data, since, until)
