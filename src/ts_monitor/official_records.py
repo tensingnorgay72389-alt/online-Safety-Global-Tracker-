@@ -47,6 +47,9 @@ def request_url(url):
 
 
 def fetch(url):
+    from .us_hhs_fcc import hhs_fetch
+    hhs = hhs_fetch(url)
+    if hhs is not None: return hhs
     # Public endpoints are opt-in, publisher-advertised and metadata-only.
     # Never fall through to a generic requester on a denied or malformed URL.
     from .public_endpoints import endpoint_for_url
@@ -1395,6 +1398,17 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         ahrc = ahrc_parse(url, data, listing_title, listing_published, since)
         if ahrc is None: raise ValueError("index_layout_changed")
         yield from ahrc
+        return
+    from .us_hhs_fcc import HHS_SEED, FCC_SEED, hhs_rows, fcc_rows
+    if source.url == HHS_SEED:
+        rows = hhs_rows(url, data, since, until, listing_title, listing_published)
+        if rows is None: raise ValueError("index_layout_changed")
+        yield from rows
+        return
+    if source.url == FCC_SEED:
+        rows = fcc_rows(url, data, since, until)
+        if rows is None: raise ValueError("index_layout_changed")
+        yield from rows
         return
     from .us_fr_issues import rows as fr_rows, SEED as fr_seed
     if source.url == fr_seed:

@@ -531,3 +531,5 @@ my	ministerial_release	KPWKM official media statements catalogue	https://www.kpw
 my	ministerial_release	KPWKM official media releases catalogue	https://www.kpwkm.gov.my/portal-main/documents?type=siaran-media
 my	ministerial_release	KPWKM official ministerial speech catalogue	https://www.kpwkm.gov.my/portal-main/documents?type=teks-ucapan-menteri
 my	questions	KPWKM prepared parliamentary answer archive (ministry only)	https://eparlimen.kpwkm.gov.my/arkib/arkib/cari-arkib
+us	ministerial_release	HHS official press room RSS (rolling ten latest releases)	https://www.hhs.gov/rss/news.xml
+us	regulator	GovInfo FCC Record official delayed issue archive metadata	https://www.govinfo.gov/rss/gpo-fcc.xml

@@ -61824,19 +61824,21 @@
       "kind": "Statement",
       "stage": "Public policy statement",
       "title": "Robert F. Kennedy Jr. · Youth screen exposure, manipulative design and safety",
-      "summary": "Announced the Surgeon General’s advisory on youth screen use, highlighting risks for wellbeing and development. The advisory urges technology companies to reduce manipulative design and strengthen safety settings and transparency; it does not itself impose binding platform obligations.",
+      "summary": "Kennedy linked excessive youth screen exposure to mental and physical health concerns and presented the advisory as science-based guidance for families, schools and communities. The accompanying advisory recommends concrete design, privacy and age-assurance safeguards for technology companies.",
       "url": "https://www.hhs.gov/press-room/secretary-kennedy-announces-hhs-action-reduce-harmful-screen-use-protect-children-online.html",
       "citations": [
-        "https://www.hhs.gov/press-room/secretary-kennedy-announces-hhs-action-reduce-harmful-screen-use-protect-children-online.html"
+        "https://www.hhs.gov/press-room/secretary-kennedy-announces-hhs-action-reduce-harmful-screen-use-protect-children-online.html",
+        "https://www.hhs.gov/sites/default/files/us-surgeon-generals-advisory-warning-on-the-harms-of-screen-use.pdf#page=35",
+        "https://www.hhs.gov/sites/default/files/us-surgeon-generals-advisory-warning-on-the-harms-of-screen-use.pdf#page=36"
       ],
       "sectors": [
         "Social media",
         "Video games",
-        "AI companions"
+        "General / other"
       ],
       "topic": "Youth screen exposure, manipulative design and safety",
       "priority": true,
-      "origin": "Historical political source review · Reviewed official publication",
+      "origin": "Historical political source review · Original HHS release and complete original advisory retrieved; publication date confirmed.",
       "historical_not_new": true,
       "alert": false,
       "deadline": "",
@@ -90680,6 +90682,65 @@
       "role": "Government official",
       "proposition": "Child protection and safe digital participation",
       "stance": "Supports child rights and collaborative digital safety education"
+    },
+    {
+      "id": "US-OSG-20260520-HARIDOPOLOS",
+      "market": "US",
+      "instrument": "",
+      "date": "2026-05-20",
+      "kind": "Statement",
+      "stage": "Official historical statement",
+      "title": "Stephanie Haridopolos · Child safety across platforms",
+      "summary": "Haridopolos called for urgent safeguards at home, at school and across platforms. She framed harmful digital experiences as a concern for children’s thinking, emotions and real-world interaction, and identified the advisory as practical guidance for families and communities.",
+      "url": "https://www.hhs.gov/press-room/secretary-kennedy-announces-hhs-action-reduce-harmful-screen-use-protect-children-online.html",
+      "citations": [
+        "https://www.hhs.gov/press-room/secretary-kennedy-announces-hhs-action-reduce-harmful-screen-use-protect-children-online.html"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Youth screen exposure, manipulative design and safety",
+      "priority": true,
+      "origin": "Original HHS press release retrieved and publication date confirmed. Historical review.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "",
+      "speaker": "Stephanie Haridopolos",
+      "office": "Director of National Health Communications, Office of the Surgeon General",
+      "role": "Government official",
+      "proposition": "Youth screen exposure, manipulative design and safety",
+      "stance": "Supports urgent child protection across platforms"
+    },
+    {
+      "id": "US-OSG-20260520-SCREEN-ADVISORY",
+      "market": "US",
+      "instrument": "",
+      "date": "2026-05-20",
+      "kind": "Guidance",
+      "stage": "Nonbinding public health advisory",
+      "title": "Surgeon General recommends safety defaults and changes to engagement design",
+      "summary": "The advisory recommends removing time-maximizing design features, including autoplay, infinite scroll, recommendations and reward notifications. It calls for high-privacy child defaults, privacy-preserving age assurance, limits on stranger messaging, accessible parental controls, independent research and user opt-outs. These are voluntary public health recommendations, distinct from statutory obligations.",
+      "url": "https://www.hhs.gov/sites/default/files/us-surgeon-generals-advisory-warning-on-the-harms-of-screen-use.pdf#page=35",
+      "citations": [
+        "https://www.hhs.gov/press-room/secretary-kennedy-announces-hhs-action-reduce-harmful-screen-use-protect-children-online.html",
+        "https://www.hhs.gov/sites/default/files/us-surgeon-generals-advisory-warning-on-the-harms-of-screen-use.pdf#page=35",
+        "https://www.hhs.gov/sites/default/files/us-surgeon-generals-advisory-warning-on-the-harms-of-screen-use.pdf#page=36"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Youth screen exposure, manipulative design and safety",
+      "priority": true,
+      "origin": "Original 43-page advisory retrieved and pp. 35–36 checked against May 20 HHS release. Historical review.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": ""
     }
   ],
   "corrections": {
