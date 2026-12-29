@@ -6,17 +6,17 @@
   "latestWeeklyIssueRoutes": 701,
   "overlap": 274,
   "rechecked": 721,
-  "retrieved": 489,
-  "unresolved": 232,
+  "retrieved": 490,
+  "unresolved": 231,
   "deferred": 9,
-  "dated": 92,
+  "dated": 93,
   "currentBodyParsed": 8,
   "originalEarlierStillUnreachable": 177,
   "macChecked": 406,
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 51,
+  "fallbackMapped": 53,
   "rows": [
     {
       "market": "AE",
@@ -364,9 +364,9 @@
       "currentParsedBody": false,
       "weeklyBodySample": false,
       "alternative": {
-        "url": "https://minister.infrastructure.gov.au/wells/media-release",
-        "label": "Minister’s public indexed releases",
-        "scope": "Public index exposed both the Digital Duty of Care passage and new powers releases. Direct catalogue retrieval timed out; exact statutory text available separately."
+        "url": "https://minister.infrastructure.gov.au/wells/media-release/appointment-acting-esafety-commissioner",
+        "label": "Official acting eSafety Commissioner appointment",
+        "scope": "Indexed ministerial release dated December 10 reviewed; direct catalogue and article retrieval remain inaccessible."
       }
     },
     {
@@ -402,9 +402,9 @@
       "currentParsedBody": false,
       "weeklyBodySample": false,
       "alternative": {
-        "url": "https://minister.infrastructure.gov.au/wells/media-release",
-        "label": "Minister’s public indexed releases",
-        "scope": "Public index exposed both the Digital Duty of Care passage and new powers releases. Direct catalogue retrieval timed out; exact statutory text available separately."
+        "url": "https://minister.infrastructure.gov.au/wells/media-release/appointment-acting-esafety-commissioner",
+        "label": "Official acting eSafety Commissioner appointment",
+        "scope": "Indexed ministerial release dated December 10 reviewed; direct catalogue and article retrieval remain inaccessible."
       }
     },
     {
@@ -650,9 +650,9 @@
       "currentParsedBody": false,
       "weeklyBodySample": false,
       "alternative": {
-        "url": "https://www.esafety.gov.au/newsroom/media-releases/esafety-uk-and-eu-regulators-take-stock-of-cooperation-on-child-safety-online",
-        "label": "eSafety original indexed trilateral statement",
-        "scope": "Public indexed statement verified. Direct eSafety route still inaccessible; regulator announces holiday portal restrictions from December 24 to January 4."
+        "url": "https://www.esafety.gov.au/newsroom/media-releases/esafety-issues-first-infringement-notice-for-alleged-failure-to-comply-with-new-social-media-minimum-age-evidence-gathering-powers",
+        "label": "Official December 10 TikTok infringement notice announcement",
+        "scope": "Official indexed body identifies A$364,000 notice and five ongoing investigations. Direct original transfer unavailable; does not certify the newsroom."
       }
     },
     {
@@ -669,9 +669,9 @@
       "currentParsedBody": false,
       "weeklyBodySample": false,
       "alternative": {
-        "url": "https://www.esafety.gov.au/newsroom/media-releases/esafety-uk-and-eu-regulators-take-stock-of-cooperation-on-child-safety-online",
-        "label": "eSafety original indexed trilateral statement",
-        "scope": "Public indexed statement verified. Direct eSafety route still inaccessible; regulator announces holiday portal restrictions from December 24 to January 4."
+        "url": "https://www.esafety.gov.au/newsroom/media-releases/esafety-issues-first-infringement-notice-for-alleged-failure-to-comply-with-new-social-media-minimum-age-evidence-gathering-powers",
+        "label": "Official December 10 TikTok infringement notice announcement",
+        "scope": "Official indexed body identifies A$364,000 notice and five ongoing investigations. Direct original transfer unavailable; does not certify the newsroom."
       }
     },
     {
@@ -686,7 +686,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://www.esafety.gov.au/research/social-media-age-restrictions-evaluation/six-months-on-snapshot",
+        "label": "Official six-month evaluation snapshot",
+        "scope": "Complete indexed official excerpt and report findings available; direct full document transfer unavailable during this check. No causal conclusion or complete research corpus certified."
+      }
     },
     {
       "market": "AU",
@@ -6224,13 +6229,18 @@
       "url": "https://privacy.gov.ph/news-2/",
       "previous": "Partial · 1 queued · HTTP 404",
       "weeklyIssue": "Partial · 1 queued · HTTP 404",
-      "cloud": "Not separately rechecked",
+      "cloud": "HTTP 200 · actual news hub retrieved",
       "mac": "HTTP 403",
-      "current": "HTTP 403",
-      "state": "unresolved",
-      "dated": 0,
+      "current": "Transport retrieved; native category routes verified",
+      "state": "dated leads",
+      "dated": 1,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://privacy.gov.ph/category/news-and-events/press-releases/",
+        "label": "Original NPC dated press archive and article bodies",
+        "scope": "Actual December 17 youth education release, October 19 Globe agreement, September 22 show-cause and September 23 advisory bodies retrieved. Latest press-release category publication December 19; window after that remains unverified."
+      }
     },
     {
       "market": "PH",
@@ -6262,7 +6272,7 @@
       "alternative": {
         "url": "https://senate.gov.ph/legacy/lis_bills/4900946746%21.pdf",
         "label": "Original Senate third-reading bill PDF",
-        "scope": "244-page SAGIP BATA Senate version recovered; current bill docket and final enrolled text remain separate gaps."
+        "scope": "244-page SAGIP BATA Senate version recovered; current bill docket and final enrolled text remain separate gaps. SMART Kids indexed official docket remains pending conference committee November 9; LawPhil mirror does not show a later enacted law. Final text unverified."
       }
     },
     {
@@ -10494,7 +10504,9 @@
       "weeklyBodySample": false
     }
   ],
-  "note": "Reconciles earlier transport failures and latest weekly route issues. Cloud and Mac checks are independent of document coverage. A targeted follow-up in South Korea and Australia restored access to 29 previously inaccessible routes. Dated record cues and parsed body candidates still require scope review. Official alternatives may cover a narrower scope.",
+  "note": "Reconciles earlier transport failures and latest weekly route issues. Cloud and Mac checks are independent of document coverage. A further Philippines and Australia audit restored the NPC news hub and two native category routes. Official alternatives may cover a narrower scope; direct indexed source coverage remains separate.",
   "followupChecked": 55,
-  "followupAdditional": 29
+  "followupAdditional": 29,
+  "nextFollowupChecked": 40,
+  "nextFollowupAdditional": 1
 }

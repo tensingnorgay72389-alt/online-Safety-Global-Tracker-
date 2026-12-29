@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "registered": 1037,
+  "registered": 1039,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 245,
-  "http200": 160,
+  "countedProbeAttempts": 279,
+  "http200": 174,
   "rows": [
     {
       "market": "AE",
@@ -16,9 +16,9 @@
     {
       "market": "AU",
       "registered": 34,
-      "targetedProbes": 7,
-      "http200": 3,
-      "note": "Federal Register original Digital Duty of Care Act retrieved. Selected official indexed releases available; full primary parliamentary collection remains inaccessible."
+      "targetedProbes": 20,
+      "http200": 6,
+      "note": "Federal Register original Digital Duty of Care Act retrieved. Selected official indexed releases available; full primary parliamentary collection remains inaccessible. OpenAustralia mirror catalogues and original OAIC release retrieved; eSafety and minister originals still unavailable via direct transport. Official indexed December 10 TikTok infringement and acting commissioner appointment reviewed."
     },
     {
       "market": "BR",
@@ -113,10 +113,10 @@
     },
     {
       "market": "PH",
-      "registered": 35,
-      "targetedProbes": 29,
-      "http200": 8,
-      "note": "Actual official Senate September 7 and May 6 journals, SB 1819 third-reading draft and SB 2299 scanned filed bill, and House HB11566 scanned third-reading PDF retrieved. Fourteen other targeted routes either blocked or indexed only; full Senate SMART Kids third-reading text and final enrolled SAGIP BATA text still unavailable. PIA news/press articles and Senate library mirror returned HTTP403; House document-directory HTTP200 had zero bytes, not an index."
+      "registered": 37,
+      "targetedProbes": 50,
+      "http200": 19,
+      "note": "Actual official Senate September 7 and May 6 journals, SB 1819 third-reading draft and SB 2299 scanned filed bill, and House HB11566 scanned third-reading PDF retrieved. Fourteen other targeted routes either blocked or indexed only; full Senate SMART Kids third-reading text and final enrolled SAGIP BATA text still unavailable. PIA news/press articles and Senate library mirror returned HTTP403; House document-directory HTTP200 had zero bytes, not an index. NPC news hub, press statements, public advisories and press releases now reach real pages. Original dated September 22 and 23, October 19 and December 17 articles retrieved. Latest press-release card December 19, and final enacted SAGIP BATA / SMART Kids text remains unverified. PNA commercial-use terms restrict automated reuse; manual source lead only."
     },
     {
       "market": "PK",
@@ -1086,6 +1086,34 @@
       "title": "Online Safety Amendment (Digital Duty of Care) Act 2026",
       "url": "https://www.legislation.gov.au/C2026A00117/asmade/2026-12-02/text/original/epub/OEBPS/document_1/document_1.html",
       "status": "HTTP 200 exact original statute; assent December 2, 2026. Schedule 2 duty commences December 2, 2027. Parliamentary route remains inaccessible."
+    },
+    {
+      "market": "PH",
+      "class": "Native regulator archives",
+      "title": "NPC public advisories and press statements",
+      "url": "https://privacy.gov.ph/category/press-statement/",
+      "status": "HTTP 200 native dated archive plus exact original document samples. Parser separates published and edited dates; historical stale archive explicitly recorded."
+    },
+    {
+      "market": "PH",
+      "class": "Original regulator release",
+      "title": "NPC Kabataang Digital youth privacy education",
+      "url": "https://privacy.gov.ph/npc-promotes-responsible-digital-citizenship-among-the-youth-through-the-kabataang-digital-campaign/",
+      "status": "Complete dated original article HTTP 200, December 17, 2026; attributed Commissioner Barcena remarks."
+    },
+    {
+      "market": "AU",
+      "class": "Indexed original regulator publication",
+      "title": "TikTok infringement notice and ongoing investigations",
+      "url": "https://www.esafety.gov.au/newsroom/media-releases/esafety-issues-first-infringement-notice-for-alleged-failure-to-comply-with-new-social-media-minimum-age-evidence-gathering-powers",
+      "status": "Official indexed body verified, direct HTML transfer unavailable. December 10, 2026; no adjudicated account violation."
+    },
+    {
+      "market": "AU",
+      "class": "Indexed original ministerial release",
+      "title": "Acting eSafety Commissioner appointment",
+      "url": "https://minister.infrastructure.gov.au/wells/media-release/appointment-acting-esafety-commissioner",
+      "status": "Official indexed release verified; direct retrieval unavailable. Kathryn King begins January 16, 2027."
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."
