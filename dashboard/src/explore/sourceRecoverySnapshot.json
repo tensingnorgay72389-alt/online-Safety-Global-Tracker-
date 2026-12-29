@@ -16,7 +16,7 @@
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 82,
+  "fallbackMapped": 83,
   "rows": [
     {
       "market": "AE",
@@ -7555,7 +7555,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://www.obec.go.th/category/%e0%b8%8a%e0%b9%88%e0%b8%b2%e0%b8%a7%e0%b8%aa%e0%b8%b2%e0%b8%a3%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b8%81%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%a3%e0%b8%b2%e0%b8%a2%e0%b8%a7%e0%b8%b1%e0%b8%99%e0%b8%82%e0%b8%ad/",
+        "label": "Office of the Basic Education Commission executive news",
+        "scope": "Official education agency archive with ten untimed leads and three original dated article bodies. Supplemental agency coverage only; ministry-wide releases remain incomplete."
+      }
     },
     {
       "market": "TH",
@@ -10649,7 +10654,7 @@
       "weeklyBodySample": false
     }
   ],
-  "note": "Publications Office Cellar provides an official delayed verbatim report corpus: 53 original transcripts and one minutes record. The latest sitting is December 18, 2025. Two Thai Gazette PDFs returned original bytes; the relevant text layer is fragmented. Exact national and state endpoint failure counts are unchanged.",
+  "note": "Official Journal Cellar yielded 53 original European Parliament verbatim reports, with late publication and no 2026 sitting coverage. Thai Gazette original visually reviewed, native printed date preserved while numerical OCR remains partial. OBEC executive news supplies a validated education agency alternative. Exact national and state endpoint failure counts are unchanged.",
   "followupChecked": 55,
   "followupAdditional": 29,
   "nextFollowupChecked": 40,

@@ -10055,7 +10055,7 @@
         "Service providers, hosting and social-media services, expressly including multiplayer online games and virtual worlds.",
         "No risk tiers. The Section 15 safe harbor is conditional on completing the prescribed procedures; distinct outer clocks apply to unavoidable delays under official orders."
       ],
-      "evidence": "Official Royal Gazette PDF text indexed; direct retrieval from cloud returned HTTP 403. Exact text and publication dates matched to publisher index.",
+      "evidence": "Original three-page Royal Gazette PDF retrieved and visually reviewed. Printed issue date, clauses 1 to 4 and signature date verified. Automated Thai OCR remains partial because numeric clause markers require review.",
       "alert": false,
       "historical_not_new": true
     },
@@ -10080,7 +10080,7 @@
         "Computer data under Section 20(5), including content on digital platforms where the legal criteria are met.",
         "No risk tiers. This notification governs emergency court applications rather than a new platform-specific liability statute."
       ],
-      "evidence": "Official Royal Gazette PDF text indexed; direct retrieval from cloud returned HTTP 403. Exact text and publication dates matched to publisher index.",
+      "evidence": "Original three-page Royal Gazette PDF retrieved and visually reviewed. Printed issue date, clauses 1 to 4 and signature date verified. Automated Thai OCR remains partial because numeric clause markers require review.",
       "alert": false,
       "historical_not_new": true
     },
@@ -70037,7 +70037,7 @@
       "topic": "Online content removal and intermediary liability",
       "cues": [],
       "priority": true,
-      "origin": "Historical review · official indexed source",
+      "origin": "Historical review · official Gazette original visually reviewed",
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
@@ -70050,7 +70050,7 @@
       "title": "Ministry Notification on Urgent Court Applications to Suppress or Remove Computer Data, B.E. 2569 (2026)",
       "kind": "Legislation",
       "stage": "Effective",
-      "summary": "Designated officials can seek an emergency court order with supporting evidence and report promptly to the minister. The notification defines urgency without imposing a new blanket platform removal deadline.",
+      "summary": "Designated officials must promptly petition the competent court with supporting evidence for suppression or removal and report to the minister. The notification defines urgency without imposing a new blanket platform removal deadline.",
       "url": "https://ratchakitcha.soc.go.th/documents/120935.pdf",
       "citations": [
         "https://ratchakitcha.soc.go.th/documents/120935.pdf"
@@ -70061,7 +70061,7 @@
       "topic": "Online content removal and intermediary liability",
       "cues": [],
       "priority": true,
-      "origin": "Historical review · official indexed source",
+      "origin": "Historical review · official Gazette original visually reviewed",
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
@@ -89510,6 +89510,127 @@
       "instrument": "",
       "party": "Renew",
       "span": "C/2026/00378 | section d1e5727-1-1 | turn 19 | OJ publication 2026-01-22"
+    },
+    {
+      "id": "TH-OBEC-20261117-KWANDET",
+      "market": "TH",
+      "instrument": "",
+      "date": "2026-11-17",
+      "title": "Thanu Kwandet: joint school cyber safety and reporting framework",
+      "kind": "Political statement",
+      "stage": "Proposed interagency cooperation",
+      "summary": "Kwandet proposed a joint team, formal cooperation agreement, incident-reporting and assistance channels, teacher training, and cyber safety lessons covering scams, online gambling and AI. He called for proactive investigations and disruption of online harms, particularly child sexual exploitation. The article reports a proposal, not an enacted platform duty.",
+      "url": "https://www.obec.go.th/%e0%b8%aa%e0%b8%9e%e0%b8%90-%e0%b8%ab%e0%b8%b2%e0%b8%a3%e0%b8%b7%e0%b8%ad%e0%b8%95%e0%b8%b3%e0%b8%a3%e0%b8%a7%e0%b8%88%e0%b9%84%e0%b8%8b%e0%b9%80%e0%b8%9a%e0%b8%ad%e0%b8%a3%e0%b9%8c-%e0%b9%80/",
+      "citations": [
+        "https://www.obec.go.th/%e0%b8%aa%e0%b8%9e%e0%b8%90-%e0%b8%ab%e0%b8%b2%e0%b8%a3%e0%b8%b7%e0%b8%ad%e0%b8%95%e0%b8%b3%e0%b8%a3%e0%b8%a7%e0%b8%88%e0%b9%84%e0%b8%8b%e0%b9%80%e0%b8%9a%e0%b8%ad%e0%b8%a3%e0%b9%8c-%e0%b9%80/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child-focused digital literacy and incident reporting",
+      "priority": true,
+      "origin": "Actual official body retrieved; meeting November 17, publisher date November 18, 2026.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Thanu Kwandet",
+      "office": "Secretary-General, Office of the Basic Education Commission",
+      "role": "Government official",
+      "target": "",
+      "stance": "Supports coordinated digital safety education and reporting",
+      "proposition": "Child-focused digital literacy and incident reporting"
+    },
+    {
+      "id": "TH-MDES-20260903-SOMCHAI-META",
+      "market": "TH",
+      "instrument": "",
+      "date": "2026-09-03",
+      "title": "Nan Boonthida Somchai: age-appropriate platform content, parental literacy and account verification",
+      "kind": "Political statement",
+      "stage": "Ministerial platform dialogue",
+      "summary": "Somchai called for age-appropriate content, stronger account verification beyond email-only registration, clear labeling of generative AI content and broader parental awareness. She asked ETDA to coordinate guidance for parents with Meta and other platforms, including in regional communities. These were cooperation proposals, not new binding rules.",
+      "url": "https://mdes.go.th/news/detail/11469-%E0%B8%A3%E0%B8%A1%E0%B8%8A-%E0%B8%94%E0%B8%B5%E0%B8%AD%E0%B8%B5-%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%B7%E0%B8%AD-META-%E0%B8%A2%E0%B9%89%E0%B8%B3%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%81%E0%B8%B2%E0%B8%A3-Online-Safety-%E0%B8%A2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%95%E0%B8%A3%E0%B8%B0%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%B9%E0%B9%89%E0%B8%9A%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%81%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C-%E0%B8%94%E0%B8%B9%E0%B9%81%E0%B8%A5%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B8%AD%E0%B8%94%E0%B8%A0%E0%B8%B1%E0%B8%A2%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81-%E0%B9%80%E0%B8%A2%E0%B8%B2%E0%B8%A7%E0%B8%8A%E0%B8%99",
+      "citations": [
+        "https://mdes.go.th/news/detail/11469-%E0%B8%A3%E0%B8%A1%E0%B8%8A-%E0%B8%94%E0%B8%B5%E0%B8%AD%E0%B8%B5-%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%B7%E0%B8%AD-META-%E0%B8%A2%E0%B9%89%E0%B8%B3%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%81%E0%B8%B2%E0%B8%A3-Online-Safety-%E0%B8%A2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%95%E0%B8%A3%E0%B8%B0%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%B9%E0%B9%89%E0%B8%9A%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%81%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C-%E0%B8%94%E0%B8%B9%E0%B9%81%E0%B8%A5%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B8%AD%E0%B8%94%E0%B8%A0%E0%B8%B1%E0%B8%A2%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81-%E0%B9%80%E0%B8%A2%E0%B8%B2%E0%B8%A7%E0%B8%8A%E0%B8%99",
+        "https://www.thaigov.go.th/th/news/168483",
+        "https://www.kaohoon.com/news/860248"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age-appropriate platform content and account assurance",
+      "priority": true,
+      "origin": "Actual ministry original retrieved; government and media reproduce same event.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Nan Boonthida Somchai",
+      "office": "Deputy Minister of Digital Economy and Society",
+      "role": "Minister",
+      "target": "",
+      "stance": "Supports stronger account verification and parental tools",
+      "proposition": "Age-appropriate platform content and account assurance"
+    },
+    {
+      "id": "TH-PMO-20260709-ESPORTS",
+      "market": "TH",
+      "instrument": "",
+      "date": "2026-07-09",
+      "title": "Patdarasmi Thongsaluaykorn: nationwide youth esports and skills development",
+      "kind": "Political statement",
+      "stage": "Government program announcement",
+      "summary": "The deputy spokesperson presented a nationwide school esports competition with Garena and education partners as a vehicle for strategic thinking, teamwork and self-regulation. The government plans to use the network to foster digital talent and local technology startups. This is industry and youth development policy.",
+      "url": "https://www.thaigov.go.th/th/news/166135",
+      "citations": [
+        "https://www.thaigov.go.th/th/news/166135",
+        "https://www.prd.go.th/th/content/category/detail/id/33/iid/520285",
+        "https://www.pptvhd36.com/news/%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A1/279256"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Youth esports and gaming-industry development",
+      "priority": true,
+      "origin": "Official government and PRD indexed original text plus attributed media corroboration; direct PRD requests returned HTTP 503.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Patdarasmi Thongsaluaykorn",
+      "office": "Deputy spokesperson, Office of the Prime Minister",
+      "role": "Government official",
+      "target": "",
+      "stance": "Supports youth esports skills development",
+      "proposition": "Youth esports and gaming-industry development"
+    },
+    {
+      "id": "TH-PMO-20261005-SCHOOL-ONLINE",
+      "market": "TH",
+      "instrument": "",
+      "date": "2026-10-05",
+      "title": "Patdarasmi Thongsaluaykorn: child online harm, screen time and cyberbullying",
+      "kind": "Political statement",
+      "stage": "Government policy announcement",
+      "summary": "The deputy spokesperson said the government plans criminal-law amendments addressing online harms against children, guidance on age-appropriate screen time, and discussions with social media providers on cyberbullying. The education ministry also plans a real-time incident-reporting channel. Specific legislative text and implementation dates remain unconfirmed.",
+      "url": "https://www.prd.go.th/th/content/category/detail/id/33/iid/547842",
+      "citations": [
+        "https://www.prd.go.th/th/content/category/detail/id/33/iid/547842",
+        "https://www.thaipost.net/general-news/1082373/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child online harms and cyberbullying safeguards",
+      "priority": true,
+      "origin": "Official PRD indexed text corroborated by Thai Post; direct PRD HTTP 503. No draft text verified.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Patdarasmi Thongsaluaykorn",
+      "office": "Deputy spokesperson, Office of the Prime Minister",
+      "role": "Government official",
+      "target": "",
+      "stance": "Supports stronger child-harm protections and screen-time guidance",
+      "proposition": "Child online harms and cyberbullying safeguards"
     }
   ],
   "corrections": {

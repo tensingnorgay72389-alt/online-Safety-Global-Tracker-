@@ -4560,6 +4560,44 @@
         "url": "https://publications.europa.eu/resource/cellar/249040eb-f73b-11f0-b9bc-01aa75ed71a1.0006.03/DOC_1#d1e5727-1-1",
         "stanceEvidence": "official-transcript"
       }
+    ],
+    "TH-OBEC-20261117-KWANDET": [
+      {
+        "instrument": "",
+        "proposition": "Child-focused digital literacy and incident reporting",
+        "stance": "Supports coordinated digital safety education and reporting",
+        "rationale": "Proposed a joint education and police framework and school-level cyber safety resources."
+      }
+    ],
+    "TH-MDES-20260903-SOMCHAI-META": [
+      {
+        "instrument": "",
+        "proposition": "Age-appropriate platform content and account assurance",
+        "stance": "Supports stronger account verification and parental tools",
+        "rationale": "Urged account verification beyond email-only sign-up alongside parental literacy and age-appropriate content."
+      },
+      {
+        "instrument": "",
+        "proposition": "Labeling of generative AI content",
+        "stance": "Supports clearer AI content labeling",
+        "rationale": "Asked services to identify the status of AI-generated content clearly."
+      }
+    ],
+    "TH-PMO-20260709-ESPORTS": [
+      {
+        "instrument": "",
+        "proposition": "Youth esports and gaming-industry development",
+        "stance": "Supports youth esports skills development",
+        "rationale": "Framed structured educational competitions as a way to build technical, interpersonal and self-regulation skills."
+      }
+    ],
+    "TH-PMO-20261005-SCHOOL-ONLINE": [
+      {
+        "instrument": "",
+        "proposition": "Child online harms and cyberbullying safeguards",
+        "stance": "Supports stronger child-harm protections and screen-time guidance",
+        "rationale": "Reported plans for criminal-law changes, appropriate screen time and industry discussions on cyberbullying."
+      }
     ]
   },
   "excluded": {

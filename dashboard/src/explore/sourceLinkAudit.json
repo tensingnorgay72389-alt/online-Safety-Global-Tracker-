@@ -2640,8 +2640,8 @@
       "note": "Official Royal Gazette PDF text and exact operative clauses verified via publisher-indexed body; cloud direct request returned HTTP 403. Public URL retained."
     },
     "https://ratchakitcha.soc.go.th/documents/120935.pdf": {
-      "state": "access_unconfirmed",
-      "note": "Official Royal Gazette PDF text and exact operative clauses verified via publisher-indexed body; cloud direct request returned HTTP 403. Public URL retained."
+      "state": "retrieved",
+      "note": "Official original three-page Royal Gazette PDF (HTTP 200), visually reviewed. Printed dates and operative clauses verified; automated Thai OCR remains partial."
     },
     "https://jdih.komdigi.go.id/produk_hukum/unduh/id/935/t/keputusan%2Bmenteri%2Bkomunikasi%2Bdan%2Binformatika%2Bnomor%2B522%2Btahun%2B2024": {
       "state": "retrieved",
@@ -3214,6 +3214,22 @@
     "https://publications.europa.eu/resource/cellar/bf26f07a-de86-11f1-ba80-01aa75ed71a1.0001.02/DOC_1": {
       "state": "retrieved",
       "note": "Actual original 16-page COM(2026) 1110 final, 2026/0357 COD companion Simplification Directive PDF retrieved. Separate instrument from the Digital Fairness Act COM(2026) 1100; not the DFA substantive provisions."
+    },
+    "https://www.obec.go.th/%e0%b8%aa%e0%b8%9e%e0%b8%90-%e0%b8%ab%e0%b8%b2%e0%b8%a3%e0%b8%b7%e0%b8%ad%e0%b8%95%e0%b8%b3%e0%b8%a3%e0%b8%a7%e0%b8%88%e0%b9%84%e0%b8%8b%e0%b9%80%e0%b8%9a%e0%b8%ad%e0%b8%a3%e0%b9%8c-%e0%b9%80/": {
+      "state": "retrieved",
+      "note": "Actual official body retrieved; meeting November 17, publisher date November 18, 2026."
+    },
+    "https://mdes.go.th/news/detail/11469-%E0%B8%A3%E0%B8%A1%E0%B8%8A-%E0%B8%94%E0%B8%B5%E0%B8%AD%E0%B8%B5-%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%B7%E0%B8%AD-META-%E0%B8%A2%E0%B9%89%E0%B8%B3%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%81%E0%B8%B2%E0%B8%A3-Online-Safety-%E0%B8%A2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%95%E0%B8%A3%E0%B8%B0%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%B9%E0%B9%89%E0%B8%9A%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%81%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C-%E0%B8%94%E0%B8%B9%E0%B9%81%E0%B8%A5%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B8%AD%E0%B8%94%E0%B8%A0%E0%B8%B1%E0%B8%A2%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81-%E0%B9%80%E0%B8%A2%E0%B8%B2%E0%B8%A7%E0%B8%8A%E0%B8%99": {
+      "state": "retrieved",
+      "note": "Actual ministry original retrieved; government and media reproduce same event."
+    },
+    "https://www.thaigov.go.th/th/news/166135": {
+      "state": "access_unconfirmed",
+      "note": "Official government and PRD indexed original text plus attributed media corroboration; direct PRD requests returned HTTP 503."
+    },
+    "https://www.prd.go.th/th/content/category/detail/id/33/iid/547842": {
+      "state": "access_unconfirmed",
+      "note": "Official PRD indexed text corroborated by Thai Post; direct PRD HTTP 503. No draft text verified."
     }
   },
   "limitations": "Exact primary document bodies, indexed original evidence, mirrors, candidate locators and access restrictions are reported separately. This focused audit does not establish complete global URL or parliamentary certification.",

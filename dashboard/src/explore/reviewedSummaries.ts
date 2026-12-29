@@ -24046,7 +24046,7 @@ Object.assign(detailedLaws, {
       {
         "sector": "General / other",
         "provision": "Clause 3",
-        "text": "An official designated by the ministry permanent secretary may file a petition with evidence directly in the competent court, requesting rapid suppression or removal, and promptly report to the minister."
+        "text": "An official designated by the ministry permanent secretary must promptly petition the competent court with evidence for suppression or removal and report promptly to the minister."
       },
       {
         "sector": "General / other",

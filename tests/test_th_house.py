@@ -154,3 +154,46 @@ def test_tp_public_news_reporting_not_verbatim():
     article=BeautifulSoup('<h1>Question</h1><span>26 พ.ย. 2569 14:43 น.</span><article class="font-sarabun"><p>'+'actual article content '*10+'</p></article>',"html.parser")
     body=tp_news(TP_NEWS+'/36662',article,True,'2026-11-26')[0]
     assert body[0]=='body' and 'not verbatim' in body[4]
+
+
+def test_gazette_legacy_native_header_outranks_ocr_numbers(monkeypatch):
+    from ts_monitor import official_records as rec
+    from types import SimpleNamespace
+    native="\x0f\x19\x1b\x0f"*25+"\nหน้า  ๑๔\nเล่ม   ๑๔๓ ตอนพิเศษ   ๑๗๖    ง ราชกิจจานุเบกษา ๑๗   กรกฎาคม   ๒๕๖๙"
+    ocr="ประกาศกระทรวงดิจิทัลเพื่อเศรษฐกิจและสังคม ข้อมูลคอมพิวเตอร์ วันที่ 18 กรกฎาคม 2569"
+    monkeypatch.setattr(rec,"PdfReader",lambda *_:SimpleNamespace(pages=[SimpleNamespace(extract_text=lambda:native)]))
+    monkeypatch.setattr(rec,"ocr_languages",lambda:{"tha","eng"})
+    def fake(cmd,**kw):
+        if cmd[0]=="pdftoppm":
+            assert cmd[cmd.index("-r")+1]=="250"
+            return b"image"
+        return ocr.encode()
+    monkeypatch.setattr(rec.subprocess,"check_output",fake)
+    u="https://ratchakitcha.soc.go.th/documents/120935.pdf"
+    src=Source("th","legislation","Royal Gazette",u)
+    row,=rec.parse_page(u,b"%PDF","application/pdf",src)
+    assert row[3]=="2026-07-17"
+    assert "[Native Gazette header]" in row[4] and "[OCR unresolved]" in row[4]
+    assert ocr in row[4]
+    with pytest.raises(ValueError,match="publication_date_conflict"):
+        list(rec.parse_page(u,b"%PDF","application/pdf",src,listing_published="2026-07-18"))
+    assert not rec.thai_gazette_native_publication("[OCR] "+ocr)
+    other=row[4].replace("๑๗   กรกฎาคม","๑๘   กรกฎาคม")
+    with pytest.raises(ValueError,match="publication_date_conflict"):
+        rec.thai_gazette_native_publication(row[4]+"\n"+other)
+
+
+def test_obec_executive_archive_dates_are_from_article():
+    from ts_monitor import th_obec as o
+    u="https://www.obec.go.th/%e0%b8%81/"
+    src=Source("th","ministerial_release","OBEC",o.CATEGORY)
+    html=f'<div class="category1__post"><a class="text-decoration-none" href="{u}">Child safety</a></div>'
+    rows=list(parse_page(o.CATEGORY,html.encode(),"text/html",src))
+    assert rows[0]==("doc",u,"Child safety","","") and rows[1][0]=="scope_gap"
+    detail='<h1 class="article__title">Title</h1><div class="articleextension__detail"><div class="item"><i class="icofont-clock-time"></i>18 พ.ย. 2026</div></div><div class="articlecontent__body">'+"หลักฐานความปลอดภัยของเด็ก "*12+'</div>'
+    row,=parse_page(u,detail.encode(),"text/html",src,detail=True)
+    assert row[0]=="body" and row[3]=="2026-11-18"
+    with pytest.raises(ValueError,match="publication_date_conflict"):
+        list(parse_page(u,detail.encode(),"text/html",src,detail=True,listing_published="2026-11-17"))
+    assert not o.safe_article("https://evil.test/%e0%b8%81/")
+    assert not o.safe_article("https://www.obec.go.th/category/%e0%b8%81/")
