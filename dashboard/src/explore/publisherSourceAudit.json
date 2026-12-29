@@ -3,8 +3,8 @@
   "registered": 1036,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 213,
-  "http200": 134,
+  "countedProbeAttempts": 221,
+  "http200": 136,
   "rows": [
     {
       "market": "AE",
@@ -114,9 +114,9 @@
     {
       "market": "PH",
       "registered": 35,
-      "targetedProbes": 22,
-      "http200": 7,
-      "note": "Actual official Senate September 7 and May 6 journals, SB 1819 third-reading draft and SB 2299 scanned filed bill, and House HB11566 scanned third-reading PDF retrieved. Fourteen other targeted routes either blocked or indexed only; full Senate SMART Kids third-reading text and final enrolled SAGIP BATA text still unavailable."
+      "targetedProbes": 29,
+      "http200": 8,
+      "note": "Actual official Senate September 7 and May 6 journals, SB 1819 third-reading draft and SB 2299 scanned filed bill, and House HB11566 scanned third-reading PDF retrieved. Fourteen other targeted routes either blocked or indexed only; full Senate SMART Kids third-reading text and final enrolled SAGIP BATA text still unavailable. PIA news/press articles and Senate library mirror returned HTTP403; House document-directory HTTP200 had zero bytes, not an index."
     },
     {
       "market": "PK",
@@ -156,9 +156,9 @@
     {
       "market": "US",
       "registered": 62,
-      "targetedProbes": 7,
-      "http200": 7,
-      "note": "FTC original joint Roblox announcement, official case docket and 122-page complaint retrieved, plus COPPA warning release. Existing Pennsylvania record enriched with original federal case evidence; federal and Utah views share one global case. Other state and congressional source gaps remain."
+      "targetedProbes": 8,
+      "http200": 8,
+      "note": "Native FTC month archive parsed successfully (17 dated article cards in December); actual original Roblox body, current docket posting and complaint links replayed. Same joint case retains one event across US, PA and UT. Other source gaps remain."
     },
     {
       "market": "US-AK",
@@ -526,6 +526,20 @@
     }
   ],
   "candidates": [
+    {
+      "market": "US",
+      "class": "Native official monthly archive",
+      "title": "FTC official December press archive",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12",
+      "status": "Actual HTTP200, 17 dated original article cards; new month-specific parser replay validates release, complaint and docket links."
+    },
+    {
+      "market": "PH",
+      "class": "Official public archive candidate",
+      "title": "House published document directory",
+      "url": "https://docs.congress.hrep.online/legisdocs/",
+      "status": "HTTP200 with zero bytes, not usable as a document listing. Exact original PDF links can be retrieved separately."
+    },
     {
       "market": "US",
       "class": "Official original court complaint",
