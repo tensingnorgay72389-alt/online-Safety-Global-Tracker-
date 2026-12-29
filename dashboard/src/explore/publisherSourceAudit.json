@@ -3,8 +3,8 @@
   "registered": 1046,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 387,
-  "http200": 267,
+  "countedProbeAttempts": 403,
+  "http200": 273,
   "rows": [
     {
       "market": "AE",
@@ -93,9 +93,9 @@
     {
       "market": "MX",
       "registered": 25,
-      "targetedProbes": 5,
-      "http200": 2,
-      "note": "Public RSS retrieved; new official archive candidates inaccessible."
+      "targetedProbes": 21,
+      "http200": 8,
+      "note": "Official SIDOF date API recovered 78 October 14 and 131 December 18 dated index entries; original October 14 child safety decree parsed and canonical HTML retrieved. December 18 official gazette PDF retrieved. Transparency homepage reachable, not a legislative archive. SIL session and Gaceta/PDF direct fetches remained blocked; two separate gaming and digital recruitment bills reviewed via official indexed sources only."
     },
     {
       "market": "MY",

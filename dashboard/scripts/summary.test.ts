@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,442);assert.equal(events.length,3127+positionEvidence.length)
+assert.equal(historical.length,444);assert.equal(events.length,3129+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,148)
@@ -548,3 +548,13 @@ assert.ok(byID.get('EU-CPC-20261221-BIENNIAL-REPORT')?.url.includes('ST-17532-20
 assert.ok(detailedLaws["US-S1748-2025"].points.some(x=>x.sector==="Video games"))
 assert.ok(byID.get("US-S1748-2025@2026-12-16")?.stage.includes("no passage"))
 assert.ok(verifiedGovernmentLinks["MY-DR-20261111-TEO-AGE-IDENTITY-A"].includes("MY-DR-20261111-TARMIZI-AGE-Q"))
+
+// Historical proposals remain distinct from Mexico’s operative decree; source limitations
+// must stay visible and never produce a weekly alert.
+for(const id of ['MX-GAME-REWARDS-BALLESTEROS-2026','MX-DIGITAL-RECRUITMENT-CASTRO-2026']){
+ const proposal=historical.find(x=>x.id===id)
+ assert.ok(proposal?.status.includes('Proposed'))
+ assert.ok(byID.has(id+'-INTRO'))
+ assert.equal(weekly(byID.get(id+'-INTRO')!),false)
+}
+assert.equal(detailedLaws['MX-EDS-2026'].source,'https://sidof.segob.gob.mx/notas/docFuente/5801237')

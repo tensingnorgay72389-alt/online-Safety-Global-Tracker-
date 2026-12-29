@@ -9,14 +9,14 @@
   "retrieved": 490,
   "unresolved": 231,
   "deferred": 9,
-  "dated": 93,
-  "currentBodyParsed": 8,
+  "dated": 94,
+  "currentBodyParsed": 9,
   "originalEarlierStillUnreachable": 177,
   "macChecked": 406,
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 61,
+  "fallbackMapped": 63,
   "rows": [
     {
       "market": "AE",
@@ -4949,7 +4949,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://www.sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5205317&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS",
+        "label": "Government SIL indexed legislative session",
+        "scope": "Indexed official November 25 and December 1 summaries expose separate bills; direct session and original PDFs remain inaccessible, so full document collection not verified."
+      }
     },
     {
       "market": "MX",
@@ -4985,12 +4990,12 @@
       "url": "https://sidof.segob.gob.mx/dof/sidof/notas",
       "previous": "Partial · 2 queued · empty_or_unparsed",
       "weeklyIssue": "Partial · 2 queued · empty_or_unparsed",
-      "cloud": "Transport retrieved",
+      "cloud": "HTTP 200 · actual dated index and original decree body",
       "mac": "Not separately rechecked",
-      "current": "Transport retrieved",
-      "state": "reachable, date evidence absent",
-      "dated": 0,
-      "currentParsedBody": false,
+      "current": "Historical date samples: 78 + 131 entries; original decree parsed",
+      "state": "dated leads",
+      "dated": 209,
+      "currentParsedBody": true,
       "weeklyBodySample": true
     },
     {
@@ -5033,7 +5038,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://sidof.segob.gob.mx/dof/sidof/notas",
+        "label": "Official SIDOF open-data date API",
+        "scope": "Two historical date indexes parsed (78 October 14 and 131 December 18 entries) and original child digital safety decree body retrieved. Exact www.dof.gob.mx root remains inaccessible."
+      }
     },
     {
       "market": "MX",
@@ -10544,7 +10554,7 @@
       "weeklyBodySample": false
     }
   ],
-  "note": "Reconciles earlier transport failures and weekly route issues. Official GovInfo reports feed, Judiciary majority/minority and regional Komdigi archives recovered. Full Malaysia November 11 provisional Hansard checked. Exact blocked national routes remain separately unresolved; alternatives cover narrower scopes.",
+  "note": "Reconciles earlier transport failures and weekly route issues. SIDOF date API and original Mexico child safety decree retrieved; original legislative PDFs remain inaccessible. Official GovInfo reports, Judiciary archives, regional Komdigi archives and Malaysia November 11 Hansard previously recovered. Alternatives have specific scope limits.",
   "followupChecked": 55,
   "followupAdditional": 29,
   "nextFollowupChecked": 40,
