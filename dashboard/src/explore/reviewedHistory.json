@@ -88726,6 +88726,195 @@
       "office": "Governor of Iloilo",
       "stance": "Supports coordinated local child online safeguards",
       "proposition": "Child online safety reporting and coordination"
+    },
+    {
+      "market": "AU",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sectors": [
+        "Social media"
+      ],
+      "kind": "Statement",
+      "instrument": "AU-DDOC-2026",
+      "id": "AU-AHRC-20260429-DEKRETSER",
+      "date": "2026-04-29",
+      "title": "Hugh de Kretser · child access review and digital duty of care",
+      "summary": "De Kretser called for close monitoring of the effects of the social media minimum-age law on children and welcomed the commitment to a preventive digital duty of care. He also urged further AI regulation.",
+      "url": "https://humanrights.gov.au/about-us/media-centre/speeches/hugh-de-kretser/australias-human-rights-assessment-national-press-club",
+      "citations": [
+        "https://humanrights.gov.au/about-us/media-centre/speeches/hugh-de-kretser/australias-human-rights-assessment-national-press-club"
+      ],
+      "topic": "Child access · rights and safety",
+      "stage": "National Press Club speech",
+      "origin": "Historical review · original Australian Human Rights Commission material (CC BY 4.0)",
+      "speaker": "Hugh de Kretser",
+      "role": "Regulator / independent human rights commission president",
+      "office": "President, Australian Human Rights Commission",
+      "stance": "Supports preventive duty of care",
+      "proposition": "Systemic digital duty of care"
+    },
+    {
+      "market": "AU",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sectors": [
+        "Social media"
+      ],
+      "kind": "Statement",
+      "instrument": "AU-DDOC-2026",
+      "id": "AU-AHRC-20260917-DEKRETSER",
+      "date": "2026-09-17",
+      "title": "Hugh de Kretser · digital duty of care and rights safeguards",
+      "summary": "De Kretser welcomed a preventive duty, supported opt-in algorithmic recommendations and suggested considering private legal remedies. He sought primary legislation, rather than broad ministerial discretion, for changes to harm categories.",
+      "url": "https://humanrights.gov.au/about-us/media-centre/articles/president-hugh-de-kretser/presidents-message-september-2026",
+      "citations": [
+        "https://humanrights.gov.au/about-us/media-centre/articles/president-hugh-de-kretser/presidents-message-september-2026"
+      ],
+      "topic": "Duty of care · recommender controls · legislative scrutiny",
+      "stage": "President’s policy commentary",
+      "origin": "Historical review · original Australian Human Rights Commission material (CC BY 4.0)",
+      "speaker": "Hugh de Kretser",
+      "role": "Regulator / independent human rights commission president",
+      "office": "President, Australian Human Rights Commission",
+      "stance": "Qualified support for digital duty of care",
+      "proposition": "Systemic digital duty of care"
+    },
+    {
+      "market": "AU",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sectors": [
+        "Social media"
+      ],
+      "kind": "Statement",
+      "instrument": "",
+      "id": "AU-AHRC-20251023-DEKRETSER",
+      "date": "2025-10-23",
+      "title": "Hugh de Kretser · algorithmic amplification and misinformation",
+      "summary": "De Kretser identified social media recommendation incentives that amplify divisive content and misinformation as a concern during a speech on refugee protection. He did not state a specific platform regulation preference.",
+      "url": "https://humanrights.gov.au/about-us/media-centre/speeches/hugh-de-kretser/building-bridges-advancing-refugee-protection-in-a-divided-world",
+      "citations": [
+        "https://humanrights.gov.au/about-us/media-centre/speeches/hugh-de-kretser/building-bridges-advancing-refugee-protection-in-a-divided-world"
+      ],
+      "topic": "Algorithmic amplification · discourse",
+      "stage": "Presidential speech",
+      "origin": "Historical review · original Australian Human Rights Commission material (CC BY 4.0)",
+      "speaker": "Hugh de Kretser",
+      "role": "Regulator / independent human rights commission president",
+      "office": "President, Australian Human Rights Commission",
+      "stance": "",
+      "proposition": "Recommender system incentives"
+    },
+    {
+      "market": "AU",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sectors": [
+        "Social media"
+      ],
+      "kind": "Statement",
+      "instrument": "",
+      "id": "AU-AHRC-20260218-DEKRETSER",
+      "date": "2026-02-18",
+      "title": "Hugh de Kretser · attention incentives and polarization",
+      "summary": "De Kretser described advertising and attention incentives as drivers of controversy and polarization, criticizing social media algorithms that monetize divisive content. He did not propose a specific statutory rule in this speech.",
+      "url": "https://humanrights.gov.au/about-us/media-centre/speeches/hugh-de-kretser/menzies-oration-2026-social-cohesion-and-the-future-of-australia-leadership,-civility,-and-the-greater-good",
+      "citations": [
+        "https://humanrights.gov.au/about-us/media-centre/speeches/hugh-de-kretser/menzies-oration-2026-social-cohesion-and-the-future-of-australia-leadership,-civility,-and-the-greater-good"
+      ],
+      "topic": "Recommender systems · advertising incentives",
+      "stage": "Menzies Oration",
+      "origin": "Historical review · original Australian Human Rights Commission material (CC BY 4.0)",
+      "speaker": "Hugh de Kretser",
+      "role": "Regulator / independent human rights commission president",
+      "office": "President, Australian Human Rights Commission",
+      "stance": "",
+      "proposition": "Recommender system incentives"
+    },
+    {
+      "market": "AU",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sectors": [
+        "Social media"
+      ],
+      "kind": "Statement",
+      "instrument": "AU-OSA-2021",
+      "id": "AU-AHRC-20260724-SMMA-SUBMISSION",
+      "date": "2026-07-24",
+      "title": "Human Rights Commission · minimum-age enforcement submission",
+      "summary": "The Commission supported child safety and effective enforcement, requesting a one-year review of the minimum-age scheme while retaining the existing two-year review. It sought stronger consultation and justification for expanded information-gathering powers, particularly privacy and proportionality safeguards.",
+      "url": "https://humanrights.gov.au/our-work/submissions/technology-and-human-rights/online-safety-amendment-strengthening-enforcement-for-the-social-media-minimum-age-bill-2026",
+      "citations": [
+        "https://humanrights.gov.au/__data/assets/pdf_file/0026/93770/AHRC-Submission-Online-Safety-Amendment-Strengthening-Enforcement-for-the-Social-Media-Minimum-Age-Bill-2026.pdf",
+        "https://humanrights.gov.au/our-work/submissions/technology-and-human-rights/online-safety-amendment-strengthening-enforcement-for-the-social-media-minimum-age-bill-2026"
+      ],
+      "topic": "Child access · investigatory powers · privacy",
+      "stage": "Institutional parliamentary submission",
+      "origin": "Historical review · original Australian Human Rights Commission material (CC BY 4.0)",
+      "office": "Australian Human Rights Commission"
+    },
+    {
+      "market": "AU",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sectors": [
+        "Social media"
+      ],
+      "kind": "Statement",
+      "instrument": "AU-DDOC-2026",
+      "id": "AU-AHRC-20260923-DDOC-SUBMISSION",
+      "date": "2026-09-23",
+      "title": "Human Rights Commission · duty of care exposure draft submission",
+      "summary": "The Commission supported preventive platform duties, urging clearer definitions of harm, narrower delegated ministerial powers and express human rights considerations in risk assessments. It called for adequate public consultation before parliamentary consideration.",
+      "url": "https://humanrights.gov.au/our-work/submissions/technology-and-human-rights/digital-duty-of-care-exposure-bill",
+      "citations": [
+        "https://humanrights.gov.au/__data/assets/pdf_file/0026/93491/AHRC-Submission-Digital-Duty-of-Care-Exposure-Draft-Bill_.pdf",
+        "https://humanrights.gov.au/our-work/submissions/technology-and-human-rights/digital-duty-of-care-exposure-bill"
+      ],
+      "topic": "Risk assessments · human rights safeguards",
+      "stage": "Institutional consultation submission",
+      "origin": "Historical review · original Australian Human Rights Commission material (CC BY 4.0)",
+      "office": "Australian Human Rights Commission"
+    },
+    {
+      "market": "AU",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "kind": "Statement",
+      "instrument": "AU-DDOC-2026",
+      "id": "AU-AHRC-20261030-DDOC-SUBMISSION",
+      "date": "2026-10-30",
+      "title": "Human Rights Commission · duty of care parliamentary submission",
+      "summary": "The Commission welcomed narrower harms and broad service coverage, including generative AI. It recommended proportionate age assurance, human rights assessments before deploying or significantly changing AI-based moderation, politically neutral safeguards and a one-year review of the proposed duty.",
+      "url": "https://humanrights.gov.au/resource-hub/by-resource-type/submissions/technology-and-human-rights/online-safety-amendment-digital-duty-of-care-bill-2026",
+      "citations": [
+        "https://humanrights.gov.au/__data/assets/pdf_file/0022/94090/Online-Safety-Amendment-Digital-Duty-of-Care-Bill-AHRC-Submission.pdf",
+        "https://humanrights.gov.au/resource-hub/by-resource-type/submissions/technology-and-human-rights/online-safety-amendment-digital-duty-of-care-bill-2026"
+      ],
+      "topic": "Child safety · moderation and risk assessments",
+      "stage": "Institutional parliamentary submission",
+      "origin": "Historical review · original Australian Human Rights Commission material (CC BY 4.0)",
+      "office": "Australian Human Rights Commission"
     }
   ],
   "corrections": {
