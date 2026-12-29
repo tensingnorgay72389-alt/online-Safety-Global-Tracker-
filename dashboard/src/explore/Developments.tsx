@@ -1,7 +1,7 @@
 import AuditedSource from './SourceLink'
 import { useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { canonical, directory, instruments, isNamedStakeholder, people, places, related, reviewedNotes } from './model'
+import { canonical, directory, associatedMarkets, instruments, isNamedStakeholder, people, places, related, reviewedNotes } from './model'
 import { politics, verifiedGovernmentLinks } from './reviewedSummaries'
 import {
   periods, developmentKinds, developmentWindow, developmentCutoff, evidenceOf, filterDevelopments,
@@ -44,6 +44,7 @@ function DevelopmentRow({ d, groupIDs, expandObligations }: { d: Development; gr
           {d.sectors.filter(s => s !== 'General / other').map(s => <span key={s}>{s}</span>)}
         </div>
         <h3>{clean(e.title)}</h3>
+        {associatedMarkets(e).length>1&&<p className="development-attribution">Joint action: {associatedMarkets(e).map(m=>directory.get(m)||m).join(", ")}</p>}
         <p className="development-stage">{displayStage(e.stage) || 'Reported action / statement'}{e.deadline &&
           <> <span> · {unverifiedDeadline ? 'Reported deadline (unconfirmed)' : 'Deadline'} {formatDay(e.deadline)}</span></>}</p>
         {(actor || e.venue) && <p className="development-attribution">

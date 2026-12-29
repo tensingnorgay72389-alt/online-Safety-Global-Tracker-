@@ -87291,7 +87291,12 @@
     "e76da19656e1ed2d571092aa0b6d739a": {
       "decision": "include",
       "subject": "Roblox",
-      "jurisdiction": "US-PA"
+      "jurisdiction": "US-PA",
+      "relatedMarkets": [
+        "US",
+        "US-UT"
+      ],
+      "reason": "Single joint federal, Pennsylvania and Utah complaint: FTC matter 2523015, District of Utah case 2:26-cv-01275. Filed December 21; official public announcement December 22. Pending allegations, not a judgment or settlement."
     },
     "cc1ec1b17d151b00ff43ce8e97d44607": {
       "decision": "include",
@@ -88156,6 +88161,26 @@
       "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-secures-historic-legal-victory-against-tiktok-protect-children-and",
       "points": [
         "Court finding described in the official Attorney General release; distinguish the partial ruling from the unresolved claims."
+      ]
+    },
+    "e76da19656e1ed2d571092aa0b6d739a": {
+      "text": "FTC, Pennsylvania and Utah filed a joint civil complaint on December 21, 2026 (public announcement December 22). The complaint alleges deceptive safety and parental-control claims, inadequate safeguards for child communications and COPPA violations. Authorities seek injunctive relief, civil penalties and other remedies. The case is pending; this is distinct from the Texas settlement.",
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2523015robloxcomplaint.pdf",
+      "sources": [
+        {
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+          "title": "FTC announcement · December 22"
+        },
+        {
+          "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2523015-roblox-corporation",
+          "title": "FTC case docket · 2523015"
+        }
+      ],
+      "points": [
+        "Alleged failure to obtain verifiable parental consent and provide required notices before collection or disclosure of children’s personal information.",
+        "Alleged deficiencies in defaults, text and voice chat safeguards, adult contact restrictions and parental account controls.",
+        "The complaint links engagement and communications design with virtual currency, advertising and subscription revenue.",
+        "Filed in US District Court, District of Utah, No. 2:26-cv-01275. Commission authorization 2 to 0; requested remedies remain subject to court determination."
       ]
     }
   },

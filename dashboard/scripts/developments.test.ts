@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { events, asOf, byID, reviewedCases, type Item } from '../src/explore/model.ts'
+import { events, asOf, byID, reviewedCases, associatedMarkets, matchesMarket, type Item } from '../src/explore/model.ts'
 import {
   developmentWindow, developmentCutoff, evidenceOf, isDuplicateDevelopment, reviewedCurrentDay,
   prepareDevelopments, filterDevelopments, groupDevelopments, distinctDevelopmentCount,
@@ -124,3 +124,15 @@ const late=reviewedCurrentDay(all,{period:'week',includeHistory:true})
 assert.ok(late.length>=2)
 assert.ok(late.every(d=>d.event.date===developmentCutoff&&d.evidence==='Current sweep'))
 assert.ok(!late.some(d=>actual('week').some(x=>x.event.id===d.event.id)))
+
+// Joint federal/state action is visible in each jurisdiction but one case globally.
+const jointId='e76da19656e1ed2d571092aa0b6d739a'
+const joint=byID.get(jointId)!
+assert.deepEqual(associatedMarkets(joint),['US-PA','US','US-UT'])
+assert.ok(matchesMarket(joint,'US')&&matchesMarket(joint,'US-UT')&&!matchesMarket(joint,'US-TX'))
+for (const market of associatedMarkets(joint)) {
+ const matching=filterDevelopments(all,{period:'week',includeHistory:true,market,cutoff:'2026-12-28'}).filter(d=>d.event.id===jointId)
+ assert.equal(matching.length,1)
+ assert.ok(matching[0].citations.includes('https://www.ftc.gov/system/files/ftc_gov/pdf/2523015robloxcomplaint.pdf'))
+}
+assert.equal(all.filter(d=>d.event.id===jointId).length,1)

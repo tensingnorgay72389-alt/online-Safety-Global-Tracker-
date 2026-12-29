@@ -27,6 +27,8 @@ import {
   laws,
   historical,
   matches,
+  matchesMarket,
+  associatedMarkets,
   members,
   people,
   places,
@@ -377,6 +379,7 @@ function Entry({ e, deadline = false, expandObligations = false, suppressObligat
         <b>{formatUSDate(deadline ? e.deadline : e.date) || 'Date unknown'}</b>
         <small>{deadline ? 'Response deadline' : e.kind}</small>
         <Go view="markets" id={e.market} />
+        {associatedMarkets(e).filter(m=>m!==e.market).map(m=><small key={m}><Go view="markets" id={m}/></small>)}
       </div>
       <div className="body">
         <div className="pills">
@@ -393,7 +396,7 @@ function Entry({ e, deadline = false, expandObligations = false, suppressObligat
         {political ? <section className="politicalDigest"><small>{isGovResponse(e)?(isNamedStakeholder(people.get(e.actor))?'Government response':'Government response · institutional attribution'):isNamedStakeholder(people.get(e.actor))?'Stakeholder commentary':'Institutional statement / record'}</small><p>{displayPolicyText(digest?.text || e.summary) || 'No verified description available.'}</p>{digest && <Source url={digest.source} label="Source"/>}</section> : e.summary && !note?.points?.length && <p>{displayPolicyText(e.summary)}</p>}
         {!deadline && !suppressObligations && <InlineObligations event={e} expanded={expandObligations}/> }
         {!deadline&&suppressObligations&&showVersion&&<details><summary>Version-specific provisions</summary><InlineObligations event={e} expanded/></details>}
-        {note && <section className="reply"><p>{displayPolicyText(note.text)}</p>{note.url&&<Source url={note.url}/>}<ul>{note.points?.map(t=><li key={t}>{displayPolicyText(t)}</li>)}</ul></section>}
+        {note && <section className="reply"><p>{displayPolicyText(note.text)}</p>{note.url&&<Source url={note.url} label="Original evidence"/>}{note.sources?.map(x=><p key={x.url}><Source url={x.url} label={x.title}/></p>)}<ul>{note.points?.map(t=><li key={t}>{displayPolicyText(t)}</li>)}</ul></section>}
         {e.citations && (
           <details>
             <summary>Additional sources · {e.topic}</summary>
@@ -523,7 +526,7 @@ export default function Explorer() {
     return [e]
   }).filter(
     (e) =>
-      (!market || e.market === market) &&
+      matchesMarket(e, market) &&
       (!actor || e.actor === id) &&
       (!law || e.instrument === id) &&
       (view === 'consultations'

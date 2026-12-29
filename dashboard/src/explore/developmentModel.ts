@@ -1,6 +1,6 @@
 import {
   asOf, events, canonical, isPrimary, reviewedCases, reviewedNotes, instruments,
-  directory, people, related, type Item,
+  directory, people, related, matchesMarket, associatedMarkets, type Item,
 } from './model.ts'
 import { politics } from './reviewedSummaries.ts'
 import coverage from './coverageSnapshot.json' with { type: 'json' }
@@ -166,7 +166,7 @@ function compareEvidence(a: Item, b: Item) {
     b.summary.length - a.summary.length || a.id.localeCompare(b.id)
 }
 function uniqueSources(records: Item[]) {
-  const urls = records.flatMap(e => [e.url, ...(e.citations || []), reviewedNotes[e.id]?.url || '', politics[e.id]?.source || ''])
+  const urls = records.flatMap(e => [e.url, ...(e.citations || []), reviewedNotes[e.id]?.url || '', ...(reviewedNotes[e.id]?.sources || []).map(s=>s.url), politics[e.id]?.source || ''])
   const map = new Map<string, string>()
   for (const url of urls) { const key = canonical(url); if (key && !map.has(key)) map.set(key, url) }
   return [...map.values()]
@@ -208,10 +208,10 @@ export function filterDevelopments(all: Development[], f: DevelopmentFilters) {
     const e = d.event
     return e.date >= range.from && e.date < range.cutoff &&
       (f.includeHistory || d.collected) &&
-      (!f.kind || d.kind === f.kind) && (!f.market || e.market === f.market) &&
+      (!f.kind || d.kind === f.kind) && matchesMarket(e, f.market) &&
       (!f.sector || d.sectors.includes(f.sector)) &&
       (!q || normal([
-        directory.get(e.market), e.market, instruments.get(e.instrument)?.name,
+        ...associatedMarkets(e).flatMap(m=>[directory.get(m),m]), instruments.get(e.instrument)?.name,
         ...d.records.flatMap(x => [x.title, x.summary, x.topic, x.stage, x.proposition, e.deadline,
           people.get(x.actor)?.name, politics[x.id]?.text]),
       ].join(' ')).includes(q))

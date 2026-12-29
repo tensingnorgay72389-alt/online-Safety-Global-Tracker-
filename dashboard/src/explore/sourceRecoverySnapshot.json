@@ -1,0 +1,2738 @@
+{
+  "date": "2026-12-29",
+  "baseDate": "2026-12-25",
+  "originalFailures": 303,
+  "retrieved": 110,
+  "unresolved": 193,
+  "dated": 19,
+  "rows": [
+    {
+      "market": "AE",
+      "name": "Artificial Intelligence Office",
+      "url": "https://ai.gov.ae/",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "AE",
+      "name": "Cabinet",
+      "url": "https://uaecabinet.ae/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "AE",
+      "name": "DIFC data protection",
+      "url": "https://www.difc.com/business/registrars-and-commissioners/commissioner-of-data-protection",
+      "previous": "HTTP 429",
+      "current": "HTTP 429",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "AE",
+      "name": "Federal National Council session reporting",
+      "url": "https://www.almajles.gov.ae/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "AE",
+      "name": "Ministry of Education",
+      "url": "https://www.moe.gov.ae/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "AE",
+      "name": "Ministry of Interior",
+      "url": "https://moi.gov.ae/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "AE",
+      "name": "Sharik",
+      "url": "https://sharik.ae/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "AE",
+      "name": "Telecommunications and Digital Government Regulatory Authority",
+      "url": "https://tdra.gov.ae/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "AE",
+      "name": "Telecommunications and Digital Government Regulatory Authority",
+      "url": "https://tdra.gov.ae/en/media/press-release",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "AE",
+      "name": "UAE Digital Wellbeing",
+      "url": "https://u.ae/en/information-and-services/social-affairs/digital-wellbeing",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "AE",
+      "name": "UAE Legislation",
+      "url": "https://uaelegislation.gov.ae/en",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "AE",
+      "name": "UAE Media Council",
+      "url": "https://uaemc.gov.ae/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "AE",
+      "name": "United Arab Emirates Cabinet (instrument)",
+      "url": "https://uaelegislation.gov.ae/en/legislations/4506",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "AE",
+      "name": "United Arab Emirates Cabinet (ministerial_release)",
+      "url": "https://u.ae/en/about-the-uae/the-uae-government/the-uae-cabinet",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "BR",
+      "name": "Brasil Participativo",
+      "url": "https://brasilparticipativo.presidencia.gov.br/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "BR",
+      "name": "Câmara plenary speeches",
+      "url": "https://www.camara.leg.br/internet/sitaqweb/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "BR",
+      "name": "National Council for the Rights of Children and Adolescents",
+      "url": "https://www.gov.br/participamaisbrasil/conanda",
+      "previous": "TimeoutError",
+      "current": "TimeoutError",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "BR",
+      "name": "Presidency Legislation",
+      "url": "https://www.planalto.gov.br/ccivil_03/",
+      "previous": "RemoteDisconnected",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "BR",
+      "name": "Presidência da República, planalto.gov.br",
+      "url": "https://www.planalto.gov.br/",
+      "previous": "RemoteDisconnected",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "CA",
+      "name": "Cabinet ministers",
+      "url": "https://www.canada.ca/en/government/ministers.html",
+      "previous": "TimeoutError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "CA",
+      "name": "Canada Gazette",
+      "url": "https://gazette.gc.ca/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "CA",
+      "name": "Canadian Heritage",
+      "url": "https://www.canada.ca/en/canadian-heritage/news.html",
+      "previous": "TimeoutError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "CA",
+      "name": "Canadian Heritage, Bill C-34 fact sheet",
+      "url": "https://www.canada.ca/en/canadian-heritage/services/safe-social-media-act.html",
+      "previous": "TimeoutError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "CA",
+      "name": "Canadian Radio-television and Telecommunications Commission",
+      "url": "https://crtc.gc.ca/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "CA",
+      "name": "Canadian Radio-television and Telecommunications Commission decisions",
+      "url": "https://crtc.gc.ca/eng/8045/d.htm",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "CA",
+      "name": "Government of Canada",
+      "url": "https://www.canada.ca/",
+      "previous": "TimeoutError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "CA",
+      "name": "Health Canada news",
+      "url": "https://www.canada.ca/en/health-canada/news.html",
+      "previous": "TimeoutError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "CA",
+      "name": "House of Commons Debates (Hansard)",
+      "url": "https://www.ourcommons.ca/publicationsearch/en/?PubType=37",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "CA",
+      "name": "Innovation, Science and Economic Development Canada",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news.html",
+      "previous": "TimeoutError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "CA",
+      "name": "Office of the Privacy Commissioner of Canada",
+      "url": "https://www.priv.gc.ca/en/opc-news/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "CA",
+      "name": "Open consultations",
+      "url": "https://www.canada.ca/en/government/system/consultations/consultingcanadians.html",
+      "previous": "TimeoutError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "CA",
+      "name": "Privacy Commissioner findings",
+      "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "dated leads",
+      "dated": 3
+    },
+    {
+      "market": "CA",
+      "name": "Treasury Board responsible AI",
+      "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai.html",
+      "previous": "TimeoutError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "EU",
+      "name": "Council of the European Union",
+      "url": "https://www.consilium.europa.eu/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "EU",
+      "name": "Council of the European Union",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "EU",
+      "name": "Council press",
+      "url": "https://www.consilium.europa.eu/en/press/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "EU",
+      "name": "European Commission Press Corner",
+      "url": "https://ec.europa.eu/commission/presscorner/home/en",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "EU",
+      "name": "European Commission spokespersons service",
+      "url": "https://commission.europa.eu/about/contact/press-services/press-contacts/commissions-spokespersons-service_en",
+      "previous": "HTTP 429",
+      "current": "HTTP 429",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "EU",
+      "name": "European Parliament",
+      "url": "https://www.europarl.europa.eu/",
+      "previous": "URLError",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "EU",
+      "name": "European Parliament",
+      "url": "https://www.europarl.europa.eu/news/en/press-room",
+      "previous": "URLError",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "EU",
+      "name": "European Parliament Committee on Civil Liberties, Justice and Home Affairs (LIBE)",
+      "url": "https://www.europarl.europa.eu/committees/en/libe/home/highlights",
+      "previous": "URLError",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "EU",
+      "name": "European Parliament Committee on the Internal Market and Consumer Protection (IMCO)",
+      "url": "https://www.europarl.europa.eu/committees/en/imco/home/highlights",
+      "previous": "URLError",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "EU",
+      "name": "European Parliament plenary debates",
+      "url": "https://www.europarl.europa.eu/plenary/en/debates-video.html",
+      "previous": "URLError",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "EU",
+      "name": "European Parliament press room",
+      "url": "https://www.europarl.europa.eu/news/en",
+      "previous": "URLError",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "EU",
+      "name": "European Union Agency for Fundamental Rights",
+      "url": "https://fra.europa.eu/en/news-and-events/news",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "EU",
+      "name": "European Union Agency for Fundamental Rights",
+      "url": "https://fra.europa.eu/en/publications-and-data",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "EU",
+      "name": "Europol",
+      "url": "https://www.europol.europa.eu/media-press/newsroom",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "EU",
+      "name": "Europol",
+      "url": "https://www.europol.europa.eu/publications-events/publications",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "EU",
+      "name": "Have your say",
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say_en",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "EU",
+      "name": "Legislative Observatory",
+      "url": "https://oeil.europarl.europa.eu/oeil/en/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "EU",
+      "name": "Legislative Observatory",
+      "url": "https://oeil.secure.europarl.europa.eu/oeil/en",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "EU",
+      "name": "Parliament CULT",
+      "url": "https://www.europarl.europa.eu/committees/en/cult/home/highlights",
+      "previous": "URLError",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "EU",
+      "name": "Parliament ITRE",
+      "url": "https://www.europarl.europa.eu/committees/en/itre/home/highlights",
+      "previous": "URLError",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "EU",
+      "name": "Parliament JURI",
+      "url": "https://www.europarl.europa.eu/committees/en/juri/home/highlights",
+      "previous": "URLError",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "GB",
+      "name": "Commons Hansard",
+      "url": "https://hansard.parliament.uk/Commons",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "GB",
+      "name": "House of Commons",
+      "url": "https://www.parliament.uk/business/commons/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "GB",
+      "name": "House of Lords",
+      "url": "https://www.parliament.uk/business/lords/",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "GB",
+      "name": "Lords Hansard",
+      "url": "https://hansard.parliament.uk/Lords",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "GB",
+      "name": "Parliament ministerial statements",
+      "url": "https://questions-statements.parliament.uk/written-statements",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "GB",
+      "name": "Parliament written answers",
+      "url": "https://questions-statements.parliament.uk/written-questions",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "GB",
+      "name": "UK Parliament",
+      "url": "https://www.parliament.uk/",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "GB",
+      "name": "UK Parliament Hansard",
+      "url": "https://hansard.parliament.uk/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "GB",
+      "name": "UK Parliament bills",
+      "url": "https://bills.parliament.uk/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "GB",
+      "name": "UK Parliament committees",
+      "url": "https://committees.parliament.uk/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "ID",
+      "name": "DPR Legal Documentation Network",
+      "url": "https://jdih.dpr.go.id/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "ID",
+      "name": "House of Representatives",
+      "url": "https://www.dpr.go.id/uu/prolegnas",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "ID",
+      "name": "House of Representatives of Indonesia",
+      "url": "https://www.dpr.go.id/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "ID",
+      "name": "Legislation participation",
+      "url": "https://partisipasiku.bphn.go.id/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "ID",
+      "name": "Ministry of Communication and Digital Affairs",
+      "url": "https://www.komdigi.go.id/berita/siaran-pers",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "ID",
+      "name": "Ministry of Communication and Digital Affairs (Kementerian Komunikasi dan Digital) (ministerial_release)",
+      "url": "https://portal.komdigi.go.id/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "ID",
+      "name": "Ministry of Communication and Digital Affairs newsroom",
+      "url": "https://www.komdigi.go.id/berita",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "ID",
+      "name": "Ministry of Law",
+      "url": "https://www.kemenkum.go.id/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "ID",
+      "name": "Ministry of Women's Empowerment and Child Protection",
+      "url": "https://ppid.kemenpppa.go.id/informasi/press-release",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "ID",
+      "name": "Peraturan BPK (Indonesia)",
+      "url": "https://peraturan.bpk.go.id/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "Data Protection Board of India",
+      "url": "https://dpbi.gov.in/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "Department of Telecommunications",
+      "url": "https://dot.gov.in/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "Digital Sansad",
+      "url": "https://sansad.in/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "Gazette of India",
+      "url": "https://egazette.gov.in/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "IndiaAI",
+      "url": "https://indiaai.gov.in/",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "Lok Sabha Debates",
+      "url": "https://sansad.in/ls",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "Lok Sabha committees",
+      "url": "https://sansad.in/ls/committees",
+      "previous": "URLError",
+      "current": "HTTP 404",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "Lok Sabha questions",
+      "url": "https://sansad.in/ls/questions/questions-and-answers",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "Ministry of Information and Broadcasting",
+      "url": "https://mib.gov.in/en",
+      "previous": "URLError",
+      "current": "TimeoutError",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "Ministry of Information and Broadcasting",
+      "url": "https://mib.gov.in/en/documents/notification/press-releases",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "Ministry of Law and Justice",
+      "url": "https://lawmin.gov.in/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "Ministry of Women and Child Development",
+      "url": "https://wcd.gov.in/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "Ministry of Youth Affairs and Sports",
+      "url": "https://yas.nic.in/en/department-youth-affairs-1",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "Online Gaming Authority of India",
+      "url": "https://egazette.nic.in/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "Parliament of India",
+      "url": "https://sansad.in/ls/legislation/bills",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "Press Information Bureau",
+      "url": "https://pib.gov.in/AllRelease.aspx",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "Rajya Sabha Debates",
+      "url": "https://sansad.in/rs",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "Rajya Sabha bills",
+      "url": "https://sansad.in/rs/legislation/bills",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "Rajya Sabha committees",
+      "url": "https://sansad.in/rs/committees",
+      "previous": "URLError",
+      "current": "HTTP 404",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "Rajya Sabha questions",
+      "url": "https://sansad.in/rs/questions/questions-and-answers",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "Sansad digital library",
+      "url": "https://elibrary.sansad.in/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "TRAI",
+      "url": "https://trai.gov.in/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "IN",
+      "name": "Telecom Regulatory Authority of India",
+      "url": "https://www.trai.gov.in/notifications/press-release",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "JP",
+      "name": "Cabinet Office AI policy",
+      "url": "https://www8.cao.go.jp/cstp/ai/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "JP",
+      "name": "Cabinet Office of Japan",
+      "url": "https://www.cao.go.jp/index-e.html",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "JP",
+      "name": "Consumer Affairs Agency",
+      "url": "https://www.caa.go.jp/en/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "JP",
+      "name": "House of Representatives",
+      "url": "https://www.shugiin.go.jp/internet/index.nsf/html/index_e.htm",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "JP",
+      "name": "House of Representatives current bills",
+      "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/menu.htm",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "JP",
+      "name": "House of Representatives of Japan (root)",
+      "url": "https://www.shugiin.go.jp/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "JP",
+      "name": "House of Representatives proceedings",
+      "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/menu.htm",
+      "previous": "URLError",
+      "current": "HTTP 404",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "JP",
+      "name": "Ministry of Economy, Trade and Industry",
+      "url": "https://www.meti.go.jp/press/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "JP",
+      "name": "Ministry of Education, Culture, Sports, Science and Technology",
+      "url": "https://www.mext.go.jp/en/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "JP",
+      "name": "e-Gov Laws",
+      "url": "https://elaws.e-gov.go.jp/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "JP",
+      "name": "e-Gov public comments",
+      "url": "https://public-comment.e-gov.go.jp/pcm/list",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "KH",
+      "name": "Ministry of Interior",
+      "url": "https://www.interior.gov.kh/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "KH",
+      "name": "National Assembly reporting",
+      "url": "https://nac.org.kh/",
+      "previous": "HTTP 500",
+      "current": "HTTP 500",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "KR",
+      "name": "Ministry of Justice",
+      "url": "https://www.moj.go.kr/",
+      "previous": "HTTP 307",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "KR",
+      "name": "Personal Information Protection Commission",
+      "url": "https://www.pipc.go.kr/eng/user/ltn/new/noticeList.do",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "LA",
+      "name": "Government news and decisions",
+      "url": "https://www.laogov.gov.la/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "LA",
+      "name": "Lao News Agency",
+      "url": "https://kpl.gov.la/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "LA",
+      "name": "Ministry of Education and Sports",
+      "url": "https://moes.edu.la/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MX",
+      "name": "CONAMER regulatory proposals",
+      "url": "https://www.cofemersimir.gob.mx/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MX",
+      "name": "Camara de Diputados Cronica Parlamentaria",
+      "url": "http://cronica.diputados.gob.mx/",
+      "previous": "TimeoutError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MX",
+      "name": "Chamber of Deputies",
+      "url": "https://comunicacionsocial.diputados.gob.mx/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MX",
+      "name": "Cámara commissions",
+      "url": "https://www.diputados.gob.mx/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MX",
+      "name": "DOF / SIDOF (Mexico)",
+      "url": "https://sidof.segob.gob.mx/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "MX",
+      "name": "Gaceta Parlamentaria",
+      "url": "https://gaceta.diputados.gob.mx/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MX",
+      "name": "Official Gazette of the Federation",
+      "url": "https://www.dof.gob.mx/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MX",
+      "name": "Senado Diario de los Debates",
+      "url": "https://www.senado.gob.mx/66/diario_de_los_debates",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MX",
+      "name": "Senate of Mexico",
+      "url": "https://comunicacionsocial.senado.gob.mx/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MX",
+      "name": "Senate of Mexico",
+      "url": "https://www.senado.gob.mx/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "CyberSecurity Malaysia",
+      "url": "https://www.cybersecurity.my/portal-main/media-releases",
+      "previous": "TimeoutError",
+      "current": "TimeoutError",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "Department of Personal Data Protection",
+      "url": "https://www.pdp.gov.my/jpdpv2/?lang=en",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "dated leads",
+      "dated": 1
+    },
+    {
+      "market": "MY",
+      "name": "Dewan Negara",
+      "url": "https://www.parlimen.gov.my/index.php?lang=en",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "Dewan Negara Hansard",
+      "url": "https://www.parlimen.gov.my/hansard-dewan-negara.html?uweb=dn&lang=en",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "Dewan Negara bills",
+      "url": "https://www.parlimen.gov.my/bills-dewan-negara.html?uweb=dn&lang=en",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "Dewan Negara official reports",
+      "url": "https://parlimen.gov.my/hansard-dewan-negara.html?uweb=dn",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "Dewan Rakyat Hansard",
+      "url": "https://www.parlimen.gov.my/hansard-dewan-rakyat.html?uweb=dr&lang=en",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "Dewan Rakyat official reports",
+      "url": "https://parlimen.gov.my/hansard-dewan-rakyat.html?lang=en&uweb=dr",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "MCMC Online Safety Act public consultation",
+      "url": "https://www.mcmc.gov.my/en/onsa/resources/public-consultation",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "MCMC announcements",
+      "url": "https://www.mcmc.gov.my/en/media/announcements",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "MCMC information papers and consultation papers",
+      "url": "https://www.mcmc.gov.my/en/resources/reports/information-paper",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "MCMC legislation",
+      "url": "https://www.mcmc.gov.my/en/legal/acts",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "MCMC press releases",
+      "url": "https://www.mcmc.gov.my/en/media/press-releases",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "Malaysian Communications and Multimedia Commission",
+      "url": "https://mcmc.gov.my/en/media/press-releases",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "Malaysian Communications and Multimedia Commission",
+      "url": "https://www.mcmc.gov.my/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "Malaysian Communications and Multimedia Commission (instrument)",
+      "url": "https://www.mcmc.gov.my/en/onsa/under-16",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "Ministry of Digital",
+      "url": "https://www.digital.gov.my/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "Ministry of Digital announcements",
+      "url": "https://www.digital.gov.my/en-GB/siaran",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "Ministry of Science Technology and Innovation",
+      "url": "https://www.mosti.gov.my/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "Ministry of Women, Family and Community Development",
+      "url": "https://www.kpwkm.gov.my/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "Parliament committees",
+      "url": "https://www.parlimen.gov.my/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "Parliament of Malaysia",
+      "url": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr&lang=en",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "Parliament of Malaysia press releases",
+      "url": "https://www.parlimen.gov.my/siaran-media.html?lang=en&uweb=web",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "MY",
+      "name": "Personal Data Protection Commissioner",
+      "url": "https://www.pdp.gov.my/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "dated leads",
+      "dated": 1
+    },
+    {
+      "market": "MY",
+      "name": "Prime Minister's Department of Malaysia",
+      "url": "https://www.jpm.gov.my/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "Cybercrime Investigation and Coordinating Center",
+      "url": "https://www.foi.gov.ph/agencies/cicc/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "Cybercrime Investigation and Coordinating Center official site",
+      "url": "https://cicc.gov.ph/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "Department of Education of the Philippines",
+      "url": "https://www.deped.gov.ph/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "Department of Information and Communications Technology",
+      "url": "https://www.foi.gov.ph/agencies/dict/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "Department of Information and Communications Technology official site",
+      "url": "https://dict.gov.ph/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "Department of Justice Office of Cybercrime",
+      "url": "https://www.doj.gov.ph/office-of-cybercrime.html",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "Department of Science and Technology",
+      "url": "https://www.dost.gov.ph/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "Department of Social Welfare and Development",
+      "url": "https://www.dswd.gov.ph/",
+      "previous": "URLError",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "House legislation",
+      "url": "https://www.congress.gov.ph/legis",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "House of Representatives",
+      "url": "https://congress.gov.ph/legislative-documents",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "House of Representatives",
+      "url": "https://www.congress.gov.ph/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "House of Representatives of the Philippines",
+      "url": "https://econgress.gov.ph/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "House proceedings",
+      "url": "https://www.congress.gov.ph/legisdocs/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "Movie and Television Review and Classification Board",
+      "url": "https://www.foi.gov.ph/agencies/mtrcb/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "NTC",
+      "url": "https://ntc.gov.ph/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "Official Gazette",
+      "url": "https://www.officialgazette.gov.ph/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "Presidential Communications Office",
+      "url": "https://pco.gov.ph/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "Senate Legislative Reference Bureau",
+      "url": "https://ldr.senate.gov.ph/executive-issuances",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "Senate committee hearings",
+      "url": "https://legacy.senate.gov.ph/committee/ctte_sched.asp",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "Senate of the Philippines",
+      "url": "https://web.senate.gov.ph/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "Senate of the Philippines legislative journals",
+      "url": "https://legacy.senate.gov.ph/legislative_docs/legislative_journals.asp",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PH",
+      "name": "Senate session records",
+      "url": "https://legacy.senate.gov.ph/lis/leg_sys.aspx",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PK",
+      "name": "National Assembly committees",
+      "url": "https://na.gov.pk/en/committees.php",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PK",
+      "name": "National Assembly debates",
+      "url": "https://na.gov.pk/en/debates.php",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PK",
+      "name": "National Assembly of Pakistan",
+      "url": "https://na.gov.pk/en/bills.php",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PK",
+      "name": "National Cyber Crime Investigation Agency",
+      "url": "https://www.nccia.gov.pk/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "PK",
+      "name": "Pakistan Telecommunication Authority",
+      "url": "https://www.pta.gov.pk/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "SA",
+      "name": "Bureau of Experts Legal Portal",
+      "url": "https://laws.boe.gov.sa/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "SA",
+      "name": "Communications, Space and Technology Commission",
+      "url": "https://www.cst.gov.sa/en/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "SA",
+      "name": "General Authority of Media Regulation",
+      "url": "https://gmedia.gov.sa/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "SA",
+      "name": "Ministry of Education",
+      "url": "https://www.moe.gov.sa/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "dated leads",
+      "dated": 16
+    },
+    {
+      "market": "SA",
+      "name": "Ministry of Justice",
+      "url": "https://www.moj.gov.sa/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "SA",
+      "name": "Ministry of Media",
+      "url": "https://media.gov.sa/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "SG",
+      "name": "Online Safety Commission (instrument)",
+      "url": "https://sso.agc.gov.sg/Act/OSRAA2025",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "SG",
+      "name": "Parliament reports search",
+      "url": "https://sprs.parl.gov.sg/search/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "SG",
+      "name": "Singapore Statutes Online",
+      "url": "https://sso.agc.gov.sg/",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "TH",
+      "name": "Central law portal",
+      "url": "https://www.law.go.th/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "TH",
+      "name": "Department of Children and Youth",
+      "url": "https://www.dcy.go.th/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "TH",
+      "name": "Digital Economy Promotion Agency",
+      "url": "https://www.depa.or.th/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "TH",
+      "name": "Ministry of Education",
+      "url": "https://www.moe.go.th/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "TH",
+      "name": "Ministry of Justice",
+      "url": "https://www.moj.go.th/",
+      "previous": "HTTP 418",
+      "current": "HTTP 418",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "TH",
+      "name": "NBTC",
+      "url": "https://www.nbtc.go.th/en/",
+      "previous": "URLError",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "TH",
+      "name": "National Broadcasting and Telecommunications Commission",
+      "url": "https://www.nbtc.go.th/",
+      "previous": "URLError",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "TH",
+      "name": "Parliament digital library",
+      "url": "https://dl.parliament.go.th/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "TH",
+      "name": "Personal Data Protection Committee",
+      "url": "https://www.pdpc.or.th/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "TH",
+      "name": "Royal Thai Government Gazette",
+      "url": "https://ratchakitcha.soc.go.th/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "TH",
+      "name": "Senate",
+      "url": "https://www.senate.go.th/",
+      "previous": "TimeoutError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US",
+      "name": "Congress.gov",
+      "url": "https://www.congress.gov/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US",
+      "name": "Congressional Biographical Directory",
+      "url": "https://bioguide.congress.gov/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US",
+      "name": "Congressional Record",
+      "url": "https://www.congress.gov/congressional-record",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US",
+      "name": "Consumer Financial Protection Bureau rules",
+      "url": "https://www.consumerfinance.gov/rules-policy/final-rules/",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "dated leads",
+      "dated": 25
+    },
+    {
+      "market": "US",
+      "name": "Department of Commerce",
+      "url": "https://www.commerce.gov/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US",
+      "name": "Department of Commerce",
+      "url": "https://www.commerce.gov/news",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US",
+      "name": "FCC Enforcement Bureau",
+      "url": "https://www.fcc.gov/enforcement",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US",
+      "name": "FCC Media Relations",
+      "url": "https://www.fcc.gov/media-relations",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US",
+      "name": "FCC News and Events",
+      "url": "https://www.fcc.gov/news-events",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US",
+      "name": "FCC leadership",
+      "url": "https://www.fcc.gov/about/leadership",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US",
+      "name": "FTC business guidance",
+      "url": "https://www.ftc.gov/business-guidance/blog",
+      "previous": "HTTP 404",
+      "current": "Transport retrieved",
+      "state": "dated leads",
+      "dated": 20
+    },
+    {
+      "market": "US",
+      "name": "FTC commission statements",
+      "url": "https://www.ftc.gov/legal-library/browse/commission-statements",
+      "previous": "HTTP 404",
+      "current": "HTTP 404",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US",
+      "name": "FTC consumer protection releases",
+      "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+      "previous": "HTTP 404",
+      "current": "Transport retrieved",
+      "state": "dated leads",
+      "dated": 30
+    },
+    {
+      "market": "US",
+      "name": "FTC enforcement actions",
+      "url": "https://www.ftc.gov/enforcement",
+      "previous": "HTTP 404",
+      "current": "Transport retrieved",
+      "state": "dated leads",
+      "dated": 1
+    },
+    {
+      "market": "US",
+      "name": "FTC homepage",
+      "url": "https://www.ftc.gov/",
+      "previous": "HTTP 404",
+      "current": "Transport retrieved",
+      "state": "dated leads",
+      "dated": 2
+    },
+    {
+      "market": "US",
+      "name": "FTC leadership",
+      "url": "https://www.ftc.gov/about-ftc/commissioners",
+      "previous": "HTTP 404",
+      "current": "Transport retrieved",
+      "state": "dated leads",
+      "dated": 1
+    },
+    {
+      "market": "US",
+      "name": "FTC legal library case index",
+      "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings?page=0&sort_by=field_date",
+      "previous": "HTTP 404",
+      "current": "Transport retrieved",
+      "state": "dated leads",
+      "dated": 52
+    },
+    {
+      "market": "US",
+      "name": "FTC news and events",
+      "url": "https://www.ftc.gov/news-events",
+      "previous": "HTTP 404",
+      "current": "Transport retrieved",
+      "state": "dated leads",
+      "dated": 15
+    },
+    {
+      "market": "US",
+      "name": "FTC press releases",
+      "url": "https://www.ftc.gov/feeds/press-release.xml",
+      "previous": "HTTP 404",
+      "current": "Transport retrieved",
+      "state": "dated leads",
+      "dated": 10
+    },
+    {
+      "market": "US",
+      "name": "FTC public comments",
+      "url": "https://www.ftc.gov/policy/public-comments",
+      "previous": "HTTP 404",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US",
+      "name": "FTC rules",
+      "url": "https://www.ftc.gov/legal-library/browse/rules",
+      "previous": "HTTP 404",
+      "current": "Transport retrieved",
+      "state": "dated leads",
+      "dated": 21
+    },
+    {
+      "market": "US",
+      "name": "FTC speeches",
+      "url": "https://www.ftc.gov/news-events/news/speeches",
+      "previous": "HTTP 404",
+      "current": "Transport retrieved",
+      "state": "dated leads",
+      "dated": 40
+    },
+    {
+      "market": "US",
+      "name": "Federal Communications Commission",
+      "url": "https://www.fcc.gov/news-events/headlines",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US",
+      "name": "Federal Trade Commission",
+      "url": "https://www.ftc.gov/news-events/news/press-releases",
+      "previous": "HTTP 404",
+      "current": "Transport retrieved",
+      "state": "dated leads",
+      "dated": 20
+    },
+    {
+      "market": "US",
+      "name": "NTIA artificial intelligence",
+      "url": "https://www.ntia.gov/issues/artificial-intelligence",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US",
+      "name": "NTIA newsroom",
+      "url": "https://www.ntia.gov/newsroom",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US",
+      "name": "Senate floor activity",
+      "url": "https://www.senate.gov/legislative/floor_activity_pail.htm",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "dated leads",
+      "dated": 1
+    },
+    {
+      "market": "US",
+      "name": "Senate hearing schedule",
+      "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US",
+      "name": "US Department of Education news",
+      "url": "https://www.ed.gov/news/press-releases",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US",
+      "name": "US Department of Health and Human Services news",
+      "url": "https://www.hhs.gov/about/news/index.html",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "dated leads",
+      "dated": 11
+    },
+    {
+      "market": "US",
+      "name": "US Senate",
+      "url": "https://www.senate.gov/",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US",
+      "name": "US Senate Committee on Commerce, Science and Transportation",
+      "url": "https://www.commerce.senate.gov/press-releases",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US",
+      "name": "US Senate Committee on the Judiciary",
+      "url": "https://www.judiciary.senate.gov/press/releases",
+      "previous": "HTTP 403",
+      "current": "HTTP 404",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-AK",
+      "name": "Alaska Attorney General",
+      "url": "https://www.law.alaska.gov/",
+      "previous": "URLError",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-AK",
+      "name": "Alaska Legislature",
+      "url": "https://akleg.gov/",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US-AK",
+      "name": "Governor of Alaska",
+      "url": "https://gov.alaska.gov/",
+      "previous": "URLError",
+      "current": "HTTP 405",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-AZ",
+      "name": "Governor of Arizona",
+      "url": "https://azgovernor.gov/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-CA",
+      "name": "Bill Search",
+      "url": "https://leginfo.legislature.ca.gov/",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US-CO",
+      "name": "Governor of Colorado",
+      "url": "https://www.colorado.gov/governor",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-FL",
+      "name": "Florida Attorney General",
+      "url": "https://www.myfloridalegal.com/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-FL",
+      "name": "House",
+      "url": "https://www.flhouse.gov/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US-HI",
+      "name": "Hawaii Legislature",
+      "url": "https://www.capitol.hawaii.gov/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-ID",
+      "name": "Governor of Idaho",
+      "url": "https://gov.idaho.gov/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "dated leads",
+      "dated": 2
+    },
+    {
+      "market": "US-ID",
+      "name": "Idaho Legislature",
+      "url": "https://legislature.idaho.gov/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-IL",
+      "name": "Illinois General Assembly legislation",
+      "url": "https://www.ilga.gov/legislation/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-IL",
+      "name": "Illinois House journals",
+      "url": "https://www.ilga.gov/house/journals/default.asp",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-KS",
+      "name": "Governor of Kansas",
+      "url": "https://governor.kansas.gov/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-KS",
+      "name": "Kansas Attorney General",
+      "url": "https://ag.ks.gov/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-KY",
+      "name": "Governor of Kentucky",
+      "url": "https://governor.ky.gov/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-KY",
+      "name": "Kentucky Attorney General",
+      "url": "https://www.ag.ky.gov/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-KY",
+      "name": "Kentucky Legislature",
+      "url": "https://legislature.ky.gov/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-LA",
+      "name": "Louisiana Attorney General",
+      "url": "https://ag.louisiana.gov/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-MA",
+      "name": "Governor of Massachusetts",
+      "url": "https://www.mass.gov/orgs/office-of-the-governor",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US-MA",
+      "name": "Massachusetts Attorney General",
+      "url": "https://www.mass.gov/orgs/office-of-the-attorney-general",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US-MA",
+      "name": "Massachusetts Legislature bills",
+      "url": "https://malegislature.gov/Bills",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-MA",
+      "name": "Massachusetts legislative sessions",
+      "url": "https://malegislature.gov/Events/Sessions",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-MD",
+      "name": "Maryland General Assembly legislation",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Index",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US-ME",
+      "name": "Governor of Maine",
+      "url": "https://www.maine.gov/governor",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-ME",
+      "name": "Maine Attorney General",
+      "url": "https://www.maine.gov/ag",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-MI",
+      "name": "Governor of Michigan",
+      "url": "https://www.michigan.gov/governor",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US-MI",
+      "name": "Michigan Attorney General",
+      "url": "https://www.michigan.gov/ag",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US-MI",
+      "name": "Michigan Legislature bills",
+      "url": "https://www.legislature.mi.gov/Bills",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-MN",
+      "name": "Minnesota Attorney General",
+      "url": "https://www.ag.state.mn.us/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-MO",
+      "name": "Missouri Legislature",
+      "url": "https://house.mo.gov/",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US-MO",
+      "name": "Senate",
+      "url": "https://www.senate.mo.gov/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US-MS",
+      "name": "Governor of Mississippi",
+      "url": "https://governor.ms.gov/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-MT",
+      "name": "Montana Attorney General",
+      "url": "https://dojmt.gov/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-NC",
+      "name": "North Carolina Attorney General",
+      "url": "https://ncdoj.gov/",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US-NC",
+      "name": "North Carolina Legislature",
+      "url": "https://www.ncleg.gov/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-NE",
+      "name": "Nebraska Legislature bills",
+      "url": "https://nebraskalegislature.gov/bills/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-NH",
+      "name": "Governor of New Hampshire",
+      "url": "https://www.governor.nh.gov/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-NH",
+      "name": "New Hampshire Attorney General",
+      "url": "https://www.doj.nh.gov/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-NH",
+      "name": "New Hampshire Legislature",
+      "url": "https://www.gencourt.state.nh.us/",
+      "previous": "RemoteDisconnected",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-NJ",
+      "name": "New Jersey Legislature bill search",
+      "url": "https://www.njleg.state.nj.us/bill-search",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-NM",
+      "name": "Governor of New Mexico",
+      "url": "https://www.governor.state.nm.us/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US-NM",
+      "name": "New Mexico Legislature",
+      "url": "https://www.nmlegis.gov/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-NV",
+      "name": "Nevada Legislature",
+      "url": "https://www.leg.state.nv.us/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-NY",
+      "name": "Assembly",
+      "url": "https://nyassembly.gov/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US-NY",
+      "name": "New York Senate floor transcripts",
+      "url": "https://www.nysenate.gov/floor-transcripts",
+      "previous": "HTTP 403",
+      "current": "HTTP 404",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-NY",
+      "name": "New York Senate legislation",
+      "url": "https://www.nysenate.gov/legislation",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US-OH",
+      "name": "Ohio Attorney General",
+      "url": "https://www.ohioattorneygeneral.gov/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-OH",
+      "name": "Ohio Legislature legislation",
+      "url": "https://www.legislature.ohio.gov/legislation/search",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-OK",
+      "name": "Oklahoma Legislature",
+      "url": "https://www.oklegislature.gov/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US-OR",
+      "name": "Oregon Legislature",
+      "url": "https://www.oregonlegislature.gov/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-PA",
+      "name": "Pennsylvania Attorney General",
+      "url": "https://www.attorneygeneral.gov/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-RI",
+      "name": "Governor of Rhode Island",
+      "url": "https://governor.ri.gov/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-RI",
+      "name": "Rhode Island Attorney General",
+      "url": "https://riag.ri.gov/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-RI",
+      "name": "Rhode Island Legislature",
+      "url": "https://www.rilegislature.gov/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-SC",
+      "name": "Governor of South Carolina",
+      "url": "https://governor.sc.gov/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-TN",
+      "name": "Governor of Tennessee",
+      "url": "https://www.tn.gov/governor",
+      "previous": "URLError",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-TN",
+      "name": "Tennessee Attorney General",
+      "url": "https://www.tn.gov/attorneygeneral",
+      "previous": "URLError",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-TN",
+      "name": "Tennessee General Assembly bill information",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Legislation",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-TX",
+      "name": "House",
+      "url": "https://house.texas.gov/",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-TX",
+      "name": "Journals",
+      "url": "https://house.texas.gov/journals",
+      "previous": "HTTP 403",
+      "current": "HTTP 403",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-UT",
+      "name": "Utah Attorney General",
+      "url": "https://attorneygeneral.utah.gov/",
+      "previous": "HTTP 403",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US-WA",
+      "name": "Legislature proceedings",
+      "url": "https://leg.wa.gov/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US-WA",
+      "name": "Washington Legislature bill information",
+      "url": "https://app.leg.wa.gov/billinfo/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US-WI",
+      "name": "Governor of Wisconsin",
+      "url": "https://evers.wi.gov/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US-WI",
+      "name": "Wisconsin Attorney General",
+      "url": "https://www.doj.state.wi.us/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "US-WI",
+      "name": "Wisconsin Legislature",
+      "url": "https://legis.wisconsin.gov/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "US-WY",
+      "name": "Governor of Wyoming",
+      "url": "https://governor.wyo.gov/",
+      "previous": "RemoteDisconnected",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "VN",
+      "name": "Authority of Broadcasting and Electronic Information",
+      "url": "https://report.abei.gov.vn/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "VN",
+      "name": "Authority of Information Security",
+      "url": "https://www.ais.gov.vn/danh-muc-thu-tuc-hanh-chinh/cap-lai-giay-phep-kinh-doanh-san-pham-dich-vu-an-toan-thong-tin-mang.htm",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "VN",
+      "name": "Former Ministry of Information and Communications Archive",
+      "url": "https://mic.gov.vn/",
+      "previous": "URLError",
+      "current": "HTTP 503",
+      "state": "unresolved",
+      "dated": 0
+    },
+    {
+      "market": "VN",
+      "name": "Ministry of Education and Training",
+      "url": "https://moet.gov.vn/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    },
+    {
+      "market": "VN",
+      "name": "Ministry of Justice",
+      "url": "https://moj.gov.vn/",
+      "previous": "URLError",
+      "current": "Transport retrieved",
+      "state": "reachable, date evidence absent",
+      "dated": 0
+    }
+  ],
+  "note": "Rechecked exact routes with recorded transport failures in the December 25 inventory. No full weekly sweep. A reachable page or dated index does not establish complete collection; individual document and alternative-source verification continues."
+}
