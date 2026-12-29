@@ -495,3 +495,5 @@ us-tx	news	Texas Attorney General dated releases	https://www.texasattorneygenera
 tr	ministerial_release	Transport and Infrastructure Ministry dated news archive	https://www.uab.gov.tr/haberler
 np	ministerial_release	Nepal Government Updates Portal approved executive and ministry posts	https://nepal.gov.np/api/updates
 kr	regulator	Korea Media and Communications Commission Korean official press releases and attachments	https://www.kmcc.go.kr/user.do?boardId=1113&page=A05030000&dc=K05030000
+ph	regulator_newsroom	National Privacy Commission official press statements	https://privacy.gov.ph/category/press-statement/
+ph	regulator_newsroom	National Privacy Commission official public advisories	https://privacy.gov.ph/category/public-advisory/

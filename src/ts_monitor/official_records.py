@@ -1500,6 +1500,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
     if not detail and host in ("sansad.in","www.sansad.in") and urlsplit(url).path.rstrip("/") in ("/ls/questions/questions-and-answers","/rs/questions/questions-and-answers") and not soup.select('a[href*="/getFile/"]'):
         raise ValueError("javascript_required")
     from .ph_sources import pids_list,pids_detail,lawphil_list,lawphil_detail
+    from .ph_sources import npc_listing,npc_detail
+    npc=npc_detail(url,soup) if detail else npc_listing(url,soup,since)
+    if npc is not None:
+        yield from npc
+        return
     ph_mirror=lawphil_detail(url,soup) if detail else lawphil_list(url,soup,since)
     if ph_mirror is not None:
         yield from ph_mirror

@@ -60353,7 +60353,7 @@
       ],
       "topic": "Youth digital safety through NPC–Globe cooperation",
       "priority": true,
-      "origin": "Historical review · Official NPC release with direct remarks",
+      "origin": "Historical review · original dated NPC release retrieved",
       "historical_not_new": true,
       "alert": false,
       "deadline": "",
@@ -86133,6 +86133,111 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "AU-ESAFETY-TIKTOK-20261210",
+      "market": "AU",
+      "instrument": "AU-SE-SMMA-2026",
+      "date": "2026-12-10",
+      "kind": "Enforcement",
+      "stage": "Infringement notice · alleged document noncompliance",
+      "title": "TikTok: A$364,000 infringement notice",
+      "summary": "eSafety issued an A$364,000 infringement notice to TikTok over alleged failure to supply documents for its under-16 compliance investigation. The notice concerns evidence-gathering obligations. Payment would not establish an admission or finding of breach of the Online Safety Act.",
+      "url": "https://www.esafety.gov.au/newsroom/media-releases/esafety-issues-first-infringement-notice-for-alleged-failure-to-comply-with-new-social-media-minimum-age-evidence-gathering-powers",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Evidence gathering and age-restriction enforcement",
+      "origin": "Historical review · official regulator indexed article; direct retrieval unavailable",
+      "citations": [
+        "https://www.esafety.gov.au/newsroom/media-releases/esafety-issues-first-infringement-notice-for-alleged-failure-to-comply-with-new-social-media-minimum-age-evidence-gathering-powers"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AU-INMAN-GRANT-20261210-EVIDENCE",
+      "market": "AU",
+      "instrument": "AU-SE-SMMA-2026",
+      "date": "2026-12-10",
+      "kind": "Statement",
+      "stage": "Regulator enforcement remarks",
+      "title": "Julie Inman Grant · evidence and age checks",
+      "summary": "Inman Grant said ongoing investigations cover Facebook, Instagram, Snapchat, TikTok and YouTube. She called for effective age-check triggers and prevention of underage account creation, emphasizing that evidence must establish whether platforms took reasonable steps rather than merely show children retain accounts.",
+      "url": "https://www.esafety.gov.au/newsroom/media-releases/esafety-issues-first-infringement-notice-for-alleged-failure-to-comply-with-new-social-media-minimum-age-evidence-gathering-powers",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age assurance and investigation evidence",
+      "origin": "Historical review · official indexed regulator statement; direct retrieval unavailable",
+      "speaker": "Julie Inman Grant",
+      "role": "Regulator",
+      "office": "eSafety Commissioner",
+      "citations": [
+        "https://www.esafety.gov.au/newsroom/media-releases/esafety-issues-first-infringement-notice-for-alleged-failure-to-comply-with-new-social-media-minimum-age-evidence-gathering-powers",
+        "https://www.esafety.gov.au/research/social-media-age-restrictions-evaluation/six-months-on-snapshot"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "AU-WELLS-20261210-KING",
+      "market": "AU",
+      "instrument": "AU-DDOC-2026",
+      "date": "2026-12-10",
+      "kind": "Statement",
+      "stage": "Ministerial appointment announcement",
+      "title": "Anika Wells · acting eSafety Commissioner and implementation",
+      "summary": "Wells announced Kathryn King will serve as acting eSafety Commissioner for 12 months from January 16, 2027, succeeding Julie Inman Grant. She identified preparation for the Digital Duty of Care and the regulator’s governance reform as priorities. The appointment does not establish King’s personal policy stance.",
+      "url": "https://minister.infrastructure.gov.au/wells/media-release/appointment-acting-esafety-commissioner",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Regulatory leadership and digital duty of care implementation",
+      "origin": "Historical review · official indexed ministerial release; direct retrieval unavailable",
+      "speaker": "Anika Wells",
+      "role": "Government minister",
+      "office": "Minister for Communications",
+      "citations": [
+        "https://minister.infrastructure.gov.au/wells/media-release/appointment-acting-esafety-commissioner"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-BARCENA-20261217-DIGITAL",
+      "market": "PH",
+      "instrument": "",
+      "date": "2026-12-17",
+      "kind": "Statement",
+      "stage": "Regulator education program",
+      "title": "Johann Carlos S. Barcena · youth digital citizenship",
+      "summary": "Barcena emphasized teaching young people how their personal information is collected and used, informed sharing, and rights under the Data Privacy Act. The NPC reported school caravans in four regions and a Bacolod youth privacy summit, with continued youth-focused education planned.",
+      "url": "https://privacy.gov.ph/npc-promotes-responsible-digital-citizenship-among-the-youth-through-the-kabataang-digital-campaign/",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Youth privacy education and responsible platform use",
+      "origin": "Historical review · original dated NPC release retrieved",
+      "speaker": "Johann Carlos S. Barcena",
+      "role": "Regulator",
+      "office": "Privacy Commissioner and Chair, National Privacy Commission",
+      "citations": [
+        "https://privacy.gov.ph/npc-promotes-responsible-digital-citizenship-among-the-youth-through-the-kabataang-digital-campaign/"
+      ],
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
     }
   ],
   "corrections": {
@@ -88106,6 +88211,12 @@
       "subject": "TikTok",
       "jurisdiction": "TR",
       "reason": "fine imposed; platform-level historical evidence. Exact underlying legal order where available."
+    },
+    "AU-ESAFETY-TIKTOK-20261210": {
+      "decision": "include",
+      "subject": "TikTok",
+      "jurisdiction": "AU",
+      "reason": "Official infringement notice over alleged document noncompliance; no adjudicated underage-account violation or payment confirmed."
     }
   },
   "annotations": {

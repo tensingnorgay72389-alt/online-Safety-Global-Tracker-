@@ -61,3 +61,24 @@ def test_lawphil_mirror_staleness_and_calendar_rollover():
     detail="https://lawphil.net/executive/execord/eo2026/eo_131_2026.html"
     r=lawphil_detail(detail,BeautifulSoup("<blockquote>[ EXECUTIVE ORDER NO. 131, November 12, 2026 ] AI governance.</blockquote>","html.parser"))
     assert r[0][3]=="2026-11-12"
+
+def test_npc_native_list_staleness_and_pagination():
+    from ts_monitor.ph_sources import npc_listing
+    root="https://privacy.gov.ph/category/press-statement/"
+    html='<ul><li><h2><a rel="bookmark" href="/child-safety/">Child safety</a></h2><time datetime="2026-11-06">November 6, 2026</time></li></ul><a href="/category/press-statement/page/2/">Next »</a>'
+    rows=npc_listing(root,BeautifulSoup(html,"html.parser"),"2026-12-22")
+    assert rows[0][3]=="2026-11-06" and rows[-1][0]=="scope_gap"
+    rows=npc_listing(root,BeautifulSoup(html,"html.parser"),"2026-09-01")
+    assert rows[-1][0]=="page" and rows[-1][1].endswith("/page/2/")
+    with pytest.raises(ValueError):
+        npc_listing(root,BeautifulSoup(html.replace("page/2","page/7"),"html.parser"),"2026-09-01")
+
+def test_npc_detail_printed_publication_not_malformed_datetime_or_edit():
+    from ts_monitor.ph_sources import npc_detail
+    url="https://privacy.gov.ph/child-safety/"
+    html='<div class="singlepage"><div class="content"><h2 class="heading">Child safety</h2><p class="news_date"><time datetime="2026-Sep-Wed">September 23, 2026 10:07 AM Last Edit: December 11th, 2026</time></p><p>'+ "Child privacy safeguards "*9 +'</p></div></div>'
+    row=npc_detail(url,BeautifulSoup(html,"html.parser"))[0]
+    assert row[3]=="2026-09-23" and row[2]=="Child safety" and "Last Edit" not in row[4]
+    assert list(records.parse_page(url,html.encode(),"text/html",Source("ph","regulator_newsroom","NPC",url),detail=True))[0][3]=="2026-09-23"
+    with pytest.raises(ValueError):
+        npc_detail(url,BeautifulSoup(html.replace("September 23, 2026",""),"html.parser"))

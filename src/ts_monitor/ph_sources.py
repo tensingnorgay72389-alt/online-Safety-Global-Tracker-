@@ -211,3 +211,64 @@ def lawphil_detail(url,soup):
     date=date_label(h[1]) if h else ""
     if not date:raise ValueError("index_layout_changed")
     return [("body",url,("Executive Order" if m[3]=="eo" else "Republic Act")+f" No. {m[4]} · mirror text · signed/approval date",date,body)]
+
+# NPC WordPress announcement categories expose dated cards independently of
+# the intermittently inaccessible legacy newsroom. Do not treat a stale
+# category as proof that the agency issued nothing.
+NPC_HOSTS={"privacy.gov.ph","www.privacy.gov.ph"}
+NPC_CATEGORIES={"press-statement","public-advisory","news-and-events/press-releases"}
+
+def npc_index_key(url):
+    p=urlsplit(url)
+    if p.scheme!="https" or p.hostname not in NPC_HOSTS or p.query:return None
+    m=re.fullmatch(r"/category/(press-statement|public-advisory|news-and-events/press-releases)(?:/page/(\d+))?/?",p.path)
+    if not m:return None
+    n=int(m[2] or 1)
+    return (m[1],n) if 1<=n<=10000 else None
+
+def npc_listing(url,soup,since=None):
+    key=npc_index_key(url)
+    if key is None:return None
+    rows=[];seen=set()
+    for a in soup.select("li h2 a[rel=bookmark][href]"):
+        card=a.find_parent("li")
+        stamp=card.select_one("time") if card else None
+        if not stamp:raise ValueError("missing_publication_date")
+        date=stamp.get("datetime","")
+        if not re.fullmatch(r"20\d{2}-\d{2}-\d{2}",date):raise ValueError("missing_publication_date")
+        try:datetime.fromisoformat(date)
+        except ValueError:raise ValueError("missing_publication_date")
+        link=urljoin(url,a["href"]);p=urlsplit(link)
+        if p.scheme!="https" or p.hostname not in NPC_HOSTS or not re.fullmatch(r"/[a-z0-9-]+/?",p.path):raise ValueError("index_layout_changed")
+        if link in seen:raise ValueError("index_layout_changed")
+        seen.add(link);rows.append(("doc",link,a.get_text(" ",strip=True),date,""))
+    if not rows:raise ValueError("index_layout_changed")
+    dates=[r[3] for r in rows]
+    if since and max(dates)<since:
+        rows.append(("scope_gap",url,"NPC category latest displayed publication predates collection window",since,""))
+    elif not(since and dates==sorted(dates,reverse=True) and min(dates)<since):
+        next_links=[a for a in soup.select("a[href]") if re.match(r"^Next\b",a.get_text(" ",strip=True),re.I)]
+        if next_links:
+            target=urljoin(url,next_links[0]["href"])
+            if npc_index_key(target)!=(key[0],key[1]+1):raise ValueError("index_layout_changed")
+            rows.append(("page",target,"Next NPC archive page","",""))
+    return rows
+
+def npc_detail(url,soup):
+    p=urlsplit(url)
+    if p.scheme!="https" or p.hostname not in NPC_HOSTS or not re.fullmatch(r"/[a-z0-9-]+/?",p.path):return None
+    box=soup.select_one(".singlepage .content")
+    if box is None:return None
+    title=box.select_one("h2.heading")
+    stamp=box.select_one(".news_date time")
+    if not title or not stamp:raise ValueError("missing_publication_date")
+    # NPC detail datetime is malformed (year, month abbreviation, weekday);
+    # use the visible first publication date, not the subsequent edit date.
+    match=re.match(rf"({MONTH})\s+(\d{{1,2}}),\s*(20\d{{2}})\b",stamp.get_text(" ",strip=True))
+    day=date_label(f"{match[1]} {match[2]}, {match[3]}") if match else ""
+    if not day:raise ValueError("missing_publication_date")
+    headline=title.get_text(" ",strip=True)
+    for tag in box.select("script,style,form,nav, .news_date, h2.heading"):tag.decompose()
+    body=box.get_text("\n",strip=True)
+    if not body:raise ValueError("empty_or_unparsed")
+    return [("body",url,headline,day,body)]
