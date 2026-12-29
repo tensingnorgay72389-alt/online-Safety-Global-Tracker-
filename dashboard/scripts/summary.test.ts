@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,450);assert.equal(events.length,3179+positionEvidence.length)
+assert.equal(historical.length,450);assert.equal(events.length,3182+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,150)
@@ -582,3 +582,7 @@ assert.equal(politics["ID-FUTUREFAM-20260214-INDRA"].basis,"Government public br
 assert.ok(byID.get("PK-MOITT-20250915-CEGA")?.summary.includes("program targets"))
 assert.ok(byID.get("PK-RADIO-20261203-KHAWAJA")?.summary.includes("proposed committee"))
 assert.equal(events.filter(e=>e.id==="PK-POSITION-20261028-KHAWAJA").length,1)
+
+assert.ok(detailedLaws["PH-RA-11930"].points.some(p=>p.provision==="S. 9(a)(4)"&&p.text.includes("three days")))
+assert.ok(detailedLaws["PH-RA-11930"].points.some(p=>p.provision==="S. 35"&&p.text.includes("Adult-content")))
+assert.equal(byID.get("PH-CWC-20260918-TAPALES-CARAVAN")?.date,"2026-09-18")

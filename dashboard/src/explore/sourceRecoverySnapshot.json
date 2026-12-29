@@ -16,7 +16,7 @@
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 79,
+  "fallbackMapped": 80,
   "rows": [
     {
       "market": "AE",
@@ -6548,7 +6548,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://cwc.gov.ph/category/news/",
+        "label": "Official attached child protection agency news archive",
+        "scope": "20 archive pages, 113 dated links and two relevant bodies; Social Technology Bureau Project SAFE program corroboration. CWC is an attached agency, not the complete DSWD press archive."
+      }
     },
     {
       "market": "PH",
@@ -10634,7 +10639,7 @@
       "weeklyBodySample": false
     }
   ],
-  "note": "Pakistan original ministry latest news and NCRC RSS/body pathways verified, along with Indonesia education directorate archive. Exact failure count remains separate from functional alternatives.",
+  "note": "Philippines CWC dated archive and official UniFAST RA11930 body verified. Exact national failure count is distinct from partial alternate agency routes; direct Senate/DOJ IRR endpoints remain unavailable.",
   "followupChecked": 55,
   "followupAdditional": 29,
   "nextFollowupChecked": 40,

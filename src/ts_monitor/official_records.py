@@ -1332,6 +1332,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         if judiciary is None: raise ValueError("index_layout_changed")
         yield from judiciary
         return
+    from .ph_cwc import parse as cwc_parse, SEED as cwc_seed
+    if source.url == cwc_seed:
+        cwc = cwc_parse(url, data, listing_title, listing_published, since)
+        if cwc is None: raise ValueError("index_layout_changed")
+        yield from cwc
+        return
     from .pk_child_sources import parse as pakistan_child_parse, SEEDS as pakistan_child_seeds
     if source.url in pakistan_child_seeds:
         pakistan_child = pakistan_child_parse(source.url, url, data, listing_published, since)
