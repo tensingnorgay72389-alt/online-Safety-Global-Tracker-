@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,451);assert.equal(events.length,3275+positionEvidence.length)
+assert.equal(historical.length,453);assert.equal(events.length,3277+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,150)
@@ -609,3 +609,7 @@ assert.ok(detailedLaws['MX-LFPDPPP-MINORS-2026'].tierNote.includes('Pending Sena
 assert.ok(detailedLaws['MX-LFPDPPP-MINORS-2026'].points.some(p=>p.text.includes('automated profiling')))
 assert.equal(events.filter(e=>e.instrument==='MX-LFPDPPP-MINORS-2026'&&e.kind==='Statement').length,4)
 assert.equal(historical.filter(e=>e.id==='MX-LFPDPPP-MINORS-2026').length,1)
+assert.ok(detailedLaws['MX-SANCHEZ-CHILD-CARE-2026'].tierNote.includes('Pending proposal'))
+assert.ok(detailedLaws['MX-SANCHEZ-CHILD-CARE-2026'].points.some(p=>p.text.includes('non')||p.text.includes('independent of profiling')))
+assert.ok(detailedLaws['MX-ZEBADUA-CHILD-ADVERTISING-2026'].tierNote.includes('synopsis'))
+assert.ok(detailedLaws['MX-LFPDPPP-2025'].supplemental?.some(p=>p.url.includes('api.datosmexico.org')))

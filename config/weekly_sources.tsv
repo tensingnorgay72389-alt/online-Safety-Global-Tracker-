@@ -535,3 +535,6 @@ us	ministerial_release	HHS official press room RSS (rolling ten latest releases)
 us	regulator	GovInfo FCC Record official delayed issue archive metadata	https://www.govinfo.gov/rss/gpo-fcc.xml
 id	ministerial_release	Batang official municipal ministerial news republications (selected front page)	https://berita.batangkab.go.id/tag/acara-mentri
 th	gazette_mirror	Ministry permanent secretary digital policy Gazette republication archive	https://www.ops.go.th/en/plan-policy/thailand-policy-regulation
+mx	gazette_mirror	Datos México independent consolidated law catalogue (LFPDPPP, metadata only)	https://api.datosmexico.org/api/v1/leyes?q=Protecci%C3%B3n+de+Datos+Personales+en+Posesi%C3%B3n+de+los+Particulares
+mx	gazette_mirror	Datos México independent consolidated law catalogue (LGDNNA, metadata only)	https://api.datosmexico.org/api/v1/leyes?q=Derechos+de+Ni%C3%B1as%2C+Ni%C3%B1os+y+Adolescentes
+mx	gazette_mirror	Datos México independent consolidated law catalogue (LFPC, metadata only)	https://api.datosmexico.org/api/v1/leyes?q=Protecci%C3%B3n+al+Consumidor

@@ -3858,7 +3858,9 @@
       "lens": "Online safety",
       "sector": "Cross-sector privacy / Social media / Video games / AI companions",
       "sources": [
-        "https://sidof.segob.gob.mx/notas/docFuente/5752569"
+        "https://sidof.segob.gob.mx/notas/docFuente/5752569",
+        "https://api.datosmexico.org/api/v1/leyes/lfpdppp/texto",
+        "https://dof.gob.mx/abrirPDF.php?anio=2025&archivo=14112025-VES.pdf&repo=#page=14"
       ],
       "points": [
         "Process data lawfully, fairly, for specified purposes, with consent, quality, proportionality, information and accountability; no deceptive or fraudulent collection.",
@@ -3870,9 +3872,11 @@
         "Communicate notice and permitted purposes to third-party recipient and comply with transfer consent rules and statutory exceptions."
       ],
       "context": [
-        "Replaces the 2010 private-sector law; original government gazette read directly. Chamber current consolidated PDF inaccessible in this probe."
+        "Replaces the 2010 private-sector law; original government gazette read directly.",
+        "Independent repository holds the Chamber compilation. Official Gazette remains authoritative.",
+        "November 14, 2025: Article 4 amended to refer to the National Code of Civil and Family Procedures for supplementary procedural rules. Administrative rights, verification and sanction procedures remain under federal administrative procedure law. No new child-specific duty."
       ],
-      "evidence": "Official gazette text reviewed; any later consolidated amendment or implementing measure not established in this bounded review.",
+      "evidence": "Official original Gazette reviewed; reproduced Chamber consolidated PDF retrieved from independent Datos México mirror, readable native text with matching publisher catalogue SHA256. November 14, 2025 consolidated text. Direct Chamber download and full ongoing coverage remain unverified.",
       "deadline": null
     },
     {
@@ -3884,7 +3888,8 @@
       "sector": "Digital consumer / Social media / Video games",
       "sources": [
         "https://sidof.segob.gob.mx/notas/docFuente/5775999",
-        "https://sidof.segob.gob.mx/notas/docFuente/2055516"
+        "https://sidof.segob.gob.mx/notas/docFuente/2055516",
+        "https://api.datosmexico.org/api/v1/leyes/lfpc/texto"
       ],
       "points": [
         "Avoid sales or advertising strategies that fail to provide clear sufficient information, particularly marketing to vulnerable consumers including children; warn when information is unsuitable.",
@@ -3893,9 +3898,10 @@
         "Protect confidential consumer information and transaction security, disclose supplier contact and complaint information, avoid deceptive commercial practices, disclose terms/costs/payment and respect consumer choices including opting out of commercial messages."
       ],
       "context": [
-        "Original 2000 electronic-commerce reform and 2025 recurring-billing amendment, not a new blanket regulation of in-game purchases."
+        "Original 2000 electronic-commerce reform and 2025 recurring-billing amendment, not a new blanket regulation of in-game purchases.",
+        "Independent repository holds the Chamber compilation. Official Gazette remains authoritative."
       ],
-      "evidence": "Official gazette text reviewed; any later consolidated amendment or implementing measure not established in this bounded review.",
+      "evidence": "Official original Gazette reviewed; reproduced Chamber consolidated PDF retrieved from independent Datos México mirror, readable native text with matching publisher catalogue SHA256. December 12, 2025 consolidated law; December 23 monetary amounts update. Direct Chamber download and full ongoing coverage remain unverified.",
       "deadline": null
     },
     {
@@ -3906,15 +3912,17 @@
       "lens": "Online safety",
       "sector": "Child online safety / cross-sector",
       "sources": [
-        "https://sidof.segob.gob.mx/notas/docFuente/5746125"
+        "https://sidof.segob.gob.mx/notas/docFuente/5746125",
+        "https://api.datosmexico.org/api/v1/leyes/lgdnna/texto"
       ],
       "points": [
         "State guarantees safe internet access and use through policies to prevent, protect against, address and sanction cyberbullying and other ICT-related violence harming children’s privacy, intimacy, security or dignity, while preserving statutory rights."
       ],
       "context": [
-        "The provision directs government policy, not an inferred blanket obligation on game or social-media providers."
+        "The provision directs government policy, not an inferred blanket obligation on game or social-media providers.",
+        "Independent repository holds the Chamber compilation. Official Gazette remains authoritative."
       ],
-      "evidence": "Official gazette text reviewed; any later consolidated amendment or implementing measure not established in this bounded review.",
+      "evidence": "Official original Gazette reviewed; reproduced Chamber consolidated PDF retrieved from independent Datos México mirror, readable native text with matching publisher catalogue SHA256. January 15, 2026 consolidated text. Direct Chamber download and full ongoing coverage remain unverified.",
       "deadline": null
     },
     {
@@ -11462,6 +11470,62 @@
         "Separate legislative amendment to the existing 2025 privacy law, not a duplicate of the October digital-safety decree."
       ],
       "evidence": "Original two-page Senate-approved text reviewed via indexed PDF text, cross-checked against official legislative tracking. Direct PDF download unavailable. No confirmed enactment.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MX-SANCHEZ-CHILD-CARE-2026",
+      "market": "MX",
+      "title": "Child digital safety duty of care and profiling-based advertising proposal (SIL 5200700)",
+      "status": "Proposed November 18, 2026 · referred to Child and Adolescent Rights Committee",
+      "lens": "Online safety",
+      "sector": "Social media / Video games / cross-sector digital platforms",
+      "scope": "Proposed additions to the General Law on Rights of Children and Adolescents, Articles 101 Bis 5 and 6. Covers digital platforms used by significant numbers of minors or foreseeably used by them, including applicable social or gaming features. No specific game, companion service, numeric age threshold or blanket access ban is specified.",
+      "sources": [
+        "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5200700_20261118_1795458260.pdf#page=1",
+        "https://www.sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5196154&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS"
+      ],
+      "points": [
+        "Art. 101 Bis 5: Covered platforms must take reasonable, proportionate measures to prevent foreseeable harms to children’s integrity, health and development arising from service design and operation.",
+        "Art. 101 Bis 5: Default to the highest levels of privacy and security for minor accounts and assess child impacts before launching features directed at minors.",
+        "Art. 101 Bis 5: Defines compulsive use and manipulative design. Existing personal-data law remains applicable.",
+        "Art. 101 Bis 6: Prohibit profiling-based advertising to minors and manipulative design patterns.",
+        "Art. 101 Bis 6: Explain personalized recommender criteria in clear, accessible language and offer a recommendation option independent of profiling.",
+        "Transitional provisions: Proposed commencement the day after Gazette publication. Platforms would have 180 calendar days to adapt. Child protection and privacy authorities would issue impact-assessment guidance within 180 days."
+      ],
+      "context": [
+        "Signed by Ernesto Sánchez Rodríguez and PAN parliamentary group. No enactment verified. Distinct from the October strategy decree and other child protection proposals."
+      ],
+      "evidence": "Indexed original proposal text reviewed in the preceding source pass and corroborated by official November 18 session summary. Direct original PDF remains unavailable.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MX-ZEBADUA-CHILD-ADVERTISING-2026",
+      "market": "MX",
+      "title": "Child digital advertising protections proposal (SIL 5234600)",
+      "status": "Proposed December 10, 2026 · referred to Economy, Commerce and Competitiveness Committee",
+      "lens": "Online safety",
+      "sector": "Social media / Video games / cross-sector digital platforms",
+      "scope": "Proposed Federal Consumer Protection Law amendments covering digital commercial content and advertising across platforms, advertisers, intermediaries and commercial creators, including applicable game advertising. Original full bill not retrieved; duties summarized from official legislative synopsis.",
+      "sources": [
+        "https://www.sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5233225&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS",
+        "https://sil.gobernacion.gob.mx/Reportes/Sesion/ReporteSesion.php?Camara=1&Origen=US"
+      ],
+      "points": [
+        "SIL synopsis: Make commercial content clearly identifiable throughout exposure, including sponsored and promotional material integrated into editorial or entertainment content.",
+        "SIL synopsis: Keep applicable health, environmental and safety warnings visible throughout commercial messages.",
+        "SIL synopsis: Establish joint responsibility among suppliers, platforms, advertisers, agents, intermediaries and commercial creators according to their control or participation.",
+        "SIL synopsis: Prohibit design, financing, commissioning, production, distribution and amplification of personalized commercial content directed at minors.",
+        "SIL synopsis: Prohibit use of underage commercial creators and their digital representations to promote food and drinks with low nutritional value.",
+        "SIL synopsis: Authorize PROFECO to request relevant technical explanations and examine automated systems used for advertising segmentation, profiling, ranking, recommendation and amplification when investigating suspected violations."
+      ],
+      "context": [
+        "Distinct proposed amendment to consumer law, not the existing recurring-billing amendment or the paid randomized-reward proposal. Precise exceptions, sanctions, synthetic image provision and commencement remain unverified."
+      ],
+      "evidence": "Official indexed session referral and substantive legislative synopsis reviewed. Synopsis page is mutable; stable dated session corroborates title, sponsor and referral. Original bill not retrieved.",
       "deadline": null,
       "historical_not_new": true,
       "alert": false
@@ -91423,6 +91487,64 @@
       "party": "PVEM",
       "proposition": "Child digital identity and privacy safeguards",
       "stance": "Supports age-sensitive privacy protections"
+    },
+    {
+      "id": "MX-SANCHEZ-CHILD-CARE-2026-INTRO",
+      "market": "MX",
+      "instrument": "MX-SANCHEZ-CHILD-CARE-2026",
+      "date": "2026-11-18",
+      "kind": "Legislation",
+      "stage": "Introduced and referred · proposal",
+      "title": "Child digital safety duty of care and profiling-based advertising proposal (SIL 5200700)",
+      "summary": "Proposed a risk-proportionate duty of care, protective defaults and prelaunch child impact assessments, a ban on profiling-based ads and manipulative design, and a choice of nonprofiled recommendations. Referred to Child and Adolescent Rights Committee.",
+      "url": "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5200700_20261118_1795458260.pdf#page=1",
+      "citations": [
+        "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5200700_20261118_1795458260.pdf#page=1",
+        "https://www.sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5196154&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child safety by design and recommender controls",
+      "priority": true,
+      "origin": "Historical review · official indexed legislative source, direct original PDF unavailable",
+      "speaker": "Ernesto Sánchez Rodríguez",
+      "role": "Legislator",
+      "office": "Chamber of Deputies",
+      "party": "PAN",
+      "span": "Official session synopsis and referral",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MX-ZEBADUA-CHILD-ADVERTISING-2026-INTRO",
+      "market": "MX",
+      "instrument": "MX-ZEBADUA-CHILD-ADVERTISING-2026",
+      "date": "2026-12-10",
+      "kind": "Legislation",
+      "stage": "Introduced and referred · proposal",
+      "title": "Child digital advertising protections proposal (SIL 5234600)",
+      "summary": "Proposed clearer digital ad identification, duties for participating platforms and advertisers, a prohibition on personalized commercial content directed at minors, and PROFECO oversight of advertising systems. Referred to Economy, Commerce and Competitiveness Committee.",
+      "url": "https://www.sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5233225&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS",
+      "citations": [
+        "https://www.sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5233225&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS",
+        "https://sil.gobernacion.gob.mx/Reportes/Sesion/ReporteSesion.php?Camara=1&Origen=US"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child digital advertising and platform accountability",
+      "priority": true,
+      "origin": "Historical review · official indexed legislative source, direct original PDF unavailable",
+      "speaker": "Joaquín Zebadúa Alva",
+      "role": "Legislator",
+      "office": "Chamber of Deputies",
+      "party": "Morena",
+      "span": "Official session synopsis and referral",
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "corrections": {
@@ -93688,6 +93810,20 @@
       "type": "Proposed amendment",
       "source": "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/10/asun_5175988_20261027_1793119491.pdf#page=1",
       "note": "Proposes additions to Articles 8, 12 and 16. Pending in reviewing chamber; existing 2025 law remains separate."
+    },
+    {
+      "instrument": "MX-SANCHEZ-CHILD-CARE-2026",
+      "target": "MX-LGDNNA-101BIS3",
+      "type": "Proposed amendment",
+      "source": "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5200700_20261118_1795458260.pdf#page=1",
+      "note": "Distinct pending proposal to the underlying law. Existing enacted protections remain separate."
+    },
+    {
+      "instrument": "MX-ZEBADUA-CHILD-ADVERTISING-2026",
+      "target": "MX-LFPC-76BIS",
+      "type": "Proposed amendment",
+      "source": "https://www.sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5233225&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS",
+      "note": "Distinct pending proposal to the underlying law. Existing enacted protections remain separate."
     }
   ]
 }
