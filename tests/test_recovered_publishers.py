@@ -36,3 +36,14 @@ def test_judiciary_archives_separate_and_gap():
     body=b'<h1 class="Heading--h1">Example</h1><time class="Heading--time" datetime="December 15, 2026">12.15.2026</time><div class="PageContent"><div class="js-press-release">'+b'body '*50+b'</div></div>'
     assert judiciary(r[0][1],body,listing_published="2026-12-15")[0][0]=="body"
     with pytest.raises(ValueError):judiciary(r[0][1],body,listing_published="2026-12-16")
+
+def test_id_education_original_article_date_and_cards():
+    from ts_monitor.id_education import parse, SEED, BASE
+    listing=b'<div><span>29 Desember 2026</span><a href="/read/berita/sample"><h3>Sample</h3></a></div><a href="/publikasi/berita?page=2">Next</a>'
+    result=parse(SEED,listing,since="2026-12-21")
+    assert result==[("doc", BASE+"/read/berita/sample","Sample","2026-12-29",""),("page",SEED+"?page=2","","","")]
+    assert len(parse(SEED,listing,since="2026-12-30"))==1
+    body=b'<div><h1>Sample</h1><div>Admin User | 29 Desember 2026 Pukul 15:45</div></div><div class="text-brand-black leading-relaxed"><p>'+b'body '*50+b'</p></div>'
+    assert parse(result[0][1],body,"2026-12-29")[0][3]=="2026-12-29"
+    with pytest.raises(ValueError):parse(result[0][1],body,"2026-12-28")
+    with pytest.raises(ValueError):parse(SEED,b'<html>shell with unrelated date 29 Desember 2026</html>')
