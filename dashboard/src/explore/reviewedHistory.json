@@ -71855,7 +71855,7 @@
       ],
       "topic": "Online platform regulation and local-law coordination",
       "priority": true,
-      "origin": "Historical independent review · actual official source body retrieved through web reader",
+      "origin": "Historical independent review · actual original ministry body",
       "historical_not_new": true,
       "alert": false,
       "deadline": "",
@@ -75262,7 +75262,8 @@
       "summary": "Farooq warned that outright bans may drive children to less regulated environments. She favored private-by-default accounts, restrictions on addictive features, swift removal of inappropriate material, child-friendly complaints handling and digital literacy.",
       "url": "https://moitt.gov.pk/NewsDetail/ZTJiMDdlMDctNjEwMy00Yzg2LWI5NjgtZjM1Mzk5YzBlNThh",
       "citations": [
-        "https://moitt.gov.pk/NewsDetail/ZTJiMDdlMDctNjEwMy00Yzg2LWI5NjgtZjM1Mzk5YzBlNThh"
+        "https://moitt.gov.pk/NewsDetail/ZTJiMDdlMDctNjEwMy00Yzg2LWI5NjgtZjM1Mzk5YzBlNThh",
+        "https://ncrc.gov.pk/ncrc-chairperson-participated-in-a-panel-discussion-at-the-digital-tahafuzz-summit/"
       ],
       "stance": "Supports targeted product safety duties",
       "proposition": "Child safety by design rather than broad bans",
@@ -75278,7 +75279,7 @@
       "instrument": "",
       "kind": "Statement",
       "stage": "Named public statement",
-      "origin": "Historical review · official publisher",
+      "origin": "Historical review · actual official ministry and NCRC bodies; NCRC published October 29",
       "priority": true,
       "historical_not_new": true,
       "alert": false,
@@ -88521,6 +88522,121 @@
       "stance": "Supports family engagement and risk awareness",
       "proposition": "Family digital literacy and child safety",
       "group": "ID-FUTUREFAM-20260214"
+    },
+    {
+      "market": "PK",
+      "instrument": "",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "id": "PK-MOITT-20250915-CEGA",
+      "date": "2025-09-15",
+      "kind": "Milestone",
+      "stage": "Industry development commitment",
+      "title": "Gaming and animation center contract and skills initiative",
+      "summary": "Khawaja welcomed the Ignite National Technology Fund and HUM Network contract establishing a gaming and animation center. The ministry outlined plans to incubate 200 startups over five years, train 10,000 people and provide 100 co-working seats. These were program targets, not realized totals.",
+      "url": "https://moitt.gov.pk/NewsDetail/YjYyY2Y0MWItOWUwYS00NTAwLThlNDYtZWVkMTIyYjNiYmI3",
+      "citations": [
+        "https://moitt.gov.pk/NewsDetail/YjYyY2Y0MWItOWUwYS00NTAwLThlNDYtZWVkMTIyYjNiYmI3"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game industry development · training",
+      "origin": "Historical review · actual official ministry source",
+      "speaker": "Shaza Fatima Khawaja",
+      "role": "Minister",
+      "office": "Federal Minister for Information Technology and Telecommunication",
+      "stance": "Supports gaming industry skills and investment",
+      "proposition": "Domestic game industry development and skills"
+    },
+    {
+      "market": "PK",
+      "instrument": "",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "id": "PK-NCRC-20251203-FAROOQ",
+      "date": "2025-12-03",
+      "kind": "Statement",
+      "stage": "Official publication date",
+      "title": "Ayesha Raza Farooq · Safer Futures Online",
+      "summary": "Farooq called for safer digital access, prevention of exploitation, stronger reporting and digital literacy. NCRC organized the initiative with PTA, PKCERT, UNICEF and Telenor Pakistan, with particular attention to online harms affecting girls. Recorded on the publisher’s December 3 publication date.",
+      "url": "https://ncrc.gov.pk/child-online-safety-event-titled-safer-futures-online-awareness-to-action/",
+      "citations": [
+        "https://ncrc.gov.pk/child-online-safety-event-titled-safer-futures-online-awareness-to-action/",
+        "https://ncrc.gov.pk/wp-json/wp/v2/posts/1432"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child safety reporting and digital literacy",
+      "origin": "Historical review · actual NCRC body and original publication metadata",
+      "speaker": "Ayesha Raza Farooq",
+      "role": "Regulator",
+      "office": "Chairperson, National Commission on the Rights of Child",
+      "stance": "Supports improved reporting and digital literacy",
+      "proposition": "Child online safety reporting and literacy"
+    },
+    {
+      "market": "PK",
+      "instrument": "",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "id": "PK-NCRC-20260903-DISRUPTING-HARM",
+      "date": "2026-09-03",
+      "kind": "Milestone",
+      "stage": "Research and policy recommendations",
+      "title": "NCRC and UNICEF publish child online harm evidence",
+      "summary": "NCRC supported the Disrupting Harm report launch, emphasizing stronger laws, accessible reporting, justice and institutional coordination. UNICEF estimated nearly one in 16 internet-using children aged 12 to 17 experienced technology-facilitated sexual exploitation or abuse within one year. The report provides recommendations, not binding duties.",
+      "url": "https://ncrc.gov.pk/ncrc-and-unicef-pakistan-launch-disrupting-harm-in-pakistan-report-on-child-online-safety/",
+      "citations": [
+        "https://ncrc.gov.pk/ncrc-and-unicef-pakistan-launch-disrupting-harm-in-pakistan-report-on-child-online-safety/",
+        "https://ncrc.gov.pk/wp-json/wp/v2/posts/1577",
+        "https://www.unicef.org/pakistan/press-releases/nearly-1-16-internet-using-children-pakistan-experienced-technology-facilitated"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child protection evidence · reporting mechanisms",
+      "origin": "Historical review · actual NCRC and UNICEF publications",
+      "office": "National Commission on the Rights of Child and UNICEF"
+    },
+    {
+      "market": "PK",
+      "instrument": "",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "id": "PK-RADIO-20261203-KHAWAJA",
+      "date": "2026-12-03",
+      "kind": "Statement",
+      "stage": "Ministerial policy signal",
+      "title": "Shaza Fatima Khawaja · child online safety coordination",
+      "summary": "Khawaja called for cooperation among platforms, government and families, reporting PTA blocks and video removals. Separately, Arab News reported her proposal for a committee with PTA, SMPRA, NCRC and UNICEF to develop an implementation roadmap. This was a proposed committee, not an enacted requirement.",
+      "url": "https://www.radio.gov.pk/03-12-2026/shaza-highlights-need-for-childrens-protection-in-digital-world",
+      "citations": [
+        "https://www.radio.gov.pk/03-12-2026/shaza-highlights-need-for-childrens-protection-in-digital-world",
+        "https://www.arabnews.pk/pakistan/pakistan-to-team-up-with-unicef-to-boost-child-online-safety-minister-says-3008859"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child protection roadmap and platform cooperation",
+      "origin": "Historical review · actual government broadcaster plus attributed media",
+      "speaker": "Shaza Fatima Khawaja",
+      "role": "Minister",
+      "office": "Federal Minister for Information Technology and Telecommunication",
+      "stance": "Supports coordinated safeguards and implementation planning",
+      "proposition": "Child online safety platform accountability"
     }
   ],
   "corrections": {

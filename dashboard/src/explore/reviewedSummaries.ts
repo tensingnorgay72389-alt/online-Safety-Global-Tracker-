@@ -26444,3 +26444,21 @@ Object.assign(politics,{
     "basis": "Government public broadcaster · attributed statement"
   }
 })
+
+Object.assign(politics,{
+  "PK-MOITT-20250915-CEGA": {
+    "text": "Khawaja welcomed the Ignite National Technology Fund and HUM Network contract establishing a gaming and animation center. The ministry outlined plans to incubate 200 startups over five years, train 10,000 people and provide 100 co-working seats. These were program targets, not realized totals.",
+    "source": "https://moitt.gov.pk/NewsDetail/YjYyY2Y0MWItOWUwYS00NTAwLThlNDYtZWVkMTIyYjNiYmI3",
+    "basis": "Reviewed primary source"
+  },
+  "PK-NCRC-20251203-FAROOQ": {
+    "text": "Farooq called for safer digital access, prevention of exploitation, stronger reporting and digital literacy. NCRC organized the initiative with PTA, PKCERT, UNICEF and Telenor Pakistan, with particular attention to online harms affecting girls. Recorded on the publisher’s December 3 publication date.",
+    "source": "https://ncrc.gov.pk/child-online-safety-event-titled-safer-futures-online-awareness-to-action/",
+    "basis": "Reviewed primary source"
+  },
+  "PK-RADIO-20261203-KHAWAJA": {
+    "text": "Khawaja called for cooperation among platforms, government and families, reporting PTA blocks and video removals. Separately, Arab News reported her proposal for a committee with PTA, SMPRA, NCRC and UNICEF to develop an implementation roadmap. This was a proposed committee, not an enacted requirement.",
+    "source": "https://www.radio.gov.pk/03-12-2026/shaza-highlights-need-for-childrens-protection-in-digital-world",
+    "basis": "Government public broadcaster · attributed statement"
+  }
+})

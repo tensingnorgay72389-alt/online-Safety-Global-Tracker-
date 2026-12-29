@@ -47,3 +47,19 @@ def test_id_education_original_article_date_and_cards():
     assert parse(result[0][1],body,"2026-12-29")[0][3]=="2026-12-29"
     with pytest.raises(ValueError):parse(result[0][1],body,"2026-12-28")
     with pytest.raises(ValueError):parse(SEED,b'<html>shell with unrelated date 29 Desember 2026</html>')
+
+def test_pakistan_ministry_and_child_rights_sources():
+    from ts_monitor.pk_child_sources import parse, MOITT, NCRC
+    detail="https://moitt.gov.pk/NewsDetail/YWJj"
+    listing=b'<div class="row"><span class="date-badge-news-details">December 17, 2026</span><p class="news-para-heading">Sample</p><div><a href="/NewsDetail/YWJj">Read More</a></div></div>'
+    assert parse(MOITT,MOITT,listing,since="2026-12-01")==[("doc",detail,"Sample","2026-12-17","")]
+    assert parse(MOITT,MOITT,listing,since="2026-12-21")[0][0]=="scope_gap"
+    body=b'<span class="date-badge-news-details">December 17, 2026</span><div><p class="news-para-heading">Sample</p><p class="news-para-details">'+b'body '*60+b'</p></div>'
+    assert parse(MOITT,detail,body,"2026-12-17")[0][3]=="2026-12-17"
+    with pytest.raises(ValueError):parse(MOITT,detail,body,"2026-12-16")
+    feed=b'<rss><channel><lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0000</lastBuildDate><item><link>https://ncrc.gov.pk/sample/</link><title>Sample</title><pubDate>Thu, 17 Dec 2026 01:00:00 +0000</pubDate></item></channel></rss>'
+    assert parse(NCRC,NCRC,feed,since="2026-12-01")==[("doc","https://ncrc.gov.pk/sample/","Sample","2026-12-17","")]
+    assert parse(NCRC,NCRC,feed,since="2026-12-21")[0][0]=="scope_gap"
+    detail_body=b'<main class="site-main post"><h1 class="entry-title">Sample</h1><div class="page-content"><p>'+b'body '*50+b'</p></div></main>'
+    assert parse(NCRC,"https://ncrc.gov.pk/sample/",detail_body,"2026-12-17")[0][3]=="2026-12-17"
+    with pytest.raises(ValueError):parse(NCRC,"https://ncrc.gov.pk/sample/",detail_body)
