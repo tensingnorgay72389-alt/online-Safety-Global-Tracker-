@@ -2,8 +2,8 @@
   "asOf": "2026-12-29",
   "jurisdictions": 74,
   "withClassified": 74,
-  "named": 1204,
-  "classified": 620,
+  "named": 1205,
+  "classified": 621,
   "multiActorPropositions": 148,
   "rows": [
     {
@@ -36,9 +36,9 @@
     },
     {
       "market": "EU",
-      "named": 49,
-      "classified": 20,
-      "propositions": 24,
+      "named": 50,
+      "classified": 21,
+      "propositions": 25,
       "multiActorPropositions": 12
     },
     {

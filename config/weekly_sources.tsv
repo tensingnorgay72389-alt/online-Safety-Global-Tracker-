@@ -497,3 +497,5 @@ np	ministerial_release	Nepal Government Updates Portal approved executive and mi
 kr	regulator	Korea Media and Communications Commission Korean official press releases and attachments	https://www.kmcc.go.kr/user.do?boardId=1113&page=A05030000&dc=K05030000
 ph	regulator_newsroom	National Privacy Commission official press statements	https://privacy.gov.ph/category/press-statement/
 ph	regulator_newsroom	National Privacy Commission official public advisories	https://privacy.gov.ph/category/public-advisory/
+eu	legislation	Council of the EU public-document register RSS	https://www.consilium.europa.eu/en/register/rss/LPD.xml
+eu	ministerial_release	Council of the EU press-release RSS	https://www.consilium.europa.eu/en/rss/pressreleases.ashx

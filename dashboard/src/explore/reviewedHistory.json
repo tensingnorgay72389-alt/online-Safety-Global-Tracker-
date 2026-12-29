@@ -86238,6 +86238,183 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "EU-KIDS-COUNCIL-20261120",
+      "market": "EU",
+      "date": "2026-11-20",
+      "kind": "Legislation",
+      "stage": "Council policy debate · proposal remains under negotiation",
+      "title": "EU KIDS Act: Council policy debate and unresolved scope",
+      "summary": "The Council considered the Irish Presidency progress report and held a policy debate. Delegations sought clarity on the definition and coverage of games, treatment of hybrid services, logged-out use, age thresholds and whether search engines should face safety-by-design duties. The progress report records concerns about disproportionate gaming restrictions alongside requests for stronger protection in commercial transactions, design and time limits. No agreed Council text or final adoption was recorded.",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-16186-2026-INIT/en/pdf#page=6",
+      "citations": [
+        "https://data.consilium.europa.eu/doc/document/ST-16186-2026-INIT/en/pdf#page=6",
+        "https://data.consilium.europa.eu/doc/document/ST-15088-2026-INIT/en/pdf#page=7",
+        "https://data.consilium.europa.eu/doc/document/ST-15088-2026-INIT/en/pdf#page=8",
+        "https://data.consilium.europa.eu/doc/document/ST-15088-2026-INIT/en/pdf#page=9"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Council negotiations: sector scope, gaming duties and age thresholds",
+      "priority": true,
+      "origin": "Historical review · official original document",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "EU-KIDS-2026"
+    },
+    {
+      "id": "EU-KIDS-COUNCIL-20261127-AI",
+      "market": "EU",
+      "date": "2026-11-27",
+      "kind": "Statement",
+      "stage": "Council agenda note · position of France and Spain, supported by Denmark",
+      "title": "France and Spain: accountable AI for minors",
+      "summary": "France and Spain, supported by Denmark, placed child safety and AI risks on the December 1 Telecom Council agenda. The note calls for stronger attention to the risks that conversational chatbots and AI companions pose to minors, citing mental health and harmful design. It presses for expedited work on the proposed KIDS Act. The agenda note is not an agreed Council position or standalone legislative proposal.",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-16412-2026-INIT/en/pdf",
+      "citations": [
+        "https://data.consilium.europa.eu/doc/document/ST-16412-2026-INIT/en/pdf#page=2",
+        "https://www.consilium.europa.eu/en/meetings/tte/2026/12/01/"
+      ],
+      "sectors": [
+        "AI companions",
+        "Social media"
+      ],
+      "topic": "AI accountability for minors",
+      "priority": true,
+      "origin": "Historical review · official original document",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "EU-KIDS-2026"
+    },
+    {
+      "id": "EU-KIDS-FR-LE-HENANFF-20261201",
+      "market": "EU",
+      "date": "2026-12-01",
+      "kind": "Statement",
+      "stage": "Ministerial remarks · European telecom council",
+      "title": "Anne Le Hénanff: protective AI regulation and user safety",
+      "summary": "Le Hénanff identified child protection and the KIDS Act as French priorities. She backed a protective AI framework that holds major technology firms accountable for user safety while promoting European AI development. Her remarks express support for stronger AI safety responsibilities without specifying a particular child age threshold.",
+      "url": "https://www.vie-publique.fr/discours/305730-anne-le-henanff-01122026-numerique",
+      "citations": [
+        "https://www.vie-publique.fr/discours/305730-anne-le-henanff-01122026-numerique",
+        "https://data.consilium.europa.eu/doc/document/ST-16412-2026-INIT/en/pdf#page=2"
+      ],
+      "sectors": [
+        "AI companions",
+        "Social media"
+      ],
+      "topic": "Protective AI regulation for minors",
+      "priority": true,
+      "origin": "Historical review · indexed original government transcript; direct retrieval unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "EU-KIDS-2026",
+      "speaker": "Anne Le Hénanff",
+      "office": "France · Government",
+      "role": "Minister Delegate for Artificial Intelligence and Digital Affairs",
+      "party": ""
+    },
+    {
+      "id": "EU-CPC-20250321-GAME-CURRENCY",
+      "market": "EU",
+      "date": "2025-03-21",
+      "kind": "Guidance",
+      "stage": "Published common enforcement principles · nonbinding guidance",
+      "title": "CPC Network: in-game virtual currency principles",
+      "summary": "The CPC Network explains how existing EU consumer rules apply to paid virtual currency: transparent real-money pricing, clear pre-contract information, protection from forced or obscured currency purchases, withdrawal rights and safeguards reflecting children’s vulnerability. The principles guide enforcement of existing law rather than creating a standalone gaming statute.",
+      "url": "https://commission.europa.eu/document/download/8af13e88-6540-436c-b137-9853e7fe866a_en?filename=Key+principles+on+in-game+virtual+currencies.pdf",
+      "citations": [
+        "https://commission.europa.eu/document/download/8af13e88-6540-436c-b137-9853e7fe866a_en?filename=Key+principles+on+in-game+virtual+currencies.pdf",
+        "https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/enforcement-consumer-protection/coordinated-actions/social-media-online-games-and-search-engines_en"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game monetization and paid virtual currencies",
+      "priority": true,
+      "origin": "Historical review · official original document",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "EU-CPC-20250321-STAR-STABLE",
+      "market": "EU",
+      "date": "2025-03-21",
+      "kind": "Enforcement",
+      "stage": "Coordinated action · common position, response/commitments sought",
+      "title": "Star Stable Entertainment: child-directed monetization practices",
+      "summary": "The CPC Network opened a coordinated action on April 25, 2024 and published its common position on March 21, 2025. The authorities identified concerns involving direct purchase exhortations to children, pressure selling, unclear virtual-currency costs and influencer advertising disclosure. The company was invited to respond and propose commitments. No fine or final resolution was confirmed.",
+      "url": "https://commission.europa.eu/document/download/030ff1d8-526e-4807-8a7e-1505f9e235d9_en?filename=Common+Position+on+Star+Stable+Online+.pdf&prefLang=it",
+      "citations": [
+        "https://commission.europa.eu/document/download/030ff1d8-526e-4807-8a7e-1505f9e235d9_en?filename=Common+Position+on+Star+Stable+Online+.pdf&prefLang=it#page=1",
+        "https://commission.europa.eu/document/download/030ff1d8-526e-4807-8a7e-1505f9e235d9_en?filename=Common+Position+on+Star+Stable+Online+.pdf&prefLang=it#page=16",
+        "https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/enforcement-consumer-protection/coordinated-actions/social-media-online-games-and-search-engines_en",
+        "https://data.consilium.europa.eu/doc/document/ST-17532-2026-INIT/en/pdf#page=13"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Child-directed in-game purchases and marketing",
+      "priority": true,
+      "origin": "Historical review · official original document",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "EU-CPC-20260930-GAMES-ACTIONS",
+      "market": "EU",
+      "date": "2026-09-30",
+      "kind": "Enforcement",
+      "stage": "Coordinated actions · ongoing dialogues and suspected breaches",
+      "title": "CPC Network: enforcement against nine gaming firms; eleven game-focused actions announced",
+      "summary": "The September 30 statement announces eleven coordinated actions covering ten company groups and eleven games. The Commission identifies nine newly targeted firms: Crytek, InnoGames, King.com, Mojang, Plarium, PLR Worldwide Sales, Riot Games, Supercell and Ubisoft. Earlier Microsoft/Activision Blizzard proceedings cover Call of Duty Mobile and Diablo Immortal. Targeted games include Hunt: Showdown 1896, Forge of Empires, Candy Crush Saga, Minecraft, Mech Arena, Gardenscapes, Valorant, Clash of Clans and For Honor. The new actions focus on virtual currencies; broader priorities include loot boxes, misleading timers and marketing to children. The authorities seek remedies through dialogue and may pursue national enforcement. No fines or concluded findings are stated.",
+      "url": "https://commission.europa.eu/document/download/75ff33d4-77a6-4f14-916a-766a8c6c281c_en#page=2",
+      "citations": [
+        "https://commission.europa.eu/document/download/75ff33d4-77a6-4f14-916a-766a8c6c281c_en#page=2",
+        "https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/enforcement-consumer-protection/coordinated-actions/social-media-online-games-and-search-engines_en",
+        "https://data.consilium.europa.eu/doc/document/ST-17532-2026-INIT/en/pdf#page=13"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Coordinated consumer enforcement: virtual currencies, loot boxes and child marketing",
+      "priority": true,
+      "origin": "Historical review · official original document",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "EU-CPC-20261221-BIENNIAL-REPORT",
+      "market": "EU",
+      "date": "2026-12-21",
+      "kind": "Statement",
+      "stage": "Commission staff working document · enforcement progress review",
+      "title": "EU consumer enforcement report: gaming monetization and platform safety",
+      "summary": "The Commission’s 2024 to 2025 CPC activity review, SWD(2026)377, documents the Star Stable investigation and industry dialogue on paid virtual currencies. It explains the shift toward coordinated enforcement after further changes were judged necessary. Member States identify child exposure to harmful material, accessible reporting and moderation on social and gaming services, and virtual currencies as emerging priorities. This is a retrospective policy and enforcement report, not a new law or new case opening.",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-17532-2026-INIT/en/pdf",
+      "citations": [
+        "https://data.consilium.europa.eu/doc/document/ST-17532-2026-INIT/en/pdf#page=12",
+        "https://data.consilium.europa.eu/doc/document/ST-17532-2026-INIT/en/pdf#page=13",
+        "https://data.consilium.europa.eu/doc/document/ST-17532-2026-INIT/en/pdf#page=23",
+        "https://commission.europa.eu/document/download/75ff33d4-77a6-4f14-916a-766a8c6c281c_en#page=2"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Gaming child consumer protection and enforcement priorities",
+      "priority": true,
+      "origin": "Historical review · official original document",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
     }
   ],
   "corrections": {
@@ -88217,6 +88394,18 @@
       "subject": "TikTok",
       "jurisdiction": "AU",
       "reason": "Official infringement notice over alleged document noncompliance; no adjudicated underage-account violation or payment confirmed."
+    },
+    "EU-CPC-20250321-STAR-STABLE": {
+      "decision": "include",
+      "subject": "Star Stable Entertainment AB",
+      "jurisdiction": "EU",
+      "reason": "Official coordinated consumer-protection action; common position and commitments sought, no final penalty confirmed."
+    },
+    "EU-CPC-20260930-GAMES-ACTIONS": {
+      "decision": "include",
+      "subject": "Crytek, InnoGames, King.com, Mojang, Plarium, PLR Worldwide Sales, Riot Games, Supercell, Ubisoft; Microsoft/Activision Blizzard (earlier)",
+      "jurisdiction": "EU",
+      "reason": "One grouped September announcement; distinguishes nine new company actions from earlier proceedings on two games. Suspected breaches and ongoing dialogues, not fines."
     }
   },
   "annotations": {
