@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,450);assert.equal(events.length,3258+positionEvidence.length)
+assert.equal(historical.length,450);assert.equal(events.length,3269+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,150)
@@ -600,3 +600,8 @@ assert.ok(!weekly(byID.get('AU-CHAN-20250728-CHANEY')!))
 assert.ok(byID.get("ID-BATANG-20261229-MEUTYA")?.summary.includes("308 products"))
 assert.ok(byID.get("ID-TUNAS-20261228-LUSTARINI")?.summary.includes("266 self-assessment reports"))
 assert.ok(!weekly(byID.get("ID-BATANG-20261229-MEUTYA")!))
+assert.equal(byID.get('PH-HOUSE-20261123-YATCO')?.instrument,'PH-HBN-9461-2026')
+assert.ok(byID.get('PH-HOUSE-20261123-YATCO')?.origin.includes('not a government response'))
+assert.ok(byID.get('PH-DOJ-20261215-DATO')?.summary.includes('not an enacted law'))
+assert.equal(byID.get('SA-TAIF-1762')?.date,'2026-12-07')
+assert.equal(byID.get('SA-TAIF-1782')?.date,'2026-12-14')

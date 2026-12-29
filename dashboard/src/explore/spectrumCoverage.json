@@ -2,9 +2,9 @@
   "asOf": "2026-12-29",
   "jurisdictions": 74,
   "withClassified": 74,
-  "named": 1257,
-  "classified": 665,
-  "multiActorPropositions": 164,
+  "named": 1267,
+  "classified": 675,
+  "multiActorPropositions": 167,
   "rows": [
     {
       "market": "AE",
@@ -113,10 +113,10 @@
     },
     {
       "market": "PH",
-      "named": 41,
-      "classified": 21,
-      "propositions": 35,
-      "multiActorPropositions": 8
+      "named": 50,
+      "classified": 30,
+      "propositions": 41,
+      "multiActorPropositions": 11
     },
     {
       "market": "PK",
@@ -127,9 +127,9 @@
     },
     {
       "market": "SA",
-      "named": 28,
-      "classified": 14,
-      "propositions": 11,
+      "named": 29,
+      "classified": 15,
+      "propositions": 12,
       "multiActorPropositions": 3
     },
     {
