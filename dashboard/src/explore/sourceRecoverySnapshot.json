@@ -16,7 +16,7 @@
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 90,
+  "fallbackMapped": 92,
   "rows": [
     {
       "market": "AE",
@@ -231,7 +231,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://www.difc.com/business/laws-and-regulations/legal-database",
+        "label": "DIFC official legal database and enacted regulation",
+        "scope": "Actual official catalogue and December 22 enactment announcement HTTP200; exact official 23-page consolidated Version 3 PDF retrieved and SHA confirmed. Selected legal text and announcement only; original Commissioner archive not certified."
+      }
     },
     {
       "market": "AE",
@@ -245,7 +250,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://www.alusra.gov.ae/en/",
+        "label": "Official Ministry of Family alternate public homepage",
+        "scope": "Original ministry homepage and June 19 dated FAQ on Cabinet Resolution 106 retrieved; family.gov.ae/en/ identical. Selected published homepage only, not complete news archive or authorized circumvention of blocked legacy path."
+      }
     },
     {
       "market": "AE",
@@ -10689,7 +10699,7 @@
       "weeklyBodySample": false
     }
   ],
-  "note": "Australian federal debate metadata provides historical subject and speaker leads through July 2, 2026, without transcript text or current coverage certification. Original Prime Minister releases and an MP speech independently verified. Quezon regional education repository uses public document search with dates distinguished from signing dates. Exact national and state endpoint failure counts are unchanged. Australian indexed bill and two named second reading contributions reviewed. Independent OPAX is a discovery lead; direct access not certified and original endpoint failure totals unchanged. Four Canada.ca organization and minister Atom feeds recovered, including supplemental CRTC press and statements; publisher original CRTC core and full decision endpoints remain unresolved. Thai OPS ministry catalogue returned two pages and two original Gazette PDFs, with original date verified independently of republication dates. Selected alternative mapping only; exact unresolved endpoint counts unchanged.",
+  "note": "Australian federal debate metadata provides historical subject and speaker leads through July 2, 2026, without transcript text or current coverage certification. Original Prime Minister releases and an MP speech independently verified. Quezon regional education repository uses public document search with dates distinguished from signing dates. Exact national and state endpoint failure counts are unchanged. Australian indexed bill and two named second reading contributions reviewed. Independent OPAX is a discovery lead; direct access not certified and original endpoint failure totals unchanged. Four Canada.ca organization and minister Atom feeds recovered, including supplemental CRTC press and statements; publisher original CRTC core and full decision endpoints remain unresolved. Thai OPS ministry catalogue returned two pages and two original Gazette PDFs, with original date verified independently of republication dates. Selected alternative mapping only; exact unresolved endpoint counts unchanged. UAE adds two narrowly scoped verified official alternatives: DIFC legal catalogue and final December 22 regulation; Ministry of Family June 19 dated FAQ. National endpoint totals unchanged.",
   "followupChecked": 55,
   "followupAdditional": 29,
   "nextFollowupChecked": 40,

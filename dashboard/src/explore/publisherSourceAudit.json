@@ -3,15 +3,15 @@
   "registered": 1080,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 1203,
-  "http200": 896,
+  "countedProbeAttempts": 1213,
+  "http200": 905,
   "rows": [
     {
       "market": "AE",
       "registered": 23,
-      "targetedProbes": 5,
-      "http200": 2,
-      "note": "Verified procedural steps in FNC child digital safety review (request April 29; Cabinet consent September 2; agenda October 21; referral November 24). Recent full sitting transcripts and substantive named ministerial replies still unavailable; Ministry session page renders form without dated entries."
+      "targetedProbes": 15,
+      "http200": 11,
+      "note": "Verified procedural steps in FNC child digital safety review (request April 29; Cabinet consent September 2; agenda October 21; referral November 24). Recent full sitting transcripts and substantive named ministerial replies still unavailable; Ministry session page renders form without dated entries. Original DIFC December 22 regulation retrieved via publisher-linked official asset; official Alusra ministry homepage and dated June 19 FAQ verified. Scoped manual alternatives only; complete original archives not established."
     },
     {
       "market": "AU",
@@ -1492,6 +1492,20 @@
       "url": "https://api.datosmexico.org/docs",
       "status": "Independent public metadata checked; PDF bytes and catalogue SHA256 match for LFPDPPP, LGDNNA, LFPC. Three guarded metadata-only routes; no official direct archive coverage or law status inferred.",
       "class": "Independent legal consolidation metadata"
+    },
+    {
+      "market": "AE",
+      "title": "DIFC official legal database",
+      "url": "https://www.difc.com/business/laws-and-regulations/legal-database",
+      "status": "Official law catalogue and final December 22 regulation retrieved (23-page PDF native body, exact cover date), with original official announcement. Selected manual legal coverage only.",
+      "class": "Official legal database"
+    },
+    {
+      "market": "AE",
+      "title": "Ministry of Family alternate public homepage",
+      "url": "https://www.alusra.gov.ae/en/",
+      "status": "Official homepage and June 19 dated FAQ full body retrieved. Selected manual original ministry evidence; whole archive not established.",
+      "class": "Official selected homepage"
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."

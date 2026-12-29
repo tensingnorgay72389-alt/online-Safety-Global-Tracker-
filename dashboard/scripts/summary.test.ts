@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,453);assert.equal(events.length,3277+positionEvidence.length)
+assert.equal(historical.length,454);assert.equal(events.length,3280+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,150)
@@ -613,3 +613,7 @@ assert.ok(detailedLaws['MX-SANCHEZ-CHILD-CARE-2026'].tierNote.includes('Pending 
 assert.ok(detailedLaws['MX-SANCHEZ-CHILD-CARE-2026'].points.some(p=>p.text.includes('non')||p.text.includes('independent of profiling')))
 assert.ok(detailedLaws['MX-ZEBADUA-CHILD-ADVERTISING-2026'].tierNote.includes('synopsis'))
 assert.ok(detailedLaws['MX-LFPDPPP-2025'].supplemental?.some(p=>p.url.includes('api.datosmexico.org')))
+assert.ok(detailedLaws['AE-DIFC-DP-REG10-11-2026'].scope.includes('DIFC jurisdiction only'))
+assert.ok(detailedLaws['AE-DIFC-DP-REG10-11-2026'].tierNote.includes('January 1, 2028'))
+assert.equal(events.filter(e=>e.instrument==='AE-DIFC-DP-REG10-11-2026').length,3)
+assert.ok(detailedLaws['AE-CR-106-2026'].supplemental?.some(p=>p.url.includes('alusra.gov.ae')))

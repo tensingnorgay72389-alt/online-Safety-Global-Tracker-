@@ -11529,6 +11529,38 @@
       "deadline": null,
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "AE-DIFC-DP-REG10-11-2026",
+      "market": "AE",
+      "title": "DIFC Data Protection Regulations · Regulations 10 and 11, AI systems and inferential processing",
+      "status": "In force December 22, 2026 · specified certification compliance January 1, 2028",
+      "lens": "AI",
+      "sector": "AI systems / Cross-sector personal data protection",
+      "scope": "DIFC Data Protection Regulations, Consolidated Version No. 3, governing applications and website services using systems with varying levels of autonomy that process personal data, where DIFC Data Protection Law applies. Responsibilities depend on provider, deployer and operator functions and control. A covered system can include an AI-enabled social, gaming or companion feature. DIFC jurisdiction only, not a UAE-wide AI or child age restriction.",
+      "sources": [
+        "https://assets.difc.com/v1/media/edge/images/dubaiintern0078-difcexperie96c5-production-3253/media/project/difcexperiences/difc/difcwebsite/documents/laws--regulations/data-protection-regulation.pdf",
+        "https://www.difc.com/whats-on/news/updated-data-protection-regulations-2026",
+        "https://www.difc.com/business/laws-and-regulations/legal-database"
+      ],
+      "points": [
+        "Reg. 10.1.1(f) to (g): Treat derivation of predictions, recommendations, scores, profiles or other information about an individual from personal data as inferential processing, including processing by any component regardless of whether it is the primary function.",
+        "Reg. 10.2.1 to 10.2.3: Apply personal-data principles. Allocate deployer/operator duties for deployment, configuration, operation and use, and provider duties for design, development, training, testing and characteristics outside their control.",
+        "Reg. 10.2.2(a) to (b): At initial use or access, give clear notice of autonomous processing, rights impacts, purposes, human-defined limits, outputs, safeguards and relevant frameworks or privacy-by-design measures.",
+        "Reg. 10.2.2(c) to (h): Provide applicable compliance evidence, human-intervention mechanisms, risk and impact assessments, use-case and processing registers on request. Limited redaction for IP or legal restrictions does not prevent the Commissioner requesting full information.",
+        "Reg. 10.3.1: Embed fairness, transparency, security, accountability and lifecycle safety. Identify and control foreseeable material harm from system autonomy, scale and use.",
+        "Reg. 10.3.2: Before commercial use, establish human-defined purpose limits, conduct safety and security-design testing, and comply with applicable governance, audit and certification requirements.",
+        "Reg. 10.3.3 to 10.3.4: Apply enhanced inferential-processing safeguards: audit and certification requirements, human-defined or approved purpose conditions and Autonomous Systems Officer requirements under this provision. Allocate oversight responsibility where ASO is not required.",
+        "Reg. 10.3.5 to 10.3.6: Treat deployers as controllers and operators as processors. Data subjects may challenge processing outcomes through the statutory complaint process.",
+        "Reg. 11.1: Commissioner may recognize accreditation and certification frameworks, bodies and certifications."
+      ],
+      "context": [
+        "Consolidated Version No. 3, effective December 22, 2026. Official enactment release specifies January 1, 2028 compliance for organizations subject to new certification requirements for inferential-processing systems. Distinguish general ongoing Reg. 10 obligations and later certification deadline. Detailed application depends on the precise conditions of Reg. 10.3.3."
+      ],
+      "evidence": "Official legal catalogue directly retrieved. Actual publisher-linked 23-page PDF, native text reviewed; SHA256 4e7d905064b3aac0cd15adaa6802f3a3cd6fa9a214e0e6e3fdd915ee37e4a067. Official enactment announcement corroborates effective date and certification transition.",
+      "deadline": "2028-01-01",
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "items": [
@@ -91545,6 +91577,80 @@
       "span": "Official session synopsis and referral",
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "AE-DIFC-DP-REG10-11-2026-ENACTED",
+      "market": "AE",
+      "instrument": "AE-DIFC-DP-REG10-11-2026",
+      "date": "2026-12-22",
+      "kind": "Milestone",
+      "stage": "Enacted and in force",
+      "title": "DIFC Data Protection Regulations · Regulations 10 and 11, AI systems and inferential processing",
+      "summary": "DIFC updated Regulation 10 on systems processing personal data and introduced Regulation 11 on accreditation and certification. It defines inferential processing, clarifies responsibility allocation and strengthens design, testing, governance and oversight. Covered certification requirements apply from January 1, 2028.",
+      "url": "https://www.difc.com/whats-on/news/updated-data-protection-regulations-2026",
+      "citations": [
+        "https://www.difc.com/whats-on/news/updated-data-protection-regulations-2026",
+        "https://assets.difc.com/v1/media/edge/images/dubaiintern0078-difcexperie96c5-production-3253/media/project/difcexperiences/difc/difcwebsite/documents/laws--regulations/data-protection-regulation.pdf"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI systems governance and personal data",
+      "priority": true,
+      "origin": "Historical review · official final consolidated PDF and enactment announcement",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "AE-DIFC-DP-REG10-11-2026-CERTIFICATION-DATE",
+      "market": "AE",
+      "instrument": "AE-DIFC-DP-REG10-11-2026",
+      "date": "2028-01-01",
+      "kind": "Legislation",
+      "stage": "Future compliance date",
+      "title": "DIFC inferential-processing certification compliance",
+      "summary": "Organizations subject to the new certification requirements for systems performing inferential processing must comply from January 1, 2028, according to the official DIFC enactment announcement. Other Regulation 10 obligations are already in force.",
+      "url": "https://www.difc.com/whats-on/news/updated-data-protection-regulations-2026",
+      "citations": [
+        "https://www.difc.com/whats-on/news/updated-data-protection-regulations-2026",
+        "https://assets.difc.com/v1/media/edge/images/dubaiintern0078-difcexperie96c5-production-3253/media/project/difcexperiences/difc/difcwebsite/documents/laws--regulations/data-protection-regulation.pdf"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Certification compliance deadline",
+      "priority": true,
+      "origin": "Historical review · official announced future compliance date",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "AE-DIFC-DP-REG10-11-2026-VISSER",
+      "market": "AE",
+      "instrument": "AE-DIFC-DP-REG10-11-2026",
+      "date": "2026-12-22",
+      "kind": "Statement",
+      "stage": "Regulator statement",
+      "title": "Jacques Visser · DIFC AI systems regulation",
+      "summary": "Visser said the amendments clarify accountability and strengthen safeguards and oversight for AI and advanced systems in the DIFC, while retaining flexibility for responsible innovation. The final regulations add enhanced governance and certification for inferential processing.",
+      "url": "https://www.difc.com/whats-on/news/updated-data-protection-regulations-2026",
+      "citations": [
+        "https://www.difc.com/whats-on/news/updated-data-protection-regulations-2026",
+        "https://assets.difc.com/v1/media/edge/images/dubaiintern0078-difcexperie96c5-production-3253/media/project/difcexperiences/difc/difcwebsite/documents/laws--regulations/data-protection-regulation.pdf"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI systems governance and personal data",
+      "priority": true,
+      "origin": "Historical review · original DIFC official release dated December 22",
+      "speaker": "Jacques Visser",
+      "role": "Regulator",
+      "office": "DIFC Commissioner of Data Protection and Chief Legal Officer",
+      "proposition": "Risk-sensitive AI systems regulation and inferential-processing safeguards",
+      "stance": "Supports enhanced safeguards and flexible innovation",
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "corrections": {
@@ -92391,7 +92497,8 @@
         "published · June 29, 2026",
         "effective · June 30, 2026",
         "Art. 8: twelve months from entry into force (derived June 30, 2027); not new commencement date.",
-        "Official legislation metadata and actual full official PDF agree on publication/commencement; exact implementing extensions not verified."
+        "Official legislation metadata and actual full official PDF agree on publication/commencement; exact implementing extensions not verified.",
+        "June 19 Ministry of Family FAQ independently confirms scope, age thresholds, verification and transition. The official Gazette and operative resolution control exact legal dates."
       ],
       "sources": [
         "https://uaelegislation.gov.ae/en/legislations/4506/download",
@@ -92400,7 +92507,8 @@
         "https://uaelegislation.gov.ae/en/legislations/4506/download#page=3",
         "https://uaelegislation.gov.ae/en/legislations/4506/download#page=4",
         "https://uaelegislation.gov.ae/en/legislations/4506/download#page=8",
-        "https://uaelegislation.gov.ae/en/legislations/4506/download#page=9"
+        "https://uaelegislation.gov.ae/en/legislations/4506/download#page=9",
+        "https://www.alusra.gov.ae/en/news/cabinet-children-social-media-access/"
       ],
       "status": "Issued binding resolution. Article 9 specifies commencement the day after Gazette publication. Article 8 gives platforms twelve months from commencement to regularize.",
       "sector": "Social media",

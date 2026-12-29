@@ -26657,3 +26657,73 @@ Object.assign(detailedLaws,{
 Object.assign(politics,{"MX-SANCHEZ-CHILD-CARE-2026-INTRO": {"text": "Proposed proportionate prevention duties, highest privacy and safety defaults, child impact assessments, a prohibition on profiling-based ads and manipulative design, and nonprofiled recommender choices. Committee referral recorded November 18.", "source": "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5200700_20261118_1795458260.pdf#page=1", "basis": "Official indexed legislative source · sponsor proposal"}})
 
 Object.assign(politics,{"MX-ZEBADUA-CHILD-ADVERTISING-2026-INTRO": {"text": "Proposed identification of digital advertising, a ban on personalized child-directed commercial content, joint responsibility proportionate to involvement, and PROFECO inspection of automated advertising systems. Referred December 10.", "source": "https://www.sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5233225&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS", "basis": "Official indexed legislative source · sponsor proposal"}})
+
+Object.assign(detailedLaws,{
+  "AE-DIFC-DP-REG10-11-2026": {
+    "source": "https://assets.difc.com/v1/media/edge/images/dubaiintern0078-difcexperie96c5-production-3253/media/project/difcexperiences/difc/difcwebsite/documents/laws--regulations/data-protection-regulation.pdf",
+    "scope": "DIFC Data Protection Regulations, Consolidated Version No. 3, governing applications and website services using systems with varying levels of autonomy that process personal data, where DIFC Data Protection Law applies. Responsibilities depend on provider, deployer and operator functions and control. A covered system can include an AI-enabled social, gaming or companion feature. DIFC jurisdiction only, not a UAE-wide AI or child age restriction.",
+    "authority": "DIFC Commissioner of Data Protection",
+    "tierNote": "Consolidated Version 3 in force December 22, 2026. Organizations subject to inferential-processing certification have until January 1, 2028. Enhanced duties depend on function and processing. The exact conditions in Reg. 10.3.3 govern applicability.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Reg. 10.1.1(f) to (g)",
+        "text": "Treat derivation of predictions, recommendations, scores, profiles or other information about an individual from personal data as inferential processing, including processing by any component regardless of whether it is the primary function."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Reg. 10.2.1 to 10.2.3",
+        "text": "Apply personal-data principles. Allocate deployer/operator duties for deployment, configuration, operation and use, and provider duties for design, development, training, testing and characteristics outside their control."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Reg. 10.2.2(a) to (b)",
+        "text": "At initial use or access, give clear notice of autonomous processing, rights impacts, purposes, human-defined limits, outputs, safeguards and relevant frameworks or privacy-by-design measures."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Reg. 10.2.2(c) to (h)",
+        "text": "Provide applicable compliance evidence, human-intervention mechanisms, risk and impact assessments, use-case and processing registers on request. Limited redaction for IP or legal restrictions does not prevent the Commissioner requesting full information."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Reg. 10.3.1",
+        "text": "Embed fairness, transparency, security, accountability and lifecycle safety. Identify and control foreseeable material harm from system autonomy, scale and use."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Reg. 10.3.2",
+        "text": "Before commercial use, establish human-defined purpose limits, conduct safety and security-design testing, and comply with applicable governance, audit and certification requirements."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Reg. 10.3.3 to 10.3.4",
+        "text": "Apply enhanced inferential-processing safeguards: audit and certification requirements, human-defined or approved purpose conditions and Autonomous Systems Officer requirements under this provision. Allocate oversight responsibility where ASO is not required."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Reg. 10.3.5 to 10.3.6",
+        "text": "Treat deployers as controllers and operators as processors. Data subjects may challenge processing outcomes through the statutory complaint process."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Reg. 11.1",
+        "text": "Commissioner may recognize accreditation and certification frameworks, bodies and certifications."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official December 22 enactment announcement and certification date",
+        "url": "https://www.difc.com/whats-on/news/updated-data-protection-regulations-2026"
+      },
+      {
+        "title": "Official legal database",
+        "url": "https://www.difc.com/business/laws-and-regulations/legal-database"
+      }
+    ]
+  }
+})
+
+;(detailedLaws["AE-CR-106-2026"].supplemental ??= []).push({"title": "Ministry of Family June 19 implementation FAQ", "url": "https://www.alusra.gov.ae/en/news/cabinet-children-social-media-access/"});
+
+Object.assign(politics,{"AE-DIFC-DP-REG10-11-2026-VISSER": {"text": "Visser said the amendments clarify accountability and strengthen safeguards and oversight for AI and advanced systems in the DIFC, while retaining flexibility for responsible innovation. The final regulations add enhanced governance and certification for inferential processing.", "source": "https://www.difc.com/whats-on/news/updated-data-protection-regulations-2026", "basis": "Original regulatory announcement · attributed statement"}})
