@@ -47,6 +47,9 @@ def request_url(url):
 
 
 def fetch(url):
+    from .th_ops import special_fetch as ops_fetch
+    ops = ops_fetch(url)
+    if ops is not None: return ops
     from .us_hhs_fcc import hhs_fetch
     hhs = hhs_fetch(url)
     if hhs is not None: return hhs
@@ -1448,6 +1451,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         education = education_parse(url, data, listing_published, since)
         if education is None: raise ValueError("index_layout_changed")
         yield from education
+        return
+    from .th_ops import parse as ops_parse, SEED as ops_seed
+    if source.url == ops_seed:
+        ops = ops_parse(url,data,since,until,listing_title,listing_published)
+        if ops is None: raise ValueError("index_layout_changed")
+        yield from ops
         return
     from .id_batang import parse as batang_parse, SEED as batang_seed
     if source.url == batang_seed:
