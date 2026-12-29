@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "registered": 1041,
+  "registered": 1046,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 305,
-  "http200": 192,
+  "countedProbeAttempts": 387,
+  "http200": 267,
   "rows": [
     {
       "market": "AE",
@@ -50,10 +50,10 @@
     },
     {
       "market": "ID",
-      "registered": 24,
-      "targetedProbes": 16,
-      "http200": 9,
-      "note": "Six official Parliamentaria articles returned complete dated bodies on the child protection bill, including plenary initiative approval and faction submissions. Seven ministry or alternate parliamentary routes were HTTP 403. Full draft text and verbatim transcript remain unavailable."
+      "registered": 26,
+      "targetedProbes": 29,
+      "http200": 16,
+      "note": "Two official regional Komdigi BPSDM news listings (ten dated cards each) and three dated article bodies retrieved. National ministry and legal database exact routes remain restricted; regional archives are narrower than the ministry-wide press feed."
     },
     {
       "market": "IN",
@@ -100,9 +100,9 @@
     {
       "market": "MY",
       "registered": 39,
-      "targetedProbes": 13,
-      "http200": 7,
-      "note": "PMO blocked; media index accessible, publication dates not certified. Five additional dated Digital Hansard HTML records (four lower-house and one Senate) returned complete displayed provisional speaker-turn data; corresponding legacy PDF routes all returned HTTP 503. These are provisional transcripts and sampled dates, not complete parliament coverage."
+      "targetedProbes": 18,
+      "http200": 11,
+      "note": "Full provisional November 11 Dewan Rakyat transcript retrieved and exact question/response turns checked. MCMC CPC original HTTP403; ministry alternate returned 441-byte shell, not a PDF. Joint December 24 implementation announcement corroborated via attributed public reporting, not official original."
     },
     {
       "market": "NP",
@@ -155,10 +155,10 @@
     },
     {
       "market": "US",
-      "registered": 62,
-      "targetedProbes": 8,
-      "http200": 8,
-      "note": "Native FTC month archive parsed successfully (17 dated article cards in December); actual original Roblox body, current docket posting and complaint links replayed. Same joint case retains one event across US, PA and UT. Other source gaps remain."
+      "registered": 65,
+      "targetedProbes": 72,
+      "http200": 72,
+      "note": "GovInfo Congressional Reports publisher RSS: 100 entries, 40 December 21 to 28 ingest cues, all 40 original MODS records retrieved; issue dates predate window. Native majority/minority Judiciary archives returned 20 dated cards each; minority latest December 15, incomplete window. Original S.1748, S.1885, S.3618 and H.R.11558 texts and Senate debate retrieved."
     },
     {
       "market": "US-AK",

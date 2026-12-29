@@ -1279,6 +1279,24 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
     if sg is not None:
         yield from sg
         return
+    from .us_crpt import rows as crpt_rows, SEED as crpt_seed
+    if source.url == crpt_seed:
+        crpt = crpt_rows(url, data, since, until, listing_title, listing_published)
+        if crpt is None: raise ValueError("index_layout_changed")
+        yield from crpt
+        return
+    from .us_judiciary import parse as judiciary_parse, SEEDS as judiciary_seeds
+    if source.url in judiciary_seeds:
+        judiciary = judiciary_parse(url, data, since, listing_published)
+        if judiciary is None: raise ValueError("index_layout_changed")
+        yield from judiciary
+        return
+    from .id_bpsdm import parse as bpsdm_parse, SEEDS as bpsdm_seeds
+    if source.url in bpsdm_seeds:
+        bpsdm = bpsdm_parse(url, data, listing_published, since)
+        if bpsdm is None: raise ValueError("index_layout_changed")
+        yield from bpsdm
+        return
     from .eu_council_rss import rss as council_rss, document as council_document, PUBLIC as council_public
     council = council_rss(url, data, since, until)
     if council is not None:

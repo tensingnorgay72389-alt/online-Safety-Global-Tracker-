@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,438);assert.equal(events.length,3110+positionEvidence.length)
+assert.equal(historical.length,442);assert.equal(events.length,3127+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,148)
@@ -544,3 +544,7 @@ assert.equal(events.filter(e=>e.id==='EU-CPC-20260930-GAMES-ACTIONS').length,1)
 assert.ok(reviewedCases['EU-CPC-20260930-GAMES-ACTIONS'].subject.includes('Supercell'))
 assert.ok(byID.get('EU-KIDS-COUNCIL-20261120')?.url.includes('ST-16186-2026-INIT'))
 assert.ok(byID.get('EU-CPC-20261221-BIENNIAL-REPORT')?.url.includes('ST-17532-2026-INIT'))
+
+assert.ok(detailedLaws["US-S1748-2025"].points.some(x=>x.sector==="Video games"))
+assert.ok(byID.get("US-S1748-2025@2026-12-16")?.stage.includes("no passage"))
+assert.ok(verifiedGovernmentLinks["MY-DR-20261111-TEO-AGE-IDENTITY-A"].includes("MY-DR-20261111-TARMIZI-AGE-Q"))

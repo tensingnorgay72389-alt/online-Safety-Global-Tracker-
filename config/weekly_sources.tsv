@@ -499,3 +499,8 @@ ph	regulator_newsroom	National Privacy Commission official press statements	http
 ph	regulator_newsroom	National Privacy Commission official public advisories	https://privacy.gov.ph/category/public-advisory/
 eu	legislation	Council of the EU public-document register RSS	https://www.consilium.europa.eu/en/register/rss/LPD.xml
 eu	ministerial_release	Council of the EU press-release RSS	https://www.consilium.europa.eu/en/rss/pressreleases.ashx
+us	legislation	GovInfo Congressional Reports publisher RSS	https://www.govinfo.gov/rss/crpt.xml
+id	ministerial_release	Komdigi Medan regional official news archive	https://bpsdm.komdigi.go.id/upt/medan/berita-berita-5.htm
+id	ministerial_release	Komdigi Yogyakarta regional official news archive	https://bpsdm.komdigi.go.id/upt/yogyakarta/berita-berita-5.htm
+us	committee	Senate Judiciary Committee majority official press archive	https://www.judiciary.senate.gov/press/majority
+us	committee	Senate Judiciary Committee minority official press archive	https://www.judiciary.senate.gov/press/minority
