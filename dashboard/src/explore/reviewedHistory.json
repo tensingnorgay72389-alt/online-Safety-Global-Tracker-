@@ -90326,6 +90326,360 @@
       "target": "",
       "proposition": "AI literacy and responsible use",
       "stance": "Supports accessible AI education"
+    },
+    {
+      "id": "MY-KPWKM-20251015-NANCY",
+      "market": "MY",
+      "instrument": "",
+      "date": "2025-10-15",
+      "kind": "Statement",
+      "stage": "Official historical statement",
+      "title": "Nancy Shukri · Online child safety and youth wellbeing",
+      "summary": "Shukri supported the prime minister’s call for firm action on social media risks and emphasized that family guidance, communication and school communities also shape youth wellbeing. She called for coordinated protection measures and continued improvement of ministry services.",
+      "url": "https://www.kpwkm.gov.my/uploads/content-downloads/file_20251016114805.pdf",
+      "citations": [
+        "https://www.kpwkm.gov.my/uploads/content-downloads/file_20251016114805.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Shared responsibility for online child protection",
+      "priority": true,
+      "origin": "Actual original ministry PDF retrieved and printed date and attribution verified. Historical review.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "",
+      "speaker": "Nancy Shukri",
+      "office": "Minister of Women, Family and Community Development",
+      "role": "Minister",
+      "proposition": "Shared responsibility for online child protection",
+      "stance": "Supports firm online safety action and coordinated family and school support"
+    },
+    {
+      "id": "MY-KPWKM-20251118-ZAHID",
+      "market": "MY",
+      "instrument": "",
+      "date": "2025-11-18",
+      "kind": "Statement",
+      "stage": "Official historical statement",
+      "title": "Ahmad Zahid Hamidi · National child protection policy and regional online safety",
+      "summary": "Hamidi launched the 2026–2030 National Child Policy and Action Plan. He backed legal alignment, digital literacy, industry cooperation and cross-border action on child exploitation while preserving children’s ability to learn and participate safely online.",
+      "url": "https://www.kpwkm.gov.my/uploads/content-downloads/file_20251120153101.pdf",
+      "citations": [
+        "https://www.kpwkm.gov.my/uploads/content-downloads/file_20251120153101.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Shared responsibility for online child protection",
+      "priority": true,
+      "origin": "Actual original ministry PDF retrieved and printed date and attribution verified. Historical review.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "",
+      "speaker": "Ahmad Zahid Hamidi",
+      "office": "Deputy Prime Minister and Minister of Rural and Regional Development",
+      "role": "Minister",
+      "proposition": "Shared responsibility for online child protection",
+      "stance": "Supports coordinated child protection and safe digital participation"
+    },
+    {
+      "id": "MY-KPWKM-20251215-NANCY",
+      "market": "MY",
+      "instrument": "MY-ONSA-2025",
+      "date": "2025-12-15",
+      "kind": "Statement",
+      "stage": "Official historical statement",
+      "title": "Nancy Shukri · Stronger regulation of digital platforms",
+      "summary": "Shukri welcomed MCMC and police measures to strengthen platform compliance, citing sexual exploitation, scams, online harassment and harmful content affecting children. She pledged interagency coordination, public awareness and strengthened child-protection programs.",
+      "url": "https://www.kpwkm.gov.my/uploads/content-downloads/file_20251216112914.pdf",
+      "citations": [
+        "https://www.kpwkm.gov.my/uploads/content-downloads/file_20251216112914.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform responsibility for child online safety",
+      "priority": true,
+      "origin": "Actual original ministry PDF retrieved and printed date and attribution verified. Historical review.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "",
+      "speaker": "Nancy Shukri",
+      "office": "Minister of Women, Family and Community Development",
+      "role": "Minister",
+      "proposition": "Platform responsibility for child online safety",
+      "stance": "Supports stronger regulatory oversight and platform responsibility"
+    },
+    {
+      "id": "MY-BHEUU-20251215-DEEMING",
+      "market": "MY",
+      "instrument": "MY-ONSA-2025",
+      "date": "2025-12-15",
+      "kind": "Statement",
+      "stage": "Official historical statement",
+      "title": "Legal Affairs Division welcomes online service deemed registration",
+      "summary": "The Prime Minister’s Department Legal Affairs Division supported automatic registration of large messaging and social media providers under Section 46A of the Communications and Multimedia Act from January 1, 2026. It emphasized platform accountability, protection for vulnerable users, phased implementation and freedom of expression.",
+      "url": "https://strapi.bheuu.gov.my/uploads/SIARAN_MEDIA_BHEUU_JPM_BERKAITAN_LANGKAH_PERUNTUKAN_DEEMING_MCMC_BAGI_MELENGKAPKAN_PELAKSANAAN_AKTA_KESELAMATAN_DALAM_TALIAN_2025_b4a2d3496c.pdf",
+      "citations": [
+        "https://strapi.bheuu.gov.my/uploads/SIARAN_MEDIA_BHEUU_JPM_BERKAITAN_LANGKAH_PERUNTUKAN_DEEMING_MCMC_BAGI_MELENGKAPKAN_PELAKSANAAN_AKTA_KESELAMATAN_DALAM_TALIAN_2025_b4a2d3496c.pdf",
+        "https://dmedia.penerangan.gov.my/upload/sm/15122025.1933968065.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform licensing and child online safety",
+      "priority": true,
+      "origin": "Actual two-page original department-issued PDF retrieved, printed date verified. Institutional position; no individual remark assigned.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": ""
+    },
+    {
+      "id": "MY-KPWKM-20260708-JKM",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-07-08",
+      "kind": "Guidance",
+      "stage": "Official historical statement",
+      "title": "Social Welfare Department reiterates child-identity publication restrictions",
+      "summary": "The department reminded social media users, digital communicators and media that Child Act 2001 Section 15 restricts publishing details identifying children involved in cases or proceedings. It urged people to stop sharing identifying material. This is an explanation of existing publication restrictions, rather than a new platform-specific duty.",
+      "url": "https://www.kpwkm.gov.my/uploads/content-downloads/file_20260709095059.pdf",
+      "citations": [
+        "https://www.kpwkm.gov.my/uploads/content-downloads/file_20260709095059.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Privacy and child identity in digital publications",
+      "priority": true,
+      "origin": "Actual original two-page department statement retrieved. Printed July 8 date is distinct from July 9 repository upload.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": ""
+    },
+    {
+      "id": "MY-KPWKM-20261121-NANCY",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-11-21",
+      "kind": "Statement",
+      "stage": "Prepared ministerial speech published",
+      "title": "Nancy Shukri · Child safety education and youth participation",
+      "summary": "Shukri’s prepared speech reported 1,307 KASIH child-protection advocacy programs reaching 268,709 children from 2024 through September 2026. She highlighted cooperation with MCMC and police and ASEAN children’s input on violence, including online threats. The figures cover the broader child-protection program.",
+      "url": "https://www.kpwkm.gov.my/uploads/content-downloads/file_20261126114947.pdf",
+      "citations": [
+        "https://www.kpwkm.gov.my/uploads/content-downloads/file_20261126114947.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Shared responsibility for online child protection",
+      "priority": true,
+      "origin": "Actual ministry-hosted prepared speech, printed November 21 cover date; delivery not independently confirmed.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "",
+      "speaker": "Nancy Shukri",
+      "office": "Minister of Women, Family and Community Development",
+      "role": "Minister",
+      "proposition": "Shared responsibility for online child protection",
+      "stance": "Supports coordinated protection and youth participation"
+    },
+    {
+      "id": "MY-KPWKM-20261123-MCMC",
+      "market": "MY",
+      "instrument": "MY-ONSA-2025",
+      "date": "2026-11-23",
+      "kind": "Statement",
+      "stage": "Official historical statement",
+      "title": "KPWKM and MCMC discuss referrals for online child-safety complaints",
+      "summary": "KPWKM and MCMC discussed routing online content and child-safety complaints through Talian Kasih to the Social Welfare Department or other agencies. Safriah Md Adzhar, the ministry division secretary, led the session. The ministry expressed willingness to cooperate on confidential, child-centered complaint handling.",
+      "url": "https://www.kpwkm.gov.my/portal-main/photo-gallery-details?id=47eebc4c-e940-11f1-b5bc-005056b1e4a5",
+      "citations": [
+        "https://www.kpwkm.gov.my/portal-main/photo-gallery-details?id=47eebc4c-e940-11f1-b5bc-005056b1e4a5"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Online child-safety complaint referrals",
+      "priority": true,
+      "origin": "Actual publisher article body and event/publication date retrieved. Institutional meeting summary, not a separately attributed statement or new obligation.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": ""
+    },
+    {
+      "id": "MX-SIPINNA-20260623-EVIDENCE",
+      "market": "MX",
+      "instrument": "",
+      "date": "2026-06-23",
+      "kind": "Statement",
+      "stage": "Official historical statement",
+      "title": "SIPINNA calls for evidence-led online child protection",
+      "summary": "SIPINNA supported evidence-based digital safeguards following the Disrupting Harm Mexico study. The agency emphasized accessible reporting, digital literacy and shared responsibility among families, schools, government and platforms. The study estimated 13% of Mexican internet users ages 12–17 experienced technology-facilitated sexual exploitation or abuse during the studied period.",
+      "url": "https://www.gob.mx/sipinna/articulos/sipinna-llama-a-fortalecer-la-proteccion-de-ninas-ninos-y-adolescentes-en-entornos-digitales-a-partir-de-evidencia?idiom=es",
+      "citations": [
+        "https://www.gob.mx/sipinna/articulos/sipinna-llama-a-fortalecer-la-proteccion-de-ninas-ninos-y-adolescentes-en-entornos-digitales-a-partir-de-evidencia?idiom=es",
+        "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/08/asun_5117771_20260819_1787172258.pdf#page=14"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Evidence-based protection from online child exploitation",
+      "priority": true,
+      "origin": "Manually reviewed indexed original SIPINNA publication, including printed publication date. Direct retrieval and complete archive not established. Historical review.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": ""
+    },
+    {
+      "id": "MX-SIPINNA-20260819-DESIGN",
+      "market": "MX",
+      "instrument": "MX-LGDNNA-101BIS3",
+      "date": "2026-08-19",
+      "kind": "Emerging policy",
+      "stage": "Official historical statement",
+      "title": "SIPINNA outlines 24 proposed child online safety amendments",
+      "summary": "SIPINNA proposed 24 amendments to child-rights and telecommunications legislation: eliminate infinite scrolling for minors, default autoplay off, limit social-validation metrics and notifications, introduce privacy-preserving age checks and address commercial exploitation. It proposed phased platform implementation of 180, 270 or 365 days by Mexican user count. These were policy proposals.",
+      "url": "https://www.gob.mx/sipinna/articulos/la-tecnologia-no-puede-estar-disenada-para-enganchar-a-la-ninez-sipinna-propone-entornos-digitales-seguros-y-efectivos",
+      "citations": [
+        "https://www.gob.mx/sipinna/articulos/la-tecnologia-no-puede-estar-disenada-para-enganchar-a-la-ninez-sipinna-propone-entornos-digitales-seguros-y-efectivos"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Age-appropriate digital design and platform accountability",
+      "priority": true,
+      "origin": "Manually reviewed indexed original SIPINNA publication, including printed publication date. Direct retrieval and complete archive not established. Historical review.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": ""
+    },
+    {
+      "id": "MX-SIPINNA-20260827-DESIGN",
+      "market": "MX",
+      "instrument": "",
+      "date": "2026-08-27",
+      "kind": "Statement",
+      "stage": "Official historical statement",
+      "title": "SIPINNA seeks enforceable platform responsibility for children",
+      "summary": "Following a reported US Meta settlement, SIPINNA argued that child interests should guide business models and platform design. It advocated stronger personal-data safeguards, limits on compulsive-use mechanics, effective age assurance, transparency, accountability, literacy and children’s participation. This is an institutional policy position rather than a new legislative stage.",
+      "url": "https://www.gob.mx/sipinna/articulos/la-infancia-no-es-un-mercado-mexico-debe-hacer-exigible-la-responsabilidad-de-las-plataformas-digitales?idiom=es",
+      "citations": [
+        "https://www.gob.mx/sipinna/articulos/la-infancia-no-es-un-mercado-mexico-debe-hacer-exigible-la-responsabilidad-de-las-plataformas-digitales?idiom=es"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age-appropriate digital design and platform accountability",
+      "priority": true,
+      "origin": "Manually reviewed indexed original SIPINNA publication, including printed publication date. Direct retrieval and complete archive not established. Historical review.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": ""
+    },
+    {
+      "id": "MX-SIPINNA-20260930-VILLAVICENCIO",
+      "market": "MX",
+      "instrument": "",
+      "date": "2026-09-30",
+      "kind": "Statement",
+      "stage": "Official historical statement",
+      "title": "Lorena Villavicencio Ayala · Voluntary child safety collaboration with Google",
+      "summary": "Villavicencio emphasized children’s rights online. SIPINNA and Google announced voluntary cooperation on digital literacy, online abuse prevention, YouTube safety education and reporting tools for families, schools and creators. The agreement excludes sharing children’s personal data and creates no new legal duties.",
+      "url": "https://www.gob.mx/sipinna/articulos/secretaria-ejecutiva-del-sipinna-y-google-se-unen-para-proteger-los-derechos-de-ninas-ninos-y-adolescentes-en-entornos-digitales?idiom=es",
+      "citations": [
+        "https://www.gob.mx/sipinna/articulos/secretaria-ejecutiva-del-sipinna-y-google-se-unen-para-proteger-los-derechos-de-ninas-ninos-y-adolescentes-en-entornos-digitales?idiom=es",
+        "https://esperalaprimavera.org/sipinna-y-google-suman-esfuerzos-por-entornos-digitales-mas-seguros-para-la-ninez/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child protection and safe digital participation",
+      "priority": true,
+      "origin": "Manually reviewed indexed original SIPINNA publication, including printed publication date. Direct retrieval and complete archive not established. Historical review.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "",
+      "speaker": "Lorena Villavicencio Ayala",
+      "office": "Executive Secretary, SIPINNA",
+      "role": "Government official",
+      "proposition": "Child protection and safe digital participation",
+      "stance": "Supports child rights and collaborative digital safety education"
+    },
+    {
+      "id": "MX-SIPINNA-20261023-PRIVACY",
+      "market": "MX",
+      "instrument": "MX-EDS-2026",
+      "date": "2026-10-23",
+      "kind": "Statement",
+      "stage": "Official historical statement",
+      "title": "SIPINNA urges differentiated child safeguards in Senate privacy reform",
+      "summary": "SIPINNA welcomed the Senate’s October 20 child-data reform and called for age- and risk-sensitive parental consent, least-intrusive effective age checks and alternatives to official ID. It urged deputies to integrate privacy measures with recommender systems, stranger contact, engagement design, gaming communication and AI safeguards under the wider child-safety framework.",
+      "url": "https://www.gob.mx/sipinna/es/articulos/posicionamiento-sobre-reforma-aprobada-por-el-senado-sobre-proteccion-datos-personales-de-ninas-ninos-y-adolescentes-en-entornos-digitales",
+      "citations": [
+        "https://www.gob.mx/sipinna/es/articulos/posicionamiento-sobre-reforma-aprobada-por-el-senado-sobre-proteccion-datos-personales-de-ninas-ninos-y-adolescentes-en-entornos-digitales"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Age-appropriate digital design and platform accountability",
+      "priority": true,
+      "origin": "Manually reviewed indexed original SIPINNA publication, including printed publication date. Direct retrieval and complete archive not established. Historical review.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": ""
+    },
+    {
+      "id": "MX-SIPINNA-20261216-VILLAVICENCIO",
+      "market": "MX",
+      "instrument": "MX-EDS-2026",
+      "date": "2026-12-16",
+      "kind": "Statement",
+      "stage": "Official historical statement",
+      "title": "Lorena Villavicencio Ayala · Digital safety collaboration and child consultation",
+      "summary": "Villavicencio presented SIPINNA’s annual results at its national plenary, highlighting direct coordination with TikTok, Meta and Google on child digital safety. The meeting also heard results from a consultation of around 140,000 adolescents. The publication did not announce new platform obligations.",
+      "url": "https://www.gob.mx/sipinna/articulos/sesiona-pleno-nacional-del-sipinna-acuerdan-cuatro-estrategias-urgentes-para-ninez-y-abren-el-maximo-organo-a-sociedad-civil-y-adolescentes?idiom=es",
+      "citations": [
+        "https://www.gob.mx/sipinna/articulos/sesiona-pleno-nacional-del-sipinna-acuerdan-cuatro-estrategias-urgentes-para-ninez-y-abren-el-maximo-organo-a-sociedad-civil-y-adolescentes?idiom=es",
+        "https://www.gob.mx/sipinna/es/archivo/articulos?filter_origin=archive&idiom=es&order=DESC&page=1"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child protection and safe digital participation",
+      "priority": true,
+      "origin": "Manually reviewed indexed original SIPINNA publication, including printed publication date. Direct retrieval and complete archive not established. Historical review.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "target": "",
+      "speaker": "Lorena Villavicencio Ayala",
+      "office": "Executive Secretary, SIPINNA",
+      "role": "Government official",
+      "proposition": "Child protection and safe digital participation",
+      "stance": "Supports child rights and collaborative digital safety education"
     }
   ],
   "corrections": {
