@@ -183,6 +183,26 @@ def pakistan_native_urdu_fragmented(value):
     return len(words)>=50 and letters>=100 and sum(len(w)<=2 for w in words)/len(words)>=.44
 
 
+def thai_gazette_native_header(body):
+    """Preserve only the legible, labeled native Gazette footer.
+
+    Legacy Thai PDF fonts often corrupt the body but leave the printed
+    issue/page/date metadata intact. OCR text is never used as this header.
+    """
+    match=re.search(r"(?m)^หน้า[ \t]+[๐-๙0-9]+[ \t]*\n"
+                    r"เล่ม[ \t]+[๐-๙0-9]+[^\x00-\x1f]*?ราชกิจจานุเบกษา[ \t]+"
+                    r"[๐-๙0-9]{1,2}[ \t]+[ก-๎]+[ \t]+[๐-๙0-9]{4}[ \t]*$",body)
+    return match.group(0).strip() if match else ""
+
+
+def thai_gazette_native_publication(body):
+    headers=re.findall(r"(?m)^\[Native Gazette header\] (หน้า[^\n]*\nเล่ม[^\n]*ราชกิจจานุเบกษา[^\n]*)$",body)
+    dates={thai_date(h.split("ราชกิจจานุเบกษา",1)[1]) for h in headers}
+    if len(dates)>1:
+        raise ValueError("publication_date_conflict")
+    return next(iter(dates),"") if headers else ""
+
+
 def pdf_text(data, market, *, force_ocr=False, vertical_jp=False):
     pages = []
     available=None
@@ -206,6 +226,7 @@ def pdf_text(data, market, *, force_ocr=False, vertical_jp=False):
             controls = len(re.findall(r"[\x00-\x08\x0b\x0e-\x1f]", body))
             corrupt_legacy = (market=="th" and controls>=4 and controls>=len(body)*.02
                               or market=="ph" and controls>=4)
+            thai_header=thai_gazette_native_header(body) if market=="th" and corrupt_legacy else ""
             from .sa_pk import pakistan_image_ocr_needed
             pk_image=market=="pk" and pakistan_image_ocr_needed(page)
             tr_scan=market=="tr" and len(body.strip())<150 and pakistan_image_ocr_needed(page)
@@ -233,7 +254,7 @@ def pdf_text(data, market, *, force_ocr=False, vertical_jp=False):
                         cmd=["tesseract","stdin","stdout","-l","jpn_vert","--psm","5"]
                     else:
                         image = subprocess.check_output(["pdftoppm", "-f", str(number), "-l", str(number),
-                                                         "-singlefile", "-r", "250" if pk_image or pk_corrupt or pk_urdu or tr_scan else "160", "-png", str(path)], timeout=20 if pk_extra else 45)
+                                                         "-singlefile", "-r", "250" if pk_image or pk_corrupt or pk_urdu or tr_scan or (market=="th" and corrupt_legacy) else "160", "-png", str(path)], timeout=20 if pk_extra else 45)
                         cmd=["tesseract", "stdin", "stdout", "-l", lang + "+eng" if lang!="eng" else "eng"]
                     text = subprocess.check_output(cmd,input=image,timeout=35 if pk_extra else 90,stderr=subprocess.DEVNULL,
                                                    env=dict(os.environ,OMP_THREAD_LIMIT="1")).decode().strip()
@@ -250,11 +271,16 @@ def pdf_text(data, market, *, force_ocr=False, vertical_jp=False):
                         body += "\n[OCR supplement] " + text if len(text.strip())>=20 else "\n[OCR unresolved] " + text
                     else:
                         body = "[OCR] " + text if text and (not tr_scan or len(text)>=20) else "[OCR unresolved] " + body
-                    if market=="th":body=normalize_thai_text(body)
+                    if market=="th":
+                        body=normalize_thai_text(body)
+                        if thai_header and text and len(re.findall(r"[ก-๎]",text))>=40:
+                            body=("[Native Gazette header] "+thai_header.strip()+"\n"
+                                  "[OCR unresolved] Thai OCR body: numeric dates and provision numbers require visual review.\n"+body)
+
                 except (OSError, subprocess.SubprocessError, UnicodeError):
                     body = "[OCR unresolved] " + body
             pages.append(f"[page {number}]\n{body}")
-    if not any("[OCR unresolved]" not in page and "[Blank page verified from raster]" not in page for page in pages):
+    if not any(("[OCR unresolved]" not in page and "[Blank page verified from raster]" not in page) or ("[Native Gazette header]" in page and "[OCR] " in page) for page in pages):
         raise ValueError("unreadable_page")
     return "\n".join(pages)
 
@@ -1220,6 +1246,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         if report is not None:
             yield from report
             return
+    if source.market=="th" and urlsplit(url).hostname=="www.obec.go.th":
+        from .th_obec import parse as obec_parse
+        obec=obec_parse(url,BeautifulSoup(data,"html.parser"),detail,listing_published)
+        if obec is not None:
+            yield from obec
+            return
     if source.market=="th" and urlsplit(url).hostname=="www.tpchannel.org":
         from .th_house import tp_news
         parliamentary_news=tp_news(url,BeautifulSoup(data,"html.parser"),detail,listing_published)
@@ -1459,6 +1491,13 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
                 raise ValueError("publication_date_conflict")
             stamp=verified or listing_published
             title=listing_title
+        if source.market=="th" and urlsplit(url).hostname in {"ratchakitcha.soc.go.th","www.ratchakitcha.soc.go.th"}:
+            printed=thai_gazette_native_publication(body)
+            if printed and listing_published and printed!=listing_published:
+                raise ValueError("publication_date_conflict")
+            if printed:
+                stamp=printed
+                title=listing_title or title
         if not stamp:
             from .ph_sources import journal_header
             ph_title,ph_stamp=journal_header(url,body)
