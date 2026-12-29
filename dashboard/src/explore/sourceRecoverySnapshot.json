@@ -16,7 +16,7 @@
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 63,
+  "fallbackMapped": 68,
   "rows": [
     {
       "market": "AE",
@@ -2470,7 +2470,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://bills-api.parliament.uk/api/v1/Bills",
+        "label": "Official Parliament bills API",
+        "scope": "Actual JSON list retrieved and publisher-advertised public bills RSS verified. Individual bill status and exact texts assessed separately."
+      }
     },
     {
       "market": "GB",
@@ -2484,7 +2489,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://committees-api.parliament.uk/api/Publications",
+        "label": "Official committee publications and oral evidence API",
+        "scope": "Date-filtered 20 publications, 2 oral transcripts, 1 newly opened inquiry; original samples parsed. Nine in-scope committee oral transcripts recovered, including corrected and uncorrected records. Web frontend remains inaccessible."
+      }
     },
     {
       "market": "GB",
@@ -3004,7 +3014,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://committees-api.parliament.uk/api/OralEvidence",
+        "label": "Official committee and Hansard API archives",
+        "scope": "Public committee records for both Houses plus separate existing daily Hansard API. Does not cover every news or other Commons website function."
+      }
     },
     {
       "market": "GB",
@@ -6125,7 +6140,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://cms-cdn.e.gov.ph/DICT/pdf/LATEST%20PUBLICATION%20NDCP_bda86f60-7dd4-4cf9-be58-c25275508074.pdf",
+        "label": "Official DICT published document CDN",
+        "scope": "Original 2026 National Digital Connectivity Plan, Citizen’s Charter and confirming circular retrieved. This is a static original-document alternative, not a recurring DICT newsroom or comprehensive archive."
+      }
     },
     {
       "market": "PH",
@@ -7231,7 +7251,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://datacatalog.senate.go.th/en/dataset/sec_07_4101",
+        "label": "Official Thai Senate open-data catalog metadata",
+        "scope": "Authorized Mac returned catalog metadata identifying public Senate question JSON resource. Actual resource timed out; no question or answer corpus certified. House catalog inaccessible."
+      }
     },
     {
       "market": "TH",
@@ -10554,7 +10579,7 @@
       "weeklyBodySample": false
     }
   ],
-  "note": "Reconciles earlier transport failures and weekly route issues. SIDOF date API and original Mexico child safety decree retrieved; original legislative PDFs remain inaccessible. Official GovInfo reports, Judiciary archives, regional Komdigi archives and Malaysia November 11 Hansard previously recovered. Alternatives have specific scope limits.",
+  "note": "National priority route recovery: UK Parliament committee data APIs and original inquiry transcripts retrieved; DICT original documents retrieved through official CDN. Exact inaccessible webpages and Thai unresolved data remain separately tracked. US state recovery deferred in favor of national markets.",
   "followupChecked": 55,
   "followupAdditional": 29,
   "nextFollowupChecked": 40,
