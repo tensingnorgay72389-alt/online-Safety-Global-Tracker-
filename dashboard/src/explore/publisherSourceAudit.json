@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "registered": 1053,
+  "registered": 1054,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 541,
-  "http200": 355,
+  "countedProbeAttempts": 626,
+  "http200": 401,
   "rows": [
     {
       "market": "AE",
@@ -22,24 +22,24 @@
     },
     {
       "market": "BR",
-      "registered": 40,
-      "targetedProbes": 8,
-      "http200": 7,
-      "note": "Public Chamber speech data and Senate agenda confirmed; agenda is not speech text."
+      "registered": 41,
+      "targetedProbes": 41,
+      "http200": 37,
+      "note": "Public Chamber speech data and Senate agenda confirmed; agenda is not speech text. Documented Chamber date-bounded public speech SOAP/GET service recovered, including 76 current-week speech references and 114 December 10; Hugo Motta original HTML-in-Base64 and December 21 sitting 39-page transcript, signed PL2338 substitute, original MJSP Technical Note 55 and AGU court order recovered. CONANDA original Resolution 298 recovered separately; current assembly index remains inaccessible."
     },
     {
       "market": "CA",
       "registered": 46,
-      "targetedProbes": 4,
+      "targetedProbes": 10,
       "http200": 3,
-      "note": "Official consultation CSV and Gazette index retrieved; complete corpus not certified."
+      "note": "Official consultation CSV and Gazette index retrieved; complete corpus not certified. CRTC official alternative decision/release indexes returned 403 or 503."
     },
     {
       "market": "EU",
       "registered": 59,
-      "targetedProbes": 31,
+      "targetedProbes": 36,
       "http200": 21,
-      "note": "Council public register RSS: 500 metadata entries, 75 December 21 to 28 update cues; press RSS: 20 records, six in window. Nine public Council/Commission original PDFs and verified Commission enforcement register retrieved; document cover date verified separately from RSS update. European Parliament Q&A feed still HTTP 503; committee completeness open."
+      "note": "Council public register RSS: 500 metadata entries, 75 December 21 to 28 update cues; press RSS: 20 records, six in window. Nine public Council/Commission original PDFs and verified Commission enforcement register retrieved; document cover date verified separately from RSS update. European Parliament Q&A feed still HTTP 503; committee completeness open. Documented Parliament committee and plenary-document feed alternatives tested, both 503. Existing Council register and press RSS continue as separate sources."
     },
     {
       "market": "GB",
@@ -51,9 +51,9 @@
     {
       "market": "ID",
       "registered": 26,
-      "targetedProbes": 29,
+      "targetedProbes": 35,
       "http200": 16,
-      "note": "Two official regional Komdigi BPSDM news listings (ten dated cards each) and three dated article bodies retrieved. National ministry and legal database exact routes remain restricted; regional archives are narrower than the ministry-wide press feed."
+      "note": "Two official regional Komdigi BPSDM news listings (ten dated cards each) and three dated article bodies retrieved. National ministry and legal database exact routes remain restricted; regional archives are narrower than the ministry-wide press feed. Explicitly indexed KemenPPPA child digital safety releases and native listing returned 403; original regulation mirror PDF 503."
     },
     {
       "market": "IN",
@@ -65,9 +65,9 @@
     {
       "market": "JP",
       "registered": 28,
-      "targetedProbes": 24,
+      "targetedProbes": 34,
       "http200": 22,
-      "note": "Native PM speech route unavailable; Diet coverage distinct. Twelve targeted NDL speech searches (including one zero-result query and one broad first page), plus eight exact official meeting API records retrieved with complete turn arrays. Source-specific selection of new policy passages; not a census of all debates."
+      "note": "Native PM speech route unavailable; Diet coverage distinct. Twelve targeted NDL speech searches (including one zero-result query and one broad first page), plus eight exact official meeting API records retrieved with complete turn arrays. Source-specific selection of new policy passages; not a census of all debates. METI Japanese and English archives returned 403; Kantei indexed December publication paths returned 404 on direct transfer."
     },
     {
       "market": "KH",
@@ -114,9 +114,9 @@
     {
       "market": "PH",
       "registered": 37,
-      "targetedProbes": 65,
-      "http200": 23,
-      "note": "Actual official Senate September 7 and May 6 journals, SB 1819 third-reading draft and SB 2299 scanned filed bill, and House HB11566 scanned third-reading PDF retrieved. Fourteen other targeted routes either blocked or indexed only; full Senate SMART Kids third-reading text and final enrolled SAGIP BATA text still unavailable. PIA news/press articles and Senate library mirror returned HTTP403; House document-directory HTTP200 had zero bytes, not an index. NPC news hub, press statements, public advisories and press releases now reach real pages. Original dated September 22 and 23, October 19 and December 17 articles retrieved. Latest press-release card December 19, and final enacted SAGIP BATA / SMART Kids text remains unverified. PNA commercial-use terms restrict automated reuse; manual source lead only. DICT government CDN yielded three actual official documents (Citizens Charter, National Digital Connectivity Plan and confirming circular); national news and Senate alternative issuance archives remain inaccessible. NGP homepage is a JS shell."
+      "targetedProbes": 80,
+      "http200": 31,
+      "note": "Actual official Senate September 7 and May 6 journals, SB 1819 third-reading draft and SB 2299 scanned filed bill, and House HB11566 scanned third-reading PDF retrieved. Fourteen other targeted routes either blocked or indexed only; full Senate SMART Kids third-reading text and final enrolled SAGIP BATA text still unavailable. PIA news/press articles and Senate library mirror returned HTTP403; House document-directory HTTP200 had zero bytes, not an index. NPC news hub, press statements, public advisories and press releases now reach real pages. Original dated September 22 and 23, October 19 and December 17 articles retrieved. Latest press-release card December 19, and final enacted SAGIP BATA / SMART Kids text remains unverified. PNA commercial-use terms restrict automated reuse; manual source lead only. DICT government CDN yielded three actual official documents (Citizens Charter, National Digital Connectivity Plan and confirming circular); national news and Senate alternative issuance archives remain inaccessible. NGP homepage is a JS shell. DOJ cybercrime alternate domain and PCO mirror returned 403. Philippine News Agency current site/listings and original article reachable, but publisher terms restrict commercial use; manual discovery only, no automatic archive or article reproduction."
     },
     {
       "market": "PK",
@@ -135,9 +135,9 @@
     {
       "market": "SG",
       "registered": 27,
-      "targetedProbes": 12,
-      "http200": 12,
-      "note": "Ten exact original Hansard sitting reports retrieved through the native public search endpoint. Independent retrieval of five selected reports matched all 36 event contribution locators; four complete response hashes matched. Source hashes and dated locators preserved privately; full texts are not redistributed. Full parliamentary census remains open."
+      "targetedProbes": 22,
+      "http200": 20,
+      "note": "Ten exact original Hansard sitting reports retrieved through the native public search endpoint. Independent retrieval of five selected reports matched all 36 event contribution locators; four complete response hashes matched. Source hashes and dated locators preserved privately; full texts are not redistributed. Full parliamentary census remains open. Publisher sitemap confirms moved committee structure and report landing. Seven standing committee listings retrieved; report search application remained blank in browser, so not a complete report archive. Public original committee-related release PDF retrieved."
     },
     {
       "market": "TH",
@@ -1149,6 +1149,55 @@
       "title": "Communications ministry draft bill",
       "url": "https://moic.gov.np/content/13259/draft-bill-to-amend-and-consolidate-the/",
       "status": "Official issuer detail dated December 23 recovered; draft verified from existing government broadcaster PDF mirror."
+    },
+    {
+      "market": "BR",
+      "class": "Official dated speech source",
+      "title": "Chamber documented speech census",
+      "url": "https://www.camara.leg.br/sitcamaraws/SessoesReunioes.asmx/ListarDiscursosPlenario",
+      "status": "Registered recurring date-window adapter; full named speech document endpoint validated independently."
+    },
+    {
+      "market": "BR",
+      "class": "Official primary body",
+      "title": "Signed December 16 House AI substitute",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218504&filename=PRLP+2+%3D%3E+PL+2338/2023",
+      "status": "Actual 192-page original and 85 proposed articles."
+    },
+    {
+      "market": "BR",
+      "class": "Official original sitting",
+      "title": "December 21 AI bill vote postponement",
+      "url": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802",
+      "status": "Actual 39-page full sitting and named speakers."
+    },
+    {
+      "market": "BR",
+      "class": "Official original enforcement order",
+      "title": "Federal District Discord interim court decision",
+      "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/justica-acata-pedido-da-agu-e-determina-que-discord-adote-medidas-efetivas-de-protecao-a-criancas-e-adolescentes-1/DecisaotutelaDiscord.pdf",
+      "status": "Actual order retrieved; AGU announcement September 30."
+    },
+    {
+      "market": "BR",
+      "class": "Official original report",
+      "title": "December 28 digital rights management report",
+      "url": "https://www.gov.br/mj/pt-br/relatorio-da-sedigi-reune-acoes-de-2026-para-proteger-direitos-no-ambiente-digital",
+      "status": "Original report and issuer publication metadata retrieved."
+    },
+    {
+      "market": "SG",
+      "class": "Official current structure",
+      "title": "Singapore committee structure",
+      "url": "https://www.parliament.gov.sg/about-us/structure/select-committees",
+      "status": "Current replacement route from official sitemap. Report search is blank; not parliamentary transcript coverage."
+    },
+    {
+      "market": "PH",
+      "class": "Publisher terms limit recurring use",
+      "title": "Philippine News Agency publication archive",
+      "url": "https://www.pna.gov.ph/terms-of-use",
+      "status": "Current public listing and article retrieved; commercial use requires consent. No automated ingestion or public reproduction."
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."

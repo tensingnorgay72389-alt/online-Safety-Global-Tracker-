@@ -16,7 +16,7 @@
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 73,
+  "fallbackMapped": 76,
   "rows": [
     {
       "market": "AE",
@@ -873,7 +873,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://www.camara.leg.br/sitcamaraws/SessoesReunioes.asmx/ListarDiscursosPlenario?dataIni=21/12/2026&dataFim=28/12/2026&codigoSessao=&parteNomeParlamentar=&siglaPartido=&siglaUF=",
+        "label": "Official plenary speech census and detail Web Service",
+        "scope": "76 dated speech references in December 21 to 28 window; 114 on December 10. Original full Hugo Motta speech and separate December 21 39-page original verbatim sitting retrieved. Recurring adapter now registered; full corpus remains to collect."
+      }
     },
     {
       "market": "BR",
@@ -1139,7 +1144,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://www.gov.br/igualdaderacial/pt-br/assuntos/noticias/brasil-tem-um-novo-plano-decenal-dos-direitos-humanos-de-criancas-e-adolescentes/resolucao298-pdndhca2026-2036.pdf/@@display-file/file",
+        "label": "Official published CONANDA resolution",
+        "scope": "Actual December 18 Gazette copy Resolution 298/2026 and official ministry announcement retrieved. Current consultation assembly route still HTTP 503; historical MDH index only reaches Resolution 221. Not a recurring resolution census."
+      }
     },
     {
       "market": "BR",
@@ -7228,13 +7238,18 @@
       "url": "https://www.parliament.gov.sg/parliamentary-business/select-committees",
       "previous": "Partial · 1 queued · HTTP 404",
       "weeklyIssue": "Partial · 1 queued · HTTP 404",
-      "cloud": "Not separately rechecked",
+      "cloud": "HTTP 404",
       "mac": "HTTP 404",
       "current": "HTTP 404",
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://www.parliament.gov.sg/about-us/structure/select-committees",
+        "label": "Current official committee structure",
+        "scope": "Publisher sitemap and navigation confirm replacement. Seven standing committees listed; reports landing page retrieved, dynamic report search renders blank. Original selected committee press-release PDFs retrieved separately; full report census unavailable."
+      }
     },
     {
       "market": "SG",
@@ -10604,7 +10619,7 @@
       "weeklyBodySample": false
     }
   ],
-  "note": "National priority route recovery: Nepal ministry and Prime Minister office posting indexes recovered. Four exact previously inaccessible URLs restored and three canonical alternatives validated; linked PDF bodies remain unavailable. India digital library, UK committee and Philippine DICT originals previously validated. Exact URLs, alternatives and body coverage are tracked separately.",
+  "note": "National priority recovery: Brazil Chamber documented speech archive returns dated speaker references and original bodies. Singapore committee structure moved to a new official path; reports search remains unavailable. Published CONANDA resolution and Sedigi report originals retrieved. Exact URLs, partial alternatives and original body coverage are tracked separately; Philippines and EU publisher denials remain.",
   "followupChecked": 55,
   "followupAdditional": 29,
   "nextFollowupChecked": 40,

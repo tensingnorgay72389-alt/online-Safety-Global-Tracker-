@@ -26140,3 +26140,125 @@ Object.assign(politics, {
   }
 })
 Object.assign(verifiedGovernmentLinks, {"MY-DR-20261111-TEO-AGE-IDENTITY-A":["MY-DR-20261111-TARMIZI-AGE-Q"]})
+
+// Brazil December 2026 primary-source tranche: signed House substitute and verbatim speeches.
+Object.assign(detailedLaws,{
+  "BR-PL2338-2023": {
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218504&filename=PRLP+2+%3D%3E+PL+2338/2023",
+    "scope": "Proposed nationwide AI framework for operators developing, distributing or using AI models and systems in Brazil. Covers general-purpose and generative AI, high-risk services, natural-language child interactions and companion-like relationships. Excludes private noncommercial use (except prohibited uses), exclusively national defense, qualifying premarket research/testing, and infrastructure-only services. The premarket exception excludes systems capable of cyberattacks. Pending House consideration.",
+    "authority": "Proposed Brazilian AI Council (CBIA), sectoral authorities and ANPD",
+    "tierNote": "Prohibited uses (Art. 5); ordinary permitted systems; 16 high-risk uses (Art. 6); material general-purpose models/systems based on revenue, scale or rights impact. If enacted: selected provisions immediately, copyright chapter six months except Art. 62, remainder 12 months (Art. 85).",
+    "points": [
+      {
+        "sector": "AI companions",
+        "provision": "Art. 30",
+        "text": "Child and adolescent conversational systems: identify AI at start and every three hours; offer break reminders; prevent explicit sexual and self-harm content; publish safety protocols, redirect at-risk users, interrupt sensitive queries with age-appropriate warnings; prohibit impersonation of health professionals."
+      },
+      {
+        "sector": "AI companions",
+        "provision": "Art. 6(XIII), (XV)",
+        "text": "Treat recurring personalized interactions simulating social bonds and psychological counseling as high-risk uses."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 5 to 7",
+        "text": "Prohibit harmful manipulation, exploitation of vulnerabilities, unlawful social scoring and specified synthetic sexual content. Developers assess high-risk classification; regulators may refine categories."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 8 to 12",
+        "text": "Disclose natural-language AI interactions; protect privacy and nondiscrimination; provide accessible rights processes and age-appropriate language for vulnerable groups. Distributors ensure conformity within technical limits."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 9, 13 to 18",
+        "text": "High-risk systems: publish safety/usage summary, retain auditable logs, mitigate bias, enable explanation, contestation and human review; assess impacts before market entry, including child vulnerability; report serious incidents."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 21 to 23",
+        "text": "General-purpose models require premarket safety mitigations and lawful data governance. Materially relevant models provide reporting channels, audit logs, training-data summaries and technical documentation."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 24 to 26",
+        "text": "General-purpose systems prevent prohibited uses and mitigate foreseeable risks; materially relevant systems add free complaint channels and auditable incident records."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 27 to 29",
+        "text": "Generative systems mitigate fraud and bias; document controls; include machine-readable and human-perceptible synthetic-content labels, subject to regulatory exemptions."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Arts. 62 to 66",
+        "text": "Publish protected training-content summaries; limited noncommercial research TDM exemption; rights-holder prohibition and remuneration outside applicable exceptions, subject to reciprocity."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 61",
+        "text": "Penalties include up to 2% of global group gross turnover per infringement, suspension and data-processing prohibition."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official report and substitute history",
+        "url": "https://www.camara.leg.br/proposicoesWeb/prop_pareceres_substitutivos_votos?idProposicao=2487262"
+      },
+      {
+        "title": "Primary House docket",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262"
+      },
+      {
+        "title": "December 21 postponement",
+        "url": "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro"
+      }
+    ]
+  }
+})
+Object.assign(politics,{
+  "BR-PL2338-DEBATE-20261221-MOTTA": {
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=6",
+    "text": "Supports AI regulation with a durable framework and regulatory capacity for ANPD. Announced postponement following appeals from economic sectors so the rapporteur’s text can be discussed and revised."
+  },
+  "BR-PL2338-DEBATE-20261221-VANHATTEM": {
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=1",
+    "text": "Said the proposal remained controversial and required more discussion. Welcomed the leaders’ agreement to defer the vote and credited Adriana Ventura for representing businesses and entrepreneurs."
+  },
+  "BR-PL2338-DEBATE-20261221-LOPES": {
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=2",
+    "text": "Welcomed a February vote, with the revised text distributed one week in advance and separate recorded votes on the bill and amendments."
+  },
+  "BR-PL2338-DEBATE-20261221-CARNEIRO": {
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=2",
+    "text": "Supported additional deliberation. Said January should be used to seek agreement with organizations on submitted amendments before legislators receive the text one week ahead of the February vote."
+  },
+  "BR-PL2338-DEBATE-20261221-KICIS": {
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=2",
+    "text": "Welcomed the delay as president of the free-market parliamentary front. Credited the Digital Council and Adriana Ventura for dialogue with concerned economic sectors and called for further contributions in February."
+  },
+  "BR-PL2338-DEBATE-20261221-CANZIANI": {
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=3",
+    "text": "Special committee chair welcomed further deliberation while reaffirming commitment to innovation, digital transformation and responsible AI regulation after two years of committee discussion."
+  },
+  "BR-PL2338-DEBATE-20261221-TARCISIO": {
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=3",
+    "text": "Supported legislation and warned the delay might reflect lobbying by large technology firms. Accepted more time for scrutiny but urged passage in February to preserve national autonomy."
+  },
+  "BR-PL2338-DEBATE-20261221-UCZAI": {
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=7",
+    "text": "Advocated passage in the first week of February. Warned against changes driven by large technology companies and emphasized national sovereignty, copyright and scientific and industrial development."
+  },
+  "BR-PL2338-DEBATE-20261221-FEGHALI": {
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=4",
+    "text": "Defended regulation, expressed concern that the February text could weaken safeguards, and called for maintaining copyright provisions and advancing Brazil’s national AI plan."
+  },
+  "BR-PL2338-DEBATE-20261221-GAMBALE": {
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=4",
+    "text": "Supported regulating AI, particularly where applications have criminal implications, and praised the rapporteur’s work."
+  },
+  "BR-PL2338-DEBATE-20261221-PIMENTA": {
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=7",
+    "text": "Reaffirmed the Lula government’s commitment to passage. Preferred an immediate vote but accepted February and argued that regulation was essential to sovereignty given the power of large technology firms."
+  }
+})

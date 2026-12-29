@@ -11276,6 +11276,39 @@
       "deadline": null,
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "BR-PL2338-2023",
+      "market": "BR",
+      "title": "PL 2338/2023 · General Artificial Intelligence Law (December 16 House substitute)",
+      "status": "Proposed House substitute · vote deferred to early February 2027",
+      "lens": "AI",
+      "sector": "General AI / AI companions",
+      "sources": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218504&filename=PRLP+2+%3D%3E+PL+2338/2023",
+        "https://www.camara.leg.br/proposicoesWeb/prop_pareceres_substitutivos_votos?idProposicao=2487262",
+        "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262",
+        "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro"
+      ],
+      "points": [
+        "Art. 30: Child and adolescent conversational systems: identify AI at start and every three hours; offer break reminders; prevent explicit sexual and self-harm content; publish safety protocols, redirect at-risk users, interrupt sensitive queries with age-appropriate warnings; prohibit impersonation of health professionals.",
+        "Art. 6(XIII), (XV): Treat recurring personalized interactions simulating social bonds and psychological counseling as high-risk uses.",
+        "Arts. 5 to 7: Prohibit harmful manipulation, exploitation of vulnerabilities, unlawful social scoring and specified synthetic sexual content. Developers assess high-risk classification; regulators may refine categories.",
+        "Arts. 8 to 12: Disclose natural-language AI interactions; protect privacy and nondiscrimination; provide accessible rights processes and age-appropriate language for vulnerable groups. Distributors ensure conformity within technical limits.",
+        "Arts. 9, 13 to 18: High-risk systems: publish safety/usage summary, retain auditable logs, mitigate bias, enable explanation, contestation and human review; assess impacts before market entry, including child vulnerability; report serious incidents.",
+        "Arts. 21 to 23: General-purpose models require premarket safety mitigations and lawful data governance. Materially relevant models provide reporting channels, audit logs, training-data summaries and technical documentation.",
+        "Arts. 24 to 26: General-purpose systems prevent prohibited uses and mitigate foreseeable risks; materially relevant systems add free complaint channels and auditable incident records.",
+        "Arts. 27 to 29: Generative systems mitigate fraud and bias; document controls; include machine-readable and human-perceptible synthetic-content labels, subject to regulatory exemptions.",
+        "Arts. 62 to 66: Publish protected training-content summaries; limited noncommercial research TDM exemption; rights-holder prohibition and remuneration outside applicable exceptions, subject to reciprocity.",
+        "Art. 61: Penalties include up to 2% of global group gross turnover per infringement, suspension and data-processing prohibition."
+      ],
+      "context": [
+        "Prohibited uses (Art. 5); ordinary permitted systems; 16 high-risk use categories (Art. 6); separate materially relevant general-purpose models/systems based on revenue, scale or rights impact. If enacted: selected provisions immediately, copyright chapter after six months except Art. 62, remaining provisions after 12 months (Art. 85).",
+        "PRLP 2 is the later of two preliminary plenary reports filed December 16 by rapporteur Aguinaldo Ribeiro. The actual substitute starts at printed page 149; the House has not adopted it."
+      ],
+      "scope": "Proposed nationwide AI framework for operators developing, distributing or using AI models and systems in Brazil. Covers general-purpose and generative AI, high-risk services, natural-language child interactions and companion-like relationships. Excludes private noncommercial use (except prohibited uses), exclusively national defense, qualifying premarket research/testing, and infrastructure-only services. The premarket exception excludes systems capable of cyberattacks. Pending House consideration.",
+      "evidence": "Source-reviewed 192-page signed report, substitute Arts. 1 to 85, printed pp. 149 to 192. December 21 full official plenary transcript pp. 1 to 7 and Chamber release confirm postponement.",
+      "deadline": null
     }
   ],
   "items": [
@@ -16868,11 +16901,12 @@
       "kind": "Policy",
       "stage": "Monitoring recommendation · not sanction",
       "title": "MJSP Technical Note 55 · loot-box monitoring referral",
-      "summary": "Justice ministry reviewed 15 game titles/franchises and asked ANPD to prioritize verification where paid random rewards remain available. Referred research question to Health Ministry. No individual infringement determination or ANPD enforcement order established by the note.",
+      "summary": "Justice Ministry reviewed 15 titles/franchises and recommended monitoring NBA 2K26, WWE 2K26, Counter-Strike 2, Call of Duty, Genshin Impact and PUBG Mobile, where paid random rewards remained available without confirmed effective age controls. Preliminary findings are not individual infringement determinations. Three compliance routes: effective age verification and minor blocking, loot-box-free version, or total default feature restriction.",
       "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-pede-a-anpd-que-monitore-jogos-eletronicos-com-caixas-de-recompensa-que-nao-implementaram-verificacao-de-idade/",
       "citations": [
         "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-pede-a-anpd-que-monitore-jogos-eletronicos-com-caixas-de-recompensa-que-nao-implementaram-verificacao-de-idade/",
-        "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-pede-a-anpd-que-monitore-jogos-eletronicos-com-caixas-de-recompensa-que-nao-implementaram-verificacao-de-idade/NotaTcnican55.pdf/@@download/file"
+        "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-pede-a-anpd-que-monitore-jogos-eletronicos-com-caixas-de-recompensa-que-nao-implementaram-verificacao-de-idade/NotaTcnican55.pdf/@@download/file",
+        "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-pede-a-anpd-que-monitore-jogos-eletronicos-com-caixas-de-recompensa-que-nao-implementaram-verificacao-de-idade/NotaTcnican55.pdf/%40%40download/file#page=8"
       ],
       "sectors": [
         "Video games"
@@ -87550,6 +87584,470 @@
         "https://elibrary.sansad.in/items/97be5ddd-68ee-4198-8ca1-eaa2a288cccd"
       ],
       "span": "Fourth Report, presented March 23, 2026, printed p. 70; signed chair introduction, p. vi"
+    },
+    {
+      "id": "BR-PL2338-PRLP2-20261216",
+      "market": "BR",
+      "instrument": "BR-PL2338-2023",
+      "date": "2026-12-16",
+      "kind": "Legislation",
+      "stage": "Latest preliminary plenary substitute filed",
+      "title": "PL 2338/2023 · new House AI substitute",
+      "summary": "The signed December 16 substitute creates risk-based AI duties, treats companion-like interactions and psychological counseling as high-risk uses, and adds specific child conversational AI requirements in Art. 30. It proposes incident reporting, impact assessments, synthetic-content disclosure and specified copyright remuneration. Pending House vote; amendments outstanding.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218504&filename=PRLP+2+%3D%3E+PL+2338/2023",
+      "citations": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218504&filename=PRLP+2+%3D%3E+PL+2338/2023",
+        "https://www.camara.leg.br/proposicoesWeb/prop_pareceres_substitutivos_votos?idProposicao=2487262",
+        "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262"
+      ],
+      "sectors": [
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "AI framework · child conversational AI · risk tiers",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-PL2338-DEFER-20261221",
+      "market": "BR",
+      "instrument": "BR-PL2338-2023",
+      "date": "2026-12-21",
+      "kind": "Legislation",
+      "stage": "Plenary vote postponed · early February 2027",
+      "title": "PL 2338/2023 · House delays plenary vote",
+      "summary": "House Speaker Hugo Motta announced an agreement to defer the vote to the beginning of February and allow discussion or amendments to the rapporteur’s text. Legislators cited one week for reviewing the revised text; first-week timing was stated by party leaders, with no exact sitting date fixed.",
+      "url": "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro",
+      "citations": [
+        "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro",
+        "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=6",
+        "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262"
+      ],
+      "sectors": [
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "AI framework · vote timing",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-PL2338-DEBATE-20261221-MOTTA",
+      "market": "BR",
+      "instrument": "BR-PL2338-2023",
+      "date": "2026-12-21",
+      "kind": "Debate",
+      "stage": "Plenary debate · named speaker",
+      "title": "Hugo Motta · AI regulatory approach",
+      "summary": "Supports AI regulation with a durable framework and regulatory capacity for ANPD. Announced postponement following appeals from economic sectors so the rapporteur’s text can be discussed and revised.",
+      "url": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=6",
+      "citations": [
+        "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=6",
+        "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "PL 2338 · legislative approach",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Hugo Motta",
+      "role": "House Speaker",
+      "office": "Chamber of Deputies",
+      "party": "Republicanos-PB",
+      "stance": "Supports legislation and further debate",
+      "proposition": "PL 2338 · legislative approach"
+    },
+    {
+      "id": "BR-PL2338-DEBATE-20261221-VANHATTEM",
+      "market": "BR",
+      "instrument": "BR-PL2338-2023",
+      "date": "2026-12-21",
+      "kind": "Debate",
+      "stage": "Plenary debate · named speaker",
+      "title": "Marcel van Hattem · AI vote timing",
+      "summary": "Said the proposal remained controversial and required more discussion. Welcomed the leaders’ agreement to defer the vote and credited Adriana Ventura for representing businesses and entrepreneurs.",
+      "url": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=1",
+      "citations": [
+        "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=1",
+        "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "PL 2338 · vote timing",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Marcel van Hattem",
+      "role": "Legislator",
+      "office": "Chamber of Deputies",
+      "party": "NOVO-RS",
+      "stance": "Supports postponement for further discussion",
+      "proposition": "PL 2338 · vote timing"
+    },
+    {
+      "id": "BR-PL2338-DEBATE-20261221-LOPES",
+      "market": "BR",
+      "instrument": "BR-PL2338-2023",
+      "date": "2026-12-21",
+      "kind": "Debate",
+      "stage": "Plenary debate · named speaker",
+      "title": "Julio Lopes · AI vote timing",
+      "summary": "Welcomed a February vote, with the revised text distributed one week in advance and separate recorded votes on the bill and amendments.",
+      "url": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=2",
+      "citations": [
+        "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=2",
+        "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "PL 2338 · vote timing",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Julio Lopes",
+      "role": "Legislator",
+      "office": "Chamber of Deputies",
+      "party": "PP-RJ",
+      "stance": "Supports postponement for further discussion",
+      "proposition": "PL 2338 · vote timing"
+    },
+    {
+      "id": "BR-PL2338-DEBATE-20261221-CARNEIRO",
+      "market": "BR",
+      "instrument": "BR-PL2338-2023",
+      "date": "2026-12-21",
+      "kind": "Debate",
+      "stage": "Plenary debate · named speaker",
+      "title": "Laura Carneiro · AI vote timing",
+      "summary": "Supported additional deliberation. Said January should be used to seek agreement with organizations on submitted amendments before legislators receive the text one week ahead of the February vote.",
+      "url": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=2",
+      "citations": [
+        "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=2",
+        "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "PL 2338 · vote timing",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Laura Carneiro",
+      "role": "Legislator",
+      "office": "Chamber of Deputies",
+      "party": "PSD-RJ",
+      "stance": "Supports postponement for further discussion",
+      "proposition": "PL 2338 · vote timing"
+    },
+    {
+      "id": "BR-PL2338-DEBATE-20261221-KICIS",
+      "market": "BR",
+      "instrument": "BR-PL2338-2023",
+      "date": "2026-12-21",
+      "kind": "Debate",
+      "stage": "Plenary debate · named speaker",
+      "title": "Bia Kicis · AI vote timing",
+      "summary": "Welcomed the delay as president of the free-market parliamentary front. Credited the Digital Council and Adriana Ventura for dialogue with concerned economic sectors and called for further contributions in February.",
+      "url": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=2",
+      "citations": [
+        "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=2",
+        "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "PL 2338 · vote timing",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Bia Kicis",
+      "role": "Legislator",
+      "office": "Chamber of Deputies",
+      "party": "PL-DF",
+      "stance": "Supports postponement for further discussion",
+      "proposition": "PL 2338 · vote timing"
+    },
+    {
+      "id": "BR-PL2338-DEBATE-20261221-CANZIANI",
+      "market": "BR",
+      "instrument": "BR-PL2338-2023",
+      "date": "2026-12-21",
+      "kind": "Debate",
+      "stage": "Plenary debate · named speaker",
+      "title": "Luisa Canziani · AI regulatory approach",
+      "summary": "Special committee chair welcomed further deliberation while reaffirming commitment to innovation, digital transformation and responsible AI regulation after two years of committee discussion.",
+      "url": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=3",
+      "citations": [
+        "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=3",
+        "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "PL 2338 · legislative approach",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Luisa Canziani",
+      "role": "Legislator",
+      "office": "Chamber of Deputies",
+      "party": "UNIÃO-PR",
+      "stance": "Supports AI regulation and innovation",
+      "proposition": "PL 2338 · legislative approach"
+    },
+    {
+      "id": "BR-PL2338-DEBATE-20261221-TARCISIO",
+      "market": "BR",
+      "instrument": "BR-PL2338-2023",
+      "date": "2026-12-21",
+      "kind": "Debate",
+      "stage": "Plenary debate · named speaker",
+      "title": "Tarcísio Motta · AI regulatory approach",
+      "summary": "Supported legislation and warned the delay might reflect lobbying by large technology firms. Accepted more time for scrutiny but urged passage in February to preserve national autonomy.",
+      "url": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=3",
+      "citations": [
+        "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=3",
+        "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "PL 2338 · legislative approach",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Tarcísio Motta",
+      "role": "Legislator",
+      "office": "Chamber of Deputies",
+      "party": "PSOL-RJ",
+      "stance": "Supports AI regulation",
+      "proposition": "PL 2338 · legislative approach"
+    },
+    {
+      "id": "BR-PL2338-DEBATE-20261221-UCZAI",
+      "market": "BR",
+      "instrument": "BR-PL2338-2023",
+      "date": "2026-12-21",
+      "kind": "Debate",
+      "stage": "Plenary debate · named speaker",
+      "title": "Pedro Uczai · AI regulatory approach",
+      "summary": "Advocated passage in the first week of February. Warned against changes driven by large technology companies and emphasized national sovereignty, copyright and scientific and industrial development.",
+      "url": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=7",
+      "citations": [
+        "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=7",
+        "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "PL 2338 · legislative approach",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Pedro Uczai",
+      "role": "Legislator",
+      "office": "Chamber of Deputies",
+      "party": "PT-SC",
+      "stance": "Supports passage of the bill",
+      "proposition": "PL 2338 · legislative approach"
+    },
+    {
+      "id": "BR-PL2338-DEBATE-20261221-FEGHALI",
+      "market": "BR",
+      "instrument": "BR-PL2338-2023",
+      "date": "2026-12-21",
+      "kind": "Debate",
+      "stage": "Plenary debate · named speaker",
+      "title": "Jandira Feghali · AI regulatory approach",
+      "summary": "Defended regulation, expressed concern that the February text could weaken safeguards, and called for maintaining copyright provisions and advancing Brazil’s national AI plan.",
+      "url": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=4",
+      "citations": [
+        "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=4",
+        "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "PL 2338 · legislative approach",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Jandira Feghali",
+      "role": "Legislator",
+      "office": "Chamber of Deputies",
+      "party": "PCdoB-RJ",
+      "stance": "Supports AI regulation and copyright protection",
+      "proposition": "PL 2338 · legislative approach"
+    },
+    {
+      "id": "BR-PL2338-DEBATE-20261221-GAMBALE",
+      "market": "BR",
+      "instrument": "BR-PL2338-2023",
+      "date": "2026-12-21",
+      "kind": "Debate",
+      "stage": "Plenary debate · named speaker",
+      "title": "Rodrigo Gambale · AI regulatory approach",
+      "summary": "Supported regulating AI, particularly where applications have criminal implications, and praised the rapporteur’s work.",
+      "url": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=4",
+      "citations": [
+        "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=4",
+        "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "PL 2338 · legislative approach",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Rodrigo Gambale",
+      "role": "Legislator",
+      "office": "Chamber of Deputies",
+      "party": "PODE-SP",
+      "stance": "Supports AI regulation",
+      "proposition": "PL 2338 · legislative approach"
+    },
+    {
+      "id": "BR-PL2338-DEBATE-20261221-PIMENTA",
+      "market": "BR",
+      "instrument": "BR-PL2338-2023",
+      "date": "2026-12-21",
+      "kind": "Debate",
+      "stage": "Plenary debate · named speaker",
+      "title": "Paulo Pimenta · AI regulatory approach",
+      "summary": "Reaffirmed the Lula government’s commitment to passage. Preferred an immediate vote but accepted February and argued that regulation was essential to sovereignty given the power of large technology firms.",
+      "url": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=7",
+      "citations": [
+        "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=7",
+        "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "PL 2338 · legislative approach",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Paulo Pimenta",
+      "role": "Legislator",
+      "office": "Chamber of Deputies",
+      "party": "PT-RS",
+      "stance": "Supports passage of the bill",
+      "proposition": "PL 2338 · legislative approach"
+    },
+    {
+      "id": "BR-AGU-DISCORD-FILE-20260825",
+      "market": "BR",
+      "instrument": "BR-ECA-2025",
+      "date": "2026-08-25",
+      "kind": "Enforcement",
+      "stage": "Civil action filed · allegations",
+      "title": "Discord · federal government files civil action",
+      "summary": "AGU filed an action in the Federal District seeking effective age verification, parental supervision, protective defaults, moderation, evidence preservation, emergency protocols and cooperation. The September 2 hearing led to a commitment to submit a proposal. The allegations are distinct from ANPD’s live-stream suspension.",
+      "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/governo-federal-apresenta-acao-judicial-para-discord-adotar-medidas-efetivas-de-protecao-a-criancas-e-adolescentes/",
+      "citations": [
+        "https://www.gov.br/agu/pt-br/comunicacao/noticias/governo-federal-apresenta-acao-judicial-para-discord-adotar-medidas-efetivas-de-protecao-a-criancas-e-adolescentes/",
+        "https://www.gov.br/agu/pt-br/comunicacao/noticias/plataforma-discord-apresentara-nova-proposta-apos-audiencia-na-justica-federal/",
+        "https://www.gov.br/agu/pt-br/comunicacao/noticias/justica-acata-pedido-da-agu-e-determina-que-discord-adote-medidas-efetivas-de-protecao-a-criancas-e-adolescentes-1/DecisaotutelaDiscord.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform accountability · civil enforcement",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-AGU-DISCORD-ORDER-20260930",
+      "market": "BR",
+      "instrument": "BR-ECA-2025",
+      "date": "2026-09-30",
+      "kind": "Enforcement",
+      "stage": "Urgent partial court order · announced September 30",
+      "title": "Discord · federal court orders child safety measures",
+      "summary": "The Federal District’s 14th Civil Court ordered targeted community-recreation prevention, six-month moderation record preservation, Portuguese safety and reporting capacity, age-assurance proof within five days, parental linking through age 16 and protective defaults, child safety assessment and risk-based controls within 30 days. Global daily coercive fine BRL100,000 for unjustified noncompliance. No fixed tool or generalized private-message monitoring required; ANPD live-stream suspension remains separate. Merits pending.",
+      "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/justica-acata-pedido-da-agu-e-determina-que-discord-adote-medidas-efetivas-de-protecao-a-criancas-e-adolescentes-1",
+      "citations": [
+        "https://www.gov.br/agu/pt-br/comunicacao/noticias/justica-acata-pedido-da-agu-e-determina-que-discord-adote-medidas-efetivas-de-protecao-a-criancas-e-adolescentes-1",
+        "https://www.gov.br/agu/pt-br/comunicacao/noticias/justica-acata-pedido-da-agu-e-determina-que-discord-adote-medidas-efetivas-de-protecao-a-criancas-e-adolescentes-1/DecisaotutelaDiscord.pdf#page=6",
+        "https://www.gov.br/agu/pt-br/comunicacao/noticias/justica-acata-pedido-da-agu-e-determina-que-discord-adote-medidas-efetivas-de-protecao-a-criancas-e-adolescentes-1/DecisaotutelaDiscord.pdf#page=7",
+        "https://www.gov.br/agu/pt-br/comunicacao/noticias/justica-acata-pedido-da-agu-e-determina-que-discord-adote-medidas-efetivas-de-protecao-a-criancas-e-adolescentes-1/DecisaotutelaDiscord.pdf#page=8",
+        "https://www.gov.br/agu/pt-br/comunicacao/noticias/governo-federal-apresenta-acao-judicial-para-discord-adotar-medidas-efetivas-de-protecao-a-criancas-e-adolescentes/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform safety · judicial interim measures",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-SEDIGI-20261228-REPORT",
+      "market": "BR",
+      "instrument": "BR-ECA-2025",
+      "date": "2026-12-28",
+      "kind": "Policy",
+      "stage": "Annual implementation report · published December 28",
+      "title": "Justice Ministry · 2026 digital rights implementation report",
+      "summary": "SEDIGI reports interactivity-based rating increases for games with loot boxes and other apps presenting interactive risks, Technical Note 55 to ANPD, and 1,451 classifications from January to July. Platform notification center workflows specify 12 hours, 72 hours or seven days by severity; 2027 statistical reporting planned. The 2027 to 2029 child digital rights plan remains in consultation-response consolidation; ANPD safety-by-design rules are under its 2027 to 2028 work program. This report describes implementation, not new binding duties.",
+      "url": "https://www.gov.br/mj/pt-br/relatorio-da-sedigi-reune-acoes-de-2026-para-proteger-direitos-no-ambiente-digital/Relatorio_Gestao_2026_estilo_Sedigi_28.12.pdf/%40%40download/file/Relatorio_Gestao_2026_estilo_Sedigi_28.12.pdf",
+      "citations": [
+        "https://www.gov.br/mj/pt-br/relatorio-da-sedigi-reune-acoes-de-2026-para-proteger-direitos-no-ambiente-digital/Relatorio_Gestao_2026_estilo_Sedigi_28.12.pdf/%40%40download/file/Relatorio_Gestao_2026_estilo_Sedigi_28.12.pdf",
+        "https://www.gov.br/mj/pt-br/relatorio-da-sedigi-reune-acoes-de-2026-para-proteger-direitos-no-ambiente-digital",
+        "https://www.gov.br/mj/pt-br/relatorio-da-sedigi-reune-acoes-de-2026-para-proteger-direitos-no-ambiente-digital/Relatorio_Gestao_2026_estilo_Sedigi_28.12.pdf/%40%40download/file/Relatorio_Gestao_2026_estilo_Sedigi_28.12.pdf#page=17",
+        "https://www.gov.br/mj/pt-br/relatorio-da-sedigi-reune-acoes-de-2026-para-proteger-direitos-no-ambiente-digital/Relatorio_Gestao_2026_estilo_Sedigi_28.12.pdf/%40%40download/file/Relatorio_Gestao_2026_estilo_Sedigi_28.12.pdf#page=19",
+        "https://www.gov.br/mj/pt-br/relatorio-da-sedigi-reune-acoes-de-2026-para-proteger-direitos-no-ambiente-digital/Relatorio_Gestao_2026_estilo_Sedigi_28.12.pdf/%40%40download/file/Relatorio_Gestao_2026_estilo_Sedigi_28.12.pdf#page=27",
+        "https://www.gov.br/mj/pt-br/relatorio-da-sedigi-reune-acoes-de-2026-para-proteger-direitos-no-ambiente-digital/Relatorio_Gestao_2026_estilo_Sedigi_28.12.pdf/%40%40download/file/Relatorio_Gestao_2026_estilo_Sedigi_28.12.pdf#page=28"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Online safety · gaming classification and 2027 implementation",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
     }
   ],
   "corrections": {
@@ -89542,6 +90040,18 @@
       "subject": "Crytek, InnoGames, King.com, Mojang, Plarium, PLR Worldwide Sales, Riot Games, Supercell, Ubisoft; Microsoft/Activision Blizzard (earlier)",
       "jurisdiction": "EU",
       "reason": "One grouped September announcement; distinguishes nine new company actions from earlier proceedings on two games. Suspected breaches and ongoing dialogues, not fines."
+    },
+    "BR-AGU-DISCORD-FILE-20260825": {
+      "decision": "include",
+      "subject": "Discord",
+      "jurisdiction": "BR",
+      "reason": "Identifiable federal civil enforcement milestone; distinct from ANPD administrative proceedings. Court order is interim."
+    },
+    "BR-AGU-DISCORD-ORDER-20260930": {
+      "decision": "include",
+      "subject": "Discord",
+      "jurisdiction": "BR",
+      "reason": "Identifiable federal civil enforcement milestone; distinct from ANPD administrative proceedings. Court order is interim."
     }
   },
   "annotations": {

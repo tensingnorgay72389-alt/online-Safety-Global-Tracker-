@@ -305,6 +305,9 @@ def index_urls(source, since, until):
     A failed day or edition must not stop discovery of the next day. The
     archive applies the exact rolling cutoff to the resulting documents.
     """
+    from .br_speech_archive import windows as br_speech_windows
+    br_seeds=br_speech_windows(source.url,since,until)
+    if br_seeds is not None:return br_seeds
     from .india_sansad_library import windows as sansad_library_windows
     sansad_seeds=sansad_library_windows(source.url,since,until)
     if sansad_seeds is not None:return sansad_seeds
@@ -1161,6 +1164,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         if ftc_rows is None:ftc_rows=ftc_detail(url,ftc_soup,listing_published)
         if ftc_rows is not None:
             yield from ftc_rows
+            return
+    if source.market=="br":
+        from .br_speech_archive import response as br_plenary_response
+        br_plenary=br_plenary_response(url,data,source,listing_title,listing_published)
+        if br_plenary is not None:
+            yield from br_plenary
             return
     from .india_sansad_library import is_source as sansad_library_source
     if source.market=="in" and sansad_library_source(source.url):
