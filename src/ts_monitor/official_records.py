@@ -87,6 +87,9 @@ def fetch(url):
         headers.update({"Accept":"application/json","Referer":"https://lis.senate.go.th/dashboards/internet2s"})
     elif urlsplit(url).netloc=="lis.senate.go.th" and urlsplit(url).path.startswith(("/api/download/2/","/api/download-int-followup/")):
         headers.update({"Referer":"https://lis.senate.go.th/dashboards/internet2s"})
+    from .eu_cellar import fetch_headers as cellar_headers
+    cellar=cellar_headers(url)
+    if cellar is not None:headers.update(cellar)
     from .ep_politics import recognized as ep_api, empty_response as ep_empty
     if ep_api(url):headers["Accept"]="application/ld+json"
     from .sa_pk import pakistan_senate_alias, NA_HOSTS, NA_SELECT
@@ -349,6 +352,9 @@ def index_urls(source, since, until):
     from .uk_hansard_daily import windows as uk_hansard_windows
     daily_hansard=uk_hansard_windows(source.url,since,until)
     if daily_hansard is not None:return daily_hansard
+    from .eu_cellar import windows as cellar_windows
+    cellar=cellar_windows(source.url,since,until)
+    if cellar is not None:return cellar
     from .ep_politics import windows as ep_windows
     ep=ep_windows(source.url,since,until)
     if ep is not None:return ep
@@ -1319,6 +1325,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
     sg=sg_response(url,data)
     if sg is not None:
         yield from sg
+        return
+    from .eu_cellar import parse as cellar_parse, SEED as cellar_seed
+    if source.url == cellar_seed:
+        cellar = cellar_parse(url,data,since,until,listing_title,listing_published)
+        if cellar is None:raise ValueError("index_layout_changed")
+        yield from cellar
         return
     from .au_ahrc import parse as ahrc_parse, SEED as ahrc_seed
     if source.url == ahrc_seed:

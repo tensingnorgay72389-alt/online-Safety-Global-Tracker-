@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "registered": 1061,
+  "registered": 1062,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 818,
-  "http200": 563,
+  "countedProbeAttempts": 904,
+  "http200": 639,
   "rows": [
     {
       "market": "AE",
@@ -36,10 +36,10 @@
     },
     {
       "market": "EU",
-      "registered": 59,
-      "targetedProbes": 36,
-      "http200": 21,
-      "note": "Council public register RSS: 500 metadata entries, 75 December 21 to 28 update cues; press RSS: 20 records, six in window. Nine public Council/Commission original PDFs and verified Commission enforcement register retrieved; document cover date verified separately from RSS update. European Parliament Q&A feed still HTTP 503; committee completeness open. Documented Parliament committee and plenary-document feed alternatives tested, both 503. Existing Council register and press RSS continue as separate sources."
+      "registered": 60,
+      "targetedProbes": 114,
+      "http200": 93,
+      "note": "Council public register RSS: 500 metadata entries, 75 December 21 to 28 update cues; press RSS: 20 records, six in window. Nine public Council/Commission original PDFs and verified Commission enforcement register retrieved; document cover date verified separately from RSS update. European Parliament Q&A feed still HTTP 503; committee completeness open. Documented Parliament committee and plenary-document feed alternatives tested, both 503. Existing Council register and press RSS continue as separate sources. Publications Office Cellar official Journal query identified 54 catalog records in the historical window, all actual XHTML bodies retrieved. 53 date- and identifier-verified verbatim transcripts, one minutes-only record misclassified by the catalogue. Latest covered sitting December 18, 2025, despite publication in December 2026. No OJ verbatim publications December 21 to 28, 2026. The newer parliamentary debate, committee and Q&A gap remains."
     },
     {
       "market": "GB",
@@ -142,9 +142,9 @@
     {
       "market": "TH",
       "registered": 42,
-      "targetedProbes": 12,
-      "http200": 2,
-      "note": "Public news index accessible; complete official PDFs and OCR still required. Thai Government article 167596 returned HTTP403; direct MDES article 11419 returned an actual same-event body, confirming the Roblox meeting. Thai Senate official CKAN metadata returned on authorized Mac; published question resource timed out, and cloud direct 503. House and national data catalog bodies inaccessible."
+      "targetedProbes": 20,
+      "http200": 6,
+      "note": "Public news index accessible; complete official PDFs and OCR still required. Thai Government article 167596 returned HTTP403; direct MDES article 11419 returned an actual same-event body, confirming the Roblox meeting. Thai Senate official CKAN metadata returned on authorized Mac; published question resource timed out, and cloud direct 503. House and national data catalog bodies inaccessible. Cabinet Secretariat publisher website retrieved and official resolution lookup linked, but the actual lookup and NBTC information center denied access. Two original Gazette PDFs downloaded, including July 17, 2026 urgent takedown notification. Relevant PDF contains fragmented legacy Thai text, requiring OCR or manual verification. Education ministry article direct retrieval failed."
     },
     {
       "market": "TR",
@@ -1268,6 +1268,27 @@
       "url": "https://www.govinfo.gov/rss/fr.xml",
       "status": "99 publisher issue references, four original issue XML bodies with 508 individual rule/proposed-rule/notice granules cross-matched to publisher MODS records. Two individual original HTML samples retrieved.",
       "class": "Official alternate daily publication RSS"
+    },
+    {
+      "market": "EU",
+      "title": "European Parliament Official Journal verbatim reports",
+      "url": "https://publications.europa.eu/webapi/rdf/sparql",
+      "status": "53 dated original verbatim report bodies and one distinct minutes record recovered. The 53 transcripts have 1,074 sections and 17,397 parsed speaker-turn markers, not unique speakers. OJ publication lags sitting dates; no 2026 sitting original or parliamentary Q&A feed certified.",
+      "class": "Official public machine-readable historical transcript source"
+    },
+    {
+      "market": "EU",
+      "title": "Protection of minors online, November 25, 2025",
+      "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+      "status": "Actual full OJ proceedings retrieved and direct source item byte-matched. 20 new named positions across three dated plenary debates and nine existing event links strengthened.",
+      "class": "Official original named parliamentary debate"
+    },
+    {
+      "market": "TH",
+      "title": "Royal Gazette July 17 emergency court application notification",
+      "url": "https://ratchakitcha.soc.go.th/documents/120935.pdf",
+      "status": "Original three-page Gazette PDF retrieved over public document route. Printed date corroborates existing law, native Thai body is fragmented. The current Gazette index remains inaccessible.",
+      "class": "Official original document retrieval, partial text extraction"
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."

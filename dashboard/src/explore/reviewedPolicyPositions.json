@@ -4232,6 +4232,334 @@
         "stance": "Qualified opposition to broad delegated powers",
         "rationale": "Suggested changes to harm categories require primary legislation and full parliamentary scrutiny."
       }
+    ],
+    "EU-OJ-20251125-ALEX-AGIUS-SALIBA": [
+      {
+        "instrument": "",
+        "proposition": "Minimum age for social media access",
+        "stance": "Supports a minimum age",
+        "rationale": "Explicitly requested a minimum social media access age.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "",
+        "proposition": "Privacy-preserving age assurance and anonymity protections",
+        "stance": "Supports effective age verification",
+        "rationale": "Rejected simple yes-or-no self-declaration.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "EU-DFA-2026",
+        "proposition": "Restrict addictive design and dark patterns",
+        "stance": "Supports restrictions on addictive design",
+        "rationale": "Requested DFA measures addressing harmful platform practices.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "EU-OJ-20251125-KIM-VAN-SPARRENTAK": [
+      {
+        "instrument": "",
+        "proposition": "Restrict profiling or engagement-based recommender features for children",
+        "stance": "Supports recommender restrictions",
+        "rationale": "Called for a ban on personalized recommendations based on clicks and interactions for children.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "EU-DFA-2026",
+        "proposition": "Restrict addictive design and dark patterns",
+        "stance": "Supports restrictions on addictive design",
+        "rationale": "Called for restrictions on harmful addictive design for all users.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "EU-OJ-20251125-LAURA-BALLAR-N-CEREZA": [
+      {
+        "instrument": "",
+        "proposition": "Minimum age for social media access",
+        "stance": "Supports a minimum age of 13",
+        "rationale": "Explicitly proposed a minimum of 13 for social media.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "",
+        "proposition": "Parental consent below 16 for access to covered online services",
+        "stance": "Supports parental consent below 16",
+        "rationale": "Called for parental authorization from 13 until 16.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "",
+        "proposition": "Restrict profiling or engagement-based recommender features for children",
+        "stance": "Supports recommender restrictions",
+        "rationale": "Proposed prohibition of behavioral recommendations for minors.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "EU-DFA-2026",
+        "proposition": "Restrict addictive design and dark patterns",
+        "stance": "Supports restrictions on addictive design",
+        "rationale": "Called for strict regulation of addictive design and deceptive interfaces.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "EU-OJ-20251125-VERONIKA-CIFROV-OSTRIHO-OV": [
+      {
+        "instrument": "",
+        "proposition": "Minimum age for social media access",
+        "stance": "Supports a minimum age of 13",
+        "rationale": "Proposed an under-13 restriction for social media and AI companions.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "",
+        "proposition": "Parental consent below 16 for access to covered online services",
+        "stance": "Supports parental consent below 16",
+        "rationale": "Explicitly proposed parental permission below 16 for both service types.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "EU-OJ-20251125-KATARINA-BARLEY": [
+      {
+        "instrument": "",
+        "proposition": "Minimum age for social media access",
+        "stance": "Supports a minimum age",
+        "rationale": "Called for a minimum age for social networks.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "EU-DFA-2026",
+        "proposition": "Restrict addictive design and dark patterns",
+        "stance": "Supports restrictions on addictive design",
+        "rationale": "Advocated prohibiting harmful and addictive practices across ages.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "EU-OJ-20251125-BILJANA-BORZAN": [
+      {
+        "instrument": "",
+        "proposition": "Minimum age for social media access",
+        "stance": "Supports a minimum age of 13",
+        "rationale": "Explicitly requested a social media age limit of 13.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "",
+        "proposition": "Restrict addictive design and dark patterns",
+        "stance": "Supports restrictions on addictive design",
+        "rationale": "Called for prohibiting addictive design and advertising using youth data.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "EU-OJ-20251125-SOPHIE-WILM-S": [
+      {
+        "instrument": "",
+        "proposition": "Minimum age for social media access",
+        "stance": "Qualified support for age restrictions",
+        "rationale": "Supported the report but preferred digital majority at 15; did not specify the same access threshold as the report.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "EU-OJ-20251125-GHEORGHE-PIPEREA": [
+      {
+        "instrument": "",
+        "proposition": "Minimum age for social media access",
+        "stance": "Opposes a common digital age",
+        "rationale": "Rejected a common digital age on surveillance grounds.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "",
+        "proposition": "Privacy-preserving age assurance and anonymity protections",
+        "stance": "Opposes intrusive age assurance",
+        "rationale": "Warned against infrastructure capable of monitoring or restricting adult access.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "EU-OJ-20251125-EWA-ZAJ-CZKOWSKA-HERNIK": [
+      {
+        "instrument": "",
+        "proposition": "Minimum age for social media access",
+        "stance": "Opposes proposed age restrictions",
+        "rationale": "Argued internet and social media access decisions belong to parents.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "",
+        "proposition": "Privacy-preserving age assurance and anonymity protections",
+        "stance": "Opposes mandatory age verification",
+        "rationale": "Warned about sensitive-data collection and risks to privacy.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "EU-OJ-20251125-KATE-INA-KONE-N": [
+      {
+        "instrument": "",
+        "proposition": "Privacy-preserving age assurance and anonymity protections",
+        "stance": "Opposes biometric or document-based age verification",
+        "rationale": "Explicitly rejected age checks involving biometric scans and identity document uploads.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "",
+        "proposition": "Restrict addictive design and dark patterns",
+        "stance": "Supports restrictions on addictive design",
+        "rationale": "Endorsed the committee focus on addictive design and child-targeted advertising.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "EU-OJ-20251125-PIOTR-M-LLER": [
+      {
+        "instrument": "",
+        "proposition": "Privacy-preserving age assurance and anonymity protections",
+        "stance": "Opposes identity-linked age verification",
+        "rationale": "Argued age verification could develop into identity verification.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "",
+        "proposition": "Mandatory parental control tools",
+        "stance": "Supports parental control duties",
+        "rationale": "Called for technical obligations on platforms to equip parents with effective controls.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "EU-OJ-20251125-EVIN-INCIR": [
+      {
+        "instrument": "",
+        "proposition": "Privacy-preserving age assurance and anonymity protections",
+        "stance": "Supports digital age verification",
+        "rationale": "Described digital age verification as important alongside other safeguards.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "EU-OJ-20251125-MARC-ANGEL": [
+      {
+        "instrument": "",
+        "proposition": "Minimum age for social media access",
+        "stance": "Supports age limits",
+        "rationale": "Explicitly called for age limits and verification.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "EU-DFA-2026",
+        "proposition": "Restrict addictive design and dark patterns",
+        "stance": "Supports restrictions on addictive design",
+        "rationale": "Requested DFA action on addictive design and dark patterns.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "EU-OJ-20251125-NINA-CARBERRY": [
+      {
+        "instrument": "",
+        "proposition": "Privacy-preserving age assurance and anonymity protections",
+        "stance": "Supports mandatory age verification",
+        "rationale": "Explicitly called for mandatory online verification for social media access.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "EU-OJ-20251125-DIRK-GOTINK": [
+      {
+        "instrument": "",
+        "proposition": "Minimum age for social media access",
+        "stance": "Supports a minimum age",
+        "rationale": "Called for a minimum social media age.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "",
+        "proposition": "Restrict addictive design and dark patterns",
+        "stance": "Supports restrictions on addictive design",
+        "rationale": "Called for bans on autoplay and infinite scroll.",
+        "url": "https://publications.europa.eu/resource/cellar/b6149325-e93b-11f1-b745-01aa75ed71a1.0006.03/DOC_1#d1e4845-1-1",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "EU-OJ-20250617-JEROEN-LENAERS": [
+      {
+        "instrument": "EU-CSAM-DIR-2026",
+        "proposition": "Criminalization of AI-generated child sexual abuse material",
+        "stance": "Supports criminalization of AI-generated CSAM",
+        "rationale": "Called for criminal treatment equivalent to existing child sexual abuse material.",
+        "url": "https://publications.europa.eu/resource/cellar/d06d5177-1db4-11f1-8c3a-01aa75ed71a1.0006.03/DOC_1#d1e363-1-1",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "EU-OJ-20250617-MAGNUS-BRUNNER": [
+      {
+        "instrument": "EU-CSAM-DIR-2026",
+        "proposition": "Criminalization of AI-generated child sexual abuse material",
+        "stance": "Supports criminalization of AI-generated CSAM",
+        "rationale": "Identified synthetic CSAM criminalization as a priority.",
+        "url": "https://publications.europa.eu/resource/cellar/d06d5177-1db4-11f1-8c3a-01aa75ed71a1.0006.03/DOC_1#d1e363-1-1",
+        "stanceEvidence": "official-transcript"
+      },
+      {
+        "instrument": "EU-CSAM-DIR-2026",
+        "proposition": "Clearly define grooming and sextortion as criminal offenses",
+        "stance": "Supports explicit grooming and sextortion offenses",
+        "rationale": "Identified clear criminal definitions for both as priorities.",
+        "url": "https://publications.europa.eu/resource/cellar/d06d5177-1db4-11f1-8c3a-01aa75ed71a1.0006.03/DOC_1#d1e363-1-1",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "EU-OJ-20250617-ALEX-AGIUS-SALIBA": [
+      {
+        "instrument": "EU-CSAM-DIR-2026",
+        "proposition": "Platform responsibility for AI-generated child abuse material",
+        "stance": "Supports stronger platform accountability",
+        "rationale": "Requested greater responsibility for material generated and promoted on platforms.",
+        "url": "https://publications.europa.eu/resource/cellar/d06d5177-1db4-11f1-8c3a-01aa75ed71a1.0006.03/DOC_1#d1e363-1-1",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "EU-OJ-20250507-MICHAEL-MCGRATH": [
+      {
+        "instrument": "EU-DFA-2026",
+        "proposition": "Digital Fairness Act child safety safeguards",
+        "stance": "Supports additional child safety measures",
+        "rationale": "Confirmed minors would be considered carefully and measures included in the then-forthcoming DFA.",
+        "url": "https://publications.europa.eu/resource/cellar/249040eb-f73b-11f0-b9bc-01aa75ed71a1.0006.03/DOC_1#d1e5727-1-1",
+        "stanceEvidence": "official-transcript"
+      }
+    ],
+    "EU-OJ-20250507-BILLY-KELLEHER": [
+      {
+        "instrument": "",
+        "proposition": "Enforcement of DSA platform safety obligations",
+        "stance": "Supports stronger enforcement",
+        "rationale": "Called for additional support and sanctions for breaches, particularly involving children and vulnerability.",
+        "url": "https://publications.europa.eu/resource/cellar/249040eb-f73b-11f0-b9bc-01aa75ed71a1.0006.03/DOC_1#d1e5727-1-1",
+        "stanceEvidence": "official-transcript"
+      }
     ]
   },
   "excluded": {

@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,450);assert.equal(events.length,3189+positionEvidence.length)
+assert.equal(historical.length,450);assert.equal(events.length,3209+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,150)
@@ -589,3 +589,7 @@ assert.equal(byID.get("PH-CWC-20260918-TAPALES-CARAVAN")?.date,"2026-09-18")
 
 assert.ok(byID.get("AU-AHRC-20260917-DEKRETSER")?.summary.includes("opt-in"))
 assert.ok(byID.get("AU-AHRC-20261030-DDOC-SUBMISSION")?.summary.includes("human rights assessments"))
+const euOJ=events.filter(e=>e.id.startsWith('EU-OJ-'))
+assert.equal(euOJ.length,20)
+assert.ok(euOJ.every(e=>e.market==='EU'&&e.historical_not_new&&e.url.includes('publications.europa.eu/resource/cellar/')&&!weekly(e)&&wordCount(e.summary)<=50))
+assert.equal(events.filter(e=>e.market==='EU'&&e.date==='2025-11-25'&&e.url.includes('publications.europa.eu/resource/cellar/')).length,24)

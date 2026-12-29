@@ -104,3 +104,21 @@ def test_ahrc_president_archive_and_body_date():
     data2=b'<main><div><h1>Example</h1></div><section id="readspeaker-content"><p>Publish date : 17 September 2026</p><p>'+b'body '*50+b'</p></section></main>'
     assert parse(u,data2,listing_published="2026-09-17")[0][3]=="2026-09-17"
     with pytest.raises(ValueError):parse(u,data2.replace(b"Publish date",b"Unrelated date"))
+
+def test_cellar_oj_verbatim_uses_publication_date_and_checks_sitting():
+    import json
+    from ts_monitor.eu_cellar import query,parse, label, SEED, windows
+    s,u='2026-12-15','2026-12-18'; q=query(s,u)
+    uuid='3cd05f75-f9bd-11f1-b38b-01aa75ed71a1'; work=f'http://publications.europa.eu/resource/cellar/{uuid}'
+    binding=lambda c, title, w:{k:{'value':v} for k,v in {'work':w,'celex':c,'date':'2025-12-15','pub':'2026-12-17','title':title}.items()}
+    root={'head':{'vars':['work','celex','date','pub','title']},'results':{'bindings':[binding('C/2026/06574','Verbatim report of proceedings of 15 December 2025',work)]}}
+    raw=json.dumps(root).encode();r=parse(q,raw,s,u)
+    assert windows(SEED,s,u)==[q] and r[1][:4]==('doc',work.replace('http:','https:')+'?language=en',label('C/2026/06574','2025-12-15','2026-12-17'),'2026-12-17')
+    x=b'<p class="oj-hd-date">17.12.2026</p><p class="oj-hd-lg">EN</p><div class="eli-container"><div class="eli-main-title"><p class="oj-doc-ti">15 December 2025<br/>VERBATIM REPORT OF PROCEEDINGS OF 15 DECEMBER 2025</p><p class="oj-no-doc-c">(C/2026/6574)</p></div><p class="oj-ti-grseq-1">Verbatim report of proceedings of 15 December 2025</p><p class="oj-ti-grseq-1" id="d1">1. Test debate</p><p class="oj-normal"><span class="oj-bold">Example Person.</span> '+ '– '.encode()+b' '+b'Actual remarks '*20+b'</p></div>'
+    body=parse(work+'.0006.03/DOC_1',x,s,u,r[1][2],r[1][3])[0]
+    assert body[3]=='2026-12-17' and 'Sitting date 2025-12-15' in body[4]
+    with pytest.raises(ValueError):parse(work+'.0006.03/DOC_1',x,s,u,r[1][2],'2026-12-16')
+    with pytest.raises(ValueError):parse(work+'.0006.03/DOC_1',x.replace(b'VERBATIM REPORT',b'MINUTES'),s,u,r[1][2],r[1][3])
+    root['results']['bindings'].append(binding('C/2026/06578','Minutes of the sitting of 15 December 2025',work.replace(uuid,'4e9b6e7e-e93a-11f1-b745-01aa75ed71a1')))
+    mixed=parse(q,json.dumps(root).encode(),s,u)
+    assert [x[0] for x in mixed]==['metadata','doc','metadata','scope_gap']
