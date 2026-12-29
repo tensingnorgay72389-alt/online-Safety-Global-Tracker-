@@ -3351,13 +3351,19 @@
         "https://www.congress.gov.ph/house-members/view/L106",
         "https://congress.gov.ph/index.php/media/press-releases/10318",
         "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill",
-        "https://congress.gov.ph/committees/committee/view/F501"
+        "https://congress.gov.ph/committees/committee/view/F501",
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB00470.pdf#page=4",
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB01393.pdf#page=7",
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB08262.pdf#page=4",
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB08704.pdf#page=4",
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB09078.pdf#page=5"
       ],
       "points": [],
       "context": [
         "Filed September 30; second reading October 5, House third reading October 12; Senate agreement to conference November 9.",
         "House approved text uses SAFE Kids short title, distinct from Senate SMART Kids SBN 2424.",
-        "42 constituent bills at committee stage, including HB9964 and HB10486; separate later HB11464 and HB12020 not established as consolidated."
+        "42 constituent bills at committee stage, including HB9964 and HB10486; separate later HB11464 and HB12020 not established as consolidated.",
+        "Earlier sponsor proposals HB470, HB1393, HB8262, HB8704 and HB9078 are distinct historical positions within the HB11566 lineage, not independently pending bills or evidence of agreement with the later House text."
       ],
       "evidence": "Full actual 22-page House third-reading scan retrieved and English OCR-reviewed; direct official member docket blocked, indexed official status and House press report corroborate. Senate conference agreement is procedural; final reconciled text or enactment not verified.",
       "historical_not_new": true,
@@ -91651,6 +91657,156 @@
       "stance": "Supports enhanced safeguards and flexible innovation",
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "PH-HB11566-PRE-00470",
+      "market": "PH",
+      "instrument": "PH-HB11566-2026",
+      "date": "2025-06-30",
+      "kind": "Statement",
+      "stage": "Historical filed sponsor proposal HB470 · subsequently substituted",
+      "title": "Jaime R. Fresnedi · HB470 child privacy and targeted advertising",
+      "summary": "Fresnedi proposed verified parental consent before processing data of children under 13, data-minimizing privacy defaults, a ban on behavioral advertising to minors and parental review, modification and deletion rights. HB470 was subsequently substituted by HB11566.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB00470.pdf#page=4",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB00470.pdf#page=4",
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB00470.pdf#page=3",
+        "https://www.congress.gov.ph/house-members/view/K034",
+        "https://congress.gov.ph/committees/committee/view/F501"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child privacy and targeted advertising",
+      "priority": true,
+      "origin": "Historical review · original official indexed bill and official docket",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Jaime R. Fresnedi",
+      "office": "House of Representatives",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-HB11566-PRE-01393",
+      "market": "PH",
+      "instrument": "PH-HB11566-2026",
+      "date": "2025-07-07",
+      "kind": "Statement",
+      "stage": "Historical filed sponsor proposal HB1393 · subsequently substituted",
+      "title": "Iris Marie D. Montes · HB1393 age-based access and identity checks",
+      "summary": "Montes proposed requiring identification at account registration, prohibiting accounts below 14, allowing ages 14–15 with parental consent and giving users 90 days to dispute termination. HB1393 also proposed child-data consent rules and was subsequently substituted by HB11566.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB01393.pdf#page=7",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB01393.pdf#page=7",
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB01393.pdf#page=1",
+        "https://congress.gov.ph/house-members/view/K030",
+        "https://congress.gov.ph/committees/committee/view/F501"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age-based access and identity checks",
+      "priority": true,
+      "origin": "Historical review · original official indexed bill and official docket",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Iris Marie D. Montes",
+      "office": "House of Representatives",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-HB11566-PRE-08262",
+      "market": "PH",
+      "instrument": "PH-HB11566-2026",
+      "date": "2026-03-03",
+      "kind": "Statement",
+      "stage": "Historical filed sponsor proposal HB8262 · subsequently substituted",
+      "title": "Eduardo C. Villanueva · HB8262 age-based access and platform accountability",
+      "summary": "Villanueva proposed barring accounts for people aged 16 and younger, explicitly including YouTube where the statutory definition applies. HB8262 required age assurance with data minimization, detecting falsified credentials, notice and review for removals, and annual reporting. Subsequently substituted by HB11566.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB08262.pdf#page=4",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB08262.pdf#page=4",
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB08262.pdf#page=5",
+        "https://www.congress.gov.ph/house-members/view/J117",
+        "https://congress.gov.ph/committees/committee/view/F501"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age-based access and platform accountability",
+      "priority": true,
+      "origin": "Historical review · original official indexed bill and official docket",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Eduardo C. Villanueva",
+      "office": "House of Representatives",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-HB11566-PRE-08704",
+      "market": "PH",
+      "instrument": "PH-HB11566-2026",
+      "date": "2026-03-18",
+      "kind": "Statement",
+      "stage": "Historical filed sponsor proposal HB8704 · subsequently substituted",
+      "title": "Yevgeny Vicente B. Emano · HB8704 age assurance and service scope",
+      "summary": "Emano proposed verified parental consent below 13 and regulator-accredited age assurance that discloses only an age or bracket. HB8704 excluded principally email, SMS, enterprise collaboration, educational management and cloud storage services unless substantially functioning as social media. Subsequently substituted by HB11566.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB08704.pdf#page=4",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB08704.pdf#page=4",
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB08704.pdf#page=1",
+        "https://congress.gov.ph/committees/committee/view/F501?page=2",
+        "https://congress.gov.ph/committees/committee/view/F501"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age assurance and service scope",
+      "priority": true,
+      "origin": "Historical review · original official indexed bill and official docket",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Yevgeny Vicente B. Emano",
+      "office": "House of Representatives",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-HB11566-PRE-09078",
+      "market": "PH",
+      "instrument": "PH-HB11566-2026",
+      "date": "2026-05-04",
+      "kind": "Statement",
+      "stage": "Historical filed sponsor proposal HB9078 · subsequently substituted",
+      "title": "Roger Gaviola Mercado · HB9078 graduated access and safety defaults",
+      "summary": "Mercado proposed restricted parent-managed or certified accounts below 13, verified parental consent and maximum privacy at 13–15, and independent access with enhanced safeguards at 16–17. HB9078 also proposed controls on high-risk features, data collection and advertising. Subsequently substituted by HB11566.",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09078.pdf#page=5",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB09078.pdf#page=5",
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB09078.pdf#page=6",
+        "https://congress.gov.ph/index.php/legislative-documents?page=19",
+        "https://congress.gov.ph/committees/committee/view/F501"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Graduated access and safety defaults",
+      "priority": true,
+      "origin": "Historical review · original official indexed bill and official docket",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Roger Gaviola Mercado",
+      "office": "House of Representatives",
+      "role": "Legislator",
+      "target": ""
     }
   ],
   "corrections": {

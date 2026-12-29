@@ -4900,6 +4900,46 @@
         "stance": "Supports enhanced safeguards and flexible innovation",
         "rationale": "Commissioner expressly endorsed stronger accountability and safeguards while preserving flexibility for responsible innovation."
       }
+    ],
+    "PH-HB11566-PRE-00470": [
+      {
+        "instrument": "PH-HB11566-2026",
+        "proposition": "Under-13 child-data safeguards and behavioral advertising limits",
+        "stance": "Supports parental consent and child-data safeguards",
+        "rationale": "Original HB470 sections 3–5 specify under-13 consent, protective defaults and restrictions on targeting."
+      }
+    ],
+    "PH-HB11566-PRE-01393": [
+      {
+        "instrument": "PH-HB11566-2026",
+        "proposition": "Under-14 account restriction and parental consent at ages 14–15",
+        "stance": "Supports graduated age restrictions with parental consent",
+        "rationale": "Original HB1393 sections 7–10 distinguish the under-14 account restriction from conditional access for ages 14–15."
+      }
+    ],
+    "PH-HB11566-PRE-08262": [
+      {
+        "instrument": "PH-HB11566-2026",
+        "proposition": "Account prohibition for ages 16 and younger",
+        "stance": "Supports an age-16-inclusive account prohibition",
+        "rationale": "Original HB8262 sections 3–6 define minors as 16 and below and prohibit platform accounts, with platform-directed enforcement."
+      }
+    ],
+    "PH-HB11566-PRE-08704": [
+      {
+        "instrument": "PH-HB11566-2026",
+        "proposition": "Under-13 parental consent and privacy-preserving age assurance",
+        "stance": "Supports consent-based access and service-specific safeguards",
+        "rationale": "Original HB8704 sections 3–5 limit collection, require certified age assurance and distinguish service functions."
+      }
+    ],
+    "PH-HB11566-PRE-09078": [
+      {
+        "instrument": "PH-HB11566-2026",
+        "proposition": "Graduated social media account access for minors",
+        "stance": "Supports a three-tier age-based access framework",
+        "rationale": "Original HB9078 section 4 permits restricted access despite its broader prohibition title, with sections 5–8 specifying safeguards."
+      }
     ]
   },
   "excluded": {

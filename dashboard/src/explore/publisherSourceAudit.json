@@ -3,8 +3,8 @@
   "registered": 1080,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 1213,
-  "http200": 905,
+  "countedProbeAttempts": 1223,
+  "http200": 909,
   "rows": [
     {
       "market": "AE",
@@ -114,9 +114,9 @@
     {
       "market": "PH",
       "registered": 40,
-      "targetedProbes": 167,
-      "http200": 97,
-      "note": "Actual official Senate September 7 and May 6 journals, SB 1819 third-reading draft and SB 2299 scanned filed bill, and House HB11566 scanned third-reading PDF retrieved. Fourteen other targeted routes either blocked or indexed only; full Senate SMART Kids third-reading text and final enrolled SAGIP BATA text still unavailable. PIA news/press articles and Senate library mirror returned HTTP403; House document-directory HTTP200 had zero bytes, not an index. NPC news hub, press statements, public advisories and press releases now reach real pages. Original dated September 22 and 23, October 19 and December 17 articles retrieved. Latest press-release card December 19, and final enacted SAGIP BATA / SMART Kids text remains unverified. PNA commercial-use terms restrict automated reuse; manual source lead only. DICT government CDN yielded three actual official documents (Citizens Charter, National Digital Connectivity Plan and confirming circular); national news and Senate alternative issuance archives remain inaccessible. NGP homepage is a JS shell. DOJ cybercrime alternate domain and PCO mirror returned 403. Philippine News Agency current site/listings and original article reachable, but publisher terms restrict commercial use; manual discovery only, no automatic archive or article reproduction. Official CWC news archive pages 1 to 20 reached two-year cutoff (113 unique dated article links, two untitled entries), two exact policy-related article bodies and one provincial government workshop body verified. CWC native archive registered. Social Technology Bureau Project SAFE original program page retrieved, not a dated new law. UniFAST original enacted RA11930 PDF recovered; complete function-specific section 9/35 reviewed. Senate alternative library, PCW text, NCC-OSAEC IRR and DOJ mirror remained inaccessible. Quezon public school-division repository form successfully executed in an anonymous session. Both weekly catalogs parsed ten dated metadata leads, none with relevant titles. Two-year targeted searches returned five historical original PDF leads, all retrieved. Central DepEd remains inaccessible. Tangub regional catalog and two complete original scanned attachments verified. Further probe: PIA robots 403, PNA robots 200 and its advertised sitemap 403, LEDAC robots 503, EDCOM2 robots 403; PIDS robots response was HTML, status not recorded. Six requests; one confirmed HTTP200. No automated news-wire reuse. Original indexed House Journal 14 p.25 and DSWD release, PIDS release and attributed DOJ/PNP reports manually reviewed; no complete original journal or final enrolled bill recovered."
+      "targetedProbes": 177,
+      "http200": 101,
+      "note": "Actual official Senate September 7 and May 6 journals, SB 1819 third-reading draft and SB 2299 scanned filed bill, and House HB11566 scanned third-reading PDF retrieved. Fourteen other targeted routes either blocked or indexed only; full Senate SMART Kids third-reading text and final enrolled SAGIP BATA text still unavailable. PIA news/press articles and Senate library mirror returned HTTP403; House document-directory HTTP200 had zero bytes, not an index. NPC news hub, press statements, public advisories and press releases now reach real pages. Original dated September 22 and 23, October 19 and December 17 articles retrieved. Latest press-release card December 19, and final enacted SAGIP BATA / SMART Kids text remains unverified. PNA commercial-use terms restrict automated reuse; manual source lead only. DICT government CDN yielded three actual official documents (Citizens Charter, National Digital Connectivity Plan and confirming circular); national news and Senate alternative issuance archives remain inaccessible. NGP homepage is a JS shell. DOJ cybercrime alternate domain and PCO mirror returned 403. Philippine News Agency current site/listings and original article reachable, but publisher terms restrict commercial use; manual discovery only, no automatic archive or article reproduction. Official CWC news archive pages 1 to 20 reached two-year cutoff (113 unique dated article links, two untitled entries), two exact policy-related article bodies and one provincial government workshop body verified. CWC native archive registered. Social Technology Bureau Project SAFE original program page retrieved, not a dated new law. UniFAST original enacted RA11930 PDF recovered; complete function-specific section 9/35 reviewed. Senate alternative library, PCW text, NCC-OSAEC IRR and DOJ mirror remained inaccessible. Quezon public school-division repository form successfully executed in an anonymous session. Both weekly catalogs parsed ten dated metadata leads, none with relevant titles. Two-year targeted searches returned five historical original PDF leads, all retrieved. Central DepEd remains inaccessible. Tangub regional catalog and two complete original scanned attachments verified. Further probe: PIA robots 403, PNA robots 200 and its advertised sitemap 403, LEDAC robots 503, EDCOM2 robots 403; PIDS robots response was HTML, status not recorded. Six requests; one confirmed HTTP200. No automated news-wire reuse. Original indexed House Journal 14 p.25 and DSWD release, PIDS release and attributed DOJ/PNP reports manually reviewed; no complete original journal or final enrolled bill recovered. BetterGov community CC0 historical metadata repository yielded 6,034 bill records and 121 topical leads; live API returned five HTTP500 responses. Four successful HTTP transport checks include one soft404. Five earlier HB11566 sponsor proposals verified against official indexed original text and official docket, no direct full-file retrieval certified."
     },
     {
       "market": "PK",
@@ -1506,6 +1506,13 @@
       "url": "https://www.alusra.gov.ae/en/",
       "status": "Official homepage and June 19 dated FAQ full body retrieved. Selected manual original ministry evidence; whole archive not established.",
       "class": "Official selected homepage"
+    },
+    {
+      "market": "PH",
+      "title": "BetterGov historical Congress metadata",
+      "url": "https://github.com/bettergovph/open-congress-data",
+      "status": "CC0 static repository at October 16, 2025 commit: 4,704 House and 1,330 Senate bill records, 121 topical leads. Public API schema retrieved but five searches returned HTTP500. Secondary discovery only; five constituent proposals verified against official originals and recorded under HB11566.",
+      "class": "Secondary historical metadata discovery"
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."
