@@ -1030,18 +1030,22 @@ export const detailedLaws: Record<string,DetailedLaw> = {
   ],supplemental:[{title:'Government summary and legal register',url:'https://mdes.go.th/law/detail/3618-COMPUTER'}]},
 
  'PH-RA-11930':{
-  source:'https://elibrary.judiciary.gov.ph//thebookshelf//showdocs/2/95572',
-  scope:'Enacted law covering online child sexual abuse or exploitation and child sexual abuse or exploitation material. Duties distinguish internet intermediaries, access providers and other service providers.',
-  authority:'Competent authorities including PNP, NBI and NTC',
-  tierNote:'No size tiers; obligations are function-specific. Participative network providers, including social media, fall within the intermediary definition; games may qualify by their services, not merely their label.',
+  source:'https://unifast.gov.ph/assets/pdf/gad/RA-11930.pdf',
+  scope:'Enacted law covering online child sexual abuse or exploitation and related material. Applies by function to internet intermediaries (including participative networks), internet service providers, applicable payment providers and adult-content providers. Game services can qualify as intermediaries through their actual functions.',
+  authority:'DOJ Office of Cybercrime, PNP, NBI, NTC and other competent authorities',
+  tierNote:'No size tiers. Intermediary duties cover social media and qualifying interactive services. ISP-specific default privacy and age controls, adult-content anonymous age verification, and payment reporting are separate.',
   points:[
-   p(S,'S. 9(a)(1)','Prohibit covered abusive livestreams and material in third-party users’ and creators’ terms of service.'),
-   p(S,'S. 9(a)(3)','Block or remove covered material or streams within 24 hours after competent authority notice or an adequately identifying notice. Additional 24 hours may be available on written justification for specified notices.'),
-   p(S,'S. 9(a)(2)','Preserve specified subscriber/registration information and traffic data for six months; content data for one year. Observe applicable extensions and pending proceedings, protect integrity, and apply longer foreign-corporation retention periods when required.'),
-   p(G,'Ss. 3(p), 9(a)','Apply intermediary obligations to covered third-party content and interactive services in games where the provider meets the definition; this Act does not regulate loot-box purchases generally.'),
-   p(O,'S. 9(b)','Internet access providers must report knowledge of suspected covered abuse activity occurring or likely through their servers to law enforcement within 48 hours.'),
-   p(O,'S. 9(a)(3)','Removal does not erase the separate obligation to preserve evidence specified by competent authorities.'),
-  ],supplemental:[{title:'Implementing rules',url:'https://elibrary.judiciary.gov.ph//thebookshelf//showdocs/2/97582'},{title:'Government-hosted alternative enacted text',url:'https://unifast.gov.ph/assets/pdf/gad/RA-11930.pdf'}]},
+   p(S,'S. 9(a)(1)','Prohibit covered child exploitation material and streams in third-party terms of service.'),
+   p(S,'S. 9(a)(3)','Block or remove covered material within 24 hours of relevant notice; one additional 24 hours may be available on written justification for specified notices.'),
+   p(S,'S. 9(a)(2)','Preserve subscriber and traffic data for six months, content for one year; comply with specified extensions and pending cases, protect integrity, and apply longer foreign-corporation retention periods where required.'),
+   p(S,'S. 9(a)(4)','Report blocked or removed addresses/websites and unusual data activity to DOJ within three days. A restricted foreign intermediary may report to its designated authority, inform DOJ and share legally permissible evidence.'),
+   p(S,'S. 9(a)(6) to (7)','Establish compatible prevention, detection, response or reporting measures and coordinate reasonable-compliance standards with DOJ Office of Cybercrime.'),
+   p(S,'S. 9(a)(5), (8)','Disclose specified records under lawful, particularized subpoenas; maintain policy allowing delayed or dispensed notification to suspected offenders in ongoing investigations.'),
+   p(G,'Ss. 3(p), 9(a)','Apply the intermediary duties to qualifying third-party content and interactive game services based on function.'),
+   p(O,'S. 9(b)','ISPs: report suspected abuse via their service within 48 hours, block qualifying material within 24 hours, maintain logs and blocklists, integrate child-protection governance, use high privacy defaults and adopt age checks where practicable and necessary.'),
+   p(O,'S. 9(c)','Applicable payment providers report suspected related financial activity to DOJ-OOC within 24 hours and AMLC within five days; cooperate with lawful court orders.'),
+   p(O,'S. 35','Adult-content providers must adopt anonymous age verification before granting adult-content access. NTC study and rulemaking duties do not create a general social-media minimum age.'),
+  ],supplemental:[{title:'Supreme Court E-Library enacted text',url:'https://elibrary.judiciary.gov.ph//thebookshelf//showdocs/2/95572'},{title:'Implementing rules',url:'https://elibrary.judiciary.gov.ph//thebookshelf//showdocs/2/97582'}]},
  'PH-RA-11930-IRR':{
   source:'https://elibrary.judiciary.gov.ph//thebookshelf//showdocs/2/97582',
   scope:'Implementing rules of RA 11930; read jointly with the statute, especially section 9.',
@@ -26460,5 +26464,23 @@ Object.assign(politics,{
     "text": "Khawaja called for cooperation among platforms, government and families, reporting PTA blocks and video removals. Separately, Arab News reported her proposal for a committee with PTA, SMPRA, NCRC and UNICEF to develop an implementation roadmap. This was a proposed committee, not an enacted requirement.",
     "source": "https://www.radio.gov.pk/03-12-2026/shaza-highlights-need-for-childrens-protection-in-digital-world",
     "basis": "Government public broadcaster · attributed statement"
+  }
+})
+
+Object.assign(politics,{
+  "PH-CWC-20260224-TAPALES-SID": {
+    "text": "Tapales signed a collaboration agreement with Plan International Pilipinas and called for sustained government and cross-sector coordination against online child exploitation. He highlighted the MAKABATA helpline as a national assistance and referral mechanism. The Council’s report was published March 9.",
+    "source": "https://cwc.gov.ph/council-for-the-welfare-of-children-and-plan-international-pilipinas-foundation-inc-formalize-partnership-at-safer-internet-day-2026/10693/",
+    "basis": "Reviewed primary source"
+  },
+  "PH-CWC-20260918-TAPALES-CARAVAN": {
+    "text": "Tapales urged effective local prevention, early identification and referral systems for child protection. The Council’s September 17 to 18 school caravan reached 350 learners and staff, covering harmful online contact, personal data, bullying and reporting. Official publication December 4.",
+    "source": "https://cwc.gov.ph/cwc-brings-makabata-helpline-1383-child-rights-and-online-safety-caravan-to-quezon-city-schools/11174/",
+    "basis": "Reviewed primary source"
+  },
+  "PH-ILOILO-20260915-DEFENSOR": {
+    "text": "Defensor said Iloilo would consider local child online safety measures and a module for local governments and the education department with DICT. The workshop included TikTok, Meta, Roblox and the National Privacy Commission. This was a local programming initiative.",
+    "source": "https://www.iloilo.gov.ph/en/technology-news/iloilo-provincial-government-dict-hold-child-online-protection-workshop",
+    "basis": "Reviewed primary source"
   }
 })

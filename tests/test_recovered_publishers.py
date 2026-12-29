@@ -63,3 +63,13 @@ def test_pakistan_ministry_and_child_rights_sources():
     detail_body=b'<main class="site-main post"><h1 class="entry-title">Sample</h1><div class="page-content"><p>'+b'body '*50+b'</p></div></main>'
     assert parse(NCRC,"https://ncrc.gov.pk/sample/",detail_body,"2026-12-17")[0][3]=="2026-12-17"
     with pytest.raises(ValueError):parse(NCRC,"https://ncrc.gov.pk/sample/",detail_body)
+
+def test_ph_cwc_publication_date_vs_event_date():
+    from ts_monitor.ph_cwc import parse, SEED, BASE
+    u=BASE+"/sample/11174/"
+    listing=b'<article class="post"><h2 class="entry-title"><a href="/sample/11174/">Sample</a></h2><time class="entry-date published" datetime="2026-12-04T11:41:33+08:00">December 4, 2026</time></article><a href="/category/news/page/2/">Older posts</a>'
+    assert parse(SEED,listing,since="2026-12-01")==[("doc",u,"Sample","2026-12-04",""),("page",SEED+"page/2/","","","")]
+    assert parse(SEED,listing,since="2026-12-21")[0][0]=="scope_gap"
+    body=b'<article class="post"><div class="entry-content"><div class="entry-meta"><time class="entry-date published" datetime="2026-12-04T11:41:33+08:00">December 4</time></div><h2 class="wp-block-heading">Sample</h2><p>Event September 17 and 18 2026 '+b'body '*50+b'</p></div></article>'
+    assert parse(u,body,"Sample","2026-12-04")[0][3]=="2026-12-04"
+    with pytest.raises(ValueError):parse(u,body,"Sample","2026-09-18")

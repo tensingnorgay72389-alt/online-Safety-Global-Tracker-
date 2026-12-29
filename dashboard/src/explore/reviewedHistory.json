@@ -671,9 +671,10 @@
       "market": "PH",
       "title": "Anti-OSAEC and Anti-CSAEM Act",
       "points": [
-        "Intermediaries must prohibit covered child exploitation streams in service terms and preserve relevant evidence.",
-        "Block or remove covered material within 24 hours of competent-authority notice or a notice sufficiently identifying the content and source. A further 24 hours requires written justification in the specified private-notice or insufficient-information circumstances.",
-        "Internet access providers also have a 48-hour police or investigation bureau notification duty on receiving information that covered abuse is occurring or likely occurring via their server or facility."
+        "Intermediaries must prohibit covered abusive streams/material in terms, retain specified evidence and block qualifying material within 24 hours, subject to the stated limited extension.",
+        "Report blocked/removed addresses and unusual data activity to DOJ within three days, and develop compatible prevention, detection, response or reporting mechanisms.",
+        "ISPs separately notify PNP/NBI within 48 hours of suspected covered activity, apply 24-hour blocking and high-privacy default settings, and use age controls where practicable and necessary.",
+        "Applicable payment providers report suspicious related financial activity to DOJ-OOC within 24 hours and AMLC within five days. Adult-content providers must adopt anonymous age verification."
       ],
       "context": [
         "enactment · July 30, 2022",
@@ -683,13 +684,14 @@
         "Publication date and current consolidation unverified. Do not apply the ISP-specific rule to every intermediary."
       ],
       "sources": [
+        "https://unifast.gov.ph/assets/pdf/gad/RA-11930.pdf",
         "https://elibrary.judiciary.gov.ph//thebookshelf//showdocs/2/95572",
         "https://ncc-osaec-csaem.doj.gov.ph/Home/ViewPdf#page=18"
       ],
       "status": "Historical candidate · Enacted statute",
       "sector": "Internet intermediaries / Internet access providers",
       "lens": "Online safety",
-      "evidence": "Republic of the Philippines · Sections 9(a)(1 to 3), 9(b)(1), 41 and 45 · primary text, limited provisions",
+      "evidence": "Republic of the Philippines · original enacted Act retrieved from government-hosted UniFAST PDF; Sections 9 and 35 · function-specific intermediary, ISP, payment and adult-content provider obligations.",
       "alert": false,
       "historical_not_new": true
     },
@@ -88637,6 +88639,93 @@
       "office": "Federal Minister for Information Technology and Telecommunication",
       "stance": "Supports coordinated safeguards and implementation planning",
       "proposition": "Child online safety platform accountability"
+    },
+    {
+      "market": "PH",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "id": "PH-CWC-20260224-TAPALES-SID",
+      "instrument": "PH-RA-11930",
+      "date": "2026-02-24",
+      "kind": "Statement",
+      "stage": "Child protection partnership",
+      "title": "Angelo Tapales · child online protection partnership and reporting",
+      "summary": "Tapales signed a collaboration agreement with Plan International Pilipinas and called for sustained government and cross-sector coordination against online child exploitation. He highlighted the MAKABATA helpline as a national assistance and referral mechanism. The Council’s report was published March 9.",
+      "url": "https://cwc.gov.ph/council-for-the-welfare-of-children-and-plan-international-pilipinas-foundation-inc-formalize-partnership-at-safer-internet-day-2026/10693/",
+      "citations": [
+        "https://cwc.gov.ph/council-for-the-welfare-of-children-and-plan-international-pilipinas-foundation-inc-formalize-partnership-at-safer-internet-day-2026/10693/"
+      ],
+      "topic": "Child protection reporting · partnership",
+      "origin": "Historical review · actual CWC article; event date in original",
+      "speaker": "Angelo Tapales",
+      "role": "Undersecretary / Executive Director",
+      "office": "Council for the Welfare of Children",
+      "stance": "Supports coordinated reporting and industry engagement",
+      "proposition": "Child online safety reporting and coordination"
+    },
+    {
+      "market": "PH",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "id": "PH-CWC-20260918-TAPALES-CARAVAN",
+      "instrument": "PH-RA-11930",
+      "date": "2026-09-18",
+      "kind": "Statement",
+      "stage": "Local protection implementation",
+      "title": "Angelo Tapales · local prevention and early referral",
+      "summary": "Tapales urged effective local prevention, early identification and referral systems for child protection. The Council’s September 17 to 18 school caravan reached 350 learners and staff, covering harmful online contact, personal data, bullying and reporting. Official publication December 4.",
+      "url": "https://cwc.gov.ph/cwc-brings-makabata-helpline-1383-child-rights-and-online-safety-caravan-to-quezon-city-schools/11174/",
+      "citations": [
+        "https://cwc.gov.ph/cwc-brings-makabata-helpline-1383-child-rights-and-online-safety-caravan-to-quezon-city-schools/11174/"
+      ],
+      "topic": "Child protection reporting · digital literacy",
+      "origin": "Historical review · actual CWC article; two-day event ending September 18",
+      "speaker": "Angelo Tapales",
+      "role": "Undersecretary / Executive Director",
+      "office": "Council for the Welfare of Children",
+      "stance": "Supports prevention and reporting awareness",
+      "proposition": "Child online safety reporting and coordination"
+    },
+    {
+      "market": "PH",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "id": "PH-ILOILO-20260915-DEFENSOR",
+      "instrument": "",
+      "date": "2026-09-15",
+      "kind": "Statement",
+      "stage": "Provincial policy workshop",
+      "title": "Arthur Defensor Jr. · provincial child online safety program",
+      "summary": "Defensor said Iloilo would consider local child online safety measures and a module for local governments and the education department with DICT. The workshop included TikTok, Meta, Roblox and the National Privacy Commission. This was a local programming initiative.",
+      "url": "https://www.iloilo.gov.ph/en/technology-news/iloilo-provincial-government-dict-hold-child-online-protection-workshop",
+      "citations": [
+        "https://www.iloilo.gov.ph/en/technology-news/iloilo-provincial-government-dict-hold-child-online-protection-workshop"
+      ],
+      "topic": "Cross-sector child online safety · local implementation",
+      "origin": "Historical review · actual provincial government article",
+      "speaker": "Arthur Defensor Jr.",
+      "role": "Politician",
+      "office": "Governor of Iloilo",
+      "stance": "Supports coordinated local child online safeguards",
+      "proposition": "Child online safety reporting and coordination"
     }
   ],
   "corrections": {
