@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,438);assert.equal(events.length,3098+positionEvidence.length)
+assert.equal(historical.length,438);assert.equal(events.length,3099+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,145)
@@ -531,3 +531,7 @@ assert.ok(related(byID.get("SG-OVN-CHEN-20260909-SUP")!).some(r=>r.id==="SG-OVN-
 assert.ok(historical.some(p=>p.id==="ID-CHILD-PROTECTION-3-2026"&&p.status.startsWith("Proposed")) )
 assert.ok(byID.get("ID-CHILD-PROTECTION-3-2026@2026-12-08")?.stage.includes("initiative"))
 assert.ok(detailedLaws["ID-CHILD-PROTECTION-3-2026"].tierNote.includes("article text has not been located"))
+
+assert.equal(events.filter(e=>e.id==="KR-PIPC-AGENTIC-20261228-GUIDANCE").length,1)
+assert.equal(byID.get("KR-PIPC-AGENTIC-20261228-GUIDANCE")?.date,"2026-12-28")
+assert.equal(events.filter(e=>e.id==="KR-KMCC-YOUTH-20261222-KIM").length,1)

@@ -1534,7 +1534,9 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         from .india_korea import mcst_listing
         from .kr_regulators import pipc_listing,kftc_listing,agenda_listing
         from .kr_policy_briefing import listing as korea_policy_listing
-        rows = korea_policy_listing(source.url,url,soup,since,until)
+        from .kr_kmcc import listing as kmcc_listing
+        rows = kmcc_listing(url,soup,since)
+        if rows is None: rows = korea_policy_listing(source.url,url,soup,since,until)
         if rows is None: rows = pipc_listing(url,soup,since)
         if rows is None:
             rows = agenda_listing(url,soup,since,until)
@@ -1580,7 +1582,9 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         from .ca_senate import detail as senate_detail
         from .kr_regulators import pipc_detail,kftc_detail,agenda_detail
         from .kr_policy_briefing import detail as korea_policy_detail
-        korean=korea_policy_detail(source.url,url,soup,listing_title,listing_published)
+        from .kr_kmcc import detail as kmcc_detail
+        korean=kmcc_detail(url,soup)
+        if korean is None:korean=korea_policy_detail(source.url,url,soup,listing_title,listing_published)
         if korean is None:korean=pipc_detail(url,soup)
         if korean is None:korean=agenda_detail(url,soup)
         if korean is None:korean=kftc_detail(url,soup)
