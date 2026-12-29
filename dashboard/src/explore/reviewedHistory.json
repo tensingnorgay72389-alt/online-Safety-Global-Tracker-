@@ -11434,6 +11434,37 @@
       ],
       "evidence": "Original bilingual Federal Gazette PDF linked on AGC Act 866 catalogue; publication and commencement checked against text.",
       "deadline": null
+    },
+    {
+      "id": "MX-LFPDPPP-MINORS-2026",
+      "market": "MX",
+      "title": "Private-sector personal data law amendment: protection of minors in digital environments (CS-LXVI-III-1P-19)",
+      "status": "Senate-approved proposal · pending in reviewing Chamber of Deputies",
+      "lens": "Online safety",
+      "sector": "Private-sector data controllers / Social media / Video games / AI companions",
+      "scope": "Proposed additions to Articles 8, 12 and 16 of the 2025 private-sector personal data law. Applies to controllers processing children’s personal data, including digital services. The Senate passed the proposal October 20; the Chamber of Deputies received it October 27.",
+      "sources": [
+        "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/10/asun_5175988_20261027_1793119491.pdf#page=1",
+        "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/10/asun_5175988_20261027_1793119491.pdf#page=2",
+        "https://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Asunto=5168635&Seguimiento=5163402",
+        "https://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Asunto=5175988&Seguimiento=5163402"
+      ],
+      "points": [
+        "Art. 8: Obtain express written consent from the child’s legal guardian, establish age-verification mechanisms and make reasonable efforts to minimize personal data consistently with processing purposes.",
+        "Art. 12: Apply enhanced safeguards and prioritize the best interests of the child above commercial interests.",
+        "Art. 16: Limit personal data processing to what is essential to basic service functionality.",
+        "Art. 16: Prohibit automated profiling for personalized advertising or commercial exploitation specifically directed at children and teenagers.",
+        "Art. 16: Provide simple, accessible mechanisms for legal guardians to request cancellation or deletion of their child’s personal data.",
+        "Transitory provisions: Proposed commencement the day after Gazette publication, with 180 calendar days for the authority to issue guidelines and another 180 days from guideline issuance for controllers to adapt systems and processes."
+      ],
+      "context": [
+        "Senate-approved text dated October 20, 2026, received October 27; still pending in reviewing committee according to official SIL tracking. No verified enactment or calendar compliance deadline.",
+        "Separate legislative amendment to the existing 2025 privacy law, not a duplicate of the October digital-safety decree."
+      ],
+      "evidence": "Original two-page Senate-approved text reviewed via indexed PDF text, cross-checked against official legislative tracking. Direct PDF download unavailable. No confirmed enactment.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "items": [
@@ -90646,7 +90677,8 @@
       "summary": "SIPINNA welcomed the Senate’s October 20 child-data reform and called for age- and risk-sensitive parental consent, least-intrusive effective age checks and alternatives to official ID. It urged deputies to integrate privacy measures with recommender systems, stranger contact, engagement design, gaming communication and AI safeguards under the wider child-safety framework.",
       "url": "https://www.gob.mx/sipinna/es/articulos/posicionamiento-sobre-reforma-aprobada-por-el-senado-sobre-proteccion-datos-personales-de-ninas-ninos-y-adolescentes-en-entornos-digitales",
       "citations": [
-        "https://www.gob.mx/sipinna/es/articulos/posicionamiento-sobre-reforma-aprobada-por-el-senado-sobre-proteccion-datos-personales-de-ninas-ninos-y-adolescentes-en-entornos-digitales"
+        "https://www.gob.mx/sipinna/es/articulos/posicionamiento-sobre-reforma-aprobada-por-el-senado-sobre-proteccion-datos-personales-de-ninas-ninos-y-adolescentes-en-entornos-digitales",
+        "https://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Asunto=5168635&Seguimiento=5163402"
       ],
       "sectors": [
         "Social media",
@@ -91223,6 +91255,174 @@
       "office": "National Council for Children’s Television",
       "proposition": "Child digital literacy and parental guidance",
       "stance": "Supports parental mediation and media literacy"
+    },
+    {
+      "id": "MX-PRIVACY-MINORS-2026-SENATE",
+      "market": "MX",
+      "instrument": "MX-LFPDPPP-MINORS-2026",
+      "date": "2026-10-20",
+      "kind": "Legislation",
+      "stage": "Approved by originating chamber · proposal",
+      "title": "Senate approves proposed child-data privacy additions",
+      "summary": "The Senate approved additions to Articles 8, 12 and 16 requiring written guardian consent, age verification, tighter data minimization, limits on personalized-ad profiling and accessible guardian deletion requests. The proposal proceeded to the Chamber of Deputies.",
+      "url": "https://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Asunto=5168635&Seguimiento=5163402",
+      "citations": [
+        "https://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Asunto=5168635&Seguimiento=5163402"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child privacy and age assurance",
+      "priority": true,
+      "origin": "Historical review · official indexed legislative record; direct document retrieval not established.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MX-PRIVACY-MINORS-2026-HOUSE",
+      "market": "MX",
+      "instrument": "MX-LFPDPPP-MINORS-2026",
+      "date": "2026-10-27",
+      "kind": "Legislation",
+      "stage": "Pending in reviewing chamber committee",
+      "title": "Child-data privacy amendment received in reviewing Chamber",
+      "summary": "The reviewing Chamber received the Senate-approved text on October 27. The proposed transition is 180 days for implementing guidelines and another 180 days for controllers to adjust after guidance is issued. No enactment or fixed effective date has been verified.",
+      "url": "https://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Asunto=5175988&Seguimiento=5163402",
+      "citations": [
+        "https://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Asunto=5175988&Seguimiento=5163402"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child privacy and age assurance",
+      "priority": true,
+      "origin": "Historical review · official indexed legislative record; direct document retrieval not established.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MX-PRIVACY-MINORS-2026-HUERTA",
+      "market": "MX",
+      "instrument": "MX-LFPDPPP-MINORS-2026",
+      "date": "2026-10-23",
+      "kind": "Statement",
+      "stage": "Attributed Senate debate statement",
+      "title": "Manuel Huerta Ladrón de Guevara · Child-data privacy amendment",
+      "summary": "As chair of the First Legislative Studies Committee, Huerta presented the amendment and explained the specific obligations on digital platforms and other data controllers, including express written consent from a child’s legal guardian.",
+      "url": "https://www.canaldelcongreso.gob.mx/noticias/10333",
+      "citations": [
+        "https://www.canaldelcongreso.gob.mx/noticias/10333"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child privacy and age assurance",
+      "priority": true,
+      "origin": "Canal del Congreso original dated article October 23, 2026, reporting Senate debate and approval October 20. Actual article body retrieved; publication date used for dated statement.",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Manuel Huerta Ladrón de Guevara",
+      "role": "Legislator",
+      "office": "Senate of Mexico",
+      "party": "Morena",
+      "proposition": "Mandatory parental consent for child-data processing",
+      "stance": "Supports parental consent and child-data safeguards"
+    },
+    {
+      "id": "MX-PRIVACY-MINORS-2026-MONREAL",
+      "market": "MX",
+      "instrument": "MX-LFPDPPP-MINORS-2026",
+      "date": "2026-10-23",
+      "kind": "Statement",
+      "stage": "Attributed Senate debate statement",
+      "title": "Saúl Monreal Ávila · Child-data privacy amendment",
+      "summary": "Monreal framed the privacy amendment as establishing safer and more responsible use of technology by children and teenagers, addressing everyday risks while keeping technology available to them.",
+      "url": "https://www.canaldelcongreso.gob.mx/noticias/10333",
+      "citations": [
+        "https://www.canaldelcongreso.gob.mx/noticias/10333"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child privacy and age assurance",
+      "priority": true,
+      "origin": "Canal del Congreso original dated article October 23, 2026, reporting Senate debate and approval October 20. Actual article body retrieved; publication date used for dated statement.",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Saúl Monreal Ávila",
+      "role": "Legislator",
+      "office": "Senate of Mexico",
+      "party": "Morena",
+      "proposition": "Child privacy safeguards with continued access",
+      "stance": "Supports protective rules and continued access"
+    },
+    {
+      "id": "MX-PRIVACY-MINORS-2026-SANMIGUEL",
+      "market": "MX",
+      "instrument": "MX-LFPDPPP-MINORS-2026",
+      "date": "2026-10-23",
+      "kind": "Statement",
+      "stage": "Attributed Senate debate statement",
+      "title": "Imelda Sanmiguel Sánchez · Child-data privacy amendment",
+      "summary": "Sanmiguel supported stronger protections, arguing that children’s frequent interaction with digital platforms exposes their privacy, personal integrity and development to threats.",
+      "url": "https://www.canaldelcongreso.gob.mx/noticias/10333",
+      "citations": [
+        "https://www.canaldelcongreso.gob.mx/noticias/10333"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child privacy and age assurance",
+      "priority": true,
+      "origin": "Canal del Congreso original dated article October 23, 2026, reporting Senate debate and approval October 20. Actual article body retrieved; publication date used for dated statement.",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Imelda Sanmiguel Sánchez",
+      "role": "Legislator",
+      "office": "Senate of Mexico",
+      "party": "PAN",
+      "proposition": "Strengthened child privacy safeguards",
+      "stance": "Supports stronger protections"
+    },
+    {
+      "id": "MX-PRIVACY-MINORS-2026-CORONA",
+      "market": "MX",
+      "instrument": "MX-LFPDPPP-MINORS-2026",
+      "date": "2026-10-23",
+      "kind": "Statement",
+      "stage": "Attributed Senate debate statement",
+      "title": "María del Rocío Corona Nakamura · Child-data privacy amendment",
+      "summary": "Corona argued that digital identity is part of private life and needs particular protection in childhood and adolescence. She said technological advances should be accompanied by rules and responsibilities suited to children’s needs.",
+      "url": "https://www.canaldelcongreso.gob.mx/noticias/10333",
+      "citations": [
+        "https://www.canaldelcongreso.gob.mx/noticias/10333"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child privacy and age assurance",
+      "priority": true,
+      "origin": "Canal del Congreso original dated article October 23, 2026, reporting Senate debate and approval October 20. Actual article body retrieved; publication date used for dated statement.",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "María del Rocío Corona Nakamura",
+      "role": "Legislator",
+      "office": "Senate of Mexico",
+      "party": "PVEM",
+      "proposition": "Child digital identity and privacy safeguards",
+      "stance": "Supports age-sensitive privacy protections"
     }
   ],
   "corrections": {
@@ -93481,6 +93681,13 @@
       "type": "Related legislative vehicle",
       "source": "https://www.govinfo.gov/content/pkg/CRPT-119srpt176/html/CRPT-119srpt176.htm",
       "note": "The House package contains H.R.6484-derived KOSA provisions. Distinct versions; do not treat House passage as Senate KOSA passage."
+    },
+    {
+      "instrument": "MX-LFPDPPP-MINORS-2026",
+      "target": "MX-LFPDPPP-2025",
+      "type": "Proposed amendment",
+      "source": "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/10/asun_5175988_20261027_1793119491.pdf#page=1",
+      "note": "Proposes additions to Articles 8, 12 and 16. Pending in reviewing chamber; existing 2025 law remains separate."
     }
   ]
 }

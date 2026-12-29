@@ -3,8 +3,8 @@
   "registered": 1077,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 1172,
-  "http200": 867,
+  "countedProbeAttempts": 1183,
+  "http200": 878,
   "rows": [
     {
       "market": "AE",
@@ -93,9 +93,9 @@
     {
       "market": "MX",
       "registered": 25,
-      "targetedProbes": 24,
-      "http200": 8,
-      "note": "Official SIDOF date API recovered 78 October 14 and 131 December 18 dated index entries; original October 14 child safety decree parsed and canonical HTML retrieved. December 18 official gazette PDF retrieved. Transparency homepage reachable, not a legislative archive. SIL session and Gaceta/PDF direct fetches remained blocked; two separate gaming and digital recruitment bills reviewed via official indexed sources only. Three additional Chamber domains (Consultasia, Transparency and Micrositios) robots HTTP403; no automated collection attempted. Six dated SIPINNA original announcements manually reviewed via publisher-indexed bodies, not direct retrieval or a complete archive."
+      "targetedProbes": 35,
+      "http200": 19,
+      "note": "Official SIDOF date API recovered 78 October 14 and 131 December 18 dated index entries; original October 14 child safety decree parsed and canonical HTML retrieved. December 18 official gazette PDF retrieved. Transparency homepage reachable, not a legislative archive. SIL session and Gaceta/PDF direct fetches remained blocked; two separate gaming and digital recruitment bills reviewed via official indexed sources only. Three additional Chamber domains (Consultasia, Transparency and Micrositios) robots HTTP403; no automated collection attempted. Six dated SIPINNA original announcements manually reviewed via publisher-indexed bodies, not direct retrieval or a complete archive. OpenCodice CC0 secondary legislative metadata API returned 80 distinct initiative leads in two queries, with coverage ending December 15. Canal del Congreso six HTTP 200 responses include two JavaScript shells and actual October 23 and September 7 articles. Original indexed Senate-approved two-page child privacy amendment cross-checked with legislative tracker; direct PDF retrieval remains blocked. Secondary metadata and manual articles are not full official archive substitutes."
     },
     {
       "market": "MY",
@@ -1471,6 +1471,20 @@
       "url": "https://www.ops.go.th/en/plan-policy/thailand-policy-regulation",
       "status": "Two pages and two dated Gazette originals verified. Restrict to publisher-advertised documents; distinguish archive posting from printed Gazette date; report OCR gap rather than corrupt text. Official notifications, not unrelated site prose.",
       "class": "Native selected legal republication archive"
+    },
+    {
+      "market": "MX",
+      "title": "OpenCodice CC0 legislative metadata",
+      "url": "https://constitucion.app/api",
+      "status": "Anonymous documented API and robots verified; two initiative searches yielded 80 distinct title/status leads, dataset through December 15, vote data through December 10. Secondary discovery only; official docket/text and exact event independently verified.",
+      "class": "Secondary factual metadata discovery"
+    },
+    {
+      "market": "MX",
+      "title": "Canal del Congreso dated parliamentary reporting",
+      "url": "https://www.canaldelcongreso.gob.mx/noticias/10333",
+      "status": "Original October 23 article and September 7 article retrieved. Two catalogue views are JavaScript shells; site copyright restricted, robots disallows API. Manual attributed factual reporting only.",
+      "class": "Manual parliamentary reporting"
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."

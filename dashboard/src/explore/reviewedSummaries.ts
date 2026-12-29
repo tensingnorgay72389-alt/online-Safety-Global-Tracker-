@@ -26484,3 +26484,75 @@ Object.assign(politics,{
     "basis": "Reviewed primary source"
   }
 })
+
+Object.assign(detailedLaws,{
+  "MX-LFPDPPP-MINORS-2026": {
+    "source": "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/10/asun_5175988_20261027_1793119491.pdf#page=1",
+    "scope": "Proposed additions to Articles 8, 12 and 16 of the 2025 private-sector personal data law. Applies to controllers processing children’s personal data, including digital services. The Senate passed the proposal October 20; the Chamber of Deputies received it October 27.",
+    "authority": "Competent privacy authority under the private-sector personal data law",
+    "tierNote": "Pending Senate-approved proposal. The text would enter into force the day after Gazette publication, followed by 180 calendar days for guidelines and 180 days from guideline issuance for controllers to adapt. No enacted deadline established.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Art. 8",
+        "text": "Obtain express written consent from the child’s legal guardian, establish age-verification mechanisms and make reasonable efforts to minimize personal data consistently with processing purposes."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 12",
+        "text": "Apply enhanced safeguards and prioritize the best interests of the child above commercial interests."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 16",
+        "text": "Limit personal data processing to what is essential to basic service functionality."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 16",
+        "text": "Prohibit automated profiling for personalized advertising or commercial exploitation specifically directed at children and teenagers."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 16",
+        "text": "Provide simple, accessible mechanisms for legal guardians to request cancellation or deletion of their child’s personal data."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Senate-approved text, page 2",
+        "url": "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/10/asun_5175988_20261027_1793119491.pdf#page=2"
+      },
+      {
+        "title": "Senate legislative tracking",
+        "url": "https://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Asunto=5168635&Seguimiento=5163402"
+      },
+      {
+        "title": "Reviewing chamber legislative tracking",
+        "url": "https://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Asunto=5175988&Seguimiento=5163402"
+      }
+    ]
+  }
+})
+Object.assign(politics,{
+  "MX-PRIVACY-MINORS-2026-HUERTA": {
+    "text": "As chair of the First Legislative Studies Committee, Huerta presented the amendment and explained the specific obligations on digital platforms and other data controllers, including express written consent from a child’s legal guardian.",
+    "source": "https://www.canaldelcongreso.gob.mx/noticias/10333",
+    "basis": "Original parliamentary broadcaster article · attributed statement"
+  },
+  "MX-PRIVACY-MINORS-2026-MONREAL": {
+    "text": "Monreal framed the privacy amendment as establishing safer and more responsible use of technology by children and teenagers, addressing everyday risks while keeping technology available to them.",
+    "source": "https://www.canaldelcongreso.gob.mx/noticias/10333",
+    "basis": "Original parliamentary broadcaster article · attributed statement"
+  },
+  "MX-PRIVACY-MINORS-2026-SANMIGUEL": {
+    "text": "Sanmiguel supported stronger protections, arguing that children’s frequent interaction with digital platforms exposes their privacy, personal integrity and development to threats.",
+    "source": "https://www.canaldelcongreso.gob.mx/noticias/10333",
+    "basis": "Original parliamentary broadcaster article · attributed statement"
+  },
+  "MX-PRIVACY-MINORS-2026-CORONA": {
+    "text": "Corona argued that digital identity is part of private life and needs particular protection in childhood and adolescence. She said technological advances should be accompanied by rules and responsibilities suited to children’s needs.",
+    "source": "https://www.canaldelcongreso.gob.mx/noticias/10333",
+    "basis": "Original parliamentary broadcaster article · attributed statement"
+  }
+})
