@@ -11309,6 +11309,125 @@
       "scope": "Proposed nationwide AI framework for operators developing, distributing or using AI models and systems in Brazil. Covers general-purpose and generative AI, high-risk services, natural-language child interactions and companion-like relationships. Excludes private noncommercial use (except prohibited uses), exclusively national defense, qualifying premarket research/testing, and infrastructure-only services. The premarket exception excludes systems capable of cyberattacks. Pending House consideration.",
       "evidence": "Source-reviewed 192-page signed report, substitute Arts. 1 to 85, printed pp. 149 to 192. December 21 full official plenary transcript pp. 1 to 7 and Chamber release confirm postponement.",
       "deadline": null
+    },
+    {
+      "id": "MY-ONSA-PERIOD-465-2025",
+      "market": "MY",
+      "title": "Online Safety (Period) Regulations 2025, P.U. (A) 465",
+      "status": "In force",
+      "lens": "Online safety",
+      "sector": "Licensed applications and content applications services",
+      "sources": [
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3269307/PUA%20465_2025.pdf",
+        "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ"
+      ],
+      "scope": "Licensed applications and content applications service providers, users and MCMC under Act 866; differentiated timelines for priority harmful content and other harmful content, reports and appeals.",
+      "points": [
+        "Schedule items 1 to 3: Provide requested safety mechanism information within seven days; acknowledge official-channel user reports within one hour; assess and notify status within 12 hours of acknowledgment.",
+        "Items 4 to 5: Users have 15 days to inquire into report dismissal; provider sends written decision within seven days.",
+        "Items 6 to 7: Priority harmful content: initial all-user inaccessibility for 24 hours; permanently restrict or restore within one hour of determining classification.",
+        "Items 8 to 9: Users have 15 days to challenge priority-harm actions; provider responds within five days.",
+        "Items 10 to 13: Other harmful content: may restrict within four hours of nondismissal; temporary restriction 24 hours; permanently restrict confirmed content within 12 hours of determination; restore nonharmful content within four hours.",
+        "Items 14 to 15, 20 to 21: Users have 15 days to challenge ordinary harmful-content and specified blocking actions; provider replies in seven or five days respectively.",
+        "Items 16 to 19: MCMC acknowledges user reports in one hour; assessment and status within 24 hours; dismissal inquiry within 15 days and Commission reply within seven days.",
+        "Reg. 3: Provider failing permanent restriction deadlines at items 7(a) or 12 commits offense punishable on conviction by up to RM1 million."
+      ],
+      "context": [
+        "Gazetted December 30, 2025; effective January 1, 2026. Priority harmful content and other harmful content have distinct response periods."
+      ],
+      "evidence": "Original bilingual Federal Gazette PDF linked on AGC Act 866 catalogue; publication and commencement checked against text.",
+      "deadline": null
+    },
+    {
+      "id": "MY-ONSA-FEES-466-2025",
+      "market": "MY",
+      "title": "Online Safety (Fees) Regulations 2025, P.U. (A) 466",
+      "status": "In force",
+      "lens": "Online safety",
+      "sector": "Licensed applications and content applications services",
+      "sources": [
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3274709/PUA%20466_2025.pdf",
+        "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ"
+      ],
+      "scope": "Commission register of directions under Act 866 s.31. Applies to persons inspecting or obtaining copies; administrative fees rather than platform safety design duties.",
+      "points": [
+        "Reg. 2, Schedule: Pay RM100 to inspect the register of directions; copies or extracts cost RM1 per page."
+      ],
+      "context": [
+        "Gazetted December 30, 2025; effective January 1, 2026. Procedural requirements apply within the instrument’s scope."
+      ],
+      "evidence": "Original bilingual Federal Gazette PDF linked on AGC Act 866 catalogue; publication and commencement checked against text.",
+      "deadline": null
+    },
+    {
+      "id": "MY-ONSA-UNDERTAKING-469-2025",
+      "market": "MY",
+      "title": "Online Safety (Form of Undertaking) Regulations 2025, P.U. (A) 469",
+      "status": "In force",
+      "lens": "Online safety",
+      "sector": "Licensed applications and content applications services",
+      "sources": [
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3276929/PUA%20469_2025.pdf",
+        "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ"
+      ],
+      "scope": "Prescribed undertaking by licensed applications and content applications service providers under Act 866 s.36(1), relating to Part III duties.",
+      "points": [
+        "Reg. 2, Schedule: Use prescribed form; acknowledge Act 866 duties and provide unconditional, irrevocable undertaking to comply.",
+        "Schedule: Identify actions for harmful-content mitigation, user guidelines and safety settings, reporting and assistance, child safeguards, priority-harm restriction and online safety plans.",
+        "Schedule: Identify licensee and authorized signatory; submit form to Commission."
+      ],
+      "context": [
+        "Gazetted December 30, 2025; effective January 1, 2026. Procedural requirements apply within the instrument’s scope."
+      ],
+      "evidence": "Original bilingual Federal Gazette PDF linked on AGC Act 866 catalogue; publication and commencement checked against text.",
+      "deadline": null
+    },
+    {
+      "id": "MY-ONSA-TRIBUNAL-478-2025",
+      "market": "MY",
+      "title": "Online Safety (Online Safety Appeal Tribunal) Regulations 2025, P.U. (A) 478",
+      "status": "In force",
+      "lens": "Online safety",
+      "sector": "Licensed applications and content applications services",
+      "sources": [
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3279049/PUA%20478_2025.pdf",
+        "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ"
+      ],
+      "scope": "Appeals of Commission written instructions, determinations, directions or decisions under Act 866; procedure for appellants, other parties, Commission and Tribunal.",
+      "points": [
+        "Regs. 3 to 6: File notice in prescribed form with supporting documents within 45 days after service of Commission decision; serve signed/sealed copies on Commission and other parties within 14 days of receiving them; file proof.",
+        "Regs. 7 to 8: MCMC delivers decision, facts, grounds and relevant documents within 45 days after service; Secretary prepares appeal record within 14 days of receipt.",
+        "Second Schedule: Filing fee RM1,000; appeal record RM0.50 per page; decision RM50 per copy, specified certified documents RM10 per copy.",
+        "First Schedule: Use prescribed forms for filing, proof of service, witness summons and withdrawal; tribunal processes and orders govern subsequent proceedings."
+      ],
+      "context": [
+        "Gazetted December 31, 2025; effective January 1, 2026. Procedural requirements apply within the instrument’s scope."
+      ],
+      "evidence": "Original bilingual Federal Gazette PDF linked on AGC Act 866 catalogue; publication and commencement checked against text.",
+      "deadline": null
+    },
+    {
+      "id": "MY-ONSA-COMPOUND-245-2026",
+      "market": "MY",
+      "title": "Online Safety (Compounding of Offences) Regulations 2026, P.U. (A) 245",
+      "status": "In force",
+      "lens": "Online safety",
+      "sector": "Licensed applications and content applications services",
+      "sources": [
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3582943/PUA%20245_2026.pdf",
+        "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ"
+      ],
+      "scope": "Specified offenses under Act 866 and the Period and Online Safety Plan Regulations. Provides a mechanism to settle compoundable offenses with Public Prosecutor consent, rather than creating new safety obligations.",
+      "points": [
+        "Regs. 2 to 3, First Schedule: MCMC Chairman may offer to compound scheduled offenses with written Public Prosecutor consent. Includes missed content restriction time limits under P.U. (A) 465 reg.3 and plan regulation offenses under P.U. (A) 244 reg.5.",
+        "Regs. 3 to 5: Offer valid 30 days from receipt or written extension. Return prescribed acceptance form and pay in full; Commission issues official receipt and no further proceedings are taken for the offense.",
+        "Reg. 6: Nonpayment within the specified period permits prosecution without further notice."
+      ],
+      "context": [
+        "Gazetted June 30, 2026; effective July 1, 2026. Procedural requirements apply within the instrument’s scope."
+      ],
+      "evidence": "Original bilingual Federal Gazette PDF linked on AGC Act 866 catalogue; publication and commencement checked against text.",
+      "deadline": null
     }
   ],
   "items": [
@@ -80533,7 +80652,7 @@
       "role": "Government minister",
       "title": "Teo confirms age verification directions and monitoring",
       "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-11",
-      "summary": "Teo confirmed Section 30 directions to Meta, TikTok and Google and Section 32 information notices. Platforms were expected to implement obligations in early January, with account figures after transition. Noncompliance risks Section 30 conviction fines up to RM1 million and Section 39 financial penalties up to RM10 million.",
+      "summary": "Teo confirmed Section 30 directions to Meta, TikTok and Google and Section 32 notices. Implementation expected early January; account figures follow transition. Safety plans due December 28, 2026 (Gazette and state broadcaster corroborate; provisional transcript prints 2028). Noncompliance risks fines and regulatory financial penalties.",
       "topic": "Enforcement of social media age verification",
       "sectors": [
         "Social media"
@@ -80551,13 +80670,16 @@
       "target": "MY-DR-20261111-WONG-AGE-Q",
       "deadline": "",
       "citations": [
-        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-11"
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-11",
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3582105/PUA%20244_2026.pdf#page=12",
+        "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/platform-media-sosial-ada-47-hari-kemuka-pelan-keselamatan-dalam-talian/"
       ],
       "cues": [
         "Enforcement of social media age verification"
       ],
       "issueFocus": [
-        "Enforcement of social media age verification"
+        "Enforcement of social media age verification",
+        "Online Safety Plan submission deadline"
       ],
       "span": "Official Digital Hansard provisional, printed pp.15 to 17, turns 75 to 76 and 80 to 81"
     },
@@ -88048,6 +88170,268 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "MY-ONSA-PERIOD-465-2025-PUBLISHED",
+      "market": "MY",
+      "instrument": "MY-ONSA-PERIOD-465-2025",
+      "date": "2025-12-30",
+      "kind": "Legislation",
+      "stage": "Published · in force",
+      "title": "Online Safety (Period) Regulations 2025, P.U. (A) 465",
+      "summary": "Provide requested safety mechanism information within seven days; acknowledge official-channel user reports within one hour; assess and notify status within 12 hours of acknowledgment. Users have 15 days to inquire into report dismissal; provider sends written decision within seven days. Effective January 1, 2026.",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3269307/PUA%20465_2025.pdf",
+      "citations": [
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3269307/PUA%20465_2025.pdf",
+        "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Online Safety Act · implementing regulations",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "MY-ONSA-FEES-466-2025-PUBLISHED",
+      "market": "MY",
+      "instrument": "MY-ONSA-FEES-466-2025",
+      "date": "2025-12-30",
+      "kind": "Legislation",
+      "stage": "Published · in force",
+      "title": "Online Safety (Fees) Regulations 2025, P.U. (A) 466",
+      "summary": "Pay RM100 to inspect the register of directions; copies or extracts cost RM1 per page.  Effective January 1, 2026.",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3274709/PUA%20466_2025.pdf",
+      "citations": [
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3274709/PUA%20466_2025.pdf",
+        "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Online Safety Act · implementing regulations",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "MY-ONSA-UNDERTAKING-469-2025-PUBLISHED",
+      "market": "MY",
+      "instrument": "MY-ONSA-UNDERTAKING-469-2025",
+      "date": "2025-12-30",
+      "kind": "Legislation",
+      "stage": "Published · in force",
+      "title": "Online Safety (Form of Undertaking) Regulations 2025, P.U. (A) 469",
+      "summary": "Use prescribed form; acknowledge Act 866 duties and provide unconditional, irrevocable undertaking to comply. Identify actions for harmful-content mitigation, user guidelines and safety settings, reporting and assistance, child safeguards, priority-harm restriction and online safety plans. Effective January 1, 2026.",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3276929/PUA%20469_2025.pdf",
+      "citations": [
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3276929/PUA%20469_2025.pdf",
+        "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Online Safety Act · implementing regulations",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "MY-ONSA-TRIBUNAL-478-2025-PUBLISHED",
+      "market": "MY",
+      "instrument": "MY-ONSA-TRIBUNAL-478-2025",
+      "date": "2025-12-31",
+      "kind": "Legislation",
+      "stage": "Published · in force",
+      "title": "Online Safety (Online Safety Appeal Tribunal) Regulations 2025, P.U. (A) 478",
+      "summary": "File notice in prescribed form with supporting documents within 45 days after service of Commission decision; serve signed/sealed copies on Commission and other parties within 14 days of receiving them; file proof. MCMC delivers decision, facts, grounds and relevant documents within 45 days after service; Secretary prepares appeal record within 14 days of receipt. Effective January 1, 2026.",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3279049/PUA%20478_2025.pdf",
+      "citations": [
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3279049/PUA%20478_2025.pdf",
+        "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Online Safety Act · implementing regulations",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "MY-ONSA-COMPOUND-245-2026-PUBLISHED",
+      "market": "MY",
+      "instrument": "MY-ONSA-COMPOUND-245-2026",
+      "date": "2026-06-30",
+      "kind": "Legislation",
+      "stage": "Published · in force",
+      "title": "Online Safety (Compounding of Offences) Regulations 2026, P.U. (A) 245",
+      "summary": "MCMC Chairman may offer to compound scheduled offenses with written Public Prosecutor consent. Includes missed content restriction time limits under P.U. (A) 465 reg.3 and plan regulation offenses under P.U. (A) 244 reg.5. Offer valid 30 days from receipt or written extension. Return prescribed acceptance form and pay in full; Commission issues official receipt and no further proceedings are taken for the offense. Effective July 1, 2026.",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3582943/PUA%20245_2026.pdf",
+      "citations": [
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3582943/PUA%20245_2026.pdf",
+        "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Online Safety Act · implementing regulations",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "MY-OSP-REGS-2026-PUBLISHED",
+      "market": "MY",
+      "instrument": "MY-OSP-REGS-2026",
+      "date": "2026-06-30",
+      "kind": "Legislation",
+      "stage": "Published",
+      "title": "Online Safety Plan Regulations · gazetted",
+      "summary": "P.U. (A) 244/2026 requires licensed applications and content applications service providers to prepare and submit prescribed safety plans and appoint at least one safety officer. Reg. 5 provides for fines up to RM1 million upon conviction.",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3582105/PUA%20244_2026.pdf",
+      "citations": [
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3582105/PUA%20244_2026.pdf",
+        "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Online Safety Act · implementing regulations",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "MY-OSP-REGS-2026-EFFECTIVE",
+      "market": "MY",
+      "instrument": "MY-OSP-REGS-2026",
+      "date": "2026-07-01",
+      "kind": "Legislation",
+      "stage": "In force",
+      "title": "Online Safety Plan Regulations · commenced",
+      "summary": "The 180-day plan submission requirement commenced. Providers licensed after this date have 180 days from their own effective license date. Plans must be updated annually and upon material changes.",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3582105/PUA%20244_2026.pdf",
+      "citations": [
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3582105/PUA%20244_2026.pdf",
+        "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Online Safety Act · implementing regulations",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "MY-OSP-REGS-2026-FIRST-SUBMISSION",
+      "market": "MY",
+      "instrument": "MY-OSP-REGS-2026",
+      "date": "2026-12-28",
+      "kind": "Legislation",
+      "stage": "Statutory deadline · December 28",
+      "title": "Online Safety Plan · first submission deadline",
+      "summary": "Existing licensed providers must submit their initial plans within 180 days of July 1, 2026. Deputy Minister Teo Nie Ching confirmed December 28, 2026 as the deadline in November, reported by the state broadcaster and The Star. No official extension or platform-level noncompliance finding verified.",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3582105/PUA%20244_2026.pdf#page=12",
+      "citations": [
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3582105/PUA%20244_2026.pdf#page=12",
+        "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ",
+        "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/platform-media-sosial-ada-47-hari-kemuka-pelan-keselamatan-dalam-talian/",
+        "https://www.thestar.com.my/news/nation/2026/11/11/licensed-platform-service-providers-must-submit-online-safety-plans-by-dec-28-this-year-says-teo"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Online Safety Act · implementing regulations",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "2026-12-28"
+    },
+    {
+      "id": "MY-ONSA-TRIBUNAL-255-2026-APPOINTMENTS",
+      "market": "MY",
+      "instrument": "MY-ONSA-TRIBUNAL-478-2025",
+      "date": "2026-07-15",
+      "kind": "Milestone",
+      "stage": "Appointments effective",
+      "title": "Online Safety Appeal Tribunal · first chair and members",
+      "summary": "P.U. (A) 255/2026 appointed judge Alice Loke Yee Ching and twelve Tribunal members for three years from July 15. The later order revoked Loke’s appointment effective September 10.",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3600538/PUA%20255_2026.pdf",
+      "citations": [
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3600538/PUA%20255_2026.pdf",
+        "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Online Safety Act · implementing regulations",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Alice Loke Yee Ching",
+      "role": "Tribunal chair",
+      "office": "Online Safety Appeal Tribunal",
+      "stance": "",
+      "proposition": ""
+    },
+    {
+      "id": "MY-ONSA-TRIBUNAL-407-2026-CHAIR",
+      "market": "MY",
+      "instrument": "MY-ONSA-TRIBUNAL-478-2025",
+      "date": "2026-12-15",
+      "kind": "Milestone",
+      "stage": "Appointment effective",
+      "title": "Online Safety Appeal Tribunal · new chair",
+      "summary": "P.U. (A) 407/2026, made December 9 and gazetted December 14, appoints Judge Adlin binti Abdul Majid as chair for three years effective December 15. Revokes previous chair Alice Loke’s appointment effective September 10.",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3878173/PUA%20407_2026.pdf",
+      "citations": [
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3878173/PUA%20407_2026.pdf",
+        "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Online Safety Act · implementing regulations",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Adlin binti Abdul Majid",
+      "role": "Tribunal chair",
+      "office": "Online Safety Appeal Tribunal",
+      "stance": "",
+      "proposition": ""
     }
   ],
   "corrections": {

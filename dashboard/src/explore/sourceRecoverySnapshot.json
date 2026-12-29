@@ -16,7 +16,7 @@
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 76,
+  "fallbackMapped": 77,
   "rows": [
     {
       "market": "AE",
@@ -5476,7 +5476,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ",
+        "label": "Official AGC Act 866 and subsidiary instruments",
+        "scope": "Original Act plus all nine linked Gazette subsidiary PDFs retrieved and dates validated. New recurring native catalogue; MCMC codes and consultation coverage remain separate gaps."
+      }
     },
     {
       "market": "MY",
@@ -5559,7 +5564,7 @@
       "url": "https://www.moe.gov.my/",
       "previous": "Partial · 260 queued · HTTP 403",
       "weeklyIssue": "Partial · 260 queued · HTTP 403",
-      "cloud": "Not separately rechecked",
+      "cloud": "HTTP 403",
       "mac": "HTTP 403",
       "current": "HTTP 403",
       "state": "unresolved",
@@ -10619,7 +10624,7 @@
       "weeklyBodySample": false
     }
   ],
-  "note": "National priority recovery: Brazil Chamber documented speech archive returns dated speaker references and original bodies. Singapore committee structure moved to a new official path; reports search remains unavailable. Published CONANDA resolution and Sedigi report originals retrieved. Exact URLs, partial alternatives and original body coverage are tracked separately; Philippines and EU publisher denials remain.",
+  "note": "Malaysia AGC official Act 866 legislation timeline and all nine subsidiary Gazette PDFs retrieved, including the Online Safety Plan deadline and appeal tribunal appointments. Brazil plenary native source and Singapore committee paths verified earlier. Exact inaccessible URLs, partial alternatives and original body coverage remain distinct.",
   "followupChecked": 55,
   "followupAdditional": 29,
   "nextFollowupChecked": 40,
