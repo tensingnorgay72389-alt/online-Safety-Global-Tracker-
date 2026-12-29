@@ -26431,3 +26431,16 @@ Object.assign(detailedLaws,{
     ]
   }
 })
+
+Object.assign(politics,{
+  "ID-FUTUREFAM-20260214-INDRA": {
+    "text": "Gunawan called for collective protection from online crime alongside the benefits of technology. He urged parents to build digital literacy and guide children toward learning and creativity. The joint summit release lists Google and Meta alongside ministries and child protection partners.",
+    "source": "https://rri.co.id/nasional/2184192/kemenpppa-dorong-komitmen-bersama-lindungi-anak-dari-kejahatan-siber",
+    "basis": "Government public broadcaster · attributed statement"
+  },
+  "ID-FUTUREFAM-20260214-SABAR": {
+    "text": "Sabar called for active family participation and open communication about online risks. He cited limited parental knowledge of online safety and highlighted the need for collaboration across education, families and digital services to implement child protections.",
+    "source": "https://rri.co.id/nasional/2184192/kemenpppa-dorong-komitmen-bersama-lindungi-anak-dari-kejahatan-siber",
+    "basis": "Government public broadcaster · attributed statement"
+  }
+})

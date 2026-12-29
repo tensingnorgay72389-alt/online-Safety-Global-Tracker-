@@ -1332,6 +1332,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         if judiciary is None: raise ValueError("index_layout_changed")
         yield from judiciary
         return
+    from .id_education import parse as education_parse, SEED as education_seed
+    if source.url == education_seed:
+        education = education_parse(url, data, listing_published, since)
+        if education is None: raise ValueError("index_layout_changed")
+        yield from education
+        return
     from .id_bpsdm import parse as bpsdm_parse, SEEDS as bpsdm_seeds
     if source.url in bpsdm_seeds:
         bpsdm = bpsdm_parse(url, data, listing_published, since)

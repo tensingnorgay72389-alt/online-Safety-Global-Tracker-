@@ -88432,6 +88432,95 @@
       "office": "Online Safety Appeal Tribunal",
       "stance": "",
       "proposition": ""
+    },
+    {
+      "market": "ID",
+      "instrument": "ID-PP-17-2025",
+      "kind": "Statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "id": "ID-KPAI-20260115-GAME-COLLECTIVE",
+      "date": "2026-01-15",
+      "stage": "Institutional recommendation",
+      "title": "KPAI calls for game restrictions and PP TUNAS implementation",
+      "summary": "KPAI’s annual report recommended blocking online games it considered violent, naming Roblox and Free Fire. It urged implementing regulations and stronger Komdigi oversight of PP TUNAS, plus technical rules for the child digital protection roadmap. These were collective recommendations, not a blocking order.",
+      "url": "https://www.kpai.go.id/files/2026/01/siaran-pers-laporan-akhir-tahun-KPAI-2025.pdf",
+      "citations": [
+        "https://www.kpai.go.id/files/2026/01/siaran-pers-laporan-akhir-tahun-KPAI-2025.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Game access restrictions · risk-based enforcement",
+      "origin": "Historical review · actual KPAI report; collective recommendation",
+      "office": "Indonesian Child Protection Commission (KPAI)",
+      "span": "Recommendations 6(c) and 8; chair, vice-chair and commissioners listed collectively as speakers"
+    },
+    {
+      "market": "ID",
+      "instrument": "ID-PP-17-2025",
+      "kind": "Statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "id": "ID-FUTUREFAM-20260214-INDRA",
+      "date": "2026-02-14",
+      "stage": "Attributed government statement",
+      "title": "Indra Gunawan · digital literacy and family guidance",
+      "summary": "Gunawan called for collective protection from online crime alongside the benefits of technology. He urged parents to build digital literacy and guide children toward learning and creativity. The joint summit release lists Google and Meta alongside ministries and child protection partners.",
+      "url": "https://rri.co.id/nasional/2184192/kemenpppa-dorong-komitmen-bersama-lindungi-anak-dari-kejahatan-siber",
+      "citations": [
+        "https://rri.co.id/nasional/2184192/kemenpppa-dorong-komitmen-bersama-lindungi-anak-dari-kejahatan-siber",
+        "https://kpai.go.id/files/2026/02/Siaran-Pers-Safer-Internet-Day-FutureFAM-Summit.pdf",
+        "https://nasional.tvrinews.com/berita/t428h0b-pemerintah-perkuat-perlindungan-anak-di-ruang-digital-lewat-futurefam-summit"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Parental guidance and digital literacy",
+      "origin": "Historical review · actual public broadcaster article and joint KPAI release",
+      "speaker": "Indra Gunawan",
+      "role": "Government official",
+      "office": "Acting Deputy for Special Protection of Children, Ministry of Women’s Empowerment and Child Protection",
+      "stance": "Supports family guidance and digital literacy",
+      "proposition": "Family digital literacy and child safety",
+      "group": "ID-FUTUREFAM-20260214"
+    },
+    {
+      "market": "ID",
+      "instrument": "ID-PP-17-2025",
+      "kind": "Statement",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "id": "ID-FUTUREFAM-20260214-SABAR",
+      "date": "2026-02-14",
+      "stage": "Attributed regulator statement",
+      "title": "Alexander Sabar · family participation and risk awareness",
+      "summary": "Sabar called for active family participation and open communication about online risks. He cited limited parental knowledge of online safety and highlighted the need for collaboration across education, families and digital services to implement child protections.",
+      "url": "https://rri.co.id/nasional/2184192/kemenpppa-dorong-komitmen-bersama-lindungi-anak-dari-kejahatan-siber",
+      "citations": [
+        "https://rri.co.id/nasional/2184192/kemenpppa-dorong-komitmen-bersama-lindungi-anak-dari-kejahatan-siber",
+        "https://kpai.go.id/files/2026/02/Siaran-Pers-Safer-Internet-Day-FutureFAM-Summit.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Parental guidance and digital literacy",
+      "origin": "Historical review · actual public broadcaster article and joint KPAI release",
+      "speaker": "Alexander Sabar",
+      "role": "Regulator",
+      "office": "Director-General of Digital Space Supervision, Ministry of Communication and Digital (Komdigi)",
+      "stance": "Supports family engagement and risk awareness",
+      "proposition": "Family digital literacy and child safety",
+      "group": "ID-FUTUREFAM-20260214"
     }
   ],
   "corrections": {

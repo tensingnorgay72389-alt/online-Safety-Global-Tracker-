@@ -16,7 +16,7 @@
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 77,
+  "fallbackMapped": 78,
   "rows": [
     {
       "market": "AE",
@@ -3099,7 +3099,12 @@
       "state": "reachable, date evidence absent",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": true
+      "weeklyBodySample": true,
+      "alternative": {
+        "url": "https://dikmendiksus.kemendikdasmen.go.id/publikasi/berita",
+        "label": "Official education directorate news archive",
+        "scope": "Eight dated December cards, linked current detail and June child safety explainer retrieved. Department-level publisher; original ministry root remains transport-only."
+      }
     },
     {
       "market": "ID",
@@ -10624,7 +10629,7 @@
       "weeklyBodySample": false
     }
   ],
-  "note": "Malaysia AGC official Act 866 legislation timeline and all nine subsidiary Gazette PDFs retrieved, including the Online Safety Plan deadline and appeal tribunal appointments. Brazil plenary native source and Singapore committee paths verified earlier. Exact inaccessible URLs, partial alternatives and original body coverage remain distinct.",
+  "note": "Indonesia education directorate native archive verified, plus KPAI original policy reports and public broadcaster event evidence. KPAI indexes/RSS/API remain stale. Exact inaccessible URLs, partial alternatives and original body coverage remain distinct.",
   "followupChecked": 55,
   "followupAdditional": 29,
   "nextFollowupChecked": 40,

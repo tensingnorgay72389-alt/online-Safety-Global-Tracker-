@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "registered": 1055,
+  "registered": 1056,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 644,
-  "http200": 416,
+  "countedProbeAttempts": 668,
+  "http200": 432,
   "rows": [
     {
       "market": "AE",
@@ -50,10 +50,10 @@
     },
     {
       "market": "ID",
-      "registered": 26,
-      "targetedProbes": 35,
-      "http200": 16,
-      "note": "Two official regional Komdigi BPSDM news listings (ten dated cards each) and three dated article bodies retrieved. National ministry and legal database exact routes remain restricted; regional archives are narrower than the ministry-wide press feed. Explicitly indexed KemenPPPA child digital safety releases and native listing returned 403; original regulation mirror PDF 503."
+      "registered": 27,
+      "targetedProbes": 59,
+      "http200": 32,
+      "note": "Two official regional Komdigi BPSDM news listings (ten dated cards each) and three dated article bodies retrieved. National ministry and legal database exact routes remain restricted; regional archives are narrower than the ministry-wide press feed. Explicitly indexed KemenPPPA child digital safety releases and native listing returned 403; original regulation mirror PDF 503. KPAI original annual report and summit PDF recovered, as well as two public broadcaster articles. Its publication index, RSS and documented public posts/media API returned only stale entries or zero relevant attachments; not certified as a current archive. Education department’s official listing has eight dated cards and verified current and historical article bodies; new native source registered. Education explainer does not substitute for legislation."
     },
     {
       "market": "IN",
@@ -1205,6 +1205,20 @@
       "title": "Attorney General’s Chambers Act 866",
       "url": "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ",
       "status": "Ten exact original documents recovered (Act and nine subsidiary instruments). Registered recurring parser and separate publication-date checking."
+    },
+    {
+      "market": "ID",
+      "class": "Official child protection report and dated broadcaster corroboration",
+      "title": "KPAI annual report and FutureFam Summit",
+      "url": "https://www.kpai.go.id/files/2026/01/siaran-pers-laporan-akhir-tahun-KPAI-2025.pdf",
+      "status": "Original PDF retrieved; source date and institutional recommendation verified. Public RSS/API stale (one test post since 2025, zero recent PDF media rows); no complete recurring archive."
+    },
+    {
+      "market": "ID",
+      "class": "Official education ministry publisher archive",
+      "title": "Secondary and special education news",
+      "url": "https://dikmendiksus.kemendikdasmen.go.id/publikasi/berita",
+      "status": "Eight dated current cards, linked recent article and June PP TUNAS explainer body retrieved. Department-level source only."
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."
