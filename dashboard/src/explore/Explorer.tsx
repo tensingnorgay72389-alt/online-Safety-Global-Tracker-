@@ -521,7 +521,7 @@ export default function Explorer() {
     if(e.id==='375f267ebdb5647ea93fc8811cd10695'&&!f.week)return [{...e,date:'2026-12-16',stage:'Introduced · House'}]
     if(e.id==='MY-CPC-2026-MS-1')return [{...e,stage:'Published code',url:'https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_MCMC-INTRODUCES-NEW-ONLINE-SAFETY-CODES-220526.pdf',origin:'Register · official publication confirmed'}]
     if(e.id==='AE-CR-106-2026-MS-1')return [{...e,stage:'Date unconfirmed',origin:'Original register · recheck publication and transition'}]
-    if(e.instrument==='MX-EDS-2026')return [{...e,stage:e.id.endsWith('MS-1')?'Signed and published':e.id.endsWith('MS-2')?'Effective':'Compliance reporting deadline (derived)',url:'https://dof.gob.mx/nota_detalle.php?codigo=5801237&fecha=14%2F10%2F2026',origin:'Register · dates verified against DOF'}]
+    if(e.instrument==='MX-EDS-2026')return [{...e,stage:e.id.endsWith('MS-1')?'Signed and published':e.id.endsWith('MS-2')?'Effective':'Compliance reporting deadline (derived)',url:'https://sidof.segob.gob.mx/notas/docFuente/5801237',origin:'Register · dates verified against DOF'}]
     if(e.id==='AE-FD-26-2025-MS-1')return [{...e,summary:'Regularization period of up to one year, subject to extension. Enforcement date unverified.'}]
     return [e]
   }).filter(

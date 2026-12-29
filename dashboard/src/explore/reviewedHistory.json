@@ -11221,6 +11221,60 @@
       "deadline": "",
       "alert": false,
       "historical_not_new": true
+    },
+    {
+      "id": "MX-GAME-REWARDS-BALLESTEROS-2026",
+      "market": "MX",
+      "title": "Consumer Protection Law amendment: paid random rewards in video games",
+      "status": "Proposed · referred to Economy, Commerce and Competitiveness Committee",
+      "lens": "Online safety",
+      "sector": "Video games",
+      "scope": "Would amend Federal Consumer Protection Law Articles 76 Bis 2 to 5 and 128, targeting sales of paid random rewards and digital purchasing practices affecting minors. Indexed SIL synopsis describes prohibition of sales to under-18s; a secondary docket summary describes a parental authorization condition. The exact exception and scope require review of the original bill.",
+      "sources": [
+        "https://www.sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5215277&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS",
+        "https://transparencia.lat/iniciativa/13432"
+      ],
+      "points": [
+        "Restrict commercialization of paid random rewards to persons under 18; precise treatment of parental authorization remains unresolved.",
+        "Disclose the Mexican peso value of items purchasable using paid virtual currency so consumers can identify the actual price.",
+        "Prohibit misleading resetting countdowns, false scarcity claims and direct purchase inducements aimed at minors.",
+        "Restrict messages portraying additional purchases as a means to recover earlier spending or offset unfavorable outcomes.",
+        "Prevent individualizing offers to minors using spending history, purchasing behavior or inferred vulnerability."
+      ],
+      "context": [
+        "Published and referred in the Parliamentary Gazette on December 1, 2026. Enactment and subsequent status not established."
+      ],
+      "evidence": "Indexed legislative synopsis confirms referral and the listed proposals. Direct SIL session retrieval returned HTTP 503; original bill not retrieved. Secondary docket differs on parental authorization, so no absolute ban asserted.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MX-DIGITAL-RECRUITMENT-CASTRO-2026",
+      "market": "MX",
+      "title": "Child rights law amendment: prevention of digital criminal recruitment",
+      "status": "Proposed · referred to Child and Adolescent Rights Committee",
+      "lens": "Online safety",
+      "sector": "Social media / Video games",
+      "scope": "Would amend Article 47(VII) and add Articles 101 Bis 4 and 5 to the General Law on the Rights of Children and Adolescents. Targets public-authority prevention, detection and response to criminal recruitment of minors via social networks, games, messaging and other digital services. Platform cooperation is envisaged; the bill synopsis assigns primary duties to authorities.",
+      "sources": [
+        "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5207057_20261125_1795807206.pdf",
+        "https://www.sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5205317&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS"
+      ],
+      "points": [
+        "Require federal, state and municipal authorities to prevent and detect digital criminal recruitment, including via social media and online games.",
+        "Develop digital safety education and confidential age-appropriate reporting mechanisms; establish cross-agency referral protocols and staff training.",
+        "Promote cooperation with providers to help identify and refer recruitment-related reports under applicable law.",
+        "Protect privacy, personal data and expression; the proposal excludes generalized surveillance of private communications.",
+        "Promptly notify the competent child protection authority and, where a crime may have occurred, prosecutors. Provide case-specific protection, support and lawful handling of evidence."
+      ],
+      "context": [
+        "Published and referred in the Parliamentary Gazette on November 25, 2026. Enactment and subsequent status not established."
+      ],
+      "evidence": "Indexed SIL session synopsis and selected official proposal pages reviewed. Direct original PDF and session retrieval returned HTTP 503. Not a verified full transcript or enacted rule.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "items": [
@@ -86952,6 +87006,63 @@
       "office": "Head of Komdigi Digital Literacy Development Center",
       "stance": "Supports platform safety and parental safeguards",
       "proposition": "Platform age assurance, risk assessment and child safety safeguards"
+    },
+    {
+      "id": "MX-GAME-REWARDS-BALLESTEROS-2026-INTRO",
+      "market": "MX",
+      "instrument": "MX-GAME-REWARDS-BALLESTEROS-2026",
+      "date": "2026-12-01",
+      "kind": "Legislation",
+      "stage": "Introduced and referred · proposal",
+      "title": "Consumer Protection Law amendment: paid random rewards in video games",
+      "summary": "Proposed restrictions on paid random rewards, virtual currency price disclosure, misleading promotional design and individualized offers to minors. Referred to the Economy, Commerce and Competitiveness Committee. The exact parental authorization exception remains unverified.",
+      "url": "https://www.sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5215277&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS",
+      "citations": [
+        "https://www.sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5215277&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS",
+        "https://transparencia.lat/iniciativa/13432"
+      ],
+      "topic": "Paid random rewards and minor monetization",
+      "sectors": [
+        "Video games"
+      ],
+      "priority": true,
+      "origin": "Historical review · indexed official legislative record; full original not retrieved",
+      "speaker": "Laura Irais Ballesteros Mancilla",
+      "role": "Legislator",
+      "office": "Chamber of Deputies",
+      "party": "MC",
+      "span": "Official indexed session synopsis; committee referral",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "MX-DIGITAL-RECRUITMENT-CASTRO-2026-INTRO",
+      "market": "MX",
+      "instrument": "MX-DIGITAL-RECRUITMENT-CASTRO-2026",
+      "date": "2026-11-25",
+      "kind": "Legislation",
+      "stage": "Introduced and referred · proposal",
+      "title": "Child rights law amendment: prevention of digital criminal recruitment",
+      "summary": "Proposed public-authority duties for preventing child recruitment through social media, online games and messaging, including reporting, referral and provider cooperation. Stated safeguards for privacy and against generalized monitoring. Referred to the Child and Adolescent Rights Committee.",
+      "url": "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5207057_20261125_1795807206.pdf",
+      "citations": [
+        "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5207057_20261125_1795807206.pdf",
+        "https://www.sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5205317&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS"
+      ],
+      "topic": "Child recruitment prevention and platform cooperation",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "priority": true,
+      "origin": "Historical review · indexed official legislative record; full original not retrieved",
+      "speaker": "Fernando Jorge Castro Trenti",
+      "role": "Legislator",
+      "office": "Chamber of Deputies",
+      "party": "Morena",
+      "span": "Official indexed session synopsis; committee referral",
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "corrections": {
@@ -87739,15 +87850,16 @@
         "No nationwide minimum social-media age or specific loot-box rule established by this decree. Platform enforcement and later implementing proposals remain unverified."
       ],
       "sources": [
-        "https://dof.gob.mx/nota_detalle.php?codigo=5801237&fecha=14%2F10%2F2026",
         "https://sidof.segob.gob.mx/notas/docFuente/5801237",
+        "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5801237",
+        "https://dof.gob.mx/nota_detalle.php?codigo=5801237&fecha=14%2F10%2F2026",
         "https://sidof.segob.gob.mx/notas/5801237",
         "https://www.gob.mx/presidencia/prensa/presidenta-claudia-sheinbaum-firma-decreto-de-entornos-digitales-seguros-para-ninas-ninos-y-adolescentes"
       ],
       "status": "Binding decree · effective October 14, 2026",
-      "sector": "Social media",
+      "sector": "Social media / Video games",
       "lens": "Online safety",
-      "evidence": "Reviewed full official DOF text and transitional clauses; no platform enforcement verified.",
+      "evidence": "Original official SIDOF text and dated API successfully retrieved and parsed December 29; no platform enforcement verified.",
       "alert": false,
       "historical_not_new": true
     },
