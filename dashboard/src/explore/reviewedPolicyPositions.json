@@ -4198,6 +4198,40 @@
         "url": "https://bpsdm.komdigi.go.id/upt/yogyakarta/berita-harmonisasi-ekosistem-perlindungan-anak-di-era-digital-blsdm-komdigi-yogyak-5-105",
         "stanceEvidence": "official-release"
       }
+    ],
+    "AU-AHRC-20260429-DEKRETSER": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Systemic digital duty of care",
+        "stance": "Supports preventive duty-of-care regulation",
+        "rationale": "Welcomed commitment to reasonable proactive steps by platforms to prevent foreseeable harm."
+      },
+      {
+        "instrument": "AU-OSA-2021",
+        "proposition": "Evaluation of social media minimum-age law",
+        "stance": "Supports close monitoring of effects on children",
+        "rationale": "Called for monitoring effectiveness and effects on children. No explicit position on retaining or lowering the minimum age."
+      }
+    ],
+    "AU-AHRC-20260917-DEKRETSER": [
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Systemic digital duty of care",
+        "stance": "Qualified support for duty of care",
+        "rationale": "Welcomed the bill's preventive system but sought free-expression and privacy safeguards."
+      },
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "User choice over recommender systems",
+        "stance": "Supports opt-in algorithmic recommendations",
+        "rationale": "Supported product design giving users control, including opt-in recommendations."
+      },
+      {
+        "instrument": "AU-DDOC-2026",
+        "proposition": "Delegated authority to expand harm categories",
+        "stance": "Qualified opposition to broad delegated powers",
+        "rationale": "Suggested changes to harm categories require primary legislation and full parliamentary scrutiny."
+      }
     ]
   },
   "excluded": {

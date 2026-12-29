@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "registered": 1059,
+  "registered": 1061,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 724,
-  "http200": 479,
+  "countedProbeAttempts": 818,
+  "http200": 563,
   "rows": [
     {
       "market": "AE",
@@ -15,10 +15,10 @@
     },
     {
       "market": "AU",
-      "registered": 34,
-      "targetedProbes": 30,
-      "http200": 6,
-      "note": "Federal Register original Digital Duty of Care Act retrieved. Selected official indexed releases available; full primary parliamentary collection remains inaccessible. OpenAustralia mirror catalogues and original OAIC release retrieved; eSafety and minister originals still unavailable via direct transport. Official indexed December 10 TikTok infringement and acting commissioner appointment reviewed. Department-advertised RSS and exact consultation/FOI/detail pages returned 403; eSafety cloud browser explicitly denied traffic. No alternative complete publisher feed verified."
+      "registered": 35,
+      "targetedProbes": 104,
+      "http200": 70,
+      "note": "Federal Register original Digital Duty of Care Act retrieved. Selected official indexed releases available; full primary parliamentary collection remains inaccessible. OpenAustralia mirror catalogues and original OAIC release retrieved; eSafety and minister originals still unavailable via direct transport. Official indexed December 10 TikTok infringement and acting commissioner appointment reviewed. Department-advertised RSS and exact consultation/FOI/detail pages returned 403; eSafety cloud browser explicitly denied traffic. No alternative complete publisher feed verified. AHRC president archive six pages, 39 unique in-window dated listings, all original URLs retrieved; 28 date-confirmed bodies and 11 publisher date conflicts (January placeholders). Three source-reviewed submissions also retrieved as original PDFs. New native recurring president archive; not a substitute for eSafety, ministry or parliamentary coverage. AHRC news/search shells and sitemap timeout, and Attorney-General minister archive access denied."
     },
     {
       "market": "BR",
@@ -155,10 +155,10 @@
     },
     {
       "market": "US",
-      "registered": 65,
-      "targetedProbes": 72,
-      "http200": 72,
-      "note": "GovInfo Congressional Reports publisher RSS: 100 entries, 40 December 21 to 28 ingest cues, all 40 original MODS records retrieved; issue dates predate window. Native majority/minority Judiciary archives returned 20 dated cards each; minority latest December 15, incomplete window. Original S.1748, S.1885, S.3618 and H.R.11558 texts and Senate debate retrieved."
+      "registered": 66,
+      "targetedProbes": 92,
+      "http200": 92,
+      "note": "GovInfo Congressional Reports publisher RSS: 100 entries, 40 December 21 to 28 ingest cues, all 40 original MODS records retrieved; issue dates predate window. Native majority/minority Judiciary archives returned 20 dated cards each; minority latest December 15, incomplete window. Original S.1748, S.1885, S.3618 and H.R.11558 texts and Senate debate retrieved. GovInfo official Federal Register RSS lists 99 issues; four issues published December 21 to 28 yielded complete original daily XML with 508 distinct published rule/notice document identifiers, exactly matched to corresponding MODS HTML links. Two individual originals sampled. Keyword screening found no additional material online-safety development. Proposed-rule RSS remains HTTP 500; GovInfo is an independent official issued-document alternative, not prepublication consultation coverage."
     },
     {
       "market": "US-AK",
@@ -1247,6 +1247,27 @@
       "title": "RA11930 enacted PDF (UniFAST)",
       "url": "https://unifast.gov.ph/assets/pdf/gad/RA-11930.pdf",
       "status": "Original 23-page enacted PDF retrieved; sections 9 and 35 reviewed. Senate/DOJ IRR originals remain inaccessible in direct transport."
+    },
+    {
+      "market": "AU",
+      "title": "Australian Human Rights Commission president publication archive",
+      "url": "https://humanrights.gov.au/about-us/our-people/president-hugh-de-kretser/speeches-by-hugh-de-kretser",
+      "status": "Six native pages, 39 in-window original links, 28 date-confirmed bodies and 11 date conflicts. Recurring parser validates publication date and retains Commission attribution.",
+      "class": "Official statutory commission publication archive"
+    },
+    {
+      "market": "AU",
+      "title": "Australian Human Rights Commission legislative submissions",
+      "url": "https://humanrights.gov.au/resource-hub/by-resource-type/submissions/technology-and-human-rights/online-safety-amendment-digital-duty-of-care-bill-2026",
+      "status": "Three exact original issue submissions and publisher web summaries retrieved; generic topic/search archive is incomplete.",
+      "class": "Official institutional submission bodies"
+    },
+    {
+      "market": "US",
+      "title": "GovInfo official Federal Register original issue XML",
+      "url": "https://www.govinfo.gov/rss/fr.xml",
+      "status": "99 publisher issue references, four original issue XML bodies with 508 individual rule/proposed-rule/notice granules cross-matched to publisher MODS records. Two individual original HTML samples retrieved.",
+      "class": "Official alternate daily publication RSS"
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."

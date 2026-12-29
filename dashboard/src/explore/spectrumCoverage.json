@@ -2,8 +2,8 @@
   "asOf": "2026-12-29",
   "jurisdictions": 74,
   "withClassified": 74,
-  "named": 1231,
-  "classified": 636,
+  "named": 1232,
+  "classified": 637,
   "multiActorPropositions": 155,
   "rows": [
     {
@@ -15,9 +15,9 @@
     },
     {
       "market": "AU",
-      "named": 83,
-      "classified": 64,
-      "propositions": 68,
+      "named": 84,
+      "classified": 65,
+      "propositions": 72,
       "multiActorPropositions": 5
     },
     {

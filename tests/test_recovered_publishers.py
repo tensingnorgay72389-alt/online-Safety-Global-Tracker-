@@ -73,3 +73,34 @@ def test_ph_cwc_publication_date_vs_event_date():
     body=b'<article class="post"><div class="entry-content"><div class="entry-meta"><time class="entry-date published" datetime="2026-12-04T11:41:33+08:00">December 4</time></div><h2 class="wp-block-heading">Sample</h2><p>Event September 17 and 18 2026 '+b'body '*50+b'</p></div></article>'
     assert parse(u,body,"Sample","2026-12-04")[0][3]=="2026-12-04"
     with pytest.raises(ValueError):parse(u,body,"Sample","2026-09-18")
+
+def test_federal_register_issue_date_and_full_granule_split():
+    from ts_monitor.us_fr_issues import rows, SEED, issue_url
+    pkg="FR-2026-12-28"; original=issue_url(pkg)
+    raw=f'<rss><channel><item><guid>{pkg}</guid><link>https://www.govinfo.gov/app/details/{pkg}</link><pubDate>Tue, 29 Dec 2026 06:10:00 +0000</pubDate><description>&lt;a href="{original}"&gt;XML&lt;/a&gt;</description></item></channel></rss>'.encode()
+    feed=rows(SEED,raw,"2026-12-21","2026-12-28")
+    assert feed[0][3]=="2026-12-28" and feed[1][1]==original
+    doc=lambda kind,num: f'<{kind}><PREAMB><AGENCY>TEST</AGENCY><SUBJECT>Example {kind}</SUBJECT></PREAMB><SUPLINF><P>{"body "*40}</P></SUPLINF><FRDOC>[FR Doc. {num} Filed 12-22-26; 8:45 am]</FRDOC></{kind}>'
+    issue=('<FEDREG><DATE>Monday, December 28, 2026</DATE><RULES>'+doc('RULE','2026-01234')+'</RULES><NEWPART>'+doc('PRORULE','2026-01235')+'</NEWPART></FEDREG>').encode()
+    rr=rows(original,issue,listing_published="2026-12-28")
+    assert len(rr)==2 and all(x[0]=="body" and x[3]=="2026-12-28" for x in rr)
+    assert rr[0][1]=="https://www.govinfo.gov/content/pkg/FR-2026-12-28/html/2026-01234.htm"
+    assert rr[1][2].startswith("Proposed rule:")
+    with pytest.raises(ValueError):rows(original,issue.replace(b"December 28",b"December 27"))
+    with pytest.raises(ValueError):rows(original,issue,listing_published="2026-12-29")
+    with pytest.raises(ValueError):rows(original,b'<FEDREG><DATE>Monday, December 28, 2026</DATE></FEDREG>')
+
+def test_ahrc_president_archive_and_body_date():
+    from ts_monitor.au_ahrc import parse, SEED as seed, PAGE_PARAM, BASE
+    u=BASE+"/about-us/media-centre/articles/president-hugh-de-kretser/example"
+    listing=f'<main><div><h3><a href="{u}">Example</a></h3><div>17 September 2026</div></div><a href="{seed}?{PAGE_PARAM}=2">2</a></main>'.encode()
+    out=parse(seed,listing,since="2026-09-01")
+    assert [x[0] for x in out]==["metadata","doc","page"]
+    assert out[1][3]=="2026-09-17"
+    data=b'<main><div><h1>Example</h1><span>17 September 2026</span></div><section id="readspeaker-content"><p>'+b'body '*50+b'</p></section></main>'
+    r=parse(u,data,listing_published="2026-09-17")
+    assert "Australian Human Rights Commission 2026" in r[0][4] and r[0][3]=="2026-09-17"
+    with pytest.raises(ValueError):parse(u,data,listing_published="2026-09-18")
+    data2=b'<main><div><h1>Example</h1></div><section id="readspeaker-content"><p>Publish date : 17 September 2026</p><p>'+b'body '*50+b'</p></section></main>'
+    assert parse(u,data2,listing_published="2026-09-17")[0][3]=="2026-09-17"
+    with pytest.raises(ValueError):parse(u,data2.replace(b"Publish date",b"Unrelated date"))

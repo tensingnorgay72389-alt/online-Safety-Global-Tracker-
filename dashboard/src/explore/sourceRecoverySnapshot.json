@@ -16,7 +16,7 @@
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 80,
+  "fallbackMapped": 81,
   "rows": [
     {
       "market": "AE",
@@ -7952,7 +7952,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://www.govinfo.gov/rss/fr.xml",
+        "label": "GovInfo original Federal Register issue XML",
+        "scope": "Four issues published December 21 to 28; 508 rule/proposed-rule/notice original XML granules matched to corresponding official MODS source links. Covers issued documents rather than prepublication inspection; original RSS remains HTTP500."
+      }
     },
     {
       "market": "US",
@@ -10639,7 +10644,7 @@
       "weeklyBodySample": false
     }
   ],
-  "note": "Philippines CWC dated archive and official UniFAST RA11930 body verified. Exact national failure count is distinct from partial alternate agency routes; direct Senate/DOJ IRR endpoints remain unavailable.",
+  "note": "GovInfo original Federal Register issue XML provides a functional independently published alternative to the failed proposals RSS. Australian Human Rights Commission president archive and three actual submissions strengthen rights-based policy evidence. Exact endpoint failure counts are unchanged.",
   "followupChecked": 55,
   "followupAdditional": 29,
   "nextFollowupChecked": 40,

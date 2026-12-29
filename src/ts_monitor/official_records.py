@@ -1320,6 +1320,18 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
     if sg is not None:
         yield from sg
         return
+    from .au_ahrc import parse as ahrc_parse, SEED as ahrc_seed
+    if source.url == ahrc_seed:
+        ahrc = ahrc_parse(url, data, listing_title, listing_published, since)
+        if ahrc is None: raise ValueError("index_layout_changed")
+        yield from ahrc
+        return
+    from .us_fr_issues import rows as fr_rows, SEED as fr_seed
+    if source.url == fr_seed:
+        fr = fr_rows(url, data, since, until, listing_published)
+        if fr is None: raise ValueError("index_layout_changed")
+        yield from fr
+        return
     from .us_crpt import rows as crpt_rows, SEED as crpt_seed
     if source.url == crpt_seed:
         crpt = crpt_rows(url, data, since, until, listing_title, listing_published)
