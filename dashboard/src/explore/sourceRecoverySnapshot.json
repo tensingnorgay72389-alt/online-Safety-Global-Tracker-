@@ -16,7 +16,7 @@
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 88,
+  "fallbackMapped": 90,
   "rows": [
     {
       "market": "AE",
@@ -7472,7 +7472,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://www.ops.go.th/en/plan-policy/thailand-policy-regulation",
+        "label": "Official ministry digital-policy Gazette republications",
+        "scope": "Two dated catalogue pages, 20 publication metadata entries. Two original Royal Gazette PDFs retrieved: ETC advertiser verification May 5 and PDPC AI guidance November 2. Original publication dates confirmed from Gazette headers, not October 21/November 16 reposts. Native text needs Thai OCR or existing manual verification. Selected repostings only, not complete or real-time Gazette/PDPC coverage."
+      }
     },
     {
       "market": "TH",
@@ -7687,7 +7692,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://www.ops.go.th/en/plan-policy/thailand-policy-regulation",
+        "label": "Official ministry digital-policy Gazette republications",
+        "scope": "Two dated catalogue pages, 20 publication metadata entries. Two original Royal Gazette PDFs retrieved: ETC advertiser verification May 5 and PDPC AI guidance November 2. Original publication dates confirmed from Gazette headers, not October 21/November 16 reposts. Native text needs Thai OCR or existing manual verification. Selected repostings only, not complete or real-time Gazette/PDPC coverage."
+      }
     },
     {
       "market": "TH",
@@ -10679,7 +10689,7 @@
       "weeklyBodySample": false
     }
   ],
-  "note": "Australian federal debate metadata provides historical subject and speaker leads through July 2, 2026, without transcript text or current coverage certification. Original Prime Minister releases and an MP speech independently verified. Quezon regional education repository uses public document search with dates distinguished from signing dates. Exact national and state endpoint failure counts are unchanged. Australian indexed bill and two named second reading contributions reviewed. Independent OPAX is a discovery lead; direct access not certified and original endpoint failure totals unchanged. Four Canada.ca organization and minister Atom feeds recovered, including supplemental CRTC press and statements; publisher original CRTC core and full decision endpoints remain unresolved.",
+  "note": "Australian federal debate metadata provides historical subject and speaker leads through July 2, 2026, without transcript text or current coverage certification. Original Prime Minister releases and an MP speech independently verified. Quezon regional education repository uses public document search with dates distinguished from signing dates. Exact national and state endpoint failure counts are unchanged. Australian indexed bill and two named second reading contributions reviewed. Independent OPAX is a discovery lead; direct access not certified and original endpoint failure totals unchanged. Four Canada.ca organization and minister Atom feeds recovered, including supplemental CRTC press and statements; publisher original CRTC core and full decision endpoints remain unresolved. Thai OPS ministry catalogue returned two pages and two original Gazette PDFs, with original date verified independently of republication dates. Selected alternative mapping only; exact unresolved endpoint counts unchanged.",
   "followupChecked": 55,
   "followupAdditional": 29,
   "nextFollowupChecked": 40,

@@ -2807,7 +2807,9 @@
         "https://ratchakitcha.soc.go.th/documents/113758.pdf",
         "https://www.etda.or.th/getattachment/Regulator/DigitalPlatform/law/FAQs-ETC_Notification_Social-Media_2.pdf.aspx?lang=th-TH",
         "https://www.mdes.go.th/law/detail/9383",
-        "https://ratchakitcha.soc.go.th/documents/75754.pdf"
+        "https://ratchakitcha.soc.go.th/documents/75754.pdf",
+        "https://www.ops.go.th/en/content_page/download/10094/15748/16",
+        "https://www.ops.go.th/en/plan-policy/thailand-policy-regulation/item/15748-2026-10-21-02-35-36"
       ],
       "points": [
         "Verify advertiser identity before each qualifying paid advertisement, unless that advertiser was verified within the previous year.",
@@ -2822,7 +2824,7 @@
         "Gazette · May 5, 2026",
         "effective · November 1, 2026 per ETDA implementation FAQ"
       ],
-      "evidence": "Actual two-page Royal Gazette; OCR and regulator FAQ verify identity/retention provisions and exact commencement. No assertion of universal account age checks.",
+      "evidence": "Actual two-page Royal Gazette; OCR and regulator FAQ verify identity/retention provisions and exact commencement. No assertion of universal account age checks. Independent OPS ministry republication PDF retrieved; original Gazette header confirmed (May 5, 2026, 2 pages, vol.143 special part 111, pp.25 to 26, October 21 OPS repost). Native text layer requires OCR; existing reviewed legal interpretation retained.",
       "alert": false,
       "historical_not_new": true
     },
@@ -3255,7 +3257,9 @@
       "sector": "General AI",
       "sources": [
         "https://ratchakitcha.soc.go.th/documents/136419.pdf",
-        "https://www.mdes.go.th/law/detail/3541"
+        "https://www.mdes.go.th/law/detail/3541",
+        "https://www.ops.go.th/en/content_page/download/10320/15944/16",
+        "https://www.ops.go.th/en/plan-policy/thailand-policy-regulation/item/15944-artificial-intelligence-2569"
       ],
       "points": [],
       "context": [
@@ -3263,7 +3267,7 @@
         "Authority: PDPA s.16(3), with committee resolutions 8/2569 (August 26) and 9/2569 (September 24).",
         "Technology-specific PDPA implementation guidance, not a separate AI Act or independent enforcement tier. No standalone commencement date specified."
       ],
-      "evidence": "Original official 81-page PDF retrieved and whole-document Thai/English OCR produced and targeted chapters verified; signature, publication date, Gazette issue and authority visually checked. Executive summary, chs. 2 to 9 and appendices. No new law or consultation opening.",
+      "evidence": "Original official 81-page PDF retrieved and whole-document Thai/English OCR produced and targeted chapters verified; signature, publication date, Gazette issue and authority visually checked. Executive summary, chs. 2 to 9 and appendices. No new law or consultation opening. Independent OPS ministry republication PDF retrieved; original Gazette header confirmed (November 2, 2026, 81 pages, vol.143 special part 261, p.24 onwards, November 16 OPS repost). Native text layer requires OCR; existing reviewed legal interpretation retained.",
       "historical_not_new": true,
       "alert": false
     },
@@ -20554,7 +20558,9 @@
       "url": "https://ratchakitcha.soc.go.th/documents/113758.pdf",
       "citations": [
         "https://ratchakitcha.soc.go.th/documents/113758.pdf",
-        "https://www.etda.or.th/getattachment/Regulator/DigitalPlatform/law/FAQs-ETC_Notification_Social-Media_2.pdf.aspx?lang=th-TH"
+        "https://www.etda.or.th/getattachment/Regulator/DigitalPlatform/law/FAQs-ETC_Notification_Social-Media_2.pdf.aspx?lang=th-TH",
+        "https://www.ops.go.th/en/content_page/download/10094/15748/16",
+        "https://www.ops.go.th/en/plan-policy/thailand-policy-regulation/item/15748-2026-10-21-02-35-36"
       ],
       "sectors": [
         "Social media",
@@ -20562,7 +20568,7 @@
       ],
       "topic": "Paid advertising identity verification",
       "priority": true,
-      "origin": "Historical review · primary source",
+      "origin": "Historical review · primary source · Independent official OPS republication PDF header and page count verified.",
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
@@ -24485,7 +24491,9 @@
       "summary": "Gazette published the 81-page AI and personal-data guidelines; underlying PDPA obligations and risk-based recommendations remain distinct.",
       "url": "https://ratchakitcha.soc.go.th/documents/136419.pdf",
       "citations": [
-        "https://ratchakitcha.soc.go.th/documents/136419.pdf"
+        "https://ratchakitcha.soc.go.th/documents/136419.pdf",
+        "https://www.ops.go.th/en/content_page/download/10320/15944/16",
+        "https://www.ops.go.th/en/plan-policy/thailand-policy-regulation/item/15944-artificial-intelligence-2569"
       ],
       "sectors": [
         "Social media",
@@ -24495,7 +24503,7 @@
       ],
       "topic": "AI privacy and lifecycle risk management",
       "priority": true,
-      "origin": "Historical review · actual Gazette document",
+      "origin": "Historical review · actual Gazette document · Independent official OPS republication PDF header and page count verified.",
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
