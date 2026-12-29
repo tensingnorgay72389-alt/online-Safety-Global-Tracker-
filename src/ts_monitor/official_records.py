@@ -1430,6 +1430,19 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         if bpsdm is None: raise ValueError("index_layout_changed")
         yield from bpsdm
         return
+    from .ca_news_atom import feed as ca_news_feed, article as ca_news_article, SEEDS as ca_news_seeds
+    if source.market == "ca":
+        ca_feed = ca_news_feed(url, data, since, until)
+        if ca_feed is not None:
+            yield from ca_feed
+            return
+        if detail:
+            ca_article = ca_news_article(url, data, listing_title if source.url in ca_news_seeds else "")
+            if ca_article is not None:
+                yield from ca_article
+                return
+            if source.url in ca_news_seeds:
+                raise ValueError("index_layout_changed")
     from .eu_council_rss import rss as council_rss, document as council_document, PUBLIC as council_public
     council = council_rss(url, data, since, until)
     if council is not None:
