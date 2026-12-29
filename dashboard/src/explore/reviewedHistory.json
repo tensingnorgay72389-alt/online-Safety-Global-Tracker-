@@ -87063,6 +87063,399 @@
       "span": "Official indexed session synopsis; committee referral",
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "GB-COMMITTEE-20261209-Q217-Q",
+      "market": "GB",
+      "instrument": "UK-OSA-CHATBOT-CP1706-2026",
+      "date": "2026-12-09",
+      "kind": "Question",
+      "stage": "Committee oral evidence · parliamentary question",
+      "title": "Lord Tarassenko · AI chatbot illegal content and harmful interactions",
+      "summary": "Asked whether new chatbot duties would address standalone generation of illegal material and harmful one-to-one interactions, beyond the user-to-user or search services already in scope. Requested details of Ofcom’s work with the government.",
+      "url": "https://committees.parliament.uk/oralevidence/18490/html/",
+      "citations": [
+        "https://committees.parliament.uk/oralevidence/18490/html/",
+        "https://committees-api.parliament.uk/api/OralEvidence/18490/Document/Pdf"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI chatbot illegal content and harmful interactions",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript; uncorrected, members and witnesses may revise; Open Parliament Licence v3.0",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Tarassenko",
+      "role": "Legislator",
+      "office": "House of Lords · Communications and Digital Committee",
+      "span": "Q217"
+    },
+    {
+      "id": "GB-COMMITTEE-20261209-Q217-A1",
+      "market": "GB",
+      "instrument": "UK-OSA-CHATBOT-CP1706-2026",
+      "date": "2026-12-09",
+      "kind": "Response",
+      "stage": "Committee oral evidence · actual regulator answer",
+      "title": "Dame Melanie Dawes · AI chatbot illegal content and harmful interactions",
+      "summary": "Welcomed extending illegal-content duties to chatbots, explaining current coverage is narrow and search duties weaker. Confirmed Ofcom is collaborating with the government on implementation; additional work on sexualized content for children is planned.",
+      "url": "https://committees.parliament.uk/oralevidence/18490/html/",
+      "citations": [
+        "https://committees.parliament.uk/oralevidence/18490/html/",
+        "https://committees-api.parliament.uk/api/OralEvidence/18490/Document/Pdf"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI chatbot illegal content and harmful interactions",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript; uncorrected, members and witnesses may revise; Open Parliament Licence v3.0",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dame Melanie Dawes",
+      "role": "Regulator",
+      "office": "Chief Executive, Ofcom",
+      "span": "Q217",
+      "target": "GB-COMMITTEE-20261209-Q217-Q",
+      "stance": "Supports extending illegal-content duties to AI chatbots",
+      "proposition": "Extend Online Safety Act illegal-content duties to AI chatbots"
+    },
+    {
+      "id": "GB-COMMITTEE-20261209-Q218-Q",
+      "market": "GB",
+      "instrument": "UK-OSA-CHATBOT-CP1706-2026",
+      "date": "2026-12-09",
+      "kind": "Question",
+      "stage": "Committee oral evidence · parliamentary question",
+      "title": "Lord Tarassenko · AI safeguards and cross-border regulatory cooperation",
+      "summary": "Asked whether Ofcom had the technical capacity to assess harmful chatbot interactions and how overseas developers could be encouraged to implement training-data filtering and safeguards.",
+      "url": "https://committees.parliament.uk/oralevidence/18490/html/",
+      "citations": [
+        "https://committees.parliament.uk/oralevidence/18490/html/",
+        "https://committees-api.parliament.uk/api/OralEvidence/18490/Document/Pdf"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI safeguards and cross-border regulatory cooperation",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript; uncorrected, members and witnesses may revise; Open Parliament Licence v3.0",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Tarassenko",
+      "role": "Legislator",
+      "office": "House of Lords · Communications and Digital Committee",
+      "span": "Q218"
+    },
+    {
+      "id": "GB-COMMITTEE-20261209-Q218-A1",
+      "market": "GB",
+      "instrument": "UK-OSA-CHATBOT-CP1706-2026",
+      "date": "2026-12-09",
+      "kind": "Response",
+      "stage": "Committee oral evidence · actual regulator answer",
+      "title": "Sir Ian Cheshire · AI safeguards and cross-border regulatory cooperation",
+      "summary": "Described engagement with Meta over its Muse launch through the Digital Regulation Cooperation Forum. Said Meta delayed and adapted the product for UK requirements; emphasized continued monitoring and international regulatory cooperation.",
+      "url": "https://committees.parliament.uk/oralevidence/18490/html/",
+      "citations": [
+        "https://committees.parliament.uk/oralevidence/18490/html/",
+        "https://committees-api.parliament.uk/api/OralEvidence/18490/Document/Pdf"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI safeguards and cross-border regulatory cooperation",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript; uncorrected, members and witnesses may revise; Open Parliament Licence v3.0",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sir Ian Cheshire",
+      "role": "Regulator",
+      "office": "Chair, Ofcom",
+      "span": "Q218",
+      "target": "GB-COMMITTEE-20261209-Q218-Q"
+    },
+    {
+      "id": "GB-COMMITTEE-20261209-Q223-Q",
+      "market": "GB",
+      "instrument": "UK-OSA-UNDER16-DRAFT-2027",
+      "date": "2026-12-09",
+      "kind": "Question",
+      "stage": "Committee oral evidence · parliamentary question",
+      "title": "Baroness Keeley · Livestreaming safeguards and game platform scope",
+      "summary": "Questioned why Ofcom dropped proposed additional livestreaming protections, given the possibility that teenagers could circumvent the upcoming social media age restriction.",
+      "url": "https://committees.parliament.uk/oralevidence/18490/html/",
+      "citations": [
+        "https://committees.parliament.uk/oralevidence/18490/html/",
+        "https://committees-api.parliament.uk/api/OralEvidence/18490/Document/Pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Livestreaming safeguards and game platform scope",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript; uncorrected, members and witnesses may revise; Open Parliament Licence v3.0",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Keeley",
+      "role": "Legislator",
+      "office": "House of Lords · Communications and Digital Committee",
+      "span": "Q223"
+    },
+    {
+      "id": "GB-COMMITTEE-20261209-Q223-A1",
+      "market": "GB",
+      "instrument": "UK-OSA-UNDER16-DRAFT-2027",
+      "date": "2026-12-09",
+      "kind": "Response",
+      "stage": "Committee oral evidence · actual regulator answer",
+      "title": "Dame Melanie Dawes · Livestreaming safeguards and game platform scope",
+      "summary": "Prioritized livestreaming risks through the under-16 restriction while acknowledging that gaming platforms retain livestreaming. Said the government intends wider measures and consultation feedback raised practical problems with universal human moderation.",
+      "url": "https://committees.parliament.uk/oralevidence/18490/html/",
+      "citations": [
+        "https://committees.parliament.uk/oralevidence/18490/html/",
+        "https://committees-api.parliament.uk/api/OralEvidence/18490/Document/Pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Livestreaming safeguards and game platform scope",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript; uncorrected, members and witnesses may revise; Open Parliament Licence v3.0",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dame Melanie Dawes",
+      "role": "Regulator",
+      "office": "Chief Executive, Ofcom",
+      "span": "Q223",
+      "target": "GB-COMMITTEE-20261209-Q223-Q"
+    },
+    {
+      "id": "GB-COMMITTEE-20261209-Q224-Q",
+      "market": "GB",
+      "instrument": "UK-OSA-UNDER16-DRAFT-2027",
+      "date": "2026-12-09",
+      "kind": "Question",
+      "stage": "Committee oral evidence · parliamentary question",
+      "title": "Baroness Keeley · Displacement to smaller services and AI companions",
+      "summary": "Asked how Ofcom will anticipate and mitigate displacement toward smaller, potentially riskier services after the minimum-age rule takes effect.",
+      "url": "https://committees.parliament.uk/oralevidence/18490/html/",
+      "citations": [
+        "https://committees.parliament.uk/oralevidence/18490/html/",
+        "https://committees-api.parliament.uk/api/OralEvidence/18490/Document/Pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Displacement to smaller services and AI companions",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript; uncorrected, members and witnesses may revise; Open Parliament Licence v3.0",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Keeley",
+      "role": "Legislator",
+      "office": "House of Lords · Communications and Digital Committee",
+      "span": "Q224"
+    },
+    {
+      "id": "GB-COMMITTEE-20261209-Q224-A1",
+      "market": "GB",
+      "instrument": "UK-OSA-UNDER16-DRAFT-2027",
+      "date": "2026-12-09",
+      "kind": "Response",
+      "stage": "Committee oral evidence · actual regulator answer",
+      "title": "Dame Melanie Dawes · Displacement to smaller services and AI companions",
+      "summary": "Identified age assurance on large platforms as the priority for 2027. Acknowledged displacement risk and said Ofcom would monitor Australian evidence, including chatbot use, while continuing children’s-code enforcement. Did not attribute increased chatbot usage causally to the ban.",
+      "url": "https://committees.parliament.uk/oralevidence/18490/html/",
+      "citations": [
+        "https://committees.parliament.uk/oralevidence/18490/html/",
+        "https://committees-api.parliament.uk/api/OralEvidence/18490/Document/Pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Displacement to smaller services and AI companions",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript; uncorrected, members and witnesses may revise; Open Parliament Licence v3.0",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dame Melanie Dawes",
+      "role": "Regulator",
+      "office": "Chief Executive, Ofcom",
+      "span": "Q224",
+      "target": "GB-COMMITTEE-20261209-Q224-Q"
+    },
+    {
+      "id": "GB-COMMITTEE-20261209-Q224-A2",
+      "market": "GB",
+      "instrument": "UK-OSA-UNDER16-DRAFT-2027",
+      "date": "2026-12-09",
+      "kind": "Response",
+      "stage": "Committee oral evidence · actual regulator answer",
+      "title": "Sir Ian Cheshire · Displacement to smaller services and AI companions",
+      "summary": "Said Ofcom would monitor emerging displacement risks through research, child protection organizations and other stakeholders. Emphasized Australian evidence and acknowledged uncertainty over where users might migrate.",
+      "url": "https://committees.parliament.uk/oralevidence/18490/html/",
+      "citations": [
+        "https://committees.parliament.uk/oralevidence/18490/html/",
+        "https://committees-api.parliament.uk/api/OralEvidence/18490/Document/Pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Displacement to smaller services and AI companions",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript; uncorrected, members and witnesses may revise; Open Parliament Licence v3.0",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sir Ian Cheshire",
+      "role": "Regulator",
+      "office": "Chair, Ofcom",
+      "span": "Q224",
+      "target": "GB-COMMITTEE-20261209-Q224-Q"
+    },
+    {
+      "id": "GB-COMMITTEE-20260915-Q29-Q",
+      "market": "GB",
+      "instrument": "UK-OSA-2023",
+      "date": "2026-09-15",
+      "kind": "Question",
+      "stage": "Committee oral evidence · parliamentary question",
+      "title": "Baroness Caine of Kentish Town · Gaming platform enforcement and adult-child contact",
+      "summary": "Asked Ofcom to assess its progress on gaming sector safety, given the regulator’s focus on social media.",
+      "url": "https://committees.parliament.uk/oralevidence/18091/html/",
+      "citations": [
+        "https://committees.parliament.uk/oralevidence/18091/html/",
+        "https://committees-api.parliament.uk/api/OralEvidence/18091/Document/Pdf"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming platform enforcement and adult-child contact",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript; corrected; Open Parliament Licence v3.0",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Caine of Kentish Town",
+      "role": "Legislator",
+      "office": "House of Lords · Communications and Digital Committee",
+      "span": "Q29"
+    },
+    {
+      "id": "GB-COMMITTEE-20260915-Q29-A1",
+      "market": "GB",
+      "instrument": "UK-OSA-2023",
+      "date": "2026-09-15",
+      "kind": "Response",
+      "stage": "Committee oral evidence · actual regulator answer",
+      "title": "Oliver Griffiths · Gaming platform enforcement and adult-child contact",
+      "summary": "Identified Xbox and Steam as examples of gaming services introducing age gates. Said gaming is an important area, but protecting children on social media had received higher initial enforcement priority.",
+      "url": "https://committees.parliament.uk/oralevidence/18091/html/",
+      "citations": [
+        "https://committees.parliament.uk/oralevidence/18091/html/",
+        "https://committees-api.parliament.uk/api/OralEvidence/18091/Document/Pdf"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming platform enforcement and adult-child contact",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript; corrected; Open Parliament Licence v3.0",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Oliver Griffiths",
+      "role": "Regulator",
+      "office": "Group Director, Online Safety, Ofcom",
+      "span": "Q29",
+      "target": "GB-COMMITTEE-20260915-Q29-Q"
+    },
+    {
+      "id": "GB-COMMITTEE-20260915-Q29-A2",
+      "market": "GB",
+      "instrument": "UK-OSA-2023",
+      "date": "2026-09-15",
+      "kind": "Response",
+      "stage": "Committee oral evidence · actual regulator answer",
+      "title": "Mark Bunting · Gaming platform enforcement and adult-child contact",
+      "summary": "Said gaming oversight focused on interactions, including age verification and restricting contact between unknown adults and children on Roblox. Noted wider issues such as violent game content and screen time are not necessarily captured by Ofcom’s current duties.",
+      "url": "https://committees.parliament.uk/oralevidence/18091/html/",
+      "citations": [
+        "https://committees.parliament.uk/oralevidence/18091/html/",
+        "https://committees-api.parliament.uk/api/OralEvidence/18091/Document/Pdf"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming platform enforcement and adult-child contact",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript; corrected; Open Parliament Licence v3.0",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Mark Bunting",
+      "role": "Regulator",
+      "office": "Director, Online Safety Strategy Delivery, Ofcom",
+      "span": "Q29",
+      "target": "GB-COMMITTEE-20260915-Q29-Q"
+    },
+    {
+      "id": "GB-COMMITTEE-20261117-Q183",
+      "market": "GB",
+      "instrument": "UK-OSA-2023",
+      "date": "2026-11-17",
+      "kind": "Question",
+      "stage": "Committee oral evidence · company witness, not government response",
+      "title": "Baroness Caine · Roblox grooming detection and moderation",
+      "summary": "Asked Roblox for proactive grooming detection figures and moderation changes responding to Australian regulator findings. Roblox’s representative did not have the figures and offered to follow up. No government answer or independent performance finding is asserted.",
+      "url": "https://committees.parliament.uk/oralevidence/18344/html/",
+      "citations": [
+        "https://committees.parliament.uk/oralevidence/18344/html/",
+        "https://committees-api.parliament.uk/api/OralEvidence/18344/Document/Pdf"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming grooming detection and moderation accountability",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript; Open Parliament Licence v3.0",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Caine of Kentish Town",
+      "role": "Legislator",
+      "office": "House of Lords · Communications and Digital Committee",
+      "span": "Q183; witness was Tim Scott (Roblox)"
+    },
+    {
+      "id": "GB-JHAC-20261222-FOSTER-BERTIN",
+      "market": "GB",
+      "instrument": "UK-OSA-2023",
+      "date": "2026-12-22",
+      "kind": "Question",
+      "stage": "Committee correspondence · joint letter; reply not retrieved",
+      "title": "Foster and Bertin · enforcement of illegal sexual content",
+      "summary": "Lord Foster and Baroness Bertin asked ministers when updated Ofcom guidance and the delayed regulatory parity plan would appear. They questioned enforcement speed against user-to-user services and search engines, including whether existing illegal-content duties are effective. No ministerial reply retrieved.",
+      "url": "https://committees.parliament.uk/publications/56495/documents/319051/default/",
+      "citations": [
+        "https://committees.parliament.uk/publications/56495/documents/319051/default/",
+        "https://committees-api.parliament.uk/api/Publications/56495/Document/319051/OriginalFormat"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Effectiveness of online platform illegal-content enforcement",
+      "priority": true,
+      "origin": "Historical review · original signed committee letter, December 22; Open Parliament Licence v3.0",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Foster of Bath",
+      "role": "Legislator",
+      "office": "House of Lords · Justice and Home Affairs Committee Chair",
+      "span": "Co-signed by Baroness Bertin; paragraphs 6, 8, 12, 13 and 14 to 21"
     }
   ],
   "corrections": {

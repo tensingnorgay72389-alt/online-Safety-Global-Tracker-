@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "registered": 1046,
+  "registered": 1049,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 403,
-  "http200": 273,
+  "countedProbeAttempts": 464,
+  "http200": 305,
   "rows": [
     {
       "market": "AE",
@@ -16,9 +16,9 @@
     {
       "market": "AU",
       "registered": 34,
-      "targetedProbes": 20,
+      "targetedProbes": 30,
       "http200": 6,
-      "note": "Federal Register original Digital Duty of Care Act retrieved. Selected official indexed releases available; full primary parliamentary collection remains inaccessible. OpenAustralia mirror catalogues and original OAIC release retrieved; eSafety and minister originals still unavailable via direct transport. Official indexed December 10 TikTok infringement and acting commissioner appointment reviewed."
+      "note": "Federal Register original Digital Duty of Care Act retrieved. Selected official indexed releases available; full primary parliamentary collection remains inaccessible. OpenAustralia mirror catalogues and original OAIC release retrieved; eSafety and minister originals still unavailable via direct transport. Official indexed December 10 TikTok infringement and acting commissioner appointment reviewed. Department-advertised RSS and exact consultation/FOI/detail pages returned 403; eSafety cloud browser explicitly denied traffic. No alternative complete publisher feed verified."
     },
     {
       "market": "BR",
@@ -43,10 +43,10 @@
     },
     {
       "market": "GB",
-      "registered": 80,
-      "targetedProbes": 6,
-      "http200": 6,
-      "note": "Public government search and committee data confirmed; exact document dates and bodies need verification."
+      "registered": 83,
+      "targetedProbes": 34,
+      "http200": 34,
+      "note": "Official Committees API date-filtered publication, oral evidence and inquiry lists validated. December 21–28 sample: 20 publications, two oral transcripts and one opened inquiry; actual document examples parsed. All nine published oral evidence PDFs for the Online Safety Act inquiry retrieved, including Ofcom and gaming. Official bills API and RSS retrieved. Web frontends remain separately inaccessible."
     },
     {
       "market": "ID",
@@ -114,9 +114,9 @@
     {
       "market": "PH",
       "registered": 37,
-      "targetedProbes": 50,
-      "http200": 19,
-      "note": "Actual official Senate September 7 and May 6 journals, SB 1819 third-reading draft and SB 2299 scanned filed bill, and House HB11566 scanned third-reading PDF retrieved. Fourteen other targeted routes either blocked or indexed only; full Senate SMART Kids third-reading text and final enrolled SAGIP BATA text still unavailable. PIA news/press articles and Senate library mirror returned HTTP403; House document-directory HTTP200 had zero bytes, not an index. NPC news hub, press statements, public advisories and press releases now reach real pages. Original dated September 22 and 23, October 19 and December 17 articles retrieved. Latest press-release card December 19, and final enacted SAGIP BATA / SMART Kids text remains unverified. PNA commercial-use terms restrict automated reuse; manual source lead only."
+      "targetedProbes": 65,
+      "http200": 23,
+      "note": "Actual official Senate September 7 and May 6 journals, SB 1819 third-reading draft and SB 2299 scanned filed bill, and House HB11566 scanned third-reading PDF retrieved. Fourteen other targeted routes either blocked or indexed only; full Senate SMART Kids third-reading text and final enrolled SAGIP BATA text still unavailable. PIA news/press articles and Senate library mirror returned HTTP403; House document-directory HTTP200 had zero bytes, not an index. NPC news hub, press statements, public advisories and press releases now reach real pages. Original dated September 22 and 23, October 19 and December 17 articles retrieved. Latest press-release card December 19, and final enacted SAGIP BATA / SMART Kids text remains unverified. PNA commercial-use terms restrict automated reuse; manual source lead only. DICT government CDN yielded three actual official documents (Citizens Charter, National Digital Connectivity Plan and confirming circular); national news and Senate alternative issuance archives remain inaccessible. NGP homepage is a JS shell."
     },
     {
       "market": "PK",
@@ -142,9 +142,9 @@
     {
       "market": "TH",
       "registered": 42,
-      "targetedProbes": 4,
+      "targetedProbes": 12,
       "http200": 2,
-      "note": "Public news index accessible; complete official PDFs and OCR still required. Thai Government article 167596 returned HTTP403; direct MDES article 11419 returned an actual same-event body, confirming the Roblox meeting."
+      "note": "Public news index accessible; complete official PDFs and OCR still required. Thai Government article 167596 returned HTTP403; direct MDES article 11419 returned an actual same-event body, confirming the Roblox meeting. Thai Senate official CKAN metadata returned on authorized Mac; published question resource timed out, and cloud direct 503. House and national data catalog bodies inaccessible."
     },
     {
       "market": "TR",

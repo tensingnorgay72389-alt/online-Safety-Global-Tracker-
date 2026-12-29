@@ -303,6 +303,9 @@ def index_urls(source, since, until):
     A failed day or edition must not stop discovery of the next day. The
     archive applies the exact rolling cutoff to the resulting documents.
     """
+    from .uk_committees import windows as uk_committee_windows
+    uk_committee_seeds=uk_committee_windows(source.url,since,until)
+    if uk_committee_seeds is not None:return uk_committee_seeds
     from .western_native import windows as western_windows
     western=western_windows(source.url,since,until)
     if western is not None:return western
@@ -1154,6 +1157,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         if ftc_rows is not None:
             yield from ftc_rows
             return
+    from .uk_committees import response as uk_committee_response
+    uk_committee=uk_committee_response(url,data,since,until,listing_title,listing_published)
+    if uk_committee is not None:
+        yield from uk_committee
+        return
     from .western_native import response as western_response
     western=western_response(url,data,since,until)
     if western is not None:

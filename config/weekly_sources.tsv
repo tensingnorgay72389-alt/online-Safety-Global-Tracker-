@@ -504,3 +504,6 @@ id	ministerial_release	Komdigi Medan regional official news archive	https://bpsd
 id	ministerial_release	Komdigi Yogyakarta regional official news archive	https://bpsdm.komdigi.go.id/upt/yogyakarta/berita-berita-5.htm
 us	committee	Senate Judiciary Committee majority official press archive	https://www.judiciary.senate.gov/press/majority
 us	committee	Senate Judiciary Committee minority official press archive	https://www.judiciary.senate.gov/press/minority
+gb	committee	UK Parliament public committee publications API	https://committees-api.parliament.uk/api/Publications
+gb	debates	UK Parliament public oral evidence transcripts API	https://committees-api.parliament.uk/api/OralEvidence
+gb	consultation	UK Parliament committee inquiry openings API	https://committees-api.parliament.uk/api/CommitteeBusiness

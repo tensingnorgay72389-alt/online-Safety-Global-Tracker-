@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,444);assert.equal(events.length,3129+positionEvidence.length)
+assert.equal(historical.length,444);assert.equal(events.length,3143+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,148)
@@ -558,3 +558,7 @@ for(const id of ['MX-GAME-REWARDS-BALLESTEROS-2026','MX-DIGITAL-RECRUITMENT-CAST
  assert.equal(weekly(byID.get(id+'-INTRO')!),false)
 }
 assert.equal(detailedLaws['MX-EDS-2026'].source,'https://sidof.segob.gob.mx/notas/docFuente/5801237')
+assert.ok(related(byID.get('GB-COMMITTEE-20261209-Q217-Q')!).some(x=>x.id==='GB-COMMITTEE-20261209-Q217-A1'))
+assert.ok(related(byID.get('GB-COMMITTEE-20260915-Q29-Q')!).some(x=>x.id==='GB-COMMITTEE-20260915-Q29-A2'))
+assert.equal(weekly(byID.get('GB-JHAC-20261222-FOSTER-BERTIN')!),false)
+assert.equal(related(byID.get('GB-JHAC-20261222-FOSTER-BERTIN')!).length,0)
