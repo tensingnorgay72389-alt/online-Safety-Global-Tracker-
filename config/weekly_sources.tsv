@@ -507,3 +507,4 @@ us	committee	Senate Judiciary Committee minority official press archive	https://
 gb	committee	UK Parliament public committee publications API	https://committees-api.parliament.uk/api/Publications
 gb	debates	UK Parliament public oral evidence transcripts API	https://committees-api.parliament.uk/api/OralEvidence
 gb	consultation	UK Parliament committee inquiry openings API	https://committees-api.parliament.uk/api/CommitteeBusiness
+in	committee	Sansad Parliamentary Committee Reports public repository	https://elibrary.sansad.in/server/api/discover/search/objects?scope=571cd23f-4973-410f-a639-dabb4cbd805b

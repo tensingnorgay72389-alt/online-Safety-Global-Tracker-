@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "registered": 1049,
+  "registered": 1050,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 464,
-  "http200": 305,
+  "countedProbeAttempts": 499,
+  "http200": 333,
   "rows": [
     {
       "market": "AE",
@@ -57,10 +57,10 @@
     },
     {
       "market": "IN",
-      "registered": 41,
-      "targetedProbes": 2,
-      "http200": 1,
-      "note": "Independent bill track available; primary legal and question coverage separate."
+      "registered": 42,
+      "targetedProbes": 32,
+      "http200": 29,
+      "note": "Official DSpace parliamentary library API and dated Lok Sabha committee collection recovered, including 10 newest records (latest December 3), 17 2026 Communications and IT reports, 315 repository-listed 2026 committee reports and actual original PDFs. Publisher-listed original verified; Rajya Sabha-only committee archive and obsolete web index remain open. No new December 21 to 28 item in the validated list."
     },
     {
       "market": "JP",
@@ -121,9 +121,9 @@
     {
       "market": "PK",
       "registered": 22,
-      "targetedProbes": 8,
+      "targetedProbes": 13,
       "http200": 4,
-      "note": "Government news index accessible; executive and parliament OCR gaps remain. Three official Senate committee announcement bodies returned HTTP200; one confirmed a child social-media policy briefing without a named speaker. Others covered secure domestic messaging and online betting oversight, with no personal policy stance attributed."
+      "note": "Government news index accessible; executive and parliament OCR gaps remain. Three official Senate committee announcement bodies returned HTTP200; one confirmed a child social-media policy briefing without a named speaker. Others covered secure domestic messaging and online betting oversight, with no personal policy stance attributed. National Assembly committee reports, notices, directory and press archive alternate URLs returned HTTP 503; indexed results are leads only."
     },
     {
       "market": "SA",

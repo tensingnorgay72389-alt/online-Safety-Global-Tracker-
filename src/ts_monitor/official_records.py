@@ -73,6 +73,8 @@ def fetch(url):
     from .th_senate import sanitize as senate_sanitize, key as senate_key, PERIODS as senate_periods
     th_senate_index=url==senate_periods or senate_key(url) is not None
     headers={"User-Agent": "OnlineSafetyPolicyMonitor/1.0 (weekly research)"}
+    if urlsplit(url).hostname=="elibrary.sansad.in" and urlsplit(url).path.startswith("/server/api/") and not urlsplit(url).path.endswith("/content"):
+        headers["Accept"]="application/hal+json"
     if urlsplit(url).hostname=="sidof.segob.gob.mx" and urlsplit(url).path.startswith("/dof/sidof/notas"):
         headers["Accept"]="*/*"  # documented JSON service rejects application/json Accept on actual notes endpoints
     from .np_government_portal import feed_key as np_portal_key
@@ -303,6 +305,9 @@ def index_urls(source, since, until):
     A failed day or edition must not stop discovery of the next day. The
     archive applies the exact rolling cutoff to the resulting documents.
     """
+    from .india_sansad_library import windows as sansad_library_windows
+    sansad_seeds=sansad_library_windows(source.url,since,until)
+    if sansad_seeds is not None:return sansad_seeds
     from .uk_committees import windows as uk_committee_windows
     uk_committee_seeds=uk_committee_windows(source.url,since,until)
     if uk_committee_seeds is not None:return uk_committee_seeds
@@ -1156,6 +1161,13 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         if ftc_rows is None:ftc_rows=ftc_detail(url,ftc_soup,listing_published)
         if ftc_rows is not None:
             yield from ftc_rows
+            return
+    from .india_sansad_library import is_source as sansad_library_source
+    if source.market=="in" and sansad_library_source(source.url):
+        from .india_sansad_library import response as sansad_library_response
+        sansad_library=sansad_library_response(url,data,since,until,listing_title,listing_published)
+        if sansad_library is not None:
+            yield from sansad_library
             return
     from .uk_committees import response as uk_committee_response
     uk_committee=uk_committee_response(url,data,since,until,listing_title,listing_published)

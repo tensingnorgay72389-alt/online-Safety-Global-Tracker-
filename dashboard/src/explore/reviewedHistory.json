@@ -87456,6 +87456,98 @@
       "role": "Legislator",
       "office": "House of Lords · Justice and Home Affairs Committee Chair",
       "span": "Co-signed by Baroness Bertin; paragraphs 6, 8, 12, 13 and 14 to 21"
+    },
+    {
+      "market": "IN",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "origin": "Historical review · actual official parliamentary PDF",
+      "stance": "",
+      "proposition": "",
+      "id": "IN-LS-ORAL-20260311-RAMESH-WORKSHOPS-Q",
+      "date": "2026-03-11",
+      "kind": "Question",
+      "stage": "Oral supplementary question",
+      "speaker": "C. M. Ramesh",
+      "office": "Lok Sabha",
+      "role": "Legislator",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child online safety workshops and outcomes",
+      "title": "C. M. Ramesh · child online safety workshops",
+      "summary": "Asked whether Andhra Pradesh data were available on government workshops involving schools, students, teachers, police and volunteers. He sought evidence of the workshops’ impact on schoolchildren.",
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/e8b52acc-187d-46a4-80a0-7d735bdaaff9/content#page=56",
+      "citations": [
+        "https://elibrary.sansad.in/server/api/core/bitstreams/e8b52acc-187d-46a4-80a0-7d735bdaaff9/content#page=56",
+        "https://elibrary.sansad.in/server/api/core/bitstreams/e8b52acc-187d-46a4-80a0-7d735bdaaff9/content#page=57"
+      ],
+      "span": "Lok Sabha original sitting record, printed pp. 54 to 55, March 11, 2026",
+      "group": "IN-LS-ORAL-20260311-RAMESH-WORKSHOPS",
+      "target": "IN-LS-ORAL-20260311-RAMESH-WORKSHOPS-A"
+    },
+    {
+      "market": "IN",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "origin": "Historical review · actual official parliamentary PDF",
+      "stance": "",
+      "proposition": "",
+      "id": "IN-LS-ORAL-20260311-RAMESH-WORKSHOPS-A",
+      "date": "2026-03-11",
+      "kind": "Response",
+      "stage": "Official oral ministerial response",
+      "speaker": "Ashwini Vaishnaw",
+      "office": "Minister of Electronics and Information Technology",
+      "role": "Minister",
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Child online safety workshops and outcomes",
+      "title": "Ashwini Vaishnaw · child safety and digital safeguards",
+      "summary": "Vaishnaw emphasized protecting children from AI-generated and user-published material. He cited the Communications and IT Standing Committee’s study under Nishikant Dubey and broad agreement in the consultative committee on further safety steps. He invited suggestions but gave no Andhra Pradesh figures or workshop impact data.",
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/e8b52acc-187d-46a4-80a0-7d735bdaaff9/content#page=57",
+      "citations": [
+        "https://elibrary.sansad.in/server/api/core/bitstreams/e8b52acc-187d-46a4-80a0-7d735bdaaff9/content#page=57"
+      ],
+      "span": "Lok Sabha original sitting record, printed p. 55, March 11, 2026",
+      "group": "IN-LS-ORAL-20260311-RAMESH-WORKSHOPS",
+      "target": "IN-LS-ORAL-20260311-RAMESH-WORKSHOPS-Q"
+    },
+    {
+      "market": "IN",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "origin": "Historical review · actual official parliamentary PDF",
+      "stance": "",
+      "proposition": "",
+      "id": "IN-WOMEN-CYBER-20260323",
+      "date": "2026-03-23",
+      "kind": "Statement",
+      "stage": "Committee report presented to both Houses · recommendations only",
+      "speaker": "D. Purandeswari",
+      "office": "Chairperson, Committee on the Empowerment of Women, Lok Sabha",
+      "role": "Legislator",
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age-appropriate platform safeguards and child safety reporting",
+      "title": "D. Purandeswari · committee recommendations on digital safety",
+      "summary": "The committee report signed by chair D. Purandeswari recommends age-appropriate social media rules, calibrated usage limits, safer design, AI-driven detection, faster data sharing and transparent reporting on child and women’s safety. These are collective recommendations, not an attributed personal stance, government commitment or enacted requirements.",
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/5f7c700a-94d2-4c76-be7c-bce7dc83a77a/content#page=76",
+      "citations": [
+        "https://elibrary.sansad.in/server/api/core/bitstreams/5f7c700a-94d2-4c76-be7c-bce7dc83a77a/content#page=76",
+        "https://sansad.in/getFile/app/lsscommittee/Empowerment%20of%20Women/18_Empowerment_of_Women_4.pdf?source=app#page=76",
+        "https://elibrary.sansad.in/items/97be5ddd-68ee-4198-8ca1-eaa2a288cccd"
+      ],
+      "span": "Fourth Report, presented March 23, 2026, printed p. 70; signed chair introduction, p. vi"
     }
   ],
   "corrections": {

@@ -16,7 +16,7 @@
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 68,
+  "fallbackMapped": 70,
   "rows": [
     {
       "market": "AE",
@@ -3548,7 +3548,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://elibrary.sansad.in/server/api/discover/search/objects?scope=571cd23f-4973-410f-a639-dabb4cbd805b",
+        "label": "Official Sansad digital library committee report API",
+        "scope": "Actual dated Lok Sabha report catalogue and original PDF chain recovered; report dates separate from accession. Latest December 3 in tested list."
+      }
     },
     {
       "market": "IN",
@@ -3609,7 +3614,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://elibrary.sansad.in/server/api/discover/search/objects?scope=571cd23f-4973-410f-a639-dabb4cbd805b",
+        "label": "Official Sansad digital library committee report API",
+        "scope": "Lok Sabha repository includes reports presented to both Houses, including March 23 child-safety recommendations. Separate Rajya Sabha-only committee archive and hearing records remain unresolved."
+      }
     },
     {
       "market": "IN",
@@ -10579,7 +10589,7 @@
       "weeklyBodySample": false
     }
   ],
-  "note": "National priority route recovery: UK Parliament committee data APIs and original inquiry transcripts retrieved; DICT original documents retrieved through official CDN. Exact inaccessible webpages and Thai unresolved data remain separately tracked. US state recovery deferred in favor of national markets.",
+  "note": "National priority route recovery: official India digital library committee report API validated, including full original body chain and reports presented to both Houses. UK committee documents and DICT originals recovered earlier. Exact inaccessible routes and partial alternatives tracked separately; US states deferred.",
   "followupChecked": 55,
   "followupAdditional": 29,
   "nextFollowupChecked": 40,
