@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "registered": 1063,
+  "registered": 1065,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 920,
-  "http200": 646,
+  "countedProbeAttempts": 965,
+  "http200": 684,
   "rows": [
     {
       "market": "AE",
@@ -113,10 +113,10 @@
     },
     {
       "market": "PH",
-      "registered": 38,
-      "targetedProbes": 116,
-      "http200": 58,
-      "note": "Actual official Senate September 7 and May 6 journals, SB 1819 third-reading draft and SB 2299 scanned filed bill, and House HB11566 scanned third-reading PDF retrieved. Fourteen other targeted routes either blocked or indexed only; full Senate SMART Kids third-reading text and final enrolled SAGIP BATA text still unavailable. PIA news/press articles and Senate library mirror returned HTTP403; House document-directory HTTP200 had zero bytes, not an index. NPC news hub, press statements, public advisories and press releases now reach real pages. Original dated September 22 and 23, October 19 and December 17 articles retrieved. Latest press-release card December 19, and final enacted SAGIP BATA / SMART Kids text remains unverified. PNA commercial-use terms restrict automated reuse; manual source lead only. DICT government CDN yielded three actual official documents (Citizens Charter, National Digital Connectivity Plan and confirming circular); national news and Senate alternative issuance archives remain inaccessible. NGP homepage is a JS shell. DOJ cybercrime alternate domain and PCO mirror returned 403. Philippine News Agency current site/listings and original article reachable, but publisher terms restrict commercial use; manual discovery only, no automatic archive or article reproduction. Official CWC news archive pages 1 to 20 reached two-year cutoff (113 unique dated article links, two untitled entries), two exact policy-related article bodies and one provincial government workshop body verified. CWC native archive registered. Social Technology Bureau Project SAFE original program page retrieved, not a dated new law. UniFAST original enacted RA11930 PDF recovered; complete function-specific section 9/35 reviewed. Senate alternative library, PCW text, NCC-OSAEC IRR and DOJ mirror remained inaccessible."
+      "registered": 40,
+      "targetedProbes": 161,
+      "http200": 96,
+      "note": "Actual official Senate September 7 and May 6 journals, SB 1819 third-reading draft and SB 2299 scanned filed bill, and House HB11566 scanned third-reading PDF retrieved. Fourteen other targeted routes either blocked or indexed only; full Senate SMART Kids third-reading text and final enrolled SAGIP BATA text still unavailable. PIA news/press articles and Senate library mirror returned HTTP403; House document-directory HTTP200 had zero bytes, not an index. NPC news hub, press statements, public advisories and press releases now reach real pages. Original dated September 22 and 23, October 19 and December 17 articles retrieved. Latest press-release card December 19, and final enacted SAGIP BATA / SMART Kids text remains unverified. PNA commercial-use terms restrict automated reuse; manual source lead only. DICT government CDN yielded three actual official documents (Citizens Charter, National Digital Connectivity Plan and confirming circular); national news and Senate alternative issuance archives remain inaccessible. NGP homepage is a JS shell. DOJ cybercrime alternate domain and PCO mirror returned 403. Philippine News Agency current site/listings and original article reachable, but publisher terms restrict commercial use; manual discovery only, no automatic archive or article reproduction. Official CWC news archive pages 1 to 20 reached two-year cutoff (113 unique dated article links, two untitled entries), two exact policy-related article bodies and one provincial government workshop body verified. CWC native archive registered. Social Technology Bureau Project SAFE original program page retrieved, not a dated new law. UniFAST original enacted RA11930 PDF recovered; complete function-specific section 9/35 reviewed. Senate alternative library, PCW text, NCC-OSAEC IRR and DOJ mirror remained inaccessible. Quezon public school-division repository form successfully executed in an anonymous session. Both weekly catalogs parsed ten dated metadata leads, none with relevant titles. Two-year targeted searches returned five historical original PDF leads, all retrieved. Central DepEd remains inaccessible. Tangub regional catalog and two complete original scanned attachments verified."
     },
     {
       "market": "PK",
@@ -1303,6 +1303,27 @@
       "url": "https://mdes.go.th/news/detail/11469-%E0%B8%A3%E0%B8%A1%E0%B8%8A-%E0%B8%94%E0%B8%B5%E0%B8%AD%E0%B8%B5-%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%B7%E0%B8%AD-META-%E0%B8%A2%E0%B9%89%E0%B8%B3%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%81%E0%B8%B2%E0%B8%A3-Online-Safety-%E0%B8%A2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%95%E0%B8%A3%E0%B8%B0%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%B9%E0%B9%89%E0%B8%9A%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%81%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C-%E0%B8%94%E0%B8%B9%E0%B9%81%E0%B8%A5%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B8%AD%E0%B8%94%E0%B8%A0%E0%B8%B1%E0%B8%A2%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81-%E0%B9%80%E0%B8%A2%E0%B8%B2%E0%B8%A7%E0%B8%8A%E0%B8%99",
       "status": "Original ministry article retrieved, named speaker and exact date verified. Account verification, AI content labeling and parental literacy discussed.",
       "class": "Official named ministerial release"
+    },
+    {
+      "market": "PH",
+      "title": "DepEd Quezon public division memoranda and advisories",
+      "url": "https://quezon.deped.gov.ph/communication/anhPQkpnOHNYM24rM2ZnSnA4QmJUQ3c1WFdteGYxSGpYMzd1Yk9RbkhvMnRJV3RkRk5GeklIOWNDYmVVM25jcg==",
+      "status": "Public anonymous form and advertised read-only POST verified. Two weekly categories returned ten dated metadata leads, with no relevant titles. Targeted 2025 and 2026 topic searches returned five historical PDFs, all retrieved. Posting dates are separate from signing dates. Regional coverage only.",
+      "class": "Official regional education repository"
+    },
+    {
+      "market": "PH",
+      "title": "DepEd Tangub 2026 division memorandum catalog",
+      "url": "https://tangub.deped.gov.ph/2026-division-memorandum/",
+      "status": "Actual 461-row table and two complete scanned circulars recovered. One PDF was truncated by the response size cap. National memo 055 dated September 17 visually checked. School administration rather than platform regulation.",
+      "class": "Official regional education document archive"
+    },
+    {
+      "market": "PH",
+      "title": "Philippine Information Agency current public catalog",
+      "url": "https://pia.gov.ph/",
+      "status": "Seven direct probes returned HTTP 403, including index and specific articles. Indexed text is available for discovery; no actual body route certified.",
+      "class": "Access restricted"
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."

@@ -16,7 +16,7 @@
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 83,
+  "fallbackMapped": 84,
   "rows": [
     {
       "market": "AE",
@@ -6511,7 +6511,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://quezon.deped.gov.ph/communication/anhPQkpnOHNYM24rM2ZnSnA4QmJUQ3c1WFdteGYxSGpYMzd1Yk9RbkhvMnRJV3RkRk5GeklIOWNDYmVVM25jcg==",
+        "label": "DepEd Quezon public division memorandum and advisory repository",
+        "scope": "Official regional repository: two current weekly categories and five relevant historical originals verified, including two attached national advisories. National central DepEd archive remains unavailable."
+      }
     },
     {
       "market": "PH",
@@ -10654,7 +10659,7 @@
       "weeklyBodySample": false
     }
   ],
-  "note": "Official Journal Cellar yielded 53 original European Parliament verbatim reports, with late publication and no 2026 sitting coverage. Thai Gazette original visually reviewed, native printed date preserved while numerical OCR remains partial. OBEC executive news supplies a validated education agency alternative. Exact national and state endpoint failure counts are unchanged.",
+  "note": "Thai Gazette and DepEd Quezon originals have strengthened source verification. Quezon regional education archive uses publisher-advertised public document search; weekly titles are screened and repository posting dates kept distinct from printed dates. Exact national and state endpoint failure counts are unchanged.",
   "followupChecked": 55,
   "followupAdditional": 29,
   "nextFollowupChecked": 40,

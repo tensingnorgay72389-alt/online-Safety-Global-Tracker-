@@ -89631,6 +89631,198 @@
       "target": "",
       "stance": "Supports stronger child-harm protections and screen-time guidance",
       "proposition": "Child online harms and cyberbullying safeguards"
+    },
+    {
+      "id": "PH-PCO-20260922-CASTRO-DIGITAL-SAFETY",
+      "market": "PH",
+      "instrument": "",
+      "date": "2026-09-22",
+      "kind": "Statement",
+      "stage": "Palace press briefing and release",
+      "title": "Claire Castro announces Digital School Safety Campaign",
+      "summary": "Castro announced a planned school pilot covering safe chat, grooming and exploitation, cyberbullying, privacy, responsible social media and gaming, harmful content, screen time and well-being. DepEd will coordinate with DICT, CICC, police, health agencies, local authorities and medical societies before nationwide rollout.",
+      "url": "https://pco.gov.ph/press-briefing/20260922-malacanang-press-briefing-of-palace-press-officer-and-pco-undersecretary-claire-castro/",
+      "citations": [
+        "https://pco.gov.ph/press-briefing/20260922-malacanang-press-briefing-of-palace-press-officer-and-pco-undersecretary-claire-castro/",
+        "https://pco.gov.ph/news_releases/palace-deped-to-launch-digital-safety-campaign-to-protect-students-online/"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "School digital safety education and multi-agency prevention",
+      "priority": true,
+      "origin": "Official PCO indexed press briefing and release. Direct source retrieval unavailable.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Claire Castro",
+      "office": "Palace Press Officer and Presidential Communications Office Undersecretary",
+      "role": "Government official",
+      "target": "",
+      "stance": "Supports school-based digital safety education",
+      "proposition": "School digital safety education and multi-agency prevention"
+    },
+    {
+      "id": "PH-CICC-20261120-PARAISO-SAFE-SCHOOLS",
+      "market": "PH",
+      "instrument": "",
+      "date": "2026-11-20",
+      "kind": "Statement",
+      "stage": "Attributed state news report of November 19 memorandum of agreement",
+      "title": "Renato Paraiso on CICC and Safe Schools Philippines partnership",
+      "summary": "Paraiso presented the agreement as a coordinated effort to protect children in schools and online. CICC will provide online safety information, incident-reporting and evidence-preservation guidance, and referrals to law enforcement. Safe Schools Philippines will engage schools, parents, volunteers and community partners.",
+      "url": "https://www.pna.gov.ph/article/cicc-safe-schools-ph-partner-to-protect-kids-online",
+      "citations": [
+        "https://www.pna.gov.ph/article/cicc-safe-schools-ph-partner-to-protect-kids-online"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child safety reporting and school-community cooperation",
+      "priority": true,
+      "origin": "Manually reviewed attributed Philippine News Agency reporting. Agreement text not recovered.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Renato Paraiso",
+      "office": "Cybercrime Investigation and Coordinating Center",
+      "role": "Undersecretary / Executive Director",
+      "target": "",
+      "stance": "Supports school-community online safety cooperation",
+      "proposition": "Child safety reporting and school-community cooperation"
+    },
+    {
+      "id": "PH-CICC-20261214-PARAISO-CATCHUP",
+      "market": "PH",
+      "instrument": "",
+      "date": "2026-12-14",
+      "kind": "Statement",
+      "stage": "Attributed government news report of program launch",
+      "title": "Renato Paraiso: CATCH-UP and Digital Parenting 101",
+      "summary": "CICC launched training for students and parents covering online privacy, safety features, household communication and reporting illegal activity to the CICC hotline. Paraiso emphasized practical digital safety skills. GCash contributed an online financial safety session. The program creates no new platform duty.",
+      "url": "https://www.pna.gov.ph/article/cicc-launches-project-catch-up-to-promote-safe-internet-use",
+      "citations": [
+        "https://www.pna.gov.ph/article/cicc-launches-project-catch-up-to-promote-safe-internet-use"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Parent and youth digital safety literacy",
+      "priority": true,
+      "origin": "Manually reviewed attributed Philippine News Agency reporting, not an original statutory document.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Renato Paraiso",
+      "office": "Cybercrime Investigation and Coordinating Center",
+      "role": "Undersecretary / Executive Director",
+      "target": "",
+      "stance": "Supports parental digital safety education and reporting",
+      "proposition": "Parent and youth digital safety literacy"
+    },
+    {
+      "id": "PH-DICT-20261126-DECLARO-META",
+      "market": "PH",
+      "instrument": "",
+      "date": "2026-11-26",
+      "kind": "Statement",
+      "stage": "Attributed government news report of memorandum of understanding",
+      "title": "Robert Joseph De Claro signs online safety cooperation agreement with Meta",
+      "summary": "De Claro announced cooperation with Meta on child exploitation prevention, age-appropriate online experiences, scams, impersonation, harmful AI-generated content and family digital literacy. He emphasized measurable outcomes from the partnership. DICT and Meta signed a voluntary cooperation agreement, whose full text remains unavailable.",
+      "url": "https://www.pna.gov.ph/article/dict-meta-ink-pact-vs-online-scams-child-exploitation",
+      "citations": [
+        "https://www.pna.gov.ph/article/dict-meta-ink-pact-vs-online-scams-child-exploitation"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform safety cooperation and digital literacy",
+      "priority": true,
+      "origin": "Manually reviewed attributed Philippine News Agency article, November 26 signing and ministerial remarks. Full MOU not recovered.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Robert Joseph De Claro",
+      "office": "Department of Information and Communications Technology",
+      "role": "Government minister",
+      "target": "",
+      "stance": "Supports measurable platform safety cooperation",
+      "proposition": "Platform safety cooperation and digital literacy"
+    },
+    {
+      "id": "PH-DEPED-ADVISORY-004-2026",
+      "market": "PH",
+      "instrument": "",
+      "date": "2026-01-06",
+      "kind": "Policy",
+      "stage": "Informational education advisory",
+      "title": "DepEd Advisory 004, s. 2026: Minecraft Education competition",
+      "summary": "DepEd circulated information about FELTA and Microsoft Philippines’ sixth Minecraft Education competition, planned for March 7. The project targets school learners’ digital literacy, creativity, teamwork and environmental awareness. The notice expressly serves informational purposes, without government endorsement or confirmation the event occurred.",
+      "url": "https://quezon.deped.gov.ph/storage/uploads/official-website/communications/DA_009%2C_S._2026-nuNHE6KiQ77r15kv2rin.pdf#page=2",
+      "citations": [
+        "https://quezon.deped.gov.ph/storage/uploads/official-website/communications/DA_009%2C_S._2026-nuNHE6KiQ77r15kv2rin.pdf#page=2",
+        "https://quezon.deped.gov.ph/storage/uploads/official-website/communications/DA_009%2C_S._2026-nuNHE6KiQ77r15kv2rin.pdf#page=1"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Educational gaming and digital skills",
+      "priority": true,
+      "origin": "Actual two-page government PDF, national advisory dated 2026-01-06. Quezon notice dated 2026-01-09, repository posted 2026-01-13. Printed dates visually checked.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-DEPED-ADVISORY-168-2026",
+      "market": "PH",
+      "instrument": "",
+      "date": "2026-09-04",
+      "kind": "Policy",
+      "stage": "Informational education advisory",
+      "title": "DepEd Advisory 168, s. 2026: Minecraft Education competition",
+      "summary": "DepEd circulated information about FELTA and Microsoft Philippines’ seventh Minecraft Education competition, planned for December 5. Quezon’s notice required voluntary participation, protection of class time and no required participation fees. The national advisory is informational rather than an endorsement. Event occurrence remains unverified.",
+      "url": "https://quezon.deped.gov.ph/storage/uploads/official-website/communications/da_362_26_5mhPZSIREzuOwNmv.pdf#page=2",
+      "citations": [
+        "https://quezon.deped.gov.ph/storage/uploads/official-website/communications/da_362_26_5mhPZSIREzuOwNmv.pdf#page=2",
+        "https://quezon.deped.gov.ph/storage/uploads/official-website/communications/da_362_26_5mhPZSIREzuOwNmv.pdf#page=1"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Educational gaming and digital skills",
+      "priority": true,
+      "origin": "Actual two-page government PDF, national advisory dated 2026-09-04. Quezon notice dated 2026-10-09, repository posted 2026-10-14. Printed dates visually checked.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "PH-DEPED-DM055-2026-SCHOOL",
+      "market": "PH",
+      "instrument": "",
+      "date": "2026-09-17",
+      "kind": "Implementation",
+      "stage": "School-level implementation memorandum",
+      "title": "DepEd Memorandum 055: learner formation officers and bullying reports",
+      "summary": "DepEd clarified designation of learner formation officers in basic education schools and community learning centers. Officers distribute anti-bullying policies, enable anonymous reports, handle complaints confidentially and consolidate statistics subject to privacy requirements. These duties apply to schools, not digital platform operators.",
+      "url": "https://tangub.deped.gov.ph/wp-content/uploads/2026/09/divmemo348_2026.pdf#page=2",
+      "citations": [
+        "https://tangub.deped.gov.ph/wp-content/uploads/2026/09/divmemo348_2026.pdf#page=2",
+        "https://tangub.deped.gov.ph/wp-content/uploads/2026/09/divmemo348_2026.pdf#page=4"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "School bullying complaints and safeguarding",
+      "priority": true,
+      "origin": "Actual scanned national memorandum attached to Tangub division circular, printed September 17 date visually verified. School-only context; no platform classification change.",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
     }
   ],
   "corrections": {
