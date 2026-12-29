@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "registered": 1054,
+  "registered": 1055,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 626,
-  "http200": 401,
+  "countedProbeAttempts": 644,
+  "http200": 416,
   "rows": [
     {
       "market": "AE",
@@ -99,10 +99,10 @@
     },
     {
       "market": "MY",
-      "registered": 39,
-      "targetedProbes": 18,
-      "http200": 11,
-      "note": "Full provisional November 11 Dewan Rakyat transcript retrieved and exact question/response turns checked. MCMC CPC original HTTP403; ministry alternate returned 441-byte shell, not a PDF. Joint December 24 implementation announcement corroborated via attributed public reporting, not official original."
+      "registered": 40,
+      "targetedProbes": 36,
+      "http200": 26,
+      "note": "Full provisional November 11 Dewan Rakyat transcript retrieved and exact question/response turns checked. MCMC CPC original HTTP403; ministry alternate returned 441-byte shell, not a PDF. Joint December 24 implementation announcement corroborated via attributed public reporting, not official original. Act 866 exact AGC catalogue and all nine linked P.U. Gazette PDFs recovered, date-stamped; actual parent Act plus ten total original legal documents. MCMC direct codes and consultation archives remain inaccessible. Minister’s indexed press article returned HTML shell; Bernama branded route returned empty body; MOE root and guide 403, PMO alternative 503."
     },
     {
       "market": "NP",
@@ -1198,6 +1198,13 @@
       "title": "Philippine News Agency publication archive",
       "url": "https://www.pna.gov.ph/terms-of-use",
       "status": "Current public listing and article retrieved; commercial use requires consent. No automated ingestion or public reproduction."
+    },
+    {
+      "market": "MY",
+      "class": "Official Act-specific Gazette catalogue",
+      "title": "Attorney General’s Chambers Act 866",
+      "url": "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ",
+      "status": "Ten exact original documents recovered (Act and nine subsidiary instruments). Registered recurring parser and separate publication-date checking."
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."

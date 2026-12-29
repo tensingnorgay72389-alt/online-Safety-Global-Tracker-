@@ -533,7 +533,7 @@ for (const r of register.regulations) {
       'Legislation',
       true,
     )
-  else if (r.effective_date)
+  else if (r.effective_date && id !== 'MY-OSP-REGS-2026')
     milestone(
       id + '-effective',
       r.effective_date,

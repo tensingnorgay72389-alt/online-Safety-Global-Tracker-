@@ -98,6 +98,8 @@ def archive_indexed(url):
     from .np_notices import SEEDS as np_notice_sources, QUESTIONS as np_question_sources
     if url in np_notice_sources:return "Nepal official recent agenda and bulletin archive; printed sitting dates only, publication dates and verbatim coverage remain unresolved"
     if url in np_question_sources:return "Nepal official Q&A session publication catalogue; original PDF links retained, exact publication and per-question dates require historical review"
+    from .my_agc_onsa import is_source as my_onsa_source
+    if my_onsa_source(url):return "Malaysia AGC official Act 866 Gazette publication and subsidiary legislation catalogue; exact document bodies independently verified"
     from .np_government_cms import is_source as np_cms_source
     if np_cms_source(url):return "Nepal official publisher CMS posting dates and original attachment leads; original PDF and legal or meeting dates require independent confirmation"
     from .np_government_portal import SEED as np_government_feed

@@ -1165,6 +1165,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         if ftc_rows is not None:
             yield from ftc_rows
             return
+    if source.market=="my":
+        from .my_agc_onsa import response as my_onsa_response
+        my_onsa=my_onsa_response(url,data,source,detail,listing_title,listing_published,pdf_text,since,until)
+        if my_onsa is not None:
+            yield from my_onsa
+            return
     if source.market=="br":
         from .br_speech_archive import response as br_plenary_response
         br_plenary=br_plenary_response(url,data,source,listing_title,listing_published)

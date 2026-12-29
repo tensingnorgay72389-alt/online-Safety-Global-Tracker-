@@ -3787,7 +3787,7 @@ export const politics:Record<string,PoliticalDigest>={
  "JP-DIET-122104889X02620260715-57":{"text": "Furukawa supported age-appropriate content and services, with attention to effectiveness and social media’s role in offering support. He said the government would consult widely on blanket age restrictions. An expert draft raised platform risk assessment, age assurance, protective measures and disclosure; the agency targeted a concrete policy direction within 2026.", "source": "https://kokkai.ndl.go.jp/api/speech?speechID=122104889X02620260715_057&recordPacking=json", "basis": "Reviewed primary source"},
  "JP-DIET-122115104X00820260602-11":{"text": "Ueno called for proactive digital ethics education in schools to protect children. She referred to the G7 common principles under discussion and Japan’s expert panel considering provider age verification. Her explicit request concerned education and teacher capacity; she did not endorse a particular social media age limit or verification method.", "source": "https://kokkai.ndl.go.jp/api/speech?speechID=122115104X00820260602_011&recordPacking=json", "basis": "Reviewed primary source"},
  "MY-DR-20261111-WONG-AGE-Q":{"text": "Wong asked for the number of existing accounts verified and accounts belonging to under-16 users restricted, broken down by platform. She asked about action against providers failing verification requirements and the six-month transition. In a supplementary intervention, she queried the absence of figures and how MCMC would assess platform compliance.", "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-11?q=Insuran", "basis": "Reviewed primary source"},
- "MY-DR-20261111-TEO-AGE-A":{"text": "Teo said MCMC issued Section 30 directions to Meta, TikTok and Google to implement age verification, with Section 32 notices seeking implementation data. She pledged monitoring and engagement during transition. Failure to comply with Child Protection Code verification duties could constitute noncompliance under Section 18 and lead to regulatory action.", "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-11?q=Insuran", "basis": "Reviewed primary source"},
+ "MY-DR-20261111-TEO-AGE-A":{"text": "Teo confirmed Section 30 directions to Meta, TikTok and Google and Section 32 notices seeking data. Implementation was expected in early January; account figures follow transition. Safety plans were due December 28, 2026, corroborated by the Gazette and state broadcaster. Noncompliance risks enforcement.", "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-11?q=Insuran", "basis": "Reviewed primary source"},
  "MY-DN-20261209-WONG-GAMES-Q":{"text": "Wong asked whether the government planned to extend age and digital identity verification requirements to online gaming providers, particularly platforms with many children and teenagers. The question concerns the possible extension of a social media requirement. It establishes parliamentary interest, without demonstrating that he supports a specified gaming age restriction.", "source": "https://www.bernama.com/en/news.php?id=2645819", "basis": "Attributed media report"},
  "MY-DN-20261209-TEO-GAMES-A":{"text": "Teo confirmed continued review of game age limits, verification, content and interactions, with no special social-media-style licensing contemplated. Industry consultations informed a voluntary gaming subcode. She identified Section 99 and possible financial penalties, alongside other provisions of the Communications and Multimedia Act, as potential enforcement options subject to further assessment.", "source": "https://www.bernama.com/en/news.php?id=2645819", "basis": "Attributed media report"},
  "KH-MPTC-20250814-CHANNAY-COP":{"text": "Channay advocated a shared reporting and case-management system alongside an interministerial monitoring group. She linked these initiatives to industry adoption of existing Child Online Protection Guidelines and effective identification of abuse trends using platform data. The proposed mechanisms would inform policy and help coordinate handling of harmful-content reports.", "source": "https://new.mptc.cloud/en/2025/08/secretary-of-state-prak-channay-led-a-meeting-on-the-establishment-of-an-inter-ministerial-working-group-for-online-content-monitoring/", "basis": "Reviewed primary source"},
@@ -20395,7 +20395,7 @@ Object.assign(detailedLaws,{
       {
         "sector": "Social media",
         "provision": "Reg. 2(1) to (3)",
-        "text": "Submit safety plan within 180 days of commencement or subsequent license effective date; update regularly, submit annually and upon material changes."
+        "text": "Submit first plan by December 28, 2026 for existing licensees, or within 180 days of a subsequent license effective date; update regularly, submit annually and upon material changes."
       },
       {
         "sector": "Social media",
@@ -26260,5 +26260,174 @@ Object.assign(politics,{
   "BR-PL2338-DEBATE-20261221-PIMENTA": {
     "source": "https://escriba.camara.leg.br/escriba-servicosweb/pdf/85802#page=7",
     "text": "Reaffirmed the Lula government’s commitment to passage. Preferred an immediate vote but accepted February and argued that regulation was essential to sovereignty given the power of large technology firms."
+  }
+})
+
+// Original AGC subsidiary regulations; source-retrieved exact Gazette copies.
+Object.assign(detailedLaws,{
+  "MY-ONSA-PERIOD-465-2025": {
+    "source": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3269307/PUA%20465_2025.pdf",
+    "scope": "Licensed applications and content applications service providers, users and MCMC under Act 866; differentiated timelines for priority harmful content and other harmful content, reports and appeals.",
+    "authority": "MCMC / Online Safety Appeal Tribunal as applicable",
+    "tierNote": "Gazetted December 30, 2025; effective January 1, 2026. Priority harmful content and other harmful content have distinct response periods.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Schedule items 1 to 3",
+        "text": "Provide requested safety mechanism information within seven days; acknowledge official-channel user reports within one hour; assess and notify status within 12 hours of acknowledgment."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Items 4 to 5",
+        "text": "Users have 15 days to inquire into report dismissal; provider sends written decision within seven days."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Items 6 to 7",
+        "text": "Priority harmful content: initial all-user inaccessibility for 24 hours; permanently restrict or restore within one hour of determining classification."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Items 8 to 9",
+        "text": "Users have 15 days to challenge priority-harm actions; provider responds within five days."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Items 10 to 13",
+        "text": "Other harmful content: may restrict within four hours of nondismissal; temporary restriction 24 hours; permanently restrict confirmed content within 12 hours of determination; restore nonharmful content within four hours."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Items 14 to 15, 20 to 21",
+        "text": "Users have 15 days to challenge ordinary harmful-content and specified blocking actions; provider replies in seven or five days respectively."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Items 16 to 19",
+        "text": "MCMC acknowledges user reports in one hour; assessment and status within 24 hours; dismissal inquiry within 15 days and Commission reply within seven days."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Reg. 3",
+        "text": "Provider failing permanent restriction deadlines at items 7(a) or 12 commits offense punishable on conviction by up to RM1 million."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official Act 866 catalogue",
+        "url": "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ"
+      }
+    ]
+  },
+  "MY-ONSA-FEES-466-2025": {
+    "source": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3274709/PUA%20466_2025.pdf",
+    "scope": "Commission register of directions under Act 866 s.31. Applies to persons inspecting or obtaining copies; administrative fees rather than platform safety design duties.",
+    "authority": "MCMC / Online Safety Appeal Tribunal as applicable",
+    "tierNote": "Gazetted December 30, 2025; effective January 1, 2026. Procedural requirements apply within the instrument’s scope.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Reg. 2, Schedule",
+        "text": "Pay RM100 to inspect the register of directions; copies or extracts cost RM1 per page."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official Act 866 catalogue",
+        "url": "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ"
+      }
+    ]
+  },
+  "MY-ONSA-UNDERTAKING-469-2025": {
+    "source": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3276929/PUA%20469_2025.pdf",
+    "scope": "Prescribed undertaking by licensed applications and content applications service providers under Act 866 s.36(1), relating to Part III duties.",
+    "authority": "MCMC / Online Safety Appeal Tribunal as applicable",
+    "tierNote": "Gazetted December 30, 2025; effective January 1, 2026. Procedural requirements apply within the instrument’s scope.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Reg. 2, Schedule",
+        "text": "Use prescribed form; acknowledge Act 866 duties and provide unconditional, irrevocable undertaking to comply."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Schedule",
+        "text": "Identify actions for harmful-content mitigation, user guidelines and safety settings, reporting and assistance, child safeguards, priority-harm restriction and online safety plans."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Schedule",
+        "text": "Identify licensee and authorized signatory; submit form to Commission."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official Act 866 catalogue",
+        "url": "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ"
+      }
+    ]
+  },
+  "MY-ONSA-TRIBUNAL-478-2025": {
+    "source": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3279049/PUA%20478_2025.pdf",
+    "scope": "Appeals of Commission written instructions, determinations, directions or decisions under Act 866; procedure for appellants, other parties, Commission and Tribunal.",
+    "authority": "MCMC / Online Safety Appeal Tribunal as applicable",
+    "tierNote": "Gazetted December 31, 2025; effective January 1, 2026. Procedural requirements apply within the instrument’s scope.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Regs. 3 to 6",
+        "text": "File notice in prescribed form with supporting documents within 45 days after service of Commission decision; serve signed/sealed copies on Commission and other parties within 14 days of receiving them; file proof."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Regs. 7 to 8",
+        "text": "MCMC delivers decision, facts, grounds and relevant documents within 45 days after service; Secretary prepares appeal record within 14 days of receipt."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Second Schedule",
+        "text": "Filing fee RM1,000; appeal record RM0.50 per page; decision RM50 per copy, specified certified documents RM10 per copy."
+      },
+      {
+        "sector": "General / other",
+        "provision": "First Schedule",
+        "text": "Use prescribed forms for filing, proof of service, witness summons and withdrawal; tribunal processes and orders govern subsequent proceedings."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official Act 866 catalogue",
+        "url": "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ"
+      }
+    ]
+  },
+  "MY-ONSA-COMPOUND-245-2026": {
+    "source": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3582943/PUA%20245_2026.pdf",
+    "scope": "Specified offenses under Act 866 and the Period and Online Safety Plan Regulations. Provides a mechanism to settle compoundable offenses with Public Prosecutor consent, rather than creating new safety obligations.",
+    "authority": "MCMC / Online Safety Appeal Tribunal as applicable",
+    "tierNote": "Gazetted June 30, 2026; effective July 1, 2026. Procedural requirements apply within the instrument’s scope.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Regs. 2 to 3, First Schedule",
+        "text": "MCMC Chairman may offer to compound scheduled offenses with written Public Prosecutor consent. Includes missed content restriction time limits under P.U. (A) 465 reg.3 and plan regulation offenses under P.U. (A) 244 reg.5."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Regs. 3 to 5",
+        "text": "Offer valid 30 days from receipt or written extension. Return prescribed acceptance form and pay in full; Commission issues official receipt and no further proceedings are taken for the offense."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Reg. 6",
+        "text": "Nonpayment within the specified period permits prosecution without further notice."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official Act 866 catalogue",
+        "url": "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg2NiZsYW5nPUJJ"
+      }
+    ]
   }
 })
