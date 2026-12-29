@@ -35,3 +35,11 @@ assert.match(coverage,/Instrument evidence and review notes/)
 assert.match(coverage,/Market-level assessment evidence and limitations/)
 assert.match(coverage,/Market category totals and reconciliation/)
 console.log('Dashboard presentation checks passed')
+
+// Source-health attempt counts are independent of weekly collection coverage.
+import recovery from '../src/explore/sourceRecoverySnapshot.json' with {type:'json'}
+assert.equal(recovery.rows.length,recovery.originalFailures)
+assert.equal(recovery.rows.filter(r=>r.state==='unresolved').length,recovery.unresolved)
+assert.equal(recovery.rows.filter(r=>r.state!=='unresolved').length,recovery.retrieved)
+assert.equal(recovery.rows.filter(r=>r.state==='dated leads').length,recovery.dated)
+assert.equal(recovery.retrieved+recovery.unresolved,recovery.originalFailures)

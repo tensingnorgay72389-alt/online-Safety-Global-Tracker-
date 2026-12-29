@@ -227,3 +227,11 @@ main :is(.stakeholder-spectrum,.stakeholder-rings) :is(.spectrum-person-list art
 @media(prefers-reduced-motion: reduce) {
   main :is(.overview,.explore,.developments) * { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Source audit: show recovery outcomes before opening a long route list. */
+.recovery-metrics { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin:16px 0; }
+.recovery-metrics>div { background:var(--policy-raised); border:1px solid var(--policy-line); border-radius:8px; padding:12px; }
+.recovery-metrics strong { display:block; font-size:28px; font-weight:600; font-variant-numeric:tabular-nums; line-height:1.15; color:var(--policy-ink); }
+.recovery-metrics span { display:block; margin-top:6px; font-size:13px; color:var(--policy-muted); }
+.source-recovery label { display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin:12px 0; }
+@media(max-width:700px){ .recovery-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px} }

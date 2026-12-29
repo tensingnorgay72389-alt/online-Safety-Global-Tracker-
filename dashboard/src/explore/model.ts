@@ -698,8 +698,8 @@ const overlay =
 export const historical = overlay?.profiles ?? []
 export const instrumentRelationships = overlay?.relationships ?? []
 export const reviewedCorrections = reviewedHistory.corrections as unknown as Record<string, HistoryProfile>
-export const reviewedCases = reviewedHistory.cases as Record<string, {decision: string; subject?: string; jurisdiction?: string; reason?: string}>
-export const reviewedNotes = reviewedHistory.annotations as Record<string, {text?: string; url?: string; points?: string[]}>
+export const reviewedCases = reviewedHistory.cases as Record<string, {decision: string; subject?: string; jurisdiction?: string; relatedMarkets?: string[]; reason?: string}>
+export const reviewedNotes = reviewedHistory.annotations as Record<string, {text?: string; url?: string; points?: string[]; sources?: {url:string;title:string}[]}>
 
 for (const p of historical) {
   if (instruments.has(p.id) && !seededHistoryAliases.has(p.id)) throw Error('Instrument collision')
@@ -776,10 +776,19 @@ export const weekly = (e: Item) =>
     new Date(Date.parse(asOf) - 7 * 86400000).toISOString().slice(0, 10) &&
   e.date < asOf
 export type Filters = Record<string, string>
+/** One joint enforcement action can appear in every participating
+ * jurisdiction without creating another event or inflating global counts. */
+export function associatedMarkets(e: Item): string[] {
+  const c = reviewedCases[e.id]
+  return c?.decision === 'include' ? [...new Set([c.jurisdiction || e.market, ...(c.relatedMarkets || [])])] : [e.market]
+}
+export function matchesMarket(e: Item, market?: string) {
+  return !market || associatedMarkets(e).includes(market)
+}
 export function matches(e: Item, f: Filters) {
   const a = people.get(e.actor)
   return (
-    (!f.market || e.market === f.market) &&
+    matchesMarket(e, f.market) &&
     (!f.instrument || e.instrument === f.instrument) &&
     (!f.stage || e.stage === f.stage) &&
     (!f.kind || e.kind === f.kind) &&

@@ -3,8 +3,8 @@
   "registered": 1036,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 209,
-  "http200": 130,
+  "countedProbeAttempts": 213,
+  "http200": 134,
   "rows": [
     {
       "market": "AE",
@@ -156,9 +156,9 @@
     {
       "market": "US",
       "registered": 62,
-      "targetedProbes": 3,
-      "http200": 3,
-      "note": "Federal Register public-inspection listing confirmed; prepublication is not final publication."
+      "targetedProbes": 7,
+      "http200": 7,
+      "note": "FTC original joint Roblox announcement, official case docket and 122-page complaint retrieved, plus COPPA warning release. Existing Pennsylvania record enriched with original federal case evidence; federal and Utah views share one global case. Other state and congressional source gaps remain."
     },
     {
       "market": "US-AK",
@@ -526,6 +526,13 @@
     }
   ],
   "candidates": [
+    {
+      "market": "US",
+      "class": "Official original court complaint",
+      "title": "FTC / Pennsylvania / Utah Roblox case 2523015",
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2523015robloxcomplaint.pdf",
+      "status": "Actual HTTP200 original 122-page filed complaint, December 21, 2026. Federal case docket and December 22 press release both retrieved; pending allegations."
+    },
     {
       "market": "NP",
       "class": "Official source recovery",
