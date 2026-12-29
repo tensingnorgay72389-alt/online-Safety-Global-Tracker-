@@ -25847,3 +25847,75 @@ Object.assign(politics, {
     "basis": "Reviewed primary source"
   }
 })
+
+Object.assign(detailedLaws, {
+  "NP-CHILD-AMEND-2083": {
+    "source": "https://digitalsystem.parliament.gov.np/storage/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4/bill_registration/cXi5BbhTDOxFANq4qq5GhbklqSjYryf8Y2I93Y5v.pdf#page=13",
+    "scope": "Proposed first amendment to the Act Relating to Children, 2075, covering child protection, rights enforcement and juvenile justice. Clause 26 expressly adds digital means to existing child harassment offenses. MPs separately propose more specific online, social media and AI-related offenses. No service-specific access control, reporting or operator safety-design regime is specified in the reviewed draft.",
+    "authority": "House of Representatives; Women and Social Affairs Committee; Ministry of Women, Children, Gender and Sexual Minorities and Social Security",
+    "tierNote": "General child protection and offense provisions, without platform risk tiers. Original government bill and individual submitted amendments are different texts; committee adoption and enactment remain unverified.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "Clause 26(1); Act s. 66(2)(ch)",
+        "text": "Add digital means to the child harassment and distress offense. The explanatory note describes social media offenses as the reason for this change."
+      },
+      {
+        "sector": "Social media",
+        "provision": "Submitted amendments 103 to 105, p.46",
+        "text": "Separate MPs propose explicit online child sexual abuse, cyberbullying, blackmail, AI, images, videos and privacy or reputational harm. These are proposed additions, not part of the original filed text."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Clauses 23 to 25",
+        "text": "Restructure the National Child Rights Council and local rights committees; assign enforcement of child rights to child courts."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Clauses 27 to 28",
+        "text": "Require public authorities to arrange temporary protection for children needing rescue and establish rehabilitation support for child victims as needed."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Clause 1(2)",
+        "text": "The bill proposes immediate commencement upon enactment. It is still undergoing committee review, so no operative date is established."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Official bill stage",
+        "url": "https://digital.parliament.gov.np/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4"
+      },
+      {
+        "title": "Individual submitted amendments, p.46",
+        "url": "https://digitalsystem.parliament.gov.np/storage/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4/notice_of_amendment/oiHEKShtmXbOkWIHLvNEyf8VMq2pC0vsOLZG6QQe.pdf#page=46"
+      },
+      {
+        "title": "Ministerial explanation",
+        "url": "https://nepal.gov.np/updates/409950a3-8ddf-4728-9162-be9761995be1"
+      }
+    ]
+  }
+})
+Object.assign(politics, {
+  "NP-CHILD-AMEND-BADI-20260916": {
+    "text": "Badi explained that the amendment addresses legal and practical difficulties implementing the child protection law, including offenses committed through social media and other digital means. She said proposals raised during clause-by-clause scrutiny would be considered against children’s rights, constitutional requirements and existing law.",
+    "source": "https://nepal.gov.np/updates/409950a3-8ddf-4728-9162-be9761995be1",
+    "basis": "Reviewed primary source"
+  },
+  "NP-CHILD-AMEND-BISHWAKARMA": {
+    "text": "Amendment 103 proposes an additional offense in section 66(2) expressly addressing sexual abuse or exploitation of children via internet and online means. It is an individual amendment proposal, with filing date and adoption unverified.",
+    "source": "https://digitalsystem.parliament.gov.np/storage/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4/notice_of_amendment/oiHEKShtmXbOkWIHLvNEyf8VMq2pC0vsOLZG6QQe.pdf#page=46",
+    "basis": "Reviewed primary source"
+  },
+  "NP-CHILD-AMEND-LIMBU": {
+    "text": "Amendment 104 proposes replacing the draft’s general digital wording with explicit online or digital cyberbullying, blackmail, AI or digital technology. She seeks more specific recognition of technology-enabled harm. Filing date and adoption remain unverified.",
+    "source": "https://digitalsystem.parliament.gov.np/storage/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4/notice_of_amendment/oiHEKShtmXbOkWIHLvNEyf8VMq2pC0vsOLZG6QQe.pdf#page=46",
+    "basis": "Reviewed primary source"
+  },
+  "NP-CHILD-AMEND-ADHIKARI": {
+    "text": "Amendment 105 proposes replacing section 66(2)(ch) with express coverage of photographs, videos, privacy violations and reputational harm through print, electronic, digital, AI or social media channels. Filing date and adoption remain unverified.",
+    "source": "https://digitalsystem.parliament.gov.np/storage/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4/notice_of_amendment/oiHEKShtmXbOkWIHLvNEyf8VMq2pC0vsOLZG6QQe.pdf#page=46",
+    "basis": "Reviewed primary source"
+  }
+})

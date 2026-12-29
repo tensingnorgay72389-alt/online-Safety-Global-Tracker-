@@ -178,7 +178,10 @@ def test_digital_parliament_calendar_api_and_bill_separation():
     with pytest.raises(ValueError):
         replay(2)
     bill = link.replace('baithak-detail','bills')
-    assert listings(host+'/bills',f'<a class="bills-demo-card" href="{bill}">Bill २०८३ पुष ८</a>')[0][3]==''
+    with pytest.raises(ValueError):
+        listings(host+'/bills',f'<a class="bills-demo-card" href="{bill}">Bill २०८३ पुष ८</a>')
+    registered = listings(host+'/bills',f'<a class="bills-demo-card" href="{bill}"><h2 class="bills-demo-card-title">Bill</h2><dl><dt>दर्ता मिति</dt><dd>२०८३ पुष ८ गते</dd></dl></a>')
+    assert registered[0][3]=='2026-12-23' and registered[1][3]==''
 
 @pytest.mark.parametrize("category", ("119", "3"))
 def test_mdes_bare_domain_follows_current_news(category):

@@ -11078,6 +11078,39 @@
       ],
       "evidence": "Official parliamentary stage and topic summaries reviewed; full draft text unavailable",
       "deadline": ""
+    },
+    {
+      "id": "NP-CHILD-AMEND-2083",
+      "market": "NP",
+      "title": "Act Relating to Children (First Amendment) Bill, 2083",
+      "status": "House Women and Social Affairs Committee · original bill and submitted amendments reviewed; not enacted",
+      "lens": "Online safety",
+      "sector": "Social media / Digital child protection",
+      "scope": "Proposed first amendment to the Act Relating to Children, 2075, covering child protection, rights enforcement and juvenile justice. Clause 26 expressly adds digital means to existing child harassment offenses. MPs separately propose more specific online, social media and AI-related offenses. No service-specific access control, reporting or operator safety-design regime is specified in the reviewed draft.",
+      "sources": [
+        "https://digitalsystem.parliament.gov.np/storage/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4/bill_registration/cXi5BbhTDOxFANq4qq5GhbklqSjYryf8Y2I93Y5v.pdf",
+        "https://digital.parliament.gov.np/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4",
+        "https://digitalsystem.parliament.gov.np/storage/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4/notice_of_amendment/oiHEKShtmXbOkWIHLvNEyf8VMq2pC0vsOLZG6QQe.pdf#page=46",
+        "https://nepal.gov.np/updates/409950a3-8ddf-4728-9162-be9761995be1",
+        "https://digital.parliament.gov.np/baithak-detail/67606456-6866-4b20-83a3-2a701052b4d3",
+        "https://digital.parliament.gov.np/baithak-detail/b7c043b5-ec86-4e03-9aa1-e734d224fd53",
+        "https://digital.parliament.gov.np/committees/83969655-eb47-434a-92a3-f3145e1c6b7d"
+      ],
+      "points": [
+        "Clause 26(1) expands section 66(2)(ch) of the existing child protection law to expressly cover digital harassment and distress.",
+        "The original bill proposes strengthening child-rights governance, enforcement by child courts, and rehabilitation.",
+        "Separate amendment notices 103 to 105 propose explicitly covering online sexual abuse, AI-enabled cyberbullying and blackmail, privacy violations and humiliating image or video dissemination. These are amendments under consideration, not final law."
+      ],
+      "context": [
+        "August 10, 2026: registered in House, no. 21.",
+        "September 16, 2026: general debate, ministry reply.",
+        "September 21, 2026: referred for clause-by-clause review in Women and Social Affairs Committee.",
+        "Original 48-page document and 50-page consolidated amendment notices recovered. Individual amendment submission dates are not printed in the compilation."
+      ],
+      "evidence": "Actual official original and amendment PDF files and dated official sitting records. Parliamentary videos are indexed; full speech transcript not recovered.",
+      "deadline": null,
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "items": [
@@ -85874,6 +85907,203 @@
       "office": "Senate of the Philippines",
       "role": "Legislator",
       "target": ""
+    },
+    {
+      "id": "NP-CHILD-AMEND-2083-FILED",
+      "market": "NP",
+      "instrument": "NP-CHILD-AMEND-2083",
+      "date": "2026-08-10",
+      "kind": "Legislation",
+      "stage": "Registered in House",
+      "title": "Children’s Act amendment bill registered",
+      "summary": "Registration no. 21. Clause 26 adds digital means to the existing child harassment offense; the bill also addresses child rights, protection institutions and juvenile justice. The original proposal specifies no new platform-specific age threshold.",
+      "url": "https://digitalsystem.parliament.gov.np/storage/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4/bill_registration/cXi5BbhTDOxFANq4qq5GhbklqSjYryf8Y2I93Y5v.pdf#page=13",
+      "citations": [
+        "https://digitalsystem.parliament.gov.np/storage/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4/bill_registration/cXi5BbhTDOxFANq4qq5GhbklqSjYryf8Y2I93Y5v.pdf#page=13",
+        "https://digital.parliament.gov.np/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Child protection / digital harassment",
+      "priority": true,
+      "origin": "Historical review · original official bill and official registration docket",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-CHILD-AMEND-2083-DEBATE",
+      "market": "NP",
+      "instrument": "NP-CHILD-AMEND-2083",
+      "date": "2026-09-16",
+      "kind": "Legislation",
+      "stage": "General debate",
+      "title": "House considers Children’s Act amendment bill",
+      "summary": "The House considered the first amendment in sitting 55. Official parliament metadata identifies 25 contribution entries, including one duplicated video locator. The ministry released Badi’s response; full individual speaker text is not available in the retrieved sitting page.",
+      "url": "https://digital.parliament.gov.np/baithak-detail/67606456-6866-4b20-83a3-2a701052b4d3",
+      "citations": [
+        "https://digital.parliament.gov.np/baithak-detail/67606456-6866-4b20-83a3-2a701052b4d3",
+        "https://nepal.gov.np/updates/409950a3-8ddf-4728-9162-be9761995be1",
+        "https://digital.parliament.gov.np/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Child protection / digital harassment",
+      "priority": true,
+      "origin": "Historical review · dated official sitting and ministry summary",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-CHILD-AMEND-2083-COMMITTEE",
+      "market": "NP",
+      "instrument": "NP-CHILD-AMEND-2083",
+      "date": "2026-09-21",
+      "kind": "Legislation",
+      "stage": "Committee clause-by-clause review",
+      "title": "Children’s Act amendment referred to committee",
+      "summary": "The House considered the motion for referral on September 21. Parliament’s bill and committee records list the Women and Social Affairs Committee as the current clause-by-clause review stage.",
+      "url": "https://digital.parliament.gov.np/baithak-detail/b7c043b5-ec86-4e03-9aa1-e734d224fd53",
+      "citations": [
+        "https://digital.parliament.gov.np/baithak-detail/b7c043b5-ec86-4e03-9aa1-e734d224fd53",
+        "https://digital.parliament.gov.np/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4",
+        "https://digital.parliament.gov.np/committees/83969655-eb47-434a-92a3-f3145e1c6b7d"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Child protection / digital harassment",
+      "priority": true,
+      "origin": "Historical review · dated official sitting and current bill docket",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "NP-CHILD-AMEND-BADI-20260916",
+      "market": "NP",
+      "instrument": "NP-CHILD-AMEND-2083",
+      "date": "2026-09-16",
+      "kind": "Response",
+      "stage": "Collective ministerial reply · individual question not identified",
+      "title": "Sita Badi · digital harms against children",
+      "summary": "Badi explained that the amendment addresses legal and practical difficulties implementing the child protection law, including offenses committed through social media and other digital means. She said proposals raised during clause-by-clause scrutiny would be considered against children’s rights, constitutional requirements and existing law.",
+      "url": "https://nepal.gov.np/updates/409950a3-8ddf-4728-9162-be9761995be1",
+      "citations": [
+        "https://nepal.gov.np/updates/409950a3-8ddf-4728-9162-be9761995be1",
+        "https://digital.parliament.gov.np/baithak-detail/67606456-6866-4b20-83a3-2a701052b4d3",
+        "https://digitalsystem.parliament.gov.np/storage/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4/bill_registration/cXi5BbhTDOxFANq4qq5GhbklqSjYryf8Y2I93Y5v.pdf#page=13"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Child protection / digital harassment",
+      "priority": true,
+      "origin": "Historical review · actual official ministry summary of collective House reply",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Sita Badi",
+      "role": "Government minister",
+      "office": "Ministry of Women, Children, Gender and Sexual Minorities and Social Security",
+      "target": ""
+    },
+    {
+      "id": "NP-CHILD-AMEND-BISHWAKARMA",
+      "market": "NP",
+      "instrument": "NP-CHILD-AMEND-2083",
+      "date": "",
+      "kind": "Statement",
+      "stage": "Submitted amendment notice · individual filing date unknown",
+      "title": "Ganesh Bahadur Bishwakarma · Children’s Act amendment",
+      "summary": "Amendment 103 proposes an additional offense in section 66(2) expressly addressing sexual abuse or exploitation of children via internet and online means. It is an individual amendment proposal, with filing date and adoption unverified.",
+      "url": "https://digitalsystem.parliament.gov.np/storage/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4/notice_of_amendment/oiHEKShtmXbOkWIHLvNEyf8VMq2pC0vsOLZG6QQe.pdf#page=46",
+      "citations": [
+        "https://digitalsystem.parliament.gov.np/storage/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4/notice_of_amendment/oiHEKShtmXbOkWIHLvNEyf8VMq2pC0vsOLZG6QQe.pdf#page=46",
+        "https://digital.parliament.gov.np/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4",
+        "https://digital.parliament.gov.np/members/ganesh-bahadur-bishwakarma"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Child protection / digital harassment",
+      "priority": true,
+      "origin": "Historical review · original official consolidated amendment proposals, p.46; filing date unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Ganesh Bahadur Bishwakarma",
+      "role": "Legislator",
+      "office": "House of Representatives",
+      "target": ""
+    },
+    {
+      "id": "NP-CHILD-AMEND-LIMBU",
+      "market": "NP",
+      "instrument": "NP-CHILD-AMEND-2083",
+      "date": "",
+      "kind": "Statement",
+      "stage": "Submitted amendment notice · individual filing date unknown",
+      "title": "Bhumika Limbu Subba · Children’s Act amendment",
+      "summary": "Amendment 104 proposes replacing the draft’s general digital wording with explicit online or digital cyberbullying, blackmail, AI or digital technology. She seeks more specific recognition of technology-enabled harm. Filing date and adoption remain unverified.",
+      "url": "https://digitalsystem.parliament.gov.np/storage/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4/notice_of_amendment/oiHEKShtmXbOkWIHLvNEyf8VMq2pC0vsOLZG6QQe.pdf#page=46",
+      "citations": [
+        "https://digitalsystem.parliament.gov.np/storage/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4/notice_of_amendment/oiHEKShtmXbOkWIHLvNEyf8VMq2pC0vsOLZG6QQe.pdf#page=46",
+        "https://digital.parliament.gov.np/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4",
+        "https://digital.parliament.gov.np/members/bhumika-limbu-subba"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Child protection / digital harassment",
+      "priority": true,
+      "origin": "Historical review · original official consolidated amendment proposals, p.46; filing date unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Bhumika Limbu Subba",
+      "role": "Legislator",
+      "office": "House of Representatives",
+      "target": ""
+    },
+    {
+      "id": "NP-CHILD-AMEND-ADHIKARI",
+      "market": "NP",
+      "instrument": "NP-CHILD-AMEND-2083",
+      "date": "",
+      "kind": "Statement",
+      "stage": "Submitted amendment notice · individual filing date unknown",
+      "title": "Lima Adhikari Acharya · Children’s Act amendment",
+      "summary": "Amendment 105 proposes replacing section 66(2)(ch) with express coverage of photographs, videos, privacy violations and reputational harm through print, electronic, digital, AI or social media channels. Filing date and adoption remain unverified.",
+      "url": "https://digitalsystem.parliament.gov.np/storage/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4/notice_of_amendment/oiHEKShtmXbOkWIHLvNEyf8VMq2pC0vsOLZG6QQe.pdf#page=46",
+      "citations": [
+        "https://digitalsystem.parliament.gov.np/storage/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4/notice_of_amendment/oiHEKShtmXbOkWIHLvNEyf8VMq2pC0vsOLZG6QQe.pdf#page=46",
+        "https://digital.parliament.gov.np/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4",
+        "https://digital.parliament.gov.np/members/lima-adhikari-acharya"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Child protection / digital harassment",
+      "priority": true,
+      "origin": "Historical review · original official consolidated amendment proposals, p.46; filing date unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Lima Adhikari Acharya",
+      "role": "Legislator",
+      "office": "House of Representatives",
+      "target": ""
     }
   ],
   "corrections": {
@@ -88062,6 +88292,13 @@
       "type": "Proposed repeal and replacement",
       "source": "https://senate.gov.ph/legacy/lis_bills/4900946746%21.pdf#page=244",
       "note": "Both chamber proposals seek to replace RA 11930. Final enacted text and commencement have not been verified."
+    },
+    {
+      "instrument": "NP-CHILD-AMEND-2083",
+      "target": "NP-CHILD-2075-23",
+      "type": "Proposed amendment",
+      "source": "https://digitalsystem.parliament.gov.np/storage/bills/ed3ad901-4d93-46b3-9923-b7ab9fcb1ba4/bill_registration/cXi5BbhTDOxFANq4qq5GhbklqSjYryf8Y2I93Y5v.pdf#page=13",
+      "note": "Separate draft amendment; existing statute remains binding as enacted."
     }
   ]
 }

@@ -34,9 +34,9 @@ function assertPlainCopy(text: string, label: string) {
 
 assertPlainCopy(pageSource, 'ReviewPage')
 assertPlainCopy(approvedSource, 'ApprovedInBrowser')
-assert.match(appSource, /to: '\/review'/)
+assert.doesNotMatch(appSource, /Legacy tools/)
 assert.match(appSource, /path="\/review"/)
-assert.ok(appSource.indexOf("to: '/review'") > appSource.indexOf("to: '/signals'"))
+assert.doesNotMatch(appSource, /to: '\/(review|signals|register|database|heatmap|editor)'/)
 assert.match(pageSource, /Accept/)
 assert.match(pageSource, /Reject/)
 assert.match(pageSource, /Approved/)
