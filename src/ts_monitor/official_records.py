@@ -326,6 +326,9 @@ def index_urls(source, since, until):
     from .th_house import windows as th_house_windows
     th_house_seeds=th_house_windows(source.url,since,until)
     if th_house_seeds is not None:return th_house_seeds
+    from .ftc_native import windows as ftc_windows
+    ftc_months=ftc_windows(source.url,since,until)
+    if ftc_months is not None:return ftc_months
     from .np_parliament import windows as np_parliament_windows
     np_meetings=np_parliament_windows(source.url,since,until)
     if np_meetings is not None:return np_meetings
@@ -1143,6 +1146,14 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             data=stream.read(24_000_001)
         if len(data)>24_000_000:
             raise ValueError("large_file")
+    if source.market=="us" and urlsplit(url).hostname=="www.ftc.gov" and not data.startswith(b"%PDF"):
+        from .ftc_native import listing as ftc_listing, detail as ftc_detail
+        ftc_soup=BeautifulSoup(data,"html.parser")
+        ftc_rows=ftc_listing(url,ftc_soup)
+        if ftc_rows is None:ftc_rows=ftc_detail(url,ftc_soup,listing_published)
+        if ftc_rows is not None:
+            yield from ftc_rows
+            return
     from .western_native import response as western_response
     western=western_response(url,data,since,until)
     if western is not None:

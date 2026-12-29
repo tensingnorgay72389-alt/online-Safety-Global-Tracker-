@@ -40,6 +40,9 @@ console.log('Dashboard presentation checks passed')
 import recovery from '../src/explore/sourceRecoverySnapshot.json' with {type:'json'}
 assert.equal(recovery.rows.length,recovery.originalFailures)
 assert.equal(recovery.rows.filter(r=>r.state==='unresolved').length,recovery.unresolved)
-assert.equal(recovery.rows.filter(r=>r.state!=='unresolved').length,recovery.retrieved)
+assert.equal(recovery.rows.filter(r=>r.state==='dated leads'||r.state==='reachable, date evidence absent').length,recovery.retrieved)
 assert.equal(recovery.rows.filter(r=>r.state==='dated leads').length,recovery.dated)
-assert.equal(recovery.retrieved+recovery.unresolved,recovery.originalFailures)
+assert.equal(recovery.retrieved+recovery.unresolved+recovery.deferred,recovery.originalFailures)
+
+assert.equal(recovery.rows.filter(r=>r.state==='deferred').length,recovery.deferred)
+assert.equal(recovery.latestWeeklyIssueRoutes+recovery.earlierFailures-recovery.overlap,recovery.originalFailures)
