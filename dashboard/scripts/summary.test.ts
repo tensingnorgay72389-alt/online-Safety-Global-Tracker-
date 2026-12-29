@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,450);assert.equal(events.length,3252+positionEvidence.length)
+assert.equal(historical.length,450);assert.equal(events.length,3258+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,150)
@@ -596,3 +596,7 @@ assert.equal(events.filter(e=>e.market==='EU'&&e.date==='2025-11-25'&&e.url.incl
 
 assert.ok(byID.get('AU-CHAN-20250728-BILL')?.summary.includes('March 3, 2026'))
 assert.ok(!weekly(byID.get('AU-CHAN-20250728-CHANEY')!))
+
+assert.ok(byID.get("ID-BATANG-20261229-MEUTYA")?.summary.includes("308 products"))
+assert.ok(byID.get("ID-TUNAS-20261228-LUSTARINI")?.summary.includes("266 self-assessment reports"))
+assert.ok(!weekly(byID.get("ID-BATANG-20261229-MEUTYA")!))

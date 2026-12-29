@@ -50,6 +50,9 @@ def fetch(url):
     from .us_hhs_fcc import hhs_fetch
     hhs = hhs_fetch(url)
     if hhs is not None: return hhs
+    from .id_batang import special_fetch as batang_fetch
+    batang = batang_fetch(url)
+    if batang is not None: return batang
     # Public endpoints are opt-in, publisher-advertised and metadata-only.
     # Never fall through to a generic requester on a denied or malformed URL.
     from .public_endpoints import endpoint_for_url
@@ -1445,6 +1448,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         education = education_parse(url, data, listing_published, since)
         if education is None: raise ValueError("index_layout_changed")
         yield from education
+        return
+    from .id_batang import parse as batang_parse, SEED as batang_seed
+    if source.url == batang_seed:
+        batang = batang_parse(url, data, since, until, listing_title, listing_published)
+        if batang is None: raise ValueError("index_layout_changed")
+        yield from batang
         return
     from .id_bpsdm import parse as bpsdm_parse, SEEDS as bpsdm_seeds
     if source.url in bpsdm_seeds:
