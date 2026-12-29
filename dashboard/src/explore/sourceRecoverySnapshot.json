@@ -16,7 +16,7 @@
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 86,
+  "fallbackMapped": 88,
   "rows": [
     {
       "market": "AE",
@@ -7949,7 +7949,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://www.govinfo.gov/rss/gpo-fcc.xml",
+        "label": "GovInfo delayed official FCC Record",
+        "scope": "Official retrospective decisions and issue metadata; sample complete original issue verified. Direct live FCC headlines still inaccessible and current decisions not established."
+      }
     },
     {
       "market": "US",
@@ -8183,7 +8188,12 @@
       "state": "dated leads",
       "dated": 11,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://www.hhs.gov/rss/news.xml",
+        "label": "HHS native press release RSS",
+        "scope": "Ten dated current publisher entries and original historical release verified; rolling feed scope limited."
+      }
     },
     {
       "market": "US",

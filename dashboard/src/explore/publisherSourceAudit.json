@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "registered": 1073,
+  "registered": 1075,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 1125,
-  "http200": 833,
+  "countedProbeAttempts": 1141,
+  "http200": 846,
   "rows": [
     {
       "market": "AE",
@@ -155,10 +155,10 @@
     },
     {
       "market": "US",
-      "registered": 66,
-      "targetedProbes": 92,
-      "http200": 92,
-      "note": "GovInfo Congressional Reports publisher RSS: 100 entries, 40 December 21 to 28 ingest cues, all 40 original MODS records retrieved; issue dates predate window. Native majority/minority Judiciary archives returned 20 dated cards each; minority latest December 15, incomplete window. Original S.1748, S.1885, S.3618 and H.R.11558 texts and Senate debate retrieved. GovInfo official Federal Register RSS lists 99 issues; four issues published December 21 to 28 yielded complete original daily XML with 508 distinct published rule/notice document identifiers, exactly matched to corresponding MODS HTML links. Two individual originals sampled. Keyword screening found no additional material online-safety development. Proposed-rule RSS remains HTTP 500; GovInfo is an independent official issued-document alternative, not prepublication consultation coverage."
+      "registered": 68,
+      "targetedProbes": 108,
+      "http200": 105,
+      "note": "GovInfo Congressional Reports publisher RSS: 100 entries, 40 December 21 to 28 ingest cues, all 40 original MODS records retrieved; issue dates predate window. Native majority/minority Judiciary archives returned 20 dated cards each; minority latest December 15, incomplete window. Original S.1748, S.1885, S.3618 and H.R.11558 texts and Senate debate retrieved. GovInfo official Federal Register RSS lists 99 issues; four issues published December 21 to 28 yielded complete original daily XML with 508 distinct published rule/notice document identifiers, exactly matched to corresponding MODS HTML links. Two individual originals sampled. Keyword screening found no additional material online-safety development. Proposed-rule RSS remains HTTP 500; GovInfo is an independent official issued-document alternative, not prepublication consultation coverage. HHS native RSS lists ten dated releases, latest December 21, outside December 22–28. Original May 20 release and 43-page advisory plus 30-page toolkit retrieved. GovInfo FCC Record advertises 46 archived issues. Latest issue date June 23 independently verified in MODS and 1,052-page PDF; December ingestion is not decision publication. Direct FCC robots denied; archive is retrospective only."
     },
     {
       "market": "US-AK",
@@ -1422,6 +1422,20 @@
       "url": "https://www.gob.mx/sipinna/es/archivo/articulos",
       "status": "Six exact dated original indexed policy statements reviewed, including feature-specific August proposals, October privacy position and named September/December remarks. Direct publisher retrieval unavailable; no complete recurring archive certified.",
       "class": "Indexed official originals; manual historical review"
+    },
+    {
+      "market": "US",
+      "title": "HHS native latest news RSS",
+      "url": "https://www.hhs.gov/rss/news.xml",
+      "status": "Ten dated entries; original May 20 article, advisory and toolkit verified independently. Native parser respects published crawl delay. Rolling feed is limited to ten entries.",
+      "class": "Official original release feed"
+    },
+    {
+      "market": "US",
+      "title": "GovInfo FCC Record RSS",
+      "url": "https://www.govinfo.gov/rss/gpo-fcc.xml",
+      "status": "46 issue discovery records; original MODS and complete 1,052-page volume 41 no. 5 PDF verified. Latest issue dated June 23, 2026. December ingest cues cannot establish current FCC coverage.",
+      "class": "Official delayed archival discovery"
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."
