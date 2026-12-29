@@ -11,7 +11,7 @@ const normalize = (s: string) => s.normalize('NFKC').trim().replace(/\s+/g, ' ')
 const question = (e: Item) => /question|petition|procedural|roster/i.test(e.kind) || /^(?:question|request(?:s|ed)? explanation|procedural)/i.test(e.stance)
 type SourceCheck = (url: string, item?: Item) => boolean
 export function spectrumSourceAccepted(url: string, item: Item | undefined, primarySafe: (url: string) => boolean, canonicalSafe: (url: string) => string) {
-  if (item?.stanceEvidence === 'media-interview' || item?.stanceEvidence === 'media-report' || item?.stanceEvidence === 'party-statement' || item?.stanceEvidence === 'indexed-party-statement') {
+  if (item?.stanceEvidence === 'media-interview' || item?.stanceEvidence === 'media-report' || item?.stanceEvidence === 'party-statement' || item?.stanceEvidence === 'indexed-party-statement' || item?.stanceEvidence === 'mirrored-transcript') {
     const safe = canonicalSafe(url)
     return !!safe && safe.startsWith('https://')
   }
@@ -21,7 +21,7 @@ const eligible = (e: Item, safe: SourceCheck) => !!e.actor && !!e.proposition.tr
 const statementKey = (e: Item) => [e.actor, pkey(e), e.date, normalize(e.stance), e.statementKey || e.source || e.url].join('|')
 export const orderedSpectrumBandCount = 7
 export function spectrumSourceLabel(e: Item) {
-  return e.stanceEvidence === 'indexed-official-transcript' ? 'Indexed official parliamentary transcript; direct retrieval unavailable' : e.stanceEvidence === 'indexed-party-statement' ? 'Indexed political group statement; direct access restricted' : e.stanceEvidence === 'party-statement' ? 'Political group statement' : e.stanceEvidence === 'media-interview' ? 'Attributed media interview' :
+  return e.stanceEvidence === 'mirrored-transcript' ? 'Manually reviewed independent parliamentary transcript reproduction' : e.stanceEvidence === 'indexed-official-transcript' ? 'Indexed official parliamentary transcript; direct retrieval unavailable' : e.stanceEvidence === 'indexed-party-statement' ? 'Indexed political group statement; direct access restricted' : e.stanceEvidence === 'party-statement' ? 'Political group statement' : e.stanceEvidence === 'media-interview' ? 'Attributed media interview' :
     e.stanceEvidence === 'media-report' ? 'Attributed media reporting' : e.stanceEvidence === 'official-transcript' ? 'Official parliamentary transcript' : 'Recorded source'
 }
 

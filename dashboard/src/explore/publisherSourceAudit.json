@@ -3,8 +3,8 @@
   "registered": 1065,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 965,
-  "http200": 684,
+  "countedProbeAttempts": 988,
+  "http200": 707,
   "rows": [
     {
       "market": "AE",
@@ -16,9 +16,9 @@
     {
       "market": "AU",
       "registered": 35,
-      "targetedProbes": 104,
-      "http200": 70,
-      "note": "Federal Register original Digital Duty of Care Act retrieved. Selected official indexed releases available; full primary parliamentary collection remains inaccessible. OpenAustralia mirror catalogues and original OAIC release retrieved; eSafety and minister originals still unavailable via direct transport. Official indexed December 10 TikTok infringement and acting commissioner appointment reviewed. Department-advertised RSS and exact consultation/FOI/detail pages returned 403; eSafety cloud browser explicitly denied traffic. No alternative complete publisher feed verified. AHRC president archive six pages, 39 unique in-window dated listings, all original URLs retrieved; 28 date-confirmed bodies and 11 publisher date conflicts (January placeholders). Three source-reviewed submissions also retrieved as original PDFs. New native recurring president archive; not a substitute for eSafety, ministry or parliamentary coverage. AHRC news/search shells and sitemap timeout, and Attorney-General minister archive access denied."
+      "targetedProbes": 127,
+      "http200": 93,
+      "note": "Federal Register original Digital Duty of Care Act retrieved. Selected official indexed releases available; full primary parliamentary collection remains inaccessible. OpenAustralia mirror catalogues and original OAIC release retrieved; eSafety and minister originals still unavailable via direct transport. Official indexed December 10 TikTok infringement and acting commissioner appointment reviewed. Department-advertised RSS and exact consultation/FOI/detail pages returned 403; eSafety cloud browser explicitly denied traffic. No alternative complete publisher feed verified. AHRC president archive six pages, 39 unique in-window dated listings, all original URLs retrieved; 28 date-confirmed bodies and 11 publisher date conflicts (January placeholders). Three source-reviewed submissions also retrieved as original PDFs. New native recurring president archive; not a substitute for eSafety, ministry or parliamentary coverage. AHRC news/search shells and sitemap timeout, and Attorney-General minister archive access denied. Two actual Prime Minister joint releases and one first-person MP speech retrieved. Chaney’s 11 individual pages expose videos, rather than substantial text transcripts. CC BY4.0 third-party derived parliamentary metadata catalog ends July 2, 2026 and supplies subject, speaker and question-pair leads only."
     },
     {
       "market": "BR",
@@ -1324,6 +1324,34 @@
       "url": "https://pia.gov.ph/",
       "status": "Seven direct probes returned HTTP 403, including index and specific articles. Indexed text is available for discovery; no actual body route certified.",
       "class": "Access restricted"
+    },
+    {
+      "market": "AU",
+      "title": "Parliamentary Hansard derived metadata (NovaWorks Group Pty Ltd)",
+      "url": "https://huggingface.co/datasets/parliament-data/hansard-embeddings",
+      "status": "CC BY 4.0 prose-free metadata, four Parquet files matched publisher LFS SHA-256. Federal window February 4, 2025 to July 2, 2026: 147 house-days, 11,969 subject entries, 87 topic-heading leads, 137 contributor metadata rows, 28 question-answer leads. Discovery only; no current 2026 second-half coverage or position inferred.",
+      "class": "Third-party metadata discovery, not transcript"
+    },
+    {
+      "market": "AU",
+      "title": "Kate Chaney first-party speech and video publication index",
+      "url": "https://www.katechaney.com.au/hear-from-kate",
+      "status": "Actual archive and 11 exact article pages retrieved. Pages link to MP-posted video recordings rather than full written speeches. Titles and dates are discovery metadata, not substantive transcript coverage.",
+      "class": "First-party MP video and title archive"
+    },
+    {
+      "market": "AU",
+      "title": "Prime Minister joint media release, June 28, 2026",
+      "url": "https://www.pm.gov.au/media/stronger-powers-and-double-penalties-world-leading-social-media-law",
+      "status": "Original government joint release retrieved and minister-attributed remarks verified. Source: Licensed from the Commonwealth of Australia under a Creative Commons Attribution 4.0 International Licence.",
+      "class": "Official original government release"
+    },
+    {
+      "market": "AU",
+      "title": "Zali Steggall June 30 first-person published speech",
+      "url": "https://www.zalisteggall.com.au/zali_steggall_mp_speaks_on_strengthening_enforcement_of_social_media_2",
+      "status": "Actual member-hosted speech text recovered and matched to existing parliamentary event. Original Parliament transcript not directly retrieved.",
+      "class": "First-party recorded MP speech"
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."

@@ -363,7 +363,7 @@ export type Item = {
   requestedAction?: string
   issueFocus?: string[]
   positionRationale?: string
-  stanceEvidence?: 'media-interview' | 'media-report' | 'official-transcript' | 'party-statement' | 'indexed-party-statement' | 'indexed-official-transcript'
+  stanceEvidence?: 'media-interview' | 'media-report' | 'official-transcript' | 'party-statement' | 'indexed-party-statement' | 'indexed-official-transcript' | 'mirrored-transcript'
   sourceLocator?: string
   statementKey?: string
   sharedDevelopment?: string
