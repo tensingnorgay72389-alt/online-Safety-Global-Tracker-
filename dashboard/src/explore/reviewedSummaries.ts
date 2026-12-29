@@ -26727,3 +26727,31 @@ Object.assign(detailedLaws,{
 ;(detailedLaws["AE-CR-106-2026"].supplemental ??= []).push({"title": "Ministry of Family June 19 implementation FAQ", "url": "https://www.alusra.gov.ae/en/news/cabinet-children-social-media-access/"});
 
 Object.assign(politics,{"AE-DIFC-DP-REG10-11-2026-VISSER": {"text": "Visser said the amendments clarify accountability and strengthen safeguards and oversight for AI and advanced systems in the DIFC, while retaining flexibility for responsible innovation. The final regulations add enhanced governance and certification for inferential processing.", "source": "https://www.difc.com/whats-on/news/updated-data-protection-regulations-2026", "basis": "Original regulatory announcement · attributed statement"}})
+
+Object.assign(politics,{
+  "PH-HB11566-PRE-00470": {
+    "text": "Fresnedi proposed verified parental consent before processing data of children under 13, data-minimizing privacy defaults, a ban on behavioral advertising to minors and parental review, modification and deletion rights. HB470 was subsequently substituted by HB11566.",
+    "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB00470.pdf#page=4",
+    "basis": "Original official indexed HB470 · historical sponsor proposal; substituted by HB11566"
+  },
+  "PH-HB11566-PRE-01393": {
+    "text": "Montes proposed requiring identification at account registration, prohibiting accounts below 14, allowing ages 14–15 with parental consent and giving users 90 days to dispute termination. HB1393 also proposed child-data consent rules and was subsequently substituted by HB11566.",
+    "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB01393.pdf#page=7",
+    "basis": "Original official indexed HB1393 · historical sponsor proposal; substituted by HB11566"
+  },
+  "PH-HB11566-PRE-08262": {
+    "text": "Villanueva proposed barring accounts for people aged 16 and younger, explicitly including YouTube where the statutory definition applies. HB8262 required age assurance with data minimization, detecting falsified credentials, notice and review for removals, and annual reporting. Subsequently substituted by HB11566.",
+    "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB08262.pdf#page=4",
+    "basis": "Original official indexed HB8262 · historical sponsor proposal; substituted by HB11566"
+  },
+  "PH-HB11566-PRE-08704": {
+    "text": "Emano proposed verified parental consent below 13 and regulator-accredited age assurance that discloses only an age or bracket. HB8704 excluded principally email, SMS, enterprise collaboration, educational management and cloud storage services unless substantially functioning as social media. Subsequently substituted by HB11566.",
+    "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB08704.pdf#page=4",
+    "basis": "Original official indexed HB8704 · historical sponsor proposal; substituted by HB11566"
+  },
+  "PH-HB11566-PRE-09078": {
+    "text": "Mercado proposed restricted parent-managed or certified accounts below 13, verified parental consent and maximum privacy at 13–15, and independent access with enhanced safeguards at 16–17. HB9078 also proposed controls on high-risk features, data collection and advertising. Subsequently substituted by HB11566.",
+    "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09078.pdf#page=5",
+    "basis": "Original official indexed HB9078 · historical sponsor proposal; substituted by HB11566"
+  }
+})
