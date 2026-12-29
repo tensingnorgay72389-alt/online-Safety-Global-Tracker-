@@ -4598,6 +4598,41 @@
         "stance": "Supports stronger child-harm protections and screen-time guidance",
         "rationale": "Reported plans for criminal-law changes, appropriate screen time and industry discussions on cyberbullying."
       }
+    ],
+    "PH-PCO-20260922-CASTRO-DIGITAL-SAFETY": [
+      {
+        "instrument": "",
+        "proposition": "School digital safety education and multi-agency prevention",
+        "stance": "Supports school-based digital safety education",
+        "rationale": "Castro announced a planned school pilot covering safe chat, grooming and exploitation, cyberbullying, privacy, responsible social media and gaming, harmful content, screen time and well-being. DepEd will coordinate with DICT, CICC, police, health agencies, local authorities and medical societies before nationwide rollout."
+      }
+    ],
+    "PH-CICC-20261120-PARAISO-SAFE-SCHOOLS": [
+      {
+        "instrument": "",
+        "proposition": "Child safety reporting and school-community cooperation",
+        "stance": "Supports school-community online safety cooperation",
+        "rationale": "Paraiso presented the agreement as a coordinated effort to protect children in schools and online. CICC will provide online safety information, incident-reporting and evidence-preservation guidance, and referrals to law enforcement. Safe Schools Philippines will engage schools, parents, volunteers and community partners.",
+        "stanceEvidence": "media-report"
+      }
+    ],
+    "PH-CICC-20261214-PARAISO-CATCHUP": [
+      {
+        "instrument": "",
+        "proposition": "Parent and youth digital safety literacy",
+        "stance": "Supports parental digital safety education and reporting",
+        "rationale": "CICC launched training for students and parents covering online privacy, safety features, household communication and reporting illegal activity to the CICC hotline. Paraiso emphasized practical digital safety skills. GCash contributed an online financial safety session. The program creates no new platform duty.",
+        "stanceEvidence": "media-report"
+      }
+    ],
+    "PH-DICT-20261126-DECLARO-META": [
+      {
+        "instrument": "",
+        "proposition": "Platform safety cooperation and digital literacy",
+        "stance": "Supports measurable platform safety cooperation",
+        "rationale": "De Claro announced cooperation with Meta on child exploitation prevention, age-appropriate online experiences, scams, impersonation, harmful AI-generated content and family digital literacy. He emphasized measurable outcomes from the partnership. DICT and Meta signed a voluntary cooperation agreement, whose full text remains unavailable.",
+        "stanceEvidence": "media-report"
+      }
     ]
   },
   "excluded": {

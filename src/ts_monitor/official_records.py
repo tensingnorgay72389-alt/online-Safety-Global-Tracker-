@@ -54,6 +54,9 @@ def fetch(url):
         from .kh_pru import fetch as public_fetch
         from .paths import repo_root
         return public_fetch(repo_root(),url)
+    from .ph_quezon import special_fetch as quezon_fetch
+    quezon=quezon_fetch(url)
+    if quezon is not None:return quezon
     from .sg_hansard import special_fetch as sg_fetch
     singapore=sg_fetch(url)
     if singapore is not None:return singapore
@@ -334,6 +337,9 @@ def index_urls(source, since, until):
     A failed day or edition must not stop discovery of the next day. The
     archive applies the exact rolling cutoff to the resulting documents.
     """
+    from .ph_quezon import windows as quezon_windows
+    quezon=quezon_windows(source.url,since,until)
+    if quezon is not None:return quezon
     from .br_speech_archive import windows as br_speech_windows
     br_seeds=br_speech_windows(source.url,since,until)
     if br_seeds is not None:return br_seeds
@@ -1183,6 +1189,18 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         from .kh_pru import rows as pru_rows
         yield from pru_rows(url,data)
         return
+    if source.market=="ph":
+        from .ph_quezon import rows as quezon_rows, attachment as quezon_attachment
+        quezon=quezon_rows(url,data,since,until)
+        if quezon is not None:
+            yield from quezon
+            return
+        if quezon_attachment(url) and detail:
+            if not data.startswith(b"%PDF") or not listing_published:
+                raise ValueError("index_layout_changed")
+            body=pdf_text(data,source.market)
+            yield "body",url,listing_title,listing_published,("[Regional education repository posting date, not signing or commencement date: "+listing_published+"]\n"+body)
+            return
     if data.startswith(b"\x1f\x8b"):
         import gzip
         with gzip.GzipFile(fileobj=io.BytesIO(data)) as stream:

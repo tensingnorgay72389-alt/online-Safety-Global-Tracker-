@@ -3230,6 +3230,34 @@
     "https://www.prd.go.th/th/content/category/detail/id/33/iid/547842": {
       "state": "access_unconfirmed",
       "note": "Official PRD indexed text corroborated by Thai Post; direct PRD HTTP 503. No draft text verified."
+    },
+    "https://pco.gov.ph/press-briefing/20260922-malacanang-press-briefing-of-palace-press-officer-and-pco-undersecretary-claire-castro/": {
+      "state": "access_unconfirmed",
+      "note": "Official PCO indexed press briefing and release. Direct source retrieval unavailable."
+    },
+    "https://www.pna.gov.ph/article/cicc-safe-schools-ph-partner-to-protect-kids-online": {
+      "state": "access_unconfirmed",
+      "note": "Manually reviewed attributed Philippine News Agency reporting. Agreement text not recovered."
+    },
+    "https://www.pna.gov.ph/article/cicc-launches-project-catch-up-to-promote-safe-internet-use": {
+      "state": "access_unconfirmed",
+      "note": "Manually reviewed attributed Philippine News Agency reporting, not an original statutory document."
+    },
+    "https://www.pna.gov.ph/article/dict-meta-ink-pact-vs-online-scams-child-exploitation": {
+      "state": "access_unconfirmed",
+      "note": "Manually reviewed attributed Philippine News Agency article, November 26 signing and ministerial remarks. Full MOU not recovered."
+    },
+    "https://quezon.deped.gov.ph/storage/uploads/official-website/communications/DA_009%2C_S._2026-nuNHE6KiQ77r15kv2rin.pdf#page=2": {
+      "state": "retrieved",
+      "note": "Actual two-page government PDF, national advisory dated 2026-01-06. Quezon notice dated 2026-01-09, repository posted 2026-01-13. Printed dates visually checked."
+    },
+    "https://quezon.deped.gov.ph/storage/uploads/official-website/communications/da_362_26_5mhPZSIREzuOwNmv.pdf#page=2": {
+      "state": "retrieved",
+      "note": "Actual two-page government PDF, national advisory dated 2026-09-04. Quezon notice dated 2026-10-09, repository posted 2026-10-14. Printed dates visually checked."
+    },
+    "https://tangub.deped.gov.ph/wp-content/uploads/2026/09/divmemo348_2026.pdf#page=2": {
+      "state": "retrieved",
+      "note": "Actual scanned national memorandum attached to Tangub division circular, printed September 17 date visually verified. School-only context; no platform classification change."
     }
   },
   "limitations": "Exact primary document bodies, indexed original evidence, mirrors, candidate locators and access restrictions are reported separately. This focused audit does not establish complete global URL or parliamentary certification.",
