@@ -4876,6 +4876,22 @@
         "stance": "Supports age-sensitive privacy protections",
         "rationale": "Specifically supported protection of digital identity and responsibilities suited to children."
       }
+    ],
+    "MX-SANCHEZ-CHILD-CARE-2026-INTRO": [
+      {
+        "instrument": "MX-SANCHEZ-CHILD-CARE-2026",
+        "proposition": "Risk-proportionate child duty of care and limits on profiled advertising",
+        "stance": "Supports preventive safety-by-design obligations",
+        "rationale": "Sponsor introduced proposal with specified platform protections."
+      }
+    ],
+    "MX-ZEBADUA-CHILD-ADVERTISING-2026-INTRO": [
+      {
+        "instrument": "MX-ZEBADUA-CHILD-ADVERTISING-2026",
+        "proposition": "Ban personalized commercial content directed at minors and strengthen advertising oversight",
+        "stance": "Supports limits on personalized child advertising",
+        "rationale": "Sponsor introduced proposal with specified platform protections."
+      }
     ]
   },
   "excluded": {

@@ -47,6 +47,9 @@ def request_url(url):
 
 
 def fetch(url):
+    from .mx_legal_mirror import special_fetch as mx_mirror_fetch
+    mx_mirror = mx_mirror_fetch(url)
+    if mx_mirror is not None: return mx_mirror
     from .th_ops import special_fetch as ops_fetch
     ops = ops_fetch(url)
     if ops is not None: return ops
@@ -1451,6 +1454,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         education = education_parse(url, data, listing_published, since)
         if education is None: raise ValueError("index_layout_changed")
         yield from education
+        return
+    from .mx_legal_mirror import parse as mx_mirror_parse, SEEDS as mx_mirror_seeds
+    if source.url in mx_mirror_seeds:
+        mx_mirror = mx_mirror_parse(url, data, until)
+        if mx_mirror is None: raise ValueError("index_layout_changed")
+        yield from mx_mirror
         return
     from .th_ops import parse as ops_parse, SEED as ops_seed
     if source.url == ops_seed:

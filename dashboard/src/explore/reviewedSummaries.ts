@@ -26556,3 +26556,104 @@ Object.assign(politics,{
     "basis": "Original parliamentary broadcaster article · attributed statement"
   }
 })
+
+;(detailedLaws["MX-LFPDPPP-2025"].supplemental ??= []).push(...[{"title": "Chamber compilation via independent Datos México mirror: November 14, 2025 consolidated text", "url": "https://api.datosmexico.org/api/v1/leyes/lfpdppp/texto"}, {"title": "Official Gazette November 14, 2025, Article 38 amending Article 4", "url": "https://dof.gob.mx/abrirPDF.php?anio=2025&archivo=14112025-VES.pdf&repo=#page=14"}]);
+
+;(detailedLaws["MX-LGDNNA-101BIS3"].supplemental ??= []).push(...[{"title": "Chamber compilation via independent Datos México mirror: January 15, 2026 consolidated text", "url": "https://api.datosmexico.org/api/v1/leyes/lgdnna/texto"}]);
+
+;(detailedLaws["MX-LFPC-76BIS"].supplemental ??= []).push(...[{"title": "Chamber compilation via independent Datos México mirror: December 12, 2025 consolidated law; December 23 monetary amounts update", "url": "https://api.datosmexico.org/api/v1/leyes/lfpc/texto"}]);
+
+Object.assign(detailedLaws,{
+  "MX-SANCHEZ-CHILD-CARE-2026": {
+    "source": "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5200700_20261118_1795458260.pdf#page=1",
+    "scope": "Proposed additions to the General Law on Rights of Children and Adolescents, Articles 101 Bis 5 and 6. Covers digital platforms used by significant numbers of minors or foreseeably used by them, including applicable social or gaming features. No specific game, companion service, numeric age threshold or blanket access ban is specified.",
+    "authority": "Child protection authority and competent personal-data authority for guidance",
+    "tierNote": "Pending proposal, referred November 18, 2026. Proposed 180-day adjustment and guidance periods following commencement. No enacted deadline.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "Art. 101 Bis 5",
+        "text": "Covered platforms must take reasonable, proportionate measures to prevent foreseeable harms to children’s integrity, health and development arising from service design and operation."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 101 Bis 5",
+        "text": "Default to the highest levels of privacy and security for minor accounts and assess child impacts before launching features directed at minors."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 101 Bis 5",
+        "text": "Defines compulsive use and manipulative design. Existing personal-data law remains applicable."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 101 Bis 6",
+        "text": "Prohibit profiling-based advertising to minors and manipulative design patterns."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Art. 101 Bis 6",
+        "text": "Explain personalized recommender criteria in clear, accessible language and offer a recommendation option independent of profiling."
+      },
+      {
+        "sector": "General / other",
+        "provision": "Transitional provisions",
+        "text": "Proposed commencement the day after Gazette publication. Platforms would have 180 calendar days to adapt. Child protection and privacy authorities would issue impact-assessment guidance within 180 days."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Supporting official legislative record",
+        "url": "https://www.sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5196154&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS"
+      }
+    ]
+  },
+  "MX-ZEBADUA-CHILD-ADVERTISING-2026": {
+    "source": "https://www.sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5233225&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS",
+    "scope": "Proposed Federal Consumer Protection Law amendments covering digital commercial content and advertising across platforms, advertisers, intermediaries and commercial creators, including applicable game advertising. Original full bill not retrieved; duties summarized from official legislative synopsis.",
+    "authority": "PROFECO (proposed expanded advertising oversight)",
+    "tierNote": "Pending proposal, referred December 10, 2026. Exact commencement and sanctions unresolved. The cited source is a synopsis, not full bill text.",
+    "points": [
+      {
+        "sector": "General / other",
+        "provision": "SIL synopsis",
+        "text": "Make commercial content clearly identifiable throughout exposure, including sponsored and promotional material integrated into editorial or entertainment content."
+      },
+      {
+        "sector": "General / other",
+        "provision": "SIL synopsis",
+        "text": "Keep applicable health, environmental and safety warnings visible throughout commercial messages."
+      },
+      {
+        "sector": "General / other",
+        "provision": "SIL synopsis",
+        "text": "Establish joint responsibility among suppliers, platforms, advertisers, agents, intermediaries and commercial creators according to their control or participation."
+      },
+      {
+        "sector": "General / other",
+        "provision": "SIL synopsis",
+        "text": "Prohibit design, financing, commissioning, production, distribution and amplification of personalized commercial content directed at minors."
+      },
+      {
+        "sector": "General / other",
+        "provision": "SIL synopsis",
+        "text": "Prohibit use of underage commercial creators and their digital representations to promote food and drinks with low nutritional value."
+      },
+      {
+        "sector": "General / other",
+        "provision": "SIL synopsis",
+        "text": "Authorize PROFECO to request relevant technical explanations and examine automated systems used for advertising segmentation, profiling, ranking, recommendation and amplification when investigating suspected violations."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "Supporting official legislative record",
+        "url": "https://sil.gobernacion.gob.mx/Reportes/Sesion/ReporteSesion.php?Camara=1&Origen=US"
+      }
+    ]
+  }
+})
+
+Object.assign(politics,{"MX-SANCHEZ-CHILD-CARE-2026-INTRO": {"text": "Proposed proportionate prevention duties, highest privacy and safety defaults, child impact assessments, a prohibition on profiling-based ads and manipulative design, and nonprofiled recommender choices. Committee referral recorded November 18.", "source": "https://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5200700_20261118_1795458260.pdf#page=1", "basis": "Official indexed legislative source · sponsor proposal"}})
+
+Object.assign(politics,{"MX-ZEBADUA-CHILD-ADVERTISING-2026-INTRO": {"text": "Proposed identification of digital advertising, a ban on personalized child-directed commercial content, joint responsibility proportionate to involvement, and PROFECO inspection of automated advertising systems. Referred December 10.", "source": "https://www.sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5233225&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS", "basis": "Official indexed legislative source · sponsor proposal"}})

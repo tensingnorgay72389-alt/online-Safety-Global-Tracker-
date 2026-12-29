@@ -2,8 +2,8 @@
   "asOf": "2026-12-29",
   "jurisdictions": 74,
   "withClassified": 74,
-  "named": 1269,
-  "classified": 678,
+  "named": 1271,
+  "classified": 680,
   "multiActorPropositions": 167,
   "rows": [
     {
@@ -92,9 +92,9 @@
     },
     {
       "market": "MX",
-      "named": 37,
-      "classified": 24,
-      "propositions": 24,
+      "named": 39,
+      "classified": 26,
+      "propositions": 26,
       "multiActorPropositions": 3
     },
     {
