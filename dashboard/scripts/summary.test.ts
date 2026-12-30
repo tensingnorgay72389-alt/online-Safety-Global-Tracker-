@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,455);assert.equal(events.length,3296+positionEvidence.length)
+assert.equal(historical.length,455);assert.equal(events.length,3298+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,150)
@@ -629,3 +629,8 @@ assert.equal(byID.get('PH-SBN-2424-PRE-40')?.instrument,'PH-SBN-20-2424')
 assert.equal(events.filter(e=>e.id.startsWith('PH-SBN-2424-PRE-')).length,7)
 assert.ok(events.filter(e=>e.id.startsWith('PH-SBN-2424-PRE-')).every(e=>e.instrument==='PH-SBN-20-2424'))
 assert.ok(byID.get('PH-SBN-2424-PRE-185')?.summary.includes('age exactly 12 unclear'))
+
+assert.equal(byID.get('6bea26dc87c8e53bf1fcdb6945342527')?.deadline,'2027-05-31')
+assert.equal(byID.get('6bea26dc87c8e53bf1fcdb6945342527')?.date,'2026-12-17')
+assert.ok(byID.get('6bea26dc87c8e53bf1fcdb6945342527')?.summary.includes('Articles 34 and 35'))
+assert.ok(!byID.has('EU-DSA-TIKTOK-20261217'))

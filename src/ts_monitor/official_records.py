@@ -1437,6 +1437,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         if judiciary is None: raise ValueError("index_layout_changed")
         yield from judiciary
         return
+    from .ec_digital_news import parse as ec_news_parse, SEED as ec_news_seed
+    if source.url == ec_news_seed:
+        ec_news = ec_news_parse(url, data, since, until, listing_published)
+        if ec_news is None: raise ValueError("index_layout_changed")
+        yield from ec_news
+        return
     from .ph_cwc import parse as cwc_parse, SEED as cwc_seed
     if source.url == cwc_seed:
         cwc = cwc_parse(url, data, listing_title, listing_published, since)

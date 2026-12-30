@@ -552,7 +552,7 @@ for (const r of register.regulations) {
     )
 }
 import reviewedDates from './dateReview.json' with { type: 'json' }
-const corrections: Record<string, { date: string; basis: string; override?: boolean }> =
+const corrections: Record<string, { date: string; basis: string; override?: boolean; summary?: string; stage?: string; deadline?: string }> =
   reviewedDates
 for (const x of archive.events) {
   const correction = corrections[x.id]
@@ -584,7 +584,7 @@ for (const x of archive.events) {
         : 'Archive',
     kind: x.event,
     title: x.title.replaceAll('&nbsp;', ' '),
-    stage: patched ? 'Consultation opened' : x.stage,
+    stage: patched ? 'Consultation opened' : correction?.stage ?? x.stage,
     topic: x.topic,
     actor,
     role,
@@ -595,9 +595,9 @@ for (const x of archive.events) {
     ),
     url: x.url,
     span: x.passage,
-    summary: x.summary,
+    summary: correction?.summary ?? x.summary,
     observed: x.observed,
-    deadline: x.deadline,
+    deadline: correction?.deadline ?? x.deadline,
     priority:
       x.urgent ||
       ['Consultation', 'Enforcement', 'Legislation'].includes(x.event) ||
