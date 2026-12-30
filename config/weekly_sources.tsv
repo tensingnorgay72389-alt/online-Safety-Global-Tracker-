@@ -540,3 +540,4 @@ mx	gazette_mirror	Datos México independent consolidated law catalogue (LGDNNA, 
 mx	gazette_mirror	Datos México independent consolidated law catalogue (LFPC, metadata only)	https://api.datosmexico.org/api/v1/leyes?q=Protecci%C3%B3n+al+Consumidor
 br	legislation	Chamber federal legislation catalogue, ECA Digital topic	https://www.camara.leg.br/legislacao/busca?abrangencia=Legisla%C3%A7%C3%A3o+Federal&geral=Estatuto+Digital+da+Crian%C3%A7a+e+do+Adolescente
 ca	debates	Government Publications House of Commons dated Hansard catalogue	https://publications.gc.ca/site/eng/428776/publication.html
+sa	gazette	Umm Al-Qura official Saudi Gazette decisions and regulations catalogue	https://www.uqn.gov.sa/decisions
