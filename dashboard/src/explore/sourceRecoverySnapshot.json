@@ -6,17 +6,17 @@
   "latestWeeklyIssueRoutes": 701,
   "overlap": 274,
   "rechecked": 728,
-  "retrieved": 501,
-  "unresolved": 227,
+  "retrieved": 505,
+  "unresolved": 223,
   "deferred": 2,
-  "dated": 102,
+  "dated": 104,
   "currentBodyParsed": 11,
   "originalEarlierStillUnreachable": 177,
   "macChecked": 406,
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 93,
+  "fallbackMapped": 90,
   "rows": [
     {
       "market": "AE",
@@ -5880,18 +5880,13 @@
       "url": "https://moic.gov.np/category/239",
       "previous": "Partial · 1 queued · URLError",
       "weeklyIssue": "Partial · 1 queued · URLError",
-      "cloud": "HTTP 503",
+      "cloud": "HTTP 301 to canonical slash, then HTTP 200; six original publisher cards",
       "mac": "Transport error",
-      "current": "HTTP 503",
-      "state": "unresolved",
+      "current": "Exact original URL redirects to publisher canonical category. Six listing references, 0 dated postings. Document dates and linked PDF bodies remain unverified.",
+      "state": "reachable, date evidence absent",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false,
-      "alternative": {
-        "url": "https://moic.gov.np/category/239/",
-        "label": "Official ministry canonical category",
-        "scope": "Actual native listing recovered. Original no-slash URL and linked PDF bodies remain inaccessible."
-      }
+      "weeklyBodySample": false
     },
     {
       "market": "NP",
@@ -5899,18 +5894,13 @@
       "url": "https://moic.gov.np/category/240",
       "previous": "Partial · 1 queued · URLError",
       "weeklyIssue": "Partial · 1 queued · URLError",
-      "cloud": "HTTP 503",
+      "cloud": "HTTP 301 to canonical slash, then HTTP 200; six original publisher cards",
       "mac": "Transport error",
-      "current": "HTTP 503",
-      "state": "unresolved",
-      "dated": 0,
+      "current": "Exact original URL redirects to publisher canonical category. Six listing references, 1 dated posting. Document dates and linked PDF bodies remain unverified.",
+      "state": "dated leads",
+      "dated": 1,
       "currentParsedBody": false,
-      "weeklyBodySample": false,
-      "alternative": {
-        "url": "https://moic.gov.np/category/240/",
-        "label": "Official ministry canonical category",
-        "scope": "Actual native listing recovered. Original no-slash URL and linked PDF bodies remain inaccessible."
-      }
+      "weeklyBodySample": false
     },
     {
       "market": "NP",
@@ -5918,18 +5908,13 @@
       "url": "https://moic.gov.np/category/242",
       "previous": "Partial · 1 queued · URLError",
       "weeklyIssue": "Partial · 1 queued · URLError",
-      "cloud": "HTTP 503",
+      "cloud": "HTTP 301 to canonical slash, then HTTP 200; six original publisher cards",
       "mac": "Transport error",
-      "current": "HTTP 503",
-      "state": "unresolved",
-      "dated": 0,
+      "current": "Exact original URL redirects to publisher canonical category. Six listing references, 1 dated posting. Document dates and linked PDF bodies remain unverified.",
+      "state": "dated leads",
+      "dated": 1,
       "currentParsedBody": false,
-      "weeklyBodySample": false,
-      "alternative": {
-        "url": "https://moic.gov.np/category/242/",
-        "label": "Official ministry canonical category",
-        "scope": "Actual native listing recovered. Original no-slash URL and linked PDF bodies remain inaccessible."
-      }
+      "weeklyBodySample": false
     },
     {
       "market": "NP",
@@ -5951,10 +5936,10 @@
       "url": "https://moys.gov.np/pages/rules-policy/",
       "previous": "Partial · 1 queued · URLError",
       "weeklyIssue": "Partial · 1 queued · URLError",
-      "cloud": "Not separately rechecked",
+      "cloud": "HTTP 200; eight original official PDF catalogue links",
       "mac": "Transport error",
-      "current": "Transport error",
-      "state": "unresolved",
+      "current": "Original undated policy and rules catalogue. Eight PDF references; linked files and legal dates remain unverified.",
+      "state": "reachable, date evidence absent",
       "dated": 0,
       "currentParsedBody": false,
       "weeklyBodySample": false
@@ -10704,7 +10689,7 @@
       "weeklyBodySample": false
     }
   ],
-  "note": "Australian federal debate metadata provides historical subject and speaker leads through July 2, 2026, without transcript text or current coverage certification. Original Prime Minister releases and an MP speech independently verified. Quezon regional education repository uses public document search with dates distinguished from signing dates. Exact national and state endpoint failure counts are unchanged. Australian indexed bill and two named second reading contributions reviewed. Independent OPAX is a discovery lead; direct access not certified and original endpoint failure totals unchanged. Four Canada.ca organization and minister Atom feeds recovered, including supplemental CRTC press and statements; publisher original CRTC core and full decision endpoints remain unresolved. Thai OPS ministry catalogue returned two pages and two original Gazette PDFs, with original date verified independently of republication dates. Selected alternative mapping only; exact unresolved endpoint counts unchanged. UAE adds two narrowly scoped verified official alternatives: DIFC legal catalogue and final December 22 regulation; Ministry of Family June 19 dated FAQ. National endpoint totals unchanged. Philippines: original sponsor-office SBN40 scan and September statement verified as limited alternatives, not full Senate archive. Exact European Commission Digital Strategy news route recovered after prior rate limiting. First page and four original dated articles parsed. No complete archive certification; query pagination disallowed. National unresolved 178 and US state 49 unchanged; deferred reduced to eight. Three previously rate-limited EU DSA routes retrieved. Board meeting and Member State designation dates are metadata, not article publication dates or provider cases; four original Board HTML statements verified, PDF minutes not collected. DG JUST and President landing pages and Indonesian JDIH exact original homepage reachable after deferral. All are bounded catalogue/news-card metadata, not full archives.",
+  "note": "Australian federal debate metadata provides historical subject and speaker leads through July 2, 2026, without transcript text or current coverage certification. Original Prime Minister releases and an MP speech independently verified. Quezon regional education repository uses public document search with dates distinguished from signing dates. Exact national and state endpoint failure counts are unchanged. Australian indexed bill and two named second reading contributions reviewed. Independent OPAX is a discovery lead; direct access not certified and original endpoint failure totals unchanged. Four Canada.ca organization and minister Atom feeds recovered, including supplemental CRTC press and statements; publisher original CRTC core and full decision endpoints remain unresolved. Thai OPS ministry catalogue returned two pages and two original Gazette PDFs, with original date verified independently of republication dates. Selected alternative mapping only; exact unresolved endpoint counts unchanged. UAE adds two narrowly scoped verified official alternatives: DIFC legal catalogue and final December 22 regulation; Ministry of Family June 19 dated FAQ. National endpoint totals unchanged. Philippines: original sponsor-office SBN40 scan and September statement verified as limited alternatives, not full Senate archive. Exact European Commission Digital Strategy news route recovered after prior rate limiting. First page and four original dated articles parsed. No complete archive certification; query pagination disallowed. National unresolved 178 and US state 49 unchanged; deferred reduced to eight. Three previously rate-limited EU DSA routes retrieved. Board meeting and Member State designation dates are metadata, not article publication dates or provider cases; four original Board HTML statements verified, PDF minutes not collected. DG JUST and President landing pages and Indonesian JDIH exact original homepage reachable after deferral. All are bounded catalogue/news-card metadata, not full archives. Four exact Nepal routes recovered: three communications ministry no-slash URLs now resolve through official canonical redirects, and Youth and Sports rules catalogue returned eight undated PDF links. Dated leads are publisher postings only. National unresolved routes reduced to 174, plus 49 US state routes; two deferred remain. No original linked policy document body claimed.",
   "followupChecked": 55,
   "followupAdditional": 29,
   "nextFollowupChecked": 40,

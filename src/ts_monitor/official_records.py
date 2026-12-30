@@ -1338,6 +1338,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         # Apply exact archive discovery date boundaries.
         yield from au_hansard
         return
+    from .np_sports_rules import SEED as np_sports_seed, listing as np_sports_listing
+    if source.market == "np" and source.url == np_sports_seed:
+        if detail:
+            raise ValueError("missing_original_document")
+        yield from np_sports_listing(url,data,since)
+        return
     from .np_government_cms import response as np_cms_response
     if source.market == "np":
         np_cms = np_cms_response(url,data,source,detail,since,until,listing_title,listing_published,pdf_text)
