@@ -11661,6 +11661,80 @@
       "evidence": "Original official Umm Al-Qura Gazette HTML; Arabic text and printed Gregorian publication dates independently checked.",
       "alert": false,
       "historical_not_new": true
+    },
+    {
+      "id": "KR-PIPC-PURPOSE-REUSE-2026",
+      "market": "KR",
+      "title": "PIPC draft approval rules for personal information reuse in AI technology development",
+      "status": "AI development data reuse · draft administrative rules consultation opened December 29, 2026; comments close January 18, 2027; not final.",
+      "sector": "Social media / Video games / AI companions / General / other",
+      "lens": "Online safety",
+      "sources": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12769",
+        "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561884&fileSn=0&fileExtsn=pdf&cnvCnt=",
+        "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561884&fileSn=1&fileExtsn=pdf&cnvCnt="
+      ],
+      "points": [
+        "Amended Personal Information Protection Act (Law No. 21910), effective March 9, 2027, establishes conditional approval for processing lawfully collected personal information beyond its original purpose specifically for AI technology development, where anonymization or pseudonymization cannot achieve that purpose. This is not an unrestricted authorization.",
+        "Draft Articles 4–7 specify an internal management plan and semiannual checks, least-privilege access, a segregated processing environment and deletion safeguards.",
+        "Draft Articles 8–10 address risk assessment; Articles 11–13 establish approval procedures, including a simplified route for similar cases. Processing requires PIPC approval and reinforced safeguards under the amended statute.",
+        "Draft Articles 14–21 address the review committee; Articles 22–23 set out oversight arrangements.",
+        "Relevant to personal-data processing for AI development across service sectors when statutory criteria are met; no separate gaming, social media or AI companion duty is established. Implementing rules are not final."
+      ],
+      "evidence": "Reviewed official PIPC Notice No. 2026-164 and its original notice and draft PDFs; proposal status and commencement of enabling statute distinguished.",
+      "alert": false,
+      "historical_not_new": false,
+      "deadline": "2027-01-18",
+      "context": [
+        "The enabling statutory amendment commences March 9, 2027; draft rules on approval for AI technology development remain under consultation."
+      ]
+    },
+    {
+      "id": "US-CA-CHILD-ONLINE-SAFETY-RESOURCES-2026",
+      "market": "US-CA",
+      "title": "California child online safety and responsible school AI resources",
+      "status": "Nonbinding policy resources announced December 29, 2026; follow-up youth and curriculum initiatives planned for early 2027.",
+      "sector": "General / other",
+      "lens": "Online safety",
+      "sources": [
+        "https://www.gov.ca.gov/2026/12/29/first-partner-siebel-newsom-governor-newsom-partner-with-tech-policy-experts-on-new-resources-to-protect-child-online-safety/"
+      ],
+      "points": [
+        "First Partner Jennifer Siebel Newsom led the California Innovation Council working group with the State Board of Education, Department of Technology and Department of Public Health.",
+        "The group published school AI procurement guidance and FAQs to accompany existing state education guidance; these support prevention and response to AI-related harassment, hate and nonconsensual intimate images.",
+        "A UCLA digital literacy curriculum pilot involved 144 educators across 25 counties and 1,275 students; Phase II is planned for early 2027 to gather feedback from students and families.",
+        "UC Merced's 30-hour youth-leader training and a California Teen Tech Council cohort of 100 selected young people support digital wellness and youth participation; programming is expected to start in early 2027.",
+        "These educational resources do not create new binding provider, age-assurance or platform-design requirements."
+      ],
+      "evidence": "Original December 29 California Governor's Office announcement; nonbinding resources and program milestones distinguished from existing statutes.",
+      "alert": false,
+      "historical_not_new": false,
+      "context": []
+    },
+    {
+      "id": "BR-LAW-15616-2026",
+      "market": "BR",
+      "title": "Law No. 15.616/2026 · audiovisual services regulation",
+      "status": "Enacted December 29, 2026 · published in extra edition of official gazette; enters force one year after publication (Article 18).",
+      "sector": "General / other",
+      "lens": "Online safety",
+      "sources": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15616.htm",
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/msg/vep/vep-1023-26.htm"
+      ],
+      "points": [
+        "Article 1 covers video-on-demand, audiovisual-sharing services and internet television offered in Brazil irrespective of provider location. Article 3 excludes incidental video, journalism, electronic games and strictly educational content.",
+        "Article 5(3) requires a permanent local representative for qualifying overseas providers; Article 7 sets Ancine accreditation. Article 8(3) exempts reporting of catalog content inserted and produced by third parties not directly or indirectly affiliated with the provider.",
+        "Article 9 sets prominence requirements for Brazilian works and safeguards concerning personalized recommendations; Article 9(2) separately exempts user-generated content from prominence obligations.",
+        "Article 13 attaches a child-safety condition to specified public funding, not a universal moderation obligation. Article 17 includes a 180-day notification provision for incumbents; consult statutory transition terms before assigning a fixed deadline.",
+        "This is adjacent audiovisual market governance. It does not establish a new general gaming or child online safety regime."
+      ],
+      "context": [
+        "Presidential veto message No. 1,023/2026 identifies the legislative precursor as PL 2.331/2022; this profile records the enacted law, not vetoed provisions."
+      ],
+      "evidence": "Reviewed original official Planalto enacted text, Articles 1, 3, 5(3), 7–9, 13 and 17–18, including legal commencement and exclusions.",
+      "alert": false,
+      "historical_not_new": false
     }
   ],
   "items": [
@@ -92669,6 +92743,148 @@
       "origin": "Historical review · original official Gazette HTML",
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "KR-PIPC-PURPOSE-REUSE-OPEN",
+      "market": "KR",
+      "instrument": "KR-PIPC-PURPOSE-REUSE-2026",
+      "date": "2026-12-29",
+      "kind": "Consultation",
+      "stage": "Open · proposed AI development data reuse rules",
+      "title": "PIPC consultation · conditional personal information reuse for AI technology development",
+      "summary": "PIPC Notice No. 2026-164 seeks comments on approval procedures for the reuse of lawfully collected personal information beyond its original purpose specifically for AI development, where anonymization or pseudonymization is insufficient. The draft includes risk assessment, reinforced safeguards, internal management and oversight. The amended PIPA takes effect March 9, 2027; implementing rules are not final.",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12769",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12769",
+        "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561884&fileSn=0&fileExtsn=pdf&cnvCnt=",
+        "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561884&fileSn=1&fileExtsn=pdf&cnvCnt="
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "AI development · privacy, purpose-limited data reuse and safeguards",
+      "priority": true,
+      "origin": "Review · official notice and draft PDFs",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "2027-01-18",
+      "speaker": "Personal Information Protection Commission",
+      "role": "Institution",
+      "office": "Personal Information Protection Commission",
+      "stance": ""
+    },
+    {
+      "id": "KR-PIPC-PURPOSE-REUSE-DEADLINE",
+      "market": "KR",
+      "instrument": "KR-PIPC-PURPOSE-REUSE-2026",
+      "date": "2027-01-18",
+      "kind": "Deadline",
+      "stage": "Public feedback closes",
+      "title": "PIPC AI development personal information reuse draft · comments close",
+      "summary": "Notice No. 2026-164 sets January 18, 2027 as the consultation deadline for draft approval procedures for AI technology development data reuse. Final rules have not been established.",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12769",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12769",
+        "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561884&fileSn=0&fileExtsn=pdf&cnvCnt=",
+        "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561884&fileSn=1&fileExtsn=pdf&cnvCnt="
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "Consultation deadline",
+      "priority": true,
+      "origin": "Review · official notice and draft PDFs",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "2027-01-18",
+      "stance": ""
+    },
+    {
+      "id": "US-CA-CHILD-ONLINE-SAFETY-RESOURCES-20261229",
+      "market": "US-CA",
+      "instrument": "US-CA-CHILD-ONLINE-SAFETY-RESOURCES-2026",
+      "date": "2026-12-29",
+      "kind": "Guidance",
+      "stage": "Nonbinding educational resources",
+      "title": "California publishes child online safety and school AI guidance",
+      "summary": "Governor Gavin Newsom and First Partner Jennifer Siebel Newsom announced guidance on school AI procurement, a digital literacy program, 30-hour youth-leader training and 100 selected Teen Tech Council members. UCLA's initial curriculum trial involved 144 educators in 25 counties and reached 1,275 students; a second phase is expected in early 2027. The resources create no new legal platform duties.",
+      "url": "https://www.gov.ca.gov/2026/12/29/first-partner-siebel-newsom-governor-newsom-partner-with-tech-policy-experts-on-new-resources-to-protect-child-online-safety/",
+      "citations": [
+        "https://www.gov.ca.gov/2026/12/29/first-partner-siebel-newsom-governor-newsom-partner-with-tech-policy-experts-on-new-resources-to-protect-child-online-safety/"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Child online safety, digital literacy and responsible AI in education",
+      "priority": true,
+      "origin": "Review · official Governor's Office announcement",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Gavin Newsom",
+      "role": "Governor",
+      "office": "Governor of California",
+      "stance": ""
+    },
+    {
+      "id": "BR-LAW-15616-2026-PUBLISHED",
+      "market": "BR",
+      "instrument": "BR-LAW-15616-2026",
+      "date": "2026-12-29",
+      "kind": "Legislation",
+      "stage": "Enacted · commencement one year after publication",
+      "title": "Brazil enacts audiovisual services regulatory framework",
+      "summary": "Law No. 15.616/2026 covers qualifying on-demand video, audiovisual-sharing and internet television services offered in Brazil. It establishes local representation, Ancine accreditation, reporting and Brazilian-work prominence requirements. Article 8(3) exempts reporting of catalog content inserted and produced by unaffiliated third parties; Article 9(2) separately exempts user-generated content from prominence obligations. Electronic games, incidental video, journalism and strictly educational content are excluded. Article 13's child-safety condition concerns specified public funding only. Article 18 provides commencement one year after publication.",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15616.htm",
+      "citations": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15616.htm",
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/msg/vep/vep-1023-26.htm"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Adjacent audiovisual platform governance · territorial scope, registration and content prominence",
+      "priority": false,
+      "origin": "Review · verified official enacted text",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
+    },
+    {
+      "id": "GB-SCTC-20261223-AISI-GUARDRAILS-LETTER",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-23",
+      "kind": "Question",
+      "stage": "Committee correspondence · ministerial reply requested, not retrieved",
+      "title": "Dame Chi Onwurah · technical standards and oversight for AI guardrails",
+      "summary": "Commons Science and Technology Committee chair Dame Chi Onwurah wrote to AI Minister Kanishka Narayan on December 23, asking how the AI Security Institute would develop technical standards for the Prime Minister's four AI guardrails: human control, transparency, independent verification and AI for good. The letter asks how compliance would be measured and enforced. Published December 29 at 13:38 UK time (21:38 HKT); a reply was requested by January 13, 2027. No ministerial reply or new legal duty is established.",
+      "url": "https://committees-api.parliament.uk/api/Publications/56508/Document/319312/OriginalFormat",
+      "citations": [
+        "https://committees-api.parliament.uk/api/Publications/56508/Document/319312/OriginalFormat",
+        "https://committees.parliament.uk/publications/56508/documents/319312/default/"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI governance · technical standards, verification and compliance oversight",
+      "priority": true,
+      "origin": "Reviewed original signed Commons committee correspondence; occurrence December 23 (date only), official publication December 29; Open Parliament Licence v3.0",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "2027-01-13",
+      "speaker": "Dame Chi Onwurah",
+      "role": "Legislator",
+      "office": "House of Commons · Science and Technology Committee Chair",
+      "stance": "",
+      "span": "Original letter; SHA256 00751674f8ad52da78df69344505c3ee9a21bb267174b43eea3021fadefd6a95"
     }
   ],
   "corrections": {
