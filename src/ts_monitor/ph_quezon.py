@@ -5,6 +5,7 @@ read-only POST queries with fresh form tokens. No credential or token is
 stored, emitted or guessed. The listing's dateAdded is repository posting
 metadata, never the printed signing or effective date of a regulation.
 """
+from . import request_budget
 import json,re
 from datetime import datetime
 from http.cookiejar import CookieJar
@@ -78,7 +79,7 @@ def special_fetch(url,opener=None):
     base,page=k
     op=opener or build_opener(HTTPCookieProcessor(CookieJar())).open
     headers={"User-Agent":AGENT}
-    with op(Request(ROOT+"/robots.txt",headers=headers),timeout=15) as f:
+    with op(Request(ROOT+"/robots.txt",headers=headers),timeout=request_budget.timeout(15)) as f:
         if f.geturl()!=ROOT+"/robots.txt":raise ValueError("public_endpoint_unverified")
         raw=f.read(200_001);robot_headers=f.headers
     if len(raw)>200_000:raise ValueError("public_endpoint_unverified")
@@ -86,7 +87,7 @@ def special_fetch(url,opener=None):
     robots=robot_rules(raw,robot_headers)
     if not all(permits(robots,x) for x in (base,ENDPOINT)):
         raise ValueError("public_endpoint_robots_denied")
-    with op(Request(base,headers=headers),timeout=15) as f:
+    with op(Request(base,headers=headers),timeout=request_budget.timeout(15)) as f:
         if f.geturl()!=base:raise ValueError("public_endpoint_unverified")
         data=f.read(1_000_001)
     if len(data)>1_000_000:raise ValueError("large_file")
@@ -103,7 +104,7 @@ def special_fetch(url,opener=None):
     q.update(page=page,searchBy="",filteredByDate="",filteredByYear="",period="week",sort="newest",perPage=50)
     h={**headers,"Content-Type":"application/x-www-form-urlencoded; charset=UTF-8",
        "X-Requested-With":"XMLHttpRequest","Accept":"application/json","Referer":base,"Origin":ROOT}
-    with op(Request(ENDPOINT,data=urlencode(q).encode(),headers=h),timeout=18) as f:
+    with op(Request(ENDPOINT,data=urlencode(q).encode(),headers=h),timeout=request_budget.timeout(18)) as f:
         if f.geturl()!=ENDPOINT or f.headers.get_content_type()!="application/json":raise ValueError("public_endpoint_unverified")
         raw=f.read(2_000_001)
     if len(raw)>2_000_000:raise ValueError("large_file")

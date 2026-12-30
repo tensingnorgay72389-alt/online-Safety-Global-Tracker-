@@ -57,7 +57,14 @@ def report(db, run=None, *, expected_sources=None):
     leads = None
     if db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='source_candidates'").fetchone():
         leads = dict(db.execute("SELECT state,count(*) FROM source_candidates GROUP BY state").fetchall())
+    scopes = None
+    if db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='sweep_scope_pending'").fetchone():
+        scopes = {scope: dict(queued=queued, actionable=actionable)
+                  for scope, queued, actionable in db.execute(
+                      "SELECT scope,sum(queued),sum(actionable) FROM sweep_scope_pending WHERE sweep=? GROUP BY scope",
+                      (selected["id"],))}
     return {
+        "pending_task_scope_diagnostics": scopes,
         "release_gate": evaluate_collection(db, selected["id"], expected_sources=expected_sources),
         "candidate_inventory_all_dates": leads,
         "slice_metrics": slices,

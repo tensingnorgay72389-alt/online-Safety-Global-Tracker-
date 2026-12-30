@@ -5,6 +5,7 @@ form. Preserve published dates separately from event dates in article text.
 The view state and validation token are transient and never returned or saved.
 These are published summaries, not full verbatim proceedings.
 """
+from . import request_budget
 from datetime import datetime
 from http.cookiejar import CookieJar
 import json
@@ -106,7 +107,7 @@ def special_fetch(url):
     opener = build_opener(HTTPCookieProcessor(CookieJar()))
     h = {'User-Agent': 'OnlineSafetyPolicyMonitor/1.0 (weekly research)'}
     def get(request):
-        with opener.open(request, timeout=18) as response:
+        with opener.open(request, timeout=request_budget.timeout(18)) as response:
             if response.geturl() != ROOT:
                 raise ValueError('index_layout_changed')
             b = response.read(2_000_001)
@@ -130,7 +131,7 @@ def special_fetch(url):
         # Replay the publisher's public Next action at a limited rate. Tokens
         # are current anonymous form state, never a stored credential.
         data = urlencode(_next_fields(soup)).encode()
-        time.sleep(1.1)
+        request_budget.sleep(1.1)
         soup = get(Request(ROOT, data=data, method='POST', headers={**h,
                            'Content-Type':'application/x-www-form-urlencoded','Referer':ROOT}))
 

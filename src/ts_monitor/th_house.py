@@ -6,6 +6,7 @@ A report's API PublishDate is regenerated on retrieval (even across months);
 its full sitting date comes from the official title. Gazette answer posting
 dates are distinct from the older printed Gazette dates.
 """
+from . import request_budget
 from datetime import date
 import json
 import re
@@ -101,7 +102,7 @@ def special_fetch(url, opener=urlopen):
                "Referer": ROOT + "/"}
     if p:
         headers.update({"X-Requested-With": "XMLHttpRequest", "Origin": ROOT})
-    with opener(Request(target, data=urlencode(p or report).encode(), headers=headers), timeout=25) as r:
+    with opener(Request(target, data=urlencode(p or report).encode(), headers=headers), timeout=request_budget.timeout(25)) as r:
         actual = urlsplit(r.geturl())
         expected = urlsplit(target)
         if (actual.scheme, actual.netloc, actual.path) != (expected.scheme, expected.netloc, expected.path):

@@ -6,6 +6,7 @@ and form token. Pending questions can be returned regardless of date, so only
 explicit asked/answered/withdrawn dates qualify. Expected reply date is never
 a publication date. Response preview text is loaded as a public NDJSON stream.
 """
+from . import request_budget
 from datetime import datetime,date
 from http.cookiejar import CookieJar
 import json
@@ -46,7 +47,7 @@ def key(url):
 
 
 def read(op,url,headers=None,data=None):
-    with op.open(Request(url,headers={**AGENT,**(headers or {})},data=data),timeout=20) as r:
+    with op.open(Request(url,headers={**AGENT,**(headers or {})},data=data),timeout=request_budget.timeout(20)) as r:
         if r.headers.get('X-Sections-Missing-Html'):
             try:missing=json.loads(r.headers['X-Sections-Missing-Html'])
             except ValueError:raise ValueError('partial_question_answer') from None
