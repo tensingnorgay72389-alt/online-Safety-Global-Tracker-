@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,454);assert.equal(events.length,3285+positionEvidence.length)
+assert.equal(historical.length,455);assert.equal(events.length,3290+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,150)
@@ -621,3 +621,7 @@ assert.ok(detailedLaws['AE-CR-106-2026'].supplemental?.some(p=>p.url.includes('a
 assert.equal(events.filter(e=>e.id.startsWith('PH-HB11566-PRE-')).length,5)
 assert.ok(events.filter(e=>e.id.startsWith('PH-HB11566-PRE-')).every(e=>e.instrument==='PH-HB11566-2026'))
 assert.ok(politics['PH-HB11566-PRE-09078'].text.includes('13–15'))
+
+assert.equal(byID.get('TH-DPS-18-3-SOCIAL-2026-OPEN')?.deadline,'2027-01-08')
+assert.ok(detailedLaws['TH-DPS-18-3-SOCIAL-2026'].tierNote.includes('Full draft not retrieved'))
+assert.equal(byID.get('PH-SBN-2424-PRE-40')?.instrument,'PH-SBN-20-2424')

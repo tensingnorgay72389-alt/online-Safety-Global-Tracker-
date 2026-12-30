@@ -26755,3 +26755,67 @@ Object.assign(politics,{
     "basis": "Original official indexed HB9078 · historical sponsor proposal; substituted by HB11566"
   }
 })
+
+Object.assign(politics,{
+  "PH-SBN-2424-PRE-40": {
+    "text": "Lacson proposed prohibiting social media access below 18, platform age verification, account auditing, privacy safeguards and DICT disabling orders. The seven-page original SBN40 filed text was subsequently substituted by SBN2424. This records the earlier proposal, not the later Senate text.",
+    "source": "https://pinglacson.net/wp-content/uploads/2025/07/SB-No.40.pdf",
+    "basis": "Actual original sponsor-office publication; historical proposal and dated statement"
+  },
+  "PH-SBN-2424-LACSON-20260914-ID": {
+    "text": "Lacson proposed requiring National ID or a documented backup as the primary age check, permitting supplementary methods. He argued against relying on discretionary methods alone and sought stronger DICT adjudication and enforcement powers. Padilla expressed openness to his suggestions.",
+    "source": "https://pinglacson.net/2026/09/15/lacson-eyes-national-id-as-primary-age-check-for-social-media-users/amp/",
+    "basis": "Actual original sponsor-office publication; historical proposal and dated statement"
+  },
+  "PH-SBN-2424-LACSON-20260914-ACCESS": {
+    "text": "Lacson proposed retaining restrictions at ages 16 and 17 alongside structured digital literacy in senior high school. He argued for preventing unsupervised access below 18 at school and home. This was a proposed amendment to the then-under-16 committee bill.",
+    "source": "https://pinglacson.net/2026/09/15/lacson-eyes-national-id-as-primary-age-check-for-social-media-users/amp/",
+    "basis": "Actual original sponsor-office publication; historical proposal and dated statement"
+  },
+  "PH-SBN-2424-PADILLA-20260914": {
+    "text": "Padilla welcomed Lacson’s suggestions during interpellation on SBN2424, including a primary National ID check and stronger protections through age 17. The account establishes openness, not adoption of every amendment.",
+    "source": "https://pinglacson.net/2026/09/15/lacson-eyes-national-id-as-primary-age-check-for-social-media-users/amp/",
+    "basis": "Actual original sponsor-office publication; historical proposal and dated statement"
+  }
+})
+
+Object.assign(detailedLaws,{
+  "TH-DPS-18-3-SOCIAL-2026": {
+    "source": "https://www.etda.or.th/th/pr-news/DPS/etda-public-hearing-draft-section-18-3-social-media.aspx",
+    "scope": "Proposed extra duties for social media digital platform operators with specific characteristics under Section 18(3) of the Thai Digital Platform Services Royal Decree. Aims to support lawful court and competent-authority orders addressing technology-enabled crime. No particular gaming or AI companion service designated in the reviewed announcement.",
+    "authority": "Electronic Transactions Commission / ETDA",
+    "tierNote": "Consultation open December 28, 2026 to January 8, 2027. Original official summary reviewed. Full draft not retrieved. Additional exact timelines below are attributed to MLex’s public synopsis.",
+    "points": [
+      {
+        "sector": "Social media",
+        "provision": "ETDA summary: handling orders",
+        "text": "Provide electronic order receipt channels, personnel available around the clock, status tracking and reasonable measures against evasion of lawful orders. Comply with and report orders within applicable deadlines."
+      },
+      {
+        "sector": "Social media",
+        "provision": "ETDA summary: evidence preservation",
+        "text": "Maintain relevant and necessary data or evidence under provider control securely, ensure integrity and origin can be verified, prevent loss or destruction, and disclose as lawfully required."
+      },
+      {
+        "sector": "Social media",
+        "provision": "ETDA summary: reporting",
+        "text": "Submit reports every two months on completed and outstanding orders and constraints, evaluate actual effectiveness and correct process or system deficiencies."
+      },
+      {
+        "sector": "Social media",
+        "provision": "MLex public synopsis",
+        "text": "Reportedly notify receipt and completion within 24 hours, provide progress updates every seven days, and submit two-monthly reports within 15 days of each period. Exact draft wording unavailable."
+      }
+    ],
+    "supplemental": [
+      {
+        "title": "MLex public synopsis of official draft",
+        "url": "https://www.mlex.com/mlex/technology/articles/2571270/thailand-proposes-stricter-compliance-rules-for-social-media-platforms"
+      },
+      {
+        "title": "ETDA consultation and document link (direct access not verified)",
+        "url": "https://sl.etda.link/z5nftLBcxn"
+      }
+    ]
+  }
+})
