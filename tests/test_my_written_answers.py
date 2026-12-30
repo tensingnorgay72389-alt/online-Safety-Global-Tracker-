@@ -75,4 +75,3 @@ def test_no_tls_bypass_or_http_error_fallback(monkeypatch):
     monkeypatch.setattr(my.sys,"platform","linux")
     with pytest.raises(URLError):my.special_fetch(DR)
     assert my.special_fetch("https://other.test/path") is None
-

@@ -175,4 +175,3 @@ def response(url,data,source,detail,listing_title,since,until):
     if detail and bundle_chamber(url)==SOURCES[source.url]:
         return pdf_body(url,data,listing_title,since,until)
     raise ValueError("index_layout_changed")
-
