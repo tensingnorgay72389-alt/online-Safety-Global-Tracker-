@@ -2,8 +2,8 @@
   "asOf": "2026-12-29",
   "jurisdictions": 74,
   "withClassified": 74,
-  "named": 1278,
-  "classified": 687,
+  "named": 1281,
+  "classified": 690,
   "multiActorPropositions": 167,
   "rows": [
     {
@@ -113,9 +113,9 @@
     },
     {
       "market": "PH",
-      "named": 56,
-      "classified": 36,
-      "propositions": 49,
+      "named": 59,
+      "classified": 39,
+      "propositions": 55,
       "multiActorPropositions": 11
     },
     {
