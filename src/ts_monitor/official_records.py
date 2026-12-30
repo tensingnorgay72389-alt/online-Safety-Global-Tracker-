@@ -1245,6 +1245,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             yield from my_onsa
             return
     if source.market=="br":
+        from .br_legal_catalogue import response as br_legal_response
+        br_legal=br_legal_response(url,data,source,since,until,listing_title,listing_published)
+        if br_legal is not None:
+            yield from br_legal
+            return
         from .br_speech_archive import response as br_plenary_response
         br_plenary=br_plenary_response(url,data,source,listing_title,listing_published)
         if br_plenary is not None:
