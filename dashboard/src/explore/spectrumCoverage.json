@@ -2,7 +2,7 @@
   "asOf": "2026-12-29",
   "jurisdictions": 74,
   "withClassified": 74,
-  "named": 1281,
+  "named": 1284,
   "classified": 690,
   "multiActorPropositions": 167,
   "rows": [
@@ -29,7 +29,7 @@
     },
     {
       "market": "CA",
-      "named": 44,
+      "named": 47,
       "classified": 22,
       "propositions": 23,
       "multiActorPropositions": 6

@@ -92475,6 +92475,122 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "CA-HOC158-13664304",
+      "market": "CA",
+      "instrument": "CA-C34-2026",
+      "date": "2026-10-29",
+      "kind": "Statement",
+      "stage": "Parliamentary statement",
+      "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-158/hansard#Int-13664304",
+      "title": "C-34 · constituency feedback and safeguarded access",
+      "summary": "Naqvi reported strong constituency support for a minimum age of 16, alongside youth objections and enforcement concerns. He favored C-34’s conditional pathway for platforms meeting protective standards, rather than an unconditional ban, and called for action on AI-manipulated deceptive content.",
+      "topic": "Age restrictions and risk-based exemptions",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-158/hansard#Int-13664304",
+        "https://www.ourcommons.ca/Content/House/451/Debates/158/HAN158-E.XML"
+      ],
+      "priority": true,
+      "origin": "Historical review · original House Hansard XML",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Yasir Naqvi",
+      "office": "Parliamentary Secretary to Minister of International Trade and Secretary of State (International Development)",
+      "role": "Legislator",
+      "span": "House sitting 158, intervention 13664304",
+      "target": ""
+    },
+    {
+      "id": "CA-HOC158-13665087",
+      "market": "CA",
+      "instrument": "CA-C34-2026",
+      "date": "2026-10-29",
+      "kind": "Statement",
+      "stage": "Parliamentary statement",
+      "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-158/hansard#Int-13665087",
+      "title": "C-34 · effective safeguards, displacement and parental choice",
+      "summary": "DeRidder called for measurable product-safety outcomes and platform accountability. She questioned whether age restrictions would displace teenagers to less protected services, emphasized privacy protection in age verification, and argued parents should have tools to make decisions for their families.",
+      "topic": "Age assurance, measurable safeguards and parental oversight",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-158/hansard#Int-13665087",
+        "https://www.ourcommons.ca/Content/House/451/Debates/158/HAN158-E.XML"
+      ],
+      "priority": true,
+      "origin": "Historical review · original House Hansard XML",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kelly DeRidder",
+      "office": "MP · Kitchener Centre · Conservative",
+      "role": "Legislator",
+      "span": "House sitting 158, intervention 13665087",
+      "target": ""
+    },
+    {
+      "id": "CA-HOC158-13664554",
+      "market": "CA",
+      "instrument": "CA-C34-2026",
+      "date": "2026-10-29",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-158/hansard#Int-13664554",
+      "title": "C-34 · specific safe-design requirements",
+      "summary": "Thomas noted that C-34 leaves the specific protective design features to later regulation. She asked Mike Lake which two or three design features he hoped would form part of that framework.",
+      "topic": "Platform design and delegated standards",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-158/hansard#Int-13664554",
+        "https://www.ourcommons.ca/Content/House/451/Debates/158/HAN158-E.XML"
+      ],
+      "priority": true,
+      "origin": "Historical review · original House Hansard XML",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Rachael Thomas",
+      "office": "MP · Lethbridge · Conservative",
+      "role": "Legislator",
+      "span": "House sitting 158, intervention 13664554",
+      "target": ""
+    },
+    {
+      "id": "CA-HOC158-13664557",
+      "market": "CA",
+      "instrument": "CA-C34-2026",
+      "date": "2026-10-29",
+      "kind": "Statement",
+      "stage": "Parliamentary statement",
+      "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-158/hansard#Int-13664557",
+      "title": "C-34 · infinite scroll and recommendation transparency",
+      "summary": "Lake identified infinite scroll as a design feature warranting discussion and emphasized transparency into why platforms present particular content, for adults as well as children. He said committee witnesses could help determine the appropriate requirements.",
+      "topic": "Platform design and delegated standards",
+      "sectors": [
+        "Social media"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-158/hansard#Int-13664557",
+        "https://www.ourcommons.ca/Content/House/451/Debates/158/HAN158-E.XML"
+      ],
+      "priority": true,
+      "origin": "Historical review · original House Hansard XML",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Mike Lake",
+      "office": "House of Commons · Conservative",
+      "role": "Legislator",
+      "span": "House sitting 158, intervention 13664557",
+      "target": "CA-HOC158-13664554"
     }
   ],
   "corrections": {
