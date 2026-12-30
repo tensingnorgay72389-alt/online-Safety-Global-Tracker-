@@ -47,6 +47,9 @@ def request_url(url):
 
 
 def fetch(url):
+    from .id_jdih import special_fetch as jdih_fetch
+    jdih = jdih_fetch(url)
+    if jdih is not None: return jdih
     from .mx_legal_mirror import special_fetch as mx_mirror_fetch
     mx_mirror = mx_mirror_fetch(url)
     if mx_mirror is not None: return mx_mirror
@@ -1436,6 +1439,24 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         judiciary = judiciary_parse(url, data, since, listing_published)
         if judiciary is None: raise ValueError("index_layout_changed")
         yield from judiciary
+        return
+    from .ec_leadership_index import parse as ec_leadership_parse, SEEDS as ec_leadership_seeds
+    if source.url in ec_leadership_seeds:
+        result = ec_leadership_parse(url, data, since, until)
+        if result is None: raise ValueError("index_layout_changed")
+        yield from result
+        return
+    from .id_jdih import parse as jdih_parse, HOME as jdih_home, valid_detail as jdih_detail
+    if source.url == jdih_home or jdih_detail(url):
+        result = jdih_parse(jdih_home, url, data, since, until)
+        if result is None: raise ValueError("index_layout_changed")
+        yield from result
+        return
+    from .ec_dsa_policy import parse as ec_policy_parse, SEEDS as ec_policy_seeds
+    if source.url in ec_policy_seeds:
+        ec_policy = ec_policy_parse(source.url, url, data, since, until, listing_published)
+        if ec_policy is None: raise ValueError("index_layout_changed")
+        yield from ec_policy
         return
     from .ec_digital_news import parse as ec_news_parse, SEED as ec_news_seed
     if source.url == ec_news_seed:

@@ -3,8 +3,8 @@
   "registered": 1080,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 1239,
-  "http200": 924,
+  "countedProbeAttempts": 1262,
+  "http200": 943,
   "rows": [
     {
       "market": "AE",
@@ -16,9 +16,9 @@
     {
       "market": "AU",
       "registered": 35,
-      "targetedProbes": 132,
+      "targetedProbes": 135,
       "http200": 94,
-      "note": "Federal Register original Digital Duty of Care Act retrieved. Selected official indexed releases available; full primary parliamentary collection remains inaccessible. OpenAustralia mirror catalogues and original OAIC release retrieved; eSafety and minister originals still unavailable via direct transport. Official indexed December 10 TikTok infringement and acting commissioner appointment reviewed. Department-advertised RSS and exact consultation/FOI/detail pages returned 403; eSafety cloud browser explicitly denied traffic. No alternative complete publisher feed verified. AHRC president archive six pages, 39 unique in-window dated listings, all original URLs retrieved; 28 date-confirmed bodies and 11 publisher date conflicts (January placeholders). Three source-reviewed submissions also retrieved as original PDFs. New native recurring president archive; not a substitute for eSafety, ministry or parliamentary coverage. AHRC news/search shells and sitemap timeout, and Attorney-General minister archive access denied. Two actual Prime Minister joint releases and one first-person MP speech retrieved. Chaney’s 11 individual pages expose videos, rather than substantial text transcripts. CC BY4.0 third-party derived parliamentary metadata catalog ends July 2, 2026 and supplies subject, speaker and question-pair leads only. Member-published original bill and explanatory memorandum manually reviewed in indexed PDFs, earlier direct statement 200. Volunteer locator 503; new assets host and independent OPAX robots requests 403. No new functional route claimed. EC counterpart original December 18 trilateral release and indexed OAIC nonbinding signed MOU reviewed. OAIC robots denied. No restoration of direct eSafety archive."
+      "note": "Federal Register original Digital Duty of Care Act retrieved. Selected official indexed releases available; full primary parliamentary collection remains inaccessible. OpenAustralia mirror catalogues and original OAIC release retrieved; eSafety and minister originals still unavailable via direct transport. Official indexed December 10 TikTok infringement and acting commissioner appointment reviewed. Department-advertised RSS and exact consultation/FOI/detail pages returned 403; eSafety cloud browser explicitly denied traffic. No alternative complete publisher feed verified. AHRC president archive six pages, 39 unique in-window dated listings, all original URLs retrieved; 28 date-confirmed bodies and 11 publisher date conflicts (January placeholders). Three source-reviewed submissions also retrieved as original PDFs. New native recurring president archive; not a substitute for eSafety, ministry or parliamentary coverage. AHRC news/search shells and sitemap timeout, and Attorney-General minister archive access denied. Two actual Prime Minister joint releases and one first-person MP speech retrieved. Chaney’s 11 individual pages expose videos, rather than substantial text transcripts. CC BY4.0 third-party derived parliamentary metadata catalog ends July 2, 2026 and supplies subject, speaker and question-pair leads only. Member-published original bill and explanatory memorandum manually reviewed in indexed PDFs, earlier direct statement 200. Volunteer locator 503; new assets host and independent OPAX robots requests 403. No new functional route claimed. EC counterpart original December 18 trilateral release and indexed OAIC nonbinding signed MOU reviewed. OAIC robots denied. No restoration of direct eSafety archive. Three previously timing-out infrastructure/communications/industry ministerial hosts independently rechecked at robots.txt, all HTTP403. No further requests attempted or endpoint recovery claimed."
     },
     {
       "market": "BR",
@@ -37,9 +37,9 @@
     {
       "market": "EU",
       "registered": 60,
-      "targetedProbes": 124,
-      "http200": 103,
-      "note": "Council public register RSS: 500 metadata entries, 75 December 21 to 28 update cues; press RSS: 20 records, six in window. Nine public Council/Commission original PDFs and verified Commission enforcement register retrieved; document cover date verified separately from RSS update. European Parliament Q&A feed still HTTP 503; committee completeness open. Documented Parliament committee and plenary-document feed alternatives tested, both 503. Existing Council register and press RSS continue as separate sources. Publications Office Cellar official Journal query identified 54 catalog records in the historical window, all actual XHTML bodies retrieved. 53 date- and identifier-verified verbatim transcripts, one minutes-only record misclassified by the catalogue. Latest covered sitting December 18, 2025, despite publication in December 2026. No OJ verbatim publications December 21 to 28, 2026. The newer parliamentary debate, committee and Q&A gap remains. European Commission Digital Strategy original news first page has 13 dated cards; four original news bodies and separate guidelines and consultation pages retrieved. Robots disallows query pagination and PDF paths. Consultation listing is stale (latest visible July 2025), so it is not a current consultation archive. Existing registered news route restored from deferred rate limit; native first-page parser only. Original DSA evaluation consultation dated December 4 and closing January 22 independently verified; existing record enriched."
+      "targetedProbes": 137,
+      "http200": 115,
+      "note": "Council public register RSS: 500 metadata entries, 75 December 21 to 28 update cues; press RSS: 20 records, six in window. Nine public Council/Commission original PDFs and verified Commission enforcement register retrieved; document cover date verified separately from RSS update. European Parliament Q&A feed still HTTP 503; committee completeness open. Documented Parliament committee and plenary-document feed alternatives tested, both 503. Existing Council register and press RSS continue as separate sources. Publications Office Cellar official Journal query identified 54 catalog records in the historical window, all actual XHTML bodies retrieved. 53 date- and identifier-verified verbatim transcripts, one minutes-only record misclassified by the catalogue. Latest covered sitting December 18, 2025, despite publication in December 2026. No OJ verbatim publications December 21 to 28, 2026. The newer parliamentary debate, committee and Q&A gap remains. European Commission Digital Strategy original news first page has 13 dated cards; four original news bodies and separate guidelines and consultation pages retrieved. Robots disallows query pagination and PDF paths. Consultation listing is stale (latest visible July 2025), so it is not a current consultation archive. Existing registered news route restored from deferred rate limit; native first-page parser only. Original DSA evaluation consultation dated December 4 and closing January 22 independently verified; existing record enriched. Exact Board, Digital Services Coordinator and enforcement overview routes restored. Board index 28 dated headings (27 meetings plus one statement), 25 minutes links, latest minutes linked July 1; four original HTML statements read. DSC index ten dated Member State designation milestones, not provider enforcement cases. Enforcement overview undated and informational. New parser preserves metadata and actual article publication dates separately; no PDF retrieval or archive certification. DG JUST and President exact original landing pages retrieved, three and six dated news/statement cards respectively. Home Affairs child-abuse directive article remains HTTP429; deferred."
     },
     {
       "market": "GB",
@@ -51,9 +51,9 @@
     {
       "market": "ID",
       "registered": 28,
-      "targetedProbes": 69,
-      "http200": 39,
-      "note": "Two official regional Komdigi BPSDM news listings (ten dated cards each) and three dated article bodies retrieved. National ministry and legal database exact routes remain restricted; regional archives are narrower than the ministry-wide press feed. Explicitly indexed KemenPPPA child digital safety releases and native listing returned 403; original regulation mirror PDF 503. KPAI original annual report and summit PDF recovered, as well as two public broadcaster articles. Its publication index, RSS and documented public posts/media API returned only stale entries or zero relevant attachments; not certified as a current archive. Education department’s official listing has eight dated cards and verified current and historical article bodies; new native source registered. Education explainer does not substitute for legislation. Batang official municipal ministerial repostings: 9 selected front-page leads and 3 actual dated bodies. DJKPM robots 403, InfoPublik/GPR XML host robots 503; KemenPPPA robots reference-only. No full national archive certified."
+      "targetedProbes": 76,
+      "http200": 46,
+      "note": "Two official regional Komdigi BPSDM news listings (ten dated cards each) and three dated article bodies retrieved. National ministry and legal database exact routes remain restricted; regional archives are narrower than the ministry-wide press feed. Explicitly indexed KemenPPPA child digital safety releases and native listing returned 403; original regulation mirror PDF 503. KPAI original annual report and summit PDF recovered, as well as two public broadcaster articles. Its publication index, RSS and documented public posts/media API returned only stale entries or zero relevant attachments; not certified as a current archive. Education department’s official listing has eight dated cards and verified current and historical article bodies; new native source registered. Education explainer does not substitute for legislation. Batang official municipal ministerial repostings: 9 selected front-page leads and 3 actual dated bodies. DJKPM robots 403, InfoPublik/GPR XML host robots 503; KemenPPPA robots reference-only. No full national archive certified. JDIH ministry homepage actual original returned 200, with 12 catalogue dates. First category page displays 15 actual upload dates, latest December 3, not legal commencement. Original official detail pages confirm Regulation 9/2026 issued and promulgated March 6 and Decision 219/2026 issued May 7 (no promulgation date stated). Catalogue only; download/PDF routes disallowed, 10-second minimum publisher crawl delay in native adapter."
     },
     {
       "market": "IN",
@@ -1548,6 +1548,48 @@
       "url": "https://www.oaic.gov.au/about-the-OAIC/our-corporate-information/memorandums-of-understanding/current-memorandums-of-understanding/mou-between-the-office-of-the-australian-information-commissioner-and-the-esafety-commissioner-in-relation-to-co-operation-and-information-sharing",
       "status": "Original indexed signed legal agreement reviewed; direct robots 403. Manual factual reference only.",
       "class": "Indexed original regulator agreement"
+    },
+    {
+      "market": "EU",
+      "title": "Dsa Board",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/dsa-board",
+      "status": "Original board index and dated meeting leads; 25 linked meeting minutes remain document-discovery only. Four dated article bodies verified separately.",
+      "class": "Recovered exact official regulator route"
+    },
+    {
+      "market": "EU",
+      "title": "Dsa Dscs",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/dsa-dscs",
+      "status": "Original designation timeline parsed as metadata only; country activity report bodies remain unverified.",
+      "class": "Recovered exact official regulator route"
+    },
+    {
+      "market": "EU",
+      "title": "Dsa Enforcement",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/dsa-enforcement",
+      "status": "Original undated procedural overview retrieved. No individual provider case archive or dated record claimed.",
+      "class": "Recovered exact official regulator route"
+    },
+    {
+      "market": "EU",
+      "title": "justice-and-consumers_en",
+      "url": "https://commission.europa.eu/about/departments-and-executive-agencies/justice-and-consumers_en",
+      "status": "Original DG JUST leadership, organisational responsibilities and three dated headline cards. Full statement archive not verified.",
+      "class": "Recovered exact original metadata route"
+    },
+    {
+      "market": "EU",
+      "title": "president_en",
+      "url": "https://commission.europa.eu/about/organisation/president_en",
+      "status": "Four news and two statement cards, dated. Finite selected landing page, not the complete speeches archive.",
+      "class": "Recovered exact original metadata route"
+    },
+    {
+      "market": "ID",
+      "title": "Komdigi legal catalogue",
+      "url": "https://jdih.komdigi.go.id/",
+      "status": "Exact ministry legal repository homepage, 12 catalogue dates, 15 first-page category upload dates. Official detail metadata for Regulation 9/2026 and Decision 219/2026 verifies issuance dates. Restricted original download routes not fetched.",
+      "class": "Recovered exact original metadata route"
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."

@@ -137,8 +137,9 @@ def test_komdigi_legal_upload_and_signed_record_separate():
     assert rows[0][1]==doc and rows[0][3]=='2026-12-03' and 'uploaded' in rows[0][2]
     assert rows[-1][0]=='page'
     rows=parse(doc,'''<section class="detail-produk-hukum-v2"><div class="main-content"><div class="row align-items-start"><div>Judul<br/><span>Reg 15</span></div><div>Tanggal Penetapan<br/><span>20-10-2025</span></div><div>Tanggal Pengundangan<br/><span>22-10-2025</span></div></div><a href="/produk_hukum/unduh/id/999/t/other">Wrong file</a><a href="/produk_hukum/unduh/id/985/t/law">PDF</a></div></section>''',True)
-    assert rows[0][3]=='2025-10-22' and '20-10-2025' in rows[0][4]
-    assert rows[1][0]=='doc' and '/985/' in rows[1][1]
+    assert rows[0][0]=='metadata' and rows[0][3]=='2025-10-22' and 'promulgation' in rows[0][2]
+    assert rows[1][0]=='scope_gap' and 'legal-text' in rows[1][1]
+    assert not any('/unduh/' in r[1] for r in rows)
 
 
 def test_komdigi_annual_inventory_scope():
