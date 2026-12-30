@@ -3,15 +3,15 @@
   "registered": 1081,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 1318,
-  "http200": 971,
+  "countedProbeAttempts": 1336,
+  "http200": 984,
   "rows": [
     {
       "market": "AE",
       "registered": 23,
-      "targetedProbes": 15,
-      "http200": 11,
-      "note": "Verified procedural steps in FNC child digital safety review (request April 29; Cabinet consent September 2; agenda October 21; referral November 24). Recent full sitting transcripts and substantive named ministerial replies still unavailable; Ministry session page renders form without dated entries. Original DIFC December 22 regulation retrieved via publisher-linked official asset; official Alusra ministry homepage and dated June 19 FAQ verified. Scoped manual alternatives only; complete original archives not established."
+      "targetedProbes": 17,
+      "http200": 12,
+      "note": "Verified procedural steps in FNC child digital safety review (request April 29; Cabinet consent September 2; agenda October 21; referral November 24). Recent full sitting transcripts and substantive named ministerial replies still unavailable; Ministry session page renders form without dated entries. Original DIFC December 22 regulation retrieved via publisher-linked official asset; official Alusra ministry homepage and dated June 19 FAQ verified. Scoped manual alternatives only; complete original archives not established. DIFC alternate exact route rate-limited after robots check; no new retrieval."
     },
     {
       "market": "AU",
@@ -37,9 +37,9 @@
     {
       "market": "EU",
       "registered": 60,
-      "targetedProbes": 139,
-      "http200": 116,
-      "note": "Council public register RSS: 500 metadata entries, 75 December 21 to 28 update cues; press RSS: 20 records, six in window. Nine public Council/Commission original PDFs and verified Commission enforcement register retrieved; document cover date verified separately from RSS update. European Parliament Q&A feed still HTTP 503; committee completeness open. Documented Parliament committee and plenary-document feed alternatives tested, both 503. Existing Council register and press RSS continue as separate sources. Publications Office Cellar official Journal query identified 54 catalog records in the historical window, all actual XHTML bodies retrieved. 53 date- and identifier-verified verbatim transcripts, one minutes-only record misclassified by the catalogue. Latest covered sitting December 18, 2025, despite publication in December 2026. No OJ verbatim publications December 21 to 28, 2026. The newer parliamentary debate, committee and Q&A gap remains. European Commission Digital Strategy original news first page has 13 dated cards; four original news bodies and separate guidelines and consultation pages retrieved. Robots disallows query pagination and PDF paths. Consultation listing is stale (latest visible July 2025), so it is not a current consultation archive. Existing registered news route restored from deferred rate limit; native first-page parser only. Original DSA evaluation consultation dated December 4 and closing January 22 independently verified; existing record enriched. Exact Board, Digital Services Coordinator and enforcement overview routes restored. Board index 28 dated headings (27 meetings plus one statement), 25 minutes links, latest minutes linked July 1; four original HTML statements read. DSC index ten dated Member State designation milestones, not provider enforcement cases. Enforcement overview undated and informational. New parser preserves metadata and actual article publication dates separately; no PDF retrieval or archive certification. DG JUST and President exact original landing pages retrieved, three and six dated news/statement cards respectively. Home Affairs child-abuse directive article remains HTTP429; deferred. Commission spokesperson route remains rate-limited after separate robots check."
+      "targetedProbes": 143,
+      "http200": 118,
+      "note": "Council public register RSS: 500 metadata entries, 75 December 21 to 28 update cues; press RSS: 20 records, six in window. Nine public Council/Commission original PDFs and verified Commission enforcement register retrieved; document cover date verified separately from RSS update. European Parliament Q&A feed still HTTP 503; committee completeness open. Documented Parliament committee and plenary-document feed alternatives tested, both 503. Existing Council register and press RSS continue as separate sources. Publications Office Cellar official Journal query identified 54 catalog records in the historical window, all actual XHTML bodies retrieved. 53 date- and identifier-verified verbatim transcripts, one minutes-only record misclassified by the catalogue. Latest covered sitting December 18, 2025, despite publication in December 2026. No OJ verbatim publications December 21 to 28, 2026. The newer parliamentary debate, committee and Q&A gap remains. European Commission Digital Strategy original news first page has 13 dated cards; four original news bodies and separate guidelines and consultation pages retrieved. Robots disallows query pagination and PDF paths. Consultation listing is stale (latest visible July 2025), so it is not a current consultation archive. Existing registered news route restored from deferred rate limit; native first-page parser only. Original DSA evaluation consultation dated December 4 and closing January 22 independently verified; existing record enriched. Exact Board, Digital Services Coordinator and enforcement overview routes restored. Board index 28 dated headings (27 meetings plus one statement), 25 minutes links, latest minutes linked July 1; four original HTML statements read. DSC index ten dated Member State designation milestones, not provider enforcement cases. Enforcement overview undated and informational. New parser preserves metadata and actual article publication dates separately; no PDF retrieval or archive certification. DG JUST and President exact original landing pages retrieved, three and six dated news/statement cards respectively. Home Affairs child-abuse directive June 29 original HTML restored after rate limit; publication and provisional agreement dates independently verified. Parliament procedure indexed, Council pending; data EP robots503 and OEIL robots404. Commission spokesperson route remains rate-limited after separate robots check."
     },
     {
       "market": "GB",
@@ -65,9 +65,9 @@
     {
       "market": "JP",
       "registered": 28,
-      "targetedProbes": 34,
-      "http200": 22,
-      "note": "Native PM speech route unavailable; Diet coverage distinct. Twelve targeted NDL speech searches (including one zero-result query and one broad first page), plus eight exact official meeting API records retrieved with complete turn arrays. Source-specific selection of new policy passages; not a census of all debates. METI Japanese and English archives returned 403; Kantei indexed December publication paths returned 404 on direct transfer."
+      "targetedProbes": 45,
+      "http200": 31,
+      "note": "Native PM speech route unavailable; Diet coverage distinct. Twelve targeted NDL speech searches (including one zero-result query and one broad first page), plus eight exact official meeting API records retrieved with complete turn arrays. Source-specific selection of new policy passages; not a census of all debates. METI Japanese and English archives returned 403; Kantei indexed December publication paths returned 404 on direct transfer. CFA original June 9 minister briefing and meeting, final working-group index and report, age-guidance index and December 25 draft budget index/PDF retrieved. Kantei original still unresolved. Scoped ministerial corroboration only, not full PM archive."
     },
     {
       "market": "KH",
@@ -156,9 +156,9 @@
     {
       "market": "US",
       "registered": 68,
-      "targetedProbes": 108,
-      "http200": 105,
-      "note": "GovInfo Congressional Reports publisher RSS: 100 entries, 40 December 21 to 28 ingest cues, all 40 original MODS records retrieved; issue dates predate window. Native majority/minority Judiciary archives returned 20 dated cards each; minority latest December 15, incomplete window. Original S.1748, S.1885, S.3618 and H.R.11558 texts and Senate debate retrieved. GovInfo official Federal Register RSS lists 99 issues; four issues published December 21 to 28 yielded complete original daily XML with 508 distinct published rule/notice document identifiers, exactly matched to corresponding MODS HTML links. Two individual originals sampled. Keyword screening found no additional material online-safety development. Proposed-rule RSS remains HTTP 500; GovInfo is an independent official issued-document alternative, not prepublication consultation coverage. HHS native RSS lists ten dated releases, latest December 21, outside December 22–28. Original May 20 release and 43-page advisory plus 30-page toolkit retrieved. GovInfo FCC Record advertises 46 archived issues. Latest issue date June 23 independently verified in MODS and 1,052-page PDF; December ingestion is not decision publication. Direct FCC robots denied; archive is retrospective only."
+      "targetedProbes": 109,
+      "http200": 106,
+      "note": "GovInfo Congressional Reports publisher RSS: 100 entries, 40 December 21 to 28 ingest cues, all 40 original MODS records retrieved; issue dates predate window. Native majority/minority Judiciary archives returned 20 dated cards each; minority latest December 15, incomplete window. Original S.1748, S.1885, S.3618 and H.R.11558 texts and Senate debate retrieved. GovInfo official Federal Register RSS lists 99 issues; four issues published December 21 to 28 yielded complete original daily XML with 508 distinct published rule/notice document identifiers, exactly matched to corresponding MODS HTML links. Two individual originals sampled. Keyword screening found no additional material online-safety development. Proposed-rule RSS remains HTTP 500; GovInfo is an independent official issued-document alternative, not prepublication consultation coverage. HHS native RSS lists ten dated releases, latest December 21, outside December 22–28. Original May 20 release and 43-page advisory plus 30-page toolkit retrieved. GovInfo FCC Record advertises 46 archived issues. Latest issue date June 23 independently verified in MODS and 1,052-page PDF; December ingestion is not decision publication. Direct FCC robots denied; archive is retrospective only. Federal Register robots disallows exact search RSS path; no downstream request."
     },
     {
       "market": "US-AK",
@@ -1653,6 +1653,27 @@
       "url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15487-6-agosto-2026-799703-publicacaooriginal-180718-pl.html",
       "status": "Official original HTML; act dated August 6, published and effective August 7, 2026. Article 190-F public virtual patrol and emergency request conditions verified.",
       "class": "Official original enactment"
+    },
+    {
+      "market": "EU",
+      "class": "Exact original route recovery",
+      "title": "Commission Home Affairs criminal-law recast announcement",
+      "url": "https://home-affairs.ec.europa.eu/news/commission-welcomes-political-agreement-criminal-law-rules-fight-child-sexual-abuse-2026-06-29_en",
+      "status": "HTTP200 complete dated article body, June 29 publication and June 22 provisional agreement. Existing archive record enriched."
+    },
+    {
+      "market": "JP",
+      "class": "Official completed expert report",
+      "title": "Youth Internet Environment Act working group final report",
+      "url": "https://www.cfa.go.jp/councils/internet-kaigi/",
+      "status": "HTTP200 index and original 32-page report. December 18 published; consultation open until January 21, 2027 18:00 JST."
+    },
+    {
+      "market": "JP",
+      "class": "Official proposed budget",
+      "title": "FY2027 youth internet safety draft budget",
+      "url": "https://www.cfa.go.jp/policies/budget/",
+      "status": "HTTP200 index and original budget proposal PDF p.5, December 25 decision; ¥400 million proposed."
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."
