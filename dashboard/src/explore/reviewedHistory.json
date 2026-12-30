@@ -3658,19 +3658,24 @@
       "id": "JP-EGOV-141000252",
       "market": "JP",
       "title": "Youth internet environment law review report",
-      "status": "Public consultation open · draft report, not enacted",
+      "status": "Public consultation open · completed expert report, not enacted",
       "lens": "Online safety",
       "sector": "Social media / Video games / AI companions",
       "sources": [
         "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=141000252",
-        "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326071"
+        "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326071",
+        "https://www.cfa.go.jp/councils/internet-kaigi/",
+        "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/7ce4fa4b-f167-4913-970e-d2fb48108e32/75b39d95/20261223_councils_internet-kaigi_50.pdf",
+        "https://www.cfa.go.jp/policies/budget/",
+        "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/88749a20-e454-4a5b-9da8-3a32e1788a23/fd83fe87/20261224_policies_budget_118.pdf#page=5"
       ],
       "points": [],
       "context": [
-        "Official notice: December 22, 2026, 12:00 JST; comments close January 21, 2027, 18:00 JST.",
-        "Layered proposal: broad voluntary cooperation; providers satisfying all three criteria face legal duties; particularly influential providers also periodic government monitoring. Low risk exceptions considered; no fixed thresholds or enacted duties."
+        "Official consultation: December 22, 2026, 12:00 JST to January 21, 2027, 18:00 JST.",
+        "Completed expert report published December 18. Proposed obligations depend on three cumulative criteria, with enhanced annual and responsive monitoring for especially influential services. No fixed thresholds or enacted duties.",
+        "December 25 FY2027 draft budget proposes ¥400 million for implementation-related research, guidelines and coordination; government aims to submit an amendment bill in the 2027 ordinary Diet session."
       ],
-      "evidence": "Official e-Gov dated notice and complete original Japanese draft PDF retrieved; source-reviewed proposal, not current law.",
+      "evidence": "Official e-Gov notice and original CFA working group report and budget proposal retrieved; report and budget are recommendations and proposals, not enacted law.",
       "deadline": "2027-01-21"
     },
     {
@@ -26615,10 +26620,10 @@
       "instrument": "JP-EGOV-141000252",
       "date": "2026-12-22",
       "kind": "Consultation",
-      "stage": "Public consultation open · draft report, not enacted",
+      "stage": "Public consultation open · completed expert report, not enacted",
       "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=141000252",
       "title": "Youth internet environment law review report",
-      "summary": "Propose duties for social media and other services meeting all three criteria: likelihood of child use, potentially risky functionality and degree of impact. Lower-risk services may be exempt; thresholds remain to be determined.",
+      "summary": "The agency seeks views on its completed expert report for future law reform. Providers meeting three cumulative criteria, including risky features combined with user interaction, would face graduated duties. Comments close January 21, 2027 at 18:00 JST.",
       "topic": "Youth internet environment law review report",
       "sectors": [
         "Social media",
@@ -26627,11 +26632,14 @@
       ],
       "cues": [
         "public consultation",
-        "draft report"
+        "completed expert report"
       ],
       "citations": [
         "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=141000252",
-        "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326071"
+        "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326071",
+        "https://www.cfa.go.jp/councils/internet-kaigi/",
+        "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/7ce4fa4b-f167-4913-970e-d2fb48108e32/75b39d95/20261223_councils_internet-kaigi_50.pdf",
+        "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326070#page=1"
       ],
       "deadline": "2027-01-21",
       "priority": true,
@@ -66950,10 +66958,11 @@
       "kind": "Legislation",
       "stage": "European Parliament first-reading adoption · not final enactment",
       "title": "CSAM recast directive · first reading",
-      "summary": "Parliament adopted first-reading agreed text; EUR-Lex procedure remains ongoing. No final Council adoption or Official Journal publication verified. Member State criminal-law recast, distinct from CSAM Regulation.",
+      "summary": "Parliament adopted the agreed text at first reading on December 15. Official procedure shows Council first-reading position pending. Member State criminal-law recast, distinct from the proposed provider-reporting regulation.",
       "url": "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0419_en.pdf#page=3",
       "citations": [
-        "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0419_en.pdf#page=3"
+        "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0419_en.pdf#page=3",
+        "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024%2F0035%28COD%29"
       ],
       "sectors": [
         "General / other"
@@ -76356,10 +76365,10 @@
       "role": "Government minister",
       "office": "Minister of Family and Social Services",
       "title": "Mahinur Özdemir Göktaş: Social media age verification implementation",
-      "summary": "Göktaş confirmed March 31, 2027 for existing accounts and protected teenage accounts. In attributed media reports she said YouTube resisted the rules and warned of sanctions from January 1 on platforms permitting noncompliant new accounts. This is a warning, not an issued penalty.",
-      "url": "https://aile.gov.tr/haberler/bakanimiz-mahinur-ozdemir-goktas-basin-mensuplariyla-yil-sonu-degerlendirme-toplantisinda-konustu/",
+      "summary": "The ministry confirmed March 31, 2027 for existing accounts and differentiated teen services. Separately, A Haber and Memurlar attributed to Göktaş a January 1 sanctions warning over noncompliant new accounts and YouTube resistance. No January 1 statutory commencement or issued penalty.",
+      "url": "https://www.aile.gov.tr/ankara/haberler/bakanimiz-mahinur-oezdemir-goektas-basin-mensuplariyla-yil-sonu-degerlendirme-toplantisinda-konustu/",
       "citations": [
-        "https://aile.gov.tr/haberler/bakanimiz-mahinur-ozdemir-goktas-basin-mensuplariyla-yil-sonu-degerlendirme-toplantisinda-konustu/",
+        "https://www.aile.gov.tr/ankara/haberler/bakanimiz-mahinur-oezdemir-goektas-basin-mensuplariyla-yil-sonu-degerlendirme-toplantisinda-konustu/",
         "https://www.ahaber.com.tr/gundem/2026/12/23/youtube-yas-siniri-uygulamasina-direniyor-bakan-goktastan-sert-uyari-cezai-yaptirim-kapida",
         "https://memurlar.net/haber/1188114/sosyal-medyada-cocuklar-icin-yeni-donem-youtube-a-yaptirim-uyarisi.html"
       ],
@@ -76383,7 +76392,7 @@
       "historical_not_new": false,
       "alert": false,
       "deadline": "",
-      "sourceValidation": "Full source body reviewed",
+      "sourceValidation": "Original official statement confirms transition and teen services; January warning and YouTube claim attributed to media only.",
       "cues": []
     },
     {
@@ -92375,6 +92384,97 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "JP-CFA-20260609-KIKAWADA",
+      "market": "JP",
+      "instrument": "JP-EGOV-141000252",
+      "date": "2026-06-09",
+      "kind": "Statement",
+      "stage": "Government policy direction",
+      "url": "https://www.cfa.go.jp/speech/78d827bc",
+      "title": "Minister Kikawada · accelerated youth internet policy review",
+      "summary": "Kikawada reported the prime minister instructed CFA, MIC and METI to accelerate joint review of youth internet safety. He committed to compiling concrete measures, including the future Youth Internet Environment Act framework, by year-end.",
+      "topic": "Youth internet environment law reform",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "cues": [
+        "youth internet safety"
+      ],
+      "citations": [
+        "https://www.cfa.go.jp/speech/78d827bc",
+        "https://www.cfa.go.jp/councils/suishinkaigi/4c72c8fd",
+        "https://www.kantei.go.jp/jp/105/actions/202606/09kodomo.html"
+      ],
+      "priority": true,
+      "origin": "Historical review · original government source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "黄川田仁志",
+      "office": "こども政策担当大臣",
+      "role": "Government minister"
+    },
+    {
+      "id": "JP-CFA-20261218-YOUTH-REPORT",
+      "market": "JP",
+      "instrument": "JP-EGOV-141000252",
+      "date": "2026-12-18",
+      "kind": "Milestone",
+      "stage": "Completed advisory report · proposals only",
+      "url": "https://www.cfa.go.jp/councils/internet-kaigi/",
+      "title": "Youth internet environment working group · final report",
+      "summary": "Completed expert report recommends legal duties for services meeting three cumulative criteria, stronger monitoring of especially influential providers and graduated age/development guidance. Covers qualifying games and social platforms; separate AI chatbot guidance initially. No statutory ban or enacted duty.",
+      "topic": "Youth internet environment law reform",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "cues": [
+        "youth internet safety"
+      ],
+      "citations": [
+        "https://www.cfa.go.jp/councils/internet-kaigi/",
+        "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/7ce4fa4b-f167-4913-970e-d2fb48108e32/75b39d95/20261223_councils_internet-kaigi_50.pdf"
+      ],
+      "priority": true,
+      "origin": "Historical review · original government source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "JP-CFA-20261225-YOUTH-BUDGET",
+      "market": "JP",
+      "instrument": "JP-EGOV-141000252",
+      "date": "2026-12-25",
+      "kind": "Milestone",
+      "stage": "Draft budget · government legislative target",
+      "url": "https://www.cfa.go.jp/policies/budget/",
+      "title": "FY2027 draft budget · youth internet safety reform",
+      "summary": "CFA proposes ¥400 million for research, provider guidelines and public-private coordination, including research on generative AI effects. A Youth Internet Environment Act amendment bill is targeted for the 2027 ordinary Diet. Draft budget, not enacted legislation.",
+      "topic": "Youth internet environment law reform",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "cues": [
+        "youth internet safety"
+      ],
+      "citations": [
+        "https://www.cfa.go.jp/policies/budget/",
+        "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/88749a20-e454-4a5b-9da8-3a32e1788a23/fd83fe87/20261224_policies_budget_118.pdf#page=5"
+      ],
+      "priority": true,
+      "origin": "Historical review · original government source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
     }
   ],
   "corrections": {
@@ -94561,6 +94661,20 @@
         {
           "url": "https://jdih.komdigi.go.id/index.php/produk_hukum/view/id/1011/t/keputusan%2Bmenteri%2Bkomunikasi%2Bdan%2Bdigital%2Bnomor%2B219%2Btahun%2B2026",
           "title": "Official Ministry JDIH decision metadata"
+        }
+      ]
+    },
+    "d56a10d3d89439a1af05032de7ec3607": {
+      "text": "Commission welcomed the June 22 provisional agreement on the criminal-law recast in its June 29 release. It covers AI-generated child sexual abuse material, purpose-built or adapted AI systems, grooming and victim protection. Parliament adopted its first-reading text December 15; Council first reading remains pending. Separate from the proposed provider reporting regulation. Historical review · Actual original Commission release published June 29; agreement June 22. European Parliament procedure and resolution independently indexed.",
+      "url": "https://home-affairs.ec.europa.eu/news/commission-welcomes-political-agreement-criminal-law-rules-fight-child-sexual-abuse-2026-06-29_en",
+      "sources": [
+        {
+          "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024%2F0035%28COD%29",
+          "title": "European Parliament legislative procedure 2024/0035(COD)"
+        },
+        {
+          "url": "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0419_en.pdf#page=1",
+          "title": "European Parliament first-reading resolution"
         }
       ]
     }

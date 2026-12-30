@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,456);assert.equal(events.length,3304+positionEvidence.length)
+assert.equal(historical.length,456);assert.equal(events.length,3307+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,150)
@@ -634,3 +634,9 @@ assert.equal(byID.get('6bea26dc87c8e53bf1fcdb6945342527')?.deadline,'2027-05-31'
 assert.equal(byID.get('6bea26dc87c8e53bf1fcdb6945342527')?.date,'2026-12-17')
 assert.ok(byID.get('6bea26dc87c8e53bf1fcdb6945342527')?.summary.includes('Articles 34 and 35'))
 assert.ok(!byID.has('EU-DSA-TIKTOK-20261217'))
+assert.ok(byID.get('d56a10d3d89439a1af05032de7ec3607')?.summary.includes('June 22'))
+assert.ok(byID.get('d56a10d3d89439a1af05032de7ec3607')?.summary.includes('Council first reading remains pending'))
+assert.ok(detailedLaws['JP-EGOV-141000252'].scope.includes('Completed advisory report'))
+assert.ok(detailedLaws['JP-EGOV-141000252'].points.some(x=>x.sector==='Video games'&&x.text.includes('paid random acquisitions')))
+for(const id of ['JP-CFA-20260609-KIKAWADA','JP-CFA-20261218-YOUTH-REPORT','JP-CFA-20261225-YOUTH-BUDGET'])assert.ok(byID.has(id)&&!weekly(byID.get(id)!))
+assert.ok(byID.get('JP-CFA-20261225-YOUTH-BUDGET')?.summary.includes('¥400 million'))
