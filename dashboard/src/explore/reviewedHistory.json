@@ -92163,144 +92163,18 @@
       "summary": "DG CNECT, eSafety and Ofcom reviewed Australia’s minimum age and forthcoming duty of care, the proposed EU KIDS Act and UK work on age checks at 16. They discussed interoperable privacy-preserving age assurance and enforcement lessons. The December 18 published account announces continued cooperation in 2027.",
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-australias-esafety-commissioner-and-uks-ofcom-take-stock-cooperation-child-safety-online",
       "citations": [
-        "https://digital-strategy.ec.europa.eu/en/news/commission-australias-esafety-commissioner-and-uks-ofcom-take-stock-cooperation-child-safety-online"
+        "https://digital-strategy.ec.europa.eu/en/news/commission-australias-esafety-commissioner-and-uks-ofcom-take-stock-cooperation-child-safety-online",
+        "https://www.esafety.gov.au/newsroom/media-releases/esafety-uk-and-eu-regulators-take-stock-of-cooperation-on-child-safety-online"
       ],
       "sectors": [
         "Social media"
       ],
       "topic": "International age assurance and safety-by-design cooperation",
       "priority": true,
-      "origin": "Historical review · Actual European Commission original dated HTML published December 18; event December 17",
+      "origin": "Historical review · Actual European Commission original dated HTML published December 18; event December 17; counterpart eSafety indexed original independently corroborates",
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
-    },
-    {
-      "id": "EU-DSA-TIKTOK-20261217",
-      "market": "EU",
-      "instrument": "EU-DSA-2022",
-      "date": "2026-12-17",
-      "kind": "Enforcement",
-      "stage": "Noncompliance decision · €1.91 billion fine",
-      "title": "TikTok: €1.91 billion DSA addictive-design fine",
-      "summary": "The Commission found breaches of Articles 34 and 35 for insufficient assessment and mitigation of compulsive use. Required changes include effective screen-time breaks, disabling key addictive features and preventing nighttime use by minors. TikTok must submit a remediation plan by the end of May 2027. Other proceedings remain separate.",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
-      "citations": [
-        "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
-        "https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2854_en.pdf#page=1",
-        "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
-      ],
-      "sectors": [
-        "Social media"
-      ],
-      "topic": "Addictive design, systemic risk assessment and mitigation",
-      "priority": true,
-      "origin": "Historical review · Actual European Commission original dated HTML and original official two-page indexed press release; underlying decision not yet published",
-      "historical_not_new": true,
-      "alert": false,
-      "deadline": "2027-05-31"
-    },
-    {
-      "id": "EU-DSA-TRUSTED-FLAGGERS-20261216",
-      "market": "EU",
-      "instrument": "EU-DSA-2022",
-      "date": "2026-12-16",
-      "kind": "Guidance",
-      "stage": "Adopted Commission guidelines · DSA Article 22",
-      "title": "Commission adopts trusted flagger guidelines",
-      "summary": "The guidelines clarify status awards, expertise and independence requirements, suspension or revocation, notice processing and annual transparency reports. Platforms must prioritize trusted flagger notices but remain responsible for assessing illegality and moderation decisions. The guidelines explain existing Article 22 obligations.",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act",
-      "citations": [
-        "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act",
-        "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act"
-      ],
-      "sectors": [
-        "Social media",
-        "General / other"
-      ],
-      "topic": "Illegal-content reporting and trusted flagger safeguards",
-      "priority": true,
-      "origin": "Historical review · Actual European Commission original dated HTML; official guidelines landing page with sections reviewed, annex PDFs not downloaded",
-      "historical_not_new": true,
-      "alert": false,
-      "deadline": ""
-    },
-    {
-      "id": "EU-DSA-AI-NAKED-RFI-20261202",
-      "market": "EU",
-      "instrument": "EU-DSA-2022",
-      "date": "2026-12-02",
-      "kind": "Enforcement",
-      "stage": "Requests for information · no finding of breach",
-      "title": "Commission questions Google Play, Apple, Search and Meta on prohibited AI apps",
-      "summary": "The Commission requested information from Google Play, Apple App Store, Google Search and Meta regarding dissemination of prohibited AI tools, risk assessments, mitigation and how minors are prevented from downloading those apps. This is an information-gathering step under the DSA, separate from the AI Act prohibition.",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
-      "citations": [
-        "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
-        "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf#page=18"
-      ],
-      "sectors": [
-        "Social media",
-        "General / other"
-      ],
-      "topic": "AI app distribution, child safety and systemic risk",
-      "priority": true,
-      "origin": "Historical review · Actual European Commission original dated HTML",
-      "historical_not_new": true,
-      "alert": false,
-      "deadline": ""
-    },
-    {
-      "id": "EU-AIA-20261202-PROHIBITIONS",
-      "market": "EU",
-      "instrument": "EU-AIA-2024",
-      "date": "2026-12-02",
-      "kind": "Legislation",
-      "stage": "New Article 5 provisions apply",
-      "title": "AI Act: intimate-material and child-abuse material prohibitions apply",
-      "summary": "Amended Article 5 prohibits supply of systems intended for prohibited generation or reasonably foreseeable reproducible misuse absent adequate safeguards. Intentional use for such generation is prohibited. Nonconsensual identifiable-person material and specified child sexual abuse material are covered, subject to statutory conditions. This is the application date under Regulation 2026/1744.",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
-      "citations": [
-        "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
-        "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf#page=18",
-        "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf#page=35"
-      ],
-      "sectors": [
-        "AI companions",
-        "General / other"
-      ],
-      "topic": "Prohibited AI practices and provider safeguards",
-      "priority": true,
-      "origin": "Historical review · Actual European Commission original dated HTML and indexed enacted regulation Articles 5 and 113",
-      "historical_not_new": true,
-      "alert": false,
-      "deadline": ""
-    },
-    {
-      "id": "EU-AIA-GUIDELINES-20261202-CONSULT",
-      "market": "EU",
-      "instrument": "EU-AIA-2024",
-      "date": "2026-12-02",
-      "kind": "Consultation",
-      "stage": "Draft interpretative guidance · open until January 8",
-      "title": "Commission consults on new prohibited AI practice guidance",
-      "summary": "Draft guidance addresses Article 5 prohibitions for nonconsensual intimate material and child sexual abuse material, relevant concepts, provider and deployer responsibilities, scope and safeguards. Feedback closes January 8, 2027 at 22:00 CET. The prohibitions are already applicable. The guidance is a draft.",
-      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
-      "citations": [
-        "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
-        "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf#page=18",
-        "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
-      ],
-      "sectors": [
-        "AI companions",
-        "General / other"
-      ],
-      "topic": "Interpretation of prohibited AI practices and safeguards",
-      "priority": true,
-      "origin": "Historical review · Actual European Commission original dated HTML; original consultation page retrieved; draft attachment not verified",
-      "historical_not_new": true,
-      "alert": false,
-      "deadline": "2027-01-08"
     },
     {
       "id": "AU-OAIC-ESAFETY-MOU-20260204",
@@ -93476,7 +93350,8 @@
     "6bea26dc87c8e53bf1fcdb6945342527": {
       "decision": "include",
       "subject": "TikTok",
-      "jurisdiction": "EU"
+      "jurisdiction": "EU",
+      "reason": "Final Commission noncompliance decision on addictive design, distinct from preliminary findings concerning other DSA issues."
     },
     "41dbeb1eb7ff29af8810b7e28bc3a81d": {
       "decision": "include",
@@ -94332,12 +94207,6 @@
       "subject": "Discord",
       "jurisdiction": "BR",
       "reason": "Identifiable federal civil enforcement milestone; distinct from ANPD administrative proceedings. Court order is interim."
-    },
-    "EU-DSA-TIKTOK-20261217": {
-      "decision": "include",
-      "subject": "TikTok",
-      "jurisdiction": "EU",
-      "reason": "Final Commission noncompliance decision on addictive design, distinct from preliminary findings concerning other DSA issues."
     }
   },
   "annotations": {
@@ -94442,6 +94311,68 @@
         "Alleged deficiencies in defaults, text and voice chat safeguards, adult contact restrictions and parental account controls.",
         "The complaint links engagement and communications design with virtual currency, advertising and subscription revenue.",
         "Filed in US District Court, District of Utah, No. 2:26-cv-01275. Commission authorization 2 to 0; requested remedies remain subject to court determination."
+      ]
+    },
+    "6bea26dc87c8e53bf1fcdb6945342527": {
+      "text": "The Commission found breaches of Articles 34 and 35 for insufficient assessment and mitigation of compulsive use. Required changes include effective screen-time breaks, disabling key addictive features and preventing nighttime use by minors. TikTok must submit a remediation plan by the end of May 2027. Other proceedings remain separate. Historical review · Actual European Commission original dated HTML and original official two-page indexed press release; underlying decision not yet published.",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
+      "sources": [
+        {
+          "url": "https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2854_en.pdf#page=1",
+          "title": "Official supporting source"
+        },
+        {
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+          "title": "Official supporting source"
+        }
+      ]
+    },
+    "d86bd81aa96f34d5c3b74bfb7ed90076": {
+      "text": "The guidelines clarify status awards, expertise and independence requirements, suspension or revocation, notice processing and annual transparency reports. Platforms must prioritize trusted flagger notices but remain responsible for assessing illegality and moderation decisions. The guidelines explain existing Article 22 obligations. Historical review · Actual European Commission original dated HTML; official guidelines landing page with sections reviewed, annex PDFs not downloaded.",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act",
+      "sources": [
+        {
+          "url": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+          "title": "Official supporting source"
+        }
+      ]
+    },
+    "3ca2ed0714a7ce9e5bf7beb5e5a9adf9": {
+      "text": "The Commission requested information from Google Play, Apple App Store, Google Search and Meta regarding dissemination of prohibited AI tools, risk assessments, mitigation and how minors are prevented from downloading those apps. This is an information-gathering step under the DSA, separate from the AI Act prohibition. Historical review · Actual European Commission original dated HTML.",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "sources": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf#page=18",
+          "title": "Official supporting source"
+        }
+      ]
+    },
+    "8451553f0d6739ee02b5a28ec6953d5c": {
+      "text": "Amended Article 5 prohibits supply of systems intended for prohibited generation or reasonably foreseeable reproducible misuse absent adequate safeguards. Intentional use for such generation is prohibited. Nonconsensual identifiable-person material and specified child sexual abuse material are covered, subject to statutory conditions. This is the application date under Regulation 2026/1744. Historical review · Actual European Commission original dated HTML and indexed enacted regulation Articles 5 and 113.",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "sources": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf#page=18",
+          "title": "Official supporting source"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf#page=35",
+          "title": "Official supporting source"
+        }
+      ]
+    },
+    "85653be6de2e481c31f08cfb66e7bc40": {
+      "text": "Draft guidance addresses Article 5 prohibitions for nonconsensual intimate material and child sexual abuse material, relevant concepts, provider and deployer responsibilities, scope and safeguards. Feedback closes January 8, 2027 at 22:00 CET. The prohibitions are already applicable. The guidance is a draft. Historical review · Actual European Commission original dated HTML; original consultation page retrieved; draft attachment not verified.",
+      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+      "sources": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf#page=18",
+          "title": "Official supporting source"
+        },
+        {
+          "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+          "title": "Official supporting source"
+        }
       ]
     }
   },

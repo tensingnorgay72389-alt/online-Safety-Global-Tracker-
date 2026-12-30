@@ -3,8 +3,8 @@
   "registered": 1081,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 1238,
-  "http200": 923,
+  "countedProbeAttempts": 1239,
+  "http200": 924,
   "rows": [
     {
       "market": "AE",
@@ -37,9 +37,9 @@
     {
       "market": "EU",
       "registered": 61,
-      "targetedProbes": 123,
-      "http200": 102,
-      "note": "Council public register RSS: 500 metadata entries, 75 December 21 to 28 update cues; press RSS: 20 records, six in window. Nine public Council/Commission original PDFs and verified Commission enforcement register retrieved; document cover date verified separately from RSS update. European Parliament Q&A feed still HTTP 503; committee completeness open. Documented Parliament committee and plenary-document feed alternatives tested, both 503. Existing Council register and press RSS continue as separate sources. Publications Office Cellar official Journal query identified 54 catalog records in the historical window, all actual XHTML bodies retrieved. 53 date- and identifier-verified verbatim transcripts, one minutes-only record misclassified by the catalogue. Latest covered sitting December 18, 2025, despite publication in December 2026. No OJ verbatim publications December 21 to 28, 2026. The newer parliamentary debate, committee and Q&A gap remains. European Commission Digital Strategy original news first page has 13 dated cards; four original news bodies and separate guidelines and consultation pages retrieved. Robots disallows query pagination and PDF paths. Consultation listing is stale (latest visible July 2025), so it is not a current consultation archive. New recurring first-page news parser only."
+      "targetedProbes": 124,
+      "http200": 103,
+      "note": "Council public register RSS: 500 metadata entries, 75 December 21 to 28 update cues; press RSS: 20 records, six in window. Nine public Council/Commission original PDFs and verified Commission enforcement register retrieved; document cover date verified separately from RSS update. European Parliament Q&A feed still HTTP 503; committee completeness open. Documented Parliament committee and plenary-document feed alternatives tested, both 503. Existing Council register and press RSS continue as separate sources. Publications Office Cellar official Journal query identified 54 catalog records in the historical window, all actual XHTML bodies retrieved. 53 date- and identifier-verified verbatim transcripts, one minutes-only record misclassified by the catalogue. Latest covered sitting December 18, 2025, despite publication in December 2026. No OJ verbatim publications December 21 to 28, 2026. The newer parliamentary debate, committee and Q&A gap remains. European Commission Digital Strategy original news first page has 13 dated cards; four original news bodies and separate guidelines and consultation pages retrieved. Robots disallows query pagination and PDF paths. Consultation listing is stale (latest visible July 2025), so it is not a current consultation archive. New recurring first-page news parser only. Original DSA evaluation consultation dated December 4 and closing January 22 independently verified; existing record enriched."
     },
     {
       "market": "GB",
