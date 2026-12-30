@@ -54,6 +54,9 @@ def fetch(url, *, deadline=None):
 
 
 def _fetch(url):
+    from .my_written_answers import special_fetch as my_written_fetch
+    written = my_written_fetch(url)
+    if written is not None: return written
     from .id_jdih import special_fetch as jdih_fetch
     jdih = jdih_fetch(url)
     if jdih is not None: return jdih
@@ -1255,6 +1258,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             yield from ftc_rows
             return
     if source.market=="my":
+        from .my_written_answers import response as my_written_response
+        my_written = my_written_response(url,data,source,detail,listing_title,since,until)
+        if my_written is not None:
+            yield from my_written
+            return
         from .my_kpwkm import response as kpwkm_response
         kpwkm=kpwkm_response(url,data,source,detail,listing_title,listing_published,pdf_text,since,until)
         if kpwkm is not None:
