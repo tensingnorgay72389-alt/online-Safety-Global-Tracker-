@@ -54,6 +54,12 @@ def fetch(url, *, deadline=None):
 
 
 def _fetch(url):
+    from .my_written_answers import special_fetch as my_written_fetch
+    written = my_written_fetch(url)
+    if written is not None: return written
+    from .kh_trc import special_fetch as trc_fetch
+    trc = trc_fetch(url)
+    if trc is not None: return trc
     from .id_jdih import special_fetch as jdih_fetch
     jdih = jdih_fetch(url)
     if jdih is not None: return jdih
@@ -100,8 +106,10 @@ def _fetch(url):
     headers={"User-Agent": "OnlineSafetyPolicyMonitor/1.0 (weekly research)"}
     if urlsplit(url).hostname=="elibrary.sansad.in" and urlsplit(url).path.startswith("/server/api/") and not urlsplit(url).path.endswith("/content"):
         headers["Accept"]="application/hal+json"
-    if urlsplit(url).hostname=="sidof.segob.gob.mx" and urlsplit(url).path.startswith("/dof/sidof/notas"):
-        headers["Accept"]="*/*"  # documented JSON service rejects application/json Accept on actual notes endpoints
+    from .mx_sources import key as mx_key
+    mx_record=mx_key(url)
+    if mx_record is not None:
+        headers["Accept"]="application/json, */*;q=0.8"  # verified public SIDOF content negotiation
     from .np_government_portal import feed_key as np_portal_key
     if np_portal_key(url) is not None:
         headers["Accept"] = "application/json"
@@ -130,11 +138,17 @@ def _fetch(url):
         headers["Accept"] = "application/json"
     alias=pakistan_senate_alias(url)
     kh_alias=kh_article_alias(url)
-    current=url
+    # Recover any durable checkpoint for the original Turkey newsroom root.
+    # The actual publisher-advertised JSON URL is also the new seed.
+    from .tr_pk_native import TR_NEWS, TR_DATA
+    current=TR_DATA if url==TR_NEWS else url
+    if current==TR_DATA:headers["Accept"]="application/json"
     for attempt in range(3):
         try:
             request = Request(request_url(current), headers=headers)
             with urlopen(request, timeout=request_budget.timeout(18)) as response:
+                if mx_record and mx_key(response.geturl()) != mx_record:
+                    raise ValueError("index_layout_changed")
                 if response.status==204 and ep_empty(url):
                     return response.geturl(), b'{"data":[]}', "application/json"
                 data = response.read(24_000_001)
@@ -366,6 +380,12 @@ def index_urls(source, since, until):
     A failed day or edition must not stop discovery of the next day. The
     archive applies the exact rolling cutoff to the resulting documents.
     """
+    from .kh_trc import windows as trc_windows
+    trc = trc_windows(source.url,since,until)
+    if trc is not None:return trc
+    from .tr_pk_native import seeds as tr_pk_seeds
+    tr_pk = tr_pk_seeds(source.url)
+    if tr_pk is not None:return tr_pk
     from .ph_quezon import windows as quezon_windows
     quezon=quezon_windows(source.url,since,until)
     if quezon is not None:return quezon
@@ -1209,6 +1229,18 @@ def feed_publication(value):
 
 
 def parse_page(url, data, mime, source, detail=False, until=None, *, since=None, listing_title="", listing_published=""):
+    from .kh_trc import response as trc_response
+    trc = trc_response(source.url,url,data,detail,since,until,listing_published)
+    if trc is not None:
+        if mime != "text/html":raise ValueError("public_endpoint_unverified")
+        yield from trc
+        return
+    from .id_formation import parse as formation_parse
+    formation = formation_parse(source.url,url,data,since)
+    if formation is not None:
+        if detail or mime != "text/html":raise ValueError("public_endpoint_unverified")
+        yield from formation
+        return
     from .public_endpoints import endpoint_for_url
     endpoint=endpoint_for_url(url)
     if endpoint is not None:
@@ -1236,6 +1268,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             data=stream.read(24_000_001)
         if len(data)>24_000_000:
             raise ValueError("large_file")
+    if source.market in {"tr", "pk"}:
+        from .tr_pk_native import response as tr_pk_response
+        native = tr_pk_response(url,data,source,detail,listing_title,listing_published,pdf_text,since)
+        if native is not None:
+            yield from native
+            return
     if source.market=="jp":
         from .jp_native_regulators import response as native_jp_response
         native_jp = native_jp_response(url,data,source,detail,listing_title,listing_published,pdf_text,since)
@@ -1251,6 +1289,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             yield from ftc_rows
             return
     if source.market=="my":
+        from .my_written_answers import response as my_written_response
+        my_written = my_written_response(url,data,source,detail,listing_title,since,until)
+        if my_written is not None:
+            yield from my_written
+            return
         from .my_kpwkm import response as kpwkm_response
         kpwkm=kpwkm_response(url,data,source,detail,listing_title,listing_published,pdf_text,since,until)
         if kpwkm is not None:
@@ -1764,6 +1807,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         return
     if detail and host=="sidof.segob.gob.mx" and re.fullmatch(r"/notas/docFuente/\d+",urlsplit(url).path):
         if not listing_published:raise ValueError("missing_publication_date")
+        from .mx_sources import ROOT as mx_sidof_root
+        if source.url==mx_sidof_root:
+            # A previously queued fallback is not a verified original API body.
+            yield "scope_gap",url,listing_title+" [legacy SIDOF fallback requires original-body verification]",listing_published,""
+            return
         for tag in soup.select("script,style,noscript,iframe"):tag.decompose()
         body=soup.get_text("\n",strip=True)
         if len(body)<50:raise ValueError("empty_or_unparsed")

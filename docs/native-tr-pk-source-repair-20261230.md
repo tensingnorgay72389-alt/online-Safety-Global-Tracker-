@@ -1,0 +1,20 @@
+# Native source repair, December 30, 2026
+
+## Turkey Cybersecurity Presidency
+
+The configured newsroom identity remains `https://siberguvenlik.gov.tr/haberler` (same market URL/ID). Its Angular page shell is not dated article evidence. The public application bundle `https://siberguvenlik.gov.tr/main-ANUVYYEU.js` loads `https://cdn.siberguvenlik.gov.tr/public/data.json` via `getData()`, and article details use `allNews.news.find(row => row.slug === slug)`. The collector now seeds that precise public JSON endpoint and resolves a legacy queued newsroom URL to the same transport. No authenticated service or bypass is used.
+
+The actual 200,545-byte JSON (SHA-256 `da243186cf90353630ae25cb1f47b9d3e72e2487b0f4099615a5a9701c1b1691`) supplied 11 original news bodies dated January 8, 2025 through November 23, 2026. There are no listed articles within the December 23–30 window. This is a bounded publisher listing, not proof that there were no unpublished actions. `listDate` is checked against the Turkish display date. Two November 18 consultation documents linked by the full articles were independently fetched as actual PDFs: consultation on cyber resilience (`siber-dayaniklilik-yonetmeligi.pdf`, SHA-256 `40d74e18de0f9e7b5bb4888f0521619a70f5a734671ccc7cfe4afc20a7eae750`) and audit regulation (`denetim_yonetmeligi_taslagi.pdf`, SHA-256 `07a0e21c1dada4896f9166b77070835e913cad326d19cac673432b32f687e6a2`). Both consultations closed December 3, 2026; their parent publication dates are not enactment dates.
+
+## Pakistan state news
+
+Associated Press of Pakistan's official Urdu RSS `https://urdu.app.com.pk/urdu/feed/` provides `content:encoded` for the state news agency's actual reporting. The direct website and some Urdu pages are blocked or unavailable. RSS is a publisher-provided public feed, not an access-control circumvention. The source is separate from PTA, PID, ministry and parliamentary records; reported statements are explicitly labeled as reporting. The `guid` supplies stable article identity and the source `link` is preserved in the evidence text. RFC 2822 timestamps must have an offset and are normalized to UTC. The default collector's per-host delay, exact rolling cutoff and evidence ledger remain in place.
+
+Native paginated feeds support `?paged=N`. A December 30 independent read fetched 70/70 pages, 700 raw entries and 689 unique nonempty full RSS content fields covering December 23 10:08:57 UTC to December 30 14:50:57 UTC. Between-page moving archive overlap means 11 duplicate IDs, and no independent denominator exists. The adapter enqueues pages until an ordered page proves an older calendar-date boundary, uses a hard 120-page cap, explicitly records unresolved rolling-feed scope, and marks missing content rather than substituting a summary or inaccessible article. Dates in the original report are not invented. No completeness or direct government-response equivalence is claimed.
+
+English APP RSS is also public, but is not added until cross-language duplicate handling is reviewed. The newly published cybersecurity task force report, APP GUID `850710`, was dated December 30 at 14:28:10 UTC, after the earlier monitoring cutoff of December 30 12:16 UTC. The previous week's report must not be silently revised as though this were in-window.
+
+## Still unresolved
+
+- UAE Media Council's successor NMA native Arabic archive `https://nma.gov.ae/ar/media-hub/news` is verified independently with original article bodies. The December 24 social-event media regulations were read in Arabic and English, including AI/deepfake disclosures and documented parental consent. Mac live collector certificate verification failed on both NMA hostnames. No TLS bypass, duplicate source or incomplete parser is included in this patch. Existing NMA and legacy Council IDs are unchanged until an exact tested successor mapping is feasible.
+- PTA, PID, KVKK, Saudi CST/SDAIA and other unavailable agency routes remain separate gaps; Urdu APP reporting does not substitute for them. Saudi official Gazette remains an alternative for promulgated legislation only.

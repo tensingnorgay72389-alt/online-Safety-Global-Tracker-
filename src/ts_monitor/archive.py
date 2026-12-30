@@ -93,6 +93,7 @@ def connect(path=DB):
         PRIMARY KEY(source,parent_url,parent_published,child_url,child_published));
     CREATE TABLE IF NOT EXISTS documents(id TEXT PRIMARY KEY, market TEXT, url TEXT, title TEXT,
         published TEXT, observed TEXT, content TEXT, hash TEXT);
+    CREATE TABLE IF NOT EXISTS session_documents(source TEXT, url TEXT, title TEXT, content TEXT, response_sha256 TEXT, attempt TEXT, observed TEXT, PRIMARY KEY(source,url,response_sha256));
     CREATE TABLE IF NOT EXISTS origins(document TEXT, source TEXT, PRIMARY KEY(document,source));
     CREATE TABLE IF NOT EXISTS passages(id TEXT PRIMARY KEY, market TEXT, content TEXT, result TEXT,
         error TEXT DEFAULT '', processed TEXT, model TEXT);
@@ -371,6 +372,13 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                     elif kind == "body":
                         raw = published or task["published"]
                         timestamp, state = publication(raw, cutoff)
+                        if state == "undated" and source.market == "my":
+                            from .my_written_answers import SOURCES as MY_WRITTEN, bundle_chamber
+                            if source.url in MY_WRITTEN and bundle_chamber(link) == MY_WRITTEN[source.url]:
+                                # Private session text, never a weekly dated event or classifier lead.
+                                import hashlib
+                                db.execute("INSERT OR IGNORE INTO session_documents VALUES(?,?,?,?,?,?,?)",
+                                           (source.id,link,title,body,hashlib.sha256(data).hexdigest(),attempt,today))
                         if state != "current":
                             progress.outside |= state == "older"
                             note(link, raw, state)
@@ -386,7 +394,8 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                             form = 'image_ocr'
                         else:
                             from .np_broadcaster import key as radio_bulk_key
-                            form = 'detail_body' if task["kind"] == "doc" or radio_bulk_key(final) is not None or (final_url.hostname in ('pid.gov.pk','www.pid.gov.pk') and re.fullmatch(r'/site/press_detail/\d+',final_url.path)) else 'listing_body'
+                            from .tr_pk_native import full_body_url as tr_pk_body
+                            form = 'detail_body' if task["kind"] == "doc" or radio_bulk_key(final) is not None or tr_pk_body(final, source) or (final_url.hostname in ('pid.gov.pk','www.pid.gov.pk') and re.fullmatch(r'/site/press_detail/\d+',final_url.path)) else 'listing_body'
                         doc_id = save(db, source, link, title or task["title"] or source.institution,
                                       timestamp, body, attempt=attempt, raw_published=raw, extraction_status=form,
                                       # This collector only polls the official route inventory.
@@ -522,7 +531,7 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
             status = "Partial"
         status += f" · {gaps} source scope gaps"
     if undated:
-        if not remaining and not documents:
+        if not remaining and not documents and (not gaps or not db.execute("SELECT 1 FROM session_documents WHERE source=? LIMIT 1", (source.id,)).fetchone()):
             status = "Check dates"
         status += f" · {undated} undated"
     with db:

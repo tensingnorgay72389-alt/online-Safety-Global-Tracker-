@@ -13,7 +13,8 @@ BASE="https://"+HOST
 HOME=BASE+"/"
 CATEGORY=BASE+"/produk_hukum/kategori"
 INVENTORY=BASE+"/produk_hukum/inventarisasi"
-SEEDS={HOME,CATEGORY,INVENTORY}
+from .id_formation import SEEDS as FORMATION_SEEDS
+SEEDS={HOME,CATEGORY,INVENTORY}|FORMATION_SEEDS
 MONTHS=dict(zip("Januari Februari Maret April Mei Juni Juli Agustus September Oktober November Desember".split(),range(1,13)))
 MONTHS.update(dict(zip("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(),range(1,13))))
 AGENT="OnlineSafetyPolicyMonitor/1.0 (weekly research)"

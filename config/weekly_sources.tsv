@@ -343,6 +343,8 @@ kr	bills	Korea legislative status mirror - introduction and progress	https://opi
 ph	news	National Privacy Commission press releases	https://privacy.gov.ph/category/news-and-events/press-releases/
 id	gazette	Komdigi legal document upload index	https://jdih.komdigi.go.id/produk_hukum/kategori
 id	gazette	Komdigi annual legal inventory	https://jdih.komdigi.go.id/produk_hukum/inventarisasi
+id	consultation	Komdigi JDIH public participation formation catalogue	https://jdih.komdigi.go.id/dokumen-pembentukan-puu/kategori/partisipasi-publik
+id	consultation	Komdigi JDIH draft formation catalogue	https://jdih.komdigi.go.id/dokumen-pembentukan-puu/kategori/rancangan-puu
 sa	debates	Shura session news full archive	https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/News/
 pk	bills	Senate private member bills procedural index	https://senate.gov.pk/en/pbs.php?catid=1&cattitle=Bills&leftcatid=278&subcatid=276
 ae	gazette	UAE legislation public annual register	https://uaelegislation.gov.ae/en/legislations
@@ -543,3 +545,6 @@ ca	debates	Government Publications House of Commons dated Hansard catalogue	http
 sa	gazette	Umm Al-Qura official Saudi Gazette decisions and regulations catalogue	https://www.uqn.gov.sa/decisions
 jp	committee	Children and Families Agency youth internet council and working groups	https://www.cfa.go.jp/councils/internet-kaigi/
 jp	regulator	Personal Information Protection Commission native dated announcements	https://www.ppc.go.jp/information/
+my	questions	Official Dewan Rakyat written answer session compilation (native Malay, undated individual replies)	https://www.parlimen.gov.my/jawapan-bukan-lisan-dr.html?lang=bm&uweb=dr
+my	questions	Official Dewan Negara written answer session compilation (native Malay, incomplete flag monitored)	https://www.parlimen.gov.my/jawapan-bukan-lisan-dn.html?lang=bm&uweb=dn
+pk	newsroom	Associated Press of Pakistan Urdu state news agency RSS (reported statements)	https://urdu.app.com.pk/urdu/feed/
