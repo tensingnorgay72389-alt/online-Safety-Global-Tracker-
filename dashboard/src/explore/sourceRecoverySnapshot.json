@@ -6,17 +6,17 @@
   "latestWeeklyIssueRoutes": 701,
   "overlap": 274,
   "rechecked": 729,
-  "retrieved": 506,
-  "unresolved": 223,
+  "retrieved": 507,
+  "unresolved": 222,
   "deferred": 1,
-  "dated": 105,
-  "currentBodyParsed": 12,
+  "dated": 106,
+  "currentBodyParsed": 13,
   "originalEarlierStillUnreachable": 177,
   "macChecked": 406,
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 92,
+  "fallbackMapped": 93,
   "rows": [
     {
       "market": "AE",
@@ -1625,12 +1625,12 @@
       "url": "https://www.ourcommons.ca/DocumentViewer/en/house/latest/hansard",
       "previous": "Partial · 5 queued · HTTP 403 · 51 undated",
       "weeklyIssue": "Partial · 5 queued · HTTP 403 · 51 undated",
-      "cloud": "Not separately rechecked",
+      "cloud": "HTTP 200 · original body",
       "mac": "HTTP 403",
-      "current": "HTTP 403",
-      "state": "unresolved",
-      "dated": 0,
-      "currentParsedBody": false,
+      "current": "Original full HTML and publisher-linked Hansard XML retrieved (200); latest sitting December 9, 2026",
+      "state": "dated leads",
+      "dated": 1,
+      "currentParsedBody": true,
       "weeklyBodySample": false
     },
     {
@@ -1645,7 +1645,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://publications.gc.ca/site/eng/428776/publication.html",
+        "label": "Official dated House Hansard catalogue and House XML",
+        "scope": "Newest Parliament/session: all 182 sitting identifiers and dates enumerated. Two original XML debates retrieved. This is a House-debate alternative, not full PublicationSearch or committee-search coverage; original search URL remains unresolved and robots-excluded."
+      }
     },
     {
       "market": "CA",
@@ -10699,7 +10704,7 @@
       "weeklyBodySample": false
     }
   ],
-  "note": "Australian federal debate metadata provides historical subject and speaker leads through July 2, 2026, without transcript text or current coverage certification. Original Prime Minister releases and an MP speech independently verified. Quezon regional education repository uses public document search with dates distinguished from signing dates. Exact national and state endpoint failure counts are unchanged. Australian indexed bill and two named second reading contributions reviewed. Independent OPAX is a discovery lead; direct access not certified and original endpoint failure totals unchanged. Four Canada.ca organization and minister Atom feeds recovered, including supplemental CRTC press and statements; publisher original CRTC core and full decision endpoints remain unresolved. Thai OPS ministry catalogue returned two pages and two original Gazette PDFs, with original date verified independently of republication dates. Selected alternative mapping only; exact unresolved endpoint counts unchanged. UAE adds two narrowly scoped verified official alternatives: DIFC legal catalogue and final December 22 regulation; Ministry of Family June 19 dated FAQ. National endpoint totals unchanged. Philippines: original sponsor-office SBN40 scan and September statement verified as limited alternatives, not full Senate archive. Exact European Commission Digital Strategy news route recovered after prior rate limiting. First page and four original dated articles parsed. No complete archive certification; query pagination disallowed. National unresolved 178 and US state 49 unchanged; deferred reduced to eight. Three previously rate-limited EU DSA routes retrieved. Board meeting and Member State designation dates are metadata, not article publication dates or provider cases; four original Board HTML statements verified, PDF minutes not collected. DG JUST and President landing pages and Indonesian JDIH exact original homepage reachable after deferral. All are bounded catalogue/news-card metadata, not full archives. Four exact Nepal routes recovered: three communications ministry no-slash URLs now resolve through official canonical redirects, and Youth and Sports rules catalogue returned eight undated PDF links. Dated leads are publisher postings only. National unresolved routes reduced to 174, plus 49 US state routes; two deferred remain. No original linked policy document body claimed. Brazilian President legislation archive remains unresolved. An independent official Chamber legal catalogue was verified as a scoped alternative for the ECA Digital topic. Three pages, 46 displayed hits, 45 distinct records, one undated. Original HTML and consolidated versions of the ECA Digital law distinguished. Three Gazette-reproduction bodies verified. No additional exact original route recovery claimed. Original European Commission Home Affairs June 29 release restored after prior rate limit; full dated body verified. Japan PM exact route remains unresolved; official CFA ministerial original corroborates one June 9 directive, and final report and proposed budget originals verified.",
+  "note": "Australian federal debate metadata provides historical subject and speaker leads through July 2, 2026, without transcript text or current coverage certification. Original Prime Minister releases and an MP speech independently verified. Quezon regional education repository uses public document search with dates distinguished from signing dates. Exact national and state endpoint failure counts are unchanged. Australian indexed bill and two named second reading contributions reviewed. Independent OPAX is a discovery lead; direct access not certified and original endpoint failure totals unchanged. Four Canada.ca organization and minister Atom feeds recovered, including supplemental CRTC press and statements; publisher original CRTC core and full decision endpoints remain unresolved. Thai OPS ministry catalogue returned two pages and two original Gazette PDFs, with original date verified independently of republication dates. Selected alternative mapping only; exact unresolved endpoint counts unchanged. UAE adds two narrowly scoped verified official alternatives: DIFC legal catalogue and final December 22 regulation; Ministry of Family June 19 dated FAQ. National endpoint totals unchanged. Philippines: original sponsor-office SBN40 scan and September statement verified as limited alternatives, not full Senate archive. Exact European Commission Digital Strategy news route recovered after prior rate limiting. First page and four original dated articles parsed. No complete archive certification; query pagination disallowed. National unresolved 178 and US state 49 unchanged; deferred reduced to eight. Three previously rate-limited EU DSA routes retrieved. Board meeting and Member State designation dates are metadata, not article publication dates or provider cases; four original Board HTML statements verified, PDF minutes not collected. DG JUST and President landing pages and Indonesian JDIH exact original homepage reachable after deferral. All are bounded catalogue/news-card metadata, not full archives. Four exact Nepal routes recovered: three communications ministry no-slash URLs now resolve through official canonical redirects, and Youth and Sports rules catalogue returned eight undated PDF links. Dated leads are publisher postings only. National unresolved routes reduced to 174, plus 49 US state routes; two deferred remain. No original linked policy document body claimed. Brazilian President legislation archive remains unresolved. An independent official Chamber legal catalogue was verified as a scoped alternative for the ECA Digital topic. Three pages, 46 displayed hits, 45 distinct records, one undated. Original HTML and consolidated versions of the ECA Digital law distinguished. Three Gazette-reproduction bodies verified. No additional exact original route recovery claimed. Original European Commission Home Affairs June 29 release restored after prior rate limit; full dated body verified. Japan PM exact route remains unresolved; official CFA ministerial original corroborates one June 9 directive, and final report and proposed budget originals verified. Canada: the exact House latest Hansard returned full dated HTML and linked original XML. The official Government Publications current-session catalogue lists all 182 sitting dates; two original XML bodies verified, with 545 speaker turns. PublicationSearch remains excluded by robots; scoped official dated House-debates alternative only. National unresolved 173, plus 49 US-state routes.",
   "followupChecked": 55,
   "followupAdditional": 29,
   "nextFollowupChecked": 40,

@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "registered": 1081,
+  "registered": 1082,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 1336,
-  "http200": 984,
+  "countedProbeAttempts": 1351,
+  "http200": 993,
   "rows": [
     {
       "market": "AE",
@@ -29,10 +29,10 @@
     },
     {
       "market": "CA",
-      "registered": 50,
-      "targetedProbes": 19,
-      "http200": 11,
-      "note": "Official consultation CSV and Gazette index retrieved; complete corpus not certified. CRTC official alternative decision/release indexes returned 403 or 503. Canada.ca advertises four new public Atom feeds: CRTC 50, Heritage 50, minister 100, Justice 50 entries; one December 22–28 update cue, unrelated title. Four original article bodies validated with publication metadata and dateline. Feed updates separate from actual publication dates; no complete decisions or debates certification."
+      "registered": 51,
+      "targetedProbes": 30,
+      "http200": 20,
+      "note": "Official consultation CSV and Gazette index retrieved; complete corpus not certified. CRTC official alternative decision/release indexes returned 403 or 503. Canada.ca advertises four new public Atom feeds: CRTC 50, Heritage 50, minister 100, Justice 50 entries; one December 22–28 update cue, unrelated title. Four original article bodies validated with publication metadata and dateline. Feed updates separate from actual publication dates; no complete decisions or debates certification. Exact House latest Hansard recovered, December 9 rendered original and linked native XML verified. Government Publications catalogue returned 182 consecutive dated current-session issues. Publisher Open Data advertises XML template; original October 29 and December 9 files contain 354 and 191 interventions. Search path robots-excluded; catalogue PDF redirects to archive notice and was not downloaded. Added scoped current-session native catalogue; no full archive certification."
     },
     {
       "market": "EU",
@@ -58,9 +58,9 @@
     {
       "market": "IN",
       "registered": 42,
-      "targetedProbes": 36,
+      "targetedProbes": 40,
       "http200": 30,
-      "note": "Official DSpace parliamentary library API and dated Lok Sabha committee collection recovered, including 10 newest records (latest December 3), 17 2026 Communications and IT reports, 315 repository-listed 2026 committee reports and actual original PDFs. Publisher-listed original verified; Rajya Sabha-only committee archive and obsolete web index remain open. No new December 21 to 28 item in the validated list. Gazette and Youth Affairs ministry robots requests 503; MIB robots 200 permits original endpoint, which timed out. No restoration claimed."
+      "note": "Official DSpace parliamentary library API and dated Lok Sabha committee collection recovered, including 10 newest records (latest December 3), 17 2026 Communications and IT reports, 315 repository-listed 2026 committee reports and actual original PDFs. Publisher-listed original verified; Rajya Sabha-only committee archive and obsolete web index remain open. No new December 21 to 28 item in the validated list. Gazette and Youth Affairs ministry robots requests 503; MIB robots 200 permits original endpoint, which timed out. No restoration claimed. Four additional Gazette, sports and Data Protection Board robots-only probes failed (503/403); no downstream requests."
     },
     {
       "market": "JP",
@@ -1674,6 +1674,13 @@
       "title": "FY2027 youth internet safety draft budget",
       "url": "https://www.cfa.go.jp/policies/budget/",
       "status": "HTTP200 index and original budget proposal PDF p.5, December 25 decision; ¥400 million proposed."
+    },
+    {
+      "market": "CA",
+      "class": "Native official dated House debate catalogue",
+      "title": "Government Publications House of Commons Hansard catalogue",
+      "url": "https://publications.gc.ca/site/eng/428776/publication.html",
+      "status": "Actual HTTP200, 182 consecutive dated newest-session sitting identifiers. Official documented XML template validated with original October 29 and December 9 XML bodies. No committee search or older-session completeness claim."
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."
