@@ -3,8 +3,8 @@
   "registered": 1080,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 1262,
-  "http200": 943,
+  "countedProbeAttempts": 1286,
+  "http200": 954,
   "rows": [
     {
       "market": "AE",
@@ -37,9 +37,9 @@
     {
       "market": "EU",
       "registered": 60,
-      "targetedProbes": 137,
-      "http200": 115,
-      "note": "Council public register RSS: 500 metadata entries, 75 December 21 to 28 update cues; press RSS: 20 records, six in window. Nine public Council/Commission original PDFs and verified Commission enforcement register retrieved; document cover date verified separately from RSS update. European Parliament Q&A feed still HTTP 503; committee completeness open. Documented Parliament committee and plenary-document feed alternatives tested, both 503. Existing Council register and press RSS continue as separate sources. Publications Office Cellar official Journal query identified 54 catalog records in the historical window, all actual XHTML bodies retrieved. 53 date- and identifier-verified verbatim transcripts, one minutes-only record misclassified by the catalogue. Latest covered sitting December 18, 2025, despite publication in December 2026. No OJ verbatim publications December 21 to 28, 2026. The newer parliamentary debate, committee and Q&A gap remains. European Commission Digital Strategy original news first page has 13 dated cards; four original news bodies and separate guidelines and consultation pages retrieved. Robots disallows query pagination and PDF paths. Consultation listing is stale (latest visible July 2025), so it is not a current consultation archive. Existing registered news route restored from deferred rate limit; native first-page parser only. Original DSA evaluation consultation dated December 4 and closing January 22 independently verified; existing record enriched. Exact Board, Digital Services Coordinator and enforcement overview routes restored. Board index 28 dated headings (27 meetings plus one statement), 25 minutes links, latest minutes linked July 1; four original HTML statements read. DSC index ten dated Member State designation milestones, not provider enforcement cases. Enforcement overview undated and informational. New parser preserves metadata and actual article publication dates separately; no PDF retrieval or archive certification. DG JUST and President exact original landing pages retrieved, three and six dated news/statement cards respectively. Home Affairs child-abuse directive article remains HTTP429; deferred."
+      "targetedProbes": 139,
+      "http200": 116,
+      "note": "Council public register RSS: 500 metadata entries, 75 December 21 to 28 update cues; press RSS: 20 records, six in window. Nine public Council/Commission original PDFs and verified Commission enforcement register retrieved; document cover date verified separately from RSS update. European Parliament Q&A feed still HTTP 503; committee completeness open. Documented Parliament committee and plenary-document feed alternatives tested, both 503. Existing Council register and press RSS continue as separate sources. Publications Office Cellar official Journal query identified 54 catalog records in the historical window, all actual XHTML bodies retrieved. 53 date- and identifier-verified verbatim transcripts, one minutes-only record misclassified by the catalogue. Latest covered sitting December 18, 2025, despite publication in December 2026. No OJ verbatim publications December 21 to 28, 2026. The newer parliamentary debate, committee and Q&A gap remains. European Commission Digital Strategy original news first page has 13 dated cards; four original news bodies and separate guidelines and consultation pages retrieved. Robots disallows query pagination and PDF paths. Consultation listing is stale (latest visible July 2025), so it is not a current consultation archive. Existing registered news route restored from deferred rate limit; native first-page parser only. Original DSA evaluation consultation dated December 4 and closing January 22 independently verified; existing record enriched. Exact Board, Digital Services Coordinator and enforcement overview routes restored. Board index 28 dated headings (27 meetings plus one statement), 25 minutes links, latest minutes linked July 1; four original HTML statements read. DSC index ten dated Member State designation milestones, not provider enforcement cases. Enforcement overview undated and informational. New parser preserves metadata and actual article publication dates separately; no PDF retrieval or archive certification. DG JUST and President exact original landing pages retrieved, three and six dated news/statement cards respectively. Home Affairs child-abuse directive article remains HTTP429; deferred. Commission spokesperson route remains rate-limited after separate robots check."
     },
     {
       "market": "GB",
@@ -51,9 +51,9 @@
     {
       "market": "ID",
       "registered": 28,
-      "targetedProbes": 76,
-      "http200": 46,
-      "note": "Two official regional Komdigi BPSDM news listings (ten dated cards each) and three dated article bodies retrieved. National ministry and legal database exact routes remain restricted; regional archives are narrower than the ministry-wide press feed. Explicitly indexed KemenPPPA child digital safety releases and native listing returned 403; original regulation mirror PDF 503. KPAI original annual report and summit PDF recovered, as well as two public broadcaster articles. Its publication index, RSS and documented public posts/media API returned only stale entries or zero relevant attachments; not certified as a current archive. Education department’s official listing has eight dated cards and verified current and historical article bodies; new native source registered. Education explainer does not substitute for legislation. Batang official municipal ministerial repostings: 9 selected front-page leads and 3 actual dated bodies. DJKPM robots 403, InfoPublik/GPR XML host robots 503; KemenPPPA robots reference-only. No full national archive certified. JDIH ministry homepage actual original returned 200, with 12 catalogue dates. First category page displays 15 actual upload dates, latest December 3, not legal commencement. Original official detail pages confirm Regulation 9/2026 issued and promulgated March 6 and Decision 219/2026 issued May 7 (no promulgation date stated). Catalogue only; download/PDF routes disallowed, 10-second minimum publisher crawl delay in native adapter."
+      "targetedProbes": 78,
+      "http200": 47,
+      "note": "Two official regional Komdigi BPSDM news listings (ten dated cards each) and three dated article bodies retrieved. National ministry and legal database exact routes remain restricted; regional archives are narrower than the ministry-wide press feed. Explicitly indexed KemenPPPA child digital safety releases and native listing returned 403; original regulation mirror PDF 503. KPAI original annual report and summit PDF recovered, as well as two public broadcaster articles. Its publication index, RSS and documented public posts/media API returned only stale entries or zero relevant attachments; not certified as a current archive. Education department’s official listing has eight dated cards and verified current and historical article bodies; new native source registered. Education explainer does not substitute for legislation. Batang official municipal ministerial repostings: 9 selected front-page leads and 3 actual dated bodies. DJKPM robots 403, InfoPublik/GPR XML host robots 503; KemenPPPA robots reference-only. No full national archive certified. JDIH ministry homepage actual original returned 200, with 12 catalogue dates. First category page displays 15 actual upload dates, latest December 3, not legal commencement. Original official detail pages confirm Regulation 9/2026 issued and promulgated March 6 and Decision 219/2026 issued May 7 (no promulgation date stated). Catalogue only; download/PDF routes disallowed, 10-second minimum publisher crawl delay in native adapter. Human rights/legal ministry robots returned HTTP 503; cabinet secretariat robots response was HTML, not confirmed policy. No downstream retrieval claimed."
     },
     {
       "market": "IN",
@@ -100,16 +100,16 @@
     {
       "market": "MY",
       "registered": 44,
-      "targetedProbes": 157,
+      "targetedProbes": 159,
       "http200": 143,
-      "note": "Full provisional November 11 Dewan Rakyat transcript retrieved and exact question/response turns checked. MCMC CPC original HTTP403; ministry alternate returned 441-byte shell, not a PDF. Joint December 24 implementation announcement corroborated via attributed public reporting, not official original. Act 866 exact AGC catalogue and all nine linked P.U. Gazette PDFs recovered, date-stamped; actual parent Act plus ten total original legal documents. MCMC direct codes and consultation archives remain inaccessible. Minister’s indexed press article returned HTML shell; Bernama branded route returned empty body; MOE root and guide 403, PMO alternative 503. KPWKM verified three public document catalogues (12 entries each; upload-date cues only), ministry-hosted prepared answer tree, 15 House date nodes and 29 actual PDFs with printed sitting dates and member names checked; current week no listed body. Senate returned zero date nodes in seven checked meetings, so no Senate corpus is certified. Seven original KPWKM press/speech PDFs and one dated meeting article retrieved; BHEUU exact original statement retrieved separately. Ministry communications robots response a 441-byte fingerprint shell; subsequent request canceled; DMedia and JAPEN robots 503. Indexed-only publisher statements remain manual discovery."
+      "note": "Full provisional November 11 Dewan Rakyat transcript retrieved and exact question/response turns checked. MCMC CPC original HTTP403; ministry alternate returned 441-byte shell, not a PDF. Joint December 24 implementation announcement corroborated via attributed public reporting, not official original. Act 866 exact AGC catalogue and all nine linked P.U. Gazette PDFs recovered, date-stamped; actual parent Act plus ten total original legal documents. MCMC direct codes and consultation archives remain inaccessible. Minister’s indexed press article returned HTML shell; Bernama branded route returned empty body; MOE root and guide 403, PMO alternative 503. KPWKM verified three public document catalogues (12 entries each; upload-date cues only), ministry-hosted prepared answer tree, 15 House date nodes and 29 actual PDFs with printed sitting dates and member names checked; current week no listed body. Senate returned zero date nodes in seven checked meetings, so no Senate corpus is certified. Seven original KPWKM press/speech PDFs and one dated meeting article retrieved; BHEUU exact original statement retrieved separately. Ministry communications robots response a 441-byte fingerprint shell; subsequent request canceled; DMedia and JAPEN robots 503. Indexed-only publisher statements remain manual discovery. Parliament and Prime Minister department robots requests returned HTTP 503; no further fetch or recovery claimed."
     },
     {
       "market": "NP",
       "registered": 46,
-      "targetedProbes": 60,
-      "http200": 36,
-      "note": "Official Digital Parliament bill and amendment catalogue added to recurring intake; 48 actual bill cards and original registered bill and amendment PDFs recovered. Two dated House sittings and one ministry collective reply recovered. Original legacy upper-house PDF/index and lower-house legacy bill list returned HTTP503; digital archive provides alternate catalogue, not complete verbatim transcripts. Nepal communications ministry notices, press, policies and acts; Law Commission acts; and PMO cabinet and press listings retrieved. Four exact URLs restored, three canonical categories validated. Original consultation and cabinet PDF bodies remain unavailable; posting dates establish metadata only. Mac retries of both consultation and draft PDF links also failed with connection closure."
+      "targetedProbes": 76,
+      "http200": 45,
+      "note": "Official Digital Parliament bill and amendment catalogue added to recurring intake; 48 actual bill cards and original registered bill and amendment PDFs recovered. Two dated House sittings and one ministry collective reply recovered. Original legacy upper-house PDF/index and lower-house legacy bill list returned HTTP503; digital archive provides alternate catalogue, not complete verbatim transcripts. Nepal communications ministry notices, press, policies and acts; Law Commission acts; and PMO cabinet and press listings retrieved. Four exact URLs restored, three canonical categories validated. Original consultation and cabinet PDF bodies remain unavailable; posting dates establish metadata only. Mac retries of both consultation and draft PDF links also failed with connection closure. Three previously failed exact communications ministry URLs now return publisher canonical redirects and HTTP 200. Each first page has six native references; one dated posting each in policies (July 8) and press (August 27), none in acts. The original Youth and Sports policy/rules catalogue has eight undated PDF links. A new Ministry of Education and Sports division page also returned HTTP 200 and describes its mandate. Legacy sports policy PDF bodies remain unverified, so no new legal obligations or adoption dates are inferred. Robots crawl delays respected."
     },
     {
       "market": "PH",
@@ -142,9 +142,9 @@
     {
       "market": "TH",
       "registered": 44,
-      "targetedProbes": 46,
+      "targetedProbes": 48,
       "http200": 23,
-      "note": "Public news index accessible; complete official PDFs and OCR still required. Thai Government article 167596 returned HTTP403; direct MDES article 11419 returned an actual same-event body, confirming the Roblox meeting. Thai Senate official CKAN metadata returned on authorized Mac; published question resource timed out, and cloud direct 503. House and national data catalog bodies inaccessible. Cabinet Secretariat publisher website retrieved and official resolution lookup linked, but the actual lookup and NBTC information center denied access. Two original Gazette PDFs downloaded, including July 17, 2026 urgent takedown notification. Relevant PDF contains fragmented legacy Thai text, requiring OCR or manual verification. Education ministry article direct retrieval failed. OBEC executive archive returned ten undated titles and three original dated bodies; official September 3 MDES Meta meeting body retrieved. PRD direct probes remained unavailable. Gazette OCR visually reviewed and native issue date retained. OPS permanent secretary public digital-policy archive returned two catalogue pages (20 metadata records), two actual detail pages, two official Gazette PDFs and robots; all seven requests HTTP200. Gazette native headers confirm May 5 and November 2, not website repost dates. Legacy font body requires OCR/manual review; limited recurring native archive added, not complete Gazette or PDPC coverage. Live dispatcher replay fetched robots and the current catalogue again, both HTTP200; 12 dated posting metadata entries and explicit scope gap, no eligible December 22 to 29 posting in that catalogue. ETDA robots URL returned HTTP200 HTML soft404; original indexed December 28 consultation notice and MLex public synopsis reviewed, draft link inaccessible; no automated collection certified."
+      "note": "Public news index accessible; complete official PDFs and OCR still required. Thai Government article 167596 returned HTTP403; direct MDES article 11419 returned an actual same-event body, confirming the Roblox meeting. Thai Senate official CKAN metadata returned on authorized Mac; published question resource timed out, and cloud direct 503. House and national data catalog bodies inaccessible. Cabinet Secretariat publisher website retrieved and official resolution lookup linked, but the actual lookup and NBTC information center denied access. Two original Gazette PDFs downloaded, including July 17, 2026 urgent takedown notification. Relevant PDF contains fragmented legacy Thai text, requiring OCR or manual verification. Education ministry article direct retrieval failed. OBEC executive archive returned ten undated titles and three original dated bodies; official September 3 MDES Meta meeting body retrieved. PRD direct probes remained unavailable. Gazette OCR visually reviewed and native issue date retained. OPS permanent secretary public digital-policy archive returned two catalogue pages (20 metadata records), two actual detail pages, two official Gazette PDFs and robots; all seven requests HTTP200. Gazette native headers confirm May 5 and November 2, not website repost dates. Legacy font body requires OCR/manual review; limited recurring native archive added, not complete Gazette or PDPC coverage. Live dispatcher replay fetched robots and the current catalogue again, both HTTP200; 12 dated posting metadata entries and explicit scope gap, no eligible December 22 to 29 posting in that catalogue. ETDA robots URL returned HTTP200 HTML soft404; original indexed December 28 consultation notice and MLex public synopsis reviewed, draft link inaccessible; no automated collection certified. Parliament digital library and Senate robots requests returned HTTP 503; no further fetch or recovery claimed."
     },
     {
       "market": "TR",
@@ -1590,6 +1590,41 @@
       "url": "https://jdih.komdigi.go.id/",
       "status": "Exact ministry legal repository homepage, 12 catalogue dates, 15 first-page category upload dates. Official detail metadata for Regulation 9/2026 and Decision 219/2026 verifies issuance dates. Restricted original download routes not fetched.",
       "class": "Recovered exact original metadata route"
+    },
+    {
+      "market": "NP",
+      "title": "Communications ministry acts and laws",
+      "url": "https://moic.gov.np/category/239",
+      "status": "Exact no-slash URL HTTP 301 to canonical publisher URL then HTTP 200; six undated references. Posting dates only; linked document bodies not reviewed.",
+      "class": "Recovered exact original metadata route"
+    },
+    {
+      "market": "NP",
+      "title": "Communications ministry policies",
+      "url": "https://moic.gov.np/category/240",
+      "status": "Exact no-slash URL HTTP 301 to canonical publisher URL then HTTP 200; six references, one dated July 8, 2026. Posting dates only; linked document bodies not reviewed.",
+      "class": "Recovered exact original metadata route"
+    },
+    {
+      "market": "NP",
+      "title": "Communications ministry press releases",
+      "url": "https://moic.gov.np/category/242",
+      "status": "Exact no-slash URL HTTP 301 to canonical publisher URL then HTTP 200; six references, one dated August 27, 2026. Posting dates only; linked document bodies not reviewed.",
+      "class": "Recovered exact original metadata route"
+    },
+    {
+      "market": "NP",
+      "title": "Youth and Sports ministry policies and rules",
+      "url": "https://moys.gov.np/pages/rules-policy/",
+      "status": "Exact original HTML HTTP 200; eight publisher-linked undated PDF references, native metadata-only adapter. No original body, issue date or legal obligation claimed.",
+      "class": "Recovered exact original metadata route"
+    },
+    {
+      "market": "NP",
+      "title": "Education and Sports ministry sports and school education division",
+      "url": "https://moest.gov.np/pages/sports-and-school-education-division/",
+      "status": "Official institutional mandate page HTTP 200. Publicly displayed functions only; not a policy or enforcement archive.",
+      "class": "Official institutional metadata"
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."
