@@ -11735,6 +11735,31 @@
       "evidence": "Reviewed original official Planalto enacted text, Articles 1, 3, 5(3), 7–9, 13 and 17–18, including legal commencement and exclusions.",
       "alert": false,
       "historical_not_new": false
+    },
+    {
+      "id": "ID-PP71-2019-REVISION-2026",
+      "market": "ID",
+      "title": "Proposed revision of PP 71/2019 · electronic systems and transactions",
+      "status": "Concept consultation · announced December 29, 2026; proposed regulatory directions, no final implementing text or verified feedback deadline.",
+      "sector": "Social media / Video games / General / other",
+      "lens": "Online safety",
+      "sources": [
+        "https://www.komdigi.go.id/berita/pengumuman/detail/konsultasi-publik-penyusunan-rpp-tentang-perubahan-atas-pp-nomor-71-tahun-2019-tentang-penyelenggaraan-sistem-dan-transaksi-elektronik"
+      ],
+      "points": [
+        "Komdigi's consultation concept describes regulatory directions to implement amended Electronic Information and Transactions Law No. 1/2024, including registration, identity, high-risk transactions, content moderation and accountability. This is not the proposed article-by-article regulation.",
+        "Section f proposes factual verification of accounts and user authentication by UGC electronic system providers through mobile carriers, electronic certification providers or other trusted mechanisms. Illustrative triggers include new accounts, existing-account validation, recovery and credential changes; authentication at least at new-device or multiple-device login. Staged suspension where verification and authentication are not met; user education.",
+        "Section i proposes explanations to competent ministries or agencies about main algorithm parameters and their relative importance, ranking and recommendation data use, treatment of provider and affiliate products or content and material changes. User objection mechanisms and curbs on unfair self-preferencing; proportional oversight based on scale, market power and risk.",
+        "Section j proposes independent content moderation and reporting to government, classification of prohibited material, ISP synchronization with blocking systems and notice to affected users through providers. The announcement refers to Constitutional Court Decision 311/PUU-XXIV/2026 as a rationale for digital notice, but the decision was not independently reviewed here.",
+        "Section k proposes local representative office and/or authorized representative in Indonesia for private electronic system providers and legally compliant community guidelines. Other concepts include portability of eligible data, including certain activity data, subject to privacy and third-party rights.",
+        "Scope depends on the applicable electronic-system and UGC provider definitions. No universal phone-only verification or age-banded rule is proposed in the recovered concept; applicability to individual game features remains to be clarified."
+      ],
+      "context": [
+        "Consultation concepts are summarized from the issuer's December 29 announcement; the direct web renderer returned a shell, while the official indexed native body was retrieved. No signed draft, final article wording, response deadline or enactment is verified."
+      ],
+      "evidence": "Reviewed dated official-origin indexed Indonesian body, including sections f, i, j, k and associated regulatory concepts; direct page rendering inaccessible.",
+      "alert": false,
+      "historical_not_new": false
     }
   ],
   "items": [
@@ -92885,6 +92910,32 @@
       "office": "House of Commons · Science and Technology Committee Chair",
       "stance": "",
       "span": "Original letter; SHA256 00751674f8ad52da78df69344505c3ee9a21bb267174b43eea3021fadefd6a95"
+    },
+    {
+      "id": "ID-PP71-2019-REVISION-20261229-CONSULTATION",
+      "market": "ID",
+      "instrument": "ID-PP71-2019-REVISION-2026",
+      "date": "2026-12-29",
+      "kind": "Consultation",
+      "stage": "Concept-stage public consultation · deadline not verified",
+      "title": "Komdigi consults on proposed electronic-system provider obligations",
+      "summary": "Komdigi outlined a revision of PP 71/2019 implementing amended ITE Law No. 1/2024. Concepts include UGC account verification and authentication through trusted mechanisms, staged account suspension, algorithm disclosure and user objections, independent content moderation and reporting, blocking notices, representation and data portability. Obligations would depend on the provider scope. The announcement is a consultation concept, not final legal provisions; no feedback deadline verified.",
+      "url": "https://www.komdigi.go.id/berita/pengumuman/detail/konsultasi-publik-penyusunan-rpp-tentang-perubahan-atas-pp-nomor-71-tahun-2019-tentang-penyelenggaraan-sistem-dan-transaksi-elektronik",
+      "citations": [
+        "https://www.komdigi.go.id/berita/pengumuman/detail/konsultasi-publik-penyusunan-rpp-tentang-perubahan-atas-pp-nomor-71-tahun-2019-tentang-penyelenggaraan-sistem-dan-transaksi-elektronik"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "topic": "Platform governance · account authentication, algorithm transparency and content moderation",
+      "priority": true,
+      "origin": "Review · dated official-origin indexed Indonesian consultation body; direct renderer returned shell",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "",
+      "stance": ""
     }
   ],
   "corrections": {
