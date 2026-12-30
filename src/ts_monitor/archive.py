@@ -9,6 +9,7 @@ from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict, dataclass, field
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from functools import lru_cache
 from threading import Lock
 from urllib.parse import urlsplit
 
@@ -17,7 +18,7 @@ from dateutil.parser import parse
 from .evidence_sources import identity
 from . import evidence_ledger as ledger
 from .official_records import fetch, index_urls, parse_page
-from .weekly_markets import WEEKLY_LOOKBACK_DAYS
+from .weekly_markets import WEEKLY_LOOKBACK_DAYS, MARKETS
 
 
 DB = Path("out/private/evidence.db")
@@ -49,6 +50,26 @@ def publication(value, cutoff):
         point, lo, hi = stamp.date(), start.date(), cutoff.date()
     status = "older" if point < lo else "deferred" if point >= hi else "current"
     return stamp.date().isoformat(), status
+
+
+def queue_scope(kind, raw, cutoff):
+    """Diagnostic classification only; does not alter publication or release gating.
+
+    An unzoned date on either edge cannot establish exact seven-day membership.
+    An undated old checkpoint is not evidence of an old publication.
+    """
+    if kind == "page":
+        return "enumeration"
+    day, state = publication(raw, cutoff)
+    if state == "undated":
+        return "uncertain_undated"
+    stamp = parse(str(raw), default=datetime(1900, 1, 1))
+    if stamp.year > 2400:
+        stamp = stamp.replace(year=stamp.year - 543)
+    start = cutoff - timedelta(days=WEEKLY_LOOKBACK_DAYS)
+    if stamp.tzinfo is None and day in {start.date().isoformat(), cutoff.date().isoformat()}:
+        return "boundary_pending"
+    return {"current": "dated_current", "older": "proven_older", "deferred": "proven_future"}[state]
 
 
 def connect(path=DB):
@@ -92,6 +113,8 @@ def connect(path=DB):
         phase TEXT, started TEXT, finished TEXT, attempted INTEGER, documents INTEGER,
         failures INTEGER, actionable INTEGER, outcome TEXT,
         PRIMARY KEY(sweep,source,ordinal));
+    CREATE TABLE IF NOT EXISTS sweep_scope_pending(sweep TEXT, source TEXT, scope TEXT, queued INTEGER,
+        actionable INTEGER, PRIMARY KEY(sweep,source,scope));
     CREATE TABLE IF NOT EXISTS sweep_source_forms(sweep TEXT, source TEXT, form TEXT, documents INTEGER,
         PRIMARY KEY(sweep,source,form));
     """)
@@ -156,13 +179,17 @@ host_lock = Lock()
 slots = {}
 
 
-def polite_fetch(url):
+def polite_fetch(url, *, deadline=None):
     host = urlsplit(url).hostname
     with host_lock:
         slot = max(slots.get(host, 0), time.monotonic())
+        if deadline is not None and slot >= deadline:
+            raise TimeoutError("route_deadline")
         slots[host] = slot + 1
-    time.sleep(max(0, slot - time.monotonic()))
-    return fetch(url)
+    delay = max(0, slot - time.monotonic())
+    if delay:
+        time.sleep(delay)
+    return fetch(url, deadline=deadline)
 
 
 @dataclass
@@ -186,6 +213,7 @@ class SourceProgress:
     errors: list = field(default_factory=list)
     outside: bool = False
     empty: bool = False
+    page_streak: int = 0
 
 
 def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN_AT, progress=None):
@@ -223,6 +251,9 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
     # deterministic. Register on every continuation connection.
     db.create_function('current_seed',1,lambda url:int(url in progress.seeds))
     db.create_function('fresh_task',1,lambda url:int(url in progress.fresh_tasks))
+    # Cache parsing only within a single fixed-cutoff route slice.
+    scope = lru_cache(maxsize=4096)(lambda kind, published: queue_scope(kind, published, cutoff))
+    db.create_function('task_scope',2,scope,deterministic=True)
     visited = progress.visited
     documents = progress.documents
     errors = progress.errors
@@ -243,10 +274,16 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
         task = db.execute("""SELECT * FROM tasks WHERE source=? AND attempted<>?
                           ORDER BY (url=?) DESC, current_seed(url) DESC,
                           CASE WHEN ? THEN (kind='page' AND fresh_task(url)) ELSE 0 END DESC,
-                          fresh_task(url) DESC, (kind='doc' AND published<>'') DESC, (kind='page') DESC,
+                          CASE task_scope(kind,published)
+                            WHEN 'dated_current' THEN 5
+                            WHEN 'boundary_pending' THEN 4
+                            WHEN 'enumeration' THEN 3
+                            WHEN 'uncertain_undated' THEN 2
+                            ELSE 1 END DESC,
+                          fresh_task(url) DESC,
                           CASE WHEN ? AND kind='doc' THEN retrieval_priority(title) ELSE 0 END DESC,
                           attempted, rowid LIMIT 1""",
-                          (source.id, run, index, prefer_pages, 'lis.senate.go.th/link_menu051.php' in source.url or '/written-questions/questions' in source.url or '/ls/questions/' in source.url or '/rs/questions/' in source.url or 'mcst.go.kr/site/s_notice/press/' in source.url or 'pipc.go.kr/np/cop/bbs/' in source.url or 'korea.kr/briefing/pressReleaseList.do' in source.url or 'itdb_shitsumon.nsf' in source.url.lower() or '/kousei/syuisyo/' in source.url or 'public-comment.e-gov.go.jp/pcm/list' in source.url or 'sidof.segob.gob.mx/dof/sidof/notas' in source.url)).fetchone()
+                          (source.id, run, index, prefer_pages and progress.page_streak < 2, 'lis.senate.go.th/link_menu051.php' in source.url or '/written-questions/questions' in source.url or '/ls/questions/' in source.url or '/rs/questions/' in source.url or 'mcst.go.kr/site/s_notice/press/' in source.url or 'pipc.go.kr/np/cop/bbs/' in source.url or 'korea.kr/briefing/pressReleaseList.do' in source.url or 'itdb_shitsumon.nsf' in source.url.lower() or '/kousei/syuisyo/' in source.url or 'public-comment.e-gov.go.jp/pcm/list' in source.url or 'sidof.segob.gob.mx/dof/sidof/notas' in source.url)).fetchone()
         if not task:
             break
         url = task["url"]
@@ -262,12 +299,13 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                     else:
                         db.execute("DELETE FROM tasks WHERE source=? AND url=?", (source.id, url))
                 continue
+        progress.page_streak = progress.page_streak + 1 if task["kind"] == "page" else 0
         visited.add(url)
         with db:
             attempt = ledger.start_attempt(db, source, url, task["kind"], progress.sweep or run)
         final, data, mime = "", None, ""
         try:
-            final, data, mime = getter(url)
+            final, data, mime = getter(url, deadline=deadline) if getter is polite_fetch else getter(url)
             records = list(parse_page(final, data, mime, source, task["kind"] == "doc", today,
                                       since=since, listing_title=task["title"], listing_published=task["published"]))
             if not records:
@@ -492,6 +530,15 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                    complete=CASE WHEN ? THEN ? ELSE complete END WHERE id=?""",
                    (today, len(documents), len(errors), status, status == "Collected", today, source.id))
         db.execute("INSERT INTO runs VALUES(?,?,?,?,?)", (today, source.id, status, len(documents), len(errors)))
+    # Diagnostic snapshot: cumulative pending tasks, not a completeness certificate.
+    # Never use first_seen as a proxy for publication date or weaken the gate.
+    if progress.sweep:
+        with db:
+            db.execute("DELETE FROM sweep_scope_pending WHERE sweep=? AND source=?", (progress.sweep, source.id))
+            db.execute("""INSERT INTO sweep_scope_pending
+                SELECT ?,source,task_scope(kind,published),count(*),sum(attempted<>?)
+                FROM tasks WHERE source=? GROUP BY source,task_scope(kind,published)""",
+                (progress.sweep, run, source.id))
     db.close()
     return dict(attempted=len(visited), documents=len(documents), failures=len(errors),
                 queued=remaining, undated=undated, actionable=untouched, outcome=status)
@@ -516,6 +563,17 @@ def round_robin_sources(sources):
             markets.append(market)
 
 
+def priority_round_robin(sources):
+    """National priority markets receive the first slice before state routes.
+
+    Every configured route remains in the ledger and in its round; priority
+    changes order only, retaining market/channel fairness within each tier.
+    """
+    sources = list(sources)
+    for priority in (True, False):
+        yield from round_robin_sources(s for s in sources if (s.market in MARKETS) == priority)
+
+
 def collect(sources, seconds=7200, path=DB, *, cutoff=RUN_AT, collector=None,
             workers=10, first_slice=45, continuation_slice=85, getter=None):
     """Run a bounded fair discovery pass, then drain pending routes in rounds.
@@ -532,7 +590,7 @@ def collect(sources, seconds=7200, path=DB, *, cutoff=RUN_AT, collector=None,
     if workers < 1 or first_slice <= 0 or continuation_slice <= 0:
         raise ValueError("invalid_sweep_budget")
     sources = list({s.id: s for s in sources}.values())
-    ordered = list(round_robin_sources(sources))
+    ordered = list(priority_round_robin(sources))
     run = uuid4().hex
     now = lambda: datetime.now(timezone.utc).isoformat()
     deadline = time.monotonic() + seconds
@@ -614,7 +672,7 @@ def collect(sources, seconds=7200, path=DB, *, cutoff=RUN_AT, collector=None,
                     pending.append(source)
             if not native or not changed:break
             # Preserve original market/channel rotation on each continuation.
-            batch = list(round_robin_sources(pending))
+            batch = list(priority_round_robin(pending))
             ordinal += 1
     with sqlite3.connect(path, timeout=60) as db:
         db.execute("UPDATE sweeps SET status='finished',finished=? WHERE id=?", (now(), run))

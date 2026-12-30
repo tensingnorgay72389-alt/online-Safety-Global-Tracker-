@@ -6,6 +6,7 @@ layer yields date-confirmed metadata and a review gap, not a legal body.
 Thailand Copyright Act s.7 excludes government notifications and official
 explanations; this does not authorize collection of unrelated website prose.
 """
+from . import request_budget
 from datetime import datetime
 from io import BytesIO
 import re
@@ -59,9 +60,9 @@ def special_fetch(url):
         global _last
         delay = max(2, (_robot.crawl_delay(AGENT) or 0) if _robot else 0)
         if _last is not None:
-            time.sleep(max(0, delay - (time.monotonic() - _last)))
+            request_budget.sleep(max(0, delay - (time.monotonic() - _last)))
         try:
-            with opener.open(Request(target, headers={"User-Agent": AGENT}), timeout=25) as r:
+            with opener.open(Request(target, headers={"User-Agent": AGENT}), timeout=request_budget.timeout(25)) as r:
                 data = r.read(24_000_001)
                 if len(data) > 24_000_000:
                     raise ValueError("large_file")

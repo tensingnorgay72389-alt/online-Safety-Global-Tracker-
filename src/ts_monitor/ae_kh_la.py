@@ -4,6 +4,7 @@ Index publication, registry creation and legislative action dates are distinct.
 No login, paid API, or nonpublic access. The UAE list uses the site's public
 read-only POST search form with a fresh transient anonymous session.
 """
+from . import request_budget
 from datetime import datetime
 from urllib.parse import urlsplit, urljoin, parse_qs, urlencode
 from urllib.request import Request, build_opener, HTTPCookieProcessor
@@ -49,7 +50,7 @@ def uae_public_list(url):
     user_agent="OnlineSafetyPolicyMonitor/1.0 (weekly research)"
     opener=build_opener(HTTPCookieProcessor(CookieJar()))
     headers={"User-Agent":user_agent}
-    with opener.open(Request(UAE_ROOT,headers=headers),timeout=18) as response:
+    with opener.open(Request(UAE_ROOT,headers=headers),timeout=request_budget.timeout(18)) as response:
         if urlsplit(response.geturl()).hostname not in HOSTS_AE:raise ValueError("index_layout_changed")
         html=response.read(3_000_001).decode("utf-8","replace")
     # This public, anonymous form uses an anti-CSRF token issued on the
@@ -60,7 +61,7 @@ def uae_public_list(url):
         raise ValueError("index_layout_changed")
     query={"_token":token[1],"page":page,"paginateBy":25,"year":[year],"lawTypes":[],"subject":""}
     headers.update({"Content-Type":"application/json","Origin":"https://uaelegislation.gov.ae","Referer":UAE_ROOT,"Accept":"application/json"})
-    with opener.open(Request(endpoint[1],data=json.dumps(query).encode(),headers=headers,method="POST"),timeout=18) as response:
+    with opener.open(Request(endpoint[1],data=json.dumps(query).encode(),headers=headers,method="POST"),timeout=request_budget.timeout(18)) as response:
         if urlsplit(response.geturl()).hostname not in HOSTS_AE:raise ValueError("index_layout_changed")
         raw=response.read(4_000_001)
     if len(raw)>4_000_000:raise ValueError("large_file")

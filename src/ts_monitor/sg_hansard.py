@@ -1,4 +1,5 @@
 """Singapore public parliamentary date census and full official Hansard reports."""
+from . import request_budget
 from datetime import datetime
 import json
 import re
@@ -79,7 +80,7 @@ def special_fetch(url):
     if not stamp:return None
     payload=json.dumps({"sittingDate":stamp}).encode()
     req=Request(REPORT,data=payload,method="POST",headers={"Content-Type":"application/json","Accept":"application/json","Referer":"https://sprs.parl.gov.sg/search/","User-Agent":"OnlineSafetyPolicyMonitor/1.0 (weekly research)"})
-    with urlopen(req,timeout=20) as r:
+    with urlopen(req,timeout=request_budget.timeout(20)) as r:
         data=r.read(24_000_001)
         if len(data)>24_000_000:raise ValueError("large_file")
         if r.geturl()!=REPORT:raise ValueError("index_layout_changed")

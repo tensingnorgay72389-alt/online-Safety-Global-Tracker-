@@ -4,6 +4,7 @@ This is a selected, rolling syndication outlet, not the national ministry archiv
 Listing cards do not print dates. Determine the date from the actual article and
 cross-check the article metadata. Do not fetch arbitrary linked categories.
 """
+from . import request_budget
 from datetime import date
 import re
 import time
@@ -34,9 +35,9 @@ def special_fetch(url):
     def read(target):
         global _last
         delay=max(1,(_robot.crawl_delay(AGENT) or 0) if _robot else 0)
-        if _last is not None: time.sleep(max(0,delay-(time.monotonic()-_last)))
+        if _last is not None: request_budget.sleep(max(0,delay-(time.monotonic()-_last)))
         try:
-            with opener.open(Request(target,headers={"User-Agent":AGENT}),timeout=18) as r:
+            with opener.open(Request(target,headers={"User-Agent":AGENT}),timeout=request_budget.timeout(18)) as r:
                 data=r.read(24_000_001)
                 if len(data)>24_000_000: raise ValueError("large_file")
                 return r.geturl(),data,r.headers.get_content_type()

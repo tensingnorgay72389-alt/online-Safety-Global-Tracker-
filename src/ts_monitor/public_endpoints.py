@@ -4,6 +4,7 @@ No endpoint is activated by HTML discovery alone. Approval is local and
 publisher-specific. No credentials, challenge handling, redirect fallbacks,
 media content retention, or automatic promotion into official legal evidence.
 """
+from . import request_budget
 from dataclasses import dataclass
 from datetime import datetime, timezone, timedelta, date
 import hashlib
@@ -106,7 +107,7 @@ class NoRedirect(HTTPRedirectHandler):
 def transport(url, accept, *, limit=2_000_000):
     """Public GET only, no credentials/cookies, no redirects or alias retry."""
     request = Request(url, headers={"Accept":accept,"User-Agent":AGENT+"/1.0 (weekly research)"})
-    with build_opener(NoRedirect()).open(request, timeout=18) as response:
+    with build_opener(NoRedirect()).open(request, timeout=request_budget.timeout(18)) as response:
         data=response.read(limit+1)
         if (response.status != 200 or response.geturl() != url or len(data)>limit or not data):
             raise ValueError("public_endpoint_unverified")
@@ -197,7 +198,7 @@ class PolicyGate:
     def _request(self, endpoint, url, accept, delay, get):
         spacing=max(1.,delay)
         previous=self.last.get(endpoint.origin,0.)
-        time.sleep(max(0.,previous+spacing-time.monotonic()))
+        request_budget.sleep(max(0.,previous+spacing-time.monotonic()))
         self.last[endpoint.origin]=time.monotonic()
         return get(url,accept)
 

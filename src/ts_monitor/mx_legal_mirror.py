@@ -5,6 +5,7 @@ consolidations, and may include amount adjustments. Do not convert these
 into new laws or official-source completeness; the DOF is authoritative.
 Only factual, named-law metadata is ingested, not editorial/API prose.
 """
+from . import request_budget
 from datetime import date
 import json
 import re
@@ -44,9 +45,9 @@ def special_fetch(url):
         global _last
         delay = max(2, (_robot.crawl_delay(AGENT) or 0) if _robot else 0)
         if _last is not None:
-            time.sleep(max(0, delay - (time.monotonic() - _last)))
+            request_budget.sleep(max(0, delay - (time.monotonic() - _last)))
         try:
-            with opener.open(Request(target, headers={"User-Agent": AGENT}), timeout=25) as r:
+            with opener.open(Request(target, headers={"User-Agent": AGENT}), timeout=request_budget.timeout(25)) as r:
                 if r.geturl() != target:
                     raise ValueError("unexpected_redirect")
                 raw = r.read(2_000_001)

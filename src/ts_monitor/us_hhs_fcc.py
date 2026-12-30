@@ -3,6 +3,7 @@
 FCC ingest dates never establish an underlying decision's publication date.
 Its issue-level archive is a discovery complement, not live FCC headlines.
 """
+from . import request_budget
 from datetime import date, datetime
 from email.utils import parsedate_to_datetime
 import re
@@ -45,9 +46,9 @@ def hhs_fetch(url):
         global _last
         if _last is not None:
             delay = max(10, (_robot.crawl_delay(AGENT) or 0) if _robot else 0)
-            time.sleep(max(0, delay - (time.monotonic() - _last)))
+            request_budget.sleep(max(0, delay - (time.monotonic() - _last)))
         try:
-            with opener.open(Request(target, headers={"User-Agent": AGENT}), timeout=18) as resp:
+            with opener.open(Request(target, headers={"User-Agent": AGENT}), timeout=request_budget.timeout(18)) as resp:
                 data = resp.read(24_000_001)
                 if len(data)>24_000_000: raise ValueError("large_file")
                 return resp.geturl(), data, resp.headers.get_content_type()

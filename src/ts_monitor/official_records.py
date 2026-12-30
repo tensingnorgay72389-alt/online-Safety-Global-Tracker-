@@ -11,13 +11,14 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import parse_qs, quote, urlencode, urljoin, urlsplit, urldefrag
 from urllib.request import Request, urlopen
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 
 from bs4 import BeautifulSoup
 from dateutil.parser import parse
 from pypdf import PdfReader
 
 from .official_intake import parse_feed_items
+from . import request_budget
 
 NEXT = re.compile(r"^(next( page)?|older|suivant|siguiente|próxim[oa]|seguinte|weiter|次へ|次|다음|ถัดไป|अर्को|tiếp|berikutnya|seterusnya|التالي|›|»|→)$", re.I)
 RECORD = re.compile(r"20[12]\d|[?&](id|no|seq|doc|bill)=|\.pdf\b|news|press|release|speech|debate|question|statement|consult|draft|regulat|bill|meeting|committee|hearing|議事|会議|報道|회의|ข่าว|ประชุม|กระทู้ถาม|รับฟัง|ร่างกฎหมาย|กฎหมาย|विधेयक|समिति|बैठक|प्रश्न|सूचना|मस्यौदा|berita|tin-tuc|noticias|notícias|جلسة|أخبار", re.I)
@@ -46,7 +47,13 @@ def request_url(url):
                           query=quote(parts.query, safe="/%?:@!$&'()*+,;="), fragment="").geturl()
 
 
-def fetch(url):
+def fetch(url, *, deadline=None):
+    with request_budget.bound(deadline):
+        request_budget.timeout(18)
+        return _fetch(url)
+
+
+def _fetch(url):
     from .id_jdih import special_fetch as jdih_fetch
     jdih = jdih_fetch(url)
     if jdih is not None: return jdih
@@ -127,7 +134,7 @@ def fetch(url):
     for attempt in range(3):
         try:
             request = Request(request_url(current), headers=headers)
-            with urlopen(request, timeout=18) as response:
+            with urlopen(request, timeout=request_budget.timeout(18)) as response:
                 if response.status==204 and ep_empty(url):
                     return response.geturl(), b'{"data":[]}', "application/json"
                 data = response.read(24_000_001)
@@ -166,7 +173,11 @@ def fetch(url):
             if np_alias and exc.code in (500,502,503,504):
                 current = np_alias if current == url else url
                 headers["Accept"] = "text/html" if current == np_alias else "application/json"
-            time.sleep(int(delay) if delay else 2 ** (attempt + 1))
+            request_budget.sleep(int(delay) if delay else 2 ** (attempt + 1))
+        except (URLError, TimeoutError):
+            if attempt == 2:
+                raise
+            request_budget.sleep(2 ** (attempt + 1))
 
 
 def ocr_languages():
