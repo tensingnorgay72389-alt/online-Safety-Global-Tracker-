@@ -92200,6 +92200,102 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "EU-DSA-BOARD-18-20260415",
+      "market": "EU",
+      "instrument": "EU-DSA-GL-2025",
+      "date": "2026-04-15",
+      "kind": "Statement",
+      "stage": "Institutional statement · Board meeting",
+      "title": "Board reiterates child safety benchmarks and privacy-preserving age assurance",
+      "summary": "National coordinators and the Commission reviewed Article 28(1) implementation and enforcement. The Board reaffirmed the minors guidelines as the compliance benchmark and discussed EU age-verification blueprint accuracy, reliability, robustness and nonintrusiveness, including eID and in-person onboarding. It also called for sustainable funding for Safer Internet Centres.",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/press-statement-european-board-digital-services",
+      "citations": [
+        "https://digital-strategy.ec.europa.eu/en/news/press-statement-european-board-digital-services",
+        "https://digital-strategy.ec.europa.eu/en/policies/dsa-board"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Article 28 child protection and age assurance",
+      "priority": true,
+      "origin": "Historical review · Original European Commission dated HTML announcement retrieved; linked full press PDF not independently retrieved",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "EU-DSA-BOARD-19-20260701",
+      "market": "EU",
+      "instrument": "EU-DSA-2022",
+      "date": "2026-07-01",
+      "kind": "Statement",
+      "stage": "Institutional statement · Board meeting",
+      "title": "Board adopts second annual systemic risk report",
+      "summary": "The Board adopted its second Article 35(2) report on prominent recurring systemic risks and reaffirmed qualified researchers’ access to data. In its first joint meeting with the European Board for Media Services, it discussed child protection, media freedom and the interaction between the DSA, EMFA and AVMSD. Published July 2.",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/press-statement-european-board-digital-services-following-its-19th-meeting",
+      "citations": [
+        "https://digital-strategy.ec.europa.eu/en/news/press-statement-european-board-digital-services-following-its-19th-meeting",
+        "https://digital-strategy.ec.europa.eu/en/policies/dsa-board"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Systemic risk and child safety",
+      "priority": true,
+      "origin": "Historical review · Original European Commission dated HTML announcement retrieved; linked full press PDF not independently retrieved",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "EU-DSA-BOARD-20-20260924",
+      "market": "EU",
+      "instrument": "EU-KIDS-2026",
+      "date": "2026-09-24",
+      "kind": "Statement",
+      "stage": "Institutional statement · Board meeting",
+      "title": "Board welcomes child protection focus of proposed EU KIDS Act",
+      "summary": "The Board discussed child online safety, election integrity under the DSA and trusted flaggers. It welcomed the proposed KIDS Act’s focus on protecting minors online. The statement expresses support for that objective, without adopting or endorsing every proposed provision.",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/press-statement-20th-meeting-european-board-digital-services",
+      "citations": [
+        "https://digital-strategy.ec.europa.eu/en/news/press-statement-20th-meeting-european-board-digital-services",
+        "https://digital-strategy.ec.europa.eu/en/policies/dsa-board"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Institutional response to EU KIDS Act",
+      "priority": true,
+      "origin": "Historical review · Original European Commission dated HTML announcement retrieved; linked full press PDF not independently retrieved",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "EU-DSA-BOARD-21-20261119",
+      "market": "EU",
+      "instrument": "EU-DSA-2022",
+      "date": "2026-11-19",
+      "kind": "Statement",
+      "stage": "Institutional statement · Board meeting",
+      "title": "Board adopts 2027 work plan prioritizing minors, consumers and illegal content",
+      "summary": "The Board adopted six work priorities, including child protection, consumer protection and illegal content, and trusted information. It discussed fraudulent advertising, prospective Article 39(3) ad-library guidance and potential Article 45 voluntary scams code, alongside election guidelines and an incidents protocol. The work plan is institutional, not a new statutory obligation.",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/press-statement-european-board-digital-services-following-its-21st-meeting",
+      "citations": [
+        "https://digital-strategy.ec.europa.eu/en/news/press-statement-european-board-digital-services-following-its-21st-meeting",
+        "https://digital-strategy.ec.europa.eu/en/policies/dsa-board"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "2027 work priorities and fraud prevention",
+      "priority": true,
+      "origin": "Historical review · Original European Commission dated HTML announcement retrieved; linked full press PDF not independently retrieved",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
     }
   ],
   "corrections": {
@@ -92576,10 +92672,11 @@
       "sources": [
         "https://peraturan.bpk.go.id/Details/346040/permenkomdigi-no-9-tahun-2026",
         "https://jdih.komdigi.go.id/produk_hukum/abstrak/547",
-        "https://portal.komdigi.go.id/kanal-publik/berita-kini/permen-komdigi-terbit-pemerintah-mulai-implementasi-perlindungan-anak-di-platform-digital"
+        "https://portal.komdigi.go.id/kanal-publik/berita-kini/permen-komdigi-terbit-pemerintah-mulai-implementasi-perlindungan-anak-di-platform-digital",
+        "https://jdih.komdigi.go.id/produk_hukum/view/id/1007/t/peraturan-menteri-komunikasi-dan-digital-nomor-9-tahun-2026"
       ],
       "status": "Binding regulation as issued",
-      "evidence": "High for gazette dates and announced scope.",
+      "evidence": "High for gazette dates and announced scope. Original ministry catalogue detail independently retrieved; confirms March 6 issuance and promulgation, official gazette BN 2026 No. 163, 29 pages, in force. Full legal PDF not retrieved from this publisher.",
       "alert": false,
       "historical_not_new": true,
       "links": []
@@ -94372,6 +94469,15 @@
         {
           "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
           "title": "Official supporting source"
+        }
+      ]
+    },
+    "70ca35735f414946d4358352ebffe554": {
+      "text": "Original Ministry JDIH detail retrieved and independently confirms May 7, 2026 issuance of Decision 219 amending Decision 142, currently in force in catalogue; promulgation date not stated. Original legal PDF not retrieved from this publisher.",
+      "sources": [
+        {
+          "url": "https://jdih.komdigi.go.id/index.php/produk_hukum/view/id/1011/t/keputusan%2Bmenteri%2Bkomunikasi%2Bdan%2Bdigital%2Bnomor%2B219%2Btahun%2B2026",
+          "title": "Official Ministry JDIH decision metadata"
         }
       ]
     }
