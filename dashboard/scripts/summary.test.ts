@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,460);assert.equal(events.length,3318+positionEvidence.length)
+assert.equal(historical.length,461);assert.equal(events.length,3319+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,150)
@@ -658,3 +658,8 @@ assert.ok(historical.find(x=>x.id==='BR-LAW-15616-2026')?.points.some(x=>x.inclu
 assert.equal(byID.get('GB-SCTC-20261223-AISI-GUARDRAILS-LETTER')?.kind,'Question')
 assert.equal(byID.get('GB-SCTC-20261223-AISI-GUARDRAILS-LETTER')?.deadline,'2027-01-13')
 assert.ok(byID.get('GB-SCTC-20261223-AISI-GUARDRAILS-LETTER')?.summary.includes('No ministerial reply'))
+
+assert.equal(byID.get('ID-PP71-2019-REVISION-20261229-CONSULTATION')?.kind,'Consultation')
+assert.equal(byID.get('ID-PP71-2019-REVISION-20261229-CONSULTATION')?.deadline,'')
+assert.ok(historical.find(x=>x.id==='ID-PP71-2019-REVISION-2026')?.status.includes('no final'))
+assert.ok(historical.find(x=>x.id==='ID-PP71-2019-REVISION-2026')?.points.some(x=>x.includes('other trusted mechanisms')))
