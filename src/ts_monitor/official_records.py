@@ -138,7 +138,11 @@ def _fetch(url):
         headers["Accept"] = "application/json"
     alias=pakistan_senate_alias(url)
     kh_alias=kh_article_alias(url)
-    current=url
+    # Recover any durable checkpoint for the original Turkey newsroom root.
+    # The actual publisher-advertised JSON URL is also the new seed.
+    from .tr_pk_native import TR_NEWS, TR_DATA
+    current=TR_DATA if url==TR_NEWS else url
+    if current==TR_DATA:headers["Accept"]="application/json"
     for attempt in range(3):
         try:
             request = Request(request_url(current), headers=headers)
@@ -379,6 +383,9 @@ def index_urls(source, since, until):
     from .kh_trc import windows as trc_windows
     trc = trc_windows(source.url,since,until)
     if trc is not None:return trc
+    from .tr_pk_native import seeds as tr_pk_seeds
+    tr_pk = tr_pk_seeds(source.url)
+    if tr_pk is not None:return tr_pk
     from .ph_quezon import windows as quezon_windows
     quezon=quezon_windows(source.url,since,until)
     if quezon is not None:return quezon
@@ -1261,6 +1268,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             data=stream.read(24_000_001)
         if len(data)>24_000_000:
             raise ValueError("large_file")
+    if source.market in {"tr", "pk"}:
+        from .tr_pk_native import response as tr_pk_response
+        native = tr_pk_response(url,data,source,detail,listing_title,listing_published,pdf_text,since)
+        if native is not None:
+            yield from native
+            return
     if source.market=="jp":
         from .jp_native_regulators import response as native_jp_response
         native_jp = native_jp_response(url,data,source,detail,listing_title,listing_published,pdf_text,since)

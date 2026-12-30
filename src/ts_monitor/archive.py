@@ -394,7 +394,8 @@ def collect_source(source, deadline, path=DB, getter=polite_fetch, *, cutoff=RUN
                             form = 'image_ocr'
                         else:
                             from .np_broadcaster import key as radio_bulk_key
-                            form = 'detail_body' if task["kind"] == "doc" or radio_bulk_key(final) is not None or (final_url.hostname in ('pid.gov.pk','www.pid.gov.pk') and re.fullmatch(r'/site/press_detail/\d+',final_url.path)) else 'listing_body'
+                            from .tr_pk_native import full_body_url as tr_pk_body
+                            form = 'detail_body' if task["kind"] == "doc" or radio_bulk_key(final) is not None or tr_pk_body(final, source) or (final_url.hostname in ('pid.gov.pk','www.pid.gov.pk') and re.fullmatch(r'/site/press_detail/\d+',final_url.path)) else 'listing_body'
                         doc_id = save(db, source, link, title or task["title"] or source.institution,
                                       timestamp, body, attempt=attempt, raw_published=raw, extraction_status=form,
                                       # This collector only polls the official route inventory.
