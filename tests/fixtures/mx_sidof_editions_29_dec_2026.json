@@ -1,0 +1,33 @@
+{
+  "messageCode": 200,
+  "response": "OK",
+  "Extraordinaria": null,
+  "Vespertina": [
+    {
+      "codImagen": null,
+      "codDiario": 331786,
+      "pagina": null,
+      "tipoArchivo": null,
+      "nombreArchivo": null,
+      "codSeccion": "UNICA",
+      "tipoPagina": null,
+      "paginaIni": "2",
+      "paginaMax": "1054",
+      "orden": 0
+    }
+  ],
+  "Matutina": [
+    {
+      "codImagen": null,
+      "codDiario": 331766,
+      "pagina": null,
+      "tipoArchivo": null,
+      "nombreArchivo": null,
+      "codSeccion": "UNICA",
+      "tipoPagina": null,
+      "paginaIni": "1",
+      "paginaMax": "698",
+      "orden": 0
+    }
+  ]
+}

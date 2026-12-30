@@ -100,8 +100,10 @@ def _fetch(url):
     headers={"User-Agent": "OnlineSafetyPolicyMonitor/1.0 (weekly research)"}
     if urlsplit(url).hostname=="elibrary.sansad.in" and urlsplit(url).path.startswith("/server/api/") and not urlsplit(url).path.endswith("/content"):
         headers["Accept"]="application/hal+json"
-    if urlsplit(url).hostname=="sidof.segob.gob.mx" and urlsplit(url).path.startswith("/dof/sidof/notas"):
-        headers["Accept"]="*/*"  # documented JSON service rejects application/json Accept on actual notes endpoints
+    from .mx_sources import key as mx_key
+    mx_record=mx_key(url)
+    if mx_record is not None:
+        headers["Accept"]="application/json, */*;q=0.8"  # verified public SIDOF content negotiation
     from .np_government_portal import feed_key as np_portal_key
     if np_portal_key(url) is not None:
         headers["Accept"] = "application/json"
@@ -135,6 +137,8 @@ def _fetch(url):
         try:
             request = Request(request_url(current), headers=headers)
             with urlopen(request, timeout=request_budget.timeout(18)) as response:
+                if mx_record and mx_key(response.geturl()) != mx_record:
+                    raise ValueError("index_layout_changed")
                 if response.status==204 and ep_empty(url):
                     return response.geturl(), b'{"data":[]}', "application/json"
                 data = response.read(24_000_001)
@@ -1764,6 +1768,11 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         return
     if detail and host=="sidof.segob.gob.mx" and re.fullmatch(r"/notas/docFuente/\d+",urlsplit(url).path):
         if not listing_published:raise ValueError("missing_publication_date")
+        from .mx_sources import ROOT as mx_sidof_root
+        if source.url==mx_sidof_root:
+            # A previously queued fallback is not a verified original API body.
+            yield "scope_gap",url,listing_title+" [legacy SIDOF fallback requires original-body verification]",listing_published,""
+            return
         for tag in soup.select("script,style,noscript,iframe"):tag.decompose()
         body=soup.get_text("\n",strip=True)
         if len(body)<50:raise ValueError("empty_or_unparsed")
