@@ -787,7 +787,8 @@
       "context": [
         "Filed August 25, 2026. Senate third-reading vote October 8: 16 in favor, one against, no abstentions; copy docketed October 13. House Journal No. 11 records conference arrangements; Senate docket lists conference pending November 9.",
         "The earlier September 7 committee-stage proposal referred to an under-16 threshold. The Senate President later described a stricter under-18 version. House HB11566 separately proposes under-13 and ages 13 to 17 tiers. Neither proposed regime is enacted.",
-        "Source limitation: exact Senate third-reading attachment remains inaccessible (HTTP 403); the scope above is attributed to Senate President Gatchalian’s October 8 public statement and contemporaneous reporting, not verified article-level text."
+        "Source limitation: exact Senate third-reading attachment remains inaccessible (HTTP 403); the scope above is attributed to Senate President Gatchalian’s October 8 public statement and contemporaneous reporting, not verified article-level text.",
+        "Original July 2, 2025 SBN40, recovered from Lacson’s sponsor office, is a historical predecessor substituted into SBN2424. His September 14, 2026 intervention proposed primary National ID and restrictions on unsupervised access through age 17. Earlier versions must not be treated as the Senate-approved text."
       ],
       "sources": [
         "https://wingatchalian.com/news/gatchalian-smart-kids-act-to-boost-online-safety-of-minors/",
@@ -797,7 +798,11 @@
         "https://senate.gov.ph/legislative-documents/bills/636256?congress=20th+Congress&documentType=Bill",
         "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf",
         "https://www.pna.gov.ph/article/anti-scam-group-pushes-platform-fixes-over-social-media-ban-for-minors",
-        "https://docs.congress.hrep.online/legisdocs/third_20/HBT11566.pdf"
+        "https://docs.congress.hrep.online/legisdocs/third_20/HBT11566.pdf",
+        "https://pinglacson.net/wp-content/uploads/2025/07/SB-No.40.pdf",
+        "https://pinglacson.net/2025/07/02/ping-lacson-bill-to-protect-youth-by-regulating-social-media-use-by-minors/amp/",
+        "https://pinglacson.net/2026/09/15/lacson-eyes-national-id-as-primary-age-check-for-social-media-users/amp/",
+        "https://senate.gov.ph/legislative-documents/committee-reports/636263?congress=20th+Congress"
       ],
       "status": "Senate approved October 8, 2026; conference pending November 9, 2026; not enacted.",
       "sector": "Social media / Video games",
@@ -11567,6 +11572,28 @@
       "deadline": "2028-01-01",
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "TH-DPS-18-3-SOCIAL-2026",
+      "market": "TH",
+      "title": "Draft additional compliance duties for designated social media platforms under DPS Section 18(3)",
+      "status": "Public consultation opened December 28, 2026 · closes January 8, 2027 · proposal",
+      "lens": "Online safety",
+      "sector": "Social media",
+      "sources": [
+        "https://www.etda.or.th/th/pr-news/DPS/etda-public-hearing-draft-section-18-3-social-media.aspx",
+        "https://www.mlex.com/mlex/technology/articles/2571270/thailand-proposes-stricter-compliance-rules-for-social-media-platforms",
+        "https://sl.etda.link/z5nftLBcxn"
+      ],
+      "points": [],
+      "context": [
+        "Distinct proposed implementing notification under the existing DPS Royal Decree, not an enactment or amendment of the parent decree.",
+        "Official ETDA summary establishes three areas of duties. MLex publicly accessible synopsis provides additional procedural intervals. Full 13-article draft link could not be retrieved. No article-level source certification."
+      ],
+      "evidence": "Original ETDA announcement dated December 28, 2026, fully indexed and reviewed. Draft short link failed in web tool; MLex public summary read, full attachment unavailable.",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "2027-01-08"
     }
   ],
   "items": [
@@ -91807,6 +91834,144 @@
       "office": "House of Representatives",
       "role": "Legislator",
       "target": ""
+    },
+    {
+      "id": "PH-SBN-2424-PRE-40",
+      "market": "PH",
+      "instrument": "PH-SBN-20-2424",
+      "date": "2025-07-02",
+      "kind": "Statement",
+      "stage": "Filed SBN40 sponsor proposal · subsequently substituted",
+      "title": "Lacson proposes under-18 social media access prohibition",
+      "summary": "Lacson proposed prohibiting social media access below 18, platform age verification, account auditing, privacy safeguards and DICT disabling orders. The seven-page original SBN40 filed text was subsequently substituted by SBN2424. This records the earlier proposal, not the later Senate text.",
+      "url": "https://pinglacson.net/wp-content/uploads/2025/07/SB-No.40.pdf",
+      "citations": [
+        "https://pinglacson.net/wp-content/uploads/2025/07/SB-No.40.pdf",
+        "https://pinglacson.net/2025/07/02/ping-lacson-bill-to-protect-youth-by-regulating-social-media-use-by-minors/amp/",
+        "https://senate.gov.ph/legislative-documents/committee-reports/636263?congress=20th+Congress"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Under-18 access prohibition",
+      "priority": true,
+      "origin": "Historical review · original sponsor-office publication",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Panfilo M. Lacson",
+      "office": "Senate of the Philippines",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-SBN-2424-LACSON-20260914-ID",
+      "market": "PH",
+      "instrument": "PH-SBN-20-2424",
+      "date": "2026-09-14",
+      "kind": "Statement",
+      "stage": "Senate interpellation · sponsor office release September 15",
+      "title": "Lacson proposes National ID as primary age check",
+      "summary": "Lacson proposed requiring National ID or a documented backup as the primary age check, permitting supplementary methods. He argued against relying on discretionary methods alone and sought stronger DICT adjudication and enforcement powers. Padilla expressed openness to his suggestions.",
+      "url": "https://pinglacson.net/2026/09/15/lacson-eyes-national-id-as-primary-age-check-for-social-media-users/amp/",
+      "citations": [
+        "https://pinglacson.net/2026/09/15/lacson-eyes-national-id-as-primary-age-check-for-social-media-users/amp/",
+        "https://senate.gov.ph/legislative-documents/committee-reports/636263?congress=20th+Congress"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Mandatory primary National ID age verification",
+      "priority": true,
+      "origin": "Historical review · original sponsor-office publication",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Panfilo M. Lacson",
+      "office": "Senate of the Philippines",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-SBN-2424-LACSON-20260914-ACCESS",
+      "market": "PH",
+      "instrument": "PH-SBN-20-2424",
+      "date": "2026-09-14",
+      "kind": "Statement",
+      "stage": "Senate interpellation · sponsor office release September 15",
+      "title": "Lacson advocates extending restrictions through age 17 with supervised access and education",
+      "summary": "Lacson proposed retaining restrictions at ages 16 and 17 alongside structured digital literacy in senior high school. He argued for preventing unsupervised access below 18 at school and home. This was a proposed amendment to the then-under-16 committee bill.",
+      "url": "https://pinglacson.net/2026/09/15/lacson-eyes-national-id-as-primary-age-check-for-social-media-users/amp/",
+      "citations": [
+        "https://pinglacson.net/2026/09/15/lacson-eyes-national-id-as-primary-age-check-for-social-media-users/amp/",
+        "https://senate.gov.ph/legislative-documents/committee-reports/636263?congress=20th+Congress"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Restrict unsupervised access through age 17",
+      "priority": true,
+      "origin": "Historical review · original sponsor-office publication",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Panfilo M. Lacson",
+      "office": "Senate of the Philippines",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-SBN-2424-PADILLA-20260914",
+      "market": "PH",
+      "instrument": "PH-SBN-20-2424",
+      "date": "2026-09-14",
+      "kind": "Statement",
+      "stage": "Senate interpellation · sponsor office release September 15",
+      "title": "Padilla expresses openness to Lacson’s proposed amendments",
+      "summary": "Padilla welcomed Lacson’s suggestions during interpellation on SBN2424, including a primary National ID check and stronger protections through age 17. The account establishes openness, not adoption of every amendment.",
+      "url": "https://pinglacson.net/2026/09/15/lacson-eyes-national-id-as-primary-age-check-for-social-media-users/amp/",
+      "citations": [
+        "https://pinglacson.net/2026/09/15/lacson-eyes-national-id-as-primary-age-check-for-social-media-users/amp/",
+        "https://senate.gov.ph/legislative-documents/committee-reports/636263?congress=20th+Congress"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Considering National ID and extended restrictions",
+      "priority": true,
+      "origin": "Historical review · original sponsor-office publication",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Robinhood Padilla",
+      "office": "Senate of the Philippines",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "TH-DPS-18-3-SOCIAL-2026-OPEN",
+      "market": "TH",
+      "instrument": "TH-DPS-18-3-SOCIAL-2026",
+      "date": "2026-12-28",
+      "kind": "Consultation",
+      "stage": "Public consultation open",
+      "title": "ETDA opens consultation on designated social media compliance duties",
+      "summary": "ETDA proposes 24-hour order-handling capacity, secure preservation and disclosure of legally relevant evidence, two-monthly compliance reports and corrective actions. The draft notification under DPS Section 18(3) is open for feedback through January 8, 2027. Full draft not yet verified.",
+      "url": "https://www.etda.or.th/th/pr-news/DPS/etda-public-hearing-draft-section-18-3-social-media.aspx",
+      "citations": [
+        "https://www.etda.or.th/th/pr-news/DPS/etda-public-hearing-draft-section-18-3-social-media.aspx",
+        "https://www.mlex.com/mlex/technology/articles/2571270/thailand-proposes-stricter-compliance-rules-for-social-media-platforms",
+        "https://sl.etda.link/z5nftLBcxn"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform accountability · law enforcement orders",
+      "priority": true,
+      "origin": "Reviewed official ETDA consultation announcement",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": "2027-01-08"
     }
   ],
   "corrections": {
@@ -94088,6 +94253,13 @@
       "type": "Proposed amendment",
       "source": "https://www.sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=1&CveSesion=5233225&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS",
       "note": "Distinct pending proposal to the underlying law. Existing enacted protections remain separate."
+    },
+    {
+      "instrument": "TH-DPS-18-3-SOCIAL-2026",
+      "target": "TH-DPS-2565",
+      "type": "Proposed implementing notification",
+      "source": "https://www.etda.or.th/th/pr-news/DPS/etda-public-hearing-draft-section-18-3-social-media.aspx",
+      "note": "Proposed additional duties for designated social media operators under the existing parent decree. Consultation only."
     }
   ]
 }

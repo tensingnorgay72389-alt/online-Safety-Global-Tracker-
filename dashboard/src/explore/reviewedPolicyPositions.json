@@ -4940,6 +4940,30 @@
         "stance": "Supports a three-tier age-based access framework",
         "rationale": "Original HB9078 section 4 permits restricted access despite its broader prohibition title, with sections 5–8 specifying safeguards."
       }
+    ],
+    "PH-SBN-2424-PRE-40": [
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Under-18 social media access prohibition",
+        "stance": "Supports an under-18 access prohibition",
+        "rationale": "Original SBN40 sections 2–4 prohibit access below 18. This was a predecessor, not the final mother bill."
+      }
+    ],
+    "PH-SBN-2424-LACSON-20260914-ID": [
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Mandatory primary National ID age verification",
+        "stance": "Supports required National ID or documented backup",
+        "rationale": "Sponsor office reports his specific amendment to require National ID or documented alternative as primary check."
+      }
+    ],
+    "PH-SBN-2424-LACSON-20260914-ACCESS": [
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Age-17 restrictions with supervised access and digital literacy",
+        "stance": "Supports restricting unsupervised access through age 17",
+        "rationale": "He distinguished supervised use from unrestricted access and sought to use senior high school for digital literacy."
+      }
     ]
   },
   "excluded": {
@@ -4993,6 +5017,7 @@
     "PH-SBN-20-2424-SOTTO-Q": "Question retained separately; explicit recommendations recorded in the linked sitting statement.",
     "PH-SBN-20-2424-TULFO-Q": "Question retained separately; explicit recommendations recorded in the linked sitting statement.",
     "MY-DR-20261111-TARMIZI-AGE-Q": "Questions do not establish support or opposition.",
-    "MY-DR-20261111-TEO-AGE-IDENTITY-A": "Explains scope of age checks and separate identity questions; no personal support or opposition inferred."
+    "MY-DR-20261111-TEO-AGE-IDENTITY-A": "Explains scope of age checks and separate identity questions; no personal support or opposition inferred.",
+    "PH-SBN-2424-PADILLA-20260914": "Expressed openness to suggestions as a group without adopting an exact proposition; retain attribution without forcing polarity."
   }
 }
