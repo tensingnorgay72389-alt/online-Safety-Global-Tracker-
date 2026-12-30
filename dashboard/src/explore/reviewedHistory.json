@@ -788,7 +788,8 @@
         "Filed August 25, 2026. Senate third-reading vote October 8: 16 in favor, one against, no abstentions; copy docketed October 13. House Journal No. 11 records conference arrangements; Senate docket lists conference pending November 9.",
         "The earlier September 7 committee-stage proposal referred to an under-16 threshold. The Senate President later described a stricter under-18 version. House HB11566 separately proposes under-13 and ages 13 to 17 tiers. Neither proposed regime is enacted.",
         "Source limitation: exact Senate third-reading attachment remains inaccessible (HTTP 403); the scope above is attributed to Senate President Gatchalian’s October 8 public statement and contemporaneous reporting, not verified article-level text.",
-        "Original July 2, 2025 SBN40, recovered from Lacson’s sponsor office, is a historical predecessor substituted into SBN2424. His September 14, 2026 intervention proposed primary National ID and restrictions on unsupervised access through age 17. Earlier versions must not be treated as the Senate-approved text."
+        "Original July 2, 2025 SBN40, recovered from Lacson’s sponsor office, is a historical predecessor substituted into SBN2424. His September 14, 2026 intervention proposed primary National ID and restrictions on unsupervised access through age 17. Earlier versions must not be treated as the Senate-approved text.",
+        "Original SBN185, SBN595 and SBN601 filed proposals, plus attributed SBN1735, SBN1955 and SBN2066 sponsor accounts, show distinct earlier age and design approaches. Committee Report 81 substituted these into SBN2424 on August 25, 2026. Their provisions are historical positions, not the later Senate text."
       ],
       "sources": [
         "https://wingatchalian.com/news/gatchalian-smart-kids-act-to-boost-online-safety-of-minors/",
@@ -802,7 +803,13 @@
         "https://pinglacson.net/wp-content/uploads/2025/07/SB-No.40.pdf",
         "https://pinglacson.net/2025/07/02/ping-lacson-bill-to-protect-youth-by-regulating-social-media-use-by-minors/amp/",
         "https://pinglacson.net/2026/09/15/lacson-eyes-national-id-as-primary-age-check-for-social-media-users/amp/",
-        "https://senate.gov.ph/legislative-documents/committee-reports/636263?congress=20th+Congress"
+        "https://senate.gov.ph/legislative-documents/committee-reports/636263?congress=20th+Congress",
+        "https://web.senate.gov.ph/lisdata/4666242667%21.pdf#page=8",
+        "https://senate.gov.ph/legacy/lis_bills/4718944021%21.pdf#page=4",
+        "https://senate.gov.ph/legacy/lis_bills/4698042982%21.pdf#page=4",
+        "https://thepost.net.ph/news/nation/senator-seeks-to-establish-minimum-age-for-social-media-use/",
+        "https://newsbytes.ph/2026/05/11/legarda-files-bill-setting-minimum-age-for-social-media-users-at-16/",
+        "https://wingatchalian.com/news/gatchalian-bill-seeks-social-media-ban-for-minors-under-16/"
       ],
       "status": "Senate approved October 8, 2026; conference pending November 9, 2026; not enacted.",
       "sector": "Social media / Video games",
@@ -91972,6 +91979,178 @@
       "historical_not_new": false,
       "alert": false,
       "deadline": "2027-01-08"
+    },
+    {
+      "id": "PH-SBN-2424-PRE-185",
+      "market": "PH",
+      "instrument": "PH-SBN-20-2424",
+      "date": "2025-07-07",
+      "kind": "Statement",
+      "stage": "Filed SBN185 sponsor proposal · subsequently substituted",
+      "title": "Villar proposes parent-supervised access and mandatory identification",
+      "summary": "SBN185 sections 7–10 propose ID checks for new and existing users, prohibit accounts below age 12, permit parent-established and supervised accounts above 12 through 17, and require age-appropriate safeguards and parental data consent. Section 8 leaves age exactly 12 unclear.",
+      "url": "https://web.senate.gov.ph/lisdata/4666242667%21.pdf#page=8",
+      "citations": [
+        "https://web.senate.gov.ph/lisdata/4666242667%21.pdf#page=1",
+        "https://web.senate.gov.ph/lisdata/4666242667%21.pdf#page=7",
+        "https://web.senate.gov.ph/lisdata/4666242667%21.pdf#page=8",
+        "https://web.senate.gov.ph/lisdata/4666242667%21.pdf#page=9",
+        "https://senate.gov.ph/legislative-documents/committee-reports/636263?congress=20th+Congress"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Parent-supervised access and account identity checks",
+      "priority": true,
+      "origin": "Historical review · Original indexed official Senate pages (cover, §§5–10); full PDF not directly retrieved",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Camille Villar",
+      "office": "Senate of the Philippines",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-SBN-2424-PRE-595",
+      "market": "PH",
+      "instrument": "PH-SBN-20-2424",
+      "date": "2025-07-15",
+      "kind": "Statement",
+      "stage": "Filed SBN595 sponsor proposal · subsequently substituted",
+      "title": "Tulfo proposes age-tiered access from 13 and safety defaults",
+      "summary": "SBN595 section 4 allows limited access at ages 13–17 with verified parental consent, enhanced privacy, restricted interactions and curated content. Under-13 accounts are prohibited except for DepEd-authorized supervised education. Sections 5–10 propose age checks, controls, audits and regulatory enforcement.",
+      "url": "https://senate.gov.ph/legacy/lis_bills/4718944021%21.pdf#page=4",
+      "citations": [
+        "https://senate.gov.ph/legacy/lis_bills/4718944021%21.pdf",
+        "https://senate.gov.ph/legislative-documents/committee-reports/636263?congress=20th+Congress"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Graduated access from 13 with parental consent",
+      "priority": true,
+      "origin": "Historical review · Original official Senate eight-page indexed PDF; cover visually checked against OCR",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Erwin Tulfo",
+      "office": "Senate of the Philippines",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-SBN-2424-PRE-601",
+      "market": "PH",
+      "instrument": "PH-SBN-20-2424",
+      "date": "2025-07-15",
+      "kind": "Statement",
+      "stage": "Filed SBN601 sponsor proposal · subsequently substituted",
+      "title": "Padilla proposes consent-based child accounts and design safeguards",
+      "summary": "SBN601 proposes verified parental consent below 18, including existing accounts, time limits, interaction restrictions, limits on autoplay, usage rewards and notifications, adjustable age-appropriate recommendations and ads, and restrictions on purchases and geolocation. Its content definition excludes specifically designed gaming or educational entertainment materials.",
+      "url": "https://senate.gov.ph/legacy/lis_bills/4698042982%21.pdf#page=4",
+      "citations": [
+        "https://senate.gov.ph/legacy/lis_bills/4698042982%21.pdf",
+        "https://senate.gov.ph/legislative-documents/committee-reports/636263?congress=20th+Congress"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Parental consent and age-appropriate design",
+      "priority": true,
+      "origin": "Historical review · Original official Senate seven-page indexed PDF, §§3–7",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Robinhood Padilla",
+      "office": "Senate of the Philippines",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-SBN-2424-PRE-1735",
+      "market": "PH",
+      "instrument": "PH-SBN-20-2424",
+      "date": "2026-02-19",
+      "kind": "Statement",
+      "stage": "Reported SBN1735 sponsor proposal · subsequently substituted",
+      "title": "Marcos advocates an under-16 social media restriction",
+      "summary": "The POST reported Marcos’s SBN1735 would restrict social media access below 16 and impose provider duties. She cited children’s exposure to harmful content and mental health risks in the explanatory note. The original full text remains unverified.",
+      "url": "https://thepost.net.ph/news/nation/senator-seeks-to-establish-minimum-age-for-social-media-use/",
+      "citations": [
+        "https://thepost.net.ph/news/nation/senator-seeks-to-establish-minimum-age-for-social-media-use/",
+        "https://senate.gov.ph/legislative-documents/committee-reports/636263?congress=20th+Congress"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Under-16 social media access restriction",
+      "priority": true,
+      "origin": "Historical review · Attributed media account dated February 19; official committee report confirms bill lineage",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Imee Marcos",
+      "office": "Senate of the Philippines",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-SBN-2424-PRE-1955",
+      "market": "PH",
+      "instrument": "PH-SBN-20-2424",
+      "date": "2026-05-11",
+      "kind": "Statement",
+      "stage": "Reported SBN1955 sponsor proposal · subsequently substituted",
+      "title": "Legarda proposes under-16 account age and privacy-preserving assurance",
+      "summary": "Newsbytes reported SBN1955 would prohibit under-16 accounts on covered services, place enforcement on providers, minimize age-assurance data and prevent government ID being the only verification option. Legarda also proposed school digital literacy, parental tools and an interagency council.",
+      "url": "https://newsbytes.ph/2026/05/11/legarda-files-bill-setting-minimum-age-for-social-media-users-at-16/",
+      "citations": [
+        "https://newsbytes.ph/2026/05/11/legarda-files-bill-setting-minimum-age-for-social-media-users-at-16/",
+        "https://senate.gov.ph/legislative-documents/committee-reports/636263?congress=20th+Congress"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Under-16 account age with proportionate verification",
+      "priority": true,
+      "origin": "Historical review · Attributed dated media report reviewed; original bill text not retrieved",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Loren Legarda",
+      "office": "Senate of the Philippines",
+      "role": "Legislator",
+      "target": ""
+    },
+    {
+      "id": "PH-SBN-2424-PRE-2066",
+      "market": "PH",
+      "instrument": "PH-SBN-20-2424",
+      "date": "2026-04-24",
+      "kind": "Statement",
+      "stage": "SBN2066 sponsor-office statement · subsequently substituted",
+      "title": "Gatchalian proposes under-16 account and access restriction",
+      "summary": "Gatchalian’s April 24 sponsor-office release describes SBN2066 as prohibiting registration, access and account maintenance below 16, requiring age and identity checks, regular audits and reporting processes. DICT would coordinate implementing rules within 90 days after effectivity.",
+      "url": "https://wingatchalian.com/news/gatchalian-bill-seeks-social-media-ban-for-minors-under-16/",
+      "citations": [
+        "https://wingatchalian.com/news/gatchalian-bill-seeks-social-media-ban-for-minors-under-16/",
+        "https://mb.com.ph/2026/04/24/gatchalian-files-bill-restricting-social-media-access-for-children-under-16",
+        "https://senate.gov.ph/legislative-documents/committee-reports/636263?congress=20th+Congress"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Under-16 social media access prohibition",
+      "priority": true,
+      "origin": "Historical review · Original sponsor-office indexed release dated April 24, corroborating media; direct page challenge, original bill not retrieved",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": "",
+      "speaker": "Sherwin Gatchalian",
+      "office": "Senate of the Philippines",
+      "role": "Legislator",
+      "target": ""
     }
   ],
   "corrections": {

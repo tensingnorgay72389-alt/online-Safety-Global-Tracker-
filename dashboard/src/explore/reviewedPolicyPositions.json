@@ -4964,6 +4964,54 @@
         "stance": "Supports restricting unsupervised access through age 17",
         "rationale": "He distinguished supervised use from unrestricted access and sought to use senior high school for digital literacy."
       }
+    ],
+    "PH-SBN-2424-PRE-185": [
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Parent-supervised access and account identity checks",
+        "stance": "Supports restricted access with parental supervision",
+        "rationale": "Section 8 uses below 12 and above 12, leaving age exactly 12 ambiguous. Sections 7–10 also establish identity, safety and consent protections."
+      }
+    ],
+    "PH-SBN-2424-PRE-595": [
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Graduated access from 13 with parental consent",
+        "stance": "Supports restricted teen access from 13",
+        "rationale": "Section 4 expressly permits supervised, age-appropriate services for ages 13–17 and supervised education exceptions for younger children. Subsequent committee substitution changed the proposal."
+      }
+    ],
+    "PH-SBN-2424-PRE-601": [
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Parental consent and age-appropriate design",
+        "stance": "Supports consent-based access and design safeguards",
+        "rationale": "Sections 3–4 require consent for child accounts and controls. The exclusion applies to the definition of content, not a blanket exclusion of gaming services."
+      }
+    ],
+    "PH-SBN-2424-PRE-1735": [
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Under-16 social media access restriction",
+        "stance": "Supports an under-16 restriction",
+        "rationale": "The dated media account attributes the age threshold and protective purpose to her earlier proposal. Original operative text is unverified."
+      }
+    ],
+    "PH-SBN-2424-PRE-1955": [
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Under-16 account age with proportionate verification",
+        "stance": "Supports account age 16 and privacy-preserving verification",
+        "rationale": "Attributed May 11 reporting establishes the proposed threshold, platform responsibility and avoidance of sole mandatory government ID. Not a finding about the later text."
+      }
+    ],
+    "PH-SBN-2424-PRE-2066": [
+      {
+        "instrument": "PH-SBN-20-2424",
+        "proposition": "Under-16 social media access prohibition",
+        "stance": "Supports age-16 access threshold",
+        "rationale": "Sponsor release describes under-16 access/account prohibition and platform duties, predating the subsequent stricter Senate approach."
+      }
     ]
   },
   "excluded": {
