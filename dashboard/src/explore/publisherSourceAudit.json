@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "registered": 1080,
+  "registered": 1081,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 1228,
-  "http200": 914,
+  "countedProbeAttempts": 1238,
+  "http200": 923,
   "rows": [
     {
       "market": "AE",
@@ -16,9 +16,9 @@
     {
       "market": "AU",
       "registered": 35,
-      "targetedProbes": 131,
+      "targetedProbes": 132,
       "http200": 94,
-      "note": "Federal Register original Digital Duty of Care Act retrieved. Selected official indexed releases available; full primary parliamentary collection remains inaccessible. OpenAustralia mirror catalogues and original OAIC release retrieved; eSafety and minister originals still unavailable via direct transport. Official indexed December 10 TikTok infringement and acting commissioner appointment reviewed. Department-advertised RSS and exact consultation/FOI/detail pages returned 403; eSafety cloud browser explicitly denied traffic. No alternative complete publisher feed verified. AHRC president archive six pages, 39 unique in-window dated listings, all original URLs retrieved; 28 date-confirmed bodies and 11 publisher date conflicts (January placeholders). Three source-reviewed submissions also retrieved as original PDFs. New native recurring president archive; not a substitute for eSafety, ministry or parliamentary coverage. AHRC news/search shells and sitemap timeout, and Attorney-General minister archive access denied. Two actual Prime Minister joint releases and one first-person MP speech retrieved. Chaney’s 11 individual pages expose videos, rather than substantial text transcripts. CC BY4.0 third-party derived parliamentary metadata catalog ends July 2, 2026 and supplies subject, speaker and question-pair leads only. Member-published original bill and explanatory memorandum manually reviewed in indexed PDFs, earlier direct statement 200. Volunteer locator 503; new assets host and independent OPAX robots requests 403. No new functional route claimed."
+      "note": "Federal Register original Digital Duty of Care Act retrieved. Selected official indexed releases available; full primary parliamentary collection remains inaccessible. OpenAustralia mirror catalogues and original OAIC release retrieved; eSafety and minister originals still unavailable via direct transport. Official indexed December 10 TikTok infringement and acting commissioner appointment reviewed. Department-advertised RSS and exact consultation/FOI/detail pages returned 403; eSafety cloud browser explicitly denied traffic. No alternative complete publisher feed verified. AHRC president archive six pages, 39 unique in-window dated listings, all original URLs retrieved; 28 date-confirmed bodies and 11 publisher date conflicts (January placeholders). Three source-reviewed submissions also retrieved as original PDFs. New native recurring president archive; not a substitute for eSafety, ministry or parliamentary coverage. AHRC news/search shells and sitemap timeout, and Attorney-General minister archive access denied. Two actual Prime Minister joint releases and one first-person MP speech retrieved. Chaney’s 11 individual pages expose videos, rather than substantial text transcripts. CC BY4.0 third-party derived parliamentary metadata catalog ends July 2, 2026 and supplies subject, speaker and question-pair leads only. Member-published original bill and explanatory memorandum manually reviewed in indexed PDFs, earlier direct statement 200. Volunteer locator 503; new assets host and independent OPAX robots requests 403. No new functional route claimed. EC counterpart original December 18 trilateral release and indexed OAIC nonbinding signed MOU reviewed. OAIC robots denied. No restoration of direct eSafety archive."
     },
     {
       "market": "BR",
@@ -36,10 +36,10 @@
     },
     {
       "market": "EU",
-      "registered": 60,
-      "targetedProbes": 114,
-      "http200": 93,
-      "note": "Council public register RSS: 500 metadata entries, 75 December 21 to 28 update cues; press RSS: 20 records, six in window. Nine public Council/Commission original PDFs and verified Commission enforcement register retrieved; document cover date verified separately from RSS update. European Parliament Q&A feed still HTTP 503; committee completeness open. Documented Parliament committee and plenary-document feed alternatives tested, both 503. Existing Council register and press RSS continue as separate sources. Publications Office Cellar official Journal query identified 54 catalog records in the historical window, all actual XHTML bodies retrieved. 53 date- and identifier-verified verbatim transcripts, one minutes-only record misclassified by the catalogue. Latest covered sitting December 18, 2025, despite publication in December 2026. No OJ verbatim publications December 21 to 28, 2026. The newer parliamentary debate, committee and Q&A gap remains."
+      "registered": 61,
+      "targetedProbes": 123,
+      "http200": 102,
+      "note": "Council public register RSS: 500 metadata entries, 75 December 21 to 28 update cues; press RSS: 20 records, six in window. Nine public Council/Commission original PDFs and verified Commission enforcement register retrieved; document cover date verified separately from RSS update. European Parliament Q&A feed still HTTP 503; committee completeness open. Documented Parliament committee and plenary-document feed alternatives tested, both 503. Existing Council register and press RSS continue as separate sources. Publications Office Cellar official Journal query identified 54 catalog records in the historical window, all actual XHTML bodies retrieved. 53 date- and identifier-verified verbatim transcripts, one minutes-only record misclassified by the catalogue. Latest covered sitting December 18, 2025, despite publication in December 2026. No OJ verbatim publications December 21 to 28, 2026. The newer parliamentary debate, committee and Q&A gap remains. European Commission Digital Strategy original news first page has 13 dated cards; four original news bodies and separate guidelines and consultation pages retrieved. Robots disallows query pagination and PDF paths. Consultation listing is stale (latest visible July 2025), so it is not a current consultation archive. New recurring first-page news parser only."
     },
     {
       "market": "GB",
@@ -1534,6 +1534,20 @@
       "url": "https://senate.gov.ph/legislative-documents/committee-reports/636263?congress=20th+Congress",
       "status": "Three original indexed Senate bills (185 selected pages, 595 and 601 complete indexed documents) and three dated attributed sponsor accounts reviewed. Direct original bytes and full Senate archive not certified. Earlier proposals linked to SBN2424, no duplicate law cards.",
       "class": "Manual indexed legislation and attributed sponsor evidence"
+    },
+    {
+      "market": "EU",
+      "title": "European Commission Digital Strategy first-page news",
+      "url": "https://digital-strategy.ec.europa.eu/en/news",
+      "status": "13 dated original cards; four original news article bodies verified. Clean first page and detail routes only. Publisher disallows query pagination, so full archive is not certified.",
+      "class": "Native original first-page news"
+    },
+    {
+      "market": "AU",
+      "title": "OAIC and eSafety signed cooperation memorandum",
+      "url": "https://www.oaic.gov.au/about-the-OAIC/our-corporate-information/memorandums-of-understanding/current-memorandums-of-understanding/mou-between-the-office-of-the-australian-information-commissioner-and-the-esafety-commissioner-in-relation-to-co-operation-and-information-sharing",
+      "status": "Original indexed signed legal agreement reviewed; direct robots 403. Manual factual reference only.",
+      "class": "Indexed original regulator agreement"
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."
