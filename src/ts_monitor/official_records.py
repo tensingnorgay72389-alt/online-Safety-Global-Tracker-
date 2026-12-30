@@ -1236,6 +1236,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
             data=stream.read(24_000_001)
         if len(data)>24_000_000:
             raise ValueError("large_file")
+    if source.market=="jp":
+        from .jp_native_regulators import response as native_jp_response
+        native_jp = native_jp_response(url,data,source,detail,listing_title,listing_published,pdf_text,since)
+        if native_jp is not None:
+            yield from native_jp
+            return
     if source.market=="us" and urlsplit(url).hostname=="www.ftc.gov" and not data.startswith(b"%PDF"):
         from .ftc_native import listing as ftc_listing, detail as ftc_detail
         ftc_soup=BeautifulSoup(data,"html.parser")
