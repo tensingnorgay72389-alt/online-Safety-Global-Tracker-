@@ -11633,6 +11633,34 @@
       "evidence": "Direct official Chamber original HTML; DOU August 7, 2026, Section 1 page 1, Article 2 (new Article 190-F) and Article 7 checked.",
       "alert": false,
       "historical_not_new": true
+    },
+    {
+      "id": "SA-GAMES-ESPORTS-AUTHORITY-436-2023",
+      "market": "SA",
+      "title": "Saudi Games and Esports Authority · organizational arrangements",
+      "status": "Binding institutional framework · amended November 6, 2026",
+      "lens": "Online safety",
+      "sector": "Video games",
+      "scope": "Institutional governance and sector development, distinct from media game classification or player safety duties.",
+      "points": [
+        "Paragraphs 2–4 establish a financially and administratively independent authority organizationally linked to the Prime Minister. It proposes legislation and standards, oversees sector strategy and develops sector policies.",
+        "Paragraph 4(5) provides licensing authority for gaming and esports events and tournaments in coordination with relevant bodies. Paragraphs 4(6), (7), (10) and (13) concern sector data, cooperation, research and investment.",
+        "Paragraph 5 establishes a cross-government board chaired by the chair of the Council of Economic and Development Affairs.",
+        "Cabinet Resolution 413 amends paragraph 7(8)–(9) on selection of the board secretary and confidentiality of members and the secretary. It does not introduce player-related duties."
+      ],
+      "context": [
+        "published and effective · December 29, 2023 (paragraph 16)",
+        "amendment published · November 6, 2026",
+        "Institutional mandate only. It does not establish a blanket online game publisher license or a specific child safety requirement."
+      ],
+      "sources": [
+        "https://www.uqn.gov.sa/details?p=24289",
+        "https://www.uqn.gov.sa/details?p=24288",
+        "https://www.uqn.gov.sa/decisions-and-regulations/4002323"
+      ],
+      "evidence": "Original official Umm Al-Qura Gazette HTML; Arabic text and printed Gregorian publication dates independently checked.",
+      "alert": false,
+      "historical_not_new": true
     }
   ],
   "items": [
@@ -92591,6 +92619,56 @@
       "role": "Legislator",
       "span": "House sitting 158, intervention 13664557",
       "target": "CA-HOC158-13664554"
+    },
+    {
+      "id": "SA-GAMES-ESPORTS-AUTHORITY-436-2023-CREATION",
+      "market": "SA",
+      "instrument": "SA-GAMES-ESPORTS-AUTHORITY-436-2023",
+      "date": "2023-12-29",
+      "kind": "Legislation",
+      "stage": "Published in official Gazette",
+      "url": "https://www.uqn.gov.sa/details?p=24288",
+      "title": "Games and Esports Authority established",
+      "summary": "Cabinet Resolution 436 and organizational arrangements establish the authority and its sector policy, standards and gaming/esports event licensing mandate. Paragraph 16 provides commencement on publication.",
+      "topic": "Gaming sector governance and regulatory responsibilities",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.uqn.gov.sa/details?p=24288",
+        "https://www.uqn.gov.sa/details?p=24289"
+      ],
+      "deadline": "",
+      "priority": false,
+      "origin": "Historical review · original official Gazette HTML",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "SA-GAMES-ESPORTS-AUTHORITY-436-2023-AMENDMENT",
+      "market": "SA",
+      "instrument": "SA-GAMES-ESPORTS-AUTHORITY-436-2023",
+      "date": "2026-11-06",
+      "kind": "Legislation",
+      "stage": "Published in official Gazette",
+      "url": "https://www.uqn.gov.sa/decisions-and-regulations/4002323",
+      "title": "Games and Esports Authority governance amended",
+      "summary": "Cabinet Resolution 413 changes the board secretary selection and confidentiality provisions in paragraph 7(8)–(9). No new game platform or child protection obligation is imposed by this governance amendment.",
+      "topic": "Gaming sector governance and regulatory responsibilities",
+      "sectors": [
+        "Video games"
+      ],
+      "cues": [],
+      "citations": [
+        "https://www.uqn.gov.sa/decisions-and-regulations/4002323",
+        "https://www.uqn.gov.sa/details?p=24289"
+      ],
+      "deadline": "",
+      "priority": false,
+      "origin": "Historical review · original official Gazette HTML",
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "corrections": {

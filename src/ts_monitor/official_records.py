@@ -1517,6 +1517,12 @@ def parse_page(url, data, mime, source, detail=False, until=None, *, since=None,
         if bpsdm is None: raise ValueError("index_layout_changed")
         yield from bpsdm
         return
+    if source.market == "sa":
+        from .sa_gazette import listing as sa_gazette_listing, detail as sa_gazette_detail
+        gazette_rows = sa_gazette_detail(url, data, listing_published) if detail else sa_gazette_listing(url, data, since, until)
+        if gazette_rows is not None:
+            yield from gazette_rows
+            return
     if source.market == "ca":
         from .ca_house_hansard import listing as ca_house_listing, detail as ca_house_detail
         house_rows = ca_house_detail(url, data, listing_published) if detail else ca_house_listing(url, data, since, until)
