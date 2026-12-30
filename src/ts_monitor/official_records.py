@@ -57,6 +57,9 @@ def _fetch(url):
     from .my_written_answers import special_fetch as my_written_fetch
     written = my_written_fetch(url)
     if written is not None: return written
+    from .kh_trc import special_fetch as trc_fetch
+    trc = trc_fetch(url)
+    if trc is not None: return trc
     from .id_jdih import special_fetch as jdih_fetch
     jdih = jdih_fetch(url)
     if jdih is not None: return jdih
@@ -373,6 +376,9 @@ def index_urls(source, since, until):
     A failed day or edition must not stop discovery of the next day. The
     archive applies the exact rolling cutoff to the resulting documents.
     """
+    from .kh_trc import windows as trc_windows
+    trc = trc_windows(source.url,since,until)
+    if trc is not None:return trc
     from .ph_quezon import windows as quezon_windows
     quezon=quezon_windows(source.url,since,until)
     if quezon is not None:return quezon
@@ -1216,6 +1222,18 @@ def feed_publication(value):
 
 
 def parse_page(url, data, mime, source, detail=False, until=None, *, since=None, listing_title="", listing_published=""):
+    from .kh_trc import response as trc_response
+    trc = trc_response(source.url,url,data,detail,since,until,listing_published)
+    if trc is not None:
+        if mime != "text/html":raise ValueError("public_endpoint_unverified")
+        yield from trc
+        return
+    from .id_formation import parse as formation_parse
+    formation = formation_parse(source.url,url,data,since)
+    if formation is not None:
+        if detail or mime != "text/html":raise ValueError("public_endpoint_unverified")
+        yield from formation
+        return
     from .public_endpoints import endpoint_for_url
     endpoint=endpoint_for_url(url)
     if endpoint is not None:
