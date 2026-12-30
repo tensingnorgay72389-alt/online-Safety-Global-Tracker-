@@ -16,7 +16,7 @@
   "macReachable": 114,
   "macAdditional": 107,
   "weeklyPriorBodySample": 52,
-  "fallbackMapped": 90,
+  "fallbackMapped": 91,
   "rows": [
     {
       "market": "AE",
@@ -1215,7 +1215,12 @@
       "state": "unresolved",
       "dated": 0,
       "currentParsedBody": false,
-      "weeklyBodySample": false
+      "weeklyBodySample": false,
+      "alternative": {
+        "url": "https://www.camara.leg.br/legislacao/busca?abrangencia=Legisla%C3%A7%C3%A3o+Federal&geral=Estatuto+Digital+da+Crian%C3%A7a+e+do+Adolescente",
+        "label": "Official Chamber federal laws catalogue",
+        "scope": "Publisher topic search replayed across three pages: 46 displayed hits, 45 unique references, one undated. Original ECA Digital, amendment Law 15.504 and Law 15.487 Gazette reproductions retrieved. Scoped discovery, not a complete Presidency legislation archive."
+      }
     },
     {
       "market": "BR",
@@ -10689,7 +10694,7 @@
       "weeklyBodySample": false
     }
   ],
-  "note": "Australian federal debate metadata provides historical subject and speaker leads through July 2, 2026, without transcript text or current coverage certification. Original Prime Minister releases and an MP speech independently verified. Quezon regional education repository uses public document search with dates distinguished from signing dates. Exact national and state endpoint failure counts are unchanged. Australian indexed bill and two named second reading contributions reviewed. Independent OPAX is a discovery lead; direct access not certified and original endpoint failure totals unchanged. Four Canada.ca organization and minister Atom feeds recovered, including supplemental CRTC press and statements; publisher original CRTC core and full decision endpoints remain unresolved. Thai OPS ministry catalogue returned two pages and two original Gazette PDFs, with original date verified independently of republication dates. Selected alternative mapping only; exact unresolved endpoint counts unchanged. UAE adds two narrowly scoped verified official alternatives: DIFC legal catalogue and final December 22 regulation; Ministry of Family June 19 dated FAQ. National endpoint totals unchanged. Philippines: original sponsor-office SBN40 scan and September statement verified as limited alternatives, not full Senate archive. Exact European Commission Digital Strategy news route recovered after prior rate limiting. First page and four original dated articles parsed. No complete archive certification; query pagination disallowed. National unresolved 178 and US state 49 unchanged; deferred reduced to eight. Three previously rate-limited EU DSA routes retrieved. Board meeting and Member State designation dates are metadata, not article publication dates or provider cases; four original Board HTML statements verified, PDF minutes not collected. DG JUST and President landing pages and Indonesian JDIH exact original homepage reachable after deferral. All are bounded catalogue/news-card metadata, not full archives. Four exact Nepal routes recovered: three communications ministry no-slash URLs now resolve through official canonical redirects, and Youth and Sports rules catalogue returned eight undated PDF links. Dated leads are publisher postings only. National unresolved routes reduced to 174, plus 49 US state routes; two deferred remain. No original linked policy document body claimed.",
+  "note": "Australian federal debate metadata provides historical subject and speaker leads through July 2, 2026, without transcript text or current coverage certification. Original Prime Minister releases and an MP speech independently verified. Quezon regional education repository uses public document search with dates distinguished from signing dates. Exact national and state endpoint failure counts are unchanged. Australian indexed bill and two named second reading contributions reviewed. Independent OPAX is a discovery lead; direct access not certified and original endpoint failure totals unchanged. Four Canada.ca organization and minister Atom feeds recovered, including supplemental CRTC press and statements; publisher original CRTC core and full decision endpoints remain unresolved. Thai OPS ministry catalogue returned two pages and two original Gazette PDFs, with original date verified independently of republication dates. Selected alternative mapping only; exact unresolved endpoint counts unchanged. UAE adds two narrowly scoped verified official alternatives: DIFC legal catalogue and final December 22 regulation; Ministry of Family June 19 dated FAQ. National endpoint totals unchanged. Philippines: original sponsor-office SBN40 scan and September statement verified as limited alternatives, not full Senate archive. Exact European Commission Digital Strategy news route recovered after prior rate limiting. First page and four original dated articles parsed. No complete archive certification; query pagination disallowed. National unresolved 178 and US state 49 unchanged; deferred reduced to eight. Three previously rate-limited EU DSA routes retrieved. Board meeting and Member State designation dates are metadata, not article publication dates or provider cases; four original Board HTML statements verified, PDF minutes not collected. DG JUST and President landing pages and Indonesian JDIH exact original homepage reachable after deferral. All are bounded catalogue/news-card metadata, not full archives. Four exact Nepal routes recovered: three communications ministry no-slash URLs now resolve through official canonical redirects, and Youth and Sports rules catalogue returned eight undated PDF links. Dated leads are publisher postings only. National unresolved routes reduced to 174, plus 49 US state routes; two deferred remain. No original linked policy document body claimed. Brazilian President legislation archive remains unresolved. An independent official Chamber legal catalogue was verified as a scoped alternative for the ECA Digital topic. Three pages, 46 displayed hits, 45 distinct records, one undated. Original HTML and consolidated versions of the ECA Digital law distinguished. Three Gazette-reproduction bodies verified. No additional exact original route recovery claimed.",
   "followupChecked": 55,
   "followupAdditional": 29,
   "nextFollowupChecked": 40,

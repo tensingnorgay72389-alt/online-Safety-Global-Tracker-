@@ -741,7 +741,7 @@ export const detailedLaws: Record<string,DetailedLaw> = {
   ]
  },
  'BR-ECA-2025': {
-  source:'https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm',
+  source:'https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.html',
   scope:"Covers remotely supplied digital products or services directed at, or likely to be used by, under-18s in Brazil, regardless of supplier location. Social networks, apps, app stores, operating systems and connected games qualify when child-access tests are met. Social accounts below 16 must link to a guardian; paid loot boxes are prohibited in covered games, not for adults generally. AI tools within covered products are subject to age-suitability safeguards. Essential internet protocols and common open technical standards are excluded.",
   authority:'ANPD', tierNote:"Requirements vary by digital product, service and child-access circumstances.",
   points:[
@@ -755,7 +755,16 @@ export const detailedLaws: Record<string,DetailedLaw> = {
    p(O,'Art. 22','Prohibit profiling, emotion analysis, augmented, extended or virtual reality for commercial ad targeting of minors.'),
    p(O,'Arts. 23, 27',"Prohibit monetization or paid amplification of sexualized depictions of minors; remove and report apparent exploitation, abuse, abduction and grooming."),
    p(O,"Arts. 28 to 29","Provide reporting mechanisms and remove qualifying child-rights-violating content upon authorized notification, without awaiting a court order."),
-  ], supplemental:[{title:'Gaming Law, Art. 16',url:'https://planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14852.htm'}]},
+  ], supplemental:[{title:'Gaming Law, Art. 16',url:'https://planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14852.htm'},{title:'Original September 17, 2025 statute',url:'https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-publicacaooriginal-176498-pl.html'},{title:'September 15, 2026 amendment, Art. 36-A',url:'https://www2.camara.leg.br/legin/fed/lei/2026/lei-15504-15-setembro-2026-799925-publicacaooriginal-181334-pl.html'}]},
+ 'BR-LAW-15487-2026': {
+  source:'https://www2.camara.leg.br/legin/fed/lei/2026/lei-15487-6-agosto-2026-799703-publicacaooriginal-180718-pl.html',
+  scope:'Connection and application providers may receive specific urgent data requests during child sexual abuse investigations arising from virtual patrols of publicly accessible digital environments. Public game forums and social networks are examples when the public-access condition holds. Private communications are not brought within the public-file collection rule.',
+  authority:'Police and public prosecutors, with judicial oversight',tierNote:'Article 7 commenced on Gazette publication August 7, 2026. Direct requests are limited to qualifying urgent cases and are subject to Marco Civil conditions and judicial review.',
+  points:[
+   p(O,'Art. 2; new Art. 190-F §§1 and 4','Permits investigators to collect relevant files from publicly accessible digital spaces. Access may involve registration but must not require individual permission.'),
+   p(O,'Art. 190-F §2','Police or prosecutors may directly request available connection records from connection providers or registration data from application providers in flagrante cases or risks to a child’s life or physical integrity detected during virtual patrols.'),
+   p(O,'Art. 190-F §§3 and 5','Investigators must notify the court within 48 hours, limit data use to the original investigation and follow the evidence chain of custody.'),
+  ],supplemental:[{title:'Official Chamber law metadata and publication date',url:'https://www2.camara.leg.br/legin/fed/lei/2026/lei-15487-6-agosto-2026-799703-norma-pl.html'}]},
  'EU-DSA-2022': {
   source:'https://eur-lex.europa.eu/eli/reg/2022/2065',scope:"Covers online intermediary services offered to EU recipients, irrespective of provider location: internet access/conduit, caching and hosting services; publicly disseminating platforms such as social networks, app stores and marketplaces; and search engines. A game's public user-generated sharing or hosting functionality may qualify, but games and AI companions are subject to the platform definition. Child safeguards apply to covered platforms accessible to under-18s; small/micro enterprise exemptions limit specified platform duties. Additional systemic-risk rules apply following designation at 45 million average monthly EU recipients.",authority:'Digital Services Coordinators and European Commission',
   tierNote:'Service tiers: intermediaries (baseline); hosting (notice duties); online platforms (additional user safeguards, small-enterprise exceptions); designated VLOPs/VLOSEs (45 million average monthly EU recipients threshold and designation; systemic-risk duties).',

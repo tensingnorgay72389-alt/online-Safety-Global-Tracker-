@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "registered": 1080,
+  "registered": 1081,
   "before": 1019,
   "marketCount": 74,
-  "countedProbeAttempts": 1286,
-  "http200": 954,
+  "countedProbeAttempts": 1318,
+  "http200": 971,
   "rows": [
     {
       "market": "AE",
@@ -22,10 +22,10 @@
     },
     {
       "market": "BR",
-      "registered": 41,
-      "targetedProbes": 41,
-      "http200": 37,
-      "note": "Public Chamber speech data and Senate agenda confirmed; agenda is not speech text. Documented Chamber date-bounded public speech SOAP/GET service recovered, including 76 current-week speech references and 114 December 10; Hugo Motta original HTML-in-Base64 and December 21 sitting 39-page transcript, signed PL2338 substitute, original MJSP Technical Note 55 and AGU court order recovered. CONANDA original Resolution 298 recovered separately; current assembly index remains inaccessible."
+      "registered": 42,
+      "targetedProbes": 61,
+      "http200": 52,
+      "note": "Public Chamber speech data and Senate agenda confirmed; agenda is not speech text. Documented Chamber date-bounded public speech SOAP/GET service recovered, including 76 current-week speech references and 114 December 10; Hugo Motta original HTML-in-Base64 and December 21 sitting 39-page transcript, signed PL2338 substitute, original MJSP Technical Note 55 and AGU court order recovered. CONANDA original Resolution 298 recovered separately; current assembly index remains inaccessible. Original Planalto and Brasil Participativo robots returned 503, CONANDA permitted path timed out. New Presidential legislation portal announced November 13, but its robots returned 503. An independent official Câmara federal legal catalogue HTML form and ECA Digital query returned 200. Three verified result pages show 46 hits, 45 unique records, 44 dated act titles and one undated title. Original publication HTML for Laws 15.211, 15.504 and 15.487 and consolidated Law 15.211 checked. Legal and Gazette dates distinguished in recurring native parser; finite topical query, not full federal legislation coverage."
     },
     {
       "market": "CA",
@@ -58,9 +58,9 @@
     {
       "market": "IN",
       "registered": 42,
-      "targetedProbes": 32,
-      "http200": 29,
-      "note": "Official DSpace parliamentary library API and dated Lok Sabha committee collection recovered, including 10 newest records (latest December 3), 17 2026 Communications and IT reports, 315 repository-listed 2026 committee reports and actual original PDFs. Publisher-listed original verified; Rajya Sabha-only committee archive and obsolete web index remain open. No new December 21 to 28 item in the validated list."
+      "targetedProbes": 36,
+      "http200": 30,
+      "note": "Official DSpace parliamentary library API and dated Lok Sabha committee collection recovered, including 10 newest records (latest December 3), 17 2026 Communications and IT reports, 315 repository-listed 2026 committee reports and actual original PDFs. Publisher-listed original verified; Rajya Sabha-only committee archive and obsolete web index remain open. No new December 21 to 28 item in the validated list. Gazette and Youth Affairs ministry robots requests 503; MIB robots 200 permits original endpoint, which timed out. No restoration claimed."
     },
     {
       "market": "JP",
@@ -79,16 +79,16 @@
     {
       "market": "KR",
       "registered": 39,
-      "targetedProbes": 28,
+      "targetedProbes": 30,
       "http200": 27,
-      "note": "Native KMCC Korean/English press boards, two pages each, full release samples and original PDFs; PIPC five article bodies and eight PDF transfers (including byte-identical mirrors). Assembly verbatim remains inaccessible."
+      "note": "Native KMCC Korean/English press boards, two pages each, full release samples and original PDFs; PIPC five article bodies and eight PDF transfers (including byte-identical mirrors). Assembly verbatim remains inaccessible. National Assembly stenographic and Justice Ministry robots rechecks 503; no further direct fetch."
     },
     {
       "market": "LA",
       "registered": 14,
-      "targetedProbes": 3,
+      "targetedProbes": 4,
       "http200": 3,
-      "note": "Public news body accessible, independent publication date not established."
+      "note": "Public news body accessible, independent publication date not established. Government archive robots 503; no further request."
     },
     {
       "market": "MX",
@@ -100,9 +100,9 @@
     {
       "market": "MY",
       "registered": 44,
-      "targetedProbes": 159,
-      "http200": 143,
-      "note": "Full provisional November 11 Dewan Rakyat transcript retrieved and exact question/response turns checked. MCMC CPC original HTTP403; ministry alternate returned 441-byte shell, not a PDF. Joint December 24 implementation announcement corroborated via attributed public reporting, not official original. Act 866 exact AGC catalogue and all nine linked P.U. Gazette PDFs recovered, date-stamped; actual parent Act plus ten total original legal documents. MCMC direct codes and consultation archives remain inaccessible. Minister’s indexed press article returned HTML shell; Bernama branded route returned empty body; MOE root and guide 403, PMO alternative 503. KPWKM verified three public document catalogues (12 entries each; upload-date cues only), ministry-hosted prepared answer tree, 15 House date nodes and 29 actual PDFs with printed sitting dates and member names checked; current week no listed body. Senate returned zero date nodes in seven checked meetings, so no Senate corpus is certified. Seven original KPWKM press/speech PDFs and one dated meeting article retrieved; BHEUU exact original statement retrieved separately. Ministry communications robots response a 441-byte fingerprint shell; subsequent request canceled; DMedia and JAPEN robots 503. Indexed-only publisher statements remain manual discovery. Parliament and Prime Minister department robots requests returned HTTP 503; no further fetch or recovery claimed."
+      "targetedProbes": 161,
+      "http200": 144,
+      "note": "Full provisional November 11 Dewan Rakyat transcript retrieved and exact question/response turns checked. MCMC CPC original HTTP403; ministry alternate returned 441-byte shell, not a PDF. Joint December 24 implementation announcement corroborated via attributed public reporting, not official original. Act 866 exact AGC catalogue and all nine linked P.U. Gazette PDFs recovered, date-stamped; actual parent Act plus ten total original legal documents. MCMC direct codes and consultation archives remain inaccessible. Minister’s indexed press article returned HTML shell; Bernama branded route returned empty body; MOE root and guide 403, PMO alternative 503. KPWKM verified three public document catalogues (12 entries each; upload-date cues only), ministry-hosted prepared answer tree, 15 House date nodes and 29 actual PDFs with printed sitting dates and member names checked; current week no listed body. Senate returned zero date nodes in seven checked meetings, so no Senate corpus is certified. Seven original KPWKM press/speech PDFs and one dated meeting article retrieved; BHEUU exact original statement retrieved separately. Ministry communications robots response a 441-byte fingerprint shell; subsequent request canceled; DMedia and JAPEN robots 503. Indexed-only publisher statements remain manual discovery. Parliament and Prime Minister department robots requests returned HTTP 503; no further fetch or recovery claimed. CyberSecurity Malaysia robots 200; permitted press archive timed out."
     },
     {
       "market": "NP",
@@ -114,16 +114,16 @@
     {
       "market": "PH",
       "registered": 40,
-      "targetedProbes": 181,
+      "targetedProbes": 182,
       "http200": 105,
-      "note": "Actual official Senate September 7 and May 6 journals, SB 1819 third-reading draft and SB 2299 scanned filed bill, and House HB11566 scanned third-reading PDF retrieved. Fourteen other targeted routes either blocked or indexed only; full Senate SMART Kids third-reading text and final enrolled SAGIP BATA text still unavailable. PIA news/press articles and Senate library mirror returned HTTP403; House document-directory HTTP200 had zero bytes, not an index. NPC news hub, press statements, public advisories and press releases now reach real pages. Original dated September 22 and 23, October 19 and December 17 articles retrieved. Latest press-release card December 19, and final enacted SAGIP BATA / SMART Kids text remains unverified. PNA commercial-use terms restrict automated reuse; manual source lead only. DICT government CDN yielded three actual official documents (Citizens Charter, National Digital Connectivity Plan and confirming circular); national news and Senate alternative issuance archives remain inaccessible. NGP homepage is a JS shell. DOJ cybercrime alternate domain and PCO mirror returned 403. Philippine News Agency current site/listings and original article reachable, but publisher terms restrict commercial use; manual discovery only, no automatic archive or article reproduction. Official CWC news archive pages 1 to 20 reached two-year cutoff (113 unique dated article links, two untitled entries), two exact policy-related article bodies and one provincial government workshop body verified. CWC native archive registered. Social Technology Bureau Project SAFE original program page retrieved, not a dated new law. UniFAST original enacted RA11930 PDF recovered; complete function-specific section 9/35 reviewed. Senate alternative library, PCW text, NCC-OSAEC IRR and DOJ mirror remained inaccessible. Quezon public school-division repository form successfully executed in an anonymous session. Both weekly catalogs parsed ten dated metadata leads, none with relevant titles. Two-year targeted searches returned five historical original PDF leads, all retrieved. Central DepEd remains inaccessible. Tangub regional catalog and two complete original scanned attachments verified. Further probe: PIA robots 403, PNA robots 200 and its advertised sitemap 403, LEDAC robots 503, EDCOM2 robots 403; PIDS robots response was HTML, status not recorded. Six requests; one confirmed HTTP200. No automated news-wire reuse. Original indexed House Journal 14 p.25 and DSWD release, PIDS release and attributed DOJ/PNP reports manually reviewed; no complete original journal or final enrolled bill recovered. BetterGov community CC0 historical metadata repository yielded 6,034 bill records and 121 topical leads; live API returned five HTTP500 responses. Four successful HTTP transport checks include one soft404. Five earlier HB11566 sponsor proposals verified against official indexed original text and official docket, no direct full-file retrieval certified. Sponsor office robots and original 7-page SBN40 PDF, July 2 release and September 15 release all HTTP200. Original PDF OCR and statutory provisions reviewed; scope limited to sponsor records. Three additional original indexed predecessor drafts (185 selected pages, 595/601 complete indexed text) and three attributed policy statements added under SBN2424 without claiming direct retrieval or restoring the exact national archive."
+      "note": "Actual official Senate September 7 and May 6 journals, SB 1819 third-reading draft and SB 2299 scanned filed bill, and House HB11566 scanned third-reading PDF retrieved. Fourteen other targeted routes either blocked or indexed only; full Senate SMART Kids third-reading text and final enrolled SAGIP BATA text still unavailable. PIA news/press articles and Senate library mirror returned HTTP403; House document-directory HTTP200 had zero bytes, not an index. NPC news hub, press statements, public advisories and press releases now reach real pages. Original dated September 22 and 23, October 19 and December 17 articles retrieved. Latest press-release card December 19, and final enacted SAGIP BATA / SMART Kids text remains unverified. PNA commercial-use terms restrict automated reuse; manual source lead only. DICT government CDN yielded three actual official documents (Citizens Charter, National Digital Connectivity Plan and confirming circular); national news and Senate alternative issuance archives remain inaccessible. NGP homepage is a JS shell. DOJ cybercrime alternate domain and PCO mirror returned 403. Philippine News Agency current site/listings and original article reachable, but publisher terms restrict commercial use; manual discovery only, no automatic archive or article reproduction. Official CWC news archive pages 1 to 20 reached two-year cutoff (113 unique dated article links, two untitled entries), two exact policy-related article bodies and one provincial government workshop body verified. CWC native archive registered. Social Technology Bureau Project SAFE original program page retrieved, not a dated new law. UniFAST original enacted RA11930 PDF recovered; complete function-specific section 9/35 reviewed. Senate alternative library, PCW text, NCC-OSAEC IRR and DOJ mirror remained inaccessible. Quezon public school-division repository form successfully executed in an anonymous session. Both weekly catalogs parsed ten dated metadata leads, none with relevant titles. Two-year targeted searches returned five historical original PDF leads, all retrieved. Central DepEd remains inaccessible. Tangub regional catalog and two complete original scanned attachments verified. Further probe: PIA robots 403, PNA robots 200 and its advertised sitemap 403, LEDAC robots 503, EDCOM2 robots 403; PIDS robots response was HTML, status not recorded. Six requests; one confirmed HTTP200. No automated news-wire reuse. Original indexed House Journal 14 p.25 and DSWD release, PIDS release and attributed DOJ/PNP reports manually reviewed; no complete original journal or final enrolled bill recovered. BetterGov community CC0 historical metadata repository yielded 6,034 bill records and 121 topical leads; live API returned five HTTP500 responses. Four successful HTTP transport checks include one soft404. Five earlier HB11566 sponsor proposals verified against official indexed original text and official docket, no direct full-file retrieval certified. Sponsor office robots and original 7-page SBN40 PDF, July 2 release and September 15 release all HTTP200. Original PDF OCR and statutory provisions reviewed; scope limited to sponsor records. Three additional original indexed predecessor drafts (185 selected pages, 595/601 complete indexed text) and three attributed policy statements added under SBN2424 without claiming direct retrieval or restoring the exact national archive. Department of Science and Technology robots 503; no further request."
     },
     {
       "market": "PK",
       "registered": 24,
-      "targetedProbes": 33,
+      "targetedProbes": 35,
       "http200": 24,
-      "note": "Government news index accessible; executive and parliament OCR gaps remain. Three official Senate committee announcement bodies returned HTTP200; one confirmed a child social-media policy briefing without a named speaker. Others covered secure domestic messaging and online betting oversight, with no personal policy stance attributed. National Assembly committee reports, notices, directory and press archive alternate URLs returned HTTP 503; indexed results are leads only. Ministry of IT and Telecommunications latest news lists 131 source-linked records including 74 in the retrospective window; three exact article bodies retrieved. NCRC official RSS exposes ten dated items, original detail bodies and public post metadata; current listed dates end November 20, feed update December 11 is not a new publication. NCRC and ministry routes activated; actual PTA and National Assembly gaps remain."
+      "note": "Government news index accessible; executive and parliament OCR gaps remain. Three official Senate committee announcement bodies returned HTTP200; one confirmed a child social-media policy briefing without a named speaker. Others covered secure domestic messaging and online betting oversight, with no personal policy stance attributed. National Assembly committee reports, notices, directory and press archive alternate URLs returned HTTP 503; indexed results are leads only. Ministry of IT and Telecommunications latest news lists 131 source-linked records including 74 in the retrospective window; three exact article bodies retrieved. NCRC official RSS exposes ten dated items, original detail bodies and public post metadata; current listed dates end November 20, feed update December 11 is not a new publication. NCRC and ministry routes activated; actual PTA and National Assembly gaps remain. National Assembly and Telecommunications Authority robots rechecks 503."
     },
     {
       "market": "SA",
@@ -1625,6 +1625,34 @@
       "url": "https://moest.gov.np/pages/sports-and-school-education-division/",
       "status": "Official institutional mandate page HTTP 200. Publicly displayed functions only; not a policy or enforcement archive.",
       "class": "Official institutional metadata"
+    },
+    {
+      "market": "BR",
+      "title": "Federal legislation catalogue: ECA Digital topic",
+      "url": "https://www.camara.leg.br/legislacao/busca?abrangencia=Legisla%C3%A7%C3%A3o+Federal&geral=Estatuto+Digital+da+Crian%C3%A7a+e+do+Adolescente",
+      "status": "Official form query, three actual pages HTTP 200, 45 distinct references, 44 dated act titles. Three original Gazette-reproduction HTML bodies verified. Recurring topical query with publication-date check and scope gap.",
+      "class": "Official legislature alternative"
+    },
+    {
+      "market": "BR",
+      "title": "ECA Digital consolidated and original legislative texts",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.html",
+      "status": "Original and consolidated HTML retrieved, September 2026 amendment and March 2026 commencement confirmed separately.",
+      "class": "Official original and consolidation"
+    },
+    {
+      "market": "BR",
+      "title": "Law 15.504, Art. 3: ECA Digital amendment",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15504-15-setembro-2026-799925-publicacaooriginal-181334-pl.html",
+      "status": "Official original HTML, publication September 15, 2026. Art. 36-A allocates fine proceeds; no additional provider duty.",
+      "class": "Official original enactment"
+    },
+    {
+      "market": "BR",
+      "title": "Law 15.487, emergency provider data requests",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15487-6-agosto-2026-799703-publicacaooriginal-180718-pl.html",
+      "status": "Official original HTML; act dated August 6, published and effective August 7, 2026. Article 190-F public virtual patrol and emergency request conditions verified.",
+      "class": "Official original enactment"
     }
   ],
   "note": "HTTP 200 is a transport result, not proof of a full dated document. All 23 national and regional priority markets were examined; all 51 US jurisdictions have an inventory matrix, with representative direct probes only. Publisher-advertised public APIs and RSS are used where access and content validation support collection. Secondary sources remain attributed discovery; blocked, incomplete, or terms-restricted routes are not certified or activated automatically."

@@ -11601,6 +11601,33 @@
       "historical_not_new": false,
       "alert": false,
       "deadline": "2027-01-08"
+    },
+    {
+      "id": "BR-LAW-15487-2026",
+      "market": "BR",
+      "title": "Law 15.487/2026 · Online child sexual abuse investigation powers",
+      "status": "Binding statute · effective August 7, 2026",
+      "lens": "Online safety",
+      "sector": "Social media / Video games / AI companions",
+      "scope": "Amends the Child and Adolescent Statute and criminal laws. Article 190-F concerns public digital environments and limited requests to connection and application providers during qualifying investigations.",
+      "points": [
+        "Article 2 inserts Article 190-F. Criminal investigators may collect relevant files from public digital environments using dedicated software. Public access may require registration, but not individual approval or prior permission.",
+        "Article 190-F §2 permits police or prosecutors to request connection records from connection providers or available registration data from application providers without prior judicial authorization in flagrante cases or risks to a child’s life or physical integrity identified during virtual patrols. Marco Civil conditions apply.",
+        "Article 190-F §§3–5 require investigators to notify the competent court within 48 hours, restrict use to the investigation and maintain the evidence chain of custody. The provision is limited to public-file collection and specified emergency data requests.",
+        "Article 241-D addresses sexual grooming involving children under 14, including aggravated cases using deceptive AI or manipulated identities. Those criminal provisions govern offender conduct."
+      ],
+      "context": [
+        "signed · August 6, 2026",
+        "published and effective · August 7, 2026 (Article 7)",
+        "For providers, the direct request pathway is the material operational change. Public file collection does not establish authority for general surveillance of private communications."
+      ],
+      "sources": [
+        "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15487-6-agosto-2026-799703-publicacaooriginal-180718-pl.html",
+        "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15487-6-agosto-2026-799703-norma-pl.html"
+      ],
+      "evidence": "Direct official Chamber original HTML; DOU August 7, 2026, Section 1 page 1, Article 2 (new Article 190-F) and Article 7 checked.",
+      "alert": false,
+      "historical_not_new": true
     }
   ],
   "items": [
@@ -92296,6 +92323,58 @@
       "historical_not_new": true,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "BR-LAW-15487-2026@2026-08-07",
+      "market": "BR",
+      "instrument": "BR-LAW-15487-2026",
+      "date": "2026-08-07",
+      "kind": "Legislation",
+      "stage": "Published and effective",
+      "title": "Law 15.487: emergency data requests during online child-abuse investigations",
+      "summary": "Police or prosecutors may request available connection records from connection providers or registration data from application providers without prior court authorization in specified urgent situations detected during public-environment virtual patrols. Investigators must notify the court within 48 hours and limit use to the original investigation.",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15487-6-agosto-2026-799703-publicacaooriginal-180718-pl.html",
+      "citations": [
+        "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15487-6-agosto-2026-799703-publicacaooriginal-180718-pl.html",
+        "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15487-6-agosto-2026-799703-norma-pl.html"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child sexual abuse and grooming",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "BR-ECA-2025@2026-09-15-FUND",
+      "market": "BR",
+      "instrument": "BR-ECA-2025",
+      "date": "2026-09-15",
+      "kind": "Legislation",
+      "stage": "Amended · published and effective",
+      "title": "ECA Digital: fine proceeds earmarked for child protection",
+      "summary": "Law 15.504 Article 3 adds Article 36-A to ECA Digital. For five years, proceeds from fines under the statute are directed to the National Fund for Children and Adolescents for child protection policies and projects. Article 5 makes the amendment effective on publication.",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15504-15-setembro-2026-799925-publicacaooriginal-181334-pl.html",
+      "citations": [
+        "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15504-15-setembro-2026-799925-publicacaooriginal-181334-pl.html",
+        "https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.html"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Enforcement and institutional governance",
+      "priority": true,
+      "origin": "Historical review · primary source",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
     }
   ],
   "corrections": {
@@ -92694,16 +92773,20 @@
         "signed · September 17, 2025",
         "published · September 17, 2025",
         "effective · March 17, 2026",
-        "No universal adult loot-box ban or gambling classification inferred. ANPD Discord preventive order is separately documented; no finding of final infringement inferred."
+        "No universal adult loot-box ban or gambling classification inferred. ANPD Discord preventive order is separately documented; no finding of final infringement inferred.",
+        "September 15, 2026 amendment: Law 15.504 Article 3 added Article 36-A. ECA Digital fine proceeds go to the National Fund for Children and Adolescents for five years for child protection policies and projects."
       ],
       "sources": [
+        "https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.html",
+        "https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-publicacaooriginal-176498-pl.html",
+        "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15504-15-setembro-2026-799925-publicacaooriginal-181334-pl.html",
         "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm",
         "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-mecanismos-de-afericao-de-idade.pdf/@@download/file",
         "https://www.gov.br/anpd/pt-br/assuntos/noticias/em-medida-preventiva-anpd-determina-que-discord-suspenda-transmissoes-ao-vivo-no-brasil",
         "https://www.gov.br/anpd/pt-br/assuntos/noticias/conselho-diretor-da-anpd-rejeita-recurso-do-discord-e-mantem-interrupcao-das-transmissoes-ao-vivo-no-brasil"
       ],
       "status": "Binding statute",
-      "evidence": "Article 41-A as amended by Law 15.352/2026 and extraordinary gazette publication.",
+      "evidence": "Original September 17, 2025 and consolidated Chamber HTML directly verified. Article 41-A confirms March 17, 2026 commencement. Article 36-A as inserted by Law 15.504 Article 3 and original extraordinary Gazette publication September 15, 2026.",
       "alert": false,
       "historical_not_new": true,
       "links": [
