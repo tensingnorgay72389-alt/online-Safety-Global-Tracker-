@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,457);assert.equal(events.length,3313+positionEvidence.length)
+assert.equal(historical.length,460);assert.equal(events.length,3318+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,150)
@@ -640,3 +640,21 @@ assert.ok(detailedLaws['JP-EGOV-141000252'].scope.includes('Completed advisory r
 assert.ok(detailedLaws['JP-EGOV-141000252'].points.some(x=>x.sector==='Video games'&&x.text.includes('paid random acquisitions')))
 for(const id of ['JP-CFA-20260609-KIKAWADA','JP-CFA-20261218-YOUTH-REPORT','JP-CFA-20261225-YOUTH-BUDGET'])assert.ok(byID.has(id)&&!weekly(byID.get(id)!))
 assert.ok(byID.get('JP-CFA-20261225-YOUTH-BUDGET')?.summary.includes('¥400 million'))
+
+// Reviewed current notices: exact sources, linked deadline, nonbinding guidance and adjacent statutory scope.
+assert.equal(byID.get('KR-PIPC-PURPOSE-REUSE-OPEN')?.deadline,'2027-01-18')
+assert.equal(byID.get('KR-PIPC-PURPOSE-REUSE-DEADLINE')?.date,'2027-01-18')
+assert.equal(events.filter(e=>e.instrument==='KR-PIPC-PURPOSE-REUSE-2026'&&e.kind==='Consultation').length,1)
+assert.ok(historical.find(x=>x.id==='KR-PIPC-PURPOSE-REUSE-2026')?.status.includes('not final'))
+assert.equal(byID.get('US-CA-CHILD-ONLINE-SAFETY-RESOURCES-20261229')?.kind,'Guidance')
+assert.ok(byID.get('US-CA-CHILD-ONLINE-SAFETY-RESOURCES-20261229')?.summary.includes('no new legal platform duties'))
+assert.equal(byID.get('BR-LAW-15616-2026-PUBLISHED')?.priority,false)
+assert.ok(byID.get('BR-LAW-15616-2026-PUBLISHED')?.summary.includes('Electronic games'))
+
+assert.ok(byID.get('KR-PIPC-PURPOSE-REUSE-OPEN')?.summary.includes('specifically for AI development'))
+assert.ok(historical.find(x=>x.id==='KR-PIPC-PURPOSE-REUSE-2026')?.points.some(x=>x.includes('semiannual checks')))
+assert.ok(historical.find(x=>x.id==='BR-LAW-15616-2026')?.points.some(x=>x.includes('not directly or indirectly affiliated')))
+
+assert.equal(byID.get('GB-SCTC-20261223-AISI-GUARDRAILS-LETTER')?.kind,'Question')
+assert.equal(byID.get('GB-SCTC-20261223-AISI-GUARDRAILS-LETTER')?.deadline,'2027-01-13')
+assert.ok(byID.get('GB-SCTC-20261223-AISI-GUARDRAILS-LETTER')?.summary.includes('No ministerial reply'))
