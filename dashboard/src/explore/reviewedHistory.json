@@ -97015,6 +97015,602 @@
       "office": "National Diet",
       "role": "Legislator",
       "span": "NDL issue 122205124X00420261111 speechOrder 68–68; 122205124X00420261111_068"
+    },
+    {
+      "id": "V18-GB-51175290-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-26",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "Baroness Finlay of Llandaff · AI chatbot toys and child safety powers",
+      "summary": "Asked when the government would use its powers to protect children from harmful chatbot-toy responses, citing safety concerns and potential health-service impacts.",
+      "url": "https://hansard.parliament.uk/Lords/2026-11-26/debates/C7049943-4A40-4AC5-B1A5-B8F1A13BE118/AIsystemsNHSData#contribution-7D5CB0CE-25B5-4AE4-95A9-EC2A42066F1D",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-11-26/debates/C7049943-4A40-4AC5-B1A5-B8F1A13BE118/AIsystemsNHSData#contribution-7D5CB0CE-25B5-4AE4-95A9-EC2A42066F1D"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI chatbot toys and child safety powers",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Finlay of Llandaff",
+      "office": "House of Lords",
+      "role": "Legislator",
+      "span": "Hansard contributions 51175290 and 51175291, original full debate"
+    },
+    {
+      "id": "V18-GB-51175290-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-26",
+      "kind": "Response",
+      "stage": "Government oral response",
+      "title": "Baroness Lloyd of Effra · AI chatbot toys and child safety powers",
+      "summary": "Said powers had been taken to extend illegal-harm duties to AI chatbots. Confirmed continuing work on rules for chatbot services not already covered by the Online Safety Act. Did not specify a date for exercising toy-specific powers.",
+      "url": "https://hansard.parliament.uk/Lords/2026-11-26/debates/C7049943-4A40-4AC5-B1A5-B8F1A13BE118/AIsystemsNHSData#contribution-21429E9B-E034-4A5E-90FA-D73A69C6BF6D",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-11-26/debates/C7049943-4A40-4AC5-B1A5-B8F1A13BE118/AIsystemsNHSData#contribution-21429E9B-E034-4A5E-90FA-D73A69C6BF6D"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI chatbot toys and child safety powers",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Lloyd of Effra",
+      "office": "Parliamentary Under-Secretary of State, Department for Science, Innovation and Technology",
+      "role": "Minister",
+      "span": "Hansard contributions 51175290 and 51175291, original full debate",
+      "target": "V18-GB-51175290-Q"
+    },
+    {
+      "id": "V18-GB-51175292-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-26",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "Baroness Chakrabarti · Overarching AI legislation versus point-of-use regulation",
+      "summary": "Asked whether the speed of AI development and anticipated risks warranted overarching AI legislation.",
+      "url": "https://hansard.parliament.uk/Lords/2026-11-26/debates/C7049943-4A40-4AC5-B1A5-B8F1A13BE118/AIsystemsNHSData#contribution-08E7EE78-E6C3-4D55-B531-8E0A6B664F3B",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-11-26/debates/C7049943-4A40-4AC5-B1A5-B8F1A13BE118/AIsystemsNHSData#contribution-08E7EE78-E6C3-4D55-B531-8E0A6B664F3B"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Overarching AI legislation versus point-of-use regulation",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Chakrabarti",
+      "office": "House of Lords",
+      "role": "Legislator",
+      "span": "Hansard contributions 51175292 and 51175293, original full debate"
+    },
+    {
+      "id": "V18-GB-51175292-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-26",
+      "kind": "Response",
+      "stage": "Government oral response",
+      "title": "Baroness Lloyd of Effra · Overarching AI legislation versus point-of-use regulation",
+      "summary": "Said the government was pursuing responsible development and regulation at the point of use, including further measures through the Cyber Security and Resilience Bill. Committed to acting where needed without announcing an overarching AI Act.",
+      "url": "https://hansard.parliament.uk/Lords/2026-11-26/debates/C7049943-4A40-4AC5-B1A5-B8F1A13BE118/AIsystemsNHSData#contribution-AFDAA9E8-EE30-4EAB-9713-BE6BCB76323C",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-11-26/debates/C7049943-4A40-4AC5-B1A5-B8F1A13BE118/AIsystemsNHSData#contribution-AFDAA9E8-EE30-4EAB-9713-BE6BCB76323C"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Overarching AI legislation versus point-of-use regulation",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Lloyd of Effra",
+      "office": "Parliamentary Under-Secretary of State, Department for Science, Innovation and Technology",
+      "role": "Minister",
+      "span": "Hansard contributions 51175292 and 51175293, original full debate",
+      "target": "V18-GB-51175292-Q"
+    },
+    {
+      "id": "V18-GB-51259101-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-01",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "Wera Hobhouse · Eating-disorder content and recommender feeds",
+      "summary": "Asked how the government would strengthen existing Online Safety Act safeguards, given shortcomings in protections against eating-disorder content.",
+      "url": "https://hansard.parliament.uk/Commons/2026-12-01/debates/51D2EA56-67A9-4411-8502-2F16E0E844B3/SocialMediaEatingDisorderContent#contribution-D23EB05C-6300-4A8B-97B9-1989BA80A755",
+      "citations": [
+        "https://hansard.parliament.uk/Commons/2026-12-01/debates/51D2EA56-67A9-4411-8502-2F16E0E844B3/SocialMediaEatingDisorderContent#contribution-D23EB05C-6300-4A8B-97B9-1989BA80A755"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Eating-disorder content and recommender feeds",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Wera Hobhouse",
+      "office": "House of Commons",
+      "role": "Legislator",
+      "span": "Hansard contributions 51259101 and 51259102, original full debate"
+    },
+    {
+      "id": "V18-GB-51259101-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-01",
+      "kind": "Response",
+      "stage": "Government oral response",
+      "title": "Ian Murray · Eating-disorder content and recommender feeds",
+      "summary": "Said platforms must assess and address algorithmic risks, including children’s exposure to harmful eating-disorder content. Indicated the adult protections discussed would commence in 2027 and that spring feature regulations could provide users greater control over recommender feeds. No final feed rule was announced.",
+      "url": "https://hansard.parliament.uk/Commons/2026-12-01/debates/51D2EA56-67A9-4411-8502-2F16E0E844B3/SocialMediaEatingDisorderContent#contribution-4C04C489-8BF0-483F-8D29-67A51A64EF49",
+      "citations": [
+        "https://hansard.parliament.uk/Commons/2026-12-01/debates/51D2EA56-67A9-4411-8502-2F16E0E844B3/SocialMediaEatingDisorderContent#contribution-4C04C489-8BF0-483F-8D29-67A51A64EF49"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Eating-disorder content and recommender feeds",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ian Murray",
+      "office": "Minister for Creative Industries, Media and Online Safety",
+      "role": "Minister",
+      "span": "Hansard contributions 51259101 and 51259102, original full debate",
+      "target": "V18-GB-51259101-Q"
+    },
+    {
+      "id": "V18-GB-50893361-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-02",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "Sam Carling · Social media definition and gaming feature protections",
+      "summary": "Asked how the government would define social media given anonymous platforms, evolving online functions and gaming services.",
+      "url": "https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/SocialMediaBanforUnder16s#contribution-984BB65E-43BC-4F41-8817-39D6781BCB3B",
+      "citations": [
+        "https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/SocialMediaBanforUnder16s#contribution-984BB65E-43BC-4F41-8817-39D6781BCB3B"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Social media definition and gaming feature protections",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sam Carling",
+      "office": "House of Commons",
+      "role": "Legislator",
+      "span": "Hansard contributions 50893361 and 50893362, original full debate"
+    },
+    {
+      "id": "V18-GB-50893361-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-02",
+      "kind": "Response",
+      "stage": "Government oral response",
+      "title": "Ian Murray · Social media definition and gaming feature protections",
+      "summary": "Said regulation must accommodate changing service functions. The proposed Australia-plus model would restrict under-16 stranger communication and livestream creation across services including gaming, default those protections on at ages 16 to 17, and add social-media defaults for autoplay and personalized feeds.",
+      "url": "https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/SocialMediaBanforUnder16s#contribution-27EFB187-0C84-476E-99AE-C0369B17C48D",
+      "citations": [
+        "https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/SocialMediaBanforUnder16s#contribution-27EFB187-0C84-476E-99AE-C0369B17C48D"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Social media definition and gaming feature protections",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ian Murray",
+      "office": "Minister for Creative Industries, Media and Online Safety",
+      "role": "Minister",
+      "span": "Hansard contributions 50893361 and 50893362, original full debate",
+      "target": "V18-GB-50893361-Q"
+    },
+    {
+      "id": "V18-GB-50893363-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-02",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "Tony Vaughan · Possible off-ramp for demonstrably safe social media services",
+      "summary": "Supported a minimum-age restriction with a possible route for platforms to demonstrate safety and regain under-16 access. Asked whether this off-ramp would form part of the initial regulations or subsequent features-and-functions measures.",
+      "url": "https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/SocialMediaBanforUnder16s#contribution-40F280D7-7178-4FD4-9C5E-AD1E2DD64B80",
+      "citations": [
+        "https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/SocialMediaBanforUnder16s#contribution-40F280D7-7178-4FD4-9C5E-AD1E2DD64B80",
+        "https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/SocialMediaBanforUnder16s#contribution-732A9176-8AC3-483E-AE44-B1B3825E0A92"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Possible off-ramp for demonstrably safe social media services",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Tony Vaughan",
+      "office": "House of Commons",
+      "role": "Legislator",
+      "span": "Hansard contributions 50893363 and 50893366, original full debate"
+    },
+    {
+      "id": "V18-GB-50893363-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-02",
+      "kind": "Response",
+      "stage": "Government oral response",
+      "title": "Ian Murray · Possible off-ramp for demonstrably safe social media services",
+      "summary": "Said an off-ramp allowing services a route back was probably not part of the initial December package. Expected discussion alongside later features-and-functions work after spring implementation. The approach was not settled and no exemption criteria were confirmed.",
+      "url": "https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/SocialMediaBanforUnder16s#contribution-64BD7BE8-217F-4BCD-A976-B264E5E806E3",
+      "citations": [
+        "https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/SocialMediaBanforUnder16s#contribution-64BD7BE8-217F-4BCD-A976-B264E5E806E3"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Possible off-ramp for demonstrably safe social media services",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ian Murray",
+      "office": "Minister for Creative Industries, Media and Online Safety",
+      "role": "Minister",
+      "span": "Hansard contributions 50893363 and 50893366, original full debate",
+      "target": "V18-GB-50893363-Q"
+    },
+    {
+      "id": "V18-GB-50893367-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-02",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "Dr Scott Arthur · Ofcom guidance and implementation sequencing",
+      "summary": "Asked when Ofcom would determine individual platforms’ scope and issue implementation guidance in relation to the proposed December regulations.",
+      "url": "https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/SocialMediaBanforUnder16s#contribution-E7C16458-1409-4064-879D-23140401190E",
+      "citations": [
+        "https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/SocialMediaBanforUnder16s#contribution-E7C16458-1409-4064-879D-23140401190E"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Ofcom guidance and implementation sequencing",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dr Scott Arthur",
+      "office": "House of Commons",
+      "role": "Legislator",
+      "span": "Hansard contributions 50893367 and 50893368, original full debate"
+    },
+    {
+      "id": "V18-GB-50893367-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-02",
+      "kind": "Response",
+      "stage": "Government oral response",
+      "title": "Ian Murray · Ofcom guidance and implementation sequencing",
+      "summary": "Expected initial regulations in December 2026 and commencement in late spring 2027. Ofcom would develop implementation guidance, assess service scope and prepare enforcement in the intervening period, alongside government work on further features-and-functions measures. This was the timetable stated at the hearing.",
+      "url": "https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/SocialMediaBanforUnder16s#contribution-F6E5BD0D-7A8B-4C94-8770-CFDC175F6D98",
+      "citations": [
+        "https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/SocialMediaBanforUnder16s#contribution-F6E5BD0D-7A8B-4C94-8770-CFDC175F6D98"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Ofcom guidance and implementation sequencing",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ian Murray",
+      "office": "Minister for Creative Industries, Media and Online Safety",
+      "role": "Minister",
+      "span": "Hansard contributions 50893367 and 50893368, original full debate",
+      "target": "V18-GB-50893367-Q"
+    },
+    {
+      "id": "V18-GB-51082713-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-19",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "Baroness Berger · Timely remedies for children facing online harm",
+      "summary": "Asked what steps government was taking to ensure families and guardians could obtain timely legal remedies when children faced imminent harm online.",
+      "url": "https://hansard.parliament.uk/Lords/2026-11-19/debates/F935142F-7C5A-4492-8B47-4D6BDCBAC4FE/OnlineHarmLegalRemedies#contribution-17B22D5A-16F1-498A-946F-0A60BCED25D8",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-11-19/debates/F935142F-7C5A-4492-8B47-4D6BDCBAC4FE/OnlineHarmLegalRemedies#contribution-17B22D5A-16F1-498A-946F-0A60BCED25D8"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Timely remedies for children facing online harm",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Berger",
+      "office": "House of Lords",
+      "role": "Legislator",
+      "span": "Hansard contributions 51082713 and 51082720, original full debate"
+    },
+    {
+      "id": "V18-GB-51082713-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-19",
+      "kind": "Response",
+      "stage": "Partial government oral response",
+      "title": "Lord Hanson of Flint · Timely remedies for children facing online harm",
+      "summary": "In a collective reply, said police and safeguarding agencies could act without waiting for legal proceedings. Ofcom’s complaints framework review was scheduled for 2029. Cited powers to require independent dispute resolution for category 1 services and consideration of further redress measures.",
+      "url": "https://hansard.parliament.uk/Lords/2026-11-19/debates/F935142F-7C5A-4492-8B47-4D6BDCBAC4FE/OnlineHarmLegalRemedies#contribution-C97E2824-2608-46E4-8E55-EF97CC47BD74",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-11-19/debates/F935142F-7C5A-4492-8B47-4D6BDCBAC4FE/OnlineHarmLegalRemedies#contribution-C97E2824-2608-46E4-8E55-EF97CC47BD74"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Timely remedies for children facing online harm",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Hanson of Flint",
+      "office": "Minister of State, Home Office",
+      "role": "Minister",
+      "span": "Hansard contributions 51082713 and 51082720, original full debate",
+      "target": "V18-GB-51082713-Q"
+    },
+    {
+      "id": "V18-GB-51082721-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-19",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "Baroness Kidron · Individual online safety complaints and Ofcom",
+      "summary": "Asked whether parents lacked an effective remedy because Ofcom does not investigate individual complaints.",
+      "url": "https://hansard.parliament.uk/Lords/2026-11-19/debates/F935142F-7C5A-4492-8B47-4D6BDCBAC4FE/OnlineHarmLegalRemedies#contribution-BAA4BEE3-ACFB-464B-AB7D-911140D906D4",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-11-19/debates/F935142F-7C5A-4492-8B47-4D6BDCBAC4FE/OnlineHarmLegalRemedies#contribution-BAA4BEE3-ACFB-464B-AB7D-911140D906D4"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Individual online safety complaints and Ofcom",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Kidron",
+      "office": "House of Lords",
+      "role": "Legislator",
+      "span": "Hansard contributions 51082721 and 51082722, original full debate"
+    },
+    {
+      "id": "V18-GB-51082721-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-19",
+      "kind": "Response",
+      "stage": "Government oral response",
+      "title": "Lord Hanson of Flint · Individual online safety complaints and Ofcom",
+      "summary": "Acknowledged Ofcom does not examine individual complaints but uses complaints collectively to assess risks and inform enforcement. Encouraged reporting and cited existing enforcement action. Did not announce an individual complaint-handling mechanism.",
+      "url": "https://hansard.parliament.uk/Lords/2026-11-19/debates/F935142F-7C5A-4492-8B47-4D6BDCBAC4FE/OnlineHarmLegalRemedies#contribution-2B18FEFC-1921-48AF-8073-42338615D0A9",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-11-19/debates/F935142F-7C5A-4492-8B47-4D6BDCBAC4FE/OnlineHarmLegalRemedies#contribution-2B18FEFC-1921-48AF-8073-42338615D0A9"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Individual online safety complaints and Ofcom",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Hanson of Flint",
+      "office": "Minister of State, Home Office",
+      "role": "Minister",
+      "span": "Hansard contributions 51082721 and 51082722, original full debate",
+      "target": "V18-GB-51082721-Q"
+    },
+    {
+      "id": "V18-GB-51383350-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-15",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "Rebecca Long Bailey · AI regulatory interventions and open-weight models",
+      "summary": "Asked when the government would intervene to restrict specific AI systems and whether robust domestic and international regulation was intended.",
+      "url": "https://hansard.parliament.uk/Commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/ArtificialIntelligence#contribution-4D6820AD-1D52-4108-A5C0-A60D654D37B7",
+      "citations": [
+        "https://hansard.parliament.uk/Commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/ArtificialIntelligence#contribution-4D6820AD-1D52-4108-A5C0-A60D654D37B7"
+      ],
+      "sectors": [
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "AI regulatory interventions and open-weight models",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Rebecca Long Bailey",
+      "office": "House of Commons",
+      "role": "Legislator",
+      "span": "Hansard contributions 51383350 and 51383351, original full debate"
+    },
+    {
+      "id": "V18-GB-51383350-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-15",
+      "kind": "Response",
+      "stage": "Government oral response",
+      "title": "Kanishka Narayan · AI regulatory interventions and open-weight models",
+      "summary": "Cited existing online-harm, privacy and equality duties and planned cyber-resilience obligations affecting cloud-hosting services. Said government was open to additional regulation where needed and highlighted domestic enforcement challenges for open-weight models. Did not specify intervention criteria.",
+      "url": "https://hansard.parliament.uk/Commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/ArtificialIntelligence#contribution-19DAF953-0586-4CBA-8543-AD0A097D9D55",
+      "citations": [
+        "https://hansard.parliament.uk/Commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/ArtificialIntelligence#contribution-19DAF953-0586-4CBA-8543-AD0A097D9D55"
+      ],
+      "sectors": [
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "AI regulatory interventions and open-weight models",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Parliamentary Under-Secretary of State, Department for Science, Innovation and Technology",
+      "role": "Minister",
+      "span": "Hansard contributions 51383350 and 51383351, original full debate",
+      "target": "V18-GB-51383350-Q"
+    },
+    {
+      "id": "V18-ID-DPR-20261208-SHADIQ-S",
+      "market": "ID",
+      "instrument": "ID-CHILD-PROTECTION-3-2026",
+      "date": "2026-12-08",
+      "kind": "Statement",
+      "stage": "Written faction position; no verified government reply",
+      "title": "M. Shadiq Pasadigoe · NasDem faction on child protection amendment",
+      "summary": "Submitted NasDem’s written faction support for proceeding with the child-protection amendment as a DPR initiative. The faction cited digital manipulation, sexual exploitation, cyberbullying and personal-data misuse, calling for an integrated preventive and adaptive child-rights framework. No ministerial response was recorded.",
+      "url": "https://tvrparlemen.dpr.go.id/berita/perlunya-sistem-perlindungan-anak-yang-terintegrasi-dan-adaptif-terhadap-era-digital-rss-4b03c598f9905f4dad226ef48e3d29a77159fcf6511f78117919ca89968770ae",
+      "citations": [
+        "https://tvrparlemen.dpr.go.id/berita/perlunya-sistem-perlindungan-anak-yang-terintegrasi-dan-adaptif-terhadap-era-digital-rss-4b03c598f9905f4dad226ef48e3d29a77159fcf6511f78117919ca89968770ae"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "NasDem faction on child protection amendment",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "M. Shadiq Pasadigoe",
+      "office": "DPR RI, NasDem faction",
+      "role": "Legislator",
+      "span": "TVR Parliament report published Dec 9 10:39 WIB; paragraphs In dokumen pandangannya and Fraksi Partai NasDem juga menyoroti"
+    },
+    {
+      "id": "V18-ID-DPR-20261201-SITI-Q",
+      "market": "ID",
+      "instrument": "ID-CHILD-PROTECTION-3-2026",
+      "date": "2026-12-01",
+      "kind": "Question",
+      "stage": "Committee question; no attributable government reply",
+      "title": "Siti Aisyah · Child protection implementation and responsibilities",
+      "summary": "Questioned whether continuing child-protection cases reflected inadequate legislation or weak implementation. Urged evaluation and clearer responsibilities for government, families, schools and digital platforms. The December 2 parliamentary report did not identify an attributable ministerial reply.",
+      "url": "https://emedia.dpr.go.id/news/2026/12/02/revisi-uu-perlindungan-anak-harus-jawab-akar-persoalan",
+      "citations": [
+        "https://emedia.dpr.go.id/news/2026/12/02/revisi-uu-perlindungan-anak-harus-jawab-akar-persoalan"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Child protection implementation and responsibilities",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Siti Aisyah",
+      "office": "DPR RI Legislative Body, PDI-P",
+      "role": "Legislator",
+      "span": "DPR report Dec 2; named committee working meeting Dec 1"
+    },
+    {
+      "id": "V18-VN-BVHTTDL-4973-2026-A",
+      "market": "VN",
+      "instrument": "",
+      "date": "2026-08-10",
+      "kind": "Response",
+      "stage": "Published institutional response to voter petition; signature date unavailable",
+      "title": "Ministry of Culture, Sports and Tourism · Online cultural conduct and advertising oversight",
+      "summary": "Responding to a Hanoi constituent petition, the ministry cited advertising legislation and Decision 423/QĐ-BVHTTDL on digital cultural conduct. Described creator training, continued cross-border platform advertising inspections and removal of violating ads. No new law announced. The response was published August 10, 2026.",
+      "url": "https://bvhttdl.gov.vn/tra-loi-kien-nghi-cua-cu-tri-thanh-pho-ha-noi-ve-giai-phap-de-phat-trien-nganh-cong-nghiep-van-hoa-viet-nam.htm",
+      "citations": [
+        "https://bvhttdl.gov.vn/tra-loi-kien-nghi-cua-cu-tri-thanh-pho-ha-noi-ve-giai-phap-de-phat-trien-nganh-cong-nghiep-van-hoa-viet-nam.htm"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Online cultural conduct and advertising oversight",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ministry of Culture, Sports and Tourism",
+      "office": "Vietnamese Ministry of Culture, Sports and Tourism",
+      "role": "Government respondent · institutional",
+      "span": "Letter 4973/BVHTTDL-VP; referral 498/UBDNGS15 June12 2026; portal publication Aug10 2026 10:11 local; paragraph Bên cạnh đó, liên quan đến việc tăng cường..."
+    },
+    {
+      "id": "V18-VN-BTTTT-241-2025-A",
+      "market": "VN",
+      "instrument": "",
+      "date": "2025-01-24",
+      "kind": "Response",
+      "stage": "Institutional written response to voter petition",
+      "title": "Ministry of Information and Communications · Social media account verification and content enforcement",
+      "summary": "Responding to a November 2024 Tiền Giang voter petition, the ministry cited Decree 147, including account verification before posting, commenting, livestreaming or sharing, and plans to strengthen enforcement against violating material within 24 hours. No new duty was announced.",
+      "url": "https://mst.gov.vn/bo-thong-tin-va-truyen-thong-tra-loi-kien-nghi-cua-cu-tri-tinh-tien-giang-gui-toi-truoc-ky-hop-thu-8-quoc-hoi-khoa-xv-197250205165004373.htm",
+      "citations": [
+        "https://mst.gov.vn/bo-thong-tin-va-truyen-thong-tra-loi-kien-nghi-cua-cu-tri-tinh-tien-giang-gui-toi-truoc-ky-hop-thu-8-quoc-hoi-khoa-xv-197250205165004373.htm"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media account verification and content enforcement",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ministry of Information and Communications",
+      "office": "Vietnamese Ministry of Information and Communications",
+      "role": "Government respondent · institutional",
+      "span": "Letter 241/BTTTT-VP Jan24 2025, referral 942/BDN Nov6 2024; publication Feb5 2025 16:49 local; sections Hoàn thiện hành lang pháp lý and Trong thời gian tới"
     }
   ],
   "corrections": {

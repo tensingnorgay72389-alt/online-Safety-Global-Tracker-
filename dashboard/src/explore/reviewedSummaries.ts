@@ -27797,3 +27797,147 @@ Object.assign(verifiedGovernmentLinks, {
     "V17-JP-122104889X02620260715-54-56-Q"
   ]
 })
+
+
+// Source-reviewed historical parliamentary additions.
+Object.assign(politics, {
+  "V18-GB-51175290-Q": {
+    "text": "Asked when the government would use its powers to protect children from harmful chatbot-toy responses, citing safety concerns and potential health-service impacts.",
+    "source": "https://hansard.parliament.uk/Lords/2026-11-26/debates/C7049943-4A40-4AC5-B1A5-B8F1A13BE118/AIsystemsNHSData#contribution-7D5CB0CE-25B5-4AE4-95A9-EC2A42066F1D",
+    "basis": "Reviewed primary source"
+  },
+  "V18-GB-51175290-A": {
+    "text": "Said powers had been taken to extend illegal-harm duties to AI chatbots. Confirmed continuing work on rules for chatbot services not already covered by the Online Safety Act. Did not specify a date for exercising toy-specific powers.",
+    "source": "https://hansard.parliament.uk/Lords/2026-11-26/debates/C7049943-4A40-4AC5-B1A5-B8F1A13BE118/AIsystemsNHSData#contribution-21429E9B-E034-4A5E-90FA-D73A69C6BF6D",
+    "basis": "Reviewed primary source"
+  },
+  "V18-GB-51175292-Q": {
+    "text": "Asked whether the speed of AI development and anticipated risks warranted overarching AI legislation.",
+    "source": "https://hansard.parliament.uk/Lords/2026-11-26/debates/C7049943-4A40-4AC5-B1A5-B8F1A13BE118/AIsystemsNHSData#contribution-08E7EE78-E6C3-4D55-B531-8E0A6B664F3B",
+    "basis": "Reviewed primary source"
+  },
+  "V18-GB-51175292-A": {
+    "text": "Said the government was pursuing responsible development and regulation at the point of use, including further measures through the Cyber Security and Resilience Bill. Committed to acting where needed without announcing an overarching AI Act.",
+    "source": "https://hansard.parliament.uk/Lords/2026-11-26/debates/C7049943-4A40-4AC5-B1A5-B8F1A13BE118/AIsystemsNHSData#contribution-AFDAA9E8-EE30-4EAB-9713-BE6BCB76323C",
+    "basis": "Reviewed primary source"
+  },
+  "V18-GB-51259101-Q": {
+    "text": "Asked how the government would strengthen existing Online Safety Act safeguards, given shortcomings in protections against eating-disorder content.",
+    "source": "https://hansard.parliament.uk/Commons/2026-12-01/debates/51D2EA56-67A9-4411-8502-2F16E0E844B3/SocialMediaEatingDisorderContent#contribution-D23EB05C-6300-4A8B-97B9-1989BA80A755",
+    "basis": "Reviewed primary source"
+  },
+  "V18-GB-51259101-A": {
+    "text": "Said platforms must assess and address algorithmic risks, including children’s exposure to harmful eating-disorder content. Indicated the adult protections discussed would commence in 2027 and that spring feature regulations could provide users greater control over recommender feeds. No final feed rule was announced.",
+    "source": "https://hansard.parliament.uk/Commons/2026-12-01/debates/51D2EA56-67A9-4411-8502-2F16E0E844B3/SocialMediaEatingDisorderContent#contribution-4C04C489-8BF0-483F-8D29-67A51A64EF49",
+    "basis": "Reviewed primary source"
+  },
+  "V18-GB-50893361-Q": {
+    "text": "Asked how the government would define social media given anonymous platforms, evolving online functions and gaming services.",
+    "source": "https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/SocialMediaBanforUnder16s#contribution-984BB65E-43BC-4F41-8817-39D6781BCB3B",
+    "basis": "Reviewed primary source"
+  },
+  "V18-GB-50893361-A": {
+    "text": "Said regulation must accommodate changing service functions. The proposed Australia-plus model would restrict under-16 stranger communication and livestream creation across services including gaming, default those protections on at ages 16 to 17, and add social-media defaults for autoplay and personalized feeds.",
+    "source": "https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/SocialMediaBanforUnder16s#contribution-27EFB187-0C84-476E-99AE-C0369B17C48D",
+    "basis": "Reviewed primary source"
+  },
+  "V18-GB-50893363-Q": {
+    "text": "Supported a minimum-age restriction with a possible route for platforms to demonstrate safety and regain under-16 access. Asked whether this off-ramp would form part of the initial regulations or subsequent features-and-functions measures.",
+    "source": "https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/SocialMediaBanforUnder16s#contribution-40F280D7-7178-4FD4-9C5E-AD1E2DD64B80",
+    "basis": "Reviewed primary source"
+  },
+  "V18-GB-50893363-A": {
+    "text": "Said an off-ramp allowing services a route back was probably not part of the initial December package. Expected discussion alongside later features-and-functions work after spring implementation. The approach was not settled and no exemption criteria were confirmed.",
+    "source": "https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/SocialMediaBanforUnder16s#contribution-64BD7BE8-217F-4BCD-A976-B264E5E806E3",
+    "basis": "Reviewed primary source"
+  },
+  "V18-GB-50893367-Q": {
+    "text": "Asked when Ofcom would determine individual platforms’ scope and issue implementation guidance in relation to the proposed December regulations.",
+    "source": "https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/SocialMediaBanforUnder16s#contribution-E7C16458-1409-4064-879D-23140401190E",
+    "basis": "Reviewed primary source"
+  },
+  "V18-GB-50893367-A": {
+    "text": "Expected initial regulations in December 2026 and commencement in late spring 2027. Ofcom would develop implementation guidance, assess service scope and prepare enforcement in the intervening period, alongside government work on further features-and-functions measures. This was the timetable stated at the hearing.",
+    "source": "https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/SocialMediaBanforUnder16s#contribution-F6E5BD0D-7A8B-4C94-8770-CFDC175F6D98",
+    "basis": "Reviewed primary source"
+  },
+  "V18-GB-51082713-Q": {
+    "text": "Asked what steps government was taking to ensure families and guardians could obtain timely legal remedies when children faced imminent harm online.",
+    "source": "https://hansard.parliament.uk/Lords/2026-11-19/debates/F935142F-7C5A-4492-8B47-4D6BDCBAC4FE/OnlineHarmLegalRemedies#contribution-17B22D5A-16F1-498A-946F-0A60BCED25D8",
+    "basis": "Reviewed primary source"
+  },
+  "V18-GB-51082713-A": {
+    "text": "In a collective reply, said police and safeguarding agencies could act without waiting for legal proceedings. Ofcom’s complaints framework review was scheduled for 2029. Cited powers to require independent dispute resolution for category 1 services and consideration of further redress measures.",
+    "source": "https://hansard.parliament.uk/Lords/2026-11-19/debates/F935142F-7C5A-4492-8B47-4D6BDCBAC4FE/OnlineHarmLegalRemedies#contribution-C97E2824-2608-46E4-8E55-EF97CC47BD74",
+    "basis": "Reviewed primary source"
+  },
+  "V18-GB-51082721-Q": {
+    "text": "Asked whether parents lacked an effective remedy because Ofcom does not investigate individual complaints.",
+    "source": "https://hansard.parliament.uk/Lords/2026-11-19/debates/F935142F-7C5A-4492-8B47-4D6BDCBAC4FE/OnlineHarmLegalRemedies#contribution-BAA4BEE3-ACFB-464B-AB7D-911140D906D4",
+    "basis": "Reviewed primary source"
+  },
+  "V18-GB-51082721-A": {
+    "text": "Acknowledged Ofcom does not examine individual complaints but uses complaints collectively to assess risks and inform enforcement. Encouraged reporting and cited existing enforcement action. Did not announce an individual complaint-handling mechanism.",
+    "source": "https://hansard.parliament.uk/Lords/2026-11-19/debates/F935142F-7C5A-4492-8B47-4D6BDCBAC4FE/OnlineHarmLegalRemedies#contribution-2B18FEFC-1921-48AF-8073-42338615D0A9",
+    "basis": "Reviewed primary source"
+  },
+  "V18-GB-51383350-Q": {
+    "text": "Asked when the government would intervene to restrict specific AI systems and whether robust domestic and international regulation was intended.",
+    "source": "https://hansard.parliament.uk/Commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/ArtificialIntelligence#contribution-4D6820AD-1D52-4108-A5C0-A60D654D37B7",
+    "basis": "Reviewed primary source"
+  },
+  "V18-GB-51383350-A": {
+    "text": "Cited existing online-harm, privacy and equality duties and planned cyber-resilience obligations affecting cloud-hosting services. Said government was open to additional regulation where needed and highlighted domestic enforcement challenges for open-weight models. Did not specify intervention criteria.",
+    "source": "https://hansard.parliament.uk/Commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/ArtificialIntelligence#contribution-19DAF953-0586-4CBA-8543-AD0A097D9D55",
+    "basis": "Reviewed primary source"
+  },
+  "V18-ID-DPR-20261208-SHADIQ-S": {
+    "text": "Submitted NasDem’s written faction support for proceeding with the child-protection amendment as a DPR initiative. The faction cited digital manipulation, sexual exploitation, cyberbullying and personal-data misuse, calling for an integrated preventive and adaptive child-rights framework. No ministerial response was recorded.",
+    "source": "https://tvrparlemen.dpr.go.id/berita/perlunya-sistem-perlindungan-anak-yang-terintegrasi-dan-adaptif-terhadap-era-digital-rss-4b03c598f9905f4dad226ef48e3d29a77159fcf6511f78117919ca89968770ae",
+    "basis": "Reviewed primary source"
+  },
+  "V18-ID-DPR-20261201-SITI-Q": {
+    "text": "Questioned whether continuing child-protection cases reflected inadequate legislation or weak implementation. Urged evaluation and clearer responsibilities for government, families, schools and digital platforms. The December 2 parliamentary report did not identify an attributable ministerial reply.",
+    "source": "https://emedia.dpr.go.id/news/2026/12/02/revisi-uu-perlindungan-anak-harus-jawab-akar-persoalan",
+    "basis": "Reviewed primary source"
+  },
+  "V18-VN-BVHTTDL-4973-2026-A": {
+    "text": "Responding to a Hanoi constituent petition, the ministry cited advertising legislation and Decision 423/QĐ-BVHTTDL on digital cultural conduct. Described creator training, continued cross-border platform advertising inspections and removal of violating ads. No new law announced. The response was published August 10, 2026.",
+    "source": "https://bvhttdl.gov.vn/tra-loi-kien-nghi-cua-cu-tri-thanh-pho-ha-noi-ve-giai-phap-de-phat-trien-nganh-cong-nghiep-van-hoa-viet-nam.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V18-VN-BTTTT-241-2025-A": {
+    "text": "Responding to a November 2024 Tiền Giang voter petition, the ministry cited Decree 147, including account verification before posting, commenting, livestreaming or sharing, and plans to strengthen enforcement against violating material within 24 hours. No new duty was announced.",
+    "source": "https://mst.gov.vn/bo-thong-tin-va-truyen-thong-tra-loi-kien-nghi-cua-cu-tri-tinh-tien-giang-gui-toi-truoc-ky-hop-thu-8-quoc-hoi-khoa-xv-197250205165004373.htm",
+    "basis": "Reviewed primary source"
+  }
+})
+Object.assign(verifiedGovernmentLinks, {
+  "V18-GB-51175290-A": [
+    "V18-GB-51175290-Q"
+  ],
+  "V18-GB-51175292-A": [
+    "V18-GB-51175292-Q"
+  ],
+  "V18-GB-51259101-A": [
+    "V18-GB-51259101-Q"
+  ],
+  "V18-GB-50893361-A": [
+    "V18-GB-50893361-Q"
+  ],
+  "V18-GB-50893363-A": [
+    "V18-GB-50893363-Q"
+  ],
+  "V18-GB-50893367-A": [
+    "V18-GB-50893367-Q"
+  ],
+  "V18-GB-51082713-A": [
+    "V18-GB-51082713-Q"
+  ],
+  "V18-GB-51082721-A": [
+    "V18-GB-51082721-Q"
+  ],
+  "V18-GB-51383350-A": [
+    "V18-GB-51383350-Q"
+  ]
+})
