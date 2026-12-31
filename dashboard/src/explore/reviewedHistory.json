@@ -93059,6 +93059,682 @@
       "historical_not_new": false,
       "alert": false,
       "deadline": ""
+    },
+    {
+      "id": "V13-KR-KR-COMMITTEE-N054548-1416-1419-Q",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-10-07",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "한지아 · Youth reliance on AI companions and mental health",
+      "summary": "Urged a youth AI-use survey and timely response plan before problematic reliance becomes a diagnosed condition, including field-response standards and referral for counseling and treatment. Warned that emotional reliance on chatbots may obscure children’s needs from parents, teachers and clinicians.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchDisp=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=AI+%EC%B1%97%EB%B4%87&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054548&seq=1416",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchDisp=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=AI+%EC%B1%97%EB%B4%87&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054548&seq=1416"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Youth reliance on AI companions and mental health",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "한지아",
+      "office": "National Assembly",
+      "role": "Legislator",
+      "span": "National Assembly Library N054548, turns 1416 to 1419"
+    },
+    {
+      "id": "V13-KR-KR-COMMITTEE-N054548-1416-1419-A",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-10-07",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "정은경 · Youth reliance on AI companions and mental health",
+      "summary": "Agreed that AI reliance is concerning. Said a commissioned mental health survey already included AI-use questions; would seek inclusion in periodic surveys and publish and promote draft generative AI mental health guidance prepared with academic experts. No implementation deadline was promised.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchDisp=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=AI+%EC%B1%97%EB%B4%87&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054548&seq=1416",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchDisp=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=AI+%EC%B1%97%EB%B4%87&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054548&seq=1416"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Youth reliance on AI companions and mental health",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "정은경",
+      "office": "Minister of Health and Welfare",
+      "role": "Minister",
+      "span": "National Assembly Library N054548, turns 1416 to 1419",
+      "target": "V13-KR-KR-COMMITTEE-N054548-1416-1419-Q"
+    },
+    {
+      "id": "V13-KR-KR-COMMITTEE-N054404-1402-1407-Q",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-08-26",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "조인철 · Youth chatbot reliance and social media safeguards",
+      "summary": "Raised children’s emotional reliance on chatbots and harmful synthetic content. Asked for progress on legislative and regulatory safeguards, including consideration of foreign youth social-media restrictions, and pressed the commission to accelerate work.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchDisp=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=AI+%EC%B1%97%EB%B4%87&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054404&seq=1402",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchDisp=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=AI+%EC%B1%97%EB%B4%87&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054404&seq=1402"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Youth chatbot reliance and social media safeguards",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "조인철",
+      "office": "National Assembly",
+      "role": "Legislator",
+      "span": "National Assembly Library N054404, turns 1402 to 1407"
+    },
+    {
+      "id": "V13-KR-KR-COMMITTEE-N054404-1402-1407-A",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-08-26",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "김종철 · Youth chatbot reliance and social media safeguards",
+      "summary": "Agreed that harms to children were increasing. Said the commission was supporting proposed legislation and seeking views from stakeholders, young people, parents, educators and experts, with public deliberation planned for the second half of 2026. No finalized restrictions were announced.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchDisp=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=AI+%EC%B1%97%EB%B4%87&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054404&seq=1402",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchDisp=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=AI+%EC%B1%97%EB%B4%87&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054404&seq=1402"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Youth chatbot reliance and social media safeguards",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "김종철",
+      "office": "Chair of Korea Media and Communications Commission",
+      "role": "Regulator",
+      "span": "National Assembly Library N054404, turns 1402 to 1407",
+      "target": "V13-KR-KR-COMMITTEE-N054404-1402-1407-Q"
+    },
+    {
+      "id": "V13-KR-KR-COMMITTEE-N054744-285-292-Q",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-11-11",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "김남국 · Development-stage social media safeguards",
+      "summary": "Asked the Education Minister about youth social-media bills. Opposed a blanket ban because social media also enables cultural exchange and development; favored protective measures informed by education, overseas examples and children’s developmental needs.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054744&seq=287",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054744&seq=287"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Development-stage social media safeguards",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "김남국",
+      "office": "National Assembly",
+      "role": "Legislator",
+      "span": "National Assembly Library N054744, turns 285 to 292; provisional transcript"
+    },
+    {
+      "id": "V13-KR-KR-COMMITTEE-N054744-285-292-A",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-11-11",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "최교진 · Development-stage social media safeguards",
+      "summary": "Acknowledged benefits and potential harms. Said the ministry and communications regulator were discussing safeguards and researching appropriate restrictions by developmental stage. Expressed hope for legislation reached through social consensus rather than announcing a binding age threshold.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054744&seq=287",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054744&seq=287"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Development-stage social media safeguards",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "최교진",
+      "office": "Minister of Education",
+      "role": "Minister",
+      "span": "National Assembly Library N054744, turns 285 to 292; provisional transcript",
+      "target": "V13-KR-KR-COMMITTEE-N054744-285-292-Q"
+    },
+    {
+      "id": "V13-MY-MY-2025-12-09-DN-Q6-SUP1-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2025-12-09",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "Norhasmimi Abdul Ghani · Accessible child-safety reporting channels",
+      "summary": "Asked how children and parents could report harmful material through channels that are easy to access.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-09",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-09"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Accessible child-safety reporting channels",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Norhasmimi Abdul Ghani",
+      "office": "Dewan Negara · Senator",
+      "role": "Legislator",
+      "span": "Dewan Negara Q6 first supplementary, lines 698 to 716"
+    },
+    {
+      "id": "V13-MY-MY-2025-12-09-DN-Q6-SUP1-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2025-12-09",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "Teo Nie Ching · Accessible child-safety reporting channels",
+      "summary": "Identified MCMC reporting via website, WhatsApp, email and telephone. Said the Safe Internet campaign had reached 8,585 schools and higher education institutions and 394,477 students by December 5, 2025, alongside 472 general programs reaching 288,852 participants.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-09",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-09"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Accessible child-safety reporting channels",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Teo Nie Ching",
+      "office": "Deputy Minister of Communications",
+      "role": "Minister",
+      "span": "Dewan Negara Q6 first supplementary, lines 698 to 716",
+      "target": "V13-MY-MY-2025-12-09-DN-Q6-SUP1-Q"
+    },
+    {
+      "id": "V13-MY-MY-2026-10-29-DR-Q4-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-10-29",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "Idris Ahmad · AI Governance Bill timing and risk-based responsibilities",
+      "summary": "Asked when the AI Governance Bill would be introduced and how it would address AI-enabled fraud, identity misuse and manipulation.",
+      "url": "https://hansard.parlimen.gov.my/en-GB/hansard/dewan-rakyat/2026-10-29",
+      "citations": [
+        "https://hansard.parlimen.gov.my/en-GB/hansard/dewan-rakyat/2026-10-29"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI Governance Bill timing and risk-based responsibilities",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Idris Ahmad",
+      "office": "Dewan Rakyat · Bagan Serai",
+      "role": "Legislator",
+      "span": "Dewan Rakyat Q4, lines 1209 to 1297"
+    },
+    {
+      "id": "V13-MY-MY-2026-10-29-DR-Q4-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-10-29",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "Gobind Singh Deo · AI Governance Bill timing and risk-based responsibilities",
+      "summary": "Expected introduction in early 2027 after 317 responses from 218 entities. Proposed duties would vary by AI lifecycle role, control and risk, including risk management, accountability, incident reporting and corrective responsibilities. No enacted obligations were announced.",
+      "url": "https://hansard.parlimen.gov.my/en-GB/hansard/dewan-rakyat/2026-10-29",
+      "citations": [
+        "https://hansard.parlimen.gov.my/en-GB/hansard/dewan-rakyat/2026-10-29"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "AI Governance Bill timing and risk-based responsibilities",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Gobind Singh Deo",
+      "office": "Minister of Digital",
+      "role": "Minister",
+      "span": "Dewan Rakyat Q4, lines 1209 to 1297",
+      "target": "V13-MY-MY-2026-10-29-DR-Q4-Q"
+    },
+    {
+      "id": "V13-GB-1949489-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-10-15",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "Jess Asato · Sexual relationship chatbots and age-restriction timetable",
+      "summary": "Asked how sexualized AI chatbot services would be defined for proposed under-18 access restrictions and when these restrictions would take effect.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35134",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35134"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Sexual relationship chatbots and age-restriction timetable",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Jess Asato",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "span": "Written question 35134"
+    },
+    {
+      "id": "V13-GB-1949489-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-10-23",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "Ian Murray · Sexual relationship chatbots and age-restriction timetable",
+      "summary": "Confirmed planned restrictions on sexual relationship chatbots and sexually explicit interactions with general-purpose AI models for under-18s. Definitions were still being developed. Said the necessary affirmative secondary legislation would be laid in 2027, not that restrictions were already operative.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35134",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35134"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Sexual relationship chatbots and age-restriction timetable",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ian Murray",
+      "office": "UK Government · Department for Digital, Culture, Media and Sport",
+      "role": "Minister",
+      "span": "Written question 35134",
+      "target": "V13-GB-1949489-Q"
+    },
+    {
+      "id": "V13-GB-1949486-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-10-15",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "Jess Asato · Chatbots simulating child sexual abuse",
+      "summary": "Asked whether the government planned legislation criminalizing AI chatbots that simulate child sexual abuse, including text role-play.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35131",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35131"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Chatbots simulating child sexual abuse",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Jess Asato",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "span": "Written question 35131"
+    },
+    {
+      "id": "V13-GB-1949486-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-10-23",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "Satvir Kaur · Chatbots simulating child sexual abuse",
+      "summary": "Cited planned under-18 restrictions on sexualized chatbot features and powers under the Crime and Policing Act 2026 to extend Online Safety Act illegal-content duties to currently unregulated chatbots. Backed Ofcom enforcement, but did not announce a separate criminal offense.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35131",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35131"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Chatbots simulating child sexual abuse",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Satvir Kaur",
+      "office": "UK Government · Home Office",
+      "role": "Minister",
+      "span": "Written question 35131",
+      "target": "V13-GB-1949486-Q"
+    },
+    {
+      "id": "V13-GB-1918081-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-06-18",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "Lord Storey · Livestreaming and stranger communication safeguards",
+      "summary": "Asked how government intended to enforce restrictions on high-risk online activities, specifically livestreaming and contact with strangers.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-18/HL1118",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-18/HL1118"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Livestreaming and stranger communication safeguards",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Storey",
+      "office": "House of Lords",
+      "role": "Legislator",
+      "span": "Written question HL1118"
+    },
+    {
+      "id": "V13-GB-1918081-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-07-03",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "Baroness Lloyd of Effra · Livestreaming and stranger communication safeguards",
+      "summary": "Said planned livestreaming and stranger communication restrictions, including gaming, would prohibit access under 16 and default off at 16 to 17. Robust age checks would be required, with details in forthcoming regulations. Said the Secretary of State had prioritized enforcement with Ofcom.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-18/HL1118",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-18/HL1118"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Livestreaming and stranger communication safeguards",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Lloyd of Effra",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Minister",
+      "span": "Written question HL1118",
+      "target": "V13-GB-1918081-Q"
+    },
+    {
+      "id": "V13-GB-1917169-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-06-17",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "Wendy Morton · Addictive design features and age-appropriate access",
+      "summary": "Asked whether infinite scrolling, autoplay, recommendation algorithms, streaks, livestreaming and stranger pairing would count as harms in determining age-appropriate access for children.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-17/10625",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-17/10625"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Addictive design features and age-appropriate access",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Wendy Morton",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "span": "Written question 10625"
+    },
+    {
+      "id": "V13-GB-1917169-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-06-26",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "Kanishka Narayan · Addictive design features and age-appropriate access",
+      "summary": "Outlined planned under-16 social-media restrictions and cross-service limits on stranger messaging and livestreaming, including gaming, with defaults off for 16- and 17-year-olds. Said overnight and persuasive-design restrictions for older minors remained under consideration.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-17/10625",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-17/10625"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Addictive design features and age-appropriate access",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "UK Government · Department for Science, Innovation and Technology",
+      "role": "Minister",
+      "span": "Written question 10625",
+      "target": "V13-GB-1917169-Q"
+    },
+    {
+      "id": "V13-GB-1924475-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-07-06",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "Gareth Thomas · Discord and proposed cross-service child safety rules",
+      "summary": "Asked whether Discord had been assessed for inclusion as a social media platform under proposed youth access restrictions.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-06/15906",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-07-06/15906"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Discord and proposed cross-service child safety rules",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Gareth Thomas",
+      "office": "UK Parliament",
+      "role": "Legislator",
+      "span": "Written question 15906"
+    },
+    {
+      "id": "V13-GB-1924475-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-07-16",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "Kanishka Narayan · Discord and proposed cross-service child safety rules",
+      "summary": "Said the proposed social-media model would follow Australia’s user-to-user platform approach with exemptions; regulations would specify final detail. Cited greater restrictions on stranger communications, including games, but did not confirm Discord’s classification.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-06/15906",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-07-06/15906"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Discord and proposed cross-service child safety rules",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "UK Government · Department for Science, Innovation and Technology",
+      "role": "Minister",
+      "span": "Written question 15906",
+      "target": "V13-GB-1924475-Q"
+    },
+    {
+      "id": "V13-EU-E-001790-2026-Q",
+      "market": "EU",
+      "instrument": "",
+      "date": "2026-04-30",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "Afroditi Latinopoulou · Age assurance proportionality and online anonymity",
+      "summary": "Asked how the Commission would prevent mandatory age-verification app use, metadata tracking and profiling, and wider use beyond child protection, raising concerns about anonymity and freedom of expression.",
+      "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-001790/E-10-2026-001790_en.pdf",
+      "citations": [
+        "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-001790/E-10-2026-001790_en.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Age assurance proportionality and online anonymity",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Afroditi Latinopoulou",
+      "office": "European Parliament",
+      "role": "Legislator",
+      "span": "E-001790/2026, original question and answer PDFs, page 1"
+    },
+    {
+      "id": "V13-EU-E-001790-2026-A",
+      "market": "EU",
+      "instrument": "",
+      "date": "2026-06-29",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "Henna Virkkunen · Age assurance proportionality and online anonymity",
+      "summary": "Said DSA guidance favors age verification only where less restrictive safeguards are unavailable. Described anonymous zero-knowledge proofs, no centralized data storage and mandatory implementer data-protection impact assessments. Said the existing online anonymity principle remained unchanged.",
+      "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-001790-ASW/E-10-2026-001790-ASW_en.pdf",
+      "citations": [
+        "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-001790-ASW/E-10-2026-001790-ASW_en.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Age assurance proportionality and online anonymity",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Henna Virkkunen",
+      "office": "Executive Vice-President, European Commission",
+      "role": "Government respondent",
+      "span": "E-001790/2026, original question and answer PDFs, page 1",
+      "target": "V13-EU-E-001790-2026-Q"
+    },
+    {
+      "id": "V13-EU-E-001916-2026-Q",
+      "market": "EU",
+      "instrument": "",
+      "date": "2026-05-08",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "title": "Emmanouil Fragkos · VPN access, age verification and breach liability",
+      "summary": "Asked whether age-verification or DSA policy might restrict VPNs, how anonymous access would be preserved, and who would be legally and financially accountable for a large identification-data breach.",
+      "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-001916/E-10-2026-001916_en.pdf",
+      "citations": [
+        "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-001916/E-10-2026-001916_en.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "VPN access, age verification and breach liability",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Emmanouil Fragkos",
+      "office": "European Parliament",
+      "role": "Legislator",
+      "span": "E-001916/2026, original question and answer PDFs, page 1"
+    },
+    {
+      "id": "V13-EU-E-001916-2026-A",
+      "market": "EU",
+      "instrument": "",
+      "date": "2026-07-01",
+      "kind": "Response",
+      "stage": "Government response",
+      "title": "Henna Virkkunen · VPN access, age verification and breach liability",
+      "summary": "Confirmed no planned EU VPN restrictions. Described device-based anonymous attestations and zero-knowledge proofs; said age checks remained valuable despite possible VPN circumvention. Referred to Articles 11 and 13 of Regulation 910/2014 for identity-system and general liability, respectively.",
+      "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-001916-ASW/E-10-2026-001916-ASW_en.pdf",
+      "citations": [
+        "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-001916-ASW/E-10-2026-001916-ASW_en.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "VPN access, age verification and breach liability",
+      "priority": true,
+      "origin": "Historical review · official parliamentary question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Henna Virkkunen",
+      "office": "Executive Vice-President, European Commission",
+      "role": "Government respondent",
+      "span": "E-001916/2026, original question and answer PDFs, page 1",
+      "target": "V13-EU-E-001916-2026-Q"
+    },
+    {
+      "id": "V13-KR-N054811-272-273-PETITION",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-11-13",
+      "kind": "Statement",
+      "stage": "Petition introduction; no government response",
+      "title": "김선민 · Youth petition on platform design and accountability",
+      "summary": "Introduced a youth petition seeking platform responsibility for compulsive-use designs such as recommendations, autoplay, infinite scrolling and notifications. Called for reducing repeated exposure to harmful content and age-appropriate design rather than a blanket social-media ban. No government response reported.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054811&seq=273",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054811&seq=273"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Youth petition on platform design and accountability",
+      "priority": true,
+      "origin": "Historical review · official provisional committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "김선민",
+      "office": "National Assembly",
+      "role": "Legislator",
+      "span": "National Assembly Library N054811, turns 272 to 273; provisional transcript"
     }
   ],
   "corrections": {
