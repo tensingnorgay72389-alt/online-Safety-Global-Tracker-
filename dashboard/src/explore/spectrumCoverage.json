@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "jurisdictions": 74,
   "withClassified": 74,
-  "named": 1766,
+  "named": 1801,
   "classified": 690,
   "multiActorPropositions": 167,
   "rows": [
@@ -43,7 +43,7 @@
     },
     {
       "market": "GB",
-      "named": 221,
+      "named": 246,
       "classified": 25,
       "propositions": 29,
       "multiActorPropositions": 8
@@ -99,7 +99,7 @@
     },
     {
       "market": "MY",
-      "named": 81,
+      "named": 91,
       "classified": 12,
       "propositions": 18,
       "multiActorPropositions": 6
