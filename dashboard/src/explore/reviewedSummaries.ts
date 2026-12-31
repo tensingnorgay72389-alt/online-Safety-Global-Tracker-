@@ -4332,14 +4332,14 @@ export const politics:Record<string,PoliticalDigest>={
  '271b9e2c555f015627419c99a4d8a9da':d('Murray reiterated the goal of preventing child access without informed parental permission and the implementation plan’s monitoring commitments. He said evidence of progress would be expected at six and twelve months, with possible regulatory intervention. The shared reply did not name specific quantitative success metrics.',written('52246')),
  '930107d85800a1431e203851a7c36a3f':d('McMurdock asked whether the department intended to publish recurring reports on publishers’ adherence to the four-point loot-box plan and resulting outcomes for children and parents. This distinguishes public accountability and disclosure from internal government monitoring of industry commitments.',written('52247')),
  'c4cb386cfb67205a8c31a501f3adfa59':d('Murray said the implementation plan would specify monitoring and compliance reporting, with formal progress evidence at six and twelve months to inform possible direct intervention. Although he described reporting responsibilities and existing advertising rules, his reply did not explicitly commit the department to publish regular reports.',written('52247')),
- '7b1633291ebe722e2f46de3d140d3ac9':d('Anna Sabine welcomed a harms-based approach but warned that account-free access and platforms changing their classification could undermine the restrictions. She asked why gaming services were excluded despite user communication in Roblox, and questioned whether Ofcom had sufficient enforcement resources.',hansard),
- '8bb8265b70beab7cebe5539b2eb33f9d':d('Lisa Nandy said the regulations focused on functions rather than branding. She acknowledged the risks from stranger communication and livestreaming, explaining that the social media restrictions were accelerated. She committed to laying a further package covering games, messaging and marketplaces by May at the latest.',hansard),
- '9afea596c0bb217415234ec25d09fa21':d('Alison Bennett relayed a school concern about the misuse of WhatsApp by eleven- and twelve-year-olds. She challenged the exclusion of messaging services and sought action to help families prevent dependence, bullying and harassment through those applications.',hansard),
- 'a183c182d563536e9f0ddcb28127a9dc':d("Nandy recognized similar concerns from families. She said the next regulations, intended before May, would address stranger communications and livestreaming, applying across messaging services, gaming and marketplaces rather than only conventional social media. This was a policy commitment, not an enacted rule.",hansard),
+ '7b1633291ebe722e2f46de3d140d3ac9':d('Anna Sabine welcomed a harms-based approach but warned that account-free access and platforms changing their classification could undermine the restrictions. She asked why gaming services were excluded despite user communication in Roblox, and questioned whether Ofcom had sufficient enforcement resources.',hansard+'#contribution-8F99E8FA-2A1C-4407-A596-45EB51BA6D18'),
+ '8bb8265b70beab7cebe5539b2eb33f9d':d('Lisa Nandy said the regulations focused on functions rather than branding. She acknowledged the risks from stranger communication and livestreaming, explaining that the social media restrictions were accelerated. She committed to laying a further package covering games, messaging and marketplaces by May at the latest.',hansard+'#contribution-CBDE7738-A567-49CB-9CD2-E099DD2CA05E'),
+ '9afea596c0bb217415234ec25d09fa21':d('Alison Bennett relayed a school concern about the misuse of WhatsApp by eleven- and twelve-year-olds. She challenged the exclusion of messaging services and sought action to help families prevent dependence, bullying and harassment through those applications.',hansard+'#contribution-D23B2FD6-15F9-4A48-B23B-6566CB1995FB'),
+ 'a183c182d563536e9f0ddcb28127a9dc':d("Nandy recognized similar concerns from families. She said the next regulations, intended before May, would address stranger communications and livestreaming, applying across messaging services, gaming and marketplaces rather than only conventional social media. This was a policy commitment, not an enacted rule.",hansard+'#contribution-07E40727-162C-4AD4-9BFA-6548B5D370C5'),
  '01a151f52644dd78b4e631bc056474ad':d("Kirsty Blackman welcomed movement on habit-forming design but argued that sites enabling predatory contact deserved greater focus. She asked ministers to meet cross-party colleagues and address predatory behavior in gaming and other apps alongside measures aimed at addictive features.",hansard),
  'cde7c9571fd83f341d709960f5bccbc7':d('Nandy acknowledged Blackman’s earlier work, agreed to meet and repeated the commitment to introduce further regulations before May. She confirmed the issue was under consideration without providing detailed game-specific safeguards or a separate implementation timetable in that exchange.',hansard),
- 'b2229b090264107d7ea11375b440922e':d('Greg Smith asked about YouTube Kids’ position under the restrictions, citing his family’s experience of harmful material passing filters. He highlighted promotion of games such as Roblox and argued that harmful user-generated material, as well as chat, should be addressed.',hansard),
- '68923807504614a0744d91cb40831cc4':d("Nandy said young people use YouTube to learn and explore creativity, but the general service was in scope and needed to change. She did not consider YouTube Kids currently in scope, while recognizing that the service might still need changes and offering further discussion.",hansard),
+ 'b2229b090264107d7ea11375b440922e':d('Greg Smith asked about YouTube Kids’ position under the restrictions, citing his family’s experience of harmful material passing filters. He highlighted promotion of games such as Roblox and argued that harmful user-generated material, as well as chat, should be addressed.',hansard+'#contribution-51067DF9-884C-41A6-AB40-DBDEB4DE564B'),
+ '68923807504614a0744d91cb40831cc4':d("Nandy said young people use YouTube to learn and explore creativity, but the general service was in scope and needed to change. She did not consider YouTube Kids currently in scope, while recognizing that the service might still need changes and offering further discussion.",hansard+'#contribution-93FBB658-2F23-447C-B259-F8FDBACFD445'),
  '01589a67c2724a08bcbcdfd530fbdbd4':d('Gabriel Lam asked whether companies carrying out age assurance for social media would be prohibited from retaining identity details beyond verification needs, using them for advertising or profiling, or transferring them to third parties for unrelated purposes. His question concerns how age checks could create secondary privacy risks.',sg('mddi-response-to-pq-on-prohibitions-on-misuse-of-identity-data-collected-by-social-media-age-assurance-providers-for-advertising-profiling-and-third-party-transfers')),
  'a43c34e1fde8e10a3e577d75bab907c3':d('MDDI said age-assurance methods must comply with the PDPA and related guidance. Data should no longer be retained when verification and legitimate legal or business needs end. Other uses or disclosure, including profiling, require applicable consent and notification; the answer did not announce an absolute statutory ban.',sg('mddi-response-to-pq-on-prohibitions-on-misuse-of-identity-data-collected-by-social-media-age-assurance-providers-for-advertising-profiling-and-third-party-transfers')),
  '4dd41ae769a8ed8fb8060fc0369d834c':d('Elysa Chen asked whether all designated app stores met the end-March age-assurance deadline, what enforcement would apply to non-compliance, and when equivalent requirements would reach designated social media. She sought both evidence of compliance and clarity about the next regulatory phase.',sg('mddi-s-response-to-pq-on-app-stores--compliance-with-age-assurance-measures-and-enforcement-actions-against-non-compliant-stores')),
@@ -27249,5 +27249,155 @@ Object.assign(verifiedGovernmentLinks, {
   ],
   "V14-GB-120638-120639-A": [
     "V14-GB-120638-120639-Q"
+  ]
+})
+
+
+// Source-reviewed historical parliamentary additions.
+Object.assign(politics, {
+  "V15-GB-GB-51426089-Q": {
+    "text": "Welcomed the draft restrictions but sought a six-month review, age checks using existing account information, safeguards for data retention, clarity on VPNs and logged-out recommendations, Ofcom enforcement and wider chatbot protections.",
+    "source": "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-2C7E0498-29ED-485E-A14A-E0AFDE7D2B02",
+    "basis": "Reviewed primary source"
+  },
+  "V15-GB-GB-51426089-A": {
+    "text": "Committed to ongoing review, not a fixed six-month review. Said companies would use existing data among other methods; lawful retention remains their responsibility. VPNs remain under review; logged-out services are planned for the next tranche, and chatbot rules by summer 2027.",
+    "source": "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-B9422E06-C4FF-493C-AF40-AD917D7A353E",
+    "basis": "Reviewed primary source"
+  },
+  "V15-GB-GB-51426091-Q": {
+    "text": "Asked when Online Safety Act protections would extend to all harmful chatbot content, not only illegal or sexualized material. Called for action on algorithmic and advertising models.",
+    "source": "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-89D37E3F-7E51-4241-8B78-D11CF0105F9B",
+    "basis": "Reviewed primary source"
+  },
+  "V15-GB-GB-51426091-A": {
+    "text": "Said the government intended to address broader chatbot harms by summer 2027 and should consider responsibilities of companies for the products they create and their outcomes, not only platform duties. No final scope or legal text was set.",
+    "source": "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-D642A129-BF04-4F87-B496-EEE4E3588505",
+    "basis": "Reviewed primary source"
+  },
+  "V15-GB-GB-51426108-Q": {
+    "text": "Asked how the government would protect children, particularly those from disadvantaged backgrounds, while preserving free access to educational content on services such as YouTube.",
+    "source": "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-28492113-FA1E-4E4B-914F-15C0EA67C529",
+    "basis": "Reviewed primary source"
+  },
+  "V15-GB-GB-51426108-A": {
+    "text": "Confirmed educational services were deliberately exempted from the proposed age-access regulations, while the Online Safety Act continues to apply. This was not an exemption for YouTube itself.",
+    "source": "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-E72A5DC2-05A4-4282-9248-F938CAA91BC0",
+    "basis": "Reviewed primary source"
+  },
+  "V15-GB-GB-51426111-Q": {
+    "text": "Asked whether dangerous physical and mental health advice offered by chatbots to children would be prioritized in upcoming regulation.",
+    "source": "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-36B4A5A2-CE51-453A-85E8-FA1171818DF3",
+    "basis": "Reviewed primary source"
+  },
+  "V15-GB-GB-51426111-A": {
+    "text": "Confirmed the issue would form part of government policy work before introducing new regulations planned for summer 2027.",
+    "source": "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-C4327657-A871-4DE8-95D7-0E4A0F6CA683",
+    "basis": "Reviewed primary source"
+  },
+  "V15-KR-N054436-169-234-Q": {
+    "text": "Supported exempting identity verification for all-ages games but opposed immediate removal of optional game-time controls, citing parents’ choice, excessive play and paid transactions. Asked the ministry to retain protective measures.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054436&seq=169",
+    "basis": "Reviewed primary source"
+  },
+  "V15-KR-N054436-169-234-A": {
+    "text": "Initially accepted exemptions, then agreed to retain optional game-time selection while removing identity verification. Cited about 3,000 users and existing education and usage or payment notifications. September 3 review of bill 2208363 was deferred, not enacted.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054436&seq=171",
+    "basis": "Reviewed primary source"
+  },
+  "V15-KR-N054436-235-276-Q": {
+    "text": "Questioned whether overseas gaming providers must designate a domestic legal entity capable of providing actual user services and whether business suspension should sanction failures to meet representation duties.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054436&seq=235",
+    "basis": "Reviewed primary source"
+  },
+  "V15-KR-N054436-235-276-A": {
+    "text": "Supported substantive domestic legal-entity representation and considered network handling refusal or suspension more effective against overseas operators than business suspension. The sponsor accepted the amended government text. This was a subcommittee discussion before the October 20 promulgation of Act 22085.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054436&seq=237",
+    "basis": "Reviewed primary source"
+  },
+  "V15-KR-N054436-277-279-Q": {
+    "text": "Asked whether the ministry accepted sanctions for violations of probability-based item disclosure duties and invited the committee to adopt the proposal.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054436&seq=277",
+    "basis": "Reviewed primary source"
+  },
+  "V15-KR-N054436-277-279-A": {
+    "text": "Confirmed acceptance. Earlier testimony described network handling restrictions for games not complying with corrective orders following disclosure violations. The chair announced consolidation of bills 2211759 and 2220858 into a committee proposal. Act 22085 was later promulgated October 20, effective April 21, 2027.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054436&seq=278",
+    "basis": "Reviewed primary source"
+  },
+  "V15-KR-N054884-307-321-Q": {
+    "text": "Sought clarification whether government supported exempting all-ages games from identity checks while retaining optional game-time selection. Agreed with retention of the time-control safeguard.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EA%B2%8C%EC%9E%84+%EC%9D%B4%EC%9A%A9%EC%9E%90+%EB%B3%B4%ED%98%B8&srchQList%5B0%5D.srchDisp=%EA%B2%8C%EC%9E%84+%EC%9D%B4%EC%9A%A9%EC%9E%90+%EB%B3%B4%ED%98%B8&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EA%B2%8C%EC%9E%84+%EC%9D%B4%EC%9A%A9%EC%9E%90+%EB%B3%B4%ED%98%B8&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054884&seq=307",
+    "basis": "Reviewed primary source"
+  },
+  "V15-KR-N054884-307-321-A": {
+    "text": "Confirmed acceptance of identity-verification exemption at signup while retaining game-time selection for youth protection. The chair announced subcommittee approval of revised bill 2208363. Further plenary passage was not verified. This is separate from enacted Act 22085.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EA%B2%8C%EC%9E%84+%EC%9D%B4%EC%9A%A9%EC%9E%90+%EB%B3%B4%ED%98%B8&srchQList%5B0%5D.srchDisp=%EA%B2%8C%EC%9E%84+%EC%9D%B4%EC%9A%A9%EC%9E%90+%EB%B3%B4%ED%98%B8&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EA%B2%8C%EC%9E%84+%EC%9D%B4%EC%9A%A9%EC%9E%90+%EB%B3%B4%ED%98%B8&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054884&seq=310",
+    "basis": "Reviewed primary source"
+  },
+  "V15-KR-N054380-139-147-Q": {
+    "text": "Raised repeated dissemination of illegal sexual material and poor removal by overseas operators. Asked the ministry to track recurring refusals and escalate responses.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054380&seq=139",
+    "basis": "Reviewed primary source"
+  },
+  "V15-KR-N054380-139-147-A": {
+    "text": "Reported overseas-site removal responses at about 18%. Cited the August 20 cross-agency plan to disrupt illegal sites, cut revenues and strengthen investigations and penalties, with frequent interagency coordination. No specific new platform duty was announced.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054380&seq=140",
+    "basis": "Reviewed primary source"
+  },
+  "V15-KR-N054380-451-456-Q": {
+    "text": "Questioned deletion counts as performance indicators when illegal content is repeatedly uploaded and harms the same victims. Called for more meaningful measures of recovery and prevention.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054380&seq=451",
+    "basis": "Reviewed primary source"
+  },
+  "V15-KR-N054380-451-456-A": {
+    "text": "Acknowledged that repeat dissemination remains a distinct problem. Described efforts to prevent redistribution through illegal sites and committed to reviewing performance indicators from the victim’s perspective. No particular new metric was established.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054380&seq=452",
+    "basis": "Reviewed primary source"
+  },
+  "V15-MY-DR-20261103-RAYER-Q": {
+    "text": "Asked whether Malaysia intended to introduce an Australian-style age limit amid concerns about online hate speech involving young people.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-03",
+    "basis": "Reviewed primary source"
+  },
+  "V15-MY-DR-20261103-RAYER-A": {
+    "text": "Said Malaysia’s minimum-age policy was already in force from June 1, 2026, with a transition period and screening of existing accounts. Named Facebook, Instagram, TikTok and YouTube as covered licensed applications service providers.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-03",
+    "basis": "Reviewed primary source"
+  }
+})
+Object.assign(verifiedGovernmentLinks, {
+  "V15-GB-GB-51426089-A": [
+    "V15-GB-GB-51426089-Q"
+  ],
+  "V15-GB-GB-51426091-A": [
+    "V15-GB-GB-51426091-Q"
+  ],
+  "V15-GB-GB-51426108-A": [
+    "V15-GB-GB-51426108-Q"
+  ],
+  "V15-GB-GB-51426111-A": [
+    "V15-GB-GB-51426111-Q"
+  ],
+  "V15-KR-N054436-169-234-A": [
+    "V15-KR-N054436-169-234-Q"
+  ],
+  "V15-KR-N054436-235-276-A": [
+    "V15-KR-N054436-235-276-Q"
+  ],
+  "V15-KR-N054436-277-279-A": [
+    "V15-KR-N054436-277-279-Q"
+  ],
+  "V15-KR-N054884-307-321-A": [
+    "V15-KR-N054884-307-321-Q"
+  ],
+  "V15-KR-N054380-139-147-A": [
+    "V15-KR-N054380-139-147-Q"
+  ],
+  "V15-KR-N054380-451-456-A": [
+    "V15-KR-N054380-451-456-Q"
+  ],
+  "V15-MY-DR-20261103-RAYER-A": [
+    "V15-MY-DR-20261103-RAYER-Q"
   ]
 })

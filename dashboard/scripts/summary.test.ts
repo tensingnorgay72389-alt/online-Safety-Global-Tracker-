@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,462);assert.equal(events.length,3386+positionEvidence.length)
+assert.equal(historical.length,462);assert.equal(events.length,3408+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,151)
@@ -707,3 +707,11 @@ for (const [answer,question] of [["V14-AU-AE2526-244-A", "V14-AU-AE2526-244-Q"],
 assert.ok(byID.get("V14-KR-N054473-288-298-A")?.summary.includes("remained under review"))
 assert.ok(byID.get("V14-AU-AE2526-2187-A")?.summary.includes("not an independently verified total"))
 assert.equal(events.filter(e=>e.id.startsWith("V14-GB-120638-120639-")&&e.kind==="Response").length,1)
+
+// Source-reviewed v15 historical exchanges; exact question/response relation and no weekly re-alert.
+for (const [answer,question] of [["V15-GB-GB-51426089-A", "V15-GB-GB-51426089-Q"], ["V15-GB-GB-51426091-A", "V15-GB-GB-51426091-Q"], ["V15-GB-GB-51426108-A", "V15-GB-GB-51426108-Q"], ["V15-GB-GB-51426111-A", "V15-GB-GB-51426111-Q"], ["V15-KR-N054436-169-234-A", "V15-KR-N054436-169-234-Q"], ["V15-KR-N054436-235-276-A", "V15-KR-N054436-235-276-Q"], ["V15-KR-N054436-277-279-A", "V15-KR-N054436-277-279-Q"], ["V15-KR-N054884-307-321-A", "V15-KR-N054884-307-321-Q"], ["V15-KR-N054380-139-147-A", "V15-KR-N054380-139-147-Q"], ["V15-KR-N054380-451-456-A", "V15-KR-N054380-451-456-Q"], ["V15-MY-DR-20261103-RAYER-A", "V15-MY-DR-20261103-RAYER-Q"]]) {
+  assert.equal(byID.get(answer)?.kind, "Response"); assert.ok(related(byID.get(question)!).some(e=>e.id===answer)); assert.ok(!weekly(byID.get(question)!)&&!weekly(byID.get(answer)!));
+}
+assert.ok(byID.get("V15-KR-N054884-307-321-A")?.summary.includes("Further plenary passage was not verified"))
+assert.equal(byID.get("KR-GAME-7941-2006@22085-effective")?.date,"2027-04-21")
+assert.ok(politics["68923807504614a0744d91cb40831cc4"].source.includes("#contribution-93FBB658"))
