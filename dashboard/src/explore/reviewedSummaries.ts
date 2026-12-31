@@ -35638,3 +35638,953 @@ Object.assign(verifiedGovernmentLinks, {
     "V24-BR-RIC-2640-2026-Q"
   ]
 })
+
+// Additional historical public-source records, approved January 1, 2027.
+Object.assign(politics, {
+  "V24R-GB-1821003-Q": {
+    "text": "Asked whether findings from the completed independent study of industry loot-box self-regulation would be published.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-08/HL9226",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1821003-A": {
+    "text": "Confirmed findings were being finalised and that a report would be published in due course, without specifying a date.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-08/HL9226",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1859371-Q": {
+    "text": "Asked how government was addressing deepfakes, digital impersonation and misuse of personal identity affecting the public and MPs.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-02/96093",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1859371-A": {
+    "text": "Said the Online Safety Act covers deepfakes shared on regulated services if illegal or harmful to children; cited non-consensual intimate-image offences and AI Security Institute risk research.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-02/96093",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1859646-Q": {
+    "text": "Asked whether the UK had discussed lessons from Australia's under-16 social media restrictions.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-02/HL12572",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1859646-A": {
+    "text": "Confirmed ongoing evidence-sharing with Australia under the bilateral online safety and security memorandum; cited its December 10 minimum-age commencement date.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-02/HL12572",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1859694-Q": {
+    "text": "Asked what proportion of UK chatbots use search functionality and whether users are adequately protected.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/96656",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1859694-A": {
+    "text": "Said public-sharing or live-search chatbots are regulated under the Online Safety Act and government is considering wider coverage. Did not give the requested proportion.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/96656",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1859812-Q": {
+    "text": "Asked what measures would prevent discrimination against women in digital spaces.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/96901",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1859812-A": {
+    "text": "Cited Online Safety Act illegal-content duties including harassment and intimate-image abuse, Ofcom guidance for women and girls, monitoring of platforms and a forthcoming cross-government strategy.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/96901",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1859862-Q": {
+    "text": "Asked whether Ofcom fines could be ringfenced for specialist violence-against-women-and-girls services.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/96940",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1859862-A": {
+    "text": "Said fines go into the Consolidated Fund and allocation is for HM Treasury, warning unpredictable fine receipts may not sustain services. Did not specify discussions.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/96940",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1860161-Q": {
+    "text": "Asked how children would be protected from computer-generated child sexual abuse material in private messaging.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/HL12612",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1860161-A": {
+    "text": "Said platform design does not excuse safety duties; Ofcom can issue Section 121 technology notices for accredited detection in private messaging. Ofcom advice was expected by April 2026. Cited proposed Crime and Policing Bill offences and testing defence.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/HL12612",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1861229-Q": {
+    "text": "Asked how government was protecting children online in South Suffolk.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-05/97542",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1861229-A": {
+    "text": "Said regulated services must use highly effective age assurance against the most harmful content and age-appropriate protections against other harms, including violence and bullying; the duties had applied since July 2025.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-05/97542",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1861232-Q": {
+    "text": "Asked how many companies had been fined for age-verification noncompliance.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-05/97497",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1861232-A": {
+    "text": "Pointed to Ofcom's £1 million pornography-provider fine announced December 4, its largest then, without supplying the requested total.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-05/97497",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1861699-Q": {
+    "text": "Asked whether commissioned research on smartphone and social media impacts on children would be published before 2025 ended.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-08/98091",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1861699-A": {
+    "text": "Said the six-month university-led feasibility study examined causal research methods and existing evidence; publication was promised in due course, with no specific date.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-08/98091",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1862238-Q": {
+    "text": "Asked about the adequacy of platforms' risk self-assessments for suicide, self-harm and depression content.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98637",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1862238-A": {
+    "text": "Cited Ofcom’s scrutiny and enforcement responsibility, priority-offence treatment of self-harm, regular meetings and joint evaluation. The same reply was returned for four separate questions; no specific effectiveness assessment or detailed discussion account supplied.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98637",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1862239-Q": {
+    "text": "Asked what assessment government had made of Ofcom's effectiveness against suicide, self-harm and depression-related content.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98638",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1862240-Q": {
+    "text": "Asked about recent discussions with Ofcom concerning children's online safety.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98639",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1862241-Q": {
+    "text": "Asked whether government would assess the adequacy of Ofcom's Online Safety Act enforcement.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98640",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1862279-Q": {
+    "text": "Asked how government would prevent inappropriate restriction or shadow-banning of women's health information on social media.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98650",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1862279-A": {
+    "text": "Said the Online Safety Act does not determine what legal content services allow and requires effective complaints procedures for undue removals. No specific women's health guidance was identified.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98650",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1862396-Q": {
+    "text": "Asked what government was doing about non-sexual deepfakes, digital impersonation and identity misuse.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98393",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1862396-A": {
+    "text": "Said government was exploring synthetic-media detection; Online Safety Act duties cover impersonation constituting existing offences, including certain electoral falsehoods. Cited UK GDPR and Data Protection Act requirements for lawful, fair and transparent processing.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98393",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1862514-Q": {
+    "text": "Asked about a cross-department strategy for children's safe and socially positive AI use.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/HL12778",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1862514-A": {
+    "text": "Cited cross-government coordination, Online Safety Act duties for public-sharing and live-search AI, and education-sector generative AI product safety expectations. No separate new strategy was announced.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/HL12778",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1863000-Q": {
+    "text": "Asked whether government would assess the proportion and characteristics of chatbots using search.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-10/98792",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1863000-A": {
+    "text": "Confirmed assessment of the prevalence and nature of chatbots was ongoing and live-web search functionality is regulated as a search service.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-10/98792",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1863025-Q": {
+    "text": "Asked about manipulation of AI search engines to direct consumers to fraudulent customer-service numbers.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-10/HL12853",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1863025-A": {
+    "text": "Said live-search AI is covered by the Online Safety Act; fraud is a priority offence requiring services to reduce its prevalence and remove content promptly. Cited ongoing work on the Fraud Strategy.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-10/HL12853",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1863508-Q": {
+    "text": "Asked what government was doing about AI videos impersonating doctors to spread health misinformation.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/HL12901",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1863508-A": {
+    "text": "Recognised the threat, encouraged reliance on official NHS sources and said government was working with Ofcom on platform compliance under the Online Safety Act. This was the minister's characterization, not a new statutory duty.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/HL12901",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1863527-Q": {
+    "text": "Asked about measures to protect children from AI-generated online abuse.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/907001",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1863527-A": {
+    "text": "Cited detection benchmarking, proposed Crime and Policing Bill offences targeting AI abuse tools and proposed authorised testing, age assurance for regulated AI services, and review of chatbot coverage, with legislation possible.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/907001",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1863696-Q": {
+    "text": "Asked about Ofcom chatbot classification and review of treatment as search services.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-12/99593",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1863696-A": {
+    "text": "Cited Ofcom's live-internet search interpretation and ongoing government consideration of chatbot coverage and child-safety protections. No details of specific discussions were supplied.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-12/99593",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1864192-Q": {
+    "text": "Asked about government assessment of chatbot influence on UK political campaigns and potential regulation.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-15/100086",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1864192-A": {
+    "text": "Cited AI Security Institute research into AI impacts and said evidence development was essential. Did not provide the requested political-campaign assessment.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-15/100086",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1864214-Q": {
+    "text": "Asked whether government had assessed built-in AI tools to detect cyberbullying and grooming on social platforms.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-15/99877",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1864214-A": {
+    "text": "Cited existing Online Safety Act grooming and bullying protections, Ofcom hash-matching recommendations for child abuse material, potential future code measures and the planned nudification-app ban. No specific AI-tool assessment was given.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-15/99877",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1864557-Q": {
+    "text": "Asked what steps government planned against proliferation of child abuse material through end-to-end encryption.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/100553",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1864557-A": {
+    "text": "Said Online Safety Act duties apply irrespective of technical architecture; Section 121 technology notices may require accredited detection or best endeavours to develop/source technology in private encrypted spaces where necessary and proportionate.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/100553",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1864618-Q": {
+    "text": "Asked how many meetings the Secretary of State had held on chatbot risks to children.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/100586",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1864618-A": {
+    "text": "Confirmed regular meetings with civil society, industry and Ofcom and instructed officials to investigate chatbot coverage under the Online Safety Act. No meeting count was supplied.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/100586",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1864937-Q": {
+    "text": "Asked what discussions government had held with AI companies to prevent chatbots encouraging self-harm.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/100281",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1864937-A": {
+    "text": "Cited regular stakeholder meetings, Online Safety Act obligations for sharing and live-search chatbots and the priority-offence approach to encouragement of self-harm. No company-specific discussions were named.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/100281",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1865084-Q": {
+    "text": "Asked about the scale and impact of AI political misinformation and safeguards for democratic processes.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/HL13055",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1865084-A": {
+    "text": "Said recent elections had not seen anticipated scale and sophistication; cited Online Safety Act illegal electoral disinformation duties, media literacy and the Defending Democracy Taskforce.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/HL13055",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1865136-Q": {
+    "text": "Asked how government was regulating artificial intelligence.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/906996",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1865136-A": {
+    "text": "Cited existing data-protection, competition, equality and sectoral rules, assessment of gaps and the commitment to examine additional protections against chatbot risks.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/906996",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1865138-Q": {
+    "text": "Asked what steps would ensure effective use of Ofcom powers.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/907002",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1865138-A": {
+    "text": "Confirmed written ministerial backing for Ofcom's full powers, cited fines on three services including a £1 million penalty, and welcomed scrutiny of major platforms' illegal terrorist and hate content duties.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/907002",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1865309-Q": {
+    "text": "Asked how government would address online abuse affecting young people.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-17/100853",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1865309-A": {
+    "text": "Cited current platform duties against illegal harassment and harmful content for children. Said largest categorised services would offer adults optional tools against abusive content, with Ofcom consultation forthcoming.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-17/100853",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1865318-Q": {
+    "text": "Asked about effectiveness of Ofcom's response to harmful content.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-17/101125",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1865318-A": {
+    "text": "Cited Ofcom's December 4 progress report but said further action was needed from major services; supported full enforcement powers and cited proposed priority offences involving self-harm, cyberflashing and certain pornography.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-17/101125",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1865480-Q": {
+    "text": "Asked about AI's potential impact on child sexual abuse offending.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-17/101045",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1865480-A": {
+    "text": "Recognised AI-generated abuse risks, including grooming and blackmail, cited detection benchmarking and the proposed Crime and Policing Bill measures. Referred to September 2025 Internet Watch Foundation evidence of material linked to AI chatbots.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-17/101045",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1866058-Q": {
+    "text": "Asked about effectiveness of online harassment measures and future protection.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101341",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1866058-A": {
+    "text": "Cited current Online Safety Act duties and Ofcom surveys, ongoing evaluation framework, future adult user-empowerment controls for largest services and ministerial pressure for timely enforcement.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101341",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1866178-Q": {
+    "text": "Asked about potential role of app-store age verification in improving safety.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101583",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1866178-A": {
+    "text": "Said Ofcom's statutory app-store report would assess age assurance and was due January 2027. The Secretary of State has delegated powers to impose duties after consideration; the evidence call had closed December 1.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101583",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1866200-Q": {
+    "text": "Asked about police-recorded sexual deepfakes and preventive steps.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101639",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1866200-A": {
+    "text": "Said deepfake-specific statistics were not centrally held; cited intimate-image offences, the Data (Use and Access) Act's creation offences and the December 2025 strategy's planned nudification-app ban and exploration of removal routes.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101639",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1866201-Q": {
+    "text": "Asked whether government planned a timetable for implementing the independent pornography review by May 2026.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101640",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1866201-A": {
+    "text": "Cited planned cross-department team examining the review and Crime and Policing Bill proposal to criminalise pornography showing strangulation or suffocation as an Online Safety Act priority offence. No timetable supplied.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101640",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1866370-Q": {
+    "text": "Asked whether government assessed reports of widespread chatbot use for emotional support and social interaction.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/HL13208",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1866370-A": {
+    "text": "Said no such assessment had been made. Cited NHS mental-health service reforms and expanded school and college support, without announcing chatbot-specific policy.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/HL13208",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1876839-Q": {
+    "text": "Asked when the report evaluating industry-led loot-box guidance would be published.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-29/HL14095",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1876839-A": {
+    "text": "Confirmed independent academic study was commissioned after the 2023 guidance's 12-month implementation period and promised publication with next steps in the near future.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-29/HL14095",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1892322-Q": {
+    "text": "Asked what steps government was taking to protect young people online.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-12/908400",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1892322-A": {
+    "text": "Cited priority offences, intimate-image abuse measures and consultation on minimum social-media age and AI-chatbot and gaming restrictions; said government was legislating for rapid action on findings.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-12/908400",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1909752-Q": {
+    "text": "Asked how government would prevent AI tools referring UK consumers to black-market gambling websites.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-05-29/4707",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1909752-A": {
+    "text": "Said regulated AI chatbots must protect users from illegal content; examples of chatbot referrals to illegal gambling would be considered through the Illegal Gambling Taskforce.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-05-29/4707",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1911215-Q": {
+    "text": "Asked whether government assessed generative chatbots facilitating access to unlicensed gambling operators.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-02/5894",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1911215-A": {
+    "text": "Reiterated Online Safety Act illegal-content duties for regulated chatbots and said examples promoting illegal sites to children would inform Illegal Gambling Taskforce next steps.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-02/5894",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1915001-Q": {
+    "text": "Asked whether Online Safety Act powers adequately protect young people.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-10/8893",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1915001-A": {
+    "text": "Cited June 15 consultation response plans: under-16 social-media service restrictions, under-16 restrictions on harmful functionalities elsewhere and under-18 restrictions on relationship chatbots.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-10/8893",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1917661-Q": {
+    "text": "Asked how AI and neuroscience research could improve understanding of digital content's developmental effects.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-17/HL1078",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1917661-A": {
+    "text": "Cited revised education AI product safety standards on cognitive and emotional wellbeing, proposed age 18 for romantic-companion chatbots and under-18 intimate-functionality restrictions for other chatbots, plus cross-department neuroscience evidence work.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-17/HL1078",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1922697-Q": {
+    "text": "Asked about progress responding to the Growing up in the online world consultation.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-25/900739",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1922697-A": {
+    "text": "Confirmed June 15 plans for under-16 social-media restrictions and bans on livestreaming and stranger communication on services including games, plus under-18 sexualised-chatbot restrictions; regulations intended by year-end.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-25/900739",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1950201-Q": {
+    "text": "Asked when mandatory breaks for minors would apply, which services would be covered, and about harmful mental-health advice.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-19/HL4264",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1950201-A": {
+    "text": "Confirmed commitment to mandatory breaks for under-18s and stronger action against inaccurate or harmful mental-health advice; targeted regulation remained under development and no implementation date or scope details were provided.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-19/HL4264",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1952834-Q": {
+    "text": "Asked how AI-supported mental-health services would complement human care for children.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-23/HL4492",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1952834-A": {
+    "text": "Reproduced prior answers on clinically led human support and public chatbots not regulated as medical devices, and added that government had taken powers to extend illegal-content duties to unregulated AI chatbots and committed to mandatory breaks for under-18s.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-23/HL4492",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1954571-Q": {
+    "text": "Asked how government would combat AI-driven electoral disinformation.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-28/HL4677",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1954571-A": {
+    "text": "Cited Joint Election Security and Preparedness Unit coordination and monitoring, the Online Safety Act's illegal disinformation duties and horizon scanning with experts.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-28/HL4677",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1966076-Q": {
+    "text": "Asked how government was working with industry to support parents' use of controls.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47908",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1966076-A": {
+    "text": "Confirmed regular industry engagement and practical parental-control advice through the Kids Online Safety Hub, accessed by tens of thousands of parents.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47908",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1967289-Q": {
+    "text": "Asked if safety-by-design duties would be strengthened for eating-disorder and body-image harms.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49045",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1967289-A": {
+    "text": "Cited existing child protection duties for all regulated services regardless of size, including prevention of eating-disorder promotion; adult user-empowerment duties were expected in 2027. No new legislative commitment was made.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49045",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1967549-Q": {
+    "text": "Asked when Sir Ian Cheshire's enforcement-powers review would be published.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48806",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1967549-A": {
+    "text": "Said the review would be published before year-end and expected Ofcom to implement recommendations as soon as possible.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48806",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1967946-Q": {
+    "text": "Asked how government would ensure timely Ofcom responses when reported priority-offence content was not removed.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49447",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1967946-A": {
+    "text": "Said repeated failures to act on reports can indicate systemic problems; expected Ofcom to prioritise serious risks and systemic failures and called for faster, decisive enforcement.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49447",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1970973-Q": {
+    "text": "Asked how government ensures social-media advertising spend does not fund hateful-content creators.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52061",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1970973-A": {
+    "text": "Cited centralised media buying, spending controls, due diligence and the SAFER assessment process.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52061",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1971979-Q": {
+    "text": "Asked whether government assesses trends in disclosure of government-funded influencer posts.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52530",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-1971979-A": {
+    "text": "Said government-engaged influencers must comply with advertising and consumer-protection disclosure rules, but government does not formally assess or centrally track individual influencer disclosures.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52530",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-50920381-Q": {
+    "text": "Asked why no platform was categorised solely by risk or functionality and why small high-harm services remained outside Category 1.",
+    "source": "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-2317D552-358C-4494-8834-ED0CBE27C39E",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-50920381-A": {
+    "text": "Said Category 1 thresholds combine user numbers and functionalities, with a minimum of seven million monthly UK users; smaller services remain subject to illegal-content and child-safety duties.",
+    "source": "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-E51C9C39-5102-438C-96D6-197D2431DAB3",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-50920383-Q": {
+    "text": "Asked whether risk- or functionality-based categorisation would give Ofcom greater flexibility against small high-harm services.",
+    "source": "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-504E8C8E-EBAF-4697-8653-DA15BEF37988",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-50920383-A": {
+    "text": "Said government had considered risky-service categories but not found workable conditions. Ofcom had monitored or engaged 14 high-risk services, some of which geo-blocked UK access. Categorisation does not determine whether services are regulated.",
+    "source": "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-E8A56A52-CA2F-4E72-B823-629A9E302907",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-50920388-Q": {
+    "text": "Asked whether Ofcom powers against small pro-eating-disorder forums were under review.",
+    "source": "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-95706820-4C73-4161-B725-A774948C7C46",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-50920388-A": {
+    "text": "Said Ofcom’s small-services taskforce targets priority harms including eating-disorder forums, suicide and self-harm; the chair was reviewing enforcement capabilities and government was discussing further measures.",
+    "source": "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-4C27E670-621A-4702-98EB-9CF9AA1A824E",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-50920397-Q": {
+    "text": "Asked for a fixed review date for categorisation thresholds informed by harm rather than user numbers.",
+    "source": "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-F7C89B35-F2DB-4C41-BAB8-C84772F8F8B9",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-50920397-A": {
+    "text": "Said categorisation duties were expected in 2027 and emphasised existing safety duties for small risky services. No fixed review date given.",
+    "source": "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-7B92ADDA-E6B0-40C1-A0C2-D9318CEB83B2",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-50920399-Q": {
+    "text": "Asked how Ofcom and consumer authorities were addressing harmful AI responses in toys intended for young children.",
+    "source": "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-B36BD654-B957-4D7C-9D31-B60962E8A794",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-50920399-A": {
+    "text": "Said the issue crosses several regulatory activities and promised a written follow-up. Referred generally to restricting harmful services, without specific toy safeguards.",
+    "source": "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-A8CB9E53-B17E-4FED-9C4E-D0C51B5EE2D6",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-53537-S": {
+    "text": "Said consultation exceeded 100,000 responses; pledged further under-16 age or functionality restrictions, a response before summer recess and regulations before year-end. Options included addictive features, curfews, minimum ages, age assurance and chatbot protections.",
+    "source": "https://committees-api.parliament.uk/api/Publications/53537/Document/298992/OriginalFormat",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-53784-S": {
+    "text": "Reported over 116,000 consultation contributors and 90% parental support among respondents for an under-16 ban; outlined proposed age assurance, social-media account restrictions, gaming stranger-contact and livestreaming safeguards, teen defaults and under-18 sexualised-chatbot controls.",
+    "source": "https://committees-api.parliament.uk/api/Publications/53784/Document/299989/OriginalFormat",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-18023-Q5-Q": {
+    "text": "Asked whether systems, algorithms, addictive design and age-appropriate design should take precedence over bans.",
+    "source": "https://committees-api.parliament.uk/api/OralEvidence/18023/Document/Html",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-18023-Q5-A": {
+    "text": "Said bans were not a complete solution and system-level safeguards and protection through age 18 were essential. Referred to her discussions with Australian counterparts.",
+    "source": "https://committees-api.parliament.uk/api/OralEvidence/18023/Document/Html",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-18344-FLEET-Q": {
+    "text": "Asked major providers for specific evidence that current age-assurance systems appropriately protect children and challenged them over responsibility for safeguards.",
+    "source": "https://committees-api.parliament.uk/api/OralEvidence/18344/Document/Html",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-18344-ROBLOX-A": {
+    "text": "Described Persona video-selfie age estimation, behavioural signals and additional checks or ID if anomalies appear. Said responsibility is shared and emphasised data minimisation.",
+    "source": "https://committees-api.parliament.uk/api/OralEvidence/18344/Document/Html",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-18344-GOOGLE-A": {
+    "text": "Described self-declared age, parent-linked accounts for under-13s, inferred age and hard ID checks for suspected underage uploads. Said adult-only Play Store apps require verified age and age signals are being developed for app developers.",
+    "source": "https://committees-api.parliament.uk/api/OralEvidence/18344/Document/Html",
+    "basis": "Reviewed primary source"
+  },
+  "V24R-GB-18344-META-A": {
+    "text": "Described layered Yoti facial estimation, parental vouching and AI-powered age detection; argued additional device- and operating-system-level verification would complement existing checks.",
+    "source": "https://committees-api.parliament.uk/api/OralEvidence/18344/Document/Html",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-negara-2025-03-04-Q12-turn225-Q": {
+    "text": "Asked whether Malaysia planned a statutory minimum age for social media accounts.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-03-04#225",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-negara-2025-03-04-Q12-turn225-A": {
+    "text": "Cited 2025 licensing and best-practice child-safety measures. Said prevailing age 13 derives from platform terms; Malaysia needed careful analysis of psychological effects and access to information before fixing a minimum age.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-03-04#227",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-rakyat-2025-08-07-Q14-turn275-Q": {
+    "text": "Asked how MCMC would improve monitoring of online gambling, scams, bullying and misinformation.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-07#275",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-rakyat-2025-08-07-Q14-turn275-A": {
+    "text": "Reported platform removal, following MCMC requests, of 321,012 gambling, 119,273 scam, 43,585 offensive, 35,420 bullying/harassment and 38,818 false-content items from January 2022 through August 1, 2025. Cited agency cooperation and AIFA fact-checking.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-07#276",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-rakyat-2025-10-28-Q9-turn203-Q": {
+    "text": "Asked how legal, psychological and social AI risks are identified and about national risk governance.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-28#203",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-rakyat-2025-10-28-Q9-turn203-A": {
+    "text": "Said NAIO was developing risk classification emphasizing high-impact uses and a comprehensive AI governance act. Proposed central incidents repository for AI failures and harms to inform continuous framework improvement.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-28#204",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-negara-2025-12-04-Q8-turn174-Q": {
+    "text": "Asked about measures to counter false social-media information harming social cohesion and whether existing laws suffice.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-04#174",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-negara-2025-12-04-Q8-turn174-A": {
+    "text": "In a collective answer, reported 58,268 removal requests for false content and 49,810 removals (85%) from January 2022 to November 30, 2025. Cited platform engagement and AI-supported fact-checking. Said MCMC was developing subsidiary online safety risk-management codes.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-04#178",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-rakyat-2026-01-22-Q2-turn31-Q": {
+    "text": "Asked about regulatory follow-up after temporary Grok restriction and long-term protection of vulnerable users.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-22#31",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-rakyat-2026-01-22-Q2-turn31-A": {
+    "text": "Reported January 3 and 8 notices to X and xAI, temporary access restriction January 11, further January 16 moderation notice, and January 21 meeting. X representatives reported safety changes; MCMC sought formal documentation to assess effectiveness.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-22#33",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-rakyat-2026-01-29-Q1-turn86-Q": {
+    "text": "Asked how universities ensure graduates retain skills without excessive reliance on AI.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-29#86",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-rakyat-2026-01-29-Q1-turn86-A": {
+    "text": "Described AI as educational support, not a substitute for core intellectual skills. Cited generative AI guidance developed following MQA Advisory Note 2/2023 to preserve academic integrity and responsible, ethical use.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-29#88",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-negara-2026-03-03-Q8-turn127-Q": {
+    "text": "Asked about licensing and child/family protection and a framework for AI misuse, deepfakes and digital defamation.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-03#127",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-negara-2026-03-03-Q8-turn127-A": {
+    "text": "Confirmed qualifying services with eight million Malaysian users deemed ASP(C) registered under CMA section 46A from January 1, 2026. Planned AI governance legislation covering developer/deployer accountability, proactive risk management and incident reporting.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-03#130",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-rakyat-2026-06-29-DEBATE-turn431-S": {
+    "text": "Supported extending child sexual offence jurisdiction abroad; called for proactive platform detection and prompt reporting of exploitative material, forensic capacity, cross-border cooperation and timely victim-content removal. No individualized answer established.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-29#435",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-rakyat-2026-06-30-Q5-turn165-Q": {
+    "text": "Asked about digital literacy, verification, labeling and regulatory action against convincing deepfakes.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-30#165",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-rakyat-2026-06-30-Q5-turn165-A": {
+    "text": "Said the June 1 Risk Mitigation Code under ONSA applies to licensed ASPs and CASPs, requiring risk mitigation through design and systems including labeling and marking AI-generated or manipulated material. Cited MCMC technical and forensic support.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-30#166",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-negara-2026-07-30-Q5-turn60-Q": {
+    "text": "Asked whether a cross-executive/parliamentary consultative council could address polarizing race, religion and royalty misinformation on social media.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-07-30#60",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-negara-2026-07-30-Q5-turn60-A": {
+    "text": "Described existing national unity and interfaith councils, state coordination, a multi-agency unity committee and bipartisan parliamentary group. Did not announce the requested new council or specific platform rules.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-07-30#61",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-rakyat-2026-11-17-Q6-turn174-Q": {
+    "text": "Asked about government strategy against synthetic news, deepfake impersonation and scams.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-17#174",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-rakyat-2026-11-17-Q6-turn174-A": {
+    "text": "Cited CMA section 233, ONSA and Risk Mitigation Code requiring clear labels for realistic AI-generated/manipulated media. Reported 13,883 deepfake removals January 2024–October 31, 2026, including 1,178 involving political leaders; 61 AI misuse investigations in 2025–October 2026.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-17#175",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-rakyat-2026-11-26-Q2-turn91-Q": {
+    "text": "Asked for 2026 child cyberbullying, sexual exploitation and harmful-content statistics, and licensing framework effectiveness.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-26#91",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-rakyat-2026-11-26-Q2-turn91-A": {
+    "text": "Reported 40,214 bullying content removals across all ages and 55 grossly offensive child-related removals by November 15. Distinguished removals from victims or criminal cases; described joint child exploitation operations and continuing assessment of licensed-provider compliance.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-26#92",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-rakyat-2026-12-08-Q3-turn107-Q": {
+    "text": "Asked how DELIMa 3.0 AI assessment and analytics are subject to human review, data protection and accuracy auditing.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-12-08#107",
+    "basis": "Reviewed primary source"
+  },
+  "V25-MY-dewan-rakyat-2026-12-08-Q3-turn107-A": {
+    "text": "Said AI is an assessment assistant and teachers retain final review and grading authority. Ministry conducts periodic algorithm accuracy reviews with technical partners under AI literacy guidance effective May 8, 2026; emphasized fairness and bias reduction.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-12-08#109",
+    "basis": "Reviewed primary source"
+  }
+})
+Object.assign(verifiedGovernmentLinks, {
+  "V24R-GB-1821003-A": [
+    "V24R-GB-1821003-Q"
+  ],
+  "V24R-GB-1859371-A": [
+    "V24R-GB-1859371-Q"
+  ],
+  "V24R-GB-1859646-A": [
+    "V24R-GB-1859646-Q"
+  ],
+  "V24R-GB-1859694-A": [
+    "V24R-GB-1859694-Q"
+  ],
+  "V24R-GB-1859812-A": [
+    "V24R-GB-1859812-Q"
+  ],
+  "V24R-GB-1859862-A": [
+    "V24R-GB-1859862-Q"
+  ],
+  "V24R-GB-1860161-A": [
+    "V24R-GB-1860161-Q"
+  ],
+  "V24R-GB-1861229-A": [
+    "V24R-GB-1861229-Q"
+  ],
+  "V24R-GB-1861232-A": [
+    "V24R-GB-1861232-Q"
+  ],
+  "V24R-GB-1861699-A": [
+    "V24R-GB-1861699-Q"
+  ],
+  "V24R-GB-1862238-A": [
+    "V24R-GB-1862238-Q",
+    "V24R-GB-1862239-Q",
+    "V24R-GB-1862240-Q",
+    "V24R-GB-1862241-Q"
+  ],
+  "V24R-GB-1862279-A": [
+    "V24R-GB-1862279-Q"
+  ],
+  "V24R-GB-1862396-A": [
+    "V24R-GB-1862396-Q"
+  ],
+  "V24R-GB-1862514-A": [
+    "V24R-GB-1862514-Q"
+  ],
+  "V24R-GB-1863000-A": [
+    "V24R-GB-1863000-Q"
+  ],
+  "V24R-GB-1863025-A": [
+    "V24R-GB-1863025-Q"
+  ],
+  "V24R-GB-1863508-A": [
+    "V24R-GB-1863508-Q"
+  ],
+  "V24R-GB-1863527-A": [
+    "V24R-GB-1863527-Q"
+  ],
+  "V24R-GB-1863696-A": [
+    "V24R-GB-1863696-Q"
+  ],
+  "V24R-GB-1864192-A": [
+    "V24R-GB-1864192-Q"
+  ],
+  "V24R-GB-1864214-A": [
+    "V24R-GB-1864214-Q"
+  ],
+  "V24R-GB-1864557-A": [
+    "V24R-GB-1864557-Q"
+  ],
+  "V24R-GB-1864618-A": [
+    "V24R-GB-1864618-Q"
+  ],
+  "V24R-GB-1864937-A": [
+    "V24R-GB-1864937-Q"
+  ],
+  "V24R-GB-1865084-A": [
+    "V24R-GB-1865084-Q"
+  ],
+  "V24R-GB-1865136-A": [
+    "V24R-GB-1865136-Q"
+  ],
+  "V24R-GB-1865138-A": [
+    "V24R-GB-1865138-Q"
+  ],
+  "V24R-GB-1865309-A": [
+    "V24R-GB-1865309-Q"
+  ],
+  "V24R-GB-1865318-A": [
+    "V24R-GB-1865318-Q"
+  ],
+  "V24R-GB-1865480-A": [
+    "V24R-GB-1865480-Q"
+  ],
+  "V24R-GB-1866058-A": [
+    "V24R-GB-1866058-Q"
+  ],
+  "V24R-GB-1866178-A": [
+    "V24R-GB-1866178-Q"
+  ],
+  "V24R-GB-1866200-A": [
+    "V24R-GB-1866200-Q"
+  ],
+  "V24R-GB-1866201-A": [
+    "V24R-GB-1866201-Q"
+  ],
+  "V24R-GB-1866370-A": [
+    "V24R-GB-1866370-Q"
+  ],
+  "V24R-GB-1876839-A": [
+    "V24R-GB-1876839-Q"
+  ],
+  "V24R-GB-1892322-A": [
+    "V24R-GB-1892322-Q"
+  ],
+  "V24R-GB-1909752-A": [
+    "V24R-GB-1909752-Q"
+  ],
+  "V24R-GB-1911215-A": [
+    "V24R-GB-1911215-Q"
+  ],
+  "V24R-GB-1915001-A": [
+    "V24R-GB-1915001-Q"
+  ],
+  "V24R-GB-1917661-A": [
+    "V24R-GB-1917661-Q"
+  ],
+  "V24R-GB-1922697-A": [
+    "V24R-GB-1922697-Q"
+  ],
+  "V24R-GB-1950201-A": [
+    "V24R-GB-1950201-Q"
+  ],
+  "V24R-GB-1952834-A": [
+    "V24R-GB-1952834-Q"
+  ],
+  "V24R-GB-1954571-A": [
+    "V24R-GB-1954571-Q"
+  ],
+  "V24R-GB-1966076-A": [
+    "V24R-GB-1966076-Q"
+  ],
+  "V24R-GB-1967289-A": [
+    "V24R-GB-1967289-Q"
+  ],
+  "V24R-GB-1967549-A": [
+    "V24R-GB-1967549-Q"
+  ],
+  "V24R-GB-1967946-A": [
+    "V24R-GB-1967946-Q"
+  ],
+  "V24R-GB-1970973-A": [
+    "V24R-GB-1970973-Q"
+  ],
+  "V24R-GB-1971979-A": [
+    "V24R-GB-1971979-Q"
+  ],
+  "V24R-GB-50920381-A": [
+    "V24R-GB-50920381-Q"
+  ],
+  "V24R-GB-50920383-A": [
+    "V24R-GB-50920383-Q"
+  ],
+  "V24R-GB-50920388-A": [
+    "V24R-GB-50920388-Q"
+  ],
+  "V24R-GB-50920397-A": [
+    "V24R-GB-50920397-Q"
+  ],
+  "V24R-GB-50920399-A": [
+    "V24R-GB-50920399-Q"
+  ],
+  "V25-MY-dewan-negara-2025-03-04-Q12-turn225-A": [
+    "V25-MY-dewan-negara-2025-03-04-Q12-turn225-Q"
+  ],
+  "V25-MY-dewan-rakyat-2025-08-07-Q14-turn275-A": [
+    "V25-MY-dewan-rakyat-2025-08-07-Q14-turn275-Q"
+  ],
+  "V25-MY-dewan-rakyat-2025-10-28-Q9-turn203-A": [
+    "V25-MY-dewan-rakyat-2025-10-28-Q9-turn203-Q"
+  ],
+  "V25-MY-dewan-rakyat-2026-01-22-Q2-turn31-A": [
+    "V25-MY-dewan-rakyat-2026-01-22-Q2-turn31-Q"
+  ],
+  "V25-MY-dewan-rakyat-2026-01-29-Q1-turn86-A": [
+    "V25-MY-dewan-rakyat-2026-01-29-Q1-turn86-Q"
+  ],
+  "V25-MY-dewan-negara-2026-03-03-Q8-turn127-A": [
+    "V25-MY-dewan-negara-2026-03-03-Q8-turn127-Q"
+  ],
+  "V25-MY-dewan-rakyat-2026-06-30-Q5-turn165-A": [
+    "V25-MY-dewan-rakyat-2026-06-30-Q5-turn165-Q"
+  ],
+  "V25-MY-dewan-negara-2026-07-30-Q5-turn60-A": [
+    "V25-MY-dewan-negara-2026-07-30-Q5-turn60-Q"
+  ],
+  "V25-MY-dewan-rakyat-2026-11-17-Q6-turn174-A": [
+    "V25-MY-dewan-rakyat-2026-11-17-Q6-turn174-Q"
+  ],
+  "V25-MY-dewan-rakyat-2026-11-26-Q2-turn91-A": [
+    "V25-MY-dewan-rakyat-2026-11-26-Q2-turn91-Q"
+  ],
+  "V25-MY-dewan-rakyat-2026-12-08-Q3-turn107-A": [
+    "V25-MY-dewan-rakyat-2026-12-08-Q3-turn107-Q"
+  ]
+})

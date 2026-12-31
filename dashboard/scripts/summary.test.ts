@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,462);assert.equal(events.length,4719+positionEvidence.length)
+assert.equal(historical.length,462);assert.equal(events.length,4867+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,151)
@@ -3532,4 +3532,367 @@ for (const [answer,questions] of Object.entries({
 })) {
   assert.equal(byID.get(answer)?.kind,"Response");
   for (const q of questions) { assert.equal(byID.get(q)?.kind,"Question"); assert.ok(related(byID.get(q)!).some(e=>e.id===answer)); }
+}
+
+// Approved supplemental historical records are source-linked, searchable, and unalerted.
+for (const id of [
+  "V24R-GB-1821003-Q",
+  "V24R-GB-1821003-A",
+  "V24R-GB-1859371-Q",
+  "V24R-GB-1859371-A",
+  "V24R-GB-1859646-Q",
+  "V24R-GB-1859646-A",
+  "V24R-GB-1859694-Q",
+  "V24R-GB-1859694-A",
+  "V24R-GB-1859812-Q",
+  "V24R-GB-1859812-A",
+  "V24R-GB-1859862-Q",
+  "V24R-GB-1859862-A",
+  "V24R-GB-1860161-Q",
+  "V24R-GB-1860161-A",
+  "V24R-GB-1861229-Q",
+  "V24R-GB-1861229-A",
+  "V24R-GB-1861232-Q",
+  "V24R-GB-1861232-A",
+  "V24R-GB-1861699-Q",
+  "V24R-GB-1861699-A",
+  "V24R-GB-1862238-Q",
+  "V24R-GB-1862238-A",
+  "V24R-GB-1862239-Q",
+  "V24R-GB-1862240-Q",
+  "V24R-GB-1862241-Q",
+  "V24R-GB-1862279-Q",
+  "V24R-GB-1862279-A",
+  "V24R-GB-1862396-Q",
+  "V24R-GB-1862396-A",
+  "V24R-GB-1862514-Q",
+  "V24R-GB-1862514-A",
+  "V24R-GB-1863000-Q",
+  "V24R-GB-1863000-A",
+  "V24R-GB-1863025-Q",
+  "V24R-GB-1863025-A",
+  "V24R-GB-1863508-Q",
+  "V24R-GB-1863508-A",
+  "V24R-GB-1863527-Q",
+  "V24R-GB-1863527-A",
+  "V24R-GB-1863696-Q",
+  "V24R-GB-1863696-A",
+  "V24R-GB-1864192-Q",
+  "V24R-GB-1864192-A",
+  "V24R-GB-1864214-Q",
+  "V24R-GB-1864214-A",
+  "V24R-GB-1864557-Q",
+  "V24R-GB-1864557-A",
+  "V24R-GB-1864618-Q",
+  "V24R-GB-1864618-A",
+  "V24R-GB-1864937-Q",
+  "V24R-GB-1864937-A",
+  "V24R-GB-1865084-Q",
+  "V24R-GB-1865084-A",
+  "V24R-GB-1865136-Q",
+  "V24R-GB-1865136-A",
+  "V24R-GB-1865138-Q",
+  "V24R-GB-1865138-A",
+  "V24R-GB-1865309-Q",
+  "V24R-GB-1865309-A",
+  "V24R-GB-1865318-Q",
+  "V24R-GB-1865318-A",
+  "V24R-GB-1865480-Q",
+  "V24R-GB-1865480-A",
+  "V24R-GB-1866058-Q",
+  "V24R-GB-1866058-A",
+  "V24R-GB-1866178-Q",
+  "V24R-GB-1866178-A",
+  "V24R-GB-1866200-Q",
+  "V24R-GB-1866200-A",
+  "V24R-GB-1866201-Q",
+  "V24R-GB-1866201-A",
+  "V24R-GB-1866370-Q",
+  "V24R-GB-1866370-A",
+  "V24R-GB-1876839-Q",
+  "V24R-GB-1876839-A",
+  "V24R-GB-1892322-Q",
+  "V24R-GB-1892322-A",
+  "V24R-GB-1909752-Q",
+  "V24R-GB-1909752-A",
+  "V24R-GB-1911215-Q",
+  "V24R-GB-1911215-A",
+  "V24R-GB-1915001-Q",
+  "V24R-GB-1915001-A",
+  "V24R-GB-1917661-Q",
+  "V24R-GB-1917661-A",
+  "V24R-GB-1922697-Q",
+  "V24R-GB-1922697-A",
+  "V24R-GB-1950201-Q",
+  "V24R-GB-1950201-A",
+  "V24R-GB-1952834-Q",
+  "V24R-GB-1952834-A",
+  "V24R-GB-1954571-Q",
+  "V24R-GB-1954571-A",
+  "V24R-GB-1966076-Q",
+  "V24R-GB-1966076-A",
+  "V24R-GB-1967289-Q",
+  "V24R-GB-1967289-A",
+  "V24R-GB-1967549-Q",
+  "V24R-GB-1967549-A",
+  "V24R-GB-1967946-Q",
+  "V24R-GB-1967946-A",
+  "V24R-GB-1970973-Q",
+  "V24R-GB-1970973-A",
+  "V24R-GB-1971979-Q",
+  "V24R-GB-1971979-A",
+  "V24R-GB-50920381-Q",
+  "V24R-GB-50920381-A",
+  "V24R-GB-50920383-Q",
+  "V24R-GB-50920383-A",
+  "V24R-GB-50920388-Q",
+  "V24R-GB-50920388-A",
+  "V24R-GB-50920397-Q",
+  "V24R-GB-50920397-A",
+  "V24R-GB-50920399-Q",
+  "V24R-GB-50920399-A",
+  "V24R-GB-53537-S",
+  "V24R-GB-53784-S",
+  "V24R-GB-18023-Q5-Q",
+  "V24R-GB-18023-Q5-A",
+  "V24R-GB-18344-FLEET-Q",
+  "V24R-GB-18344-ROBLOX-A",
+  "V24R-GB-18344-GOOGLE-A",
+  "V24R-GB-18344-META-A",
+  "V25-MY-dewan-negara-2025-03-04-Q12-turn225-Q",
+  "V25-MY-dewan-negara-2025-03-04-Q12-turn225-A",
+  "V25-MY-dewan-rakyat-2025-08-07-Q14-turn275-Q",
+  "V25-MY-dewan-rakyat-2025-08-07-Q14-turn275-A",
+  "V25-MY-dewan-rakyat-2025-10-28-Q9-turn203-Q",
+  "V25-MY-dewan-rakyat-2025-10-28-Q9-turn203-A",
+  "V25-MY-dewan-negara-2025-12-04-Q8-turn174-Q",
+  "V25-MY-dewan-negara-2025-12-04-Q8-turn174-A",
+  "V25-MY-dewan-rakyat-2026-01-22-Q2-turn31-Q",
+  "V25-MY-dewan-rakyat-2026-01-22-Q2-turn31-A",
+  "V25-MY-dewan-rakyat-2026-01-29-Q1-turn86-Q",
+  "V25-MY-dewan-rakyat-2026-01-29-Q1-turn86-A",
+  "V25-MY-dewan-negara-2026-03-03-Q8-turn127-Q",
+  "V25-MY-dewan-negara-2026-03-03-Q8-turn127-A",
+  "V25-MY-dewan-rakyat-2026-06-29-DEBATE-turn431-S",
+  "V25-MY-dewan-rakyat-2026-06-30-Q5-turn165-Q",
+  "V25-MY-dewan-rakyat-2026-06-30-Q5-turn165-A",
+  "V25-MY-dewan-negara-2026-07-30-Q5-turn60-Q",
+  "V25-MY-dewan-negara-2026-07-30-Q5-turn60-A",
+  "V25-MY-dewan-rakyat-2026-11-17-Q6-turn174-Q",
+  "V25-MY-dewan-rakyat-2026-11-17-Q6-turn174-A",
+  "V25-MY-dewan-rakyat-2026-11-26-Q2-turn91-Q",
+  "V25-MY-dewan-rakyat-2026-11-26-Q2-turn91-A",
+  "V25-MY-dewan-rakyat-2026-12-08-Q3-turn107-Q",
+  "V25-MY-dewan-rakyat-2026-12-08-Q3-turn107-A"
+]) {
+ const e=byID.get(id); assert.ok(e); assert.ok(!weekly(e)); assert.ok(e?.url.startsWith("https://")); assert.ok(wordCount(politics[id].text)<=50);
+}
+for (const [a,qs] of Object.entries({
+  "V24R-GB-1821003-A": [
+    "V24R-GB-1821003-Q"
+  ],
+  "V24R-GB-1859371-A": [
+    "V24R-GB-1859371-Q"
+  ],
+  "V24R-GB-1859646-A": [
+    "V24R-GB-1859646-Q"
+  ],
+  "V24R-GB-1859694-A": [
+    "V24R-GB-1859694-Q"
+  ],
+  "V24R-GB-1859812-A": [
+    "V24R-GB-1859812-Q"
+  ],
+  "V24R-GB-1859862-A": [
+    "V24R-GB-1859862-Q"
+  ],
+  "V24R-GB-1860161-A": [
+    "V24R-GB-1860161-Q"
+  ],
+  "V24R-GB-1861229-A": [
+    "V24R-GB-1861229-Q"
+  ],
+  "V24R-GB-1861232-A": [
+    "V24R-GB-1861232-Q"
+  ],
+  "V24R-GB-1861699-A": [
+    "V24R-GB-1861699-Q"
+  ],
+  "V24R-GB-1862238-A": [
+    "V24R-GB-1862238-Q",
+    "V24R-GB-1862239-Q",
+    "V24R-GB-1862240-Q",
+    "V24R-GB-1862241-Q"
+  ],
+  "V24R-GB-1862279-A": [
+    "V24R-GB-1862279-Q"
+  ],
+  "V24R-GB-1862396-A": [
+    "V24R-GB-1862396-Q"
+  ],
+  "V24R-GB-1862514-A": [
+    "V24R-GB-1862514-Q"
+  ],
+  "V24R-GB-1863000-A": [
+    "V24R-GB-1863000-Q"
+  ],
+  "V24R-GB-1863025-A": [
+    "V24R-GB-1863025-Q"
+  ],
+  "V24R-GB-1863508-A": [
+    "V24R-GB-1863508-Q"
+  ],
+  "V24R-GB-1863527-A": [
+    "V24R-GB-1863527-Q"
+  ],
+  "V24R-GB-1863696-A": [
+    "V24R-GB-1863696-Q"
+  ],
+  "V24R-GB-1864192-A": [
+    "V24R-GB-1864192-Q"
+  ],
+  "V24R-GB-1864214-A": [
+    "V24R-GB-1864214-Q"
+  ],
+  "V24R-GB-1864557-A": [
+    "V24R-GB-1864557-Q"
+  ],
+  "V24R-GB-1864618-A": [
+    "V24R-GB-1864618-Q"
+  ],
+  "V24R-GB-1864937-A": [
+    "V24R-GB-1864937-Q"
+  ],
+  "V24R-GB-1865084-A": [
+    "V24R-GB-1865084-Q"
+  ],
+  "V24R-GB-1865136-A": [
+    "V24R-GB-1865136-Q"
+  ],
+  "V24R-GB-1865138-A": [
+    "V24R-GB-1865138-Q"
+  ],
+  "V24R-GB-1865309-A": [
+    "V24R-GB-1865309-Q"
+  ],
+  "V24R-GB-1865318-A": [
+    "V24R-GB-1865318-Q"
+  ],
+  "V24R-GB-1865480-A": [
+    "V24R-GB-1865480-Q"
+  ],
+  "V24R-GB-1866058-A": [
+    "V24R-GB-1866058-Q"
+  ],
+  "V24R-GB-1866178-A": [
+    "V24R-GB-1866178-Q"
+  ],
+  "V24R-GB-1866200-A": [
+    "V24R-GB-1866200-Q"
+  ],
+  "V24R-GB-1866201-A": [
+    "V24R-GB-1866201-Q"
+  ],
+  "V24R-GB-1866370-A": [
+    "V24R-GB-1866370-Q"
+  ],
+  "V24R-GB-1876839-A": [
+    "V24R-GB-1876839-Q"
+  ],
+  "V24R-GB-1892322-A": [
+    "V24R-GB-1892322-Q"
+  ],
+  "V24R-GB-1909752-A": [
+    "V24R-GB-1909752-Q"
+  ],
+  "V24R-GB-1911215-A": [
+    "V24R-GB-1911215-Q"
+  ],
+  "V24R-GB-1915001-A": [
+    "V24R-GB-1915001-Q"
+  ],
+  "V24R-GB-1917661-A": [
+    "V24R-GB-1917661-Q"
+  ],
+  "V24R-GB-1922697-A": [
+    "V24R-GB-1922697-Q"
+  ],
+  "V24R-GB-1950201-A": [
+    "V24R-GB-1950201-Q"
+  ],
+  "V24R-GB-1952834-A": [
+    "V24R-GB-1952834-Q"
+  ],
+  "V24R-GB-1954571-A": [
+    "V24R-GB-1954571-Q"
+  ],
+  "V24R-GB-1966076-A": [
+    "V24R-GB-1966076-Q"
+  ],
+  "V24R-GB-1967289-A": [
+    "V24R-GB-1967289-Q"
+  ],
+  "V24R-GB-1967549-A": [
+    "V24R-GB-1967549-Q"
+  ],
+  "V24R-GB-1967946-A": [
+    "V24R-GB-1967946-Q"
+  ],
+  "V24R-GB-1970973-A": [
+    "V24R-GB-1970973-Q"
+  ],
+  "V24R-GB-1971979-A": [
+    "V24R-GB-1971979-Q"
+  ],
+  "V24R-GB-50920381-A": [
+    "V24R-GB-50920381-Q"
+  ],
+  "V24R-GB-50920383-A": [
+    "V24R-GB-50920383-Q"
+  ],
+  "V24R-GB-50920388-A": [
+    "V24R-GB-50920388-Q"
+  ],
+  "V24R-GB-50920397-A": [
+    "V24R-GB-50920397-Q"
+  ],
+  "V24R-GB-50920399-A": [
+    "V24R-GB-50920399-Q"
+  ],
+  "V25-MY-dewan-negara-2025-03-04-Q12-turn225-A": [
+    "V25-MY-dewan-negara-2025-03-04-Q12-turn225-Q"
+  ],
+  "V25-MY-dewan-rakyat-2025-08-07-Q14-turn275-A": [
+    "V25-MY-dewan-rakyat-2025-08-07-Q14-turn275-Q"
+  ],
+  "V25-MY-dewan-rakyat-2025-10-28-Q9-turn203-A": [
+    "V25-MY-dewan-rakyat-2025-10-28-Q9-turn203-Q"
+  ],
+  "V25-MY-dewan-rakyat-2026-01-22-Q2-turn31-A": [
+    "V25-MY-dewan-rakyat-2026-01-22-Q2-turn31-Q"
+  ],
+  "V25-MY-dewan-rakyat-2026-01-29-Q1-turn86-A": [
+    "V25-MY-dewan-rakyat-2026-01-29-Q1-turn86-Q"
+  ],
+  "V25-MY-dewan-negara-2026-03-03-Q8-turn127-A": [
+    "V25-MY-dewan-negara-2026-03-03-Q8-turn127-Q"
+  ],
+  "V25-MY-dewan-rakyat-2026-06-30-Q5-turn165-A": [
+    "V25-MY-dewan-rakyat-2026-06-30-Q5-turn165-Q"
+  ],
+  "V25-MY-dewan-negara-2026-07-30-Q5-turn60-A": [
+    "V25-MY-dewan-negara-2026-07-30-Q5-turn60-Q"
+  ],
+  "V25-MY-dewan-rakyat-2026-11-17-Q6-turn174-A": [
+    "V25-MY-dewan-rakyat-2026-11-17-Q6-turn174-Q"
+  ],
+  "V25-MY-dewan-rakyat-2026-11-26-Q2-turn91-A": [
+    "V25-MY-dewan-rakyat-2026-11-26-Q2-turn91-Q"
+  ],
+  "V25-MY-dewan-rakyat-2026-12-08-Q3-turn107-A": [
+    "V25-MY-dewan-rakyat-2026-12-08-Q3-turn107-Q"
+  ]
+})) {
+ assert.equal(byID.get(a)?.kind,"Response");
+ for (const q of qs) { assert.equal(byID.get(q)?.kind,"Question"); assert.ok(related(byID.get(q)!).some(e=>e.id===a)); }
 }

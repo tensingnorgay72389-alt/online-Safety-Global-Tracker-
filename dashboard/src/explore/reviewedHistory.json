@@ -130158,6 +130158,4033 @@
       "office": "Federal economic ministry",
       "role": "Government respondent",
       "span": "Senate session 5174690, agenda 41/312; Oct27 2026"
+    },
+    {
+      "id": "V24R-GB-1821003-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-07-08",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Lord Foster of Bath · Loot-box self-regulation research",
+      "summary": "Asked whether findings from the completed independent study of industry loot-box self-regulation would be published.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-08/HL9226",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-07-08/HL9226",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1821003?expandMember=true"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Loot-box self-regulation research",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Foster of Bath",
+      "office": "Lords",
+      "role": "Member of House of Lords",
+      "span": "HL9226; native API question 1821003"
+    },
+    {
+      "id": "V24R-GB-1821003-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-07-21",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Baroness Twycross · Loot-box self-regulation research",
+      "summary": "Confirmed findings were being finalised and that a report would be published in due course, without specifying a date.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-08/HL9226",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-07-08/HL9226",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1821003?expandMember=true"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Loot-box self-regulation research",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Twycross",
+      "office": "Department for Culture, Media and Sport",
+      "role": "Government minister",
+      "span": "HL9226; native API question 1821003"
+    },
+    {
+      "id": "V24R-GB-1859371-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-02",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Dawn Butler · Deepfakes and impersonation",
+      "summary": "Asked how government was addressing deepfakes, digital impersonation and misuse of personal identity affecting the public and MPs.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-02/96093",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-02/96093",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1859371?expandMember=true"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Deepfakes and impersonation",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dawn Butler",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "96093; native API question 1859371"
+    },
+    {
+      "id": "V24R-GB-1859371-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-09",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Kanishka Narayan · Deepfakes and impersonation",
+      "summary": "Said the Online Safety Act covers deepfakes shared on regulated services if illegal or harmful to children; cited non-consensual intimate-image offences and AI Security Institute risk research.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-02/96093",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-02/96093",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1859371?expandMember=true"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Deepfakes and impersonation",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "96093; native API question 1859371"
+    },
+    {
+      "id": "V24R-GB-1859646-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-02",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Lord Moraes · Australian minimum-age lessons",
+      "summary": "Asked whether the UK had discussed lessons from Australia's under-16 social media restrictions.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-02/HL12572",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-02/HL12572",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1859646?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Australian minimum-age lessons",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Moraes",
+      "office": "Lords",
+      "role": "Member of House of Lords",
+      "span": "HL12572; native API question 1859646"
+    },
+    {
+      "id": "V24R-GB-1859646-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-16",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Baroness Lloyd of Effra · Australian minimum-age lessons",
+      "summary": "Confirmed ongoing evidence-sharing with Australia under the bilateral online safety and security memorandum; cited its December 10 minimum-age commencement date.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-02/HL12572",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-02/HL12572",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1859646?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Australian minimum-age lessons",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Lloyd of Effra",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "HL12572; native API question 1859646"
+    },
+    {
+      "id": "V24R-GB-1859694-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-03",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Dame Chi Onwurah · Chatbot search coverage",
+      "summary": "Asked what proportion of UK chatbots use search functionality and whether users are adequately protected.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/96656",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/96656",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1859694?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Chatbot search coverage",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dame Chi Onwurah",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "96656; native API question 1859694"
+    },
+    {
+      "id": "V24R-GB-1859694-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-08",
+      "kind": "Response",
+      "stage": "Partial written reply",
+      "title": "Kanishka Narayan · Chatbot search coverage",
+      "summary": "Said public-sharing or live-search chatbots are regulated under the Online Safety Act and government is considering wider coverage. Did not give the requested proportion.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/96656",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/96656",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1859694?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Chatbot search coverage",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "96656; native API question 1859694"
+    },
+    {
+      "id": "V24R-GB-1859812-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-03",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Helen Maguire · Online abuse of women and girls",
+      "summary": "Asked what measures would prevent discrimination against women in digital spaces.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/96901",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/96901",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1859812?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Online abuse of women and girls",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Helen Maguire",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "96901; native API question 1859812"
+    },
+    {
+      "id": "V24R-GB-1859812-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-12",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Kanishka Narayan · Online abuse of women and girls",
+      "summary": "Cited Online Safety Act illegal-content duties including harassment and intimate-image abuse, Ofcom guidance for women and girls, monitoring of platforms and a forthcoming cross-government strategy.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/96901",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/96901",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1859812?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Online abuse of women and girls",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "96901; native API question 1859812"
+    },
+    {
+      "id": "V24R-GB-1859862-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-03",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Anneliese Midgley · Allocation of platform fines",
+      "summary": "Asked whether Ofcom fines could be ringfenced for specialist violence-against-women-and-girls services.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/96940",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/96940",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1859862?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Allocation of platform fines",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Anneliese Midgley",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "96940; native API question 1859862"
+    },
+    {
+      "id": "V24R-GB-1859862-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-12",
+      "kind": "Response",
+      "stage": "Partial written reply",
+      "title": "Kanishka Narayan · Allocation of platform fines",
+      "summary": "Said fines go into the Consolidated Fund and allocation is for HM Treasury, warning unpredictable fine receipts may not sustain services. Did not specify discussions.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/96940",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/96940",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1859862?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Allocation of platform fines",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "96940; native API question 1859862"
+    },
+    {
+      "id": "V24R-GB-1860161-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-03",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Lord Carlile of Berriew · AI-generated abuse in private messaging",
+      "summary": "Asked how children would be protected from computer-generated child sexual abuse material in private messaging.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/HL12612",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/HL12612",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1860161?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "AI-generated abuse in private messaging",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Carlile of Berriew",
+      "office": "Lords",
+      "role": "Member of House of Lords",
+      "span": "HL12612; native API question 1860161"
+    },
+    {
+      "id": "V24R-GB-1860161-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-01-12",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Lord Hanson of Flint · AI-generated abuse in private messaging",
+      "summary": "Said platform design does not excuse safety duties; Ofcom can issue Section 121 technology notices for accredited detection in private messaging. Ofcom advice was expected by April 2026. Cited proposed Crime and Policing Bill offences and testing defence.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/HL12612",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-03/HL12612",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1860161?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "AI-generated abuse in private messaging",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Hanson of Flint",
+      "office": "Home Office",
+      "role": "Government minister",
+      "span": "HL12612; native API question 1860161"
+    },
+    {
+      "id": "V24R-GB-1861229-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-05",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "James Cartlidge · Children's online safety duties",
+      "summary": "Asked how government was protecting children online in South Suffolk.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-05/97542",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-05/97542",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1861229?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Children's online safety duties",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "James Cartlidge",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "97542; native API question 1861229"
+    },
+    {
+      "id": "V24R-GB-1861229-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-17",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Kanishka Narayan · Children's online safety duties",
+      "summary": "Said regulated services must use highly effective age assurance against the most harmful content and age-appropriate protections against other harms, including violence and bullying; the duties had applied since July 2025.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-05/97542",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-05/97542",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1861229?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Children's online safety duties",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "97542; native API question 1861229"
+    },
+    {
+      "id": "V24R-GB-1861232-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-05",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Sir John Hayes · Age-verification enforcement",
+      "summary": "Asked how many companies had been fined for age-verification noncompliance.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-05/97497",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-05/97497",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1861232?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age-verification enforcement",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sir John Hayes",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "97497; native API question 1861232"
+    },
+    {
+      "id": "V24R-GB-1861232-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-18",
+      "kind": "Response",
+      "stage": "Partial written reply",
+      "title": "Kanishka Narayan · Age-verification enforcement",
+      "summary": "Pointed to Ofcom's £1 million pornography-provider fine announced December 4, its largest then, without supplying the requested total.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-05/97497",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-05/97497",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1861232?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Age-verification enforcement",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "97497; native API question 1861232"
+    },
+    {
+      "id": "V24R-GB-1861699-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-08",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Sorcha Eastwood · Research on children's smartphone use",
+      "summary": "Asked whether commissioned research on smartphone and social media impacts on children would be published before 2025 ended.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-08/98091",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-08/98091",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1861699?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Research on children's smartphone use",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sorcha Eastwood",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "98091; native API question 1861699"
+    },
+    {
+      "id": "V24R-GB-1861699-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-18",
+      "kind": "Response",
+      "stage": "Partial written reply",
+      "title": "Kanishka Narayan · Research on children's smartphone use",
+      "summary": "Said the six-month university-led feasibility study examined causal research methods and existing evidence; publication was promised in due course, with no specific date.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-08/98091",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-08/98091",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1861699?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Research on children's smartphone use",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "98091; native API question 1861699"
+    },
+    {
+      "id": "V24R-GB-1862238-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-09",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Sorcha Eastwood · Platform risk self-assessments",
+      "summary": "Asked about the adequacy of platforms' risk self-assessments for suicide, self-harm and depression content.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98637",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98637",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1862238?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform risk self-assessments",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sorcha Eastwood",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "98637; native API question 1862238"
+    },
+    {
+      "id": "V24R-GB-1862238-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-22",
+      "kind": "Response",
+      "stage": "Identical written ministerial reply returned for four distinct questions",
+      "title": "Kanishka Narayan · Platform risk self-assessments",
+      "summary": "Cited Ofcom’s scrutiny and enforcement responsibility, priority-offence treatment of self-harm, regular meetings and joint evaluation. The same reply was returned for four separate questions; no specific effectiveness assessment or detailed discussion account supplied.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98637",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98637",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1862238?expandMember=true",
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98638",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1862239?expandMember=true",
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98639",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1862240?expandMember=true",
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98640",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1862241?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform risk self-assessments",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "98637; native API question 1862238; 98638 / 1862239; 98639 / 1862240; 98640 / 1862241"
+    },
+    {
+      "id": "V24R-GB-1862239-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-09",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Sorcha Eastwood · Ofcom response to self-harm content",
+      "summary": "Asked what assessment government had made of Ofcom's effectiveness against suicide, self-harm and depression-related content.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98638",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98638",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1862239?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Ofcom response to self-harm content",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sorcha Eastwood",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "98638; native API question 1862239"
+    },
+    {
+      "id": "V24R-GB-1862240-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-09",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Sorcha Eastwood · Government discussions with Ofcom",
+      "summary": "Asked about recent discussions with Ofcom concerning children's online safety.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98639",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98639",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1862240?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Government discussions with Ofcom",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sorcha Eastwood",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "98639; native API question 1862240"
+    },
+    {
+      "id": "V24R-GB-1862241-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-09",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Sorcha Eastwood · Ofcom enforcement effectiveness",
+      "summary": "Asked whether government would assess the adequacy of Ofcom's Online Safety Act enforcement.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98640",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98640",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1862241?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Ofcom enforcement effectiveness",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sorcha Eastwood",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "98640; native API question 1862241"
+    },
+    {
+      "id": "V24R-GB-1862279-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-09",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Dr Allison Gardner · Health content moderation",
+      "summary": "Asked how government would prevent inappropriate restriction or shadow-banning of women's health information on social media.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98650",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98650",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1862279?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Health content moderation",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dr Allison Gardner",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "98650; native API question 1862279"
+    },
+    {
+      "id": "V24R-GB-1862279-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-17",
+      "kind": "Response",
+      "stage": "Partial written reply",
+      "title": "Kanishka Narayan · Health content moderation",
+      "summary": "Said the Online Safety Act does not determine what legal content services allow and requires effective complaints procedures for undue removals. No specific women's health guidance was identified.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98650",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98650",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1862279?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Health content moderation",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "98650; native API question 1862279"
+    },
+    {
+      "id": "V24R-GB-1862396-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-09",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Dawn Butler · Non-sexual deepfakes and impersonation",
+      "summary": "Asked what government was doing about non-sexual deepfakes, digital impersonation and identity misuse.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98393",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98393",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1862396?expandMember=true"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Non-sexual deepfakes and impersonation",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dawn Butler",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "98393; native API question 1862396"
+    },
+    {
+      "id": "V24R-GB-1862396-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-17",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Kanishka Narayan · Non-sexual deepfakes and impersonation",
+      "summary": "Said government was exploring synthetic-media detection; Online Safety Act duties cover impersonation constituting existing offences, including certain electoral falsehoods. Cited UK GDPR and Data Protection Act requirements for lawful, fair and transparent processing.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98393",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/98393",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1862396?expandMember=true"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Non-sexual deepfakes and impersonation",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "98393; native API question 1862396"
+    },
+    {
+      "id": "V24R-GB-1862514-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-09",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Lord Brooke of Alverthorpe · Child-safe AI strategy",
+      "summary": "Asked about a cross-department strategy for children's safe and socially positive AI use.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/HL12778",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/HL12778",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1862514?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Child-safe AI strategy",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Brooke of Alverthorpe",
+      "office": "Lords",
+      "role": "Member of House of Lords",
+      "span": "HL12778; native API question 1862514"
+    },
+    {
+      "id": "V24R-GB-1862514-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-22",
+      "kind": "Response",
+      "stage": "Partial written reply",
+      "title": "Baroness Lloyd of Effra · Child-safe AI strategy",
+      "summary": "Cited cross-government coordination, Online Safety Act duties for public-sharing and live-search AI, and education-sector generative AI product safety expectations. No separate new strategy was announced.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/HL12778",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-09/HL12778",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1862514?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Child-safe AI strategy",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Lloyd of Effra",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "HL12778; native API question 1862514"
+    },
+    {
+      "id": "V24R-GB-1863000-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-10",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Dame Chi Onwurah · Chatbot search-service assessment",
+      "summary": "Asked whether government would assess the proportion and characteristics of chatbots using search.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-10/98792",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-10/98792",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1863000?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Chatbot search-service assessment",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dame Chi Onwurah",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "98792; native API question 1863000"
+    },
+    {
+      "id": "V24R-GB-1863000-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-15",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Kanishka Narayan · Chatbot search-service assessment",
+      "summary": "Confirmed assessment of the prevalence and nature of chatbots was ongoing and live-web search functionality is regulated as a search service.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-10/98792",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-10/98792",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1863000?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Chatbot search-service assessment",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "98792; native API question 1863000"
+    },
+    {
+      "id": "V24R-GB-1863025-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-10",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Lord Taylor of Warwick · AI-powered search fraud",
+      "summary": "Asked about manipulation of AI search engines to direct consumers to fraudulent customer-service numbers.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-10/HL12853",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-10/HL12853",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1863025?expandMember=true"
+      ],
+      "sectors": [
+        "General / other",
+        "AI companions"
+      ],
+      "topic": "AI-powered search fraud",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Taylor of Warwick",
+      "office": "Lords",
+      "role": "Member of House of Lords",
+      "span": "HL12853; native API question 1863025"
+    },
+    {
+      "id": "V24R-GB-1863025-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-22",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Baroness Lloyd of Effra · AI-powered search fraud",
+      "summary": "Said live-search AI is covered by the Online Safety Act; fraud is a priority offence requiring services to reduce its prevalence and remove content promptly. Cited ongoing work on the Fraud Strategy.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-10/HL12853",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-10/HL12853",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1863025?expandMember=true"
+      ],
+      "sectors": [
+        "General / other",
+        "AI companions"
+      ],
+      "topic": "AI-powered search fraud",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Lloyd of Effra",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "HL12853; native API question 1863025"
+    },
+    {
+      "id": "V24R-GB-1863508-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-11",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Lord Taylor of Warwick · Medical impersonation deepfakes",
+      "summary": "Asked what government was doing about AI videos impersonating doctors to spread health misinformation.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/HL12901",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/HL12901",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1863508?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Medical impersonation deepfakes",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Taylor of Warwick",
+      "office": "Lords",
+      "role": "Member of House of Lords",
+      "span": "HL12901; native API question 1863508"
+    },
+    {
+      "id": "V24R-GB-1863508-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-01-07",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Baroness Merron · Medical impersonation deepfakes",
+      "summary": "Recognised the threat, encouraged reliance on official NHS sources and said government was working with Ofcom on platform compliance under the Online Safety Act. This was the minister's characterization, not a new statutory duty.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/HL12901",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/HL12901",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1863508?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Medical impersonation deepfakes",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Merron",
+      "office": "Department of Health and Social Care",
+      "role": "Government minister",
+      "span": "HL12901; native API question 1863508"
+    },
+    {
+      "id": "V24R-GB-1863527-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-11",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Paul Davies · AI-generated child abuse safeguards",
+      "summary": "Asked about measures to protect children from AI-generated online abuse.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/907001",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/907001",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1863527?expandMember=true"
+      ],
+      "sectors": [
+        "General / other",
+        "AI companions"
+      ],
+      "topic": "AI-generated child abuse safeguards",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Paul Davies",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "907001; native API question 1863527"
+    },
+    {
+      "id": "V24R-GB-1863527-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-17",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Jess Phillips · AI-generated child abuse safeguards",
+      "summary": "Cited detection benchmarking, proposed Crime and Policing Bill offences targeting AI abuse tools and proposed authorised testing, age assurance for regulated AI services, and review of chatbot coverage, with legislation possible.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/907001",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/907001",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1863527?expandMember=true"
+      ],
+      "sectors": [
+        "General / other",
+        "AI companions"
+      ],
+      "topic": "AI-generated child abuse safeguards",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Jess Phillips",
+      "office": "Home Office",
+      "role": "Government minister",
+      "span": "907001; native API question 1863527"
+    },
+    {
+      "id": "V24R-GB-1863696-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-12",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Victoria Collins · Chatbot regulatory classification",
+      "summary": "Asked about Ofcom chatbot classification and review of treatment as search services.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-12/99593",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-12/99593",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1863696?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Chatbot regulatory classification",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Victoria Collins",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "99593; native API question 1863696"
+    },
+    {
+      "id": "V24R-GB-1863696-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-22",
+      "kind": "Response",
+      "stage": "Partial written reply",
+      "title": "Kanishka Narayan · Chatbot regulatory classification",
+      "summary": "Cited Ofcom's live-internet search interpretation and ongoing government consideration of chatbot coverage and child-safety protections. No details of specific discussions were supplied.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-12/99593",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-12/99593",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1863696?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Chatbot regulatory classification",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "99593; native API question 1863696"
+    },
+    {
+      "id": "V24R-GB-1864192-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-15",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "John Slinger · Chatbot political persuasion",
+      "summary": "Asked about government assessment of chatbot influence on UK political campaigns and potential regulation.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-15/100086",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-15/100086",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1864192?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Chatbot political persuasion",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "John Slinger",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "100086; native API question 1864192"
+    },
+    {
+      "id": "V24R-GB-1864192-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-23",
+      "kind": "Response",
+      "stage": "Partial written reply",
+      "title": "Kanishka Narayan · Chatbot political persuasion",
+      "summary": "Cited AI Security Institute research into AI impacts and said evidence development was essential. Did not provide the requested political-campaign assessment.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-15/100086",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-15/100086",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1864192?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Chatbot political persuasion",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "100086; native API question 1864192"
+    },
+    {
+      "id": "V24R-GB-1864214-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-15",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Daisy Cooper · AI detection of grooming and bullying",
+      "summary": "Asked whether government had assessed built-in AI tools to detect cyberbullying and grooming on social platforms.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-15/99877",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-15/99877",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1864214?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "AI detection of grooming and bullying",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Daisy Cooper",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "99877; native API question 1864214"
+    },
+    {
+      "id": "V24R-GB-1864214-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-24",
+      "kind": "Response",
+      "stage": "Partial written reply",
+      "title": "Kanishka Narayan · AI detection of grooming and bullying",
+      "summary": "Cited existing Online Safety Act grooming and bullying protections, Ofcom hash-matching recommendations for child abuse material, potential future code measures and the planned nudification-app ban. No specific AI-tool assessment was given.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-15/99877",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-15/99877",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1864214?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "AI detection of grooming and bullying",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "99877; native API question 1864214"
+    },
+    {
+      "id": "V24R-GB-1864557-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-16",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Ben Obese-Jecty · Encrypted services and child abuse",
+      "summary": "Asked what steps government planned against proliferation of child abuse material through end-to-end encryption.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/100553",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/100553",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1864557?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Encrypted services and child abuse",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ben Obese-Jecty",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "100553; native API question 1864557"
+    },
+    {
+      "id": "V24R-GB-1864557-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-22",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Jess Phillips · Encrypted services and child abuse",
+      "summary": "Said Online Safety Act duties apply irrespective of technical architecture; Section 121 technology notices may require accredited detection or best endeavours to develop/source technology in private encrypted spaces where necessary and proportionate.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/100553",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/100553",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1864557?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Encrypted services and child abuse",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Jess Phillips",
+      "office": "Home Office",
+      "role": "Government minister",
+      "span": "100553; native API question 1864557"
+    },
+    {
+      "id": "V24R-GB-1864618-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-16",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Dr Danny Chambers · Ministerial meetings on chatbot safety",
+      "summary": "Asked how many meetings the Secretary of State had held on chatbot risks to children.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/100586",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/100586",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1864618?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Ministerial meetings on chatbot safety",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dr Danny Chambers",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "100586; native API question 1864618"
+    },
+    {
+      "id": "V24R-GB-1864618-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-01-06",
+      "kind": "Response",
+      "stage": "Partial written reply",
+      "title": "Kanishka Narayan · Ministerial meetings on chatbot safety",
+      "summary": "Confirmed regular meetings with civil society, industry and Ofcom and instructed officials to investigate chatbot coverage under the Online Safety Act. No meeting count was supplied.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/100586",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/100586",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1864618?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Ministerial meetings on chatbot safety",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "100586; native API question 1864618"
+    },
+    {
+      "id": "V24R-GB-1864937-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-16",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Sir Mark Hendrick · Chatbots and self-harm",
+      "summary": "Asked what discussions government had held with AI companies to prevent chatbots encouraging self-harm.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/100281",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/100281",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1864937?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Chatbots and self-harm",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sir Mark Hendrick",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "100281; native API question 1864937"
+    },
+    {
+      "id": "V24R-GB-1864937-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-24",
+      "kind": "Response",
+      "stage": "Partial written reply",
+      "title": "Kanishka Narayan · Chatbots and self-harm",
+      "summary": "Cited regular stakeholder meetings, Online Safety Act obligations for sharing and live-search chatbots and the priority-offence approach to encouragement of self-harm. No company-specific discussions were named.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/100281",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/100281",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1864937?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Chatbots and self-harm",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "100281; native API question 1864937"
+    },
+    {
+      "id": "V24R-GB-1865084-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-16",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Lord Taylor of Warwick · AI-generated electoral misinformation",
+      "summary": "Asked about the scale and impact of AI political misinformation and safeguards for democratic processes.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/HL13055",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/HL13055",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1865084?expandMember=true"
+      ],
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "topic": "AI-generated electoral misinformation",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Taylor of Warwick",
+      "office": "Lords",
+      "role": "Member of House of Lords",
+      "span": "HL13055; native API question 1865084"
+    },
+    {
+      "id": "V24R-GB-1865084-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-01-02",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Baroness Lloyd of Effra · AI-generated electoral misinformation",
+      "summary": "Said recent elections had not seen anticipated scale and sophistication; cited Online Safety Act illegal electoral disinformation duties, media literacy and the Defending Democracy Taskforce.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/HL13055",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-16/HL13055",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1865084?expandMember=true"
+      ],
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "topic": "AI-generated electoral misinformation",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Lloyd of Effra",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "HL13055; native API question 1865084"
+    },
+    {
+      "id": "V24R-GB-1865136-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-11",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Steve Darling · AI regulatory safeguards",
+      "summary": "Asked how government was regulating artificial intelligence.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/906996",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/906996",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1865136?expandMember=true"
+      ],
+      "sectors": [
+        "General / other",
+        "AI companions"
+      ],
+      "topic": "AI regulatory safeguards",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Steve Darling",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "906996; native API question 1865136"
+    },
+    {
+      "id": "V24R-GB-1865136-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-18",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Kanishka Narayan · AI regulatory safeguards",
+      "summary": "Cited existing data-protection, competition, equality and sectoral rules, assessment of gaps and the commitment to examine additional protections against chatbot risks.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/906996",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/906996",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1865136?expandMember=true"
+      ],
+      "sectors": [
+        "General / other",
+        "AI companions"
+      ],
+      "topic": "AI regulatory safeguards",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "906996; native API question 1865136"
+    },
+    {
+      "id": "V24R-GB-1865138-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-11",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Zöe Franklin · Ofcom enforcement powers",
+      "summary": "Asked what steps would ensure effective use of Ofcom powers.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/907002",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/907002",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1865138?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Ofcom enforcement powers",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Zöe Franklin",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "907002; native API question 1865138"
+    },
+    {
+      "id": "V24R-GB-1865138-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-18",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Kanishka Narayan · Ofcom enforcement powers",
+      "summary": "Confirmed written ministerial backing for Ofcom's full powers, cited fines on three services including a £1 million penalty, and welcomed scrutiny of major platforms' illegal terrorist and hate content duties.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/907002",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-11/907002",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1865138?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Ofcom enforcement powers",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "907002; native API question 1865138"
+    },
+    {
+      "id": "V24R-GB-1865309-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-17",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Jim Shannon · Online abuse protections",
+      "summary": "Asked how government would address online abuse affecting young people.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-17/100853",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-17/100853",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1865309?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Online abuse protections",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Jim Shannon",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "100853; native API question 1865309"
+    },
+    {
+      "id": "V24R-GB-1865309-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-01-08",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Kanishka Narayan · Online abuse protections",
+      "summary": "Cited current platform duties against illegal harassment and harmful content for children. Said largest categorised services would offer adults optional tools against abusive content, with Ofcom consultation forthcoming.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-17/100853",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-17/100853",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1865309?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Online abuse protections",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "100853; native API question 1865309"
+    },
+    {
+      "id": "V24R-GB-1865318-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-17",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Victoria Collins · Effectiveness of Ofcom response",
+      "summary": "Asked about effectiveness of Ofcom's response to harmful content.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-17/101125",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-17/101125",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1865318?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Effectiveness of Ofcom response",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Victoria Collins",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "101125; native API question 1865318"
+    },
+    {
+      "id": "V24R-GB-1865318-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-01-08",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Kanishka Narayan · Effectiveness of Ofcom response",
+      "summary": "Cited Ofcom's December 4 progress report but said further action was needed from major services; supported full enforcement powers and cited proposed priority offences involving self-harm, cyberflashing and certain pornography.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-17/101125",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-17/101125",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1865318?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Effectiveness of Ofcom response",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "101125; native API question 1865318"
+    },
+    {
+      "id": "V24R-GB-1865480-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-17",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Joani Reid · AI-enabled child abuse risks",
+      "summary": "Asked about AI's potential impact on child sexual abuse offending.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-17/101045",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-17/101045",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1865480?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI-enabled child abuse risks",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Joani Reid",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "101045; native API question 1865480"
+    },
+    {
+      "id": "V24R-GB-1865480-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-01-09",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Jess Phillips · AI-enabled child abuse risks",
+      "summary": "Recognised AI-generated abuse risks, including grooming and blackmail, cited detection benchmarking and the proposed Crime and Policing Bill measures. Referred to September 2025 Internet Watch Foundation evidence of material linked to AI chatbots.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-17/101045",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-17/101045",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1865480?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI-enabled child abuse risks",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Jess Phillips",
+      "office": "Home Office",
+      "role": "Government minister",
+      "span": "101045; native API question 1865480"
+    },
+    {
+      "id": "V24R-GB-1866058-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-18",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Tim Farron · Online harassment and adult controls",
+      "summary": "Asked about effectiveness of online harassment measures and future protection.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101341",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101341",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1866058?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Online harassment and adult controls",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Tim Farron",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "101341; native API question 1866058"
+    },
+    {
+      "id": "V24R-GB-1866058-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-01-09",
+      "kind": "Response",
+      "stage": "Partial written reply",
+      "title": "Kanishka Narayan · Online harassment and adult controls",
+      "summary": "Cited current Online Safety Act duties and Ofcom surveys, ongoing evaluation framework, future adult user-empowerment controls for largest services and ministerial pressure for timely enforcement.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101341",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101341",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1866058?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Online harassment and adult controls",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "101341; native API question 1866058"
+    },
+    {
+      "id": "V24R-GB-1866178-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-18",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Victoria Collins · App-store age assurance",
+      "summary": "Asked about potential role of app-store age verification in improving safety.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101583",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101583",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1866178?expandMember=true"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "App-store age assurance",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Victoria Collins",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "101583; native API question 1866178"
+    },
+    {
+      "id": "V24R-GB-1866178-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-01-09",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Kanishka Narayan · App-store age assurance",
+      "summary": "Said Ofcom's statutory app-store report would assess age assurance and was due January 2027. The Secretary of State has delegated powers to impose duties after consideration; the evidence call had closed December 1.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101583",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101583",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1866178?expandMember=true"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "App-store age assurance",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "101583; native API question 1866178"
+    },
+    {
+      "id": "V24R-GB-1866200-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-18",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Rebecca Smith · Sexual deepfake incident reporting",
+      "summary": "Asked about police-recorded sexual deepfakes and preventive steps.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101639",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101639",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1866200?expandMember=true"
+      ],
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "topic": "Sexual deepfake incident reporting",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Rebecca Smith",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "101639; native API question 1866200"
+    },
+    {
+      "id": "V24R-GB-1866200-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-01-09",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Sarah Jones · Sexual deepfake incident reporting",
+      "summary": "Said deepfake-specific statistics were not centrally held; cited intimate-image offences, the Data (Use and Access) Act's creation offences and the December 2025 strategy's planned nudification-app ban and exploration of removal routes.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101639",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101639",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1866200?expandMember=true"
+      ],
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "topic": "Sexual deepfake incident reporting",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sarah Jones",
+      "office": "Home Office",
+      "role": "Government minister",
+      "span": "101639; native API question 1866200"
+    },
+    {
+      "id": "V24R-GB-1866201-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-18",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Rebecca Smith · Pornography review timetable",
+      "summary": "Asked whether government planned a timetable for implementing the independent pornography review by May 2026.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101640",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101640",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1866201?expandMember=true"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Pornography review timetable",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Rebecca Smith",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "101640; native API question 1866201"
+    },
+    {
+      "id": "V24R-GB-1866201-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-01-09",
+      "kind": "Response",
+      "stage": "Partial written reply",
+      "title": "Kanishka Narayan · Pornography review timetable",
+      "summary": "Cited planned cross-department team examining the review and Crime and Policing Bill proposal to criminalise pornography showing strangulation or suffocation as an Online Safety Act priority offence. No timetable supplied.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101640",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/101640",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1866201?expandMember=true"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Pornography review timetable",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "101640; native API question 1866201"
+    },
+    {
+      "id": "V24R-GB-1866370-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-18",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Lord Taylor of Warwick · Chatbots for emotional support",
+      "summary": "Asked whether government assessed reports of widespread chatbot use for emotional support and social interaction.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/HL13208",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/HL13208",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1866370?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Chatbots for emotional support",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Taylor of Warwick",
+      "office": "Lords",
+      "role": "Member of House of Lords",
+      "span": "HL13208; native API question 1866370"
+    },
+    {
+      "id": "V24R-GB-1866370-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2025-12-23",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Baroness Merron · Chatbots for emotional support",
+      "summary": "Said no such assessment had been made. Cited NHS mental-health service reforms and expanded school and college support, without announcing chatbot-specific policy.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/HL13208",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-12-18/HL13208",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1866370?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Chatbots for emotional support",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Merron",
+      "office": "Department of Health and Social Care",
+      "role": "Government minister",
+      "span": "HL13208; native API question 1866370"
+    },
+    {
+      "id": "V24R-GB-1876839-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-01-29",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Lord Butler of Brockwell · Loot-box guidance research",
+      "summary": "Asked when the report evaluating industry-led loot-box guidance would be published.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-29/HL14095",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-01-29/HL14095",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1876839?expandMember=true"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Loot-box guidance research",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Butler of Brockwell",
+      "office": "Lords",
+      "role": "Member of House of Lords",
+      "span": "HL14095; native API question 1876839"
+    },
+    {
+      "id": "V24R-GB-1876839-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-02-12",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Baroness Twycross · Loot-box guidance research",
+      "summary": "Confirmed independent academic study was commissioned after the 2023 guidance's 12-month implementation period and promised publication with next steps in the near future.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-29/HL14095",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-01-29/HL14095",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1876839?expandMember=true"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Loot-box guidance research",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Twycross",
+      "office": "Department for Culture, Media and Sport",
+      "role": "Government minister",
+      "span": "HL14095; native API question 1876839"
+    },
+    {
+      "id": "V24R-GB-1892322-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-03-12",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Munira Wilson · Child online safety consultation",
+      "summary": "Asked what steps government was taking to protect young people online.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-12/908400",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-03-12/908400",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1892322?expandMember=true"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child online safety consultation",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Munira Wilson",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "908400; native API question 1892322"
+    },
+    {
+      "id": "V24R-GB-1892322-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-03-19",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Kanishka Narayan · Child online safety consultation",
+      "summary": "Cited priority offences, intimate-image abuse measures and consultation on minimum social-media age and AI-chatbot and gaming restrictions; said government was legislating for rapid action on findings.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-12/908400",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-03-12/908400",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1892322?expandMember=true"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Child online safety consultation",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "908400; native API question 1892322"
+    },
+    {
+      "id": "V24R-GB-1909752-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-05-29",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Alex Ballinger · AI referral to illegal gambling",
+      "summary": "Asked how government would prevent AI tools referring UK consumers to black-market gambling websites.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-05-29/4707",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-05-29/4707",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1909752?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI referral to illegal gambling",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Alex Ballinger",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "4707; native API question 1909752"
+    },
+    {
+      "id": "V24R-GB-1909752-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-06-08",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Ian Murray · AI referral to illegal gambling",
+      "summary": "Said regulated AI chatbots must protect users from illegal content; examples of chatbot referrals to illegal gambling would be considered through the Illegal Gambling Taskforce.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-05-29/4707",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-05-29/4707",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1909752?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI referral to illegal gambling",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ian Murray",
+      "office": "Department for Culture, Media and Sport",
+      "role": "Government minister",
+      "span": "4707; native API question 1909752"
+    },
+    {
+      "id": "V24R-GB-1911215-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-06-02",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Sammy Wilson · AI chatbots and illegal gambling",
+      "summary": "Asked whether government assessed generative chatbots facilitating access to unlicensed gambling operators.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-02/5894",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-02/5894",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1911215?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI chatbots and illegal gambling",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sammy Wilson",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "5894; native API question 1911215"
+    },
+    {
+      "id": "V24R-GB-1911215-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-06-10",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Ian Murray · AI chatbots and illegal gambling",
+      "summary": "Reiterated Online Safety Act illegal-content duties for regulated chatbots and said examples promoting illegal sites to children would inform Illegal Gambling Taskforce next steps.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-02/5894",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-02/5894",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1911215?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI chatbots and illegal gambling",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ian Murray",
+      "office": "Department for Culture, Media and Sport",
+      "role": "Government minister",
+      "span": "5894; native API question 1911215"
+    },
+    {
+      "id": "V24R-GB-1915001-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-06-10",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Mr Andrew Snowden · Minimum ages and high-risk features",
+      "summary": "Asked whether Online Safety Act powers adequately protect young people.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-10/8893",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-10/8893",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1915001?expandMember=true"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Minimum ages and high-risk features",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Mr Andrew Snowden",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "8893; native API question 1915001"
+    },
+    {
+      "id": "V24R-GB-1915001-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-06-19",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Kanishka Narayan · Minimum ages and high-risk features",
+      "summary": "Cited June 15 consultation response plans: under-16 social-media service restrictions, under-16 restrictions on harmful functionalities elsewhere and under-18 restrictions on relationship chatbots.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-10/8893",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-10/8893",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1915001?expandMember=true"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Minimum ages and high-risk features",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "8893; native API question 1915001"
+    },
+    {
+      "id": "V24R-GB-1917661-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-06-17",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Lord Taylor of Warwick · Children's development and AI use",
+      "summary": "Asked how AI and neuroscience research could improve understanding of digital content's developmental effects.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-17/HL1078",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-17/HL1078",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1917661?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Children's development and AI use",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Taylor of Warwick",
+      "office": "Lords",
+      "role": "Member of House of Lords",
+      "span": "HL1078; native API question 1917661"
+    },
+    {
+      "id": "V24R-GB-1917661-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-07-01",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Baroness Smith of Malvern · Children's development and AI use",
+      "summary": "Cited revised education AI product safety standards on cognitive and emotional wellbeing, proposed age 18 for romantic-companion chatbots and under-18 intimate-functionality restrictions for other chatbots, plus cross-department neuroscience evidence work.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-17/HL1078",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-17/HL1078",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1917661?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Children's development and AI use",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Smith of Malvern",
+      "office": "Department for Education",
+      "role": "Government minister",
+      "span": "HL1078; native API question 1917661"
+    },
+    {
+      "id": "V24R-GB-1922697-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-06-25",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "David Burton-Sampson · Consultation response and gaming restrictions",
+      "summary": "Asked about progress responding to the Growing up in the online world consultation.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-25/900739",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-25/900739",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1922697?expandMember=true"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Consultation response and gaming restrictions",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "David Burton-Sampson",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "900739; native API question 1922697"
+    },
+    {
+      "id": "V24R-GB-1922697-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-07-01",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Kanishka Narayan · Consultation response and gaming restrictions",
+      "summary": "Confirmed June 15 plans for under-16 social-media restrictions and bans on livestreaming and stranger communication on services including games, plus under-18 sexualised-chatbot restrictions; regulations intended by year-end.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-25/900739",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-06-25/900739",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1922697?expandMember=true"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Consultation response and gaming restrictions",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Government minister",
+      "span": "900739; native API question 1922697"
+    },
+    {
+      "id": "V24R-GB-1950201-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-10-19",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Lord Nagaraju · Chatbot mandatory breaks",
+      "summary": "Asked when mandatory breaks for minors would apply, which services would be covered, and about harmful mental-health advice.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-19/HL4264",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-10-19/HL4264",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1950201?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Chatbot mandatory breaks",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Nagaraju",
+      "office": "Lords",
+      "role": "Member of House of Lords",
+      "span": "HL4264; native API question 1950201"
+    },
+    {
+      "id": "V24R-GB-1950201-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-02",
+      "kind": "Response",
+      "stage": "Partial written reply",
+      "title": "Baroness Lloyd of Effra · Chatbot mandatory breaks",
+      "summary": "Confirmed commitment to mandatory breaks for under-18s and stronger action against inaccurate or harmful mental-health advice; targeted regulation remained under development and no implementation date or scope details were provided.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-19/HL4264",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-10-19/HL4264",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1950201?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Chatbot mandatory breaks",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Lloyd of Effra",
+      "office": "Department for Digital, Culture, Media and Sport",
+      "role": "Government minister",
+      "span": "HL4264; native API question 1950201"
+    },
+    {
+      "id": "V24R-GB-1952834-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-10-23",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Baroness Benjamin · AI mental-health support for children",
+      "summary": "Asked how AI-supported mental-health services would complement human care for children.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-23/HL4492",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-10-23/HL4492",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1952834?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI mental-health support for children",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Benjamin",
+      "office": "Lords",
+      "role": "Member of House of Lords",
+      "span": "HL4492; native API question 1952834"
+    },
+    {
+      "id": "V24R-GB-1952834-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-09",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Baroness Merron · AI mental-health support for children",
+      "summary": "Reproduced prior answers on clinically led human support and public chatbots not regulated as medical devices, and added that government had taken powers to extend illegal-content duties to unregulated AI chatbots and committed to mandatory breaks for under-18s.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-23/HL4492",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-10-23/HL4492",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1952834?expandMember=true"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "AI mental-health support for children",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Merron",
+      "office": "Department of Health and Social Care",
+      "role": "Government minister",
+      "span": "HL4492; native API question 1952834"
+    },
+    {
+      "id": "V24R-GB-1954571-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-10-28",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Lord Taylor of Warwick · Election-related AI disinformation",
+      "summary": "Asked how government would combat AI-driven electoral disinformation.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-28/HL4677",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-10-28/HL4677",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1954571?expandMember=true"
+      ],
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "topic": "Election-related AI disinformation",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Taylor of Warwick",
+      "office": "Lords",
+      "role": "Member of House of Lords",
+      "span": "HL4677; native API question 1954571"
+    },
+    {
+      "id": "V24R-GB-1954571-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-10",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Baroness Taylor of Stevenage · Election-related AI disinformation",
+      "summary": "Cited Joint Election Security and Preparedness Unit coordination and monitoring, the Online Safety Act's illegal disinformation duties and horizon scanning with experts.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-28/HL4677",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-10-28/HL4677",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1954571?expandMember=true"
+      ],
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "topic": "Election-related AI disinformation",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Taylor of Stevenage",
+      "office": "Ministry of Housing, Communities and Local Government",
+      "role": "Government minister",
+      "span": "HL4677; native API question 1954571"
+    },
+    {
+      "id": "V24R-GB-1966076-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-30",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Seema Malhotra · Parental control awareness",
+      "summary": "Asked how government was working with industry to support parents' use of controls.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47908",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47908",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1966076?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Parental control awareness",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Seema Malhotra",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "47908; native API question 1966076"
+    },
+    {
+      "id": "V24R-GB-1966076-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-08",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Ian Murray · Parental control awareness",
+      "summary": "Confirmed regular industry engagement and practical parental-control advice through the Kids Online Safety Hub, accessed by tens of thousands of parents.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47908",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47908",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1966076?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Parental control awareness",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ian Murray",
+      "office": "Department for Digital, Culture, Media and Sport",
+      "role": "Government minister",
+      "span": "47908; native API question 1966076"
+    },
+    {
+      "id": "V24R-GB-1967289-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-02",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Luke Akehurst · Eating-disorder and body-image harms",
+      "summary": "Asked if safety-by-design duties would be strengthened for eating-disorder and body-image harms.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49045",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49045",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1967289?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Eating-disorder and body-image harms",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Luke Akehurst",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "49045; native API question 1967289"
+    },
+    {
+      "id": "V24R-GB-1967289-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-08",
+      "kind": "Response",
+      "stage": "Partial written reply",
+      "title": "Ian Murray · Eating-disorder and body-image harms",
+      "summary": "Cited existing child protection duties for all regulated services regardless of size, including prevention of eating-disorder promotion; adult user-empowerment duties were expected in 2027. No new legislative commitment was made.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49045",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49045",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1967289?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Eating-disorder and body-image harms",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ian Murray",
+      "office": "Department for Digital, Culture, Media and Sport",
+      "role": "Government minister",
+      "span": "49045; native API question 1967289"
+    },
+    {
+      "id": "V24R-GB-1967549-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-02",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Anna Gelderd · Ofcom enforcement review",
+      "summary": "Asked when Sir Ian Cheshire's enforcement-powers review would be published.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48806",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48806",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1967549?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Ofcom enforcement review",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Anna Gelderd",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "48806; native API question 1967549"
+    },
+    {
+      "id": "V24R-GB-1967549-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-08",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Ian Murray · Ofcom enforcement review",
+      "summary": "Said the review would be published before year-end and expected Ofcom to implement recommendations as soon as possible.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48806",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48806",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1967549?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Ofcom enforcement review",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ian Murray",
+      "office": "Department for Digital, Culture, Media and Sport",
+      "role": "Government minister",
+      "span": "48806; native API question 1967549"
+    },
+    {
+      "id": "V24R-GB-1967946-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-03",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Wera Hobhouse · Systemic platform enforcement failures",
+      "summary": "Asked how government would ensure timely Ofcom responses when reported priority-offence content was not removed.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49447",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49447",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1967946?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Systemic platform enforcement failures",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Wera Hobhouse",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "49447; native API question 1967946"
+    },
+    {
+      "id": "V24R-GB-1967946-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-08",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Ian Murray · Systemic platform enforcement failures",
+      "summary": "Said repeated failures to act on reports can indicate systemic problems; expected Ofcom to prioritise serious risks and systemic failures and called for faster, decisive enforcement.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49447",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49447",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1967946?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Systemic platform enforcement failures",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ian Murray",
+      "office": "Department for Digital, Culture, Media and Sport",
+      "role": "Government minister",
+      "span": "49447; native API question 1967946"
+    },
+    {
+      "id": "V24R-GB-1970973-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-10",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Dame Chi Onwurah · Government advertising and harmful content",
+      "summary": "Asked how government ensures social-media advertising spend does not fund hateful-content creators.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52061",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52061",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1970973?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Government advertising and harmful content",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dame Chi Onwurah",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "52061; native API question 1970973"
+    },
+    {
+      "id": "V24R-GB-1970973-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-29",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Mark Ferguson · Government advertising and harmful content",
+      "summary": "Cited centralised media buying, spending controls, due diligence and the SAFER assessment process.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52061",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52061",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1970973?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Government advertising and harmful content",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Mark Ferguson",
+      "office": "Cabinet Office",
+      "role": "Government minister",
+      "span": "52061; native API question 1970973"
+    },
+    {
+      "id": "V24R-GB-1971979-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-14",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Charlie Dewhirst · Paid influencer disclosure",
+      "summary": "Asked whether government assesses trends in disclosure of government-funded influencer posts.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52530",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52530",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1971979?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Paid influencer disclosure",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Charlie Dewhirst",
+      "office": "Commons",
+      "role": "Member of Parliament",
+      "span": "52530; native API question 1971979"
+    },
+    {
+      "id": "V24R-GB-1971979-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-29",
+      "kind": "Response",
+      "stage": "Ministerial written reply",
+      "title": "Mark Ferguson · Paid influencer disclosure",
+      "summary": "Said government-engaged influencers must comply with advertising and consumer-protection disclosure rules, but government does not formally assess or centrally track individual influencer disclosures.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52530",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52530",
+        "https://writtenquestions-api.parliament.uk/api/writtenquestions/questions/1971979?expandMember=true"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Paid influencer disclosure",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Mark Ferguson",
+      "office": "Cabinet Office",
+      "role": "Government minister",
+      "span": "52530; native API question 1971979"
+    },
+    {
+      "id": "V24R-GB-50920381-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-10-29",
+      "kind": "Question",
+      "stage": "Oral parliamentary question",
+      "title": "Baroness Morgan of Cotes · Platform categorisation thresholds",
+      "summary": "Asked why no platform was categorised solely by risk or functionality and why small high-harm services remained outside Category 1.",
+      "url": "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-2317D552-358C-4494-8834-ED0CBE27C39E",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-2317D552-358C-4494-8834-ED0CBE27C39E"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform categorisation thresholds",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Morgan of Cotes",
+      "office": "House of Lords",
+      "role": "Member of House of Lords",
+      "span": "Hansard volume 860 contribution 50920381"
+    },
+    {
+      "id": "V24R-GB-50920381-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-10-29",
+      "kind": "Response",
+      "stage": "Oral ministerial reply",
+      "title": "Baroness Lloyd of Effra · Platform categorisation thresholds",
+      "summary": "Said Category 1 thresholds combine user numbers and functionalities, with a minimum of seven million monthly UK users; smaller services remain subject to illegal-content and child-safety duties.",
+      "url": "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-E51C9C39-5102-438C-96D6-197D2431DAB3",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-E51C9C39-5102-438C-96D6-197D2431DAB3"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform categorisation thresholds",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Lloyd of Effra",
+      "office": "Department for Digital, Culture, Media and Sport; Department for Business, Innovation, Science and Trade",
+      "role": "Parliamentary Under-Secretary of State",
+      "span": "Hansard volume 860 contribution 50920382"
+    },
+    {
+      "id": "V24R-GB-50920383-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-10-29",
+      "kind": "Question",
+      "stage": "Oral parliamentary question",
+      "title": "Baroness Morgan of Cotes · Small risky platforms",
+      "summary": "Asked whether risk- or functionality-based categorisation would give Ofcom greater flexibility against small high-harm services.",
+      "url": "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-504E8C8E-EBAF-4697-8653-DA15BEF37988",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-504E8C8E-EBAF-4697-8653-DA15BEF37988"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Small risky platforms",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Morgan of Cotes",
+      "office": "House of Lords",
+      "role": "Member of House of Lords",
+      "span": "Hansard volume 860 contribution 50920383"
+    },
+    {
+      "id": "V24R-GB-50920383-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-10-29",
+      "kind": "Response",
+      "stage": "Oral ministerial reply",
+      "title": "Baroness Lloyd of Effra · Small risky platforms",
+      "summary": "Said government had considered risky-service categories but not found workable conditions. Ofcom had monitored or engaged 14 high-risk services, some of which geo-blocked UK access. Categorisation does not determine whether services are regulated.",
+      "url": "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-E8A56A52-CA2F-4E72-B823-629A9E302907",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-E8A56A52-CA2F-4E72-B823-629A9E302907"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Small risky platforms",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Lloyd of Effra",
+      "office": "Department for Digital, Culture, Media and Sport; Department for Business, Innovation, Science and Trade",
+      "role": "Parliamentary Under-Secretary of State",
+      "span": "Hansard volume 860 contribution 50920384"
+    },
+    {
+      "id": "V24R-GB-50920388-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-10-29",
+      "kind": "Question",
+      "stage": "Oral parliamentary question",
+      "title": "Baroness Parminter · Eating-disorder forums",
+      "summary": "Asked whether Ofcom powers against small pro-eating-disorder forums were under review.",
+      "url": "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-95706820-4C73-4161-B725-A774948C7C46",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-95706820-4C73-4161-B725-A774948C7C46"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Eating-disorder forums",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Parminter",
+      "office": "House of Lords",
+      "role": "Member of House of Lords",
+      "span": "Hansard volume 860 contribution 50920388"
+    },
+    {
+      "id": "V24R-GB-50920388-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-10-29",
+      "kind": "Response",
+      "stage": "Oral ministerial reply",
+      "title": "Baroness Lloyd of Effra · Eating-disorder forums",
+      "summary": "Said Ofcom’s small-services taskforce targets priority harms including eating-disorder forums, suicide and self-harm; the chair was reviewing enforcement capabilities and government was discussing further measures.",
+      "url": "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-4C27E670-621A-4702-98EB-9CF9AA1A824E",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-4C27E670-621A-4702-98EB-9CF9AA1A824E"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Eating-disorder forums",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Lloyd of Effra",
+      "office": "Department for Digital, Culture, Media and Sport; Department for Business, Innovation, Science and Trade",
+      "role": "Parliamentary Under-Secretary of State",
+      "span": "Hansard volume 860 contribution 50920389"
+    },
+    {
+      "id": "V24R-GB-50920397-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-10-29",
+      "kind": "Question",
+      "stage": "Oral parliamentary question",
+      "title": "Lord Clement-Jones · Review of categorisation thresholds",
+      "summary": "Asked for a fixed review date for categorisation thresholds informed by harm rather than user numbers.",
+      "url": "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-F7C89B35-F2DB-4C41-BAB8-C84772F8F8B9",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-F7C89B35-F2DB-4C41-BAB8-C84772F8F8B9"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Review of categorisation thresholds",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Clement-Jones",
+      "office": "House of Lords",
+      "role": "Member of House of Lords",
+      "span": "Hansard volume 860 contribution 50920397"
+    },
+    {
+      "id": "V24R-GB-50920397-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-10-29",
+      "kind": "Response",
+      "stage": "Partial oral reply",
+      "title": "Baroness Lloyd of Effra · Review of categorisation thresholds",
+      "summary": "Said categorisation duties were expected in 2027 and emphasised existing safety duties for small risky services. No fixed review date given.",
+      "url": "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-7B92ADDA-E6B0-40C1-A0C2-D9318CEB83B2",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-7B92ADDA-E6B0-40C1-A0C2-D9318CEB83B2"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Review of categorisation thresholds",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Lloyd of Effra",
+      "office": "Department for Digital, Culture, Media and Sport; Department for Business, Innovation, Science and Trade",
+      "role": "Parliamentary Under-Secretary of State",
+      "span": "Hansard volume 860 contribution 50920398"
+    },
+    {
+      "id": "V24R-GB-50920399-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-10-29",
+      "kind": "Question",
+      "stage": "Oral parliamentary question",
+      "title": "Baroness Finlay of Llandaff · Internet-connected AI toys",
+      "summary": "Asked how Ofcom and consumer authorities were addressing harmful AI responses in toys intended for young children.",
+      "url": "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-B36BD654-B957-4D7C-9D31-B60962E8A794",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-B36BD654-B957-4D7C-9D31-B60962E8A794"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Internet-connected AI toys",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Finlay of Llandaff",
+      "office": "House of Lords",
+      "role": "Member of House of Lords",
+      "span": "Hansard volume 860 contribution 50920399"
+    },
+    {
+      "id": "V24R-GB-50920399-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-10-29",
+      "kind": "Response",
+      "stage": "Holding oral reply; written follow-up promised",
+      "title": "Baroness Lloyd of Effra · Internet-connected AI toys",
+      "summary": "Said the issue crosses several regulatory activities and promised a written follow-up. Referred generally to restricting harmful services, without specific toy safeguards.",
+      "url": "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-A8CB9E53-B17E-4FED-9C4E-D0C51B5EE2D6",
+      "citations": [
+        "https://hansard.parliament.uk/Lords/2026-10-29/debates/7259839A-8C4B-4306-97CE-35B4267DBC13/OnlineSafetyAct2023PlatformCategorisation#contribution-A8CB9E53-B17E-4FED-9C4E-D0C51B5EE2D6"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Internet-connected AI toys",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Lloyd of Effra",
+      "office": "Department for Digital, Culture, Media and Sport; Department for Business, Innovation, Science and Trade",
+      "role": "Parliamentary Under-Secretary of State",
+      "span": "Hansard volume 860 contribution 50920401"
+    },
+    {
+      "id": "V24R-GB-53537-S",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-06-02",
+      "kind": "Statement",
+      "stage": "Ministerial committee correspondence",
+      "title": "Liz Kendall · Growing up in the online world",
+      "summary": "Said consultation exceeded 100,000 responses; pledged further under-16 age or functionality restrictions, a response before summer recess and regulations before year-end. Options included addictive features, curfews, minimum ages, age assurance and chatbot protections.",
+      "url": "https://committees-api.parliament.uk/api/Publications/53537/Document/298992/OriginalFormat",
+      "citations": [
+        "https://committees-api.parliament.uk/api/Publications/53537/Document/298992/OriginalFormat"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Growing up in the online world",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Liz Kendall",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Secretary of State",
+      "span": "Committee business 9616; publication 53537; document 298992; letter pp 1–2"
+    },
+    {
+      "id": "V24R-GB-53784-S",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-06-15",
+      "kind": "Statement",
+      "stage": "Ministerial committee correspondence",
+      "title": "Liz Kendall · Growing up in the online world",
+      "summary": "Reported over 116,000 consultation contributors and 90% parental support among respondents for an under-16 ban; outlined proposed age assurance, social-media account restrictions, gaming stranger-contact and livestreaming safeguards, teen defaults and under-18 sexualised-chatbot controls.",
+      "url": "https://committees-api.parliament.uk/api/Publications/53784/Document/299989/OriginalFormat",
+      "citations": [
+        "https://committees-api.parliament.uk/api/Publications/53784/Document/299989/OriginalFormat"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Growing up in the online world",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Liz Kendall",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Secretary of State",
+      "span": "Committee business 9616; publication 53784; document 299989; letter pp 1–2"
+    },
+    {
+      "id": "V24R-GB-18023-Q5-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-09-01",
+      "kind": "Question",
+      "stage": "Committee oral question",
+      "title": "Lord Knight of Weymouth · Platform systems and age-appropriate design",
+      "summary": "Asked whether systems, algorithms, addictive design and age-appropriate design should take precedence over bans.",
+      "url": "https://committees-api.parliament.uk/api/OralEvidence/18023/Document/Html",
+      "citations": [
+        "https://committees-api.parliament.uk/api/OralEvidence/18023/Document/Html"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Platform systems and age-appropriate design",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lord Knight of Weymouth",
+      "office": "House of Lords Communications and Digital Committee",
+      "role": "Member of House of Lords",
+      "span": "Oral evidence 18023 Q5"
+    },
+    {
+      "id": "V24R-GB-18023-Q5-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-09-01",
+      "kind": "Committee",
+      "stage": "Independent statutory commissioner oral evidence · not government reply",
+      "title": "Dame Rachel de Souza · Platform systems and age-appropriate design",
+      "summary": "Said bans were not a complete solution and system-level safeguards and protection through age 18 were essential. Referred to her discussions with Australian counterparts.",
+      "url": "https://committees-api.parliament.uk/api/OralEvidence/18023/Document/Html",
+      "citations": [
+        "https://committees-api.parliament.uk/api/OralEvidence/18023/Document/Html"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Platform systems and age-appropriate design",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dame Rachel de Souza",
+      "office": "Children’s Commissioner for England",
+      "role": "Children’s Commissioner",
+      "span": "Oral evidence 18023 Q5",
+      "target": "V24R-GB-18023-Q5-Q"
+    },
+    {
+      "id": "V24R-GB-18344-FLEET-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-17",
+      "kind": "Question",
+      "stage": "Committee oral question (uncorrected transcript)",
+      "title": "Baroness Fleet · Evidence of age assurance",
+      "summary": "Asked major providers for specific evidence that current age-assurance systems appropriately protect children and challenged them over responsibility for safeguards.",
+      "url": "https://committees-api.parliament.uk/api/OralEvidence/18344/Document/Html",
+      "citations": [
+        "https://committees-api.parliament.uk/api/OralEvidence/18344/Document/Html"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Evidence of age assurance",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baroness Fleet",
+      "office": "House of Lords Communications and Digital Committee",
+      "role": "Member of House of Lords",
+      "span": "Oral evidence 18344, Baroness Fleet age assurance exchange"
+    },
+    {
+      "id": "V24R-GB-18344-ROBLOX-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-17",
+      "kind": "Committee",
+      "stage": "Company witness testimony (uncorrected) · independent witness; not government reply",
+      "title": "Tim Scott · Evidence of age assurance",
+      "summary": "Described Persona video-selfie age estimation, behavioural signals and additional checks or ID if anomalies appear. Said responsibility is shared and emphasised data minimisation.",
+      "url": "https://committees-api.parliament.uk/api/OralEvidence/18344/Document/Html",
+      "citations": [
+        "https://committees-api.parliament.uk/api/OralEvidence/18344/Document/Html"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Evidence of age assurance",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Tim Scott",
+      "office": "Roblox",
+      "role": "Senior Director for Public Policy, EMEA",
+      "span": "Oral evidence 18344, Baroness Fleet age assurance exchange",
+      "target": "V24R-GB-18344-FLEET-Q"
+    },
+    {
+      "id": "V24R-GB-18344-GOOGLE-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-17",
+      "kind": "Committee",
+      "stage": "Company witness testimony (uncorrected) · independent witness; not government reply",
+      "title": "Katie O’Donovan · Evidence of age assurance",
+      "summary": "Described self-declared age, parent-linked accounts for under-13s, inferred age and hard ID checks for suspected underage uploads. Said adult-only Play Store apps require verified age and age signals are being developed for app developers.",
+      "url": "https://committees-api.parliament.uk/api/OralEvidence/18344/Document/Html",
+      "citations": [
+        "https://committees-api.parliament.uk/api/OralEvidence/18344/Document/Html"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Evidence of age assurance",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Katie O’Donovan",
+      "office": "Google UK",
+      "role": "Director for Government Affairs and Public Policy, Google UK",
+      "span": "Oral evidence 18344, Baroness Fleet age assurance exchange",
+      "target": "V24R-GB-18344-FLEET-Q"
+    },
+    {
+      "id": "V24R-GB-18344-META-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-11-17",
+      "kind": "Committee",
+      "stage": "Company witness testimony (uncorrected) · independent witness; not government reply",
+      "title": "Rebecca Stimson · Evidence of age assurance",
+      "summary": "Described layered Yoti facial estimation, parental vouching and AI-powered age detection; argued additional device- and operating-system-level verification would complement existing checks.",
+      "url": "https://committees-api.parliament.uk/api/OralEvidence/18344/Document/Html",
+      "citations": [
+        "https://committees-api.parliament.uk/api/OralEvidence/18344/Document/Html"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Evidence of age assurance",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Rebecca Stimson",
+      "office": "Meta",
+      "role": "Director of Public Policy, UK",
+      "span": "Oral evidence 18344, Baroness Fleet age assurance exchange",
+      "target": "V24R-GB-18344-FLEET-Q"
+    },
+    {
+      "id": "V25-MY-dewan-negara-2025-03-04-Q12-turn225-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2025-03-04",
+      "kind": "Question",
+      "stage": "Parliamentary question · official transcript",
+      "title": "Robert Lau Hui Yew · Social media minimum age",
+      "summary": "Asked whether Malaysia planned a statutory minimum age for social media accounts.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-03-04#225",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-03-04#225"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media minimum age",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Robert Lau Hui Yew",
+      "office": "Dewan Negara",
+      "role": "Legislator",
+      "span": "Dewan Negara Digital Hansard, 2025-03-04; turn(s) 225; official transcript"
+    },
+    {
+      "id": "V25-MY-dewan-negara-2025-03-04-Q12-turn225-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2025-03-04",
+      "kind": "Response",
+      "stage": "Government response · official transcript",
+      "title": "Ahmad Fahmi Mohamed Fadzil · Social media minimum age",
+      "summary": "Cited 2025 licensing and best-practice child-safety measures. Said prevailing age 13 derives from platform terms; Malaysia needed careful analysis of psychological effects and access to information before fixing a minimum age.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-03-04#227",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-03-04#227",
+        "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-03-04#228"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media minimum age",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ahmad Fahmi Mohamed Fadzil",
+      "office": "Minister of Communications",
+      "role": "Government minister",
+      "span": "Dewan Negara Digital Hansard, 2025-03-04; turn(s) 227, 228; official transcript"
+    },
+    {
+      "id": "V25-MY-dewan-rakyat-2025-08-07-Q14-turn275-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2025-08-07",
+      "kind": "Question",
+      "stage": "Parliamentary question · official provisional transcript",
+      "title": "Richard Rapu @ Aman anak Begri · Harmful-content monitoring and takedown statistics",
+      "summary": "Asked how MCMC would improve monitoring of online gambling, scams, bullying and misinformation.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-07#275",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-07#275"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Harmful-content monitoring and takedown statistics",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Richard Rapu @ Aman anak Begri",
+      "office": "Dewan Rakyat",
+      "role": "Legislator",
+      "span": "Dewan Rakyat Digital Hansard, 2025-08-07; turn(s) 275; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-rakyat-2025-08-07-Q14-turn275-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2025-08-07",
+      "kind": "Response",
+      "stage": "Government response · official provisional transcript",
+      "title": "Teo Nie Ching · Harmful-content monitoring and takedown statistics",
+      "summary": "Reported platform removal, following MCMC requests, of 321,012 gambling, 119,273 scam, 43,585 offensive, 35,420 bullying/harassment and 38,818 false-content items from January 2022 through August 1, 2025. Cited agency cooperation and AIFA fact-checking.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-07#276",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-07#276",
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-07#277"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Harmful-content monitoring and takedown statistics",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Teo Nie Ching",
+      "office": "Deputy Minister of Communications",
+      "role": "Government minister",
+      "span": "Dewan Rakyat Digital Hansard, 2025-08-07; turn(s) 276, 277; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-rakyat-2025-10-28-Q9-turn203-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2025-10-28",
+      "kind": "Question",
+      "stage": "Parliamentary question · official provisional transcript",
+      "title": "Siti Mastura Muhammad · National AI risk classification and incident reporting",
+      "summary": "Asked how legal, psychological and social AI risks are identified and about national risk governance.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-28#203",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-28#203"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "National AI risk classification and incident reporting",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Siti Mastura Muhammad",
+      "office": "Dewan Rakyat",
+      "role": "Legislator",
+      "span": "Dewan Rakyat Digital Hansard, 2025-10-28; turn(s) 203; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-rakyat-2025-10-28-Q9-turn203-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2025-10-28",
+      "kind": "Response",
+      "stage": "Government response · official provisional transcript",
+      "title": "Wilson Ugak anak Kumbong · National AI risk classification and incident reporting",
+      "summary": "Said NAIO was developing risk classification emphasizing high-impact uses and a comprehensive AI governance act. Proposed central incidents repository for AI failures and harms to inform continuous framework improvement.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-28#204",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-28#204",
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-28#205"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "National AI risk classification and incident reporting",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Wilson Ugak anak Kumbong",
+      "office": "Deputy Minister of Digital",
+      "role": "Government minister",
+      "span": "Dewan Rakyat Digital Hansard, 2025-10-28; turn(s) 204, 205; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-negara-2025-12-04-Q8-turn174-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2025-12-04",
+      "kind": "Question",
+      "stage": "Parliamentary question · official provisional transcript",
+      "title": "Salehuddin Saidin · Social media misinformation and legal response",
+      "summary": "Asked about measures to counter false social-media information harming social cohesion and whether existing laws suffice.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-04#174",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-04#174"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media misinformation and legal response",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Salehuddin Saidin",
+      "office": "Dewan Negara",
+      "role": "Legislator",
+      "span": "Dewan Negara Digital Hansard, 2025-12-04; turn(s) 174; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-negara-2025-12-04-Q8-turn174-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2025-12-04",
+      "kind": "Statement",
+      "stage": "Collective ministerial answer · three questions · official provisional transcript",
+      "title": "Teo Nie Ching · Social media misinformation and legal response",
+      "summary": "In a collective answer, reported 58,268 removal requests for false content and 49,810 removals (85%) from January 2022 to November 30, 2025. Cited platform engagement and AI-supported fact-checking. Said MCMC was developing subsidiary online safety risk-management codes.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-04#178",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-04#178",
+        "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-04#176",
+        "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-04#179"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media misinformation and legal response",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Teo Nie Ching",
+      "office": "Deputy Minister of Communications",
+      "role": "Government minister",
+      "span": "Dewan Negara Digital Hansard, 2025-12-04; turn(s) 178, 176, 179; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-rakyat-2026-01-22-Q2-turn31-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-01-22",
+      "kind": "Question",
+      "stage": "Parliamentary question · official provisional transcript",
+      "title": "Mumtaz Md Nawi · Grok restriction, notices and regulator review",
+      "summary": "Asked about regulatory follow-up after temporary Grok restriction and long-term protection of vulnerable users.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-22#31",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-22#31"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Grok restriction, notices and regulator review",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Mumtaz Md Nawi",
+      "office": "Dewan Rakyat",
+      "role": "Legislator",
+      "span": "Dewan Rakyat Digital Hansard, 2026-01-22; turn(s) 31; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-rakyat-2026-01-22-Q2-turn31-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-01-22",
+      "kind": "Response",
+      "stage": "Government response · official provisional transcript",
+      "title": "Ahmad Fahmi Mohamed Fadzil · Grok restriction, notices and regulator review",
+      "summary": "Reported January 3 and 8 notices to X and xAI, temporary access restriction January 11, further January 16 moderation notice, and January 21 meeting. X representatives reported safety changes; MCMC sought formal documentation to assess effectiveness.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-22#33",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-22#33",
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-22#34",
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-22#35",
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-22#36"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Grok restriction, notices and regulator review",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ahmad Fahmi Mohamed Fadzil",
+      "office": "Minister of Communications",
+      "role": "Government minister",
+      "span": "Dewan Rakyat Digital Hansard, 2026-01-22; turn(s) 33, 34, 35, 36; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-rakyat-2026-01-29-Q1-turn86-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-01-29",
+      "kind": "Question",
+      "stage": "Parliamentary question · official provisional transcript",
+      "title": "Shamshulkahar Mohd Deli · Higher-education generative AI safeguards",
+      "summary": "Asked how universities ensure graduates retain skills without excessive reliance on AI.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-29#86",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-29#86"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Higher-education generative AI safeguards",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Shamshulkahar Mohd Deli",
+      "office": "Dewan Rakyat",
+      "role": "Legislator",
+      "span": "Dewan Rakyat Digital Hansard, 2026-01-29; turn(s) 86; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-rakyat-2026-01-29-Q1-turn86-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-01-29",
+      "kind": "Response",
+      "stage": "Government response · official provisional transcript",
+      "title": "Adam Adli Abd Halim · Higher-education generative AI safeguards",
+      "summary": "Described AI as educational support, not a substitute for core intellectual skills. Cited generative AI guidance developed following MQA Advisory Note 2/2023 to preserve academic integrity and responsible, ethical use.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-29#88",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-29#88"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "Higher-education generative AI safeguards",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Adam Adli Abd Halim",
+      "office": "Deputy Minister of Higher Education",
+      "role": "Government minister",
+      "span": "Dewan Rakyat Digital Hansard, 2026-01-29; turn(s) 88; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-negara-2026-03-03-Q8-turn127-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-03-03",
+      "kind": "Question",
+      "stage": "Parliamentary question · official provisional transcript",
+      "title": "Tiew Wang Keng · Large-platform accountability and planned AI governance legislation",
+      "summary": "Asked about licensing and child/family protection and a framework for AI misuse, deepfakes and digital defamation.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-03#127",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-03#127"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Large-platform accountability and planned AI governance legislation",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Tiew Wang Keng",
+      "office": "Dewan Negara",
+      "role": "Legislator",
+      "span": "Dewan Negara Digital Hansard, 2026-03-03; turn(s) 127; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-negara-2026-03-03-Q8-turn127-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-03-03",
+      "kind": "Response",
+      "stage": "Government response · official provisional transcript",
+      "title": "Ahmad Fahmi Mohamed Fadzil · Large-platform accountability and planned AI governance legislation",
+      "summary": "Confirmed qualifying services with eight million Malaysian users deemed ASP(C) registered under CMA section 46A from January 1, 2026. Planned AI governance legislation covering developer/deployer accountability, proactive risk management and incident reporting.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-03#130",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-03#130",
+        "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-03#131",
+        "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-03#132",
+        "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-03#133"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Large-platform accountability and planned AI governance legislation",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ahmad Fahmi Mohamed Fadzil",
+      "office": "Minister of Communications",
+      "role": "Government minister",
+      "span": "Dewan Negara Digital Hansard, 2026-03-03; turn(s) 130, 131, 132, 133; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-rakyat-2026-06-29-DEBATE-turn431-S",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-06-29",
+      "kind": "Statement",
+      "stage": "Legislator debate statement · official provisional transcript",
+      "title": "Roslan Hashim · Proactive platform child exploitation detection",
+      "summary": "Supported extending child sexual offence jurisdiction abroad; called for proactive platform detection and prompt reporting of exploitative material, forensic capacity, cross-border cooperation and timely victim-content removal. No individualized answer established.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-29#435",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-29#435",
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-29#436"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proactive platform child exploitation detection",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Roslan Hashim",
+      "office": "Dewan Rakyat",
+      "role": "Legislator",
+      "span": "Dewan Rakyat Digital Hansard, 2026-06-29; turn(s) 435, 436; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-rakyat-2026-06-30-Q5-turn165-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-06-30",
+      "kind": "Question",
+      "stage": "Parliamentary question · official provisional transcript",
+      "title": "Ismail Sabri Yaakob · Risk Mitigation Code and AI-content labeling",
+      "summary": "Asked about digital literacy, verification, labeling and regulatory action against convincing deepfakes.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-30#165",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-30#165"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Risk Mitigation Code and AI-content labeling",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ismail Sabri Yaakob",
+      "office": "Dewan Rakyat",
+      "role": "Legislator",
+      "span": "Dewan Rakyat Digital Hansard, 2026-06-30; turn(s) 165; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-rakyat-2026-06-30-Q5-turn165-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-06-30",
+      "kind": "Response",
+      "stage": "Government response · official provisional transcript",
+      "title": "Teo Nie Ching · Risk Mitigation Code and AI-content labeling",
+      "summary": "Said the June 1 Risk Mitigation Code under ONSA applies to licensed ASPs and CASPs, requiring risk mitigation through design and systems including labeling and marking AI-generated or manipulated material. Cited MCMC technical and forensic support.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-30#166",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-30#166",
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-30#167"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Risk Mitigation Code and AI-content labeling",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Teo Nie Ching",
+      "office": "Deputy Minister of Communications",
+      "role": "Government minister",
+      "span": "Dewan Rakyat Digital Hansard, 2026-06-30; turn(s) 166, 167; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-negara-2026-07-30-Q5-turn60-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-07-30",
+      "kind": "Question",
+      "stage": "Parliamentary question · official provisional transcript",
+      "title": "Koh Nai Kwong · Social cohesion and social media misinformation",
+      "summary": "Asked whether a cross-executive/parliamentary consultative council could address polarizing race, religion and royalty misinformation on social media.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-07-30#60",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-07-30#60"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social cohesion and social media misinformation",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Koh Nai Kwong",
+      "office": "Dewan Negara",
+      "role": "Legislator",
+      "span": "Dewan Negara Digital Hansard, 2026-07-30; turn(s) 60; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-negara-2026-07-30-Q5-turn60-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-07-30",
+      "kind": "Response",
+      "stage": "Government response · official provisional transcript",
+      "title": "Aaron Ago anak Dagang · Social cohesion and social media misinformation",
+      "summary": "Described existing national unity and interfaith councils, state coordination, a multi-agency unity committee and bipartisan parliamentary group. Did not announce the requested new council or specific platform rules.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-07-30#61",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-07-30#61",
+        "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-07-30#62"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social cohesion and social media misinformation",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Aaron Ago anak Dagang",
+      "office": "Minister of National Unity",
+      "role": "Government minister",
+      "span": "Dewan Negara Digital Hansard, 2026-07-30; turn(s) 61, 62; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-rakyat-2026-11-17-Q6-turn174-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-11-17",
+      "kind": "Question",
+      "stage": "Parliamentary question · official provisional transcript",
+      "title": "Afnan Hamimi Taib Azamudden · Deepfake labeling and enforcement statistics",
+      "summary": "Asked about government strategy against synthetic news, deepfake impersonation and scams.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-17#174",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-17#174"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Deepfake labeling and enforcement statistics",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Afnan Hamimi Taib Azamudden",
+      "office": "Dewan Rakyat",
+      "role": "Legislator",
+      "span": "Dewan Rakyat Digital Hansard, 2026-11-17; turn(s) 174; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-rakyat-2026-11-17-Q6-turn174-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-11-17",
+      "kind": "Response",
+      "stage": "Government response · official provisional transcript",
+      "title": "Ahmad Fahmi Mohamed Fadzil · Deepfake labeling and enforcement statistics",
+      "summary": "Cited CMA section 233, ONSA and Risk Mitigation Code requiring clear labels for realistic AI-generated/manipulated media. Reported 13,883 deepfake removals January 2024–October 31, 2026, including 1,178 involving political leaders; 61 AI misuse investigations in 2025–October 2026.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-17#175",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-17#175",
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-17#176",
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-17#177",
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-17#178"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "topic": "Deepfake labeling and enforcement statistics",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ahmad Fahmi Mohamed Fadzil",
+      "office": "Minister of Communications",
+      "role": "Government minister",
+      "span": "Dewan Rakyat Digital Hansard, 2026-11-17; turn(s) 175, 176, 177, 178; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-rakyat-2026-11-26-Q2-turn91-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-11-26",
+      "kind": "Question",
+      "stage": "Parliamentary question · official provisional transcript",
+      "title": "Siti Zailah Mohd Yusoff · Child online harms, takedowns and licensing enforcement",
+      "summary": "Asked for 2026 child cyberbullying, sexual exploitation and harmful-content statistics, and licensing framework effectiveness.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-26#91",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-26#91"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child online harms, takedowns and licensing enforcement",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Siti Zailah Mohd Yusoff",
+      "office": "Dewan Rakyat",
+      "role": "Legislator",
+      "span": "Dewan Rakyat Digital Hansard, 2026-11-26; turn(s) 91; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-rakyat-2026-11-26-Q2-turn91-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-11-26",
+      "kind": "Response",
+      "stage": "Government response · official provisional transcript",
+      "title": "Ahmad Fahmi Mohamed Fadzil · Child online harms, takedowns and licensing enforcement",
+      "summary": "Reported 40,214 bullying content removals across all ages and 55 grossly offensive child-related removals by November 15. Distinguished removals from victims or criminal cases; described joint child exploitation operations and continuing assessment of licensed-provider compliance.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-26#92",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-26#92",
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-26#93",
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-26#94"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child online harms, takedowns and licensing enforcement",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ahmad Fahmi Mohamed Fadzil",
+      "office": "Minister of Communications",
+      "role": "Government minister",
+      "span": "Dewan Rakyat Digital Hansard, 2026-11-26; turn(s) 92, 93, 94; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-rakyat-2026-12-08-Q3-turn107-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-12-08",
+      "kind": "Question",
+      "stage": "Parliamentary question · official provisional transcript",
+      "title": "Sivakumar Varatharaju Naidu · School AI assessment human oversight and algorithm audits",
+      "summary": "Asked how DELIMa 3.0 AI assessment and analytics are subject to human review, data protection and accuracy auditing.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-12-08#107",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-12-08#107"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "School AI assessment human oversight and algorithm audits",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sivakumar Varatharaju Naidu",
+      "office": "Dewan Rakyat",
+      "role": "Legislator",
+      "span": "Dewan Rakyat Digital Hansard, 2026-12-08; turn(s) 107; official provisional transcript"
+    },
+    {
+      "id": "V25-MY-dewan-rakyat-2026-12-08-Q3-turn107-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-12-08",
+      "kind": "Response",
+      "stage": "Government response · official provisional transcript",
+      "title": "Wong Kah Woh · School AI assessment human oversight and algorithm audits",
+      "summary": "Said AI is an assessment assistant and teachers retain final review and grading authority. Ministry conducts periodic algorithm accuracy reviews with technical partners under AI literacy guidance effective May 8, 2026; emphasized fairness and bias reduction.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-12-08#109",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-12-08#109",
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-12-08#110",
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-12-08#111"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "topic": "School AI assessment human oversight and algorithm audits",
+      "priority": true,
+      "origin": "Historical review · official parliamentary record",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Wong Kah Woh",
+      "office": "Deputy Minister of Education",
+      "role": "Government minister",
+      "span": "Dewan Rakyat Digital Hansard, 2026-12-08; turn(s) 109, 110, 111; official provisional transcript"
     }
   ],
   "corrections": {
