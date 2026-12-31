@@ -93735,6 +93735,1029 @@
       "office": "National Assembly",
       "role": "Legislator",
       "span": "National Assembly Library N054811, turns 272 to 273; provisional transcript"
+    },
+    {
+      "id": "V14-AU-AE2526-244-Q",
+      "market": "AU",
+      "instrument": "",
+      "date": "2026-02-10",
+      "kind": "Question",
+      "stage": "Committee question (uncorrected proof)",
+      "title": "Sarah Hanson-Young · Digital duty of care consultation",
+      "summary": "Asked which organizations the department had consulted about digital duty of care legislation.",
+      "url": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=18",
+      "citations": [
+        "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=18"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Digital duty of care consultation",
+      "priority": true,
+      "origin": "Historical review · official uncorrected committee proof",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sarah Hanson-Young",
+      "office": "Australian Senate",
+      "role": "Legislator",
+      "span": "Senate estimates, February 10, 2026, PDF p.18, turns 244 to 249; uncorrected proof"
+    },
+    {
+      "id": "V14-AU-AE2526-244-A",
+      "market": "AU",
+      "instrument": "",
+      "date": "2026-02-10",
+      "kind": "Response",
+      "stage": "Oral committee testimony (uncorrected proof)",
+      "title": "Sarah Vandenbroek · Digital duty of care consultation",
+      "summary": "Identified a November 27, 2025 roundtable with Discord, Meta, Roblox and Xbox, and separate industry, child safety and other meetings. Also cited a December 9 roundtable including Steam and Twitch. Participation did not establish endorsement.",
+      "url": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=18",
+      "citations": [
+        "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=18"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Digital duty of care consultation",
+      "priority": true,
+      "origin": "Historical review · official uncorrected committee proof",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sarah Vandenbroek",
+      "office": "First Assistant Secretary, Online Safety and Classification, Communications Department",
+      "role": "Government official",
+      "span": "Senate estimates, February 10, 2026, PDF p.18, turns 244 to 249; uncorrected proof",
+      "target": "V14-AU-AE2526-244-Q"
+    },
+    {
+      "id": "V14-AU-AE2526-256-Q",
+      "market": "AU",
+      "instrument": "AU-OSA-2021",
+      "date": "2026-02-10",
+      "kind": "Question",
+      "stage": "Committee question (uncorrected proof)",
+      "title": "Sarah Hanson-Young · Recommendation opt-out and digital duty of care",
+      "summary": "Asked whether users could opt out of recommendation algorithms and whether the government supported that option.",
+      "url": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=19",
+      "citations": [
+        "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=19"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Recommendation opt-out and digital duty of care",
+      "priority": true,
+      "origin": "Historical review · official uncorrected committee proof",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sarah Hanson-Young",
+      "office": "Australian Senate",
+      "role": "Legislator",
+      "span": "PDF pp19–19; printed pp17–17; exact parsed turns Q[256, 258], A[257, 259]"
+    },
+    {
+      "id": "V14-AU-AE2526-256-A",
+      "market": "AU",
+      "instrument": "AU-OSA-2021",
+      "date": "2026-02-10",
+      "kind": "Response",
+      "stage": "Oral committee testimony (uncorrected proof)",
+      "title": "Andrew Hyles · Recommendation opt-out and digital duty of care",
+      "summary": "Said algorithms were considered in the Online Safety Act review and formed part of advice to the government. The Assistant Minister separately reiterated the planned proactive duty of care. No opt-out commitment was made at this hearing.",
+      "url": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=19",
+      "citations": [
+        "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=19"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Recommendation opt-out and digital duty of care",
+      "priority": true,
+      "origin": "Historical review · official uncorrected committee proof",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Andrew Hyles",
+      "office": "Assistant Secretary, Digital Platforms, International and Policy Branch",
+      "role": "Government official",
+      "span": "PDF pp19–19; printed pp17–17; exact parsed turns Q[256, 258], A[257, 259]",
+      "target": "V14-AU-AE2526-256-Q"
+    },
+    {
+      "id": "V14-AU-AE2526-711-Q",
+      "market": "AU",
+      "instrument": "AU-OSA-2021",
+      "date": "2026-02-10",
+      "kind": "Question",
+      "stage": "Committee question (uncorrected proof)",
+      "title": "Sarah Hanson-Young · Researcher access to platform data",
+      "summary": "Asked whether the duty of care legislation would impose data-sharing requirements and improve researcher access.",
+      "url": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=37",
+      "citations": [
+        "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=37"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Researcher access to platform data",
+      "priority": true,
+      "origin": "Historical review · official uncorrected committee proof",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sarah Hanson-Young",
+      "office": "Australian Senate",
+      "role": "Legislator",
+      "span": "PDF pp37–37; printed pp35–35; exact parsed turns Q[711, 713], A[712, 714]"
+    },
+    {
+      "id": "V14-AU-AE2526-711-A",
+      "market": "AU",
+      "instrument": "AU-OSA-2021",
+      "date": "2026-02-10",
+      "kind": "Response",
+      "stage": "Oral committee testimony (uncorrected proof)",
+      "title": "Sarah Vandenbroek · Researcher access to platform data",
+      "summary": "Said the department was exploring options and had discussed access with platforms, noting complaints that newer content libraries and data schemes were less effective. No specific legal requirement was announced.",
+      "url": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=37",
+      "citations": [
+        "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=37"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Researcher access to platform data",
+      "priority": true,
+      "origin": "Historical review · official uncorrected committee proof",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sarah Vandenbroek",
+      "office": "First Assistant Secretary, Online Safety and Classification, Communications Department",
+      "role": "Government official",
+      "span": "PDF pp37–37; printed pp35–35; exact parsed turns Q[711, 713], A[712, 714]",
+      "target": "V14-AU-AE2526-711-Q"
+    },
+    {
+      "id": "V14-AU-AE2526-2150-Q",
+      "market": "AU",
+      "instrument": "AU-OSA-2024",
+      "date": "2026-02-10",
+      "kind": "Question",
+      "stage": "Committee question (uncorrected proof)",
+      "title": "Dean Smith · YouTube account restriction versus deactivation",
+      "summary": "Asked how restrictions and deactivations differed in platform implementation of the social media minimum age.",
+      "url": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=108",
+      "citations": [
+        "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=108"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "YouTube account restriction versus deactivation",
+      "priority": true,
+      "origin": "Historical review · official uncorrected committee proof",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dean Smith",
+      "office": "Australian Senate",
+      "role": "Legislator",
+      "span": "PDF pp108–108; printed pp106–106; exact parsed turns Q[2150], A[2151]"
+    },
+    {
+      "id": "V14-AU-AE2526-2150-A",
+      "market": "AU",
+      "instrument": "AU-OSA-2024",
+      "date": "2026-02-10",
+      "kind": "Response",
+      "stage": "Oral committee testimony (uncorrected proof)",
+      "title": "Julie Inman Grant · YouTube account restriction versus deactivation",
+      "summary": "Distinguished deactivation of known or detected under-16 accounts from YouTube restricting access through Google accounts. Said either mechanism can serve the statutory objective of preventing under-16s from holding restricted accounts.",
+      "url": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=108",
+      "citations": [
+        "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=108"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "YouTube account restriction versus deactivation",
+      "priority": true,
+      "origin": "Historical review · official uncorrected committee proof",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Julie Inman Grant",
+      "office": "eSafety Commissioner",
+      "role": "Regulator",
+      "span": "PDF pp108–108; printed pp106–106; exact parsed turns Q[2150], A[2151]",
+      "target": "V14-AU-AE2526-2150-Q"
+    },
+    {
+      "id": "V14-AU-AE2526-2187-Q",
+      "market": "AU",
+      "instrument": "AU-OSA-2024",
+      "date": "2026-02-10",
+      "kind": "Question",
+      "stage": "Committee question (uncorrected proof)",
+      "title": "Dean Smith · Platform-reported account deactivation figures",
+      "summary": "Asked whether platform-reported deactivation figures had been independently verified.",
+      "url": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=110",
+      "citations": [
+        "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=110"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform-reported account deactivation figures",
+      "priority": true,
+      "origin": "Historical review · official uncorrected committee proof",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dean Smith",
+      "office": "Australian Senate",
+      "role": "Legislator",
+      "span": "PDF pp110–110; printed pp108–108; exact parsed turns Q[2187, 2189, 2191], A[2188, 2190, 2192]"
+    },
+    {
+      "id": "V14-AU-AE2526-2187-A",
+      "market": "AU",
+      "instrument": "AU-OSA-2024",
+      "date": "2026-02-10",
+      "kind": "Response",
+      "stage": "Oral committee testimony (uncorrected proof)",
+      "title": "Heidi Snell · Platform-reported account deactivation figures",
+      "summary": "Confirmed investigations were ongoing. The 4.7 million total reflected accounts platforms reported deactivating, not an independently verified total. Public figures issued by Meta or Snapchat were likewise not independently verified at that time.",
+      "url": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=110",
+      "citations": [
+        "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=110"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform-reported account deactivation figures",
+      "priority": true,
+      "origin": "Historical review · official uncorrected committee proof",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Heidi Snell",
+      "office": "Acting General Manager, Regulatory Operations Group, eSafety",
+      "role": "Regulator",
+      "span": "PDF pp110–110; printed pp108–108; exact parsed turns Q[2187, 2189, 2191], A[2188, 2190, 2192]",
+      "target": "V14-AU-AE2526-2187-Q"
+    },
+    {
+      "id": "V14-AU-AE2526-2233-Q",
+      "market": "AU",
+      "instrument": "AU-OSA-2024",
+      "date": "2026-02-10",
+      "kind": "Question",
+      "stage": "Committee question (uncorrected proof)",
+      "title": "Fatima Payman · Evaluation of youth access restrictions",
+      "summary": "Asked the Commissioner about her previous reservations regarding minimum-age restrictions.",
+      "url": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=113",
+      "citations": [
+        "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=113"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Evaluation of youth access restrictions",
+      "priority": true,
+      "origin": "Historical review · official uncorrected committee proof",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Fatima Payman",
+      "office": "Australian Senate",
+      "role": "Legislator",
+      "span": "PDF pp113–113; printed pp111–111; exact parsed turns Q[2233], A[2234]"
+    },
+    {
+      "id": "V14-AU-AE2526-2233-A",
+      "market": "AU",
+      "instrument": "AU-OSA-2024",
+      "date": "2026-02-10",
+      "kind": "Response",
+      "stage": "Oral committee testimony (uncorrected proof)",
+      "title": "Julie Inman Grant · Evaluation of youth access restrictions",
+      "summary": "Described a combined literacy and enforcement approach and youth consultation. Outlined a planned two-year evaluation involving 4,100 children and 4,100 parents to assess beneficial and unintended consequences of the restrictions.",
+      "url": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=113",
+      "citations": [
+        "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=113"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Evaluation of youth access restrictions",
+      "priority": true,
+      "origin": "Historical review · official uncorrected committee proof",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Julie Inman Grant",
+      "office": "eSafety Commissioner",
+      "role": "Regulator",
+      "span": "PDF pp113–113; printed pp111–111; exact parsed turns Q[2233], A[2234]",
+      "target": "V14-AU-AE2526-2233-Q"
+    },
+    {
+      "id": "V14-AU-AE2526-2235-Q",
+      "market": "AU",
+      "instrument": "AU-OSA-2021",
+      "date": "2026-02-10",
+      "kind": "Question",
+      "stage": "Committee question (uncorrected proof)",
+      "title": "Fatima Payman · Youth protection beyond social media minimum age",
+      "summary": "Questioned the effectiveness of the minimum age given logged-out content, exempt messaging and gaming services, and compulsive product features.",
+      "url": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=113",
+      "citations": [
+        "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=113"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Youth protection beyond social media minimum age",
+      "priority": true,
+      "origin": "Historical review · official uncorrected committee proof",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Fatima Payman",
+      "office": "Australian Senate",
+      "role": "Legislator",
+      "span": "PDF pp113–114; printed pp111–112; exact parsed turns Q[2235], A[2236]"
+    },
+    {
+      "id": "V14-AU-AE2526-2235-A",
+      "market": "AU",
+      "instrument": "AU-OSA-2021",
+      "date": "2026-02-10",
+      "kind": "Response",
+      "stage": "Oral committee testimony (uncorrected proof)",
+      "title": "Julie Inman Grant · Youth protection beyond social media minimum age",
+      "summary": "Described social media restrictions as a circuit breaker. Said codes and standards extend protection against age-inappropriate content to under-18 users across gaming, messaging and AI companions. Did not announce a gaming minimum age.",
+      "url": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=113",
+      "citations": [
+        "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=113"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "topic": "Youth protection beyond social media minimum age",
+      "priority": true,
+      "origin": "Historical review · official uncorrected committee proof",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Julie Inman Grant",
+      "office": "eSafety Commissioner",
+      "role": "Regulator",
+      "span": "PDF pp113–114; printed pp111–112; exact parsed turns Q[2235], A[2236]",
+      "target": "V14-AU-AE2526-2235-Q"
+    },
+    {
+      "id": "V14-AU-AE2526-2248-Q",
+      "market": "AU",
+      "instrument": "AU-OSA-2024",
+      "date": "2026-02-10",
+      "kind": "Question",
+      "stage": "Committee question (uncorrected proof)",
+      "title": "Fatima Payman · Testing platform reasonable steps",
+      "summary": "Asked whether the ten services were compliant given reported weaknesses in age assurance and sought deactivation breakdowns.",
+      "url": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=114",
+      "citations": [
+        "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=114"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Testing platform reasonable steps",
+      "priority": true,
+      "origin": "Historical review · official uncorrected committee proof",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Fatima Payman",
+      "office": "Australian Senate",
+      "role": "Legislator",
+      "span": "PDF pp114–115; printed pp112–113; exact parsed turns Q[2248, 2250, 2252, 2254], A[2249, 2251, 2253, 2255]"
+    },
+    {
+      "id": "V14-AU-AE2526-2248-A",
+      "market": "AU",
+      "instrument": "AU-OSA-2024",
+      "date": "2026-02-10",
+      "kind": "Response",
+      "stage": "Oral committee testimony (uncorrected proof)",
+      "title": "Heidi Snell · Testing platform reasonable steps",
+      "summary": "Said eSafety was testing platform reports using compulsory notices and engaging verification providers. Investigations were ongoing. It could not yet conclude whether individual platforms had taken reasonable steps or establish separate inactive and duplicate account totals.",
+      "url": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=114",
+      "citations": [
+        "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=114"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Testing platform reasonable steps",
+      "priority": true,
+      "origin": "Historical review · official uncorrected committee proof",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Heidi Snell",
+      "office": "Acting General Manager, Regulatory Operations Group, eSafety",
+      "role": "Regulator",
+      "span": "PDF pp114–115; printed pp112–113; exact parsed turns Q[2248, 2250, 2252, 2254], A[2249, 2251, 2253, 2255]",
+      "target": "V14-AU-AE2526-2248-Q"
+    },
+    {
+      "id": "V14-KR-N053952-188-199-Q",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-02-10",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "이주희 · Child digital safety legislation and Grok",
+      "summary": "Raised harmful recommendation exposure and Grok-generated sexual exploitation material. Called for stronger preventive child safeguards and a proposed Child and Adolescent Digital Safety Act.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N053952&seq=188",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N053952&seq=188"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Child digital safety legislation and Grok",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "이주희",
+      "office": "National Assembly",
+      "role": "Legislator",
+      "span": "National Assembly Library N053952, turns 188 to 199"
+    },
+    {
+      "id": "V14-KR-N053952-188-199-A",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-02-10",
+      "kind": "Response",
+      "stage": "Oral committee response",
+      "title": "김종철 · Child digital safety legislation and Grok",
+      "summary": "Confirmed the cross-government task force was responding within existing powers, acknowledged limitations, and agreed with the proposed legislation’s purpose. Committed to discussing specifics rather than endorsing particular provisions.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N053952&seq=189",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N053952&seq=189"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Child digital safety legislation and Grok",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "김종철",
+      "office": "Chair, Korea Media and Communications Commission",
+      "role": "Regulator",
+      "span": "National Assembly Library N053952, turns 188 to 199",
+      "target": "V14-KR-N053952-188-199-Q"
+    },
+    {
+      "id": "V14-KR-N054680-948-952-Q",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-10-28",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "박지혜 · Minor payments and harmful livestreams",
+      "summary": "Alleged harmful livestreams lacked age restrictions and external payment services could circumvent safeguards for minors. Asked for closer oversight and payment controls.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054680&seq=948",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054680&seq=948"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Minor payments and harmful livestreams",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "박지혜",
+      "office": "National Assembly",
+      "role": "Legislator",
+      "span": "National Assembly Library N054680, turns 948 to 952"
+    },
+    {
+      "id": "V14-KR-N054680-948-952-A",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-10-28",
+      "kind": "Response",
+      "stage": "Oral committee response",
+      "title": "원민경 · Minor payments and harmful livestreams",
+      "summary": "Confirmed harmful-content monitoring and adult verification where needed. Promised renewed inspections and further discussions with the communications regulator on guidelines and institutional improvements. Did not announce a mandatory payment limit.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054680&seq=949",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054680&seq=949"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Minor payments and harmful livestreams",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "원민경",
+      "office": "Minister of Gender Equality and Family",
+      "role": "Minister",
+      "span": "National Assembly Library N054680, turns 948 to 952",
+      "target": "V14-KR-N054680-948-952-Q"
+    },
+    {
+      "id": "V14-KR-N054473-288-298-Q",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-09-15",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "이정헌 · Draft recommendation algorithm regulation",
+      "summary": "Discussed the subcommittee review of proposed recommendation algorithm duties and expressed broad support. The review addressed disclosure, opt-out, explanation, impact assessment, transparency and trade-secret concerns.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=288",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=288"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Draft recommendation algorithm regulation",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "이정헌",
+      "office": "National Assembly",
+      "role": "Legislator",
+      "span": "National Assembly Library N054473, turns 288 to 298; bills under review"
+    },
+    {
+      "id": "V14-KR-N054473-288-298-A",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-09-15",
+      "kind": "Response",
+      "stage": "Oral committee response",
+      "title": "고민수 · Draft recommendation algorithm regulation",
+      "summary": "Supported definitions, accessible disclosure subject to commercial sensitivities, user choice, impact assessment including child impacts, reporting and internal controls. Raised concerns about periodic prompts, change criteria and foreign-only security deposits. The bills remained under review.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=290",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=290"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Draft recommendation algorithm regulation",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "고민수",
+      "office": "Vice Chair, Korea Media and Communications Commission",
+      "role": "Regulator",
+      "span": "National Assembly Library N054473, turns 288 to 298; bills under review",
+      "target": "V14-KR-N054473-288-298-Q"
+    },
+    {
+      "id": "V14-KR-N054473-300-307-Q",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-09-15",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "김선민 · Draft recommendation rules: covered users",
+      "summary": "Asked if the proposed network-law algorithm rules would cover delivery workers and taxi-service users as well as social media users.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=300",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=300"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Draft recommendation rules: covered users",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "김선민",
+      "office": "National Assembly",
+      "role": "Legislator",
+      "span": "National Assembly Library N054473, turns 300 to 307; draft scope"
+    },
+    {
+      "id": "V14-KR-N054473-300-307-A",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-09-15",
+      "kind": "Response",
+      "stage": "Oral committee response",
+      "title": "신영규 · Draft recommendation rules: covered users",
+      "summary": "Confirmed the proposed rules cover social media, including youth use, but said delivery-worker protection could not be established clearly. The proposal focused on media-related disclosure of recommendation exposure criteria.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=301",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=301"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Draft recommendation rules: covered users",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "신영규",
+      "office": "Director-General, Broadcasting and Communications User Policy, Korea Media and Communications Commission",
+      "role": "Regulator",
+      "span": "National Assembly Library N054473, turns 300 to 307; draft scope",
+      "target": "V14-KR-N054473-300-307-Q"
+    },
+    {
+      "id": "V14-KR-N054473-318-323-Q",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-09-15",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "김현 · Draft recommendation rules: YouTube and Instagram",
+      "summary": "Asked whether YouTube would be covered by the proposed recommendation rules and how the regulator obtains cooperation from Google.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=318",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=318"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Draft recommendation rules: YouTube and Instagram",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "김현",
+      "office": "National Assembly",
+      "role": "Legislator",
+      "span": "National Assembly Library N054473, turns 318 to 323; draft scope"
+    },
+    {
+      "id": "V14-KR-N054473-318-323-A",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-09-15",
+      "kind": "Response",
+      "stage": "Oral committee response",
+      "title": "고민수 · Draft recommendation rules: YouTube and Instagram",
+      "summary": "Confirmed YouTube and Instagram would be included. Explained that current network law prioritizes voluntary cooperation, while the proposed duties could address shortcomings. The director-general separately confirmed Google has a domestic representative through whom the regulator obtains information.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=319",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=319"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Draft recommendation rules: YouTube and Instagram",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "고민수",
+      "office": "Vice Chair, Korea Media and Communications Commission",
+      "role": "Regulator",
+      "span": "National Assembly Library N054473, turns 318 to 323; draft scope",
+      "target": "V14-KR-N054473-318-323-Q"
+    },
+    {
+      "id": "V14-KR-N054473-331-348-Q",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-09-15",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "김선민 · Draft expedited unlawful-content removal",
+      "summary": "Questioned whether the proposed additional regulatory referral step would delay urgent deletion requests for suicide-related or drug material, compared with direct requests from competent authorities.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=331",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=331"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Draft expedited unlawful-content removal",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "김선민",
+      "office": "National Assembly",
+      "role": "Legislator",
+      "span": "National Assembly Library N054473, turns 331 to 348; continued subcommittee review"
+    },
+    {
+      "id": "V14-KR-N054473-331-348-A",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-09-15",
+      "kind": "Response",
+      "stage": "Oral committee response",
+      "title": "고민수 · Draft expedited unlawful-content removal",
+      "summary": "Supported rapid intervention and amended review procedures. The director-general described immediate requests aiming at removal within one or two hours, with subsequent review if content remained. Proposed coordination would address overlap with existing powers; no enacted deadline was established.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=335",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=335"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Draft expedited unlawful-content removal",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "고민수",
+      "office": "Vice Chair, Korea Media and Communications Commission",
+      "role": "Regulator",
+      "span": "National Assembly Library N054473, turns 331 to 348; continued subcommittee review",
+      "target": "V14-KR-N054473-331-348-Q"
+    },
+    {
+      "id": "V14-EU-E-002350-2026-Q",
+      "market": "EU",
+      "instrument": "",
+      "date": "2026-06-09",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Veronika Cifrová Ostrihoňová · Zero-log AI services and child safety",
+      "summary": "With Sandro Gozi, Anna-Maja Henriksson, Nathalie Loiseau, Oihane Agirregoitia Martínez, Michael McNamara and Dan Barna, asked whether WhatsApp Meta AI incognito mode and zero-log architecture are compatible with AI Act accountability, child safety and oversight.",
+      "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-002350/E-10-2026-002350_en.pdf",
+      "citations": [
+        "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-002350/E-10-2026-002350_en.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Zero-log AI services and child safety",
+      "priority": true,
+      "origin": "Historical review · official parliamentary written question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Veronika Cifrová Ostrihoňová",
+      "office": "European Parliament",
+      "role": "Legislator",
+      "span": "E-002350/2026, original written question and answer PDFs, page 1"
+    },
+    {
+      "id": "V14-EU-E-002350-2026-A",
+      "market": "EU",
+      "instrument": "",
+      "date": "2026-07-27",
+      "kind": "Response",
+      "stage": "Government written response",
+      "title": "Henna Virkkunen · Zero-log AI services and child safety",
+      "summary": "Said automated AI Act logging applies to high-risk systems, while zero-log systems are not otherwise expressly excluded. Advanced systemic-risk GPAI providers must assess risks and track serious incidents. DSA coverage depends on the feature’s design and function.",
+      "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-002350-ASW/E-10-2026-002350-ASW_en.pdf",
+      "citations": [
+        "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-002350-ASW/E-10-2026-002350-ASW_en.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Zero-log AI services and child safety",
+      "priority": true,
+      "origin": "Historical review · official parliamentary written question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Henna Virkkunen",
+      "office": "Executive Vice-President, European Commission",
+      "role": "Government respondent",
+      "span": "E-002350/2026, original written question and answer PDFs, page 1",
+      "target": "V14-EU-E-002350-2026-Q"
+    },
+    {
+      "id": "V14-EU-E-003993-2025-Q",
+      "market": "EU",
+      "instrument": "",
+      "date": "2025-10-11",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Mary Khan · Proposed child sexual abuse detection safeguards",
+      "summary": "With Petra Steger, asked about Signal’s opposition to the proposed child sexual abuse regulation, possible departure from the EU and implications for privacy.",
+      "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-003993/E-10-2025-003993_en.pdf",
+      "citations": [
+        "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-003993/E-10-2025-003993_en.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed child sexual abuse detection safeguards",
+      "priority": true,
+      "origin": "Historical review · official parliamentary written question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Mary Khan",
+      "office": "European Parliament",
+      "role": "Legislator",
+      "span": "E-003993/2025, original written question and answer PDFs, page 1"
+    },
+    {
+      "id": "V14-EU-E-003993-2025-A",
+      "market": "EU",
+      "instrument": "",
+      "date": "2025-12-23",
+      "kind": "Response",
+      "stage": "Government written response",
+      "title": "Henna Virkkunen · Proposed child sexual abuse detection safeguards",
+      "summary": "Said proposed detection orders would be a last resort after insufficient prevention, targeting at-risk services and, where possible, specified users. Judicial or independent administrative authorities would issue orders with communication security and confidentiality safeguards. No provider departure was mandated.",
+      "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-003993-ASW/E-10-2025-003993-ASW_en.pdf",
+      "citations": [
+        "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-003993-ASW/E-10-2025-003993-ASW_en.pdf"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed child sexual abuse detection safeguards",
+      "priority": true,
+      "origin": "Historical review · official parliamentary written question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Henna Virkkunen",
+      "office": "Executive Vice-President, European Commission",
+      "role": "Government respondent",
+      "span": "E-003993/2025, original written question and answer PDFs, page 1",
+      "target": "V14-EU-E-003993-2025-Q"
+    },
+    {
+      "id": "V14-EU-E-004100-2025-Q",
+      "market": "EU",
+      "instrument": "",
+      "date": "2025-10-17",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Giuseppe Antoci · Child safety guidelines and family digital education",
+      "summary": "Asked about national child-protection initiatives, common EU safeguards and digital education for families.",
+      "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-004100/E-10-2025-004100_en.pdf",
+      "citations": [
+        "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-004100/E-10-2025-004100_en.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child safety guidelines and family digital education",
+      "priority": true,
+      "origin": "Historical review · official parliamentary written question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Giuseppe Antoci",
+      "office": "European Parliament",
+      "role": "Legislator",
+      "span": "E-004100/2025, original written question and answer PDFs, page 1"
+    },
+    {
+      "id": "V14-EU-E-004100-2025-A",
+      "market": "EU",
+      "instrument": "",
+      "date": "2025-12-19",
+      "kind": "Response",
+      "stage": "Government written response",
+      "title": "Henna Virkkunen · Child safety guidelines and family digital education",
+      "summary": "Cited DSA minors guidelines recommending that children’s information and content be hidden from unconnected accounts, with review planned in 2026. Said an expert panel would advise the Commission President on potential social media restrictions; BIK+ resources cover games and parental controls.",
+      "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-004100-ASW/E-10-2025-004100-ASW_en.pdf",
+      "citations": [
+        "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-004100-ASW/E-10-2025-004100-ASW_en.pdf"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Child safety guidelines and family digital education",
+      "priority": true,
+      "origin": "Historical review · official parliamentary written question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Henna Virkkunen",
+      "office": "Executive Vice-President, European Commission",
+      "role": "Government respondent",
+      "span": "E-004100/2025, original written question and answer PDFs, page 1",
+      "target": "V14-EU-E-004100-2025-Q"
+    },
+    {
+      "id": "V14-GB-106012-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-01-14",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "James McMurdock · Microtransactions and app store age assurance",
+      "summary": "Asked what research the government had commissioned into the financial effects of microtransactions in apps accessible to children.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-14/106012",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-01-14/106012"
+      ],
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "topic": "Microtransactions and app store age assurance",
+      "priority": true,
+      "origin": "Historical review · official parliamentary written question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "James McMurdock",
+      "office": "House of Commons",
+      "role": "Legislator",
+      "span": "Commons written question 106012"
+    },
+    {
+      "id": "V14-GB-106012-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-02-05",
+      "kind": "Response",
+      "stage": "Government written response",
+      "title": "Kanishka Narayan · Microtransactions and app store age assurance",
+      "summary": "Referred to the independent assessment of industry-led loot box protections and promised publication in due course. Cited Ofcom’s November 2025 call for evidence on app store age assurance, harmful content exposure and additional safeguards.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-14/106012",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-01-14/106012"
+      ],
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "topic": "Microtransactions and app store age assurance",
+      "priority": true,
+      "origin": "Historical review · official parliamentary written question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "role": "Minister",
+      "span": "Commons written question 106012",
+      "target": "V14-GB-106012-Q"
+    },
+    {
+      "id": "V14-GB-120638-120639-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-03-13",
+      "kind": "Question",
+      "stage": "Written parliamentary question",
+      "title": "Tom Gordon · Loot box industry guidance research timetable",
+      "summary": "Asked in questions 120638 and 120639 for the implications and publication timetable of government-commissioned independent research assessing industry loot box protections.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-13/120638",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-03-13/120638",
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-03-13/120639"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Loot box industry guidance research timetable",
+      "priority": true,
+      "origin": "Historical review · official parliamentary written question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Tom Gordon",
+      "office": "House of Commons",
+      "role": "Legislator",
+      "span": "Commons written questions 120638 and 120639; identical reply, recorded once"
+    },
+    {
+      "id": "V14-GB-120638-120639-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-03-19",
+      "kind": "Response",
+      "stage": "Government written response",
+      "title": "Ian Murray · Loot box industry guidance research timetable",
+      "summary": "Confirmed independent academic research followed the 12-month implementation period for 2023 industry guidance. Said the government would publish the research shortly alongside next steps. Gave no precise publication date.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-13/120638",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-03-13/120638",
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-03-13/120639"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Loot box industry guidance research timetable",
+      "priority": true,
+      "origin": "Historical review · official parliamentary written question and answer",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ian Murray",
+      "office": "Department for Culture, Media and Sport",
+      "role": "Minister",
+      "span": "Commons written questions 120638 and 120639; identical reply, recorded once",
+      "target": "V14-GB-120638-120639-Q"
     }
   ],
   "corrections": {

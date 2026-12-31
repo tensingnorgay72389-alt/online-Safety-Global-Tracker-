@@ -26997,3 +26997,257 @@ Object.assign(verifiedGovernmentLinks, {
     "V13-EU-E-001916-2026-Q"
   ]
 })
+
+
+// Source-reviewed historical parliamentary additions.
+Object.assign(politics, {
+  "V14-AU-AE2526-244-Q": {
+    "text": "Asked which organizations the department had consulted about digital duty of care legislation.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=18",
+    "basis": "Reviewed primary source"
+  },
+  "V14-AU-AE2526-244-A": {
+    "text": "Identified a November 27, 2025 roundtable with Discord, Meta, Roblox and Xbox, and separate industry, child safety and other meetings. Also cited a December 9 roundtable including Steam and Twitch. Participation did not establish endorsement.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=18",
+    "basis": "Reviewed primary source"
+  },
+  "V14-AU-AE2526-256-Q": {
+    "text": "Asked whether users could opt out of recommendation algorithms and whether the government supported that option.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=19",
+    "basis": "Reviewed primary source"
+  },
+  "V14-AU-AE2526-256-A": {
+    "text": "Said algorithms were considered in the Online Safety Act review and formed part of advice to the government. The Assistant Minister separately reiterated the planned proactive duty of care. No opt-out commitment was made at this hearing.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=19",
+    "basis": "Reviewed primary source"
+  },
+  "V14-AU-AE2526-711-Q": {
+    "text": "Asked whether the duty of care legislation would impose data-sharing requirements and improve researcher access.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=37",
+    "basis": "Reviewed primary source"
+  },
+  "V14-AU-AE2526-711-A": {
+    "text": "Said the department was exploring options and had discussed access with platforms, noting complaints that newer content libraries and data schemes were less effective. No specific legal requirement was announced.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=37",
+    "basis": "Reviewed primary source"
+  },
+  "V14-AU-AE2526-2150-Q": {
+    "text": "Asked how restrictions and deactivations differed in platform implementation of the social media minimum age.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=108",
+    "basis": "Reviewed primary source"
+  },
+  "V14-AU-AE2526-2150-A": {
+    "text": "Distinguished deactivation of known or detected under-16 accounts from YouTube restricting access through Google accounts. Said either mechanism can serve the statutory objective of preventing under-16s from holding restricted accounts.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=108",
+    "basis": "Reviewed primary source"
+  },
+  "V14-AU-AE2526-2187-Q": {
+    "text": "Asked whether platform-reported deactivation figures had been independently verified.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=110",
+    "basis": "Reviewed primary source"
+  },
+  "V14-AU-AE2526-2187-A": {
+    "text": "Confirmed investigations were ongoing. The 4.7 million total reflected accounts platforms reported deactivating, not an independently verified total. Public figures issued by Meta or Snapchat were likewise not independently verified at that time.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=110",
+    "basis": "Reviewed primary source"
+  },
+  "V14-AU-AE2526-2233-Q": {
+    "text": "Asked the Commissioner about her previous reservations regarding minimum-age restrictions.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=113",
+    "basis": "Reviewed primary source"
+  },
+  "V14-AU-AE2526-2233-A": {
+    "text": "Described a combined literacy and enforcement approach and youth consultation. Outlined a planned two-year evaluation involving 4,100 children and 4,100 parents to assess beneficial and unintended consequences of the restrictions.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=113",
+    "basis": "Reviewed primary source"
+  },
+  "V14-AU-AE2526-2235-Q": {
+    "text": "Questioned the effectiveness of the minimum age given logged-out content, exempt messaging and gaming services, and compulsive product features.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=113",
+    "basis": "Reviewed primary source"
+  },
+  "V14-AU-AE2526-2235-A": {
+    "text": "Described social media restrictions as a circuit breaker. Said codes and standards extend protection against age-inappropriate content to under-18 users across gaming, messaging and AI companions. Did not announce a gaming minimum age.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=113",
+    "basis": "Reviewed primary source"
+  },
+  "V14-AU-AE2526-2248-Q": {
+    "text": "Asked whether the ten services were compliant given reported weaknesses in age assurance and sought deactivation breakdowns.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=114",
+    "basis": "Reviewed primary source"
+  },
+  "V14-AU-AE2526-2248-A": {
+    "text": "Said eSafety was testing platform reports using compulsory notices and engaging verification providers. Investigations were ongoing. It could not yet conclude whether individual platforms had taken reasonable steps or establish separate inactive and duplicate account totals.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=114",
+    "basis": "Reviewed primary source"
+  },
+  "V14-KR-N053952-188-199-Q": {
+    "text": "Raised harmful recommendation exposure and Grok-generated sexual exploitation material. Called for stronger preventive child safeguards and a proposed Child and Adolescent Digital Safety Act.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N053952&seq=188",
+    "basis": "Reviewed primary source"
+  },
+  "V14-KR-N053952-188-199-A": {
+    "text": "Confirmed the cross-government task force was responding within existing powers, acknowledged limitations, and agreed with the proposed legislation’s purpose. Committed to discussing specifics rather than endorsing particular provisions.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N053952&seq=189",
+    "basis": "Reviewed primary source"
+  },
+  "V14-KR-N054680-948-952-Q": {
+    "text": "Alleged harmful livestreams lacked age restrictions and external payment services could circumvent safeguards for minors. Asked for closer oversight and payment controls.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054680&seq=948",
+    "basis": "Reviewed primary source"
+  },
+  "V14-KR-N054680-948-952-A": {
+    "text": "Confirmed harmful-content monitoring and adult verification where needed. Promised renewed inspections and further discussions with the communications regulator on guidelines and institutional improvements. Did not announce a mandatory payment limit.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054680&seq=949",
+    "basis": "Reviewed primary source"
+  },
+  "V14-KR-N054473-288-298-Q": {
+    "text": "Discussed the subcommittee review of proposed recommendation algorithm duties and expressed broad support. The review addressed disclosure, opt-out, explanation, impact assessment, transparency and trade-secret concerns.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=288",
+    "basis": "Reviewed primary source"
+  },
+  "V14-KR-N054473-288-298-A": {
+    "text": "Supported definitions, accessible disclosure subject to commercial sensitivities, user choice, impact assessment including child impacts, reporting and internal controls. Raised concerns about periodic prompts, change criteria and foreign-only security deposits. The bills remained under review.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=290",
+    "basis": "Reviewed primary source"
+  },
+  "V14-KR-N054473-300-307-Q": {
+    "text": "Asked if the proposed network-law algorithm rules would cover delivery workers and taxi-service users as well as social media users.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=300",
+    "basis": "Reviewed primary source"
+  },
+  "V14-KR-N054473-300-307-A": {
+    "text": "Confirmed the proposed rules cover social media, including youth use, but said delivery-worker protection could not be established clearly. The proposal focused on media-related disclosure of recommendation exposure criteria.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=301",
+    "basis": "Reviewed primary source"
+  },
+  "V14-KR-N054473-318-323-Q": {
+    "text": "Asked whether YouTube would be covered by the proposed recommendation rules and how the regulator obtains cooperation from Google.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=318",
+    "basis": "Reviewed primary source"
+  },
+  "V14-KR-N054473-318-323-A": {
+    "text": "Confirmed YouTube and Instagram would be included. Explained that current network law prioritizes voluntary cooperation, while the proposed duties could address shortcomings. The director-general separately confirmed Google has a domestic representative through whom the regulator obtains information.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=319",
+    "basis": "Reviewed primary source"
+  },
+  "V14-KR-N054473-331-348-Q": {
+    "text": "Questioned whether the proposed additional regulatory referral step would delay urgent deletion requests for suicide-related or drug material, compared with direct requests from competent authorities.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=331",
+    "basis": "Reviewed primary source"
+  },
+  "V14-KR-N054473-331-348-A": {
+    "text": "Supported rapid intervention and amended review procedures. The director-general described immediate requests aiming at removal within one or two hours, with subsequent review if content remained. Proposed coordination would address overlap with existing powers; no enacted deadline was established.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054473&seq=335",
+    "basis": "Reviewed primary source"
+  },
+  "V14-EU-E-002350-2026-Q": {
+    "text": "With Sandro Gozi, Anna-Maja Henriksson, Nathalie Loiseau, Oihane Agirregoitia Martínez, Michael McNamara and Dan Barna, asked whether WhatsApp Meta AI incognito mode and zero-log architecture are compatible with AI Act accountability, child safety and oversight.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-002350/E-10-2026-002350_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V14-EU-E-002350-2026-A": {
+    "text": "Said automated AI Act logging applies to high-risk systems, while zero-log systems are not otherwise expressly excluded. Advanced systemic-risk GPAI providers must assess risks and track serious incidents. DSA coverage depends on the feature’s design and function.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-002350-ASW/E-10-2026-002350-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V14-EU-E-003993-2025-Q": {
+    "text": "With Petra Steger, asked about Signal’s opposition to the proposed child sexual abuse regulation, possible departure from the EU and implications for privacy.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-003993/E-10-2025-003993_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V14-EU-E-003993-2025-A": {
+    "text": "Said proposed detection orders would be a last resort after insufficient prevention, targeting at-risk services and, where possible, specified users. Judicial or independent administrative authorities would issue orders with communication security and confidentiality safeguards. No provider departure was mandated.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-003993-ASW/E-10-2025-003993-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V14-EU-E-004100-2025-Q": {
+    "text": "Asked about national child-protection initiatives, common EU safeguards and digital education for families.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-004100/E-10-2025-004100_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V14-EU-E-004100-2025-A": {
+    "text": "Cited DSA minors guidelines recommending that children’s information and content be hidden from unconnected accounts, with review planned in 2026. Said an expert panel would advise the Commission President on potential social media restrictions; BIK+ resources cover games and parental controls.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-004100-ASW/E-10-2025-004100-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V14-GB-106012-Q": {
+    "text": "Asked what research the government had commissioned into the financial effects of microtransactions in apps accessible to children.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-14/106012",
+    "basis": "Reviewed primary source"
+  },
+  "V14-GB-106012-A": {
+    "text": "Referred to the independent assessment of industry-led loot box protections and promised publication in due course. Cited Ofcom’s November 2025 call for evidence on app store age assurance, harmful content exposure and additional safeguards.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-01-14/106012",
+    "basis": "Reviewed primary source"
+  },
+  "V14-GB-120638-120639-Q": {
+    "text": "Asked in questions 120638 and 120639 for the implications and publication timetable of government-commissioned independent research assessing industry loot box protections.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-13/120638",
+    "basis": "Reviewed primary source"
+  },
+  "V14-GB-120638-120639-A": {
+    "text": "Confirmed independent academic research followed the 12-month implementation period for 2023 industry guidance. Said the government would publish the research shortly alongside next steps. Gave no precise publication date.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-13/120638",
+    "basis": "Reviewed primary source"
+  }
+})
+Object.assign(verifiedGovernmentLinks, {
+  "V14-AU-AE2526-244-A": [
+    "V14-AU-AE2526-244-Q"
+  ],
+  "V14-AU-AE2526-256-A": [
+    "V14-AU-AE2526-256-Q"
+  ],
+  "V14-AU-AE2526-711-A": [
+    "V14-AU-AE2526-711-Q"
+  ],
+  "V14-AU-AE2526-2150-A": [
+    "V14-AU-AE2526-2150-Q"
+  ],
+  "V14-AU-AE2526-2187-A": [
+    "V14-AU-AE2526-2187-Q"
+  ],
+  "V14-AU-AE2526-2233-A": [
+    "V14-AU-AE2526-2233-Q"
+  ],
+  "V14-AU-AE2526-2235-A": [
+    "V14-AU-AE2526-2235-Q"
+  ],
+  "V14-AU-AE2526-2248-A": [
+    "V14-AU-AE2526-2248-Q"
+  ],
+  "V14-KR-N053952-188-199-A": [
+    "V14-KR-N053952-188-199-Q"
+  ],
+  "V14-KR-N054680-948-952-A": [
+    "V14-KR-N054680-948-952-Q"
+  ],
+  "V14-KR-N054473-288-298-A": [
+    "V14-KR-N054473-288-298-Q"
+  ],
+  "V14-KR-N054473-300-307-A": [
+    "V14-KR-N054473-300-307-Q"
+  ],
+  "V14-KR-N054473-318-323-A": [
+    "V14-KR-N054473-318-323-Q"
+  ],
+  "V14-KR-N054473-331-348-A": [
+    "V14-KR-N054473-331-348-Q"
+  ],
+  "V14-EU-E-002350-2026-A": [
+    "V14-EU-E-002350-2026-Q"
+  ],
+  "V14-EU-E-003993-2025-A": [
+    "V14-EU-E-003993-2025-Q"
+  ],
+  "V14-EU-E-004100-2025-A": [
+    "V14-EU-E-004100-2025-Q"
+  ],
+  "V14-GB-106012-A": [
+    "V14-GB-106012-Q"
+  ],
+  "V14-GB-120638-120639-A": [
+    "V14-GB-120638-120639-Q"
+  ]
+})

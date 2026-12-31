@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,462);assert.equal(events.length,3348+positionEvidence.length)
+assert.equal(historical.length,462);assert.equal(events.length,3386+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,151)
@@ -699,3 +699,11 @@ assert.equal(byID.get("V13-GB-1924475-A")?.kind, "Response"); assert.ok(related(
 assert.equal(byID.get("V13-EU-E-001790-2026-A")?.kind, "Response"); assert.ok(related(byID.get("V13-EU-E-001790-2026-Q")!).some(e=>e.id==="V13-EU-E-001790-2026-A"))
 assert.equal(byID.get("V13-EU-E-001916-2026-A")?.kind, "Response"); assert.ok(related(byID.get("V13-EU-E-001916-2026-Q")!).some(e=>e.id==="V13-EU-E-001916-2026-A"))
 assert.equal(byID.get("V13-KR-N054811-272-273-PETITION")?.kind,"Statement"); assert.equal(related(byID.get("V13-KR-N054811-272-273-PETITION")!).length,0)
+
+// Historical committee testimony and written-answer pairs; each answer has one unique question group.
+for (const [answer,question] of [["V14-AU-AE2526-244-A", "V14-AU-AE2526-244-Q"], ["V14-AU-AE2526-256-A", "V14-AU-AE2526-256-Q"], ["V14-AU-AE2526-711-A", "V14-AU-AE2526-711-Q"], ["V14-AU-AE2526-2150-A", "V14-AU-AE2526-2150-Q"], ["V14-AU-AE2526-2187-A", "V14-AU-AE2526-2187-Q"], ["V14-AU-AE2526-2233-A", "V14-AU-AE2526-2233-Q"], ["V14-AU-AE2526-2235-A", "V14-AU-AE2526-2235-Q"], ["V14-AU-AE2526-2248-A", "V14-AU-AE2526-2248-Q"], ["V14-KR-N053952-188-199-A", "V14-KR-N053952-188-199-Q"], ["V14-KR-N054680-948-952-A", "V14-KR-N054680-948-952-Q"], ["V14-KR-N054473-288-298-A", "V14-KR-N054473-288-298-Q"], ["V14-KR-N054473-300-307-A", "V14-KR-N054473-300-307-Q"], ["V14-KR-N054473-318-323-A", "V14-KR-N054473-318-323-Q"], ["V14-KR-N054473-331-348-A", "V14-KR-N054473-331-348-Q"], ["V14-EU-E-002350-2026-A", "V14-EU-E-002350-2026-Q"], ["V14-EU-E-003993-2025-A", "V14-EU-E-003993-2025-Q"], ["V14-EU-E-004100-2025-A", "V14-EU-E-004100-2025-Q"], ["V14-GB-106012-A", "V14-GB-106012-Q"], ["V14-GB-120638-120639-A", "V14-GB-120638-120639-Q"]]) {
+  assert.equal(byID.get(answer)?.kind, "Response"); assert.ok(related(byID.get(question)!).some(e=>e.id===answer)); assert.ok(!weekly(byID.get(question)!)&&!weekly(byID.get(answer)!));
+}
+assert.ok(byID.get("V14-KR-N054473-288-298-A")?.summary.includes("remained under review"))
+assert.ok(byID.get("V14-AU-AE2526-2187-A")?.summary.includes("not an independently verified total"))
+assert.equal(events.filter(e=>e.id.startsWith("V14-GB-120638-120639-")&&e.kind==="Response").length,1)
