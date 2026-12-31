@@ -94758,6 +94758,591 @@
       "role": "Minister",
       "span": "Commons written questions 120638 and 120639; identical reply, recorded once",
       "target": "V14-GB-120638-120639-Q"
+    },
+    {
+      "id": "V15-GB-GB-51426089-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-08",
+      "kind": "Question",
+      "stage": "Parliamentary oral question",
+      "title": "Rebecca Paul · Age assurance, privacy and review of youth restrictions",
+      "summary": "Welcomed the draft restrictions but sought a six-month review, age checks using existing account information, safeguards for data retention, clarity on VPNs and logged-out recommendations, Ofcom enforcement and wider chatbot protections.",
+      "url": "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-2C7E0498-29ED-485E-A14A-E0AFDE7D2B02",
+      "citations": [
+        "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-2C7E0498-29ED-485E-A14A-E0AFDE7D2B02"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Age assurance, privacy and review of youth restrictions",
+      "priority": true,
+      "origin": "Historical review · official Commons oral exchange",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Rebecca Paul",
+      "office": "House of Commons",
+      "role": "Legislator",
+      "span": "Commons Hansard oral contributions 51426089 and 51426090"
+    },
+    {
+      "id": "V15-GB-GB-51426089-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-08",
+      "kind": "Response",
+      "stage": "Government oral response",
+      "title": "Lisa Nandy · Age assurance, privacy and review of youth restrictions",
+      "summary": "Committed to ongoing review, not a fixed six-month review. Said companies would use existing data among other methods; lawful retention remains their responsibility. VPNs remain under review; logged-out services are planned for the next tranche, and chatbot rules by summer 2027.",
+      "url": "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-B9422E06-C4FF-493C-AF40-AD917D7A353E",
+      "citations": [
+        "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-B9422E06-C4FF-493C-AF40-AD917D7A353E"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Age assurance, privacy and review of youth restrictions",
+      "priority": true,
+      "origin": "Historical review · official Commons oral exchange",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lisa Nandy",
+      "office": "Secretary of State for Digital, Culture, Media and Sport",
+      "role": "Minister",
+      "span": "Commons Hansard oral contributions 51426089 and 51426090",
+      "target": "V15-GB-GB-51426089-Q"
+    },
+    {
+      "id": "V15-GB-GB-51426091-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-08",
+      "kind": "Question",
+      "stage": "Parliamentary oral question",
+      "title": "Dame Chi Onwurah · Chatbot scope and commercial design",
+      "summary": "Asked when Online Safety Act protections would extend to all harmful chatbot content, not only illegal or sexualized material. Called for action on algorithmic and advertising models.",
+      "url": "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-89D37E3F-7E51-4241-8B78-D11CF0105F9B",
+      "citations": [
+        "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-89D37E3F-7E51-4241-8B78-D11CF0105F9B"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Chatbot scope and commercial design",
+      "priority": true,
+      "origin": "Historical review · official Commons oral exchange",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dame Chi Onwurah",
+      "office": "House of Commons",
+      "role": "Legislator",
+      "span": "Commons Hansard oral contributions 51426091 and 51426092"
+    },
+    {
+      "id": "V15-GB-GB-51426091-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-08",
+      "kind": "Response",
+      "stage": "Government oral response",
+      "title": "Lisa Nandy · Chatbot scope and commercial design",
+      "summary": "Said the government intended to address broader chatbot harms by summer 2027 and should consider responsibilities of companies for the products they create and their outcomes, not only platform duties. No final scope or legal text was set.",
+      "url": "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-D642A129-BF04-4F87-B496-EEE4E3588505",
+      "citations": [
+        "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-D642A129-BF04-4F87-B496-EEE4E3588505"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Chatbot scope and commercial design",
+      "priority": true,
+      "origin": "Historical review · official Commons oral exchange",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lisa Nandy",
+      "office": "Secretary of State for Digital, Culture, Media and Sport",
+      "role": "Minister",
+      "span": "Commons Hansard oral contributions 51426091 and 51426092",
+      "target": "V15-GB-GB-51426091-Q"
+    },
+    {
+      "id": "V15-GB-GB-51426108-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-08",
+      "kind": "Question",
+      "stage": "Parliamentary oral question",
+      "title": "Neil Coyle · Educational access under youth account rules",
+      "summary": "Asked how the government would protect children, particularly those from disadvantaged backgrounds, while preserving free access to educational content on services such as YouTube.",
+      "url": "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-28492113-FA1E-4E4B-914F-15C0EA67C529",
+      "citations": [
+        "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-28492113-FA1E-4E4B-914F-15C0EA67C529"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Educational access under youth account rules",
+      "priority": true,
+      "origin": "Historical review · official Commons oral exchange",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Neil Coyle",
+      "office": "House of Commons",
+      "role": "Legislator",
+      "span": "Commons Hansard oral contributions 51426108 and 51426109"
+    },
+    {
+      "id": "V15-GB-GB-51426108-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-08",
+      "kind": "Response",
+      "stage": "Government oral response",
+      "title": "Lisa Nandy · Educational access under youth account rules",
+      "summary": "Confirmed educational services were deliberately exempted from the proposed age-access regulations, while the Online Safety Act continues to apply. This was not an exemption for YouTube itself.",
+      "url": "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-E72A5DC2-05A4-4282-9248-F938CAA91BC0",
+      "citations": [
+        "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-E72A5DC2-05A4-4282-9248-F938CAA91BC0"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Educational access under youth account rules",
+      "priority": true,
+      "origin": "Historical review · official Commons oral exchange",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lisa Nandy",
+      "office": "Secretary of State for Digital, Culture, Media and Sport",
+      "role": "Minister",
+      "span": "Commons Hansard oral contributions 51426108 and 51426109",
+      "target": "V15-GB-GB-51426108-Q"
+    },
+    {
+      "id": "V15-GB-GB-51426111-Q",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-08",
+      "kind": "Question",
+      "stage": "Parliamentary oral question",
+      "title": "Adam Dance · Chatbot health advice to children",
+      "summary": "Asked whether dangerous physical and mental health advice offered by chatbots to children would be prioritized in upcoming regulation.",
+      "url": "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-36B4A5A2-CE51-453A-85E8-FA1171818DF3",
+      "citations": [
+        "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-36B4A5A2-CE51-453A-85E8-FA1171818DF3"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Chatbot health advice to children",
+      "priority": true,
+      "origin": "Historical review · official Commons oral exchange",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Adam Dance",
+      "office": "House of Commons",
+      "role": "Legislator",
+      "span": "Commons Hansard oral contributions 51426111 and 51426112"
+    },
+    {
+      "id": "V15-GB-GB-51426111-A",
+      "market": "GB",
+      "instrument": "",
+      "date": "2026-12-08",
+      "kind": "Response",
+      "stage": "Government oral response",
+      "title": "Lisa Nandy · Chatbot health advice to children",
+      "summary": "Confirmed the issue would form part of government policy work before introducing new regulations planned for summer 2027.",
+      "url": "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-C4327657-A871-4DE8-95D7-0E4A0F6CA683",
+      "citations": [
+        "https://hansard.parliament.uk/commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess#contribution-C4327657-A871-4DE8-95D7-0E4A0F6CA683"
+      ],
+      "sectors": [
+        "AI companions"
+      ],
+      "topic": "Chatbot health advice to children",
+      "priority": true,
+      "origin": "Historical review · official Commons oral exchange",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lisa Nandy",
+      "office": "Secretary of State for Digital, Culture, Media and Sport",
+      "role": "Minister",
+      "span": "Commons Hansard oral contributions 51426111 and 51426112",
+      "target": "V15-GB-GB-51426111-Q"
+    },
+    {
+      "id": "V15-KR-N054436-169-234-Q",
+      "market": "KR",
+      "instrument": "KR-GAME-7941-2006",
+      "date": "2026-09-03",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "정연욱 · Bill 2208363: all-ages games signup safeguards",
+      "summary": "Supported exempting identity verification for all-ages games but opposed immediate removal of optional game-time controls, citing parents’ choice, excessive play and paid transactions. Asked the ministry to retain protective measures.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054436&seq=169",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054436&seq=169"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Bill 2208363: all-ages games signup safeguards",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "정연욱",
+      "office": "National Assembly",
+      "role": "Legislator",
+      "span": "National Assembly Library N054436, agenda 9 (bill 2208363), turns 169 to 234"
+    },
+    {
+      "id": "V15-KR-N054436-169-234-A",
+      "market": "KR",
+      "instrument": "KR-GAME-7941-2006",
+      "date": "2026-09-03",
+      "kind": "Response",
+      "stage": "Oral committee response",
+      "title": "김영수 · Bill 2208363: all-ages games signup safeguards",
+      "summary": "Initially accepted exemptions, then agreed to retain optional game-time selection while removing identity verification. Cited about 3,000 users and existing education and usage or payment notifications. September 3 review of bill 2208363 was deferred, not enacted.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054436&seq=171",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054436&seq=171"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Bill 2208363: all-ages games signup safeguards",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "김영수",
+      "office": "First Vice Minister of Culture, Sports and Tourism",
+      "role": "Minister",
+      "span": "National Assembly Library N054436, agenda 9 (bill 2208363), turns 169 to 234",
+      "target": "V15-KR-N054436-169-234-Q"
+    },
+    {
+      "id": "V15-KR-N054436-235-276-Q",
+      "market": "KR",
+      "instrument": "KR-GAME-7941-2006",
+      "date": "2026-09-03",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "김재원 · Bills 2211759 and 2220858: overseas game representatives",
+      "summary": "Questioned whether overseas gaming providers must designate a domestic legal entity capable of providing actual user services and whether business suspension should sanction failures to meet representation duties.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054436&seq=235",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054436&seq=235"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Bills 2211759 and 2220858: overseas game representatives",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "김재원",
+      "office": "National Assembly",
+      "role": "Legislator",
+      "span": "National Assembly Library N054436, agenda 10 to 11 (bills 2211759 and 2220858), turns 235 to 276"
+    },
+    {
+      "id": "V15-KR-N054436-235-276-A",
+      "market": "KR",
+      "instrument": "KR-GAME-7941-2006",
+      "date": "2026-09-03",
+      "kind": "Response",
+      "stage": "Oral committee response",
+      "title": "김영수 · Bills 2211759 and 2220858: overseas game representatives",
+      "summary": "Supported substantive domestic legal-entity representation and considered network handling refusal or suspension more effective against overseas operators than business suspension. The sponsor accepted the amended government text. This was a subcommittee discussion before the October 20 promulgation of Act 22085.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054436&seq=237",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054436&seq=237"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Bills 2211759 and 2220858: overseas game representatives",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "김영수",
+      "office": "First Vice Minister of Culture, Sports and Tourism",
+      "role": "Minister",
+      "span": "National Assembly Library N054436, agenda 10 to 11 (bills 2211759 and 2220858), turns 235 to 276",
+      "target": "V15-KR-N054436-235-276-Q"
+    },
+    {
+      "id": "V15-KR-N054436-277-279-Q",
+      "market": "KR",
+      "instrument": "KR-GAME-7941-2006",
+      "date": "2026-09-03",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "이정문 · Bills 2211759 and 2220858: probability-item sanctions",
+      "summary": "Asked whether the ministry accepted sanctions for violations of probability-based item disclosure duties and invited the committee to adopt the proposal.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054436&seq=277",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054436&seq=277"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Bills 2211759 and 2220858: probability-item sanctions",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "이정문",
+      "office": "National Assembly",
+      "role": "Legislator",
+      "span": "National Assembly Library N054436, turns 171 and 277 to 279; committee disposition"
+    },
+    {
+      "id": "V15-KR-N054436-277-279-A",
+      "market": "KR",
+      "instrument": "KR-GAME-7941-2006",
+      "date": "2026-09-03",
+      "kind": "Response",
+      "stage": "Oral committee response",
+      "title": "김영수 · Bills 2211759 and 2220858: probability-item sanctions",
+      "summary": "Confirmed acceptance. Earlier testimony described network handling restrictions for games not complying with corrective orders following disclosure violations. The chair announced consolidation of bills 2211759 and 2220858 into a committee proposal. Act 22085 was later promulgated October 20, effective April 21, 2027.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054436&seq=278",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054436&seq=278"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Bills 2211759 and 2220858: probability-item sanctions",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "김영수",
+      "office": "First Vice Minister of Culture, Sports and Tourism",
+      "role": "Minister",
+      "span": "National Assembly Library N054436, turns 171 and 277 to 279; committee disposition",
+      "target": "V15-KR-N054436-277-279-Q"
+    },
+    {
+      "id": "V15-KR-N054884-307-321-Q",
+      "market": "KR",
+      "instrument": "KR-GAME-7941-2006",
+      "date": "2026-11-26",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "최민희 · Bill 2208363: revised all-ages games proposal",
+      "summary": "Sought clarification whether government supported exempting all-ages games from identity checks while retaining optional game-time selection. Agreed with retention of the time-control safeguard.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EA%B2%8C%EC%9E%84+%EC%9D%B4%EC%9A%A9%EC%9E%90+%EB%B3%B4%ED%98%B8&srchQList%5B0%5D.srchDisp=%EA%B2%8C%EC%9E%84+%EC%9D%B4%EC%9A%A9%EC%9E%90+%EB%B3%B4%ED%98%B8&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EA%B2%8C%EC%9E%84+%EC%9D%B4%EC%9A%A9%EC%9E%90+%EB%B3%B4%ED%98%B8&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054884&seq=307",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EA%B2%8C%EC%9E%84+%EC%9D%B4%EC%9A%A9%EC%9E%90+%EB%B3%B4%ED%98%B8&srchQList%5B0%5D.srchDisp=%EA%B2%8C%EC%9E%84+%EC%9D%B4%EC%9A%A9%EC%9E%90+%EB%B3%B4%ED%98%B8&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EA%B2%8C%EC%9E%84+%EC%9D%B4%EC%9A%A9%EC%9E%90+%EB%B3%B4%ED%98%B8&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054884&seq=307"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Bill 2208363: revised all-ages games proposal",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "최민희",
+      "office": "National Assembly",
+      "role": "Legislator",
+      "span": "National Assembly Library N054884, agenda 38 (bill 2208363), turns 307 to 321; revised subcommittee approval"
+    },
+    {
+      "id": "V15-KR-N054884-307-321-A",
+      "market": "KR",
+      "instrument": "KR-GAME-7941-2006",
+      "date": "2026-11-26",
+      "kind": "Response",
+      "stage": "Oral committee response",
+      "title": "김영수 · Bill 2208363: revised all-ages games proposal",
+      "summary": "Confirmed acceptance of identity-verification exemption at signup while retaining game-time selection for youth protection. The chair announced subcommittee approval of revised bill 2208363. Further plenary passage was not verified. This is separate from enacted Act 22085.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EA%B2%8C%EC%9E%84+%EC%9D%B4%EC%9A%A9%EC%9E%90+%EB%B3%B4%ED%98%B8&srchQList%5B0%5D.srchDisp=%EA%B2%8C%EC%9E%84+%EC%9D%B4%EC%9A%A9%EC%9E%90+%EB%B3%B4%ED%98%B8&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EA%B2%8C%EC%9E%84+%EC%9D%B4%EC%9A%A9%EC%9E%90+%EB%B3%B4%ED%98%B8&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054884&seq=310",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EA%B2%8C%EC%9E%84+%EC%9D%B4%EC%9A%A9%EC%9E%90+%EB%B3%B4%ED%98%B8&srchQList%5B0%5D.srchDisp=%EA%B2%8C%EC%9E%84+%EC%9D%B4%EC%9A%A9%EC%9E%90+%EB%B3%B4%ED%98%B8&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EA%B2%8C%EC%9E%84+%EC%9D%B4%EC%9A%A9%EC%9E%90+%EB%B3%B4%ED%98%B8&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054884&seq=310"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Bill 2208363: revised all-ages games proposal",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "김영수",
+      "office": "First Vice Minister of Culture, Sports and Tourism",
+      "role": "Minister",
+      "span": "National Assembly Library N054884, agenda 38 (bill 2208363), turns 307 to 321; revised subcommittee approval",
+      "target": "V15-KR-N054884-307-321-Q"
+    },
+    {
+      "id": "V15-KR-N054380-139-147-Q",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-08-26",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "박지혜 · Illegal overseas content and repeat removal failures",
+      "summary": "Raised repeated dissemination of illegal sexual material and poor removal by overseas operators. Asked the ministry to track recurring refusals and escalate responses.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054380&seq=139",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054380&seq=139"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Illegal overseas content and repeat removal failures",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "박지혜",
+      "office": "National Assembly",
+      "role": "Legislator",
+      "span": "NAL N054380 seq 139–147; source exact SHA; 525 turns"
+    },
+    {
+      "id": "V15-KR-N054380-139-147-A",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-08-26",
+      "kind": "Response",
+      "stage": "Oral committee response",
+      "title": "원민경 · Illegal overseas content and repeat removal failures",
+      "summary": "Reported overseas-site removal responses at about 18%. Cited the August 20 cross-agency plan to disrupt illegal sites, cut revenues and strengthen investigations and penalties, with frequent interagency coordination. No specific new platform duty was announced.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054380&seq=140",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054380&seq=140"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Illegal overseas content and repeat removal failures",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "원민경",
+      "office": "Minister of Gender Equality and Family",
+      "role": "Minister",
+      "span": "NAL N054380 seq 139–147; source exact SHA; 525 turns",
+      "target": "V15-KR-N054380-139-147-Q"
+    },
+    {
+      "id": "V15-KR-N054380-451-456-Q",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-08-26",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "임종득 · Victim-centered online harm enforcement metrics",
+      "summary": "Questioned deletion counts as performance indicators when illegal content is repeatedly uploaded and harms the same victims. Called for more meaningful measures of recovery and prevention.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054380&seq=451",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054380&seq=451"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Victim-centered online harm enforcement metrics",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "임종득",
+      "office": "National Assembly",
+      "role": "Legislator",
+      "span": "NAL N054380 seq 451–456; source exact SHA; 525 turns"
+    },
+    {
+      "id": "V15-KR-N054380-451-456-A",
+      "market": "KR",
+      "instrument": "",
+      "date": "2026-08-26",
+      "kind": "Response",
+      "stage": "Oral committee response",
+      "title": "원민경 · Victim-centered online harm enforcement metrics",
+      "summary": "Acknowledged that repeat dissemination remains a distinct problem. Described efforts to prevent redistribution through illegal sites and committed to reviewing performance indicators from the victim’s perspective. No particular new metric was established.",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054380&seq=452",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054380&seq=452"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Victim-centered online harm enforcement metrics",
+      "priority": true,
+      "origin": "Historical review · official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "원민경",
+      "office": "Minister of Gender Equality and Family",
+      "role": "Minister",
+      "span": "NAL N054380 seq 451–456; source exact SHA; 525 turns",
+      "target": "V15-KR-N054380-451-456-Q"
+    },
+    {
+      "id": "V15-MY-DR-20261103-RAYER-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-11-03",
+      "kind": "Question",
+      "stage": "Parliamentary oral question (provisional)",
+      "title": "Sanisvara Nethaji Rayer · Social media age restrictions and platform scope",
+      "summary": "Asked whether Malaysia intended to introduce an Australian-style age limit amid concerns about online hate speech involving young people.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-03",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-03"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media age restrictions and platform scope",
+      "priority": true,
+      "origin": "Historical review · official provisional Hansard",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sanisvara Nethaji Rayer",
+      "office": "Dewan Rakyat",
+      "role": "Legislator",
+      "span": "Dewan Rakyat provisional Hansard, November 3, 2026, printed pp.29 to 30, turns 149 and 151 to 152"
+    },
+    {
+      "id": "V15-MY-DR-20261103-RAYER-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-11-03",
+      "kind": "Response",
+      "stage": "Government oral response (provisional)",
+      "title": "Teo Nie Ching · Social media age restrictions and platform scope",
+      "summary": "Said Malaysia’s minimum-age policy was already in force from June 1, 2026, with a transition period and screening of existing accounts. Named Facebook, Instagram, TikTok and YouTube as covered licensed applications service providers.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-03",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-03"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Social media age restrictions and platform scope",
+      "priority": true,
+      "origin": "Historical review · official provisional Hansard",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Teo Nie Ching",
+      "office": "Deputy Minister of Communications",
+      "role": "Minister",
+      "span": "Dewan Rakyat provisional Hansard, November 3, 2026, printed pp.29 to 30, turns 149 and 151 to 152",
+      "target": "V15-MY-DR-20261103-RAYER-Q"
     }
   ],
   "corrections": {
