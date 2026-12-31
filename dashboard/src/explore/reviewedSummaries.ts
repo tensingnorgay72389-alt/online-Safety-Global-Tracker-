@@ -27401,3 +27401,171 @@ Object.assign(verifiedGovernmentLinks, {
     "V15-MY-DR-20261103-RAYER-Q"
   ]
 })
+
+
+// Source-reviewed historical parliamentary additions.
+Object.assign(politics, {
+  "V16-GB-46850230-Q": {
+    "text": "Questioned whether the government would continue voluntary industry-led loot box safeguards despite evidence he considered inadequate. Asked whether stronger regulation was needed.",
+    "source": "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-7CB9584F-895B-468F-94F1-FF56296F94FA",
+    "basis": "Reviewed primary source"
+  },
+  "V16-GB-46850230-A": {
+    "text": "Said the commissioned research and government response would be published in the near future. Offered a departmental briefing to peers who raised concerns. Did not commit to replacing industry guidance with mandatory regulation.",
+    "source": "https://hansard.parliament.uk/Lords/2026-01-15/debates/407F01B2-CA99-437F-B821-D42E87B7257C/In-GamePurchasesProtectionsForChildren#contribution-8475706A-D5F8-4D09-BB04-1A64663CEFEB",
+    "basis": "Reviewed primary source"
+  },
+  "V16-GB-51189930-Q": {
+    "text": "Asked the government what steps it was taking to improve online safety for children.",
+    "source": "https://hansard.parliament.uk/Commons/2026-11-12/debates/02E2C1A8-E921-4C4F-9032-10AD3D403F40/OnlineSafetyChildren#contribution-8DE0283E-3CD0-491A-8D7B-E3C950B96B3D",
+    "basis": "Reviewed primary source"
+  },
+  "V16-GB-51189930-A": {
+    "text": "Outlined intended social media account age of 16, restrictions on child livestreaming and communications from unknown adults across online services including games, disabling harmful features for 16- and 17-year-olds, and preventing under-18 access to chatbots offering sexualized content. These were proposed measures.",
+    "source": "https://hansard.parliament.uk/Commons/2026-11-12/debates/02E2C1A8-E921-4C4F-9032-10AD3D403F40/OnlineSafetyChildren#contribution-270E4AD6-C4B1-4C7D-A9EA-CB7A69C66966",
+    "basis": "Reviewed primary source"
+  },
+  "V16-GB-51189932-Q": {
+    "text": "Asked whether ministers would work with business and trade counterparts to explore treating digital products as products under product safety law, following the Law Commission consultation.",
+    "source": "https://hansard.parliament.uk/Commons/2026-11-12/debates/02E2C1A8-E921-4C4F-9032-10AD3D403F40/OnlineSafetyChildren#contribution-EBF63829-5259-4088-853E-37CFB4ACD85C",
+    "basis": "Reviewed primary source"
+  },
+  "V16-GB-51189932-A": {
+    "text": "Supported exploring the proposed digital product safety framework for platforms, AI and social media, including hazard-based design and child safety by design. Said government was actively considering the white paper. No enacted duties were announced.",
+    "source": "https://hansard.parliament.uk/Commons/2026-11-12/debates/02E2C1A8-E921-4C4F-9032-10AD3D403F40/OnlineSafetyChildren#contribution-82C4DF33-0185-422F-BE8E-FA3CB9D30D01",
+    "basis": "Reviewed primary source"
+  },
+  "V16-MY-DN-20250909-Q2-Q": {
+    "text": "Asked about the scale of fraud involving AI and government public awareness measures.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-09-09",
+    "basis": "Reviewed primary source"
+  },
+  "V16-MY-DN-20250909-Q2-A": {
+    "text": "Reported 1,602 MCMC requests to remove AI-manipulated scam content from January 2024 through August 2025, with 1,346 removals (84%). Discussed planned safety-plan requirements and potential AI-generated content labeling under the Online Safety Act.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-09-09",
+    "basis": "Reviewed primary source"
+  },
+  "V16-MY-DN-20250909-Q2-SUP1-Q": {
+    "text": "Asked whether platforms were doing enough to identify and stop fraud involving AI.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-09-09",
+    "basis": "Reviewed primary source"
+  },
+  "V16-MY-DN-20250909-Q2-SUP1-A": {
+    "text": "Said platforms were not taking safety sufficiently seriously. Anticipated labeling of AI-generated or AI-enhanced content by licensed social media and messaging providers under Act 866. No final labeling rule had been adopted at the time of this reply.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-09-09",
+    "basis": "Reviewed primary source"
+  },
+  "V16-MY-DN-20250909-Q2-SUP2-Q": {
+    "text": "Asked about overseas AI photo and video applications, credit purchases and protection of payment card data.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-09-09",
+    "basis": "Reviewed primary source"
+  },
+  "V16-MY-DN-20250909-Q2-SUP2-A": {
+    "text": "Said MCMC was examining potential licensing requirements for certain AI applications to ensure compliance with Malaysian law, coordinating with the Ministry of Digital and considering Act 866. No licensing requirement for these AI applications was announced.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-09-09",
+    "basis": "Reviewed primary source"
+  },
+  "V16-MY-DN-20250909-Q2-SUP3-Q": {
+    "text": "Asked whether the government would require digital markers or other measures to identify AI-generated material.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-09-09",
+    "basis": "Reviewed primary source"
+  },
+  "V16-MY-DN-20250909-Q2-SUP3-A": {
+    "text": "Said labeling, embedded metadata and digital forensic capabilities were under consideration. Did not announce a mandatory authenticity-marker standard.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-09-09",
+    "basis": "Reviewed primary source"
+  },
+  "V16-MY-DR-20251022-Q6-Q": {
+    "text": "Asked how the ministry was addressing misuse of AI tools to generate false content and manipulate voices and images.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-22",
+    "basis": "Reviewed primary source"
+  },
+  "V16-MY-DR-20251022-Q6-A": {
+    "text": "Reported 3,074 MCMC deepfake removal requests from January 2022 to October 15, 2025, with 2,354 removals. Said subsidiary instruments under Act 866 and age or identity verification were being developed or studied.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-22",
+    "basis": "Reviewed primary source"
+  },
+  "V16-MY-DR-20251022-Q6-SUP1-Q": {
+    "text": "Asked about digital literacy and whether specific AI legislation or amendments to communications law were necessary.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-22",
+    "basis": "Reviewed primary source"
+  },
+  "V16-MY-DR-20251022-Q6-SUP1-A": {
+    "text": "Cited multilingual AI fact-checking, the safe internet campaign and existing Section 233 of Act 588 for fraudulent manipulated content. Did not announce a dedicated AI law in this response.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-22",
+    "basis": "Reviewed primary source"
+  },
+  "V16-MY-DR-20251110-Q5-SUP2-Q": {
+    "text": "Asked about sports-law enforcement against esports match manipulation and bribery.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-10",
+    "basis": "Reviewed primary source"
+  },
+  "V16-MY-DR-20251110-Q5-SUP2-A": {
+    "text": "Said the Ministry of Youth and Sports was reviewing enforcement powers under the Sports Development Act and targeted amendments for 2026. Referred to discussions with the anticorruption commission, including youth online gambling. No new esports enforcement duty was announced.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-10",
+    "basis": "Reviewed primary source"
+  },
+  "V16-KR-N053240-443-446-Q": {
+    "text": "Questioned whether collective dispute mediation was effective and asked the Korea Fair Trade Commission to improve recovery for consumers.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EB%84%A5%EC%8A%A8&srchQList%5B0%5D.srchDisp=%EB%84%A5%EC%8A%A8&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=10&orgId=NAM&sort=score%3Adesc&srchDisp=%EB%84%A5%EC%8A%A8&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2025&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N053240&seq=443",
+    "basis": "Reviewed primary source"
+  },
+  "V16-KR-N053240-443-446-A": {
+    "text": "Cited KRW22 billion in redress through mediation for Nexon’s 2024 probability manipulation case. Reported approximately 70% overall dispute mediation success, not a Nexon-specific rate. This was a report on redress, not a new fine.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EB%84%A5%EC%8A%A8&srchQList%5B0%5D.srchDisp=%EB%84%A5%EC%8A%A8&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=10&orgId=NAM&sort=score%3Adesc&srchDisp=%EB%84%A5%EC%8A%A8&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2025&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N053240&seq=444",
+    "basis": "Reviewed primary source"
+  },
+  "V16-KR-N054660-1283-1292-Q": {
+    "text": "Raised allegations that sponsored influencer spending on Netmarble’s SOL: Enchant inflated app-market revenue rankings. Asked how regulators could distinguish promotional spending and argued for prohibiting artificial purchases.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=10&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054660&seq=1283",
+    "basis": "Reviewed primary source"
+  },
+  "V16-KR-N054660-1283-1292-A": {
+    "text": "Confirmed the ministry had received reports but said available statistics could not readily separate promotional spending. The Game Rating and Administration Committee chair acknowledged the concern; the ministry promised review and reporting. No violation or enacted prohibition was established.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=10&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054660&seq=1284",
+    "basis": "Reviewed primary source"
+  },
+  "V16-KR-N054660-721-STATEMENT": {
+    "text": "Reported the February 2026 launch of a probability-item redress center covering advice, investigation, resolution and follow-up, including actual settlements for users of foreign games. Described work on ratings and post-market supervision for user-created game content. No new law was announced.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=10&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054660&seq=721",
+    "basis": "Reviewed primary source"
+  }
+})
+Object.assign(verifiedGovernmentLinks, {
+  "V16-GB-46850230-A": [
+    "V16-GB-46850230-Q"
+  ],
+  "V16-GB-51189930-A": [
+    "V16-GB-51189930-Q"
+  ],
+  "V16-GB-51189932-A": [
+    "V16-GB-51189932-Q"
+  ],
+  "V16-MY-DN-20250909-Q2-A": [
+    "V16-MY-DN-20250909-Q2-Q"
+  ],
+  "V16-MY-DN-20250909-Q2-SUP1-A": [
+    "V16-MY-DN-20250909-Q2-SUP1-Q"
+  ],
+  "V16-MY-DN-20250909-Q2-SUP2-A": [
+    "V16-MY-DN-20250909-Q2-SUP2-Q"
+  ],
+  "V16-MY-DN-20250909-Q2-SUP3-A": [
+    "V16-MY-DN-20250909-Q2-SUP3-Q"
+  ],
+  "V16-MY-DR-20251022-Q6-A": [
+    "V16-MY-DR-20251022-Q6-Q"
+  ],
+  "V16-MY-DR-20251022-Q6-SUP1-A": [
+    "V16-MY-DR-20251022-Q6-SUP1-Q"
+  ],
+  "V16-MY-DR-20251110-Q5-SUP2-A": [
+    "V16-MY-DR-20251110-Q5-SUP2-Q"
+  ],
+  "V16-KR-N053240-443-446-A": [
+    "V16-KR-N053240-443-446-Q"
+  ],
+  "V16-KR-N054660-1283-1292-A": [
+    "V16-KR-N054660-1283-1292-Q"
+  ]
+})
