@@ -27941,3 +27941,7700 @@ Object.assign(verifiedGovernmentLinks, {
     "V18-GB-51383350-Q"
   ]
 })
+
+// Historical public-source records reviewed on December 31, 2026.
+Object.assign(politics, {
+  "V24-EU-E-002014-2024-A": {
+    "text": "Cited TikTok proceedings, withdrawal of TikTok Lite rewards, recommender data requests and annual DSA risk assessments. Forthcoming minor-safety guidelines and the Digital Fairness Act were being prepared.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2024-002014-ASW/E-10-2024-002014-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-000181-2025-Q": {
+    "text": "Asked how children could be protected from personalised advertising and difficult-to-identify influencer promotions.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-000181/E-10-2025-000181_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-000181-2025-A": {
+    "text": "Described GDPR safeguards, DSA Articles 26 and 28 on ad labelling and profiling-based ads to minors, and planned Digital Fairness Act work on unfair personalisation, influencer marketing, addictive design and gambling-like game features.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-000181-ASW/E-10-2025-000181-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-P-000304-2025-Q": {
+    "text": "Asked whether the Commission planned compulsory verified accounts to address AI-generated and anonymous account risks.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/P-10-2025-000304/P-10-2025-000304_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-P-000304-2025-A": {
+    "text": "Cited DSA systemic risk assessments addressing artificial accounts and manipulation, election guidance, AI Act detection and labelling duties, and voluntary digital identity wallet login. Did not commit to blanket mandatory verified accounts.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/P-10-2025-000304-ASW/P-10-2025-000304-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-000563-2025-Q": {
+    "text": "Asked whether the DSA permits designs exploiting minors and about planned research into early screen exposure.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-000563/E-10-2025-000563_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-000563-2025-A": {
+    "text": "Planned EU-wide social media and youth mental health inquiry; cited DSA risk assessments, Better Internet for Kids work on addictive techniques, national audiovisual obligations and Horizon Europe research.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-000563-ASW/E-10-2025-000563-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-000900-2025-Q": {
+    "text": "Asked about freedom of expression and Commission action against X, including implications for EU-US relations.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-000900/E-10-2025-000900_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-000900-2025-A": {
+    "text": "Outlined DSA transparency duties and ongoing X investigations into systemic risks, including civic discourse and elections. Ordered internal recommender documentation, document retention and technical API access. Did not directly address EU-US relations.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-000900-ASW/E-10-2025-000900-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001056-2025-Q": {
+    "text": "Asked how social media fast-fashion advertising risks affecting young people's mental health would be addressed.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-001056/E-10-2025-001056_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001056-2025-A": {
+    "text": "Cited UNICEF prevention-toolkit work, a planned EU inquiry into social media wellbeing with details unsettled, and expected Digital Fairness Act measures on unfair influencer marketing. No specific timetable for the inquiry.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-001056-ASW/E-10-2025-001056-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001136-2025-Q": {
+    "text": "Asked about regulation of gambling advertising and Malta's Bill 55.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-001136/E-10-2025-001136_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001136-2025-A": {
+    "text": "Did not plan specific EU gambling-advertising legislation. Cited unfair commercial practices and audiovisual rules and planned Digital Fairness Act work on addictive design and loot boxes. Confirmed an infringement procedure against Malta opened June 18, 2025.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-001136-ASW/E-10-2025-001136-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001217-2025-Q": {
+    "text": "Asked what exposure statistics and mitigation strategies existed for protecting minors from illegal online trade.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-001217/E-10-2025-001217_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001217-2025-A": {
+    "text": "Reported no specific official exposure studies or comprehensive trade statistics. Cited Europol enforcement, DSA child safeguards, Better Internet for Kids, planned guidelines and proposed child sexual abuse and digital fairness measures.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-001217-ASW/E-10-2025-001217-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001411-2025-Q": {
+    "text": "Asked about scope, timetable and action on addictive online design under the announced EU inquiry. Co-signed by other MEPs.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-001411/E-10-2025-001411_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001411-2025-A": {
+    "text": "Confirmed the inquiry into youth wellbeing and excessive screen time; methodology, scope and timetable were under development. Cited DSA mental-health investigations into TikTok and Meta and preparations for a cyberbullying action plan.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-001411-ASW/E-10-2025-001411-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001624-2025-Q": {
+    "text": "Asked how platforms would protect minors from online trends encouraging unhealthy conduct.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-001624/E-10-2025-001624_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001624-2025-A": {
+    "text": "Confirmed DSA risk assessment includes recommender design, minors' safety and physical or mental wellbeing; TikTok proceedings were ongoing. Cited forthcoming guidelines, cyberbullying action plan and youth wellbeing inquiry.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-001624-ASW/E-10-2025-001624-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001742-2025-Q": {
+    "text": "Asked how the Commission would address non-consensual deepfakes and AI-generated content.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-001742/E-10-2025-001742_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001742-2025-A": {
+    "text": "Cited AI Act Article 5 manipulation prohibition, Article 50 labelling from August 2026, DSA systemic-risk duties, and criminalisation of non-consensual sexually explicit deepfakes under Directive 2024/1385, to be transposed by June 14, 2027.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-001742-ASW/E-10-2025-001742-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-002044-2025-Q": {
+    "text": "Asked whether police access proposals would account for cybersecurity risks and require narrow judicial authorisation. Co-signed by other MEPs.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-002044/E-10-2025-002044_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-002044-2025-A": {
+    "text": "Recognized encryption's privacy and security value and law enforcement's need for lawful data access. Planned a roadmap and expert group; solutions must respect fundamental rights and strong cybersecurity.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-002044-ASW/E-10-2025-002044-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-002670-2025-Q": {
+    "text": "Asked how the Commission would ensure minor-safety guidance aligns with GDPR.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-002670/E-10-2025-002670_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-002670-2025-A": {
+    "text": "Said compliance with DSA guidance does not substitute for GDPR compliance; national data protection authorities enforce GDPR. Article 28 guidance helps platforms choose appropriate measures for children but does not override other EU law.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-002670-ASW/E-10-2025-002670-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-002732-2025-Q": {
+    "text": "Asked whether online identity and age checks could be mandatory while protecting personal data.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-002732/E-10-2025-002732_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-002732-2025-A": {
+    "text": "Explained risk-based DSA age-verification mitigation and guidance for restricted content. Age-assurance methods should preserve privacy and follow GDPR; did not announce blanket mandatory identity verification.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-002732-ASW/E-10-2025-002732-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-002956-2025-Q": {
+    "text": "Asked about EU codes of conduct, audiovisual directive review and stricter national video-sharing protections.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-002956/E-10-2025-002956_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-002956-2025-A": {
+    "text": "Said national authorities principally enforce AVMSD transposition, including Article 28b child protection. Evaluation due December 19, 2026; confirmed complementarity with DSA and limits on national rules in harmonized DSA scope.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-002956-ASW/E-10-2025-002956-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-003235-2025-Q": {
+    "text": "Asked how the Commission would investigate alleged child sexual abuse material networks and ensure platform compliance.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-003235/E-10-2025-003235_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-003235-2025-A": {
+    "text": "Was analysing allegations, and cited DSA Articles 16, 18 and 28 on content reporting, law-enforcement notification and minors' safety. No new infringement finding announced.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-003235-ASW/E-10-2025-003235-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-003320-2025-Q": {
+    "text": "Asked about reported grooming and sexual exploitation of minors on Roblox.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-003320/E-10-2025-003320_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-003320-2025-A": {
+    "text": "Stated DSA applies to qualifying platforms including Roblox; Commission supervises designated very large platforms and national coordinators oversee others. Cited existing child-safety investigations and user thresholds.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-003320-ASW/E-10-2025-003320-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-003331-2025-Q": {
+    "text": "Asked about protecting children from unsuitable internet content and effectiveness of parental controls.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-003331/E-10-2025-003331_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-003331-2025-A": {
+    "text": "Described DSA parental-tool guidance, July age-verification blueprint and pilot, and planned social media and health inquiry. No universal pre-installed device-control commitment was made.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-003331-ASW/E-10-2025-003331-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-003674-2025-Q": {
+    "text": "Asked about vulnerable-user safeguards, transparency, psychological distress alerts and AI Convention ratification. Co-signed by other MEPs.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-003674/E-10-2025-003674_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-003674-2025-A": {
+    "text": "Cited AI Act manipulation and exploitation prohibition, transparency, systemic-risk and incident-reporting duties. DSA applies to qualifying platform-integrated chatbots; Article 28 guidance addresses children. Council of Europe AI Convention ratification decision was pending at the response date.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-003674-ASW/E-10-2025-003674-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-P-004389-2025-Q": {
+    "text": "Asked whether platforms could face restrictions after French investigators found childlike sexual products.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/P-10-2025-004389/P-10-2025-004389_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-P-004389-2025-A": {
+    "text": "Confirmed Temu and AliExpress investigations, preliminary findings and binding commitments from AliExpress. Enforcement against other services depends on designation and supervision. No restriction or final infringement determination announced in this reply.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/P-10-2025-004389-ASW/P-10-2025-004389-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-004520-2025-Q": {
+    "text": "Asked about allegations concerning political moderation of Meta chatbots.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-004520/E-10-2025-004520_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-004520-2025-A": {
+    "text": "Cited DSA Article 34 requirements for risk assessment before significant functionality changes and annually. Did not report investigating the alleged internal Meta chatbot guidance.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-004520-ASW/E-10-2025-004520-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-004541-2025-Q": {
+    "text": "Asked about DSA coverage of Telegram and responsible supervisory authority.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-004541/E-10-2025-004541_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-004541-2025-A": {
+    "text": "Said Telegram was not designated very large platform, below reported threshold; applicable scope-specific duties remained. Belgian coordinator competent given representative's location. Restriction requires exhaustion of available powers and specified serious harm.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-004541-ASW/E-10-2025-004541-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-004713-2025-Q": {
+    "text": "Asked about risks to minors using WhatsApp Channels and timing of very-large-platform classification.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-004713/E-10-2025-004713_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-004713-2025-A": {
+    "text": "Confirmed January 26, 2026 designation, four-month period for additional duties on platform features, and pre-existing DSA obligations. Irish coordinator and Commission share supervision according to their competence.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-004713-ASW/E-10-2025-004713-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-000056-2026-Q": {
+    "text": "Asked how AI chat conversations harvested by browser extensions are protected. Co-signed by other MEPs.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-000056/E-10-2026-000056_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-000056-2026-A": {
+    "text": "Cited GDPR lawful processing grounds and ePrivacy consent requirements. National authorities and courts enforce both. Cyber Resilience Act cybersecurity-by-design duties may apply to browser extensions when fully applicable December 2027.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-000056-ASW/E-10-2026-000056-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-000099-2026-Q": {
+    "text": "Asked about urgent measures on AI-enabled sexualized imagery involving minors on X. Co-signed by other MEPs.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-000099/E-10-2026-000099_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-000099-2026-A": {
+    "text": "Confirmed January 26, 2026 proceedings into Grok systemic risks. DSA requires illegal-content reporting and prompt removal awareness; national judicial or administrative authorities, rather than Commission, can issue removal orders. No final finding announced.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-000099-ASW/E-10-2026-000099-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-P-000088-2026-Q": {
+    "text": "Asked whether the Commission would take enforcement action following reports of harmful AI-created content.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/P-10-2026-000088/P-10-2026-000088_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-P-000088-2026-A": {
+    "text": "Reported formal X investigation assessing predeployment risk mitigation for Grok, including illegal sexual imagery. DSA can entail fines and orders following established infringement. The response contains an apparent year discrepancy; no final finding.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/P-10-2026-000088-ASW/P-10-2026-000088-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-000117-2026-Q": {
+    "text": "Asked whether the Digital Omnibus sufficiently addressed competitiveness and regulatory burden.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-000117/E-10-2026-000117_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-000117-2026-A": {
+    "text": "Described proposed consolidation of data rules, simplified cybersecurity reporting, AI Act high-risk implementation timetable and procedural streamlining. Projected administrative savings of at least EUR 5 billion; described proposal, not enacted obligations.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-000117-ASW/E-10-2026-000117-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-000202-2026-Q": {
+    "text": "Asked for EU market restrictions on AI-powered nudity and undressing applications. Co-signed by other MEPs.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-000202/E-10-2026-000202_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-000202-2026-A": {
+    "text": "Explained existing AI Act labelling and systemic risk mitigation duties. Concluded existing Article 5 prohibitions did not cover AI-generated abusive or sexually explicit images; stronger protection was proposed in AI Omnibus talks. Cited X investigation.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-000202-ASW/E-10-2026-000202-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-000536-2026-Q": {
+    "text": "Asked how the Commission would respond to game-preservation petition and pricing concerns.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-000536/E-10-2026-000536_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-000536-2026-A": {
+    "text": "Confirmed February 23 meeting with initiative organisers and formal response expected by July 2026. Consumer Rights Directive requires disclosure of total price, but does not regulate price levels. Pricing outside initiative scope.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-000536-ASW/E-10-2026-000536-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-000566-2026-Q": {
+    "text": "Asked what measures could counter manipulative online commercial practices.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-000566/E-10-2026-000566_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-000566-2026-A": {
+    "text": "Planned Digital Fairness Act for Q4 2026 with minors' protection, possible centralized consumer-protection enforcement, and digital-fraud action plan. Assessment would consider consistency with DSA; no new obligation announced.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-000566-ASW/E-10-2026-000566-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001173-2026-Q": {
+    "text": "Asked how age verification procedures would protect privacy and personal data. Co-signed by other MEPs.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-001173/E-10-2026-001173_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001173-2026-A": {
+    "text": "Described minimum age-assurance accuracy, security, non-intrusiveness and data-minimization expectations. EU blueprint uses zero-knowledge proof to establish an age credential without disclosing identity or other information.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-001173-ASW/E-10-2026-001173-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001582-2026-Q": {
+    "text": "Asked about public launch, data security and scrutiny of the European age-verification solution.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-001582/E-10-2026-001582_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001582-2026-A": {
+    "text": "Said solutions would be assessed and approved under Recommendation 2026/1035, eIDAS trust-service rules and relevant security/data-protection laws. Providers must manage risks, report security breaches and undergo national supervision.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-001582-ASW/E-10-2026-001582-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001583-2026-Q": {
+    "text": "Asked about proactive child protection beyond access bans and control measures.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-001583/E-10-2026-001583_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001583-2026-A": {
+    "text": "Described interdisciplinary Special Panel on children's online safety, including youth, neuroscience, health, technology and rights expertise. Recommendations expected July 2026; cited existing DSA child safety and rights framework.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-001583-ASW/E-10-2026-001583-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001619-2026-Q": {
+    "text": "Asked how the age verification app's security, reliability and privacy could be assured.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-001619/E-10-2026-001619_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001619-2026-A": {
+    "text": "Said expert findings related to an early release; consortium addressed issues with updates. Solution supports proof of age without identifying information; phased pilots and independent scrutiny via scheme and supervisory bodies.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-001619-ASW/E-10-2026-001619-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001659-2026-Q": {
+    "text": "Asked about findings on age-verification software security and biometric privacy. Co-signed by other MEPs.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-001659/E-10-2026-001659_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001659-2026-A": {
+    "text": "Reported April 17 hardening update addressing early-version issues. Attacks described required physical access to modified devices. Biometric material is processed locally to authenticate documents, not transmitted; published solutions must comply with GDPR.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-001659-ASW/E-10-2026-001659-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001716-2026-Q": {
+    "text": "Asked about safeguards and scrutiny of the EU age-verification app. Co-signed by other MEPs.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-001716/E-10-2026-001716_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001716-2026-A": {
+    "text": "Acknowledged well-founded issues in early reference implementation and corrective updates. Solutions would be assessed under Recommendation 2026/1035, age-verification scheme, eIDAS, cybersecurity and data-protection requirements.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-001716-ASW/E-10-2026-001716-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001771-2026-Q": {
+    "text": "Asked about EU age-verification implementation, security and linkages to identity data. Co-signed by other MEPs.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-001771/E-10-2026-001771_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-001771-2026-A": {
+    "text": "Said DSA specifies no mandatory age-check method. Guidance calls for risk-proportionate estimation or verification. April blueprint was early reference software; fixes made following scrutiny. Does not require government identity linking to accounts.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-001771-ASW/E-10-2026-001771-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-002116-2026-Q": {
+    "text": "Asked about alleged game monetization and moderation concerns, rating consistency and app-store liability. Co-signed by other MEPs.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-002116/E-10-2026-002116_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-002116-2026-A": {
+    "text": "Cited Google Play and Apple systemic-risk duties, child guidelines on misleading currencies, RFIs on scam/harmful apps and ratings, Steam investigation, and DFA assessment of loot boxes and pay-to-win/progress. No new proceeding in reply.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-002116-ASW/E-10-2026-002116-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-002217-2026-Q": {
+    "text": "Asked about systemic platform failures and DSA enforcement. Co-signed by other MEPs.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-002217/E-10-2026-002217_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-002217-2026-A": {
+    "text": "Cited Meta scam-ad proceedings, information requests to app stores, search and booking services being assessed, digital services fraud workstream, X fine and commitments by TikTok and AliExpress. Digital fraud action plan expected.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-002217-ASW/E-10-2026-002217-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-002680-2026-Q": {
+    "text": "Asked about further criminal-law and platform measures addressing manipulation, bullying and grooming. Co-signed by other MEPs.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-002680/E-10-2026-002680_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-002680-2026-A": {
+    "text": "Cited DSA minor safeguards, Snapchat proceedings, cyberbullying action plan, EU criminal-law measures and child safety panel report; proposed sexual abuse regulation includes prevention, detection, reporting, removal and blocking when required.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-002680-ASW/E-10-2026-002680-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-002828-2026-Q": {
+    "text": "Asked how AI Act simplification would affect children's protection from generative AI systems.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-002828/E-10-2026-002828_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-002828-2026-A": {
+    "text": "Cited existing AI Act manipulation/exploitation safeguards, high-risk education duties and AI Omnibus strengthened prohibitions. Said DSA child protection remained unaffected. Cited media literacy and digital learning measures.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-002828-ASW/E-10-2026-002828-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-002868-2026-Q": {
+    "text": "Asked about runaway children as a risk indicator and measures tackling grooming. Co-signed by other MEPs.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-002868/E-10-2026-002868_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-002868-2026-A": {
+    "text": "Described member-state child protection competence, DSA guidelines addressing inappropriate contacts, and proposed child sexual abuse regulation including chat and messaging prevention, detection and reporting of grooming. Proposed EU Centre would collect and share evidence.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-002868-ASW/E-10-2026-002868-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-002913-2026-Q": {
+    "text": "Asked about consumer rights when purchased digital games or other online products become inaccessible.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-002913/E-10-2026-002913_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-002913-2026-A": {
+    "text": "Explained proportional refunds for premature discontinuation that violates reasonable expectations or agreed terms. No new law envisaged; planned stakeholder exchanges on industry-led end-of-life code and report on Directive 2019/770.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-002913-ASW/E-10-2026-002913-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-003010-2026-Q": {
+    "text": "Asked whether standard linear or logistic regression models should be considered AI systems. Co-signed by other MEPs.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-003010/E-10-2026-003010_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-003010-2026-A": {
+    "text": "Said regression systems may fall outside AI Act definition under narrow guideline conditions but intelligent decision-model adjustments qualify. Outlined Annex III financial-sector high-risk scope and planned proportionate implementation.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-003010-ASW/E-10-2026-003010-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-003064-2026-Q": {
+    "text": "Asked how the Commission would implement recommendations of the Special Panel on children in the digital world. Co-signed by other MEPs.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-003064/E-10-2026-003064_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-003064-2026-A": {
+    "text": "Confirmed July 13 report and ongoing assessment of safety-by-design, age assurance, age thresholds and phased feature access. Expected a proposal after summer and action plan on protection from crime; not a final rule.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-003064-ASW/E-10-2026-003064-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-003454-2026-Q": {
+    "text": "Asked about an EU-wide social-media minimum age and child protection.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-003454/E-10-2026-003454_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-003454-2026-A": {
+    "text": "Described September 17 Kids Act proposal: autonomous accounts from 15, protected guardian-created accounts at 13–15, restricted under-13 access, safe defaults, parental tools, age checks, fast-track enforcement and audited plans for very large platforms.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-003454-ASW/E-10-2026-003454-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-003539-2026-Q": {
+    "text": "Asked how chatbots directing women seeking health information could be regulated. Co-signed by other MEPs.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-003539/E-10-2026-003539_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-003539-2026-A": {
+    "text": "Cited AI Act systemic-risk duties for general-purpose models and regulatory dialogue with providers. ChatGPT's DSA designation creates additional systemic-risk obligations from January 2027, including health and minors' risks; report alone did not establish infringement.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-003539-ASW/E-10-2026-003539-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-004043-2026-Q": {
+    "text": "Asked about verification of real persons or entities on social networks while preserving pseudonymity to combat electoral interference and child abuse. No answer retrieved.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-004043/E-10-2026-004043_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-004320-2026-Q": {
+    "text": "Asked about transparency and human review of social media suspensions. Co-signed by other MEPs.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-004320/E-10-2026-004320_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-004320-2026-A": {
+    "text": "Said platforms must explain moderation decisions and offer effective internal appeals. Preliminary Meta finding on appeals and formal proceedings on explanations were ongoing; cited work on trustworthy social networks.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-004320-ASW/E-10-2026-004320-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-004651-2026-Q": {
+    "text": "Asked about protections against grooming and criminal recruitment through online game chat rooms under the proposed Kids Act. No answer retrieved.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-004651/E-10-2026-004651_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-004842-2026-Q": {
+    "text": "Asked what action would address alleged recommendation of misogynistic content to teenage boys on TikTok. No answer retrieved. Co-signed by other MEPs.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-004842/E-10-2026-004842_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-EU-E-005197-2026-Q": {
+    "text": "Asked how the proposed Kids Act and DSA could protect minors from online gambling. No answer retrieved. Co-signed by other MEPs.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-005197/E-10-2026-005197_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-UK-WRITTEN-EVIDENCE-176908-A": {
+    "text": "Called for clearer platform fraud expectations, stronger incentives and effective Ofcom supervision, citing AI impersonation, deepfakes and automated fraud.",
+    "source": "https://committees.parliament.uk/writtenevidence/176908/html/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-UK-WRITTEN-EVIDENCE-176951-A": {
+    "text": "Reported Ofcom expected final policy statements by mid-2027 and Category 1/2A fraudulent-advertising duties in 2027. Proposed repeat-advertiser, legitimacy and registration checks, authority reporting and enforcement-capability review.",
+    "source": "https://committees.parliament.uk/writtenevidence/176951/html/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-UK-WRITTEN-EVIDENCE-176952-A": {
+    "text": "Argued that Ofcom's prioritization and current advertising fraud provisions were insufficient; highlighted pending regulatory statement.",
+    "source": "https://committees.parliament.uk/writtenevidence/176952/html/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1752631-Q": {
+    "text": "Asked about the role of social media services in incitement of public disorder.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-01-06/HL3763",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1752631-A": {
+    "text": "Said platforms should avoid facilitating online hate and misinformation, alongside the responsibility of those posting harmful material. Cited engagement with social media companies.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-01-06/HL3763",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1752657-Q": {
+    "text": "Asked about consumer protection against bank scams involving AI voice imitation.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-01-06/HL3776",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1752657-A": {
+    "text": "Described Home Office collaboration with financial institutions, public fraud awareness campaign and emerging AI impersonation risks.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-01-06/HL3776",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1752813-Q": {
+    "text": "Asked about government action against AI-generated child sexual abuse material.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-01-06/22133",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1752813-A": {
+    "text": "Confirmed that producing, possessing and distributing AI-generated abuse material was already unlawful. Described safeguarding children and pursuing offenders.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-01-06/22133",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1752818-Q": {
+    "text": "Asked about action against apps used to generate non-consensual explicit imagery.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-01-06/22134",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1752818-A": {
+    "text": "Planned Crime and Policing Bill provisions to criminalize creation of sexually explicit deepfakes; sharing or threatening to share non-consensual intimate deepfakes was already an offence.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-01-06/22134",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1752821-Q": {
+    "text": "Asked how government would address children's use of apps generating non-consensual explicit imagery.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-01-06/22135",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1752821-A": {
+    "text": "Confirmed AI-generated sexual images of children are illegal. Planned new Crime and Policing Bill provisions for non-consensual sexually explicit deepfakes of adults; sharing and threats were already criminal.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-01-06/22135",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1752834-Q": {
+    "text": "Asked how many children and adults were prosecuted for AI-enabled indecent image creation in 2024.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-01-06/22143",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1752834-A": {
+    "text": "Published criminal justice data do not centrally distinguish whether offending involved these apps, so the requested figures could not be supplied.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-01-06/22143",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1752837-Q": {
+    "text": "Asked how many people were prosecuted for creation, distribution and possession of AI-generated child sexual abuse material in 2024.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-01-06/22145",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1752837-A": {
+    "text": "Published criminal justice data do not centrally distinguish AI-generated material, so the requested breakdown was unavailable.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-01-06/22145",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1756449-Q": {
+    "text": "Asked whether government assessed merits of a social media ban for under-16s.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-01-17/24703",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1756449-A": {
+    "text": "Was considering options, prioritizing implementation of the Online Safety Act and research on links between social media and children's wellbeing.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-01-17/24703",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1762642-Q": {
+    "text": "Asked about government steps to safeguard young people on social media.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-02-05/29331",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1762642-A": {
+    "text": "Cited Online Safety Act illegal-content duties and additional protections for in-scope services likely accessed by children, plus Ofcom media literacy responsibilities.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-02-05/29331",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1763126-Q": {
+    "text": "Asked about harms on smaller sites believed outside the Online Safety Act.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-02-06/29730",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1763126-A": {
+    "text": "Confirmed user-to-user services are captured regardless of size; illegal-content risk assessment and mitigation obligations apply, alongside relevant children’s duties.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-02-06/29730",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1763634-Q": {
+    "text": "Asked what steps government would take on small high-risk platforms.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-02-10/HL4900",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1763634-A": {
+    "text": "Confirmed size does not remove relevant illegal-content or children’s duties. Cited Ofcom's small risky services taskforce focusing on priority harms.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-02-10/HL4900",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1764194-Q": {
+    "text": "Asked how social media companies would be held accountable for harmful content.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-02-10/30532",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1764194-A": {
+    "text": "Cited illegal-content protections for users and additional duties protecting children from harmful and age-inappropriate content, with phased commencement from March and summer.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-02-10/30532",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1764812-Q": {
+    "text": "Asked about linking social media accounts to identity documents and possible related safeguards.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-02-12/31119",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1764812-A": {
+    "text": "Confirmed highly effective age assurance for primary priority content risks under the Online Safety Act and draft private-account and grooming protections for under-18s. Did not mandate universal identity linkage.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-02-12/31119",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1778534-Q": {
+    "text": "Asked what steps would accelerate user identity verification under the Online Safety Act.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-02-25/33825",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1778534-A": {
+    "text": "Described phased implementation prioritizing illegal content and child safety. Categorized-service user-verification duties were in phase three, with register and additional proposals forthcoming.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-02-25/33825",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1784369-Q": {
+    "text": "Asked how government was ensuring social media companies' accountability for users' online safety.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-03-13/38132",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1784369-A": {
+    "text": "Cited newly effective illegal-content duties, child safety protections due that summer and Ofcom's enforcement powers for noncompliance.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-03-13/38132",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1785461-Q": {
+    "text": "Asked how children would be protected from deception, bullying, abuse and harmful online material.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-03-17/38791",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1785461-A": {
+    "text": "Outlined platform illegal-content duties, child-access assessments, safety measures including age assurance, and changes to systems addressing harmful and age-inappropriate content.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-03-17/38791",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1788650-Q": {
+    "text": "Asked what steps government was taking to improve children's online safety.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-03-20/903454",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1788650-A": {
+    "text": "Confirmed illegal-content duties were in force and child protections would commence that summer, addressing pornography and harmful material including suicide and self-harm content.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-03-20/903454",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1788652-Q": {
+    "text": "Asked what action government would take to increase online safety for children and young people.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-03-20/903456",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1788652-A": {
+    "text": "Confirmed illegal-content duties were in force and child protections would commence that summer, addressing harmful and age-inappropriate material.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-03-20/903456",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-COMMITTEE-8641-15806-141804-A": {
+    "text": "Explained chatbots enabling user sharing or live web search can qualify as regulated user-to-user or search services; AI-generated pornography services face age assurance. Largest qualifying platforms must enforce terms for AI-generated content.",
+    "source": "https://committees-api.parliament.uk/api/WrittenEvidence/141804/Document/OriginalFormat",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-COMMITTEE-8641-15806-141816-A": {
+    "text": "Cited default high privacy, geolocation off, changes at Viber, Vimeo, Twitch, Hoop and X, and Reddit/Imgur age-assurance investigations. No investigation was directly linked to a particular grooming-related data protection breach.",
+    "source": "https://committees-api.parliament.uk/api/WrittenEvidence/141816/Document/OriginalFormat",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-COMMITTEE-8641-15806-141818-A": {
+    "text": "Reported supervisory relationships with over 50 services, including games, and small risky taskforce engagement with over 25 high-risk services. Declined to identify individual targets for operational and security reasons.",
+    "source": "https://committees-api.parliament.uk/api/WrittenEvidence/141818/Document/OriginalFormat",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1806979-Q": {
+    "text": "Asked whether government would introduce further online safety legislation.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-05-30/55590",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1806979-A": {
+    "text": "Prioritized implementing the Online Safety Act, with illegal duties enforced and child safety imminent. Remained open to further action if needed.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-05-30/55590",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1808004-Q": {
+    "text": "Asked about disclosing loot-box presence and prize probabilities in mobile games.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-06-02/56173",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1808004-A": {
+    "text": "Recalled the prior evidence review finding an association with problem gambling but no proven causation. Cited industry-led technical group work and player protections.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-06-02/56173",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1818199-Q": {
+    "text": "Asked how government departments coordinate responses to child sexual abuse material and online harms.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-01/64067",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1818199-A": {
+    "text": "Cited cross-department collaboration and Online Safety Act duties for user-to-user and search services, with illegal content duties in March and child protections due July 25.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-01/64067",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1818448-Q": {
+    "text": "Asked whether Australia's approach to protecting children's wellbeing had implications for UK policy.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-01/64274",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1818448-A": {
+    "text": "Cited ongoing cooperation under the UK-Australia Online Safety and Security MoU and international evidence monitoring; prioritized current Online Safety Act protections.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-01/64274",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1819019-Q": {
+    "text": "Asked whether government assessed BBFC research into UK users' exposure to pornography.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-02/HL9058",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1819019-A": {
+    "text": "Cited illegal extreme-pornography duties, highly effective age assurance for child access, and continued detailed work on pornography review findings. No specific BBFC assessment reported.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-02/HL9058",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1819021-Q": {
+    "text": "Asked what assessment government made of a BBFC research finding about pornography users.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-02/HL9059",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1819021-A": {
+    "text": "Cited platform illegal-pornography duties, age assurance and ongoing work considering pornography review recommendations; did not directly evaluate the finding.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-02/HL9059",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1819023-Q": {
+    "text": "Asked about public support for restrictions on online platforms in BBFC research.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-02/HL9060",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1819023-A": {
+    "text": "Cited platform illegal-pornography duties, highly effective age assurance protecting children and ongoing pornography review work. No specific assessment of the survey finding.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-02/HL9060",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1819387-Q": {
+    "text": "Asked when government would implement independent pornography review recommendations.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-03/HL9075",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1819387-A": {
+    "text": "Said departments were considering recommendations and government planned a Crime and Policing Bill offence for pornography depicting strangulation. No full implementation timetable given.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-03/HL9075",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1819388-Q": {
+    "text": "Asked about Ofcom's draft online safety guidance for women and girls.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-03/HL9076",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1819388-A": {
+    "text": "Cited cross-government pornography review work and proposed criminalization of pornography depicting strangulation in the Crime and Policing Bill. No specific further evaluation of the draft guidance.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-03/HL9076",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1819390-Q": {
+    "text": "Asked about government action following the Children's Commissioner's findings on youth and pornography.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-03/HL9078",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1819390-A": {
+    "text": "Cited ongoing pornography review work and proposed criminalization of material depicting strangulation. Referred to Online Safety Act protections.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-03/HL9078",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1820242-Q": {
+    "text": "Asked about raising minimum age for social media access.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-07/65432",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1820242-A": {
+    "text": "Cited forthcoming age-appropriate child protections, possible parental controls in later Ofcom codes and school mobile phone guidance. No higher statutory access age announced in this reply.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-07/65432",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1820243-Q": {
+    "text": "Asked whether social media and smartphone parental controls were adequate.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-07/65433",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1820243-A": {
+    "text": "Cited child safety duties due that month and Ofcom's consideration of parental controls for later codes. Referred to school mobile phone guidance, without specifying adequacy levels.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-07/65433",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1820245-Q": {
+    "text": "Asked how parents and teachers concerned about children's smartphone use would be supported.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-07/65435",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1820245-A": {
+    "text": "Cited upcoming Online Safety Act child safeguards and future Ofcom consideration of parental controls, plus school mobile phone guidance.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-07/65435",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1820606-Q": {
+    "text": "Asked how the department would keep children safe online.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-08/65772",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1820606-A": {
+    "text": "Confirmed illegal-content duties already in place and forthcoming additional child duties to prevent exposure to harmful material including pornography and suicide or self-harm content.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-08/65772",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1820784-Q": {
+    "text": "Asked whether AI regulation would mandate safety-by-design and protections against abuse material.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-08/65761",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1820784-A": {
+    "text": "Preferred point-of-use regulation by expert regulators and cross-department capability support. Confirmed existing offences involving AI-generated child sexual abuse material.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-08/65761",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1820845-Q": {
+    "text": "Asked how government would assess and respond to AI risks for children.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-08/66043",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1820845-A": {
+    "text": "Confirmed Online Safety Act duties apply to AI-generated illegal or child-harmful content when shared on regulated services; providers must assess and mitigate relevant risks.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-08/66043",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1821015-Q": {
+    "text": "Asked about regulation and safety of children's toys incorporating AI chatbots.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-08/HL9247",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1821015-A": {
+    "text": "Said the Office for Product Safety and Standards was exploring safety challenges of AI-integrated products including toys. Cited new powers in recently passed Product Regulation and Metrology Bill.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-08/HL9247",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1822275-Q": {
+    "text": "Asked how AI technologies outside the Online Safety Act would be addressed.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-11/66916",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1822275-A": {
+    "text": "Cited planned Crime and Policing Bill offences for AI models optimized to produce child sexual abuse material and stated preference for point-of-use oversight by expert regulators.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-11/66916",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1822313-Q": {
+    "text": "Asked whether discussions would be held with X regarding community risks of Grok outputs.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-11/67181",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1822313-A": {
+    "text": "Referred to engagement with major platforms and explained that some generative AI service features fall under Online Safety Act risk assessment and mitigation duties. Did not confirm a Grok-specific meeting.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-11/67181",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1822371-Q": {
+    "text": "Asked how model developers would be encouraged or required to prevent generation of child sexual abuse material.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-11/67203",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1822371-A": {
+    "text": "Confirmed AI-generated abuse material is unlawful, regulated services must proactively identify and remove it, and proposed Crime and Policing Bill would criminalize abuse-image generators.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-11/67203",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1822372-Q": {
+    "text": "Asked about statutory safety-by-design obligations on AI developers against creation of abuse material.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-11/67204",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1822372-A": {
+    "text": "Cited existing criminal law, Online Safety Act removal obligations and planned offences for abuse-image generators. Did not announce a specific statutory developer safety-by-design mandate.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-11/67204",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1822373-Q": {
+    "text": "Asked about recent assessment of generative AI risks involving child sexual abuse material.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-11/67205",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1822373-A": {
+    "text": "Cited existing criminal law, Online Safety Act proactive removal duties and planned Crime and Policing Bill offences for abuse-image generators.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-11/67205",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1822374-Q": {
+    "text": "Asked whether AI developers would need to demonstrate technical safeguards against abuse-material generation.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-11/67206",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1822374-A": {
+    "text": "Outlined existing offences, regulated-service removal duties and planned abuse-image-generator criminalization. Did not commit to mandatory developer demonstrations.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-11/67206",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1825183-Q": {
+    "text": "Asked whether AI chatbot providers, including those hosting user-created chatbots, fall within the Act.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-21/HL9675",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1825183-A": {
+    "text": "Confirmed user-sharing and live-web-search chatbots can be regulated, including user-created bots made available to others; online pornographic content services also fall within relevant scope.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-21/HL9675",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1825506-Q": {
+    "text": "Asked about impacts of violent and abusive pornography and normalization of harmful behaviours.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-21/69541",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1825506-A": {
+    "text": "Cited Independent Pornography Review findings on widespread violent pornography and ongoing consideration of recommendations. No final government assessment of all recommendations was reported.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-21/69541",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1825647-Q": {
+    "text": "Asked about technological measures against online child abuse.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-21/69724",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1825647-A": {
+    "text": "Said Home Office was developing more effective deployment options and actively considering operating-system controls for children's smartphones and device-level age assurance for adults.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-21/69724",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1825648-Q": {
+    "text": "Asked whether AI could be used to address livestreamed abuse despite end-to-end encryption.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-21/69725",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1825648-A": {
+    "text": "Said Home Office was considering operating-system controls and optional adult device-level age assurance to mitigate abuse imagery. No commitment to bypass encryption.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-21/69725",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1827152-Q": {
+    "text": "Asked when the Online Safety Act post-implementation review would take place.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/70394",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1827152-A": {
+    "text": "Cited section 178's two-to-five-year window after final Part 3 provisions commence. Categorized-services duties not yet effective, so no fixed date was announced.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/70394",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1827164-Q": {
+    "text": "Asked how many adult-content sites had complied with age-verification requirements.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/70291",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1827164-A": {
+    "text": "Cited Ofcom estimate that 6,000 services allowing pornography and adult content would begin using highly effective age-estimation or verification. Did not provide confirmed compliance count.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/70291",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1827746-Q": {
+    "text": "Asked about cross-government action on youth mobile use and online safety beyond the Act.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/70924",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1827746-A": {
+    "text": "Cited illegal-content duties and child protections in force since July, including prevention of exposure to the most harmful content and further age-appropriate safeguards.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/70924",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1828330-Q": {
+    "text": "Asked about identity theft risks arising from age verification.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/71543",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1828330-A": {
+    "text": "Cited Online Safety Act privacy responsibilities, lawful and transparent data processing under UK GDPR and the Data Protection Act, and referral to ICO where Ofcom suspects noncompliance.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/71543",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1829004-Q": {
+    "text": "Asked what government was doing to prevent livestreamed child sexual exploitation.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/72247",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1829004-A": {
+    "text": "Cited Online Safety Act proactive prevention and swift removal duties for illegal abuse material and broader action addressing livestreamed exploitation.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/72247",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1829158-Q": {
+    "text": "Asked about discussions with stakeholders and measures addressing AI risks to minors.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/72401",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1829158-A": {
+    "text": "Cited engagement with child safety experts, point-of-use AI regulation, and strong Online Safety Act protections against illegal and harmful content. Did not provide detailed meeting list.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/72401",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1829258-Q": {
+    "text": "Asked whether Ofcom was preventing age-verification firms retaining or misusing personal data.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/72501",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1829258-A": {
+    "text": "Outlined regulated providers' privacy obligations and UK GDPR lawful, transparent processing duties. Ofcom can refer potential data protection issues to ICO.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/72501",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1829259-Q": {
+    "text": "Asked whether providers of online health advice must age-verify users.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/72502",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1829259-A": {
+    "text": "Said user-interactive services meeting scope may need highly effective age assurance for the most harmful content and age-appropriate safeguards. Beneficial information is distinguished.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/72502",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1829260-Q": {
+    "text": "Asked for estimated cost of introducing age verification at health advice charities.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/72503",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1829260-A": {
+    "text": "Cited privacy/data-protection requirements and availability of cost-effective age assurance solutions; did not provide charity-specific cost estimate.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/72503",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1829261-Q": {
+    "text": "Asked how government would prevent use of computer-generated proofs of age.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/72504",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1829261-A": {
+    "text": "Cited Online Safety Act privacy and highly effective age assurance requirements and data-protection law. No specific anti-synthetic-proof plan described.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/72504",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1829281-Q": {
+    "text": "Asked what steps followed the Spending Review for rural social media safety.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/72524",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1829281-A": {
+    "text": "Referred to UK-wide implementation of illegal-content and child safety duties already in force; expected tangible improvement, without distinct rural action.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/72524",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1829634-Q": {
+    "text": "Asked about privacy risks relating to users turning to VPN services.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/72877",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1829634-A": {
+    "text": "Said VPN providers processing personal data face applicable data-protection obligations and potential ICO enforcement. Did not report a specific risk assessment.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/72877",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1829668-Q": {
+    "text": "Asked about preventing misuse of data collected by third-party age-check providers.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/72911",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1829668-A": {
+    "text": "Cited privacy responsibilities and lawful, transparent processing duties; Ofcom may refer potential breaches to ICO. Highly effective age assurance required where relevant.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/72911",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1829967-Q": {
+    "text": "Asked about discussions with tech companies on on-device tools against livestreamed abuse.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/73210",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1829967-A": {
+    "text": "Cited regulatory prevention and removal duties addressing illegal abuse material and broader government action. No detailed account of discussions provided.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/73210",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1830091-Q": {
+    "text": "Asked whether the National Protective Security Authority had advised on VPN use.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/73334",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1830091-A": {
+    "text": "Confirmed the authority had not provided such guidance. Government was monitoring circumvention's potential impact and engaging relevant bodies.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/73334",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1830138-Q": {
+    "text": "Asked about public awareness of legal and safety issues when VPNs bypass age restrictions.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/73381",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1830138-A": {
+    "text": "Said VPNs have legitimate uses, but services targeting UK children and promoting circumvention could face action. Ofcom and government monitor impacts and possible further options.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/73381",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1830181-Q": {
+    "text": "Asked about third-party age assurance and associated privacy risks.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/73424",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1830181-A": {
+    "text": "Confirmed data-controller obligations under UK GDPR/The Data Protection Act and OSA privacy considerations. ICO oversees data protection. No detailed specific risk assessment reported.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-08-29/73424",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1830898-Q": {
+    "text": "Asked whether government intended Ofcom-enforced minimum ages for social media.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-01/HL10046",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1830898-A": {
+    "text": "Cited child safety duties in force and highly effective age assurance for the most harmful content; Ofcom may strengthen its codes. Did not announce an age limit in this reply.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-01/HL10046",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1831011-Q": {
+    "text": "Asked about implications of chatbot-related litigation for protection of vulnerable people in Britain.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-01/HL9933",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1831011-A": {
+    "text": "Cited ongoing legislative review and Online Safety Act duties addressing illegal and harmful content including AI-generated content on regulated services. No specific legal finding on the litigation.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-01/HL9933",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1831775-Q": {
+    "text": "Asked about prosecution of those using AI to create sexually explicit deepfakes of girls.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-03/74631",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1831775-A": {
+    "text": "Confirmed creation, possession and distribution of AI-generated child sexual abuse material are offences; cited CPS concerns and Online Safety Act platform protections.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-03/74631",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1832459-Q": {
+    "text": "Asked what steps would protect youth from online sextortion.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-04/75152",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1832459-A": {
+    "text": "Reported National Crime Agency investment and international cooperation through Virtual Global Taskforce addressing high-harm offenders and child sexual exploitation.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-04/75152",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1832562-Q": {
+    "text": "Asked how effective the Online Safety Act had been at reducing child exposure.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-04/75255",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1832562-A": {
+    "text": "Reported over 6,000 services had implemented highly effective age assurance since July child duties. Ofcom was exercising enforcement powers.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-04/75255",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1833165-Q": {
+    "text": "Asked about progress enforcing Online Safety Act duties on small-scale sites.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-08/75714",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1833165-A": {
+    "text": "Cited Ofcom investigations including a pro-suicide forum, demonstrating small high-risk services priority; described dedicated taskforce and continuing enforcement.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-08/75714",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1833204-Q": {
+    "text": "Asked what steps would tackle livestreamed child abuse accessed from Britain.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-08/75907",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1833204-A": {
+    "text": "Cited investment in specialist regional undercover online officers pursuing offenders and disrupting livestreamed sexual exploitation.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-08/75907",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1833205-Q": {
+    "text": "Asked about recent discussions with overseas counterparts regarding livestreamed abuse.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-08/75908",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1833205-A": {
+    "text": "Referred to specialist regional undercover officers and wider cross-border response; did not detail specific recent discussions.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-08/75908",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1833207-Q": {
+    "text": "Asked about effectiveness of AI detection against child sexual abuse.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-08/75909",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1833207-A": {
+    "text": "Described Home Office-led Deepfake Detection Challenge with DSIT, Alan Turing Institute and ACE, aiming to develop and evaluate tools for serious harms. No quantified effectiveness assessment provided.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-08/75909",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1833750-Q": {
+    "text": "Asked whether platform safeguards adequately detect AI-generated disinformation targeting minority communities.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-09/HL10382",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1833750-A": {
+    "text": "Cited Online Safety Act duties against illegal AI-generated content, Ofcom codes and ongoing monitoring of platform compliance. No specific adequacy assessment supplied.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-09/HL10382",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1833756-Q": {
+    "text": "Asked about action to ensure AI laboratories protect teenagers from dangerous suicide-related interactions.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-09/HL10363",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1833756-A": {
+    "text": "Cited regulated services' duties against illegal content and harmful material including AI-generated suicide-related content. Government would strengthen legislation where necessary.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-09/HL10363",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1834083-Q": {
+    "text": "Asked about trends in UK-based livestreamed child exploitation.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-10/76527",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1834083-A": {
+    "text": "Cited reports of high UK demand and significant government investment. Did not provide time-series estimates.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-10/76527",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1834084-Q": {
+    "text": "Asked about efforts to prevent and reduce UK demand for livestreamed abuse.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-10/76528",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1834084-A": {
+    "text": "Cited reported high UK demand and investment in tackling livestreamed exploitation.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-10/76528",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1834086-Q": {
+    "text": "Asked whether device- and OS-level safeguards against livestreamed abuse would be effective.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-10/76529",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1834086-A": {
+    "text": "Cited ongoing work on livestreamed abuse and investment. did not report a settled device-based mandate.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-10/76529",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1834457-Q": {
+    "text": "Asked about recent discussions with Ofcom on lawful speech protection.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76628",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1834457-A": {
+    "text": "Cited duties on Ofcom and providers to uphold freedom of expression. OSA does not decide what lawful adult content platforms permit. No specific meeting details.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76628",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1834458-Q": {
+    "text": "Asked about discussions with platforms on impacts of content removal.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76629",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1834458-A": {
+    "text": "Cited expression safeguards and accountability in the Online Safety Act. Did not provide details of specific discussions.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76629",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1834459-Q": {
+    "text": "Asked how Ofcom regulation would avoid censorship of lawful content.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76630",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1834459-A": {
+    "text": "Described Ofcom's human rights obligations and platform obligations to safeguard freedom of expression when complying with the Online Safety Act.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76630",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1834460-Q": {
+    "text": "Asked whether legislation would prevent removal of lawful online content.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76631",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1834460-A": {
+    "text": "Cited existing freedom-of-expression safeguards applicable to Ofcom and regulated providers. No separate legislative proposal announced.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76631",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1834554-Q": {
+    "text": "Asked about the Act's impact on Wikipedia and news publishers.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76763",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1834554-A": {
+    "text": "Confirmed services such as Wikipedia must address illegal material and protect children where relevant, proportionate to size and risk. Some publisher comment-section exemptions apply.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76763",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1834556-Q": {
+    "text": "Asked about adequacy of personal data security under age-assurance measures.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76764",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1834556-A": {
+    "text": "Cited statutory privacy safeguards and Ofcom's ability to refer suspected noncompliance with data protection law to ICO.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76764",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1834557-Q": {
+    "text": "Asked what guidance websites and organizations received.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76765",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1834557-A": {
+    "text": "Cited Ofcom Regulation Checker, compliance guides, toolkits and a central resources page to help services identify and fulfil duties.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-11/76765",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1835316-Q": {
+    "text": "Asked how grooming and predation on metaverse platforms would be addressed.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-15/77207",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1835316-A": {
+    "text": "Confirmed child sexual abuse and grooming duties extend to in-scope user-to-user VR platforms. Ofcom sets compliance measures and enforces the Act.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-15/77207",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1835412-Q": {
+    "text": "Asked whether existing online safety regulation adequately protected users against harmful AI advice.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-15/77386",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1835412-A": {
+    "text": "Regulated chatbots must protect users from illegal content and children from relevant age-inappropriate material, including harmful advice meeting legal tests. Government keeps law under review.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-15/77386",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1835819-Q": {
+    "text": "Asked about recent assessment of the Act's effectiveness.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-16/77760",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1835819-A": {
+    "text": "Illegal and child safety duties commenced March and July 2025 respectively. Ofcom tracks user experiences through regular surveys. No final comprehensive effectiveness finding reported.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-16/77760",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1835951-Q": {
+    "text": "Asked whether platforms would be required to verify companies' contact details.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-16/77768",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1835951-A": {
+    "text": "Cited illegal-content removal and fraud duties under OSA and marketplace professional diligence under DMCC Act 2024. No new universal contact-verification duty announced.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-09-16/77768",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1836502-Q": {
+    "text": "Asked about Internet Watch Foundation findings on AI chatbots used for simulated abusive activity involving children.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-06/HL10835",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1836502-A": {
+    "text": "Cited OSA duties against illegal and age-inappropriate AI-generated material and recognized need to update legislation as technology changes.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-06/HL10835",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1837581-Q": {
+    "text": "Asked about discussions with YouTube on harmful advertising.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-10/78589",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1837581-A": {
+    "text": "Cited OSA child safeguards against harmful material including dangerous substances and stunts, and regular Ofcom and ministerial engagement. No specific YouTube meeting details.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-10/78589",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1838800-Q": {
+    "text": "Asked about Ofcom plans to measure and report the Act's effectiveness.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-10/80287",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1838800-A": {
+    "text": "Described ongoing government and Ofcom evaluations feeding into statutory post-implementation review.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-10/80287",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1839199-Q": {
+    "text": "Asked about prevalence of shadow banning and platform restrictions.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-10/80560",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1839199-A": {
+    "text": "Cited OSA terms-of-service transparency duties for largest services covering permitted lawful content and circumstances for banning/suspension. No prevalence assessment given.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-10/80560",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1840047-Q": {
+    "text": "Asked about further steps to reduce children's harmful content exposure.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-13/HL10893",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1840047-A": {
+    "text": "Cited illegal-content duties and highly effective age assurance for relevant regulated services permitting pornography or other most harmful content.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-13/HL10893",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1840072-Q": {
+    "text": "Asked whether statutory safeguards would prevent abusive chatbot simulations involving children.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-13/HL10941",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1840072-A": {
+    "text": "Cited current OSA protections against harmful and illegal AI content and planned additional criminal measures.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-13/HL10941",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1840073-Q": {
+    "text": "Asked about adequacy of AI chatbot regulation.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-13/HL10942",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1840073-A": {
+    "text": "Favoured point-of-use regulation. Confirmed user-sharing and live-web-search chatbots qualify for OSA protections from illegal and harmful content.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-13/HL10942",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1841211-Q": {
+    "text": "Asked about statutory safeguards against abusive uses of AI chatbots.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-14/82078",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1841211-A": {
+    "text": "Cited OSA protections and Crime and Policing Bill provisions targeting creation, possession or distribution of abuse-image generators.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-14/82078",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1843324-Q": {
+    "text": "Asked about dangerous online challenges and harm to children.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-21/83993",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1843324-A": {
+    "text": "Cited illegal-content duties and children’s protections against dangerous challenges, violence, injury and harmful substances. Ofcom guidance addresses such risks.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-21/83993",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1843712-Q": {
+    "text": "Asked about review of measures to prevent children encountering harmful online content.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-21/HL11196",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1843712-A": {
+    "text": "Cited government/Ofcom evaluations feeding into statutory post-implementation review and regular user surveys.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-21/HL11196",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1843853-Q": {
+    "text": "Asked how exploitation would be prevented and services held accountable.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-22/84422",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1843853-A": {
+    "text": "Cited proactive abuse-material identification, prevention systems and effective reporting mechanisms. New reporting duties to UK law enforcement were planned.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-22/84422",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1844156-Q": {
+    "text": "Asked about policy implications of Molly Rose Foundation findings.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-22/84543",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1844156-A": {
+    "text": "Cited priority offence for intentional suicide encouragement or assistance, proposed equivalent treatment of illegal self-harm material, and age assurance against relevant harms.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-22/84543",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1844158-Q": {
+    "text": "Asked about health department coordination to prevent harmful eating disorder content online.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-22/84544",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1844158-A": {
+    "text": "Cited regulated-service illegal-content duties and child protections against eating disorder material. Reported continued collaboration with DSIT and Ofcom.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-22/84544",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1844666-Q": {
+    "text": "Asked about research and government priorities regarding children's social media and smartphone use.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-23/84622",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1844666-A": {
+    "text": "Described DSIT's six-month feasibility study assessing methods for causal evidence and reviewing existing research. Findings would inform policy.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-23/84622",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1845891-Q": {
+    "text": "Asked what research had examined electronic media impacts on children.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-28/85711",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1845891-A": {
+    "text": "Cited OSA assessments of child users of all ages and Ofcom's risk register covering 0–5-year-olds, without identifying dedicated early-years research.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-28/85711",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1846321-Q": {
+    "text": "Asked about increased VPN use and potential effects on OSA effectiveness.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-29/86307",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1846321-A": {
+    "text": "Reported Ofcom observed VPN use decline from peak when child duties commenced. Government monitoring continues; legitimate VPN use recognized.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-29/86307",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1846513-Q": {
+    "text": "Asked about steps to ban nudification apps from app stores.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-29/86512",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1846513-A": {
+    "text": "Cited Data (Use and Access) Act 2025 prohibition of non-consensual sexually explicit deepfake creation and concerns about facilitating products and services.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-29/86512",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1846515-Q": {
+    "text": "Asked about engagement with stakeholders on detecting and tackling AI-enabled harms.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-29/86513",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1846515-A": {
+    "text": "Cited ongoing Home Office engagement and partnership with DSIT, Alan Turing Institute and ACE via Deepfake Detection Challenge.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-29/86513",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1846516-Q": {
+    "text": "Asked about steps to make harmful pornography illegal on online platforms.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-29/86514",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1846516-A": {
+    "text": "Cited existing extreme-pornography priority offence and planned Crime and Policing Bill offence covering violent pornography depicting strangulation or suffocation, also intended as priority offence.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-29/86514",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1846518-Q": {
+    "text": "Asked about impact of nudification apps on under-18s.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-29/86516",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1846518-A": {
+    "text": "Recognized risks to real children from AI-generated abuse material and use of imagery for grooming or blackmail. Cited criminalization of non-consensual intimate image creation.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-29/86516",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1846586-Q": {
+    "text": "Asked about risk of non-harmful sites becoming inaccessible due to online safety regulation.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-29/86380",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1846586-A": {
+    "text": "Emphasized Ofcom's proportionality obligations based on size and risk, and practical compliance support. No specific quantified risk assessment reported.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-29/86380",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1846691-Q": {
+    "text": "Asked why commencement regulations for child abuse reporting had been revoked.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-29/86449",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1846691-A": {
+    "text": "Confirmed National Crime Agency designated reporting body portal delayed by technical issues. Reporting cannot commence until portal ready; revocation allows resolution and testing.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-29/86449",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1846692-Q": {
+    "text": "Asked about effect of revoked commencement rules on online abuse material.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-29/86450",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1846692-A": {
+    "text": "Confirmed technical delays in designated NCA reporting portal and need for testing; did not quantify effects on abuse material spread.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-29/86450",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1846693-Q": {
+    "text": "Asked when reporting regulations for services would be laid and effective.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-29/86451",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1846693-A": {
+    "text": "Confirmed NCA reporting portal technical problems delayed commencement. No confirmed new date given in quoted response.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-29/86451",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1847189-Q": {
+    "text": "Asked what steps ensure secure, adequately regulated age-assurance providers.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-30/86934",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1847189-A": {
+    "text": "Cited privacy and data protection duties, third-party vendors' technical and security obligations and ICO penalties for breaches. Ofcom may refer concerns.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-30/86934",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1847714-Q": {
+    "text": "Asked about impacts of large language model misinformation on social media.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-03/87504",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1847714-A": {
+    "text": "Cited OSA protections against relevant illegal or child-harmful AI-generated material and ongoing collaboration with industry, academic and civil society stakeholders on emerging risks.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-03/87504",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1847895-Q": {
+    "text": "Asked which department and minister lead online safety guidance and media literacy.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-03/87510",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1847895-A": {
+    "text": "Confirmed DSIT policy lead, Minister Narayan responsible for media literacy strategy and cross-government work with education department, Ofcom and civil society.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-03/87510",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1847995-Q": {
+    "text": "Asked about child online safety discussions with North East stakeholders.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-03/87495",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1847995-A": {
+    "text": "Cited ongoing stakeholder engagement and children's involvement in Ofcom development of safety codes. No specific regional meeting identified.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-03/87495",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-UK-HANSARD-C603C07C-1BB5-41EF-A3C1-1AE1FEBBB95D-45405388-45405422-A": {
+    "text": "Government deemed blanket mandatory end-of-life plans disproportionate and unenforceable. Community-hosting transfer raises safety and compliance questions; voluntary plans and possible Trading Standards disclosure guidance supported.",
+    "source": "https://hansard.parliament.uk/Commons/2025-11-03/debates/C603C07C-1BB5-41EF-A3C1-1AE1FEBBB95D/VideoGamesConsumerLaw",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1848321-Q": {
+    "text": "Asked about effectiveness of OSA protection against suicide and self-harm content on AI services.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-04/87964",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1848321-A": {
+    "text": "Cited legal platform duties and additional priority offences addressing encouragement of self-harm, cyberflashing and planned strangulation-related measures.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-04/87964",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1851405-Q": {
+    "text": "Asked how government would regulate AI.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-05/906326",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1851405-A": {
+    "text": "Said existing competition, data, online safety and sectoral laws apply. Preferred point-of-use oversight and cited AI Security Institute work on frontier risks.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-05/906326",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1851406-Q": {
+    "text": "Asked about OSA's effectiveness in protecting children.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-05/906327",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1851406-A": {
+    "text": "Cited strengthened priority offences and announced proposed Crime and Policing Bill amendment addressing AI models capable of generating child sexual abuse material. Would go further if evidence warranted.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-05/906327",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1849715-Q": {
+    "text": "Asked how platforms would prevent young people accessing harmful eating disorder content.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-10/88581",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1849715-A": {
+    "text": "Confirmed highly effective age assurance and algorithmic risk mitigation for relevant content, and steps to protect children from body-stigma harms.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-10/88581",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1850120-Q": {
+    "text": "Asked how unintended impacts on freedom of expression and information access would be avoided.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-10/89073",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1850120-A": {
+    "text": "Cited expression duties on Ofcom and regulated firms and effective complaint procedures for undue removals.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-10/89073",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1850391-Q": {
+    "text": "Asked whether legislation would require on-device safety tools to detect abuse.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-10/89344",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1850391-A": {
+    "text": "Reported limited effectiveness evidence, Ofcom app-store and age-assurance call for evidence, and continued OSA implementation. No new mandatory device controls announced.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-10/89344",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1850435-Q": {
+    "text": "Asked how OSA safety duties apply to conversational AI interactions.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-10/HL11762",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1850435-A": {
+    "text": "Confirmed user-sharing chatbots and live-web-search services qualify; regulated services must protect all users from illegal and children from harmful content.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-10/HL11762",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1850438-Q": {
+    "text": "Asked what steps government would take against generative AI and chatbot harms.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-10/HL11765",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1850438-A": {
+    "text": "Cited OSA scope for user-sharing and live-web-search AI services, and relevant illegal-content and children’s protections. Remained open to further action.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-10/HL11765",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1850439-Q": {
+    "text": "Asked about industry engagement to ensure robust AI testing before deployment.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-10/HL11766",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1850439-A": {
+    "text": "Cited ongoing developer partnerships and AISI evidence gathering on model risks and safeguards to inform policy.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-10/HL11766",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1850447-Q": {
+    "text": "Asked whether notices could require technology not yet available or effective.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-10/HL11737",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1850447-A": {
+    "text": "Said section 121 technology must meet accredited minimum accuracy standards; Ofcom consulted on these standards. No named unavailable technology requirement announced.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-10/HL11737",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1850994-Q": {
+    "text": "Asked how new false communications offence would avoid negative consequences.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-11/89391",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1850994-A": {
+    "text": "Described knowledge of falsity, intent to harm probable audience and absence of reasonable excuse as elements. Cited expression safeguards.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-11/89391",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1850995-Q": {
+    "text": "Asked about measures against offences involving open-source AI services.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-11/89392",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1850995-A": {
+    "text": "Cited OSA illegal-content duties, deepfake creation offences and proposed further Crime and Policing Bill safeguards.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-11/89392",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1851336-Q": {
+    "text": "Asked how public exposure to fraud and scams on social media would be reduced.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-11/90029",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1851336-A": {
+    "text": "Cited priority fraud offence duties, Category 1 complaints routes and procedures, and Ofcom penalties for noncompliance.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-11/90029",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1851987-Q": {
+    "text": "Asked about merits of requiring providers of internet access to carry out age assurance.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-12/90625",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1851987-A": {
+    "text": "Recognized potential benefits but prioritized existing service-level protection implementation. No ISP-level mandate confirmed.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-12/90625",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1851998-Q": {
+    "text": "Asked whether Ofcom had enforced AI search child-access assessments.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-12/90636",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1851998-A": {
+    "text": "Cited OSA scope and risk assessment duties for qualifying AI user-sharing/search services. Did not confirm AI-search-specific enforcement.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-12/90636",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1851999-Q": {
+    "text": "Asked whether Ofcom enforced child safety obligations for in-scope AI search services.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-12/90637",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1851999-A": {
+    "text": "Cited existing scope and relevant illegal-content and child risk management duties. No specific enforcement confirmation.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-12/90637",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1852000-Q": {
+    "text": "Asked whether Ofcom verified AI search services completed required assessments.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-12/90638",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1852000-A": {
+    "text": "Cited OSA requirements on qualifying AI services' illegal-content and child risks. Did not confirm individual assessments.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-12/90638",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1852001-Q": {
+    "text": "Asked whether Ofcom established regulated AI search services met child protection duties.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-12/90639",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1852001-A": {
+    "text": "Cited applicable duties and scope. No individual provider compliance finding reported.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-12/90639",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1852054-Q": {
+    "text": "Asked about work with companies and child safety bodies on detecting AI-related risks.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-12/HL11879",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1852054-A": {
+    "text": "Cited OSA protections applying to relevant AI services and ongoing engagement with stakeholders.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-12/HL11879",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1852379-Q": {
+    "text": "Asked about potential legislative proposals to extend child online protections.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-13/90677",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1852379-A": {
+    "text": "Cited existing protections and continued evidence gathering. Further action would be taken where evidence supports it.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-13/90677",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1853054-Q": {
+    "text": "Asked how children would be protected from AI-related abuse.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-17/91766",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1853054-A": {
+    "text": "Confirmed existing offences for AI-generated child abuse images and proactive platform removal duties. Cited additional proposed Crime and Policing Bill measures.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-17/91766",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1853055-Q": {
+    "text": "Asked about recent government discussions with the Internet Watch Foundation.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-17/91767",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1853055-A": {
+    "text": "Confirmed close ongoing engagement and quarterly publication of ministerial meeting details. No particular meeting dates specified.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-17/91767",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1853248-Q": {
+    "text": "Asked whether fit and proper persons checks for owners would be introduced.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-17/91607",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1853248-A": {
+    "text": "Cited existing senior manager accountability for failures involving regulator information requests and specific child-safety enforcement notices. No ownership test announced.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-17/91607",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1854152-Q": {
+    "text": "Asked how safety-by-design principles would be integrated into AI systems against abuse material.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-18/92412",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1854152-A": {
+    "text": "Cited illegal abuse material offences and OSA safety-by-design approach for in-scope services, including AI services.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-18/92412",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1854428-Q": {
+    "text": "Asked about additional measures governing agentic AI.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-19/92678",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1854428-A": {
+    "text": "Preferred regulation at point of use, citing data protection, competition, equality and online safety rules already relevant to AI. No new specific agentic framework announced.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-19/92678",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1854517-Q": {
+    "text": "Asked about potential device-level child protection measures.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-19/92736",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1854517-A": {
+    "text": "Welcomed industry innovation including nudity detection, would build evidence on device controls and prioritize implementation of existing protections. No new device mandate.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-19/92736",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1854819-Q": {
+    "text": "Asked about implementation of section 121 technology-notice powers.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-19/92919",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1854819-A": {
+    "text": "Said DSIT works closely with Ofcom, and powers can address abuse material shared privately. Ofcom consultation on minimum accuracy standards and draft guidance had closed.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-19/92919",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1854820-Q": {
+    "text": "Asked about potential policy response to NSPCC report on online harms tools.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-19/92920",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1854820-A": {
+    "text": "Welcomed report and highlighted that its data preceded commencement of child safety duties. Existing protections mitigate identified harms.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-19/92920",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1854864-Q": {
+    "text": "Asked about risks of children seeking mental health advice from chatbots.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-19/HL12144",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1854864-A": {
+    "text": "Cited NHS mental health support and chatbot duties for in-scope services to remove illegal suicide/self-harm content and protect children against harmful material.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-19/HL12144",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1855007-Q": {
+    "text": "Asked about impact assessment of OSA on children's exposure to harmful content.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-20/93129",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1855007-A": {
+    "text": "Cited illegal and child-harm duties in force since March and July and joint Ofcom monitoring feeding statutory review.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-20/93129",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1856118-Q": {
+    "text": "Asked if additional Ofcom capacity was adequate.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-24/93837",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1856118-A": {
+    "text": "Reported £72.6 million allocated to online safety and approximately 550 full-time staff in online safety directorate in 2025/26, with regular reporting.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-24/93837",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1856223-Q": {
+    "text": "Asked how many websites ISPs blocked for noncompliance.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-24/93647",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1856223-A": {
+    "text": "Cited Ofcom powers to impose penalties and apply to courts for business disruption in severe cases. No requested count given.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-24/93647",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1856227-Q": {
+    "text": "Asked if department monitored numbers of ID-linked breaches after OSA implementation.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-24/93649",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1856227-A": {
+    "text": "Cited ICO responsibility for data protection and referral powers from Ofcom. Did not provide monitoring figures.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-24/93649",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1856549-Q": {
+    "text": "Asked about assessment of chatbot effects on children's mental health.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-24/HL12229",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1856549-A": {
+    "text": "DSIT conducting AI chatbot research, including mental health. Government would reassess interaction with OSA and urged Ofcom to use existing powers.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-24/HL12229",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1856556-Q": {
+    "text": "Asked about case for regulating AI chatbots as search services.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-24/HL12231",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1856556-A": {
+    "text": "Cited Ofcom guidance that live-internet search AI services are regulated as search. Government would further consider chatbot scope and existing protections.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-24/HL12231",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1857111-Q": {
+    "text": "Asked about effectiveness of OSA for children in Northern Ireland.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-25/94546",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1857111-A": {
+    "text": "Cited UK-wide child safety protections effective July 25 and Ofcom enforcement against noncompliant services, without distinct Northern Ireland metrics.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-25/94546",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1859123-Q": {
+    "text": "Asked whether government would require VPN providers to verify users' ages.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-02/96171",
+    "basis": "Reviewed primary source"
+  },
+  "V24-GB-1859123-A": {
+    "text": "Government monitors circumvention and recognized limited evidence about children's VPN use. Ofcom age assurance effectiveness report due July 2026; no VPN mandate announced.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-02/96171",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2025-02-24-DEBATE-turn469-A": {
+    "text": "Reported WeChat, TikTok and Telegram licensed under the eight-million-user regime. Said minimum age then rested on platform terms, generally 13, and the effects of minimum-age policy needed careful study. Encouraged parental supervision and safer alternatives.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-02-24#475",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2025-02-24-DEBATE-turn472-Q": {
+    "text": "Asked about X’s claim to have fewer than eight million Malaysian users and platforms awaiting licences.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-02-24#478",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2025-02-24-DEBATE-turn472-A": {
+    "text": "Said MCMC was conducting a detailed user survey. All platforms remained subject to Malaysian law regardless of licence; Google was still in the licensing process, while YouTube reportedly removed nearly 97% of content referred to it.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-02-24#479",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2025-02-24-DEBATE-turn490-Q": {
+    "text": "Asked whether Malaysia would act rapidly as Sweden and Australia had done on children’s digital literacy and safety.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-02-24#496",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2025-02-24-DEBATE-turn490-A": {
+    "text": "Expressed concern and said the government would study the issue. Cited platform licensing and further measures when ONSA entered force; did not commit to copying overseas arrangements.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-02-24#497",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-08-05-DR-Q3-Q": {
+    "text": "Asked what AI initiatives would reduce fraud and cyber fraud.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-05",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-08-05-DR-Q3-A": {
+    "text": "Said the Personal Data Protection Department was developing guidance on impact assessments, privacy by design, automated decision-making and profiling, then targeted for January–March 2026; cited public-sector AI guidance.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-05",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-08-05-DR-Q3-SUP2-Q": {
+    "text": "Asked how ASEAN cyber cooperation would address AI-enabled fraud and harmonize AI oversight.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-05",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-08-05-DR-Q3-SUP2-A": {
+    "text": "Emphasized information-sharing, cross-border cooperation and a national AI roadmap considering emerging threats; no binding regional measure confirmed.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-05",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-08-19-DR-Q8-SUP2-Q": {
+    "text": "Asked about punitive measures beyond takedowns and detection and marking standards for platforms.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-19",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-08-19-DR-Q8-SUP2-A": {
+    "text": "Proposed proactive platform labels for AI-generated or AI-enhanced material under forthcoming online-safety measures, noting TikTok already offered labels.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-19",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2025-10-08-Q5-SUP1-turn118-Q": {
+    "text": "Asked about strengthening technical expertise and legal enforcement against AI threats, and agency feedback.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-08#119",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2025-10-08-Q5-SUP1-turn118-A": {
+    "text": "Reported a first NAIO draft under discussion, with standards, regulations, regulatory oversight and possible legislation to be proposed to Cabinet. Expected introduction if needed around mid-2026; the timeline was conditional.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-08#121",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2025-10-08-Q5-SUP2-turn123-Q": {
+    "text": "Asked whether a National AI Security Coordination Center existed and how public-sector AI would be protected against foreign manipulation.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-08#124",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2025-10-08-Q5-SUP2-turn123-A": {
+    "text": "Cited existing cross-ministry cooperation and a comprehensive proposed AI framework, but did not confirm the specific center.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-08#126",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2025-10-08-Q5-turn111-Q": {
+    "text": "Asked about strategic cybersecurity steps responding to rising scams involving weaponized AI.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-08#112",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2025-10-08-Q5-turn111-A": {
+    "text": "Described malicious deepfakes, scams and other AI-enabled threats, existing cybersecurity and data laws, and preparations for responsible-AI legislation. The proposed legal framework was not enacted at that time.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-08#114",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-10-14-DR-Q8-SUP2-Q": {
+    "text": "Asked about digital-literacy initiatives for students and older people facing scams and bullying.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-14",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-10-14-DR-Q8-SUP2-A": {
+    "text": "Reported 3,825 education institutions and over 218,000 participants, plus 337 public programs with over 220,000 participants by September 30, through the Safe Internet Campaign.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-14",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-10-16-DR-ORAL-SUP-KB-120-Q": {
+    "text": "Asked about a fraud investigation and using AI to detect digitally enabled scams.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-16",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-10-16-DR-ORAL-SUP-KB-120-A": {
+    "text": "Said police were adapting technologically but lacked precise figures for the case and would answer in writing. No delivered written answer was established.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-16",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-10-22-DR-Q6-SUP2-Q": {
+    "text": "Asked about ethical AI policy, forensic detection, metadata and watermarking.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-22",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-10-22-DR-Q6-SUP2-A": {
+    "text": "Explained attribution and account-registration challenges and planned tighter prepaid SIM-registration guidance. Did not fully address the forensic or AI-policy proposals.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-22",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-11-03-DR-DEBATE-450-A": {
+    "text": "Identified Act 866 as the basis for licensed platforms, alongside Act 588 and the Personal Data Protection Act. Did not specify final data custody.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-03",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-11-03-DR-DEBATE-452-A": {
+    "text": "Said options concerning smaller platforms were being examined and MCMC had been asked to review them. No final threshold or new rule was identified.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-03",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-11-24-DR-Q10-Q": {
+    "text": "Asked what monitoring and preparations would address AI misuse threatening community cohesion.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-24",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-11-24-DR-Q10-A": {
+    "text": "Reported an AI Act development committee, MCMC enforcement under CMA 1998 against false and harmful content and deepfakes, three data-protection guidelines under development, and digital-literacy initiatives.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-24",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-11-24-DR-Q10-SUP1-Q": {
+    "text": "Asked why the proposed AI law’s timing had slipped.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-24",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-11-24-DR-Q10-SUP1-A": {
+    "text": "Said a report had been submitted in June, outlined four possible levels of intervention, and hoped to introduce enabling legislation by mid-2026 subject to implementing agencies’ readiness.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-24",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-11-24-DR-Q10-SUP2-Q": {
+    "text": "Asked whether AI ethics guidance sufficed for deepfakes and whether cybersecurity legislation should be revised.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-24",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-11-24-DR-Q10-SUP2-A": {
+    "text": "Cited planned standards and university collaboration on image and audio authenticity detection; regulatory or legislative requirements would be assessed. Did not commit to revising the Cybersecurity Act.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-24",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-11-24-DR-Q11-Q": {
+    "text": "Asked for Internet-service and false-news complaint figures.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-24",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-11-24-DR-Q11-A": {
+    "text": "Reported 812 nationwide complaints about false content/news between January 1 and November 20, 2025.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-24",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-11-24-DR-Q11-SUP1-Q": {
+    "text": "Proposed compound fines for less serious misinformation before police investigation or prosecution.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-24",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2025-11-24-DR-Q11-SUP1-A": {
+    "text": "Explained MCMC’s existing power to compound CMA offences with Attorney General’s Chambers consent, and said MCMC would study whether the mechanism corresponded to the proposal. No new regime confirmed.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-11-24",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-negara-2025-12-08-DEBATE-turn223-S": {
+    "text": "Advocated a minimum account age of 16 and sought an expert advisory board for child online safety, citing overseas policy. No individual government reply was established.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-08#223",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-negara-2025-12-08-DEBATE-turn228-S": {
+    "text": "Suggested age 18 instead of 16, arguing that 16- and 17-year-olds were still minors. This was a senator’s proposal during debate, not a government decision.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-08#228",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-01-20-DR-Q1-Q": {
+    "text": "Asked how proposed AI legislation would address legal capacity, intent, causation and accountability for infringed rights.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-20",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-01-20-DR-Q1-A": {
+    "text": "Said the AI Governance Bill was being drafted around lifecycle and risk-based accountability, with legal responsibilities for developers and deployers.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-20",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-01-20-DR-Q1-SUP1-Q": {
+    "text": "Asked about user harms and responsibility for AI-related wrongdoing.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-20",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-01-20-DR-Q1-SUP1-A": {
+    "text": "Described seven working groups and 170 specialists across government, industry, academia, civil society and international expertise. Did not resolve precise liability allocation; a request for names was promised in writing.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-20",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-02-24-PMQT-1-2-Q": {
+    "text": "Asked how agencies would coordinate AI governance and protect economic fairness and rights.",
+    "source": "https://www.pmo.gov.my/ms/jawapan-parlimen/teks-verbatim-jawapan-yab-perdana-menteri-semasa-sesi-pmqt-24-februari-2026-dan-soalan-satu-dan-soalan-tambahan/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-02-24-PMQT-1-2-A": {
+    "text": "Said the proposed AI risk and classification framework would include harm and AI incident reporting, citizens’ rights and ethical considerations. This was an official PMO transcript of parliamentary exchange, not enacted obligations.",
+    "source": "https://www.pmo.gov.my/ms/jawapan-parlimen/teks-verbatim-jawapan-yab-perdana-menteri-semasa-sesi-pmqt-24-februari-2026-dan-soalan-satu-dan-soalan-tambahan/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-negara-2026-02-25-Q1-SUP2-turn10-Q": {
+    "text": "Asked about alleged harmful religious or racial content seen by children.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-02-25",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-negara-2026-02-25-Q1-SUP2-turn10-A": {
+    "text": "Clarified section 233 takedown-request powers and referral of race, religion and royalty prosecutions to police. Did not provide exact statistics.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-02-25",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-03-09-DN-Q1-Q": {
+    "text": "Asked about the main online-safety threats and current figures.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-09",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-03-09-DN-Q1-A": {
+    "text": "Reported gambling represented 62% of platform takedown requests, scams and fake accounts 21.13%, and offensive content 7.45%. These were request shares, not crime-prevalence figures.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-09",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-03-09-DN-Q1-SUP1-Q": {
+    "text": "Asked how ministries and agencies were strengthening preventive measures.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-09",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-03-09-DN-Q1-SUP1-A": {
+    "text": "Said ONSA subsidiary codes were being developed with proactive filtering, noting sponsored gambling and scam posts generated advertising revenue for platforms.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-09",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-03-09-DN-Q10-Q": {
+    "text": "Asked how automated decisions by technology companies could be audited, explained and challenged, including religious filtering.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-09",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-03-09-DN-Q10-A": {
+    "text": "Described transparency, accountability, explainability, risk management, human oversight, planned AI governance legislation, and planned automated decision-making and profiling guidance.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-09",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-03-09-DN-Q10-SUP1-Q": {
+    "text": "Asked how AI ethics principles would become operational for technology companies.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-09",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-03-09-DN-Q10-SUP1-A": {
+    "text": "Said companies were encouraged to document models and data, disclose limitations and functionality, assess risks and mitigate bias using existing accountability measures and laws.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-09",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-03-09-DN-Q10-SUP2-Q": {
+    "text": "Asked how human oversight would operate for religiously sensitive automated decisions.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-09",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-03-09-DN-Q10-SUP2-A": {
+    "text": "Said human review before final decisions was appropriate for decisions with high social impacts or sensitivities.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-09",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-06-22-DR-Q6-SUP2-Q": {
+    "text": "Asked about AI sovereignty, omnibus governance and inclusion of religious experts.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-22",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-06-22-DR-Q6-SUP2-A": {
+    "text": "Discussed model pre-release evaluation and intended institutionalization of NAIO in July to supply expertise on emerging model risks. Agreed cross-sector consultation; did not settle omnibus classification.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-22",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2026-06-29-DEBATE-turn277-S": {
+    "text": "Welcomed extraterritorial child-protection amendments and identified grooming risks across social media, online games and messaging. Called for rapid cross-border evidence cooperation, forensic capacity, a joint task force and performance indicators. No individual reply established.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-29#281",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2026-06-29-DEBATE-turn292-S": {
+    "text": "Supported adapting child sexual-offence laws to digital grooming through messaging, games and social media. Called for digital safety education, adult training and platform cooperation. No individual reply established.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-29#295",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2026-06-29-DEBATE-turn438-A": {
+    "text": "Explained that dual criminality could affect international cooperation but did not determine whether Malaysian criminal jurisdiction existed. This was a collective winding-up response, not an individual reply.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-29#443",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2026-06-30-Q5-SUP1-turn169-Q": {
+    "text": "Asked about Malaysia’s response to misuse of AI and deepfakes.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-30#169",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2026-06-30-Q5-SUP1-turn169-A": {
+    "text": "Reported 917 deepfake complaints in 2024, 3,612 in 2025 and 7,967 through June 15, 2026, with 11,677 removals out of 12,496 complaints. Cited Risk Mitigation Code labelling obligations without announcing a dedicated AI-act timetable.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-30#171",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2026-06-30-Q5-SUP2-turn176-Q": {
+    "text": "Asked about platform accountability for AI-enabled online fraud and whether action would extend beyond takedowns.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-30#176",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2026-06-30-Q5-SUP2-turn176-A": {
+    "text": "Cited Risk Mitigation Code advertiser identity measures and statutory penalties for licensed providers, without committing to separate litigation.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-30#178",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2026-07-01-DEBATE-turn233-S": {
+    "text": "Asked how proposed cybercrime offences would distinguish criminal manipulation from satire, parody or creative works. Sought accountability and reporting for intrusive investigative powers. No individual reply established.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-07-01#234",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2026-07-01-DEBATE-turn286-S": {
+    "text": "Supported the Cybercrime Bill and asked for aggravated penalties when victims are children, emergency binding platform takedowns within hours and judicial oversight of intrusive powers. No individualized government reply was established.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-07-01#288",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2026-07-01-DEBATE-turn387-S": {
+    "text": "Asked how Clause 23 would distinguish criminal intent from lawful satire or creative work, and requested judicial approval for intrusive powers in nonurgent cases. No individual reply established.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-07-01#391",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2026-07-01-DEBATE-turn704-A": {
+    "text": "Said AI generation alone would not make content criminal; prosecutors must establish offence elements, including criminal intent, purpose and effect. Promised closer coordination with platforms on illegal-content removal, not a specific statutory deadline.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-07-01#712",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2026-07-02-Q1-SUP1-turn8-Q": {
+    "text": "Asked whether MCMC’s enforcement capacity would be enhanced with AI tools and whether platforms would use AI to tackle harmful content.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-07-02#8",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2026-07-02-Q1-SUP1-turn8-A": {
+    "text": "Said MCMC was considering agentic AI and had made 345,712 harmful-content requests from January 1 through July 1, averaging 30–45 minutes to file. Called for platforms themselves to handle harmful content more effectively.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-07-02#18",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2026-07-02-Q1-SUP2-turn27-Q": {
+    "text": "Proposed a YouTube education exception and parent-managed opt-in access for under-16s.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-07-02#27",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2026-07-02-Q1-SUP2-turn27-A": {
+    "text": "Said parent-created accounts were not prohibited as a matter of policy, but parental controls were needed. Viewing was not prohibited. Discussed a common standard without announcing a general YouTube exemption.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-07-02#29",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2026-07-02-Q1-turn2-Q": {
+    "text": "Asked for the status, scope and implementation framework for ten subsidiary online-safety instruments.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-07-02#2",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2026-07-02-Q1-turn2-A": {
+    "text": "Described ten Act 866 subsidiary instruments, including regulations, codes and guidelines, and their status as of July 2. The private-messaging feature consultation ran June 19 to July 20.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-07-02#4",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2026-10-08-Q5-SUP2-turn186-Q": {
+    "text": "Asked whether officials were trained to question erroneous AI output and how automation bias and deepfakes would be tackled.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-10-08#186",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2026-10-08-Q5-SUP2-turn186-A": {
+    "text": "Described risk-inclusive training modules and AI Safe expertise within AI Malaysia. Did not specify separate deepfake enforcement or detailed public-sector automation-bias controls.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-10-08#188",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-10-29-DR-Q4-SUP1-Q": {
+    "text": "Asked about coordination with Bank Negara, allocation of losses from AI misuse and an election-related AI task force.",
+    "source": "https://hansard.parlimen.gov.my/en-GB/hansard/dewan-rakyat/2026-10-29",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-10-29-DR-Q4-SUP1-A": {
+    "text": "Reported cross-agency coordination, preparation of a Cabinet paper and contemplated advisory and court-expertise arrangements. Would consult the Election Commission and consider the task force; no specific loss-allocation rule confirmed.",
+    "source": "https://hansard.parlimen.gov.my/en-GB/hansard/dewan-rakyat/2026-10-29",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-10-29-DR-Q4-SUP2-Q": {
+    "text": "Asked how frontier AI risks and impacts would be addressed.",
+    "source": "https://hansard.parlimen.gov.my/en-GB/hansard/dewan-rakyat/2026-10-29",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-10-29-DR-Q4-SUP2-A": {
+    "text": "Said AI Malaysia experts assess potential impacts, and the forthcoming framework should adapt to evolving technology; emphasized ASEAN standards and regulatory interoperability.",
+    "source": "https://hansard.parlimen.gov.my/en-GB/hansard/dewan-rakyat/2026-10-29",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-11-23-DR-B47-AHMAD-475-Q": {
+    "text": "Asked whether deepfake takedowns solve underlying harms, what long-term detection and control mechanisms are planned and what victim protection or redress exists. A directly attributed oral reply was not established.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-23",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-11-23-DR-B47-ALOR-561-A": {
+    "text": "Described transition since June 1 codes, engagement with Google, Meta and TikTok, and multi-layer verification underway. Had no closed-account count and described shorter 24- or 48-hour action periods for higher-priority content; did not define categories or name noncompliant platforms.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-23",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-11-23-DR-B47-KOK-459-Q": {
+    "text": "Asked MCMC to accelerate action on allegedly defamatory and false online content after complaints to Facebook and MCMC. A directly attributed reply was not established.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-23",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-11-23-DR-B47-MACHANG-453-Q": {
+    "text": "Asked for an updated investigation of alleged AI-enabled political manipulation and fake social accounts; allegations were not established facts.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-23",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-11-23-DR-B47-MAS-464-Q": {
+    "text": "Questioned lower content-development funding amid deepfakes and digital fraud; called for media literacy and coordinated investigation of alleged influence operations. No individualized government reply established.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-23",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-11-23-DR-B47-SHAFIE-435-S": {
+    "text": "Called for stronger enforcement after MCMC complaints and questioned whether existing action was sufficient. Addressed a fellow MP; no specific government reply established.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-23",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-11-23-DR-B47-WAN-430-Q": {
+    "text": "Asked what MCMC had done to investigate alleged AI-enabled political influence operations described by Anthropic, including alleged voter-data access and false accounts.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-23",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-11-23-DR-B47-WAN-430-A": {
+    "text": "Collectively addressed the two MPs’ concerns. Said MCMC took the report seriously but had received no additional Anthropic response enabling further investigation; invited evidence. Allegations were not findings.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-23",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-11-23-DR-B47-YEO-426-Q": {
+    "text": "Asked about ONSA enforcement and advocated more MCMC staffing, proactive AI moderation, action on child digital addiction and parental-control education. No specific oral response established.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-23",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-11-24-DR-BUDGET-BUKIT-GELUGOR-Q": {
+    "text": "Asked about nonconsensual and impersonation deepfakes, rapid takedown, labeling, re-upload prevention, election restrictions and detection capacity.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-24",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-2026-11-24-DR-BUDGET-BUKIT-GELUGOR-A": {
+    "text": "Cited MCMC enforcement, existing penal remedies, AI Malaysia and proposed AI Bill incident reporting and prevention. Expected legislation in Q1 2027; did not confirm requested labelling, re-upload or election mandates.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-24",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2026-12-02-DEBATE-turn181-S": {
+    "text": "Asked for decentralized digital-forensic capacity and strict action against platforms failing to screen and remove harmful content promptly. No individual reply established.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-12-02#182",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MY-dewan-rakyat-2026-12-02-DEBATE-turn205-S": {
+    "text": "Called for mandatory platform detection, removal and reporting of child sexual abuse material, including AI-generated material. No individual reply established.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-12-02#207",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-01-08-MDDI-Q62-Q": {
+    "text": "Asked whether government would consider regulatory interventions such as age-appropriate content versions for Singaporean children and teens.",
+    "source": "https://www.mddi.gov.sg/newsroom/pq-on-requirements-on-social-media-platforms-to-ensure-age-appropriate-use/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-01-08-MDDI-Q62-A": {
+    "text": "Referred to answers given to Foo Mee Har and Pritam Singh on January 7, 2025; provided no separate substantive policy decision.",
+    "source": "https://www.mddi.gov.sg/newsroom/pq-on-requirements-on-social-media-platforms-to-ensure-age-appropriate-use/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-10-14-MDDI-Q26-Q": {
+    "text": "Asked how government would regulate autonomous and unforeseen agentic AI behavior, including both actions and generated content.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-tackling-risk-of-agentic-ai-capable-of-autonomous-actions-and-unforeseen-emergent-behaviours/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-10-14-MDDI-Q26-A": {
+    "text": "Cited existing broad and sector laws, human accountability and safeguards. Government was reviewing how to adapt frameworks for greater autonomy and testing agentic systems through trials. No new agentic-AI legislation was announced.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-tackling-risk-of-agentic-ai-capable-of-autonomous-actions-and-unforeseen-emergent-behaviours/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-01-13-MDDI-Q23-Q": {
+    "text": "Asked about measures for safe screen use in families and schools and how effectiveness would be assessed.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-monitoring-of-effective-digital-usage-safety-initiatives-for-children/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-01-13-MDDI-Q23-A": {
+    "text": "Cited age-specific Digital for Life resources, digital-parenting workshops, the Positive Use Guide and Cyber Wellness lessons. Promised continued monitoring and collaboration but did not provide quantified evaluation criteria.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-monitoring-of-effective-digital-usage-safety-initiatives-for-children/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-05-05-MDDI-Q39-Q": {
+    "text": "Asked whether the PDPA would be reviewed to cover inferred data and AI-generated behavioral profiles.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-review-of-personal-data-protection-act-2012-to-address-use-of-inferred-or-derived-data-generated-by-ai/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-05-05-MDDI-Q39-A": {
+    "text": "Said the PDPA already covers derived identifiable personal data; pointed to AI recommendation and decision-system guidelines on legitimate purposes and data minimization. Did not commit to statutory amendments.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-review-of-personal-data-protection-act-2012-to-address-use-of-inferred-or-derived-data-generated-by-ai/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-05-05-MDDI-Q42-Q": {
+    "text": "Asked how proposed AI information labels would shape youth behavior and whether age assurance, access controls and safe defaults would be mandatory.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-ensuring--nutrition-labels--for-ai-enabled-applications-go-beyond-descriptive-to-shape-user-behaviour/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-05-05-MDDI-Q42-A": {
+    "text": "Said MDDI and IMDA were exploring labels and consulting providers about disclosures and user behavior. Cited complementary app-store age assurance; did not commit to mandatory AI-specific defaults or access controls.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-ensuring--nutrition-labels--for-ai-enabled-applications-go-beyond-descriptive-to-shape-user-behaviour/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-07-07-MDDI-Q50-Q": {
+    "text": "Asked what risk thresholds warrant regulation and whether human oversight would be mandatory over material fully automated decisions.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-key-risk-thresholds-to-regulate-high-risk-ai-deployments-and-implementing-mandatory-human-oversight-for-fully-automated-decisions-materially-affecting-individuals/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-07-07-MDDI-Q50-A": {
+    "text": "Said regulation depends on deployment, harm and whether existing measures suffice. Cited targeted legal and sectoral interventions and continued study; did not mandate universal human oversight.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-key-risk-thresholds-to-regulate-high-risk-ai-deployments-and-implementing-mandatory-human-oversight-for-fully-automated-decisions-materially-affecting-individuals/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-08-04-MDDI-Q70-Q": {
+    "text": "Asked whether downloads of extremely violent or graphic games would be blocked and when such child-protection measures would be considered.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-preventing-children-and-young-persons-from-downloading-online-games-that-contain-extreme-violent-or-graphic-content/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-08-04-MDDI-Q70-A": {
+    "text": "Cited designated app-store age assurance and Broadcasting Act powers to disable egregious content. Said Google Play restricted GoreBox to 18+, Steam labelled it mature, and protections beyond app stores were being studied.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-preventing-children-and-young-persons-from-downloading-online-games-that-contain-extreme-violent-or-graphic-content/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-08-05-MDDI-Q37-Q": {
+    "text": "Asked how government assesses AI-enabled cybersecurity risks and strengthens resilience.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-strengthening-resilience-against-threats-of-growing-cybersecurity-risks-posed-by-ai/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-08-05-MDDI-Q37-A": {
+    "text": "Referred to Tan Kiat How’s oral reply at the May 5, 2026 sitting; no new substantive policy decision was stated in this response.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-strengthening-resilience-against-threats-of-growing-cybersecurity-risks-posed-by-ai/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-09-08-MDDI-Q35-Q": {
+    "text": "Asked whether safeguards Meta agreed to under a US settlement should also apply in Singapore and to other platforms.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-requesting-meta-to-deploy-teenage-usage-restriction-in-singapore/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-09-08-MDDI-Q35-A": {
+    "text": "Reported engagement with Meta and other designated services on age assurance and under-18 safeguards. Planned context-specific legislative amendments by early 2027; no enactment was announced.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-requesting-meta-to-deploy-teenage-usage-restriction-in-singapore/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-09-08-MDDI-Q39-Q": {
+    "text": "Asked whether baseline transparency disclosures for sensitive generative-AI chatbot uses, including children, would become mandatory.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-mandating-baseline-transparency-disclosures-for-sensitive-applications-of-ai-in-healthcare-children-and-personal-data/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-09-08-MDDI-Q39-A": {
+    "text": "Described IMDA chatbot transparency guidelines as voluntary. Further requirements would depend on deployment, potential harms and effectiveness of existing measures; did not announce mandatory disclosures.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-mandating-baseline-transparency-disclosures-for-sensitive-applications-of-ai-in-healthcare-children-and-personal-data/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-09-09-MDDI-Q37-Q": {
+    "text": "Asked how younger-user migration to unregulated platforms would be addressed if a minimum age above 13 applied to some social media services.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-addressing-migration-of-youths-to-unregulated-platforms-following-proposed-increase-to-minimum-age-for-social-media-access/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-09-09-MDDI-Q37-A": {
+    "text": "Referred to the September 8 written response on child safeguards; no separate substantive measure stated.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-addressing-migration-of-youths-to-unregulated-platforms-following-proposed-increase-to-minimum-age-for-social-media-access/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-09-10-MDDI-Q11-Q": {
+    "text": "Asked how IMDA tracks young users’ risks on emerging apps and determines when platforms should be designated.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-monitoring-uptake-and-youth-safety-risks-of-emergi/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-09-10-MDDI-Q11-A": {
+    "text": "Said IMDA monitors public feedback, industry engagement, data and international developments. Designation considers significant reach or impact under the Broadcasting Act; existing powers can disable access to egregious content. No specific app designation announced.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-monitoring-uptake-and-youth-safety-risks-of-emergi/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-09-10-MDDI-Q13-A": {
+    "text": "Referred to Question 41 from September 8 on proposed child safeguards; did not separately commit to publication of effectiveness data.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-effectiveness-of-age-assurance-requirements-for-social-media-services/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-10-06-MDDI-Q33-A": {
+    "text": "In a consolidated reply, outlined risk-calibrated limits and testing, collaboration and evaluation methods. Said access before deployment was not mandatory; the government would study requirements especially for high-risk uses.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-providing-pre-deployment-government-access-to-frontier-ai-models-for-independent-evaluation-of-national-security-risks-and-vulnerab/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-11-04-MDDI-Q21-A": {
+    "text": "Described the AI Verify Foundation’s tester accreditation and work on international standards, including a proposed generative-AI testing methodology. Focus remained on industry collaboration and validating testing methods.",
+    "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-establishing-singapore-as-global-leader-in-agentic-ai-security-and-assurance/",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-01-07-OA-Q54-takesSectionVOList-11-Q": {
+    "text": "Asked whether Australia’s under-16 social-media ban would effectively protect children and whether Singapore would adopt similar measures.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-01-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-01-07-OA-Q54-takesSectionVOList-11-A": {
+    "text": "Said Singapore shares the child-safety objective and will study age limits, displacement and enforcement with Australian counterparts. Cited 2023 social media safety requirements and forthcoming app-store age assurance.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-01-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-01-07-OA-Q68-takesSectionVOList-11-Q": {
+    "text": "Asked whether legislating a minimum age for social-media access had more advantages than disadvantages.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-01-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-02-04-WANA-Q76-takesSectionVOList-57-Q": {
+    "text": "Asked whether predatory gaming monetization warranted reviewing loot-box regulation.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=04-02-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-02-04-WANA-Q76-takesSectionVOList-57-A": {
+    "text": "Explained paid chance-based loot-box prizes must primarily serve in-game use and cannot be cash or redeemed for cash. Free games have lighter prize rules but cannot incorporate prohibited games or transferable chances. Regulations remain under review.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=04-02-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-02-05-OA-Q2-takesSectionVOList-2-Q": {
+    "text": "Asked whether a foreign social platform manipulating candidates’ reach would constitute foreign interference and whether existing laws sufficed.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-02-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-02-05-OA-Q2-takesSectionVOList-2-A": {
+    "text": "Said deliberate foreign algorithm manipulation affecting domestic politics would constitute foreign interference. Cited FICA, POFMA and election advertising removal directions, and planned engagement with platforms before elections.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-02-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-02-05-WANA-Q22-takesSectionVOList-22-Q": {
+    "text": "Asked whether Singapore would follow South Korea and Britain in strengthening criminalization of sexually explicit deepfake material.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-02-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-02-05-WANA-Q22-takesSectionVOList-22-A": {
+    "text": "Said existing criminal offences generally covered altered sexual imagery, with additional penalties involving minors. Announced intended Penal Code amendments expressly clarifying application to AI-produced sexually explicit deepfakes.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-02-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-02-18-OA-Q20-takesSectionVOList-18-Q": {
+    "text": "Asked about children accessing apps via parents’ accounts and whether facial recognition would be mandated.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=18-02-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-02-18-OA-Q20-takesSectionVOList-18-A": {
+    "text": "Said the app-store code would take effect March 31, 2025 and is technology-neutral. Initial expectation: identify under-18 users and prevent highest-age-rated downloads. Parental circumvention should also be addressed through education.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=18-02-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-03-04-WA-Q6-takesSectionVOList-28-Q": {
+    "text": "Asked about prolonged exposure caused by delayed removal of harmful content and targeted action to protect children.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=04-03-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-03-04-WA-Q6-takesSectionVOList-28-A": {
+    "text": "Reported X and HardwareZone shortcomings in child safety; even Facebook and YouTube had some age-inappropriate content. Most designated services averaged at least five days to act on reports. IMDA was studying age assurance; no authoritative exposure-impact findings.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=04-03-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-09-24-WA-Q37-takesSectionVOList-115-Q": {
+    "text": "Asked when the joint online-technology and social-media guide would be released and its target student reach.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=24-09-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-09-24-WA-Q37-takesSectionVOList-115-A": {
+    "text": "Expected online publication in Q4 2025 and relevant content in primary, secondary and pre-university Cyber Wellness lessons, with family outreach.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=24-09-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-09-25-WA-Q26-takesSectionVOList-102-Q": {
+    "text": "Asked for platform-by-platform counts of election-related content removal requests and refusals concerning inauthentic accounts.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=25-09-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-09-25-WA-Q26-takesSectionVOList-102-A": {
+    "text": "Said MDDI issued no such removal requests during the election but worked with Meta on investigations; Meta acted against accounts violating community guidelines, including suspected inauthentic accounts.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=25-09-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-10-14-WA-Q34-takesSectionVOList-125-Q": {
+    "text": "Requested details of strengthened child-safety legislation and how the proposed commission would protect children.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=14-10-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-10-14-WA-Q34-takesSectionVOList-125-A": {
+    "text": "Confirmed app-store age assurance deadline March 31, 2026; engagement on social-media age assurance planned later in 2025. Proposed Online Safety Commission would offer timely relief and issue directions against specified harms, including cyberbullying.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=14-10-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-10-15-WANA-Q52-takesSectionVOList-45-Q": {
+    "text": "Asked about generative AI risks to children and proposed crisis-intervention protocols, age verification and parental controls.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=15-10-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-10-15-WANA-Q52-takesSectionVOList-45-A": {
+    "text": "Said agencies were assessing prevalence and impact on children. Cited app-store age assurance, generative-AI governance framework and education; did not announce specific mandatory chatbot crisis protocols or parental controls.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=15-10-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-10-15-WANA-Q64-takesSectionVOList-57-Q": {
+    "text": "Asked about stronger social platform accountability and mandatory impersonation-scam reporting.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=15-10-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-10-15-WANA-Q64-takesSectionVOList-57-A": {
+    "text": "Reported police directive requiring Meta to prevent scam advertisements using key officeholders’ imagery, remove impersonating accounts/pages and prioritize Singapore user reports. Similar requirements for other platforms would depend on scam conditions; no general reporting mandate announced.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=15-10-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-11-04-WANA-Q29-takesSectionVOList-27-Q": {
+    "text": "Asked about international learning and similar age assurance measures across online services.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=04-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-11-04-WANA-Q29-takesSectionVOList-27-A": {
+    "text": "Confirmed engagement with US, EU, UK and Australia. All five designated app stores must implement age assurance by March 31, 2026; planned engagement with six designated social-media services, including YouTube.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=04-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-11-06-WANA-Q65-takesSectionVOList-59-Q": {
+    "text": "Asked whether mandatory disclosure or labelling would identify AI-generated product imagery.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=06-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2025-11-06-WANA-Q65-takesSectionVOList-59-A": {
+    "text": "Said existing fair-trading law covers misleading claims regardless of AI; no specific disclosure or labelling standards were planned. Cited e-commerce standards, AI Markets Toolkit and public misinformation education.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=06-11-2025",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-01-12-WA-Q43-takesSectionVOList-113-Q": {
+    "text": "Asked about studying teenagers’ social media harms and enhancing school cyber resilience.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=12-01-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-01-12-WA-Q43-takesSectionVOList-113-A": {
+    "text": "Cited research linking excessive use and inappropriate content with mental well-being, existing Cyber Wellness lessons and Positive Use Guide resources; no new research study was announced.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=12-01-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-01-12-WANA-Q46-takesSectionVOList-30-Q": {
+    "text": "Asked whether film classification applied to short-form videos on social media and how safety was ensured.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=12-01-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-01-12-WANA-Q46-takesSectionVOList-30-A": {
+    "text": "Confirmed film classification does not apply to social-media content. Broadcasting Act allows egregious-content disabling directions; designated social services must mitigate harmful-content exposure and apply stricter child account settings.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=12-01-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-01-14-WANA-Q21-takesSectionVOList-28-Q": {
+    "text": "Asked whether scam amplification by recommendation systems was assessed and whether followed or searched content should be the default.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=14-01-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-01-14-WANA-Q21-takesSectionVOList-28-A": {
+    "text": "Preferred outcome-based platform requirements under the Online Criminal Harms Act, including advertiser verification and reporting, over prescribed algorithms. Planned stricter anti-scam requirements and rejected followed-only default as unreasonable.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=14-01-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-02-03-WA-Q35-takesSectionVOList-119-Q": {
+    "text": "Asked about reports, directions, enforcement and a possible Grok ban.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=03-02-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-02-03-WA-Q35-takesSectionVOList-119-A": {
+    "text": "Reported no Singapore police reports regarding AI-generated nonconsensual intimate imagery on Grok as of January 2026. IMDA was engaging X, noting global restrictions on certain sexualized image generation. No ban or enforcement direction announced.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=03-02-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-02-04-WANA-Q67-takesSectionVOList-67-Q": {
+    "text": "Asked whether implementation directives could require platforms to detect and remove illicit lending advertisements targeting migrant domestic workers.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=04-02-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-02-04-WANA-Q67-takesSectionVOList-67-A": {
+    "text": "Reported more than 10,900 suspicious accounts and advertisements flagged for termination in 2023–25 and cooperation with Meta and TikTok. Considered existing cooperation adequate; directives used for urgent specific measures when cooperation is limited.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=04-02-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-02-12-WA-Q21-takesSectionVOList-69-Q": {
+    "text": "Asked how many complaints about misleading social media content involved paid influencers without disclosures.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=12-02-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-02-12-WA-Q21-takesSectionVOList-69-A": {
+    "text": "Reported 40–48 misleading social-media advertising feedback cases annually in 2021–25, around 2% involving undisclosed paid influencers or sponsored posts. Advertising authority typically asked for amendment or removal.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=12-02-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-02-24-WANA-Q20-takesSectionVOList-24-Q": {
+    "text": "Asked when loot-box and gacha risks enter the curriculum and whether gambling-risk education would become mandatory.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=24-02-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-02-24-WANA-Q20-takesSectionVOList-24-A": {
+    "text": "Confirmed gaming risks are core Cyber Wellness topics, including spending at upper primary and gaming mechanics at secondary level. Specific loot-box lessons were taught in Secondary 5, with intent to move them to lower secondary.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=24-02-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-02-25-WANA-Q12-takesSectionVOList-8-Q": {
+    "text": "Asked how authorities work with digital platforms to detect and remove misleading AI-generated product content.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=25-02-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-02-25-WANA-Q12-takesSectionVOList-8-A": {
+    "text": "Said consumer law covers AI-generated misrepresentations; CASE and CCS had no related complaints. Cited e-commerce code and AI toolkit, property-image disclaimers and enforcement against property agents omitting them.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=25-02-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-02-25-WANA-Q13-takesSectionVOList-8-Q": {
+    "text": "Asked whether and how the competition and consumer regulator detects misleading claims using AI imagery.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=25-02-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-02-25-WANA-Q41-takesSectionVOList-28-Q": {
+    "text": "Asked if filters and watermarking would be mandated for high-risk AI tools and how models would be audited.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=25-02-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-02-25-WANA-Q41-takesSectionVOList-28-A": {
+    "text": "Said AI testing standards and risk-management technology were developing. Cited advisory governance framework, AI Verify, online-safety law and previous Grok answer. No mandatory filters, watermarking or audit requirements announced.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=25-02-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-02-26-WANA-Q31-takesSectionVOList-35-Q": {
+    "text": "Asked how IMDA assesses platforms’ child exploitation detection and safeguards in livestreams.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=26-02-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-02-26-WANA-Q31-takesSectionVOList-35-A": {
+    "text": "Confirmed designated services must minimize exposure to child exploitation material, including livestreams, proactively detect and swiftly remove it, and address grooming. Cited blocking directions under Broadcasting Act and Online Criminal Harms Act, and annual published safety reports.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=26-02-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-03-02-WANA-Q13-takesSectionVOList-17-Q": {
+    "text": "Asked about coordinated deepfake campaigns and national detection and response capabilities.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=02-03-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-03-02-WANA-Q13-takesSectionVOList-17-A": {
+    "text": "Recognized scaled malicious deepfakes and cited POFMA corrections, Broadcasting Act restrictions, election deepfake prohibitions and FICA powers. Detection combines commercial and in-house tools, with a dedicated online-safety technology centre.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=02-03-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-03-03-WANA-Q13-takesSectionVOList-19-Q": {
+    "text": "Asked about observed student usage and impacts on attention, learning and social development.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=03-03-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-03-03-WANA-Q13-takesSectionVOList-19-A": {
+    "text": "Cited 2024 local survey averaging 1.5 hours daily social networking; excessive use linked to poorer well-being and algorithmic echo chambers. Described Cyber Wellness lessons and Positive Use Guide for students and parents.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=03-03-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-03-05-WANA-Q12-takesSectionVOList-14-Q": {
+    "text": "Asked whether criminal penalties should distinguish actual and AI-generated child sexual imagery.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-03-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-03-05-WANA-Q12-takesSectionVOList-14-A": {
+    "text": "Said 2025 Penal Code amendments clarified that prosecutors need not prove an actual child was used, provided computer-generated material resembles a real child. Declined to reduce penalties for AI-generated child abuse material.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-03-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-03-05-WANA-Q17-takesSectionVOList-19-Q": {
+    "text": "Asked why POFMA correction directions were not issued for a reportedly AI-generated YouTube video and whether sources would be investigated.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-03-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-03-05-WANA-Q17-takesSectionVOList-19-A": {
+    "text": "Said most known videos and accounts had been removed by YouTube under misinformation and spam rules; government had publicly addressed the issue and issued no POFMA correction directions. Planned investigation of resurfacing content with platforms.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-03-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-04-08-WA-Q33-takesSectionVOList-111-Q": {
+    "text": "Asked whether safeguards for suicide reporting remained adequate given algorithmic amplification.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=08-04-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-04-08-WA-Q33-takesSectionVOList-111-A": {
+    "text": "Cited designated social services’ duty to minimize suicide and self-harm exposure, actively provide local help information for high-risk searches, and IMDA powers to disable access to material advocating or instructing suicide.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=08-04-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-05-05-OA-Q5-takesSectionVOList-4-Q": {
+    "text": "Asked about advanced AI cybersecurity risks to critical infrastructure and finance and early warning indicators.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-05-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-05-05-OA-Q5-takesSectionVOList-4-A": {
+    "text": "Reported no government access to Anthropic Mythos and no known local bank access. Said Singapore tracks frontier developments with AI and cybersecurity partnerships and assesses emerging safety and security implications.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-05-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-05-05-OA-Q6-takesSectionVOList-4-Q": {
+    "text": "Asked whether advanced frontier models warranted reviewing cybersecurity frameworks and safeguards.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-05-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-05-05-WA-Q36-takesSectionVOList-122-Q": {
+    "text": "Asked whether the US social media addiction case prompted regulatory review and stronger protections.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-05-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-05-05-WA-Q36-takesSectionVOList-122-A": {
+    "text": "Confirmed planned age assurance for designated services, consideration of similar gaming safeguards, studying direct messaging and autoplay, and public/platform consultations. Outcomes may include restrictions on services with age-inappropriate features; no specific restriction announced.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-05-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-05-05-WA-Q37-takesSectionVOList-122-Q": {
+    "text": "Asked whether mandatory daily time limits and restricted usage hours for under-14s would be considered.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-05-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-05-05-WANA-Q40-takesSectionVOList-26-Q": {
+    "text": "Asked about implications of a US negligent-design verdict for regulation and timelines for restricting infinite scroll.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-05-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-05-06-OA-Q1-takesSectionVOList-1-Q": {
+    "text": "Asked how many 2025 police reports involved AI-generated obscene images and school peers, and expected police follow-up.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=06-05-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-05-06-OA-Q1-takesSectionVOList-1-A": {
+    "text": "Said police do not separately track AI-generated obscene cases involving actual people. Described investigations, guardian notification where appropriate, victim care and possible online-access disabling directions under the Online Criminal Harms Act.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=06-05-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-05-06-WA-Q30-takesSectionVOList-113-Q": {
+    "text": "Asked about technical benchmarks and liability before public access to INDEPTH and a verification API in ScamShield.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=06-05-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-05-06-WA-Q30-takesSectionVOList-113-A": {
+    "text": "Said INDEPTH is designed for government use, not the public. ScamShield supports checking and reporting suspicious communications; no plans for an API providing real-time synthetic-media risk scores.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=06-05-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-05-06-WA-Q31-takesSectionVOList-114-Q": {
+    "text": "Asked about meaningful human accountability for public-facing autonomous agents and triggers for enforceable standards.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=06-05-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-05-06-WA-Q31-takesSectionVOList-114-A": {
+    "text": "Said the agentic AI framework advises human approval boundaries for high-stakes or irreversible actions and upfront disclosure of agent identity, capabilities and data access. Will monitor deployments with sector regulators; no mandatory trigger specified.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=06-05-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-05-06-WA-Q32-takesSectionVOList-115-Q": {
+    "text": "Asked about testing vulnerability to fabricated political videos and thresholds for proactive intervention.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=06-05-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-05-06-WA-Q32-takesSectionVOList-115-A": {
+    "text": "Explained POFMA corrections require factual falsehood and public interest; Online Criminal Harms Act directions depend on suspected specified offences, scams or malicious cyber activity. Decisions assess circumstances holistically, not a single threshold.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=06-05-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-07-07-OA-Q1-takesSectionVOList-1-Q": {
+    "text": "Asked whether posts targeting an ethnic community were coordinated and what action followed.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-07-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-07-07-OA-Q1-takesSectionVOList-1-A": {
+    "text": "Reported no evidence of coordination by a particular government or organization; authorities issued directions to disable 14 posts assessed to constitute an offence. Noted increasing AI-enabled and inauthentic content and ongoing legal review.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-07-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-07-07-WA-Q47-takesSectionVOList-131-Q": {
+    "text": "Asked whether Online Safety Commission intimate-image removal directions would prescribe compliance deadlines.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-07-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-07-07-WA-Q47-takesSectionVOList-131-A": {
+    "text": "Confirmed directions under the Online Safety (Relief and Accountability) Act could target platforms, communicators or group/page administrators, with a clear compliance timeline to remove harm as soon as practicable. No uniform deadline stated.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-07-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-07-07-WA-Q48-takesSectionVOList-132-Q": {
+    "text": "Asked whether intimate-image directions required stay-down or global removal.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-07-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-07-07-WA-Q48-takesSectionVOList-132-A": {
+    "text": "Confirmed directions can extend to identical copies and disable Singapore access; compliance is outcome-based without mandating specific technology. Platforms may voluntarily remove globally under their own policies.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-07-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-07-07-WA-Q49-takesSectionVOList-133-Q": {
+    "text": "Asked about watermarking, provenance, uploader metadata preservation and cross-platform measures.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-07-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-07-07-WA-Q49-takesSectionVOList-133-A": {
+    "text": "Said government tracks watermarking/provenance standards and engages international industry forums. Police can compel available metadata and identifiable uploader information where criminal offences are disclosed. No cross-platform mandate announced.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-07-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-07-07-WANA-Q123-takesSectionVOList-84-Q": {
+    "text": "Asked for counts of deepfake impersonation reports and enforcement actions.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-07-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-07-07-WANA-Q123-takesSectionVOList-84-A": {
+    "text": "Police do not track those figures. Investigations may use digital forensics; Online Criminal Harms Act restrictions can apply where scam-related suspicion exists regardless of whether content is AI-generated.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-07-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-07-07-WANA-Q34-takesSectionVOList-21-Q": {
+    "text": "Asked whether broader addiction risks warranted a UK-style under-16 ban.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-07-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-07-07-WANA-Q34-takesSectionVOList-21-A": {
+    "text": "Confirmed plans to prevent under-13s accessing designated services through age assurance and explore age-appropriate experiences and safeguards for older children. Unwilling platforms would be excluded from serving that group.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-07-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-07-07-WANA-Q55-takesSectionVOList-35-Q": {
+    "text": "Asked how Singapore would secure continued frontier model access amid US restrictions.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-07-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-07-07-WANA-Q55-takesSectionVOList-35-A": {
+    "text": "Said frontier models are helpful for selected research and cybersecurity uses, but existing capable models suffice for most demand. Planned provider diversification and international governance collaboration on safety, security and responsible use.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-07-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-08-04-WANA-Q71-takesSectionVOList-46-Q": {
+    "text": "Asked whether the Act applied to overseas non-English platforms and whether further restrictions were necessary.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=04-08-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-08-04-WANA-Q71-takesSectionVOList-46-A": {
+    "text": "Confirmed OCHA powers apply to all platforms accessible to Singapore users regardless of language, including AI-generated content. Noncompliance may prompt prosecution or platform access restrictions; directions in the cited case had been complied with.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=04-08-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-08-05-WA-Q36-takesSectionVOList-136-Q": {
+    "text": "Asked about requiring AI-generated or manipulated content labels comparable to EU AI Act Article 50.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-08-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-08-05-WA-Q36-takesSectionVOList-136-A": {
+    "text": "Cited existing online-safety codes and voluntary chatbot transparency guidelines. Government will monitor international labeling and maturation of watermarking and provenance standards before assessing whether they should be mandated.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-08-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-08-05-WA-Q8-takesSectionVOList-108-Q": {
+    "text": "Asked about financial exploitation of minors via social media, livestreams and messaging.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-08-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-08-05-WA-Q8-takesSectionVOList-108-A": {
+    "text": "Said not all exploitation constitutes an offence and police do not collect overall exploitation statistics. Scam victims under 18 declined in 2025 relative to 2024.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-08-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-08-05-WANA-Q43-takesSectionVOList-40-Q": {
+    "text": "Asked whether financial-sector agentic AI safeguards would become mandatory supervisory requirements.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-08-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-08-05-WANA-Q43-takesSectionVOList-40-A": {
+    "text": "Said MAS’s proposed AI risk-management guidelines apply to all financial institution AI use cases including agentic AI. Described industry runtime safeguards for action authorization, human oversight and consequential decision records; no mandatory timeline for that framework.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-08-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-08-05-WANA-Q95-takesSectionVOList-84-Q": {
+    "text": "Asked about AI Verify and governance extending to autonomous agents, standards of care and mandatory high-consequence requirements.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-08-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-08-05-WANA-Q95-takesSectionVOList-84-A": {
+    "text": "Cited January 2026 framework requiring clear oversight roles and proportionate risk controls. Referred to July 7 reply on high-risk deployments rather than announcing mandatory requirements or specific AI Verify expansion.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-08-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-08-05-WANA-Q97-takesSectionVOList-86-Q": {
+    "text": "Asked about live deepfake detection and secure authentication of government communications.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-08-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-08-05-WANA-Q97-takesSectionVOList-86-A": {
+    "text": "Described designated-provider anti-scam requirements under OCHA including user verification and facial recognition to detect scam deepfakes. Planned pilot of recognizable government call prefix; tighter requirements may be imposed if necessary.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=05-08-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-09-08-WA-Q36-takesSectionVOList-141-Q": {
+    "text": "Asked whether fabricated geospatial images threaten crisis communications and whether new guidance was needed.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=08-09-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-09-08-WA-Q36-takesSectionVOList-141-A": {
+    "text": "Recognized AI-fabricated incident and geospatial imagery risks. Cited POFMA and existing misinformation response measures, and regular reviews of emergency preparedness. No new guidance announced.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=08-09-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-09-08-WA-Q37-takesSectionVOList-141-Q": {
+    "text": "Asked whether agencies exercise responses to synthetic imagery depicting false incidents and what lessons were learned.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=08-09-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-09-09-OA-Q11-takesSectionVOList-9-Q": {
+    "text": "Asked whether bank safeguards deterred AI impersonation scams and what gaps remain.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=09-09-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-09-09-OA-Q11-takesSectionVOList-9-A": {
+    "text": "Described August 2026 designated-service anti-scam codes, including a messaging and conferencing code preventing spoofed government profile names or pictures. Cited bank safeguards, public education and shared ecosystem responsibilities.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=09-09-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-09-09-WA-Q33-takesSectionVOList-118-Q": {
+    "text": "Asked how platforms are accountable for illicit health-product sales and medical claims in livestreams.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=09-09-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-09-09-WA-Q33-takesSectionVOList-118-A": {
+    "text": "Said health-product rules apply across listings, posts and streams. HSA removed 2,358 illegal-product listings on local social and e-commerce platforms in 2025 and plans stronger live-broadcast detection, reporting and removal cooperation.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=09-09-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-09-09-WA-Q5-takesSectionVOList-90-Q": {
+    "text": "Asked if Singpass verification would be required for locally registered livestream merchants.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=09-09-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-09-09-WA-Q5-takesSectionVOList-90-A": {
+    "text": "Said where a service facilitates or is likely to facilitate e-commerce scams, authorities may designate it under OCHA and apply online commerce code requirements, including official-record verification of high-risk sellers and advertisers.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=09-09-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-09-10-WA-Q29-takesSectionVOList-102-Q": {
+    "text": "Asked about advertiser identity and consent checks, persistent labels, expedited removal and commencement of inauthentic-material abuse relief.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=10-09-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-09-10-WA-Q29-takesSectionVOList-102-A": {
+    "text": "Cited advertising consent and truthfulness requirements, August OCHA codes requiring designated services to verify advertisers and promptly remove suspected scam ads. Online Safety Commission can act on AI content meeting five existing harm categories; inauthentic-material abuse commencement pending.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=10-09-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-10-07-OA-Q10-takesSectionVOList-4-Q": {
+    "text": "Asked whether AI Safety Institute access constraints affect evaluation and whether independent testing would become mandatory.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-10-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-10-07-OA-Q10-takesSectionVOList-4-A": {
+    "text": "Referred all six October 7 oral questions to the consolidated October 6 written answer; no additional substantive response.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-10-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-10-07-OA-Q11-takesSectionVOList-4-Q": {
+    "text": "Asked whether sector incident requirements capture serious AI incidents and whether cross-sector reporting is needed.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-10-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-10-07-OA-Q12-takesSectionVOList-4-Q": {
+    "text": "Asked whether government systems and incident-reporting frameworks address unauthorized autonomous agent actions.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-10-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-10-07-OA-Q13-takesSectionVOList-4-Q": {
+    "text": "Asked whether frontier models would face mandatory pre-deployment risk assessment, testing, misuse safeguards and serious-incident reporting.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-10-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-10-07-OA-Q14-takesSectionVOList-4-Q": {
+    "text": "Asked how overseas models’ safety is assessed for essential services without independent access and when verifiable pre-deployment evidence would be required.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-10-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-10-07-OA-Q15-takesSectionVOList-4-Q": {
+    "text": "Asked about capability-based safety thresholds and contingency arrangements for cross-border AI-enabled cyber incidents.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-10-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-10-07-WA-Q23-takesSectionVOList-104-Q": {
+    "text": "Asked about sensitive family-record sharing, unfair profiling and privacy safeguards in child welfare risk algorithms.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-10-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-10-07-WA-Q23-takesSectionVOList-104-A": {
+    "text": "Confirmed the current SAFER algorithm does not use AI. Case information sharing is subject to existing legal and policy safeguards; any future analytics or AI expansion would have safeguards and human oversight.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-10-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-10-07-WA-Q26-takesSectionVOList-107-Q": {
+    "text": "Asked how many of over 500 Commission reports were ineligible for action and why.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-10-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-10-07-WA-Q26-takesSectionVOList-107-A": {
+    "text": "Reported more than 500 allegations from June 29 to August 31, 2026, with around 200 ineligible due to duplicates, unauthorized third-party reporting or falling outside five prioritized harms. Out-of-scope victims were referred to community partners.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=07-10-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-11-04-WANA-Q31-takesSectionVOList-35-Q": {
+    "text": "Asked whether autonomous replication across connected devices creates additional cyber risks and whether existing safeguards suffice.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=04-11-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-11-04-WANA-Q31-takesSectionVOList-35-A": {
+    "text": "Recognized potential additional risks but noted controlled research does not establish real-world propagation. Existing device security remains relevant; cited secure defaults, timely updates, Cybersecurity Labelling Scheme and SME security guidance.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=04-11-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-11-04-WANA-Q39-takesSectionVOList-41-Q": {
+    "text": "Asked whether mandatory reporting would be introduced for serious autonomous AI incidents and near misses.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=04-11-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-11-04-WANA-Q39-takesSectionVOList-41-A": {
+    "text": "Said existing data, cyber and critical-service incident requirements apply regardless of AI involvement but may miss near misses. IMDA and CSA studying targeted, proportionate additional reporting or information-sharing measures and international collaboration.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=04-11-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-SG-2026-11-04-WANA-Q40-takesSectionVOList-41-Q": {
+    "text": "Asked whether cybersecurity incident frameworks capture agentic near misses and whether standardized reporting and cross-agency sharing were under consideration.",
+    "source": "https://sprs.parl.gov.sg/search/#/fullreport?sittingdate=04-11-2026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BKHCN-1302-2026-A": {
+    "text": "Listed planned implementing decree, essential-area datasets, risk-system list and AI ethics circular. Expected three submissions in March 2026 and fund decree submission in July. Plans, not confirmation of issuance.",
+    "source": "https://mst.gov.vn/tra-loi-kien-nghi-cua-cu-tri-thanh-pho-ho-chi-minh-gui-toi-sau-ky-hop-thu-10-quoc-hoi-khoa-xv-197260311223125236.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BTTTT-229-2025-A": {
+    "text": "Cited Decree 147’s account verification, algorithm transparency and 24-hour content removal. Described under-16 account creation restrictions, subject to guardian registration provisions; planned AI scanning and cross-border removal targets.",
+    "source": "https://mst.gov.vn/bo-thong-tin-va-truyen-thong-tra-loi-kien-nghi-cua-cu-tri-tinh-hung-yen-gui-toi-truoc-ky-hop-thu-8-quoc-hoi-khoa-xv-197250205161025933.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BTTTT-231-2025-Q2-A": {
+    "text": "Reported planned unlawful-ad removals by Facebook, Google and TikTok, proactive AI screening and proposed enhanced influencer accountability and penalties under Advertising Law amendments.",
+    "source": "https://mst.gov.vn/bo-thong-tin-va-truyen-thong-tra-loi-kien-nghi-cua-cu-tri-tinh-long-an-gui-toi-truoc-ky-hop-thu-8-quoc-hoi-khoa-xv-197250206090319816.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BTTTT-233-2025-A": {
+    "text": "Cited advertising-law gaps and proposed tighter influencer disclosure and penalties. Described requested cross-border platform removal and proactive AI screening of unlawful ads.",
+    "source": "https://mst.gov.vn/bo-thong-tin-va-truyen-thong-tra-loi-kien-nghi-cua-cu-tri-tinh-ba-ria-vung-tau-gui-toi-truoc-ky-hop-thu-8-quoc-hoi-khoa-xv-197250205170717809.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BTTTT-234-2025-Q1-A": {
+    "text": "Cited Decree 147 verified accounts and repeat-violator suspension. Described removal of false ads and AI screening, proposed advertiser identity checks and advertising record retention.",
+    "source": "https://mst.gov.vn/bo-thong-tin-va-truyen-thong-tra-loi-kien-nghi-cua-cu-tri-thanh-pho-da-nang-gui-toi-truoc-ky-hop-thu-8-quoc-hoi-khoa-xv-197250206084621528.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BTTTT-237-2025-Q2-A": {
+    "text": "Cited phone or ID verification, verified posting and livestreaming, page-owner responsibility, verification marks, authority search tools, removal of unlawful ads within 24 hours and closure of frequent violators. Committed to enforcement.",
+    "source": "https://mst.gov.vn/bo-thong-tin-va-truyen-thong-tra-loi-kien-nghi-cua-cu-tri-tinh-an-giang-gui-toi-truoc-ky-hop-thu-8-quoc-hoi-khoa-xv-197250205161717188.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BTTTT-240-2025-A": {
+    "text": "Cited Decree 147 verified posting, algorithm disclosures, 24-hour removal and under-16 account creation restrictions subject to guardian registration. Described AI scanning, planned cross-border removal targets and public awareness.",
+    "source": "https://mst.gov.vn/bo-thong-tin-va-truyen-thong-tra-loi-kien-nghi-cua-cu-tri-tinh-soc-trang-gui-toi-truoc-ky-hop-thu-8-quoc-hoi-khoa-xv-197250205165648828.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BTTTT-644-2025-BUI-XUAN-THONG-A": {
+    "text": "Cited cybersecurity, information-security and domestic server requirements. Reported 2023 inspection found Zalo servers in Vietnam and planned further inspections of online providers processing user data.",
+    "source": "https://mst.gov.vn/bo-thong-tin-va-truyen-thong-tra-loi-chat-van-cua-dbqh-bui-xuan-thong-197250324094405362.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BTTTT-698-2025-A": {
+    "text": "Reported more than 16,900 offending sites blocked, including 3,206 scam sites, and a database of over 125,000 spoofed social-media scam sites. Described ISP coordination, warning portals and verification badges for government apps.",
+    "source": "https://mic.mediacdn.vn/639352410187198464/2025/3/27/1741768356855-174304318259078030768.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BTTTT-699-2025-A": {
+    "text": "Cited account verification, disclosure of offending account information and account suspension under Decree 147. Described proposed advertiser verification and review duties and automated unlawful-ad screening.",
+    "source": "https://mic.mediacdn.vn/639352410187198464/2025/3/27/1741768213159-17430444472361938404916.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BTTTT-700-2025-A": {
+    "text": "Cited existing personal-data and information-security requirements and domestic server rules in Decrees 147 and 53. Said Public Security Ministry was drafting personal-data legislation.",
+    "source": "https://mic.mediacdn.vn/639352410187198464/2025/3/27/1741769641631-1743045387252883008333.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BTTTT-701-2025-Q1-A": {
+    "text": "Cited Decree 147 and provincial false-information response centres. Said cross-border providers should use AI proactively to detect and block unlawful content, and urged interagency coordination on misinformation.",
+    "source": "https://mic.mediacdn.vn/639352410187198464/2025/3/27/1741768090103-1743044096670877965468.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BTTTT-704-2025-A": {
+    "text": "Cited Decree 147’s removal, account verification and algorithm transparency provisions. Described under-16 account creation restrictions, subject to guardian registration provisions, and reported cross-border removal compliance above 92%.",
+    "source": "https://mic.mediacdn.vn/639352410187198464/2025/3/27/1741769191023-17430461417331670950474.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BTTTT-705-2025-A": {
+    "text": "Cited account verification, 24-hour removal, algorithm transparency and under-16 account creation restrictions, subject to guardian registration provisions. Reported cross-border removal compliance above 92% and committed enforcement.",
+    "source": "https://mic.mediacdn.vn/639352410187198464/2025/3/27/1741769092895-17430446861181575611512.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BTTTT-709-2025-Q6-A": {
+    "text": "Reported 20 provinces and cities had established false-information response centres or functions. Described cross-border platform removal cooperation and digital literacy, and committed closer compliance and action on inappropriate influencer content.",
+    "source": "https://mic.mediacdn.vn/639352410187198464/2025/3/27/1741768747207-17430451501291134367554.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BVHTTDL-1284-2026-A": {
+    "text": "Cited Decree 147, Advertising Law and Decree 342 on verified accounts, repeated-violator suspension, identifiable advertising and truthful claims. Reported three fines and two warnings in 2025, total VND215 million.",
+    "source": "https://bvhttdl.gov.vn/tra-loi-kien-nghi-cua-cu-tri-tinh-dak-lak-ve-viec-tang-cuong-quan-ly-hoat-dong-quang-cao-tren-mang-xa-hoi.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BVHTTDL-3835-2025-A": {
+    "text": "Cited Advertising Law amendment effective January 1, 2026, including advertiser verification and disclosure, ad identification and monitoring. Described interagency inspections and directions to domestic and cross-border social networks.",
+    "source": "https://bvhttdl.gov.vn/tra-loi-kien-nghi-cua-cu-tri-tinh-long-an-nay-la-tinh-tay-ninh-ve-kien-nghi-xu-ly-nghiem-cac-hanh-vi-quang-cao-thuoc-thuc-pham-chuc-nang-20250805163056954.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BVHTTDL-3838-2025-A": {
+    "text": "Described new Article 15a advertiser verification, truthful endorsements, legal accountability and disclosure; revised Article 23 online-ad identification and monitoring. The amendment was to take effect January 1, 2026; sanction amendments were under consideration.",
+    "source": "https://bvhttdl.gov.vn/tra-loi-cu-tri-tinh-dong-thap-ve-kien-nghi-chan-chinh-cac-hoat-dong-quang-cao-thoi-phong-chat-luong-tran-lan-tren-cac-nen-tang-mang-xa-hoi-va-san-thuong-mai-dien-tu-20250806111634133.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BVHTTDL-3841-2025-A": {
+    "text": "Reported eight compliance documents directed to online platforms, demands for unlawful-content removal and 2,187 enforcement referrals in 2024 and first-half 2025. Reported over 2,200 websites blocked involving unlawful material, fraud, gambling or pornographic advertising.",
+    "source": "https://bvhttdl.gov.vn/tra-loi-kien-nghi-cua-cu-tri-tinh-ba-ria-vung-tau-nay-la-tp-ho-chi-minh-ve-viec-xu-ly-cac-thong-tin-xau-doc-sai-lech-tren-mang-xa-hoi-20250806101733557.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BVHTTDL-3874-2025-A": {
+    "text": "Cited advertising amendment effective January 1, 2026, requiring verification, ad identifiers and monitoring. Described compliance directions for domestic and cross-border platforms and planned consideration of sanction amendments.",
+    "source": "https://bvhttdl.gov.vn/tra-loi-kien-nghi-cua-cu-tri-cac-tinh-thanh-pho-ha-noi-binh-phuoc-nay-la-tinh-dong-nai-kien-giang-nay-la-tinh-an-giang-ve-co-che-xu-phat-nhung-nguoi-tham-gia-quang-cao-khi-noi-qua-ve-cong-dung-san-pham-20250806155144631.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BVHTTDL-4972-2026-Q5-A": {
+    "text": "Reported first-half 2026 aggregate VND105 million fines against one enterprise and three influencers, cooperation blocking 494 suspect domains, and engagement with Google, Meta and TikTok. Required proactive unlawful-ad review, blocking and removal.",
+    "source": "https://bvhttdl.gov.vn/tra-loi-kien-nghi-cua-cu-tri-thanh-pho-hai-phong-gui-toi-sau-ky-hop-thu-nhat-quoc-hoi-khoa-xvi.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BVHTTDL-4976-2026-Q2-A": {
+    "text": "Described Decree 147 detection, reporting and removal safeguards. Reported requiring TikTok to strengthen moderation, age classification and recommendation controls, restricting certain For You material for under-18s and excluding content from under-16 creators from For You.",
+    "source": "https://bvhttdl.gov.vn/tra-loi-kien-nghi-cua-cu-tri-tinh-cao-bang-gui-toi-sau-ky-hop-thu-nhat-quoc-hoi-khoa-xvi.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BVHTTDL-6900-2025-A": {
+    "text": "Reported efforts to enforce Decree 147, including removal engagement with Facebook, YouTube and TikTok, a blocking/removal rate above 92%, compliance workshops, and redirecting advertising towards verified channels.",
+    "source": "https://bvhttdl.gov.vn/Pages/chi-tiet.aspx?url=%2Ftra-loi-kien-nghi-cua-cu-tri-thanh-pho-ha-noi-ve-viec-quan-ly-chat-che-cac-luong-thong-tin-tren-mang-xa-hoi-20251225155512123.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BVHTTDL-6903-2025-A": {
+    "text": "Cited Cinema Law and Decree 131 on online film classification and displayed ratings. Described removal directions and studying strengthened cross-border film-provider responsibilities; did not announce generic game or UGC ratings duties.",
+    "source": "https://bvhttdl.gov.vn/tra-loi-kien-nghi-cua-cu-tri-tinh-tay-ninh-ve-viec-tang-cuong-kiem-duyet-va-quan-ly-chat-che-noi-dung-phim-anh-truoc-khi-phat-song-20251225151023738.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-BVHTTDL-880-2025-A": {
+    "text": "Cited existing advertising blocking and penalty rules. Described draft online advertising amendments and anticipated parliamentary consideration in May 2025; not then enacted.",
+    "source": "https://bvhttdl.gov.vn/Pages/chi-tiet.aspx?url=%2Ftra-loi-kien-nghi-cua-cu-tri-tp-ho-chi-minh-ve-cong-tac-quan-ly-hoat-dong-quang-cao-tren-mang-xa-hoi-20250305085629416.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-NA-102861-MTT-Q": {
+    "text": "Asked how AI governance would balance innovation, privacy, liability for harm and access for older and disabled users.",
+    "source": "https://quochoi.vn/tintuc/pages/tin-hoat-dong-cua-quoc-hoi.aspx?ItemID=102861",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-NA-102861-MTT-A": {
+    "text": "Said AI Law development prioritised data safety and risk management, citing protection of government secrets, ethics and risk classification. No specific allocation of civil liability was supplied in the official report.",
+    "source": "https://quochoi.vn/tintuc/pages/tin-hoat-dong-cua-quoc-hoi.aspx?ItemID=102861",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-NA-102871-NPT-Q": {
+    "text": "Asked how consistent sandbox principles would be coordinated across ministries and sectors.",
+    "source": "https://quochoi.vn/tintuc/Pages/tin-hoat-dong-cua-quoc-hoi.aspx?ItemID=102871",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-NA-102871-NPT-A": {
+    "text": "Described controlled-testing framework provisions on scope, location, topics, duration, organizer liability exemptions, participant protections and sector-specific detail.",
+    "source": "https://quochoi.vn/tintuc/Pages/tin-hoat-dong-cua-quoc-hoi.aspx?ItemID=102871",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-NA-102871-PVH-Q": {
+    "text": "Asked about AI-generated fraud and impersonation, and student use of AI for assignments.",
+    "source": "https://quochoi.vn/tintuc/Pages/tin-hoat-dong-cua-quoc-hoi.aspx?ItemID=102871",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-NA-102871-PVH-A": {
+    "text": "Referred to distinct responsibilities of developers, deployers and users under AI law and implementing decrees, stated AI-generated content must be labelled and emphasized parental engagement.",
+    "source": "https://quochoi.vn/tintuc/Pages/tin-hoat-dong-cua-quoc-hoi.aspx?ItemID=102871",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-NA-102871-SIMA-Q": {
+    "text": "Asked how young users and pupils would be protected, with appropriate access and safeguards against AI dependency.",
+    "source": "https://quochoi.vn/tintuc/Pages/tin-hoat-dong-cua-quoc-hoi.aspx?ItemID=102871",
+    "basis": "Reviewed primary source"
+  },
+  "V24-VN-NA-102871-SIMA-A": {
+    "text": "Said AI risks were classified high, medium and low and safeguards developed. Personally favoured limiting AI use at lower school levels, noting age-dependent needs; not a binding restriction.",
+    "source": "https://quochoi.vn/tintuc/Pages/tin-hoat-dong-cua-quoc-hoi.aspx?ItemID=102871",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-COMMITTEE-122104601X01120260526-117-118-Q": {
+    "text": "Asked how youth smartphone and social-media dependency and online harms would be addressed.",
+    "source": "https://kokkai.ndl.go.jp/txt/122104601X01120260526/117",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-COMMITTEE-122104601X01120260526-117-118-A": {
+    "text": "Confirmed expert discussion proposed service-specific risk assessment, feature restrictions, protection and age disclosures, with measures for providers to be considered with other ministries after report. No mandate adopted.",
+    "source": "https://kokkai.ndl.go.jp/txt/122104601X01120260526/118",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-COMMITTEE-122104601X01120260526-119-120-Q": {
+    "text": "Asked for immediate literacy education while legislation is considered.",
+    "source": "https://kokkai.ndl.go.jp/txt/122104601X01120260526/119",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-COMMITTEE-122104601X01120260526-119-120-A": {
+    "text": "Confirmed school materials on avoiding online trouble and outreach lessons for students and parents, coordinated across ministries. Existing education initiatives, not new provider duties.",
+    "source": "https://kokkai.ndl.go.jp/txt/122104601X01120260526/120",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-COMMITTEE-122104601X01120260526-71-72-Q": {
+    "text": "Asked about technical age-verification methods and avoiding overcollection of data.",
+    "source": "https://kokkai.ndl.go.jp/txt/122104601X01120260526/71",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-COMMITTEE-122104601X01120260526-71-72-A": {
+    "text": "Identified carrier-held data, operating-system functions and My Number as possible Japanese options; expert panel would consider efficacy, privacy and security. No compulsory method selected.",
+    "source": "https://kokkai.ndl.go.jp/txt/122104601X01120260526/72",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-COMMITTEE-122104601X01120260526-73-74-Q": {
+    "text": "Asked how government and platforms should prevent rights-infringing content instead of relying solely on removal.",
+    "source": "https://kokkai.ndl.go.jp/txt/122104601X01120260526/73",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-COMMITTEE-122104601X01120260526-73-74-A": {
+    "text": "Cited accelerated removal and transparency under the Information Distribution Platform Act. Expert group launched in May to examine preventive responses and roles, considering freedom of expression; no preventive duty adopted.",
+    "source": "https://kokkai.ndl.go.jp/txt/122104601X01120260526/74",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-COMMITTEE-122114601X00820260519-103-104-Q": {
+    "text": "Asked for service-specific age requirements, disclosures and age confirmation.",
+    "source": "https://kokkai.ndl.go.jp/txt/122114601X00820260519/103",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-COMMITTEE-122114601X00820260519-103-104-A": {
+    "text": "Described expert proposals for public risk assessments, feature restrictions, protection and appropriate-age reasoning. Noted provider use of AI and reports to identify underage accounts and overseas approaches. No mandated threshold or method.",
+    "source": "https://kokkai.ndl.go.jp/txt/122114601X00820260519/104",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-COMMITTEE-122114601X00820260519-105-106-Q": {
+    "text": "Asked about combined operating-system parental controls and filtering.",
+    "source": "https://kokkai.ndl.go.jp/txt/122114601X00820260519/105",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-COMMITTEE-122114601X00820260519-105-106-A": {
+    "text": "Explained existing mobile-carrier youth confirmation and filtering duties, OS controls for viewing, posting, spending and time, and expert proposal to consider technical protections similar to carrier filtering. Not enacted.",
+    "source": "https://kokkai.ndl.go.jp/txt/122114601X00820260519/106",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-SHUGIIN-000222120260710025-184-185-Q": {
+    "text": "Raised youth victimization linked to social networks and asked about protective measures.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/000222120260710025.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-SHUGIIN-000222120260710025-184-185-A": {
+    "text": "Reported SNS-linked child sexual victimization rising, with younger victims. Described police consultation, referral and protection. Broader offense statistics are not SNS-specific.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/000222120260710025.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-SHUGIIN-000222120260710025-193-194-Q": {
+    "text": "Cited Roblox and requested cross-government work on youth online safety.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/000222120260710025.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-SHUGIIN-000222120260710025-193-194-A": {
+    "text": "Cited existing interministerial youth internet roadmap and follow-up, and consideration of Personal Information Protection Commission and Digital Agency expertise on effective age assurance. No confirmed new membership or requirement.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/000222120260710025.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-SHUGIIN-000222220261023002-163-164-Q": {
+    "text": "Asked about the scope, process and participation in government review of AI Act.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/000222220261023002.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-SHUGIIN-000222220261023002-163-164-A": {
+    "text": "Confirmed planned expert working group, including AI companies and legal and technical experts, to consider criteria and possible hearings or public comments if needed. No fixed consultation date or deadline.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/000222220261023002.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-SHUGIIN-000222220261023002-217-218-Q": {
+    "text": "Asked about unexpected AI behavior and addressing emerging risks under existing AI legislation.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/000222220261023002.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-SHUGIIN-000222220261023002-217-218-A": {
+    "text": "Confirmed concern and planned review by expert working group. Referred to existing investigation, advice and information functions and cybersecurity coordination; no new binding powers enacted.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/000222220261023002.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-SHUGIIN-000222220261023002-261-262-Q": {
+    "text": "Asked about safety and risk from open-weight AI models.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/000222220261023002.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-SHUGIIN-000222220261023002-261-262-A": {
+    "text": "Declined assessment of specific country vendors. Noted potential errors, bias and inappropriate content and cited AISI evaluation guidance, harmful-output controls and fairness tools.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/000222220261023002.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-SHUGIIN-000222220261023002-58-59-Q": {
+    "text": "Asked about AI Safety Institute staffing and capability to evaluate model risks.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/000222220261023002.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-SHUGIIN-000222220261023002-58-59-A": {
+    "text": "Reported institute expanded from 30 to 60 staff, cybersecurity evaluation and publication of results. Described next-fiscal-year target of 100 staff subject to budget request, UK cooperation and defensive research support.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/000222220261023002.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-SHUGIIN-000422220261023002-118-119-Q": {
+    "text": "Asked how growing AI capability and unexpected behavior would be addressed in legislation.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/000422220261023002.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-SHUGIIN-000422220261023002-118-119-A": {
+    "text": "Recognised risks from unexpected high-performance AI behavior and proposed expert working group review of AI Act and associated law to address more complex and serious risks. No new powers enacted.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/000422220261023002.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-SHUGIIN-001822220261014003-282-283-Q": {
+    "text": "Asked about capability of the AI Safety Institute to evaluate high-performance models.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/001822220261014003.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-SHUGIIN-001822220261014003-282-283-A": {
+    "text": "Reported 60-plus staff by September, high-performance model cybersecurity and guardrail reviews begun in summer, and need for improvement requests and published results where rights are at risk. Planned UK cooperation and wider risk scope.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/001822220261014003.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-SHUGIIN-001822220261014003-284-285-Q": {
+    "text": "Asked about evaluation targets and the institute’s staffing and funding.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/001822220261014003.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-JP-SHUGIIN-001822220261014003-284-285-A": {
+    "text": "Said budget request aimed at 100 AISI staff, conditional on approval. Evaluation and publication would begin with available models and build a track record; no numerical quota specified.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/001822220261014003.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053474-1024-1033-Q": {
+    "text": "Cha Gyu-geun asked about a dedicated industry code for cash transactions in game items/money and unobserved trading via Discord or open chat.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&facetMeetingYear=2025&conferNum=N053474&seq=1024",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053474-1024-1033-A": {
+    "text": "National Tax Service Commissioner Lim Gwang-hyeon agreed a dedicated industry code was needed and said the agency would pursue it; agreed to examine informal transactions.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&facetMeetingYear=2025&conferNum=N053474&seq=1024",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053474-1034-1045-Q": {
+    "text": "Cha Gyu-geun asked about unresolved domestic adoption of ICD-11 gaming-disorder classification and the President’s statement on addiction.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&facetMeetingYear=2025&conferNum=N053474&seq=1034",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053474-1034-1045-A": {
+    "text": "National Data Commissioner Ahn Hyeong-jun said the public-private consultative body remained active, and the agency would proceed according to its conclusions while preparing ICD-11 implementation.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&facetMeetingYear=2025&conferNum=N053474&seq=1034",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053483-1000-1007-Q": {
+    "text": "Son Sol raised concern over the lack of mobile-game spending caps comparable to youth PC-online-game spending caps, gacha addiction, hate speech, and accountability following private-sector delegation of classification.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&facetMeetingYear=2025&conferNum=N053483&seq=1000",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053483-1000-1007-A": {
+    "text": "GRAC Chair Seo Tae-geon pledged close monitoring, rigorous statutory post-market oversight, stronger education and collaboration with public and private organizations.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&facetMeetingYear=2025&conferNum=N053483&seq=1000",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053483-14-15-Q": {
+    "text": "Min Hyeong-bae requested the foreign-game-company domestic-representative roster and comparison with firms previously subject to corrective action. He queried whether smaller problematic firms were excluded by the thresholds.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&facetMeetingYear=2025&conferNum=N053483&seq=14",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053483-326-329-Q": {
+    "text": "Kim Seung-su queried delayed remediation by foreign games, particularly Chinese firms, and urged enforceable domestic representative duties.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&facetMeetingYear=2025&conferNum=N053483&seq=326",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053483-326-329-A": {
+    "text": "GRAC Chair Seo Tae-geon said omissions or false probability disclosures prompt a corrective request first; blocking follows unresolved cases and the administrative procedure takes around three months. He agreed to improve implementation.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&facetMeetingYear=2025&conferNum=N053483&seq=326",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053491-1252-1254-Q": {
+    "text": "Committee Chair Choi Min-hee asked whether high-performance model safety threshold was 10^26 floating point operations and challenged why higher than EU; requested review.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&facetMeetingYear=2025&conferNum=N053491&seq=1252",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053491-1252-1254-A": {
+    "text": "Minister Bae confirmed 10^26 criterion at drafting stage. No substantive response to comparison or review request in this segment.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&facetMeetingYear=2025&conferNum=N053491&seq=1252",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053491-220-223-Q": {
+    "text": "Kim Jang-gyeom urged MSIT to address politically manipulated AI content and inadequate cross-ministry coordination.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&facetMeetingYear=2025&conferNum=N053491&seq=220",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053491-220-223-A": {
+    "text": "Minister Bae stated MSIT’s AI office had newly created AI Safety and Trust Policy and AI Safety and Trust Support divisions; argued trust and safety are essential to industry development.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&facetMeetingYear=2025&conferNum=N053491&seq=220",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053491-24-33-Q": {
+    "text": "Lee Sang-hwi requested safeguards against AI-generated false information and political manipulation.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&facetMeetingYear=2025&conferNum=N053491&seq=24",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053491-24-33-A": {
+    "text": "Deputy PM and MSIT Minister Bae Kyung-hoon agreed safeguards are necessary; said the AI Safety Institute conducts deepfake-prevention R&D, while AI technical progress and AI Basic Act safety/trust provisions must be developed in tandem.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&facetMeetingYear=2025&conferNum=N053491&seq=24",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053491-366-373-Q": {
+    "text": "Park Chung-kwon asked why harmful AI manipulation was not in the high-impact AI category under the draft Basic Act decree and sought a review.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&facetMeetingYear=2025&conferNum=N053491&seq=366",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053491-366-373-A": {
+    "text": "Minister Bae noted implementing legislation was still being specified and agreed to review and report back; he did not confirm inclusion.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&facetMeetingYear=2025&conferNum=N053491&seq=366",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053491-475-488-Q": {
+    "text": "Committee Chair Choi Min-hee challenged the draft machine-readable-only watermark approach and called for a human-recognizable label.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&facetMeetingYear=2025&conferNum=N053491&seq=475",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053491-475-488-A": {
+    "text": "Vice Minister Ryu Je-myeong said technical standards balanced industry burdens and consumer protection, confirmed machine-readable standards and agreed to reconsider; Minister Bae concurred with the need to identify deceptive videos.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&facetMeetingYear=2025&conferNum=N053491&seq=475",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053491-898-904-Q": {
+    "text": "Kim Woo-young asked about risks of loss of control over AI systems and proposed South Korea champion an international AI safety body. Chair Choi sought clarity on timelines and risks.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&facetMeetingYear=2025&conferNum=N053491&seq=898",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053491-898-904-A": {
+    "text": "Minister Bae acknowledged the potential danger, emphasized immediate misuse and deepfake mitigation alongside future research and international AI ethics activities, but offered no timeline.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&facetMeetingYear=2025&conferNum=N053491&seq=898",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053662-193-194-S": {
+    "text": "Kim Seong-hoe endorsed gaming industry promotion alongside consumer protection, transparency and fairness of randomized items and stronger game terms to prevent sexual harassment and online bullying.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95+%EC%95%84%EC%9D%B4%ED%85%9C&facetMeetingYear=2025&conferNum=N053662&seq=193",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053879-1222-1227-Q": {
+    "text": "Lee Ju-hee asked media regulator chair candidate about mitigating selective exposure, echo chambers and AI-driven distortion of democratic debate.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&facetMeetingYear=2025&conferNum=N053879&seq=1222",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053879-1222-1227-S": {
+    "text": "Chair nominee Kim Jong-cheol acknowledged risks to media sovereignty and democratic discussion, supporting measures against AI-generated disinformation and calling recent legislative steps timely.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&facetMeetingYear=2025&conferNum=N053879&seq=1222",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053879-1708-1709-Q": {
+    "text": "Kim Woo-young called for preemptive and swift response systems to illegal platform content, raising child sexual abuse and deepfake harms on messaging platforms.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&facetMeetingYear=2025&conferNum=N053879&seq=1708",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053879-1708-1709-S": {
+    "text": "Chair nominee Kim Jong-cheol pledged a user-protection approach and zero tolerance for dissemination of drug and child-sex-crime related information.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&facetMeetingYear=2025&conferNum=N053879&seq=1708",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054507-76-83-Q": {
+    "text": "Park Jie-won asked the science minister about concerns over catastrophic global impacts of AI misuse and inquiry into mitigation research.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&facetMeetingYear=2026&conferNum=N054507&seq=76",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054507-76-83-A": {
+    "text": "Minister Bae acknowledged misuse could pose risks around the world and said MSIT placed substantial emphasis on safety and trust under the AI Basic Act.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EC%95%88%EC%A0%84&facetMeetingYear=2026&conferNum=N054507&seq=76",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-054774-114-121-Q": {
+    "text": "Advocated restoring sexuality and human-rights education funding to prevent youth deepfake sexual offenses.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-054774-114-121-A": {
+    "text": "Acting Gender Equality Minister Shin Young-sook cited programme duplication and said funding could be reconsidered if necessary, with review of nonduplicative programming and education for children and teens. No confirmed funding restoration.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-054774-240-253-Q": {
+    "text": "Asked about the ministry's role in securing Telegram youth-protection officers and proactive removal, and argued for coordination with domestic and foreign platforms.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-054774-240-253-A": {
+    "text": "Acting Minister Shin Young-sook said ministry serves as interagency secretariat, the digital sex-crime center supported 102 Telegram removals, and platform cooperation occurs through KCC. Ministry sets harmful-media standards and asks other departments for action.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-054774-38-47-Q": {
+    "text": "Asked about the amended victim-protection law, its implementing decree and funding.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-054774-38-47-A": {
+    "text": "Acting Minister Shin Young-sook confirmed April commencement and public consultation on implementing decree; the proposed funding increase was not secured. Pledged work on prevention and victim-centre capacity.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-054774-60-63-Q": {
+    "text": "Asked why youth counselling rose while recovery camp attendance fell and requested stronger parental consent to treatment.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-054774-60-63-A": {
+    "text": "Acting Minister Shin Young-sook said guardians receive notices but follow-through remains low. Pledged work on increasing consent and reporting to the member; no new mandatory platform controls.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-054799-837-852-Q": {
+    "text": "Asked about data and privacy practices at DeepSeek, ChatGPT and Gemini.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-054799-837-852-A": {
+    "text": "PIPC Chair Ko Hak-soo cited prior ChatGPT inspection and opt-out improvements, and said DeepSeek concerns included limited transparency on prompts, personal data, recipients and use purposes. Agreed broader review and cooperation with parliament.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-054828-1398-1412-Q": {
+    "text": "Raised duplicative labeling, risk, data-quality and information duties across ministries, regulators and the AI Safety Institute.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-054828-1398-1412-A": {
+    "text": "Vice Minister Kang Do-hyun confirmed guideline concerns sent to National AI Committee for coordination. Institute head Kim Myung-joo described early foreign-model evaluations under consideration with OpenAI and Google. No comprehensive evaluation commitment.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N052913-1745-1762-Q": {
+    "text": "Asked Google Korea about election deepfake safeguards and election commission cooperation.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N052913-1745-1762-S": {
+    "text": "Google representative Kim Kyung-hoon confirmed commission contact and committed to act on removal requests for unlawful deepfakes; distinguished review requests from removal requests. No verified removal tally.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053139-1494-1505-Q": {
+    "text": "Questioned broad high-impact classification and undifferentiated developer and user obligations, as well as global watermarking standards.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053139-1494-1505-S": {
+    "text": "Nominee Bae Kyung-hoon said the high-impact AI definition must be clear and detailed categories were being checked; did not substantively answer global watermark compatibility.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053139-503-508,1067-Q": {
+    "text": "Asked about AI Basic Act penalties and high-impact definitions.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053139-503-508,1067-S": {
+    "text": "Nominee Bae Kyung-hoon favoured clearer high-impact definitions, emphasized misuse and identified administrative fines as an industry concern. Said postponing fines may be possible without statutory amendment, not a blanket penalty suspension.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053215-1266-1269-Q": {
+    "text": "Asked whether authorities coordinate on user-rights safeguards in AI Basic Act follow-up amendments.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053215-1266-1269-A": {
+    "text": "Vice Minister Ryu Je-myung agreed safeguards were needed and pledged to check coordination and cooperate. Did not confirm coordination had occurred.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053237-50-54-S": {
+    "text": "Committee staff reviewed bills exempting all-ages games from identity authentication and requiring detailed loot-box disclosures and player records. Flagged privacy, burden and trade-secret concerns; legislator cautioned against compulsory three-year retention. No adopted legislation.",
+    "source": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=55221",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053408-28-33-Q": {
+    "text": "Asked about potential misunderstanding from deleting knowing-intent wording in proposed legislation on facilitating child sexual exploitation.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053408-28-33-A": {
+    "text": "Minister Won Min-kyung clarified criminal intent remained necessary; deletion was intended to avoid misunderstanding over higher investigative proof burdens. Agreed public explanation. Committee-stage proposal, not final law.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053684-11-18-Q": {
+    "text": "Requested stronger authentication and privacy in youth media-use diagnostics, tailored recovery programmes and experiential digital and AI education.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053684-11-18-A": {
+    "text": "Minister Won Min-kyung recognized funding needs for staff and privacy security, supported improved youth AI education facilities and said programme expansion and future budgets would be considered. No specific measures adopted.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053684-44-47-Q": {
+    "text": "Asked about staffing for proactive monitoring of open-chat exploitation material, removal and victim-identifying information support.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053684-44-47-A": {
+    "text": "Minister Won Min-kyung identified further staffing needs at central and regional digital sex-crime centres and an approximately KRW4 billion budget need, only partly included in budget. Concerns government victim services, not direct platform duties.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053879-1237-1246-Q": {
+    "text": "Argued generation-stage watermarking misses platforms and individual distributors and cited unlabelled synthetic clips on YouTube.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053879-1237-1246-S": {
+    "text": "Nominee Kim Jong-cheol considered additional platform distribution-stage labeling requirements to support user recognition and protect children and older people. No legislation proposed or adopted in the exchange.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053879-318-323-Q": {
+    "text": "Called for specific-law targeting of deceptive AI ads, stakeholder consultation and consideration of self-regulation rather than duplicative blanket obligations.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053879-318-323-S": {
+    "text": "Nominee Kim Jong-cheol agreed with the direction, pledged stakeholder coordination and said he would consider self-regulation. Not an implemented rule.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053879-765-773-Q": {
+    "text": "Questioned effectiveness of self-regulation, citing Australian penalties, and proposed integrated government response to youth SNS harms.",
+    "source": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=55991",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053879-765-773-S": {
+    "text": "Nominee Kim Jong-cheol advocated reasonable accountability and zero tolerance of youth harms, suggesting financial penalties within legal authority and integrated response. Did not endorse an enacted age ban or confirm a taskforce.",
+    "source": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=55991",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053905-200-205-Q": {
+    "text": "Asked whether AI Basic Act high-impact scope could extend to work allocation, evaluation, pay and management algorithms.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053905-200-205-A": {
+    "text": "Minister Bae Kyung-hoon said contexts infringing rights or life interests may be examined; Labour Minister Kim Young-hoon agreed coordination with MSIT. No definitive classification or company violation established.",
+    "source": "https://losi-open.nanet.go.kr/user/dataset/datasetView.do?category_cd=2&dataset_id=165",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053952-255-264-Q": {
+    "text": "Asked whether the nominee position had changed and how youth consultation informs a draft.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N053952&seq=255",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053952-255-264-A": {
+    "text": "Chair Kim Jong-cheol denied reversal, recognized children as rights holders and said initial drafting would reflect youth, expert, teacher, parent and other stakeholder views. No blanket age-ban endorsement.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N053952&seq=255",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053971-384-391-Q": {
+    "text": "Requested separate report on ministry response to allegations of game probability manipulation.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=10&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N053971&seq=384",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053971-384-391-A": {
+    "text": "Vice Minister Kim Young-soo agreed to provide a report but gave no substantive policy detail in the exchange.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=10&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N053971&seq=384",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N053997-17-20-S": {
+    "text": "Committee staff reviewed proposal on explanation rights, user-protection evaluation and AI dispute mediation. Acknowledged protection needs and business-burden considerations; bills referred for subcommittee review, not adopted.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EA%B3%A0%EC%98%81%ED%96%A5+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&srchQList%5B0%5D.srchDisp=%EA%B3%A0%EC%98%81%ED%96%A5+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EA%B3%A0%EC%98%81%ED%96%A5+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N053997&seq=17",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054019-243-246-Q": {
+    "text": "Requested ministries consider legislative restrictions on addictive algorithms and cited overseas under-16 risks.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054019&seq=245",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054019-243-246-A": {
+    "text": "Education Minister Choi Gyo-jin agreed to review, without committing to a draft or age threshold.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054019&seq=245",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054073-1581-1586-Q": {
+    "text": "Asked about real-time detection and removal of unlawful sexual content.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054073&seq=1581",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054073-1581-1586-S": {
+    "text": "Nominee Ko Gwang-heon said human verification is required before intervention under the legal system, legal backing could support AI review, and staffing and response needed improvement. Not automatic removal law.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EB%94%94%EC%A7%80%ED%84%B8+%EC%84%B1%EB%B2%94%EC%A3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054073&seq=1582",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054286-921-928-Q": {
+    "text": "Asked about youth wellbeing and potential social-media policy options.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054286&seq=921",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054286-921-928-S": {
+    "text": "Nominee Han Seong-sook advocated social discussion including young people and their rights, and agreed to examine options. Did not endorse a blanket ban or specific age threshold.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054286&seq=921",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054355-26-S": {
+    "text": "Identified protection of children and adolescents from negative AI chatbot effects as committee priority alongside digital sexual-crime victim support and legislative and budget progress.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchDisp=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=AI+%EC%B1%97%EB%B4%87&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054355&seq=26",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054413-1138-1145-Q": {
+    "text": "Asked for stronger response to youth overdependence and platform algorithm harms.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054413&seq=1142",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054413-1138-1145-A": {
+    "text": "Education Minister Choi Gyo-jin described a September voluntary no-smartphone schools pilot, guidance on rules and autonomous controls, and possible national expansion after pilot. Did not adopt platform penalties or a national ban.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054413&seq=1142",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054594-1462-1471-Q": {
+    "text": "Raised allegations about paid random-item odds disclosure by Roblox and asked for scrutiny of overseas compliance and stronger sanctions and redress.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=10&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054594&seq=1466",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054594-1462-1471-A": {
+    "text": "FTC Chair Ju Byung-ki recognised weak sanctions under old e-commerce law and described a prepared amendment for turnover-appropriate surcharges. No Roblox-specific violation or investigation established.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=10&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054594&seq=1466",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054602-134-137-Q": {
+    "text": "Challenged non-high-impact classification of triage AI and gaps in self-assessment and affected-person safeguards.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EA%B3%A0%EC%98%81%ED%96%A5+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&srchQList%5B0%5D.srchDisp=%EA%B3%A0%EC%98%81%ED%96%A5+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EA%B3%A0%EC%98%81%ED%96%A5+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054602&seq=136",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054602-134-137-A": {
+    "text": "Minister Bae Kyung-hoon cited ten high-impact categories and an improvement team and pledged review of clinical intervention and impact criteria. No confirmed reclassification or registration duty.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EA%B3%A0%EC%98%81%ED%96%A5+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&srchQList%5B0%5D.srchDisp=%EA%B3%A0%EC%98%81%ED%96%A5+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EA%B3%A0%EC%98%81%ED%96%A5+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054602&seq=136",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054602-218-224-Q": {
+    "text": "Asked about incident response, safety evaluation capability and funding.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EA%B3%A0%EC%98%81%ED%96%A5+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&srchQList%5B0%5D.srchDisp=%EA%B3%A0%EC%98%81%ED%96%A5+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EA%B3%A0%EC%98%81%ED%96%A5+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054602&seq=136",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054602-218-224-A": {
+    "text": "Minister Bae Kyung-hoon acknowledged need for more institute funding and staff and described planned December safety ecosystem masterplan. No specific funding share adopted or proof the masterplan had been delivered.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EA%B3%A0%EC%98%81%ED%96%A5+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&srchQList%5B0%5D.srchDisp=%EA%B3%A0%EC%98%81%ED%96%A5+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EA%B3%A0%EC%98%81%ED%96%A5+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054602&seq=136",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054602-226-233-Q": {
+    "text": "Asked about AI controllability and international safety cooperation.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EA%B3%A0%EC%98%81%ED%96%A5+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&srchQList%5B0%5D.srchDisp=%EA%B3%A0%EC%98%81%ED%96%A5+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EA%B3%A0%EC%98%81%ED%96%A5+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054602&seq=226",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054602-226-233-A": {
+    "text": "Minister Bae Kyung-hoon supported human control mechanisms, including kill switches, and international coordination; agreed to consider proposals under AI Basic Act. No mandatory kill-switch rule or treaty announced.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EA%B3%A0%EC%98%81%ED%96%A5+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&srchQList%5B0%5D.srchDisp=%EA%B3%A0%EC%98%81%ED%96%A5+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EA%B3%A0%EC%98%81%ED%96%A5+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054602&seq=227",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054660-1058-1075-Q": {
+    "text": "Asked about illegal cash conversion in previously rated games and repeat enforcement.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=10&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054660&seq=299",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054660-1058-1075-A": {
+    "text": "GRAC chair Seo Tae-geon cited past referrals, 2023 rating cancellations and continued risks in previously rated games, and committed targeted inspection and reporting.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=10&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054660&seq=299",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054660-1294-1313-Q": {
+    "text": "Asked about previously cancelled games re-registering and delayed monitoring.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=10&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054660&seq=299",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054660-1294-1313-A": {
+    "text": "GRAC Chair Seo Tae-geon recognised limits of initial intervention through checklist-based self-rating, agreed delays were inappropriate, and pledged inspections and greater cooperation with self-rating providers.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=10&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054660&seq=299",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054660-299-302-Q": {
+    "text": "Argued disclosure alone was insufficient and requested stable specialist investigator capacity and report.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=10&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054660&seq=299",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054660-299-302-A": {
+    "text": "GRAC Chair Seo Tae-geon agreed to provide the requested follow-up. No budget or recruitment date confirmed.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=10&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054660&seq=299",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054660-304-311-Q": {
+    "text": "Questioned daily install threshold and repeated noncompliance by undesignated companies.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=10&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054660&seq=299",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054660-304-311-A": {
+    "text": "GRAC Chair Seo Tae-geon confirmed coverage of all games of a designated company and acknowledged no legal basis for special action against repeatedly warned overseas companies outside the regime. Committed consultation, not a new threshold.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=10&orgId=NAM&sort=score%3Adesc&srchDisp=%ED%99%95%EB%A5%A0%ED%98%95&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054660&seq=299",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054680-104-121-Q": {
+    "text": "Asked about counselling follow-up, lack of out-of-school youth gambling statistics, prevention and budget.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054680&seq=106",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054680-104-121-A": {
+    "text": "Minister Won Min-kyung agreed to investigate missing referral outcomes. Director Yun Se-jin reported recovery camps, police coordination, prevention and illegal-information monitoring. No new platform duty announced.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054680&seq=106",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054680-467-472-Q": {
+    "text": "Questioned Google Korea about handling and external sharing of official removal requests.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054680&seq=467",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054680-467-472-S": {
+    "text": "Google witness Yun Gu confirmed headquarters letter promising not to share Korean removal requests with a third party until underlying issues were resolved and prior ministry consultation if sharing resumed. Corporate commitment, not government decision.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054680&seq=468",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054706-1551-1556-Q": {
+    "text": "Raised low usage and accessibility of grooming safety app and requested earlier help and cross-ministry coordination.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054706&seq=531",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054706-1551-1556-A": {
+    "text": "Chair Kim Jong-cheol acknowledged limitations, pledged improvements and inclusion of grooming components in Cyber Safe Zone app, and committed to report. No direct platform duty or implementation date announced.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054706&seq=531",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054706-1673-1677-S": {
+    "text": "KOBACO acting president Eom Jeong-hwan confirmed keyword filters were insufficient and pledged contextual filtering and final verification. Product-level commitment, not general AI law.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054706&seq=1674",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054706-531-536-Q": {
+    "text": "Cited divergent youth feedback and asked about stronger platform protection responsibilities.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054706&seq=531",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054706-531-536-A": {
+    "text": "Chair Kim Jong-cheol described consultations with youth, parents and educators, viewed uniform restrictions as inappropriate and agreed with stronger platform responsibility and child rights-holder participation. No new law announced.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054706&seq=531",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054706-861-865-Q": {
+    "text": "Raised allegations of harmful recommendation exposure and requested oversight of overseas platforms and Meta improvements.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054706&seq=531",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054706-861-865-A": {
+    "text": "Commission chairs pledged efforts within legal powers and active reviews. No specific violation finding or new enforcement action confirmed.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054706&seq=531",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054706-990-993-Q": {
+    "text": "Asked about Google Play age ratings relative to Apple and the rating change for X.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054706&seq=990",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054706-990-993-S": {
+    "text": "Google witness Yun Gu said he had not seen the examples and would review; X witness Kathleen Lin could not speak for Google. No regulator finding or substantive government response.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054706&seq=991",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054706-994-997-Q": {
+    "text": "Argued overly detailed personal-data demands can delay interagency removal of exploitation and youth-harmful material.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054706&seq=994",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-COMMITTEE-N054706-994-997-A": {
+    "text": "Standards Commission Chair Ko Gwang-heon confirmed cooperation already occurs and agreed to address the concern. No new reporting standard or deadline.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054706&seq=995",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-PL-054744-14-17-Q": {
+    "text": "Asked whether AI Basic Act needed improvements, including public-data use without infringing privacy.",
+    "source": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=52760",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-PL-054744-14-17-A": {
+    "text": "Minister Ahn Duk-geun accepted gaps exist and agreed to cooperate with the legislator's office on legislation. No binding new rule.",
+    "source": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=52760",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-PL-N053371-482-483-Q": {
+    "text": "Advocated negative AI regulation and quicker feasibility-study exemptions for government procurement.",
+    "source": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=55381",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KR-PL-N053371-482-483-A": {
+    "text": "Deputy Prime Minister Koo Yun-cheol described efforts to exempt core AI or R&D projects or omit feasibility review for national-policy projects. Did not expressly commit to negative regulation.",
+    "source": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=55381",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-4-STARRED-279-Q": {
+    "text": "Asked about regulating online pornography, preventing child access, platform accountability and research on gender-based violence.",
+    "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS279_IvVr0r.pdf?source=lsapps",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-4-STARRED-279-A": {
+    "text": "Cited IT Act and IT Rules due diligence, significant messaging intermediaries' origin identification for specified offences, OTT age classification and adult age checks, CSAM blocking and parental filters. No specific research result supplied.",
+    "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS279_IvVr0r.pdf?source=lsapps",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-4-UNSTARRED-2274-Q": {
+    "text": "Asked about harmful and obscene posts, moderation, age restrictions, complaints and prospective rules.",
+    "source": "https://elibrary.sansad.in/items/b57205e2-afbf-47d9-9f4b-ef1a00cc5b27",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-4-UNSTARRED-2274-A": {
+    "text": "Cited IT Rules intermediary duties against unlawful and harmful content and Section 79 notices. Reported 18 OTT platforms blocked in March 2024 for obscene and vulgar content.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/7cf1e188-f86f-42b7-af7e-e30b693671cb/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-4-UNSTARRED-2944-Q": {
+    "text": "Asked for online harassment and deepfake complaint data and stronger enforcement, awareness and AI monitoring.",
+    "source": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU2944_WQzBrt.pdf?source=pqals",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-4-UNSTARRED-2944-A": {
+    "text": "Reported complaint categories, I4C intermediary notification designation and Sahyog notice portal, State/UT investigation responsibility and prevention measures. Did not provide full case-resolution breakdown or distinct deepfake metrics.",
+    "source": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU2944_WQzBrt.pdf?source=pqals",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-4-UNSTARRED-3048-Q": {
+    "text": "Requested ministry-level takedown notices to X and Meta, reasons, outcomes and free-speech safeguards.",
+    "source": "https://elibrary.sansad.in/items/23baf631-c229-48aa-a29b-1b6c6b755773",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-4-UNSTARRED-3048-A": {
+    "text": "Explained IT Rules due diligence and that appropriate central or state authorities issue takedown notices directly. Did not supply requested comprehensive notice list or ministry-level breakdown.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/72d6d702-f212-42ed-b8d7-33f25a4e6289/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-4-UNSTARRED-3091-Q": {
+    "text": "Asked about deepfake harms, mitigation, education and regulatory measures.",
+    "source": "https://elibrary.sansad.in/items/c5c3f077-8750-4a07-aeff-a2afd9e1958c",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-4-UNSTARRED-3091-A": {
+    "text": "Described existing IT Rules regulatory framework, stakeholder engagement and CERT-In cyber-awareness activities; acknowledged AI risks. No specific new enactment identified.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/54ea78b2-b1c8-49a9-a938-d6098b138ab3/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-4-UNSTARRED-3097-Q": {
+    "text": "Asked about stronger CSAM laws, platform reporting and takedown duties and Sahyog implementation.",
+    "source": "https://elibrary.sansad.in/items/cef09724-1574-4237-a613-4da349a94f7e",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-4-UNSTARRED-3097-A": {
+    "text": "Cited IT Act penalties, State police responsibility, Sahyog interoperability of authorized agencies and intermediaries, and international tipline-sharing through the National Cybercrime Reporting Portal. No new statutory duties announced.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/7080130b-7d0b-4caa-a46a-8e74bff6d8e1/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-4-UNSTARRED-3130-Q": {
+    "text": "Asked about AI sovereignty, deepfake case data, adverse effects and governance framework.",
+    "source": "https://elibrary.sansad.in/items/ea2cbcb8-1049-41c1-8f2c-d0bd48f7f753",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-4-UNSTARRED-3130-A": {
+    "text": "Acknowledged hallucination, bias, misinformation and deepfake risks; described Advisory Group developing India-specific framework, risk-based approach and CERT-In guidance. No specific new law confirmed.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/abb01c03-0d66-457c-a4e6-ca1d7060d3e6/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-4-UNSTARRED-5157-Q": {
+    "text": "Asked about gambling ads on social and streaming services, removals and tracking.",
+    "source": "https://elibrary.sansad.in/items/f01bf873-ae05-4482-8a28-4610d9d5a031",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-4-UNSTARRED-5157-A": {
+    "text": "Cited state betting jurisdiction, Union advisories to intermediaries and influencers against betting advertisements and surrogate promotions, and Section 79(3)(b) notifications to remove or disable access to such posts and links.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/44eb9160-e455-4a10-aa09-4bd5dabdeb96/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-4-UNSTARRED-5200-Q": {
+    "text": "Asked about youth addiction, financial exploitation, evidence and gaming-platform regulation.",
+    "source": "https://elibrary.sansad.in/items/ef7d71fd-e48b-44dd-b321-60d149bd71e6",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-4-UNSTARRED-5200-A": {
+    "text": "Cited state betting and gambling law, law-enforcement agency responsibilities and central support, plus advertising advisories against betting and surrogate ads. Did not present youth-specific study findings.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/7035ebf6-4f51-41f1-8bb1-1b69d5dc8fb2/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-5-UNSTARRED-1824-Q": {
+    "text": "Asked about fake videos, targeted misinformation, victim remedies, oversight and deepfake strategies.",
+    "source": "https://elibrary.sansad.in/items/01a7e58e-ca62-482d-ba61-aee65cb7dac9",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-5-UNSTARRED-1824-A": {
+    "text": "Cited government fact-checking, existing content laws and Section 69A blocking authority for specified interests. Described existing regulatory mechanisms, not a new oversight body.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/2963a1a8-fd14-484e-8da1-f8f7f61b9869/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-5-UNSTARRED-4005-Q": {
+    "text": "Asked about esports governance and pathways for development.",
+    "source": "https://elibrary.sansad.in/items/3a8db28a-9ba6-4f64-87cc-8e70054fb69a",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-5-UNSTARRED-4005-A": {
+    "text": "Said no national esports federation was then recognized by the ministry; promotion and development of individual sports disciplines is the responsibility of the relevant national sports federation.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/3b6da8a3-ccdd-4a41-bc8e-7f12697cc3d0/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-6-UNSTARRED-556-Q": {
+    "text": "Asked about safe AI governance, accountability and independent auditing.",
+    "source": "https://elibrary.sansad.in/items/266dfa39-e955-42d4-8909-a0e068080a44",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-6-UNSTARRED-556-A": {
+    "text": "Described eight selected Responsible AI projects under the IndiaAI mission, including bias mitigation, privacy-enhancing tools, explainability, governance testing and algorithm audit tools. Not a new compulsory audit regime.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/b109fd37-0c6b-4ca3-829a-36bf8b50f4cb/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-7-UNSTARRED-4877-Q": {
+    "text": "Asked about social-media impacts on students and educational institution guidelines.",
+    "source": "https://elibrary.sansad.in/items/9bfe04d5-57ac-4367-9149-83daf141a90d",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-7-UNSTARRED-4877-A": {
+    "text": "Cited UGC cyber-hygiene guidance and student physical and mental wellbeing guidelines. Said individual autonomous higher-education institutions establish appropriate device-use policies, not a uniform nationwide ban.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/f61116fd-1bf2-4e5c-978f-04554d95e03a/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-7-UNSTARRED-4902-Q": {
+    "text": "Asked whether schools should impose an under-16 smartphone restriction and related controls.",
+    "source": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4902_zUtO0N.pdf?source=pqals",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-7-UNSTARRED-4902-A": {
+    "text": "Cited PRAGYATA age-appropriate educational screen-time guidance and State/UT measures restricting school smartphone use. Did not announce a national under-16 smartphone ban.",
+    "source": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4902_zUtO0N.pdf?source=pqals",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-7-UNSTARRED-5348-Q": {
+    "text": "Asked about standard operating procedures to address regulatory ambiguities for social-media companies.",
+    "source": "https://elibrary.sansad.in/items/02e2b716-b8f0-429c-a0c7-01791cd84d56",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-7-UNSTARRED-5348-A": {
+    "text": "Described synthetic-information moderation requirements and appropriate technical measures; cited obligation to remove unlawful content within three hours of a qualifying court order or reasoned government intimation.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/4122c584-b493-49d4-b738-dfb5e9f4787e/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-7-UNSTARRED-6139-Q": {
+    "text": "Asked about social-media misinformation and government countermeasures.",
+    "source": "https://elibrary.sansad.in/items/b9c7fda0-ccb5-47e8-bf21-fb56889ff855",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-7-UNSTARRED-6139-A": {
+    "text": "Described existing legal and institutional mechanisms for misinformation, including government fact-checking and action on unlawful material under the statutory framework.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/ef62da6f-7c7e-457b-b503-4b323789f053/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-7-UNSTARRED-888-Q": {
+    "text": "Asked about trolling and protection of women on social-media platforms.",
+    "source": "https://elibrary.sansad.in/items/eaa7ac34-e59d-4f39-aeed-fe43d149eb32",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-7-UNSTARRED-888-A": {
+    "text": "Cited existing intermediary due diligence and online-harm reporting and enforcement mechanisms to protect users, including women. No new blanket platform prohibition announced.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/031d7ad0-c3c5-4c9c-9017-606becad2552/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-1645-Q": {
+    "text": "Asked about AI legislation to protect users and address associated risks.",
+    "source": "https://elibrary.sansad.in/items/2da87d54-3273-413d-8bb8-fbaaa93d31d9",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-1645-A": {
+    "text": "Described AI governance approach and IT Rules amendments for synthetic information, including technical safeguards and shortened removal and grievance timelines. Cited three-hour qualifying removal notices and two-hour special-category grievances.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/ef34c40f-cd57-41d8-be36-560a10872f7f/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-1669-Q": {
+    "text": "Asked about gaming industry growth, funding, infrastructure, startup and skill development.",
+    "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1669_Btzt3x.pdf?source=lsapps",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-1669-A": {
+    "text": "Described WAVES Bazaar, WaveX and IICT partnerships for marketplace engagement, incubation and skills. No confirmation of proposed single-window clearance or State-by-State policy list.",
+    "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1669_Btzt3x.pdf?source=lsapps",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-1725-Q": {
+    "text": "Asked about age-based social-media restrictions and protections for children.",
+    "source": "https://elibrary.sansad.in/items/8dd6e273-6a26-4e86-9272-464a90421420",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-1725-A": {
+    "text": "Cited IT Act, IT Rules and existing children’s cyber-safety safeguards and school guidelines. Did not establish a new universal age restriction.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/d5778867-b284-4dfc-9d5c-44284e976d38/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-1764-Q": {
+    "text": "Asked about increasing AI and deepfake use, safeguards and enforcement.",
+    "source": "https://elibrary.sansad.in/items/2a503a66-6fa6-49d5-8826-59ad5f07007a",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-1764-A": {
+    "text": "Described IT Act and IT Rules framework addressing synthetic audio, video and text, and government cyber-safety advisory and awareness initiatives. No further independent enforcement finding.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/230fcce5-18ac-48e1-a6f0-b18c2364fad8/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-2393-Q": {
+    "text": "Asked about recognition and promotion of esports and governing arrangements.",
+    "source": "https://elibrary.sansad.in/items/243c5fdd-2b5c-48fd-bf8a-9b5225fad322",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-2393-A": {
+    "text": "Cited National Sports Governance Act 2025 and Online Gaming Authority constituted under PROG Act with representation from the youth affairs and sports ministry. Distinguished sports administration and gaming oversight.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/a695a9ff-4932-4003-9c6b-fee4a70e3add/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-2907-Q": {
+    "text": "Asked about deepfake videos, government countermeasures and safety of users.",
+    "source": "https://elibrary.sansad.in/items/8e0ed9b3-faf8-49a2-bf4f-25a3b93dd5e0",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-2907-A": {
+    "text": "Cited IT Act and IT Rules framework for synthetic media and CERT-In advisory on deepfake risks, alongside public cyber-awareness programmes.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/83eacace-95a6-4676-aab3-2ea1640bf9af/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-2988-Q": {
+    "text": "Asked about AI auditing framework, standards and implementation.",
+    "source": "https://elibrary.sansad.in/items/b9720fe6-b571-4fd8-b6c2-f82fc77a2817",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-2988-A": {
+    "text": "Described AI governance pillars and accreditation framework for AI management-system certification under ISO/IEC 42001:2023, with certification bodies assessed against relevant international standards. Not a universal mandatory AI audit regime.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/ded02174-1061-41e3-8304-560122cceb00/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-3970-Q": {
+    "text": "Asked about regulating AI and countering misuse.",
+    "source": "https://elibrary.sansad.in/items/c97e3034-b372-4d18-b68b-3f2c6c6e16ac",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-3970-A": {
+    "text": "Described AI policy and existing governance, law-enforcement and cybercrime reporting mechanisms, including I4C and the financial fraud management system. No specific separate new AI law announced.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/94fed3da-a381-4b85-b577-3fa746af8ffa/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-3971-Q": {
+    "text": "Asked about fake and manipulated social-media content and protective action.",
+    "source": "https://elibrary.sansad.in/items/7b5de790-cad8-4577-ba95-f4685aad4431",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-3971-A": {
+    "text": "Cited existing IT Act and intermediary due-diligence framework for fake and manipulated material; law-enforcement responsibility primarily rests with State and UT authorities.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/4654f895-f783-4ad2-923d-880fed85cd30/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-603-Q": {
+    "text": "Asked about new social media rules and safeguards for users.",
+    "source": "https://elibrary.sansad.in/items/2188077f-4df7-4509-a7b2-abc27b17a908",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-603-A": {
+    "text": "Explained existing IT Act and Rules addressing harmful information and lawful government orders. Cited judicial decisions upholding statutory powers and availability of court challenges.",
+    "source": "https://elibrary.sansad.in/server/api/core/bitstreams/de1159ec-a83b-42ba-9ebc-c5759e6a6d93/content",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-680-Q": {
+    "text": "Asked about regulation and enforcement against obscene OTT content.",
+    "source": "https://www.sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU680_H3GWSO.pdf?source=lsapps",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-8-UNSTARRED-680-A": {
+    "text": "Reported disabling access to 50 OTT platforms for obscene content over the preceding two years under existing statutes. Did not provide requested specific three-year breakdown or announce new rules.",
+    "source": "https://www.sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU680_H3GWSO.pdf?source=lsapps",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-9-UNSTARRED-1418-Q": {
+    "text": "Asked about consumer protection measures against misleading interface practices on e-commerce platforms.",
+    "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU1418_cViLc0.pdf?source=lsapps",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-9-UNSTARRED-1418-A": {
+    "text": "Described dark-pattern consumer-protection measures and awareness programmes. This concerns e-commerce, not gaming-specific platform requirements.",
+    "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU1418_cViLc0.pdf?source=lsapps",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-9-UNSTARRED-1436-Q": {
+    "text": "Asked about age verification effectiveness, discrimination, rural and shared devices and safety-by-design measures.",
+    "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU1436_MZYKCN.pdf?source=lsapps",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-9-UNSTARRED-1436-A": {
+    "text": "Cited existing safeguards and broader 2021 NCPCR study and proposed December 2026 guidance. Did not supply specific age-verification accuracy, discriminatory effects or safety-by-design study findings.",
+    "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU1436_MZYKCN.pdf?source=lsapps",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-9-UNSTARRED-1609-Q": {
+    "text": "Asked about deceptive e-commerce interface practices and consumer safeguards.",
+    "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU1609_VepjlH.pdf?source=lsapps",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-9-UNSTARRED-1609-A": {
+    "text": "Described existing dark-pattern consumer-protection measures and awareness work. Substantially similar to a separate answer the same day; no gaming-specific requirement.",
+    "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU1609_VepjlH.pdf?source=lsapps",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-ANNEX185-UNSTARRED-1531-Q": {
+    "text": "Asked about child online harms including gaming and social media fraud.",
+    "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1531_Zluh3m.pdf?source=lsapps",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-ANNEX185-UNSTARRED-1531-A": {
+    "text": "Provided child-specific historical cybercrime statistics, including stalking, bullying and incidents through online games, and described central and state prevention and investigation measures.",
+    "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1531_Zluh3m.pdf?source=lsapps",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-ANNEX185-UNSTARRED-1578-Q": {
+    "text": "Asked about deepfakes, AI-generated online harms and protective measures.",
+    "source": "https://sansad.in/getFile/loksabhaquestions/annex/185/AU1578_SVZukG.pdf?source=pqals",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-ANNEX185-UNSTARRED-1578-A": {
+    "text": "Cited National Cybercrime Reporting Portal, including suspicious social-media links and deepfakes, and advisories on platform detection, labelling and removal of malicious synthetic media.",
+    "source": "https://sansad.in/getFile/loksabhaquestions/annex/185/AU1578_SVZukG.pdf?source=pqals",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-ANNEX186-UNSTARRED-1684-Q": {
+    "text": "Asked about age assurance, parental controls, online grooming, privacy, digital addiction and platform compliance.",
+    "source": "https://sansad.in/getFile/loksabhaquestions/annex/186/AU1684_r3g02c.pdf?source=pqals",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-ANNEX186-UNSTARRED-1684-A": {
+    "text": "Cited IT Act, IT Rules and existing intermediary duties addressing harmful content, plus public and school education measures. Did not supply a timetable for a new comprehensive national child-safety framework.",
+    "source": "https://sansad.in/getFile/loksabhaquestions/annex/186/AU1684_r3g02c.pdf?source=pqals",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-ANNEX187-UNSTARRED-1881-Q": {
+    "text": "Asked about monetised unlawful sexual content on digital platforms, minors' exposure and parental safeguards.",
+    "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1881_kRitdC.pdf?source=lsapps",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-ANNEX187-UNSTARRED-1881-A": {
+    "text": "Cited IT Act and IT Rules unlawful-content duties and ISP parental control filters and CSAM blocking. Reported 25 OTT platforms banned in 2025 for inappropriate content.",
+    "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1881_kRitdC.pdf?source=lsapps",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-ANNEX187-UNSTARRED-5904-Q": {
+    "text": "Asked whether national age-sensitive guidelines for children’s digital and social-media use were being considered.",
+    "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5904_Koq5vo.pdf?source=lsapps",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-ANNEX187-UNSTARRED-5904-A": {
+    "text": "Cited PRAGYATA’s age-appropriate educational screen-time recommendations, school cyber clubs, digital etiquette and teacher training. These are educational measures, not a binding platform restriction.",
+    "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5904_Koq5vo.pdf?source=lsapps",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-ANNEX188-UNSTARRED-1776-Q": {
+    "text": "Asked whether e-sports and other games must be determined or registered with the Online Gaming Authority.",
+    "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1776_mftRuj.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-ANNEX188-UNSTARRED-1776-A": {
+    "text": "Distinguished Authority-directed, e-sports and notified social-game determination requirements from registration of e-sports and notified categories under the Act and Rules, effective May 1, 2026.",
+    "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1776_mftRuj.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-272-329741-Q": {
+    "text": "Asked about education on grooming, bullying, privacy and reporting, Indian-language resources and teacher training.",
+    "source": "https://sansad.in/getFile/annex/272/AU978_Stb2Qd.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-272-329741-A": {
+    "text": "Cited National Curriculum Framework guidance on supervised Internet use, blocking inappropriate sites, cyber-safety education and teacher professional development, including training on social media and personal information.",
+    "source": "https://sansad.in/getFile/annex/272/AU978_Stb2Qd.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-272-329879-Q": {
+    "text": "Asked whether safeguards against exploitation of children’s images, information and monetised online presence were adequate.",
+    "source": "https://sansad.in/getFile/annex/272/AU1116_4Ei9Hs.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-272-329879-A": {
+    "text": "Cited existing child-protection and privacy framework and coordinated ministry, statutory body and caregiver awareness measures. Emphasized safety, dignity, privacy and best interests. No new specific monetisation standard announced.",
+    "source": "https://sansad.in/getFile/annex/272/AU1116_4Ei9Hs.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-ANNEX269-UNSTARRED-2295-Q": {
+    "text": "Asked why no binding independent audits, appeals, oversight and rights mechanisms existed for AI affecting citizens.",
+    "source": "https://sansad.in/getFile/annex/269/AU2295_SykZSX.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-ANNEX269-UNSTARRED-2295-A": {
+    "text": "Said AI Governance Guidelines are principle-based and rely on existing laws and sectoral oversight, introducing no new statutory audit or appeals mechanism. Stated a horizontal AI law was not required at that stage.",
+    "source": "https://sansad.in/getFile/annex/269/AU2295_SykZSX.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-ANNEX270-UNSTARRED-3636-Q": {
+    "text": "Asked about interventions on digital addiction and expansion of Tele-MANAS counselling.",
+    "source": "https://sansad.in/getFile/annex/270/AU3636_DMDuwb.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-ANNEX270-UNSTARRED-3636-A": {
+    "text": "Described existing digital-addiction counselling, referral to in-person services, specific training for counsellors and public awareness. Did not introduce binding provider duties.",
+    "source": "https://sansad.in/getFile/annex/270/AU3636_DMDuwb.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-9-UNSTARRED-960-Q": {
+    "text": "Asked about recognised esports, player protections and steps to support structured esports.",
+    "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU960_onLqqo.pdf?source=lsapps",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-LS-18-9-UNSTARRED-960-A": {
+    "text": "Reported no esports recognized under National Sports Governance Act 2025 and consequently no titles registered by OGAI. Cited determination under PROG Rules and safeguards against online money-game harms.",
+    "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU960_onLqqo.pdf?source=lsapps",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-267-312278-Q": {
+    "text": "Asked about stronger tech platform CSAM reporting and takedown obligations and Sahyog pilot status.",
+    "source": "https://sansad.in/getFile/annex/267/AU2456_YJY86S.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-267-312278-A": {
+    "text": "Cited IT Act and IT Rules, Sahyog interoperability, reporting and police coordination and government blocking of CSAM websites based on INTERPOL list. Did not announce new legislation.",
+    "source": "https://sansad.in/getFile/annex/267/AU2456_YJY86S.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-267-312359-Q": {
+    "text": "Asked about obscene material on social platforms and stronger laws.",
+    "source": "https://sansad.in/getFile/annex/267/AU2485_bQmRzU.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-267-312359-A": {
+    "text": "Cited existing law and regulatory action on obscene and vulgar material on OTT platforms violating applicable law and codes. No new enacted obligation announced.",
+    "source": "https://sansad.in/getFile/annex/267/AU2485_bQmRzU.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-267-313215-Q": {
+    "text": "Asked about proposed stronger regulations to address obscene content on social platforms and YouTube.",
+    "source": "https://sansad.in/getFile/annex/267/AU3270_znj7mm.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-267-313215-A": {
+    "text": "Cited existing IT Act and intermediary duties including government removal and disablement notices and existing action against violating content on social networks and OTT platforms.",
+    "source": "https://sansad.in/getFile/annex/267/AU3270_znj7mm.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-267-313903-Q": {
+    "text": "Asked about a separate deepfake law and whether current legislation is sufficient.",
+    "source": "https://sansad.in/getFile/annex/267/AU3898_wGwHGv.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-267-313903-A": {
+    "text": "Described existing IT Act and Rules and anti-cybercrime mechanisms, including national reporting portal, referral to enforcement agencies and 1930 helpline. No new separate deepfake law announced.",
+    "source": "https://sansad.in/getFile/annex/267/AU3898_wGwHGv.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-268-316521-Q": {
+    "text": "Asked whether India is developing indigenous technologies to detect and mitigate harmful deepfakes, including research collaborations.",
+    "source": "https://sansad.in/getFile/annex/268/AU2302_bYF7pj.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-268-316521-A": {
+    "text": "Described existing cybersecurity and safety legislation and institutions GAC, CERT-In and I4C, plus awareness programmes. Did not confirm a specific new statutory safeguard or independently verified deployment result.",
+    "source": "https://sansad.in/getFile/annex/268/AU2302_bYF7pj.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-270-320853-Q": {
+    "text": "Asked about policies to address bullying and cyberbullying and a comprehensive national survey of prevalence and impacts.",
+    "source": "https://sansad.in/getFile/annex/270/AU535_y2swef.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-270-320853-A": {
+    "text": "Cited existing NCPCR school bullying and cyberbullying guidance on reporting and prevention in schools, homes and cyberspaces, and recommendations for teachers and caregivers. No comprehensive survey result confirmed.",
+    "source": "https://sansad.in/getFile/annex/270/AU535_y2swef.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-271-326137-Q": {
+    "text": "Asked about child addictive design features and proposed age limits, time alerts and algorithmic transparency.",
+    "source": "https://sansad.in/getFile/annex/271/AU708_DnjeNG.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-271-326137-A": {
+    "text": "Cited existing online safety and intermediary framework and law-enforcement responsibilities. Did not confirm new age restrictions, screen-time alerts or specific recommender transparency duties.",
+    "source": "https://sansad.in/getFile/annex/271/AU708_DnjeNG.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-271-326155-Q": {
+    "text": "Asked about abusive and child-exploitation advertisements appearing across social platforms and action taken.",
+    "source": "https://sansad.in/getFile/annex/271/AU726_z9BSYX.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-271-326155-A": {
+    "text": "Cited existing content duties and November 2025 NCII standard operating procedure for victims, intermediaries and law enforcement, including intimate or morphed material shared without consent.",
+    "source": "https://sansad.in/getFile/annex/271/AU726_z9BSYX.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-271-326987-Q": {
+    "text": "Asked about reasonable age-related restrictions on children's social-media use.",
+    "source": "https://sansad.in/getFile/annex/271/AU1501_Iu16BY.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-271-326987-A": {
+    "text": "Described existing online safety framework and NCPCR cyber-safety and bullying-prevention guidance. Did not confirm a proposed general minimum social-media age or timeline.",
+    "source": "https://sansad.in/getFile/annex/271/AU1501_Iu16BY.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-271-327607-Q": {
+    "text": "Asked about support services and online-safety awareness for children, parents, teachers and caregivers.",
+    "source": "https://sansad.in/getFile/annex/271/AU2079_TSOqRp.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-271-327607-A": {
+    "text": "Cited existing child wellbeing and safety guidance, including school prevention of cyberbullying and online-safety education for children and stakeholders.",
+    "source": "https://sansad.in/getFile/annex/271/AU2079_TSOqRp.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-271-328482-Q": {
+    "text": "Asked about impact of social-media use on children’s wellbeing and potential under-16 restrictions.",
+    "source": "https://sansad.in/getFile/annex/271/AU2879_lrPhz0.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24-IN-RS-271-328482-A": {
+    "text": "Cited existing safety framework, school curriculum cybersecurity and educational resources and commitment to protect children online. Did not announce an under-16 platform ban.",
+    "source": "https://sansad.in/getFile/annex/271/AU2879_lrPhz0.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V24X-JP:House of Councillors:217:66-Q": {
+    "text": "Asked whether Information Distribution Platform Act and guidelines risk infringing freedom of expression.",
+    "source": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/217/syuh/s217066.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24X-JP:House of Councillors:217:66-A": {
+    "text": "Said providers determine removal under their own standards; Article 26 guidance illustrates departures from standards, not statutory removal obligations. Providers must exercise judgment with due regard to freedom of expression and may incur liability for unjustified removal.",
+    "source": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/217/touh/t217066.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24X-JP:House of Councillors:219:61-Q": {
+    "text": "Asked how government would respond to deepfake celebrity advertising impersonation.",
+    "source": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/219/syuh/s219061.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24X-JP:House of Councillors:219:61-A": {
+    "text": "Cited existing advertising, commercial transaction, unfair competition and platform laws, September 2025 digital-ad guidance and major-platform monitoring. Not presently considering new statutory measures or new guidance specifically on celebrity impersonation.",
+    "source": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/219/touh/t219061.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24X-JP:House of Representatives:217:109-Q": {
+    "text": "Asked about enforcement, repeat infringements, reporting and safeguards for minors in internet advertising.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a217109.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24X-JP:House of Representatives:217:109-A": {
+    "text": "Cited existing false-representation and specified-commercial-transaction laws, authority guidance and consumer reporting channels. Could not provide repeat-offense rates or average ad-removal time; did not recognize the stated EU-law premise.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/b217109.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24X-JP:House of Representatives:217:209-Q": {
+    "text": "Asked about psychological dependence on conversational generative AI and social impact.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a217209.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24X-JP:House of Representatives:217:209-A": {
+    "text": "Said relevant ministries would coordinate as needed to gather information on physical, mental and wider social impacts of excessive AI use and consider action. Cited AI Act and MEXT school AI guidance; no new mandatory restriction.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/b217209.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24X-JP:House of Representatives:217:31-Q": {
+    "text": "Asked about coordinated policy for manga, anime and gaming sectors.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a217031.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24X-JP:House of Representatives:217:31-A": {
+    "text": "Cited Cool Japan strategy and differentiated sector policies including METI creative-industry study. Said private business contractual conflicts should be resolved by parties; no new gaming regulation announced.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/b217031.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24X-JP:House of Representatives:217:84-Q": {
+    "text": "Asked how legislation addresses sexually explicit deepfake material and child safety.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a217084.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24X-JP:House of Representatives:217:84-A": {
+    "text": "Cited large-platform obligation to notify rights-infringement complainants whether action taken within prescribed time, subject to ministerial recommendations and orders. Did not establish child pornography law covers AI-generated imagery; defamation or insult depends on facts.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/b217084.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24X-JP:House of Representatives:219:155-Q": {
+    "text": "Asked about improving warnings against fraudulent social-media investment advertising.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a219155.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24X-JP:House of Representatives:219:155-A": {
+    "text": "Cited April 2025 anti-fraud package, targeted publicity by scam type and victim demographics, industry cooperation and user warnings. Could not isolate harm-reduction effects of publicity alone.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/b219155.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24X-JP:House of Representatives:219:201-Q": {
+    "text": "Asked about collecting and preserving downloadable games.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a219201.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24X-JP:House of Representatives:219:201-A": {
+    "text": "Said preserving games is important to media-arts promotion and government is studying scope and methods. National Diet Library is considering covered online content; no new mandatory publisher duty announced.",
+    "source": "https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/b219201.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24X-VN-NA-20251210-NGUYEN-MANH-HUNG-AI-EXPLANATION-S": {
+    "text": "Presented draft framework regulating AI outputs, use and risks, rather than internal models; described three risk tiers, prohibited uses, safety records for post-check without prior licensing and proposed liability measures. Draft explanation before adoption, not operative statutory text.",
+    "source": "https://mst.gov.vn/luat-tri-tue-nhan-tao-chi-dieu-chinh-dau-ra-va-hanh-vi-su-dung-tri-tue-nhan-tao-khong-can-tro-doi-moi-sang-tao-197251210180352652.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24X-VN-NA-20261030-NGUYEN-VAN-HUY-CHILD-S": {
+    "text": "Urged explicit platform accountability against grooming, threats, private imagery, AI impersonation and harmful content. Said parental supervision alone is insufficient and urged stranger-contact prevention and prompt harmful-content handling.",
+    "source": "https://suckhoedoisong.vn/bo-truong-bo-gddt-noi-gi-truoc-quoc-hoi-ve-doi-moi-thi-cu-sach-giao-khoa-169261031100723779.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24X-VN-NA-20261031-HOANG-MINH-SON-CHILD-S": {
+    "text": "Said government instructed ministries to complete legal documents clarifying responsibilities for student online protection, including telecom and online-service providers. Education ministry planned school-bullying policy changes; no deadline or enacted duty confirmed.",
+    "source": "https://baochinhphu.vn/tu-nam-hoc-2028-2029-se-cung-cap-mien-phi-sach-giao-khoa-cho-hoc-sinh-102261031110240579.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24X-VN-BKHCN-1285-2026-A": {
+    "text": "Described proposed controlled, time-limited sandbox for new digital products, services and business models in Digital Transformation Law implementation decree, planned for April 2026 submission. Described interagency coordination on data, identity and platform economy.",
+    "source": "https://mst.gov.vn/tra-loi-kien-nghi-cua-cu-tri-thanh-pho-ha-noi-gui-toi-sau-ky-hop-thu-10-quoc-hoi-khoa-xv-197260311224651991.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-DITRDCA-SQ25-000095-Q": {
+    "text": "Asked about 12 questions on coverage, YouTube exclusion, messaging services, age selection, data collection, commencement and rejected exemption framework.",
+    "source": "https://www.infrastructure.gov.au/sites/default/files/documents/foi26-145-documents-released.pdf#page=91",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-DITRDCA-SQ25-000095-A": {
+    "text": "Department describes proposed exclusions including games, messaging, health, education and YouTube; service classification case-specific; 14-16 evaluated; age 16 based on consultation and evidence of developmental vulnerability; broader Duty of Care preferred over exemption framework.",
+    "source": "https://www.infrastructure.gov.au/sites/default/files/documents/foi26-145-documents-released.pdf#page=91",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-DITRDCA-SQ25-000124-Q": {
+    "text": "Asked reasoning and evidentiary basis for YouTube proposed exemption, whether education was only factor and decision timing.",
+    "source": "https://www.infrastructure.gov.au/sites/default/files/documents/foi26-145-documents-released.pdf#page=98",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-DITRDCA-SQ25-000124-A": {
+    "text": "Government intended to exclude YouTube based on broad community recognition of educational value; final rules not yet made and required eSafety advice following consultation.",
+    "source": "https://www.infrastructure.gov.au/sites/default/files/documents/foi26-145-documents-released.pdf#page=98",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-DITRDCA-SQ25-000130-Q": {
+    "text": "Requested progress update on online age verification.",
+    "source": "https://www.infrastructure.gov.au/sites/default/files/documents/foi26-145-documents-released.pdf#page=97",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-DITRDCA-SQ25-000130-A": {
+    "text": "Age Check Certification Scheme trial had completed initial two milestones; preliminary report projected April and final report June 2025.",
+    "source": "https://www.infrastructure.gov.au/sites/default/files/documents/foi26-145-documents-released.pdf#page=97",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-DITRDCA-SQ25-000311-Q": {
+    "text": "Asked whether commissioner consulted and recommendations on platforms in and out of age restriction.",
+    "source": "https://www.infrastructure.gov.au/sites/default/files/documents/foi26-145-documents-released.pdf#page=95",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-DITRDCA-SQ25-000311-A": {
+    "text": "Department corrects the regulator identity to eSafety; proposes five carve-outs pending consultation and advice required under subsection 63C(7); no additional rules then considered.",
+    "source": "https://www.infrastructure.gov.au/sites/default/files/documents/foi26-145-documents-released.pdf#page=95",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp108-turn2156-Q": {
+    "text": "Asked for platform disaggregation of 4.7m aggregate.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=108",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp108-turn2156-A": {
+    "text": "Commissioner said legal notices were sent to 10 companies and active investigations limited disclosure; only two companies voluntarily provided public figures.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=108",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp112-turn2218-Q": {
+    "text": "Asked how engagement with platforms works.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=112",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp112-turn2218-A": {
+    "text": "Commissioner described industry supervision, enforcement staff and layered notices; noted other illegal harms and March codes also apply to some platforms.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=112",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp112-turn2220-Q": {
+    "text": "Asked practical meaning of reasonable steps.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=112",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp112-turn2220-A": {
+    "text": "eSafety explained guidance requires accuracy, robustness, inclusivity, privacy/data minimization, transparency, proportionality and review, accessible reporting and layered age assurance.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=112",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp112-turn2223-Q": {
+    "text": "Asked if platforms force ID upload.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=112",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp112-turn2223-A": {
+    "text": "Commissioner said ID cannot be sole or last-resort verification method and alternatives must be available; did not confirm specific platform forced ID.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=112",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp112-turn2225-Q": {
+    "text": "Asked built-in privacy protections.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=112",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp112-turn2225-A": {
+    "text": "Commissioner outlined trial privacy/security assessments and dual eSafety/privacy commissioner jurisdiction; reported few if any complaints relayed at that time.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=112",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp113-turn2227-Q": {
+    "text": "Asked annual contact volume.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=113",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp113-turn2227-A": {
+    "text": "Commissioner reported increases in reports across abuse categories; executive cited 5,813 inquiries in 2025, and regulator offered to aggregate further.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=113",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp115-turn2256-Q": {
+    "text": "Asked about Grok age-estimation efficacy.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=115",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp115-turn2256-A": {
+    "text": "Commissioner referred to pending investigations, including alleged prohibited generative-AI content; did not directly establish age-estimation efficacy.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=115",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp115-turn2258-Q": {
+    "text": "Asked whether additional platforms were under consideration.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=115",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp115-turn2258-A": {
+    "text": "Commissioner cited additional self-assessments, and general counsel clarified list is informational, not declaratory; services meeting statutory test remain covered regardless of listing.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=115",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp116-turn2276-Q": {
+    "text": "Asked if each platform report verified or any investigation completed.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=116",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp116-turn2276-A": {
+    "text": "Regulatory operations lead confirmed ongoing investigations and no completion for any of the ten platforms as of this hearing.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=116",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp18-turn241-Q": {
+    "text": "Asked status of the Digital Duty of Care bill and consultation.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=18",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp18-turn241-A": {
+    "text": "Department confirmed development work and first consultation round in Nov-Dec 2025.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=18",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp27-turn457-Q": {
+    "text": "Asked if department received and sought breakdown of deactivations.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=27",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp27-turn457-A": {
+    "text": "Department had 4.7m aggregate only, sourced from eSafety; attempted breakdown but investigations ongoing and regulator declined to share. Figures not independent verification.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=27",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp27-turn475-Q": {
+    "text": "Asked what implementation briefings department received.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=27",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp27-turn475-A": {
+    "text": "eSafety briefed minister directly; department received updates when provided to minister, with eSafety responsible for implementation data and evaluation.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=28",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp28-turn479-Q": {
+    "text": "Requested copies of correspondence and implementation updates.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=28",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp28-turn479-A": {
+    "text": "Department took its received correspondence on notice and referred direct minister/eSafety correspondence request to regulator. No written follow-up recovered.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=28",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp29-turn503-Q": {
+    "text": "Asked intended legislation to curb online gambling and gambling advertising.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=29",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp29-turn503-A": {
+    "text": "Assistant Minister declined to pre-empt decision, confirmed work on Peta Murphy report and existing harm measures. Adjacent gambling regulation, not video games.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=29",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp36-turn693-Q": {
+    "text": "Asked when the bill would be tabled and whether the minister had instructed timing.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=36",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp36-turn693-A": {
+    "text": "First Assistant Secretary said no timetable or ministerial instructions had been received as of this hearing.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=36",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp37-turn709-Q": {
+    "text": "Asked agreed purpose of duty of care.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=37",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp37-turn709-A": {
+    "text": "First Assistant Secretary said the aim was to strengthen Online Safety Act framework by moving from reactive remedies to proactively identifying and mitigating known risks.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=37",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp37-turn715-Q": {
+    "text": "Asked how parents/children complain about continuing underage account access.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=37",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp37-turn715-A": {
+    "text": "Department stated direct provider complaint is first contact; eSafety not individual complaint-handling mechanism for minimum age, but feedback informs compliance evaluation.",
+    "source": "https://static.aph.gov.au/-/media/Estimates/ec/add2526/Environment_and_Communications_-AE2526_10_Feb_2026.pdf#page=37",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-EC-DDC-2026-11-10-2-141-INMANGRANT-A": {
+    "text": "Said risk assessments should be manageable for regulated providers and regulator, allowing enforcement resources to focus on services carrying the highest risk and harm rather than ordinary small-business websites.",
+    "source": "https://otd.aph.gov.au/public-api/api/documents/19045/files/34519",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-AU-AU-EC-DDC-2026-11-10-2-142-FLEMING-A": {
+    "text": "Said regulatory guidance and a monitoring and enforcement priorities statement would identify low-risk features. Preliminary criteria include absence of user interaction, messaging, adult-child contact and AI chatbots; consultation was planned.",
+    "source": "https://otd.aph.gov.au/public-api/api/documents/19045/files/34519",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-AU-AU-EC-DDC-2026-11-10-2-144-HYLES-A": {
+    "text": "Said the draft user empowerment provisions would facilitate the My Feed, My Way initiative. Consultation on the proposed instrument was underway; the instrument would be subject to parliamentary scrutiny.",
+    "source": "https://otd.aph.gov.au/public-api/api/documents/19045/files/34519",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-AU-AU-EC-DDC-2026-11-10-2-170-INMANGRANT-A": {
+    "text": "Said the regulator would continue to collaborate with the Office of the Australian Information Commissioner and seek Commissioner Carly Kind's expert advice on privacy implications of age assurance.",
+    "source": "https://otd.aph.gov.au/public-api/api/documents/19045/files/34519",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-AU-AU-EC-DDC-2026-11-10-2-47-CHAPPLE-A": {
+    "text": "Said the proposed duty was proportionate by design and services in scope already had code and standard obligations. Consolidation into a single scheme was intended to simplify these duties.",
+    "source": "https://otd.aph.gov.au/public-api/api/documents/19045/files/34519",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-AU-AU-EC-DDC-2026-11-10-2-48-HYLES-A": {
+    "text": "Expected most websites to fall into a low-risk category because they lack the harmful material and design features targeted by the bill; indicated assessments for these services should be simple.",
+    "source": "https://otd.aph.gov.au/public-api/api/documents/19045/files/34519",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-AU-AU-EC-DDC-2026-11-10-2-63-INMANGRANT-A": {
+    "text": "Said excessive automated blocking may arise from platforms relying exclusively on AI after cutting trust and safety staff; had not seen evidence of general over-censorship over the prior two years.",
+    "source": "https://otd.aph.gov.au/public-api/api/documents/19045/files/34519",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-AU-AU-EC-DDC-2026-11-10-2-78-HYLES-A": {
+    "text": "Cited evidence linking exposure to misogynistic attitudes in adolescence with support for violent extremism. Explained that targeted harm is promotion of hostility during childhood development rather than political disagreement.",
+    "source": "https://otd.aph.gov.au/public-api/api/documents/19045/files/34519",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-AU-AU-PMC-SQ25-000130-Q": {
+    "text": "Asked whether eSafety recommendations on device/account design represent government policy and whether Office for Women was consulted.",
+    "source": "https://www.pmc.gov.au/sites/default/files/foi-logs/foi-2026-270.pdf#page=1",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AU-AU-PMC-SQ25-000130-A": {
+    "text": "Office for Women regularly engages with eSafety on its design principles, including their application to Commonwealth systems; independent regulator empowered to prevent online harm.",
+    "source": "https://www.pmc.gov.au/sites/default/files/foi-logs/foi-2026-270.pdf#page=1",
+    "basis": "Reviewed primary source"
+  },
+  "V24-ID-ID-DPR-20250122-SABAR-A": {
+    "text": "Reported digital enforcement figures at Panja Commission I, including handling 5,707,952 online gambling contents since 2016 through Jan 21 2025.",
+    "source": "https://www.komdigi.go.id/berita/pemerintahan-digital/detail/bersihkan-ruang-digital-dari-konten-dan-platform-negatif-dengan-saman",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-ID-ID-DPR-20250204-MEUTYA-A": {
+    "text": "In response to budget reductions the Minister presented ministry priorities, including strengthened digital-space oversight against illegal online gambling and harmful content especially targeting children, and digital literacy.",
+    "source": "https://bpsdm.komdigi.go.id/berita-menkomdigi-efisiensi-anggaran-jadi-momentum-transformasi-digital-yang-inova-46-2223",
+    "basis": "Reviewed primary source"
+  },
+  "V24-ID-ID-DPR-20251208-ANDINA-Q": {
+    "text": "Asked whether platform-side age protections should replace or strengthen reliance on self-declarations under PP TUNAS; called for clear sanctions for electronic-system providers, widespread digital literacy and children's privacy education.",
+    "source": "https://emedia.dpr.go.id/news/2025/12/09/butuh-regulasi-ketat-dan-literasi-digital-masif-untuk-lindungi-anak-di-ruang-siber",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-ID-ID-DPR-20251208-JUNICO-Q": {
+    "text": "At Commission I hearing, MP identified gaps in disinformation oversight: incomplete regulations including AI risk/use, insufficient tools and staff, ineffective enforcement and monitoring. Called for integrated stronger handling of disinformation.",
+    "source": "https://emedia.dpr.go.id/news/2025/12/09/soroti-tiga-titik-lemah-penindakan-disinformasi",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-ID-ID-DPR-20260204-SABAR-PSE-A": {
+    "text": "Reported phase-one registration enforcement May 2025 covering 35 PSE, 34 subsequently registered; phase two November 2025 covering 25 PSE, with 14 registered by end January, three blocked and seven under specific monitoring. Access can be restored on compliance.",
+    "source": "https://rri.co.id/index.php/nasional/2158865/about.html",
+    "basis": "Reviewed primary source"
+  },
+  "V24-ID-ID-DPR-20260204-SABAR-SAMAN-A": {
+    "text": "Described SAMAN content removal directions and escalating warnings, administrative fines and blocking. Urgent takedown window 4 hours; nonurgent 24 hours. 18 UGC providers monitored, enforcement focused through end-2025 on pornography, child pornography and gambling. Planned regulation revisions and PP TUNAS implementation rules.",
+    "source": "https://rri.co.id/nasional/2159399/about.html",
+    "basis": "Reviewed primary source"
+  },
+  "V24-ID-ID-DPR-20260518-MEUTYA-A": {
+    "text": "Minister told Commission I working meeting that government wanted global platforms to disclose moderation resources and control systems, including moderator counts, and was considering additional local representative office requirements for faster coordination on harmful content.",
+    "source": "https://eppid.komdigi.go.id/berita/detail/kemkomdigi-desak-platform-global-buka-kapasitas-pengawasan-konten-di-indonesia",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-ID-ID-DPR-20260526-ABRAHAM-AI-Q": {
+    "text": "At Commission I RDPU on cybersecurity/resilience bill, requested ethical safeguards in Article 35, including consideration of human review and product assessment for AI, clear sanctions gradation and privacy boundaries for internet-traffic monitoring.",
+    "source": "https://emedia.dpr.go.id/news/2026/05/28/abraham-ketentuan-pidana-dalam-ruu-kks-harus-jadi-ultimum-remedium",
+    "basis": "Reviewed primary source"
+  },
+  "V24-ID-ID-DPR-20260714-DAVE-PLENO-Q": {
+    "text": "Commission I deputy chair in plenary called for updating the Broadcasting Law in light of digital platforms and AI, so legal gaps do not undermine public interest or digital sovereignty.",
+    "source": "https://emedia.dpr.go.id/news/2026/08/27/jelang-hut-ke-81-dpr-ri-komisi-i-perkuat-regulasi-digital-kawal-pertahanan-dan-pastikan-anggaran-tepat-sasaran",
+    "basis": "Reviewed primary source"
+  },
+  "V24-ID-ID-DPR-20260824-BANE-ABRAHAM-Q": {
+    "text": "At Baleg broadcasting bill harmonization working group, questioned KPI’s authority and capability to oversee YouTube, TikTok, Netflix and digital platforms; argued for separate responsibilities.",
+    "source": "https://emedia.dpr.go.id/news/2026/08/26/bane-raja-manalu-ingatkan-perluasan-ranah-pengawasan-kpi-di-ruu-penyiaran",
+    "basis": "Reviewed primary source"
+  },
+  "V24-ID-ID-DPR-20260824-BANE-ABRAHAM-A": {
+    "text": "Commission I MP clarified the proposed digital-content mandate for social media, OTT and streaming remains with Komdigi; KPI proposed internet jurisdiction is limited to live broadcasting. He argued digital and broadcast regulation should ideally be separate.",
+    "source": "https://emedia.dpr.go.id/news/2026/08/26/bane-raja-manalu-ingatkan-perluasan-ranah-pengawasan-kpi-di-ruu-penyiaran",
+    "basis": "Reviewed primary source"
+  },
+  "V24-ID-ID-DPR-20260831-TIFATUL-Q": {
+    "text": "Asked for clear incentive schemes for game, app and other creative-industry subsectors during hearing on additional creative economy budget.",
+    "source": "https://emedia.dpr.go.id/news/2026/09/01/sebut-kendala-pelaku-ekraf-di-lapangan-tifatul-sembiring-tagih-peran-nyata-pemerintah",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-ID-ID-DPR-20260901-AGUNG-Q": {
+    "text": "At Commission X hearing with National Library officials, called for digital literacy initiatives that foster critical reading and analysis rather than reliance on instant AI-generated answers.",
+    "source": "https://emedia.dpr.go.id/news/2026/09/01/agung-widyantoro-digitalisasi-literasi-jangan-tumpulkan-daya-analisis",
+    "basis": "Reviewed primary source"
+  },
+  "V24-ID-ID-DPR-20260916-CINDY-KOMDIGI-Q": {
+    "text": "Asked how Komdigi's 2027 allocation would provide sufficient capacity for online gambling, child safety and emerging digital risks, given limited technical oversight resources compared with infrastructure.",
+    "source": "https://www.dpr.go.id/kegiatan-dpr/berita/Cindy-Monica-Pertanyakan-Kinerja-Komdigi-Atasi-Judol-dan-Blank-Spot-69145",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-ID-ID-DPR-20261130-DINI-PPPA-Q": {
+    "text": "Requested government explanation of prevention and early detection, reporting access, psychologists, safe accommodation and evaluations of comprehensive child protection services in 2025 and 2026; noted bullying also takes place online.",
+    "source": "https://emedia.dpr.go.id/news/2026/12/01/dini-rahmania-desak-penguatan-perlindungan-perempuan-dan-anak-hingga-tingkat-desa",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-ID-ID-DPR-20261201-ATALIA-BALEG-Q": {
+    "text": "During consideration of the Child Protection and Juvenile Criminal Justice amendments, urged clarification of digital violence in protection definitions and safeguarding children's identity, and supported child-accessible prevention procedures.",
+    "source": "https://emedia.dpr.go.id/news/2026/12/03/revisi-uu-perlindungan-anak-dan-uu-sppa-harus-perkuat-pencegahan-dari-hulu-ke-hilir",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-ID-ID-DPR-20261208-ATALIA-GOLKAR-Q": {
+    "text": "Faction supported bill progression, emphasizing joint public/family/platform responsibility for child data, safe information access, digital literacy and cyber risks, with stronger provisions for digital crimes, reporting, harmful-content handling, victim recovery and protecting child identities.",
+    "source": "https://emedia.dpr.go.id/news/2026/12/09/ruu-perlindungan-anak-akan-perkuat-ekosistem-perlindungan-anak-dari-kejahatan-digital",
+    "basis": "Reviewed primary source"
+  },
+  "V24-ID-ID-DPR-20261208-GUNTUR-DEMOCRAT-Q": {
+    "text": "In supporting the Child Protection Law amendment becoming a DPR initiative bill, the faction called for prevention, family-based support and balancing electronic-system operators’ child-safety responsibilities with children’s entitlement to access beneficial information and educational technology; proportionality, non-discrimination and best interests.",
+    "source": "https://emedia.dpr.go.id/news/2026/12/09/di-era-digital-ini-perlindungan-anak-harus-berbasis-pada-pencegahan",
+    "basis": "Reviewed primary source"
+  },
+  "V24-ID-ID-DPR-20261208-HINDUN-PKB-Q": {
+    "text": "Faction supported bill progression, calls stronger platform age-verification and rapid harmful-content enforcement duties, clear administrative penalties, expedited implementing rules, digital victim and online-gambling rehabilitation, as well as safe digital access, privacy and literacy.",
+    "source": "https://emedia.dpr.go.id/news/2026/12/09/perlindungan-anak-harus-berbasis-pencegahan-dan-keamanan-digital",
+    "basis": "Reviewed primary source"
+  },
+  "V24-ID-ID-DPR-20261208-MELATI-GERINDRA-Q": {
+    "text": "Written faction submission supported adopting the child-protection bill as a DPR initiative. Gerindra identified digital crime risks and gaps in childcare, called for prevention, supervision and victim recovery alongside enforcement, and stressed digital literacy and personal-data protection.",
+    "source": "https://emedia.dpr.go.id/news/2026/12/09/tata-kelola-pengasuhan-hingga-ancaman-kejahatan-digital-jadi-perhatian-di-ruu-perlindungan-anak",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-ID-ID-DPR-20261208-RENI-PKS-Q": {
+    "text": "Faction supported bill progression; urged age/development-appropriate digital services, stronger child-data protections and harmful-content access restrictions, clarified electronic-system provider responsibilities for pornography exposure, online gambling, cyberbullying and sexual exploitation; proposed stronger criminal provisions for grooming, sextortion, trafficking and AI misuse in child sexual exploitation, with proportionality and harmonization.",
+    "source": "https://emedia.dpr.go.id/news/2026/12/09/penguatan-keluarga-hingga-perlindungan-ruang-digital-jadi-hal-penting-dalam-ruu-perlindungan-anak",
+    "basis": "Reviewed primary source"
+  },
+  "V24-ID-ID-DPR-20261208-SELLY-PDIP-Q": {
+    "text": "Written faction submission supported advancing the child-protection bill. Calls for enforcement against AI-enabled child sexual exploitation, grooming, sextortion, cyberbullying and online gambling, and electronic system providers to ensure service safety, children’s personal-data protection, harmful-content prevention and handling, supervision and sanctions.",
+    "source": "https://emedia.dpr.go.id/news/2026/12/09/ruu-perlindungan-anak-perkuat-perlindungan-korban-dan-keamanan-ruang-digital",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-ID-ID-DPR-20261209-BUDI-Q": {
+    "text": "During legislative working group discussing cybersecurity bill issue list, asked whether regulatory framework could adapt to future threats and said AI effects should be considered including general provisions.",
+    "source": "https://emedia.dpr.go.id/news/2026/12/10/bahas-ruu-keamanan-dan-ketahanan-siber-komisi-i-soroti-ancaman-ai",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PH-PH-POS-f26d1269c5775080ff08-Q": {
+    "text": "Said Meta reportedly planned to establish a Philippine office; that might enable closer coordination with decision-makers. Named Google Classroom, SharePoint and Canvas as educational alternatives.",
+    "source": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=32",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PH-PH-CA-2026-12-09-AI-workplace-REVILLA-TOLENTINO-Q": {
+    "text": "Raised concern about workers losing assignments to AI.",
+    "source": "https://www.pna.gov.ph/article/dole-to-issue-guidelines-for-ai-use-in-workplaces-by-early-2027",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PH-PH-CA-2026-12-09-AI-workplace-REVILLA-TOLENTINO-A": {
+    "text": "Said the department planned a labor advisory in Q1 2027 for employers and HR offices. Humans should remain involved in AI-assisted work; the department was consulting ASEAN counterparts.",
+    "source": "https://dole.gov.ph/news/ca-confirms-dole-secretary-tolentino/",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PH-PH-CDB-2026-05-26-108-1-Q": {
+    "text": "Asked what agencies do to reduce scams targeting overseas workers.",
+    "source": "https://congress.gov.ph/legislative-documents/committee-daily-bulletin/document/1948#page=15",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PH-PH-CDB-2026-05-26-108-1-A": {
+    "text": "BSP provides an AI-powered chatbot to lodge and escalate complaints against BSP-supervised institutions.",
+    "source": "https://congress.gov.ph/legislative-documents/committee-daily-bulletin/document/1948#page=15",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PH-PH-CDB-2026-05-26-108-2-A": {
+    "text": "CICC undertakes preliminary investigations, refers cases to law enforcement and coordinates with BSP on money-mule recovery under RA12010.",
+    "source": "https://congress.gov.ph/legislative-documents/committee-daily-bulletin/document/1948#page=15",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PH-PH-CDB-2026-05-26-108-3-Q": {
+    "text": "Asked which scams overseas workers face.",
+    "source": "https://congress.gov.ph/legislative-documents/committee-daily-bulletin/document/1948#page=15",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PH-PH-CDB-2026-05-26-108-3-A": {
+    "text": "Identified fraudulent financial, consumer, identity and recruitment schemes.",
+    "source": "https://congress.gov.ph/legislative-documents/committee-daily-bulletin/document/1948#page=15",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PH-PH-CDB-2026-06-03-112-Aguda-Q": {
+    "text": "Supported reviewing RA12010, suggested national scam shield, mandatory digital identity verification through PhilSys/eGov PH and AI scam awareness campaigns.",
+    "source": "https://www.congress.gov.ph/index.php/legislative-documents/committee-daily-bulletin/document/1954?download=1#page=1",
+    "basis": "Reviewed primary source"
+  },
+  "V24-PH-PH-House-2026-02-10-OSAEC-SUAN-Q": {
+    "text": "Urged stronger penalties against perpetrators, accountability of online platforms, and preventive measures against OSAEC/CSAEM in the hearing considering HBs809, 2319, 5494.",
+    "source": "https://congress.gov.ph/media/press-releases/9617",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PH-PH-House-2026-02-10-OSAEC-SUANSING-Q": {
+    "text": "Explained HB2319 would require prompt removal, disabling or blocking of social platform accounts distributing child sexual abuse/exploitation materials.",
+    "source": "https://congress.gov.ph/media/press-releases/9617",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PH-PH-Senate-2026-04-14-ROBLOX-DESIDERIO-A": {
+    "text": "Reported to the inquiry that minors faced online grooming and harmful extremist content and that cross-border actors complicated enforcement. Described ongoing police monitoring of gaming apps.",
+    "source": "https://mb.com.ph/2026/04/14/senators-told-roblox-being-used-to-groom-exploit-pinoy-kids",
+    "basis": "Reviewed primary source"
+  },
+  "V24-PH-PH-Senate-2026-04-14-ROBLOX-HONTIVEROS-Q": {
+    "text": "Highlighted the evolution of gaming platforms into social environments and children's vulnerability in them; chaired inquiry into stronger digital child safeguards.",
+    "source": "https://www.linkedin.com/posts/dictgovph_dict-cicc-ntc-activity-7450718215598448640-GxE0",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PH-PH-Senate-2026-04-14-ROBLOX-IMEE-Q": {
+    "text": "Focused on developing key performance indicators to improve regulatory compliance and public-sector partnership for safer digital services.",
+    "source": "https://www.linkedin.com/posts/dictgovph_dict-cicc-ntc-activity-7450718215598448640-GxE0",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PH-PH-Senate-2026-04-14-ROBLOX-PARAISO-A": {
+    "text": "The temporary suspension of the proposed platform ban depended on Roblox fulfilling child-protection commitments; he described reporting/enforcement cooperation, prompt responses, and a regional contact as important metrics. Noncompliance could revive suspension or blocking proceedings.",
+    "source": "https://www.untvnews.com/news/roblox-faces-potential-ban-in-ph-over-its-commitment-to-child-safety-concerns",
+    "basis": "Reviewed primary source"
+  },
+  "V24-PH-PH-Senate-2026-09-10-FINANCE-REMULLA-A": {
+    "text": "Reported that DILG had held talks with Roblox developers and asked the NTC to help restrict children's access to online games with chat functions presenting harmful exposure risks.",
+    "source": "https://www.pna.gov.ph/articles/1283771",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PH-PH-Senate-20C-SBN2426-2026-09-08-Gatchalian-S23-Q": {
+    "text": "Asked about expressed support for Section23 responsible technology use/mobile restrictions in schools, citing distraction and social development concerns.",
+    "source": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=60",
+    "basis": "Reviewed primary source"
+  },
+  "V24-PH-PH-Senate-20C-SBN2426-2026-09-08-Gatchalian-S23-A": {
+    "text": "Sponsor explained provision requires orientations for parents, students and student leaders on digital and social-media safety, with peer leaders promoting responsible technology use.",
+    "source": "https://senate.gov.ph/legacy/lis_bills/5086646727%21.pdf#page=60",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TH-TH-HOR-20261126-KARUNPON-Q": {
+    "text": "Asked about proactive app-store screening of fraudulent unlicensed loan apps, misuse of contacts and facial data for coercion, prevention of relisting, and deadlines.",
+    "source": "https://www.tpchannel.org/news/36662",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TH-TH-HOR-20261126-KARUNPON-A": {
+    "text": "Discussed whitelisting licensed digital channels with the Finance Ministry, Bank of Thailand verification before blocking/removal, coordination with platforms, second consultation on draft digital platform law and planned parliamentary introduction next session.",
+    "source": "https://www.tpchannel.org/news/36662",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TH-TH-SEN-121-20250721-Q": {
+    "text": "Formal question no.121 asked about online gambling advertisements on Facebook, YouTube, TikTok and Instagram, promoted by influencers, government measures and platform coordination/accountability, and youth awareness.",
+    "source": "https://lis.senate.go.th/api/download/2/4646/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%20121%20%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%86%E0%B8%A9%E0%B8%93%E0%B8%B2%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%99%E0%B8%B1%E0%B8%99%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C%20(%E0%B8%97%20%E0%B8%AA%E0%B8%B4%E0%B8%97%E0%B8%98%E0%B8%B4%E0%B8%81%E0%B8%A3)%2023%2007%2068.pdf",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-TH-TH-SEN-20250115-SUTHON-Q": {
+    "text": "Asked about formal written question on stronger legal measures against online/social-media and telecom fraud, collaboration and victim compensation, illegal SIM/mobile banking, and sustainable enforcement.",
+    "source": "https://www.senate.go.th/assets/portals/185/fileups/485/files/%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1/135_%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%94%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%9A%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%A5%E0%B8%AD%E0%B8%81%E0%B8%A5%E0%B8%A7%E0%B8%87%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%97%E0%B8%A3%E0%B8%84%E0%B8%A1%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%A1.pdf",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-TH-TH-SEN-20250115-SUTHON-A": {
+    "text": "Reported Cabinet’s approval in principle of a draft technology crime decree, extending asset freezing and proposing shared liability for financial, telecom and social-media providers. Also described hotline, account-freezing and SIM and banking identity measures. The draft was not enacted at the time.",
+    "source": "https://www.senate.go.th/assets/portals/185/fileups/485/files/%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1/135_%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%94%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%9A%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%A5%E0%B8%AD%E0%B8%81%E0%B8%A5%E0%B8%A7%E0%B8%87%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%97%E0%B8%A3%E0%B8%84%E0%B8%A1%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%A1.pdf",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-TH-TH-SEN-20260608-WUTTIPONG-Q": {
+    "text": "Asked about child exposure to online pornography and gambling advertisements, proactive blocking of private groups and websites, accountability of foreign OTT platforms such as Facebook, protection from online sexual abuse and slow legislative progress.",
+    "source": "https://tpchannel.org/news/34214",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TH-TH-SEN-20260608-WUTTIPONG-A": {
+    "text": "Reported more than 20,000 illegal websites/URLs shut through courts in the previous two years, platform coordination and takedown timeframes, an OTT regulatory study referred to the NBTC board, and requests for platforms to employ AI and human moderation for Thai-language accuracy.",
+    "source": "https://tpchannel.org/news/34214",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TH-TH-SEN-20261116-SUTHON-CREATOR-Q": {
+    "text": "Asked the Prime Minister about professional and social responsibility standards for content creators, transparency in paid endorsements, advertiser identity verification, AI/deepfake impersonation, central guidelines, complaint and removal channels and redress.",
+    "source": "https://tpchannel.org/news/36444",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-TH-TH-SEN-20261116-SUTHON-CREATOR-A": {
+    "text": "Said ETDA was working with creator associations on standards. Described existing consumer complaints and AI-content labels, age-disaggregated online harm research and cooperation with courts and platforms for removal or blocking. Announced no new legal duty.",
+    "source": "https://tpchannel.org/news/36444",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-LA-LA-NA-20260911-TUMMALI-Q": {
+    "text": "Chaired Sep 11-12 review of draft amendments to anti-cybercrime law, explained growth of online social media, digital technology and financial transactions made offenses more complex and the 11-year-old law no longer fit current circumstances. Meeting discussed definition/title, national committee, international cooperation and official protection.",
+    "source": "https://na.gov.la/%E0%BA%81%E0%BA%A7%E0%BA%94%E0%BA%81%E0%BA%B2%E0%BB%80%E0%BA%99%E0%BA%B7%E0%BB%89%E0%BA%AD%E0%BB%83%E0%BA%99%E0%BA%AE%E0%BB%88%E0%BA%B2%E0%BA%87%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2/",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-LA-LA-NA-20261020-SANTISOUK-A": {
+    "text": "Presented amended Anti-Cybercrime Law, describing AI-assisted scams/deepfakes and disinformation among new risks. Explained the draft defines 12 cybercrime categories including unauthorized digital content manipulation, cyber-distributed pornography and cyber-enabled violence against women and children, and establishes an anti-cybercrime committee; highlighted enforcement capacity, operator compliance and legally precise definitions.",
+    "source": "https://kpl.gov.la/fr/detail.aspx?id=110247",
+    "basis": "Reviewed primary source"
+  },
+  "V24-KH-KH-NA-20260610-C6-Q": {
+    "text": "In an official legislative oversight visit to Prey Veng province, the commission recommended broader public and student education about online scams to protect property and personal safety.",
+    "source": "https://nac.org.kh/article/9979",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PK-NA-2025-09-29-Q4-Q": {
+    "text": "Asked what steps the government was taking to combat cybercrime.",
+    "source": "https://www.na.gov.pk/uploads/documents/questions/68da8f8e0d636_911.pdf#page=18",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PK-NA-2025-09-29-Q4-A": {
+    "text": "Described PECA coverage of harassment, child exploitation and hate speech. The 2025 amendments created the NCCIA, Social Media Regulatory Authority and tribunal. The ministry reported dedicated cybercrime centres, forensic capacity and public-awareness work.",
+    "source": "https://www.na.gov.pk/uploads/documents/questions/68da8f8e0d636_911.pdf#page=18",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PK-NA-2026-01-16-Q98-Q": {
+    "text": "Asked 2025 cybercrime incidence including fraud and WhatsApp hacking; digital literacy and awareness for vulnerable groups; AI-powered deepfake and voice-cloning threats and complaints/response data.",
+    "source": "https://na.gov.pk/uploads/documents/6977282ab722a_562.pdf#page=14",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PK-NA-2026-01-16-Q98-A": {
+    "text": "NCCIA received 150542 complaints, 81996 financial fraud, 2974 WhatsApp hacking. Public portal, dedicated helpline and outreach initiated. Deepfake/voice-clone scams require accelerated technical, legal, institutional and public awareness actions. 10756 financial crime inquiries, 851 cases, 1095 arrests. Supplementary states that 2025 cases had not yet produced convictions.",
+    "source": "https://na.gov.pk/uploads/documents/6977282ab722a_562.pdf#page=14",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PK-NA-2026-01-22-Q122-Q": {
+    "text": "Asked if National AI Policy 2025 six-pillar roadmap and timeline had been finalized, reasons for delay and federal/provincial implementation steps.",
+    "source": "https://www.na.gov.pk/uploads/documents/6994499c02cd2_711.pdf#page=50",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PK-NA-2026-01-22-Q122-A": {
+    "text": "Phased roadmap under development, consultations across ministries, provinces, regulators, academia and industry. Fiscal and administrative timelines being aligned. National AI Advancement Initiatives project approved, National AI Fund consultations and AI Council formation initiated. No completed roadmap or specific rollout dates supplied.",
+    "source": "https://www.na.gov.pk/uploads/documents/6994499c02cd2_711.pdf#page=50",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PK-NA-2026-05-14-Q62-Q": {
+    "text": "Asked how Digital Nation Pakistan Act 2025 and National AI Policy would be implemented, women included in the digital economy, and privacy and rights safeguarded. Supplementaries raised online harassment, data theft, account hacking and public awareness measures.",
+    "source": "https://na.gov.pk/uploads/documents/6a1d62bdce349_708.pdf#page=32",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PK-NA-2026-05-14-Q62-A": {
+    "text": "Described proposed AI Council ethical oversight and a draft data-protection bill, including data-use access and erasure rights. Referred harassment matters to NCCIA, cited PTA and CERT advisories, reported a Meta awareness partnership and planned cooperation with TikTok.",
+    "source": "https://na.gov.pk/uploads/documents/6a1d62bdce349_708.pdf#page=36",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PK-NA-2026-12-09-Q67-Q": {
+    "text": "Asked how many cybercrime complaints led to investigations/prosecution, and how digital forensics and victim support were being strengthened.",
+    "source": "https://www.na.gov.pk/uploads/documents/questions/6b19097ea11aa_791.pdf#page=14",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PK-NA-2026-12-09-Q67-A": {
+    "text": "Ministry reported 196,314 complaints (Nov10 2025-Nov11 2026). Katalyst AI launched Jan2026 with UK-funded UPSCALE to prioritize online child sexual exploitation referrals (NCMEC); expected review capacity increases from about 1,200 to over 100,000/month. Planned specialized staff, victim-sensitive procedures, and cooperation with technology companies and child-protection organizations.",
+    "source": "https://www.na.gov.pk/uploads/documents/questions/6b19097ea11aa_791.pdf#page=15",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PK-NA-2026-12-17-Q198-Q": {
+    "text": "Asked about cyber harassment, blackmail and image abuse affecting women and young people; FIRs, arrests, women investigators and student online safety awareness.",
+    "source": "https://www.na.gov.pk/uploads/documents/questions/6b23b491e0622_150.pdf#page=9",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PK-NA-2026-12-17-Q198-A": {
+    "text": "Government written answer part (a) reports 34,319 complaints for Jan1 2025-Nov30 2026 at 15 NCCIA reporting centres (13,537 in 2025 and 20,782 in 2026 to Nov30). It attributed increased reports to awareness, access and willingness to report. Remaining answer parts unavailable in retrieved original page.",
+    "source": "https://www.na.gov.pk/uploads/documents/questions/6b23b491e0622_150.pdf#page=9",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PK-NA-COMMITTEE-7048-A": {
+    "text": "PTA said its technical blocking system covers websites/apps with blasphemous, gambling, pornographic and anti-state content, acting under PECA section 37(1). Reported 105,296 URLs blocked for blasphemous content based on complaints and proactive action.",
+    "source": "https://www.na.gov.pk/en/pressrelease_detail.php?id=7048",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PK-NA-COMMITTEE-7505-A": {
+    "text": "PTA chair reported over 1.5 million URLs blocked in 2025, including 6,042 for defamation/impersonation and 13,780 for immoral content. Committee expressed concern about NCCIA capacity and called for stronger platform accountability policy.",
+    "source": "https://www.na.gov.pk/en/pressrelease_detail.php?id=7505",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-PK-NA-COMMITTEE-7606-Q": {
+    "text": "Chair called for effective PECA 2025 implementation, child-protection and child cyber-stalking response centres and accessible complaints. Committee flagged potentially vague PECA provisions. Naz Baloch raised child abuse, AI misuse, lengthy complaint processes and need for trained women investigators.",
+    "source": "https://www.na.gov.pk/en/pressrelease_detail.php?id=7606",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-SA-SHURA-9-2-44-HEALTH-DIGITAL-MISINFORMATION-Q": {
+    "text": "Council issued a resolution asking Ministry of Health to tighten oversight of misleading circulated content on digital health platforms and promptly educate the public to limit negative effects.",
+    "source": "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/news/01-02-1448-01",
+    "basis": "Reviewed primary source"
+  },
+  "V24-AE-FNC-18-3-9-CHILD-DIGITAL-SAFETY-STUDY-A": {
+    "text": "Cabinet approved FNC discussion request Sep2 2026. At Nov24 fourth ordinary session opening FNC received government assent and the matter was referred to competent committee. This confirms an oversight study mandate only, not substantive policy response or further regulation.",
+    "source": "https://uaecabinet.ae/ar/news/mohammed-bin-rashid-chairs-uae-cabinet-meeting-sets-out-three-messages-to-government-teams-as-new-season-begins",
+    "basis": "Official indexed statement · direct retrieval unavailable"
+  },
+  "V24-TR-7-31007-Q": {
+    "text": "Asked the scope of X/Grok restrictions, earlier BTK complaints or investigations, communication strategy and economic and reputation impact assessments.",
+    "source": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y3/T7/WebOnergeMetni/81f53832-6324-4dca-9d38-2ea43d569905.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-7-31007-A": {
+    "text": "States the matters are within the Transport and Infrastructure Ministry's remit under presidential decrees 1 and 4. Gives no substantive response to the questions.",
+    "source": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y3/T7/WebOnergeMetni/0a8bf154-c8d1-450a-83bf-687fccd916d9.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-7-34803-Q": {
+    "text": "Asked for five years of online child-abuse statistics, BTK removals of abusive/violent/obscene material, inter-agency coordination, sentencing and awareness campaign reach.",
+    "source": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/8c4e440e-e28c-49c9-b4ce-cdf24234a6c1.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-7-34803-A": {
+    "text": "Described BTK’s opt-in free ISP-level Safe Internet Service, school seminars, Safe Internet Day and online educational portals. Directed users to existing access-blocking statistics but did not supply requested abuse counts, sentencing data, coordination audit or campaign reach.",
+    "source": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/055be51a-af24-4910-9b74-51c114192c10.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-7-40040-Q": {
+    "text": "Asked for five-year child-abuse case counts and breakdowns, child-protection placements, victim-offender relationships, prevention projects and internal monitoring.",
+    "source": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/fda22067-6568-4567-838b-61bbcd88a98f.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-7-40040-A": {
+    "text": "Described the ministry’s Social Media Working Group with BTK and police, intervention against harmful content, family support, DUY reporting via web and messaging apps, digital-risk guides and parenting modules. No requested quantitative breakdown supplied.",
+    "source": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/T7/WebOnergeMetni/5f5fb8b4-41b7-4ccc-b154-07c284dcd78a.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-7-52124-Q": {
+    "text": "Asked for Q3 2026 platform-level social-media account blocking totals, legal grounds, types of affected accounts, proportionality, appeals, reversals, and transparency reporting.",
+    "source": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/ae2a9864-1259-4813-a54d-f47ce9a656bc.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-7-52124-A": {
+    "text": "Minister responded solely that Law No. 7590, published July 31, 2026, transferred duties assigned to BTK by Law No. 5651 to the Cybersecurity Presidency. No requested counts or appeal details were supplied.",
+    "source": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/536993f1-6510-40f2-90b6-e94376a6d79d.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-7-54909-Q": {
+    "text": "Asked about complaints concerning unlawful processing of children's data, investigations of social media, games and mobile app operators, penalties, dedicated audits of location/image/audio/behavioural data, restrictions on targeting/profiling, unauthorized sharing, deletion requests and separate reporting.",
+    "source": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/f921f804-f1ba-498a-bcd5-1b4b702b4d09.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-TR-COMMITTEE-5432-P11-12-Q": {
+    "text": "X regional public affairs director described incident response, content moderation and official reporting channels, and stated that it took action on accounts following BTK notifications and worked with Turkish authorities.",
+    "source": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=11",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-TR-COMMITTEE-5432-P7-11-Q": {
+    "text": "Meta Türkiye and Azerbaijan Public Policy Director described removal, reach reduction and notification; reported up to 98% proactive AI removal, without market-specific denominator.",
+    "source": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=7",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-TR-PLENARY-115-20260724-ART28-MOTION-Q": {
+    "text": "Moved to delete Article 28 of bill serial 281, governing transition/centralization. Committee opposed the motion; the plenary rejected it. This is a rejected amendment, not a repeal of transfer law.",
+    "source": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/115/Tam/e6cef81d-182d-48d1-af2f-edce76f25193.html",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-TR-PLENARY-115-20260724-P1416-1428-Q": {
+    "text": "Questioned the centralization roadmap, three-month infrastructure transfer, broad personnel discretion and judges’ and prosecutors’ promotion rules; supported cybersecurity efforts in principle while requesting correction of these concerns.",
+    "source": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/115/Tam/e6cef81d-182d-48d1-af2f-edce76f25193.html",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-TR-PLENARY-115-20260724-P394-404-Q": {
+    "text": "Supported strengthening cybersecurity while questioning transparent criteria for transferring BTK expertise, infrastructure, personnel and contracts, oversight and continuity. Raised autonomous AI agents as a rapidly evolving cybersecurity risk.",
+    "source": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/115/Tam/e6cef81d-182d-48d1-af2f-edce76f25193.html",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-TR-PLENARY-115-20260724-P420-425-Q": {
+    "text": "On behalf of MHP, supported consolidating relevant internet-infrastructure and critical-data powers and strengthening the Cybersecurity Presidency as contributing to digital security and sovereignty.",
+    "source": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/115/Tam/e6cef81d-182d-48d1-af2f-edce76f25193.html",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-TR-PLENARY-115-20260724-P434-445-Q": {
+    "text": "On behalf of DEM Party, opposed the proposal, arguing emergency two-hour access blocking before a court order could restrict journalists, civil society and opposition voices. This is the legislator’s criticism, not the definitive legal description of the subsequent judicial-review process.",
+    "source": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/115/Tam/e6cef81d-182d-48d1-af2f-edce76f25193.html",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-TR-PLENARY-115-20260724-P470-475-Q": {
+    "text": "Supported the proposal as ending fragmentation by transferring strategic BTK data centres, infrastructure and cyber specialists to the Presidency and requiring rapid emergency response to threats.",
+    "source": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/115/Tam/e6cef81d-182d-48d1-af2f-edce76f25193.html",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-TR-PLENARY-84-20260421-ART22-EDEVLET-MOTION-Q": {
+    "text": "Proposed using e-Devlet to return only an age eligibility or differentiated-services yes/no result without sharing personal data with the social network. The committee did not join and motion was rejected; Article 22 passed.",
+    "source": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Tam/67c9eb45-9559-44f8-9e0f-e5225b87523a.html",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-TR-PLENARY-84-20260421-ART23-GAMING-MOTION-Q": {
+    "text": "Proposed explicit age ratings, reporting and parental controls, age-suited advertising, limits on child-data monetization, prohibition of under-18 virtual gambling and daily/time-of-day gaming limits. The motion was rejected; these are not enacted duties.",
+    "source": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Tam/67c9eb45-9559-44f8-9e0f-e5225b87523a.html",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-TR-PLENARY-84-20260421-P2070-2076-Q": {
+    "text": "Criticized bypassing the Digital Media Committee, civil society and technical experts in drafting Article 22; called for technically informed child safeguards rather than rushed legislation.",
+    "source": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Tam/67c9eb45-9559-44f8-9e0f-e5225b87523a.html",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-TR-PLENARY-84-20260421-P2079-2086-Q": {
+    "text": "Opposed the under-15 restriction, questioned the scientific basis and warned of displacement into riskier spaces and broader identity surveillance; favored literacy, education and accountable safeguards.",
+    "source": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Tam/67c9eb45-9559-44f8-9e0f-e5225b87523a.html",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-TR-PLENARY-84-20260421-P2237-2247-Q": {
+    "text": "Supported local representation, ratings and parental controls in principle but proposed child-risk rather than 100,000-access threshold; recognition of PEGI/ESRB; independent audit reports rather than proprietary code; and app-store removal, registration freeze or payment-system restrictions instead of bandwidth throttling.",
+    "source": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Tam/67c9eb45-9559-44f8-9e0f-e5225b87523a.html",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-TR-PLENARY-84-20260421-P2312-2332-Q": {
+    "text": "Urged adoption of stronger game-age categories, one-hour daily play limits and nighttime restrictions for children, citing prior Human Rights Committee work; criticized omission of these from the bill. His proposed amendment was rejected.",
+    "source": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Tam/67c9eb45-9559-44f8-9e0f-e5225b87523a.html",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-TR-PLENARY-84-20260421-P545-552-Q": {
+    "text": "Stated that social-network duties, gaming age ratings and representation were necessary but delayed and insufficient alone; backed broader research and coordinated child protection.",
+    "source": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Tam/67c9eb45-9559-44f8-9e0f-e5225b87523a.html",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-TR-PLENARY-84-20260421-P635-638-Q": {
+    "text": "Framed the under-15 proposal as protective regulation rather than restrictions on freedom, emphasizing family support and prevention.",
+    "source": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Tam/67c9eb45-9559-44f8-9e0f-e5225b87523a.html",
+    "basis": "Reviewed primary source"
+  },
+  "V24-TR-TR-PLENARY-84-20260421-P900-904-Q": {
+    "text": "Called for account identity checks, compulsory age verification and limits for under-15s; supported considering TikTok restrictions or cessation if warranted and age-specific restrictions on violent games.",
+    "source": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/4/84/Tam/67c9eb45-9559-44f8-9e0f-e5225b87523a.html",
+    "basis": "Reviewed primary source"
+  },
+  "V24-US-CHRG-119shrg61324-Padilla-Balkam-Q1-Q": {
+    "text": "Asked witnesses about risks associated with AI companion chatbots accessible to children and appropriate legislative responses.",
+    "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg61324/pdf/CHRG-119shrg61324.pdf#page=53",
+    "basis": "Reviewed primary source"
+  },
+  "V24-US-CHRG-119shrg61324-Padilla-Balkam-Q1-A": {
+    "text": "Recommended clear nonhuman disclosures, product-based regulation, age-appropriate crisis interventions, protective defaults and age assurance for higher-risk topics.",
+    "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg61324/pdf/CHRG-119shrg61324.pdf#page=53",
+    "basis": "Reviewed primary source"
+  },
+  "V24-US-CHRG-119shrg61324-Padilla-Goldberg-Q1-A": {
+    "text": "Advocated product-based responsibilities, no Section 230 immunity for chatbot outputs, transparency over data and engagement design, and cautioned that monitoring private conversations might be intrusive.",
+    "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg61324/pdf/CHRG-119shrg61324.pdf#page=102",
+    "basis": "Reviewed primary source"
+  },
+  "V24-US-CHRG-119shrg61324-Padilla-Guffey-Q1-A": {
+    "text": "Advocated revising Section 230 to enable parental accountability claims over chatbot design, arguing civil liability could improve incentives.",
+    "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg61324/pdf/CHRG-119shrg61324.pdf#page=107",
+    "basis": "Reviewed primary source"
+  },
+  "V24-US-CHRG-119shrg61324-Padilla-Pizzuro-Q1-A": {
+    "text": "Recommended device-level age assurance and parental permission under the proposed Raven Act, device-app age signaling and independent AI safety certification; raised concerns over software updates.",
+    "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg61324/pdf/CHRG-119shrg61324.pdf#page=145",
+    "basis": "Reviewed primary source"
+  },
+  "V24-US-CHRG-119shrg61837-Welch-DeLaune-Q1-Q": {
+    "text": "Asked which safeguards should protect children interacting with AI chatbots.",
+    "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg61837/pdf/CHRG-119shrg61837.pdf#page=52",
+    "basis": "Reviewed primary source"
+  },
+  "V24-US-CHRG-119shrg61837-Welch-DeLaune-Q1-A": {
+    "text": "Recommended safety by design and shared age assurance responsibilities across developers, app stores and platforms, plus legal liability and private rights of action.",
+    "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg61837/pdf/CHRG-119shrg61837.pdf#page=52",
+    "basis": "Reviewed primary source"
+  },
+  "V24-US-CHRG-119shrg62739-John-Hickenlooper-Q1-Q": {
+    "text": "Asked about the direction of scientific research into AI-generated content.",
+    "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62739/html/CHRG-119shrg62739.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-US-CHRG-119shrg62739-John-Hickenlooper-Q1-A": {
+    "text": "Cited federal research priorities for interpretability, controllability and adversarial robustness, and TAKE IT DOWN Act incentives for detecting specified synthetic content.",
+    "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62739/html/CHRG-119shrg62739.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-US-CHRG-119shrg62739-John-Thune-Q1-Q": {
+    "text": "Asked whether Congress should establish baseline AI transparency, accountability and security requirements under bipartisan legislation.",
+    "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62739/html/CHRG-119shrg62739.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-US-CHRG-119shrg62739-John-Thune-Q1-A": {
+    "text": "Expressed willingness to work on legislation protecting US AI innovation leadership; did not explicitly endorse the proposed framework.",
+    "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62739/html/CHRG-119shrg62739.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-US-CHRG-119shrg62739-Maria-Cantwell-Q4-Q": {
+    "text": "Asked whether the administration would support codifying NIST CAISI voluntary standards and frontier-model testbeds.",
+    "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62739/html/CHRG-119shrg62739.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-US-CHRG-119shrg62739-Maria-Cantwell-Q4-A": {
+    "text": "Cited the AI Action Plan’s proposed testbed investment and NIST measurement and standards expertise. Committed to work with Congress on related legislation, not explicitly to codification.",
+    "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62739/html/CHRG-119shrg62739.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-US-CHRG-119shrg62739-Tammy-Baldwin-Q1-Q": {
+    "text": "Asked how the administration would protect Americans from increasingly sophisticated AI-enabled scams.",
+    "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62739/html/CHRG-119shrg62739.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-US-CHRG-119shrg62739-Tammy-Baldwin-Q1-A": {
+    "text": "Stated AI fraud remains subject to consumer protection and law enforcement; also identified youth AI literacy work through the White House task force.",
+    "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62739/html/CHRG-119shrg62739.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-US-CHRG-119shrg63603-Cantwell-Anna-M-Gomez-AI-preemption-1-Q": {
+    "text": "Asked FCC commissioners whether Title I of the Communications Act authorizes preemption of state AI laws.",
+    "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63603/html/CHRG-119shrg63603.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-US-CHRG-119shrg63603-Cantwell-Anna-M-Gomez-AI-preemption-1-A": {
+    "text": "Expressed skepticism about broad FCC authority to preempt state AI laws; said Title I lacks general preemption authority and ancillary authority requires a connection to statutory mandates.",
+    "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63603/html/CHRG-119shrg63603.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-US-CHRG-119shrg63603-Cantwell-Hon-Brendan-Carr-AI-preemption-1-A": {
+    "text": "Cited the executive order directing the FCC to begin proceedings on potential federal AI reporting and disclosure standards preempting conflicting state laws; did not answer yes or no.",
+    "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63603/html/CHRG-119shrg63603.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-US-CHRG-119shrg63603-Cantwell-Olivia-Trusty-AI-preemption-1-A": {
+    "text": "Cited Executive Order 14365 and indicated she remained open-minded on legal authority and policy merits, pending review of the proceeding record.",
+    "source": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63603/html/CHRG-119shrg63603.htm",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-155-Q": {
+    "text": "Asked which departments had prepared to implement former Bill C-63, staffing, costs and measures related to misinformation.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-155",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-155-A": {
+    "text": "Canadian Heritage reported preparatory work stopped when the election was called March 23, 2025; 9.8 full-time equivalents were developing potential online-harms scenarios. Part 1 did not cover misinformation.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-155",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-156-Q": {
+    "text": "Asked which government agencies implemented online harms and misinformation measures, budgets, staffing and timing.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-156",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-156-A": {
+    "text": "Departments cited the Digital Citizen Initiative and the national online child-exploitation strategy, including Cybertip.ca and Project Arachnid detection and takedown notices. These were existing programs, not new platform obligations.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-156",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-336-Q": {
+    "text": "Asked about artificial intelligence use in immigration assessments, tools, purposes and staff impacts.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-336",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-336-A": {
+    "text": "IRCC said generative or autonomous AI does not make final immigration decisions. It cited rules-based automation, advanced analytics, human oversight and published Algorithmic Impact Assessments.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-336/13716807",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-352-Q": {
+    "text": "Asked how departments apply federal generative AI guidance, FASTER principles and internal safeguards.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-352",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-352-A": {
+    "text": "Departmental replies describe differing safeguards, including human review, information classification, privacy and algorithmic impact assessments and restrictions on sensitive information. These describe public-sector implementation rather than a horizontal AI statute.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-352/13733132",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-373-Q": {
+    "text": "Asked about government funding, assistance and communications with Aylo/MindGeek and its owners.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-373",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-373-A": {
+    "text": "Canadian Heritage reported no funding, advice or communications with the named company; Public Safety reported no transfers or aid requests and could not validate unidentified subsidiaries. An index identified discussions about age gates and regulatory collaboration.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-373/13744319",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-516-Q": {
+    "text": "Asked about costs, uptake and performance measures for the Canada Revenue Agency’s chatbot.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-516",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-516-A": {
+    "text": "CRA distinguished its original chatbot from a generative AI beta. It described quarterly evaluation, a target automated accuracy threshold rising from 70% to 90%, and sampled transcript and internal testing for the beta.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-516/13816411",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-594-Q": {
+    "text": "Asked about trafficking hotline funding, referrals, evaluation and comparative performance.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-594",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-594-A": {
+    "text": "Public Safety reported C$19.3 million federal funding for the hotline and identified Cybertip.ca as a separate online child-exploitation reporting service; it did not supply platform-specific outcome data.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-594/13856689",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-762-Q": {
+    "text": "Asked if federal AI infrastructure agreements require safeguards against misinformation affecting children, synthetic sexual abuse and other harms.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-762",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-762-A": {
+    "text": "ISED said it was assessing proposals for sovereign data centres and had not signed infrastructure memoranda of understanding. It did not specify binding commitments addressing these child-safety risks.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-762/13960245",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-SRSR-22-13326661-Q": {
+    "text": "Questioned the government’s approach to public consultation and updating privacy protections in the context of AI.",
+    "source": "https://www.ourcommons.ca/DocumentViewer/en/45-1/SRSR/meeting-22/evidence#13326661",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-SRSR-22-13326661-A": {
+    "text": "Confirmed plans to update federal private-sector privacy law and said legislation was being finalized; did not provide an introduction date in this exchange.",
+    "source": "https://www.ourcommons.ca/DocumentViewer/en/45-1/SRSR/meeting-22/evidence#13326663",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-SRSR-22-13328120-Q": {
+    "text": "Asked whether existing legislation allows immediate suspension of a dangerous AI system.",
+    "source": "https://www.ourcommons.ca/DocumentViewer/en/45-1/SRSR/meeting-22/evidence#13328120",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-SRSR-22-13328120-A": {
+    "text": "Said available legal powers depend on the nature of the harm and sector, and declined to identify a universal shutdown mechanism. A written follow-up was requested; no written reply was retrieved.",
+    "source": "https://www.ourcommons.ca/DocumentViewer/en/45-1/SRSR/meeting-22/evidence#13328125",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-893-Q": {
+    "text": "Asked what safeguards protect Canadian data, compute infrastructure and digital sovereignty under Canada-Germany cooperation.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-893",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-893-A": {
+    "text": "Said the AI alliance instruments are nonbinding and do not change Canadian legal requirements. Cited foreign-investment review powers, including national security review and the identification of AI as a sensitive technology.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-893/14007070",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-935-Q": {
+    "text": "Asked about government agreements with Cohere, including reviews and safeguards.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-935",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-935-A": {
+    "text": "Shared Services Canada described privacy, algorithmic impact, accessibility, security and supplier integrity reviews for its implementation. The tabled return distinguishes these assessments from other testing activities; no universal private-sector requirement is asserted.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-935/14042537",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-936-Q": {
+    "text": "Asked about data residency, domestic infrastructure control and other federal AI procurement requirements.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-936",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-936-A": {
+    "text": "Departmental replies describe technology-neutral security and digital procurement instruments and restrictions on sensitive information in AI tools; requirements vary by deployment, classification and risk, rather than a single AI-specific residency rule.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-936/14042539",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-937-Q": {
+    "text": "Asked for an inventory of federal AI technologies, agreements, use cases and assessments.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-937",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-937-A": {
+    "text": "Departments disclosed use cases and varied assessments under applicable policy, including Algorithmic Impact Assessments and privacy reviews for specified projects. Several examples describe human review and limited data access rather than unrestricted automated decision-making.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-937/14042542",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-995-Q": {
+    "text": "Asked how stakeholder consultations informed hate-propaganda and hate-crime Bill C-9.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-995",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-995-A": {
+    "text": "Justice confirmed that former Bill C-63 submissions and parliamentary debates informed Bill C-9 in part, but said it could not provide a complete itemized consultation record.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-995/14088109",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-1026-Q": {
+    "text": "Asked how government would strengthen PIPEDA and enforce Privacy Commissioner recommendations after Aylo’s noncompliance.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-1026",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-1026-A": {
+    "text": "The minister acknowledged the consent failures identified in relation to intimate uploads and the Commissioner’s Federal Court application. He stated an intention to introduce private-sector privacy modernization legislation, without specifying a timeline.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-1026/14121691",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-1434-Q": {
+    "text": "Asked about use, procurement and assessment of AI-related facial and license plate recognition by government bodies.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-1434",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-1434-A": {
+    "text": "The tabled departmental responses include IRCC’s 2025 Algorithmic Impact Assessment for Passport Program Facial Recognition. Some agencies described non-use; practices and assessment status differ by department.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-1434/14321859",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-1443-Q": {
+    "text": "Asked how visa applications are screened using AI and how officials prevent inaccurate approval or refusal.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-1443",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-1443-A": {
+    "text": "IRCC described AI and rules-based tools as supporting triage for almost all temporary resident visas; officers make final decisions and no current automated tool refuses or recommends refusal.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-1443/14321877",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-1567-Q": {
+    "text": "Asked about conflict screening and recusals for National Council on AI members in matters affecting LawZero.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-1567",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-1567-A": {
+    "text": "The Privy Council Office said it lacked information on screening before the appointment but described obligations to disclose relevant conflicts, recuse from affected discussions and limit information shared. It reported no PCO contracts with LawZero.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-1567/14413333",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-1568-Q": {
+    "text": "Asked for sourcing, due diligence, disbursement and agreement conditions for up to C$150 million for AI safety research.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-1568",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-1568-A": {
+    "text": "The minister said negotiations remained ongoing, no contribution agreement had been executed and no funds disbursed. Proposed support targets Scientist AI research, engineering and compute; government cited technical and financial due diligence.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-1568/14413358",
+    "basis": "Reviewed primary source"
+  },
+  "V24-CA-45-1-Q-1661-Q": {
+    "text": "Asked about assessments, reported instances, protective measures and reporting assistance for foreign-state AI-enabled deepfakes, misinformation, surveillance and harassment of diaspora communities.",
+    "source": "https://www.ourcommons.ca/written-questions/45-1/q-1661",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RQS-302-2025-Q": {
+    "text": "Asked the Human Rights Minister about harmful online challenges, child safety, education, cross-ministry measures and platform cooperation with investigations.",
+    "source": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/cc9945d0-b6f4-49b4-87f8-2de19c7fd6cd",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RQS-303-2025-Q": {
+    "text": "Asked the Justice Minister about police investigations, state-level coordination and platform cooperation to protect children from harmful online challenges.",
+    "source": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6895a676-3ed5-4b7d-b02f-13ddbbbfa329",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-BR-ESCRIBA-79360-4878732-S": {
+    "text": "Announced a planned 30-day age verification consultation beginning October 14, 2025, with ANPD. Distinguished age classifications from age assurance and stressed layered ECA Digital protection and company accountability.",
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/html/79360#4878732",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-BR-ESCRIBA-79360-4878793-S": {
+    "text": "Recommended harmonizing safeguards internationally, citing Ofcom age verification guidance and coordination for cross-border services.",
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/html/79360#4878793",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-BR-ESCRIBA-79360-4878911-Q": {
+    "text": "Called for stronger age checks for existing profiles, not only new sign-ups. Asked platforms how minors can be prevented from bypassing eligibility criteria.",
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/html/79360#4878911",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-BR-ESCRIBA-79360-4878913-A": {
+    "text": "Said Google was using behavioral age estimation in the US and Europe and expected later Brazilian rollout. Described applying restrictions if behavior indicates a minor until adulthood is proven.",
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/html/79360#4878913",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-BR-ESCRIBA-79471-4661145-S": {
+    "text": "Highlighted profiling, nudges, dark patterns, AI training in educational technology, facial recognition and data sharing as oversight concerns. Sought usable, protective age assurance and described enforcement and regulatory agenda work.",
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/html/79471#4661145",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-BR-ESCRIBA-79471-4661161-S": {
+    "text": "Distinguished age proof from identity verification. Identified child-facing generative AI advice and companions, including unsafe conversations and self-harm or sexual content, as emerging safety priorities warranting parliamentary debate.",
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/html/79471#4661161",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-BR-ESCRIBA-79471-4661189-QA-Q": {
+    "text": "Asked about government data and prevention policies for online harms and school violence.",
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/html/79471#quarto15",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-BR-ESCRIBA-79471-4661189-QA-A": {
+    "text": "Said fragmented child sexual-exploitation data across channels were not interoperable and the full scale was unknown. Described work on a unified digital-conduct taxonomy and education and public-security prevention protocols.",
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/html/79471#4661189",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-6624-2025-Q": {
+    "text": "Requested government prevention, monitoring, investigation resources and international cooperation against online child sexual exploitation.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3025528",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-6624-2025-A": {
+    "text": "Justice Ministry attachments describe prevention, victim protection, federal and state police coordination and specialized investigations. SENASP’s operations directorate distinguished its lack of current cooperation internationally from Federal Police’s continuing international cooperation.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3063022",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-BR-ESCRIBA-79840-5614747-S": {
+    "text": "Recommended rejecting PL 3.604/2025 on online games and microtransactions because of overlap with ECA Digital and existing legal safeguards. This was a committee intervention, not enacted law.",
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/html/79840#5614747",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-BR-ESCRIBA-80444-4773516-S": {
+    "text": "Described ANPD’s responsibilities for ECA Digital implementation, rulemaking and enforcement.",
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/html/80444#4773516",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-BR-ESCRIBA-80444-4773527-S": {
+    "text": "Described the July 2025 child-protection intersectoral committee and its initial ministry and council membership.",
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/html/80444#4773527",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-BR-ESCRIBA-80444-4773534-S": {
+    "text": "Described current guidance on screen use, parental mediation, supervision and early childhood safeguards.",
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/html/80444#4773534",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-135-2026-Q": {
+    "text": "Asked about education policies for online child safety, guidance for families and schools on interactive services, and training materials.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3079580",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-135-2026-A": {
+    "text": "The Education Ministry cited connected-schools guidance, Law 15.100/2025, screen and phone use guides, media literacy curricula and indicative-classification interactivity criteria. A reliable-information workshop was planned for 2026.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3135975",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-164-2026-Q": {
+    "text": "Asked what policies, evidence, indicators and platform cooperation address children’s digital burnout.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3080926",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-164-2026-A": {
+    "text": "The Human Rights ministry cited ECA Digital and Decree 12.880/2026 and said the child-rights secretariat lacks a specific digital-burnout definition or dedicated indicator. Described intersectoral coordination, youth input, training and guidance.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3135783",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-719-2026-Q": {
+    "text": "Asked about AI and analytics-generated procurement risk alerts, their criteria and outcomes.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3107147",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-719-2026-A": {
+    "text": "The Comptroller-General stated Alice risk alerts are intermediate audit signals rather than decisions. Human audit teams apply technical risk, materiality and relevance filters. Further model details were withheld to protect audit effectiveness.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3140671",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-BR-ESCRIBA-81626-5040827-S": {
+    "text": "Supported draft safeguards addressing risky chatbot interactions and preventive or escalation measures in PLs 4.348/2025, 4.416/2025 and 4.522/2025. The committee opinion was a legislative step, not enacted law.",
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/html/81626#5040827",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-954-2026-Q": {
+    "text": "Asked about Decree 12.880/2026 authority, removal without judicial orders, age verification, default blocking and regulator governance.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3116019",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-954-2026-A": {
+    "text": "The Ministry said statutory Articles 27 and 29 underpin removal and Article 9 requires reliable age verification for prohibited services. It cited decree Article 24 proportionality, minimization, non-tracking, interoperability, auditability and deletion of age-proof documents.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3142866",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-1275-2026-Q": {
+    "text": "Asked SECOM for clarification on proposed federal digital-platform regulatory decrees.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3128717",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-1275-2026-A": {
+    "text": "SECOM declined substantive comment, saying the requested federal regulatory acts fall outside its mandate and ministerial information requests must concern the ministry’s competence.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3165055",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-1276-2026-Q": {
+    "text": "Asked about authority, drafts and justification for platform decrees, including rapid removal, freedom of expression and electoral effects.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3128719",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-1276-2026-A": {
+    "text": "The Ministry argued Decrees 12.975 and 12.976 detail existing Marco Civil and judicial obligations. It described local representation, transparency, notice procedures, advertising records, specified duties of care and intimate-content removal requirements, with ANPD supervision.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164950",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-1277-2026-Q": {
+    "text": "Asked about investigations into livestreamed animal cruelty and international cooperation.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3128839",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-1277-2026-A": {
+    "text": "Federal Police reported investigations of complex criminal groups using platforms including Discord. It said Discord provides registration data upon lawful request and proactively reports manifestly criminal material.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164951",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-1531-2026-Q": {
+    "text": "Asked about government AI investments, data governance, bias safeguards, audits and expression protections.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3138720",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-1531-2026-A": {
+    "text": "MGI cited its AI Governance Policy and Ethical Impact Self-Assessment Framework addressing data representativeness, explainability, human oversight, security and accountability. A system-wide governance proposal remains under development. High-risk data processing prompts impact reports.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3167621",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-1537-2026-Q": {
+    "text": "Asked about live-streamed animal cruelty investigations, platform-level controls and government cooperation.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3139169",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-1537-2026-A": {
+    "text": "The Ministry confirmed a February 2 meeting with Discord about violent content and closed-environment moderation. It described measures and remaining prevention gaps, and further meetings addressing ECA Digital notification, evidence preservation and cooperation.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3167828",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-2101-2026-Q": {
+    "text": "Asked Casa Civil about prevention, monitoring and response to harmful AI and cyber threats to federal systems and electoral integrity.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3155558",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-BR-ESCRIBA-82472-5207191-S": {
+    "text": "Defended proposed restrictions on child and teen social-media access as a protective measure, citing Australia and concerns about cyberbullying and harmful content.",
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/html/82472#5207191",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-BR-ESCRIBA-82472-5207207-S": {
+    "text": "Discussed evidence of early internet exposure, distraction, anxiety and cyberbullying and the relevance of child protection in education policy.",
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/html/82472#5207207",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-BR-ESCRIBA-82472-5207226-S": {
+    "text": "Supported child-safety aims while urging harmonization with ECA Digital and narrowing coverage according to service purpose, functionality, risk, design and maturity. Favored protecting access to legitimate educational content.",
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/html/82472#5207226",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-2407-2026-Q": {
+    "text": "Asked about ANPD’s suspension of Discord livestreaming, legal and technical basis, encryption, risk evidence and restoration conditions.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3171821",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-2407-2026-A": {
+    "text": "ANPD said the measure addresses concrete child-safety risks rather than encryption itself. Where encryption prevents content analysis, equivalent or better controls must be shown. ANPD inspection authorities determine conditions, not the Justice Ministry.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3216404",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-2454-2026-Q": {
+    "text": "Asked about protective measures in sport, including sponsorship by adult-content platforms.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3173145",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-2454-2026-A": {
+    "text": "Sport Ministry said existing law does not specifically prohibit those private sponsorship arrangements. It recommended sponsor-identification safeguards for the publicly funded Revelar Talentos program and noted pending PL 2107/2025, not enacted.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3215358",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-2469-2026-Q": {
+    "text": "Asked for ANPD authority, scope, duration, appeal and restoration criteria for the Discord livestreaming measure.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3174045",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-2469-2026-A": {
+    "text": "ANPD cited administrative precautionary-measure authority, distinguishing temporary interruption of Go Live from statutory judicial sanctions. Restriction continues until effective risk controls are demonstrated, subject to reassessment. It reported the appeal stage ended November 18.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3216190",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-2515-2026-Q": {
+    "text": "Asked about national AI education guidelines and coordination of state and local initiatives.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3175279",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-2515-2026-A": {
+    "text": "MEC cited November 11 Resolution CNE/CP 1 preserving teacher autonomy and human leadership, prohibiting replacement of educators or transfer of pedagogical responsibility to automated systems. It described an AI education sandbox pilot.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214272",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-2639-2026-Q": {
+    "text": "Asked Casa Civil for legal bases, procedures and Attorney General opinions on infralegal platform regulation as a follow-up to RIC 1275/2026.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3180830",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-2640-2026-Q": {
+    "text": "Asked for opinions on decree-based regulation, two-hour removal requirements, free speech, due process and electoral effects.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3180831",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-2640-2026-A": {
+    "text": "AGU said its general advisory branch was not specifically consulted but PNDD considered the draft constitutionally compatible. It withheld opinions under professional secrecy citing pending Supreme Court challenge ADI 7981.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3216445",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RQS-696-2026-Q": {
+    "text": "Asked Justice Minister about alleged online child exploitation, lawful preservation of records, platform cooperation and victim safeguards.",
+    "source": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/311bd065-28a8-4456-bf35-498b5c60d9cf",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-2747-2026-Q": {
+    "text": "Asked Communications Ministry about ECA Digital telecom and app-store obligations, blocked reported URLs and profiles, and coordination with the Justice Ministry.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3184050",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-2949-2026-Q": {
+    "text": "Asked why ANPD complaint channels under online safety and data laws require Gov.br login, and sought legal basis, complaint volumes, usability evidence and a simpler reporting timeline.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3193172",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-2958-2026-Q": {
+    "text": "Asked about formal AI education guidelines, teacher training, oversight, contracts, and protection of children’s data.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3193968",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-2969-2026-Q": {
+    "text": "Asked for Federal Police investigation and prosecution outcomes, operations and interagency cooperation relating to child sexual exploitation.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3194074",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-3103-2026-Q": {
+    "text": "Asked the Presidential General Secretariat about data collected by the national digital participation observatory, sharing, access, impact assessment, safeguards and retention.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207944",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-BR-ESCRIBA-85521-5638716-S": {
+    "text": "Supported amended PL 4.348/2025 and related chatbot mental-health and self-harm proposals, leaving technical requirements to future rules from competent sectoral bodies. Committee approved the opinion; not enacted.",
+    "source": "https://escriba.camara.leg.br/escriba-servicosweb/html/85521#5638716",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-3201-2026-Q": {
+    "text": "Asked about five years of Disque 100 bullying and cyberbullying complaints, classification, handling times, referrals and follow-up.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214362",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-3214-2026-Q": {
+    "text": "Asked the Education Ministry about school cyberbullying data, reporting, national protocols, follow-up, teacher training and implementation of Law 13.185/2015.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214388",
+    "basis": "Reviewed primary source"
+  },
+  "V24-BR-RIC-3330-2026-Q": {
+    "text": "Asked for omitted legal documents and answers on removal deadlines, electoral impacts and consultations following RIC 2640/2026.",
+    "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220140",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MX-SIL-5116573-followup-5118184-A": {
+    "text": "The official follow-up register records SSPC awareness measures covering safe technology use, privacy, identifying digital risks, reporting and family supervision of devices and platforms. It identifies no new platform obligation.",
+    "source": "https://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Asunto=5116573&Seguimiento=5118184",
+    "basis": "Reviewed primary source"
+  },
+  "V24-MX-SIL-session-5174690-agenda-41-312-A": {
+    "text": "The official follow-up register records Ministry of Economy reporting ongoing PROFECO monitoring of online advertising, guidance on fraud and identity or data misuse, and parental supervision of purchases. These were existing measures.",
+    "source": "https://sil.gobernacion.gob.mx/Reportes/Sesion/ResultadoSesiones2.php?Camara=2&CveSesion=5174690&Cve_Leg=66&Fec_fin=31%2F08%2F2027&Fec_ini=29%2F08%2F2024&Origen=BS",
+    "basis": "Reviewed primary source"
+  }
+})
+Object.assign(verifiedGovernmentLinks, {
+  "V24-EU-E-000181-2025-A": [
+    "V24-EU-E-000181-2025-Q"
+  ],
+  "V24-EU-P-000304-2025-A": [
+    "V24-EU-P-000304-2025-Q"
+  ],
+  "V24-EU-E-000563-2025-A": [
+    "V24-EU-E-000563-2025-Q"
+  ],
+  "V24-EU-E-000900-2025-A": [
+    "V24-EU-E-000900-2025-Q"
+  ],
+  "V24-EU-E-001056-2025-A": [
+    "V24-EU-E-001056-2025-Q"
+  ],
+  "V24-EU-E-001136-2025-A": [
+    "V24-EU-E-001136-2025-Q"
+  ],
+  "V24-EU-E-001217-2025-A": [
+    "V24-EU-E-001217-2025-Q"
+  ],
+  "V24-EU-E-001411-2025-A": [
+    "V24-EU-E-001411-2025-Q"
+  ],
+  "V24-EU-E-001624-2025-A": [
+    "V24-EU-E-001624-2025-Q"
+  ],
+  "V24-EU-E-001742-2025-A": [
+    "V24-EU-E-001742-2025-Q"
+  ],
+  "V24-EU-E-002044-2025-A": [
+    "V24-EU-E-002044-2025-Q"
+  ],
+  "V24-EU-E-002670-2025-A": [
+    "V24-EU-E-002670-2025-Q"
+  ],
+  "V24-EU-E-002732-2025-A": [
+    "V24-EU-E-002732-2025-Q"
+  ],
+  "V24-EU-E-002956-2025-A": [
+    "V24-EU-E-002956-2025-Q"
+  ],
+  "V24-EU-E-003235-2025-A": [
+    "V24-EU-E-003235-2025-Q"
+  ],
+  "V24-EU-E-003320-2025-A": [
+    "V24-EU-E-003320-2025-Q"
+  ],
+  "V24-EU-E-003331-2025-A": [
+    "V24-EU-E-003331-2025-Q"
+  ],
+  "V24-EU-E-003674-2025-A": [
+    "V24-EU-E-003674-2025-Q"
+  ],
+  "V24-EU-P-004389-2025-A": [
+    "V24-EU-P-004389-2025-Q"
+  ],
+  "V24-EU-E-004520-2025-A": [
+    "V24-EU-E-004520-2025-Q"
+  ],
+  "V24-EU-E-004541-2025-A": [
+    "V24-EU-E-004541-2025-Q"
+  ],
+  "V24-EU-E-004713-2025-A": [
+    "V24-EU-E-004713-2025-Q"
+  ],
+  "V24-EU-E-000056-2026-A": [
+    "V24-EU-E-000056-2026-Q"
+  ],
+  "V24-EU-E-000099-2026-A": [
+    "V24-EU-E-000099-2026-Q"
+  ],
+  "V24-EU-P-000088-2026-A": [
+    "V24-EU-P-000088-2026-Q"
+  ],
+  "V24-EU-E-000117-2026-A": [
+    "V24-EU-E-000117-2026-Q"
+  ],
+  "V24-EU-E-000202-2026-A": [
+    "V24-EU-E-000202-2026-Q"
+  ],
+  "V24-EU-E-000536-2026-A": [
+    "V24-EU-E-000536-2026-Q"
+  ],
+  "V24-EU-E-000566-2026-A": [
+    "V24-EU-E-000566-2026-Q"
+  ],
+  "V24-EU-E-001173-2026-A": [
+    "V24-EU-E-001173-2026-Q"
+  ],
+  "V24-EU-E-001582-2026-A": [
+    "V24-EU-E-001582-2026-Q"
+  ],
+  "V24-EU-E-001583-2026-A": [
+    "V24-EU-E-001583-2026-Q"
+  ],
+  "V24-EU-E-001619-2026-A": [
+    "V24-EU-E-001619-2026-Q"
+  ],
+  "V24-EU-E-001659-2026-A": [
+    "V24-EU-E-001659-2026-Q"
+  ],
+  "V24-EU-E-001716-2026-A": [
+    "V24-EU-E-001716-2026-Q"
+  ],
+  "V24-EU-E-001771-2026-A": [
+    "V24-EU-E-001771-2026-Q"
+  ],
+  "V24-EU-E-002116-2026-A": [
+    "V24-EU-E-002116-2026-Q"
+  ],
+  "V24-EU-E-002217-2026-A": [
+    "V24-EU-E-002217-2026-Q"
+  ],
+  "V24-EU-E-002680-2026-A": [
+    "V24-EU-E-002680-2026-Q"
+  ],
+  "V24-EU-E-002828-2026-A": [
+    "V24-EU-E-002828-2026-Q"
+  ],
+  "V24-EU-E-002868-2026-A": [
+    "V24-EU-E-002868-2026-Q"
+  ],
+  "V24-EU-E-002913-2026-A": [
+    "V24-EU-E-002913-2026-Q"
+  ],
+  "V24-EU-E-003010-2026-A": [
+    "V24-EU-E-003010-2026-Q"
+  ],
+  "V24-EU-E-003064-2026-A": [
+    "V24-EU-E-003064-2026-Q"
+  ],
+  "V24-EU-E-003454-2026-A": [
+    "V24-EU-E-003454-2026-Q"
+  ],
+  "V24-EU-E-003539-2026-A": [
+    "V24-EU-E-003539-2026-Q"
+  ],
+  "V24-EU-E-004320-2026-A": [
+    "V24-EU-E-004320-2026-Q"
+  ],
+  "V24-GB-1752631-A": [
+    "V24-GB-1752631-Q"
+  ],
+  "V24-GB-1752657-A": [
+    "V24-GB-1752657-Q"
+  ],
+  "V24-GB-1752813-A": [
+    "V24-GB-1752813-Q"
+  ],
+  "V24-GB-1752818-A": [
+    "V24-GB-1752818-Q"
+  ],
+  "V24-GB-1752821-A": [
+    "V24-GB-1752821-Q"
+  ],
+  "V24-GB-1752834-A": [
+    "V24-GB-1752834-Q"
+  ],
+  "V24-GB-1752837-A": [
+    "V24-GB-1752837-Q"
+  ],
+  "V24-GB-1756449-A": [
+    "V24-GB-1756449-Q"
+  ],
+  "V24-GB-1762642-A": [
+    "V24-GB-1762642-Q"
+  ],
+  "V24-GB-1763126-A": [
+    "V24-GB-1763126-Q"
+  ],
+  "V24-GB-1763634-A": [
+    "V24-GB-1763634-Q"
+  ],
+  "V24-GB-1764194-A": [
+    "V24-GB-1764194-Q"
+  ],
+  "V24-GB-1764812-A": [
+    "V24-GB-1764812-Q"
+  ],
+  "V24-GB-1778534-A": [
+    "V24-GB-1778534-Q"
+  ],
+  "V24-GB-1784369-A": [
+    "V24-GB-1784369-Q"
+  ],
+  "V24-GB-1785461-A": [
+    "V24-GB-1785461-Q"
+  ],
+  "V24-GB-1788650-A": [
+    "V24-GB-1788650-Q"
+  ],
+  "V24-GB-1788652-A": [
+    "V24-GB-1788652-Q"
+  ],
+  "V24-GB-1806979-A": [
+    "V24-GB-1806979-Q"
+  ],
+  "V24-GB-1808004-A": [
+    "V24-GB-1808004-Q"
+  ],
+  "V24-GB-1818199-A": [
+    "V24-GB-1818199-Q"
+  ],
+  "V24-GB-1818448-A": [
+    "V24-GB-1818448-Q"
+  ],
+  "V24-GB-1819019-A": [
+    "V24-GB-1819019-Q"
+  ],
+  "V24-GB-1819021-A": [
+    "V24-GB-1819021-Q"
+  ],
+  "V24-GB-1819023-A": [
+    "V24-GB-1819023-Q"
+  ],
+  "V24-GB-1819387-A": [
+    "V24-GB-1819387-Q"
+  ],
+  "V24-GB-1819388-A": [
+    "V24-GB-1819388-Q"
+  ],
+  "V24-GB-1819390-A": [
+    "V24-GB-1819390-Q"
+  ],
+  "V24-GB-1820242-A": [
+    "V24-GB-1820242-Q"
+  ],
+  "V24-GB-1820243-A": [
+    "V24-GB-1820243-Q"
+  ],
+  "V24-GB-1820245-A": [
+    "V24-GB-1820245-Q"
+  ],
+  "V24-GB-1820606-A": [
+    "V24-GB-1820606-Q"
+  ],
+  "V24-GB-1820784-A": [
+    "V24-GB-1820784-Q"
+  ],
+  "V24-GB-1820845-A": [
+    "V24-GB-1820845-Q"
+  ],
+  "V24-GB-1821015-A": [
+    "V24-GB-1821015-Q"
+  ],
+  "V24-GB-1822275-A": [
+    "V24-GB-1822275-Q"
+  ],
+  "V24-GB-1822313-A": [
+    "V24-GB-1822313-Q"
+  ],
+  "V24-GB-1822371-A": [
+    "V24-GB-1822371-Q"
+  ],
+  "V24-GB-1822372-A": [
+    "V24-GB-1822372-Q"
+  ],
+  "V24-GB-1822373-A": [
+    "V24-GB-1822373-Q"
+  ],
+  "V24-GB-1822374-A": [
+    "V24-GB-1822374-Q"
+  ],
+  "V24-GB-1825183-A": [
+    "V24-GB-1825183-Q"
+  ],
+  "V24-GB-1825506-A": [
+    "V24-GB-1825506-Q"
+  ],
+  "V24-GB-1825647-A": [
+    "V24-GB-1825647-Q"
+  ],
+  "V24-GB-1825648-A": [
+    "V24-GB-1825648-Q"
+  ],
+  "V24-GB-1827152-A": [
+    "V24-GB-1827152-Q"
+  ],
+  "V24-GB-1827164-A": [
+    "V24-GB-1827164-Q"
+  ],
+  "V24-GB-1827746-A": [
+    "V24-GB-1827746-Q"
+  ],
+  "V24-GB-1828330-A": [
+    "V24-GB-1828330-Q"
+  ],
+  "V24-GB-1829004-A": [
+    "V24-GB-1829004-Q"
+  ],
+  "V24-GB-1829158-A": [
+    "V24-GB-1829158-Q"
+  ],
+  "V24-GB-1829258-A": [
+    "V24-GB-1829258-Q"
+  ],
+  "V24-GB-1829259-A": [
+    "V24-GB-1829259-Q"
+  ],
+  "V24-GB-1829260-A": [
+    "V24-GB-1829260-Q"
+  ],
+  "V24-GB-1829261-A": [
+    "V24-GB-1829261-Q"
+  ],
+  "V24-GB-1829281-A": [
+    "V24-GB-1829281-Q"
+  ],
+  "V24-GB-1829634-A": [
+    "V24-GB-1829634-Q"
+  ],
+  "V24-GB-1829668-A": [
+    "V24-GB-1829668-Q"
+  ],
+  "V24-GB-1829967-A": [
+    "V24-GB-1829967-Q"
+  ],
+  "V24-GB-1830091-A": [
+    "V24-GB-1830091-Q"
+  ],
+  "V24-GB-1830138-A": [
+    "V24-GB-1830138-Q"
+  ],
+  "V24-GB-1830181-A": [
+    "V24-GB-1830181-Q"
+  ],
+  "V24-GB-1830898-A": [
+    "V24-GB-1830898-Q"
+  ],
+  "V24-GB-1831011-A": [
+    "V24-GB-1831011-Q"
+  ],
+  "V24-GB-1831775-A": [
+    "V24-GB-1831775-Q"
+  ],
+  "V24-GB-1832459-A": [
+    "V24-GB-1832459-Q"
+  ],
+  "V24-GB-1832562-A": [
+    "V24-GB-1832562-Q"
+  ],
+  "V24-GB-1833165-A": [
+    "V24-GB-1833165-Q"
+  ],
+  "V24-GB-1833204-A": [
+    "V24-GB-1833204-Q"
+  ],
+  "V24-GB-1833205-A": [
+    "V24-GB-1833205-Q"
+  ],
+  "V24-GB-1833207-A": [
+    "V24-GB-1833207-Q"
+  ],
+  "V24-GB-1833750-A": [
+    "V24-GB-1833750-Q"
+  ],
+  "V24-GB-1833756-A": [
+    "V24-GB-1833756-Q"
+  ],
+  "V24-GB-1834083-A": [
+    "V24-GB-1834083-Q"
+  ],
+  "V24-GB-1834084-A": [
+    "V24-GB-1834084-Q"
+  ],
+  "V24-GB-1834086-A": [
+    "V24-GB-1834086-Q"
+  ],
+  "V24-GB-1834457-A": [
+    "V24-GB-1834457-Q"
+  ],
+  "V24-GB-1834458-A": [
+    "V24-GB-1834458-Q"
+  ],
+  "V24-GB-1834459-A": [
+    "V24-GB-1834459-Q"
+  ],
+  "V24-GB-1834460-A": [
+    "V24-GB-1834460-Q"
+  ],
+  "V24-GB-1834554-A": [
+    "V24-GB-1834554-Q"
+  ],
+  "V24-GB-1834556-A": [
+    "V24-GB-1834556-Q"
+  ],
+  "V24-GB-1834557-A": [
+    "V24-GB-1834557-Q"
+  ],
+  "V24-GB-1835316-A": [
+    "V24-GB-1835316-Q"
+  ],
+  "V24-GB-1835412-A": [
+    "V24-GB-1835412-Q"
+  ],
+  "V24-GB-1835819-A": [
+    "V24-GB-1835819-Q"
+  ],
+  "V24-GB-1835951-A": [
+    "V24-GB-1835951-Q"
+  ],
+  "V24-GB-1836502-A": [
+    "V24-GB-1836502-Q"
+  ],
+  "V24-GB-1837581-A": [
+    "V24-GB-1837581-Q"
+  ],
+  "V24-GB-1838800-A": [
+    "V24-GB-1838800-Q"
+  ],
+  "V24-GB-1839199-A": [
+    "V24-GB-1839199-Q"
+  ],
+  "V24-GB-1840047-A": [
+    "V24-GB-1840047-Q"
+  ],
+  "V24-GB-1840072-A": [
+    "V24-GB-1840072-Q"
+  ],
+  "V24-GB-1840073-A": [
+    "V24-GB-1840073-Q"
+  ],
+  "V24-GB-1841211-A": [
+    "V24-GB-1841211-Q"
+  ],
+  "V24-GB-1843324-A": [
+    "V24-GB-1843324-Q"
+  ],
+  "V24-GB-1843712-A": [
+    "V24-GB-1843712-Q"
+  ],
+  "V24-GB-1843853-A": [
+    "V24-GB-1843853-Q"
+  ],
+  "V24-GB-1844156-A": [
+    "V24-GB-1844156-Q"
+  ],
+  "V24-GB-1844158-A": [
+    "V24-GB-1844158-Q"
+  ],
+  "V24-GB-1844666-A": [
+    "V24-GB-1844666-Q"
+  ],
+  "V24-GB-1845891-A": [
+    "V24-GB-1845891-Q"
+  ],
+  "V24-GB-1846321-A": [
+    "V24-GB-1846321-Q"
+  ],
+  "V24-GB-1846513-A": [
+    "V24-GB-1846513-Q"
+  ],
+  "V24-GB-1846515-A": [
+    "V24-GB-1846515-Q"
+  ],
+  "V24-GB-1846516-A": [
+    "V24-GB-1846516-Q"
+  ],
+  "V24-GB-1846518-A": [
+    "V24-GB-1846518-Q"
+  ],
+  "V24-GB-1846586-A": [
+    "V24-GB-1846586-Q"
+  ],
+  "V24-GB-1846691-A": [
+    "V24-GB-1846691-Q"
+  ],
+  "V24-GB-1846692-A": [
+    "V24-GB-1846692-Q"
+  ],
+  "V24-GB-1846693-A": [
+    "V24-GB-1846693-Q"
+  ],
+  "V24-GB-1847189-A": [
+    "V24-GB-1847189-Q"
+  ],
+  "V24-GB-1847714-A": [
+    "V24-GB-1847714-Q"
+  ],
+  "V24-GB-1847895-A": [
+    "V24-GB-1847895-Q"
+  ],
+  "V24-GB-1847995-A": [
+    "V24-GB-1847995-Q"
+  ],
+  "V24-GB-1848321-A": [
+    "V24-GB-1848321-Q"
+  ],
+  "V24-GB-1851405-A": [
+    "V24-GB-1851405-Q"
+  ],
+  "V24-GB-1851406-A": [
+    "V24-GB-1851406-Q"
+  ],
+  "V24-GB-1849715-A": [
+    "V24-GB-1849715-Q"
+  ],
+  "V24-GB-1850120-A": [
+    "V24-GB-1850120-Q"
+  ],
+  "V24-GB-1850391-A": [
+    "V24-GB-1850391-Q"
+  ],
+  "V24-GB-1850435-A": [
+    "V24-GB-1850435-Q"
+  ],
+  "V24-GB-1850438-A": [
+    "V24-GB-1850438-Q"
+  ],
+  "V24-GB-1850439-A": [
+    "V24-GB-1850439-Q"
+  ],
+  "V24-GB-1850447-A": [
+    "V24-GB-1850447-Q"
+  ],
+  "V24-GB-1850994-A": [
+    "V24-GB-1850994-Q"
+  ],
+  "V24-GB-1850995-A": [
+    "V24-GB-1850995-Q"
+  ],
+  "V24-GB-1851336-A": [
+    "V24-GB-1851336-Q"
+  ],
+  "V24-GB-1851987-A": [
+    "V24-GB-1851987-Q"
+  ],
+  "V24-GB-1851998-A": [
+    "V24-GB-1851998-Q"
+  ],
+  "V24-GB-1851999-A": [
+    "V24-GB-1851999-Q"
+  ],
+  "V24-GB-1852000-A": [
+    "V24-GB-1852000-Q"
+  ],
+  "V24-GB-1852001-A": [
+    "V24-GB-1852001-Q"
+  ],
+  "V24-GB-1852054-A": [
+    "V24-GB-1852054-Q"
+  ],
+  "V24-GB-1852379-A": [
+    "V24-GB-1852379-Q"
+  ],
+  "V24-GB-1853054-A": [
+    "V24-GB-1853054-Q"
+  ],
+  "V24-GB-1853055-A": [
+    "V24-GB-1853055-Q"
+  ],
+  "V24-GB-1853248-A": [
+    "V24-GB-1853248-Q"
+  ],
+  "V24-GB-1854152-A": [
+    "V24-GB-1854152-Q"
+  ],
+  "V24-GB-1854428-A": [
+    "V24-GB-1854428-Q"
+  ],
+  "V24-GB-1854517-A": [
+    "V24-GB-1854517-Q"
+  ],
+  "V24-GB-1854819-A": [
+    "V24-GB-1854819-Q"
+  ],
+  "V24-GB-1854820-A": [
+    "V24-GB-1854820-Q"
+  ],
+  "V24-GB-1854864-A": [
+    "V24-GB-1854864-Q"
+  ],
+  "V24-GB-1855007-A": [
+    "V24-GB-1855007-Q"
+  ],
+  "V24-GB-1856118-A": [
+    "V24-GB-1856118-Q"
+  ],
+  "V24-GB-1856223-A": [
+    "V24-GB-1856223-Q"
+  ],
+  "V24-GB-1856227-A": [
+    "V24-GB-1856227-Q"
+  ],
+  "V24-GB-1856549-A": [
+    "V24-GB-1856549-Q"
+  ],
+  "V24-GB-1856556-A": [
+    "V24-GB-1856556-Q"
+  ],
+  "V24-GB-1857111-A": [
+    "V24-GB-1857111-Q"
+  ],
+  "V24-GB-1859123-A": [
+    "V24-GB-1859123-Q"
+  ],
+  "V24-MY-dewan-rakyat-2025-02-24-DEBATE-turn472-A": [
+    "V24-MY-dewan-rakyat-2025-02-24-DEBATE-turn472-Q"
+  ],
+  "V24-MY-dewan-rakyat-2025-02-24-DEBATE-turn490-A": [
+    "V24-MY-dewan-rakyat-2025-02-24-DEBATE-turn490-Q"
+  ],
+  "V24-MY-2025-08-05-DR-Q3-A": [
+    "V24-MY-2025-08-05-DR-Q3-Q"
+  ],
+  "V24-MY-2025-08-05-DR-Q3-SUP2-A": [
+    "V24-MY-2025-08-05-DR-Q3-SUP2-Q"
+  ],
+  "V24-MY-2025-08-19-DR-Q8-SUP2-A": [
+    "V24-MY-2025-08-19-DR-Q8-SUP2-Q"
+  ],
+  "V24-MY-dewan-rakyat-2025-10-08-Q5-SUP1-turn118-A": [
+    "V24-MY-dewan-rakyat-2025-10-08-Q5-SUP1-turn118-Q"
+  ],
+  "V24-MY-dewan-rakyat-2025-10-08-Q5-SUP2-turn123-A": [
+    "V24-MY-dewan-rakyat-2025-10-08-Q5-SUP2-turn123-Q"
+  ],
+  "V24-MY-dewan-rakyat-2025-10-08-Q5-turn111-A": [
+    "V24-MY-dewan-rakyat-2025-10-08-Q5-turn111-Q"
+  ],
+  "V24-MY-2025-10-14-DR-Q8-SUP2-A": [
+    "V24-MY-2025-10-14-DR-Q8-SUP2-Q"
+  ],
+  "V24-MY-2025-10-16-DR-ORAL-SUP-KB-120-A": [
+    "V24-MY-2025-10-16-DR-ORAL-SUP-KB-120-Q"
+  ],
+  "V24-MY-2025-10-22-DR-Q6-SUP2-A": [
+    "V24-MY-2025-10-22-DR-Q6-SUP2-Q"
+  ],
+  "V24-MY-2025-11-03-DR-DEBATE-450-A": [
+    "MY-INDEP-20251103-YII-Q"
+  ],
+  "V24-MY-2025-11-03-DR-DEBATE-452-A": [
+    "MY-INDEP-20251103-YII-Q"
+  ],
+  "V24-MY-2025-11-24-DR-Q10-A": [
+    "V24-MY-2025-11-24-DR-Q10-Q"
+  ],
+  "V24-MY-2025-11-24-DR-Q10-SUP1-A": [
+    "V24-MY-2025-11-24-DR-Q10-SUP1-Q"
+  ],
+  "V24-MY-2025-11-24-DR-Q10-SUP2-A": [
+    "V24-MY-2025-11-24-DR-Q10-SUP2-Q"
+  ],
+  "V24-MY-2025-11-24-DR-Q11-A": [
+    "V24-MY-2025-11-24-DR-Q11-Q"
+  ],
+  "V24-MY-2025-11-24-DR-Q11-SUP1-A": [
+    "V24-MY-2025-11-24-DR-Q11-SUP1-Q"
+  ],
+  "V24-MY-2026-01-20-DR-Q1-A": [
+    "V24-MY-2026-01-20-DR-Q1-Q"
+  ],
+  "V24-MY-2026-01-20-DR-Q1-SUP1-A": [
+    "V24-MY-2026-01-20-DR-Q1-SUP1-Q"
+  ],
+  "V24-MY-2026-02-24-PMQT-1-2-A": [
+    "V24-MY-2026-02-24-PMQT-1-2-Q"
+  ],
+  "V24-MY-dewan-negara-2026-02-25-Q1-SUP2-turn10-A": [
+    "V24-MY-dewan-negara-2026-02-25-Q1-SUP2-turn10-Q"
+  ],
+  "V24-MY-2026-03-09-DN-Q1-A": [
+    "V24-MY-2026-03-09-DN-Q1-Q"
+  ],
+  "V24-MY-2026-03-09-DN-Q1-SUP1-A": [
+    "V24-MY-2026-03-09-DN-Q1-SUP1-Q"
+  ],
+  "V24-MY-2026-03-09-DN-Q10-A": [
+    "V24-MY-2026-03-09-DN-Q10-Q"
+  ],
+  "V24-MY-2026-03-09-DN-Q10-SUP1-A": [
+    "V24-MY-2026-03-09-DN-Q10-SUP1-Q"
+  ],
+  "V24-MY-2026-03-09-DN-Q10-SUP2-A": [
+    "V24-MY-2026-03-09-DN-Q10-SUP2-Q"
+  ],
+  "V24-MY-2026-06-22-DR-Q6-SUP2-A": [
+    "V24-MY-2026-06-22-DR-Q6-SUP2-Q"
+  ],
+  "V24-MY-dewan-rakyat-2026-06-30-Q5-SUP1-turn169-A": [
+    "V24-MY-dewan-rakyat-2026-06-30-Q5-SUP1-turn169-Q"
+  ],
+  "V24-MY-dewan-rakyat-2026-06-30-Q5-SUP2-turn176-A": [
+    "V24-MY-dewan-rakyat-2026-06-30-Q5-SUP2-turn176-Q"
+  ],
+  "V24-MY-dewan-rakyat-2026-07-02-Q1-SUP1-turn8-A": [
+    "V24-MY-dewan-rakyat-2026-07-02-Q1-SUP1-turn8-Q"
+  ],
+  "V24-MY-dewan-rakyat-2026-07-02-Q1-SUP2-turn27-A": [
+    "V24-MY-dewan-rakyat-2026-07-02-Q1-SUP2-turn27-Q"
+  ],
+  "V24-MY-dewan-rakyat-2026-07-02-Q1-turn2-A": [
+    "V24-MY-dewan-rakyat-2026-07-02-Q1-turn2-Q"
+  ],
+  "V24-MY-dewan-rakyat-2026-10-08-Q5-SUP2-turn186-A": [
+    "V24-MY-dewan-rakyat-2026-10-08-Q5-SUP2-turn186-Q"
+  ],
+  "V24-MY-2026-10-29-DR-Q4-SUP1-A": [
+    "V24-MY-2026-10-29-DR-Q4-SUP1-Q"
+  ],
+  "V24-MY-2026-10-29-DR-Q4-SUP2-A": [
+    "V24-MY-2026-10-29-DR-Q4-SUP2-Q"
+  ],
+  "V24-MY-2026-11-23-DR-B47-ALOR-561-A": [
+    "MY-V6-20261123-GAMES-Q"
+  ],
+  "V24-MY-2026-11-23-DR-B47-WAN-430-A": [
+    "V24-MY-2026-11-23-DR-B47-WAN-430-Q"
+  ],
+  "V24-MY-2026-11-24-DR-BUDGET-BUKIT-GELUGOR-A": [
+    "V24-MY-2026-11-24-DR-BUDGET-BUKIT-GELUGOR-Q"
+  ],
+  "V24-SG-2025-01-08-MDDI-Q62-A": [
+    "V24-SG-2025-01-08-MDDI-Q62-Q"
+  ],
+  "V24-SG-2025-10-14-MDDI-Q26-A": [
+    "V24-SG-2025-10-14-MDDI-Q26-Q"
+  ],
+  "V24-SG-2026-01-13-MDDI-Q23-A": [
+    "V24-SG-2026-01-13-MDDI-Q23-Q"
+  ],
+  "V24-SG-2026-05-05-MDDI-Q39-A": [
+    "V24-SG-2026-05-05-MDDI-Q39-Q"
+  ],
+  "V24-SG-2026-05-05-MDDI-Q42-A": [
+    "V24-SG-2026-05-05-MDDI-Q42-Q"
+  ],
+  "V24-SG-2026-07-07-MDDI-Q50-A": [
+    "V24-SG-2026-07-07-MDDI-Q50-Q"
+  ],
+  "V24-SG-2026-08-04-MDDI-Q70-A": [
+    "V24-SG-2026-08-04-MDDI-Q70-Q"
+  ],
+  "V24-SG-2026-08-05-MDDI-Q37-A": [
+    "V24-SG-2026-08-05-MDDI-Q37-Q"
+  ],
+  "V24-SG-2026-09-08-MDDI-Q35-A": [
+    "V24-SG-2026-09-08-MDDI-Q35-Q"
+  ],
+  "V24-SG-2026-09-08-MDDI-Q39-A": [
+    "V24-SG-2026-09-08-MDDI-Q39-Q"
+  ],
+  "V24-SG-2026-09-09-MDDI-Q37-A": [
+    "V24-SG-2026-09-09-MDDI-Q37-Q"
+  ],
+  "V24-SG-2026-09-10-MDDI-Q11-A": [
+    "V24-SG-2026-09-10-MDDI-Q11-Q"
+  ],
+  "V24-SG-2026-09-10-MDDI-Q13-A": [
+    "725238ea0ff95b529a9acee2c983ffba"
+  ],
+  "V24-SG-2026-10-06-MDDI-Q33-A": [
+    "330d566b6dc0c5e1dc3ec438309827c7"
+  ],
+  "V24-SG-2026-11-04-MDDI-Q21-A": [
+    "ad57f97619392ebdcdd2c5e90bc21091"
+  ],
+  "V24-SG-2025-01-07-OA-Q54-takesSectionVOList-11-A": [
+    "V24-SG-2025-01-07-OA-Q54-takesSectionVOList-11-Q",
+    "V24-SG-2025-01-07-OA-Q68-takesSectionVOList-11-Q"
+  ],
+  "V24-SG-2025-02-04-WANA-Q76-takesSectionVOList-57-A": [
+    "V24-SG-2025-02-04-WANA-Q76-takesSectionVOList-57-Q"
+  ],
+  "V24-SG-2025-02-05-OA-Q2-takesSectionVOList-2-A": [
+    "V24-SG-2025-02-05-OA-Q2-takesSectionVOList-2-Q"
+  ],
+  "V24-SG-2025-02-05-WANA-Q22-takesSectionVOList-22-A": [
+    "V24-SG-2025-02-05-WANA-Q22-takesSectionVOList-22-Q"
+  ],
+  "V24-SG-2025-02-18-OA-Q20-takesSectionVOList-18-A": [
+    "V24-SG-2025-02-18-OA-Q20-takesSectionVOList-18-Q"
+  ],
+  "V24-SG-2025-03-04-WA-Q6-takesSectionVOList-28-A": [
+    "V24-SG-2025-03-04-WA-Q6-takesSectionVOList-28-Q"
+  ],
+  "V24-SG-2025-09-24-WA-Q37-takesSectionVOList-115-A": [
+    "V24-SG-2025-09-24-WA-Q37-takesSectionVOList-115-Q"
+  ],
+  "V24-SG-2025-09-25-WA-Q26-takesSectionVOList-102-A": [
+    "V24-SG-2025-09-25-WA-Q26-takesSectionVOList-102-Q"
+  ],
+  "V24-SG-2025-10-14-WA-Q34-takesSectionVOList-125-A": [
+    "V24-SG-2025-10-14-WA-Q34-takesSectionVOList-125-Q"
+  ],
+  "V24-SG-2025-10-15-WANA-Q52-takesSectionVOList-45-A": [
+    "V24-SG-2025-10-15-WANA-Q52-takesSectionVOList-45-Q"
+  ],
+  "V24-SG-2025-10-15-WANA-Q64-takesSectionVOList-57-A": [
+    "V24-SG-2025-10-15-WANA-Q64-takesSectionVOList-57-Q"
+  ],
+  "V24-SG-2025-11-04-WANA-Q29-takesSectionVOList-27-A": [
+    "V24-SG-2025-11-04-WANA-Q29-takesSectionVOList-27-Q"
+  ],
+  "V24-SG-2025-11-06-WANA-Q65-takesSectionVOList-59-A": [
+    "V24-SG-2025-11-06-WANA-Q65-takesSectionVOList-59-Q"
+  ],
+  "V24-SG-2026-01-12-WA-Q43-takesSectionVOList-113-A": [
+    "V24-SG-2026-01-12-WA-Q43-takesSectionVOList-113-Q"
+  ],
+  "V24-SG-2026-01-12-WANA-Q46-takesSectionVOList-30-A": [
+    "V24-SG-2026-01-12-WANA-Q46-takesSectionVOList-30-Q"
+  ],
+  "V24-SG-2026-01-14-WANA-Q21-takesSectionVOList-28-A": [
+    "V24-SG-2026-01-14-WANA-Q21-takesSectionVOList-28-Q"
+  ],
+  "V24-SG-2026-02-03-WA-Q35-takesSectionVOList-119-A": [
+    "V24-SG-2026-02-03-WA-Q35-takesSectionVOList-119-Q"
+  ],
+  "V24-SG-2026-02-04-WANA-Q67-takesSectionVOList-67-A": [
+    "V24-SG-2026-02-04-WANA-Q67-takesSectionVOList-67-Q"
+  ],
+  "V24-SG-2026-02-12-WA-Q21-takesSectionVOList-69-A": [
+    "V24-SG-2026-02-12-WA-Q21-takesSectionVOList-69-Q"
+  ],
+  "V24-SG-2026-02-24-WANA-Q20-takesSectionVOList-24-A": [
+    "V24-SG-2026-02-24-WANA-Q20-takesSectionVOList-24-Q"
+  ],
+  "V24-SG-2026-02-25-WANA-Q12-takesSectionVOList-8-A": [
+    "V24-SG-2026-02-25-WANA-Q12-takesSectionVOList-8-Q",
+    "V24-SG-2026-02-25-WANA-Q13-takesSectionVOList-8-Q"
+  ],
+  "V24-SG-2026-02-25-WANA-Q41-takesSectionVOList-28-A": [
+    "V24-SG-2026-02-25-WANA-Q41-takesSectionVOList-28-Q"
+  ],
+  "V24-SG-2026-02-26-WANA-Q31-takesSectionVOList-35-A": [
+    "V24-SG-2026-02-26-WANA-Q31-takesSectionVOList-35-Q"
+  ],
+  "V24-SG-2026-03-02-WANA-Q13-takesSectionVOList-17-A": [
+    "V24-SG-2026-03-02-WANA-Q13-takesSectionVOList-17-Q"
+  ],
+  "V24-SG-2026-03-03-WANA-Q13-takesSectionVOList-19-A": [
+    "V24-SG-2026-03-03-WANA-Q13-takesSectionVOList-19-Q"
+  ],
+  "V24-SG-2026-03-05-WANA-Q12-takesSectionVOList-14-A": [
+    "V24-SG-2026-03-05-WANA-Q12-takesSectionVOList-14-Q"
+  ],
+  "V24-SG-2026-03-05-WANA-Q17-takesSectionVOList-19-A": [
+    "V24-SG-2026-03-05-WANA-Q17-takesSectionVOList-19-Q"
+  ],
+  "V24-SG-2026-04-08-WA-Q33-takesSectionVOList-111-A": [
+    "V24-SG-2026-04-08-WA-Q33-takesSectionVOList-111-Q"
+  ],
+  "V24-SG-2026-05-05-OA-Q5-takesSectionVOList-4-A": [
+    "V24-SG-2026-05-05-OA-Q5-takesSectionVOList-4-Q",
+    "V24-SG-2026-05-05-OA-Q6-takesSectionVOList-4-Q"
+  ],
+  "V24-SG-2026-05-05-WA-Q36-takesSectionVOList-122-A": [
+    "V24-SG-2026-05-05-WA-Q36-takesSectionVOList-122-Q",
+    "V24-SG-2026-05-05-WA-Q37-takesSectionVOList-122-Q",
+    "V24-SG-2026-05-05-WANA-Q40-takesSectionVOList-26-Q",
+    "SG-PQ-20260506-27-Q",
+    "SG-PQ-20260506-28-Q"
+  ],
+  "V24-SG-2026-05-06-OA-Q1-takesSectionVOList-1-A": [
+    "V24-SG-2026-05-06-OA-Q1-takesSectionVOList-1-Q"
+  ],
+  "V24-SG-2026-05-06-WA-Q30-takesSectionVOList-113-A": [
+    "V24-SG-2026-05-06-WA-Q30-takesSectionVOList-113-Q"
+  ],
+  "V24-SG-2026-05-06-WA-Q31-takesSectionVOList-114-A": [
+    "V24-SG-2026-05-06-WA-Q31-takesSectionVOList-114-Q"
+  ],
+  "V24-SG-2026-05-06-WA-Q32-takesSectionVOList-115-A": [
+    "V24-SG-2026-05-06-WA-Q32-takesSectionVOList-115-Q"
+  ],
+  "V24-SG-2026-07-07-OA-Q1-takesSectionVOList-1-A": [
+    "V24-SG-2026-07-07-OA-Q1-takesSectionVOList-1-Q"
+  ],
+  "V24-SG-2026-07-07-WA-Q47-takesSectionVOList-131-A": [
+    "V24-SG-2026-07-07-WA-Q47-takesSectionVOList-131-Q"
+  ],
+  "V24-SG-2026-07-07-WA-Q48-takesSectionVOList-132-A": [
+    "V24-SG-2026-07-07-WA-Q48-takesSectionVOList-132-Q"
+  ],
+  "V24-SG-2026-07-07-WA-Q49-takesSectionVOList-133-A": [
+    "V24-SG-2026-07-07-WA-Q49-takesSectionVOList-133-Q"
+  ],
+  "V24-SG-2026-07-07-WANA-Q123-takesSectionVOList-84-A": [
+    "V24-SG-2026-07-07-WANA-Q123-takesSectionVOList-84-Q"
+  ],
+  "V24-SG-2026-07-07-WANA-Q34-takesSectionVOList-21-A": [
+    "V24-SG-2026-07-07-WANA-Q34-takesSectionVOList-21-Q"
+  ],
+  "V24-SG-2026-07-07-WANA-Q55-takesSectionVOList-35-A": [
+    "V24-SG-2026-07-07-WANA-Q55-takesSectionVOList-35-Q"
+  ],
+  "V24-SG-2026-08-04-WANA-Q71-takesSectionVOList-46-A": [
+    "V24-SG-2026-08-04-WANA-Q71-takesSectionVOList-46-Q"
+  ],
+  "V24-SG-2026-08-05-WA-Q36-takesSectionVOList-136-A": [
+    "V24-SG-2026-08-05-WA-Q36-takesSectionVOList-136-Q"
+  ],
+  "V24-SG-2026-08-05-WA-Q8-takesSectionVOList-108-A": [
+    "V24-SG-2026-08-05-WA-Q8-takesSectionVOList-108-Q"
+  ],
+  "V24-SG-2026-08-05-WANA-Q43-takesSectionVOList-40-A": [
+    "V24-SG-2026-08-05-WANA-Q43-takesSectionVOList-40-Q"
+  ],
+  "V24-SG-2026-08-05-WANA-Q95-takesSectionVOList-84-A": [
+    "V24-SG-2026-08-05-WANA-Q95-takesSectionVOList-84-Q"
+  ],
+  "V24-SG-2026-08-05-WANA-Q97-takesSectionVOList-86-A": [
+    "V24-SG-2026-08-05-WANA-Q97-takesSectionVOList-86-Q"
+  ],
+  "V24-SG-2026-09-08-WA-Q36-takesSectionVOList-141-A": [
+    "V24-SG-2026-09-08-WA-Q36-takesSectionVOList-141-Q",
+    "V24-SG-2026-09-08-WA-Q37-takesSectionVOList-141-Q"
+  ],
+  "V24-SG-2026-09-09-OA-Q11-takesSectionVOList-9-A": [
+    "V24-SG-2026-09-09-OA-Q11-takesSectionVOList-9-Q"
+  ],
+  "V24-SG-2026-09-09-WA-Q33-takesSectionVOList-118-A": [
+    "V24-SG-2026-09-09-WA-Q33-takesSectionVOList-118-Q"
+  ],
+  "V24-SG-2026-09-09-WA-Q5-takesSectionVOList-90-A": [
+    "V24-SG-2026-09-09-WA-Q5-takesSectionVOList-90-Q"
+  ],
+  "V24-SG-2026-09-10-WA-Q29-takesSectionVOList-102-A": [
+    "V24-SG-2026-09-10-WA-Q29-takesSectionVOList-102-Q"
+  ],
+  "V24-SG-2026-10-07-OA-Q10-takesSectionVOList-4-A": [
+    "V24-SG-2026-10-07-OA-Q10-takesSectionVOList-4-Q",
+    "V24-SG-2026-10-07-OA-Q11-takesSectionVOList-4-Q",
+    "V24-SG-2026-10-07-OA-Q12-takesSectionVOList-4-Q",
+    "V24-SG-2026-10-07-OA-Q13-takesSectionVOList-4-Q",
+    "V24-SG-2026-10-07-OA-Q14-takesSectionVOList-4-Q",
+    "V24-SG-2026-10-07-OA-Q15-takesSectionVOList-4-Q"
+  ],
+  "V24-SG-2026-10-07-WA-Q23-takesSectionVOList-104-A": [
+    "V24-SG-2026-10-07-WA-Q23-takesSectionVOList-104-Q"
+  ],
+  "V24-SG-2026-10-07-WA-Q26-takesSectionVOList-107-A": [
+    "V24-SG-2026-10-07-WA-Q26-takesSectionVOList-107-Q"
+  ],
+  "V24-SG-2026-11-04-WANA-Q31-takesSectionVOList-35-A": [
+    "V24-SG-2026-11-04-WANA-Q31-takesSectionVOList-35-Q"
+  ],
+  "V24-SG-2026-11-04-WANA-Q39-takesSectionVOList-41-A": [
+    "V24-SG-2026-11-04-WANA-Q39-takesSectionVOList-41-Q",
+    "V24-SG-2026-11-04-WANA-Q40-takesSectionVOList-41-Q"
+  ],
+  "V24-VN-NA-102861-MTT-A": [
+    "V24-VN-NA-102861-MTT-Q"
+  ],
+  "V24-VN-NA-102871-NPT-A": [
+    "V24-VN-NA-102871-NPT-Q"
+  ],
+  "V24-VN-NA-102871-PVH-A": [
+    "V24-VN-NA-102871-PVH-Q"
+  ],
+  "V24-VN-NA-102871-SIMA-A": [
+    "V24-VN-NA-102871-SIMA-Q"
+  ],
+  "V24-JP-COMMITTEE-122104601X01120260526-117-118-A": [
+    "V24-JP-COMMITTEE-122104601X01120260526-117-118-Q"
+  ],
+  "V24-JP-COMMITTEE-122104601X01120260526-119-120-A": [
+    "V24-JP-COMMITTEE-122104601X01120260526-119-120-Q"
+  ],
+  "V24-JP-COMMITTEE-122104601X01120260526-71-72-A": [
+    "V24-JP-COMMITTEE-122104601X01120260526-71-72-Q"
+  ],
+  "V24-JP-COMMITTEE-122104601X01120260526-73-74-A": [
+    "V24-JP-COMMITTEE-122104601X01120260526-73-74-Q"
+  ],
+  "V24-JP-COMMITTEE-122114601X00820260519-103-104-A": [
+    "V24-JP-COMMITTEE-122114601X00820260519-103-104-Q"
+  ],
+  "V24-JP-COMMITTEE-122114601X00820260519-105-106-A": [
+    "V24-JP-COMMITTEE-122114601X00820260519-105-106-Q"
+  ],
+  "V24-JP-SHUGIIN-000222120260710025-184-185-A": [
+    "V24-JP-SHUGIIN-000222120260710025-184-185-Q"
+  ],
+  "V24-JP-SHUGIIN-000222120260710025-193-194-A": [
+    "V24-JP-SHUGIIN-000222120260710025-193-194-Q"
+  ],
+  "V24-JP-SHUGIIN-000222220261023002-163-164-A": [
+    "V24-JP-SHUGIIN-000222220261023002-163-164-Q"
+  ],
+  "V24-JP-SHUGIIN-000222220261023002-217-218-A": [
+    "V24-JP-SHUGIIN-000222220261023002-217-218-Q"
+  ],
+  "V24-JP-SHUGIIN-000222220261023002-261-262-A": [
+    "V24-JP-SHUGIIN-000222220261023002-261-262-Q"
+  ],
+  "V24-JP-SHUGIIN-000222220261023002-58-59-A": [
+    "V24-JP-SHUGIIN-000222220261023002-58-59-Q"
+  ],
+  "V24-JP-SHUGIIN-000422220261023002-118-119-A": [
+    "V24-JP-SHUGIIN-000422220261023002-118-119-Q"
+  ],
+  "V24-JP-SHUGIIN-001822220261014003-282-283-A": [
+    "V24-JP-SHUGIIN-001822220261014003-282-283-Q"
+  ],
+  "V24-JP-SHUGIIN-001822220261014003-284-285-A": [
+    "V24-JP-SHUGIIN-001822220261014003-284-285-Q"
+  ],
+  "V24-KR-COMMITTEE-N053474-1024-1033-A": [
+    "V24-KR-COMMITTEE-N053474-1024-1033-Q"
+  ],
+  "V24-KR-COMMITTEE-N053474-1034-1045-A": [
+    "V24-KR-COMMITTEE-N053474-1034-1045-Q"
+  ],
+  "V24-KR-COMMITTEE-N053483-1000-1007-A": [
+    "V24-KR-COMMITTEE-N053483-1000-1007-Q"
+  ],
+  "V24-KR-COMMITTEE-N053483-326-329-A": [
+    "V24-KR-COMMITTEE-N053483-326-329-Q"
+  ],
+  "V24-KR-COMMITTEE-N053491-1252-1254-A": [
+    "V24-KR-COMMITTEE-N053491-1252-1254-Q"
+  ],
+  "V24-KR-COMMITTEE-N053491-220-223-A": [
+    "V24-KR-COMMITTEE-N053491-220-223-Q"
+  ],
+  "V24-KR-COMMITTEE-N053491-24-33-A": [
+    "V24-KR-COMMITTEE-N053491-24-33-Q"
+  ],
+  "V24-KR-COMMITTEE-N053491-366-373-A": [
+    "V24-KR-COMMITTEE-N053491-366-373-Q"
+  ],
+  "V24-KR-COMMITTEE-N053491-475-488-A": [
+    "V24-KR-COMMITTEE-N053491-475-488-Q"
+  ],
+  "V24-KR-COMMITTEE-N053491-898-904-A": [
+    "V24-KR-COMMITTEE-N053491-898-904-Q"
+  ],
+  "V24-KR-COMMITTEE-N054507-76-83-A": [
+    "V24-KR-COMMITTEE-N054507-76-83-Q"
+  ],
+  "V24-KR-COMMITTEE-054774-114-121-A": [
+    "V24-KR-COMMITTEE-054774-114-121-Q"
+  ],
+  "V24-KR-COMMITTEE-054774-240-253-A": [
+    "V24-KR-COMMITTEE-054774-240-253-Q"
+  ],
+  "V24-KR-COMMITTEE-054774-38-47-A": [
+    "V24-KR-COMMITTEE-054774-38-47-Q"
+  ],
+  "V24-KR-COMMITTEE-054774-60-63-A": [
+    "V24-KR-COMMITTEE-054774-60-63-Q"
+  ],
+  "V24-KR-COMMITTEE-054799-837-852-A": [
+    "V24-KR-COMMITTEE-054799-837-852-Q"
+  ],
+  "V24-KR-COMMITTEE-054828-1398-1412-A": [
+    "V24-KR-COMMITTEE-054828-1398-1412-Q"
+  ],
+  "V24-KR-COMMITTEE-N053215-1266-1269-A": [
+    "V24-KR-COMMITTEE-N053215-1266-1269-Q"
+  ],
+  "V24-KR-COMMITTEE-N053408-28-33-A": [
+    "V24-KR-COMMITTEE-N053408-28-33-Q"
+  ],
+  "V24-KR-COMMITTEE-N053684-11-18-A": [
+    "V24-KR-COMMITTEE-N053684-11-18-Q"
+  ],
+  "V24-KR-COMMITTEE-N053684-44-47-A": [
+    "V24-KR-COMMITTEE-N053684-44-47-Q"
+  ],
+  "V24-KR-COMMITTEE-N053905-200-205-A": [
+    "V24-KR-COMMITTEE-N053905-200-205-Q"
+  ],
+  "V24-KR-COMMITTEE-N053952-255-264-A": [
+    "V24-KR-COMMITTEE-N053952-255-264-Q"
+  ],
+  "V24-KR-COMMITTEE-N053971-384-391-A": [
+    "V24-KR-COMMITTEE-N053971-384-391-Q"
+  ],
+  "V24-KR-COMMITTEE-N054019-243-246-A": [
+    "V24-KR-COMMITTEE-N054019-243-246-Q"
+  ],
+  "V24-KR-COMMITTEE-N054413-1138-1145-A": [
+    "V24-KR-COMMITTEE-N054413-1138-1145-Q"
+  ],
+  "V24-KR-COMMITTEE-N054594-1462-1471-A": [
+    "V24-KR-COMMITTEE-N054594-1462-1471-Q"
+  ],
+  "V24-KR-COMMITTEE-N054602-134-137-A": [
+    "V24-KR-COMMITTEE-N054602-134-137-Q"
+  ],
+  "V24-KR-COMMITTEE-N054602-218-224-A": [
+    "V24-KR-COMMITTEE-N054602-218-224-Q"
+  ],
+  "V24-KR-COMMITTEE-N054602-226-233-A": [
+    "V24-KR-COMMITTEE-N054602-226-233-Q"
+  ],
+  "V24-KR-COMMITTEE-N054660-1058-1075-A": [
+    "V24-KR-COMMITTEE-N054660-1058-1075-Q"
+  ],
+  "V24-KR-COMMITTEE-N054660-1294-1313-A": [
+    "V24-KR-COMMITTEE-N054660-1294-1313-Q"
+  ],
+  "V24-KR-COMMITTEE-N054660-299-302-A": [
+    "V24-KR-COMMITTEE-N054660-299-302-Q"
+  ],
+  "V24-KR-COMMITTEE-N054660-304-311-A": [
+    "V24-KR-COMMITTEE-N054660-304-311-Q"
+  ],
+  "V24-KR-COMMITTEE-N054680-104-121-A": [
+    "V24-KR-COMMITTEE-N054680-104-121-Q"
+  ],
+  "V24-KR-COMMITTEE-N054706-1551-1556-A": [
+    "V24-KR-COMMITTEE-N054706-1551-1556-Q"
+  ],
+  "V24-KR-COMMITTEE-N054706-531-536-A": [
+    "V24-KR-COMMITTEE-N054706-531-536-Q"
+  ],
+  "V24-KR-COMMITTEE-N054706-861-865-A": [
+    "V24-KR-COMMITTEE-N054706-861-865-Q"
+  ],
+  "V24-KR-COMMITTEE-N054706-994-997-A": [
+    "V24-KR-COMMITTEE-N054706-994-997-Q"
+  ],
+  "V24-KR-PL-054744-14-17-A": [
+    "V24-KR-PL-054744-14-17-Q"
+  ],
+  "V24-KR-PL-N053371-482-483-A": [
+    "V24-KR-PL-N053371-482-483-Q"
+  ],
+  "V24-IN-LS-18-4-STARRED-279-A": [
+    "V24-IN-LS-18-4-STARRED-279-Q"
+  ],
+  "V24-IN-LS-18-4-UNSTARRED-2274-A": [
+    "V24-IN-LS-18-4-UNSTARRED-2274-Q"
+  ],
+  "V24-IN-LS-18-4-UNSTARRED-2944-A": [
+    "V24-IN-LS-18-4-UNSTARRED-2944-Q"
+  ],
+  "V24-IN-LS-18-4-UNSTARRED-3048-A": [
+    "V24-IN-LS-18-4-UNSTARRED-3048-Q"
+  ],
+  "V24-IN-LS-18-4-UNSTARRED-3091-A": [
+    "V24-IN-LS-18-4-UNSTARRED-3091-Q"
+  ],
+  "V24-IN-LS-18-4-UNSTARRED-3097-A": [
+    "V24-IN-LS-18-4-UNSTARRED-3097-Q"
+  ],
+  "V24-IN-LS-18-4-UNSTARRED-3130-A": [
+    "V24-IN-LS-18-4-UNSTARRED-3130-Q"
+  ],
+  "V24-IN-LS-18-4-UNSTARRED-5157-A": [
+    "V24-IN-LS-18-4-UNSTARRED-5157-Q"
+  ],
+  "V24-IN-LS-18-4-UNSTARRED-5200-A": [
+    "V24-IN-LS-18-4-UNSTARRED-5200-Q"
+  ],
+  "V24-IN-LS-18-5-UNSTARRED-1824-A": [
+    "V24-IN-LS-18-5-UNSTARRED-1824-Q"
+  ],
+  "V24-IN-LS-18-5-UNSTARRED-4005-A": [
+    "V24-IN-LS-18-5-UNSTARRED-4005-Q"
+  ],
+  "V24-IN-LS-18-6-UNSTARRED-556-A": [
+    "V24-IN-LS-18-6-UNSTARRED-556-Q"
+  ],
+  "V24-IN-LS-18-7-UNSTARRED-4877-A": [
+    "V24-IN-LS-18-7-UNSTARRED-4877-Q"
+  ],
+  "V24-IN-LS-18-7-UNSTARRED-4902-A": [
+    "V24-IN-LS-18-7-UNSTARRED-4902-Q"
+  ],
+  "V24-IN-LS-18-7-UNSTARRED-5348-A": [
+    "V24-IN-LS-18-7-UNSTARRED-5348-Q"
+  ],
+  "V24-IN-LS-18-7-UNSTARRED-6139-A": [
+    "V24-IN-LS-18-7-UNSTARRED-6139-Q"
+  ],
+  "V24-IN-LS-18-7-UNSTARRED-888-A": [
+    "V24-IN-LS-18-7-UNSTARRED-888-Q"
+  ],
+  "V24-IN-LS-18-8-UNSTARRED-1645-A": [
+    "V24-IN-LS-18-8-UNSTARRED-1645-Q"
+  ],
+  "V24-IN-LS-18-8-UNSTARRED-1669-A": [
+    "V24-IN-LS-18-8-UNSTARRED-1669-Q"
+  ],
+  "V24-IN-LS-18-8-UNSTARRED-1725-A": [
+    "V24-IN-LS-18-8-UNSTARRED-1725-Q"
+  ],
+  "V24-IN-LS-18-8-UNSTARRED-1764-A": [
+    "V24-IN-LS-18-8-UNSTARRED-1764-Q"
+  ],
+  "V24-IN-LS-18-8-UNSTARRED-2393-A": [
+    "V24-IN-LS-18-8-UNSTARRED-2393-Q"
+  ],
+  "V24-IN-LS-18-8-UNSTARRED-2907-A": [
+    "V24-IN-LS-18-8-UNSTARRED-2907-Q"
+  ],
+  "V24-IN-LS-18-8-UNSTARRED-2988-A": [
+    "V24-IN-LS-18-8-UNSTARRED-2988-Q"
+  ],
+  "V24-IN-LS-18-8-UNSTARRED-3970-A": [
+    "V24-IN-LS-18-8-UNSTARRED-3970-Q"
+  ],
+  "V24-IN-LS-18-8-UNSTARRED-3971-A": [
+    "V24-IN-LS-18-8-UNSTARRED-3971-Q"
+  ],
+  "V24-IN-LS-18-8-UNSTARRED-603-A": [
+    "V24-IN-LS-18-8-UNSTARRED-603-Q"
+  ],
+  "V24-IN-LS-18-8-UNSTARRED-680-A": [
+    "V24-IN-LS-18-8-UNSTARRED-680-Q"
+  ],
+  "V24-IN-LS-18-9-UNSTARRED-1418-A": [
+    "V24-IN-LS-18-9-UNSTARRED-1418-Q"
+  ],
+  "V24-IN-LS-18-9-UNSTARRED-1436-A": [
+    "V24-IN-LS-18-9-UNSTARRED-1436-Q"
+  ],
+  "V24-IN-LS-18-9-UNSTARRED-1609-A": [
+    "V24-IN-LS-18-9-UNSTARRED-1609-Q"
+  ],
+  "V24-IN-LS-ANNEX185-UNSTARRED-1531-A": [
+    "V24-IN-LS-ANNEX185-UNSTARRED-1531-Q"
+  ],
+  "V24-IN-LS-ANNEX185-UNSTARRED-1578-A": [
+    "V24-IN-LS-ANNEX185-UNSTARRED-1578-Q"
+  ],
+  "V24-IN-LS-ANNEX186-UNSTARRED-1684-A": [
+    "V24-IN-LS-ANNEX186-UNSTARRED-1684-Q"
+  ],
+  "V24-IN-LS-ANNEX187-UNSTARRED-1881-A": [
+    "V24-IN-LS-ANNEX187-UNSTARRED-1881-Q"
+  ],
+  "V24-IN-LS-ANNEX187-UNSTARRED-5904-A": [
+    "V24-IN-LS-ANNEX187-UNSTARRED-5904-Q"
+  ],
+  "V24-IN-LS-ANNEX188-UNSTARRED-1776-A": [
+    "V24-IN-LS-ANNEX188-UNSTARRED-1776-Q"
+  ],
+  "V24-IN-RS-272-329741-A": [
+    "V24-IN-RS-272-329741-Q"
+  ],
+  "V24-IN-RS-272-329879-A": [
+    "V24-IN-RS-272-329879-Q"
+  ],
+  "V24-IN-RS-ANNEX269-UNSTARRED-2295-A": [
+    "V24-IN-RS-ANNEX269-UNSTARRED-2295-Q"
+  ],
+  "V24-IN-RS-ANNEX270-UNSTARRED-3636-A": [
+    "V24-IN-RS-ANNEX270-UNSTARRED-3636-Q"
+  ],
+  "V24-IN-LS-18-9-UNSTARRED-960-A": [
+    "V24-IN-LS-18-9-UNSTARRED-960-Q"
+  ],
+  "V24-IN-RS-267-312278-A": [
+    "V24-IN-RS-267-312278-Q"
+  ],
+  "V24-IN-RS-267-312359-A": [
+    "V24-IN-RS-267-312359-Q"
+  ],
+  "V24-IN-RS-267-313215-A": [
+    "V24-IN-RS-267-313215-Q"
+  ],
+  "V24-IN-RS-267-313903-A": [
+    "V24-IN-RS-267-313903-Q"
+  ],
+  "V24-IN-RS-268-316521-A": [
+    "V24-IN-RS-268-316521-Q"
+  ],
+  "V24-IN-RS-270-320853-A": [
+    "V24-IN-RS-270-320853-Q"
+  ],
+  "V24-IN-RS-271-326137-A": [
+    "V24-IN-RS-271-326137-Q"
+  ],
+  "V24-IN-RS-271-326155-A": [
+    "V24-IN-RS-271-326155-Q"
+  ],
+  "V24-IN-RS-271-326987-A": [
+    "V24-IN-RS-271-326987-Q"
+  ],
+  "V24-IN-RS-271-327607-A": [
+    "V24-IN-RS-271-327607-Q"
+  ],
+  "V24-IN-RS-271-328482-A": [
+    "V24-IN-RS-271-328482-Q"
+  ],
+  "V24X-JP:House of Councillors:217:66-A": [
+    "V24X-JP:House of Councillors:217:66-Q"
+  ],
+  "V24X-JP:House of Councillors:219:61-A": [
+    "V24X-JP:House of Councillors:219:61-Q"
+  ],
+  "V24X-JP:House of Representatives:217:109-A": [
+    "V24X-JP:House of Representatives:217:109-Q"
+  ],
+  "V24X-JP:House of Representatives:217:209-A": [
+    "V24X-JP:House of Representatives:217:209-Q"
+  ],
+  "V24X-JP:House of Representatives:217:31-A": [
+    "V24X-JP:House of Representatives:217:31-Q"
+  ],
+  "V24X-JP:House of Representatives:217:84-A": [
+    "V24X-JP:House of Representatives:217:84-Q"
+  ],
+  "V24X-JP:House of Representatives:219:155-A": [
+    "V24X-JP:House of Representatives:219:155-Q"
+  ],
+  "V24X-JP:House of Representatives:219:201-A": [
+    "V24X-JP:House of Representatives:219:201-Q"
+  ],
+  "V24-AU-AU-DITRDCA-SQ25-000095-A": [
+    "V24-AU-AU-DITRDCA-SQ25-000095-Q"
+  ],
+  "V24-AU-AU-DITRDCA-SQ25-000124-A": [
+    "V24-AU-AU-DITRDCA-SQ25-000124-Q"
+  ],
+  "V24-AU-AU-DITRDCA-SQ25-000130-A": [
+    "V24-AU-AU-DITRDCA-SQ25-000130-Q"
+  ],
+  "V24-AU-AU-DITRDCA-SQ25-000311-A": [
+    "V24-AU-AU-DITRDCA-SQ25-000311-Q"
+  ],
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp108-turn2156-A": [
+    "V24-AU-AU-EC-AE2526-2026-02-10-PDFp108-turn2156-Q"
+  ],
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp112-turn2218-A": [
+    "V24-AU-AU-EC-AE2526-2026-02-10-PDFp112-turn2218-Q"
+  ],
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp112-turn2220-A": [
+    "V24-AU-AU-EC-AE2526-2026-02-10-PDFp112-turn2220-Q"
+  ],
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp112-turn2223-A": [
+    "V24-AU-AU-EC-AE2526-2026-02-10-PDFp112-turn2223-Q"
+  ],
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp112-turn2225-A": [
+    "V24-AU-AU-EC-AE2526-2026-02-10-PDFp112-turn2225-Q"
+  ],
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp113-turn2227-A": [
+    "V24-AU-AU-EC-AE2526-2026-02-10-PDFp113-turn2227-Q"
+  ],
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp115-turn2256-A": [
+    "V24-AU-AU-EC-AE2526-2026-02-10-PDFp115-turn2256-Q"
+  ],
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp115-turn2258-A": [
+    "V24-AU-AU-EC-AE2526-2026-02-10-PDFp115-turn2258-Q"
+  ],
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp116-turn2276-A": [
+    "V24-AU-AU-EC-AE2526-2026-02-10-PDFp116-turn2276-Q"
+  ],
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp18-turn241-A": [
+    "V24-AU-AU-EC-AE2526-2026-02-10-PDFp18-turn241-Q"
+  ],
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp27-turn457-A": [
+    "V24-AU-AU-EC-AE2526-2026-02-10-PDFp27-turn457-Q"
+  ],
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp27-turn475-A": [
+    "V24-AU-AU-EC-AE2526-2026-02-10-PDFp27-turn475-Q"
+  ],
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp28-turn479-A": [
+    "V24-AU-AU-EC-AE2526-2026-02-10-PDFp28-turn479-Q"
+  ],
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp29-turn503-A": [
+    "V24-AU-AU-EC-AE2526-2026-02-10-PDFp29-turn503-Q"
+  ],
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp36-turn693-A": [
+    "V24-AU-AU-EC-AE2526-2026-02-10-PDFp36-turn693-Q"
+  ],
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp37-turn709-A": [
+    "V24-AU-AU-EC-AE2526-2026-02-10-PDFp37-turn709-Q"
+  ],
+  "V24-AU-AU-EC-AE2526-2026-02-10-PDFp37-turn715-A": [
+    "V24-AU-AU-EC-AE2526-2026-02-10-PDFp37-turn715-Q"
+  ],
+  "V24-AU-AU-PMC-SQ25-000130-A": [
+    "V24-AU-AU-PMC-SQ25-000130-Q"
+  ],
+  "V24-PH-PH-CA-2026-12-09-AI-workplace-REVILLA-TOLENTINO-A": [
+    "V24-PH-PH-CA-2026-12-09-AI-workplace-REVILLA-TOLENTINO-Q"
+  ],
+  "V24-PH-PH-CDB-2026-05-26-108-1-A": [
+    "V24-PH-PH-CDB-2026-05-26-108-1-Q"
+  ],
+  "V24-PH-PH-CDB-2026-05-26-108-2-A": [
+    "V24-PH-PH-CDB-2026-05-26-108-1-Q"
+  ],
+  "V24-PH-PH-CDB-2026-05-26-108-3-A": [
+    "V24-PH-PH-CDB-2026-05-26-108-3-Q"
+  ],
+  "V24-TH-TH-HOR-20261126-KARUNPON-A": [
+    "V24-TH-TH-HOR-20261126-KARUNPON-Q"
+  ],
+  "V24-TH-TH-SEN-20250115-SUTHON-A": [
+    "V24-TH-TH-SEN-20250115-SUTHON-Q"
+  ],
+  "V24-TH-TH-SEN-20260608-WUTTIPONG-A": [
+    "V24-TH-TH-SEN-20260608-WUTTIPONG-Q"
+  ],
+  "V24-TH-TH-SEN-20261116-SUTHON-CREATOR-A": [
+    "V24-TH-TH-SEN-20261116-SUTHON-CREATOR-Q"
+  ],
+  "V24-PK-NA-2025-09-29-Q4-A": [
+    "V24-PK-NA-2025-09-29-Q4-Q"
+  ],
+  "V24-PK-NA-2026-01-16-Q98-A": [
+    "V24-PK-NA-2026-01-16-Q98-Q"
+  ],
+  "V24-PK-NA-2026-01-22-Q122-A": [
+    "V24-PK-NA-2026-01-22-Q122-Q"
+  ],
+  "V24-PK-NA-2026-05-14-Q62-A": [
+    "V24-PK-NA-2026-05-14-Q62-Q"
+  ],
+  "V24-PK-NA-2026-12-09-Q67-A": [
+    "V24-PK-NA-2026-12-09-Q67-Q"
+  ],
+  "V24-PK-NA-2026-12-17-Q198-A": [
+    "V24-PK-NA-2026-12-17-Q198-Q"
+  ],
+  "V24-TR-7-31007-A": [
+    "V24-TR-7-31007-Q"
+  ],
+  "V24-TR-7-34803-A": [
+    "V24-TR-7-34803-Q"
+  ],
+  "V24-TR-7-40040-A": [
+    "V24-TR-7-40040-Q"
+  ],
+  "V24-TR-7-52124-A": [
+    "V24-TR-7-52124-Q"
+  ],
+  "V24-US-CHRG-119shrg62739-John-Hickenlooper-Q1-A": [
+    "V24-US-CHRG-119shrg62739-John-Hickenlooper-Q1-Q"
+  ],
+  "V24-US-CHRG-119shrg62739-John-Thune-Q1-A": [
+    "V24-US-CHRG-119shrg62739-John-Thune-Q1-Q"
+  ],
+  "V24-US-CHRG-119shrg62739-Maria-Cantwell-Q4-A": [
+    "V24-US-CHRG-119shrg62739-Maria-Cantwell-Q4-Q"
+  ],
+  "V24-US-CHRG-119shrg62739-Tammy-Baldwin-Q1-A": [
+    "V24-US-CHRG-119shrg62739-Tammy-Baldwin-Q1-Q"
+  ],
+  "V24-US-CHRG-119shrg63603-Cantwell-Anna-M-Gomez-AI-preemption-1-A": [
+    "V24-US-CHRG-119shrg63603-Cantwell-Anna-M-Gomez-AI-preemption-1-Q"
+  ],
+  "V24-US-CHRG-119shrg63603-Cantwell-Hon-Brendan-Carr-AI-preemption-1-A": [
+    "V24-US-CHRG-119shrg63603-Cantwell-Anna-M-Gomez-AI-preemption-1-Q"
+  ],
+  "V24-US-CHRG-119shrg63603-Cantwell-Olivia-Trusty-AI-preemption-1-A": [
+    "V24-US-CHRG-119shrg63603-Cantwell-Anna-M-Gomez-AI-preemption-1-Q"
+  ],
+  "V24-CA-45-1-Q-155-A": [
+    "V24-CA-45-1-Q-155-Q"
+  ],
+  "V24-CA-45-1-Q-156-A": [
+    "V24-CA-45-1-Q-156-Q"
+  ],
+  "V24-CA-45-1-Q-336-A": [
+    "V24-CA-45-1-Q-336-Q"
+  ],
+  "V24-CA-45-1-Q-352-A": [
+    "V24-CA-45-1-Q-352-Q"
+  ],
+  "V24-CA-45-1-Q-373-A": [
+    "V24-CA-45-1-Q-373-Q"
+  ],
+  "V24-CA-45-1-Q-516-A": [
+    "V24-CA-45-1-Q-516-Q"
+  ],
+  "V24-CA-45-1-Q-594-A": [
+    "V24-CA-45-1-Q-594-Q"
+  ],
+  "V24-CA-45-1-Q-762-A": [
+    "V24-CA-45-1-Q-762-Q"
+  ],
+  "V24-CA-45-1-SRSR-22-13326661-A": [
+    "V24-CA-45-1-SRSR-22-13326661-Q"
+  ],
+  "V24-CA-45-1-SRSR-22-13328120-A": [
+    "V24-CA-45-1-SRSR-22-13328120-Q"
+  ],
+  "V24-CA-45-1-Q-893-A": [
+    "V24-CA-45-1-Q-893-Q"
+  ],
+  "V24-CA-45-1-Q-935-A": [
+    "V24-CA-45-1-Q-935-Q"
+  ],
+  "V24-CA-45-1-Q-936-A": [
+    "V24-CA-45-1-Q-936-Q"
+  ],
+  "V24-CA-45-1-Q-937-A": [
+    "V24-CA-45-1-Q-937-Q"
+  ],
+  "V24-CA-45-1-Q-995-A": [
+    "V24-CA-45-1-Q-995-Q"
+  ],
+  "V24-CA-45-1-Q-1026-A": [
+    "V24-CA-45-1-Q-1026-Q"
+  ],
+  "V24-CA-45-1-Q-1434-A": [
+    "V24-CA-45-1-Q-1434-Q"
+  ],
+  "V24-CA-45-1-Q-1443-A": [
+    "V24-CA-45-1-Q-1443-Q"
+  ],
+  "V24-CA-45-1-Q-1567-A": [
+    "V24-CA-45-1-Q-1567-Q"
+  ],
+  "V24-CA-45-1-Q-1568-A": [
+    "V24-CA-45-1-Q-1568-Q"
+  ],
+  "V24-BR-BR-ESCRIBA-79471-4661189-QA-A": [
+    "V24-BR-BR-ESCRIBA-79471-4661189-QA-Q"
+  ],
+  "V24-BR-RIC-6624-2025-A": [
+    "V24-BR-RIC-6624-2025-Q"
+  ],
+  "V24-BR-RIC-135-2026-A": [
+    "V24-BR-RIC-135-2026-Q"
+  ],
+  "V24-BR-RIC-164-2026-A": [
+    "V24-BR-RIC-164-2026-Q"
+  ],
+  "V24-BR-RIC-719-2026-A": [
+    "V24-BR-RIC-719-2026-Q"
+  ],
+  "V24-BR-RIC-954-2026-A": [
+    "V24-BR-RIC-954-2026-Q"
+  ],
+  "V24-BR-RIC-1275-2026-A": [
+    "V24-BR-RIC-1275-2026-Q"
+  ],
+  "V24-BR-RIC-1276-2026-A": [
+    "V24-BR-RIC-1276-2026-Q"
+  ],
+  "V24-BR-RIC-1277-2026-A": [
+    "V24-BR-RIC-1277-2026-Q"
+  ],
+  "V24-BR-RIC-1531-2026-A": [
+    "V24-BR-RIC-1531-2026-Q"
+  ],
+  "V24-BR-RIC-1537-2026-A": [
+    "V24-BR-RIC-1537-2026-Q"
+  ],
+  "V24-BR-RIC-2407-2026-A": [
+    "V24-BR-RIC-2407-2026-Q"
+  ],
+  "V24-BR-RIC-2454-2026-A": [
+    "V24-BR-RIC-2454-2026-Q"
+  ],
+  "V24-BR-RIC-2469-2026-A": [
+    "V24-BR-RIC-2469-2026-Q"
+  ],
+  "V24-BR-RIC-2515-2026-A": [
+    "V24-BR-RIC-2515-2026-Q"
+  ],
+  "V24-BR-RIC-2640-2026-A": [
+    "V24-BR-RIC-2640-2026-Q"
+  ]
+})
