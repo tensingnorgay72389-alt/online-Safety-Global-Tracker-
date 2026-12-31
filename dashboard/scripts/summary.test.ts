@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,462);assert.equal(events.length,3408+positionEvidence.length)
+assert.equal(historical.length,462);assert.equal(events.length,3433+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,151)
@@ -715,3 +715,12 @@ for (const [answer,question] of [["V15-GB-GB-51426089-A", "V15-GB-GB-51426089-Q"
 assert.ok(byID.get("V15-KR-N054884-307-321-A")?.summary.includes("Further plenary passage was not verified"))
 assert.equal(byID.get("KR-GAME-7941-2006@22085-effective")?.date,"2027-04-21")
 assert.ok(politics["68923807504614a0744d91cb40831cc4"].source.includes("#contribution-93FBB658"))
+
+// Source-reviewed v16 historical exchanges; each verified reply is separate and no weekly re-alert.
+for (const [answer,question] of [["V16-GB-46850230-A", "V16-GB-46850230-Q"], ["V16-GB-51189930-A", "V16-GB-51189930-Q"], ["V16-GB-51189932-A", "V16-GB-51189932-Q"], ["V16-MY-DN-20250909-Q2-A", "V16-MY-DN-20250909-Q2-Q"], ["V16-MY-DN-20250909-Q2-SUP1-A", "V16-MY-DN-20250909-Q2-SUP1-Q"], ["V16-MY-DN-20250909-Q2-SUP2-A", "V16-MY-DN-20250909-Q2-SUP2-Q"], ["V16-MY-DN-20250909-Q2-SUP3-A", "V16-MY-DN-20250909-Q2-SUP3-Q"], ["V16-MY-DR-20251022-Q6-A", "V16-MY-DR-20251022-Q6-Q"], ["V16-MY-DR-20251022-Q6-SUP1-A", "V16-MY-DR-20251022-Q6-SUP1-Q"], ["V16-MY-DR-20251110-Q5-SUP2-A", "V16-MY-DR-20251110-Q5-SUP2-Q"], ["V16-KR-N053240-443-446-A", "V16-KR-N053240-443-446-Q"], ["V16-KR-N054660-1283-1292-A", "V16-KR-N054660-1283-1292-Q"]]) {
+  assert.equal(byID.get(answer)?.kind, "Response"); assert.ok(related(byID.get(question)!).some(e=>e.id===answer)); assert.ok(!weekly(byID.get(question)!)&&!weekly(byID.get(answer)!));
+}
+assert.equal(byID.get("V16-KR-N054660-721-STATEMENT")?.kind,"Statement")
+assert.equal(related(byID.get("V16-KR-N054660-721-STATEMENT")!).length,0)
+assert.ok(byID.get("V16-KR-N053240-443-446-A")?.summary.includes("not a Nexon-specific rate"))
+assert.equal(reviewedCases["V16-KR-N053240-443-446-A"],undefined)
