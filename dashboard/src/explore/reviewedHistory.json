@@ -96019,6 +96019,1002 @@
       "office": "Chair, Game Rating and Administration Committee",
       "role": "Regulator",
       "span": "National Assembly Library N054660, turn 721; official work report, no individual government reply"
+    },
+    {
+      "id": "V17-TR-5427-P16-Q",
+      "market": "TR",
+      "instrument": "TR-5651-2007",
+      "date": "2026-07-01",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "Yusuf Beyazıt · Gaming violence and independence of research",
+      "summary": "Questioned industry claims about the relationship between video game violence and real-world violence and asked whether research was independently funded. No government response was recorded.",
+      "url": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5427#page=16",
+      "citations": [
+        "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5427#page=16"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming violence and independence of research",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Yusuf Beyazıt",
+      "office": "Grand National Assembly",
+      "role": "Legislator",
+      "span": "Official transcript 5427, printed page 16 and continuation where indicated; named speaker turn"
+    },
+    {
+      "id": "V17-TR-5427-P16-W",
+      "market": "TR",
+      "instrument": "TR-5651-2007",
+      "date": "2026-07-01",
+      "kind": "Committee",
+      "stage": "Industry witness response; no government reply",
+      "title": "Tuğbek Ölek · Gaming violence and evidence limitations",
+      "summary": "As an industry witness, qualified the industry claim to no meaningful relationship and cited academic and government-commissioned studies. Acknowledged limited Turkey-specific longitudinal evidence and described research collaboration. This was industry testimony, not an official scientific finding or government response.",
+      "url": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5427#page=16",
+      "citations": [
+        "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5427#page=16",
+        "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5427#page=17"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Gaming violence and evidence limitations",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Tuğbek Ölek",
+      "office": "TOGED advisory board chair",
+      "role": "Industry witness",
+      "span": "Official transcript 5427, printed page 16 and continuation where indicated; named speaker turn",
+      "target": "V17-TR-5427-P16-Q"
+    },
+    {
+      "id": "V17-TR-5427-P27-W",
+      "market": "TR",
+      "instrument": "TR-5651-2007",
+      "date": "2026-07-01",
+      "kind": "Committee",
+      "stage": "Partial industry witness response; no government reply",
+      "title": "Tuğbek Ölek · Parental controls and age ratings",
+      "summary": "In reply to Halıcı, advocated device-level playtime controls and platform-level rated access. Did not provide independent Turkish usage evidence or answer the proposed under-18 loot box, gacha or battle-pass restrictions. This was a partial industry response, not a government reply.",
+      "url": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5427#page=27",
+      "citations": [
+        "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5427#page=27"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Parental controls and age ratings",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Tuğbek Ölek",
+      "office": "TOGED advisory board chair",
+      "role": "Industry witness",
+      "span": "Official transcript 5427, printed page 27 and continuation where indicated; named speaker turn",
+      "target": "TR-COM-20260701-HALICI"
+    },
+    {
+      "id": "V17-TR-5427-P27-W2",
+      "market": "TR",
+      "instrument": "TR-5651-2007",
+      "date": "2026-07-01",
+      "kind": "Committee",
+      "stage": "Partial professional witness response; no government reply",
+      "title": "Kenan Nurhan Altınsaat · Age assurance feasibility and parental awareness",
+      "summary": "In reply to Halıcı, discussed identification or facial recognition as possible age assurance approaches, expressed practicality concerns and emphasized awareness. Did not provide verified family uptake metrics or answer specific game monetization restrictions. This was not a government response.",
+      "url": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5427#page=27",
+      "citations": [
+        "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5427#page=27"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Age assurance feasibility and parental awareness",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kenan Nurhan Altınsaat",
+      "office": "Turkish Informatics Association chair",
+      "role": "Industry witness",
+      "span": "Official transcript 5427, printed page 27 and continuation where indicated; named speaker turn",
+      "target": "TR-COM-20260701-HALICI"
+    },
+    {
+      "id": "V17-TR-5427-P14-W",
+      "market": "TR",
+      "instrument": "TR-5651-2007",
+      "date": "2026-07-01",
+      "kind": "Statement",
+      "stage": "Industry witness statement",
+      "title": "Tuğbek Ölek · Game classification and PEGI",
+      "summary": "Reported TOGED discussions with BTK about Turkish participation in PEGI and argued against establishing a separate domestic classification system on feasibility grounds. This was the industry association’s position, not an adopted government ratings policy.",
+      "url": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5427#page=14",
+      "citations": [
+        "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5427#page=14"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Game classification and PEGI",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Tuğbek Ölek",
+      "office": "TOGED advisory board chair",
+      "role": "Industry witness",
+      "span": "Official transcript 5427, printed page 14 and continuation where indicated; named speaker turn"
+    },
+    {
+      "id": "V17-TR-5432-P13-Q",
+      "market": "TR",
+      "instrument": "TR-5651-2007",
+      "date": "2026-07-16",
+      "kind": "Question",
+      "stage": "Committee question; no substantive reply recorded",
+      "title": "İsa Mesih Şahin · Platform safety data and algorithmic risks",
+      "summary": "Asked platforms for Turkey-specific threat detection and referral figures, removal counts, response times, algorithmic risk assessments, safety staffing and concrete commitments. No substantive answer was recorded in this hearing.",
+      "url": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=13",
+      "citations": [
+        "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=13"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform safety data and algorithmic risks",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "İsa Mesih Şahin",
+      "office": "Grand National Assembly",
+      "role": "Legislator",
+      "span": "Official transcript 5432, printed page 13 and continuation where indicated; named speaker turn"
+    },
+    {
+      "id": "V17-TR-5432-P14-Q1",
+      "market": "TR",
+      "instrument": "TR-5651-2007",
+      "date": "2026-07-16",
+      "kind": "Question",
+      "stage": "Committee question; no substantive reply recorded",
+      "title": "Şenol Sunat · Turkish-language moderation and age assurance",
+      "summary": "Asked platforms for Turkish-language detection accuracy, local moderator numbers, child psychology training, age assurance effectiveness, child usage data and independent algorithm audits. No substantive answer was recorded in this hearing.",
+      "url": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=14",
+      "citations": [
+        "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=14"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Turkish-language moderation and age assurance",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Şenol Sunat",
+      "office": "Grand National Assembly",
+      "role": "Legislator",
+      "span": "Official transcript 5432, printed page 14 and continuation where indicated; named speaker turn"
+    },
+    {
+      "id": "V17-TR-5432-P14-Q2",
+      "market": "TR",
+      "instrument": "TR-5651-2007",
+      "date": "2026-07-16",
+      "kind": "Question",
+      "stage": "Committee question; no substantive reply recorded",
+      "title": "İbrahim Özyavuz · Anonymous harmful accounts and local safety risk",
+      "summary": "Asked platforms how they address anonymous harmful accounts, response times, Turkey-specific child risk assessments, cooperation commitments and recommendations for new legislation. No substantive answer was recorded in this hearing.",
+      "url": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=14",
+      "citations": [
+        "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=14"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Anonymous harmful accounts and local safety risk",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "İbrahim Özyavuz",
+      "office": "Grand National Assembly",
+      "role": "Legislator",
+      "span": "Official transcript 5432, printed page 14 and continuation where indicated; named speaker turn"
+    },
+    {
+      "id": "V17-TR-5432-P15-Q",
+      "market": "TR",
+      "instrument": "TR-5651-2007",
+      "date": "2026-07-16",
+      "kind": "Question",
+      "stage": "Committee question; no substantive reply recorded",
+      "title": "Hasan Arslan · Underage accounts and proposed minimum age",
+      "summary": "Asked how platforms identify underage accounts and why they had not provided Turkey-specific plans for the enacted under-15 restriction due to take effect on November 1, 2026. Urged cooperation with law enforcement and accountability measures. No substantive answer was recorded in this hearing.",
+      "url": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=15",
+      "citations": [
+        "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=15"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Underage accounts and proposed minimum age",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Hasan Arslan",
+      "office": "Grand National Assembly",
+      "role": "Legislator",
+      "span": "Official transcript 5432, printed page 15 and continuation where indicated; named speaker turn"
+    },
+    {
+      "id": "V17-TR-5432-P16-Q",
+      "market": "TR",
+      "instrument": "TR-5651-2007",
+      "date": "2026-07-16",
+      "kind": "Question",
+      "stage": "Committee question; no substantive reply recorded",
+      "title": "Lütfiye Selva Çam · Independent audit of local child protection metrics",
+      "summary": "Asked for auditable Turkish child-safety removal and intervention metrics, automated and complaint-based detection, authority request compliance, re-upload prevention, family safety adoption and WhatsApp safeguards. No substantive answer was recorded in this hearing.",
+      "url": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=16",
+      "citations": [
+        "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=16"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Independent audit of local child protection metrics",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Lütfiye Selva Çam",
+      "office": "Grand National Assembly",
+      "role": "Legislator",
+      "span": "Official transcript 5432, printed page 16 and continuation where indicated; named speaker turn"
+    },
+    {
+      "id": "V17-TR-5432-P17-Q",
+      "market": "TR",
+      "instrument": "TR-5651-2007",
+      "date": "2026-07-16",
+      "kind": "Question",
+      "stage": "Committee question; no substantive reply recorded",
+      "title": "Hikmet Yalım Halıcı · Platform-specific child safety and product features",
+      "summary": "Asked TikTok about infinite scroll, livestreaming and virtual gifts; Meta about teen safeguards and bullying reduction; YouTube about children’s use of YouTube and YouTube Kids; and X about practical age assurance. No substantive answer was recorded in this hearing.",
+      "url": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=17",
+      "citations": [
+        "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=17"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform-specific child safety and product features",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Hikmet Yalım Halıcı",
+      "office": "Grand National Assembly",
+      "role": "Legislator",
+      "span": "Official transcript 5432, printed page 17 and continuation where indicated; named speaker turn"
+    },
+    {
+      "id": "V17-TR-5432-P5-W",
+      "market": "TR",
+      "instrument": "TR-5651-2007",
+      "date": "2026-07-16",
+      "kind": "Statement",
+      "stage": "Industry witness statement",
+      "title": "Ahmet Buğra Aydın · TikTok Turkey safety enforcement and family tools",
+      "summary": "Reported 428,713 under-13 account bans in Turkey in H1 2026 and 7,192,608 content removals, 99.5% within 24 hours. Described family pairing and age-banded protections. These were platform-reported figures, not an independent regulator finding.",
+      "url": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=5",
+      "citations": [
+        "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=5"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "TikTok Turkey safety enforcement and family tools",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ahmet Buğra Aydın",
+      "office": "TikTok representative",
+      "role": "Industry witness",
+      "span": "Official transcript 5432, printed page 5 and continuation where indicated; named speaker turn"
+    },
+    {
+      "id": "V17-TR-5390-P70-W",
+      "market": "TR",
+      "instrument": "TR-5651-2007",
+      "date": "2026-04-02",
+      "kind": "Statement",
+      "stage": "Industry witness statement",
+      "title": "Sezen Yeşil · App-store age assurance and teen protections",
+      "summary": "Advocated mandatory app-store age verification with age information passed to platforms. Argued blanket age bans could fail to deliver intended benefits, described teen account safeguards and requested adequate implementation time. This was Meta’s position, not government policy.",
+      "url": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5390#page=70",
+      "citations": [
+        "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5390#page=70"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "App-store age assurance and teen protections",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sezen Yeşil",
+      "office": "Meta Türkiye and Azerbaijan Public Policy Director",
+      "role": "Industry witness",
+      "span": "Official transcript 5390, printed page 70 and continuation where indicated; named speaker turn"
+    },
+    {
+      "id": "V17-TR-5390-P82-W",
+      "market": "TR",
+      "instrument": "TR-5651-2007",
+      "date": "2026-04-02",
+      "kind": "Statement",
+      "stage": "Industry witness statement",
+      "title": "Ali Erkin · Proportionate gaming regulation and industry development",
+      "summary": "Advocated proportionate gaming regulation, citing domestic game development, exports and benefits for younger future developers. This was the industry association’s view, not an official government position.",
+      "url": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5390#page=82",
+      "citations": [
+        "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5390#page=82"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "topic": "Proportionate gaming regulation and industry development",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ali Erkin",
+      "office": "TOGED board chair",
+      "role": "Industry witness",
+      "span": "Official transcript 5390, printed page 82 and continuation where indicated; named speaker turn"
+    },
+    {
+      "id": "V17-MY-DR-20250819-Q8-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2025-08-19",
+      "kind": "Question",
+      "stage": "Parliamentary oral question (provisional)",
+      "title": "Shamshulkahar Mohd Deli · Proposed automated labels for AI-manipulated content",
+      "summary": "Asked whether legislation would require labels for synthetic or manipulated AI material and how the government would raise awareness of AI-enabled fraud.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-19",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-19"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed automated labels for AI-manipulated content",
+      "priority": true,
+      "origin": "Historical review · official provisional Hansard",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Shamshulkahar Mohd Deli",
+      "office": "Dewan Rakyat",
+      "role": "Legislator",
+      "span": "Dewan Rakyat provisional Hansard, printed pp.34 to 36; main question and same MP supplementary, turns 205 to 214"
+    },
+    {
+      "id": "V17-MY-DR-20250819-Q8-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2025-08-19",
+      "kind": "Response",
+      "stage": "Government oral response (provisional)",
+      "title": "Fahmi Fadzil · Proposed automated labels for AI-manipulated content",
+      "summary": "Said MCMC was developing child-protection and online-risk instruments under Act 866 and considering automated AI-content labels. Argued platforms should bear responsibility for labeling generated content. These were proposed requirements, not final binding rules.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-19",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-19"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Proposed automated labels for AI-manipulated content",
+      "priority": true,
+      "origin": "Historical review · official provisional Hansard",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Fahmi Fadzil",
+      "office": "Minister of Communications",
+      "role": "Minister",
+      "span": "Dewan Rakyat provisional Hansard, printed pp.34 to 36; main question and same MP supplementary, turns 205 to 214",
+      "target": "V17-MY-DR-20250819-Q8-Q"
+    },
+    {
+      "id": "V17-MY-DR-20251014-Q8-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2025-10-14",
+      "kind": "Question",
+      "stage": "Parliamentary oral question (provisional)",
+      "title": "Azahari Hasan · Online scam and bullying enforcement",
+      "summary": "Asked what stronger measures were planned to address online scams and bullying, including effects on teenagers.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-14",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-14"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Online scam and bullying enforcement",
+      "priority": true,
+      "origin": "Historical review · official provisional Hansard",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Azahari Hasan",
+      "office": "Dewan Rakyat",
+      "role": "Legislator",
+      "span": "Q turns [239]; A turns [241, 242, 243, 244]; printed page range 47–49"
+    },
+    {
+      "id": "V17-MY-DR-20251014-Q8-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2025-10-14",
+      "kind": "Response",
+      "stage": "Government oral response (provisional)",
+      "title": "Fahmi Fadzil · Online scam and bullying enforcement",
+      "summary": "Reported 139,880 scam-content removal requests with 133,348 removals, and 50,160 bullying requests with 38,470 removals from January 2022 through September 2025. Said subsidiary instruments and interagency committees were under development. These were reported platform-request figures, not independently established crime totals.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-14",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-14"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Online scam and bullying enforcement",
+      "priority": true,
+      "origin": "Historical review · official provisional Hansard",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Fahmi Fadzil",
+      "office": "Minister of Communications",
+      "role": "Minister",
+      "span": "Q turns [239]; A turns [241, 242, 243, 244]; printed page range 47–49",
+      "target": "V17-MY-DR-20251014-Q8-Q"
+    },
+    {
+      "id": "V17-MY-DR-20251014-Q8-SUP1-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2025-10-14",
+      "kind": "Question",
+      "stage": "Parliamentary oral question (provisional)",
+      "title": "Azahari Hasan · Platform cooperation and complaint response",
+      "summary": "Asked about stronger cooperation with Meta, TikTok and Telegram and whether complaints could receive action within 24 hours.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-14",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-14"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform cooperation and complaint response",
+      "priority": true,
+      "origin": "Historical review · official provisional Hansard",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Azahari Hasan",
+      "office": "Dewan Rakyat",
+      "role": "Legislator",
+      "span": "Q turns [246, 247]; A turns [249]; printed page range 49–50"
+    },
+    {
+      "id": "V17-MY-DR-20251014-Q8-SUP1-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2025-10-14",
+      "kind": "Response",
+      "stage": "Partial government oral response (provisional)",
+      "title": "Fahmi Fadzil · Platform cooperation and complaint response",
+      "summary": "Discussed fake accounts and identity verification with platforms in relation to scams and online gambling. Did not confirm a 24-hour complaint-response commitment.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-14",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-14"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Platform cooperation and complaint response",
+      "priority": true,
+      "origin": "Historical review · official provisional Hansard",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Fahmi Fadzil",
+      "office": "Minister of Communications",
+      "role": "Minister",
+      "span": "Q turns [246, 247]; A turns [249]; printed page range 49–50",
+      "target": "V17-MY-DR-20251014-Q8-SUP1-Q"
+    },
+    {
+      "id": "V17-MY-DR-20260622-Q6-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-06-22",
+      "kind": "Question",
+      "stage": "Parliamentary oral question (provisional)",
+      "title": "Wong Shu Qi · AI governance and synthetic child abuse material",
+      "summary": "Asked whether the proposed AI governance law would address AI-generated child sexual abuse material, impersonation, and nonconsensual intimate material and why governance legislation was needed alongside cybercrime law.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-22",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-22"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "AI governance and synthetic child abuse material",
+      "priority": true,
+      "origin": "Historical review · official provisional Hansard",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Wong Shu Qi",
+      "office": "Dewan Rakyat",
+      "role": "Legislator",
+      "span": "Dewan Rakyat provisional Hansard printed pp.28 to 31; main and same MP supplementary, turns 155 to 164"
+    },
+    {
+      "id": "V17-MY-DR-20260622-Q6-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-06-22",
+      "kind": "Response",
+      "stage": "Government oral response (provisional)",
+      "title": "Gobind Singh Deo · AI governance and synthetic child abuse material",
+      "summary": "Distinguished downstream criminal investigation and prosecution, including proposed cybercrime legislation, from upstream AI lifecycle governance. Described developer and deployer accountability, data, transparency, risk assessment and early prevention. The draft governance law was not yet enacted.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-22",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-22"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "AI governance and synthetic child abuse material",
+      "priority": true,
+      "origin": "Historical review · official provisional Hansard",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Gobind Singh Deo",
+      "office": "Minister of Digital",
+      "role": "Minister",
+      "span": "Dewan Rakyat provisional Hansard printed pp.28 to 31; main and same MP supplementary, turns 155 to 164",
+      "target": "V17-MY-DR-20260622-Q6-Q"
+    },
+    {
+      "id": "V17-MY-DN-20260309-Q1-SUP2-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-03-09",
+      "kind": "Question",
+      "stage": "Parliamentary oral question (provisional)",
+      "title": "Tiew Way Keng · Complaint escalations versus takedown orders",
+      "summary": "Asked whether platforms must comply with every MCMC request to remove content or close accounts.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-09",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-09"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Complaint escalations versus takedown orders",
+      "priority": true,
+      "origin": "Historical review · official provisional Hansard",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Tiew Way Keng",
+      "office": "Dewan Negara",
+      "role": "Legislator",
+      "span": "Q turns [12]; A turns [13, 14]; printed page range 3–4"
+    },
+    {
+      "id": "V17-MY-DN-20260309-Q1-SUP2-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-03-09",
+      "kind": "Response",
+      "stage": "Government oral response (provisional)",
+      "title": "Teo Nie Ching · Complaint escalations versus takedown orders",
+      "summary": "Distinguished complaint escalation requests from orders and said platforms determine responses to escalations. Reported takedown rates of 97% for gambling, 95% for fraud and 73% for offensive content. Did not imply all requests were binding orders.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-09",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-09"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Complaint escalations versus takedown orders",
+      "priority": true,
+      "origin": "Historical review · official provisional Hansard",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Teo Nie Ching",
+      "office": "Deputy Minister of Communications",
+      "role": "Minister",
+      "span": "Q turns [12]; A turns [13, 14]; printed page range 3–4",
+      "target": "V17-MY-DN-20260309-Q1-SUP2-Q"
+    },
+    {
+      "id": "V17-MY-DR-20260120-Q1-SUP2-Q",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-01-20",
+      "kind": "Question",
+      "stage": "Parliamentary oral question (provisional)",
+      "title": "Jamaludin Yahya · AI-generated sexual material and liability",
+      "summary": "Asked whether AI-generated pornography would be criminalized and whether a task force would address advertisements containing such material.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-20",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-20"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "AI-generated sexual material and liability",
+      "priority": true,
+      "origin": "Historical review · official provisional Hansard",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Jamaludin Yahya",
+      "office": "Dewan Rakyat",
+      "role": "Legislator",
+      "span": "Q turns [73]; A turns [75, 76]; printed page range 18–19"
+    },
+    {
+      "id": "V17-MY-DR-20260120-Q1-SUP2-A",
+      "market": "MY",
+      "instrument": "",
+      "date": "2026-01-20",
+      "kind": "Response",
+      "stage": "Partial government oral response (provisional)",
+      "title": "Wilson Ugak Kumbong · AI-generated sexual material and liability",
+      "summary": "Described draft governance work on reporting AI incidents, risk classification, sandboxes, standards, certification and duty of care. Did not confirm a specific criminal offence or task force.",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-20",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-20"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions",
+        "General / other"
+      ],
+      "topic": "AI-generated sexual material and liability",
+      "priority": true,
+      "origin": "Historical review · official provisional Hansard",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Wilson Ugak Kumbong",
+      "office": "Deputy Minister of Digital",
+      "role": "Minister",
+      "span": "Q turns [73]; A turns [75, 76]; printed page range 18–19",
+      "target": "V17-MY-DR-20260120-Q1-SUP2-Q"
+    },
+    {
+      "id": "V17-JP-121705367X00520250403-26-31-Q",
+      "market": "JP",
+      "instrument": "",
+      "date": "2025-04-03",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "市來伴子 · Synthetic child sexual imagery and legal response",
+      "summary": "Asked about child sexual imagery generated through AI, UK legislative proposals, Tottori’s ordinance and children’s rights. Requested national coordination.",
+      "url": "https://kokkai.ndl.go.jp/txt/121705367X00520250403/26",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/121705367X00520250403/26"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Synthetic child sexual imagery and legal response",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "市來伴子",
+      "office": "National Diet",
+      "role": "Legislator",
+      "span": "NDL issue 121705367X00520250403 speechOrder 26–31; 121705367X00520250403_026; 121705367X00520250403_028; 121705367X00520250403_030; 121705367X00520250403_027; 121705367X00520250403_029; 121705367X00520250403_031"
+    },
+    {
+      "id": "V17-JP-121705367X00520250403-26-31-A",
+      "market": "JP",
+      "instrument": "",
+      "date": "2025-04-03",
+      "kind": "Response",
+      "stage": "Government oral response",
+      "title": "三原じゅん子 · Synthetic child sexual imagery and legal response",
+      "summary": "Confirmed expert consideration of legal responses, agency coordination and planned interim consolidation in summer 2025. Identified a scheduled review of the sixth basic plan around 2027. Did not commit to a new national prohibition.",
+      "url": "https://kokkai.ndl.go.jp/txt/121705367X00520250403/27",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/121705367X00520250403/27",
+        "https://kokkai.ndl.go.jp/txt/121705367X00520250403/31"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Synthetic child sexual imagery and legal response",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "三原じゅん子",
+      "office": "Minister of State for Children’s Policies",
+      "role": "Minister",
+      "span": "NDL issue 121705367X00520250403 speechOrder 26–31; 121705367X00520250403_026; 121705367X00520250403_028; 121705367X00520250403_030; 121705367X00520250403_027; 121705367X00520250403_029; 121705367X00520250403_031",
+      "target": "V17-JP-121705367X00520250403-26-31-Q"
+    },
+    {
+      "id": "V17-JP-122105124X00720260422-44-45-Q",
+      "market": "JP",
+      "instrument": "",
+      "date": "2026-04-22",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "泉健太 · Excessive gaming and internet use",
+      "summary": "Requested cross-ministry research into excessive internet and gaming use and its physical and academic impacts.",
+      "url": "https://kokkai.ndl.go.jp/txt/122105124X00720260422/44",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122105124X00720260422/44"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Excessive gaming and internet use",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "泉健太",
+      "office": "National Diet",
+      "role": "Legislator",
+      "span": "NDL issue 122105124X00720260422 speechOrder 44–45; 122105124X00720260422_044; 122105124X00720260422_045"
+    },
+    {
+      "id": "V17-JP-122105124X00720260422-44-45-A",
+      "market": "JP",
+      "instrument": "",
+      "date": "2026-04-22",
+      "kind": "Response",
+      "stage": "Government oral response",
+      "title": "松本洋平 · Excessive gaming and internet use",
+      "summary": "Cited a fiscal 2024 addiction survey identifying relatively high levels of suspected gaming disorder and problematic internet use among young people. Described age-appropriate education and prevention across families, schools and communities, with interagency cooperation. No new youth access limit was announced.",
+      "url": "https://kokkai.ndl.go.jp/txt/122105124X00720260422/45",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122105124X00720260422/45"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Excessive gaming and internet use",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "松本洋平",
+      "office": "Minister of Education, Culture, Sports, Science and Technology",
+      "role": "Minister",
+      "span": "NDL issue 122105124X00720260422 speechOrder 44–45; 122105124X00720260422_044; 122105124X00720260422_045",
+      "target": "V17-JP-122105124X00720260422-44-45-Q"
+    },
+    {
+      "id": "V17-JP-122104889X02620260715-46-47-Q",
+      "market": "JP",
+      "instrument": "",
+      "date": "2026-07-15",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "森ようすけ · G7 youth digital safety principles",
+      "summary": "Asked about the seven G7 principles for protecting young people online and their relevance to Japanese policy.",
+      "url": "https://kokkai.ndl.go.jp/txt/122104889X02620260715/46",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122104889X02620260715/46"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "G7 youth digital safety principles",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "森ようすけ",
+      "office": "National Diet",
+      "role": "Legislator",
+      "span": "NDL issue 122104889X02620260715 speechOrder 46–47; 122104889X02620260715_046; 122104889X02620260715_047"
+    },
+    {
+      "id": "V17-JP-122104889X02620260715-46-47-A",
+      "market": "JP",
+      "instrument": "",
+      "date": "2026-07-15",
+      "kind": "Response",
+      "stage": "Government oral response",
+      "title": "荒井陽一 · G7 youth digital safety principles",
+      "summary": "Outlined age checks, safety by design, prevention of child sexual abuse material production, parental controls, literacy, risk assessments and mitigation, and stakeholder cooperation. These were agreed international principles, not new binding Japanese duties.",
+      "url": "https://kokkai.ndl.go.jp/txt/122104889X02620260715/47",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122104889X02620260715/47"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "G7 youth digital safety principles",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "荒井陽一",
+      "office": "Ministry of Internal Affairs and Communications official",
+      "role": "Government official",
+      "span": "NDL issue 122104889X02620260715 speechOrder 46–47; 122104889X02620260715_046; 122104889X02620260715_047",
+      "target": "V17-JP-122104889X02620260715-46-47-Q"
+    },
+    {
+      "id": "V17-JP-122104889X02620260715-50-Q",
+      "market": "JP",
+      "instrument": "",
+      "date": "2026-07-15",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "森ようすけ · Child social media harms and government evidence",
+      "summary": "Asked how agencies assess children’s social media usage and associated risks, including harmful content, harmful contact, health and crime.",
+      "url": "https://kokkai.ndl.go.jp/txt/122104889X02620260715/50",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122104889X02620260715/50"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child social media harms and government evidence",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "森ようすけ",
+      "office": "National Diet",
+      "role": "Legislator",
+      "span": "NDL issue 122104889X02620260715 speechOrder 50–53; 122104889X02620260715_050; 122104889X02620260715_051; 122104889X02620260715_052; 122104889X02620260715_053"
+    },
+    {
+      "id": "V17-JP-122104889X02620260715-51-A",
+      "market": "JP",
+      "instrument": "",
+      "date": "2026-07-15",
+      "kind": "Response",
+      "stage": "Government oral response",
+      "title": "竹林悟史 · Child social media harms and government evidence",
+      "summary": "Outlined the OECD categories of content, conduct, contact, consumer and cross-cutting risks. Said the Children and Families Agency’s expert review had used these categories to assess children’s online safety.",
+      "url": "https://kokkai.ndl.go.jp/txt/122104889X02620260715/51",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122104889X02620260715/51"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Child social media harms and government evidence",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "竹林悟史",
+      "office": "Children and Families Agency official",
+      "role": "Government official",
+      "span": "NDL issue 122104889X02620260715 speechOrder 50–53; 122104889X02620260715_050; 122104889X02620260715_051; 122104889X02620260715_052; 122104889X02620260715_053",
+      "target": "V17-JP-122104889X02620260715-50-Q"
+    },
+    {
+      "id": "V17-JP-122104889X02620260715-53-A",
+      "market": "JP",
+      "instrument": "",
+      "date": "2026-07-15",
+      "kind": "Response",
+      "stage": "Government oral response",
+      "title": "山田好孝 · Child social media harms and government evidence",
+      "summary": "Reported 1,566 child victims of social-media-origin offenses in 2025, including 167 elementary pupils, and 114 police-handled sexual deepfake cases. Described agency cooperation and prevention efforts. Police-handled cases were not convictions.",
+      "url": "https://kokkai.ndl.go.jp/txt/122104889X02620260715/53",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122104889X02620260715/53"
+      ],
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "topic": "Child social media harms and government evidence",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "山田好孝",
+      "office": "National Police Agency Director-General, Community Safety Bureau",
+      "role": "Government official",
+      "span": "NDL issue 122104889X02620260715 speechOrder 50–53; 122104889X02620260715_050; 122104889X02620260715_051; 122104889X02620260715_052; 122104889X02620260715_053",
+      "target": "V17-JP-122104889X02620260715-50-Q"
+    },
+    {
+      "id": "V17-JP-122104889X02620260715-54-56-Q",
+      "market": "JP",
+      "instrument": "JP-REVIEW-ACT75-2017",
+      "date": "2026-07-15",
+      "kind": "Question",
+      "stage": "Committee question",
+      "title": "森ようすけ · Compulsive design and proportionate youth safeguards",
+      "summary": "Raised infinite scrolling, recommendation algorithms and compulsive use, asking how government would address product design beyond parental and individual controls.",
+      "url": "https://kokkai.ndl.go.jp/txt/122104889X02620260715/54",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122104889X02620260715/54",
+        "https://kokkai.ndl.go.jp/txt/122104889X02620260715/56"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Compulsive design and proportionate youth safeguards",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "森ようすけ",
+      "office": "National Diet",
+      "role": "Legislator",
+      "span": "NDL issue 122104889X02620260715 speechOrder 54–57; 122104889X02620260715_054; 122104889X02620260715_056; 122104889X02620260715_055; 122104889X02620260715_057"
+    },
+    {
+      "id": "V17-JP-122205124X00420261111-68-S",
+      "market": "JP",
+      "instrument": "",
+      "date": "2026-11-11",
+      "kind": "Statement",
+      "stage": "Legislator intervention; no attributable reply",
+      "title": "村上智信 · Excessive gaming and social media use",
+      "summary": "Called for effective regulation to reduce excessive time children spend on online games and social media, citing parental concerns and the Children and Families Agency working group. No attributable government response to this intervention was recorded.",
+      "url": "https://kokkai.ndl.go.jp/txt/122205124X00420261111/68",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122205124X00420261111/68"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "topic": "Excessive gaming and social media use",
+      "priority": true,
+      "origin": "Historical review · official parliamentary transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "村上智信",
+      "office": "National Diet",
+      "role": "Legislator",
+      "span": "NDL issue 122205124X00420261111 speechOrder 68–68; 122205124X00420261111_068"
     }
   ],
   "corrections": {

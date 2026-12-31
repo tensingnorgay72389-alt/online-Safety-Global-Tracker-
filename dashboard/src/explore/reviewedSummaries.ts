@@ -27569,3 +27569,231 @@ Object.assign(verifiedGovernmentLinks, {
     "V16-KR-N054660-1283-1292-Q"
   ]
 })
+
+
+// Source-reviewed historical parliamentary additions.
+Object.assign(politics, {
+  "V17-TR-5427-P16-Q": {
+    "text": "Questioned industry claims about the relationship between video game violence and real-world violence and asked whether research was independently funded. No government response was recorded.",
+    "source": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5427#page=16",
+    "basis": "Reviewed primary source"
+  },
+  "V17-TR-5427-P16-W": {
+    "text": "As an industry witness, qualified the industry claim to no meaningful relationship and cited academic and government-commissioned studies. Acknowledged limited Turkey-specific longitudinal evidence and described research collaboration. This was industry testimony, not an official scientific finding or government response.",
+    "source": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5427#page=16",
+    "basis": "Reviewed primary source"
+  },
+  "V17-TR-5427-P27-W": {
+    "text": "In reply to Halıcı, advocated device-level playtime controls and platform-level rated access. Did not provide independent Turkish usage evidence or answer the proposed under-18 loot box, gacha or battle-pass restrictions. This was a partial industry response, not a government reply.",
+    "source": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5427#page=27",
+    "basis": "Reviewed primary source"
+  },
+  "V17-TR-5427-P27-W2": {
+    "text": "In reply to Halıcı, discussed identification or facial recognition as possible age assurance approaches, expressed practicality concerns and emphasized awareness. Did not provide verified family uptake metrics or answer specific game monetization restrictions. This was not a government response.",
+    "source": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5427#page=27",
+    "basis": "Reviewed primary source"
+  },
+  "V17-TR-5427-P14-W": {
+    "text": "Reported TOGED discussions with BTK about Turkish participation in PEGI and argued against establishing a separate domestic classification system on feasibility grounds. This was the industry association’s position, not an adopted government ratings policy.",
+    "source": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5427#page=14",
+    "basis": "Reviewed primary source"
+  },
+  "V17-TR-5432-P13-Q": {
+    "text": "Asked platforms for Turkey-specific threat detection and referral figures, removal counts, response times, algorithmic risk assessments, safety staffing and concrete commitments. No substantive answer was recorded in this hearing.",
+    "source": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=13",
+    "basis": "Reviewed primary source"
+  },
+  "V17-TR-5432-P14-Q1": {
+    "text": "Asked platforms for Turkish-language detection accuracy, local moderator numbers, child psychology training, age assurance effectiveness, child usage data and independent algorithm audits. No substantive answer was recorded in this hearing.",
+    "source": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=14",
+    "basis": "Reviewed primary source"
+  },
+  "V17-TR-5432-P14-Q2": {
+    "text": "Asked platforms how they address anonymous harmful accounts, response times, Turkey-specific child risk assessments, cooperation commitments and recommendations for new legislation. No substantive answer was recorded in this hearing.",
+    "source": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=14",
+    "basis": "Reviewed primary source"
+  },
+  "V17-TR-5432-P15-Q": {
+    "text": "Asked how platforms identify underage accounts and why they had not provided Turkey-specific plans for the enacted under-15 restriction due to take effect on November 1, 2026. Urged cooperation with law enforcement and accountability measures. No substantive answer was recorded in this hearing.",
+    "source": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=15",
+    "basis": "Reviewed primary source"
+  },
+  "V17-TR-5432-P16-Q": {
+    "text": "Asked for auditable Turkish child-safety removal and intervention metrics, automated and complaint-based detection, authority request compliance, re-upload prevention, family safety adoption and WhatsApp safeguards. No substantive answer was recorded in this hearing.",
+    "source": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=16",
+    "basis": "Reviewed primary source"
+  },
+  "V17-TR-5432-P17-Q": {
+    "text": "Asked TikTok about infinite scroll, livestreaming and virtual gifts; Meta about teen safeguards and bullying reduction; YouTube about children’s use of YouTube and YouTube Kids; and X about practical age assurance. No substantive answer was recorded in this hearing.",
+    "source": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=17",
+    "basis": "Reviewed primary source"
+  },
+  "V17-TR-5432-P5-W": {
+    "text": "Reported 428,713 under-13 account bans in Turkey in H1 2026 and 7,192,608 content removals, 99.5% within 24 hours. Described family pairing and age-banded protections. These were platform-reported figures, not an independent regulator finding.",
+    "source": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5432#page=5",
+    "basis": "Reviewed primary source"
+  },
+  "V17-TR-5390-P70-W": {
+    "text": "Advocated mandatory app-store age verification with age information passed to platforms. Argued blanket age bans could fail to deliver intended benefits, described teen account safeguards and requested adequate implementation time. This was Meta’s position, not government policy.",
+    "source": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5390#page=70",
+    "basis": "Reviewed primary source"
+  },
+  "V17-TR-5390-P82-W": {
+    "text": "Advocated proportionate gaming regulation, citing domestic game development, exports and benefits for younger future developers. This was the industry association’s view, not an official government position.",
+    "source": "https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/5390#page=82",
+    "basis": "Reviewed primary source"
+  },
+  "V17-MY-DR-20250819-Q8-Q": {
+    "text": "Asked whether legislation would require labels for synthetic or manipulated AI material and how the government would raise awareness of AI-enabled fraud.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-19",
+    "basis": "Reviewed primary source"
+  },
+  "V17-MY-DR-20250819-Q8-A": {
+    "text": "Said MCMC was developing child-protection and online-risk instruments under Act 866 and considering automated AI-content labels. Argued platforms should bear responsibility for labeling generated content. These were proposed requirements, not final binding rules.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-19",
+    "basis": "Reviewed primary source"
+  },
+  "V17-MY-DR-20251014-Q8-Q": {
+    "text": "Asked what stronger measures were planned to address online scams and bullying, including effects on teenagers.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-14",
+    "basis": "Reviewed primary source"
+  },
+  "V17-MY-DR-20251014-Q8-A": {
+    "text": "Reported 139,880 scam-content removal requests with 133,348 removals, and 50,160 bullying requests with 38,470 removals from January 2022 through September 2025. Said subsidiary instruments and interagency committees were under development. These were reported platform-request figures, not independently established crime totals.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-14",
+    "basis": "Reviewed primary source"
+  },
+  "V17-MY-DR-20251014-Q8-SUP1-Q": {
+    "text": "Asked about stronger cooperation with Meta, TikTok and Telegram and whether complaints could receive action within 24 hours.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-14",
+    "basis": "Reviewed primary source"
+  },
+  "V17-MY-DR-20251014-Q8-SUP1-A": {
+    "text": "Discussed fake accounts and identity verification with platforms in relation to scams and online gambling. Did not confirm a 24-hour complaint-response commitment.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-10-14",
+    "basis": "Reviewed primary source"
+  },
+  "V17-MY-DR-20260622-Q6-Q": {
+    "text": "Asked whether the proposed AI governance law would address AI-generated child sexual abuse material, impersonation, and nonconsensual intimate material and why governance legislation was needed alongside cybercrime law.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-22",
+    "basis": "Reviewed primary source"
+  },
+  "V17-MY-DR-20260622-Q6-A": {
+    "text": "Distinguished downstream criminal investigation and prosecution, including proposed cybercrime legislation, from upstream AI lifecycle governance. Described developer and deployer accountability, data, transparency, risk assessment and early prevention. The draft governance law was not yet enacted.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-06-22",
+    "basis": "Reviewed primary source"
+  },
+  "V17-MY-DN-20260309-Q1-SUP2-Q": {
+    "text": "Asked whether platforms must comply with every MCMC request to remove content or close accounts.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-09",
+    "basis": "Reviewed primary source"
+  },
+  "V17-MY-DN-20260309-Q1-SUP2-A": {
+    "text": "Distinguished complaint escalation requests from orders and said platforms determine responses to escalations. Reported takedown rates of 97% for gambling, 95% for fraud and 73% for offensive content. Did not imply all requests were binding orders.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2026-03-09",
+    "basis": "Reviewed primary source"
+  },
+  "V17-MY-DR-20260120-Q1-SUP2-Q": {
+    "text": "Asked whether AI-generated pornography would be criminalized and whether a task force would address advertisements containing such material.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-20",
+    "basis": "Reviewed primary source"
+  },
+  "V17-MY-DR-20260120-Q1-SUP2-A": {
+    "text": "Described draft governance work on reporting AI incidents, risk classification, sandboxes, standards, certification and duty of care. Did not confirm a specific criminal offence or task force.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-01-20",
+    "basis": "Reviewed primary source"
+  },
+  "V17-JP-121705367X00520250403-26-31-Q": {
+    "text": "Asked about child sexual imagery generated through AI, UK legislative proposals, Tottori’s ordinance and children’s rights. Requested national coordination.",
+    "source": "https://kokkai.ndl.go.jp/txt/121705367X00520250403/26",
+    "basis": "Reviewed primary source"
+  },
+  "V17-JP-121705367X00520250403-26-31-A": {
+    "text": "Confirmed expert consideration of legal responses, agency coordination and planned interim consolidation in summer 2025. Identified a scheduled review of the sixth basic plan around 2027. Did not commit to a new national prohibition.",
+    "source": "https://kokkai.ndl.go.jp/txt/121705367X00520250403/27",
+    "basis": "Reviewed primary source"
+  },
+  "V17-JP-122105124X00720260422-44-45-Q": {
+    "text": "Requested cross-ministry research into excessive internet and gaming use and its physical and academic impacts.",
+    "source": "https://kokkai.ndl.go.jp/txt/122105124X00720260422/44",
+    "basis": "Reviewed primary source"
+  },
+  "V17-JP-122105124X00720260422-44-45-A": {
+    "text": "Cited a fiscal 2024 addiction survey identifying relatively high levels of suspected gaming disorder and problematic internet use among young people. Described age-appropriate education and prevention across families, schools and communities, with interagency cooperation. No new youth access limit was announced.",
+    "source": "https://kokkai.ndl.go.jp/txt/122105124X00720260422/45",
+    "basis": "Reviewed primary source"
+  },
+  "V17-JP-122104889X02620260715-46-47-Q": {
+    "text": "Asked about the seven G7 principles for protecting young people online and their relevance to Japanese policy.",
+    "source": "https://kokkai.ndl.go.jp/txt/122104889X02620260715/46",
+    "basis": "Reviewed primary source"
+  },
+  "V17-JP-122104889X02620260715-46-47-A": {
+    "text": "Outlined age checks, safety by design, prevention of child sexual abuse material production, parental controls, literacy, risk assessments and mitigation, and stakeholder cooperation. These were agreed international principles, not new binding Japanese duties.",
+    "source": "https://kokkai.ndl.go.jp/txt/122104889X02620260715/47",
+    "basis": "Reviewed primary source"
+  },
+  "V17-JP-122104889X02620260715-50-Q": {
+    "text": "Asked how agencies assess children’s social media usage and associated risks, including harmful content, harmful contact, health and crime.",
+    "source": "https://kokkai.ndl.go.jp/txt/122104889X02620260715/50",
+    "basis": "Reviewed primary source"
+  },
+  "V17-JP-122104889X02620260715-51-A": {
+    "text": "Outlined the OECD categories of content, conduct, contact, consumer and cross-cutting risks. Said the Children and Families Agency’s expert review had used these categories to assess children’s online safety.",
+    "source": "https://kokkai.ndl.go.jp/txt/122104889X02620260715/51",
+    "basis": "Reviewed primary source"
+  },
+  "V17-JP-122104889X02620260715-53-A": {
+    "text": "Reported 1,566 child victims of social-media-origin offenses in 2025, including 167 elementary pupils, and 114 police-handled sexual deepfake cases. Described agency cooperation and prevention efforts. Police-handled cases were not convictions.",
+    "source": "https://kokkai.ndl.go.jp/txt/122104889X02620260715/53",
+    "basis": "Reviewed primary source"
+  },
+  "V17-JP-122104889X02620260715-54-56-Q": {
+    "text": "Raised infinite scrolling, recommendation algorithms and compulsive use, asking how government would address product design beyond parental and individual controls.",
+    "source": "https://kokkai.ndl.go.jp/txt/122104889X02620260715/54",
+    "basis": "Reviewed primary source"
+  },
+  "V17-JP-122205124X00420261111-68-S": {
+    "text": "Called for effective regulation to reduce excessive time children spend on online games and social media, citing parental concerns and the Children and Families Agency working group. No attributable government response to this intervention was recorded.",
+    "source": "https://kokkai.ndl.go.jp/txt/122205124X00420261111/68",
+    "basis": "Reviewed primary source"
+  }
+})
+Object.assign(verifiedGovernmentLinks, {
+  "V17-MY-DR-20250819-Q8-A": [
+    "V17-MY-DR-20250819-Q8-Q"
+  ],
+  "V17-MY-DR-20251014-Q8-A": [
+    "V17-MY-DR-20251014-Q8-Q"
+  ],
+  "V17-MY-DR-20251014-Q8-SUP1-A": [
+    "V17-MY-DR-20251014-Q8-SUP1-Q"
+  ],
+  "V17-MY-DR-20260622-Q6-A": [
+    "V17-MY-DR-20260622-Q6-Q"
+  ],
+  "V17-MY-DN-20260309-Q1-SUP2-A": [
+    "V17-MY-DN-20260309-Q1-SUP2-Q"
+  ],
+  "V17-MY-DR-20260120-Q1-SUP2-A": [
+    "V17-MY-DR-20260120-Q1-SUP2-Q"
+  ],
+  "V17-JP-121705367X00520250403-26-31-A": [
+    "V17-JP-121705367X00520250403-26-31-Q"
+  ],
+  "V17-JP-122105124X00720260422-44-45-A": [
+    "V17-JP-122105124X00720260422-44-45-Q"
+  ],
+  "V17-JP-122104889X02620260715-46-47-A": [
+    "V17-JP-122104889X02620260715-46-47-Q"
+  ],
+  "V17-JP-122104889X02620260715-51-A": [
+    "V17-JP-122104889X02620260715-50-Q"
+  ],
+  "V17-JP-122104889X02620260715-53-A": [
+    "V17-JP-122104889X02620260715-50-Q"
+  ],
+  "JP-DIET-122104889X02620260715-57": [
+    "V17-JP-122104889X02620260715-54-56-Q"
+  ]
+})

@@ -2,7 +2,7 @@
   "asOf": "2026-12-30",
   "jurisdictions": 74,
   "withClassified": 74,
-  "named": 1326,
+  "named": 1343,
   "classified": 690,
   "multiActorPropositions": 167,
   "rows": [
@@ -64,7 +64,7 @@
     },
     {
       "market": "JP",
-      "named": 73,
+      "named": 78,
       "classified": 28,
       "propositions": 28,
       "multiActorPropositions": 7
@@ -99,7 +99,7 @@
     },
     {
       "market": "MY",
-      "named": 44,
+      "named": 48,
       "classified": 12,
       "propositions": 18,
       "multiActorPropositions": 6
@@ -148,7 +148,7 @@
     },
     {
       "market": "TR",
-      "named": 34,
+      "named": 42,
       "classified": 17,
       "propositions": 21,
       "multiActorPropositions": 8
