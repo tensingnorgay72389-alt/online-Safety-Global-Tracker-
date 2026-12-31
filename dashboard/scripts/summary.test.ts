@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,462);assert.equal(events.length,3470+positionEvidence.length)
+assert.equal(historical.length,462);assert.equal(events.length,3492+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,151)
@@ -731,3 +731,10 @@ assert.equal(byID.get("V17-TR-5427-P27-W")?.kind,"Committee"); assert.equal(veri
 assert.ok(related(byID.get("TR-COM-20260701-HALICI")!).some(e=>e.id==="V17-TR-5427-P27-W"))
 assert.equal(related(byID.get("V17-TR-5432-P13-Q")!).length,0)
 assert.ok(byID.get("V17-MY-DR-20260120-Q1-SUP2-A")?.stage.toLowerCase().includes("partial"))
+
+// Historical oral replies and institutional evidence: relation integrity and no re-alert.
+for (const [answer,question] of [["V18-GB-51175290-A", "V18-GB-51175290-Q"], ["V18-GB-51175292-A", "V18-GB-51175292-Q"], ["V18-GB-51259101-A", "V18-GB-51259101-Q"], ["V18-GB-50893361-A", "V18-GB-50893361-Q"], ["V18-GB-50893363-A", "V18-GB-50893363-Q"], ["V18-GB-50893367-A", "V18-GB-50893367-Q"], ["V18-GB-51082713-A", "V18-GB-51082713-Q"], ["V18-GB-51082721-A", "V18-GB-51082721-Q"], ["V18-GB-51383350-A", "V18-GB-51383350-Q"]]) { assert.equal(byID.get(answer)?.kind,"Response"); assert.ok(related(byID.get(question)!).some(e=>e.id===answer)); assert.ok(!weekly(byID.get(question)!)&&!weekly(byID.get(answer)!)); }
+assert.ok(byID.get("V18-GB-51082713-A")?.stage.toLowerCase().includes("partial"))
+assert.equal(related(byID.get("V18-ID-DPR-20261201-SITI-Q")!).length,0)
+assert.equal(byID.get("V18-VN-BVHTTDL-4973-2026-A")?.date,"2026-08-10")
+assert.equal(byID.get("V18-VN-BTTTT-241-2025-A")?.date,"2025-01-24")
