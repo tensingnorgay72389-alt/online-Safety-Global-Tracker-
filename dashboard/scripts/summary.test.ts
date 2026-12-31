@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,462);assert.equal(events.length,3323+positionEvidence.length)
+assert.equal(historical.length,462);assert.equal(events.length,3348+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,151)
@@ -684,3 +684,18 @@ assert.equal(reviewedCases[ab1709.id], undefined)
 assert.equal(byID.get('US-CA-AB1709-2026-SIGNED')?.date, '2026-09-10')
 assert.equal(byID.get('US-CA-AB1709-2026-EFFECTIVE')?.date, '2027-01-01')
 assert.ok(detailedLaws['US-CA-AB1709-2026'].points.some(p=>p.provision==='§22683'&&p.text.includes('Accounts without')))
+
+// Source-reviewed historical additions, with distinct dates and explicit answers.
+assert.equal(byID.get("V13-KR-KR-COMMITTEE-N054548-1416-1419-A")?.kind, "Response"); assert.ok(related(byID.get("V13-KR-KR-COMMITTEE-N054548-1416-1419-Q")!).some(e=>e.id==="V13-KR-KR-COMMITTEE-N054548-1416-1419-A"))
+assert.equal(byID.get("V13-KR-KR-COMMITTEE-N054404-1402-1407-A")?.kind, "Response"); assert.ok(related(byID.get("V13-KR-KR-COMMITTEE-N054404-1402-1407-Q")!).some(e=>e.id==="V13-KR-KR-COMMITTEE-N054404-1402-1407-A"))
+assert.equal(byID.get("V13-KR-KR-COMMITTEE-N054744-285-292-A")?.kind, "Response"); assert.ok(related(byID.get("V13-KR-KR-COMMITTEE-N054744-285-292-Q")!).some(e=>e.id==="V13-KR-KR-COMMITTEE-N054744-285-292-A"))
+assert.equal(byID.get("V13-MY-MY-2025-12-09-DN-Q6-SUP1-A")?.kind, "Response"); assert.ok(related(byID.get("V13-MY-MY-2025-12-09-DN-Q6-SUP1-Q")!).some(e=>e.id==="V13-MY-MY-2025-12-09-DN-Q6-SUP1-A"))
+assert.equal(byID.get("V13-MY-MY-2026-10-29-DR-Q4-A")?.kind, "Response"); assert.ok(related(byID.get("V13-MY-MY-2026-10-29-DR-Q4-Q")!).some(e=>e.id==="V13-MY-MY-2026-10-29-DR-Q4-A"))
+assert.equal(byID.get("V13-GB-1949489-A")?.kind, "Response"); assert.ok(related(byID.get("V13-GB-1949489-Q")!).some(e=>e.id==="V13-GB-1949489-A"))
+assert.equal(byID.get("V13-GB-1949486-A")?.kind, "Response"); assert.ok(related(byID.get("V13-GB-1949486-Q")!).some(e=>e.id==="V13-GB-1949486-A"))
+assert.equal(byID.get("V13-GB-1918081-A")?.kind, "Response"); assert.ok(related(byID.get("V13-GB-1918081-Q")!).some(e=>e.id==="V13-GB-1918081-A"))
+assert.equal(byID.get("V13-GB-1917169-A")?.kind, "Response"); assert.ok(related(byID.get("V13-GB-1917169-Q")!).some(e=>e.id==="V13-GB-1917169-A"))
+assert.equal(byID.get("V13-GB-1924475-A")?.kind, "Response"); assert.ok(related(byID.get("V13-GB-1924475-Q")!).some(e=>e.id==="V13-GB-1924475-A"))
+assert.equal(byID.get("V13-EU-E-001790-2026-A")?.kind, "Response"); assert.ok(related(byID.get("V13-EU-E-001790-2026-Q")!).some(e=>e.id==="V13-EU-E-001790-2026-A"))
+assert.equal(byID.get("V13-EU-E-001916-2026-A")?.kind, "Response"); assert.ok(related(byID.get("V13-EU-E-001916-2026-Q")!).some(e=>e.id==="V13-EU-E-001916-2026-A"))
+assert.equal(byID.get("V13-KR-N054811-272-273-PETITION")?.kind,"Statement"); assert.equal(related(byID.get("V13-KR-N054811-272-273-PETITION")!).length,0)

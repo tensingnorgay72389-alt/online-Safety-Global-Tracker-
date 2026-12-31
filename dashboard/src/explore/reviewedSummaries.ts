@@ -26830,3 +26830,170 @@ Object.assign(detailedLaws,{
     ]
   }
 })
+
+// Historical source-verified parliamentary question/response supplements.
+Object.assign(politics, {
+  "V13-KR-KR-COMMITTEE-N054548-1416-1419-Q": {
+    "text": "Urged a youth AI-use survey and timely response plan before problematic reliance becomes a diagnosed condition, including field-response standards and referral for counseling and treatment. Warned that emotional reliance on chatbots may obscure children’s needs from parents, teachers and clinicians.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchDisp=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=AI+%EC%B1%97%EB%B4%87&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054548&seq=1416",
+    "basis": "Reviewed primary source"
+  },
+  "V13-KR-KR-COMMITTEE-N054548-1416-1419-A": {
+    "text": "Agreed that AI reliance is concerning. Said a commissioned mental health survey already included AI-use questions; would seek inclusion in periodic surveys and publish and promote draft generative AI mental health guidance prepared with academic experts. No implementation deadline was promised.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchDisp=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=AI+%EC%B1%97%EB%B4%87&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054548&seq=1416",
+    "basis": "Reviewed primary source"
+  },
+  "V13-KR-KR-COMMITTEE-N054404-1402-1407-Q": {
+    "text": "Raised children’s emotional reliance on chatbots and harmful synthetic content. Asked for progress on legislative and regulatory safeguards, including consideration of foreign youth social-media restrictions, and pressed the commission to accelerate work.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchDisp=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=AI+%EC%B1%97%EB%B4%87&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054404&seq=1402",
+    "basis": "Reviewed primary source"
+  },
+  "V13-KR-KR-COMMITTEE-N054404-1402-1407-A": {
+    "text": "Agreed that harms to children were increasing. Said the commission was supporting proposed legislation and seeking views from stakeholders, young people, parents, educators and experts, with public deliberation planned for the second half of 2026. No finalized restrictions were announced.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchDisp=AI+%EC%B1%97%EB%B4%87&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=AI+%EC%B1%97%EB%B4%87&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054404&seq=1402",
+    "basis": "Reviewed primary source"
+  },
+  "V13-KR-KR-COMMITTEE-N054744-285-292-Q": {
+    "text": "Asked the Education Minister about youth social-media bills. Opposed a blanket ban because social media also enables cultural exchange and development; favored protective measures informed by education, overseas examples and children’s developmental needs.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054744&seq=287",
+    "basis": "Reviewed primary source"
+  },
+  "V13-KR-KR-COMMITTEE-N054744-285-292-A": {
+    "text": "Acknowledged benefits and potential harms. Said the ministry and communications regulator were discussing safeguards and researching appropriate restrictions by developmental stage. Expressed hope for legislation reached through social consensus rather than announcing a binding age threshold.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054744&seq=287",
+    "basis": "Reviewed primary source"
+  },
+  "V13-MY-MY-2025-12-09-DN-Q6-SUP1-Q": {
+    "text": "Asked how children and parents could report harmful material through channels that are easy to access.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-09",
+    "basis": "Reviewed primary source"
+  },
+  "V13-MY-MY-2025-12-09-DN-Q6-SUP1-A": {
+    "text": "Identified MCMC reporting via website, WhatsApp, email and telephone. Said the Safe Internet campaign had reached 8,585 schools and higher education institutions and 394,477 students by December 5, 2025, alongside 472 general programs reaching 288,852 participants.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-negara/2025-12-09",
+    "basis": "Reviewed primary source"
+  },
+  "V13-MY-MY-2026-10-29-DR-Q4-Q": {
+    "text": "Asked when the AI Governance Bill would be introduced and how it would address AI-enabled fraud, identity misuse and manipulation.",
+    "source": "https://hansard.parlimen.gov.my/en-GB/hansard/dewan-rakyat/2026-10-29",
+    "basis": "Reviewed primary source"
+  },
+  "V13-MY-MY-2026-10-29-DR-Q4-A": {
+    "text": "Expected introduction in early 2027 after 317 responses from 218 entities. Proposed duties would vary by AI lifecycle role, control and risk, including risk management, accountability, incident reporting and corrective responsibilities. No enacted obligations were announced.",
+    "source": "https://hansard.parlimen.gov.my/en-GB/hansard/dewan-rakyat/2026-10-29",
+    "basis": "Reviewed primary source"
+  },
+  "V13-GB-1949489-Q": {
+    "text": "Asked how sexualized AI chatbot services would be defined for proposed under-18 access restrictions and when these restrictions would take effect.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35134",
+    "basis": "Reviewed primary source"
+  },
+  "V13-GB-1949489-A": {
+    "text": "Confirmed planned restrictions on sexual relationship chatbots and sexually explicit interactions with general-purpose AI models for under-18s. Definitions were still being developed. Said the necessary affirmative secondary legislation would be laid in 2027, not that restrictions were already operative.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35134",
+    "basis": "Reviewed primary source"
+  },
+  "V13-GB-1949486-Q": {
+    "text": "Asked whether the government planned legislation criminalizing AI chatbots that simulate child sexual abuse, including text role-play.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35131",
+    "basis": "Reviewed primary source"
+  },
+  "V13-GB-1949486-A": {
+    "text": "Cited planned under-18 restrictions on sexualized chatbot features and powers under the Crime and Policing Act 2026 to extend Online Safety Act illegal-content duties to currently unregulated chatbots. Backed Ofcom enforcement, but did not announce a separate criminal offense.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35131",
+    "basis": "Reviewed primary source"
+  },
+  "V13-GB-1918081-Q": {
+    "text": "Asked how government intended to enforce restrictions on high-risk online activities, specifically livestreaming and contact with strangers.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-18/HL1118",
+    "basis": "Reviewed primary source"
+  },
+  "V13-GB-1918081-A": {
+    "text": "Said planned livestreaming and stranger communication restrictions, including gaming, would prohibit access under 16 and default off at 16 to 17. Robust age checks would be required, with details in forthcoming regulations. Said the Secretary of State had prioritized enforcement with Ofcom.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-18/HL1118",
+    "basis": "Reviewed primary source"
+  },
+  "V13-GB-1917169-Q": {
+    "text": "Asked whether infinite scrolling, autoplay, recommendation algorithms, streaks, livestreaming and stranger pairing would count as harms in determining age-appropriate access for children.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-17/10625",
+    "basis": "Reviewed primary source"
+  },
+  "V13-GB-1917169-A": {
+    "text": "Outlined planned under-16 social-media restrictions and cross-service limits on stranger messaging and livestreaming, including gaming, with defaults off for 16- and 17-year-olds. Said overnight and persuasive-design restrictions for older minors remained under consideration.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-17/10625",
+    "basis": "Reviewed primary source"
+  },
+  "V13-GB-1924475-Q": {
+    "text": "Asked whether Discord had been assessed for inclusion as a social media platform under proposed youth access restrictions.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-06/15906",
+    "basis": "Reviewed primary source"
+  },
+  "V13-GB-1924475-A": {
+    "text": "Said the proposed social-media model would follow Australia’s user-to-user platform approach with exemptions; regulations would specify final detail. Cited greater restrictions on stranger communications, including games, but did not confirm Discord’s classification.",
+    "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-06/15906",
+    "basis": "Reviewed primary source"
+  },
+  "V13-EU-E-001790-2026-Q": {
+    "text": "Asked how the Commission would prevent mandatory age-verification app use, metadata tracking and profiling, and wider use beyond child protection, raising concerns about anonymity and freedom of expression.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-001790/E-10-2026-001790_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V13-EU-E-001790-2026-A": {
+    "text": "Said DSA guidance favors age verification only where less restrictive safeguards are unavailable. Described anonymous zero-knowledge proofs, no centralized data storage and mandatory implementer data-protection impact assessments. Said the existing online anonymity principle remained unchanged.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-001790-ASW/E-10-2026-001790-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V13-EU-E-001916-2026-Q": {
+    "text": "Asked whether age-verification or DSA policy might restrict VPNs, how anonymous access would be preserved, and who would be legally and financially accountable for a large identification-data breach.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2026-001916/E-10-2026-001916_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V13-EU-E-001916-2026-A": {
+    "text": "Confirmed no planned EU VPN restrictions. Described device-based anonymous attestations and zero-knowledge proofs; said age checks remained valuable despite possible VPN circumvention. Referred to Articles 11 and 13 of Regulation 910/2014 for identity-system and general liability, respectively.",
+    "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-001916-ASW/E-10-2026-001916-ASW_en.pdf",
+    "basis": "Reviewed primary source"
+  },
+  "V13-KR-N054811-272-273-PETITION": {
+    "text": "Introduced a youth petition seeking platform responsibility for compulsive-use designs such as recommendations, autoplay, infinite scrolling and notifications. Called for reducing repeated exposure to harmful content and age-appropriate design rather than a blanket social-media ban. No government response reported.",
+    "source": "https://dataset.nanet.go.kr/meeting/detail?tabGb=content&totalCount=0&srchQList%5B0%5D.srchKey=&srchQList%5B0%5D.srchGb=total&srchQList%5B0%5D.srchIdx=total&srchQList%5B0%5D.srchQ=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchQList%5B0%5D.srchCond=AND&pageNo=1&recordCountPerPage=20&orgId=NAM&sort=score%3Adesc&srchDisp=%EC%B2%AD%EC%86%8C%EB%85%84+SNS&srchCond=&facetOrgSubId=&facetDaeNum=&facetClassCode=&facetCommName=&facetCommSubName=&facetMeetingYear=2026&facetFrequency=&facetMemberName=&isDetail=&dtl_orgId=&dtl_orgSubId=&dtl_daeNums=&dtl_classCode=&dtl_subClassCode=&dtl_commNames=&dtl_startFrequency=&dtl_endFrequency=&dtl_startMeetingDate=&dtl_endMeetingDate=&conferNum=N054811&seq=273",
+    "basis": "Reviewed primary source"
+  }
+})
+Object.assign(verifiedGovernmentLinks, {
+  "V13-KR-KR-COMMITTEE-N054548-1416-1419-A": [
+    "V13-KR-KR-COMMITTEE-N054548-1416-1419-Q"
+  ],
+  "V13-KR-KR-COMMITTEE-N054404-1402-1407-A": [
+    "V13-KR-KR-COMMITTEE-N054404-1402-1407-Q"
+  ],
+  "V13-KR-KR-COMMITTEE-N054744-285-292-A": [
+    "V13-KR-KR-COMMITTEE-N054744-285-292-Q"
+  ],
+  "V13-MY-MY-2025-12-09-DN-Q6-SUP1-A": [
+    "V13-MY-MY-2025-12-09-DN-Q6-SUP1-Q"
+  ],
+  "V13-MY-MY-2026-10-29-DR-Q4-A": [
+    "V13-MY-MY-2026-10-29-DR-Q4-Q"
+  ],
+  "V13-GB-1949489-A": [
+    "V13-GB-1949489-Q"
+  ],
+  "V13-GB-1949486-A": [
+    "V13-GB-1949486-Q"
+  ],
+  "V13-GB-1918081-A": [
+    "V13-GB-1918081-Q"
+  ],
+  "V13-GB-1917169-A": [
+    "V13-GB-1917169-Q"
+  ],
+  "V13-GB-1924475-A": [
+    "V13-GB-1924475-Q"
+  ],
+  "V13-EU-E-001790-2026-A": [
+    "V13-EU-E-001790-2026-Q"
+  ],
+  "V13-EU-E-001916-2026-A": [
+    "V13-EU-E-001916-2026-Q"
+  ]
+})

@@ -2,7 +2,7 @@
   "asOf": "2026-12-30",
   "jurisdictions": 74,
   "withClassified": 74,
-  "named": 1285,
+  "named": 1295,
   "classified": 690,
   "multiActorPropositions": 167,
   "rows": [
@@ -36,14 +36,14 @@
     },
     {
       "market": "EU",
-      "named": 62,
+      "named": 64,
       "classified": 35,
       "propositions": 32,
       "multiActorPropositions": 16
     },
     {
       "market": "GB",
-      "named": 139,
+      "named": 141,
       "classified": 25,
       "propositions": 29,
       "multiActorPropositions": 8
@@ -78,7 +78,7 @@
     },
     {
       "market": "KR",
-      "named": 37,
+      "named": 42,
       "classified": 23,
       "propositions": 26,
       "multiActorPropositions": 6
@@ -99,7 +99,7 @@
     },
     {
       "market": "MY",
-      "named": 37,
+      "named": 38,
       "classified": 12,
       "propositions": 18,
       "multiActorPropositions": 6
