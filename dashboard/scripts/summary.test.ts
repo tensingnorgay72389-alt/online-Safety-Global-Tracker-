@@ -15,7 +15,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,462);assert.equal(events.length,3433+positionEvidence.length)
+assert.equal(historical.length,462);assert.equal(events.length,3470+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,151)
@@ -724,3 +724,10 @@ assert.equal(byID.get("V16-KR-N054660-721-STATEMENT")?.kind,"Statement")
 assert.equal(related(byID.get("V16-KR-N054660-721-STATEMENT")!).length,0)
 assert.ok(byID.get("V16-KR-N053240-443-446-A")?.summary.includes("not a Nexon-specific rate"))
 assert.equal(reviewedCases["V16-KR-N053240-443-446-A"],undefined)
+
+// Historical exchanges retain distinct actual responses and do not re-alert.
+for (const [answer,question] of [["V17-MY-DR-20250819-Q8-A", "V17-MY-DR-20250819-Q8-Q"], ["V17-MY-DR-20251014-Q8-A", "V17-MY-DR-20251014-Q8-Q"], ["V17-MY-DR-20251014-Q8-SUP1-A", "V17-MY-DR-20251014-Q8-SUP1-Q"], ["V17-MY-DR-20260622-Q6-A", "V17-MY-DR-20260622-Q6-Q"], ["V17-MY-DN-20260309-Q1-SUP2-A", "V17-MY-DN-20260309-Q1-SUP2-Q"], ["V17-MY-DR-20260120-Q1-SUP2-A", "V17-MY-DR-20260120-Q1-SUP2-Q"], ["V17-JP-121705367X00520250403-26-31-A", "V17-JP-121705367X00520250403-26-31-Q"], ["V17-JP-122105124X00720260422-44-45-A", "V17-JP-122105124X00720260422-44-45-Q"], ["V17-JP-122104889X02620260715-46-47-A", "V17-JP-122104889X02620260715-46-47-Q"], ["V17-JP-122104889X02620260715-51-A", "V17-JP-122104889X02620260715-50-Q"], ["V17-JP-122104889X02620260715-53-A", "V17-JP-122104889X02620260715-50-Q"], ["JP-DIET-122104889X02620260715-57", "V17-JP-122104889X02620260715-54-56-Q"]]) { assert.equal(byID.get(answer)?.kind,"Response"); assert.ok(related(byID.get(question)!).some(e=>e.id===answer)); assert.ok(!weekly(byID.get(question)!)&&!weekly(byID.get(answer)!)); }
+assert.equal(byID.get("V17-TR-5427-P27-W")?.kind,"Committee"); assert.equal(verifiedGovernmentLinks["V17-TR-5427-P27-W"],undefined)
+assert.ok(related(byID.get("TR-COM-20260701-HALICI")!).some(e=>e.id==="V17-TR-5427-P27-W"))
+assert.equal(related(byID.get("V17-TR-5432-P13-Q")!).length,0)
+assert.ok(byID.get("V17-MY-DR-20260120-Q1-SUP2-A")?.stage.toLowerCase().includes("partial"))
