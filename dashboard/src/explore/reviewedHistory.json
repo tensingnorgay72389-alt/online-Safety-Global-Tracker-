@@ -11760,6 +11760,31 @@
       "evidence": "Reviewed dated official-origin indexed Indonesian body, including sections f, i, j, k and associated regulatory concepts; direct page rendering inaccessible.",
       "alert": false,
       "historical_not_new": false
+    },
+    {
+      "id": "US-CA-AB1709-2026",
+      "market": "US-CA",
+      "title": "California covered platform age restriction and e-Safety Advisory Commission · AB 1709, Chapter 183",
+      "status": "Enacted September 10, 2026; scheduled to take effect January 1, 2027. Preliminary injunction denied December 30, according to Reuters; final merits unresolved.",
+      "lens": "Online safety",
+      "sector": "Social media",
+      "points": [
+        "Covered platforms must prevent users under 16 from accessing addictive features, including autoplay and qualifying personalized user-generated media feeds. Accounts without such features remain permitted.",
+        "Verify age before providing addictive features under the Digital Age Assurance Act or specified statutory fallback. Delete under-16 accounts and associated personal information unless the account is permitted without addictive features.",
+        "Enforcement is by the Attorney General or local public prosecutor; civil penalties vary by knowing or negligent violation."
+      ],
+      "context": [
+        "Chapter 183; approved by Governor and filed September 10, 2026.",
+        "January 1, 2027 commencement; Reuters reports preliminary injunction denied December 30, 2026. Original court order not retrieved; final merits unresolved.",
+        "Separate from SB 976 parental-consent regime and the Digital Age Assurance Act."
+      ],
+      "sources": [
+        "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1709",
+        "https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/"
+      ],
+      "evidence": "Chaptered statutory text; Reuters reporting for judicial status only.",
+      "alert": false,
+      "historical_not_new": true
     }
   ],
   "items": [
@@ -92936,6 +92961,104 @@
       "alert": false,
       "deadline": "",
       "stance": ""
+    },
+    {
+      "id": "US-CA-AB1709-2026-SIGNED",
+      "market": "US-CA",
+      "instrument": "US-CA-AB1709-2026",
+      "date": "2026-09-10",
+      "kind": "Legislation",
+      "stage": "Enacted",
+      "title": "California covered platform age restriction and e-Safety Advisory Commission · AB 1709, Chapter 183",
+      "summary": "Governor approved and Secretary of State filed Chapter 183. The statute restricts addictive features for under-16 users; it does not prohibit accounts without those features.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1709",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1709"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Youth online safety and addictive design",
+      "priority": true,
+      "origin": "Historical review · chaptered statute",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-AB1709-2026-EFFECTIVE",
+      "market": "US-CA",
+      "instrument": "US-CA-AB1709-2026",
+      "date": "2027-01-01",
+      "kind": "Legislation",
+      "stage": "Scheduled entry into force",
+      "title": "California covered platform age restriction and e-Safety Advisory Commission · AB 1709, Chapter 183",
+      "summary": "Scheduled commencement January 1, 2027. As of December 30, no preliminary injunction granted according to Reuters. Future date, not an in-force claim at this snapshot.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1709",
+      "citations": [
+        "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1709",
+        "https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Youth online safety and addictive design",
+      "priority": true,
+      "origin": "Historical review · chaptered statute; reported procedural status",
+      "historical_not_new": true,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-CA-AB1709-2026-PI-20261230",
+      "market": "US-CA",
+      "instrument": "US-CA-AB1709-2026",
+      "date": "2026-12-30",
+      "kind": "Legislation",
+      "stage": "Judicial challenge · preliminary injunction denied",
+      "title": "California AB 1709 · preliminary injunction denied",
+      "summary": "Reuters reported that US District Judge Edward Davila rejected Google, Meta and TikTok’s requests to block California’s youth social media law before January 1 commencement. The ruling does not resolve final merits; the original court order has not been retrieved. Sections 22682 to 22684 restrict addictive features rather than all accounts for under-16 users.",
+      "url": "https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/",
+      "citations": [
+        "https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/",
+        "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1709"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Youth online safety and addictive design",
+      "priority": true,
+      "origin": "Historical review · Reuters report; chaptered statute corroborates statutory scope",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": ""
+    },
+    {
+      "id": "US-SNAP-MULTISTATE-20261230",
+      "market": "US",
+      "instrument": "",
+      "date": "2026-12-30",
+      "kind": "Enforcement",
+      "stage": "Multistate settlement announced · subject to court approval",
+      "title": "Snap multistate youth safety settlement",
+      "summary": "Snap signed an agreement December 29, announced December 30. The coalition announced $337m payable over eight years; Snap’s SEC filing reports approximately $350m including a separate Nevada consent judgment, and up to $500m if additional eligible jurisdictions join. Effective February 1, 2027, subject to court approval in each state; phased teen safeguards include enhanced age assurance, private accounts, no public profiles for ages 13 to 15, 90-minute default daily limit excluding messaging, night and school restrictions, parental controls and chat retention. No admission of liability.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242d8k.htm",
+      "citations": [
+        "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242d8k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242dex101.htm",
+        "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-settlement-parent-company-snapchat-continues",
+        "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-337-million-snap-and-reforms-protect-children",
+        "https://oag.ca.gov/system/files/attachments/press-docs/proposed-stipulated-judgment.pdf#page=2"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "topic": "Youth online safety and addictive design",
+      "priority": true,
+      "origin": "Historical review · verified current sweep; SEC filing and official attorney general announcements",
+      "historical_not_new": false,
+      "alert": false,
+      "deadline": ""
     }
   ],
   "corrections": {
@@ -94948,6 +95071,48 @@
       "subject": "Discord",
       "jurisdiction": "BR",
       "reason": "Identifiable federal civil enforcement milestone; distinct from ANPD administrative proceedings. Court order is interim."
+    },
+    "US-SNAP-MULTISTATE-20261230": {
+      "decision": "include",
+      "subject": "Snap Inc. (Snapchat)",
+      "jurisdiction": "US",
+      "relatedMarkets": [
+        "US-AL",
+        "US-AK",
+        "US-AZ",
+        "US-CA",
+        "US-CO",
+        "US-CT",
+        "US-DE",
+        "US-GA",
+        "US-HI",
+        "US-IL",
+        "US-IN",
+        "US-KY",
+        "US-ME",
+        "US-MD",
+        "US-MA",
+        "US-MI",
+        "US-MN",
+        "US-MS",
+        "US-NH",
+        "US-NJ",
+        "US-NY",
+        "US-NC",
+        "US-OH",
+        "US-OK",
+        "US-SC",
+        "US-SD",
+        "US-TN",
+        "US-VT",
+        "US-VA",
+        "US-WA",
+        "US-WV",
+        "US-WI",
+        "US-WY",
+        "US-DC"
+      ],
+      "reason": "One publicly announced multistate provider settlement signed December 29, subject to state court approvals; separately reported Nevada consent judgment incorporated terms. No final judgment, universal enforcement or admission inferred."
     }
   },
   "annotations": {
@@ -95136,6 +95301,51 @@
         {
           "url": "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0419_en.pdf#page=1",
           "title": "European Parliament first-reading resolution"
+        }
+      ]
+    },
+    "US-SNAP-MULTISTATE-20261230": {
+      "text": "State attorney general announcements report $337m for the coalition. Snap’s SEC filing reports approximately $350m including the separate Nevada agreement and a contingent $500m aggregate maximum, not a current payment amount. Eight annual installments; agreement generally runs ten years with phased commitments, independent oversight and state-specific court approvals. Nevada is not counted as a coalition participant.",
+      "points": [
+        "Teen accounts default private; ages 13 to 15 cannot make public profiles.",
+        "Default daily use limited to 90 minutes outside messaging; reduced school-hour notifications and nighttime access.",
+        "Expanded age assurance, parental controls, safer recommendations and messaging safeguards; teen chats default retention of at least seven days, adjustable by teen or supervising parent.",
+        "Within 18 months of the effective date develop default blurring of photos potentially containing nudity in teen chats and snaps."
+      ],
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242d8k.htm",
+          "title": "SEC 8-K"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242dex101.htm",
+          "title": "Settlement agreement"
+        },
+        {
+          "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-settlement-parent-company-snapchat-continues",
+          "title": "California Attorney General"
+        },
+        {
+          "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-337-million-snap-and-reforms-protect-children",
+          "title": "New York Attorney General"
+        },
+        {
+          "url": "https://oag.ca.gov/system/files/attachments/press-docs/proposed-stipulated-judgment.pdf#page=2",
+          "title": "California proposed stipulated judgment"
+        }
+      ]
+    },
+    "US-CA-AB1709-2026-PI-20261230": {
+      "text": "Reuters reports the preliminary ruling; the original court order was not retrieved. No final merits decision or enforcement action is inferred. Statute is separately verified from chaptered legislative text.",
+      "points": [],
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/",
+          "title": "Reuters court report"
+        },
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1709",
+          "title": "Chaptered AB 1709"
         }
       ]
     }

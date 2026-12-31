@@ -15,10 +15,10 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,461);assert.equal(events.length,3319+positionEvidence.length)
+assert.equal(historical.length,462);assert.equal(events.length,3323+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
-assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,150)
+assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,151)
 assert.ok(politics['ece4f904827bfb72e9a0bee8d8e6e8ca'].text.includes('PEGI'))
 console.log('Expanded source-reviewed profiles:',Object.keys(detailedLaws).length,'political records:',Object.keys(politics).length)
 assert.ok(detailedLaws['MX-EDS-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('expressly')))
@@ -663,3 +663,24 @@ assert.equal(byID.get('ID-PP71-2019-REVISION-20261229-CONSULTATION')?.kind,'Cons
 assert.equal(byID.get('ID-PP71-2019-REVISION-20261229-CONSULTATION')?.deadline,'')
 assert.ok(historical.find(x=>x.id==='ID-PP71-2019-REVISION-2026')?.status.includes('no final'))
 assert.ok(historical.find(x=>x.id==='ID-PP71-2019-REVISION-2026')?.points.some(x=>x.includes('other trusted mechanisms')))
+
+// Two reviewed December 30 updates. Preserve the legal-status distinction and one case identity.
+const snapCase = byID.get('US-SNAP-MULTISTATE-20261230')!
+assert.equal(snapCase.kind, 'Enforcement')
+assert.equal(snapCase.date, '2026-12-30')
+assert.match(snapCase.summary, /\$337m.*\$350m.*\$500m/)
+assert.match(snapCase.summary, /subject to court approval/)
+assert.match(snapCase.summary, /No admission/)
+assert.equal(reviewedCases[snapCase.id].decision, 'include')
+assert.ok(reviewedCases[snapCase.id].relatedMarkets?.includes('US-CA'))
+assert.ok(reviewedCases[snapCase.id].relatedMarkets?.includes('US-NY'))
+assert.ok(!reviewedCases[snapCase.id].relatedMarkets?.includes('US-NV'))
+const ab1709 = byID.get('US-CA-AB1709-2026-PI-20261230')!
+assert.equal(ab1709.kind, 'Legislation')
+assert.equal(ab1709.instrument, 'US-CA-AB1709-2026')
+assert.match(ab1709.stage, /preliminary injunction denied/)
+assert.match(ab1709.summary, /original court order has not been retrieved/)
+assert.equal(reviewedCases[ab1709.id], undefined)
+assert.equal(byID.get('US-CA-AB1709-2026-SIGNED')?.date, '2026-09-10')
+assert.equal(byID.get('US-CA-AB1709-2026-EFFECTIVE')?.date, '2027-01-01')
+assert.ok(detailedLaws['US-CA-AB1709-2026'].points.some(p=>p.provision==='§22683'&&p.text.includes('Accounts without')))

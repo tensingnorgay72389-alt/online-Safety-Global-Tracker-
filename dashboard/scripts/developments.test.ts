@@ -101,13 +101,14 @@ assert.ok(actual('month').length < actual('year').length)
 assert.ok(developmentCutoff >= asOf)
 assert.ok(actual('week').some(d=>d.event.id==='NP-TIMILSINA-20261226'))
 assert.ok(actual('week').some(d=>d.event.id==='JP-EGOV-095261020@2026-12-25' && d.kind==='Consultations'))
-assert.ok(actual('week').some(d=>d.event.id==='NP-MASS-13259' && d.evidence==='Historical review'))
+assert.ok(filterDevelopments(all,{period:'week',includeHistory:true,cutoff:'2026-12-28'}).some(d=>d.event.id==='NP-MASS-13259' && d.evidence==='Historical review'))
 assert.ok(!actual('week',false).some(d=>d.event.id==='NP-MASS-13259'))
 assert.ok(!actual('year').some(d=>d.event.id==='KR-KFTC-NEXON-20261223-LITIGATION'))
-const korea=groupDevelopments(actual('week')).find(g=>g.instrument==='KR-BILL-2224274-2026')!
+const priorWeek=filterDevelopments(all,{period:'week',includeHistory:true,cutoff:'2026-12-28'})
+const korea=groupDevelopments(priorWeek).find(g=>g.instrument==='KR-BILL-2224274-2026')!
 assert.equal(korea.items.filter(x=>x.kind==='Legislation').length,2)
 assert.ok(korea.items.some(x=>x.kind==='Political intelligence'))
-const dpdp=groupDevelopments(actual('week')).find(g=>g.instrument==='IN-DPDP-2023')!
+const dpdp=groupDevelopments(priorWeek).find(g=>g.instrument==='IN-DPDP-2023')!
 assert.ok(dpdp.items.some(x=>x.event.kind==='Question'))
 assert.ok(dpdp.items.some(x=>x.event.kind==='Response'))
 assert.ok(events.some(e=>e.date>=asOf && e.kind==='Deadline'))
@@ -121,7 +122,7 @@ assert.equal(groupDevelopments(coalition).length,1)
 assert.equal(groupDevelopments(coalition)[0].market,'US')
 
 const late=reviewedCurrentDay(all,{period:'week',includeHistory:true})
-assert.ok(late.length>=2)
+assert.equal(late.length,0) // December 30 is now in the completed targeted review window, not the incomplete day.
 assert.ok(late.every(d=>d.event.date===developmentCutoff&&d.evidence==='Current sweep'))
 assert.ok(!late.some(d=>actual('week').some(x=>x.event.id===d.event.id)))
 
@@ -136,3 +137,14 @@ for (const market of associatedMarkets(joint)) {
  assert.ok(matching[0].citations.includes('https://www.ftc.gov/system/files/ftc_gov/pdf/2523015robloxcomplaint.pdf'))
 }
 assert.equal(all.filter(d=>d.event.id===jointId).length,1)
+
+// December 30 targeted review cutoff does not change collection status.
+assert.equal(developmentCutoff,'2026-12-31')
+const snap=actual('week').filter(d=>d.event.id==='US-SNAP-MULTISTATE-20261230')
+assert.equal(snap.length,1)
+assert.equal(snap[0].kind,'Enforcement')
+assert.ok(matchesMarket(snap[0].event,'US-CA') && matchesMarket(snap[0].event,'US-NY'))
+assert.ok(!matchesMarket(snap[0].event,'US-NV'))
+const preliminary=actual('week').find(d=>d.event.id==='US-CA-AB1709-2026-PI-20261230')
+assert.equal(preliminary?.kind,'Legislation')
+assert.ok(!actual('week').some(d=>d.event.id==='US-CA-AB1709-2026-EFFECTIVE'))
