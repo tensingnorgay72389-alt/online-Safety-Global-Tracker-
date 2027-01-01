@@ -30,7 +30,17 @@ for(const id of ['CA-V8-SUP-CHPC59-DUFRESNE-C36','CA-V8-SUP-CHPC59-DUFRESNE-DEFA
 }
 
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
-assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,181)
+assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,186)
+for (const id of ['RU-GAMERSGATE-20250221','RU-EPIC-GAMES-20260518','RU-ROBLOX-050111-2026','RU-TWITCH-20250930-1350','VN-LAOCAI-TSW-20261114']) assert.equal(reviewedCases[id]?.decision,'include')
+for (const id of ['GB-ASA-KABAM-20251119','GB-ASA-NEXTERS-20251119','GB-ASA-HUTCH-20251119','GB-ASA-KAMAGAMES-20250903','GB-ASA-ARGOS-20260624']) {
+ assert.ok(byID.get(id)?.stage.includes('Nonstatutory advertising adjudication'))
+ assert.equal(reviewedCases[id],undefined)
+}
+assert.ok(byID.get('e76da19656e1ed2d571092aa0b6d739a')?.summary.includes('2:26-cv-01275'))
+assert.ok(byID.get('e76da19656e1ed2d571092aa0b6d739a')?.citations?.includes('https://www.ftc.gov/system/files/ftc_gov/pdf/2523015robloxcomplaint.pdf'))
+assert.equal(byID.has('US-FTC-ROBLOX-2523015-20261221'),false)
+assert.ok(byID.get('KH-IREPORTS-DRAFT-2026@2026-12-09')?.summary.includes('legality and harm tests'))
+
 assert.ok(politics['ece4f904827bfb72e9a0bee8d8e6e8ca'].text.includes('PEGI'))
 console.log('Expanded source-reviewed profiles:',Object.keys(detailedLaws).length,'political records:',Object.keys(politics).length)
 assert.ok(detailedLaws['MX-EDS-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('expressly')))

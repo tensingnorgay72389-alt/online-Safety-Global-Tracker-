@@ -137864,6 +137864,36 @@
       "subject": "Webzen / MU Archangel",
       "jurisdiction": "South Korea",
       "reason": "Administrative surcharge and corrective orders; grouped authority announcement, not separate additional cases per company."
+    },
+    "RU-GAMERSGATE-20250221": {
+      "decision": "include",
+      "subject": "GamersGate AB",
+      "jurisdiction": "Russia",
+      "reason": "Court publicly confirms RUB600,000 fine, no game access restriction or specific child finding."
+    },
+    "RU-EPIC-GAMES-20260518": {
+      "decision": "include",
+      "subject": "Epic Games, Inc.",
+      "jurisdiction": "Russia",
+      "reason": "Privacy-only court fine of RUB2m, not a content-safety or game-access action. No heatmap adjustment."
+    },
+    "RU-ROBLOX-050111-2026": {
+      "decision": "include",
+      "subject": "Roblox Corporation / 05-0111/2026",
+      "jurisdiction": "Russia",
+      "reason": "Distinct docket from 05-0110/2026, amount unknown. Do not attribute generic October appeal report to either docket."
+    },
+    "RU-TWITCH-20250930-1350": {
+      "decision": "include",
+      "subject": "Twitch Interactive, Inc.",
+      "jurisdiction": "Russia",
+      "reason": "Social-network duty fine, gaming-adjacent streaming service; not video-game heatmap evidence."
+    },
+    "VN-LAOCAI-TSW-20261114": {
+      "decision": "include",
+      "subject": "T.S.W Co. Ltd.",
+      "jurisdiction": "Vietnam",
+      "reason": "Corroborated contemporaneous state-media reports of licensing fine; no specific harm or game title, primary signed decision unavailable."
     }
   },
   "annotations": {
