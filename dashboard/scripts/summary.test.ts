@@ -30,7 +30,7 @@ for(const id of ['CA-V8-SUP-CHPC59-DUFRESNE-C36','CA-V8-SUP-CHPC59-DUFRESNE-DEFA
 }
 
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
-assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,158)
+assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,175)
 assert.ok(politics['ece4f904827bfb72e9a0bee8d8e6e8ca'].text.includes('PEGI'))
 console.log('Expanded source-reviewed profiles:',Object.keys(detailedLaws).length,'political records:',Object.keys(politics).length)
 assert.ok(detailedLaws['MX-EDS-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('expressly')))
@@ -4365,7 +4365,8 @@ for(const [a,qs] of Object.entries({
   ]
 })){assert.deepEqual(verifiedGovernmentLinks[a],qs);assert.ok(qs.every(q=>related(byID.get(q)!).some(e=>e.id===a)))}
 
-for(const i of reviewedBackfill46.items){assert.ok(byID.has(i.id));assert.ok(i.historical_not_new&&!i.alert);assert.ok(politics[i.id]);assert.ok(!weekly(byID.get(i.id)!))}
+const currentSourceReview = new Set(["US-NY-RAISE-20270101", "US-IL-104-0538-20270101", "US-NY-NETCHOICE-SAFE-DESIGN-20261231"])
+for(const i of reviewedBackfill46.items){assert.ok(byID.has(i.id));assert.equal(i.historical_not_new,!currentSourceReview.has(i.id));assert.ok(!i.alert);assert.ok(politics[i.id]);assert.ok(!weekly(byID.get(i.id)!))}
 
 assert.equal(historicalCoverageAudit.markets.length,23)
 assert.equal(historicalCoverageAudit.markets.reduce((a,m)=>a+m.privateTypedRecords,0),historicalCoverageAudit.privateTypedRecords)
@@ -4391,3 +4392,28 @@ assert.equal(byID.get('AU-AI-MIRROR-H-2026-10-12-88-2')?.url,'https://live.reps.
 assert.equal(byID.get('AU-AI-MIRROR-H-2026-10-12-89-1')?.url,'https://live.reps.gov.au/docs/hansard/2026-10-12?from=list#hs-house-203')
 assert.equal(byID.get('AU-HR-20261124-0099-Q')?.url,'https://live.reps.gov.au/docs/hansard/2026-11-24?from=list#hs-house-55')
 assert.equal(byID.get('AU-HR-20261124-0099-A')?.url,'https://live.reps.gov.au/docs/hansard/2026-11-24?from=list#hs-house-56')
+
+assert.equal(byID.get("AU-DEEP-H-2025-09-01-81-2")?.url,"https://live.reps.gov.au/docs/hansard/2025-09-01?from=list#hs-house-90")
+assert.equal(byID.get("AU-DEEP-H-2025-09-01-82-1")?.url,"https://live.reps.gov.au/docs/hansard/2025-09-01?from=list#hs-house-91")
+assert.equal(byID.get("AU-QA-20250904-AI-Q")?.url,"https://live.reps.gov.au/docs/hansard/2025-09-04?from=list#hs-house-96")
+assert.equal(byID.get("AU-QA-20250904-AI-A")?.url,"https://live.reps.gov.au/docs/hansard/2025-09-04?from=list#hs-house-97")
+assert.equal(byID.get("AU-DEEP-H-2026-02-10-40-2")?.url,"https://live.reps.gov.au/docs/hansard/2026-02-10?from=list#hs-house-45")
+assert.equal(byID.get("AU-DEEP-H-2026-02-10-41-1")?.url,"https://live.reps.gov.au/docs/hansard/2026-02-10?from=list#hs-house-46")
+assert.equal(byID.get("AU-MIRROR-20260305-STEGGALL-Q")?.url,"https://live.reps.gov.au/docs/hansard/2026-03-05?from=list#hs-house-57")
+assert.equal(byID.get("AU-MIRROR-20260305-ALBANESE-A")?.url,"https://live.reps.gov.au/docs/hansard/2026-03-05?from=list#hs-house-58")
+assert.equal(byID.get("AU-MIRROR-20260305-WELLS-A")?.url,"https://live.reps.gov.au/docs/hansard/2026-03-05?from=list#hs-house-59")
+assert.equal(byID.get("AU-AI-MIRROR-H-2026-06-04-113-2")?.url,"https://live.reps.gov.au/docs/hansard/2026-06-04?from=list#hs-house-117")
+assert.equal(byID.get("AU-AI-MIRROR-H-2026-06-04-114-1")?.url,"https://live.reps.gov.au/docs/hansard/2026-06-04?from=list#hs-house-118")
+assert.equal(byID.get("AU-DEEP-H-2026-06-29-86-2")?.url,"https://live.reps.gov.au/docs/hansard/2026-06-29?from=list#hs-house-96")
+assert.equal(byID.get("AU-DEEP-H-2026-06-29-87-1")?.url,"https://live.reps.gov.au/docs/hansard/2026-06-29?from=list#hs-house-97")
+assert.equal(byID.get("AU-MIRROR-20251029-RYAN")?.url,"https://live.reps.gov.au/docs/hansard/2025-10-29?from=list#hs-house-117")
+assert.equal(byID.get("AU-MIRROR-20251029-REPACHOLI")?.url,"https://live.reps.gov.au/docs/hansard/2025-10-29?from=list#hs-house-121")
+assert.equal(byID.get("AU-MIRROR-20251029-BRISKEY")?.url,"https://live.reps.gov.au/docs/hansard/2025-10-29?from=list#hs-house-123")
+assert.equal(byID.get("AU-AI-MIRROR-H-2026-06-30-22-1")?.url,"https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-25")
+assert.equal(byID.get("AU-DEEP-H-2026-06-30-112-1")?.url,"https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-117")
+assert.equal(byID.get("AU-DEEP-H-2026-06-30-118-1")?.url,"https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-123")
+assert.equal(byID.get("AU-DEEP-H-2026-06-30-122-1")?.url,"https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-127")
+assert.equal(byID.get("AU-AI-MIRROR-H-2026-07-01-22-1")?.url,"https://live.reps.gov.au/docs/hansard/2026-07-01?from=list#hs-house-31")
+assert.equal(byID.get("AU-DEEP-H-2026-07-01-23-1")?.url,"https://live.reps.gov.au/docs/hansard/2026-07-01?from=list#hs-house-32")
+assert.equal(historicalCoverageAudit.boundedSources.australia.allDailyBodies,historicalCoverageAudit.boundedSources.australia.catalog48Total+historicalCoverageAudit.boundedSources.australia.catalog47Early2025Total)
+assert.equal(historicalCoverageAudit.boundedSources.australia.allDailyBodies,historicalCoverageAudit.boundedSources.australia.allFinalDays+historicalCoverageAudit.boundedSources.australia.allProofDays)

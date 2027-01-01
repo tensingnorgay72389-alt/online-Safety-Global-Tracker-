@@ -94,6 +94,9 @@ const ai: Record<string, Eligibility> = {
   'PH-NPC-AI-2024-04': context('AI advisory on existing general data privacy duties; no new binding AI regulation.'),
   'PH-HB12014-2026': allow('Filed draft horizontal AI law with substantive risk categories and proposed provider obligations.'),
   '1a4c69c7ff82f89e3fc2de27bb844099': context('Federal agency procurement policy, no verified general AI regulatory duty on providers.'),
+  'AU-AI-KILL-SWITCH-2026': allow('Private member statutory AI safety proposal formally introduced in the House, verified from official rendered debate; not an enacted requirement.'),
+  'US-NY-RAISE-20270101': allow('Binding frontier-model safety framework, transparency and critical-incident reporting requirements effective January 1, 2027.'),
+  'US-IL-104-0538-20270101': allow('Binding frontier-developer reporting and disclosure requirements effective January 1, 2027; large-developer framework and audit begin in 2028.'),
   'e59bbf31477fc834e74ecdf4aada32bd': allow('Binding sector-specific frontier AI developer safety-framework disclosure and reporting statute.'),
 }
 export function eligibility(lens: 'ai'|'safety', ref: string): Eligibility {

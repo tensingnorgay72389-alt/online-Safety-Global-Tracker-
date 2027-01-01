@@ -122,7 +122,8 @@ assert.equal(groupDevelopments(coalition).length,1)
 assert.equal(groupDevelopments(coalition)[0].market,'US')
 
 const late=reviewedCurrentDay(all,{period:'week',includeHistory:true})
-assert.equal(late.length,0) // December 30 is now in the completed targeted review window, not the incomplete day.
+assert.ok(late.some(d=>d.event.id==='US-NY-RAISE-20270101'))
+assert.ok(late.some(d=>d.event.id==='US-IL-104-0538-20270101'))
 assert.ok(late.every(d=>d.event.date===developmentCutoff&&d.evidence==='Current sweep'))
 assert.ok(!late.some(d=>actual('week').some(x=>x.event.id===d.event.id)))
 
@@ -139,7 +140,7 @@ for (const market of associatedMarkets(joint)) {
 assert.equal(all.filter(d=>d.event.id===jointId).length,1)
 
 // December 30 targeted review cutoff does not change collection status.
-assert.equal(developmentCutoff,'2026-12-31')
+assert.equal(developmentCutoff,'2027-01-01')
 const snap=actual('week').filter(d=>d.event.id==='US-SNAP-MULTISTATE-20261230')
 assert.equal(snap.length,1)
 assert.equal(snap[0].kind,'Enforcement')

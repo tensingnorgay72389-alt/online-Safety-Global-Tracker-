@@ -10,11 +10,11 @@ import world from '../public/maps/world.json' with { type: 'json' }
 const shapes = new Set(world.features.map((f) => f.properties.name))
 const expected = {
   world: [
-    [0, 8, 124, 7, 0, 0],
-    [20, 26, 83, 9, 1, 0],
+    [0, 8, 123, 8, 0, 0],
+    [22, 24, 83, 9, 1, 0],
   ],
   us: [
-    [0, 1, 50, 0, 0, 0],
+    [0, 3, 48, 0, 0, 0],
     [8, 2, 41, 0, 0, 0],
   ],
   eu: [
@@ -144,7 +144,7 @@ assert.equal(markets('world','safety').find(x=>x.id==='CA')?.band,'teal')
 assert.equal(starting('CA'),'teal')
 assert.equal(markets('world','safety').find(x=>x.id==='MY')?.band,'amber')
 
-assert.equal(markets('world','safety',['Video games']).find(r=>r.id==='VN')?.band,'amber')
+assert.equal(markets('world','safety',['Video games']).find(r=>r.id==='VN')?.band,'red')
 assert.equal(markets('world','safety',['Social media']).find(r=>r.id==='VN')?.band,'amber')
 
 assert.equal(markets('world','safety',['Social media']).find(r=>r.id==='BR')?.band,'red')
@@ -297,13 +297,13 @@ for(const [band, target] of Object.entries(targets)) assert.equal(initial.filter
 // Affected sector, rather than title of the legal instrument, controls the
 // specific enforcement assessment. Documented history is not a current ban.
 const gaming = markets('world','safety',['Video games'])
-for (const id of ['TR','AU','RU','EG','IQ','KW','OM','SA','AE','JO','DZ','GB','EU','US','JP','KR','ID','PH','PK']) {
+for (const id of ['TR','AU','RU','EG','IQ','KW','OM','SA','AE','JO','DZ','GB','EU','US','JP','KR','ID','PH','PK','NP','VN']) {
  const r=gaming.find(x=>x.id===id)!
  assert.equal(r.band,'red',id)
  assert(r.url?.startsWith('https://') && r.review?.gap,id)
  assert(r.sectors.includes('Video games'),id)
 }
-assert.equal(gaming.filter(r=>r.band==='red').length,19)
+assert.equal(gaming.filter(r=>r.band==='red').length,21)
 assert.equal(gaming.find(r=>r.id==='QA')?.band,'purple')
 assert.match(gaming.find(r=>r.id==='QA')!.review!.gap,/No official order/)
 assert.match(gaming.find(r=>r.id==='KW')!.review!.gap,/lifted/)
@@ -318,3 +318,11 @@ assert.equal(markets('world','safety',['AI companions']).find(r=>r.id==='TR')?.b
 assert.equal(markets('us','safety',['Video games']).filter(r=>r.band==='red').length,8)
 for (const ref of ['D-1-GN-26-000981','KR-KFTC-NEXON-20240103','JP-CAA-GUMI-SQUARE-20210628','PK-PECA-2016']) assert(eligibility('safety',ref).eligible,ref)
 console.log('Gaming-specific enforcement, intervention and historical-status checks passed')
+
+for(const id of ["US-NY","US-IL"]) { assert.equal(markets("us","ai").find(r=>r.id===id)?.band,"amber"); assert.equal(markets("us","ai",["AI companions"]).find(r=>r.id===id)?.band,"purple"); }
+
+assert.match(gaming.find(r=>r.id==="NP")!.review!.gap,/current blocking is not inferred/)
+assert.ok(gaming.find(r=>r.id==="VN")!.other.some(r=>r.item.ref==="VN-GAMING-ENFORCEMENT-20260624" && /no named companies/.test(r.item.gap)))
+
+assert.equal(markets("world","ai").find(r=>r.id==="AU")?.band,"teal")
+assert.match(markets("world","ai").find(r=>r.id==="AU")!.review!.gap,/not enacted duties/)

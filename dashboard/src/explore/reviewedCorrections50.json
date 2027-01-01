@@ -348,5 +348,489 @@
       "source": "https://live.reps.gov.au/docs/hansard/2026-11-24?from=list#hs-house-56",
       "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; authoritative original not retrieved"
     }
+  },
+  "AU-DEEP-H-2025-09-01-81-2": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2025-09-01?from=list#hs-house-90",
+      "url": "https://live.reps.gov.au/docs/hansard/2025-09-01?from=list#hs-house-90",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2025-09-01?from=list#hs-house-90",
+        "https://www.openaustralia.org.au/debates?id=2025-09-01.81.2",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2025-09-01.xml",
+        "https://www.openaustralia.org.au/debates/?id=2025-09-01.81.2",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A1%2F9%2F2025;rec=0;resCount=Default"
+      ],
+      "span": "hs-house-90; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Asked how the Australian social-media minimum-age law would protect young people online.",
+      "source": "https://live.reps.gov.au/docs/hansard/2025-09-01?from=list#hs-house-90",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved"
+    }
+  },
+  "AU-DEEP-H-2025-09-01-82-1": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2025-09-01?from=list#hs-house-91",
+      "url": "https://live.reps.gov.au/docs/hansard/2025-09-01?from=list#hs-house-91",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2025-09-01?from=list#hs-house-91",
+        "https://www.openaustralia.org.au/debates?id=2025-09-01.82.1",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2025-09-01.xml",
+        "https://www.openaustralia.org.au/debates/?id=2025-09-01.82.1",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A1%2F9%2F2025;rec=0;resCount=Default"
+      ],
+      "span": "hs-house-91; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Said platforms bear responsibility for ensuring under-16s cannot hold covered accounts. Discussed the age-assurance trial’s conclusion that multiple approaches could work and the countdown to commencement. A specific method remained open.",
+      "source": "https://live.reps.gov.au/docs/hansard/2025-09-01?from=list#hs-house-91",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved"
+    }
+  },
+  "AU-QA-20250904-AI-Q": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2025-09-04?from=list#hs-house-96",
+      "url": "https://live.reps.gov.au/docs/hansard/2025-09-04?from=list#hs-house-96",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2025-09-04?from=list#hs-house-96",
+        "https://www.openaustralia.org.au/debates?id=2025-09-04.84.1",
+        "https://www.openaustralia.org.au/debates/?id=2025-09-04.84.1",
+        "https://www.katechaney.com.au/question-ai-2025"
+      ],
+      "span": "hs-house-96; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Chaney asked the Attorney-General to implement the announced crackdown on harmful image-generation apps and support her private member’s bill to criminalize downloading AI tools specifically designed to generate child sexual abuse material.",
+      "source": "https://live.reps.gov.au/docs/hansard/2025-09-04?from=list#hs-house-96",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved"
+    }
+  },
+  "AU-QA-20250904-AI-A": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2025-09-04?from=list#hs-house-97",
+      "url": "https://live.reps.gov.au/docs/hansard/2025-09-04?from=list#hs-house-97",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2025-09-04?from=list#hs-house-97",
+        "https://www.openaustralia.org.au/debates?id=2025-09-04.84.1",
+        "https://www.openaustralia.org.au/debates/?id=2025-09-04.84.1",
+        "https://www.katechaney.com.au/question-ai-2025"
+      ],
+      "span": "hs-house-97; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Rowland said the government was considering Chaney’s bill and had discussed possible criminal sanctions with state and territory attorneys-general. She reiterated planned action on harmful image-generation apps and the earlier statutory review of the Online Safety Act. She did not commit to passing Chaney’s proposal.",
+      "source": "https://live.reps.gov.au/docs/hansard/2025-09-04?from=list#hs-house-97",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved"
+    }
+  },
+  "AU-DEEP-H-2026-02-10-40-2": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-02-10?from=list#hs-house-45",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-02-10?from=list#hs-house-45",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-02-10?from=list#hs-house-45",
+        "https://www.openaustralia.org.au/debates?id=2026-02-10.40.2",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-02-10.xml",
+        "https://www.openaustralia.org.au/debates/?id=2026-02-10.40.2",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A10%2F2%2F2026;rec=0;resCount=Default"
+      ],
+      "span": "hs-house-45; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Asked the Communications Minister what action the government was taking to protect children using Roblox.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-02-10?from=list#hs-house-45",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved"
+    }
+  },
+  "AU-DEEP-H-2026-02-10-41-1": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-02-10?from=list#hs-house-46",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-02-10?from=list#hs-house-46",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-02-10?from=list#hs-house-46",
+        "https://www.openaustralia.org.au/debates?id=2026-02-10.41.1",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-02-10.xml",
+        "https://www.openaustralia.org.au/debates/?id=2026-02-10.41.1",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A10%2F2%2F2026;rec=0;resCount=Default"
+      ],
+      "span": "hs-house-46; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Reported writing to Roblox demanding an urgent meeting, seeking eSafety advice and asking the Classification Board to review its earlier PG rating. Committed to preventive digital duty legislation; did not announce an infringement finding.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-02-10?from=list#hs-house-46",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved"
+    }
+  },
+  "AU-MIRROR-20260305-STEGGALL-Q": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-03-05?from=list#hs-house-57",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-03-05?from=list#hs-house-57",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-03-05?from=list#hs-house-57",
+        "https://www.openaustralia.org.au/debates?id=2026-03-05.55.2",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-03-05.xml",
+        "https://www.openaustralia.org.au/debates/?id=2026-03-05.55.2",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A5%2F3%2F2026;rec=0;resCount=Default"
+      ],
+      "span": "hs-house-57; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Asked for urgent safeguards through truth-in-political-advertising laws and a prohibition on generative AI and deepfakes in political advertising, citing discriminatory misinformation campaigns.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-03-05?from=list#hs-house-57",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved"
+    }
+  },
+  "AU-MIRROR-20260305-ALBANESE-A": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-03-05?from=list#hs-house-58",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-03-05?from=list#hs-house-58",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-03-05?from=list#hs-house-58",
+        "https://www.openaustralia.org.au/debates?id=2026-03-05.56.1",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-03-05.xml",
+        "https://www.openaustralia.org.au/debates/?id=2026-03-05.56.1",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A5%2F3%2F2026;rec=0;resCount=Default"
+      ],
+      "span": "hs-house-58; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Offered discussion on referral to the electoral matters committee, emphasized free political expression while combating disinformation and hateful advocacy; did not commit to a specific prohibition.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-03-05?from=list#hs-house-58",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved"
+    }
+  },
+  "AU-MIRROR-20260305-WELLS-A": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-03-05?from=list#hs-house-59",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-03-05?from=list#hs-house-59",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-03-05?from=list#hs-house-59",
+        "https://www.openaustralia.org.au/debates?id=2026-03-05.57.1",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-03-05.xml",
+        "https://www.openaustralia.org.au/debates/?id=2026-03-05.57.1",
+        "https://www.openaustralia.org.au/debates/?id=2026-03-05.57.5",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A5%2F3%2F2026;rec=0;resCount=Default"
+      ],
+      "span": "hs-house-59; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Reported digital-duty consultation closed at the end of 2025 and responses were being reviewed; aimed to enact by year end. Said duty would make platform systems proactively responsible for preventing harms including AI-generated sexual imagery, deepfakes and online hate.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-03-05?from=list#hs-house-59",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved"
+    }
+  },
+  "AU-AI-MIRROR-H-2026-06-04-113-2": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-06-04?from=list#hs-house-117",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-06-04?from=list#hs-house-117",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-06-04?from=list#hs-house-117",
+        "https://www.openaustralia.org.au/debates?id=2026-06-04.113.2",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-04.xml",
+        "https://www.openaustralia.org.au/debates/?id=2026-06-04.113.2",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A4%2F6%2F2026;rec=0;resCount=Default"
+      ],
+      "span": "hs-house-117; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Asked whether the proposed digital duty of care would address AI companions simulating emotional intimacy and weakening critical thinking, or whether the government would extend its under-16 social media restrictions to such tools.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-06-04?from=list#hs-house-117",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; canonical original not retrieved"
+    }
+  },
+  "AU-AI-MIRROR-H-2026-06-04-114-1": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-06-04?from=list#hs-house-118",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-06-04?from=list#hs-house-118",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-06-04?from=list#hs-house-118",
+        "https://www.openaustralia.org.au/debates?id=2026-06-04.114.1",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-04.xml",
+        "https://www.openaustralia.org.au/debates/?id=2026-06-04.114.1",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A4%2F6%2F2026;rec=0;resCount=Default"
+      ],
+      "span": "hs-house-118; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Said existing law covers AI chatbots as distinct from social media. The proposed digital duty would require safe design and systems preventing harm to young users. Government plans to address harmful AI tools through that duty.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-06-04?from=list#hs-house-118",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; canonical original not retrieved"
+    }
+  },
+  "AU-DEEP-H-2026-06-29-86-2": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-06-29?from=list#hs-house-96",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-06-29?from=list#hs-house-96",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-06-29?from=list#hs-house-96",
+        "https://www.openaustralia.org.au/debates?id=2026-06-29.86.2",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-29.xml",
+        "https://www.openaustralia.org.au/debates/?id=2026-06-29.86.2",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A29%2F6%2F2026;rec=0;resCount=Default"
+      ],
+      "span": "hs-house-96; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Asked whether the digital duty would include an overarching obligation able to address emerging AI harms beyond currently known harms, including emotional attachment and cognitive effects.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-06-29?from=list#hs-house-96",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; canonical original not retrieved"
+    }
+  },
+  "AU-DEEP-H-2026-06-29-87-1": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-06-29?from=list#hs-house-97",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-06-29?from=list#hs-house-97",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-06-29?from=list#hs-house-97",
+        "https://www.openaustralia.org.au/debates?id=2026-06-29.87.1",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-29.xml",
+        "https://www.openaustralia.org.au/debates/?id=2026-06-29.87.1",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A29%2F6%2F2026;rec=0;resCount=Default"
+      ],
+      "span": "hs-house-97; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Said the intended duty would require prevention of psychosocial harms and safety by design, shifting onus to platforms before harm occurs. Said psychosocial harm could encompass emerging evidence; no final statutory text was confirmed in this reply.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-06-29?from=list#hs-house-97",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; canonical original not retrieved"
+    }
+  },
+  "AU-MIRROR-20251029-RYAN": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2025-10-29?from=list#hs-house-117",
+      "url": "https://live.reps.gov.au/docs/hansard/2025-10-29?from=list#hs-house-117",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2025-10-29?from=list#hs-house-117",
+        "https://www.openaustralia.org.au/debates?id=2025-10-29.109.1",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2025-10-29.xml",
+        "https://www.openaustralia.org.au/debates/?id=2025-10-29.109.1",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A29%2F10%2F2025;rec=0;resCount=Default"
+      ],
+      "span": "hs-house-117; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Defended gambling harm reduction, stating chance-based paid loot boxes receive minimum M and simulated gambling minimum R18+. Presented these classification changes alongside wagering protections, emphasizing continued action to protect young and vulnerable people.",
+      "source": "https://live.reps.gov.au/docs/hansard/2025-10-29?from=list#hs-house-117",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved"
+    }
+  },
+  "AU-MIRROR-20251029-REPACHOLI": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2025-10-29?from=list#hs-house-121",
+      "url": "https://live.reps.gov.au/docs/hansard/2025-10-29?from=list#hs-house-121",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2025-10-29?from=list#hs-house-121",
+        "https://www.openaustralia.org.au/debates?id=2025-10-29.113.1",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2025-10-29.xml",
+        "https://www.openaustralia.org.au/debates/?id=2025-10-29.113.1",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A29%2F10%2F2025;rec=0;resCount=Default"
+      ],
+      "span": "hs-house-121; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Linked gambling harm to mental health and family stress, supported R18+ simulated gambling and M loot-box ratings so parents understand game content, alongside other wagering safeguards.",
+      "source": "https://live.reps.gov.au/docs/hansard/2025-10-29?from=list#hs-house-121",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved"
+    }
+  },
+  "AU-MIRROR-20251029-BRISKEY": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2025-10-29?from=list#hs-house-123",
+      "url": "https://live.reps.gov.au/docs/hansard/2025-10-29?from=list#hs-house-123",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2025-10-29?from=list#hs-house-123",
+        "https://www.openaustralia.org.au/debates?id=2025-10-29.115.1",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2025-10-29.xml",
+        "https://www.openaustralia.org.au/debates/?id=2025-10-29.115.1",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A29%2F10%2F2025;rec=0;resCount=Default"
+      ],
+      "span": "hs-house-123; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Argued online gambling now follows consumers into everyday life; endorsed M ratings for loot boxes and adult-only simulated gambling, explaining classification gives parents information. Supported measured regulation and continued harm reduction.",
+      "source": "https://live.reps.gov.au/docs/hansard/2025-10-29?from=list#hs-house-123",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved"
+    }
+  },
+  "AU-AI-MIRROR-H-2026-06-30-22-1": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-25",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-25",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-25",
+        "https://www.openaustralia.org.au/debates?id=2026-06-30.22.1",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-30.xml",
+        "https://www.openaustralia.org.au/debates/?id=2026-06-30.22.1",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A30%2F6%2F2026;rec=0;resCount=Default"
+      ],
+      "span": "hs-house-25; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Supported stronger minimum-age enforcement but sought a digital duty covering general-purpose AI chatbots, foreseeable emotional dependency and erosion of critical thinking. Called for meaningful penalties and public transparency metrics to test platform risk management.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-25",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; canonical original not retrieved"
+    }
+  },
+  "AU-DEEP-H-2026-06-30-112-1": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-117",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-117",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-117",
+        "https://www.openaustralia.org.au/debates?id=2026-06-30.112.1",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-30.xml",
+        "https://www.openaustralia.org.au/debates/?id=2026-06-30.112.1",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A30%2F6%2F2026;rec=0;resCount=Default"
+      ],
+      "span": "hs-house-117; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Argued age restrictions had not sufficiently changed children’s behavior and that circumvention could remove protections normally applied to minors. Favored broader platform accountability instead of relying solely on penalties and age restrictions.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-117",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; canonical original not retrieved"
+    }
+  },
+  "AU-DEEP-H-2026-06-30-118-1": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-123",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-123",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-123",
+        "https://www.openaustralia.org.au/debates?id=2026-06-30.118.1",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-30.xml",
+        "https://www.zalisteggall.com.au/zali_steggall_mp_speaks_on_strengthening_enforcement_of_social_media_2",
+        "https://www.openaustralia.org.au/debates/?id=2026-06-30.118.1",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A30%2F6%2F2026;rec=0;resCount=Default"
+      ],
+      "span": "hs-house-123; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Supported stronger eSafety evidence-gathering and penalties but argued reasonable steps for age verification remained unclear. Favored safety by design, safer defaults, privacy, algorithmic transparency and a statutory duty comparable to systemic platform regulation.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-123",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; canonical original not retrieved"
+    }
+  },
+  "AU-DEEP-H-2026-06-30-122-1": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-127",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-127",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-127",
+        "https://www.openaustralia.org.au/debates?id=2026-06-30.122.1",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-30.xml",
+        "https://www.openaustralia.org.au/debates/?id=2026-06-30.122.1",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A30%2F6%2F2026;rec=0;resCount=Default"
+      ],
+      "span": "hs-house-127; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Supported stronger minimum-age enforcement but sought effectiveness reporting and a broader preventive duty. Identified gaming services such as Roblox, logged-out content and AI chatbots as gaps, and stressed harms extend beyond age 16.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-127",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; canonical original not retrieved"
+    }
+  },
+  "AU-AI-MIRROR-H-2026-07-01-22-1": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-07-01?from=list#hs-house-31",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-07-01?from=list#hs-house-31",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-07-01?from=list#hs-house-31",
+        "https://www.openaustralia.org.au/debates?id=2026-07-01.22.1",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-07-01.xml",
+        "https://www.openaustralia.org.au/debates/?id=2026-07-01.22.1",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A1%2F7%2F2026;rec=0;resCount=Default"
+      ],
+      "span": "hs-house-31; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Supported strengthening social-media age enforcement and asked that future digital duty require AI chatbot and platform developers to consider risks before launch, with wide consultations involving children, parents, mental-health and technical specialists.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-07-01?from=list#hs-house-31",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; canonical original not retrieved"
+    }
+  },
+  "AU-DEEP-H-2026-07-01-23-1": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-07-01?from=list#hs-house-32",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-07-01?from=list#hs-house-32",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-07-01?from=list#hs-house-32",
+        "https://www.openaustralia.org.au/debates?id=2026-07-01.23.1",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-07-01.xml",
+        "https://www.openaustralia.org.au/debates/?id=2026-07-01.23.1",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A1%2F7%2F2026;rec=0;resCount=Default"
+      ],
+      "span": "hs-house-32; exact same historical exchange/statement; prior mirror retained",
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; canonical original not retrieved",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Committed to introducing a digital duty of care that year across digital providers, incorporating safety by design, user choice, transparency and preventive systems addressing recommendation-related harms. Rejected opposition amendments to the minimum-age enforcement bill.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-07-01?from=list#hs-house-32",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; canonical original not retrieved"
+    }
   }
 }

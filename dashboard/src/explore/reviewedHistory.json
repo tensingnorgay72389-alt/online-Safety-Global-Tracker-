@@ -137726,6 +137726,108 @@
       "subject": "AnchorNode",
       "jurisdiction": "KR",
       "reason": "Final corrective order · administrative fine waived"
+    },
+    "EG-ROBLOX-BLOCK-20260204": {
+      "decision": "include",
+      "subject": "Roblox",
+      "jurisdiction": "EG",
+      "reason": "Blocking decision announced; see evidence attribution and limitations in entry. No separate assertion of current block or final merits beyond cited decision."
+    },
+    "IQ-ROBLOX-BLOCK-20251019": {
+      "decision": "include",
+      "subject": "Roblox",
+      "jurisdiction": "IQ",
+      "reason": "Ministerial blocking announcement; see evidence attribution and limitations in entry. No separate assertion of current block or final merits beyond cited decision."
+    },
+    "IQ-ROBLOX-REBLOCK-20260928": {
+      "decision": "include",
+      "subject": "Roblox",
+      "jurisdiction": "IQ",
+      "reason": "Renewed blocking announced; see evidence attribution and limitations in entry. No separate assertion of current block or final merits beyond cited decision."
+    },
+    "KW-ROBLOX-BLOCK-20250821": {
+      "decision": "include",
+      "subject": "Roblox",
+      "jurisdiction": "KW",
+      "reason": "Temporary blocking announced; see evidence attribution and limitations in entry. No separate assertion of current block or final merits beyond cited decision."
+    },
+    "OM-ROBLOX-TRA-20250603": {
+      "decision": "include",
+      "subject": "Roblox",
+      "jurisdiction": "OM",
+      "reason": "Regulator-confirmed restriction reported; see evidence attribution and limitations in entry. No separate assertion of current block or final merits beyond cited decision."
+    },
+    "RU-ROBLOX-BLOCK-20251203": {
+      "decision": "include",
+      "subject": "Roblox",
+      "jurisdiction": "RU",
+      "reason": "Access blocking announced; see evidence attribution and limitations in entry. No separate assertion of current block or final merits beyond cited decision."
+    },
+    "AE-TDRA-ROBLOX-20250904": {
+      "decision": "include",
+      "subject": "Roblox",
+      "jurisdiction": "AE",
+      "reason": "Regulator-coordinated protective measures; see evidence attribution and limitations in entry. No separate assertion of current block or final merits beyond cited decision."
+    },
+    "JO-TRC-ROBLOX-20250912": {
+      "decision": "include",
+      "subject": "Roblox",
+      "jurisdiction": "JO",
+      "reason": "Regulator-secured chat restriction; see evidence attribution and limitations in entry. No separate assertion of current block or final merits beyond cited decision."
+    },
+    "DZ-ROBLOX-RETURN-20261013": {
+      "decision": "include",
+      "subject": "Roblox",
+      "jurisdiction": "DZ",
+      "reason": "Restoration and preliminary partnership announced; see evidence attribution and limitations in entry. No separate assertion of current block or final merits beyond cited decision."
+    },
+    "GB-OFCOM-ROBLOX-20260521": {
+      "decision": "include",
+      "subject": "Roblox",
+      "jurisdiction": "GB",
+      "reason": "Regulator-secured protective commitments; see evidence attribution and limitations in entry. No separate assertion of current block or final merits beyond cited decision."
+    },
+    "NL-ACM-ROBLOX-20260130": {
+      "decision": "include",
+      "subject": "Roblox",
+      "jurisdiction": "NL",
+      "reason": "Formal investigation opened; see evidence attribution and limitations in entry. No separate assertion of current block or final merits beyond cited decision."
+    },
+    "NL-ACM-FORTNITE-20260114": {
+      "decision": "include",
+      "subject": "Epic Games",
+      "jurisdiction": "NL",
+      "reason": "First-instance judicial appeal rejected; see evidence attribution and limitations in entry. No separate assertion of current block or final merits beyond cited decision."
+    },
+    "US-FTC-FORTNITE-20230314": {
+      "decision": "include",
+      "subject": "Epic Games",
+      "jurisdiction": "US",
+      "reason": "Final administrative consent order; see evidence attribution and limitations in entry. No separate assertion of current block or final merits beyond cited decision."
+    },
+    "VN-VNG-G1-20231206": {
+      "decision": "include",
+      "subject": "VNG",
+      "jurisdiction": "VN",
+      "reason": "Named historical provider sanction"
+    },
+    "P54-VN-3f1fbc96eb6746cf-S": {
+      "decision": "include",
+      "subject": "Unnamed providers (aggregate regulator report)",
+      "jurisdiction": "VN",
+      "reason": "One distinct regulator report of multiple historical enforcement actions; not an individual case tally or child-safety merits finding."
+    },
+    "VN-GAMING-ENFORCEMENT-20260624": {
+      "decision": "include",
+      "subject": "Unnamed providers (aggregate regulator report)",
+      "jurisdiction": "VN",
+      "reason": "One distinct regulator report of multiple historical enforcement actions; not an individual case tally or child-safety merits finding."
+    },
+    "P54-VN-779aaae8af226cc8-S": {
+      "decision": "include",
+      "subject": "Unnamed providers (aggregate regulator report)",
+      "jurisdiction": "VN",
+      "reason": "One distinct regulator report of multiple historical enforcement actions; not an individual case tally or child-safety merits finding."
     }
   },
   "annotations": {

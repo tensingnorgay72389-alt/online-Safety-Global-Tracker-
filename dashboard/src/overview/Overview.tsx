@@ -100,7 +100,7 @@ function Details({
           <p>{displayPolicyText(m.baselineEvidence.gap)}</p>
           {m.baselineEvidence.source && <div className="refs">
             <span>Legal context</span>
-            <a href={m.baselineEvidence.source} target="_blank" rel="noreferrer">{m.baselineEvidence.title || 'Official source'} ↗</a>
+            <a href={m.baselineEvidence.source} target="_blank" rel="noreferrer">{m.baselineEvidence.title || 'Source'} ↗</a>
           </div>}
           <details>
             <summary>Coverage and source quality</summary>
@@ -275,7 +275,7 @@ export default function Overview() {
           <h1>Regulation heat map</h1>
         </div>
         <span className="asof">
-          As of December 28, 2026
+          {seed ? 'Reference snapshot: December 28, 2026' : 'Source review: January 2, 2027'}
         </span>
       </div>
       <div className="lenses" role="group" aria-label="Regulatory lens">
@@ -535,7 +535,7 @@ export default function Overview() {
                     <td>
                       {r.url ? (
                         <a href={r.url} target="_blank" rel="noreferrer">
-                          Official source{' '}
+                          Source{' '}
                           ↗
                         </a>
                       ) : r.baselineEvidence?.source ? (
