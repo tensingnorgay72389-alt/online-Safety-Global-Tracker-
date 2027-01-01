@@ -143,5 +143,210 @@
       "source": "https://www.senate.gov.pk/com/pressreleasedetail.php?id=MzE5&pressid=NjE5OA%3D%3D",
       "basis": "Official committee record and Senate bill registry status; no verified disposal date."
     }
+  },
+  "AU-QA-20250730-SM-Q": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2025-07-30?from=list#hs-house-85",
+      "url": "https://live.reps.gov.au/docs/hansard/2025-07-30?from=list#hs-house-85",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2025-07-30?from=list#hs-house-85",
+        "https://www.openaustralia.org.au/debates/?id=2025-07-30.70.1"
+      ],
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; authoritative original not retrieved",
+      "span": "hs-house-85; exact same historical exchange, original mirror link retained",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Briskey asked the Communications Minister how the government would protect younger Australians from social media harms and give families greater confidence. The question did not state a specific position on an alternative regulatory model.",
+      "source": "https://live.reps.gov.au/docs/hansard/2025-07-30?from=list#hs-house-85",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; authoritative original not retrieved"
+    }
+  },
+  "AU-QA-20250730-SM-A": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2025-07-30?from=list#hs-house-86",
+      "url": "https://live.reps.gov.au/docs/hansard/2025-07-30?from=list#hs-house-86",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2025-07-30?from=list#hs-house-86",
+        "https://www.openaustralia.org.au/debates/?id=2025-07-30.70.1",
+        "https://www.pm.gov.au/media/press-conference-parliament-house-canberra-36"
+      ],
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; authoritative original not retrieved",
+      "span": "hs-house-86; exact same historical exchange, original mirror link retained",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Wells said the rules exclude health, education, messaging and games given different risks or legal regimes. She accepted eSafety’s recommendation to include YouTube, citing recorded harms and persuasive features including autoplay and recommendations. She reaffirmed the government’s minimum-age policy.",
+      "source": "https://live.reps.gov.au/docs/hansard/2025-07-30?from=list#hs-house-86",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; authoritative original not retrieved"
+    }
+  },
+  "AU-DEEP-H-2026-06-30-67-2": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-70",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-70",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-70",
+        "https://www.openaustralia.org.au/debates/?id=2026-06-30.67.2",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-30.xml",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A30%2F6%2F2026;rec=0;resCount=Default"
+      ],
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; authoritative original not retrieved",
+      "span": "hs-house-70; exact same historical exchange, original mirror link retained",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Asked what action the government was taking to keep children safe online and strengthen protections.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-70",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; authoritative original not retrieved"
+    }
+  },
+  "AU-DEEP-H-2026-06-30-68-1": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-71",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-71",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-71",
+        "https://www.openaustralia.org.au/debates/?id=2026-06-30.68.1",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-06-30.xml",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A30%2F6%2F2026;rec=0;resCount=Default"
+      ],
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; authoritative original not retrieved",
+      "span": "hs-house-71; exact same historical exchange, original mirror link retained",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Reported Roblox had enhanced child accounts after meeting its CEO, alongside Apple parental-control improvements and social-media account deactivation outcomes. Called for stronger enforcement of the minimum-age requirement. These were ministerial claims, not independent compliance findings.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-71",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; authoritative original not retrieved"
+    }
+  },
+  "AU-AI-MIRROR-H-2026-09-08-40-2": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-09-08?from=list#hs-house-42",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-09-08?from=list#hs-house-42",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-09-08?from=list#hs-house-42",
+        "https://www.openaustralia.org.au/debates/?id=2026-09-08.40.2",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-09-08.xml",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A8%2F9%2F2026;rec=0;resCount=Default"
+      ],
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; authoritative original not retrieved",
+      "span": "hs-house-42; exact same historical exchange, original mirror link retained",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Asked how the proposed duty would protect children from harmful content and design and give parents tools to improve safety.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-09-08?from=list#hs-house-42",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; authoritative original not retrieved"
+    }
+  },
+  "AU-AI-MIRROR-H-2026-09-08-41-1": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-09-08?from=list#hs-house-43",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-09-08?from=list#hs-house-43",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-09-08?from=list#hs-house-43",
+        "https://www.openaustralia.org.au/debates/?id=2026-09-08.41.1",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-09-08.xml",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A8%2F9%2F2026;rec=0;resCount=Default"
+      ],
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; authoritative original not retrieved",
+      "span": "hs-house-43; exact same historical exchange, original mirror link retained",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Explained draft duty targets harms on games and AI chatbots and would apply product-like safety standards. Emphasized user choice between algorithmic and chosen-account feeds and argued safeguards protect children without controlling lawful adult choices.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-09-08?from=list#hs-house-43",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; authoritative original not retrieved"
+    }
+  },
+  "AU-AI-MIRROR-H-2026-10-12-88-2": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-10-12?from=list#hs-house-202",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-10-12?from=list#hs-house-202",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-10-12?from=list#hs-house-202",
+        "https://www.openaustralia.org.au/debates/?id=2026-10-12.88.2",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-12.xml",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A12%2F10%2F2026;rec=0;resCount=Default"
+      ],
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; authoritative original not retrieved",
+      "span": "hs-house-202; exact same historical exchange, original mirror link retained",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Asked how government is protecting Australians from online harms and why protections for young users on social media, online games and AI chatbots are particularly important.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-10-12?from=list#hs-house-202",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; authoritative original not retrieved"
+    }
+  },
+  "AU-AI-MIRROR-H-2026-10-12-89-1": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-10-12?from=list#hs-house-203",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-10-12?from=list#hs-house-203",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-10-12?from=list#hs-house-203",
+        "https://www.openaustralia.org.au/debates/?id=2026-10-12.89.1",
+        "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-10-12.xml",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansardr,hansardr80%20Date%3A12%2F10%2F2026;rec=0;resCount=Default"
+      ],
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; authoritative original not retrieved",
+      "span": "hs-house-203; exact same historical exchange, original mirror link retained",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Explained that minimum-age restrictions leave parents worried about harms from games and chatbots. Supported digital duty and common product safety obligations, parental reassurance and parliamentary cooperation.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-10-12?from=list#hs-house-203",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; authoritative original not retrieved"
+    }
+  },
+  "AU-HR-20261124-0099-Q": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-11-24?from=list#hs-house-55",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-11-24?from=list#hs-house-55",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-11-24?from=list#hs-house-55",
+        "https://www.openaustralia.org.au/debates/?id=2026-11-24.47.2",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29196%2F0099%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29196%2F0099%22"
+      ],
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; authoritative original not retrieved",
+      "span": "hs-house-55; exact same historical exchange, original mirror link retained",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Thwaites asked the Communications Minister how the government was fulfilling its promised digital duty of care and how the measure would protect children at their most vulnerable. The short oral question seeks implementation and child-protection justification rather than specifying a new policy mechanism.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-11-24?from=list#hs-house-55",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; authoritative original not retrieved"
+    }
+  },
+  "AU-HR-20261124-0099-A": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2026-11-24?from=list#hs-house-56",
+      "url": "https://live.reps.gov.au/docs/hansard/2026-11-24?from=list#hs-house-56",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2026-11-24?from=list#hs-house-56",
+        "https://www.openaustralia.org.au/debates/?id=2026-11-24.48.1",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p%3Bdb%3DCHAMBER%3Bid%3Dchamber%2Fhansardr%2F29196%2F0099%3Bquery%3DId%3A%22chamber%2Fhansardr%2F29196%2F0099%22"
+      ],
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; authoritative original not retrieved",
+      "span": "hs-house-56; exact same historical exchange, original mirror link retained",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Wells answered that parents were worried about harmful AI chatbot interactions and unsafe online services. She argued digital products had escaped fundamental safety standards applying to other industries; the duty would hold the companies building them responsible for harms those products create. She supported passage.",
+      "source": "https://live.reps.gov.au/docs/hansard/2026-11-24?from=list#hs-house-56",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; authoritative original not retrieved"
+    }
   }
 }

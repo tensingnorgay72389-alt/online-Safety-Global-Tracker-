@@ -348,7 +348,7 @@ assert.equal(reviewedCases['US-OR-RAYFIELD-20261222'].subject,'Character.AI')
 // Display links must lead to human-readable evidence, not machine XML/JSON.
 const australianMirror=events.filter(x=>x.market==='AU'&&x.citations?.some(u=>u.includes('data.openaustralia.org.au/scrapedxml')))
 assert.ok(australianMirror.length>=127)
-assert.ok(australianMirror.every(x=>x.url.startsWith('https://www.openaustralia.org.au/')&&x.url.includes('?id=')))
+assert.ok(australianMirror.every(x=>(x.url.startsWith('https://www.openaustralia.org.au/')&&x.url.includes('?id='))||(x.url.startsWith('https://live.reps.gov.au/docs/hansard/')&&/#hs-house-[0-9]+$/.test(x.url)&&x.citations?.some(u=>u.includes('openaustralia.org.au')))))
 for(const e of australianMirror){if(politics[e.id])assert.equal(politics[e.id].source,e.url)}
 const ukDirect=events.filter(x=>x.id.startsWith('UK-V7-')&&x.citations?.some(u=>u.includes('hansard-api.parliament.uk/debates/debate/')))
 assert.equal(ukDirect.length,19)
@@ -4375,3 +4375,19 @@ assert.ok(historicalCoverageAudit.boundedSources.malaysia.retrieved<=historicalC
 assert.ok(historicalCoverageAudit.boundedSources.pakistan.pagesWithSubstantialText<=historicalCoverageAudit.boundedSources.pakistan.pages)
 assert.equal(historicalCoverageAudit.boundedSources.nepal.house+historicalCoverageAudit.boundedSources.nepal.senate+historicalCoverageAudit.boundedSources.nepal.committee,historicalCoverageAudit.boundedSources.nepal.identifiedMeetingDetails)
 assert.ok(historicalCoverageAudit.boundedSources.nepal.monthlyRoutesRetrieved<=historicalCoverageAudit.boundedSources.nepal.monthlyRoutesAttempted)
+
+assert.ok(verifiedGovernmentLinks['AU-QA-20250730-SM-A'].includes('AU-QA-20250730-SM-Q'))
+
+assert.ok(historicalCoverageAudit.legacyMissingSourceHashes<=historicalCoverageAudit.legacyOriginalSourceGaps)
+assert.equal(historicalCoverageAudit.boundedSources.australia.finalRenderings+historicalCoverageAudit.boundedSources.australia.proofRenderings,historicalCoverageAudit.boundedSources.australia.flaggedHousePairsMatched)
+assert.equal(historicalCoverageAudit.boundedSources.saudiArabia.sittingReportsRetrieved,historicalCoverageAudit.boundedSources.saudiArabia.identifiedSittingReports)
+assert.equal(byID.get('AU-QA-20250730-SM-Q')?.url,'https://live.reps.gov.au/docs/hansard/2025-07-30?from=list#hs-house-85')
+assert.equal(byID.get('AU-QA-20250730-SM-A')?.url,'https://live.reps.gov.au/docs/hansard/2025-07-30?from=list#hs-house-86')
+assert.equal(byID.get('AU-DEEP-H-2026-06-30-67-2')?.url,'https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-70')
+assert.equal(byID.get('AU-DEEP-H-2026-06-30-68-1')?.url,'https://live.reps.gov.au/docs/hansard/2026-06-30?from=list#hs-house-71')
+assert.equal(byID.get('AU-AI-MIRROR-H-2026-09-08-40-2')?.url,'https://live.reps.gov.au/docs/hansard/2026-09-08?from=list#hs-house-42')
+assert.equal(byID.get('AU-AI-MIRROR-H-2026-09-08-41-1')?.url,'https://live.reps.gov.au/docs/hansard/2026-09-08?from=list#hs-house-43')
+assert.equal(byID.get('AU-AI-MIRROR-H-2026-10-12-88-2')?.url,'https://live.reps.gov.au/docs/hansard/2026-10-12?from=list#hs-house-202')
+assert.equal(byID.get('AU-AI-MIRROR-H-2026-10-12-89-1')?.url,'https://live.reps.gov.au/docs/hansard/2026-10-12?from=list#hs-house-203')
+assert.equal(byID.get('AU-HR-20261124-0099-Q')?.url,'https://live.reps.gov.au/docs/hansard/2026-11-24?from=list#hs-house-55')
+assert.equal(byID.get('AU-HR-20261124-0099-A')?.url,'https://live.reps.gov.au/docs/hansard/2026-11-24?from=list#hs-house-56')
