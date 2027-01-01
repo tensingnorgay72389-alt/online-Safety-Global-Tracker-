@@ -1277,5 +1277,16 @@
       "source": "https://www.ftc.gov/system/files/ftc_gov/pdf/2523015robloxcomplaint.pdf",
       "basis": "Original FTC 122-page redacted filed complaint; prior Pennsylvania statement retained. One joint federal/state case, not additional penalty."
     }
+  },
+  "NP-POSITION-20260423-KARKI": {
+    "event_fields": {
+      "summary": "Karki said lack of registered platform contact centers hindered cybercrime investigations, citing misuse of Facebook, Instagram and WhatsApp and roughly 80 to 90 daily police complaints. He called for a Social Media Bill and amendment of the Electronic Transactions Act.",
+      "origin": "Historical review · direct official state-broadcaster report (not parliamentary transcript)"
+    },
+    "politics": {
+      "text": "Karki said lack of registered platform contact centers hindered cybercrime investigations, citing misuse of Facebook, Instagram and WhatsApp and roughly 80 to 90 daily police complaints. He called for a Social Media Bill and amendment of the Electronic Transactions Act.",
+      "source": "https://radionepalonline.com/en/2026/04/23/428634.html",
+      "basis": "Direct original publisher HTML HTTP200 recovered, supporting the extra legislative position. Preserve existing event identity and not-new/alert fields.; not parliamentary transcript"
+    }
   }
 }

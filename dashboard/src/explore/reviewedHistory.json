@@ -11785,6 +11785,89 @@
       "evidence": "Chaptered statutory text; Reuters reporting for judicial status only.",
       "alert": false,
       "historical_not_new": true
+    },
+    {
+      "id": "SG-REVIEW-RGOC-S681-2022",
+      "market": "SG",
+      "title": "Gambling Control (Remote Games of Chance – Class Licence) Order 2022 (S 681/2022)",
+      "status": "In force August 15, 2022. August 2025 consultation closed; no amendment shown in current official text as of January 1, 2027.",
+      "lens": "Online safety",
+      "sector": "Video games",
+      "points": [
+        "Type 1 class licence for qualifying free interactive games of chance, subject to prohibited mechanics and gambling imagery.",
+        "Type 2 class licence for qualifying prizes or randomized unlocked features, not money and primarily for in-game use, whether free or paid.",
+        "Operators must take all reasonably practicable steps not to offer conversion to money, money equivalent or other value except for use in a related in-game microtransaction.",
+        "August 2025 proposed permitting player-to-player marketplaces with money or equivalent, without operator buybacks; not enacted in current text."
+      ],
+      "context": [
+        "Original S 681/2022; made and commenced August 15, 2022.",
+        "Not a blanket gambling classification of ordinary video games; statutory conditions and Singapore nexus determine scope."
+      ],
+      "sources": [
+        "https://sso.agc.gov.sg/SL/GCA2022-S681-2022",
+        "https://www.gra.gov.sg/newsroom/past-announcements"
+      ],
+      "evidence": "Original consolidated official Order and regulator consultation notice.",
+      "alert": false,
+      "historical_not_new": true
+    },
+    {
+      "id": "AU-IGA72-2026",
+      "market": "AU",
+      "title": "Interactive Gambling Amendment (Gambling Reform) Act 2026 · No.72",
+      "status": "Assented August 26, 2026; schedules except 5 commenced January 1, 2027. National register application start separately proclaimed, not verified.",
+      "lens": "Online safety",
+      "sector": "Video games",
+      "points": [
+        "Section 10C covers public internet-delivered or accessed content services, including relevant electronic, designated internet and social-media services accessible in Australia. ACMA expressly lists online games. Section 62C concerns licensed interactive wagering promotion, not ordinary loot boxes.",
+        "Sections 62H, 62P and 62Q prohibit covered wagering ads unless a reasonable-step exception, excluding under-18s, age-unconfirmed, unregistered and opted-out users. Providers must enable registered accounts and service opt-out. Each breach may attract 1,000 penalty units.",
+        "Section 62P(3) requires governance, reliable and accessible technology where used, and remediation. Section 62S requires prominent, readily accessible opt-out; section 62SA allows ACMA directions with 30-day compliance.",
+        "Section 62T restricts government ID/accredited Digital ID age checks unless alternative reasonable means offered; section 62U limits data use/disclosure and requires destruction after use; exceptions specified.",
+        "Section 62ZD requires compliance records for 12 months, ACMA can request them. Dedicated racing or wagering services, online simulcast notices, public-interest journalistic and other statutory exceptions qualify scope.",
+        "Section 15AB separately requires ISP, DNS, app distribution and search providers to prevent illegal gambling service provision/access as far as reasonably practicable in that capacity.",
+        "Schedule 4B establishes national wagering-advertising opt-out register; individual registration cannot begin until proclaimed start under sections 62ZZC/62ZZE. ACMA guidance confirms not operational at issue date."
+      ],
+      "context": [
+        "Separate from eSafety minimum social-media age regime and gaming classification rules. No general game-account age check absent wagering-advertising duty.",
+        "No operator-specific violation or enforcement action inferred.",
+        "Current-source milestone verified January 1, 2027, historical assent separate."
+      ],
+      "sources": [
+        "https://www.legislation.gov.au/C2026A00072/asmade/2026-08-26/text/original/epub/OEBPS/document_1/document_1.html",
+        "https://www.legislation.gov.au/C2026A00072/2026-08-26/2026-08-26/text/original/pdf",
+        "https://www.acma.gov.au/opting-out-seeing-and-hearing-gambling-ads",
+        "https://www.acma.gov.au/articles/2026-11/acma-publishes-initial-industry-guidance-triple-lock-exception-online-content-services",
+        "https://www.acma.gov.au/sites/default/files/2026-11/Initial%20ACMA%20Triple%20Lock%20Exception%20Guidance_Nov%202026.pdf"
+      ],
+      "evidence": "Direct certified original statute PDF and HTML. Regulator-authored rendered guidance corroborates scope and register timing, direct raw guidance blocked.",
+      "alert": false,
+      "historical_not_new": true
+    },
+    {
+      "id": "AU-CCA64-2026",
+      "market": "AU",
+      "title": "Competition and Consumer Amendment (Unfair Trading Practices) Act 2026 · No.64",
+      "status": "Assented July 6, 2026; entire Act commences July 1, 2027.",
+      "lens": "Online safety",
+      "sector": "Video games",
+      "points": [
+        "ACL section 28B prohibits commercial conduct manipulating consumers or unreasonably distorting their decision environment where detriment occurs or is likely. Examples include pressuring or obstructive digital interface designs, impaired legal rights and inadequate or confusing disclosures.",
+        "ACL section 48A requires transparent disclosures of transaction-based charges when displaying a base price; applies to goods/services commonly acquired for personal, household or domestic use.",
+        "ACL sections 48B, 48E and 48F govern applicable subscription information and exit; provide straightforward and easy-to-find exit, including online means where online contracting offered. Specified disclosures depend in part on regulations.",
+        "Application provisions 311 and 312 address conduct and subscription entry, renewal, extension or variation after commencement."
+      ],
+      "context": [
+        "Horizontal consumer law: applicability depends on facts, not a blanket loot-box or gaming ban.",
+        "Do not treat future commencement as current enforceability."
+      ],
+      "sources": [
+        "https://www.legislation.gov.au/C2026A00064/asmade/2026-07-02/text/original/epub/OEBPS/document_1/document_1.html",
+        "https://www.legislation.gov.au/C2026A00064/asmade/2026-07-02/text/original/pdf",
+        "https://www.accc.gov.au/about-us/news/speeches/opening-keynote-2026-accan-digital-services-summit"
+      ],
+      "evidence": "Direct enacted original PDF/HTML; official ACCC speech confirms future date.",
+      "alert": false,
+      "historical_not_new": true
     }
   ],
   "items": [
@@ -137894,6 +137977,30 @@
       "subject": "T.S.W Co. Ltd.",
       "jurisdiction": "Vietnam",
       "reason": "Corroborated contemporaneous state-media reports of licensing fine; no specific harm or game title, primary signed decision unavailable."
+    },
+    "SG-IMDA-X-CAUTION-20260331": {
+      "decision": "include",
+      "subject": "X",
+      "jurisdiction": "Singapore",
+      "reason": "Actual separate IMDA Letter of Caution and enhanced supervision; no fine, no access block."
+    },
+    "SG-IMDA-TIKTOK-CAUTION-20260331": {
+      "decision": "include",
+      "subject": "TikTok",
+      "jurisdiction": "Singapore",
+      "reason": "Actual distinct IMDA Letter of Caution and enhanced supervision, no fine or access block."
+    },
+    "KR-KFTC-KOG-20250414": {
+      "decision": "include",
+      "subject": "KOG / Grand Chase Classic",
+      "jurisdiction": "South Korea",
+      "reason": "Actual corrective order and KRW36 million administrative surcharge; no child-specific finding or game ban."
+    },
+    "ID:KOMDIGI:20260330:V58:TUNAS-SUMMONS-WARNINGS": {
+      "decision": "include",
+      "subject": "Komdigi grouped warnings: TikTok and Roblox; examination summons Google/Meta",
+      "jurisdiction": "Indonesia",
+      "reason": "One grouped report of distinct formal warnings and summons; no monetary penalty, no game ban."
     }
   },
   "annotations": {
