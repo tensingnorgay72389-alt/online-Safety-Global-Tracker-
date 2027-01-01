@@ -5,12 +5,25 @@ import pilot from './preview.json' with { type: 'json' }
 import {verifiedGovernmentLinks,politics} from './reviewedSummaries.ts'
 import reviewedHistory from './reviewedHistory.json' with { type: 'json' }
 import reviewedBackfill46 from './reviewedBackfill46.json' with { type: 'json' }
+import reviewedCorrections50 from './reviewedCorrections50.json' with { type: 'json' }
 import mediaSpectrumEvidence from './mediaSpectrumEvidence.json' with { type: 'json' }
 import { markets, sectors, members } from '../overview/assessments.ts'
 
 // Reviewed historical releases use a separate public-only file; no raw source archive.
 Object.assign(politics, reviewedBackfill46.politics)
 Object.assign(verifiedGovernmentLinks, reviewedBackfill46.links)
+for (const [id, correction] of Object.entries(reviewedCorrections50)) Object.assign(politics, { [id]: correction.politics })
+// Exact CHPC meeting 59 original record: the independent Privacy Commissioner
+// testified as a regulator, not on behalf of the executive government.
+const independentRegulatorTestimony = new Set([
+  'CA-V8-SUP-CHPC59-DUFRESNE-C36',
+  'CA-V8-SUP-CHPC59-DUFRESNE-DEFAULT',
+  'P46-CA-bfa3130a7e0e35f0-A',
+  'P46-CA-11d2cbf3c47eae60-A',
+  'P46-CA-d1a7cb639e95961f-A',
+])
+for (const id of independentRegulatorTestimony) delete verifiedGovernmentLinks[id]
+
 
 export const asOf = archive.as_of
 // A gate report is optional for the legacy retained feed. Never infer completeness from absence.
@@ -726,6 +739,14 @@ for (const p of historical) {
 for (const { speaker, office, party, ...entry } of [...(overlay?.items ?? []), ...(reviewedBackfill46.items as typeof __HISTORY_PREVIEW__['items']), ...mediaSpectrumEvidence as typeof __HISTORY_PREVIEW__['items']]) {
   if (events.some((e) => e.id === entry.id))
     throw Error('Historical event collision')
+  const correction = (reviewedCorrections50 as Record<string, {event_fields: Record<string, unknown>}>)[entry.id]
+  if (correction) Object.assign(entry, correction.event_fields)
+  if (independentRegulatorTestimony.has(entry.id)) {
+    entry.kind = 'Statement'
+    entry.stage = 'Independent regulator testimony'
+    entry.role = 'Regulator'
+  }
+
   put({
     ...entry,
     venue: entry.venue || office || '',
