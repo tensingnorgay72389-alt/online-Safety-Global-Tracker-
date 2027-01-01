@@ -17,7 +17,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,462);assert.equal(events.length,4916+positionEvidence.length+reviewedBackfill46.items.length)
+assert.equal(historical.length,465);assert.equal(events.length,4916+positionEvidence.length+reviewedBackfill46.items.length)
 assert.equal(events.filter(weekly).length,14)
 assert.ok(byID.get('P46-PK-SEN-COMMITTEE-6198-S')?.summary.includes('no disposal date specified'))
 assert.ok(byID.get('P46-PK-SEN-COMMITTEE-6198-S')?.citations?.includes('https://senate.gov.pk/en/billsummary.php?bid=1544'))
@@ -30,7 +30,16 @@ for(const id of ['CA-V8-SUP-CHPC59-DUFRESNE-C36','CA-V8-SUP-CHPC59-DUFRESNE-DEFA
 }
 
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
-assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,186)
+assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,190)
+for (const id of ['SG-IMDA-X-CAUTION-20260331','SG-IMDA-TIKTOK-CAUTION-20260331','KR-KFTC-KOG-20250414','ID:KOMDIGI:20260330:V58:TUNAS-SUMMONS-WARNINGS']) assert.equal(reviewedCases[id]?.decision,'include')
+for (const id of ['SE-SKIN-YOMOLY-20251027','SE-SKIN-MAKE-20251216','SE-SKIN-RUST-20260427','SE-SKIN-GEMIFY-20261214']) assert.equal(reviewedCases[id],undefined)
+assert.ok(byID.get('AU-IGA72-20270101')?.summary.includes('wagering advertising unless an exception'))
+assert.ok(detailedLaws['AU-IGA72-2026'].tierNote.includes('proclaimed'))
+assert.ok(detailedLaws['SG-REVIEW-RGOC-S681-2022'].tierNote.includes('No amendment'))
+assert.ok(byID.get('SG-RGOC-MARKETPLACE-20250805')?.stage.includes('Consultation closed'))
+assert.ok(byID.get('SG-IMDA-ADS-OSAR-20261024')?.summary.includes('65 harmful apps'))
+assert.ok(byID.get('NP-POSITION-20260423-KARKI')?.origin.includes('direct official state-broadcaster'))
+
 for (const id of ['RU-GAMERSGATE-20250221','RU-EPIC-GAMES-20260518','RU-ROBLOX-050111-2026','RU-TWITCH-20250930-1350','VN-LAOCAI-TSW-20261114']) assert.equal(reviewedCases[id]?.decision,'include')
 for (const id of ['GB-ASA-KABAM-20251119','GB-ASA-NEXTERS-20251119','GB-ASA-HUTCH-20251119','GB-ASA-KAMAGAMES-20250903','GB-ASA-ARGOS-20260624']) {
  assert.ok(byID.get(id)?.stage.includes('Nonstatutory advertising adjudication'))
@@ -4375,7 +4384,7 @@ for(const [a,qs] of Object.entries({
   ]
 })){assert.deepEqual(verifiedGovernmentLinks[a],qs);assert.ok(qs.every(q=>related(byID.get(q)!).some(e=>e.id===a)))}
 
-const currentSourceReview = new Set(["US-NY-RAISE-20270101", "US-IL-104-0538-20270101", "US-NY-NETCHOICE-SAFE-DESIGN-20261231"])
+const currentSourceReview = new Set(["US-NY-RAISE-20270101", "US-IL-104-0538-20270101", "US-NY-NETCHOICE-SAFE-DESIGN-20261231", "AU-IGA72-20270101"])
 for(const i of reviewedBackfill46.items){assert.ok(byID.has(i.id));assert.equal(i.historical_not_new,!currentSourceReview.has(i.id));assert.ok(!i.alert);assert.ok(politics[i.id]);assert.ok(!weekly(byID.get(i.id)!))}
 
 assert.equal(historicalCoverageAudit.markets.length,23)

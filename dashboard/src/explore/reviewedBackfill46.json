@@ -69784,6 +69784,1779 @@
       "venue": "Information Commissioner’s Office",
       "instrument": "",
       "span": ""
+    },
+    {
+      "id": "SG-RGOC-S681-2022-ENACTED",
+      "market": "SG",
+      "date": "2022-08-15",
+      "title": "Remote games of chance class licence order",
+      "summary": "The Order establishes two class licences for specified interactive games of chance with a Singapore nexus. Free games have restrictions on listed mechanics and imagery. Type 2 covers qualifying nonmoney prizes for in-game use; operators must prevent readily convertible cash or value through operator or associate services.",
+      "topic": "Loot boxes and virtual item monetization",
+      "issue": "Loot boxes and virtual item monetization",
+      "source": "https://sso.agc.gov.sg/SL/GCA2022-S681-2022",
+      "url": "https://sso.agc.gov.sg/SL/GCA2022-S681-2022",
+      "citations": [
+        "https://sso.agc.gov.sg/SL/GCA2022-S681-2022",
+        "https://www.gra.gov.sg/newsroom/past-announcements"
+      ],
+      "role": "Government legislation",
+      "venue": "Gambling Regulatory Authority",
+      "kind": "Legislation",
+      "stage": "Enacted and in force",
+      "sectors": [
+        "Video games"
+      ],
+      "instrument": "SG-REVIEW-RGOC-S681-2022",
+      "origin": "Historical review · direct official full HTML original",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": true,
+      "span": "Paragraphs 2–8 and both schedules; Singapore Statutes Online current version as at Jan 1, 2027, timeline sole Aug15 2022 issuance."
+    },
+    {
+      "id": "SG-RGOC-MARKETPLACE-20250805",
+      "market": "SG",
+      "date": "2025-08-05",
+      "title": "GRA proposes allowing player-to-player in-game markets",
+      "summary": "GRA proposed allowing Type 2 class licensees to operate player-to-player markets exchanging game prizes for money or equivalent. Operators could not buy back prizes, which must remain designed for game use. Consultation closed August 20, 2025. The January 1, 2027 consolidated Order remains unamended.",
+      "topic": "Loot boxes and virtual item monetization",
+      "issue": "Loot boxes and virtual item monetization",
+      "source": "https://www.gra.gov.sg/newsroom/past-announcements",
+      "url": "https://www.gra.gov.sg/newsroom/past-announcements",
+      "citations": [
+        "https://www.gra.gov.sg/newsroom/past-announcements",
+        "https://sso.agc.gov.sg/SL/GCA2022-S681-2022"
+      ],
+      "role": "Regulator",
+      "venue": "Gambling Regulatory Authority",
+      "kind": "Consultation",
+      "stage": "Consultation closed; no amendment verified",
+      "sectors": [
+        "Video games"
+      ],
+      "instrument": "SG-REVIEW-RGOC-S681-2022",
+      "origin": "Historical review · direct official full HTML original",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": true,
+      "span": "Past announcements, dated Aug5, 2025; consultation paragraphs 3–10 and footnotes; current official SSO timeline cross-check.",
+      "deadline": "2025-08-20"
+    },
+    {
+      "id": "SG-IMDA-OSAR-20250217",
+      "market": "SG",
+      "date": "2025-02-17",
+      "title": "IMDA inaugural online safety assessment across six social services",
+      "summary": "The first IMDA assessment tested Facebook, HardwareZone, Instagram, TikTok, X and YouTube against the social-media code, finding greater progress in general-user safety and accountability than in child-specific protection and report handling. IMDA called for improvements in proactive detection, child-appropriate safeguards and prompt user-report resolution.",
+      "topic": "Online safety compliance assessment",
+      "issue": "Online safety compliance assessment",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/online-safety/online-safety-assessment-report-2024-designated-social-media-services.pdf",
+      "url": "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/online-safety/online-safety-assessment-report-2024-designated-social-media-services.pdf",
+      "citations": [
+        "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/online-safety/online-safety-assessment-report-2024-designated-social-media-services.pdf"
+      ],
+      "role": "Regulator",
+      "venue": "IMDA",
+      "span": "Preface, printed pp2–8",
+      "kind": "Research",
+      "stage": "Regulatory compliance assessment",
+      "priority": true,
+      "origin": "Historical review · direct original IMDA report and release",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "SG-OSO-2024"
+    },
+    {
+      "id": "SG-IMDA-X-CAUTION-20260331",
+      "market": "SG",
+      "date": "2026-03-31",
+      "title": "IMDA issues X Letter of Caution and enhanced supervision",
+      "summary": "IMDA reported 73 child sexual exploitation material cases linked to Singapore on X in 2025, versus 33 in 2024. It issued a Letter of Caution and required enhanced supervision, regular rectification updates and supporting evidence by June 30, 2026. No fine or access block announced.",
+      "topic": "Online safety compliance assessment",
+      "issue": "Online safety compliance assessment",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/online-safety/2025/online-safety-assessment-report-designated-social-media-services.pdf",
+      "url": "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/online-safety/2025/online-safety-assessment-report-designated-social-media-services.pdf",
+      "citations": [
+        "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/online-safety/2025/online-safety-assessment-report-designated-social-media-services.pdf",
+        "https://www.sgpc.gov.sg/api/file/getfile/IMDA%20Media%20Release%20for%20Online%20Safety%20Assessment%20Report%202025.pdf?path=%2Fsgpcmedia%2Fmedia_releases%2Fimda%2Fpress_release%2FP-20260401-2%2Fattachment%2FIMDA+Media+Release+for+Online+Safety+Assessment+Report+2025.pdf"
+      ],
+      "role": "Regulator",
+      "venue": "IMDA",
+      "span": "OSAR 2025 printed pp3–4; media release dated Mar31 2026",
+      "kind": "Enforcement",
+      "stage": "Formal regulator caution and enhanced supervision",
+      "priority": true,
+      "origin": "Historical review · direct original IMDA report and release",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "SG-OSO-2024"
+    },
+    {
+      "id": "SG-IMDA-TIKTOK-CAUTION-20260331",
+      "market": "SG",
+      "date": "2026-03-31",
+      "title": "IMDA issues TikTok Letter of Caution and enhanced supervision",
+      "summary": "IMDA found 17 terrorism-content cases involving Singapore-based accounts on TikTok not proactively removed. It issued a Letter of Caution and placed TikTok under enhanced supervision, requiring regular progress updates and supporting evidence by June 30, 2026. TikTok accepted findings. No fine or block announced.",
+      "topic": "Online safety compliance assessment",
+      "issue": "Online safety compliance assessment",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/online-safety/2025/online-safety-assessment-report-designated-social-media-services.pdf",
+      "url": "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/online-safety/2025/online-safety-assessment-report-designated-social-media-services.pdf",
+      "citations": [
+        "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/online-safety/2025/online-safety-assessment-report-designated-social-media-services.pdf",
+        "https://www.sgpc.gov.sg/api/file/getfile/IMDA%20Media%20Release%20for%20Online%20Safety%20Assessment%20Report%202025.pdf?path=%2Fsgpcmedia%2Fmedia_releases%2Fimda%2Fpress_release%2FP-20260401-2%2Fattachment%2FIMDA+Media+Release+for+Online+Safety+Assessment+Report+2025.pdf"
+      ],
+      "role": "Regulator",
+      "venue": "IMDA",
+      "span": "OSAR 2025 printed pp3–4; Mar31 release",
+      "kind": "Enforcement",
+      "stage": "Formal regulator caution and enhanced supervision",
+      "priority": true,
+      "origin": "Historical review · direct original IMDA report and release",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "SG-OSO-2024"
+    },
+    {
+      "id": "SG-IMDA-HARDWAREZONE-20260331",
+      "market": "SG",
+      "date": "2026-03-31",
+      "title": "IMDA reports HardwareZone age verification changes",
+      "summary": "After repeated IMDA engagements over weak age-gating, HardwareZone introduced sgID-based age verification and content classifications in January 2026. IMDA preliminarily assessed the changes as meeting code requirements for limiting inappropriate child access, with effectiveness to be reviewed following June 30 reporting. Not a fine or ban.",
+      "topic": "Online safety compliance assessment",
+      "issue": "Online safety compliance assessment",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/online-safety/2025/online-safety-assessment-report-designated-social-media-services.pdf",
+      "url": "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/online-safety/2025/online-safety-assessment-report-designated-social-media-services.pdf",
+      "citations": [
+        "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/online-safety/2025/online-safety-assessment-report-designated-social-media-services.pdf",
+        "https://www.sgpc.gov.sg/api/file/getfile/IMDA%20Media%20Release%20for%20Online%20Safety%20Assessment%20Report%202025.pdf?path=%2Fsgpcmedia%2Fmedia_releases%2Fimda%2Fpress_release%2FP-20260401-2%2Fattachment%2FIMDA+Media+Release+for+Online+Safety+Assessment+Report+2025.pdf"
+      ],
+      "role": "Regulator",
+      "venue": "IMDA",
+      "span": "OSAR 2025 printed p4 §9(b)",
+      "kind": "Statement",
+      "stage": "Regulatory engagement and preliminary remediation assessment",
+      "priority": true,
+      "origin": "Historical review · direct original IMDA report and release",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "SG-OSO-2024"
+    },
+    {
+      "id": "SG-IMDA-ADS-OSAR-20261024",
+      "market": "SG",
+      "date": "2026-10-24",
+      "title": "IMDA first app-store assessment finds 65 harmful and 24 misrated apps",
+      "summary": "IMDA tested over 7,000 apps across five designated stores: 65 harmful apps were removed and 24 misrated apps re-rated 18+ after notification. Findings included AI companion apps and gaming content. Age assurance generally worked, with limited Huawei and Microsoft gaps. No systemic code breaches or fines identified.",
+      "topic": "Online safety compliance assessment",
+      "issue": "Online safety compliance assessment",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "source": "https://www.imda.gov.sg/assets/2de487f8-9593-4b75-86bc-1aaa6c9fce08",
+      "url": "https://www.imda.gov.sg/assets/2de487f8-9593-4b75-86bc-1aaa6c9fce08",
+      "citations": [
+        "https://www.imda.gov.sg/assets/2de487f8-9593-4b75-86bc-1aaa6c9fce08",
+        "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/first-online-safety-assessment-report-for-app-distribution-services"
+      ],
+      "role": "Regulator",
+      "venue": "IMDA",
+      "span": "2026 ADS OSAR printed pp2,5–12 and table 2–3; original published release metadata Oct24",
+      "kind": "Research",
+      "stage": "Regulatory compliance assessment; remediation reported",
+      "priority": true,
+      "origin": "Historical review · direct original IMDA report and release",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "SG-ADS-COP-2025"
+    },
+    {
+      "id": "AU-IGA72-20260826",
+      "market": "AU",
+      "date": "2026-08-26",
+      "title": "Interactive Gambling Amendment (Gambling Reform) Act 2026 · enacted",
+      "summary": "Act No.72 was assented to August 26. It establishes online wagering-advertising restrictions, opt-out safeguards, age-assurance privacy and infrastructure measures against illegal gambling. Most schedules commence January 1, 2027. Online games are included where qualifying services provide wagering ads; this is not a loot-box law.",
+      "stage": "Enacted August 26, 2026; commencement January 1, 2027",
+      "topic": "Interactive Gambling Amendment (Gambling Reform) Act 2026 · enacted",
+      "issue": "Interactive Gambling Amendment (Gambling Reform) Act 2026 · enacted",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "source": "https://www.legislation.gov.au/C2026A00072/asmade/2026-08-26/text/original/epub/OEBPS/document_1/document_1.html",
+      "url": "https://www.legislation.gov.au/C2026A00072/asmade/2026-08-26/text/original/epub/OEBPS/document_1/document_1.html",
+      "citations": [
+        "https://www.legislation.gov.au/C2026A00072/asmade/2026-08-26/text/original/epub/OEBPS/document_1/document_1.html",
+        "https://www.legislation.gov.au/C2026A00072/2026-08-26/2026-08-26/text/original/pdf",
+        "https://www.acma.gov.au/opting-out-seeing-and-hearing-gambling-ads"
+      ],
+      "role": "Legislature",
+      "venue": "Legislature",
+      "span": "s2, Sch1 ss10C,62C,62P, Sch2 s15AB",
+      "kind": "Legislation",
+      "priority": true,
+      "origin": "Official direct original; source reviewed.",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "AU-IGA72-2026"
+    },
+    {
+      "id": "AU-IGA72-20270101",
+      "market": "AU",
+      "date": "2027-01-01",
+      "title": "Australia wagering advertising triple-lock and illegal-gambling reforms commence",
+      "summary": "From January 1, covered online content services, including games and social media, cannot provide wagering advertising unless an exception applies. Triple-lock reasonable steps exclude under-18s, age-unconfirmed, unregistered and opted-out users; prominent opt-out controls are required. App distribution, search, DNS and ISP providers also face separate illegal-gambling prevention duties.",
+      "stage": "In force January 1, 2027",
+      "topic": "Australia wagering advertising triple-lock and illegal-gambling reforms commence",
+      "issue": "Australia wagering advertising triple-lock and illegal-gambling reforms commence",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "source": "https://www.legislation.gov.au/C2026A00072/asmade/2026-08-26/text/original/epub/OEBPS/document_1/document_1.html",
+      "url": "https://www.legislation.gov.au/C2026A00072/asmade/2026-08-26/text/original/epub/OEBPS/document_1/document_1.html",
+      "citations": [
+        "https://www.legislation.gov.au/C2026A00072/asmade/2026-08-26/text/original/epub/OEBPS/document_1/document_1.html",
+        "https://www.legislation.gov.au/C2026A00072/2026-08-26/2026-08-26/text/original/pdf",
+        "https://www.acma.gov.au/opting-out-seeing-and-hearing-gambling-ads",
+        "https://www.acma.gov.au/articles/2026-11/acma-publishes-initial-industry-guidance-triple-lock-exception-online-content-services"
+      ],
+      "role": "Legislature",
+      "venue": "Legislature",
+      "span": "s2; ss10C,62H,62P–62Q,62S and 15AB",
+      "kind": "Legislation",
+      "priority": true,
+      "origin": "Official direct original; source reviewed.",
+      "historical_not_new": false,
+      "alert": false,
+      "instrument": "AU-IGA72-2026"
+    },
+    {
+      "id": "AU-ACMA-20261112-TRIPLELOCK",
+      "market": "AU",
+      "date": "2026-11-12",
+      "title": "ACMA initial triple-lock implementation guidance",
+      "summary": "ACMA guidance describes the reasonable-step exception for providers that choose to carry wagering ads. Service-specific opt-out must be ready January 1; the national register requires a separately proclaimed start. Providers should notify ACMA of use of the exception. Guidance is nonbinding and not proof of compliance.",
+      "stage": "Initial guidance November 12; nonbinding",
+      "topic": "ACMA initial triple-lock implementation guidance",
+      "issue": "ACMA initial triple-lock implementation guidance",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "source": "https://www.acma.gov.au/articles/2026-11/acma-publishes-initial-industry-guidance-triple-lock-exception-online-content-services",
+      "url": "https://www.acma.gov.au/articles/2026-11/acma-publishes-initial-industry-guidance-triple-lock-exception-online-content-services",
+      "citations": [
+        "https://www.acma.gov.au/articles/2026-11/acma-publishes-initial-industry-guidance-triple-lock-exception-online-content-services",
+        "https://www.acma.gov.au/sites/default/files/2026-11/Initial%20ACMA%20Triple%20Lock%20Exception%20Guidance_Nov%202026.pdf"
+      ],
+      "role": "Regulator",
+      "venue": "ACMA",
+      "span": "Official ACMA Nov12 guidance and register footnote",
+      "kind": "Guidance",
+      "priority": true,
+      "origin": "Official ACMA publisher rendered body; raw source HTTP403, not an original download.",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "AU-IGA72-2026",
+      "office": "ACMA"
+    },
+    {
+      "id": "AU-ACMA-20261224-TRIPLELOCK-PROVIDERS",
+      "market": "AU",
+      "date": "2026-12-24",
+      "title": "ACMA records Snap and three other providers indicating triple-lock use",
+      "summary": "ACMA lists Snap, The Straight, Uber and Kayo as providers that indicated use of the wagering-advertising triple-lock exception before January 1. The list is self-reported and will be updated as ACMA receives information; it is not a regulator compliance finding or a list of all providers.",
+      "stage": "Reported provider notification; not compliance certification",
+      "topic": "ACMA records Snap and three other providers indicating triple-lock use",
+      "issue": "ACMA records Snap and three other providers indicating triple-lock use",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.acma.gov.au/providers-using-triple-lock-exception",
+      "url": "https://www.acma.gov.au/providers-using-triple-lock-exception",
+      "citations": [
+        "https://www.acma.gov.au/providers-using-triple-lock-exception"
+      ],
+      "role": "Regulator",
+      "venue": "ACMA",
+      "span": "Official ACMA listed providers; last updated December 24, 2026",
+      "kind": "Statement",
+      "priority": true,
+      "origin": "Official ACMA publisher rendered body; raw source HTTP403, not an original download.",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "AU-IGA72-2026",
+      "office": "ACMA"
+    },
+    {
+      "id": "AU-CCA64-20260706",
+      "market": "AU",
+      "date": "2026-07-06",
+      "title": "Competition and Consumer Amendment (Unfair Trading Practices) Act 2026",
+      "summary": "Australia enacted a horizontal prohibition on commercial manipulation or unreasonable distortion of consumer decisions likely to cause detriment, including obstructive or pressuring digital interfaces. Transaction-fee disclosures and straightforward subscription exits are required. It starts July 1, 2027. Potential application to game monetization is fact-specific, not a loot-box ban.",
+      "stage": "Enacted July 6, 2026; future commencement July 1, 2027",
+      "topic": "Competition and Consumer Amendment (Unfair Trading Practices) Act 2026",
+      "issue": "Competition and Consumer Amendment (Unfair Trading Practices) Act 2026",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "source": "https://www.legislation.gov.au/C2026A00064/asmade/2026-07-02/text/original/epub/OEBPS/document_1/document_1.html",
+      "url": "https://www.legislation.gov.au/C2026A00064/asmade/2026-07-02/text/original/epub/OEBPS/document_1/document_1.html",
+      "citations": [
+        "https://www.legislation.gov.au/C2026A00064/asmade/2026-07-02/text/original/epub/OEBPS/document_1/document_1.html",
+        "https://www.legislation.gov.au/C2026A00064/asmade/2026-07-02/text/original/pdf"
+      ],
+      "role": "Legislature",
+      "venue": "Legislature",
+      "span": "s2; Sch1 Pt1–4; ACL ss28B,48A,48B,48E,48F",
+      "kind": "Legislation",
+      "priority": true,
+      "origin": "Official direct original; source reviewed.",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "AU-CCA64-2026"
+    },
+    {
+      "id": "AU-ACCC-20250623-GAMING-DPSI",
+      "market": "AU",
+      "date": "2025-06-23",
+      "title": "ACCC final inquiry report recommends gaming consumer protections",
+      "summary": "ACCC proposed clear disclosure of loot-box contents and odds, real-money-equivalent prices for purchases using bought virtual currency, and extra confirmation steps to reduce accidental or unauthorized spending. It also urged transparent game-license limitations. These are potential consumer-protection measures, not enacted obligations.",
+      "stage": "Final inquiry report; recommendations only",
+      "topic": "ACCC final inquiry report recommends gaming consumer protections",
+      "issue": "ACCC final inquiry report recommends gaming consumer protections",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.accc.gov.au/about-us/publications/serial-publications/digital-platform-services-inquiry-2020-25-reports/digital-platform-services-inquiry-final-report-march-2025",
+      "url": "https://www.accc.gov.au/about-us/publications/serial-publications/digital-platform-services-inquiry-2020-25-reports/digital-platform-services-inquiry-final-report-march-2025",
+      "citations": [
+        "https://www.accc.gov.au/about-us/publications/serial-publications/digital-platform-services-inquiry-2020-25-reports/digital-platform-services-inquiry-final-report-march-2025",
+        "https://www.accc.gov.au/system/files/digital-platform-services-inquiry-final-report-march2025.pdf#page=27"
+      ],
+      "role": "Regulator",
+      "venue": "ACCC",
+      "span": "Final report printed pp23–25; 341–356; date on publication page",
+      "kind": "Statement",
+      "priority": true,
+      "origin": "Official direct original; source reviewed.",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "",
+      "office": "ACCC"
+    },
+    {
+      "id": "AU-ACCC-20261126-CASS-AI-AGENTS",
+      "market": "AU",
+      "date": "2026-11-26",
+      "title": "Gina Cass-Gottlieb · AI agents, manipulative design and fair trading",
+      "summary": "ACCC Chair said existing consumer law covers AI chatbot representations. She warned AI agents’ product recommendations may be affected by commercial relationships and sponsorship, and called for meaningful consumer control. The ACCC plans pre-commencement unfair-trading guidance consultation and a further AI market snapshot.",
+      "stage": "Regulator speech; planned guidance",
+      "topic": "Gina Cass-Gottlieb · AI agents, manipulative design and fair trading",
+      "issue": "Gina Cass-Gottlieb · AI agents, manipulative design and fair trading",
+      "sectors": [
+        "General / other",
+        "Social media",
+        "Video games"
+      ],
+      "source": "https://www.accc.gov.au/about-us/news/speeches/opening-keynote-2026-accan-digital-services-summit",
+      "url": "https://www.accc.gov.au/about-us/news/speeches/opening-keynote-2026-accan-digital-services-summit",
+      "citations": [
+        "https://www.accc.gov.au/about-us/news/speeches/opening-keynote-2026-accan-digital-services-summit"
+      ],
+      "role": "Regulator",
+      "venue": "ACCC Chair",
+      "span": "Speech dated November 26, 2026; AI and conclusion",
+      "kind": "Statement",
+      "priority": true,
+      "origin": "Official direct original; source reviewed.",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "AU-CCA64-2026",
+      "speaker": "Gina Cass-Gottlieb",
+      "office": "ACCC Chair"
+    },
+    {
+      "market": "JP",
+      "date": "2026-05-14",
+      "role": "Legislator",
+      "venue": "参議院 法務委員会",
+      "title": "AI likeness and voice misuse: civil liability review",
+      "summary": "Yokoyama asked why the Justice Ministry established a review of civil liability for unauthorized use of voices and likenesses with generative AI, citing abusive image-editing concerns.",
+      "id": "JP:V58:DIET:122115206X00820260514:75-76-Q",
+      "historical_not_new": true,
+      "alert": false,
+      "url": "https://kokkai.ndl.go.jp/txt/122115206X00820260514/75",
+      "source": "https://kokkai.ndl.go.jp/txt/122115206X00820260514/75",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122115206X00820260514/75"
+      ],
+      "topic": "AI likeness and voice misuse: civil liability review",
+      "issue": "AI likeness and voice misuse: civil liability review",
+      "instrument": "",
+      "priority": true,
+      "speaker": "横山信一",
+      "office": "Legislator",
+      "kind": "Question",
+      "sectors": [
+        "General / other"
+      ],
+      "stage": "Parliamentary question",
+      "origin": "Historical review · original official Diet API speaker-attributed body",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "JP",
+      "date": "2026-05-14",
+      "role": "Government respondent",
+      "venue": "参議院 法務委員会",
+      "title": "AI likeness and voice misuse: civil liability review",
+      "summary": "Justice Minister Hiraguchi cited repeated unauthorized uses and uncertainty around the boundaries of publicity rights. The ministry established a review to clarify how existing civil tort law applies, instructing Vice Minister Mitani to lead it.",
+      "id": "JP:V58:DIET:122115206X00820260514:75-76-A",
+      "historical_not_new": true,
+      "alert": false,
+      "url": "https://kokkai.ndl.go.jp/txt/122115206X00820260514/76",
+      "source": "https://kokkai.ndl.go.jp/txt/122115206X00820260514/76",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122115206X00820260514/76"
+      ],
+      "topic": "AI likeness and voice misuse: civil liability review",
+      "issue": "AI likeness and voice misuse: civil liability review",
+      "instrument": "",
+      "priority": true,
+      "speaker": "平口洋",
+      "office": "法務大臣",
+      "kind": "Response",
+      "sectors": [
+        "General / other"
+      ],
+      "stage": "Parliamentary government response",
+      "origin": "Historical review · original official Diet API speaker-attributed body",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "JP",
+      "date": "2026-05-14",
+      "role": "Legislator",
+      "venue": "参議院 法務委員会",
+      "title": "AI voice replication and publicity rights",
+      "summary": "Yokoyama asked how AI voice replication and commercially valuable names or voices interact with constitutional freedom of expression.",
+      "id": "JP:V58:DIET:122115206X00820260514:81-82-Q",
+      "historical_not_new": true,
+      "alert": false,
+      "url": "https://kokkai.ndl.go.jp/txt/122115206X00820260514/81",
+      "source": "https://kokkai.ndl.go.jp/txt/122115206X00820260514/81",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122115206X00820260514/81"
+      ],
+      "topic": "AI voice replication and publicity rights",
+      "issue": "AI voice replication and publicity rights",
+      "instrument": "",
+      "priority": true,
+      "speaker": "横山信一",
+      "office": "Legislator",
+      "kind": "Question",
+      "sectors": [
+        "General / other"
+      ],
+      "stage": "Parliamentary question",
+      "origin": "Historical review · original official Diet API speaker-attributed body",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "JP",
+      "date": "2026-05-14",
+      "role": "Government respondent",
+      "venue": "参議院 法務委員会",
+      "title": "AI voice replication and publicity rights",
+      "summary": "Justice Vice Minister Mitani said personal voices could fall within publicity-right protection, a view broadly shared by the review group. Legitimate reporting and creative uses may be permissible; not every use constitutes infringement.",
+      "id": "JP:V58:DIET:122115206X00820260514:81-82-A",
+      "historical_not_new": true,
+      "alert": false,
+      "url": "https://kokkai.ndl.go.jp/txt/122115206X00820260514/82",
+      "source": "https://kokkai.ndl.go.jp/txt/122115206X00820260514/82",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122115206X00820260514/82"
+      ],
+      "topic": "AI voice replication and publicity rights",
+      "issue": "AI voice replication and publicity rights",
+      "instrument": "",
+      "priority": true,
+      "speaker": "三谷英弘",
+      "office": "法務副大臣",
+      "kind": "Response",
+      "sectors": [
+        "General / other"
+      ],
+      "stage": "Parliamentary government response",
+      "origin": "Historical review · original official Diet API speaker-attributed body",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "JP",
+      "date": "2026-05-14",
+      "role": "Legislator",
+      "venue": "参議院 法務委員会",
+      "title": "AI civil liability: regulatory division of work",
+      "summary": "Yokoyama asked how METI’s April 9 civil liability guidance differs from the Justice Ministry’s new review of unauthorized voice and likeness use.",
+      "id": "JP:V58:DIET:122115206X00820260514:83-84-Q",
+      "historical_not_new": true,
+      "alert": false,
+      "url": "https://kokkai.ndl.go.jp/txt/122115206X00820260514/83",
+      "source": "https://kokkai.ndl.go.jp/txt/122115206X00820260514/83",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122115206X00820260514/83"
+      ],
+      "topic": "AI civil liability: regulatory division of work",
+      "issue": "AI civil liability: regulatory division of work",
+      "instrument": "",
+      "priority": true,
+      "speaker": "横山信一",
+      "office": "Legislator",
+      "kind": "Question",
+      "sectors": [
+        "General / other"
+      ],
+      "stage": "Parliamentary question",
+      "origin": "Historical review · original official Diet API speaker-attributed body",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "JP",
+      "date": "2026-05-14",
+      "role": "Government respondent",
+      "venue": "参議院 法務委員会",
+      "title": "AI civil liability: regulatory division of work",
+      "summary": "Justice Vice Minister Mitani said METI considers hypothetical AI-related accidents across development, provision and use; the Justice Ministry’s work focuses particularly on use-stage AI-generated voice and likeness infringements, publicity rights and the scope of damages claims.",
+      "id": "JP:V58:DIET:122115206X00820260514:83-84-A",
+      "historical_not_new": true,
+      "alert": false,
+      "url": "https://kokkai.ndl.go.jp/txt/122115206X00820260514/84",
+      "source": "https://kokkai.ndl.go.jp/txt/122115206X00820260514/84",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122115206X00820260514/84"
+      ],
+      "topic": "AI civil liability: regulatory division of work",
+      "issue": "AI civil liability: regulatory division of work",
+      "instrument": "",
+      "priority": true,
+      "speaker": "三谷英弘",
+      "office": "法務副大臣",
+      "kind": "Response",
+      "sectors": [
+        "General / other"
+      ],
+      "stage": "Parliamentary government response",
+      "origin": "Historical review · original official Diet API speaker-attributed body",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "JP",
+      "date": "2025-11-28",
+      "role": "Legislator",
+      "venue": "衆議院 厚生労働委員会",
+      "title": "Gaming and internet use: national survey publication",
+      "summary": "Ichiki asked when the Health Ministry’s national internet and gaming use/lifestyle survey would be published, in the context of gaming dependency.",
+      "id": "JP:V58:DIET:121904260X00620251128:16-17-Q",
+      "historical_not_new": true,
+      "alert": false,
+      "url": "https://kokkai.ndl.go.jp/txt/121904260X00620251128/16",
+      "source": "https://kokkai.ndl.go.jp/txt/121904260X00620251128/16",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/121904260X00620251128/16"
+      ],
+      "topic": "Gaming and internet use: national survey publication",
+      "issue": "Gaming and internet use: national survey publication",
+      "instrument": "",
+      "priority": true,
+      "speaker": "市來伴子",
+      "office": "Legislator",
+      "kind": "Question",
+      "sectors": [
+        "Video games"
+      ],
+      "stage": "Parliamentary question",
+      "origin": "Historical review · original official Diet API speaker-attributed body",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "JP",
+      "date": "2025-11-28",
+      "role": "Government respondent",
+      "venue": "衆議院 厚生労働委員会",
+      "title": "Gaming and internet use: national survey publication",
+      "summary": "Health Ministry official Nomura said questionnaires and online response instructions were mailed to 9,000 people in January–February 2025. Results were being analyzed; no specific publication date was available on November 28, with publication intended once finalized.",
+      "id": "JP:V58:DIET:121904260X00620251128:16-17-A",
+      "historical_not_new": true,
+      "alert": false,
+      "url": "https://kokkai.ndl.go.jp/txt/121904260X00620251128/17",
+      "source": "https://kokkai.ndl.go.jp/txt/121904260X00620251128/17",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/121904260X00620251128/17"
+      ],
+      "topic": "Gaming and internet use: national survey publication",
+      "issue": "Gaming and internet use: national survey publication",
+      "instrument": "",
+      "priority": true,
+      "speaker": "野村知司",
+      "office": "厚生労働省社会・援護局障害保健福祉部長",
+      "kind": "Response",
+      "sectors": [
+        "Video games"
+      ],
+      "stage": "Parliamentary government response",
+      "origin": "Historical review · original official Diet API speaker-attributed body",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "KR",
+      "date": "2025-04-14",
+      "role": "Regulator",
+      "venue": "KFTC",
+      "title": "KOG fined KRW36 million for misleading random-item mechanics",
+      "summary": "KFTC imposed a corrective order and KRW36 million surcharge on KOG for misleading Grand Chase Classic players about random-item mechanics. Items could not be obtained before a 3,840-point threshold. The omission breached E-Commerce Consumer Protection Act Article 21(1)(1).",
+      "kind": "Enforcement",
+      "id": "KR-KFTC-KOG-20250414",
+      "historical_not_new": true,
+      "alert": false,
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156683960",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156683960",
+      "citations": [
+        "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156683960"
+      ],
+      "topic": "KOG fined KRW36 million for misleading random-item mechanics",
+      "issue": "KOG fined KRW36 million for misleading random-item mechanics",
+      "instrument": "",
+      "priority": true,
+      "sectors": [
+        "Video games"
+      ],
+      "stage": "Corrective order and administrative surcharge",
+      "origin": "Historical review · direct original KFTC 15-page PDF and Korea policy briefing",
+      "span": "Original PDF pp1–4; E-Commerce Consumer Protection Act Article 21(1)(1)"
+    },
+    {
+      "id": "PL-SEJM-7348-Q",
+      "market": "PL",
+      "date": "2025-01-12",
+      "title": "Sejm interpellation 7348: Loot boxes and gambling law",
+      "summary": "The three MPs asked whether Poland would classify loot boxes as gambling, monitor video games and third-party websites for mechanisms involving minors, enforce age verification, and prevent tax avoidance.",
+      "stage": "Parliamentary written question",
+      "topic": "Loot boxes and gambling law",
+      "issue": "Loot boxes and gambling law",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://api.sejm.gov.pl/sejm/term10/interpellations/7348/body",
+      "url": "https://api.sejm.gov.pl/sejm/term10/interpellations/7348/body",
+      "citations": [
+        "https://api.sejm.gov.pl/sejm/term10/interpellations/7348/body",
+        "https://api.sejm.gov.pl/sejm/term10/interpellations/7348"
+      ],
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · Direct official original source; joint named MPs",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Legislator",
+      "role": "Legislator",
+      "venue": "Sejm",
+      "instrument": "",
+      "span": "Interpellation 7348 original text and API metadata",
+      "speaker": "Małgorzata Tracz"
+    },
+    {
+      "id": "PL-SEJM-7348-A",
+      "market": "PL",
+      "date": "2025-01-28",
+      "title": "Jarosław Neneman: Loot boxes and gambling law",
+      "summary": "Neneman confirmed no gambling-law amendment was then underway. Authorities monitor websites offering virtual-item boxes and block domains combining sales with games meeting the statutory gambling definition. Existing licensed online gambling requires age verification; this is not a blanket loot-box ban.",
+      "stage": "Parliamentary government response",
+      "topic": "Loot boxes and gambling law",
+      "issue": "Loot boxes and gambling law",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTDDDJPZ/i07348-o1.pdf",
+      "url": "https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTDDDJPZ/i07348-o1.pdf",
+      "citations": [
+        "https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTDDDJPZ/i07348-o1.pdf",
+        "https://api.sejm.gov.pl/sejm/term10/interpellations/7348",
+        "https://api.sejm.gov.pl/sejm/term10/interpellations/7348/body"
+      ],
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · Direct official original source",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Undersecretary of State, Ministry of Finance",
+      "role": "Undersecretary of State, Ministry of Finance",
+      "venue": "Sejm",
+      "instrument": "",
+      "span": "Interpellation 7348 original government answer",
+      "speaker": "Jarosław Neneman"
+    },
+    {
+      "id": "PL-SEJM-7349-Q",
+      "market": "PL",
+      "date": "2025-01-12",
+      "title": "Sejm interpellation 7349: Loot-box risks and digital education",
+      "summary": "The same MPs asked the education ministry about digital-gambling awareness, health education curricula, school workshops, teacher training and cross-ministry action to protect children from loot boxes.",
+      "stage": "Parliamentary written question",
+      "topic": "Loot-box risks and digital education",
+      "issue": "Loot-box risks and digital education",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://api.sejm.gov.pl/sejm/term10/interpellations/7349/body",
+      "url": "https://api.sejm.gov.pl/sejm/term10/interpellations/7349/body",
+      "citations": [
+        "https://api.sejm.gov.pl/sejm/term10/interpellations/7349/body",
+        "https://api.sejm.gov.pl/sejm/term10/interpellations/7349"
+      ],
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · Direct official original source; joint named MPs",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Legislator",
+      "role": "Legislator",
+      "venue": "Sejm",
+      "instrument": "",
+      "span": "Interpellation 7349 original text and API metadata",
+      "speaker": "Małgorzata Tracz"
+    },
+    {
+      "id": "PL-SEJM-7349-A",
+      "market": "PL",
+      "date": "2025-02-04",
+      "title": "Katarzyna Lubnauer: Loot-box risks and digital education",
+      "summary": "Lubnauer acknowledged serious loot-box risks and favored stricter age checks in social games with gambling elements, even virtual currency. Existing digital education policies emphasize addiction prevention, digital hygiene, teacher and parent training, and evaluated prevention programmes. No new gaming-provider duty was announced.",
+      "stage": "Parliamentary government response",
+      "topic": "Loot-box risks and digital education",
+      "issue": "Loot-box risks and digital education",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://api.sejm.gov.pl/sejm/term10/interpellations/7349/reply/DDMJYQ/body",
+      "url": "https://api.sejm.gov.pl/sejm/term10/interpellations/7349/reply/DDMJYQ/body",
+      "citations": [
+        "https://api.sejm.gov.pl/sejm/term10/interpellations/7349/reply/DDMJYQ/body",
+        "https://api.sejm.gov.pl/sejm/term10/interpellations/7349",
+        "https://api.sejm.gov.pl/sejm/term10/interpellations/7349/body"
+      ],
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · Direct official original source",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Secretary of State, Ministry of National Education",
+      "role": "Secretary of State, Ministry of National Education",
+      "venue": "Sejm",
+      "instrument": "",
+      "span": "Interpellation 7349 original government answer",
+      "speaker": "Katarzyna Lubnauer"
+    },
+    {
+      "id": "PL-SEJM-15447-Q",
+      "market": "PL",
+      "date": "2026-02-18",
+      "title": "Sejm interpellation 15447: Loot-box classification and age checks",
+      "summary": "Stożek asked about current loot-box and gold-farming monitoring, whether to classify loot boxes explicitly as gambling, age verification, cross-EU cooperation and a legislative timetable.",
+      "stage": "Parliamentary written question",
+      "topic": "Loot-box classification and age checks",
+      "issue": "Loot-box classification and age checks",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://api.sejm.gov.pl/sejm/term10/interpellations/15447/body",
+      "url": "https://api.sejm.gov.pl/sejm/term10/interpellations/15447/body",
+      "citations": [
+        "https://api.sejm.gov.pl/sejm/term10/interpellations/15447/body",
+        "https://api.sejm.gov.pl/sejm/term10/interpellations/15447"
+      ],
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · Direct official original source",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Legislator",
+      "role": "Legislator",
+      "venue": "Sejm",
+      "instrument": "",
+      "span": "Interpellation 15447 original text and API metadata",
+      "speaker": "Marta Stożek"
+    },
+    {
+      "id": "PL-SEJM-15447-A",
+      "market": "PL",
+      "date": "2026-03-05",
+      "title": "Jarosław Neneman: Loot-box classification and age checks",
+      "summary": "Neneman reported over 53,000 illegal gambling domains blocked overall, including sites combining loot-box sales with statutory gambling. No work was underway to add gambling categories; actual mechanics determine legal classification. Existing gambling age checks do not automatically apply to video-game platforms.",
+      "stage": "Parliamentary government response",
+      "topic": "Loot-box classification and age checks",
+      "issue": "Loot-box classification and age checks",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTDRZKMU/i15447-o1.pdf",
+      "url": "https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTDRZKMU/i15447-o1.pdf",
+      "citations": [
+        "https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTDRZKMU/i15447-o1.pdf",
+        "https://api.sejm.gov.pl/sejm/term10/interpellations/15447",
+        "https://api.sejm.gov.pl/sejm/term10/interpellations/15447/body"
+      ],
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · Direct official original source",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Undersecretary of State, Ministry of Finance",
+      "role": "Undersecretary of State, Ministry of Finance",
+      "venue": "Sejm",
+      "instrument": "",
+      "span": "Interpellation 15447 original government answer",
+      "speaker": "Jarosław Neneman"
+    },
+    {
+      "id": "PL-RPD-20260913-LOOTBOX",
+      "market": "PL",
+      "date": "2026-09-13",
+      "title": "Children’s Ombudsman renews appeal on digital gambling",
+      "summary": "Ombudsman Monika Horna-Cieślak asked the Finance Ministry for the results of cross-ministry loot-box analysis and whether legislation is planned. She warned the closed statutory gambling catalogue may leave gambling-like mechanics outside safeguards for minors.",
+      "stage": "Independent ombudsman policy request",
+      "topic": "Loot boxes and child safety",
+      "issue": "Loot boxes and child safety",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://brpd.gov.pl/2026/09/13/rpd-apeluje-do-mf-w-sprawie-cyfrowego-hazardu-dzieci-i-mlodziezy/",
+      "url": "https://brpd.gov.pl/2026/09/13/rpd-apeluje-do-mf-w-sprawie-cyfrowego-hazardu-dzieci-i-mlodziezy/",
+      "citations": [
+        "https://brpd.gov.pl/2026/09/13/rpd-apeluje-do-mf-w-sprawie-cyfrowego-hazardu-dzieci-i-mlodziezy/"
+      ],
+      "kind": "Statement",
+      "priority": true,
+      "origin": "Historical review · Direct official original source",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Children’s Rights Ombudsman",
+      "role": "Children’s Rights Ombudsman",
+      "venue": "Office of the Children’s Rights Ombudsman",
+      "instrument": "",
+      "span": "Official published material",
+      "speaker": "Monika Horna-Cieślak"
+    },
+    {
+      "id": "PL-MF-20260928-LOOTBOX",
+      "market": "PL",
+      "date": "2026-09-28",
+      "title": "Finance Ministry favors EU-wide loot-box safeguards",
+      "summary": "The Finance Ministry told the Ombudsman no work was underway to add gambling categories. It supported considering clearer loot-box costs and mechanics, limits on manipulative design, unwanted spending prevention, age verification and parental controls through consumer and child-safety policy, preferably EU-wide.",
+      "stage": "Ministry response reported by Ombudsman; not parliamentary reply",
+      "topic": "Loot boxes and child safety",
+      "issue": "Loot boxes and child safety",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://brpd.gov.pl/2026/09/28/lootboxy-i-cyfrowy-hazard-ministerstwo-finansow-odpowiada-rpd/",
+      "url": "https://brpd.gov.pl/2026/09/28/lootboxy-i-cyfrowy-hazard-ministerstwo-finansow-odpowiada-rpd/",
+      "citations": [
+        "https://brpd.gov.pl/2026/09/28/lootboxy-i-cyfrowy-hazard-ministerstwo-finansow-odpowiada-rpd/",
+        "https://brpd.gov.pl/2026/09/13/rpd-apeluje-do-mf-w-sprawie-cyfrowego-hazardu-dzieci-i-mlodziezy/"
+      ],
+      "kind": "Statement",
+      "priority": true,
+      "origin": "Historical review · Direct official original source; official Ombudsman publication reports Ministry letter, original signed letter not linked",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Government ministry",
+      "role": "Government ministry",
+      "venue": "Office of the Children’s Rights Ombudsman",
+      "instrument": "",
+      "span": "Official published material"
+    },
+    {
+      "id": "PL-UOKIK-20260713-GAMING-CREATORS",
+      "market": "PL",
+      "date": "2026-07-13",
+      "title": "UOKiK opens proceedings over child-directed gaming creator advertising",
+      "summary": "UOKiK opened proceedings against two gaming creators behind Wojan and Palion channels over alleged direct pressure on children to purchase merchandise, embedded in Minecraft-themed content. Potential fines reach 10% of turnover and PLN2 million for a Wojan Group manager. No finding or penalty yet.",
+      "stage": "Administrative investigation opened; allegations pending",
+      "topic": "Child-directed gaming creator advertising",
+      "issue": "Child-directed gaming creator advertising",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "source": "https://www.uokik.gov.pl/public/presja-zakupowa-na-dzieci-zarzuty-dla-dwoch-influencerow-youtubowych",
+      "url": "https://www.uokik.gov.pl/public/presja-zakupowa-na-dzieci-zarzuty-dla-dwoch-influencerow-youtubowych",
+      "citations": [
+        "https://www.uokik.gov.pl/public/presja-zakupowa-na-dzieci-zarzuty-dla-dwoch-influencerow-youtubowych"
+      ],
+      "kind": "Statement",
+      "priority": true,
+      "origin": "Historical review · Direct official original source; proceedings concern creators, not Minecraft developer or platform sanction",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Regulator",
+      "role": "Regulator",
+      "venue": "Office of Competition and Consumer Protection",
+      "instrument": "",
+      "span": "Official published material",
+      "speaker": "Tomasz Chróstny"
+    },
+    {
+      "id": "SE-SKIN-YOMOLY-20251027",
+      "market": "SE",
+      "date": "2025-10-27",
+      "title": "Yomoly Ltd: unlicensed skin-betting prohibition",
+      "summary": "Spelinspektionen prohibited Yomoly Ltd from offering unlicensed gambling to Sweden, effective immediately (case 25Si1995). It identified gambling involving transferable video-game cosmetic items and Swedish-facing registration and payment options and streamer marketing. This is a third-party gambling prohibition, not a ban on any game or developer.",
+      "stage": "Immediate prohibition on unlicensed third-party skin gambling",
+      "topic": "Gaming-adjacent skin gambling",
+      "issue": "Gaming-adjacent skin gambling",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.spelinspektionen.se/globalassets/dokument/tillsynsbeslut/forbud/yomoly-ltd-forbud-att-tillhandahalla-spel-2025-10-27.pdf",
+      "url": "https://www.spelinspektionen.se/globalassets/dokument/tillsynsbeslut/forbud/yomoly-ltd-forbud-att-tillhandahalla-spel-2025-10-27.pdf",
+      "citations": [
+        "https://www.spelinspektionen.se/globalassets/dokument/tillsynsbeslut/forbud/yomoly-ltd-forbud-att-tillhandahalla-spel-2025-10-27.pdf",
+        "https://www.spelinspektionen.se/vara-beslut/beslutslista/yomoly-ltd-forbud-att-tillhandahalla-spel-2025-10-27/",
+        "https://www.spelinspektionen.se/lagar-regler/olagligt-spel/skinbetting-skin-gambling/"
+      ],
+      "kind": "Enforcement",
+      "priority": true,
+      "origin": "Historical review · Direct official original source; gaming-adjacent gambling only; no game developer restriction, fine or map change",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Regulator",
+      "role": "Regulator",
+      "venue": "Swedish Gambling Authority",
+      "instrument": "",
+      "span": "Original decision 25Si1995, pp.1–5"
+    },
+    {
+      "id": "SE-SKIN-MAKE-20251216",
+      "market": "SE",
+      "date": "2025-12-16",
+      "title": "Make It Holdings Limited: unlicensed skin-betting prohibition",
+      "summary": "Spelinspektionen prohibited Make It Holdings Limited from offering unlicensed gambling to Sweden, effective immediately (case 25Si2409). It identified gambling involving transferable video-game cosmetic items and Swedish customer support, payment options and creator marketing. This is a third-party gambling prohibition, not a ban on any game or developer.",
+      "stage": "Immediate prohibition on unlicensed third-party skin gambling",
+      "topic": "Gaming-adjacent skin gambling",
+      "issue": "Gaming-adjacent skin gambling",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.spelinspektionen.se/globalassets/dokument/tillsynsbeslut/forbud/make-it-holdings-limited-forbud-att-tillhandahalla-spel-2025-12-16.pdf",
+      "url": "https://www.spelinspektionen.se/globalassets/dokument/tillsynsbeslut/forbud/make-it-holdings-limited-forbud-att-tillhandahalla-spel-2025-12-16.pdf",
+      "citations": [
+        "https://www.spelinspektionen.se/globalassets/dokument/tillsynsbeslut/forbud/make-it-holdings-limited-forbud-att-tillhandahalla-spel-2025-12-16.pdf",
+        "https://www.spelinspektionen.se/vara-beslut/beslutslista/make-it-holdings-limited-forbud-att-tillhandahalla-spel/",
+        "https://www.spelinspektionen.se/lagar-regler/olagligt-spel/skinbetting-skin-gambling/"
+      ],
+      "kind": "Enforcement",
+      "priority": true,
+      "origin": "Historical review · Direct official original source; gaming-adjacent gambling only; no game developer restriction, fine or map change",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Regulator",
+      "role": "Regulator",
+      "venue": "Swedish Gambling Authority",
+      "instrument": "",
+      "span": "Original decision 25Si2409, pp.1–5"
+    },
+    {
+      "id": "SE-SKIN-RUST-20260427",
+      "market": "SE",
+      "date": "2026-04-27",
+      "title": "Rust Clash Entertainment Ltd: unlicensed skin-betting prohibition",
+      "summary": "Spelinspektionen prohibited Rust Clash Entertainment Ltd from offering unlicensed gambling to Sweden, effective immediately (case 26Si683). It identified gambling involving transferable video-game cosmetic items and Swedish-language information, registration and marketing. This is a third-party gambling prohibition, not a ban on any game or developer.",
+      "stage": "Immediate prohibition on unlicensed third-party skin gambling",
+      "topic": "Gaming-adjacent skin gambling",
+      "issue": "Gaming-adjacent skin gambling",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.spelinspektionen.se/globalassets/dokument/tillsynsbeslut/forbud/rust-clash-entertainment-ltd-forbud-att-tillhandahalla-spel-2026-04-27.pdf",
+      "url": "https://www.spelinspektionen.se/globalassets/dokument/tillsynsbeslut/forbud/rust-clash-entertainment-ltd-forbud-att-tillhandahalla-spel-2026-04-27.pdf",
+      "citations": [
+        "https://www.spelinspektionen.se/globalassets/dokument/tillsynsbeslut/forbud/rust-clash-entertainment-ltd-forbud-att-tillhandahalla-spel-2026-04-27.pdf",
+        "https://www.spelinspektionen.se/vara-beslut/beslutslista/rust-clash-entertainment-ltd-forbud-att-tillhandahalla-spel2/",
+        "https://www.spelinspektionen.se/lagar-regler/olagligt-spel/skinbetting-skin-gambling/"
+      ],
+      "kind": "Enforcement",
+      "priority": true,
+      "origin": "Historical review · Direct official original source; gaming-adjacent gambling only; no game developer restriction, fine or map change",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Regulator",
+      "role": "Regulator",
+      "venue": "Swedish Gambling Authority",
+      "instrument": "",
+      "span": "Original decision 26Si683, pp.1–5"
+    },
+    {
+      "id": "SE-SKIN-GEMIFY-20261214",
+      "market": "SE",
+      "date": "2026-12-14",
+      "title": "Gemify Labs Belize Ltd: unlicensed skin-betting prohibition",
+      "summary": "Spelinspektionen prohibited Gemify Labs Belize Ltd from offering unlicensed gambling to Sweden, effective immediately (case 26Si2924). It identified gambling involving transferable video-game cosmetic items and SEK deposits, Swedish imagery and affiliate marketing. This is a third-party gambling prohibition, not a ban on any game or developer.",
+      "stage": "Immediate prohibition on unlicensed third-party skin gambling",
+      "topic": "Gaming-adjacent skin gambling",
+      "issue": "Gaming-adjacent skin gambling",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.spelinspektionen.se/globalassets/dokument/tillsynsbeslut/forbud/gemify-labs-belize-ltd-forbud-att-tillhandahalla-spel-2026-12-14.pdf",
+      "url": "https://www.spelinspektionen.se/globalassets/dokument/tillsynsbeslut/forbud/gemify-labs-belize-ltd-forbud-att-tillhandahalla-spel-2026-12-14.pdf",
+      "citations": [
+        "https://www.spelinspektionen.se/globalassets/dokument/tillsynsbeslut/forbud/gemify-labs-belize-ltd-forbud-att-tillhandahalla-spel-2026-12-14.pdf",
+        "https://www.spelinspektionen.se/vara-beslut/beslutslista/gemify-labs-belize-ltd-forbud-att-tillhandahalla-spel/",
+        "https://www.spelinspektionen.se/lagar-regler/olagligt-spel/skinbetting-skin-gambling/"
+      ],
+      "kind": "Enforcement",
+      "priority": true,
+      "origin": "Historical review · Direct official original source; gaming-adjacent gambling only; no game developer restriction, fine or map change",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Regulator",
+      "role": "Regulator",
+      "venue": "Swedish Gambling Authority",
+      "instrument": "",
+      "span": "Original decision 26Si2924, pp.1–5"
+    },
+    {
+      "id": "GB-OFCOM-20260928-GAMING-CATEGORIES",
+      "market": "GB",
+      "date": "2026-09-28",
+      "title": "Ofcom register identifies categorised gaming services",
+      "summary": "Ofcom’s updated register identifies Roblox as Category 1; Fortnite, Steam and Xbox Network are Category 2B regulated gaming services. Additional Online Safety Act duties apply by category. ChatGPT Search is Category 2A only for search functionality, not the entire chatbot. Not an enforcement finding.",
+      "stage": "Updated official categorisation register snapshot",
+      "topic": "Gaming regulatory scope",
+      "issue": "Gaming regulatory scope",
+      "sectors": [
+        "Video games",
+        "General / other"
+      ],
+      "source": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/register-of-categorised-services-and-list-emerging-category-1-services?language=en",
+      "url": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/register-of-categorised-services-and-list-emerging-category-1-services?language=en",
+      "citations": [
+        "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/register-of-categorised-services-and-list-emerging-category-1-services?language=en"
+      ],
+      "kind": "Statement",
+      "priority": true,
+      "origin": "Historical review · Direct official original source; June publication, Sept update; no assertion these were newly classified on Sept28",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Regulator",
+      "role": "Regulator",
+      "venue": "Ofcom",
+      "instrument": "",
+      "span": "Register as updated 28 September 2026; Category 1, 2A and 2B lists"
+    },
+    {
+      "id": "EU-PEGI-20260319-INTERACTIVE-CRITERIA",
+      "market": "EU",
+      "date": "2026-03-19",
+      "title": "Commission portal reports PEGI interactive-feature rating update",
+      "summary": "The Commission’s Better Internet for Kids portal reported PEGI’s industry ratings update from June: time or quantity-limited offers PEGI 12, paid random items normally PEGI 16, unrestricted communication PEGI 18, and penalties for missing play sessions PEGI 12. These are rating standards, not statutory access bans.",
+      "stage": "Industry classification standards announced; not law",
+      "topic": "Age ratings and interactive features",
+      "issue": "Age ratings and interactive features",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://ec.europa.eu/newsroom/betterinternet/items/928636/en",
+      "url": "https://ec.europa.eu/newsroom/betterinternet/items/928636/en",
+      "citations": [
+        "https://ec.europa.eu/newsroom/betterinternet/items/928636/en"
+      ],
+      "kind": "Statement",
+      "priority": true,
+      "origin": "Historical review · Direct official original source; official Commission publication about PEGI; no statutory enforcement",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Industry self-regulatory classification standard",
+      "role": "Industry self-regulatory classification standard",
+      "venue": "European Commission Better Internet for Kids portal",
+      "instrument": "",
+      "span": "Official published material"
+    },
+    {
+      "id": "SE-SPEL-20250131-YOUTH-GAMBLING",
+      "market": "SE",
+      "date": "2025-01-31",
+      "title": "Swedish Gambling Authority reports youth gambling risks",
+      "summary": "Spelinspektionen reported to government that gambling among minors was rising and identified video-game loot boxes and skin gambling among contributing market factors, alongside social media promotion and casino streaming. Risky gambling increased among underage boys since 2019. The report imposed no new operator obligations.",
+      "stage": "Government-commissioned regulator research",
+      "topic": "Gaming-related gambling harms",
+      "issue": "Gaming-related gambling harms",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.spelinspektionen.se/nyhetsarkiv/spel-bland-minderariga-okar/",
+      "url": "https://www.spelinspektionen.se/nyhetsarkiv/spel-bland-minderariga-okar/",
+      "citations": [
+        "https://www.spelinspektionen.se/nyhetsarkiv/spel-bland-minderariga-okar/"
+      ],
+      "kind": "Research",
+      "priority": true,
+      "origin": "Historical review · Direct official original source; official report announcement, no causation or individual sanction asserted",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Regulator",
+      "role": "Regulator",
+      "venue": "Swedish Gambling Authority",
+      "instrument": "",
+      "span": "Official published material"
+    },
+    {
+      "market": "VN",
+      "date": "2026-08-13",
+      "title": "Phú Thọ police report gaming fines and disabling promotional groups",
+      "summary": "Police reported four individual cases of unlicensed online game services and virtual-item trading, totaling nearly VND117 million in administrative fines. Four Zalo groups and one Facebook group promoting unlicensed games were disabled. No platform-company penalty or outcome of a further referral was reported.",
+      "role": "Police agency",
+      "source": "https://congan.phutho.gov.vn/article/Xu-ly-nghiem-vi-pham-trong-linh-vuc-tro-choi-dien-31227-9",
+      "url": "https://congan.phutho.gov.vn/article/Xu-ly-nghiem-vi-pham-trong-linh-vuc-tro-choi-dien-31227-9",
+      "citations": [
+        "https://congan.phutho.gov.vn/article/Xu-ly-nghiem-vi-pham-trong-linh-vuc-tro-choi-dien-31227-9"
+      ],
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "stage": "Police enforcement report – aggregate",
+      "kind": "Enforcement",
+      "instrument": "",
+      "topic": "game licensing; virtual-item trading; enforcement; unlicensed game promotion",
+      "priority": true,
+      "id": "VN:PHUTHO:20260813:V58:GAMING-LICENSING",
+      "historical_not_new": true,
+      "alert": false,
+      "issue": "game licensing; virtual-item trading; enforcement; unlicensed game promotion",
+      "origin": "Historical review · direct official original body; Reporting date, not individual action dates. Aggregate case report only. Do not create four separate case records or misattribute fines to Zalo/Facebook.",
+      "span": "Official body; exact source reviewed",
+      "venue": "Internal Political Security Division"
+    },
+    {
+      "market": "VN",
+      "date": "2026-04-20",
+      "title": "Võ Ngọc Thanh Trúc · conditional gaming tax incentives and youth playtime controls",
+      "summary": "The deputy opposed blanket tax incentives for online games and proposed limiting benefits to educational or Vietnamese historical and cultural projects, with mandatory technical playtime controls to prevent youth addiction. This was a proposal during draft-resolution debate, not adopted legislation.",
+      "role": "Legislator",
+      "source": "https://phuongbenthanh.gov.vn/dua-tphcm-tro-thanh-trung-tam-phat-trien-cong-nghiep-van-hoa-cua-ca-nuoc/",
+      "url": "https://phuongbenthanh.gov.vn/dua-tphcm-tro-thanh-trung-tam-phat-trien-cong-nghiep-van-hoa-cua-ca-nuoc/",
+      "citations": [
+        "https://phuongbenthanh.gov.vn/dua-tphcm-tro-thanh-trung-tam-phat-trien-cong-nghiep-van-hoa-cua-ca-nuoc/"
+      ],
+      "sectors": [
+        "Video games"
+      ],
+      "stage": "Parliamentary intervention · official government republication",
+      "kind": "Statement",
+      "instrument": "",
+      "topic": "gaming; youth addiction; technical playtime controls; tax incentives",
+      "priority": true,
+      "id": "VN:NA:20260420:V58:TRUC-GAMING-TAX-PLAYTIME",
+      "historical_not_new": true,
+      "alert": false,
+      "issue": "gaming; youth addiction; technical playtime controls; tax incentives",
+      "speaker": "Võ Ngọc Thanh Trúc",
+      "office": "National Assembly deputy and deputy head of HCMC delegation",
+      "origin": "Historical review · direct official original body; Government-hosted media republication, not official debate transcript. Distinct named intervention from same debate: Kiên, Hạnh and Vân already captured.",
+      "span": "Official body; exact source reviewed",
+      "venue": "National Assembly deputy and deputy head of HCMC delegation"
+    },
+    {
+      "market": "ID",
+      "date": "2026-03-30",
+      "title": "Indonesia summons Google and Meta; issues warnings to TikTok and Roblox",
+      "summary": "Komdigi summoned Google and Meta for PP TUNAS child-account compliance examinations and issued warning letters to TikTok and Roblox. The ministry signaled further examinations absent significant improvement and praised Bigo Live and X for age verification and under-16 account deactivation. No fine or block was announced.",
+      "role": "Government official",
+      "source": "https://portal.katingankab.go.id/berita/read/kemkomdigi-panggil-google-dan-meta-soal-kepatuhan-pp-tunas",
+      "url": "https://portal.katingankab.go.id/berita/read/kemkomdigi-panggil-google-dan-meta-soal-kepatuhan-pp-tunas",
+      "citations": [
+        "https://portal.katingankab.go.id/berita/read/kemkomdigi-panggil-google-dan-meta-soal-kepatuhan-pp-tunas"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "stage": "Two formal warning letters and two examination summons; no fine or block",
+      "kind": "Enforcement",
+      "instrument": "ID-PP-17-2025",
+      "topic": "child accounts; age assurance; PP TUNAS; warning letters; compliance examination",
+      "priority": true,
+      "id": "ID:KOMDIGI:20260330:V58:TUNAS-SUMMONS-WARNINGS",
+      "historical_not_new": true,
+      "alert": false,
+      "issue": "child accounts; age assurance; PP TUNAS; warning letters; compliance examination",
+      "origin": "Historical review · direct official original body; County government ministry report; national press-release page indexed but inaccessible. Grouped single source event, distinguish formal warning from examination summons and sanction. Earlier than Apr9 Google warning and later Roblox commitments.",
+      "span": "Official body; exact source reviewed",
+      "venue": "Minister of Communications and Digital Affairs (Komdigi)"
+    },
+    {
+      "market": "ID",
+      "date": "2026-04-09",
+      "title": "Indonesia minister recognizes Meta age-16 community guideline change",
+      "summary": "After examination, Komdigi stated Meta had formally changed its Instagram, Facebook and Threads community guidelines to age 16. The ministry also called for platform risk-profile self-assessment reports within three months. This does not establish complete implementation or closure of Meta’s compliance file.",
+      "role": "Government official",
+      "source": "https://dinkominfotik.bangka.go.id/node/2413",
+      "url": "https://dinkominfotik.bangka.go.id/node/2413",
+      "citations": [
+        "https://dinkominfotik.bangka.go.id/node/2413"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "stage": "Regulator recognition of compliance step",
+      "kind": "Statement",
+      "instrument": "ID-PP-17-2025",
+      "topic": "child accounts; minimum age; PP TUNAS; Meta compliance; risk self-assessment",
+      "priority": true,
+      "id": "ID:KOMDIGI:20260409:V58:META-MINIMUM-AGE",
+      "historical_not_new": true,
+      "alert": false,
+      "issue": "child accounts; minimum age; PP TUNAS; Meta compliance; risk self-assessment",
+      "speaker": "Meutya Hafid",
+      "office": "Minister of Communications and Digital Affairs (Komdigi)",
+      "origin": "Historical review · direct official original body; Official Bangka government republication explicitly credits ministry press release. Date Apr9 official press conference (publication Apr10). Google/YouTube warning same conference already public separately; not repeated here.",
+      "span": "Official body; exact source reviewed",
+      "venue": "Minister of Communications and Digital Affairs (Komdigi)"
+    },
+    {
+      "market": "BR",
+      "date": "2026-12-16",
+      "role": "Regulator",
+      "venue": "Diário Oficial da União",
+      "title": "Blood Strike classified NR16 on review",
+      "summary": "The classification authority partly granted a review of NetEase’s Blood Strike, assigning NR16 rather than the requested NR14. It cited sustained engagement, violence, unprotected direct communications and purchases; the title must display the assigned rating and descriptors within five days.",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/autorizacao-de-residencia-laboral-1/diario-oficial-da-uniao/2026-cgil/DOU236.pdf#page=1",
+      "kind": "Implementation",
+      "stage": "classification decision",
+      "id": "BR-V58-BLOODSTRIKE-2676",
+      "historical_not_new": true,
+      "alert": false,
+      "source": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/autorizacao-de-residencia-laboral-1/diario-oficial-da-uniao/2026-cgil/DOU236.pdf#page=1",
+      "citations": [
+        "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/autorizacao-de-residencia-laboral-1/diario-oficial-da-uniao/2026-cgil/DOU236.pdf#page=1"
+      ],
+      "topic": "Blood Strike classified NR16 on review",
+      "issue": "Blood Strike classified NR16 on review",
+      "instrument": "",
+      "priority": true,
+      "sectors": [
+        "Video games"
+      ],
+      "origin": "Historical review · direct official primary body; Classification decision, not a fine, platform ban or universal age-access ban. Publication date used; previous classification not specified. Historical, no fresh alert.",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "BR",
+      "date": "2026-10-13",
+      "role": "Government official",
+      "venue": "Game e Cultura final report",
+      "title": "Working group recommends games safety-by-design and risk assessments",
+      "summary": "The working group recommends child rights, safety and privacy by design, proportionate age assurance with data minimization, and developer/distributor risk assessment and mitigation for interaction, monetization and recommender risks. It suggests voluntary good-practice assessment could inform eligibility or evaluation for public funding.",
+      "url": "https://www.gov.br/cultura/pt-br/centrais-de-conteudo/publicacoes/game-e-cultura-relatorio-final/D_Gamecultura_Relatrio_26.101.pdf",
+      "kind": "Statement",
+      "stage": "recommendation",
+      "id": "BR-V58-GTIGAMES-FINAL",
+      "historical_not_new": true,
+      "alert": false,
+      "source": "https://www.gov.br/cultura/pt-br/centrais-de-conteudo/publicacoes/game-e-cultura-relatorio-final/D_Gamecultura_Relatrio_26.101.pdf",
+      "citations": [
+        "https://www.gov.br/cultura/pt-br/centrais-de-conteudo/publicacoes/game-e-cultura-relatorio-final/D_Gamecultura_Relatrio_26.101.pdf"
+      ],
+      "topic": "Working group recommends games safety-by-design and risk assessments",
+      "issue": "Working group recommends games safety-by-design and risk assessments",
+      "instrument": "",
+      "priority": true,
+      "sectors": [
+        "Video games"
+      ],
+      "origin": "Historical review · direct official primary body; Report is not binding regulation. Publication date stated on indexed official landing; report original retrieved directly. Historical, no fresh alert.",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "BR",
+      "date": "2026-06-10",
+      "role": "Regulator",
+      "venue": "GTI Games working group meeting",
+      "title": "ANPD director describes ECA Digital implications for games",
+      "summary": "Miola described the ECA Digital prohibition on paid random rewards for minors, parental supervision, prevention of manipulative design, online contact safeguards, and consultations on risk and age assessments. He stressed harmonizing gaming legislation with data protection and child protection.",
+      "url": "https://www.gov.br/cultura/pt-br/centrais-de-conteudo/publicacoes/game-e-cultura-relatorio-final/D_Gamecultura_Relatrio_26.101.pdf",
+      "kind": "Statement",
+      "stage": "statement",
+      "id": "BR-V58-GTIGAMES-MIOLA",
+      "historical_not_new": true,
+      "alert": false,
+      "source": "https://www.gov.br/cultura/pt-br/centrais-de-conteudo/publicacoes/game-e-cultura-relatorio-final/D_Gamecultura_Relatrio_26.101.pdf",
+      "citations": [
+        "https://www.gov.br/cultura/pt-br/centrais-de-conteudo/publicacoes/game-e-cultura-relatorio-final/D_Gamecultura_Relatrio_26.101.pdf"
+      ],
+      "topic": "ANPD director describes ECA Digital implications for games",
+      "issue": "ANPD director describes ECA Digital implications for games",
+      "instrument": "",
+      "priority": true,
+      "speaker": "Iagê Miola",
+      "office": "ANPD director",
+      "sectors": [
+        "Video games"
+      ],
+      "origin": "Historical review · direct official primary body; Ministry report’s official meeting minutes, not a verbatim transcript; date of meeting, not report publication. Historical, no fresh alert.",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "BR",
+      "date": "2026-06-10",
+      "role": "Government official",
+      "venue": "GTI Games working group meeting",
+      "title": "Classification coordinator details functional game rating criteria",
+      "summary": "Nepomuceno distinguished inappropriate content ratings and parental tools from legally prohibited content and access controls. He described classification factors extending beyond content to chats, sharing, geolocation, purchases, wagers, loot boxes, recommendations, AI and design.",
+      "url": "https://www.gov.br/cultura/pt-br/centrais-de-conteudo/publicacoes/game-e-cultura-relatorio-final/D_Gamecultura_Relatrio_26.101.pdf",
+      "kind": "Statement",
+      "stage": "statement",
+      "id": "BR-V58-GTIGAMES-NEPOMUCENO",
+      "historical_not_new": true,
+      "alert": false,
+      "source": "https://www.gov.br/cultura/pt-br/centrais-de-conteudo/publicacoes/game-e-cultura-relatorio-final/D_Gamecultura_Relatrio_26.101.pdf",
+      "citations": [
+        "https://www.gov.br/cultura/pt-br/centrais-de-conteudo/publicacoes/game-e-cultura-relatorio-final/D_Gamecultura_Relatrio_26.101.pdf"
+      ],
+      "topic": "Classification coordinator details functional game rating criteria",
+      "issue": "Classification coordinator details functional game rating criteria",
+      "instrument": "",
+      "priority": true,
+      "speaker": "Eduardo Nepomuceno",
+      "office": "Classification coordinator",
+      "sectors": [
+        "Video games"
+      ],
+      "origin": "Historical review · direct official primary body; Official meeting minutes, not verbatim transcript. Historical, no fresh alert.",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "BR",
+      "date": "2026-06-10",
+      "role": "Regulator",
+      "venue": "GTI Games working group meeting",
+      "title": "ANPD addresses gaming through cross-sector ECA obligations",
+      "summary": "Contri said games were not specifically on the regulatory agenda at the June meeting, but were covered by cross-sector ECA Digital measures. ANPD requested information from app stores and operating systems about age signals. She indicated the regulatory superintendence had not yet undertaken sector-specific gaming actions.",
+      "url": "https://www.gov.br/cultura/pt-br/centrais-de-conteudo/publicacoes/game-e-cultura-relatorio-final/D_Gamecultura_Relatrio_26.101.pdf",
+      "kind": "Statement",
+      "stage": "statement",
+      "id": "BR-V58-GTIGAMES-CONTRI",
+      "historical_not_new": true,
+      "alert": false,
+      "source": "https://www.gov.br/cultura/pt-br/centrais-de-conteudo/publicacoes/game-e-cultura-relatorio-final/D_Gamecultura_Relatrio_26.101.pdf",
+      "citations": [
+        "https://www.gov.br/cultura/pt-br/centrais-de-conteudo/publicacoes/game-e-cultura-relatorio-final/D_Gamecultura_Relatrio_26.101.pdf"
+      ],
+      "topic": "ANPD addresses gaming through cross-sector ECA obligations",
+      "issue": "ANPD addresses gaming through cross-sector ECA obligations",
+      "instrument": "",
+      "priority": true,
+      "speaker": "Camila Contri",
+      "office": "ANPD official",
+      "sectors": [
+        "Video games"
+      ],
+      "origin": "Historical review · direct official primary body; Historical position as at June10; do not treat as current agenda or imply no later action. Historical, no fresh alert.",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "BR",
+      "date": "2026-11-04",
+      "role": "Regulator",
+      "venue": "ANPD six-year activity report",
+      "title": "ANPD reports ongoing Pinterest investigation",
+      "summary": "ANPD’s activity report discloses an ongoing supervisory investigation into the exposure of identity documents containing Brazilian and foreign users’ personal data on Pinterest, including children’s data. It does not state a finding, penalty or investigation start date.",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionais/balanco-anpd-6-anos.pdf/@@display-file/file",
+      "kind": "Statement",
+      "stage": "investigation reported",
+      "id": "BR-V58-ANPD6-PINTEREST",
+      "historical_not_new": true,
+      "alert": false,
+      "source": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionais/balanco-anpd-6-anos.pdf/@@display-file/file",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionais/balanco-anpd-6-anos.pdf/@@display-file/file"
+      ],
+      "topic": "ANPD reports ongoing Pinterest investigation",
+      "issue": "ANPD reports ongoing Pinterest investigation",
+      "instrument": "",
+      "priority": true,
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "origin": "Historical review · direct official primary body; Publication date of retrospective original report, not investigation opening. Do not count as a fine. Historical, no fresh alert.",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "BR",
+      "date": "2026-11-04",
+      "role": "Regulator",
+      "venue": "ANPD six-year activity report",
+      "title": "ANPD reports 18 entities monitored for age and access measures",
+      "summary": "ANPD reports case 00261.002786/2026-76 monitoring 18 entities’ plans under Decree 12.880/2026 and ECA Digital, especially age-assurance mechanisms and measures preventing children accessing inappropriate, unsuitable or prohibited content, products or services.",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionais/balanco-anpd-6-anos.pdf/@@display-file/file",
+      "kind": "Statement",
+      "stage": "monitoring reported",
+      "id": "BR-V58-ANPD6-AGE",
+      "historical_not_new": true,
+      "alert": false,
+      "source": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionais/balanco-anpd-6-anos.pdf/@@display-file/file",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionais/balanco-anpd-6-anos.pdf/@@display-file/file"
+      ],
+      "topic": "ANPD reports 18 entities monitored for age and access measures",
+      "issue": "ANPD reports 18 entities monitored for age and access measures",
+      "instrument": "",
+      "priority": true,
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "origin": "Historical review · direct official primary body; Report publication date, not opening date. Distinct process; do not sum entity counts with other monitoring proceedings. Historical, no fresh alert.",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "BR",
+      "date": "2026-11-04",
+      "role": "Regulator",
+      "venue": "ANPD six-year activity report",
+      "title": "ANPD reports preventive Grok measures following inadequate response",
+      "summary": "ANPD investigated sexualized synthetic content depicting identifiable individuals including children. It and federal prosecutors and consumer authorities issued recommendations to X Brasil. Following insufficient responses, ANPD adopted preventive measures to strengthen technical and organizational controls against such generation.",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionais/balanco-anpd-6-anos.pdf/@@display-file/file",
+      "kind": "Statement",
+      "stage": "preventive measures reported",
+      "id": "BR-V58-ANPD6-GROK",
+      "historical_not_new": true,
+      "alert": false,
+      "source": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionais/balanco-anpd-6-anos.pdf/@@display-file/file",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionais/balanco-anpd-6-anos.pdf/@@display-file/file"
+      ],
+      "topic": "ANPD reports preventive Grok measures following inadequate response",
+      "issue": "ANPD reports preventive Grok measures following inadequate response",
+      "instrument": "",
+      "priority": true,
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "origin": "Historical review · direct official primary body; Retrospective report date, not date of investigation or preventive intervention. No fine or exact preventive measure specified in report. Historical, no fresh alert.",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "MX",
+      "date": "2026-03-09",
+      "role": "Government official",
+      "venue": "Presidential press conference",
+      "title": "Sheinbaum outlines proposed AI election labeling and removal",
+      "summary": "Sheinbaum said her electoral proposal would require prominent identification of AI-generated election imagery and allow platforms to take down unlabeled images at the request of INE or someone requesting removal. This was proposed, not enacted.",
+      "url": "https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-09-de-marzo-de-2026",
+      "kind": "Statement",
+      "stage": "proposal",
+      "id": "MX-V58-SHEINBAUM-MAR9",
+      "historical_not_new": true,
+      "alert": false,
+      "source": "https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-09-de-marzo-de-2026",
+      "citations": [
+        "https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-09-de-marzo-de-2026"
+      ],
+      "topic": "Sheinbaum outlines proposed AI election labeling and removal",
+      "issue": "Sheinbaum outlines proposed AI election labeling and removal",
+      "instrument": "",
+      "priority": true,
+      "speaker": "Claudia Sheinbaum Pardo",
+      "office": "President",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "origin": "Historical review · direct official primary body; Official stenographic press transcript, not the related flagged written legislative answer. Historical, no fresh alert.",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "MX",
+      "date": "2026-08-10",
+      "role": "Government official",
+      "venue": "Presidential press conference",
+      "title": "Sheinbaum addresses rejected election AI proposal and potential INE guidelines",
+      "summary": "Sheinbaum said the earlier electoral reform Plan A did not pass, the legislative window before elections had closed, and INE could consider guidelines. She continued to support clear labeling of AI-generated electoral material.",
+      "url": "https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-10-de-agosto-de-2026",
+      "kind": "Statement",
+      "stage": "status statement",
+      "id": "MX-V58-SHEINBAUM-AUG10",
+      "historical_not_new": true,
+      "alert": false,
+      "source": "https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-10-de-agosto-de-2026",
+      "citations": [
+        "https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-10-de-agosto-de-2026"
+      ],
+      "topic": "Sheinbaum addresses rejected election AI proposal and potential INE guidelines",
+      "issue": "Sheinbaum addresses rejected election AI proposal and potential INE guidelines",
+      "instrument": "",
+      "priority": true,
+      "speaker": "Claudia Sheinbaum Pardo",
+      "office": "President",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "origin": "Historical review · direct official primary body; Official stenographic press transcript, not the related flagged written legislative answer. Historical, no fresh alert.",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "MX",
+      "date": "2026-09-03",
+      "role": "Regulator",
+      "venue": "INE General Council",
+      "title": "INE child election guidelines prohibit false synthetic participation",
+      "summary": "INE/CG527/2026 bans simulation of identifiable children’s participation in political events they did not attend using AI or equivalent technology. Identifiable synthetic or altered images, voice and other identifiers generally require guardian consent, and direct AI representations must satisfy digital transparency, technical traceability and identity safeguards.",
+      "url": "https://dof.gob.mx/2026/INE/CGext202609_03_ap_08.pdf",
+      "kind": "Guidance",
+      "stage": "adopted",
+      "id": "MX-V58-INE-CG527",
+      "historical_not_new": true,
+      "alert": false,
+      "source": "https://dof.gob.mx/2026/INE/CGext202609_03_ap_08.pdf",
+      "citations": [
+        "https://dof.gob.mx/2026/INE/CGext202609_03_ap_08.pdf"
+      ],
+      "topic": "INE child election guidelines prohibit false synthetic participation",
+      "issue": "INE child election guidelines prohibit false synthetic participation",
+      "instrument": "",
+      "priority": true,
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "origin": "Historical review · direct official primary body; General Council approval date; applies to specified political/electoral actors and related persons, not a general platform duty. Effective timing not claimed. Corroborating release: https://centralelectoral.ine.mx/2026/09/03/aprueba-ine-nuevos-lineamientos-para-proteger-los-derechos-de-ninas-ninos-y-adolescentes-en-materia-politico-electoral/ Historical, no fresh alert.",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "MX",
+      "date": "2026-07-30",
+      "role": "Regulator",
+      "venue": "INE General Council",
+      "title": "INE approves voluntary news guidelines for AI-generated election material",
+      "summary": "INE’s voluntary guidance for electoral news coverage recommends disclosure of realistic AI-altered material, fact checking, human supervision and identification of AI presenters. It applies as recommendations to news organizations covering elections, not legally binding general platform duties.",
+      "url": "https://ine.mx/wp-content/uploads/2026/07/Lineamientos-1.pdf",
+      "kind": "Guidance",
+      "stage": "voluntary guidance",
+      "id": "MX-V58-INE-MEDIA-GUIDANCE",
+      "historical_not_new": true,
+      "alert": false,
+      "source": "https://ine.mx/wp-content/uploads/2026/07/Lineamientos-1.pdf",
+      "citations": [
+        "https://ine.mx/wp-content/uploads/2026/07/Lineamientos-1.pdf"
+      ],
+      "topic": "INE approves voluntary news guidelines for AI-generated election material",
+      "issue": "INE approves voluntary news guidelines for AI-generated election material",
+      "instrument": "",
+      "priority": true,
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "origin": "Historical review · direct official primary body; July30 Council approval corroborated by government release/indexed transcript. Historical, no fresh alert.",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "id": "P58-NP-MOWCSC-20260512-CHILD-POLICY-ONLINE-PLAN",
+      "market": "NP",
+      "date": "2026-05-12",
+      "title": "Nepal · National children’s policy action plan targets online safety",
+      "summary": "Nepal’s published children’s policy action plan calls for an online child-safety procedure by BS 2083 and internet-provider accountability measures by BS 2085, with continuous monitoring and engagement involving police, child rights council, telecom regulator, internet providers and social networks. This is an implementation plan, not a new law.",
+      "stage": "Government policy implementation plan",
+      "topic": "Online child safety",
+      "issue": "Online child safety",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://mowcsc.gov.np/content/324/balalika-niti-karyayojana/",
+      "url": "https://mowcsc.gov.np/content/324/balalika-niti-karyayojana/",
+      "citations": [
+        "https://mowcsc.gov.np/content/324/balalika-niti-karyayojana/"
+      ],
+      "role": "Government ministry",
+      "venue": "Government / regulator",
+      "span": "Original signed 36-page PDF, PDF pp8 and 27 (printed pp7 and 26), rows5,58,59; p18 row33. Landing published 2083 Baisakh29 (May12 2026).",
+      "kind": "Statement",
+      "priority": false,
+      "origin": "Historical review · official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Government ministry",
+      "instrument": ""
+    },
+    {
+      "id": "P58-NP-NWC-20260814-ONLINE-HARASSMENT",
+      "market": "NP",
+      "date": "2026-08-14",
+      "title": "Nepal National Women Commission · Calls for action against online harassment",
+      "summary": "The National Women Commission called for effective monitoring, investigation and legal action against false and defamatory social media posts targeting women and harassment of family members, while protecting press freedom and human rights. The notice did not establish new platform obligations.",
+      "stage": "Statutory commission public statement",
+      "topic": "Technology-facilitated gender-based violence",
+      "issue": "Technology-facilitated gender-based violence",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://www.nwc.gov.np/content/22/attention/",
+      "url": "https://www.nwc.gov.np/content/22/attention/",
+      "citations": [
+        "https://www.nwc.gov.np/content/22/attention/"
+      ],
+      "role": "Independent statutory commission",
+      "venue": "Government / regulator",
+      "span": "Signed notice dated BS2083 Shrawan29 (August14 2026).",
+      "kind": "Statement",
+      "priority": false,
+      "origin": "Historical review · official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Independent statutory commission",
+      "instrument": ""
+    },
+    {
+      "id": "P58-PK-MOITT-20261012-SAFE-SCROLL",
+      "market": "PK",
+      "date": "2026-10-12",
+      "title": "Shaza Fatima Khawaja · Platform responsibility for age verification",
+      "summary": "At Safe Scroll, Minister Khawaja called for limits on children’s screen time, platform responsibility for age verification and AI-based content monitoring, international action, and parental digital consent protections. She warned against blanket platform shutdowns because of children’s educational needs. These are policy positions, not new requirements.",
+      "stage": "Ministerial policy position reported by state media",
+      "topic": "Children’s online safety",
+      "issue": "Children’s online safety",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://www.app.com.pk/national/shaza-calls-for-global-laws-to-protect-children-from-online-threats/",
+      "url": "https://www.app.com.pk/national/shaza-calls-for-global-laws-to-protect-children-from-online-threats/",
+      "citations": [
+        "https://www.app.com.pk/national/shaza-calls-for-global-laws-to-protect-children-from-online-threats/"
+      ],
+      "role": "Federal Minister for IT and Telecommunications",
+      "venue": "Government / regulator",
+      "span": "APP October12 report, full indexed text.",
+      "kind": "Statement",
+      "priority": false,
+      "origin": "Historical review · official state-media indexed body; direct original unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Shaza Fatima Khawaja",
+      "office": "Federal Minister for IT and Telecommunications",
+      "instrument": ""
+    },
+    {
+      "id": "P58-PK-MOIB-20261031-AWARENESS-COUNCIL",
+      "market": "PK",
+      "date": "2026-10-31",
+      "title": "Attaullah Tarar · Proposes national social media awareness council",
+      "summary": "Minister Tarar proposed a National Cybersecurity and Social Media Awareness Council including federal and provincial bodies. He called for digital literacy throughout education curricula and organizational digital literacy cells. The council was a proposal, not an established regulator or a new platform requirement.",
+      "stage": "Ministerial initiative proposal reported by state media",
+      "topic": "Digital literacy",
+      "issue": "Digital literacy",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://www.radio.gov.pk/31-10-2026/attaullah-proposes-establishment-of-national-cybersecurity-social-media-awareness-council",
+      "url": "https://www.radio.gov.pk/31-10-2026/attaullah-proposes-establishment-of-national-cybersecurity-social-media-awareness-council",
+      "citations": [
+        "https://www.radio.gov.pk/31-10-2026/attaullah-proposes-establishment-of-national-cybersecurity-social-media-awareness-council"
+      ],
+      "role": "Federal Minister for Information and Broadcasting",
+      "venue": "Government / regulator",
+      "span": "Official Radio Pakistan October31 rendered lines 19–35.",
+      "kind": "Statement",
+      "priority": false,
+      "origin": "Historical review · official state-media indexed body; direct original unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Attaullah Tarar",
+      "office": "Federal Minister for Information and Broadcasting",
+      "instrument": ""
+    },
+    {
+      "id": "P58-PK-PTA-20260820-GOOGLE-MOU",
+      "market": "PK",
+      "date": "2026-08-20",
+      "title": "Pakistan PTA and Google · Online safety partnership",
+      "summary": "PTA and Google signed a child online-safety memorandum providing for localized safety resources in English and local languages, training in educational institutions, and nationwide outreach for children, caregivers, educators and parents. This was a partnership, not a new statutory obligation.",
+      "stage": "Regulator–industry memorandum reported by state media",
+      "topic": "Child online safety",
+      "issue": "Child online safety",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://www.app.com.pk/national/pta-google-mou-signing-to-strengthen-child-online-safety-in-pakistan/",
+      "url": "https://www.app.com.pk/national/pta-google-mou-signing-to-strengthen-child-online-safety-in-pakistan/",
+      "citations": [
+        "https://www.app.com.pk/national/pta-google-mou-signing-to-strengthen-child-online-safety-in-pakistan/"
+      ],
+      "role": "Telecommunications regulator",
+      "venue": "Government / regulator",
+      "span": "APP dated state-news report, indexed complete text.",
+      "kind": "Statement",
+      "priority": false,
+      "origin": "Historical review · official state-media indexed body; direct original unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Telecommunications regulator",
+      "instrument": ""
+    },
+    {
+      "id": "P58-PK-PTA-20260721-META-LOI",
+      "market": "PK",
+      "date": "2026-07-21",
+      "title": "Pakistan PTA and Meta · Online safety partnership",
+      "summary": "PTA and Meta signed a letter of intent on youth online safety and digital literacy, providing for capacity building, policy dialogue, public awareness, sharing practices, and engagement on content governance and regulatory compliance. No new statutory obligations were imposed.",
+      "stage": "Regulator–industry letter of intent reported by state media",
+      "topic": "Child online safety",
+      "issue": "Child online safety",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://www.app.com.pk/national/pta-meta-sign-loi-on-youth-online-safety/",
+      "url": "https://www.app.com.pk/national/pta-meta-sign-loi-on-youth-online-safety/",
+      "citations": [
+        "https://www.app.com.pk/national/pta-meta-sign-loi-on-youth-online-safety/"
+      ],
+      "role": "Telecommunications regulator",
+      "venue": "Government / regulator",
+      "span": "APP dated state-news report, indexed complete text.",
+      "kind": "Statement",
+      "priority": false,
+      "origin": "Historical review · official state-media indexed body; direct original unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Telecommunications regulator",
+      "instrument": ""
     }
   ],
   "politics": {
@@ -81615,6 +83388,311 @@
       "text": "ICO engaged Roblox, Dream Games, Hungry Studio, Microsoft, Playrix, Scopely and Supercell. Playrix began removing chat and committed to child-specific privacy information. Roblox reported extending parental controls to under-16s and removing their social-account linking. ICO identified remaining concerns; no formal gaming penalty announced.",
       "source": "https://cy.ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/children-s-code-strategy-progress-update-august-2026/our-work-with-mobile-gaming-services/",
       "basis": "Historical review · Verified publisher-authored rendered evidence; direct raw body unavailable for some or all sources"
+    },
+    "SG-RGOC-S681-2022-ENACTED": {
+      "text": "The Order establishes two class licences for specified interactive games of chance with a Singapore nexus. Free games have restrictions on listed mechanics and imagery. Type 2 covers qualifying nonmoney prizes for in-game use; operators must prevent readily convertible cash or value through operator or associate services.",
+      "source": "https://sso.agc.gov.sg/SL/GCA2022-S681-2022",
+      "basis": "Binding subordinate legislation; not blanket regulation of all video games. Type 2 can apply regardless of free or paid entitlement."
+    },
+    "SG-RGOC-MARKETPLACE-20250805": {
+      "text": "GRA proposed allowing Type 2 class licensees to operate player-to-player markets exchanging game prizes for money or equivalent. Operators could not buy back prizes, which must remain designed for game use. Consultation closed August 20, 2025. The January 1, 2027 consolidated Order remains unamended.",
+      "source": "https://www.gra.gov.sg/newsroom/past-announcements",
+      "basis": "Consultation closed; no final amendment on official consolidated timeline as of Jan1, 2027. Not a new 2027 event."
+    },
+    "SG-IMDA-OSAR-20250217": {
+      "text": "The first IMDA assessment tested Facebook, HardwareZone, Instagram, TikTok, X and YouTube against the social-media code, finding greater progress in general-user safety and accountability than in child-specific protection and report handling. IMDA called for improvements in proactive detection, child-appropriate safeguards and prompt user-report resolution.",
+      "source": "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/online-safety/online-safety-assessment-report-2024-designated-social-media-services.pdf",
+      "basis": "Initial assessment, not a penalty or named formal enforcement order. Report published Feb17 2025."
+    },
+    "SG-IMDA-X-CAUTION-20260331": {
+      "text": "IMDA reported 73 child sexual exploitation material cases linked to Singapore on X in 2025, versus 33 in 2024. It issued a Letter of Caution and required enhanced supervision, regular rectification updates and supporting evidence by June 30, 2026. No fine or access block announced.",
+      "source": "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/online-safety/2025/online-safety-assessment-report-designated-social-media-services.pdf",
+      "basis": "One named caution and ongoing supervision, not statutory financial penalty or block. Later parliamentary response references same action, not duplicate."
+    },
+    "SG-IMDA-TIKTOK-CAUTION-20260331": {
+      "text": "IMDA found 17 terrorism-content cases involving Singapore-based accounts on TikTok not proactively removed. It issued a Letter of Caution and placed TikTok under enhanced supervision, requiring regular progress updates and supporting evidence by June 30, 2026. TikTok accepted findings. No fine or block announced.",
+      "source": "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/online-safety/2025/online-safety-assessment-report-designated-social-media-services.pdf",
+      "basis": "Separate named Letter of Caution, not a monetary sanction. No harm count inferred beyond cited content cases."
+    },
+    "SG-IMDA-HARDWAREZONE-20260331": {
+      "text": "After repeated IMDA engagements over weak age-gating, HardwareZone introduced sgID-based age verification and content classifications in January 2026. IMDA preliminarily assessed the changes as meeting code requirements for limiting inappropriate child access, with effectiveness to be reviewed following June 30 reporting. Not a fine or ban.",
+      "source": "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/online-safety/2025/online-safety-assessment-report-designated-social-media-services.pdf",
+      "basis": "Platform-specific remediation and preliminary regulator assessment, not final certification. January implementation date approximate; March31 report is verified date."
+    },
+    "SG-IMDA-ADS-OSAR-20261024": {
+      "text": "IMDA tested over 7,000 apps across five designated stores: 65 harmful apps were removed and 24 misrated apps re-rated 18+ after notification. Findings included AI companion apps and gaming content. Age assurance generally worked, with limited Huawei and Microsoft gaps. No systemic code breaches or fines identified.",
+      "source": "https://www.imda.gov.sg/assets/2de487f8-9593-4b75-86bc-1aaa6c9fce08",
+      "basis": "App-store audit covers Apr–Dec 2025 reporting period. No named individual apps or child-specific aggregate; no new statutory cases."
+    },
+    "AU-IGA72-20260826": {
+      "text": "Act No.72 was assented to August 26. It establishes online wagering-advertising restrictions, opt-out safeguards, age-assurance privacy and infrastructure measures against illegal gambling. Most schedules commence January 1, 2027. Online games are included where qualifying services provide wagering ads; this is not a loot-box law.",
+      "source": "https://www.legislation.gov.au/C2026A00072/asmade/2026-08-26/text/original/epub/OEBPS/document_1/document_1.html",
+      "basis": "Official direct original; source reviewed."
+    },
+    "AU-IGA72-20270101": {
+      "text": "From January 1, covered online content services, including games and social media, cannot provide wagering advertising unless an exception applies. Triple-lock reasonable steps exclude under-18s, age-unconfirmed, unregistered and opted-out users; prominent opt-out controls are required. App distribution, search, DNS and ISP providers also face separate illegal-gambling prevention duties.",
+      "source": "https://www.legislation.gov.au/C2026A00072/asmade/2026-08-26/text/original/epub/OEBPS/document_1/document_1.html",
+      "basis": "Official direct original; source reviewed."
+    },
+    "AU-ACMA-20261112-TRIPLELOCK": {
+      "text": "ACMA guidance describes the reasonable-step exception for providers that choose to carry wagering ads. Service-specific opt-out must be ready January 1; the national register requires a separately proclaimed start. Providers should notify ACMA of use of the exception. Guidance is nonbinding and not proof of compliance.",
+      "source": "https://www.acma.gov.au/articles/2026-11/acma-publishes-initial-industry-guidance-triple-lock-exception-online-content-services",
+      "basis": "Official ACMA publisher rendered body; raw source HTTP403, not an original download."
+    },
+    "AU-ACMA-20261224-TRIPLELOCK-PROVIDERS": {
+      "text": "ACMA lists Snap, The Straight, Uber and Kayo as providers that indicated use of the wagering-advertising triple-lock exception before January 1. The list is self-reported and will be updated as ACMA receives information; it is not a regulator compliance finding or a list of all providers.",
+      "source": "https://www.acma.gov.au/providers-using-triple-lock-exception",
+      "basis": "Official ACMA publisher rendered body; raw source HTTP403, not an original download."
+    },
+    "AU-CCA64-20260706": {
+      "text": "Australia enacted a horizontal prohibition on commercial manipulation or unreasonable distortion of consumer decisions likely to cause detriment, including obstructive or pressuring digital interfaces. Transaction-fee disclosures and straightforward subscription exits are required. It starts July 1, 2027. Potential application to game monetization is fact-specific, not a loot-box ban.",
+      "source": "https://www.legislation.gov.au/C2026A00064/asmade/2026-07-02/text/original/epub/OEBPS/document_1/document_1.html",
+      "basis": "Official direct original; source reviewed."
+    },
+    "AU-ACCC-20250623-GAMING-DPSI": {
+      "text": "ACCC proposed clear disclosure of loot-box contents and odds, real-money-equivalent prices for purchases using bought virtual currency, and extra confirmation steps to reduce accidental or unauthorized spending. It also urged transparent game-license limitations. These are potential consumer-protection measures, not enacted obligations.",
+      "source": "https://www.accc.gov.au/about-us/publications/serial-publications/digital-platform-services-inquiry-2020-25-reports/digital-platform-services-inquiry-final-report-march-2025",
+      "basis": "Official direct original; source reviewed."
+    },
+    "AU-ACCC-20261126-CASS-AI-AGENTS": {
+      "text": "ACCC Chair said existing consumer law covers AI chatbot representations. She warned AI agents’ product recommendations may be affected by commercial relationships and sponsorship, and called for meaningful consumer control. The ACCC plans pre-commencement unfair-trading guidance consultation and a further AI market snapshot.",
+      "source": "https://www.accc.gov.au/about-us/news/speeches/opening-keynote-2026-accan-digital-services-summit",
+      "basis": "Official direct original; source reviewed."
+    },
+    "JP:V58:DIET:122115206X00820260514:75-76-Q": {
+      "text": "Yokoyama asked why the Justice Ministry established a review of civil liability for unauthorized use of voices and likenesses with generative AI, citing abusive image-editing concerns.",
+      "source": "https://kokkai.ndl.go.jp/txt/122115206X00820260514/75",
+      "basis": "Historical review · original official Diet API speaker-attributed body"
+    },
+    "JP:V58:DIET:122115206X00820260514:75-76-A": {
+      "text": "Justice Minister Hiraguchi cited repeated unauthorized uses and uncertainty around the boundaries of publicity rights. The ministry established a review to clarify how existing civil tort law applies, instructing Vice Minister Mitani to lead it.",
+      "source": "https://kokkai.ndl.go.jp/txt/122115206X00820260514/76",
+      "basis": "Historical review · original official Diet API speaker-attributed body"
+    },
+    "JP:V58:DIET:122115206X00820260514:81-82-Q": {
+      "text": "Yokoyama asked how AI voice replication and commercially valuable names or voices interact with constitutional freedom of expression.",
+      "source": "https://kokkai.ndl.go.jp/txt/122115206X00820260514/81",
+      "basis": "Historical review · original official Diet API speaker-attributed body"
+    },
+    "JP:V58:DIET:122115206X00820260514:81-82-A": {
+      "text": "Justice Vice Minister Mitani said personal voices could fall within publicity-right protection, a view broadly shared by the review group. Legitimate reporting and creative uses may be permissible; not every use constitutes infringement.",
+      "source": "https://kokkai.ndl.go.jp/txt/122115206X00820260514/82",
+      "basis": "Historical review · original official Diet API speaker-attributed body"
+    },
+    "JP:V58:DIET:122115206X00820260514:83-84-Q": {
+      "text": "Yokoyama asked how METI’s April 9 civil liability guidance differs from the Justice Ministry’s new review of unauthorized voice and likeness use.",
+      "source": "https://kokkai.ndl.go.jp/txt/122115206X00820260514/83",
+      "basis": "Historical review · original official Diet API speaker-attributed body"
+    },
+    "JP:V58:DIET:122115206X00820260514:83-84-A": {
+      "text": "Justice Vice Minister Mitani said METI considers hypothetical AI-related accidents across development, provision and use; the Justice Ministry’s work focuses particularly on use-stage AI-generated voice and likeness infringements, publicity rights and the scope of damages claims.",
+      "source": "https://kokkai.ndl.go.jp/txt/122115206X00820260514/84",
+      "basis": "Historical review · original official Diet API speaker-attributed body"
+    },
+    "JP:V58:DIET:121904260X00620251128:16-17-Q": {
+      "text": "Ichiki asked when the Health Ministry’s national internet and gaming use/lifestyle survey would be published, in the context of gaming dependency.",
+      "source": "https://kokkai.ndl.go.jp/txt/121904260X00620251128/16",
+      "basis": "Historical review · original official Diet API speaker-attributed body"
+    },
+    "JP:V58:DIET:121904260X00620251128:16-17-A": {
+      "text": "Health Ministry official Nomura said questionnaires and online response instructions were mailed to 9,000 people in January–February 2025. Results were being analyzed; no specific publication date was available on November 28, with publication intended once finalized.",
+      "source": "https://kokkai.ndl.go.jp/txt/121904260X00620251128/17",
+      "basis": "Historical review · original official Diet API speaker-attributed body"
+    },
+    "KR-KFTC-KOG-20250414": {
+      "text": "KFTC imposed a corrective order and KRW36 million surcharge on KOG for misleading Grand Chase Classic players about random-item mechanics. Items could not be obtained before a 3,840-point threshold. The omission breached E-Commerce Consumer Protection Act Article 21(1)(1).",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156683960",
+      "basis": "Historical review · direct original KFTC 15-page PDF and Korea policy briefing"
+    },
+    "PL-SEJM-7348-Q": {
+      "text": "The three MPs asked whether Poland would classify loot boxes as gambling, monitor video games and third-party websites for mechanisms involving minors, enforce age verification, and prevent tax avoidance.",
+      "source": "https://api.sejm.gov.pl/sejm/term10/interpellations/7348/body",
+      "basis": "Direct official original source; joint named MPs"
+    },
+    "PL-SEJM-7348-A": {
+      "text": "Neneman confirmed no gambling-law amendment was then underway. Authorities monitor websites offering virtual-item boxes and block domains combining sales with games meeting the statutory gambling definition. Existing licensed online gambling requires age verification; this is not a blanket loot-box ban.",
+      "source": "https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTDDDJPZ/i07348-o1.pdf",
+      "basis": "Direct official original source"
+    },
+    "PL-SEJM-7349-Q": {
+      "text": "The same MPs asked the education ministry about digital-gambling awareness, health education curricula, school workshops, teacher training and cross-ministry action to protect children from loot boxes.",
+      "source": "https://api.sejm.gov.pl/sejm/term10/interpellations/7349/body",
+      "basis": "Direct official original source; joint named MPs"
+    },
+    "PL-SEJM-7349-A": {
+      "text": "Lubnauer acknowledged serious loot-box risks and favored stricter age checks in social games with gambling elements, even virtual currency. Existing digital education policies emphasize addiction prevention, digital hygiene, teacher and parent training, and evaluated prevention programmes. No new gaming-provider duty was announced.",
+      "source": "https://api.sejm.gov.pl/sejm/term10/interpellations/7349/reply/DDMJYQ/body",
+      "basis": "Direct official original source"
+    },
+    "PL-SEJM-15447-Q": {
+      "text": "Stożek asked about current loot-box and gold-farming monitoring, whether to classify loot boxes explicitly as gambling, age verification, cross-EU cooperation and a legislative timetable.",
+      "source": "https://api.sejm.gov.pl/sejm/term10/interpellations/15447/body",
+      "basis": "Direct official original source"
+    },
+    "PL-SEJM-15447-A": {
+      "text": "Neneman reported over 53,000 illegal gambling domains blocked overall, including sites combining loot-box sales with statutory gambling. No work was underway to add gambling categories; actual mechanics determine legal classification. Existing gambling age checks do not automatically apply to video-game platforms.",
+      "source": "https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTDRZKMU/i15447-o1.pdf",
+      "basis": "Direct official original source"
+    },
+    "PL-RPD-20260913-LOOTBOX": {
+      "text": "Ombudsman Monika Horna-Cieślak asked the Finance Ministry for the results of cross-ministry loot-box analysis and whether legislation is planned. She warned the closed statutory gambling catalogue may leave gambling-like mechanics outside safeguards for minors.",
+      "source": "https://brpd.gov.pl/2026/09/13/rpd-apeluje-do-mf-w-sprawie-cyfrowego-hazardu-dzieci-i-mlodziezy/",
+      "basis": "Direct official original source"
+    },
+    "PL-MF-20260928-LOOTBOX": {
+      "text": "The Finance Ministry told the Ombudsman no work was underway to add gambling categories. It supported considering clearer loot-box costs and mechanics, limits on manipulative design, unwanted spending prevention, age verification and parental controls through consumer and child-safety policy, preferably EU-wide.",
+      "source": "https://brpd.gov.pl/2026/09/28/lootboxy-i-cyfrowy-hazard-ministerstwo-finansow-odpowiada-rpd/",
+      "basis": "Direct official original source; official Ombudsman publication reports Ministry letter, original signed letter not linked"
+    },
+    "PL-UOKIK-20260713-GAMING-CREATORS": {
+      "text": "UOKiK opened proceedings against two gaming creators behind Wojan and Palion channels over alleged direct pressure on children to purchase merchandise, embedded in Minecraft-themed content. Potential fines reach 10% of turnover and PLN2 million for a Wojan Group manager. No finding or penalty yet.",
+      "source": "https://www.uokik.gov.pl/public/presja-zakupowa-na-dzieci-zarzuty-dla-dwoch-influencerow-youtubowych",
+      "basis": "Direct official original source; proceedings concern creators, not Minecraft developer or platform sanction"
+    },
+    "SE-SKIN-YOMOLY-20251027": {
+      "text": "Spelinspektionen prohibited Yomoly Ltd from offering unlicensed gambling to Sweden, effective immediately (case 25Si1995). It identified gambling involving transferable video-game cosmetic items and Swedish-facing registration and payment options and streamer marketing. This is a third-party gambling prohibition, not a ban on any game or developer.",
+      "source": "https://www.spelinspektionen.se/globalassets/dokument/tillsynsbeslut/forbud/yomoly-ltd-forbud-att-tillhandahalla-spel-2025-10-27.pdf",
+      "basis": "Direct official original source; gaming-adjacent gambling only; no game developer restriction, fine or map change"
+    },
+    "SE-SKIN-MAKE-20251216": {
+      "text": "Spelinspektionen prohibited Make It Holdings Limited from offering unlicensed gambling to Sweden, effective immediately (case 25Si2409). It identified gambling involving transferable video-game cosmetic items and Swedish customer support, payment options and creator marketing. This is a third-party gambling prohibition, not a ban on any game or developer.",
+      "source": "https://www.spelinspektionen.se/globalassets/dokument/tillsynsbeslut/forbud/make-it-holdings-limited-forbud-att-tillhandahalla-spel-2025-12-16.pdf",
+      "basis": "Direct official original source; gaming-adjacent gambling only; no game developer restriction, fine or map change"
+    },
+    "SE-SKIN-RUST-20260427": {
+      "text": "Spelinspektionen prohibited Rust Clash Entertainment Ltd from offering unlicensed gambling to Sweden, effective immediately (case 26Si683). It identified gambling involving transferable video-game cosmetic items and Swedish-language information, registration and marketing. This is a third-party gambling prohibition, not a ban on any game or developer.",
+      "source": "https://www.spelinspektionen.se/globalassets/dokument/tillsynsbeslut/forbud/rust-clash-entertainment-ltd-forbud-att-tillhandahalla-spel-2026-04-27.pdf",
+      "basis": "Direct official original source; gaming-adjacent gambling only; no game developer restriction, fine or map change"
+    },
+    "SE-SKIN-GEMIFY-20261214": {
+      "text": "Spelinspektionen prohibited Gemify Labs Belize Ltd from offering unlicensed gambling to Sweden, effective immediately (case 26Si2924). It identified gambling involving transferable video-game cosmetic items and SEK deposits, Swedish imagery and affiliate marketing. This is a third-party gambling prohibition, not a ban on any game or developer.",
+      "source": "https://www.spelinspektionen.se/globalassets/dokument/tillsynsbeslut/forbud/gemify-labs-belize-ltd-forbud-att-tillhandahalla-spel-2026-12-14.pdf",
+      "basis": "Direct official original source; gaming-adjacent gambling only; no game developer restriction, fine or map change"
+    },
+    "GB-OFCOM-20260928-GAMING-CATEGORIES": {
+      "text": "Ofcom’s updated register identifies Roblox as Category 1; Fortnite, Steam and Xbox Network are Category 2B regulated gaming services. Additional Online Safety Act duties apply by category. ChatGPT Search is Category 2A only for search functionality, not the entire chatbot. Not an enforcement finding.",
+      "source": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/register-of-categorised-services-and-list-emerging-category-1-services?language=en",
+      "basis": "Direct official original source; June publication, Sept update; no assertion these were newly classified on Sept28"
+    },
+    "EU-PEGI-20260319-INTERACTIVE-CRITERIA": {
+      "text": "The Commission’s Better Internet for Kids portal reported PEGI’s industry ratings update from June: time or quantity-limited offers PEGI 12, paid random items normally PEGI 16, unrestricted communication PEGI 18, and penalties for missing play sessions PEGI 12. These are rating standards, not statutory access bans.",
+      "source": "https://ec.europa.eu/newsroom/betterinternet/items/928636/en",
+      "basis": "Direct official original source; official Commission publication about PEGI; no statutory enforcement"
+    },
+    "SE-SPEL-20250131-YOUTH-GAMBLING": {
+      "text": "Spelinspektionen reported to government that gambling among minors was rising and identified video-game loot boxes and skin gambling among contributing market factors, alongside social media promotion and casino streaming. Risky gambling increased among underage boys since 2019. The report imposed no new operator obligations.",
+      "source": "https://www.spelinspektionen.se/nyhetsarkiv/spel-bland-minderariga-okar/",
+      "basis": "Direct official original source; official report announcement, no causation or individual sanction asserted"
+    },
+    "VN:PHUTHO:20260813:V58:GAMING-LICENSING": {
+      "text": "Police reported four individual cases of unlicensed online game services and virtual-item trading, totaling nearly VND117 million in administrative fines. Four Zalo groups and one Facebook group promoting unlicensed games were disabled. No platform-company penalty or outcome of a further referral was reported.",
+      "source": "https://congan.phutho.gov.vn/article/Xu-ly-nghiem-vi-pham-trong-linh-vuc-tro-choi-dien-31227-9",
+      "basis": "Historical review · direct official original body; Reporting date, not individual action dates. Aggregate case report only. Do not create four separate case records or misattribute fines to Zalo/Facebook."
+    },
+    "VN:NA:20260420:V58:TRUC-GAMING-TAX-PLAYTIME": {
+      "text": "The deputy opposed blanket tax incentives for online games and proposed limiting benefits to educational or Vietnamese historical and cultural projects, with mandatory technical playtime controls to prevent youth addiction. This was a proposal during draft-resolution debate, not adopted legislation.",
+      "source": "https://phuongbenthanh.gov.vn/dua-tphcm-tro-thanh-trung-tam-phat-trien-cong-nghiep-van-hoa-cua-ca-nuoc/",
+      "basis": "Historical review · direct official original body; Government-hosted media republication, not official debate transcript. Distinct named intervention from same debate: Kiên, Hạnh and Vân already captured."
+    },
+    "ID:KOMDIGI:20260330:V58:TUNAS-SUMMONS-WARNINGS": {
+      "text": "Komdigi summoned Google and Meta for PP TUNAS child-account compliance examinations and issued warning letters to TikTok and Roblox. The ministry signaled further examinations absent significant improvement and praised Bigo Live and X for age verification and under-16 account deactivation. No fine or block was announced.",
+      "source": "https://portal.katingankab.go.id/berita/read/kemkomdigi-panggil-google-dan-meta-soal-kepatuhan-pp-tunas",
+      "basis": "Historical review · direct official original body; County government ministry report; national press-release page indexed but inaccessible. Grouped single source event, distinguish formal warning from examination summons and sanction. Earlier than Apr9 Google warning and later Roblox commitments."
+    },
+    "ID:KOMDIGI:20260409:V58:META-MINIMUM-AGE": {
+      "text": "After examination, Komdigi stated Meta had formally changed its Instagram, Facebook and Threads community guidelines to age 16. The ministry also called for platform risk-profile self-assessment reports within three months. This does not establish complete implementation or closure of Meta’s compliance file.",
+      "source": "https://dinkominfotik.bangka.go.id/node/2413",
+      "basis": "Historical review · direct official original body; Official Bangka government republication explicitly credits ministry press release. Date Apr9 official press conference (publication Apr10). Google/YouTube warning same conference already public separately; not repeated here."
+    },
+    "BR-V58-BLOODSTRIKE-2676": {
+      "text": "The classification authority partly granted a review of NetEase’s Blood Strike, assigning NR16 rather than the requested NR14. It cited sustained engagement, violence, unprotected direct communications and purchases; the title must display the assigned rating and descriptors within five days.",
+      "source": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/autorizacao-de-residencia-laboral-1/diario-oficial-da-uniao/2026-cgil/DOU236.pdf#page=1",
+      "basis": "Historical review · direct official primary body; Classification decision, not a fine, platform ban or universal age-access ban. Publication date used; previous classification not specified. Historical, no fresh alert."
+    },
+    "BR-V58-GTIGAMES-FINAL": {
+      "text": "The working group recommends child rights, safety and privacy by design, proportionate age assurance with data minimization, and developer/distributor risk assessment and mitigation for interaction, monetization and recommender risks. It suggests voluntary good-practice assessment could inform eligibility or evaluation for public funding.",
+      "source": "https://www.gov.br/cultura/pt-br/centrais-de-conteudo/publicacoes/game-e-cultura-relatorio-final/D_Gamecultura_Relatrio_26.101.pdf",
+      "basis": "Historical review · direct official primary body; Report is not binding regulation. Publication date stated on indexed official landing; report original retrieved directly. Historical, no fresh alert."
+    },
+    "BR-V58-GTIGAMES-MIOLA": {
+      "text": "Miola described the ECA Digital prohibition on paid random rewards for minors, parental supervision, prevention of manipulative design, online contact safeguards, and consultations on risk and age assessments. He stressed harmonizing gaming legislation with data protection and child protection.",
+      "source": "https://www.gov.br/cultura/pt-br/centrais-de-conteudo/publicacoes/game-e-cultura-relatorio-final/D_Gamecultura_Relatrio_26.101.pdf",
+      "basis": "Historical review · direct official primary body; Ministry report’s official meeting minutes, not a verbatim transcript; date of meeting, not report publication. Historical, no fresh alert."
+    },
+    "BR-V58-GTIGAMES-NEPOMUCENO": {
+      "text": "Nepomuceno distinguished inappropriate content ratings and parental tools from legally prohibited content and access controls. He described classification factors extending beyond content to chats, sharing, geolocation, purchases, wagers, loot boxes, recommendations, AI and design.",
+      "source": "https://www.gov.br/cultura/pt-br/centrais-de-conteudo/publicacoes/game-e-cultura-relatorio-final/D_Gamecultura_Relatrio_26.101.pdf",
+      "basis": "Historical review · direct official primary body; Official meeting minutes, not verbatim transcript. Historical, no fresh alert."
+    },
+    "BR-V58-GTIGAMES-CONTRI": {
+      "text": "Contri said games were not specifically on the regulatory agenda at the June meeting, but were covered by cross-sector ECA Digital measures. ANPD requested information from app stores and operating systems about age signals. She indicated the regulatory superintendence had not yet undertaken sector-specific gaming actions.",
+      "source": "https://www.gov.br/cultura/pt-br/centrais-de-conteudo/publicacoes/game-e-cultura-relatorio-final/D_Gamecultura_Relatrio_26.101.pdf",
+      "basis": "Historical review · direct official primary body; Historical position as at June10; do not treat as current agenda or imply no later action. Historical, no fresh alert."
+    },
+    "BR-V58-ANPD6-PINTEREST": {
+      "text": "ANPD’s activity report discloses an ongoing supervisory investigation into the exposure of identity documents containing Brazilian and foreign users’ personal data on Pinterest, including children’s data. It does not state a finding, penalty or investigation start date.",
+      "source": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionais/balanco-anpd-6-anos.pdf/@@display-file/file",
+      "basis": "Historical review · direct official primary body; Publication date of retrospective original report, not investigation opening. Do not count as a fine. Historical, no fresh alert."
+    },
+    "BR-V58-ANPD6-AGE": {
+      "text": "ANPD reports case 00261.002786/2026-76 monitoring 18 entities’ plans under Decree 12.880/2026 and ECA Digital, especially age-assurance mechanisms and measures preventing children accessing inappropriate, unsuitable or prohibited content, products or services.",
+      "source": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionais/balanco-anpd-6-anos.pdf/@@display-file/file",
+      "basis": "Historical review · direct official primary body; Report publication date, not opening date. Distinct process; do not sum entity counts with other monitoring proceedings. Historical, no fresh alert."
+    },
+    "BR-V58-ANPD6-GROK": {
+      "text": "ANPD investigated sexualized synthetic content depicting identifiable individuals including children. It and federal prosecutors and consumer authorities issued recommendations to X Brasil. Following insufficient responses, ANPD adopted preventive measures to strengthen technical and organizational controls against such generation.",
+      "source": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionais/balanco-anpd-6-anos.pdf/@@display-file/file",
+      "basis": "Historical review · direct official primary body; Retrospective report date, not date of investigation or preventive intervention. No fine or exact preventive measure specified in report. Historical, no fresh alert."
+    },
+    "MX-V58-SHEINBAUM-MAR9": {
+      "text": "Sheinbaum said her electoral proposal would require prominent identification of AI-generated election imagery and allow platforms to take down unlabeled images at the request of INE or someone requesting removal. This was proposed, not enacted.",
+      "source": "https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-09-de-marzo-de-2026",
+      "basis": "Historical review · direct official primary body; Official stenographic press transcript, not the related flagged written legislative answer. Historical, no fresh alert."
+    },
+    "MX-V58-SHEINBAUM-AUG10": {
+      "text": "Sheinbaum said the earlier electoral reform Plan A did not pass, the legislative window before elections had closed, and INE could consider guidelines. She continued to support clear labeling of AI-generated electoral material.",
+      "source": "https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-10-de-agosto-de-2026",
+      "basis": "Historical review · direct official primary body; Official stenographic press transcript, not the related flagged written legislative answer. Historical, no fresh alert."
+    },
+    "MX-V58-INE-CG527": {
+      "text": "INE/CG527/2026 bans simulation of identifiable children’s participation in political events they did not attend using AI or equivalent technology. Identifiable synthetic or altered images, voice and other identifiers generally require guardian consent, and direct AI representations must satisfy digital transparency, technical traceability and identity safeguards.",
+      "source": "https://dof.gob.mx/2026/INE/CGext202609_03_ap_08.pdf",
+      "basis": "Historical review · direct official primary body; General Council approval date; applies to specified political/electoral actors and related persons, not a general platform duty. Effective timing not claimed. Corroborating release: https://centralelectoral.ine.mx/2026/09/03/aprueba-ine-nuevos-lineamientos-para-proteger-los-derechos-de-ninas-ninos-y-adolescentes-en-materia-politico-electoral/ Historical, no fresh alert."
+    },
+    "MX-V58-INE-MEDIA-GUIDANCE": {
+      "text": "INE’s voluntary guidance for electoral news coverage recommends disclosure of realistic AI-altered material, fact checking, human supervision and identification of AI presenters. It applies as recommendations to news organizations covering elections, not legally binding general platform duties.",
+      "source": "https://ine.mx/wp-content/uploads/2026/07/Lineamientos-1.pdf",
+      "basis": "Historical review · direct official primary body; July30 Council approval corroborated by government release/indexed transcript. Historical, no fresh alert."
+    },
+    "P58-NP-MOWCSC-20260512-CHILD-POLICY-ONLINE-PLAN": {
+      "text": "Nepal’s published children’s policy action plan calls for an online child-safety procedure by BS 2083 and internet-provider accountability measures by BS 2085, with continuous monitoring and engagement involving police, child rights council, telecom regulator, internet providers and social networks. This is an implementation plan, not a new law.",
+      "source": "https://mowcsc.gov.np/content/324/balalika-niti-karyayojana/",
+      "basis": "Historical review · official original body"
+    },
+    "P58-NP-NWC-20260814-ONLINE-HARASSMENT": {
+      "text": "The National Women Commission called for effective monitoring, investigation and legal action against false and defamatory social media posts targeting women and harassment of family members, while protecting press freedom and human rights. The notice did not establish new platform obligations.",
+      "source": "https://www.nwc.gov.np/content/22/attention/",
+      "basis": "Historical review · official original body"
+    },
+    "P58-PK-MOITT-20261012-SAFE-SCROLL": {
+      "text": "At Safe Scroll, Minister Khawaja called for limits on children’s screen time, platform responsibility for age verification and AI-based content monitoring, international action, and parental digital consent protections. She warned against blanket platform shutdowns because of children’s educational needs. These are policy positions, not new requirements.",
+      "source": "https://www.app.com.pk/national/shaza-calls-for-global-laws-to-protect-children-from-online-threats/",
+      "basis": "Historical review · official state-media indexed body; direct original unavailable"
+    },
+    "P58-PK-MOIB-20261031-AWARENESS-COUNCIL": {
+      "text": "Minister Tarar proposed a National Cybersecurity and Social Media Awareness Council including federal and provincial bodies. He called for digital literacy throughout education curricula and organizational digital literacy cells. The council was a proposal, not an established regulator or a new platform requirement.",
+      "source": "https://www.radio.gov.pk/31-10-2026/attaullah-proposes-establishment-of-national-cybersecurity-social-media-awareness-council",
+      "basis": "Historical review · official state-media indexed body; direct original unavailable"
+    },
+    "P58-PK-PTA-20260820-GOOGLE-MOU": {
+      "text": "PTA and Google signed a child online-safety memorandum providing for localized safety resources in English and local languages, training in educational institutions, and nationwide outreach for children, caregivers, educators and parents. This was a partnership, not a new statutory obligation.",
+      "source": "https://www.app.com.pk/national/pta-google-mou-signing-to-strengthen-child-online-safety-in-pakistan/",
+      "basis": "Historical review · official state-media indexed body; direct original unavailable"
+    },
+    "P58-PK-PTA-20260721-META-LOI": {
+      "text": "PTA and Meta signed a letter of intent on youth online safety and digital literacy, providing for capacity building, policy dialogue, public awareness, sharing practices, and engagement on content governance and regulatory compliance. No new statutory obligations were imposed.",
+      "source": "https://www.app.com.pk/national/pta-meta-sign-loi-on-youth-online-safety/",
+      "basis": "Historical review · official state-media indexed body; direct original unavailable"
     }
   },
   "links": {
@@ -83630,6 +85708,27 @@
     ],
     "P57-NA-2026-01-19-Q79-A": [
       "P57-NA-2026-01-19-Q79-Q"
+    ],
+    "JP:V58:DIET:122115206X00820260514:75-76-A": [
+      "JP:V58:DIET:122115206X00820260514:75-76-Q"
+    ],
+    "JP:V58:DIET:122115206X00820260514:81-82-A": [
+      "JP:V58:DIET:122115206X00820260514:81-82-Q"
+    ],
+    "JP:V58:DIET:122115206X00820260514:83-84-A": [
+      "JP:V58:DIET:122115206X00820260514:83-84-Q"
+    ],
+    "JP:V58:DIET:121904260X00620251128:16-17-A": [
+      "JP:V58:DIET:121904260X00620251128:16-17-Q"
+    ],
+    "PL-SEJM-7348-A": [
+      "PL-SEJM-7348-Q"
+    ],
+    "PL-SEJM-7349-A": [
+      "PL-SEJM-7349-Q"
+    ],
+    "PL-SEJM-15447-A": [
+      "PL-SEJM-15447-Q"
     ]
   }
 }
