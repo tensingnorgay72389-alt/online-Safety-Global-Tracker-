@@ -67919,6 +67919,1871 @@
       "priority": true,
       "issue": "Child online protection and creator accountability",
       "span": "Instruction 005, points 1–7; official announced title and signed/stamped full media-hosted facsimile"
+    },
+    {
+      "id": "P57-AE-MOI-20260211-LAB-GAME",
+      "market": "AE",
+      "date": "2026-02-11",
+      "title": "Innovation Lab participants: Gaming policy and child-directed advertising",
+      "role": "Multi-stakeholder workshop",
+      "venue": "Ministry of Interior / Khalifa Empowerment Program",
+      "summary": "Participants recommended studying regulatory provisions for electronic games to protect youth-oriented content, carefully targeting child-directed advertising and choosing age-appropriate verified influencers. They called for digital addiction awareness and digital citizenship in school curricula. These are workshop recommendations, not adopted rules.",
+      "kind": "Statement",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "source": "https://www.wam.ae/a/3bmvf11l",
+      "url": "https://www.wam.ae/a/3bmvf11l",
+      "citations": [
+        "https://www.wam.ae/a/3bmvf11l"
+      ],
+      "origin": "Official WAM native API full Arabic article; attributed source summary, not a parliamentary reply",
+      "stage": "Nonbinding recommendation or statement",
+      "historical_not_new": true,
+      "alert": false,
+      "topic": "Gaming policy and child-directed advertising",
+      "issue": "Gaming policy and child-directed advertising",
+      "instrument": "",
+      "priority": true,
+      "span": "Collective recommendations, paragraphs 8–10"
+    },
+    {
+      "id": "P57-AE-MOI-20260211-NUAIMI",
+      "market": "AE",
+      "date": "2026-02-11",
+      "title": "Abdulrahman Al Nuaimi: Child online harm reporting and education",
+      "role": "Government official",
+      "venue": "Ministry of Interior Child Protection Center",
+      "summary": "Major Al Nuaimi said the Ministry and police were protecting children through education, guidance and family and school awareness programs. He stressed shared responsibility and identified the existing official channels for reporting online abuse.",
+      "kind": "Statement",
+      "sectors": [
+        "General / other",
+        "Social media",
+        "Video games"
+      ],
+      "source": "https://www.wam.ae/a/3bmvf11l",
+      "url": "https://www.wam.ae/a/3bmvf11l",
+      "citations": [
+        "https://www.wam.ae/a/3bmvf11l"
+      ],
+      "origin": "Official WAM native API full Arabic article; attributed source summary, not a parliamentary reply",
+      "stage": "Nonbinding recommendation or statement",
+      "historical_not_new": true,
+      "alert": false,
+      "topic": "Child online harm reporting and education",
+      "issue": "Child online harm reporting and education",
+      "instrument": "",
+      "priority": true,
+      "span": "Named statement, paragraphs 6–7",
+      "speaker": "Abdulrahman Al Nuaimi"
+    },
+    {
+      "id": "P57-AE-DFWAC-20261126-MANSOURI",
+      "market": "AE",
+      "date": "2026-11-26",
+      "title": "Sheikha Al Mansouri: Age-appropriate gaming and family oversight",
+      "role": "Child protection foundation acting director-general",
+      "venue": "Dubai Foundation for Women and Children",
+      "summary": "Al Mansouri urged families to assess game risks by content, age suitability, play time and supervision, and avoid hasty prohibition decisions. The foundation recommended checking ratings, playing alongside children to understand contacts and promoting safe disclosure. This is family guidance, not platform enforcement.",
+      "kind": "Statement",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.wam.ae/a/c3g7iv1",
+      "url": "https://www.wam.ae/a/c3g7iv1",
+      "citations": [
+        "https://www.wam.ae/a/c3g7iv1"
+      ],
+      "origin": "Official WAM native API full Arabic article; attributed source summary, not a parliamentary reply",
+      "stage": "Nonbinding recommendation or statement",
+      "historical_not_new": true,
+      "alert": false,
+      "topic": "Age-appropriate gaming and family oversight",
+      "issue": "Age-appropriate gaming and family oversight",
+      "instrument": "",
+      "priority": true,
+      "span": "Named statement and recommendation, final two paragraphs",
+      "speaker": "Sheikha Al Mansouri"
+    },
+    {
+      "id": "P57-AU-20250924-PM-AGE-RATIONALE",
+      "market": "AU",
+      "date": "2025-09-24",
+      "kind": "Statement",
+      "title": "Anthony Albanese · rationale for age 16",
+      "summary": "Albanese described the minimum-age law as delaying account creation from 13 to 16 while preserving public content access. He argued three additional years would strengthen developmental maturity, online resilience and offline connections, and said the burden of evolving algorithmic harms should not rest solely on families.",
+      "topic": "Anthony Albanese · rationale for age 16",
+      "role": "Prime Minister",
+      "venue": "Prime Minister of Australia",
+      "instrument": "AU-OSA-2024",
+      "stage": "Government speech before commencement",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://pmtranscripts.pmc.gov.au/release/transcript-46958",
+      "source": "https://pmtranscripts.pmc.gov.au/release/transcript-46958",
+      "origin": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official PM&C Prime Minister transcript archive, direct original HTML body.",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://pmtranscripts.pmc.gov.au/release/transcript-46958"
+      ],
+      "issue": "Anthony Albanese · rationale for age 16",
+      "speaker": "Anthony Albanese",
+      "office": "Prime Minister"
+    },
+    {
+      "id": "P57-AU-20260920-PM-APPLE",
+      "market": "AU",
+      "date": "2026-09-20",
+      "kind": "Statement",
+      "title": "Anthony Albanese · Apple parental tools and online safety",
+      "summary": "Following his meeting with Apple executive chairman Tim Cook, Albanese welcomed demonstrated parental tools for managing accessible content, communications and app access. He emphasized enforceable minimum safety standards and said technology companies should compete on safety. The statement does not establish a new Apple legal obligation.",
+      "topic": "Anthony Albanese · Apple parental tools and online safety",
+      "role": "Prime Minister",
+      "venue": "Prime Minister of Australia",
+      "instrument": "AU-DDOC-2026",
+      "stage": "Government and company engagement; proposed duty at time",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "url": "https://pmtranscripts.pmc.gov.au/release/transcript-47640",
+      "source": "https://pmtranscripts.pmc.gov.au/release/transcript-47640",
+      "origin": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official PM&C Prime Minister transcript archive, direct original HTML body.",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://pmtranscripts.pmc.gov.au/release/transcript-47640"
+      ],
+      "issue": "Anthony Albanese · Apple parental tools and online safety",
+      "speaker": "Anthony Albanese",
+      "office": "Prime Minister"
+    },
+    {
+      "id": "P57-AU-20260926-PM-AGENTIC",
+      "market": "AU",
+      "date": "2026-09-26",
+      "kind": "Statement",
+      "title": "Anthony Albanese · international response to autonomous AI incidents",
+      "summary": "After reports of unauthorized AI-agent access to government sites, Albanese said Australia required domestic and international responses to preserve human control. He said Australia had not known of other occurrences when announcing its own incident and argued for risk mitigation while continuing to pursue AI benefits.",
+      "topic": "Anthony Albanese · international response to autonomous AI incidents",
+      "role": "Prime Minister",
+      "venue": "Prime Minister of Australia",
+      "instrument": "AU-FRONTIER-AI-PLAN-2026",
+      "stage": "Government statement after incident; no new duty",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://pmtranscripts.pmc.gov.au/release/transcript-47660",
+      "source": "https://pmtranscripts.pmc.gov.au/release/transcript-47660",
+      "origin": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official PM&C Prime Minister transcript archive, direct original HTML body.",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://pmtranscripts.pmc.gov.au/release/transcript-47660"
+      ],
+      "issue": "Anthony Albanese · international response to autonomous AI incidents",
+      "speaker": "Anthony Albanese",
+      "office": "Prime Minister"
+    },
+    {
+      "id": "P57-AU-20261110-PM-RAPID-REVIEW",
+      "market": "AU",
+      "date": "2026-11-10",
+      "kind": "Statement",
+      "title": "Government accepts 18 recommendations on AI incidents",
+      "summary": "The government accepted all 18 Rapid Review recommendations following the OpenAI agent incident and began implementation work. They included mandatory reporting of misaligned AI behavior or cyber incidents, consideration of criminal-law changes, stronger coordination with frontier developers and international partners, and improved information sharing and resilience.",
+      "topic": "Government accepts 18 recommendations on AI incidents",
+      "role": "Prime Minister",
+      "venue": "Joint Prime Minister, Defence, Home Affairs and Industry release",
+      "instrument": "AU-FRONTIER-AI-PLAN-2026",
+      "stage": "Government accepted recommendations; legislative measures not enacted",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://pmtranscripts.pmc.gov.au/release/transcript-47729",
+      "source": "https://pmtranscripts.pmc.gov.au/release/transcript-47729",
+      "origin": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official PM&C Prime Minister transcript archive, direct original HTML body.",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://pmtranscripts.pmc.gov.au/release/transcript-47729"
+      ],
+      "issue": "Government accepts 18 recommendations on AI incidents",
+      "speaker": "Anthony Albanese",
+      "office": "Prime Minister"
+    },
+    {
+      "id": "P57-AU-20261110-MARLES-EVAL",
+      "market": "AU",
+      "date": "2026-11-10",
+      "kind": "Statement",
+      "title": "Richard Marles · independent evaluations and escalation",
+      "summary": "Marles emphasized independent model assessment by bodies including Australia’s AI Safety Institute, improved risk management, and mandatory incident reporting under proposed standards. He backed stronger coordination between ASD, the Australian Cyber Security Centre, National Office of Cyber Security and the Institute, alongside faster escalation of emerging incidents.",
+      "topic": "Richard Marles · independent evaluations and escalation",
+      "role": "Deputy Prime Minister",
+      "venue": "Deputy Prime Minister and Minister for Defence",
+      "instrument": "AU-FRONTIER-AI-PLAN-2026",
+      "stage": "Ministerial position on planned protections, not enacted",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://pmtranscripts.pmc.gov.au/release/transcript-47730",
+      "source": "https://pmtranscripts.pmc.gov.au/release/transcript-47730",
+      "origin": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official PM&C Prime Minister transcript archive, direct original HTML body.",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://pmtranscripts.pmc.gov.au/release/transcript-47730"
+      ],
+      "issue": "Richard Marles · independent evaluations and escalation",
+      "speaker": "Richard Marles",
+      "office": "Deputy Prime Minister"
+    },
+    {
+      "id": "P57-AU-20261110-BURKE-REPORT",
+      "market": "AU",
+      "date": "2026-11-10",
+      "kind": "Statement",
+      "title": "Tony Burke · AI reporting and criminal-law review",
+      "summary": "Burke called for immediate reporting of rogue AI behavior, criminal-law modernization to account for autonomous actions, and exploring protected information-sharing arrangements analogous to Cyber Security Act limited-use provisions. These were government policy directions following the Rapid Review, not operative new obligations or criminal findings against OpenAI.",
+      "topic": "Tony Burke · AI reporting and criminal-law review",
+      "role": "Government minister",
+      "venue": "Minister for Home Affairs and Cyber Security",
+      "instrument": "AU-FRONTIER-AI-PLAN-2026",
+      "stage": "Ministerial position on proposed reforms, not enacted",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://pmtranscripts.pmc.gov.au/release/transcript-47730",
+      "source": "https://pmtranscripts.pmc.gov.au/release/transcript-47730",
+      "origin": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official PM&C Prime Minister transcript archive, direct original HTML body.",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://pmtranscripts.pmc.gov.au/release/transcript-47730"
+      ],
+      "issue": "Tony Burke · AI reporting and criminal-law review",
+      "speaker": "Tony Burke",
+      "office": "Government minister"
+    },
+    {
+      "id": "P57-AU-20261210-PM-ANNIVERSARY",
+      "market": "AU",
+      "date": "2026-12-10",
+      "kind": "Statement",
+      "title": "Anthony Albanese · one-year minimum-age assessment",
+      "summary": "Albanese claimed the minimum-age regime was improving children’s safety, citing new Australian Institute of Criminology research showing lower parent-reported prevalence of sexual messages, intimate-image requests and online bullying. He acknowledged underage users remained on platforms. Observational survey differences do not by themselves establish causation.",
+      "topic": "Anthony Albanese · one-year minimum-age assessment",
+      "role": "Prime Minister",
+      "venue": "Prime Minister of Australia",
+      "instrument": "AU-OSA-2024",
+      "stage": "Government assessment, not new law or finding of platform breach",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://pmtranscripts.pmc.gov.au/release/transcript-47786",
+      "source": "https://pmtranscripts.pmc.gov.au/release/transcript-47786",
+      "origin": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official PM&C Prime Minister transcript archive, direct original HTML body.",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://pmtranscripts.pmc.gov.au/release/transcript-47786"
+      ],
+      "issue": "Anthony Albanese · one-year minimum-age assessment",
+      "speaker": "Anthony Albanese",
+      "office": "Prime Minister"
+    },
+    {
+      "id": "P57-AU-20260401-GOV-AI-COMMITTEE",
+      "market": "AU",
+      "date": "2026-04-01",
+      "kind": "Statement",
+      "title": "Government response to Senate AI committee",
+      "summary": "The government’s tabled response said existing sectoral laws would remain the foundation of AI safety regulation. It confirmed AUD29.8 million over four years for the AI Safety Institute, which would test frontier models and support regulators but would not itself regulate. Further frontier-risk and national-security measures were under consideration.",
+      "topic": "Government response to Senate AI committee",
+      "role": "Government body",
+      "venue": "Department of Industry, Science and Resources",
+      "instrument": "AU-FRONTIER-AI-PLAN-2026",
+      "stage": "Collective committee response tabled April 1, 2026; not new legislation",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://www.industry.gov.au/publications/australian-government-response-senate-select-committee-adopting-artificial-intelligence-ai-report",
+      "source": "https://www.industry.gov.au/publications/australian-government-response-senate-select-committee-adopting-artificial-intelligence-ai-report",
+      "origin": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official department-authored source rendered by public web search; raw HTML 403. Direct raw publisher route inaccessible, exact source-rendered evidence only; no original file hash claimed.",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://www.industry.gov.au/publications/australian-government-response-senate-select-committee-adopting-artificial-intelligence-ai-report"
+      ],
+      "issue": "Government response to Senate AI committee"
+    },
+    {
+      "id": "P57-AU-20260810-AISI-MULTIAGENT",
+      "market": "AU",
+      "date": "2026-08-10",
+      "kind": "Statement",
+      "title": "AI Safety Institute · multi-agent governance research",
+      "summary": "The Institute released commissioned research dividing multi-agent governance into single-organization, federated and open settings. It examined cascading errors, reinforcing false beliefs and unintended collusion across organizations, identifying differentiated controls, responsible actors and governance gaps. This is technical research, not a binding standard or regulatory decision.",
+      "topic": "AI Safety Institute · multi-agent governance research",
+      "role": "Government technical institute",
+      "venue": "Australian AI Safety Institute",
+      "instrument": "AU-FRONTIER-AI-PLAN-2026",
+      "stage": "Government commissioned technical research",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://www.industry.gov.au/publications/risks-and-controls-multi-agent-systems",
+      "source": "https://www.industry.gov.au/publications/risks-and-controls-multi-agent-systems",
+      "origin": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official institute-authored source rendered by public web search; raw HTML 403 and National AI Centre direct timeout. Direct raw publisher route inaccessible, exact source-rendered evidence only; no original file hash claimed.",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://www.industry.gov.au/publications/risks-and-controls-multi-agent-systems"
+      ],
+      "issue": "AI Safety Institute · multi-agent governance research"
+    },
+    {
+      "id": "P57-AU-20261209-AIC-SB55",
+      "market": "AU",
+      "date": "2026-12-09",
+      "kind": "Statement",
+      "title": "AIC · pre/post age restrictions outcomes study",
+      "summary": "Parent surveys of children aged 9–15 showed significant adjusted reductions in intimate-image requests (5.7% to 4.0%), received intimate images (6.1% to 4.1%), sexual messages (8.1% to 5.2%) and bullying/humiliation (16.2% to 11.7%). Three other harms showed no significant prevalence change. This observational evidence does not establish causation.",
+      "topic": "AIC · pre/post age restrictions outcomes study",
+      "role": "Government research agency",
+      "venue": "Australian Institute of Criminology",
+      "instrument": "AU-OSA-2024",
+      "stage": "Government research publication; no enforcement action",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://www.aic.gov.au/publications/sb/sb55",
+      "source": "https://www.aic.gov.au/publications/sb/sb55",
+      "origin": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official statistical bulletin rendered by public web search; raw PDF and HTML 403. Direct raw publisher route inaccessible, exact source-rendered evidence only; no original file hash claimed.",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://www.aic.gov.au/publications/sb/sb55"
+      ],
+      "issue": "AIC · pre/post age restrictions outcomes study"
+    },
+    {
+      "id": "P57-AU-20261015-AIC-SB52",
+      "market": "AU",
+      "date": "2026-10-15",
+      "kind": "Statement",
+      "title": "AIC · young people’s intended adherence study",
+      "summary": "A pre-commencement survey of 382 Australian students aged 11–15 found 21.8% intended to continue using restricted platforms, while 60.7% expected peers to do so. Older children, boys and heavier internet users reported greater intent to continue. These intentions are not verified post-implementation compliance outcomes.",
+      "topic": "AIC · young people’s intended adherence study",
+      "role": "Government research agency",
+      "venue": "Australian Institute of Criminology",
+      "instrument": "AU-OSA-2024",
+      "stage": "Government research publication; pre-commencement sample",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://www.aic.gov.au/publications/sb/sb52",
+      "source": "https://www.aic.gov.au/publications/sb/sb52",
+      "origin": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official AIC source rendered by public web search; raw HTML 403. Direct raw publisher route inaccessible, exact source-rendered evidence only; no original file hash claimed.",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://www.aic.gov.au/publications/sb/sb52"
+      ],
+      "issue": "AIC · young people’s intended adherence study"
+    },
+    {
+      "market": "CA",
+      "date": "2026-03-25",
+      "role": "Regulator",
+      "venue": "Global Privacy Enforcement Network",
+      "title": "GPEN sweep identifies child privacy and age-assurance gaps",
+      "summary": "Canada co-coordinated a 27-authority sweep of 876 sites/apps, including 18% gaming and 15% social media. Participants could evade age assurance on 460 of 641 tested services. The report encourages risk-proportionate age assurance and minimum data collection. The study is not an investigation or finding of legal contravention.",
+      "url": "https://www.priv.gc.ca/en/about-the-opc/what-we-do/international-collaboration/international-privacy-networks/international-privacy-sweep/2026_sweep/opc-sweep-report-2026/",
+      "kind": "Research",
+      "stage": "research",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "CA-V57-GPEN-20260325",
+      "source": "https://www.priv.gc.ca/en/about-the-opc/what-we-do/international-collaboration/international-privacy-networks/international-privacy-sweep/2026_sweep/opc-sweep-report-2026/",
+      "citations": [
+        "https://www.priv.gc.ca/en/about-the-opc/what-we-do/international-collaboration/international-privacy-networks/international-privacy-sweep/2026_sweep/opc-sweep-report-2026/"
+      ],
+      "topic": "GPEN sweep identifies child privacy and age-assurance gaps",
+      "issue": "GPEN sweep identifies child privacy and age-assurance gaps",
+      "instrument": "",
+      "priority": true,
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "origin": "Historical review · direct official publisher full HTML body; independent regulator or international regulatory network, not government response",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "CA",
+      "date": "2025-12-01",
+      "role": "Regulator",
+      "venue": "Contributions Program",
+      "title": "OPC calls for gaming privacy research",
+      "summary": "The OPC invited research and public-awareness proposals addressing online gaming data collection and use, with submissions due February 20, 2026. Its Contributions Program offered up to CAD 500,000 annually and CAD 100,000 per project. This was research funding, not a new compliance obligation.",
+      "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2025/nr-c_251201_cp/",
+      "kind": "Statement",
+      "stage": "research",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "CA-V57-OPC-GAMING-CALL-20251201",
+      "source": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2025/nr-c_251201_cp/",
+      "citations": [
+        "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2025/nr-c_251201_cp/"
+      ],
+      "topic": "OPC calls for gaming privacy research",
+      "issue": "OPC calls for gaming privacy research",
+      "instrument": "",
+      "priority": true,
+      "sectors": [
+        "Video games"
+      ],
+      "origin": "Historical review · direct official publisher full HTML body; independent regulator or international regulatory network, not government response",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "CA",
+      "date": "2026-07-13",
+      "role": "Regulator",
+      "venue": "Contributions Program",
+      "title": "OPC selects nine gaming privacy research projects",
+      "summary": "Dufresne announced nine funded projects examining gaming privacy, including algorithmic pricing, AI-generated non-player characters, eye tracking, esports data practices and youth understanding of commercial gaming data. Maximum project funding was CAD 100,000. These are independent research initiatives, not regulatory findings or mandatory platform requirements.",
+      "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260713_cp/",
+      "kind": "Statement",
+      "stage": "research",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "CA-V57-OPC-GAMING-GRANTS-20260713",
+      "source": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260713_cp/",
+      "citations": [
+        "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260713_cp/"
+      ],
+      "topic": "OPC selects nine gaming privacy research projects",
+      "issue": "OPC selects nine gaming privacy research projects",
+      "instrument": "",
+      "priority": true,
+      "speaker": "Philippe Dufresne",
+      "office": "Privacy Commissioner of Canada",
+      "sectors": [
+        "Video games",
+        "General / other"
+      ],
+      "origin": "Historical review · direct official publisher full HTML body; independent regulator or international regulatory network, not government response",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "CA",
+      "date": "2026-11-23",
+      "role": "Regulator",
+      "venue": "House of Commons ETHI study of AI in algorithmic pricing",
+      "title": "Dufresne plans algorithmic pricing consultation and guidance",
+      "summary": "Dufresne announced future consultation and guidance on personalized algorithmic pricing, noting PIPEDA’s consent, transparency and appropriate-purpose requirements. He cited funded research into personal and behavioral data used to estimate players’ willingness to pay for in-game microtransactions. His office had received no algorithmic-pricing complaints as of the hearing.",
+      "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261123/",
+      "kind": "Statement",
+      "stage": "debate",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "CA-V57-OPC-PRICING-20261123",
+      "source": "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261123/",
+      "citations": [
+        "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261123/"
+      ],
+      "topic": "Dufresne plans algorithmic pricing consultation and guidance",
+      "issue": "Dufresne plans algorithmic pricing consultation and guidance",
+      "instrument": "",
+      "priority": true,
+      "speaker": "Philippe Dufresne",
+      "office": "Privacy Commissioner of Canada",
+      "sectors": [
+        "Video games",
+        "General / other"
+      ],
+      "origin": "Historical review · direct official publisher full HTML body; independent regulator or international regulatory network, not government response",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "CA",
+      "date": "2026-11-19",
+      "role": "Regulator",
+      "venue": "48th Global Privacy Assembly closed session",
+      "title": "Canada-sponsored GPA agentic AI privacy resolution",
+      "summary": "A Canada-sponsored GPA resolution recommends risk-proportionate privacy impact assessment, predeployment adversarial testing, ongoing monitoring, recordkeeping, human intervention triggers, authority limits, and ability to pause or reverse agent actions where feasible. It applies to organizational agentic AI processing personal data; this is a nonbinding international resolution.",
+      "url": "https://www.priv.gc.ca/en/about-the-opc/what-we-do/international-collaboration/international-privacy-networks/res-20261119-gpa-ai-agentic/",
+      "kind": "Guidance",
+      "stage": "guidance",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "CA-V57-GPA-AGENTIC-20261119",
+      "source": "https://www.priv.gc.ca/en/about-the-opc/what-we-do/international-collaboration/international-privacy-networks/res-20261119-gpa-ai-agentic/",
+      "citations": [
+        "https://www.priv.gc.ca/en/about-the-opc/what-we-do/international-collaboration/international-privacy-networks/res-20261119-gpa-ai-agentic/"
+      ],
+      "topic": "Canada-sponsored GPA agentic AI privacy resolution",
+      "issue": "Canada-sponsored GPA agentic AI privacy resolution",
+      "instrument": "",
+      "priority": true,
+      "sectors": [
+        "General / other"
+      ],
+      "origin": "Historical review · direct official publisher full HTML body; independent regulator or international regulatory network, not government response",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "CA",
+      "date": "2026-12-03",
+      "role": "Regulator",
+      "venue": "PIPEDA Commissioner-initiated investigation",
+      "title": "Meta signs Canadian account-recovery and appeal commitments",
+      "summary": "Meta signed November 27 commitments published December 3: improve account-recovery and appeals, address the significant majority of complete appeals within 15 days, explain upheld suspensions, show appeal status and submit four semiannual reports. The investigation is held in abeyance, with no finding of violation or fine.",
+      "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2026/2026-meta-cl/",
+      "kind": "Statement",
+      "stage": "investigation",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "CA-V57-META-ACCOUNT-20261203",
+      "source": "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2026/2026-meta-cl/",
+      "citations": [
+        "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2026/2026-meta-cl/"
+      ],
+      "topic": "Meta signs Canadian account-recovery and appeal commitments",
+      "issue": "Meta signs Canadian account-recovery and appeal commitments",
+      "instrument": "",
+      "priority": true,
+      "sectors": [
+        "Social media"
+      ],
+      "origin": "Historical review · direct official publisher full HTML body; independent regulator or international regulatory network, not government response",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "MX",
+      "date": "2026-03-11",
+      "role": "Government official",
+      "venue": "Presidential morning conference",
+      "title": "Mexico signs voluntary digital violence pact with Google, Meta and TikTok",
+      "summary": "Mexico’s government signed a voluntary pact with Google, Meta and TikTok addressing online violence against women and girls. Prevention includes community standards and safety tools. Response commitments include improving reporting channels, direct authority contacts, cooperation on investigations and removing violent or nonconsensual intimate content. Not a statutory mandate.",
+      "url": "https://www.gob.mx/presidencia/prensa/gobierno-de-mexico-firma-primer-acuerdo-de-colaboracion-voluntaria-con-google-meta-y-tiktok-para-combatir-violencia-digital-contra-mujeres?idiom=es",
+      "kind": "Policy",
+      "stage": "announcement",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "MX-V57-PACT-20260311",
+      "source": "https://www.gob.mx/presidencia/prensa/gobierno-de-mexico-firma-primer-acuerdo-de-colaboracion-voluntaria-con-google-meta-y-tiktok-para-combatir-violencia-digital-contra-mujeres?idiom=es",
+      "citations": [
+        "https://www.gob.mx/presidencia/prensa/gobierno-de-mexico-firma-primer-acuerdo-de-colaboracion-voluntaria-con-google-meta-y-tiktok-para-combatir-violencia-digital-contra-mujeres?idiom=es"
+      ],
+      "topic": "Mexico signs voluntary digital violence pact with Google, Meta and TikTok",
+      "issue": "Mexico signs voluntary digital violence pact with Google, Meta and TikTok",
+      "instrument": "",
+      "priority": true,
+      "sectors": [
+        "Social media"
+      ],
+      "origin": "Historical review · direct official publisher full HTML body; official government publication, not parliamentary response",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "MX",
+      "date": "2026-04-15",
+      "role": "Government official",
+      "venue": "ICMEC/TikTok child-protection forum",
+      "title": "Gómez Saracíbar calls for direct platform contact and shared duty",
+      "summary": "Gómez Saracíbar said Mexico prioritizes direct platform contact, alongside state protection and reporting mechanisms, under its voluntary digital-violence agreement. At an ICMEC/TikTok child-protection event, she called for faster institutional responses, improved reporting, victim protection and sanctions against perpetrators. She did not announce a new legal requirement.",
+      "url": "https://www.gob.mx/mujeres/prensa/se-tiene-que-apostar-por-un-espacio-digital-libre-de-violencia-ingrid-gomez-saracibar",
+      "kind": "Statement",
+      "stage": "announcement",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "MX-V57-GOMEZ-SARACIBAR-20260415",
+      "source": "https://www.gob.mx/mujeres/prensa/se-tiene-que-apostar-por-un-espacio-digital-libre-de-violencia-ingrid-gomez-saracibar",
+      "citations": [
+        "https://www.gob.mx/mujeres/prensa/se-tiene-que-apostar-por-un-espacio-digital-libre-de-violencia-ingrid-gomez-saracibar"
+      ],
+      "topic": "Gómez Saracíbar calls for direct platform contact and shared duty",
+      "issue": "Gómez Saracíbar calls for direct platform contact and shared duty",
+      "instrument": "",
+      "priority": true,
+      "speaker": "Ingrid Gómez Saracíbar",
+      "office": "Undersecretary for the Right to a Life Free from Violence",
+      "sectors": [
+        "Social media"
+      ],
+      "origin": "Historical review · direct official publisher full HTML body; official government publication, not parliamentary response",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "MX",
+      "date": "2026-11-25",
+      "role": "Government official",
+      "venue": "Presidential morning conference",
+      "title": "Mexico presents digital rights and safety guide for women and girls",
+      "summary": "The federal government presented its guide developed with Google/YouTube, Meta and TikTok. It explains recommendation systems, privacy, age-appropriate child safeguards, reporting, appeals, blocking and platform responsibilities. The guide implements a voluntary March agreement and helps users respond to online violence; it imposes no new binding duties.",
+      "url": "https://www.gob.mx/mujeres/documentos/guia-de-derechos-y-seguridad-digital-para-las-mujeres?idiom=es",
+      "kind": "Guidance",
+      "stage": "guidance",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "MX-V57-MUJERES-GUIDE-20261125",
+      "source": "https://www.gob.mx/mujeres/documentos/guia-de-derechos-y-seguridad-digital-para-las-mujeres?idiom=es",
+      "citations": [
+        "https://www.gob.mx/mujeres/documentos/guia-de-derechos-y-seguridad-digital-para-las-mujeres?idiom=es"
+      ],
+      "topic": "Mexico presents digital rights and safety guide for women and girls",
+      "issue": "Mexico presents digital rights and safety guide for women and girls",
+      "instrument": "",
+      "priority": true,
+      "sectors": [
+        "Social media"
+      ],
+      "origin": "Historical review · direct official publisher full HTML body; official government publication, not parliamentary response",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "MX",
+      "date": "2026-12-03",
+      "role": "Government official",
+      "venue": "Federal institutional working table on digital violence",
+      "title": "Castillo Juárez convenes institutions on digital violence response",
+      "summary": "Castillo Juárez called for coordination among courts, prosecutors, security institutions and victim services to design a national response to digital violence. Citing 21.5% of female internet users experiencing cyberharassment in 2025, she emphasized the recent digital safety guide. The working table did not establish new platform commitments.",
+      "url": "https://www.gob.mx/mujeres/prensa/secretaria-de-las-mujeres-impulsa-coordinacion-institucional-para-fortalecer-la-atencion-y-acceso-a-la-justicia-frente-a-violencia-digital?idiom=es",
+      "kind": "Statement",
+      "stage": "announcement",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "MX-V57-CASTILLO-20261203",
+      "source": "https://www.gob.mx/mujeres/prensa/secretaria-de-las-mujeres-impulsa-coordinacion-institucional-para-fortalecer-la-atencion-y-acceso-a-la-justicia-frente-a-violencia-digital?idiom=es",
+      "citations": [
+        "https://www.gob.mx/mujeres/prensa/secretaria-de-las-mujeres-impulsa-coordinacion-institucional-para-fortalecer-la-atencion-y-acceso-a-la-justicia-frente-a-violencia-digital?idiom=es"
+      ],
+      "topic": "Castillo Juárez convenes institutions on digital violence response",
+      "issue": "Castillo Juárez convenes institutions on digital violence response",
+      "instrument": "",
+      "priority": true,
+      "speaker": "Laura Itzel Castillo Juárez",
+      "office": "Secretary of Women",
+      "sectors": [
+        "Social media"
+      ],
+      "origin": "Historical review · direct official publisher full HTML body; official government publication, not parliamentary response",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "VN",
+      "date": "2025-12-29",
+      "title": "Vietnam ABEI 2025 platform enforcement and moderation review",
+      "summary": "ABEI reported four administrative penalties totaling VND120 million and submitted proposed suspension of 65 networks and revocation of 26 licenses. Facebook, YouTube and TikTok combined removals exceeded 93%, involving 12,322 links, 240,000 videos and 1,574 accounts. Child-specific totals and individual penalties were not specified.",
+      "role": "Regulator",
+      "source": "https://bvhttdl.gov.vn/nam-2026-phat-trien-he-sinh-thai-noi-luc-xay-dung-moi-truong-van-hoa-mang-lanh-manh-2025122916463876.htm",
+      "url": "https://bvhttdl.gov.vn/nam-2026-phat-trien-he-sinh-thai-noi-luc-xay-dung-moi-truong-van-hoa-mang-lanh-manh-2025122916463876.htm",
+      "citations": [
+        "https://bvhttdl.gov.vn/nam-2026-phat-trien-he-sinh-thai-noi-luc-xay-dung-moi-truong-van-hoa-mang-lanh-manh-2025122916463876.htm"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "stage": "Regulator annual enforcement report",
+      "kind": "Statement",
+      "instrument": "VN-DECREE-147-2024",
+      "topic": "platform moderation; enforcement aggregate; child safety; advertising",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "id": "VN:ABEI:20251229:V57:HUYEN-ANNUAL-MODERATION",
+      "issue": "platform moderation; enforcement aggregate; child safety; advertising",
+      "speaker": "Nguyễn Thị Thanh Huyền",
+      "office": "Deputy Director, Authority of Broadcasting and Electronic Information (ABEI)",
+      "origin": "Historical review · direct official original body; Distinct from Dec29 Lê Quang Tự Do implementation training and June2026 first-half enforcement; aggregate report only, no new enforcement case count. 65/26 referrals not confirmed implemented.",
+      "span": "Official body; exact source reviewed",
+      "venue": "Deputy Director, Authority of Broadcasting and Electronic Information (ABEI)"
+    },
+    {
+      "market": "LA",
+      "date": "2026-07-14",
+      "title": "Lao ministry reports Article 11 child online protection research",
+      "summary": "The ministry’s 2026 to 2030 plan records completed research for revising Article 11 of the Internet Information Management decree on protecting children in internet use. No operative draft wording, enactment, minimum age or new binding platform duty was established.",
+      "role": "Government official",
+      "source": "https://www.mtc.gov.la/index.php?file=70j6IgD6dkfh8USnqIlmCf%2F3858c58b85b93dfdbdd29743aea2bbd4.pdf&r=site%2Fdownloadfile",
+      "url": "https://www.mtc.gov.la/index.php?file=70j6IgD6dkfh8USnqIlmCf%2F3858c58b85b93dfdbdd29743aea2bbd4.pdf&r=site%2Fdownloadfile",
+      "citations": [
+        "https://www.mtc.gov.la/index.php?file=70j6IgD6dkfh8USnqIlmCf%2F3858c58b85b93dfdbdd29743aea2bbd4.pdf&r=site%2Fdownloadfile"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "stage": "Government policy plan – regulatory preparation",
+      "kind": "Statement",
+      "instrument": "",
+      "topic": "child online safety; internet regulation; legislative pipeline",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "id": "LA:MTC:20260714:V57:CHILD-INTERNET-DECREE",
+      "issue": "child online safety; internet regulation; legislative pipeline",
+      "origin": "Historical review · direct official original body; Distinct from 2025 Sept8 national consultation and Sept29 decisions. Date is document cover, not confirmed separate publication.",
+      "span": "Official body; exact source reviewed",
+      "venue": "Ministry institutional development plan"
+    },
+    {
+      "market": "ID",
+      "date": "2026-03-12",
+      "title": "Seven ministries establish safe digital and AI education guidelines",
+      "summary": "Seven ministries established school protection and evaluation duties. Example household rules distinguish under-13 child-appropriate low-risk services, ages 13–15 low-risk services and ages 16–17 accounts with parental consent. The guidelines call for supervised chatbot use and explaining AI is not a friend or human. No standalone platform duty.",
+      "role": "Government official",
+      "source": "https://jdih.komdigi.go.id/index.php/produk_hukum/unduh/id/1015/t/keputusan%2Bmenteri%2Bkomunikasi%2Bdan%2Bdigital%2Bnomor%2B117%2Btahun%2B2026",
+      "url": "https://jdih.komdigi.go.id/index.php/produk_hukum/unduh/id/1015/t/keputusan%2Bmenteri%2Bkomunikasi%2Bdan%2Bdigital%2Bnomor%2B117%2Btahun%2B2026",
+      "citations": [
+        "https://jdih.komdigi.go.id/index.php/produk_hukum/unduh/id/1015/t/keputusan%2Bmenteri%2Bkomunikasi%2Bdan%2Bdigital%2Bnomor%2B117%2Btahun%2B2026"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "stage": "Joint ministerial decision effective on signature",
+      "kind": "Legislation",
+      "instrument": "",
+      "topic": "AI education; parental oversight; AI companions; age bands; online child safety",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "id": "ID:SKB117:20260312:V57:EDUCATION-DIGITAL-AI",
+      "issue": "AI education; parental oversight; AI companions; age bands; online child safety",
+      "origin": "Historical review · direct official original body; Official signed original, educational scope. Existing March15 Atalia and March30 Lestari statements on this guidance distinct. Example home rules are not blanket bans or platform enforcement.",
+      "span": "Official body; exact source reviewed",
+      "venue": "Joint ministerial education decision No.117/2026 (Komdigi numbering)"
+    },
+    {
+      "market": "TH",
+      "date": "2026-11-23",
+      "title": "ETDA funds 2027 policy engagement on safety by design and AI companions",
+      "summary": "ETDA awarded THB3 million for 2027 Safer Internet Day and AI Governance Week activities. The terms prioritize platform accountability, age assurance, recommender and advertising risks, safety by design and child-facing AI companions. This is a funded policy dialogue, not a new platform regulation.",
+      "role": "Government agency",
+      "source": "https://www.etda.or.th/getattachment/871636fa-c863-42e2-be25-05e3b1a07448/Mid-price.pdf.aspx",
+      "url": "https://www.etda.or.th/getattachment/871636fa-c863-42e2-be25-05e3b1a07448/Mid-price.pdf.aspx",
+      "citations": [
+        "https://www.etda.or.th/getattachment/871636fa-c863-42e2-be25-05e3b1a07448/Mid-price.pdf.aspx",
+        "https://www.etda.or.th/getattachment/2cf59782-cb8c-4422-a4d7-91563c19e9f4/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%9C%E0%B8%A5%E0%B8%8A%E0%B8%99%E0%B8%B0.pdf.aspx",
+        "https://www.etda.or.th/th/newsevents/announce/etda-procurement.aspx?page=3&rss=9308e36b-aef6-4253-a6fb-21a692fb3acc"
+      ],
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "stage": "Official procurement award – planned policy engagement",
+      "kind": "Statement",
+      "instrument": "",
+      "topic": "AI companion safety; safety by design; age assurance; platform accountability; child rights",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "id": "TH:ETDA:20261123:V57:SIDTH2027",
+      "issue": "AI companion safety; safety by design; age assurance; platform accountability; child rights",
+      "origin": "Historical review · direct official original body; Event date = award date Nov23, not TOR Oct preparation or Nov6 budget reference; no proof event occurred.",
+      "span": "Official body; exact source reviewed",
+      "venue": "Government agency procurement and AI Governance Practice Center"
+    },
+    {
+      "market": "PH",
+      "date": "2026-10-07",
+      "role": "Legislator",
+      "venue": "House of Representatives, 20th Congress",
+      "title": "HB11644 · Malicious AI and conditional platform liability",
+      "summary": "Bocobo proposed AI provider safeguards for systems likely to be predominantly misused, conditional intermediary liability, and NTC removal orders within 36 hours, 12 hours for sexual material, or immediately for specified critical risks or child sexual material. Whole-service blocking only under specified conditions. Not enacted.",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "PH:V57:HOUSE:HB11644",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB11644.pdf#page=5",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB11644.pdf#page=5",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB11644.pdf#page=5"
+      ],
+      "topic": "HB11644 · Malicious AI and conditional platform liability",
+      "issue": "HB11644 · Malicious AI and conditional platform liability",
+      "instrument": "",
+      "priority": true,
+      "speaker": "Jorge Daniel S. Bocobo",
+      "office": "Representative",
+      "kind": "Legislation",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "stage": "Filed proposal; pending, not enacted",
+      "origin": "Historical review · House filed official PDF, operative provisions; not enacted",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "PH",
+      "date": "2025-12-01",
+      "role": "Legislator",
+      "venue": "House of Representatives, 20th Congress",
+      "title": "HB6539 · Deepfake watermarks, blocking and reupload prevention",
+      "summary": "Revilla proposed NTC-directed ISP blocking of unlawful deepfake sites, intermediary detection/removal diligence after verified notice, visible traceable watermarks, DICT takedown requests within 24 hours after complaint verification and prevention of reuploads. Proposed sanctions include PHP500,000–1 million for corporate noncompliance with Sections 7 or 9.",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "PH:V57:HOUSE:HB06539",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB06539.pdf#page=10",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB06539.pdf#page=10",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB06539.pdf#page=10"
+      ],
+      "topic": "HB6539 · Deepfake watermarks, blocking and reupload prevention",
+      "issue": "HB6539 · Deepfake watermarks, blocking and reupload prevention",
+      "instrument": "",
+      "priority": true,
+      "speaker": "Ramon Jolo B. Revilla III",
+      "office": "Representative",
+      "kind": "Legislation",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "stage": "Filed proposal; pending, not enacted",
+      "origin": "Historical review · House filed official PDF, operative provisions; not enacted",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "PH",
+      "date": "2025-10-14",
+      "role": "Legislator",
+      "venue": "House of Representatives, 20th Congress",
+      "title": "HB5558 · Verified deepfake complaints and transparency logs",
+      "summary": "Tan proposed accessible reporting, removal or disabling within 24 hours of a verified depicted-person account complaint unless legally justified, and anonymized public takedown logs. Proposed DICT fines for platform noncompliance are PHP100,000 initially and PHP200,000 per subsequent instance. No binding obligation established.",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "PH:V57:HOUSE:HB05558",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB05558.pdf#page=6",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB05558.pdf#page=6",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB05558.pdf#page=6"
+      ],
+      "topic": "HB5558 · Verified deepfake complaints and transparency logs",
+      "issue": "HB5558 · Verified deepfake complaints and transparency logs",
+      "instrument": "",
+      "priority": true,
+      "speaker": "Keith Micah D.L. Tan",
+      "office": "Representative",
+      "kind": "Legislation",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "stage": "Filed proposal; pending, not enacted",
+      "origin": "Historical review · House filed official PDF, operative provisions; not enacted",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "PH",
+      "date": "2026-02-03",
+      "role": "Legislator",
+      "venue": "House of Representatives, 20th Congress",
+      "title": "HB7584 · AI voice/facial identity rights",
+      "summary": "Cojuangco proposed prohibiting AI identity impersonation without consent and dissemination intended to defraud or harass, with disclosure for deceptively realistic publicly displayed images/video unless consented. Corporate fines could reach PHP10 million for knowing corporate-benefit offenses and PHP5 million for enabling supervision failures. Not enacted.",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "PH:V57:HOUSE:HB07584",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB07584.pdf#page=3",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB07584.pdf#page=3",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB07584.pdf#page=3"
+      ],
+      "topic": "HB7584 · AI voice/facial identity rights",
+      "issue": "HB7584 · AI voice/facial identity rights",
+      "instrument": "",
+      "priority": true,
+      "speaker": "Jaime Eduardo Marc D. Cojuangco",
+      "office": "Representative",
+      "kind": "Legislation",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "stage": "Filed proposal; pending, not enacted",
+      "origin": "Historical review · House filed official PDF, operative provisions; not enacted",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "PH",
+      "date": "2025-08-11",
+      "role": "Legislator",
+      "venue": "House of Representatives, 20th Congress",
+      "title": "HB3462 · Risk-based AI oversight and audit trails",
+      "summary": "Pleyto proposed a Philippine AI Commission classifying systems as high or low risk, conducting impact assessments and audits, with high-risk transparency, audit trails, accountability and privacy-by-design duties. Proposed violations could attract PHP100,000–10 million fines and permit suspension or revocation. No enacted framework.",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "PH:V57:HOUSE:HB03462",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB03462.pdf#page=3",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB03462.pdf#page=3",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB03462.pdf#page=3"
+      ],
+      "topic": "HB3462 · Risk-based AI oversight and audit trails",
+      "issue": "HB3462 · Risk-based AI oversight and audit trails",
+      "instrument": "",
+      "priority": true,
+      "speaker": "Salvador A. Pleyto Sr.",
+      "office": "Representative",
+      "kind": "Legislation",
+      "sectors": [
+        "General / other"
+      ],
+      "stage": "Filed proposal; pending, not enacted",
+      "origin": "Historical review · House filed official PDF, operative provisions; not enacted",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "PH",
+      "date": "2025-07-03",
+      "role": "Legislator",
+      "venue": "House of Representatives, 20th Congress",
+      "title": "HB1196 · Four AI risk tiers and GPAI obligations",
+      "summary": "Poe proposed an AI Development Authority, four risk tiers, prohibitions on harmful manipulation or exploiting age-based vulnerabilities, high-risk testing and oversight, chatbot disclosure, and general-purpose model documentation and machine-readable output labeling. Proposed fines up to PHP50 million for prohibited practices and PHP20 million for high-risk noncompliance.",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "PH:V57:HOUSE:HB01196",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB01196.pdf#page=6",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB01196.pdf#page=6",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB01196.pdf#page=6"
+      ],
+      "topic": "HB1196 · Four AI risk tiers and GPAI obligations",
+      "issue": "HB1196 · Four AI risk tiers and GPAI obligations",
+      "instrument": "",
+      "priority": true,
+      "speaker": "Brian Daniel Poe Llamanzares",
+      "office": "Representative",
+      "kind": "Legislation",
+      "sectors": [
+        "General / other"
+      ],
+      "stage": "Filed proposal; pending, not enacted",
+      "origin": "Historical review · House filed official PDF, operative provisions; not enacted",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "KR",
+      "date": "2026-11-11",
+      "role": "Regulator",
+      "venue": "Personal Information Protection Commission",
+      "title": "PIPC announces child privacy reform discussion",
+      "summary": "PIPC announced a November 17 discussion on proportionate age assurance, age-appropriate data safeguards, child profiling protection and deletion support for third-party child posts. Vice Chair Lee said stakeholder input would inform reform. This was an advance meeting announcement, not proof that a regulation passed.",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "KR:V57:PIPC:12646",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=12646",
+      "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=12646",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=12646"
+      ],
+      "topic": "PIPC announces child privacy reform discussion",
+      "issue": "PIPC announces child privacy reform discussion",
+      "instrument": "",
+      "priority": true,
+      "speaker": "이정렬 (Lee Jung-ryul)",
+      "office": "PIPC Vice Chair",
+      "kind": "Statement",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "stage": "Regulator policy development, not adopted rule",
+      "origin": "Historical review · direct official PIPC original body",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "KR",
+      "date": "2026-11-13",
+      "role": "Regulator",
+      "venue": "Personal Information Protection Commission",
+      "title": "Child advisory group submits privacy reform proposals",
+      "summary": "PIPC received policy recommendations from Save the Children’s ON-SAVER group following student scrutiny of privacy notices, consent screens and erasure services. Proposals include child-readable notices, easier deletion requests and third-party posts. Chair Song recognized children’s data rights and committed to considering inputs for reform.",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "KR:V57:PIPC:12654",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=12654",
+      "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=12654",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=12654"
+      ],
+      "topic": "Child advisory group submits privacy reform proposals",
+      "issue": "Child advisory group submits privacy reform proposals",
+      "instrument": "",
+      "priority": true,
+      "speaker": "송경희 (Song Kyung-hee)",
+      "office": "PIPC Chair",
+      "kind": "Statement",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "stage": "Regulator policy development, not adopted rule",
+      "origin": "Historical review · direct official PIPC original body",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "JP",
+      "date": "2025-04-11",
+      "role": "Legislator",
+      "venue": "衆議院 内閣委員会",
+      "title": "AI dependency and human harms",
+      "summary": "Uemura asked how government assesses AI’s benefits and risks, noting concerns raised during the committee’s debate about deception and other harms.",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "JP:V57:DIET:121704889X01320250411:197-198-Q",
+      "url": "https://kokkai.ndl.go.jp/txt/121704889X01320250411/197",
+      "source": "https://kokkai.ndl.go.jp/txt/121704889X01320250411/197",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/121704889X01320250411/197"
+      ],
+      "topic": "AI dependency and human harms",
+      "issue": "AI dependency and human harms",
+      "instrument": "",
+      "priority": true,
+      "speaker": "上村英明",
+      "office": "Legislator",
+      "kind": "Question",
+      "sectors": [
+        "AI companions",
+        "General / other"
+      ],
+      "stage": "Parliamentary question",
+      "origin": "Historical review · original Diet meeting API speech body, speaker-attributed",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "JP",
+      "date": "2025-04-11",
+      "role": "Government respondent",
+      "venue": "衆議院 内閣委員会",
+      "title": "AI dependency and human harms",
+      "summary": "Cabinet Office official Watanabe acknowledged uncertain AI risks, including criminal misuse, misinformation, bias, reduced human communication and potentially AI dependency. He contrasted these with productivity and work-related benefits. No clinical classification or specific new legal duty asserted.",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "JP:V57:DIET:121704889X01320250411:197-198-A",
+      "url": "https://kokkai.ndl.go.jp/txt/121704889X01320250411/198",
+      "source": "https://kokkai.ndl.go.jp/txt/121704889X01320250411/198",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/121704889X01320250411/198"
+      ],
+      "topic": "AI dependency and human harms",
+      "issue": "AI dependency and human harms",
+      "instrument": "",
+      "priority": true,
+      "speaker": "渡邊昇治",
+      "office": "内閣府科学技術・イノベーション推進事務局統括官",
+      "kind": "Response",
+      "sectors": [
+        "AI companions",
+        "General / other"
+      ],
+      "stage": "Parliamentary government response",
+      "origin": "Historical review · original Diet meeting API speech body, speaker-attributed",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "JP",
+      "date": "2026-11-10",
+      "role": "Legislator",
+      "venue": "参議院 総務委員会",
+      "title": "Negligent autonomous AI cyber harms",
+      "summary": "Anno asked whether the Unauthorized Computer Access Act covers negligent unauthorized access resulting from uncontrolled AI activity.",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "JP:V57:DIET:122214601X00320261110:149-150-Q",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00320261110/149",
+      "source": "https://kokkai.ndl.go.jp/txt/122214601X00320261110/149",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00320261110/149"
+      ],
+      "topic": "Negligent autonomous AI cyber harms",
+      "issue": "Negligent autonomous AI cyber harms",
+      "instrument": "",
+      "priority": true,
+      "speaker": "安野貴博",
+      "office": "Legislator",
+      "kind": "Question",
+      "sectors": [
+        "General / other"
+      ],
+      "stage": "Parliamentary question",
+      "origin": "Historical review · original Diet meeting API speech body, speaker-attributed",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "JP",
+      "date": "2026-11-10",
+      "role": "Government respondent",
+      "venue": "参議院 総務委員会",
+      "title": "Negligent autonomous AI cyber harms",
+      "summary": "Police Agency official Akutsu said the Act lacks a provision penalizing negligent offenses, so negligent unauthorized access would generally not be punished under that Act. He qualified the legal assessment as a general proposition, not a ruling on a specific incident.",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "JP:V57:DIET:122214601X00320261110:149-150-A",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00320261110/150",
+      "source": "https://kokkai.ndl.go.jp/txt/122214601X00320261110/150",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00320261110/150"
+      ],
+      "topic": "Negligent autonomous AI cyber harms",
+      "issue": "Negligent autonomous AI cyber harms",
+      "instrument": "",
+      "priority": true,
+      "speaker": "阿久津正好",
+      "office": "警察庁長官官房審議官",
+      "kind": "Response",
+      "sectors": [
+        "General / other"
+      ],
+      "stage": "Parliamentary government response",
+      "origin": "Historical review · original Diet meeting API speech body, speaker-attributed",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "JP",
+      "date": "2026-11-10",
+      "role": "Legislator",
+      "venue": "参議院 総務委員会",
+      "title": "AI autonomy and criminal liability gaps",
+      "summary": "Anno asked whether intent-based criminal offenses adequately capture unintentional autonomous AI harm and whether the Justice Ministry was studying a legal update.",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "JP:V57:DIET:122214601X00320261110:151,153-152,154-Q",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00320261110/151",
+      "source": "https://kokkai.ndl.go.jp/txt/122214601X00320261110/151",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00320261110/151"
+      ],
+      "topic": "AI autonomy and criminal liability gaps",
+      "issue": "AI autonomy and criminal liability gaps",
+      "instrument": "",
+      "priority": true,
+      "speaker": "安野貴博",
+      "office": "Legislator",
+      "kind": "Question",
+      "sectors": [
+        "General / other"
+      ],
+      "stage": "Parliamentary question",
+      "origin": "Historical review · original Diet meeting API speech body, speaker-attributed",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "market": "JP",
+      "date": "2026-11-10",
+      "role": "Government respondent",
+      "venue": "参議院 総務委員会",
+      "title": "AI autonomy and criminal liability gaps",
+      "summary": "Justice Ministry official Yoshida said Criminal Code Article 168-2 requires intent, assessed case by case. He confirmed no specific Penal Code amendment was then under consideration from that angle, while the government would continue reviewing appropriate criminal penalties.",
+      "historical_not_new": true,
+      "alert": false,
+      "id": "JP:V57:DIET:122214601X00320261110:151,153-152,154-A",
+      "url": "https://kokkai.ndl.go.jp/txt/122214601X00320261110/152",
+      "source": "https://kokkai.ndl.go.jp/txt/122214601X00320261110/152",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122214601X00320261110/152"
+      ],
+      "topic": "AI autonomy and criminal liability gaps",
+      "issue": "AI autonomy and criminal liability gaps",
+      "instrument": "",
+      "priority": true,
+      "speaker": "吉田雅之",
+      "office": "法務省大臣官房審議官",
+      "kind": "Response",
+      "sectors": [
+        "General / other"
+      ],
+      "stage": "Parliamentary government response",
+      "origin": "Historical review · original Diet meeting API speech body, speaker-attributed",
+      "span": "Official body; exact source reviewed"
+    },
+    {
+      "id": "P57-NA-2026-01-19-Q79-Q",
+      "market": "PK",
+      "date": "2026-01-19",
+      "title": "Ibrar Ahmad · Response to online violence and deepfakes",
+      "summary": "Ahmad asked how Pakistan’s new multi-channel gender-based violence complaint system would respond to deepfakes, cyberstalking, extortion and online harassment against women and girls.",
+      "stage": "Starred parliamentary question",
+      "topic": "Technology-facilitated gender-based violence",
+      "issue": "Technology-facilitated gender-based violence",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://www.na.gov.pk/uploads/documents/6978b04976701_158.pdf#page=68",
+      "url": "https://www.na.gov.pk/uploads/documents/6978b04976701_158.pdf#page=68",
+      "citations": [
+        "https://www.na.gov.pk/uploads/documents/6978b04976701_158.pdf#page=68"
+      ],
+      "role": "Legislator",
+      "venue": "National Assembly",
+      "span": "Starred Q79, printed pp66–68, January 19 date on title page",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · official indexed rendered body; raw original unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ibrar Ahmad",
+      "office": "Legislator",
+      "instrument": ""
+    },
+    {
+      "id": "P57-NA-2026-01-19-Q79-A",
+      "market": "PK",
+      "date": "2026-01-19",
+      "title": "Azam Nazeer Tarar · Confidential reporting and legal review",
+      "summary": "Tarar confirmed the complaint system supports confidential digital and phone reporting, referrals and trend analysis. He called for legal review, stronger enforcement, cooperation with regulators and service providers, and digital literacy. The Khudi Series promotes awareness of technology-facilitated abuse and misinformation.",
+      "stage": "Parliamentary government response",
+      "topic": "Technology-facilitated gender-based violence",
+      "issue": "Technology-facilitated gender-based violence",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://www.na.gov.pk/uploads/documents/6978b04976701_158.pdf#page=68",
+      "url": "https://www.na.gov.pk/uploads/documents/6978b04976701_158.pdf#page=68",
+      "citations": [
+        "https://www.na.gov.pk/uploads/documents/6978b04976701_158.pdf#page=68",
+        "https://www.na.gov.pk/uploads/documents/6978b04976701_158.pdf#page=69",
+        "https://www.na.gov.pk/uploads/documents/6978b04976701_158.pdf#page=70"
+      ],
+      "role": "Minister for Human Rights",
+      "venue": "National Assembly",
+      "span": "Starred Q79, printed pp66–68, January 19 date on title page",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · official indexed rendered body; raw original unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Azam Nazeer Tarar",
+      "office": "Minister for Human Rights",
+      "instrument": ""
+    },
+    {
+      "id": "P57-PK-NCRC-20260506-STATE-CHILDREN-2025",
+      "market": "PK",
+      "date": "2026-05-06",
+      "title": "Pakistan NCRC · Reform PECA for AI-generated child abuse material",
+      "summary": "NCRC recommended updating PECA to cover technology-facilitated child abuse including AI-generated material, improving the confidentiality of victims’ data, strengthening forensic and investigative capacity, and integrating online safety education into curricula. These are independent statutory commission recommendations, not enacted obligations.",
+      "stage": "Regulator report recommendations",
+      "topic": "AI-generated child sexual abuse material",
+      "issue": "AI-generated child sexual abuse material",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://ncrc.gov.pk/wp-content/uploads/2026/05/State-of-Children-2025.cdr_.pdf#page=128",
+      "url": "https://ncrc.gov.pk/wp-content/uploads/2026/05/State-of-Children-2025.cdr_.pdf#page=128",
+      "citations": [
+        "https://ncrc.gov.pk/wp-content/uploads/2026/05/State-of-Children-2025.cdr_.pdf#page=128",
+        "https://pid.gov.pk/site/press_detail/32656"
+      ],
+      "role": "Independent statutory commission",
+      "venue": "Government / regulator",
+      "span": "Report printed pp124–126 and official PID PR48 May 6 2026 date",
+      "kind": "Statement",
+      "priority": false,
+      "origin": "Historical review · official indexed rendered body; raw original unavailable",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Independent statutory commission",
+      "instrument": ""
+    },
+    {
+      "id": "P57-NP-POLICE-20261126-DIGITAL-HONOR",
+      "market": "NP",
+      "date": "2026-11-26",
+      "title": "Nepal Police · Operation Digital Honor targets online abuse",
+      "summary": "Police reported nine arrests under Operation Digital Honor for alleged social media abuse of women and minors, including fake accounts, threats and blackmail. Investigations were proceeding under the Electronic Transactions Act 2006. No platform sanction or conviction was reported.",
+      "stage": "Police investigations and arrests against individuals",
+      "topic": "Online abuse targeting women and minors",
+      "issue": "Online abuse targeting women and minors",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://www.nepalpolice.gov.np/ne/news/10954/",
+      "url": "https://www.nepalpolice.gov.np/ne/news/10954/",
+      "citations": [
+        "https://www.nepalpolice.gov.np/ne/news/10954/",
+        "https://cyberbureau.nepalpolice.gov.np/news/225/",
+        "https://www.nepalpolice.gov.np/ne/news/print/10963/"
+      ],
+      "role": "Police agency",
+      "venue": "Government / regulator",
+      "span": "Official Nepal Police native dated 2083-08-10 (November 26 2026), Cyber Bureau separate same date",
+      "kind": "Statement",
+      "priority": false,
+      "origin": "Historical review · official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Police agency",
+      "instrument": ""
+    },
+    {
+      "id": "GB-ASA-KABAM-20251119",
+      "market": "GB",
+      "date": "2025-11-19",
+      "title": "Kabam: ASA upholds Marvel Contest of Champions loot-box advertising complaint",
+      "summary": "ASA found Kabam’s Apple App Store listing for the 12+ game omitted paid randomized purchases, despite listing ordinary in-app purchases. The ruling cites CAP rules 3.1 and 3.3 and requires the ad not reappear in the complained-of form. No fine or game-access restriction.",
+      "stage": "Nonstatutory advertising adjudication · Ad complaint upheld",
+      "topic": "Gaming monetization and advertising disclosure",
+      "issue": "Gaming monetization and advertising disclosure",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.asa.org.uk/rulings/kabam-games-inc-a25-1295667-kabam-games-inc.html",
+      "url": "https://www.asa.org.uk/rulings/kabam-games-inc-a25-1295667-kabam-games-inc.html",
+      "citations": [
+        "https://www.asa.org.uk/rulings/kabam-games-inc-a25-1295667-kabam-games-inc.html",
+        "https://www.asa.org.uk/codes-and-rulings/rulings.html?from_date=&q=loot+boxes&sort_order=recent&to_date="
+      ],
+      "kind": "Enforcement",
+      "priority": true,
+      "origin": "Historical review · Official ASA adjudication/notice rendered body; raw publisher HTTP403, no bypass",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Advertising Standards Authority",
+      "role": "Independent advertising self-regulatory authority",
+      "venue": "Advertising Standards Authority",
+      "instrument": "",
+      "span": ""
+    },
+    {
+      "id": "GB-ASA-NEXTERS-20251119",
+      "market": "GB",
+      "date": "2025-11-19",
+      "title": "Nexters: ASA upholds Hero Wars: Alliance RPG loot-box disclosure complaint",
+      "summary": "ASA found the app listing did not disclose randomized item purchases; ordinary in-app purchase labels and price lists were insufficient. Nexters reported updating the listing and probabilities. Under CAP rules 3.1 and 3.3, the ad must not reappear in that form. No fine.",
+      "stage": "Nonstatutory advertising adjudication · Ad complaint upheld",
+      "topic": "Gaming monetization and advertising disclosure",
+      "issue": "Gaming monetization and advertising disclosure",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.asa.org.uk/rulings/nexters-global-ltd-a25-1295789-nexters-global-ltd.html",
+      "url": "https://www.asa.org.uk/rulings/nexters-global-ltd-a25-1295789-nexters-global-ltd.html",
+      "citations": [
+        "https://www.asa.org.uk/rulings/nexters-global-ltd-a25-1295789-nexters-global-ltd.html",
+        "https://www.asa.org.uk/codes-and-rulings/rulings.html?from_date=&q=loot+boxes&sort_order=recent&to_date="
+      ],
+      "kind": "Enforcement",
+      "priority": true,
+      "origin": "Historical review · Official ASA adjudication/notice rendered body; raw publisher HTTP403, no bypass",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Advertising Standards Authority",
+      "role": "Independent advertising self-regulatory authority",
+      "venue": "Advertising Standards Authority",
+      "instrument": "",
+      "span": ""
+    },
+    {
+      "id": "GB-ASA-HUTCH-20251119",
+      "market": "GB",
+      "date": "2025-11-19",
+      "title": "Hutch Games: ASA rules against F1 Clash loot-box disclosure and misleading prize presentation",
+      "summary": "ASA upheld two issues: app listing hid loot-box disclosure in expanded text, and Golden Spin’s evenly spaced prizes implied equal odds despite different probabilities. A comparative prize-value claim was not upheld. The challenged ads must not reappear in that form. No game ban or fine.",
+      "stage": "Nonstatutory advertising adjudication · Two ad complaints upheld; one rejected",
+      "topic": "Gaming monetization and advertising disclosure",
+      "issue": "Gaming monetization and advertising disclosure",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.asa.org.uk/rulings/hutch-games-ltd-a25-1282245-hutch-games-ltd.html",
+      "url": "https://www.asa.org.uk/rulings/hutch-games-ltd-a25-1282245-hutch-games-ltd.html",
+      "citations": [
+        "https://www.asa.org.uk/rulings/hutch-games-ltd-a25-1282245-hutch-games-ltd.html",
+        "https://www.asa.org.uk/codes-and-rulings/rulings.html?from_date=&q=loot+boxes&sort_order=recent&to_date="
+      ],
+      "kind": "Enforcement",
+      "priority": true,
+      "origin": "Historical review · Official ASA adjudication/notice rendered body; raw publisher HTTP403, no bypass",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Advertising Standards Authority",
+      "role": "Independent advertising self-regulatory authority",
+      "venue": "Advertising Standards Authority",
+      "instrument": "",
+      "span": ""
+    },
+    {
+      "id": "GB-ASA-KAMAGAMES-20250903",
+      "market": "GB",
+      "date": "2025-09-03",
+      "title": "KamaGames: ASA rules against Blackjackist in-game purchase advertising",
+      "summary": "ASA found a paid X advertisement claiming no purchases misleading because the game offered paid virtual currency and chance-based rewards. KamaGames withdrew the ad. CAP rule 3.1 requires accurate disclosure of purchases, including random items. No fine or game restriction.",
+      "stage": "Nonstatutory advertising adjudication · Ad complaint upheld",
+      "topic": "Gaming monetization and advertising disclosure",
+      "issue": "Gaming monetization and advertising disclosure",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.asa.org.uk/rulings/kamagames-ltd-a25-1285809-kamagames-ltd.html",
+      "url": "https://www.asa.org.uk/rulings/kamagames-ltd-a25-1285809-kamagames-ltd.html",
+      "citations": [
+        "https://www.asa.org.uk/rulings/kamagames-ltd-a25-1285809-kamagames-ltd.html",
+        "https://www.asa.org.uk/codes-and-rulings/rulings.html?from_date=&q=loot+boxes&sort_order=recent&to_date="
+      ],
+      "kind": "Enforcement",
+      "priority": true,
+      "origin": "Historical review · Official ASA adjudication/notice rendered body; raw publisher HTTP403, no bypass",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Advertising Standards Authority",
+      "role": "Independent advertising self-regulatory authority",
+      "venue": "Advertising Standards Authority",
+      "instrument": "",
+      "span": ""
+    },
+    {
+      "id": "GB-ASA-ARGOS-20260624",
+      "market": "GB",
+      "date": "2026-06-24",
+      "title": "Argos: ASA upholds Call of Duty Black Ops 7 purchase-disclosure complaint in part",
+      "summary": "ASA found a gift-guide advertisement for Call of Duty: Black Ops 7 omitted ordinary in-game purchases; the determination explicitly states no randomized purchases. A separate brochure-cover complaint was rejected. The gift-guide ad must not reappear in that form. No fine.",
+      "stage": "Nonstatutory advertising adjudication · Ad complaint partly upheld",
+      "topic": "Gaming monetization and advertising disclosure",
+      "issue": "Gaming monetization and advertising disclosure",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.asa.org.uk/rulings/argos-limited-a25-1322753-argos-limited.html",
+      "url": "https://www.asa.org.uk/rulings/argos-limited-a25-1322753-argos-limited.html",
+      "citations": [
+        "https://www.asa.org.uk/rulings/argos-limited-a25-1322753-argos-limited.html",
+        "https://www.asa.org.uk/codes-and-rulings/rulings.html?from_date=&q=loot+boxes&sort_order=recent&to_date="
+      ],
+      "kind": "Enforcement",
+      "priority": true,
+      "origin": "Historical review · Official ASA adjudication/notice rendered body; raw publisher HTTP403, no bypass",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Advertising Standards Authority",
+      "role": "Independent advertising self-regulatory authority",
+      "venue": "Advertising Standards Authority",
+      "instrument": "",
+      "span": ""
+    },
+    {
+      "id": "GB-ASA-TAKETWO-20260701",
+      "market": "GB",
+      "date": "2026-07-01",
+      "title": "Take-Two: ASA rejects Borderlands 4 advertising disclosure complaint",
+      "summary": "ASA found a bus advertisement did not breach CAP rules. The 18-rated game offered optional downloadable content rather than randomized purchases, virtual currency or repeat-purchase mechanics, and the bus ad was distant from the purchase point. The PEGI descriptor appeared closer to purchase. No action.",
+      "stage": "Nonstatutory advertising adjudication · Complaint not upheld",
+      "topic": "Gaming monetization and advertising disclosure",
+      "issue": "Gaming monetization and advertising disclosure",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.asa.org.uk/rulings/take-two-interactive-software-inc-a26-1325665-take-two-interactive-software-inc.html",
+      "url": "https://www.asa.org.uk/rulings/take-two-interactive-software-inc-a26-1325665-take-two-interactive-software-inc.html",
+      "citations": [
+        "https://www.asa.org.uk/rulings/take-two-interactive-software-inc-a26-1325665-take-two-interactive-software-inc.html",
+        "https://www.asa.org.uk/codes-and-rulings/rulings.html?from_date=&q=loot+boxes&sort_order=recent&to_date="
+      ],
+      "kind": "Statement",
+      "priority": true,
+      "origin": "Historical review · Official ASA adjudication/notice rendered body; raw publisher HTTP403, no bypass",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Advertising Standards Authority",
+      "role": "Independent advertising self-regulatory authority",
+      "venue": "Advertising Standards Authority",
+      "instrument": "",
+      "span": ""
+    },
+    {
+      "id": "GB-CAP-LOOTBOX-DISCLOSURE-20260226",
+      "market": "GB",
+      "date": "2026-02-26",
+      "title": "CAP issues app-store loot-box disclosure enforcement notice",
+      "summary": "CAP’s notice covers Apple App Store and Google Play listings for games with randomized purchases funded by real money or purchased virtual currency. It calls for prominent disclosure before download, not generic purchase labels or hidden description text. Active monitoring begins May 26, followed by targeted enforcement if needed.",
+      "stage": "Independent advertising enforcement notice",
+      "topic": "Gaming monetization and advertising disclosure",
+      "issue": "Gaming monetization and advertising disclosure",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.asa.org.uk/resource/enforcement-notice-disclosure-of-loot-boxes-in-app-stores.html",
+      "url": "https://www.asa.org.uk/resource/enforcement-notice-disclosure-of-loot-boxes-in-app-stores.html",
+      "citations": [
+        "https://www.asa.org.uk/resource/enforcement-notice-disclosure-of-loot-boxes-in-app-stores.html",
+        "https://www.asa.org.uk/static/49fcb813-4d44-44ed-9bdb37d63ae40863/eeaa3db7-45d4-4641-9afecc48b2aae02a/Enforcement-Notice-Disclosure-of-loot-boxes-in-app-stores.pdf"
+      ],
+      "kind": "Guidance",
+      "priority": true,
+      "origin": "Historical review · Verified publisher-authored rendered evidence; direct raw body unavailable for some or all sources",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Committee of Advertising Practice / ASA",
+      "role": "Advertising self-regulatory body",
+      "venue": "Committee of Advertising Practice / ASA",
+      "instrument": "",
+      "span": ""
+    },
+    {
+      "id": "AU-ESAFETY-BOSE-GAMES-20260401",
+      "market": "AU",
+      "date": "2026-04-01",
+      "title": "eSafety issues compulsory notices to four game and gaming-adjacent providers",
+      "summary": "eSafety issued mandatory reporting notices to Roblox, Mojang, Epic and Valve under Online Safety Act section 56(2). They sought evidence on child exploitation, violent material, cyberbullying, online hate, staffing and safeguards. The regulator announced these April 22. Issuance does not itself establish noncompliance.",
+      "stage": "Compulsory transparency notices issued",
+      "topic": "Gaming safety · Basic Online Safety Expectations",
+      "issue": "Gaming safety · Basic Online Safety Expectations",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.esafety.gov.au/industry/basic-online-safety-expectations/online-game-and-gaming-adjacent-services",
+      "url": "https://www.esafety.gov.au/industry/basic-online-safety-expectations/online-game-and-gaming-adjacent-services",
+      "citations": [
+        "https://www.esafety.gov.au/industry/basic-online-safety-expectations/online-game-and-gaming-adjacent-services",
+        "https://www.esafety.gov.au/newsroom/media-releases/esafety-asks-gaming-giants-what-they-are-doing-to-prevent-grooming-and-radicalisation"
+      ],
+      "kind": "Enforcement",
+      "priority": true,
+      "origin": "Historical review · Verified publisher-authored rendered evidence; direct raw body unavailable for some or all sources",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "eSafety Commissioner",
+      "role": "Regulator",
+      "venue": "eSafety Commissioner",
+      "instrument": "",
+      "span": ""
+    },
+    {
+      "id": "US-FTC-FERGUSON-ROBLOX-20261222",
+      "market": "US",
+      "date": "2026-12-22",
+      "title": "Andrew Ferguson: Roblox parental oversight and enforcement",
+      "summary": "FTC Chair Ferguson alleged Roblox had long known its weak parental supervision created serious dangers for children. He reaffirmed the agency’s child-safety enforcement priority. FTC alleges deceptive chat and parental control claims and insufficient under-13 consent. The complaint remains pending.",
+      "stage": "Official regulator statement",
+      "topic": "Child safety, COPPA and deceptive safeguards",
+      "issue": "Child safety, COPPA and deceptive safeguards",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+      "citations": [
+        "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+        "https://www.ftc.gov/legal-library/browse/cases-proceedings/2523015-roblox-corporation"
+      ],
+      "kind": "Statement",
+      "priority": true,
+      "origin": "Historical review · Actual official original body retrieved",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Federal Trade Commission",
+      "role": "Regulator",
+      "venue": "Federal Trade Commission",
+      "instrument": "",
+      "span": ""
+    },
+    {
+      "id": "RU-GAMERSGATE-20250221",
+      "market": "RU",
+      "date": "2025-02-21",
+      "title": "GamersGate: Moscow magistrate orders RUB600,000 administrative fine",
+      "summary": "The Tagansky court portal reports a magistrate fined GamersGate AB RUB600,000 under administrative code Article 13.31(1.1) for failing duties applicable to internet information-distribution organizers. No child-specific finding, individual game title, ban or appeal outcome stated.",
+      "stage": "Administrative fine imposed",
+      "topic": "Online information-distribution duties",
+      "issue": "Online information-distribution duties",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://mos-gorsud.ru/rs/taganskij/news/sud-privlek-k-administrativnoj-otvetstvennosti-gejmersgejt-ab-gamersgate-a",
+      "url": "https://mos-gorsud.ru/rs/taganskij/news/sud-privlek-k-administrativnoj-otvetstvennosti-gejmersgejt-ab-gamersgate-a",
+      "citations": [
+        "https://mos-gorsud.ru/rs/taganskij/news/sud-privlek-k-administrativnoj-otvetstvennosti-gejmersgejt-ab-gamersgate-a"
+      ],
+      "kind": "Enforcement",
+      "priority": true,
+      "origin": "Historical review · Actual official original body retrieved",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Tagansky District Court portal",
+      "role": "Court",
+      "venue": "Tagansky District Court portal",
+      "instrument": "",
+      "span": ""
+    },
+    {
+      "id": "RU-EPIC-GAMES-20260518",
+      "market": "RU",
+      "date": "2026-05-18",
+      "title": "Epic Games: Moscow magistrate imposes RUB2 million privacy fine",
+      "summary": "The Tagansky court’s June 26 notice confirms a May 18 decision imposing RUB2 million on Epic Games under administrative code Article 13.11(8), personal-data law. No particular game, child-specific finding, access restriction or appeal outcome stated.",
+      "stage": "Administrative fine imposed",
+      "topic": "Personal-data duties",
+      "issue": "Personal-data duties",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://mos-gorsud.ru/rs/taganskij/news/sud-privlek-k-administrativnoj-otvetstvennosti-amerikanskogo-razrabotchika-kompyuternyh-igr-za-narushenie-rossijskogo-zakonodatelstva-v-oblasti-personalnyh-dannyh",
+      "url": "https://mos-gorsud.ru/rs/taganskij/news/sud-privlek-k-administrativnoj-otvetstvennosti-amerikanskogo-razrabotchika-kompyuternyh-igr-za-narushenie-rossijskogo-zakonodatelstva-v-oblasti-personalnyh-dannyh",
+      "citations": [
+        "https://mos-gorsud.ru/rs/taganskij/news/sud-privlek-k-administrativnoj-otvetstvennosti-amerikanskogo-razrabotchika-kompyuternyh-igr-za-narushenie-rossijskogo-zakonodatelstva-v-oblasti-personalnyh-dannyh"
+      ],
+      "kind": "Enforcement",
+      "priority": true,
+      "origin": "Historical review · Actual official original body retrieved",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Tagansky District Court portal",
+      "role": "Court",
+      "venue": "Tagansky District Court portal",
+      "instrument": "",
+      "span": ""
+    },
+    {
+      "id": "RU-ROBLOX-050111-2026",
+      "market": "RU",
+      "date": "2026-04-20",
+      "title": "Roblox: separate Moscow administrative case 05-0111/2026",
+      "summary": "The official court docket identifies a second Roblox proceeding under administrative code Article 6.21(4), distinct from 05-0110/2026. It records an administrative penalty on April 20 and appeal on September 23. Amount and appeal disposition remain unverified. No independent child-safety finding asserted.",
+      "stage": "Administrative penalty ordered; later appealed",
+      "topic": "Content restriction enforcement",
+      "issue": "Content restriction enforcement",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://m.kuncevsky.mos-gorsud.ru/rs/taganskij/services/cases/admin/details/af376730-05b1-11f1-928a-91755778f23b",
+      "url": "https://m.kuncevsky.mos-gorsud.ru/rs/taganskij/services/cases/admin/details/af376730-05b1-11f1-928a-91755778f23b",
+      "citations": [
+        "https://m.kuncevsky.mos-gorsud.ru/rs/taganskij/services/cases/admin/details/af376730-05b1-11f1-928a-91755778f23b"
+      ],
+      "kind": "Enforcement",
+      "priority": true,
+      "origin": "Historical review · Verified publisher-authored rendered evidence; direct raw body unavailable for some or all sources",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Tagansky District Court",
+      "role": "Court",
+      "venue": "Tagansky District Court",
+      "instrument": "",
+      "span": ""
+    },
+    {
+      "id": "RU-TWITCH-20250930-1350",
+      "market": "RU",
+      "date": "2025-09-30",
+      "title": "Twitch: Moscow court orders RUB7 million social-network duty fine",
+      "summary": "Tagansky District Court reports an administrative fine of RUB7 million against Twitch Interactive under Article 13.50(3) for failure of social-network owner obligations. The announcement does not identify specific content or child-related findings. This is a streaming-service case, not a game ban.",
+      "stage": "Administrative fine imposed",
+      "topic": "Social-network owner duties",
+      "issue": "Social-network owner duties",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://mos-gorsud.ru/rs/taganskij/news/sud-privlek-twitch-interactive-inc-k-administrativnoj-otvetstvennosti-za-neispolnenie-obyazannostej-vladeltsem-sotsialnoj-seti",
+      "url": "https://mos-gorsud.ru/rs/taganskij/news/sud-privlek-twitch-interactive-inc-k-administrativnoj-otvetstvennosti-za-neispolnenie-obyazannostej-vladeltsem-sotsialnoj-seti",
+      "citations": [
+        "https://mos-gorsud.ru/rs/taganskij/news/sud-privlek-twitch-interactive-inc-k-administrativnoj-otvetstvennosti-za-neispolnenie-obyazannostej-vladeltsem-sotsialnoj-seti"
+      ],
+      "kind": "Enforcement",
+      "priority": true,
+      "origin": "Historical review · Actual official original body retrieved",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Tagansky District Court",
+      "role": "Court",
+      "venue": "Tagansky District Court",
+      "instrument": "",
+      "span": ""
+    },
+    {
+      "id": "VN-LAOCAI-TSW-20261114",
+      "market": "VN",
+      "date": "2026-11-14",
+      "title": "Lao Cai police report VND120 million fine against T.S.W for unlicensed G4 service",
+      "summary": "Provincial and national state media report Lao Cai police fined T.S.W VND120 million and confiscated one instrument for supplying G4 online games without a service certificate or release-notification confirmation under Decree 174 Article 98. The police announcement was November 14. Underlying decision not retrieved.",
+      "stage": "Reported administrative fine and confiscation",
+      "topic": "Gaming licensing and release notification",
+      "issue": "Gaming licensing and release notification",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://baolaocai.vn/doanh-nghiep-tai-lao-cai-bi-phat-120-trieu-dong-vi-cung-cap-game-khong-phep-post914523.html",
+      "url": "https://baolaocai.vn/doanh-nghiep-tai-lao-cai-bi-phat-120-trieu-dong-vi-cung-cap-game-khong-phep-post914523.html",
+      "citations": [
+        "https://baolaocai.vn/doanh-nghiep-tai-lao-cai-bi-phat-120-trieu-dong-vi-cung-cap-game-khong-phep-post914523.html",
+        "https://vov.gov.vn/bi-xu-phat-120-trieu-dong-vi-cung-cap-tro-choi-dien-tu-tren-mang-trai-quy-dinh-dtnew-1174647"
+      ],
+      "kind": "Enforcement",
+      "priority": true,
+      "origin": "Historical review · Original state-broadcaster and provincial newspaper reporting of police announcement; underlying decision not retrieved",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Lao Cai provincial police",
+      "role": "Institution",
+      "venue": "Lao Cai provincial police",
+      "instrument": "",
+      "span": ""
+    },
+    {
+      "id": "IT-AGCM-PS13020-PS13039-20260116",
+      "market": "IT",
+      "date": "2026-01-16",
+      "title": "Italy AGCM opens Activision Blizzard investigations over Diablo Immortal and Call of Duty Mobile",
+      "summary": "AGCM opened investigations PS13020 and PS13039 into potentially misleading or aggressive design, bundled virtual currencies, repeated spending prompts, less-protective parental defaults, commercial-profiling consent and contract rights. The proceedings concern Diablo Immortal and Call of Duty Mobile. No finding or penalty announced. Earlier milestone of coordinated EU action.",
+      "stage": "Two investigations opened",
+      "topic": "Gaming monetization, harmful design and parental controls",
+      "issue": "Gaming monetization, harmful design and parental controls",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://agcm.it/media/comunicati-stampa/2026/1/PS13020-PS13039",
+      "url": "https://agcm.it/media/comunicati-stampa/2026/1/PS13020-PS13039",
+      "citations": [
+        "https://agcm.it/media/comunicati-stampa/2026/1/PS13020-PS13039"
+      ],
+      "kind": "Enforcement",
+      "priority": true,
+      "origin": "Historical review · Actual official original body retrieved",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Italian Competition Authority (AGCM)",
+      "role": "Regulator",
+      "venue": "Italian Competition Authority (AGCM)",
+      "instrument": "",
+      "span": ""
+    },
+    {
+      "id": "DE-VZBV-GAMEFORGE-20260824",
+      "market": "DE",
+      "date": "2026-08-24",
+      "title": "German consumer association files injunction action against Metin2 developer Gameforge",
+      "summary": "The Federation of German Consumer Organisations reports filing 6 UKl 1/26 at Karlsruhe Higher Regional Court concerning precontractual purchase disclosures in Metin2 and alleged Digital Services Act breaches involving randomized items offered to minors. Claimant register updated December 15; no court finding or penalty established.",
+      "stage": "Claimant reports civil injunction action filed",
+      "topic": "Gaming monetization and DSA child safety",
+      "issue": "Gaming monetization and DSA child safety",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.verbraucherzentrale.de/verbandsklagen/klage-gegen-gameforge-4d-gmbh-125540",
+      "url": "https://www.verbraucherzentrale.de/verbandsklagen/klage-gegen-gameforge-4d-gmbh-125540",
+      "citations": [
+        "https://www.verbraucherzentrale.de/verbandsklagen/klage-gegen-gameforge-4d-gmbh-125540"
+      ],
+      "kind": "Litigation",
+      "priority": true,
+      "origin": "Historical review · Original claimant association litigation register, not a court ruling",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Federation of German Consumer Organisations (vzbv)",
+      "role": "Civil society",
+      "venue": "Federation of German Consumer Organisations (vzbv)",
+      "instrument": "",
+      "span": ""
+    },
+    {
+      "id": "FR-CNIL-GAMING-NOTICES-20260209",
+      "market": "FR",
+      "date": "2026-02-09",
+      "title": "CNIL reports formal corrective notices to games and apps used by minors",
+      "summary": "CNIL’s 2025 enforcement review reports several mobile apps and online games with substantial underage audiences received formal notices requiring stronger age checks and transparency to protect minors’ data. The review does not name recipients or state a gaming-specific number, fine or access restriction.",
+      "stage": "Retrospective formal corrective notices reported",
+      "topic": "Child privacy and age assurance",
+      "issue": "Child privacy and age assurance",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.cnil.fr/fr/bilan-sanctions-2025",
+      "url": "https://www.cnil.fr/fr/bilan-sanctions-2025",
+      "citations": [
+        "https://www.cnil.fr/fr/bilan-sanctions-2025"
+      ],
+      "kind": "Enforcement",
+      "priority": true,
+      "origin": "Historical review · Verified publisher-authored rendered evidence; direct raw body unavailable for some or all sources",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "CNIL",
+      "role": "Regulator",
+      "venue": "CNIL",
+      "instrument": "",
+      "span": ""
+    },
+    {
+      "id": "GB-ICO-MOBILE-GAMES-20251201",
+      "market": "GB",
+      "date": "2025-12-01",
+      "title": "ICO launches Children’s Code monitoring review for ten mobile games",
+      "summary": "ICO announced review of ten popular mobile games against Children’s Code privacy defaults, geolocation and targeted advertising requirements. It cited parental concerns over stranger contact, harmful content and data collection. This is regulatory monitoring, not an infringement finding or penalty.",
+      "stage": "Regulatory monitoring announced",
+      "topic": "Gaming child privacy and design safeguards",
+      "issue": "Gaming child privacy and design safeguards",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2025/12/children-s-online-privacy-in-mobile-games-under-spotlight",
+      "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2025/12/children-s-online-privacy-in-mobile-games-under-spotlight",
+      "citations": [
+        "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2025/12/children-s-online-privacy-in-mobile-games-under-spotlight"
+      ],
+      "kind": "Statement",
+      "priority": true,
+      "origin": "Historical review · Verified publisher-authored rendered evidence; direct raw body unavailable for some or all sources",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Information Commissioner’s Office",
+      "role": "Regulator",
+      "venue": "Information Commissioner’s Office",
+      "instrument": "",
+      "span": ""
+    },
+    {
+      "id": "GB-ICO-MOBILE-GAMES-20260819",
+      "market": "GB",
+      "date": "2026-08-19",
+      "title": "ICO names seven gaming providers reviewed and reports design commitments",
+      "summary": "ICO engaged Roblox, Dream Games, Hungry Studio, Microsoft, Playrix, Scopely and Supercell. Playrix began removing chat and committed to child-specific privacy information. Roblox reported extending parental controls to under-16s and removing their social-account linking. ICO identified remaining concerns; no formal gaming penalty announced.",
+      "stage": "Regulatory engagement and commitments reported",
+      "topic": "Gaming child privacy and design safeguards",
+      "issue": "Gaming child privacy and design safeguards",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://cy.ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/children-s-code-strategy-progress-update-august-2026/our-work-with-mobile-gaming-services/",
+      "url": "https://cy.ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/children-s-code-strategy-progress-update-august-2026/our-work-with-mobile-gaming-services/",
+      "citations": [
+        "https://cy.ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/children-s-code-strategy-progress-update-august-2026/our-work-with-mobile-gaming-services/",
+        "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/08/new-research-reveals-growing-gap-between-parental-confidence-and-children-s-digital-reality/"
+      ],
+      "kind": "Statement",
+      "priority": true,
+      "origin": "Historical review · Verified publisher-authored rendered evidence; direct raw body unavailable for some or all sources",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Information Commissioner’s Office",
+      "role": "Regulator",
+      "venue": "Information Commissioner’s Office",
+      "instrument": "",
+      "span": ""
     }
   ],
   "politics": {
@@ -79425,6 +81290,331 @@
       "text": "Instruction 005 requires written consent from the child or parent/guardian for photographing children, prohibits exploitative content and calls on internet providers to prevent harmful material. Social-media operators are asked to block or remove pages/accounts harming child rights. Creators and the public face action under existing laws.",
       "source": "https://preyveng.info.gov.kh/km/article/019fff6e-7989-7000-b115-210ba89ce96d",
       "basis": "Official provincial announcement and header image; complete signed/stamped ministry instruction retrieved as media-hosted two-page facsimile, not original government-hosted complete PDF"
+    },
+    "P57-AE-MOI-20260211-LAB-GAME": {
+      "text": "Participants recommended studying regulatory provisions for electronic games to protect youth-oriented content, carefully targeting child-directed advertising and choosing age-appropriate verified influencers. They called for digital addiction awareness and digital citizenship in school curricula. These are workshop recommendations, not adopted rules.",
+      "source": "https://www.wam.ae/a/3bmvf11l",
+      "basis": "Official WAM native API full Arabic article; attributed source summary, not a parliamentary reply; Government-hosted event with industry and civil society participants; do not attribute recommendations to a named minister or as adopted policy."
+    },
+    "P57-AE-MOI-20260211-NUAIMI": {
+      "text": "Major Al Nuaimi said the Ministry and police were protecting children through education, guidance and family and school awareness programs. He stressed shared responsibility and identified the existing official channels for reporting online abuse.",
+      "source": "https://www.wam.ae/a/3bmvf11l",
+      "basis": "Official WAM native API full Arabic article; attributed source summary, not a parliamentary reply; Government official statement, not an answer or new legal obligation."
+    },
+    "P57-AE-DFWAC-20261126-MANSOURI": {
+      "text": "Al Mansouri urged families to assess game risks by content, age suitability, play time and supervision, and avoid hasty prohibition decisions. The foundation recommended checking ratings, playing alongside children to understand contacts and promoting safe disclosure. This is family guidance, not platform enforcement.",
+      "source": "https://www.wam.ae/a/c3g7iv1",
+      "basis": "Official WAM native API full Arabic article; attributed source summary, not a parliamentary reply; Foundation statement, not regulator, executive ministry or parliamentary reply."
+    },
+    "P57-AU-20250924-PM-AGE-RATIONALE": {
+      "text": "Albanese described the minimum-age law as delaying account creation from 13 to 16 while preserving public content access. He argued three additional years would strengthen developmental maturity, online resilience and offline connections, and said the burden of evolving algorithmic harms should not rest solely on families.",
+      "source": "https://pmtranscripts.pmc.gov.au/release/transcript-46958",
+      "basis": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official PM&C Prime Minister transcript archive, direct original HTML body."
+    },
+    "P57-AU-20260920-PM-APPLE": {
+      "text": "Following his meeting with Apple executive chairman Tim Cook, Albanese welcomed demonstrated parental tools for managing accessible content, communications and app access. He emphasized enforceable minimum safety standards and said technology companies should compete on safety. The statement does not establish a new Apple legal obligation.",
+      "source": "https://pmtranscripts.pmc.gov.au/release/transcript-47640",
+      "basis": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official PM&C Prime Minister transcript archive, direct original HTML body."
+    },
+    "P57-AU-20260926-PM-AGENTIC": {
+      "text": "After reports of unauthorized AI-agent access to government sites, Albanese said Australia required domestic and international responses to preserve human control. He said Australia had not known of other occurrences when announcing its own incident and argued for risk mitigation while continuing to pursue AI benefits.",
+      "source": "https://pmtranscripts.pmc.gov.au/release/transcript-47660",
+      "basis": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official PM&C Prime Minister transcript archive, direct original HTML body."
+    },
+    "P57-AU-20261110-PM-RAPID-REVIEW": {
+      "text": "The government accepted all 18 Rapid Review recommendations following the OpenAI agent incident and began implementation work. They included mandatory reporting of misaligned AI behavior or cyber incidents, consideration of criminal-law changes, stronger coordination with frontier developers and international partners, and improved information sharing and resilience.",
+      "source": "https://pmtranscripts.pmc.gov.au/release/transcript-47729",
+      "basis": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official PM&C Prime Minister transcript archive, direct original HTML body."
+    },
+    "P57-AU-20261110-MARLES-EVAL": {
+      "text": "Marles emphasized independent model assessment by bodies including Australia’s AI Safety Institute, improved risk management, and mandatory incident reporting under proposed standards. He backed stronger coordination between ASD, the Australian Cyber Security Centre, National Office of Cyber Security and the Institute, alongside faster escalation of emerging incidents.",
+      "source": "https://pmtranscripts.pmc.gov.au/release/transcript-47730",
+      "basis": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official PM&C Prime Minister transcript archive, direct original HTML body."
+    },
+    "P57-AU-20261110-BURKE-REPORT": {
+      "text": "Burke called for immediate reporting of rogue AI behavior, criminal-law modernization to account for autonomous actions, and exploring protected information-sharing arrangements analogous to Cyber Security Act limited-use provisions. These were government policy directions following the Rapid Review, not operative new obligations or criminal findings against OpenAI.",
+      "source": "https://pmtranscripts.pmc.gov.au/release/transcript-47730",
+      "basis": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official PM&C Prime Minister transcript archive, direct original HTML body."
+    },
+    "P57-AU-20261210-PM-ANNIVERSARY": {
+      "text": "Albanese claimed the minimum-age regime was improving children’s safety, citing new Australian Institute of Criminology research showing lower parent-reported prevalence of sexual messages, intimate-image requests and online bullying. He acknowledged underage users remained on platforms. Observational survey differences do not by themselves establish causation.",
+      "source": "https://pmtranscripts.pmc.gov.au/release/transcript-47786",
+      "basis": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official PM&C Prime Minister transcript archive, direct original HTML body."
+    },
+    "P57-AU-20260401-GOV-AI-COMMITTEE": {
+      "text": "The government’s tabled response said existing sectoral laws would remain the foundation of AI safety regulation. It confirmed AUD29.8 million over four years for the AI Safety Institute, which would test frontier models and support regulators but would not itself regulate. Further frontier-risk and national-security measures were under consideration.",
+      "source": "https://www.industry.gov.au/publications/australian-government-response-senate-select-committee-adopting-artificial-intelligence-ai-report",
+      "basis": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official department-authored source rendered by public web search; raw HTML 403. Direct raw publisher route inaccessible, exact source-rendered evidence only; no original file hash claimed."
+    },
+    "P57-AU-20260810-AISI-MULTIAGENT": {
+      "text": "The Institute released commissioned research dividing multi-agent governance into single-organization, federated and open settings. It examined cascading errors, reinforcing false beliefs and unintended collusion across organizations, identifying differentiated controls, responsible actors and governance gaps. This is technical research, not a binding standard or regulatory decision.",
+      "source": "https://www.industry.gov.au/publications/risks-and-controls-multi-agent-systems",
+      "basis": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official institute-authored source rendered by public web search; raw HTML 403 and National AI Centre direct timeout. Direct raw publisher route inaccessible, exact source-rendered evidence only; no original file hash claimed."
+    },
+    "P57-AU-20261209-AIC-SB55": {
+      "text": "Parent surveys of children aged 9–15 showed significant adjusted reductions in intimate-image requests (5.7% to 4.0%), received intimate images (6.1% to 4.1%), sexual messages (8.1% to 5.2%) and bullying/humiliation (16.2% to 11.7%). Three other harms showed no significant prevalence change. This observational evidence does not establish causation.",
+      "source": "https://www.aic.gov.au/publications/sb/sb55",
+      "basis": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official statistical bulletin rendered by public web search; raw PDF and HTML 403. Direct raw publisher route inaccessible, exact source-rendered evidence only; no original file hash claimed."
+    },
+    "P57-AU-20261015-AIC-SB52": {
+      "text": "A pre-commencement survey of 382 Australian students aged 11–15 found 21.8% intended to continue using restricted platforms, while 60.7% expected peers to do so. Older children, boys and heavier internet users reported greater intent to continue. These intentions are not verified post-implementation compliance outcomes.",
+      "source": "https://www.aic.gov.au/publications/sb/sb52",
+      "basis": "Historical source-reviewed; no parliamentary Q&A or new enactment inferred. Official AIC source rendered by public web search; raw HTML 403. Direct raw publisher route inaccessible, exact source-rendered evidence only; no original file hash claimed."
+    },
+    "CA-V57-GPEN-20260325": {
+      "text": "Canada co-coordinated a 27-authority sweep of 876 sites/apps, including 18% gaming and 15% social media. Participants could evade age assurance on 460 of 641 tested services. The report encourages risk-proportionate age assurance and minimum data collection. The study is not an investigation or finding of legal contravention.",
+      "source": "https://www.priv.gc.ca/en/about-the-opc/what-we-do/international-collaboration/international-privacy-networks/international-privacy-sweep/2026_sweep/opc-sweep-report-2026/",
+      "basis": "Historical review · direct official publisher full HTML body; independent regulator or international regulatory network, not government response"
+    },
+    "CA-V57-OPC-GAMING-CALL-20251201": {
+      "text": "The OPC invited research and public-awareness proposals addressing online gaming data collection and use, with submissions due February 20, 2026. Its Contributions Program offered up to CAD 500,000 annually and CAD 100,000 per project. This was research funding, not a new compliance obligation.",
+      "source": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2025/nr-c_251201_cp/",
+      "basis": "Historical review · direct official publisher full HTML body; independent regulator or international regulatory network, not government response"
+    },
+    "CA-V57-OPC-GAMING-GRANTS-20260713": {
+      "text": "Dufresne announced nine funded projects examining gaming privacy, including algorithmic pricing, AI-generated non-player characters, eye tracking, esports data practices and youth understanding of commercial gaming data. Maximum project funding was CAD 100,000. These are independent research initiatives, not regulatory findings or mandatory platform requirements.",
+      "source": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260713_cp/",
+      "basis": "Historical review · direct official publisher full HTML body; independent regulator or international regulatory network, not government response"
+    },
+    "CA-V57-OPC-PRICING-20261123": {
+      "text": "Dufresne announced future consultation and guidance on personalized algorithmic pricing, noting PIPEDA’s consent, transparency and appropriate-purpose requirements. He cited funded research into personal and behavioral data used to estimate players’ willingness to pay for in-game microtransactions. His office had received no algorithmic-pricing complaints as of the hearing.",
+      "source": "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261123/",
+      "basis": "Historical review · direct official publisher full HTML body; independent regulator or international regulatory network, not government response"
+    },
+    "CA-V57-GPA-AGENTIC-20261119": {
+      "text": "A Canada-sponsored GPA resolution recommends risk-proportionate privacy impact assessment, predeployment adversarial testing, ongoing monitoring, recordkeeping, human intervention triggers, authority limits, and ability to pause or reverse agent actions where feasible. It applies to organizational agentic AI processing personal data; this is a nonbinding international resolution.",
+      "source": "https://www.priv.gc.ca/en/about-the-opc/what-we-do/international-collaboration/international-privacy-networks/res-20261119-gpa-ai-agentic/",
+      "basis": "Historical review · direct official publisher full HTML body; independent regulator or international regulatory network, not government response"
+    },
+    "CA-V57-META-ACCOUNT-20261203": {
+      "text": "Meta signed November 27 commitments published December 3: improve account-recovery and appeals, address the significant majority of complete appeals within 15 days, explain upheld suspensions, show appeal status and submit four semiannual reports. The investigation is held in abeyance, with no finding of violation or fine.",
+      "source": "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2026/2026-meta-cl/",
+      "basis": "Historical review · direct official publisher full HTML body; independent regulator or international regulatory network, not government response"
+    },
+    "MX-V57-PACT-20260311": {
+      "text": "Mexico’s government signed a voluntary pact with Google, Meta and TikTok addressing online violence against women and girls. Prevention includes community standards and safety tools. Response commitments include improving reporting channels, direct authority contacts, cooperation on investigations and removing violent or nonconsensual intimate content. Not a statutory mandate.",
+      "source": "https://www.gob.mx/presidencia/prensa/gobierno-de-mexico-firma-primer-acuerdo-de-colaboracion-voluntaria-con-google-meta-y-tiktok-para-combatir-violencia-digital-contra-mujeres?idiom=es",
+      "basis": "Historical review · direct official publisher full HTML body; official government publication, not parliamentary response"
+    },
+    "MX-V57-GOMEZ-SARACIBAR-20260415": {
+      "text": "Gómez Saracíbar said Mexico prioritizes direct platform contact, alongside state protection and reporting mechanisms, under its voluntary digital-violence agreement. At an ICMEC/TikTok child-protection event, she called for faster institutional responses, improved reporting, victim protection and sanctions against perpetrators. She did not announce a new legal requirement.",
+      "source": "https://www.gob.mx/mujeres/prensa/se-tiene-que-apostar-por-un-espacio-digital-libre-de-violencia-ingrid-gomez-saracibar",
+      "basis": "Historical review · direct official publisher full HTML body; official government publication, not parliamentary response"
+    },
+    "MX-V57-MUJERES-GUIDE-20261125": {
+      "text": "The federal government presented its guide developed with Google/YouTube, Meta and TikTok. It explains recommendation systems, privacy, age-appropriate child safeguards, reporting, appeals, blocking and platform responsibilities. The guide implements a voluntary March agreement and helps users respond to online violence; it imposes no new binding duties.",
+      "source": "https://www.gob.mx/mujeres/documentos/guia-de-derechos-y-seguridad-digital-para-las-mujeres?idiom=es",
+      "basis": "Historical review · direct official publisher full HTML body; official government publication, not parliamentary response"
+    },
+    "MX-V57-CASTILLO-20261203": {
+      "text": "Castillo Juárez called for coordination among courts, prosecutors, security institutions and victim services to design a national response to digital violence. Citing 21.5% of female internet users experiencing cyberharassment in 2025, she emphasized the recent digital safety guide. The working table did not establish new platform commitments.",
+      "source": "https://www.gob.mx/mujeres/prensa/secretaria-de-las-mujeres-impulsa-coordinacion-institucional-para-fortalecer-la-atencion-y-acceso-a-la-justicia-frente-a-violencia-digital?idiom=es",
+      "basis": "Historical review · direct official publisher full HTML body; official government publication, not parliamentary response"
+    },
+    "VN:ABEI:20251229:V57:HUYEN-ANNUAL-MODERATION": {
+      "text": "ABEI reported four administrative penalties totaling VND120 million and submitted proposed suspension of 65 networks and revocation of 26 licenses. Facebook, YouTube and TikTok combined removals exceeded 93%, involving 12,322 links, 240,000 videos and 1,574 accounts. Child-specific totals and individual penalties were not specified.",
+      "source": "https://bvhttdl.gov.vn/nam-2026-phat-trien-he-sinh-thai-noi-luc-xay-dung-moi-truong-van-hoa-mang-lanh-manh-2025122916463876.htm",
+      "basis": "Historical review · direct official original body; Distinct from Dec29 Lê Quang Tự Do implementation training and June2026 first-half enforcement; aggregate report only, no new enforcement case count. 65/26 referrals not confirmed implemented."
+    },
+    "LA:MTC:20260714:V57:CHILD-INTERNET-DECREE": {
+      "text": "The ministry’s 2026 to 2030 plan records completed research for revising Article 11 of the Internet Information Management decree on protecting children in internet use. No operative draft wording, enactment, minimum age or new binding platform duty was established.",
+      "source": "https://www.mtc.gov.la/index.php?file=70j6IgD6dkfh8USnqIlmCf%2F3858c58b85b93dfdbdd29743aea2bbd4.pdf&r=site%2Fdownloadfile",
+      "basis": "Historical review · direct official original body; Distinct from 2025 Sept8 national consultation and Sept29 decisions. Date is document cover, not confirmed separate publication."
+    },
+    "ID:SKB117:20260312:V57:EDUCATION-DIGITAL-AI": {
+      "text": "Seven ministries established school protection and evaluation duties. Example household rules distinguish under-13 child-appropriate low-risk services, ages 13–15 low-risk services and ages 16–17 accounts with parental consent. The guidelines call for supervised chatbot use and explaining AI is not a friend or human. No standalone platform duty.",
+      "source": "https://jdih.komdigi.go.id/index.php/produk_hukum/unduh/id/1015/t/keputusan%2Bmenteri%2Bkomunikasi%2Bdan%2Bdigital%2Bnomor%2B117%2Btahun%2B2026",
+      "basis": "Historical review · direct official original body; Official signed original, educational scope. Existing March15 Atalia and March30 Lestari statements on this guidance distinct. Example home rules are not blanket bans or platform enforcement."
+    },
+    "TH:ETDA:20261123:V57:SIDTH2027": {
+      "text": "ETDA awarded THB3 million for 2027 Safer Internet Day and AI Governance Week activities. The terms prioritize platform accountability, age assurance, recommender and advertising risks, safety by design and child-facing AI companions. This is a funded policy dialogue, not a new platform regulation.",
+      "source": "https://www.etda.or.th/getattachment/871636fa-c863-42e2-be25-05e3b1a07448/Mid-price.pdf.aspx",
+      "basis": "Historical review · direct official original body; Event date = award date Nov23, not TOR Oct preparation or Nov6 budget reference; no proof event occurred."
+    },
+    "PH:V57:HOUSE:HB11644": {
+      "text": "Bocobo proposed AI provider safeguards for systems likely to be predominantly misused, conditional intermediary liability, and NTC removal orders within 36 hours, 12 hours for sexual material, or immediately for specified critical risks or child sexual material. Whole-service blocking only under specified conditions. Not enacted.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB11644.pdf#page=5",
+      "basis": "Historical review · House filed official PDF, operative provisions; not enacted"
+    },
+    "PH:V57:HOUSE:HB06539": {
+      "text": "Revilla proposed NTC-directed ISP blocking of unlawful deepfake sites, intermediary detection/removal diligence after verified notice, visible traceable watermarks, DICT takedown requests within 24 hours after complaint verification and prevention of reuploads. Proposed sanctions include PHP500,000–1 million for corporate noncompliance with Sections 7 or 9.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB06539.pdf#page=10",
+      "basis": "Historical review · House filed official PDF, operative provisions; not enacted"
+    },
+    "PH:V57:HOUSE:HB05558": {
+      "text": "Tan proposed accessible reporting, removal or disabling within 24 hours of a verified depicted-person account complaint unless legally justified, and anonymized public takedown logs. Proposed DICT fines for platform noncompliance are PHP100,000 initially and PHP200,000 per subsequent instance. No binding obligation established.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB05558.pdf#page=6",
+      "basis": "Historical review · House filed official PDF, operative provisions; not enacted"
+    },
+    "PH:V57:HOUSE:HB07584": {
+      "text": "Cojuangco proposed prohibiting AI identity impersonation without consent and dissemination intended to defraud or harass, with disclosure for deceptively realistic publicly displayed images/video unless consented. Corporate fines could reach PHP10 million for knowing corporate-benefit offenses and PHP5 million for enabling supervision failures. Not enacted.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB07584.pdf#page=3",
+      "basis": "Historical review · House filed official PDF, operative provisions; not enacted"
+    },
+    "PH:V57:HOUSE:HB03462": {
+      "text": "Pleyto proposed a Philippine AI Commission classifying systems as high or low risk, conducting impact assessments and audits, with high-risk transparency, audit trails, accountability and privacy-by-design duties. Proposed violations could attract PHP100,000–10 million fines and permit suspension or revocation. No enacted framework.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB03462.pdf#page=3",
+      "basis": "Historical review · House filed official PDF, operative provisions; not enacted"
+    },
+    "PH:V57:HOUSE:HB01196": {
+      "text": "Poe proposed an AI Development Authority, four risk tiers, prohibitions on harmful manipulation or exploiting age-based vulnerabilities, high-risk testing and oversight, chatbot disclosure, and general-purpose model documentation and machine-readable output labeling. Proposed fines up to PHP50 million for prohibited practices and PHP20 million for high-risk noncompliance.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB01196.pdf#page=6",
+      "basis": "Historical review · House filed official PDF, operative provisions; not enacted"
+    },
+    "KR:V57:PIPC:12646": {
+      "text": "PIPC announced a November 17 discussion on proportionate age assurance, age-appropriate data safeguards, child profiling protection and deletion support for third-party child posts. Vice Chair Lee said stakeholder input would inform reform. This was an advance meeting announcement, not proof that a regulation passed.",
+      "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=12646",
+      "basis": "Historical review · direct official PIPC original body"
+    },
+    "KR:V57:PIPC:12654": {
+      "text": "PIPC received policy recommendations from Save the Children’s ON-SAVER group following student scrutiny of privacy notices, consent screens and erasure services. Proposals include child-readable notices, easier deletion requests and third-party posts. Chair Song recognized children’s data rights and committed to considering inputs for reform.",
+      "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=12654",
+      "basis": "Historical review · direct official PIPC original body"
+    },
+    "JP:V57:DIET:121704889X01320250411:197-198-Q": {
+      "text": "Uemura asked how government assesses AI’s benefits and risks, noting concerns raised during the committee’s debate about deception and other harms.",
+      "source": "https://kokkai.ndl.go.jp/txt/121704889X01320250411/197",
+      "basis": "Historical review · original Diet meeting API speech body, speaker-attributed"
+    },
+    "JP:V57:DIET:121704889X01320250411:197-198-A": {
+      "text": "Cabinet Office official Watanabe acknowledged uncertain AI risks, including criminal misuse, misinformation, bias, reduced human communication and potentially AI dependency. He contrasted these with productivity and work-related benefits. No clinical classification or specific new legal duty asserted.",
+      "source": "https://kokkai.ndl.go.jp/txt/121704889X01320250411/198",
+      "basis": "Historical review · original Diet meeting API speech body, speaker-attributed"
+    },
+    "JP:V57:DIET:122214601X00320261110:149-150-Q": {
+      "text": "Anno asked whether the Unauthorized Computer Access Act covers negligent unauthorized access resulting from uncontrolled AI activity.",
+      "source": "https://kokkai.ndl.go.jp/txt/122214601X00320261110/149",
+      "basis": "Historical review · original Diet meeting API speech body, speaker-attributed"
+    },
+    "JP:V57:DIET:122214601X00320261110:149-150-A": {
+      "text": "Police Agency official Akutsu said the Act lacks a provision penalizing negligent offenses, so negligent unauthorized access would generally not be punished under that Act. He qualified the legal assessment as a general proposition, not a ruling on a specific incident.",
+      "source": "https://kokkai.ndl.go.jp/txt/122214601X00320261110/150",
+      "basis": "Historical review · original Diet meeting API speech body, speaker-attributed"
+    },
+    "JP:V57:DIET:122214601X00320261110:151,153-152,154-Q": {
+      "text": "Anno asked whether intent-based criminal offenses adequately capture unintentional autonomous AI harm and whether the Justice Ministry was studying a legal update.",
+      "source": "https://kokkai.ndl.go.jp/txt/122214601X00320261110/151",
+      "basis": "Historical review · original Diet meeting API speech body, speaker-attributed"
+    },
+    "JP:V57:DIET:122214601X00320261110:151,153-152,154-A": {
+      "text": "Justice Ministry official Yoshida said Criminal Code Article 168-2 requires intent, assessed case by case. He confirmed no specific Penal Code amendment was then under consideration from that angle, while the government would continue reviewing appropriate criminal penalties.",
+      "source": "https://kokkai.ndl.go.jp/txt/122214601X00320261110/152",
+      "basis": "Historical review · original Diet meeting API speech body, speaker-attributed"
+    },
+    "P57-NA-2026-01-19-Q79-Q": {
+      "text": "Ahmad asked how Pakistan’s new multi-channel gender-based violence complaint system would respond to deepfakes, cyberstalking, extortion and online harassment against women and girls.",
+      "source": "https://www.na.gov.pk/uploads/documents/6978b04976701_158.pdf#page=68",
+      "basis": "Historical review · official indexed rendered body; raw original unavailable"
+    },
+    "P57-NA-2026-01-19-Q79-A": {
+      "text": "Tarar confirmed the complaint system supports confidential digital and phone reporting, referrals and trend analysis. He called for legal review, stronger enforcement, cooperation with regulators and service providers, and digital literacy. The Khudi Series promotes awareness of technology-facilitated abuse and misinformation.",
+      "source": "https://www.na.gov.pk/uploads/documents/6978b04976701_158.pdf#page=68",
+      "basis": "Historical review · official indexed rendered body; raw original unavailable"
+    },
+    "P57-PK-NCRC-20260506-STATE-CHILDREN-2025": {
+      "text": "NCRC recommended updating PECA to cover technology-facilitated child abuse including AI-generated material, improving the confidentiality of victims’ data, strengthening forensic and investigative capacity, and integrating online safety education into curricula. These are independent statutory commission recommendations, not enacted obligations.",
+      "source": "https://ncrc.gov.pk/wp-content/uploads/2026/05/State-of-Children-2025.cdr_.pdf#page=128",
+      "basis": "Historical review · official indexed rendered body; raw original unavailable"
+    },
+    "P57-NP-POLICE-20261126-DIGITAL-HONOR": {
+      "text": "Police reported nine arrests under Operation Digital Honor for alleged social media abuse of women and minors, including fake accounts, threats and blackmail. Investigations were proceeding under the Electronic Transactions Act 2006. No platform sanction or conviction was reported.",
+      "source": "https://www.nepalpolice.gov.np/ne/news/10954/",
+      "basis": "Historical review · official original body"
+    },
+    "GB-ASA-KABAM-20251119": {
+      "text": "ASA found Kabam’s Apple App Store listing for the 12+ game omitted paid randomized purchases, despite listing ordinary in-app purchases. The ruling cites CAP rules 3.1 and 3.3 and requires the ad not reappear in the complained-of form. No fine or game-access restriction.",
+      "source": "https://www.asa.org.uk/rulings/kabam-games-inc-a25-1295667-kabam-games-inc.html",
+      "basis": "Historical review · Official ASA adjudication/notice rendered body; raw publisher HTTP403, no bypass"
+    },
+    "GB-ASA-NEXTERS-20251119": {
+      "text": "ASA found the app listing did not disclose randomized item purchases; ordinary in-app purchase labels and price lists were insufficient. Nexters reported updating the listing and probabilities. Under CAP rules 3.1 and 3.3, the ad must not reappear in that form. No fine.",
+      "source": "https://www.asa.org.uk/rulings/nexters-global-ltd-a25-1295789-nexters-global-ltd.html",
+      "basis": "Historical review · Official ASA adjudication/notice rendered body; raw publisher HTTP403, no bypass"
+    },
+    "GB-ASA-HUTCH-20251119": {
+      "text": "ASA upheld two issues: app listing hid loot-box disclosure in expanded text, and Golden Spin’s evenly spaced prizes implied equal odds despite different probabilities. A comparative prize-value claim was not upheld. The challenged ads must not reappear in that form. No game ban or fine.",
+      "source": "https://www.asa.org.uk/rulings/hutch-games-ltd-a25-1282245-hutch-games-ltd.html",
+      "basis": "Historical review · Official ASA adjudication/notice rendered body; raw publisher HTTP403, no bypass"
+    },
+    "GB-ASA-KAMAGAMES-20250903": {
+      "text": "ASA found a paid X advertisement claiming no purchases misleading because the game offered paid virtual currency and chance-based rewards. KamaGames withdrew the ad. CAP rule 3.1 requires accurate disclosure of purchases, including random items. No fine or game restriction.",
+      "source": "https://www.asa.org.uk/rulings/kamagames-ltd-a25-1285809-kamagames-ltd.html",
+      "basis": "Historical review · Official ASA adjudication/notice rendered body; raw publisher HTTP403, no bypass"
+    },
+    "GB-ASA-ARGOS-20260624": {
+      "text": "ASA found a gift-guide advertisement for Call of Duty: Black Ops 7 omitted ordinary in-game purchases; the determination explicitly states no randomized purchases. A separate brochure-cover complaint was rejected. The gift-guide ad must not reappear in that form. No fine.",
+      "source": "https://www.asa.org.uk/rulings/argos-limited-a25-1322753-argos-limited.html",
+      "basis": "Historical review · Official ASA adjudication/notice rendered body; raw publisher HTTP403, no bypass"
+    },
+    "GB-ASA-TAKETWO-20260701": {
+      "text": "ASA found a bus advertisement did not breach CAP rules. The 18-rated game offered optional downloadable content rather than randomized purchases, virtual currency or repeat-purchase mechanics, and the bus ad was distant from the purchase point. The PEGI descriptor appeared closer to purchase. No action.",
+      "source": "https://www.asa.org.uk/rulings/take-two-interactive-software-inc-a26-1325665-take-two-interactive-software-inc.html",
+      "basis": "Historical review · Official ASA adjudication/notice rendered body; raw publisher HTTP403, no bypass"
+    },
+    "GB-CAP-LOOTBOX-DISCLOSURE-20260226": {
+      "text": "CAP’s notice covers Apple App Store and Google Play listings for games with randomized purchases funded by real money or purchased virtual currency. It calls for prominent disclosure before download, not generic purchase labels or hidden description text. Active monitoring begins May 26, followed by targeted enforcement if needed.",
+      "source": "https://www.asa.org.uk/resource/enforcement-notice-disclosure-of-loot-boxes-in-app-stores.html",
+      "basis": "Historical review · Verified publisher-authored rendered evidence; direct raw body unavailable for some or all sources"
+    },
+    "AU-ESAFETY-BOSE-GAMES-20260401": {
+      "text": "eSafety issued mandatory reporting notices to Roblox, Mojang, Epic and Valve under Online Safety Act section 56(2). They sought evidence on child exploitation, violent material, cyberbullying, online hate, staffing and safeguards. The regulator announced these April 22. Issuance does not itself establish noncompliance.",
+      "source": "https://www.esafety.gov.au/industry/basic-online-safety-expectations/online-game-and-gaming-adjacent-services",
+      "basis": "Historical review · Verified publisher-authored rendered evidence; direct raw body unavailable for some or all sources"
+    },
+    "US-FTC-FERGUSON-ROBLOX-20261222": {
+      "text": "FTC Chair Ferguson alleged Roblox had long known its weak parental supervision created serious dangers for children. He reaffirmed the agency’s child-safety enforcement priority. FTC alleges deceptive chat and parental control claims and insufficient under-13 consent. The complaint remains pending.",
+      "source": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+      "basis": "Historical review · Actual official original body retrieved"
+    },
+    "RU-GAMERSGATE-20250221": {
+      "text": "The Tagansky court portal reports a magistrate fined GamersGate AB RUB600,000 under administrative code Article 13.31(1.1) for failing duties applicable to internet information-distribution organizers. No child-specific finding, individual game title, ban or appeal outcome stated.",
+      "source": "https://mos-gorsud.ru/rs/taganskij/news/sud-privlek-k-administrativnoj-otvetstvennosti-gejmersgejt-ab-gamersgate-a",
+      "basis": "Historical review · Actual official original body retrieved"
+    },
+    "RU-EPIC-GAMES-20260518": {
+      "text": "The Tagansky court’s June 26 notice confirms a May 18 decision imposing RUB2 million on Epic Games under administrative code Article 13.11(8), personal-data law. No particular game, child-specific finding, access restriction or appeal outcome stated.",
+      "source": "https://mos-gorsud.ru/rs/taganskij/news/sud-privlek-k-administrativnoj-otvetstvennosti-amerikanskogo-razrabotchika-kompyuternyh-igr-za-narushenie-rossijskogo-zakonodatelstva-v-oblasti-personalnyh-dannyh",
+      "basis": "Historical review · Actual official original body retrieved"
+    },
+    "RU-ROBLOX-050111-2026": {
+      "text": "The official court docket identifies a second Roblox proceeding under administrative code Article 6.21(4), distinct from 05-0110/2026. It records an administrative penalty on April 20 and appeal on September 23. Amount and appeal disposition remain unverified. No independent child-safety finding asserted.",
+      "source": "https://m.kuncevsky.mos-gorsud.ru/rs/taganskij/services/cases/admin/details/af376730-05b1-11f1-928a-91755778f23b",
+      "basis": "Historical review · Verified publisher-authored rendered evidence; direct raw body unavailable for some or all sources"
+    },
+    "RU-TWITCH-20250930-1350": {
+      "text": "Tagansky District Court reports an administrative fine of RUB7 million against Twitch Interactive under Article 13.50(3) for failure of social-network owner obligations. The announcement does not identify specific content or child-related findings. This is a streaming-service case, not a game ban.",
+      "source": "https://mos-gorsud.ru/rs/taganskij/news/sud-privlek-twitch-interactive-inc-k-administrativnoj-otvetstvennosti-za-neispolnenie-obyazannostej-vladeltsem-sotsialnoj-seti",
+      "basis": "Historical review · Actual official original body retrieved"
+    },
+    "VN-LAOCAI-TSW-20261114": {
+      "text": "Provincial and national state media report Lao Cai police fined T.S.W VND120 million and confiscated one instrument for supplying G4 online games without a service certificate or release-notification confirmation under Decree 174 Article 98. The police announcement was November 14. Underlying decision not retrieved.",
+      "source": "https://baolaocai.vn/doanh-nghiep-tai-lao-cai-bi-phat-120-trieu-dong-vi-cung-cap-game-khong-phep-post914523.html",
+      "basis": "Historical review · Original state-broadcaster and provincial newspaper reporting of police announcement; underlying decision not retrieved"
+    },
+    "IT-AGCM-PS13020-PS13039-20260116": {
+      "text": "AGCM opened investigations PS13020 and PS13039 into potentially misleading or aggressive design, bundled virtual currencies, repeated spending prompts, less-protective parental defaults, commercial-profiling consent and contract rights. The proceedings concern Diablo Immortal and Call of Duty Mobile. No finding or penalty announced. Earlier milestone of coordinated EU action.",
+      "source": "https://agcm.it/media/comunicati-stampa/2026/1/PS13020-PS13039",
+      "basis": "Historical review · Actual official original body retrieved"
+    },
+    "DE-VZBV-GAMEFORGE-20260824": {
+      "text": "The Federation of German Consumer Organisations reports filing 6 UKl 1/26 at Karlsruhe Higher Regional Court concerning precontractual purchase disclosures in Metin2 and alleged Digital Services Act breaches involving randomized items offered to minors. Claimant register updated December 15; no court finding or penalty established.",
+      "source": "https://www.verbraucherzentrale.de/verbandsklagen/klage-gegen-gameforge-4d-gmbh-125540",
+      "basis": "Historical review · Original claimant association litigation register, not a court ruling"
+    },
+    "FR-CNIL-GAMING-NOTICES-20260209": {
+      "text": "CNIL’s 2025 enforcement review reports several mobile apps and online games with substantial underage audiences received formal notices requiring stronger age checks and transparency to protect minors’ data. The review does not name recipients or state a gaming-specific number, fine or access restriction.",
+      "source": "https://www.cnil.fr/fr/bilan-sanctions-2025",
+      "basis": "Historical review · Verified publisher-authored rendered evidence; direct raw body unavailable for some or all sources"
+    },
+    "GB-ICO-MOBILE-GAMES-20251201": {
+      "text": "ICO announced review of ten popular mobile games against Children’s Code privacy defaults, geolocation and targeted advertising requirements. It cited parental concerns over stranger contact, harmful content and data collection. This is regulatory monitoring, not an infringement finding or penalty.",
+      "source": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2025/12/children-s-online-privacy-in-mobile-games-under-spotlight",
+      "basis": "Historical review · Verified publisher-authored rendered evidence; direct raw body unavailable for some or all sources"
+    },
+    "GB-ICO-MOBILE-GAMES-20260819": {
+      "text": "ICO engaged Roblox, Dream Games, Hungry Studio, Microsoft, Playrix, Scopely and Supercell. Playrix began removing chat and committed to child-specific privacy information. Roblox reported extending parental controls to under-16s and removing their social-account linking. ICO identified remaining concerns; no formal gaming penalty announced.",
+      "source": "https://cy.ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/children-s-code-strategy-progress-update-august-2026/our-work-with-mobile-gaming-services/",
+      "basis": "Historical review · Verified publisher-authored rendered evidence; direct raw body unavailable for some or all sources"
     }
   },
   "links": {
@@ -81428,6 +83618,18 @@
     ],
     "P56-JP-20261110-NVM-HIGASHI-TECH-A": [
       "P56-JP-20261110-NVM-HIGASHI-TECH-Q"
+    ],
+    "JP:V57:DIET:121704889X01320250411:197-198-A": [
+      "JP:V57:DIET:121704889X01320250411:197-198-Q"
+    ],
+    "JP:V57:DIET:122214601X00320261110:149-150-A": [
+      "JP:V57:DIET:122214601X00320261110:149-150-Q"
+    ],
+    "JP:V57:DIET:122214601X00320261110:151,153-152,154-A": [
+      "JP:V57:DIET:122214601X00320261110:151,153-152,154-Q"
+    ],
+    "P57-NA-2026-01-19-Q79-A": [
+      "P57-NA-2026-01-19-Q79-Q"
     ]
   }
 }

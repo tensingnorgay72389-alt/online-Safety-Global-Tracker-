@@ -790,7 +790,7 @@ export function acceptsActor(a: Actor, f: Filters) {
 }
 // Exact source corrections to existing base/archive events, after profile linking.
 for (const e of events) {
-  if (["21fe12ee58dd70a99f20858837a89333"].includes(e.id)) {
+  if (["21fe12ee58dd70a99f20858837a89333", "e76da19656e1ed2d571092aa0b6d739a"].includes(e.id)) {
     const correction = (reviewedCorrections50 as Record<string, {event_fields: Record<string, unknown>}>)[e.id]
     if (correction) Object.assign(e, correction.event_fields)
   }

@@ -1246,5 +1246,36 @@
       "source": "https://www.na.gov.pk/uploads/documents/questions/6b23b491e0622_150.pdf#page=10",
       "basis": "Official Assembly indexed rendered answer pages 9–11, exact evidence completion; raw original not downloaded"
     }
+  },
+  "KH-IREPORTS-DRAFT-2026@2026-12-09": {
+    "event_fields": {
+      "summary": "MPTC reviewed the draft iReports guidebook for ten illegal or harmful content categories. Proposed safeguards include legality and harm tests before removal, reporter privacy, child protection and do-no-harm. The workshop preceded finalization and official public launch.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "MPTC reviewed the draft iReports guidebook for ten illegal or harmful content categories. Proposed safeguards include legality and harm tests before removal, reporter privacy, child protection and do-no-harm. The workshop preceded finalization and official public launch.",
+      "source": "https://akp.gov.kh/index.php/post/detail/389271",
+      "basis": "Direct official original AKP publication; draft guidebook, same event; no new rule"
+    }
+  },
+  "e76da19656e1ed2d571092aa0b6d739a": {
+    "event_fields": {
+      "summary": "Pennsylvania announced December 22 its joint FTC/Utah complaint filed December 21 (2:26-cv-01275). It alleges unfair communication and parental safeguard design, deceptive safety claims, COPPA violations and state-law breaches. Plaintiffs request injunction, civil penalties and other relief. Pending allegations, no penalty imposed.",
+      "citations": [
+        "https://www.attorneygeneral.gov/taking-action/ag-sunday-joins-coalition-in-lawsuit-against-roblox-regarding-online-gaming-platforms-alleged-failure-to-protect-children-from-predators/",
+        "https://www.attorneygeneral.gov/taking-action/ag-sunday-joins-coalition-in-lawsuit-against-roblox-regarding-online-gaming-platforms-alleged-failure-to-protect-children-from-predators",
+        "https://www.ftc.gov/system/files/ftc_gov/pdf/2523015robloxcomplaint.pdf",
+        "https://www.ftc.gov/legal-library/browse/cases-proceedings/2523015-roblox-corporation",
+        "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Pennsylvania announced December 22 its joint FTC/Utah complaint filed December 21 (2:26-cv-01275). It alleges unfair communication and parental safeguard design, deceptive safety claims, COPPA violations and state-law breaches. Plaintiffs request injunction, civil penalties and other relief. Pending allegations, no penalty imposed.",
+      "source": "https://www.ftc.gov/system/files/ftc_gov/pdf/2523015robloxcomplaint.pdf",
+      "basis": "Original FTC 122-page redacted filed complaint; prior Pennsylvania statement retained. One joint federal/state case, not additional penalty."
+    }
   }
 }
