@@ -127,5 +127,21 @@
       "source": "https://www.senate.gov.pk/uploads/documents/debates/1791972572_375.pdf#page=139",
       "basis": "Primary Hansard visual review; enrich existing ID, no new event"
     }
+  },
+  "P46-PK-SEN-COMMITTEE-6198-S": {
+    "event_fields": {
+      "summary": "The committee reviewed Afnan Ullah Khan’s 2024 AI regulation proposal and urged ethical and responsible regulation. The Senate registry now records the bill withdrawn from committee and disposed of under Standing Order 2.53A(iii), with no disposal date specified.",
+      "citations": [
+        "https://www.senate.gov.pk/com/pressreleasedetail.php?id=MzE5&pressid=NjE5OA%3D%3D",
+        "https://senate.gov.pk/en/billsummary.php?bid=1544"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "The committee reviewed Afnan Ullah Khan’s 2024 AI regulation proposal and urged ethical and responsible regulation. The Senate registry now records the bill withdrawn from committee and disposed of under Standing Order 2.53A(iii), with no disposal date specified.",
+      "source": "https://www.senate.gov.pk/com/pressreleasedetail.php?id=MzE5&pressid=NjE5OA%3D%3D",
+      "basis": "Official committee record and Senate bill registry status; no verified disposal date."
+    }
   }
 }

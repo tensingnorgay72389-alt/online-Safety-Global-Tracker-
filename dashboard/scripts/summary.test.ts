@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict'
+import historicalCoverageAudit from '../src/explore/historicalCoverageAudit.json' with {type:'json'}
 import reviewedBackfill46 from '../src/explore/reviewedBackfill46.json' with {type:'json'}
 import positionEvidence from '../src/explore/mediaSpectrumEvidence.json' with {type:'json'}
 import { readFileSync } from 'node:fs'
@@ -18,9 +19,11 @@ for(const [id,d] of Object.entries(politics)){
 }
 assert.equal(historical.length,462);assert.equal(events.length,4916+positionEvidence.length+reviewedBackfill46.items.length)
 assert.equal(events.filter(weekly).length,14)
+assert.ok(byID.get('P46-PK-SEN-COMMITTEE-6198-S')?.summary.includes('no disposal date specified'))
+assert.ok(byID.get('P46-PK-SEN-COMMITTEE-6198-S')?.citations?.includes('https://senate.gov.pk/en/billsummary.php?bid=1544'))
 assert.equal(byID.get('PK-POSITION-20260117-REHMAN')?.date,'2026-01-16')
 assert.ok(politics['PK-V7-20260116-MOTION-WALI'].text.includes('No individual substantive speech'))
-for(const id of ['CA-V8-SUP-CHPC59-DUFRESNE-C36','CA-V8-SUP-CHPC59-DUFRESNE-DEFAULT','P46-CA-bfa3130a7e0e35f0-A','P46-CA-11d2cbf3c47eae60-A','P46-CA-d1a7cb639e95961f-A']){
+for(const id of ['CA-V8-SUP-CHPC59-DUFRESNE-C36','CA-V8-SUP-CHPC59-DUFRESNE-DEFAULT','P46-CA-bfa3130a7e0e35f0-A','P46-CA-11d2cbf3c47eae60-A','P46-CA-d1a7cb639e95961f-A','P46-BR-3cd8a78089966f23-A','P46-BR-72193b5c42fe0424-A','P46-BR-96752a9c85394249-A','P46-BR-6da76eee22b45724-A']){
  assert.equal(byID.get(id)?.kind,'Statement')
  assert.equal(byID.get(id)?.role,'Regulator')
  assert.equal(verifiedGovernmentLinks[id],undefined)
@@ -4363,3 +4366,12 @@ for(const [a,qs] of Object.entries({
 })){assert.deepEqual(verifiedGovernmentLinks[a],qs);assert.ok(qs.every(q=>related(byID.get(q)!).some(e=>e.id===a)))}
 
 for(const i of reviewedBackfill46.items){assert.ok(byID.has(i.id));assert.ok(i.historical_not_new&&!i.alert);assert.ok(politics[i.id]);assert.ok(!weekly(byID.get(i.id)!))}
+
+assert.equal(historicalCoverageAudit.markets.length,23)
+assert.equal(historicalCoverageAudit.markets.reduce((a,m)=>a+m.privateTypedRecords,0),historicalCoverageAudit.privateTypedRecords)
+assert.equal(historicalCoverageAudit.markets.reduce((a,m)=>a+m.legacyOriginalSourceGaps,0),historicalCoverageAudit.legacyOriginalSourceGaps)
+assert.ok(events.length>=historicalCoverageAudit.publicDevelopmentsAtSnapshot)
+assert.ok(historicalCoverageAudit.boundedSources.malaysia.retrieved<=historicalCoverageAudit.boundedSources.malaysia.identified)
+assert.ok(historicalCoverageAudit.boundedSources.pakistan.pagesWithSubstantialText<=historicalCoverageAudit.boundedSources.pakistan.pages)
+assert.equal(historicalCoverageAudit.boundedSources.nepal.house+historicalCoverageAudit.boundedSources.nepal.senate+historicalCoverageAudit.boundedSources.nepal.committee,historicalCoverageAudit.boundedSources.nepal.identifiedMeetingDetails)
+assert.ok(historicalCoverageAudit.boundedSources.nepal.monthlyRoutesRetrieved<=historicalCoverageAudit.boundedSources.nepal.monthlyRoutesAttempted)

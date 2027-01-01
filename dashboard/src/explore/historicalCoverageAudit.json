@@ -1,0 +1,176 @@
+{
+  "asOf": "2027-01-02",
+  "privateTypedRecords": 6474,
+  "qualityReviews": 244,
+  "legacyOriginalSourceGaps": 43,
+  "publicDevelopmentsAtSnapshot": 6912,
+  "markets": [
+    {
+      "market": "AE",
+      "privateTypedRecords": 17,
+      "legacyOriginalSourceGaps": 0,
+      "publicDevelopmentsAtSnapshot": 84
+    },
+    {
+      "market": "AU",
+      "privateTypedRecords": 59,
+      "legacyOriginalSourceGaps": 22,
+      "publicDevelopmentsAtSnapshot": 279
+    },
+    {
+      "market": "BR",
+      "privateTypedRecords": 237,
+      "legacyOriginalSourceGaps": 0,
+      "publicDevelopmentsAtSnapshot": 272
+    },
+    {
+      "market": "CA",
+      "privateTypedRecords": 232,
+      "legacyOriginalSourceGaps": 0,
+      "publicDevelopmentsAtSnapshot": 404
+    },
+    {
+      "market": "EU",
+      "privateTypedRecords": 917,
+      "legacyOriginalSourceGaps": 0,
+      "publicDevelopmentsAtSnapshot": 490
+    },
+    {
+      "market": "GB",
+      "privateTypedRecords": 2561,
+      "legacyOriginalSourceGaps": 0,
+      "publicDevelopmentsAtSnapshot": 1200
+    },
+    {
+      "market": "ID",
+      "privateTypedRecords": 50,
+      "legacyOriginalSourceGaps": 2,
+      "publicDevelopmentsAtSnapshot": 118
+    },
+    {
+      "market": "IN",
+      "privateTypedRecords": 520,
+      "legacyOriginalSourceGaps": 0,
+      "publicDevelopmentsAtSnapshot": 432
+    },
+    {
+      "market": "JP",
+      "privateTypedRecords": 387,
+      "legacyOriginalSourceGaps": 0,
+      "publicDevelopmentsAtSnapshot": 403
+    },
+    {
+      "market": "KH",
+      "privateTypedRecords": 5,
+      "legacyOriginalSourceGaps": 0,
+      "publicDevelopmentsAtSnapshot": 61
+    },
+    {
+      "market": "KR",
+      "privateTypedRecords": 283,
+      "legacyOriginalSourceGaps": 0,
+      "publicDevelopmentsAtSnapshot": 334
+    },
+    {
+      "market": "LA",
+      "privateTypedRecords": 8,
+      "legacyOriginalSourceGaps": 0,
+      "publicDevelopmentsAtSnapshot": 57
+    },
+    {
+      "market": "MX",
+      "privateTypedRecords": 12,
+      "legacyOriginalSourceGaps": 9,
+      "publicDevelopmentsAtSnapshot": 78
+    },
+    {
+      "market": "MY",
+      "privateTypedRecords": 521,
+      "legacyOriginalSourceGaps": 0,
+      "publicDevelopmentsAtSnapshot": 564
+    },
+    {
+      "market": "NP",
+      "privateTypedRecords": 9,
+      "legacyOriginalSourceGaps": 0,
+      "publicDevelopmentsAtSnapshot": 115
+    },
+    {
+      "market": "PH",
+      "privateTypedRecords": 63,
+      "legacyOriginalSourceGaps": 4,
+      "publicDevelopmentsAtSnapshot": 195
+    },
+    {
+      "market": "PK",
+      "privateTypedRecords": 65,
+      "legacyOriginalSourceGaps": 3,
+      "publicDevelopmentsAtSnapshot": 128
+    },
+    {
+      "market": "SA",
+      "privateTypedRecords": 7,
+      "legacyOriginalSourceGaps": 0,
+      "publicDevelopmentsAtSnapshot": 44
+    },
+    {
+      "market": "SG",
+      "privateTypedRecords": 174,
+      "legacyOriginalSourceGaps": 0,
+      "publicDevelopmentsAtSnapshot": 399
+    },
+    {
+      "market": "TH",
+      "privateTypedRecords": 38,
+      "legacyOriginalSourceGaps": 3,
+      "publicDevelopmentsAtSnapshot": 136
+    },
+    {
+      "market": "TR",
+      "privateTypedRecords": 216,
+      "legacyOriginalSourceGaps": 0,
+      "publicDevelopmentsAtSnapshot": 153
+    },
+    {
+      "market": "US",
+      "privateTypedRecords": 14,
+      "legacyOriginalSourceGaps": 0,
+      "publicDevelopmentsAtSnapshot": 165
+    },
+    {
+      "market": "VN",
+      "privateTypedRecords": 79,
+      "legacyOriginalSourceGaps": 0,
+      "publicDevelopmentsAtSnapshot": 176
+    }
+  ],
+  "boundedSources": {
+    "malaysia": {
+      "retrieved": 222,
+      "identified": 223,
+      "unavailableDate": "2026-12-01",
+      "exampleSource": "https://downloads-hansard.parlimen.gov.my/dewannegara/dn_2026-12-22.csv"
+    },
+    "pakistan": {
+      "retrievedSenateSittings": 121,
+      "catalogedSenateSittings": 121,
+      "pages": 8153,
+      "pagesWithSubstantialText": 8143,
+      "substantialTextThreshold": 100,
+      "ocrReviewedLowTextPages": 652,
+      "ocrRecoveredSubstantialTextPages": 642
+    },
+    "nepal": {
+      "monthlyRoutesRetrieved": 35,
+      "monthlyRoutesAttempted": 36,
+      "identifiedMeetingDetails": 561,
+      "house": 74,
+      "senate": 52,
+      "committee": 435,
+      "selectedDetailsReviewed": 4,
+      "selectedVerbatimBodies": 0,
+      "exampleSource": "https://digital.parliament.gov.np/baithak",
+      "note": "2026 monthly native catalogue; one April committee route unavailable. 2025 year filters surfaced zero records, not proof of no sittings. Selected meeting pages supply attendance, video or agenda metadata, not verbatim transcripts."
+    }
+  }
+}
