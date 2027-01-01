@@ -1100,5 +1100,151 @@
       "source": "https://canaldelcongreso.gob.mx/noticias/10028",
       "basis": "Original parliamentary broadcaster narrative; occurrence date corroborated by official SIPINNA statement"
     }
+  },
+  "V24-ID-ID-DPR-20250122-SABAR-A": {
+    "event_fields": {
+      "summary": "Sabar reported Komdigi had handled 5,707,952 online gambling content items by January 21, 2025. Described AI-supported detection and verification, enforcement against illegal content and a 113-person moderation team operating around the clock.",
+      "url": "https://www.youtube.com/watch?v=_jEOnUaGfsg",
+      "source": "https://www.youtube.com/watch?v=_jEOnUaGfsg",
+      "citations": [
+        "https://www.youtube.com/watch?v=_jEOnUaGfsg",
+        "https://www.komdigi.go.id/berita/pemerintahan-digital/detail/bersihkan-ruang-digital-dari-konten-dan-platform-negatif-dengan-saman",
+        "https://www.antaranews.com/berita/4601190/kemkomdigi-blokir-57-juta-konten-judol-hingga-21-januari-2025"
+      ],
+      "span": "TVR Parlemen 3:27 and 6:54–8:34. Oral caption and government editorial disagree on start year; exact total corroborated by ministry and ANTARA, omit start year.",
+      "origin": "Historical review · official parliamentary broadcaster video with timestamped native caption evidence; not certified written minutes",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Sabar reported Komdigi had handled 5,707,952 online gambling content items by January 21, 2025. Described AI-supported detection and verification, enforcement against illegal content and a 113-person moderation team operating around the clock.",
+      "source": "https://www.youtube.com/watch?v=_jEOnUaGfsg",
+      "basis": "Direct official parliamentary broadcaster caption evidence, cross-checked against existing public source; no historical replay."
+    }
+  },
+  "V24-ID-ID-DPR-20260518-MEUTYA-A": {
+    "event_fields": {
+      "summary": "Hafid reported platforms complied with around 20% of moderation requests. She sought transparency into local oversight resources and moderator staffing, and said additional representation requirements in Indonesia were under consideration to expedite coordination. No new office obligation was established.",
+      "url": "https://www.youtube.com/watch?v=zFMMbxle7dM",
+      "source": "https://www.youtube.com/watch?v=zFMMbxle7dM",
+      "citations": [
+        "https://www.youtube.com/watch?v=zFMMbxle7dM",
+        "https://eppid.komdigi.go.id/berita/detail/kemkomdigi-desak-platform-global-buka-kapasitas-pengawasan-konten-di-indonesia",
+        "https://infopublik.id/kategori/siaran-pers/971189/siaran-pers-kemkomdigi-desak-platform-global-buka-kapasitas-pengawasan-konten-di-indonesia",
+        "https://tvrparlemen.dpr.go.id/video-akd/komisi-i-dpr-ri-raker-dengan-menteri-komunikasi-dan-digital"
+      ],
+      "span": "TVR Parlemen 21:08–23:16; direct broadcaster original catalog plus dated Komdigi press-release republication.",
+      "origin": "Historical review · official parliamentary broadcaster video with timestamped native caption evidence; not certified written minutes",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Hafid reported platforms complied with around 20% of moderation requests. She sought transparency into local oversight resources and moderator staffing, and said additional representation requirements in Indonesia were under consideration to expedite coordination. No new office obligation was established.",
+      "source": "https://www.youtube.com/watch?v=zFMMbxle7dM",
+      "basis": "Direct official parliamentary broadcaster caption evidence, cross-checked against existing public source; no historical replay."
+    }
+  },
+  "V24-TH-TH-SEN-20250115-SUTHON-Q": {
+    "event_fields": {
+      "summary": "Suthon asked how stronger legal measures could tackle online and telecommunications fraud, including scam advertisements on foreign social platforms, early warning, cross-agency coordination and compensation for victims. The written question was filed January 15 and addressed February 3.",
+      "url": "https://www.youtube.com/watch?v=LGjjkN9V2vk",
+      "source": "https://www.youtube.com/watch?v=LGjjkN9V2vk",
+      "citations": [
+        "https://www.youtube.com/watch?v=LGjjkN9V2vk",
+        "https://www.senate.go.th/assets/portals/185/fileups/485/files/%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1/135_%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%94%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%9A%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%A5%E0%B8%AD%E0%B8%81%E0%B8%A5%E0%B8%A7%E0%B8%87%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%97%E0%B8%A3%E0%B8%84%E0%B8%A1%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%A1.pdf"
+      ],
+      "span": "Written question date January 15 retained from original indexed Senate report. TPchannel Feb 3, 2:09:03–2:13:54 and 2:20:47–2:21:33.",
+      "origin": "Historical review · official parliamentary broadcaster video with timestamped native caption evidence; not certified written minutes",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Suthon asked how stronger legal measures could tackle online and telecommunications fraud, including scam advertisements on foreign social platforms, early warning, cross-agency coordination and compensation for victims. The written question was filed January 15 and addressed February 3.",
+      "source": "https://www.youtube.com/watch?v=LGjjkN9V2vk",
+      "basis": "Direct official parliamentary broadcaster caption evidence, cross-checked against existing public source; no historical replay."
+    }
+  },
+  "V24-TH-TH-SEN-20250115-SUTHON-A": {
+    "event_fields": {
+      "summary": "Prasert described the Cabinet-approved draft decree proposing shared liability for financial, telecom and social-media providers when security safeguards were inadequate. He outlined the AOC hotline, receiving about 3,000 daily calls, and banking/SIM identity measures. The decree was not enacted at that time.",
+      "url": "https://www.youtube.com/watch?v=LGjjkN9V2vk",
+      "source": "https://www.youtube.com/watch?v=LGjjkN9V2vk",
+      "citations": [
+        "https://www.youtube.com/watch?v=LGjjkN9V2vk",
+        "https://www.senate.go.th/assets/portals/185/fileups/485/files/%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B2%E0%B8%A1/135_%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%94%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%9A%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%A5%E0%B8%AD%E0%B8%81%E0%B8%A5%E0%B8%A7%E0%B8%87%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%97%E0%B8%A3%E0%B8%84%E0%B8%A1%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%A1.pdf"
+      ],
+      "span": "TPchannel Feb 3, 2:14:12–2:19:32, 2:25:35–2:26:14, 2:30:45–54.",
+      "origin": "Historical review · official parliamentary broadcaster video with timestamped native caption evidence; not certified written minutes",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Prasert described the Cabinet-approved draft decree proposing shared liability for financial, telecom and social-media providers when security safeguards were inadequate. He outlined the AOC hotline, receiving about 3,000 daily calls, and banking/SIM identity measures. The decree was not enacted at that time.",
+      "source": "https://www.youtube.com/watch?v=LGjjkN9V2vk",
+      "basis": "Direct official parliamentary broadcaster caption evidence, cross-checked against existing public source; no historical replay."
+    }
+  },
+  "AU-DEEP-S-2026-09-16-80-1": {
+    "event_fields": {
+      "source": "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/4947080?startTime=14:24:00",
+      "url": "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/4947080?startTime=14:24:00",
+      "citations": [
+        "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/4947080?startTime=14:24:00",
+        "https://www.openaustralia.org.au/senate?id=2026-09-16.80.1",
+        "https://www.openaustralia.org.au/senate/?id=2026-09-16.80.1",
+        "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-16.xml",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A16%2F9%2F2026;rec=0;resCount=Default"
+      ],
+      "origin": "Historical review · official Australian Parliament ParlView audiovisual caption evidence corroborates independent Hansard reproduction; original written Hansard not retrieved",
+      "span": "14:24:00 Canberra time; official audiovisual caption evidence corroborates previous proof mirror",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Asked how the government’s proposed digital duty would address harmful antisemitic online material.",
+      "source": "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/4947080?startTime=14:24:00",
+      "basis": "Historical review · official Australian Parliament ParlView audiovisual caption evidence corroborates independent Hansard reproduction; original written Hansard not retrieved"
+    }
+  },
+  "AU-DEEP-S-2026-09-16-81-1": {
+    "event_fields": {
+      "source": "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/4947080?startTime=14:25:00",
+      "url": "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/4947080?startTime=14:25:00",
+      "citations": [
+        "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/4947080?startTime=14:25:00",
+        "https://www.openaustralia.org.au/senate?id=2026-09-16.81.1",
+        "https://www.openaustralia.org.au/senate/?id=2026-09-16.81.1",
+        "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-16.xml",
+        "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A16%2F9%2F2026;rec=0;resCount=Default"
+      ],
+      "origin": "Historical review · official Australian Parliament ParlView audiovisual caption evidence corroborates independent Hansard reproduction; original written Hansard not retrieved",
+      "span": "14:25:00 Canberra time; official audiovisual caption evidence corroborates previous proof mirror",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Said the proposed duty requires companies to assess how tools and algorithms across games and chatbots amplify harmful material and take preventive measures.",
+      "source": "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/4947080?startTime=14:25:00",
+      "basis": "Historical review · official Australian Parliament ParlView audiovisual caption evidence corroborates independent Hansard reproduction; original written Hansard not retrieved"
+    }
+  },
+  "V24-PK-NA-2026-12-17-Q198-A": {
+    "event_fields": {
+      "summary": "Naqvi reported 34,319 complaints involving online harassment, blackmail or image abuse of women and young people through November 2026, 1,394 FIRs, 1,479 arrests and 562 court filings. NCCIA had 31 female investigators, dedicated female complaint desks and conducted 38 in-person awareness sessions.",
+      "url": "https://www.na.gov.pk/uploads/documents/questions/6b23b491e0622_150.pdf#page=9",
+      "citations": [
+        "https://www.na.gov.pk/uploads/documents/questions/6b23b491e0622_150.pdf#page=9",
+        "https://www.na.gov.pk/uploads/documents/questions/6b23b491e0622_150.pdf#page=10",
+        "https://www.na.gov.pk/uploads/documents/questions/6b23b491e0622_150.pdf#page=11"
+      ],
+      "span": "Q198, printed pp9–11; official rendered full answer, raw PDF unavailable",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Naqvi reported 34,319 complaints involving online harassment, blackmail or image abuse of women and young people through November 2026, 1,394 FIRs, 1,479 arrests and 562 court filings. NCCIA had 31 female investigators, dedicated female complaint desks and conducted 38 in-person awareness sessions.",
+      "source": "https://www.na.gov.pk/uploads/documents/questions/6b23b491e0622_150.pdf#page=10",
+      "basis": "Official Assembly indexed rendered answer pages 9–11, exact evidence completion; raw original not downloaded"
+    }
   }
 }
