@@ -148,7 +148,7 @@ assert.equal(markets('world','safety',['Video games']).find(r=>r.id==='VN')?.ban
 assert.equal(markets('world','safety',['Social media']).find(r=>r.id==='VN')?.band,'amber')
 
 assert.equal(markets('world','safety',['Social media']).find(r=>r.id==='BR')?.band,'red')
-assert.equal(markets('world','safety',['Video games']).find(r=>r.id==='BR')?.band,'amber')
+assert.equal(markets('world','safety',['Video games']).find(r=>r.id==='BR')?.band,'red')
 
 assert.equal(markets('world','safety',['Video games']).find(x=>x.id==='KR')?.band,'red')
 assert.equal(markets('world','safety',['Social media']).find(x=>x.id==='KR')?.band,'teal')
@@ -297,13 +297,13 @@ for(const [band, target] of Object.entries(targets)) assert.equal(initial.filter
 // Affected sector, rather than title of the legal instrument, controls the
 // specific enforcement assessment. Documented history is not a current ban.
 const gaming = markets('world','safety',['Video games'])
-for (const id of ['TR','AU','RU','EG','IQ','KW','OM','SA','AE','JO','DZ','GB','EU','US','JP','KR','ID','PH','PK','NP','VN']) {
+for (const id of ['TR','AU','RU','EG','IQ','KW','OM','SA','AE','JO','DZ','GB','EU','US','JP','KR','ID','PH','PK','NP','VN','BR']) {
  const r=gaming.find(x=>x.id===id)!
  assert.equal(r.band,'red',id)
  assert(r.url?.startsWith('https://') && r.review?.gap,id)
  assert(r.sectors.includes('Video games'),id)
 }
-assert.equal(gaming.filter(r=>r.band==='red').length,21)
+assert.equal(gaming.filter(r=>r.band==='red').length,22)
 assert.equal(gaming.find(r=>r.id==='QA')?.band,'purple')
 assert.match(gaming.find(r=>r.id==='QA')!.review!.gap,/No official order/)
 assert.match(gaming.find(r=>r.id==='KW')!.review!.gap,/lifted/)
@@ -326,3 +326,5 @@ assert.ok(gaming.find(r=>r.id==="VN")!.other.some(r=>r.item.ref==="VN-GAMING-ENF
 
 assert.equal(markets("world","ai").find(r=>r.id==="AU")?.band,"teal")
 assert.match(markets("world","ai").find(r=>r.id==="AU")!.review!.gap,/not enacted duties/)
+
+assert.ok(gaming.find(r=>r.id==='BR')?.review?.gap.includes('conditional on final judgment'))

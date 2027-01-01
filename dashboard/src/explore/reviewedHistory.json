@@ -137828,6 +137828,18 @@
       "subject": "Unnamed providers (aggregate regulator report)",
       "jurisdiction": "VN",
       "reason": "One distinct regulator report of multiple historical enforcement actions; not an individual case tally or child-safety merits finding."
+    },
+    "BR-TJDFT-RIOT-20260609": {
+      "decision": "include",
+      "subject": "Riot Games Serviços Ltda / League of Legends",
+      "jurisdiction": "Brazil Federal District",
+      "reason": "First-instance civil judgment, monetary damages and protective orders conditional on finality; appeal period reopened. Not a paid or final administrative penalty."
+    },
+    "KR-KFTC-WEBZEN-20260305": {
+      "decision": "include",
+      "subject": "Webzen",
+      "jurisdiction": "South Korea",
+      "reason": "Official KFTC correction order and KRW5m administrative fine concerning deceptive game purchases."
     }
   },
   "annotations": {
