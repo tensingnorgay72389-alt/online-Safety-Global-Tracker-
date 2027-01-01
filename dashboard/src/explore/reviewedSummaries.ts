@@ -36588,3 +36588,261 @@ Object.assign(verifiedGovernmentLinks, {
     "V25-MY-dewan-rakyat-2026-12-08-Q3-turn107-Q"
   ]
 })
+
+// Approved Jan 1 historical public-source entries; no current-alert status.
+Object.assign(politics, {
+  "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817094-49817097-Q": {
+    "text": "Asked whether enforcement would target companies rather than parents, and how similar youth-risk features in games would be addressed.",
+    "source": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817094",
+    "basis": "Reviewed primary source"
+  },
+  "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817094-49817097-A": {
+    "text": "Kendall said enforcement would target companies, not children or parents. Existing OSA powers include fines and service blocking; planned social media access restrictions would coexist with targeted powers over risky features in other services. She did not answer the third question.",
+    "source": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817097",
+    "basis": "Reviewed primary source"
+  },
+  "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817121-49817122-Q": {
+    "text": "Asked how government would address user-generated gaming platforms with chat and risks of predators, scams and unsuitable content.",
+    "source": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817121",
+    "basis": "Reviewed primary source"
+  },
+  "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817121-49817122-A": {
+    "text": "Kendall said the government planned to prohibit under-16 livestreaming and stranger communication, with these features disabled by default for 16–17-year-olds. She rejected a blanket gaming ban while emphasizing targeted action on risky features. This was a policy statement, not a final regulation.",
+    "source": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817122",
+    "basis": "Reviewed primary source"
+  },
+  "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817138-49817139-Q": {
+    "text": "Asked about chatbot misinformation and harmful health advice beyond sexualized interactions, including eating disorders.",
+    "source": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817138",
+    "basis": "Reviewed primary source"
+  },
+  "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817138-49817139-A": {
+    "text": "Kendall said further proposals would follow in July. She opposed harmful chatbot advice while recognizing potential benefits of appropriately regulated therapeutic services. No specific new duty was announced in this response.",
+    "source": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817139",
+    "basis": "Reviewed primary source"
+  },
+  "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817171-49817172-Q": {
+    "text": "Asked whether government had assessed the impact of planned feature restrictions on British game studios relying on multiplayer communication.",
+    "source": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817171",
+    "basis": "Reviewed primary source"
+  },
+  "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817171-49817172-A": {
+    "text": "Kendall reiterated games were excluded from the blanket ban, with narrower focus on strangers contacting children outside gameplay and moving them to messaging services for grooming. She did not provide an impact assessment.",
+    "source": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817172",
+    "basis": "Reviewed primary source"
+  },
+  "V32-JP-COMMITTEE-121713950X00320250324-113-114-Q": {
+    "text": "Asked about Japanese minors reportedly recruited through game chat into overseas fraud operations and requested rescue measures.",
+    "source": "https://kokkai.ndl.go.jp/txt/121713950X00320250324/113",
+    "basis": "Reviewed primary source"
+  },
+  "V32-JP-COMMITTEE-121713950X00320250324-113-114-A": {
+    "text": "Foreign Ministry official Iwamoto said warnings and police-coordinated referral information had been strengthened and arrangements for prompt Thai/Myanmar notification of discovered Japanese nationals were being developed. No new platform obligation was announced.",
+    "source": "https://kokkai.ndl.go.jp/txt/121713950X00320250324/114",
+    "basis": "Reviewed primary source"
+  },
+  "V32-JP-COMMITTEE-122105367X00620260512-138-139-Q": {
+    "text": "Asked how age checks under proposed child privacy amendments would be made effective and differentiated by service and risk.",
+    "source": "https://kokkai.ndl.go.jp/txt/122105367X00620260512/138",
+    "basis": "Reviewed primary source"
+  },
+  "V32-JP-COMMITTEE-122105367X00620260512-138-139-A": {
+    "text": "PPC official Sawaki said one uniform age-check method would not suit diverse services. Planned guidance would identify relevant factors, including sensitive data, impact severity and predictability of harm, to help providers determine appropriate verification. Bill-stage discussion.",
+    "source": "https://kokkai.ndl.go.jp/txt/122105367X00620260512/139",
+    "basis": "Reviewed primary source"
+  },
+  "V32-JP-COMMITTEE-122105367X00620260512-140-141-Q": {
+    "text": "Requested prompt age-check guidance and asked whether amended privacy rules would distinguish non-identifying facial analysis from identification-enabled feature data.",
+    "source": "https://kokkai.ndl.go.jp/txt/122105367X00620260512/140",
+    "basis": "Reviewed primary source"
+  },
+  "V32-JP-COMMITTEE-122105367X00620260512-140-141-A": {
+    "text": "Sawaki distinguished identification-enabled facial feature data from other images subject to ordinary privacy rules. The bill proposed more specific notice, cessation requests without proving unlawfulness and exclusion from the third-party opt-out exception for covered facial feature data.",
+    "source": "https://kokkai.ndl.go.jp/txt/122105367X00620260512/141",
+    "basis": "Reviewed primary source"
+  },
+  "V32-IN-RS-269-318337-Q": {
+    "text": "Asked about a proposed AI hub, IndiaAI Mission support and measures enabling responsible AI collaboration between government, academia and startups.",
+    "source": "https://sansad.in/getFile/annex/269/AS64_A3TWCA.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V32-IN-RS-269-318337-A": {
+    "text": "Vaishnaw cited the Safe and Trusted AI pillar and 13 selected projects covering areas including machine unlearning, bias mitigation, auditing and risk testing. These were mission measures, not new binding platform obligations.",
+    "source": "https://sansad.in/getFile/annex/269/AS64_A3TWCA.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V32-IN-RS-271-326986-Q": {
+    "text": "Asked about inappropriate online material, removal action and government policy on Instagram advertising.",
+    "source": "https://sansad.in/getFile/annex/271/AU1500_PBR1EH.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V32-IN-RS-271-326986-A": {
+    "text": "Prasada described IT Act offenses and IT Rules due diligence, including restrictions on harmful child content and intermediary loss of safe-harbor protection for noncompliance. The reply cited recent three-hour removal requirements following a qualifying order or reasoned notice.",
+    "source": "https://sansad.in/getFile/annex/271/AU1500_PBR1EH.pdf?source=pqars",
+    "basis": "Reviewed primary source"
+  },
+  "V32-MY:dewan-rakyat:2025-08-11:V32A:turn369-Q": {
+    "text": "Proposed cross-ministry social media content guidance, warnings, distribution limits for repeat offenders and restrictions on severe harmful influencer conduct, citing youth education and values.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-11#369",
+    "basis": "Reviewed primary source"
+  },
+  "V32-MY:dewan-rakyat:2025-07-29:V32B:turn17-Q": {
+    "text": "Asked how MCMC investigates complaints about social media statements.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-07-29#17",
+    "basis": "Reviewed primary source"
+  },
+  "V32-MY:dewan-rakyat:2025-07-29:V32B:turn17-A": {
+    "text": "Communications Minister Fahmi described FIR-based investigations under CMA section 233, judicial warrants or police cooperation, attendance and statement powers, evidence seizure and forensic checks, followed by referral to the Deputy Public Prosecutor. This describes existing procedure, not a new sanction.",
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-07-29#19",
+    "basis": "Reviewed primary source"
+  },
+  "V32-SG:2025-10-14:MHA:HTML:whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025-Q": {
+    "text": "Asked whether Meta complied with the September 30 directive, what measures it implemented and whether similar directions would cover other platforms.",
+    "source": "https://www.mha.gov.sg/media-room/newsroom/whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025/",
+    "basis": "Reviewed primary source"
+  },
+  "V32-SG:2025-10-14:MHA:HTML:whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025-A": {
+    "text": "Shanmugam said Facebook must strengthen prevention of impersonation scam ads featuring government officeholders, remove impersonating accounts/pages and prioritize Singapore users’ reports. Compliance assessment would follow documentation due October 31. No finding was made; other directives would depend on scam trends.",
+    "source": "https://www.mha.gov.sg/media-room/newsroom/whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025/",
+    "basis": "Reviewed primary source"
+  },
+  "V33-CA-45-1-CHPC-57-13750930-Q": {
+    "text": "Questioned absence of statutory age-appropriate safeguards, noting later commission standards.",
+    "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13750930",
+    "basis": "Reviewed primary source"
+  },
+  "V33-CA-45-1-CHPC-57-13750930-A": {
+    "text": "Miller pointed to proposed section 21 and argued that technical protective features should be developed by the regulator, while Parliament sets the age restriction.",
+    "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13750940",
+    "basis": "Reviewed primary source"
+  },
+  "V33-CA-45-1-CHPC-57-13751155-Q": {
+    "text": "Asked why some platforms and services are excluded, highlighting harm following contact via video game chat.",
+    "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751155",
+    "basis": "Reviewed primary source"
+  },
+  "V33-CA-45-1-CHPC-57-13751155-A": {
+    "text": "Miller identified video games including Roblox as candidates for potential expedited inclusion after the commission is established, expressed openness to amendments, and linked regulatory exposure to the extent of harmful social interaction.",
+    "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751163",
+    "basis": "Reviewed primary source"
+  },
+  "V33-CA-45-1-CHPC-57-13751177-Q": {
+    "text": "Asked how the proposed commission could respond to expanding AI risks.",
+    "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751177",
+    "basis": "Reviewed primary source"
+  },
+  "V33-CA-45-1-CHPC-57-13751177-A": {
+    "text": "Miller said government included AI in response to international development, and that a flexible regulator is needed, but the commission cannot regulate every internet problem.",
+    "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751187",
+    "basis": "Reviewed primary source"
+  },
+  "V33-CA-45-1-CHPC-57-13751369-Q": {
+    "text": "Asked whether independent research access could be included to verify platforms’ safety performance.",
+    "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751369",
+    "basis": "Reviewed primary source"
+  },
+  "V33-CA-45-1-CHPC-57-13751369-A": {
+    "text": "Miller expressed openness to an amendment, subject to details, and noted provisions for research access; he did not commit to a specific amendment.",
+    "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751378",
+    "basis": "Reviewed primary source"
+  },
+  "V33-CA-45-1-CHPC-57-13751384-Q": {
+    "text": "Asked whether the commission would be independent from the minister, comparable to the CRTC.",
+    "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751384",
+    "basis": "Reviewed primary source"
+  },
+  "V33-CA-45-1-CHPC-57-13751384-A": {
+    "text": "Miller broadly agreed with the comparison and stated the commission would not be led by him.",
+    "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751390",
+    "basis": "Reviewed primary source"
+  },
+  "V33-CA-45-1-CHPC-57-13751409-Q": {
+    "text": "Asked how the bill would address contact with minors that moves onto other communications services.",
+    "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751409",
+    "basis": "Reviewed primary source"
+  },
+  "V33-CA-45-1-CHPC-57-13751409-A": {
+    "text": "Miller confirmed text messaging was consciously excluded to protect confidentiality and freedom of expression, while acknowledging that harmful conduct can occur on such services.",
+    "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751419",
+    "basis": "Reviewed primary source"
+  },
+  "V33-CA-45-1-CHPC-57-13751426-Q": {
+    "text": "Asked whether stranger contact with minors could be prohibited absent parental permission, including in messaging or gaming chat.",
+    "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751426",
+    "basis": "Reviewed primary source"
+  },
+  "V33-CA-45-1-CHPC-57-13751426-A": {
+    "text": "Miller said he personally favored such protection but that it was not included in the bill.",
+    "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751428",
+    "basis": "Reviewed primary source"
+  },
+  "V33-CA-45-1-CHPC-57-13751436-Q": {
+    "text": "Asked how parents would retain agency when the commission sets under-16 platform safeguards.",
+    "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751436",
+    "basis": "Reviewed primary source"
+  },
+  "V33-CA-45-1-CHPC-57-13751436-A": {
+    "text": "Miller argued for a systemic approach and accessible, functioning parental tools, with parents able to impose stricter rules than statutory baselines.",
+    "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751439",
+    "basis": "Reviewed primary source"
+  }
+})
+Object.assign(verifiedGovernmentLinks, {
+  "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817094-49817097-A": [
+    "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817094-49817097-Q"
+  ],
+  "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817121-49817122-A": [
+    "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817121-49817122-Q"
+  ],
+  "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817138-49817139-A": [
+    "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817138-49817139-Q"
+  ],
+  "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817171-49817172-A": [
+    "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817171-49817172-Q"
+  ],
+  "V32-JP-COMMITTEE-121713950X00320250324-113-114-A": [
+    "V32-JP-COMMITTEE-121713950X00320250324-113-114-Q"
+  ],
+  "V32-JP-COMMITTEE-122105367X00620260512-138-139-A": [
+    "V32-JP-COMMITTEE-122105367X00620260512-138-139-Q"
+  ],
+  "V32-JP-COMMITTEE-122105367X00620260512-140-141-A": [
+    "V32-JP-COMMITTEE-122105367X00620260512-140-141-Q"
+  ],
+  "V32-IN-RS-269-318337-A": [
+    "V32-IN-RS-269-318337-Q"
+  ],
+  "V32-IN-RS-271-326986-A": [
+    "V32-IN-RS-271-326986-Q"
+  ],
+  "V32-MY:dewan-rakyat:2025-07-29:V32B:turn17-A": [
+    "V32-MY:dewan-rakyat:2025-07-29:V32B:turn17-Q"
+  ],
+  "V32-SG:2025-10-14:MHA:HTML:whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025-A": [
+    "V32-SG:2025-10-14:MHA:HTML:whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025-Q"
+  ],
+  "V33-CA-45-1-CHPC-57-13750930-A": [
+    "V33-CA-45-1-CHPC-57-13750930-Q"
+  ],
+  "V33-CA-45-1-CHPC-57-13751155-A": [
+    "V33-CA-45-1-CHPC-57-13751155-Q"
+  ],
+  "V33-CA-45-1-CHPC-57-13751177-A": [
+    "V33-CA-45-1-CHPC-57-13751177-Q"
+  ],
+  "V33-CA-45-1-CHPC-57-13751369-A": [
+    "V33-CA-45-1-CHPC-57-13751369-Q"
+  ],
+  "V33-CA-45-1-CHPC-57-13751384-A": [
+    "V33-CA-45-1-CHPC-57-13751384-Q"
+  ],
+  "V33-CA-45-1-CHPC-57-13751409-A": [
+    "V33-CA-45-1-CHPC-57-13751409-Q"
+  ],
+  "V33-CA-45-1-CHPC-57-13751426-A": [
+    "V33-CA-45-1-CHPC-57-13751426-Q"
+  ],
+  "V33-CA-45-1-CHPC-57-13751436-A": [
+    "V33-CA-45-1-CHPC-57-13751436-Q"
+  ]
+})

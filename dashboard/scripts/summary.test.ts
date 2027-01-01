@@ -15,10 +15,10 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,462);assert.equal(events.length,4867+positionEvidence.length)
+assert.equal(historical.length,462);assert.equal(events.length,4916+positionEvidence.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
-assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,151)
+assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,158)
 assert.ok(politics['ece4f904827bfb72e9a0bee8d8e6e8ca'].text.includes('PEGI'))
 console.log('Expanded source-reviewed profiles:',Object.keys(detailedLaws).length,'political records:',Object.keys(politics).length)
 assert.ok(detailedLaws['MX-EDS-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('expressly')))
@@ -3896,3 +3896,459 @@ for (const [a,qs] of Object.entries({
  assert.equal(byID.get(a)?.kind,"Response");
  for (const q of qs) { assert.equal(byID.get(q)?.kind,"Question"); assert.ok(related(byID.get(q)!).some(e=>e.id===a)); }
 }
+
+// Exact approved 49 historical entries, including source and reply-link validation.
+const jan1Approved = [
+  {
+    "id": "US-FTC-2323029-20250929",
+    "market": "US",
+    "date": "2025-09-29",
+    "kind": "Litigation",
+    "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/232-3029-iconic-hearts-holdings-inc-us-v",
+    "summary": "DOJ on FTC referral alleges Sendit unlawfully collected under-13 children’s data without parental notice and consent, sent fake anonymous messages to induce paid subscriptions, and misrepresented identity-reveal features. Complaint seeks injunctions and monetary relief; no final judgment identified."
+  },
+  {
+    "id": "US-FTC-DISNEY-20251223",
+    "market": "US",
+    "date": "2025-12-23",
+    "kind": "Enforcement",
+    "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/disney",
+    "summary": "Court signed $10m civil penalty order resolving COPPA allegations. Requires a 180-day implementation and ten-year maintenance of a program reviewing and marking child-directed videos on YouTube, with specified exceptions if YouTube changes its designation/age assurance and child-data controls; direct parental notice and verifiable consent subject to COPPA exceptions."
+  },
+  {
+    "id": "US-FTC-APITOR-20250929",
+    "market": "US",
+    "date": "2025-09-29",
+    "kind": "Enforcement",
+    "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/apitor",
+    "summary": "Court order resolves COPPA allegations involving a robot-toy programming app and third-party collection of children’s geolocation. Requires compliant notice and verifiable parental consent, deletion of previously collected child data subject to specified exceptions, and a $500,000 judgment suspended conditional on accurate financial representations; not a paid fine."
+  },
+  {
+    "id": "US-FTC-NGL-20260106-REFUNDS",
+    "market": "US",
+    "date": "2026-01-06",
+    "kind": "Implementation",
+    "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/ngl",
+    "summary": "FTC launched refund claims for unauthorized NGL Pro charges under prior order banning marketing anonymous messaging apps to under-18s and providing $4.5m in consumer refunds. Claims process is implementation, not a new finding or fine."
+  },
+  {
+    "id": "US-FTC-EPIC-20250625-REFUNDS",
+    "market": "US",
+    "date": "2025-06-25",
+    "kind": "Implementation",
+    "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/1923203-epic-games-matter",
+    "summary": "FTC announced over $126m in refunds to Fortnite players charged for unwanted items, reopening claims until July 9 2025. This implements the prior $245m deceptive-billing settlement; not a new penalty and not the separate COPPA court judgment."
+  },
+  {
+    "id": "BR-ANPD-CD22-20260821-TIKTOK",
+    "market": "BR",
+    "date": "2026-08-21",
+    "kind": "Enforcement",
+    "url": "https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2026/cd-22-2026-ata.pdf/@@display-file/file",
+    "summary": "ByteDance Brazil/TikTok challenged conditional compliance plan in Decision 32/2025/FIS/CGF. Board approved the plan with exception that robust age assurance follow ECA Digital implementation schedule under Decision 35/2026 and final guidance. Advertising/device identifiers remain subject to supervisory analysis and potential further measures; no new fine or final determination."
+  },
+  {
+    "id": "BR-ANPD-CD26-20260914-TRANSPARENCY",
+    "market": "BR",
+    "date": "2026-09-14",
+    "kind": "Deadline",
+    "url": "https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2026/cd-26-2026-ata.pdf/@@display-file/file",
+    "summary": "Board rejected camara-e.net request for extension, confirming Article 31 ECA Digital first transparency report deadline remained September 17, 2026. Statute self-applying; Decision 122/2026 clarified timing/minimum content without creating the duty. Detailed report regulation remained pending."
+  },
+  {
+    "id": "KR-PIPC-TIKTOK-20260722-ORIGINAL",
+    "market": "KR",
+    "date": "2026-07-22",
+    "kind": "Enforcement",
+    "url": "https://pipc.go.kr/np/default/agenda.do?idxId=2026-0577&mCode=E030010000&op=view",
+    "summary": "PIPC imposed a KRW10.306 billion administrative surcharge. It ordered lawful informed consent for third-party behavioral data used in tailored advertising, a company-wide privacy and cross-border transfer review, corrective reporting within 90 days and publication of the decision. Separately, PIPC recommended strengthened detection of suspected under-14 accounts and child-data safeguards, with a 90-day report. Recommendation is not a statutory age ban."
+  },
+  {
+    "id": "KR-PIPC-APPLE-SIRI-20260722",
+    "market": "KR",
+    "date": "2026-07-22",
+    "kind": "Enforcement",
+    "url": "https://pipc.go.kr/np/default/agenda.do?idxId=2026-0576&mCode=E030010000&op=view",
+    "summary": "PIPC imposed a KRW252 million surcharge on Apple Distribution International, the former Korean Siri operator, over voice-data processing for service improvement. In a separate decision it ordered Apple Services Pte. Ltd., the operator since October 2024, to assess data minimization, lawful grounds and cross-border transfers, implement corrections and report within 90 days of notice. No surcharge was imposed on Apple Services in that order."
+  },
+  {
+    "id": "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817094-49817097-Q",
+    "market": "GB",
+    "date": "2026-06-15",
+    "kind": "Question",
+    "url": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817094",
+    "summary": "Asked whether enforcement would target companies rather than parents, and how similar youth-risk features in games would be addressed."
+  },
+  {
+    "id": "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817094-49817097-A",
+    "market": "GB",
+    "date": "2026-06-15",
+    "kind": "Response",
+    "url": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817097",
+    "summary": "Kendall said enforcement would target companies, not children or parents. Existing OSA powers include fines and service blocking; planned social media access restrictions would coexist with targeted powers over risky features in other services. She did not answer the third question."
+  },
+  {
+    "id": "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817121-49817122-Q",
+    "market": "GB",
+    "date": "2026-06-15",
+    "kind": "Question",
+    "url": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817121",
+    "summary": "Asked how government would address user-generated gaming platforms with chat and risks of predators, scams and unsuitable content."
+  },
+  {
+    "id": "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817121-49817122-A",
+    "market": "GB",
+    "date": "2026-06-15",
+    "kind": "Response",
+    "url": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817122",
+    "summary": "Kendall said the government planned to prohibit under-16 livestreaming and stranger communication, with these features disabled by default for 16–17-year-olds. She rejected a blanket gaming ban while emphasizing targeted action on risky features. This was a policy statement, not a final regulation."
+  },
+  {
+    "id": "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817138-49817139-Q",
+    "market": "GB",
+    "date": "2026-06-15",
+    "kind": "Question",
+    "url": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817138",
+    "summary": "Asked about chatbot misinformation and harmful health advice beyond sexualized interactions, including eating disorders."
+  },
+  {
+    "id": "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817138-49817139-A",
+    "market": "GB",
+    "date": "2026-06-15",
+    "kind": "Response",
+    "url": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817139",
+    "summary": "Kendall said further proposals would follow in July. She opposed harmful chatbot advice while recognizing potential benefits of appropriately regulated therapeutic services. No specific new duty was announced in this response."
+  },
+  {
+    "id": "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817171-49817172-Q",
+    "market": "GB",
+    "date": "2026-06-15",
+    "kind": "Question",
+    "url": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817171",
+    "summary": "Asked whether government had assessed the impact of planned feature restrictions on British game studios relying on multiplayer communication."
+  },
+  {
+    "id": "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817171-49817172-A",
+    "market": "GB",
+    "date": "2026-06-15",
+    "kind": "Response",
+    "url": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817172",
+    "summary": "Kendall reiterated games were excluded from the blanket ban, with narrower focus on strangers contacting children outside gameplay and moving them to messaging services for grooming. She did not provide an impact assessment."
+  },
+  {
+    "id": "V32-JP-COMMITTEE-121713950X00320250324-113-114-Q",
+    "market": "JP",
+    "date": "2025-03-24",
+    "kind": "Question",
+    "url": "https://kokkai.ndl.go.jp/txt/121713950X00320250324/113",
+    "summary": "Asked about Japanese minors reportedly recruited through game chat into overseas fraud operations and requested rescue measures."
+  },
+  {
+    "id": "V32-JP-COMMITTEE-121713950X00320250324-113-114-A",
+    "market": "JP",
+    "date": "2025-03-24",
+    "kind": "Response",
+    "url": "https://kokkai.ndl.go.jp/txt/121713950X00320250324/114",
+    "summary": "Foreign Ministry official Iwamoto said warnings and police-coordinated referral information had been strengthened and arrangements for prompt Thai/Myanmar notification of discovered Japanese nationals were being developed. No new platform obligation was announced."
+  },
+  {
+    "id": "V32-JP-COMMITTEE-122105367X00620260512-138-139-Q",
+    "market": "JP",
+    "date": "2026-05-12",
+    "kind": "Question",
+    "url": "https://kokkai.ndl.go.jp/txt/122105367X00620260512/138",
+    "summary": "Asked how age checks under proposed child privacy amendments would be made effective and differentiated by service and risk."
+  },
+  {
+    "id": "V32-JP-COMMITTEE-122105367X00620260512-138-139-A",
+    "market": "JP",
+    "date": "2026-05-12",
+    "kind": "Response",
+    "url": "https://kokkai.ndl.go.jp/txt/122105367X00620260512/139",
+    "summary": "PPC official Sawaki said one uniform age-check method would not suit diverse services. Planned guidance would identify relevant factors, including sensitive data, impact severity and predictability of harm, to help providers determine appropriate verification. Bill-stage discussion."
+  },
+  {
+    "id": "V32-JP-COMMITTEE-122105367X00620260512-140-141-Q",
+    "market": "JP",
+    "date": "2026-05-12",
+    "kind": "Question",
+    "url": "https://kokkai.ndl.go.jp/txt/122105367X00620260512/140",
+    "summary": "Requested prompt age-check guidance and asked whether amended privacy rules would distinguish non-identifying facial analysis from identification-enabled feature data."
+  },
+  {
+    "id": "V32-JP-COMMITTEE-122105367X00620260512-140-141-A",
+    "market": "JP",
+    "date": "2026-05-12",
+    "kind": "Response",
+    "url": "https://kokkai.ndl.go.jp/txt/122105367X00620260512/141",
+    "summary": "Sawaki distinguished identification-enabled facial feature data from other images subject to ordinary privacy rules. The bill proposed more specific notice, cessation requests without proving unlawfulness and exclusion from the third-party opt-out exception for covered facial feature data."
+  },
+  {
+    "id": "V32-IN-RS-269-318337-Q",
+    "market": "IN",
+    "date": "2025-12-05",
+    "kind": "Question",
+    "url": "https://sansad.in/getFile/annex/269/AS64_A3TWCA.pdf?source=pqars",
+    "summary": "Asked about a proposed AI hub, IndiaAI Mission support and measures enabling responsible AI collaboration between government, academia and startups."
+  },
+  {
+    "id": "V32-IN-RS-269-318337-A",
+    "market": "IN",
+    "date": "2025-12-05",
+    "kind": "Response",
+    "url": "https://sansad.in/getFile/annex/269/AS64_A3TWCA.pdf?source=pqars",
+    "summary": "Vaishnaw cited the Safe and Trusted AI pillar and 13 selected projects covering areas including machine unlearning, bias mitigation, auditing and risk testing. These were mission measures, not new binding platform obligations."
+  },
+  {
+    "id": "V32-IN-RS-271-326986-Q",
+    "market": "IN",
+    "date": "2026-07-31",
+    "kind": "Question",
+    "url": "https://sansad.in/getFile/annex/271/AU1500_PBR1EH.pdf?source=pqars",
+    "summary": "Asked about inappropriate online material, removal action and government policy on Instagram advertising."
+  },
+  {
+    "id": "V32-IN-RS-271-326986-A",
+    "market": "IN",
+    "date": "2026-07-31",
+    "kind": "Response",
+    "url": "https://sansad.in/getFile/annex/271/AU1500_PBR1EH.pdf?source=pqars",
+    "summary": "Prasada described IT Act offenses and IT Rules due diligence, including restrictions on harmful child content and intermediary loss of safe-harbor protection for noncompliance. The reply cited recent three-hour removal requirements following a qualifying order or reasoned notice."
+  },
+  {
+    "id": "V32-MY:dewan-rakyat:2025-08-11:V32A:turn369-Q",
+    "market": "MY",
+    "date": "2025-08-11",
+    "kind": "Question",
+    "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-11#369",
+    "summary": "Proposed cross-ministry social media content guidance, warnings, distribution limits for repeat offenders and restrictions on severe harmful influencer conduct, citing youth education and values."
+  },
+  {
+    "id": "V32-MY:dewan-rakyat:2025-07-29:V32B:turn17-Q",
+    "market": "MY",
+    "date": "2025-07-29",
+    "kind": "Question",
+    "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-07-29#17",
+    "summary": "Asked how MCMC investigates complaints about social media statements."
+  },
+  {
+    "id": "V32-MY:dewan-rakyat:2025-07-29:V32B:turn17-A",
+    "market": "MY",
+    "date": "2025-07-29",
+    "kind": "Response",
+    "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-07-29#19",
+    "summary": "Communications Minister Fahmi described FIR-based investigations under CMA section 233, judicial warrants or police cooperation, attendance and statement powers, evidence seizure and forensic checks, followed by referral to the Deputy Public Prosecutor. This describes existing procedure, not a new sanction."
+  },
+  {
+    "id": "V32-SG:2025-10-14:MHA:HTML:whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025-Q",
+    "market": "SG",
+    "date": "2025-10-14",
+    "kind": "Question",
+    "url": "https://www.mha.gov.sg/media-room/newsroom/whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025/",
+    "summary": "Asked whether Meta complied with the September 30 directive, what measures it implemented and whether similar directions would cover other platforms."
+  },
+  {
+    "id": "V32-SG:2025-10-14:MHA:HTML:whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025-A",
+    "market": "SG",
+    "date": "2025-10-14",
+    "kind": "Response",
+    "url": "https://www.mha.gov.sg/media-room/newsroom/whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025/",
+    "summary": "Shanmugam said Facebook must strengthen prevention of impersonation scam ads featuring government officeholders, remove impersonating accounts/pages and prioritize Singapore users’ reports. Compliance assessment would follow documentation due October 31. No finding was made; other directives would depend on scam trends."
+  },
+  {
+    "id": "V33-CA-45-1-CHPC-57-13750930-Q",
+    "market": "CA",
+    "date": "2026-12-01",
+    "kind": "Question",
+    "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13750930",
+    "summary": "Questioned absence of statutory age-appropriate safeguards, noting later commission standards."
+  },
+  {
+    "id": "V33-CA-45-1-CHPC-57-13750930-A",
+    "market": "CA",
+    "date": "2026-12-01",
+    "kind": "Response",
+    "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13750940",
+    "summary": "Miller pointed to proposed section 21 and argued that technical protective features should be developed by the regulator, while Parliament sets the age restriction."
+  },
+  {
+    "id": "V33-CA-45-1-CHPC-57-13751155-Q",
+    "market": "CA",
+    "date": "2026-12-01",
+    "kind": "Question",
+    "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751155",
+    "summary": "Asked why some platforms and services are excluded, highlighting harm following contact via video game chat."
+  },
+  {
+    "id": "V33-CA-45-1-CHPC-57-13751155-A",
+    "market": "CA",
+    "date": "2026-12-01",
+    "kind": "Response",
+    "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751163",
+    "summary": "Miller identified video games including Roblox as candidates for potential expedited inclusion after the commission is established, expressed openness to amendments, and linked regulatory exposure to the extent of harmful social interaction."
+  },
+  {
+    "id": "V33-CA-45-1-CHPC-57-13751177-Q",
+    "market": "CA",
+    "date": "2026-12-01",
+    "kind": "Question",
+    "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751177",
+    "summary": "Asked how the proposed commission could respond to expanding AI risks."
+  },
+  {
+    "id": "V33-CA-45-1-CHPC-57-13751177-A",
+    "market": "CA",
+    "date": "2026-12-01",
+    "kind": "Response",
+    "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751187",
+    "summary": "Miller said government included AI in response to international development, and that a flexible regulator is needed, but the commission cannot regulate every internet problem."
+  },
+  {
+    "id": "V33-CA-45-1-CHPC-57-13751369-Q",
+    "market": "CA",
+    "date": "2026-12-01",
+    "kind": "Question",
+    "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751369",
+    "summary": "Asked whether independent research access could be included to verify platforms’ safety performance."
+  },
+  {
+    "id": "V33-CA-45-1-CHPC-57-13751369-A",
+    "market": "CA",
+    "date": "2026-12-01",
+    "kind": "Response",
+    "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751378",
+    "summary": "Miller expressed openness to an amendment, subject to details, and noted provisions for research access; he did not commit to a specific amendment."
+  },
+  {
+    "id": "V33-CA-45-1-CHPC-57-13751384-Q",
+    "market": "CA",
+    "date": "2026-12-01",
+    "kind": "Question",
+    "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751384",
+    "summary": "Asked whether the commission would be independent from the minister, comparable to the CRTC."
+  },
+  {
+    "id": "V33-CA-45-1-CHPC-57-13751384-A",
+    "market": "CA",
+    "date": "2026-12-01",
+    "kind": "Response",
+    "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751390",
+    "summary": "Miller broadly agreed with the comparison and stated the commission would not be led by him."
+  },
+  {
+    "id": "V33-CA-45-1-CHPC-57-13751409-Q",
+    "market": "CA",
+    "date": "2026-12-01",
+    "kind": "Question",
+    "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751409",
+    "summary": "Asked how the bill would address contact with minors that moves onto other communications services."
+  },
+  {
+    "id": "V33-CA-45-1-CHPC-57-13751409-A",
+    "market": "CA",
+    "date": "2026-12-01",
+    "kind": "Response",
+    "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751419",
+    "summary": "Miller confirmed text messaging was consciously excluded to protect confidentiality and freedom of expression, while acknowledging that harmful conduct can occur on such services."
+  },
+  {
+    "id": "V33-CA-45-1-CHPC-57-13751426-Q",
+    "market": "CA",
+    "date": "2026-12-01",
+    "kind": "Question",
+    "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751426",
+    "summary": "Asked whether stranger contact with minors could be prohibited absent parental permission, including in messaging or gaming chat."
+  },
+  {
+    "id": "V33-CA-45-1-CHPC-57-13751426-A",
+    "market": "CA",
+    "date": "2026-12-01",
+    "kind": "Response",
+    "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751428",
+    "summary": "Miller said he personally favored such protection but that it was not included in the bill."
+  },
+  {
+    "id": "V33-CA-45-1-CHPC-57-13751436-Q",
+    "market": "CA",
+    "date": "2026-12-01",
+    "kind": "Question",
+    "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751436",
+    "summary": "Asked how parents would retain agency when the commission sets under-16 platform safeguards."
+  },
+  {
+    "id": "V33-CA-45-1-CHPC-57-13751436-A",
+    "market": "CA",
+    "date": "2026-12-01",
+    "kind": "Response",
+    "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751439",
+    "summary": "Miller argued for a systemic approach and accessible, functioning parental tools, with parents able to impose stricter rules than statutory baselines."
+  },
+  {
+    "id": "KR-PIPC-2026-222-459",
+    "market": "KR",
+    "date": "2026-11-11",
+    "kind": "Enforcement",
+    "url": "https://pipc.go.kr/np/default/agenda.do?idxId=2026-0896&mCode=E030010000&op=view",
+    "summary": "PIPC found the game developer was late notifying affected users and reporting the April 6 accidental exposure of 2,841 customer email addresses. It ordered a breach-response system incorporating notification procedures and a 60-day implementation report. The administrative fine was waived; no paid penalty. Not a general gaming-specific safety duty."
+  }
+]
+for(const x of jan1Approved){const e=byID.get(x.id)!;assert.ok(e, x.id);assert.equal(e.market,x.market);assert.equal(e.date,x.date);assert.equal(e.kind,x.kind);assert.equal(e.url,x.url);assert.equal(e.summary,x.summary);assert.equal((e as typeof e & {historical_not_new?:boolean}).historical_not_new,true);assert.ok(!weekly(e));if(x.kind==='Question'||x.kind==='Response'){assert.ok(e.actor);assert.equal(politics[x.id].text,x.summary)}}
+for(const [a,qs] of Object.entries({
+  "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817094-49817097-A": [
+    "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817094-49817097-Q"
+  ],
+  "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817121-49817122-A": [
+    "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817121-49817122-Q"
+  ],
+  "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817138-49817139-A": [
+    "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817138-49817139-Q"
+  ],
+  "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817171-49817172-A": [
+    "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817171-49817172-Q"
+  ],
+  "V32-JP-COMMITTEE-121713950X00320250324-113-114-A": [
+    "V32-JP-COMMITTEE-121713950X00320250324-113-114-Q"
+  ],
+  "V32-JP-COMMITTEE-122105367X00620260512-138-139-A": [
+    "V32-JP-COMMITTEE-122105367X00620260512-138-139-Q"
+  ],
+  "V32-JP-COMMITTEE-122105367X00620260512-140-141-A": [
+    "V32-JP-COMMITTEE-122105367X00620260512-140-141-Q"
+  ],
+  "V32-IN-RS-269-318337-A": [
+    "V32-IN-RS-269-318337-Q"
+  ],
+  "V32-IN-RS-271-326986-A": [
+    "V32-IN-RS-271-326986-Q"
+  ],
+  "V32-MY:dewan-rakyat:2025-07-29:V32B:turn17-A": [
+    "V32-MY:dewan-rakyat:2025-07-29:V32B:turn17-Q"
+  ],
+  "V32-SG:2025-10-14:MHA:HTML:whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025-A": [
+    "V32-SG:2025-10-14:MHA:HTML:whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025-Q"
+  ],
+  "V33-CA-45-1-CHPC-57-13750930-A": [
+    "V33-CA-45-1-CHPC-57-13750930-Q"
+  ],
+  "V33-CA-45-1-CHPC-57-13751155-A": [
+    "V33-CA-45-1-CHPC-57-13751155-Q"
+  ],
+  "V33-CA-45-1-CHPC-57-13751177-A": [
+    "V33-CA-45-1-CHPC-57-13751177-Q"
+  ],
+  "V33-CA-45-1-CHPC-57-13751369-A": [
+    "V33-CA-45-1-CHPC-57-13751369-Q"
+  ],
+  "V33-CA-45-1-CHPC-57-13751384-A": [
+    "V33-CA-45-1-CHPC-57-13751384-Q"
+  ],
+  "V33-CA-45-1-CHPC-57-13751409-A": [
+    "V33-CA-45-1-CHPC-57-13751409-Q"
+  ],
+  "V33-CA-45-1-CHPC-57-13751426-A": [
+    "V33-CA-45-1-CHPC-57-13751426-Q"
+  ],
+  "V33-CA-45-1-CHPC-57-13751436-A": [
+    "V33-CA-45-1-CHPC-57-13751436-Q"
+  ]
+})){assert.deepEqual(verifiedGovernmentLinks[a],qs);assert.ok(qs.every(q=>related(byID.get(q)!).some(e=>e.id===a)))}

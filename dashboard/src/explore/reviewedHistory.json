@@ -134185,6 +134185,1451 @@
       "office": "Deputy Minister of Education",
       "role": "Government minister",
       "span": "Dewan Rakyat Digital Hansard, 2026-12-08; turn(s) 109, 110, 111; official provisional transcript"
+    },
+    {
+      "id": "US-FTC-2323029-20250929",
+      "market": "US",
+      "date": "2025-09-29",
+      "title": "Sendit · FTC-referred complaint over child privacy and deceptive subscriptions",
+      "summary": "DOJ on FTC referral alleges Sendit unlawfully collected under-13 children’s data without parental notice and consent, sent fake anonymous messages to induce paid subscriptions, and misrepresented identity-reveal features. Complaint seeks injunctions and monetary relief; no final judgment identified.",
+      "stage": "Pending complaint; no adjudicated violation or penalty",
+      "topic": "Child privacy and deceptive subscriptions",
+      "issue": "child privacy and deceptive subscriptions",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.ftc.gov/legal-library/browse/cases-proceedings/232-3029-iconic-hearts-holdings-inc-us-v",
+      "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/232-3029-iconic-hearts-holdings-inc-us-v",
+      "citations": [
+        "https://www.ftc.gov/legal-library/browse/cases-proceedings/232-3029-iconic-hearts-holdings-inc-us-v",
+        "https://www.ftc.gov/system/files/ftc_gov/pdf/IconicHeartsComplaint.pdf"
+      ],
+      "instrument": "",
+      "kind": "Litigation",
+      "priority": true,
+      "deadline": "",
+      "origin": "Historical review · original primary sources",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "US-FTC-DISNEY-20251223",
+      "market": "US",
+      "date": "2025-12-23",
+      "title": "Disney · court approves child privacy order",
+      "summary": "Court signed $10m civil penalty order resolving COPPA allegations. Requires a 180-day implementation and ten-year maintenance of a program reviewing and marking child-directed videos on YouTube, with specified exceptions if YouTube changes its designation/age assurance and child-data controls; direct parental notice and verifiable consent subject to COPPA exceptions.",
+      "stage": "Court-approved order; docket label Pending is not evidence order unsigned",
+      "topic": "Child-directed video classification and COPPA",
+      "issue": "child-directed video classification and coppa",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.ftc.gov/legal-library/browse/cases-proceedings/disney",
+      "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/disney",
+      "citations": [
+        "https://www.ftc.gov/legal-library/browse/cases-proceedings/disney",
+        "https://www.ftc.gov/system/files/ftc_gov/pdf/Disney-Order.pdf",
+        "https://www.ftc.gov/news-events/news/press-releases/2025/12/court-approves-order-requiring-disney-pay-10-million-settle-ftc-allegations-firm-enabled-unlawful"
+      ],
+      "instrument": "",
+      "kind": "Enforcement",
+      "priority": true,
+      "deadline": "",
+      "origin": "Historical review · original primary sources",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "US-FTC-APITOR-20250929",
+      "market": "US",
+      "date": "2025-09-29",
+      "title": "Apitor · signed child privacy order for connected toy app",
+      "summary": "Court order resolves COPPA allegations involving a robot-toy programming app and third-party collection of children’s geolocation. Requires compliant notice and verifiable parental consent, deletion of previously collected child data subject to specified exceptions, and a $500,000 judgment suspended conditional on accurate financial representations; not a paid fine.",
+      "stage": "Signed order, Under Order; civil penalty judgment suspended",
+      "topic": "Child location data and parental consent",
+      "issue": "child location data and parental consent",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.ftc.gov/legal-library/browse/cases-proceedings/apitor",
+      "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/apitor",
+      "citations": [
+        "https://www.ftc.gov/legal-library/browse/cases-proceedings/apitor",
+        "https://www.ftc.gov/system/files/ftc_gov/pdf/Apitor-Order.pdf",
+        "https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-takes-action-against-robot-toy-maker-allowing-collection-childrens-data-without-parental-consent"
+      ],
+      "instrument": "",
+      "kind": "Enforcement",
+      "priority": true,
+      "deadline": "",
+      "origin": "Historical review · original primary sources",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "US-FTC-NGL-20260106-REFUNDS",
+      "market": "US",
+      "date": "2026-01-06",
+      "title": "NGL · FTC launches consumer refund claims",
+      "summary": "FTC launched refund claims for unauthorized NGL Pro charges under prior order banning marketing anonymous messaging apps to under-18s and providing $4.5m in consumer refunds. Claims process is implementation, not a new finding or fine.",
+      "stage": "Refund claims process under prior July 2024 signed order",
+      "topic": "Remedy implementation and deceptive subscriptions",
+      "issue": "remedy implementation and deceptive subscriptions",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.ftc.gov/legal-library/browse/cases-proceedings/ngl",
+      "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/ngl",
+      "citations": [
+        "https://www.ftc.gov/legal-library/browse/cases-proceedings/ngl",
+        "https://www.ftc.gov/system/files/ftc_gov/pdf/DN008StipulatedOrderforPermanentInjunction.pdf",
+        "https://www.ftc.gov/news-events/news/press-releases/2026/01/ftc-announces-refund-claims-process-ngl-users-affected-deceptive-tactics-unauthorized-charges"
+      ],
+      "instrument": "",
+      "kind": "Implementation",
+      "priority": true,
+      "deadline": "",
+      "origin": "Historical review · original primary sources",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "US-FTC-EPIC-20250625-REFUNDS",
+      "market": "US",
+      "date": "2025-06-25",
+      "title": "Epic Games · FTC refunds for unwanted purchases",
+      "summary": "FTC announced over $126m in refunds to Fortnite players charged for unwanted items, reopening claims until July 9 2025. This implements the prior $245m deceptive-billing settlement; not a new penalty and not the separate COPPA court judgment.",
+      "stage": "Refund disbursement under March 2023 final FTC order",
+      "topic": "Remedy implementation · unwanted in-game purchases",
+      "issue": "remedy implementation · unwanted in-game purchases",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.ftc.gov/legal-library/browse/cases-proceedings/1923203-epic-games-matter",
+      "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/1923203-epic-games-matter",
+      "citations": [
+        "https://www.ftc.gov/legal-library/browse/cases-proceedings/1923203-epic-games-matter",
+        "https://www.ftc.gov/system/files/ftc_gov/pdf/1923203epicgamesfinalconsent.pdf",
+        "https://www.ftc.gov/legal-library/browse/cases-proceedings/2223087-epic-games-inc-us-v",
+        "https://www.ftc.gov/system/files/ftc_gov/pdf/1923203epicgamesfedctorder.pdf",
+        "https://www.ftc.gov/news-events/news/press-releases/2025/06/ftc-sends-126-million-refunds-fortnite-players-who-were-charged-unwanted-items-reopens-claims"
+      ],
+      "instrument": "",
+      "kind": "Implementation",
+      "priority": true,
+      "deadline": "",
+      "origin": "Historical review · original primary sources",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "BR-ANPD-CD22-20260821-TIKTOK",
+      "market": "BR",
+      "date": "2026-08-21",
+      "title": "TikTok · ANPD partially grants compliance plan appeal",
+      "summary": "ByteDance Brazil/TikTok challenged conditional compliance plan in Decision 32/2025/FIS/CGF. Board approved the plan with exception that robust age assurance follow ECA Digital implementation schedule under Decision 35/2026 and final guidance. Advertising/device identifiers remain subject to supervisory analysis and potential further measures; no new fine or final determination.",
+      "stage": "Administrative appeal partially granted, unanimous 4 votes, ongoing supervision",
+      "topic": "Age assurance and ongoing supervision",
+      "issue": "age assurance and ongoing supervision",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2026/cd-22-2026-ata.pdf/@@display-file/file",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2026/cd-22-2026-ata.pdf/@@display-file/file",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2026/cd-22-2026-ata.pdf/@@display-file/file",
+        "https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2026/cd-22-2026-votos.pdf/@@display-file/file"
+      ],
+      "instrument": "BR-ECA-2025",
+      "kind": "Enforcement",
+      "priority": true,
+      "deadline": "",
+      "origin": "Historical review · original primary sources",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "BR-ANPD-CD26-20260914-TRANSPARENCY",
+      "market": "BR",
+      "date": "2026-09-14",
+      "title": "ANPD · rejects extension of first child safety transparency report deadline",
+      "summary": "Board rejected camara-e.net request for extension, confirming Article 31 ECA Digital first transparency report deadline remained September 17, 2026. Statute self-applying; Decision 122/2026 clarified timing/minimum content without creating the duty. Detailed report regulation remained pending.",
+      "stage": "Industry extension request denied unanimously, four votes",
+      "topic": "ECA Digital Article 31 transparency reporting",
+      "issue": "eca digital article 31 transparency reporting",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "source": "https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2026/cd-26-2026-ata.pdf/@@display-file/file",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2026/cd-26-2026-ata.pdf/@@display-file/file",
+      "citations": [
+        "https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2026/cd-26-2026-ata.pdf/@@display-file/file",
+        "https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2026/cd-26-2026-votos.pdf/@@display-file/file"
+      ],
+      "instrument": "BR-ECA-2025",
+      "kind": "Deadline",
+      "priority": true,
+      "deadline": "2026-09-17",
+      "origin": "Historical review · original primary sources",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KR-PIPC-TIKTOK-20260722-ORIGINAL",
+      "market": "KR",
+      "date": "2026-07-22",
+      "title": "TikTok · PIPC imposes surcharge and corrective order",
+      "summary": "PIPC imposed a KRW10.306 billion administrative surcharge. It ordered lawful informed consent for third-party behavioral data used in tailored advertising, a company-wide privacy and cross-border transfer review, corrective reporting within 90 days and publication of the decision. Separately, PIPC recommended strengthened detection of suspected under-14 accounts and child-data safeguards, with a 90-day report. Recommendation is not a statutory age ban.",
+      "stage": "Final administrative surcharge, corrective order and separate improvement recommendation",
+      "topic": "Behavioral advertising, cross-border transfers and child privacy",
+      "issue": "behavioral advertising, cross-border transfers and child privacy",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://pipc.go.kr/np/default/agenda.do?idxId=2026-0577&mCode=E030010000&op=view",
+      "url": "https://pipc.go.kr/np/default/agenda.do?idxId=2026-0577&mCode=E030010000&op=view",
+      "citations": [
+        "https://pipc.go.kr/np/default/agenda.do?idxId=2026-0577&mCode=E030010000&op=view",
+        "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=CYLFILE_000000021237&fileSn=1&fileExtsn=pdf&cnvCnt=2",
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12330"
+      ],
+      "instrument": "KR-PIPA-2011",
+      "kind": "Enforcement",
+      "priority": true,
+      "deadline": "",
+      "origin": "Historical review · original primary sources",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KR-PIPC-APPLE-SIRI-20260722",
+      "market": "KR",
+      "date": "2026-07-22",
+      "title": "Apple Siri · two PIPC decisions on voice data and transfers",
+      "summary": "PIPC imposed a KRW252 million surcharge on Apple Distribution International, the former Korean Siri operator, over voice-data processing for service improvement. In a separate decision it ordered Apple Services Pte. Ltd., the operator since October 2024, to assess data minimization, lawful grounds and cross-border transfers, implement corrections and report within 90 days of notice. No surcharge was imposed on Apple Services in that order.",
+      "stage": "Two final administrative decisions · one surcharge, one corrective order",
+      "topic": "AI voice assistant privacy and cross-border transfers",
+      "issue": "ai voice assistant privacy and cross-border transfers",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://pipc.go.kr/np/default/agenda.do?idxId=2026-0576&mCode=E030010000&op=view",
+      "url": "https://pipc.go.kr/np/default/agenda.do?idxId=2026-0576&mCode=E030010000&op=view",
+      "citations": [
+        "https://pipc.go.kr/np/default/agenda.do?idxId=2026-0576&mCode=E030010000&op=view",
+        "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=CYLFILE_000000021745&fileSn=1&fileExtsn=pdf&cnvCnt=2",
+        "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=CYLFILE_000000021745&fileSn=2&fileExtsn=pdf&cnvCnt=2"
+      ],
+      "instrument": "KR-PIPA-2011",
+      "kind": "Enforcement",
+      "priority": true,
+      "deadline": "",
+      "origin": "Historical review · original primary sources",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817094-49817097-Q",
+      "market": "GB",
+      "date": "2026-06-15",
+      "title": "Kit Malthouse · Platform enforcement and gaming features",
+      "summary": "Asked whether enforcement would target companies rather than parents, and how similar youth-risk features in games would be addressed.",
+      "stage": "Parliamentary question",
+      "topic": "Platform enforcement and gaming features",
+      "issue": "platform enforcement and gaming features",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "source": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817094",
+      "url": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817094",
+      "citations": [
+        "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817094",
+        "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817097"
+      ],
+      "role": "Legislator",
+      "venue": "Commons",
+      "span": "Original Hansard question contribution IDs [{\"item_id\": 49817094, \"external_id\": \"A006C7DD-BECE-45AF-947F-C3F71C51C9C5\", \"speaker\": \"Kit Malthouse (North West Hampshire) (Con)\", \"order_in_section\": 25, \"body_sha256\": \"d979ffeb130c197fcb6c7fb1708905861f2f6f624e08dc7378275f20ad3aeb88\"}, {\"item_id\": 49817096, \"external_id\": \"6EA78FE1-D5B6-4FC7-BDC6-01C1E1FF6C7B\", \"speaker\": \"Kit Malthouse\", \"order_in_section\": 27, \"body_sha256\": \"45bc378c079625a9ca387744665e142d9d82c7aebc47c8e4fe9eac9653dff89f\"}]; response {\"item_id\": 49817097, \"external_id\": \"E6AD1964-4D4C-4153-BE1F-7A498331FB0D\", \"speaker\": \"Liz Kendall\", \"order_in_section\": 28, \"body_sha256\": \"7e2e05795cfeddb49a949b56e0e505f60d72d082f83a4c7f79f05e2ab6b5a851\"}; https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json; volume 787",
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Kit Malthouse",
+      "office": "Commons",
+      "instrument": ""
+    },
+    {
+      "id": "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817094-49817097-A",
+      "market": "GB",
+      "date": "2026-06-15",
+      "title": "Liz Kendall · Platform enforcement and gaming features",
+      "summary": "Kendall said enforcement would target companies, not children or parents. Existing OSA powers include fines and service blocking; planned social media access restrictions would coexist with targeted powers over risky features in other services. She did not answer the third question.",
+      "stage": "Parliamentary answer · partial",
+      "topic": "Platform enforcement and gaming features",
+      "issue": "platform enforcement and gaming features",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "source": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817097",
+      "url": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817097",
+      "citations": [
+        "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817094",
+        "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817097"
+      ],
+      "role": "Government respondent",
+      "venue": "Secretary of State for Science, Innovation and Technology",
+      "span": "Original Hansard question contribution IDs [{\"item_id\": 49817094, \"external_id\": \"A006C7DD-BECE-45AF-947F-C3F71C51C9C5\", \"speaker\": \"Kit Malthouse (North West Hampshire) (Con)\", \"order_in_section\": 25, \"body_sha256\": \"d979ffeb130c197fcb6c7fb1708905861f2f6f624e08dc7378275f20ad3aeb88\"}, {\"item_id\": 49817096, \"external_id\": \"6EA78FE1-D5B6-4FC7-BDC6-01C1E1FF6C7B\", \"speaker\": \"Kit Malthouse\", \"order_in_section\": 27, \"body_sha256\": \"45bc378c079625a9ca387744665e142d9d82c7aebc47c8e4fe9eac9653dff89f\"}]; response {\"item_id\": 49817097, \"external_id\": \"E6AD1964-4D4C-4153-BE1F-7A498331FB0D\", \"speaker\": \"Liz Kendall\", \"order_in_section\": 28, \"body_sha256\": \"7e2e05795cfeddb49a949b56e0e505f60d72d082f83a4c7f79f05e2ab6b5a851\"}; https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json; volume 787",
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Liz Kendall",
+      "office": "Secretary of State for Science, Innovation and Technology",
+      "instrument": ""
+    },
+    {
+      "id": "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817121-49817122-Q",
+      "market": "GB",
+      "date": "2026-06-15",
+      "title": "Brendan O’Hara · Roblox and risky gaming communication",
+      "summary": "Asked how government would address user-generated gaming platforms with chat and risks of predators, scams and unsuitable content.",
+      "stage": "Parliamentary question",
+      "topic": "Roblox and risky gaming communication",
+      "issue": "roblox and risky gaming communication",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "source": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817121",
+      "url": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817121",
+      "citations": [
+        "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817121",
+        "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817122"
+      ],
+      "role": "Legislator",
+      "venue": "Commons",
+      "span": "Original Hansard question contribution IDs [{\"item_id\": 49817121, \"external_id\": \"37228F6B-4146-4ACC-ABB4-825C691695A1\", \"speaker\": \"Brendan O’Hara (Argyll, Bute and South Lochaber) (SNP)\", \"order_in_section\": 53, \"body_sha256\": \"0dc58516027093044a0b83896867171788bf3f731d3cc1045e9186678d12dc45\"}]; response {\"item_id\": 49817122, \"external_id\": \"A742BAF4-932A-4E88-98FE-A28A0D24B66E\", \"speaker\": \"Liz Kendall\", \"order_in_section\": 54, \"body_sha256\": \"8c13a6ec0082adfe5c801615b87132c4987d8685d9c699d486ada8e40456c6a8\"}; https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json; volume 787",
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Brendan O’Hara",
+      "office": "Commons",
+      "instrument": ""
+    },
+    {
+      "id": "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817121-49817122-A",
+      "market": "GB",
+      "date": "2026-06-15",
+      "title": "Liz Kendall · Roblox and risky gaming communication",
+      "summary": "Kendall said the government planned to prohibit under-16 livestreaming and stranger communication, with these features disabled by default for 16–17-year-olds. She rejected a blanket gaming ban while emphasizing targeted action on risky features. This was a policy statement, not a final regulation.",
+      "stage": "Parliamentary response",
+      "topic": "Roblox and risky gaming communication",
+      "issue": "roblox and risky gaming communication",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "source": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817122",
+      "url": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817122",
+      "citations": [
+        "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817121",
+        "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817122"
+      ],
+      "role": "Government respondent",
+      "venue": "Secretary of State for Science, Innovation and Technology",
+      "span": "Original Hansard question contribution IDs [{\"item_id\": 49817121, \"external_id\": \"37228F6B-4146-4ACC-ABB4-825C691695A1\", \"speaker\": \"Brendan O’Hara (Argyll, Bute and South Lochaber) (SNP)\", \"order_in_section\": 53, \"body_sha256\": \"0dc58516027093044a0b83896867171788bf3f731d3cc1045e9186678d12dc45\"}]; response {\"item_id\": 49817122, \"external_id\": \"A742BAF4-932A-4E88-98FE-A28A0D24B66E\", \"speaker\": \"Liz Kendall\", \"order_in_section\": 54, \"body_sha256\": \"8c13a6ec0082adfe5c801615b87132c4987d8685d9c699d486ada8e40456c6a8\"}; https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json; volume 787",
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Liz Kendall",
+      "office": "Secretary of State for Science, Innovation and Technology",
+      "instrument": ""
+    },
+    {
+      "id": "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817138-49817139-Q",
+      "market": "GB",
+      "date": "2026-06-15",
+      "title": "Dr Danny Chambers · AI chatbot health harms",
+      "summary": "Asked about chatbot misinformation and harmful health advice beyond sexualized interactions, including eating disorders.",
+      "stage": "Parliamentary question",
+      "topic": "AI chatbot health harms",
+      "issue": "ai chatbot health harms",
+      "sectors": [
+        "AI companions"
+      ],
+      "source": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817138",
+      "url": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817138",
+      "citations": [
+        "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817138",
+        "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817139"
+      ],
+      "role": "Legislator",
+      "venue": "Commons",
+      "span": "Original Hansard question contribution IDs [{\"item_id\": 49817138, \"external_id\": \"C54F3AAA-9A74-46FB-AD54-066D366412C5\", \"speaker\": \"Dr Danny Chambers (Winchester) (LD)\", \"order_in_section\": 71, \"body_sha256\": \"ddfbe33aac73f1e4f64499da60ffb0213935329204df8e58978a9217dc62f1f8\"}]; response {\"item_id\": 49817139, \"external_id\": \"2B3268C3-CD0A-4367-A82F-5BC967BCE4A9\", \"speaker\": \"Liz Kendall\", \"order_in_section\": 72, \"body_sha256\": \"a235224f4882cee4d36cc4e9af52f7e32f49e3429eb6f04f4df845cecb9a9edc\"}; https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json; volume 787",
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dr Danny Chambers",
+      "office": "Commons",
+      "instrument": ""
+    },
+    {
+      "id": "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817138-49817139-A",
+      "market": "GB",
+      "date": "2026-06-15",
+      "title": "Liz Kendall · AI chatbot health harms",
+      "summary": "Kendall said further proposals would follow in July. She opposed harmful chatbot advice while recognizing potential benefits of appropriately regulated therapeutic services. No specific new duty was announced in this response.",
+      "stage": "Parliamentary answer · partial",
+      "topic": "AI chatbot health harms",
+      "issue": "ai chatbot health harms",
+      "sectors": [
+        "AI companions"
+      ],
+      "source": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817139",
+      "url": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817139",
+      "citations": [
+        "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817138",
+        "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817139"
+      ],
+      "role": "Government respondent",
+      "venue": "Secretary of State for Science, Innovation and Technology",
+      "span": "Original Hansard question contribution IDs [{\"item_id\": 49817138, \"external_id\": \"C54F3AAA-9A74-46FB-AD54-066D366412C5\", \"speaker\": \"Dr Danny Chambers (Winchester) (LD)\", \"order_in_section\": 71, \"body_sha256\": \"ddfbe33aac73f1e4f64499da60ffb0213935329204df8e58978a9217dc62f1f8\"}]; response {\"item_id\": 49817139, \"external_id\": \"2B3268C3-CD0A-4367-A82F-5BC967BCE4A9\", \"speaker\": \"Liz Kendall\", \"order_in_section\": 72, \"body_sha256\": \"a235224f4882cee4d36cc4e9af52f7e32f49e3429eb6f04f4df845cecb9a9edc\"}; https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json; volume 787",
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Liz Kendall",
+      "office": "Secretary of State for Science, Innovation and Technology",
+      "instrument": ""
+    },
+    {
+      "id": "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817171-49817172-Q",
+      "market": "GB",
+      "date": "2026-06-15",
+      "title": "Tom Gordon · Gaming industry and multiplayer messaging",
+      "summary": "Asked whether government had assessed the impact of planned feature restrictions on British game studios relying on multiplayer communication.",
+      "stage": "Parliamentary question",
+      "topic": "Gaming industry and multiplayer messaging",
+      "issue": "gaming industry and multiplayer messaging",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817171",
+      "url": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817171",
+      "citations": [
+        "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817171",
+        "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817172"
+      ],
+      "role": "Legislator",
+      "venue": "Commons",
+      "span": "Original Hansard question contribution IDs [{\"item_id\": 49817171, \"external_id\": \"DAFF6431-174C-439E-B441-6420D8C77807\", \"speaker\": \"Tom Gordon (Harrogate and Knaresborough) (LD)\", \"order_in_section\": 105, \"body_sha256\": \"b4364fde37c26c2dbb34b01c63a0a2f7d0d8e7127d89685287efafaa3e89b1de\"}]; response {\"item_id\": 49817172, \"external_id\": \"0CC8AEE7-AB45-4CAB-8DB2-1E061DA9459A\", \"speaker\": \"Liz Kendall\", \"order_in_section\": 106, \"body_sha256\": \"1ea0e2aa88c7aa6d150790ac0da0d5ed6cb284b5250c91bf95414d5caf38efe0\"}; https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json; volume 787",
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Tom Gordon",
+      "office": "Commons",
+      "instrument": ""
+    },
+    {
+      "id": "V32-UK-HANSARD-D7F73285-1B09-409A-B9CA-49AED9B76D10-49817171-49817172-A",
+      "market": "GB",
+      "date": "2026-06-15",
+      "title": "Liz Kendall · Gaming industry and multiplayer messaging",
+      "summary": "Kendall reiterated games were excluded from the blanket ban, with narrower focus on strangers contacting children outside gameplay and moving them to messaging services for grooming. She did not provide an impact assessment.",
+      "stage": "Parliamentary answer · partial",
+      "topic": "Gaming industry and multiplayer messaging",
+      "issue": "gaming industry and multiplayer messaging",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817172",
+      "url": "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817172",
+      "citations": [
+        "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817171",
+        "https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json#49817172"
+      ],
+      "role": "Government respondent",
+      "venue": "Secretary of State for Science, Innovation and Technology",
+      "span": "Original Hansard question contribution IDs [{\"item_id\": 49817171, \"external_id\": \"DAFF6431-174C-439E-B441-6420D8C77807\", \"speaker\": \"Tom Gordon (Harrogate and Knaresborough) (LD)\", \"order_in_section\": 105, \"body_sha256\": \"b4364fde37c26c2dbb34b01c63a0a2f7d0d8e7127d89685287efafaa3e89b1de\"}]; response {\"item_id\": 49817172, \"external_id\": \"0CC8AEE7-AB45-4CAB-8DB2-1E061DA9459A\", \"speaker\": \"Liz Kendall\", \"order_in_section\": 106, \"body_sha256\": \"1ea0e2aa88c7aa6d150790ac0da0d5ed6cb284b5250c91bf95414d5caf38efe0\"}; https://hansard-api.parliament.uk/debates/debate/D7F73285-1B09-409A-B9CA-49AED9B76D10.json; volume 787",
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Liz Kendall",
+      "office": "Secretary of State for Science, Innovation and Technology",
+      "instrument": ""
+    },
+    {
+      "id": "V32-JP-COMMITTEE-121713950X00320250324-113-114-Q",
+      "market": "JP",
+      "date": "2025-03-24",
+      "title": "柳ヶ瀬裕文 · Recruitment through game chat",
+      "summary": "Asked about Japanese minors reportedly recruited through game chat into overseas fraud operations and requested rescue measures.",
+      "stage": "Parliamentary question",
+      "topic": "Recruitment through game chat",
+      "issue": "recruitment through game chat",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://kokkai.ndl.go.jp/txt/121713950X00320250324/113",
+      "url": "https://kokkai.ndl.go.jp/txt/121713950X00320250324/113",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/121713950X00320250324/113",
+        "https://kokkai.ndl.go.jp/txt/121713950X00320250324/114"
+      ],
+      "role": "Legislator",
+      "venue": "House of Councillors",
+      "span": "121713950X00320250324; 外交防衛委員会; question turn 113; response turns [114]",
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "柳ヶ瀬裕文",
+      "office": "House of Councillors",
+      "instrument": ""
+    },
+    {
+      "id": "V32-JP-COMMITTEE-121713950X00320250324-113-114-A",
+      "market": "JP",
+      "date": "2025-03-24",
+      "title": "岩本桂一 · Recruitment through game chat",
+      "summary": "Foreign Ministry official Iwamoto said warnings and police-coordinated referral information had been strengthened and arrangements for prompt Thai/Myanmar notification of discovered Japanese nationals were being developed. No new platform obligation was announced.",
+      "stage": "Parliamentary response",
+      "topic": "Recruitment through game chat",
+      "issue": "recruitment through game chat",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://kokkai.ndl.go.jp/txt/121713950X00320250324/114",
+      "url": "https://kokkai.ndl.go.jp/txt/121713950X00320250324/114",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/121713950X00320250324/113",
+        "https://kokkai.ndl.go.jp/txt/121713950X00320250324/114"
+      ],
+      "role": "Government respondent",
+      "venue": "外務省領事局長",
+      "span": "121713950X00320250324; 外交防衛委員会; question turn 113; response turns [114]",
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "岩本桂一",
+      "office": "外務省領事局長",
+      "instrument": ""
+    },
+    {
+      "id": "V32-JP-COMMITTEE-122105367X00620260512-138-139-Q",
+      "market": "JP",
+      "date": "2026-05-12",
+      "title": "高山聡史 · Risk-based age assurance guidance",
+      "summary": "Asked how age checks under proposed child privacy amendments would be made effective and differentiated by service and risk.",
+      "stage": "Parliamentary question",
+      "topic": "Risk-based age assurance guidance",
+      "issue": "risk-based age assurance guidance",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "source": "https://kokkai.ndl.go.jp/txt/122105367X00620260512/138",
+      "url": "https://kokkai.ndl.go.jp/txt/122105367X00620260512/138",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122105367X00620260512/138",
+        "https://kokkai.ndl.go.jp/txt/122105367X00620260512/139"
+      ],
+      "role": "Legislator",
+      "venue": "House of Representatives",
+      "span": "122105367X00620260512; 地域活性化・こども政策・デジタル社会形成に関する特別委員会; question turn 138; response turns [139]",
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "高山聡史",
+      "office": "House of Representatives",
+      "instrument": ""
+    },
+    {
+      "id": "V32-JP-COMMITTEE-122105367X00620260512-138-139-A",
+      "market": "JP",
+      "date": "2026-05-12",
+      "title": "佐脇紀代志 · Risk-based age assurance guidance",
+      "summary": "PPC official Sawaki said one uniform age-check method would not suit diverse services. Planned guidance would identify relevant factors, including sensitive data, impact severity and predictability of harm, to help providers determine appropriate verification. Bill-stage discussion.",
+      "stage": "Parliamentary response",
+      "topic": "Risk-based age assurance guidance",
+      "issue": "risk-based age assurance guidance",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "source": "https://kokkai.ndl.go.jp/txt/122105367X00620260512/139",
+      "url": "https://kokkai.ndl.go.jp/txt/122105367X00620260512/139",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122105367X00620260512/138",
+        "https://kokkai.ndl.go.jp/txt/122105367X00620260512/139"
+      ],
+      "role": "Government respondent",
+      "venue": "個人情報保護委員会事務局長",
+      "span": "122105367X00620260512; 地域活性化・こども政策・デジタル社会形成に関する特別委員会; question turn 138; response turns [139]",
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "佐脇紀代志",
+      "office": "個人情報保護委員会事務局長",
+      "instrument": ""
+    },
+    {
+      "id": "V32-JP-COMMITTEE-122105367X00620260512-140-141-Q",
+      "market": "JP",
+      "date": "2026-05-12",
+      "title": "高山聡史 · Facial feature data safeguards",
+      "summary": "Requested prompt age-check guidance and asked whether amended privacy rules would distinguish non-identifying facial analysis from identification-enabled feature data.",
+      "stage": "Parliamentary question",
+      "topic": "Facial feature data safeguards",
+      "issue": "facial feature data safeguards",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://kokkai.ndl.go.jp/txt/122105367X00620260512/140",
+      "url": "https://kokkai.ndl.go.jp/txt/122105367X00620260512/140",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122105367X00620260512/140",
+        "https://kokkai.ndl.go.jp/txt/122105367X00620260512/141"
+      ],
+      "role": "Legislator",
+      "venue": "House of Representatives",
+      "span": "122105367X00620260512; 地域活性化・こども政策・デジタル社会形成に関する特別委員会; question turn 140; response turns [141]",
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "高山聡史",
+      "office": "House of Representatives",
+      "instrument": ""
+    },
+    {
+      "id": "V32-JP-COMMITTEE-122105367X00620260512-140-141-A",
+      "market": "JP",
+      "date": "2026-05-12",
+      "title": "佐脇紀代志 · Facial feature data safeguards",
+      "summary": "Sawaki distinguished identification-enabled facial feature data from other images subject to ordinary privacy rules. The bill proposed more specific notice, cessation requests without proving unlawfulness and exclusion from the third-party opt-out exception for covered facial feature data.",
+      "stage": "Parliamentary response",
+      "topic": "Facial feature data safeguards",
+      "issue": "facial feature data safeguards",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://kokkai.ndl.go.jp/txt/122105367X00620260512/141",
+      "url": "https://kokkai.ndl.go.jp/txt/122105367X00620260512/141",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122105367X00620260512/140",
+        "https://kokkai.ndl.go.jp/txt/122105367X00620260512/141"
+      ],
+      "role": "Government respondent",
+      "venue": "個人情報保護委員会事務局長",
+      "span": "122105367X00620260512; 地域活性化・こども政策・デジタル社会形成に関する特別委員会; question turn 140; response turns [141]",
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "佐脇紀代志",
+      "office": "個人情報保護委員会事務局長",
+      "instrument": ""
+    },
+    {
+      "id": "V32-IN-RS-269-318337-Q",
+      "market": "IN",
+      "date": "2025-12-05",
+      "title": "Milind Murli Deora · Responsible AI research and risk controls",
+      "summary": "Asked about a proposed AI hub, IndiaAI Mission support and measures enabling responsible AI collaboration between government, academia and startups.",
+      "stage": "Parliamentary question",
+      "topic": "Responsible AI research and risk controls",
+      "issue": "responsible ai research and risk controls",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://sansad.in/getFile/annex/269/AS64_A3TWCA.pdf?source=pqars",
+      "url": "https://sansad.in/getFile/annex/269/AS64_A3TWCA.pdf?source=pqars",
+      "citations": [
+        "https://sansad.in/getFile/annex/269/AS64_A3TWCA.pdf?source=pqars"
+      ],
+      "role": "Legislator",
+      "venue": "Rajya Sabha",
+      "span": "Rajya Sabha session 269, starred question 64, native public question qslno 318337; combined English question/reply with Hindi separately retained.",
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Milind Murli Deora",
+      "office": "Rajya Sabha",
+      "instrument": ""
+    },
+    {
+      "id": "V32-IN-RS-269-318337-A",
+      "market": "IN",
+      "date": "2025-12-05",
+      "title": "ASHWINI VAISHNAW · Responsible AI research and risk controls",
+      "summary": "Vaishnaw cited the Safe and Trusted AI pillar and 13 selected projects covering areas including machine unlearning, bias mitigation, auditing and risk testing. These were mission measures, not new binding platform obligations.",
+      "stage": "Parliamentary answer · partial",
+      "topic": "Responsible AI research and risk controls",
+      "issue": "responsible ai research and risk controls",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://sansad.in/getFile/annex/269/AS64_A3TWCA.pdf?source=pqars",
+      "url": "https://sansad.in/getFile/annex/269/AS64_A3TWCA.pdf?source=pqars",
+      "citations": [
+        "https://sansad.in/getFile/annex/269/AS64_A3TWCA.pdf?source=pqars"
+      ],
+      "role": "Government respondent",
+      "venue": "MINISTER FOR ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "span": "Rajya Sabha session 269, starred question 64, native public question qslno 318337; combined English question/reply with Hindi separately retained.",
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "ASHWINI VAISHNAW",
+      "office": "MINISTER FOR ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "instrument": ""
+    },
+    {
+      "id": "V32-IN-RS-271-326986-Q",
+      "market": "IN",
+      "date": "2026-07-31",
+      "title": "Neeraj Dangi · Child exposure to inappropriate online content",
+      "summary": "Asked about inappropriate online material, removal action and government policy on Instagram advertising.",
+      "stage": "Parliamentary question",
+      "topic": "Child exposure to inappropriate online content",
+      "issue": "child exposure to inappropriate online content",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://sansad.in/getFile/annex/271/AU1500_PBR1EH.pdf?source=pqars",
+      "url": "https://sansad.in/getFile/annex/271/AU1500_PBR1EH.pdf?source=pqars",
+      "citations": [
+        "https://sansad.in/getFile/annex/271/AU1500_PBR1EH.pdf?source=pqars"
+      ],
+      "role": "Legislator",
+      "venue": "Rajya Sabha",
+      "span": "Rajya Sabha session 271, unstarred question 1500, native public question qslno 326986; combined English question/reply with Hindi separately retained.",
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Neeraj Dangi",
+      "office": "Rajya Sabha",
+      "instrument": ""
+    },
+    {
+      "id": "V32-IN-RS-271-326986-A",
+      "market": "IN",
+      "date": "2026-07-31",
+      "title": "JITIN PRASADA · Child exposure to inappropriate online content",
+      "summary": "Prasada described IT Act offenses and IT Rules due diligence, including restrictions on harmful child content and intermediary loss of safe-harbor protection for noncompliance. The reply cited recent three-hour removal requirements following a qualifying order or reasoned notice.",
+      "stage": "Parliamentary answer · partial",
+      "topic": "Child exposure to inappropriate online content",
+      "issue": "child exposure to inappropriate online content",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://sansad.in/getFile/annex/271/AU1500_PBR1EH.pdf?source=pqars",
+      "url": "https://sansad.in/getFile/annex/271/AU1500_PBR1EH.pdf?source=pqars",
+      "citations": [
+        "https://sansad.in/getFile/annex/271/AU1500_PBR1EH.pdf?source=pqars"
+      ],
+      "role": "Government respondent",
+      "venue": "MINISTER OF STATE FOR ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "span": "Rajya Sabha session 271, unstarred question 1500, native public question qslno 326986; combined English question/reply with Hindi separately retained.",
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "JITIN PRASADA",
+      "office": "MINISTER OF STATE FOR ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "instrument": ""
+    },
+    {
+      "id": "V32-MY:dewan-rakyat:2025-08-11:V32A:turn369-Q",
+      "market": "MY",
+      "date": "2025-08-11",
+      "title": "Tuan Jimmy Puah Wee Tse · Influencer conduct and child safety",
+      "summary": "Proposed cross-ministry social media content guidance, warnings, distribution limits for repeat offenders and restrictions on severe harmful influencer conduct, citing youth education and values.",
+      "stage": "Parliamentary intervention · no individual answer retrieved",
+      "topic": "Influencer conduct and child safety",
+      "issue": "influencer conduct and child safety",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-11#369",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-11#369",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-11#369"
+      ],
+      "role": "Legislator",
+      "venue": "Dewan Rakyat",
+      "span": "{\"question_turns\": [369, 370], \"question_pages\": [107, 108], \"question_pdf_pages\": [113, 114], \"answer_turns\": [], \"answer_pages\": [], \"answer_pdf_pages\": [], \"raw_filename\": \"MY-DR-2025-08-11.html\", \"question_anchor\": \"https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-08-11#369\", \"answer_anchor\": null, \"is_final\": false, \"source_archive_sha256\": \"2cc611be29b5d9dce2b590174881ea79b230137c5414ea3fe4975a85d51592c7\"}",
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Tuan Jimmy Puah Wee Tse",
+      "office": "Dewan Rakyat",
+      "instrument": ""
+    },
+    {
+      "id": "V32-MY:dewan-rakyat:2025-07-29:V32B:turn17-Q",
+      "market": "MY",
+      "date": "2025-07-29",
+      "title": "Dato' Haji Mohd Suhaimi bin Haji Abdullah · MCMC content investigations",
+      "summary": "Asked how MCMC investigates complaints about social media statements.",
+      "stage": "Parliamentary question",
+      "topic": "MCMC content investigations",
+      "issue": "mcmc content investigations",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-07-29#17",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-07-29#17",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-07-29#17",
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-07-29#19"
+      ],
+      "role": "Legislator",
+      "venue": "Dewan Rakyat",
+      "span": "{\"question_turns\": [17], \"question_pages\": [5], \"question_pdf_pages\": [11], \"answer_turns\": [19, 20, 21], \"answer_pages\": [5, 5, 6], \"answer_pdf_pages\": [11, 11, 12], \"raw_filename\": \"MY-DR-2025-07-29.html\", \"question_anchor\": \"https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-07-29#17\", \"answer_anchor\": \"https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-07-29#19\", \"is_final\": false, \"source_archive_sha256\": \"2cc611be29b5d9dce2b590174881ea79b230137c5414ea3fe4975a85d51592c7\"}",
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dato' Haji Mohd Suhaimi bin Haji Abdullah",
+      "office": "Dewan Rakyat",
+      "instrument": ""
+    },
+    {
+      "id": "V32-MY:dewan-rakyat:2025-07-29:V32B:turn17-A",
+      "market": "MY",
+      "date": "2025-07-29",
+      "title": "Ahmad Fahmi bin Mohamed Fadzil · MCMC content investigations",
+      "summary": "Communications Minister Fahmi described FIR-based investigations under CMA section 233, judicial warrants or police cooperation, attendance and statement powers, evidence seizure and forensic checks, followed by referral to the Deputy Public Prosecutor. This describes existing procedure, not a new sanction.",
+      "stage": "Parliamentary response",
+      "topic": "MCMC content investigations",
+      "issue": "mcmc content investigations",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-07-29#19",
+      "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-07-29#19",
+      "citations": [
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-07-29#17",
+        "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-07-29#19"
+      ],
+      "role": "Government respondent",
+      "venue": "Minister of Communications",
+      "span": "{\"question_turns\": [17], \"question_pages\": [5], \"question_pdf_pages\": [11], \"answer_turns\": [19, 20, 21], \"answer_pages\": [5, 5, 6], \"answer_pdf_pages\": [11, 11, 12], \"raw_filename\": \"MY-DR-2025-07-29.html\", \"question_anchor\": \"https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-07-29#17\", \"answer_anchor\": \"https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2025-07-29#19\", \"is_final\": false, \"source_archive_sha256\": \"2cc611be29b5d9dce2b590174881ea79b230137c5414ea3fe4975a85d51592c7\"}",
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ahmad Fahmi bin Mohamed Fadzil",
+      "office": "Minister of Communications",
+      "instrument": ""
+    },
+    {
+      "id": "V32-SG:2025-10-14:MHA:HTML:whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025-Q",
+      "market": "SG",
+      "date": "2025-10-14",
+      "title": "Mr Low Wu Yang Andre · Meta impersonation scam directive",
+      "summary": "Asked whether Meta complied with the September 30 directive, what measures it implemented and whether similar directions would cover other platforms.",
+      "stage": "Parliamentary question",
+      "topic": "Meta impersonation scam directive",
+      "issue": "meta impersonation scam directive",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.mha.gov.sg/media-room/newsroom/whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025/",
+      "url": "https://www.mha.gov.sg/media-room/newsroom/whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025/",
+      "citations": [
+        "https://www.mha.gov.sg/media-room/newsroom/whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025/"
+      ],
+      "role": "Legislator",
+      "venue": "Parliament of Singapore",
+      "span": "{\"raw_filename\": \"whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025.html\", \"native_url\": \"https://www.mha.gov.sg/media-room/newsroom/whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025/\", \"source_type\": \"official ministry written reply\", \"question_anchor\": \"Question:\", \"answer_anchor\": \"Answer:\", \"publication_date\": \"2025-10-14\", \"parliamentary_sitting_date_confirmed\": true}",
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Mr Low Wu Yang Andre",
+      "office": "Parliament of Singapore",
+      "instrument": ""
+    },
+    {
+      "id": "V32-SG:2025-10-14:MHA:HTML:whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025-A",
+      "market": "SG",
+      "date": "2025-10-14",
+      "title": "Mr K Shanmugam · Meta impersonation scam directive",
+      "summary": "Shanmugam said Facebook must strengthen prevention of impersonation scam ads featuring government officeholders, remove impersonating accounts/pages and prioritize Singapore users’ reports. Compliance assessment would follow documentation due October 31. No finding was made; other directives would depend on scam trends.",
+      "stage": "Parliamentary answer · partial",
+      "topic": "Meta impersonation scam directive",
+      "issue": "meta impersonation scam directive",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.mha.gov.sg/media-room/newsroom/whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025/",
+      "url": "https://www.mha.gov.sg/media-room/newsroom/whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025/",
+      "citations": [
+        "https://www.mha.gov.sg/media-room/newsroom/whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025/"
+      ],
+      "role": "Government respondent",
+      "venue": "Coordinating Minister for National Security and Minister for Home Affairs",
+      "span": "{\"raw_filename\": \"whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025.html\", \"native_url\": \"https://www.mha.gov.sg/media-room/newsroom/whether-meta-complied-with-implementation-directive-issued-by-the-online-criminal-harms-act-competent-authority-by-30-september-2025/\", \"source_type\": \"official ministry written reply\", \"question_anchor\": \"Question:\", \"answer_anchor\": \"Answer:\", \"publication_date\": \"2025-10-14\", \"parliamentary_sitting_date_confirmed\": true}",
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · official parliamentary source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Mr K Shanmugam",
+      "office": "Coordinating Minister for National Security and Minister for Home Affairs",
+      "instrument": ""
+    },
+    {
+      "id": "V33-CA-45-1-CHPC-57-13750930-Q",
+      "market": "CA",
+      "date": "2026-12-01",
+      "title": "Rachael Thomas · Age-appropriate protective features",
+      "summary": "Questioned absence of statutory age-appropriate safeguards, noting later commission standards.",
+      "stage": "Parliamentary committee question",
+      "topic": "Age-appropriate protective features",
+      "issue": "age-appropriate protective features",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13750930",
+      "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13750930",
+      "citations": [
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13750930",
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13750940"
+      ],
+      "role": "Legislator",
+      "venue": "House Committee CHPC",
+      "span": "interventions 13750930 / 13750940; meeting 57",
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Rachael Thomas",
+      "office": "House Committee CHPC",
+      "instrument": ""
+    },
+    {
+      "id": "V33-CA-45-1-CHPC-57-13750930-A",
+      "market": "CA",
+      "date": "2026-12-01",
+      "title": "Marc Miller · Age-appropriate protective features",
+      "summary": "Miller pointed to proposed section 21 and argued that technical protective features should be developed by the regulator, while Parliament sets the age restriction.",
+      "stage": "Oral ministerial response · proposed Bill C-34, not enacted",
+      "topic": "Age-appropriate protective features",
+      "issue": "age-appropriate protective features",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13750940",
+      "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13750940",
+      "citations": [
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13750930",
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13750940"
+      ],
+      "role": "Government respondent",
+      "venue": "Minister of Canadian Identity and Culture",
+      "span": "interventions 13750930 / 13750940; meeting 57",
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Marc Miller",
+      "office": "Minister of Canadian Identity and Culture",
+      "instrument": ""
+    },
+    {
+      "id": "V33-CA-45-1-CHPC-57-13751155-Q",
+      "market": "CA",
+      "date": "2026-12-01",
+      "title": "Martin Champoux · Gaming and Roblox scope",
+      "summary": "Asked why some platforms and services are excluded, highlighting harm following contact via video game chat.",
+      "stage": "Parliamentary committee question",
+      "topic": "Gaming and Roblox scope",
+      "issue": "gaming and roblox scope",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751155",
+      "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751155",
+      "citations": [
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751155",
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751163"
+      ],
+      "role": "Legislator",
+      "venue": "House Committee CHPC",
+      "span": "interventions 13751155 / 13751163; meeting 57",
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Martin Champoux",
+      "office": "House Committee CHPC",
+      "instrument": ""
+    },
+    {
+      "id": "V33-CA-45-1-CHPC-57-13751155-A",
+      "market": "CA",
+      "date": "2026-12-01",
+      "title": "Marc Miller · Gaming and Roblox scope",
+      "summary": "Miller identified video games including Roblox as candidates for potential expedited inclusion after the commission is established, expressed openness to amendments, and linked regulatory exposure to the extent of harmful social interaction.",
+      "stage": "Oral ministerial response · proposed Bill C-34, not enacted",
+      "topic": "Gaming and Roblox scope",
+      "issue": "gaming and roblox scope",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751163",
+      "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751163",
+      "citations": [
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751155",
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751163"
+      ],
+      "role": "Government respondent",
+      "venue": "Minister of Canadian Identity and Culture",
+      "span": "interventions 13751155 / 13751163; meeting 57",
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Marc Miller",
+      "office": "Minister of Canadian Identity and Culture",
+      "instrument": ""
+    },
+    {
+      "id": "V33-CA-45-1-CHPC-57-13751177-Q",
+      "market": "CA",
+      "date": "2026-12-01",
+      "title": "Martin Champoux · AI risks and flexible regulator",
+      "summary": "Asked how the proposed commission could respond to expanding AI risks.",
+      "stage": "Parliamentary committee question",
+      "topic": "AI risks and flexible regulator",
+      "issue": "ai risks and flexible regulator",
+      "sectors": [
+        "AI companions",
+        "General / other"
+      ],
+      "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751177",
+      "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751177",
+      "citations": [
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751177",
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751187"
+      ],
+      "role": "Legislator",
+      "venue": "House Committee CHPC",
+      "span": "interventions 13751177 / 13751187; meeting 57",
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Martin Champoux",
+      "office": "House Committee CHPC",
+      "instrument": ""
+    },
+    {
+      "id": "V33-CA-45-1-CHPC-57-13751177-A",
+      "market": "CA",
+      "date": "2026-12-01",
+      "title": "Marc Miller · AI risks and flexible regulator",
+      "summary": "Miller said government included AI in response to international development, and that a flexible regulator is needed, but the commission cannot regulate every internet problem.",
+      "stage": "Oral ministerial response · proposed Bill C-34, not enacted",
+      "topic": "AI risks and flexible regulator",
+      "issue": "ai risks and flexible regulator",
+      "sectors": [
+        "AI companions",
+        "General / other"
+      ],
+      "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751187",
+      "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751187",
+      "citations": [
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751177",
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751187"
+      ],
+      "role": "Government respondent",
+      "venue": "Minister of Canadian Identity and Culture",
+      "span": "interventions 13751177 / 13751187; meeting 57",
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Marc Miller",
+      "office": "Minister of Canadian Identity and Culture",
+      "instrument": ""
+    },
+    {
+      "id": "V33-CA-45-1-CHPC-57-13751369-Q",
+      "market": "CA",
+      "date": "2026-12-01",
+      "title": "Martin Champoux · Independent researcher access",
+      "summary": "Asked whether independent research access could be included to verify platforms’ safety performance.",
+      "stage": "Parliamentary committee question",
+      "topic": "Independent researcher access",
+      "issue": "independent researcher access",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751369",
+      "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751369",
+      "citations": [
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751369",
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751378"
+      ],
+      "role": "Legislator",
+      "venue": "House Committee CHPC",
+      "span": "interventions 13751369 / 13751378; meeting 57",
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Martin Champoux",
+      "office": "House Committee CHPC",
+      "instrument": ""
+    },
+    {
+      "id": "V33-CA-45-1-CHPC-57-13751369-A",
+      "market": "CA",
+      "date": "2026-12-01",
+      "title": "Marc Miller · Independent researcher access",
+      "summary": "Miller expressed openness to an amendment, subject to details, and noted provisions for research access; he did not commit to a specific amendment.",
+      "stage": "Oral ministerial response · proposed Bill C-34, not enacted",
+      "topic": "Independent researcher access",
+      "issue": "independent researcher access",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751378",
+      "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751378",
+      "citations": [
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751369",
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751378"
+      ],
+      "role": "Government respondent",
+      "venue": "Minister of Canadian Identity and Culture",
+      "span": "interventions 13751369 / 13751378; meeting 57",
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Marc Miller",
+      "office": "Minister of Canadian Identity and Culture",
+      "instrument": ""
+    },
+    {
+      "id": "V33-CA-45-1-CHPC-57-13751384-Q",
+      "market": "CA",
+      "date": "2026-12-01",
+      "title": "Martin Champoux · Commission independence",
+      "summary": "Asked whether the commission would be independent from the minister, comparable to the CRTC.",
+      "stage": "Parliamentary committee question",
+      "topic": "Commission independence",
+      "issue": "commission independence",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751384",
+      "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751384",
+      "citations": [
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751384",
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751390"
+      ],
+      "role": "Legislator",
+      "venue": "House Committee CHPC",
+      "span": "interventions 13751384 / 13751390; meeting 57",
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Martin Champoux",
+      "office": "House Committee CHPC",
+      "instrument": ""
+    },
+    {
+      "id": "V33-CA-45-1-CHPC-57-13751384-A",
+      "market": "CA",
+      "date": "2026-12-01",
+      "title": "Marc Miller · Commission independence",
+      "summary": "Miller broadly agreed with the comparison and stated the commission would not be led by him.",
+      "stage": "Oral ministerial response · proposed Bill C-34, not enacted",
+      "topic": "Commission independence",
+      "issue": "commission independence",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751390",
+      "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751390",
+      "citations": [
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751384",
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751390"
+      ],
+      "role": "Government respondent",
+      "venue": "Minister of Canadian Identity and Culture",
+      "span": "interventions 13751384 / 13751390; meeting 57",
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Marc Miller",
+      "office": "Minister of Canadian Identity and Culture",
+      "instrument": ""
+    },
+    {
+      "id": "V33-CA-45-1-CHPC-57-13751409-Q",
+      "market": "CA",
+      "date": "2026-12-01",
+      "title": "Gabriel Hardy · Private messaging exclusions",
+      "summary": "Asked how the bill would address contact with minors that moves onto other communications services.",
+      "stage": "Parliamentary committee question",
+      "topic": "Private messaging exclusions",
+      "issue": "private messaging exclusions",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751409",
+      "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751409",
+      "citations": [
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751409",
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751419"
+      ],
+      "role": "Legislator",
+      "venue": "House Committee CHPC",
+      "span": "interventions 13751409 / 13751419; meeting 57",
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Gabriel Hardy",
+      "office": "House Committee CHPC",
+      "instrument": ""
+    },
+    {
+      "id": "V33-CA-45-1-CHPC-57-13751409-A",
+      "market": "CA",
+      "date": "2026-12-01",
+      "title": "Marc Miller · Private messaging exclusions",
+      "summary": "Miller confirmed text messaging was consciously excluded to protect confidentiality and freedom of expression, while acknowledging that harmful conduct can occur on such services.",
+      "stage": "Oral ministerial response · proposed Bill C-34, not enacted",
+      "topic": "Private messaging exclusions",
+      "issue": "private messaging exclusions",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751419",
+      "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751419",
+      "citations": [
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751409",
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751419"
+      ],
+      "role": "Government respondent",
+      "venue": "Minister of Canadian Identity and Culture",
+      "span": "interventions 13751409 / 13751419; meeting 57",
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Marc Miller",
+      "office": "Minister of Canadian Identity and Culture",
+      "instrument": ""
+    },
+    {
+      "id": "V33-CA-45-1-CHPC-57-13751426-Q",
+      "market": "CA",
+      "date": "2026-12-01",
+      "title": "Gabriel Hardy · Stranger contact in games or messaging",
+      "summary": "Asked whether stranger contact with minors could be prohibited absent parental permission, including in messaging or gaming chat.",
+      "stage": "Parliamentary committee question",
+      "topic": "Stranger contact in games or messaging",
+      "issue": "stranger contact in games or messaging",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751426",
+      "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751426",
+      "citations": [
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751426",
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751428"
+      ],
+      "role": "Legislator",
+      "venue": "House Committee CHPC",
+      "span": "interventions 13751426 / 13751428; meeting 57",
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Gabriel Hardy",
+      "office": "House Committee CHPC",
+      "instrument": ""
+    },
+    {
+      "id": "V33-CA-45-1-CHPC-57-13751426-A",
+      "market": "CA",
+      "date": "2026-12-01",
+      "title": "Marc Miller · Stranger contact in games or messaging",
+      "summary": "Miller said he personally favored such protection but that it was not included in the bill.",
+      "stage": "Oral ministerial response · proposed Bill C-34, not enacted",
+      "topic": "Stranger contact in games or messaging",
+      "issue": "stranger contact in games or messaging",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751428",
+      "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751428",
+      "citations": [
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751426",
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751428"
+      ],
+      "role": "Government respondent",
+      "venue": "Minister of Canadian Identity and Culture",
+      "span": "interventions 13751426 / 13751428; meeting 57",
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Marc Miller",
+      "office": "Minister of Canadian Identity and Culture",
+      "instrument": ""
+    },
+    {
+      "id": "V33-CA-45-1-CHPC-57-13751436-Q",
+      "market": "CA",
+      "date": "2026-12-01",
+      "title": "Gabriel Hardy · Parental controls and statutory safeguards",
+      "summary": "Asked how parents would retain agency when the commission sets under-16 platform safeguards.",
+      "stage": "Parliamentary committee question",
+      "topic": "Parental controls and statutory safeguards",
+      "issue": "parental controls and statutory safeguards",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751436",
+      "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751436",
+      "citations": [
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751436",
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751439"
+      ],
+      "role": "Legislator",
+      "venue": "House Committee CHPC",
+      "span": "interventions 13751436 / 13751439; meeting 57",
+      "kind": "Question",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Gabriel Hardy",
+      "office": "House Committee CHPC",
+      "instrument": ""
+    },
+    {
+      "id": "V33-CA-45-1-CHPC-57-13751436-A",
+      "market": "CA",
+      "date": "2026-12-01",
+      "title": "Marc Miller · Parental controls and statutory safeguards",
+      "summary": "Miller argued for a systemic approach and accessible, functioning parental tools, with parents able to impose stricter rules than statutory baselines.",
+      "stage": "Oral ministerial response · proposed Bill C-34, not enacted",
+      "topic": "Parental controls and statutory safeguards",
+      "issue": "parental controls and statutory safeguards",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751439",
+      "url": "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751439",
+      "citations": [
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751436",
+        "https://www.ourcommons.ca/documentviewer/en/45-1/CHPC/meeting-57/evidence#13751439"
+      ],
+      "role": "Government respondent",
+      "venue": "Minister of Canadian Identity and Culture",
+      "span": "interventions 13751436 / 13751439; meeting 57",
+      "kind": "Response",
+      "priority": true,
+      "origin": "Historical review · original official committee transcript",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Marc Miller",
+      "office": "Minister of Canadian Identity and Culture",
+      "instrument": ""
+    },
+    {
+      "id": "KR-PIPC-2026-222-459",
+      "market": "KR",
+      "date": "2026-11-11",
+      "title": "AnchorNode · mobile game developer breach response order",
+      "summary": "PIPC found the game developer was late notifying affected users and reporting the April 6 accidental exposure of 2,841 customer email addresses. It ordered a breach-response system incorporating notification procedures and a 60-day implementation report. The administrative fine was waived; no paid penalty. Not a general gaming-specific safety duty.",
+      "stage": "Final corrective order · administrative fine waived",
+      "topic": "Gaming privacy · breach notification",
+      "issue": "gaming privacy · breach notification",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://pipc.go.kr/np/default/agenda.do?idxId=2026-0896&mCode=E030010000&op=view",
+      "url": "https://pipc.go.kr/np/default/agenda.do?idxId=2026-0896&mCode=E030010000&op=view",
+      "citations": [
+        "https://pipc.go.kr/np/default/agenda.do?idxId=2026-0896&mCode=E030010000&op=view",
+        "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=CYLFILE_000000021388&fileSn=1&fileExtsn=pdf&cnvCnt=1"
+      ],
+      "instrument": "KR-PIPA-2011",
+      "kind": "Enforcement",
+      "priority": true,
+      "origin": "Historical review · original official decision",
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "corrections": {
@@ -136239,6 +137684,48 @@
         "US-DC"
       ],
       "reason": "One publicly announced multistate provider settlement signed December 29, subject to state court approvals; separately reported Nevada consent judgment incorporated terms. No final judgment, universal enforcement or admission inferred."
+    },
+    "US-FTC-2323029-20250929": {
+      "decision": "include",
+      "subject": "Sendit (Iconic Hearts)",
+      "jurisdiction": "US",
+      "reason": "Pending complaint; no adjudicated violation or penalty"
+    },
+    "US-FTC-DISNEY-20251223": {
+      "decision": "include",
+      "subject": "Disney",
+      "jurisdiction": "US",
+      "reason": "Court-approved order; docket label Pending is not evidence order unsigned"
+    },
+    "US-FTC-APITOR-20250929": {
+      "decision": "include",
+      "subject": "Apitor",
+      "jurisdiction": "US",
+      "reason": "Signed order, Under Order; civil penalty judgment suspended"
+    },
+    "BR-ANPD-CD22-20260821-TIKTOK": {
+      "decision": "include",
+      "subject": "ByteDance Brazil / TikTok",
+      "jurisdiction": "BR",
+      "reason": "Administrative appeal partially granted, unanimous 4 votes, ongoing supervision"
+    },
+    "KR-PIPC-TIKTOK-20260722-ORIGINAL": {
+      "decision": "include",
+      "subject": "TikTok",
+      "jurisdiction": "KR",
+      "reason": "Final administrative surcharge, corrective order and separate improvement recommendation"
+    },
+    "KR-PIPC-APPLE-SIRI-20260722": {
+      "decision": "include",
+      "subject": "Apple Siri",
+      "jurisdiction": "KR",
+      "reason": "Two final administrative decisions · one surcharge, one corrective order"
+    },
+    "KR-PIPC-2026-222-459": {
+      "decision": "include",
+      "subject": "AnchorNode",
+      "jurisdiction": "KR",
+      "reason": "Final corrective order · administrative fine waived"
     }
   },
   "annotations": {
