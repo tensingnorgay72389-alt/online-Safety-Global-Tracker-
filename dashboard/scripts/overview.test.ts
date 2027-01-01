@@ -11,11 +11,11 @@ const shapes = new Set(world.features.map((f) => f.properties.name))
 const expected = {
   world: [
     [0, 8, 124, 7, 0, 0],
-    [5, 33, 91, 9, 1, 0],
+    [20, 26, 83, 9, 1, 0],
   ],
   us: [
     [0, 1, 50, 0, 0, 0],
-    [1, 2, 48, 0, 0, 0],
+    [8, 2, 41, 0, 0, 0],
   ],
   eu: [
     [0, 27, 0, 0, 0, 0],
@@ -62,7 +62,7 @@ for (const lens of ['ai', 'safety'] as const) {
 }
 assert.deepEqual(markets('world', 'ai', ['AI companions']).filter(r=>r.review).map(r=>r.id), ['PH'])
 assert.equal(markets('world', 'safety', ['AI companions']).find(r=>r.id==='PH')?.band,'teal')
-assert.equal(markets('world', 'safety', ['Video games']).find(r=>r.id==='PH')?.band,'teal')
+assert.equal(markets('world', 'safety', ['Video games']).find(r=>r.id==='PH')?.band,'red')
 assert.equal(markets('world', 'ai').find(r=>r.id==='PH')?.review?.ref,'PH-HB12014-2026')
 assert.ok(markets('world', 'ai').find(r=>r.id==='PH')?.contextual.some(r=>r.item.ref==='PH-EO131-2026'))
 assert.deepEqual(
@@ -72,7 +72,7 @@ assert.deepEqual(
 const union = markets('world', 'safety', ['Video games', 'Social media'])
 assert.equal(union.filter((x) => x.id === 'IN').length, 1)
 assert(union.some((x) => x.id === 'SG'))
-assert.equal(markets('world', 'safety', ['Video games']).find((x) => x.id === 'SG')?.band, 'purple')
+assert.equal(markets('world', 'safety', ['Video games']).find((x) => x.id === 'SG')?.band, 'amber')
 assert.equal(
   markets('world', 'safety', ['AI companions']).find((x) => x.id === 'IN')
     ?.band,
@@ -150,9 +150,9 @@ assert.equal(markets('world','safety',['Social media']).find(r=>r.id==='VN')?.ba
 assert.equal(markets('world','safety',['Social media']).find(r=>r.id==='BR')?.band,'red')
 assert.equal(markets('world','safety',['Video games']).find(r=>r.id==='BR')?.band,'amber')
 
-assert.equal(markets('world','safety',['Video games']).find(x=>x.id==='KR')?.band,'amber')
+assert.equal(markets('world','safety',['Video games']).find(x=>x.id==='KR')?.band,'red')
 assert.equal(markets('world','safety',['Social media']).find(x=>x.id==='KR')?.band,'teal')
-assert.equal(markets('world','safety',['Video games']).find(x=>x.id==='JP')?.band,'teal')
+assert.equal(markets('world','safety',['Video games']).find(x=>x.id==='JP')?.band,'red')
 assert.equal(markets('world','safety',['Social media']).find(x=>x.id==='JP')?.band,'amber')
 assert.equal(markets('world','safety',['AI companions']).find(x=>x.id==='JP')?.band,'purple')
 assert.equal(markets('world','ai').find(x=>x.id==='JP')?.review?.ref,'JP-EGOV-095261000')
@@ -167,16 +167,16 @@ assert(canada.contextual.every(x=>!x.item.eligibility.eligible && x.item.eligibi
 assert.match(canada.contextual.find(x=>x.item.ref==='CA-PIPEDA-2000')!.item.eligibility.reason,/privacy/i)
 assert.equal(markets('world','safety',['AI companions']).find(x=>x.id==='CA')?.band,'teal')
 assert.equal(markets('world','safety',['Video games']).find(x=>x.id==='CA')?.band,'purple')
-for (const ref of ['CA-PIPEDA-2000','CA-C36-2026','KR-PIPA-2011','KR-PIPC-META-20241104','KR-PIPC-2K-20251210','KR-KFTC-NEXON-20240103','PH-NPC-SCO-20260922','JP-CAA-GUMI-SQUARE-20210628','ID-PSE-BLOCK-20220730','US-COPPA-RULE-2025','f11ce3e0727a3bdbce80cb72cdee4bff','D-1-GN-26-000981']) assert.equal(eligibility('safety',ref).eligible,false,ref)
+for (const ref of ['CA-PIPEDA-2000','CA-C36-2026','KR-PIPA-2011','KR-PIPC-META-20241104','KR-PIPC-2K-20251210','PH-NPC-SCO-20260922','ID-PSE-BLOCK-20220730','US-COPPA-RULE-2025','f11ce3e0727a3bdbce80cb72cdee4bff']) assert.equal(eligibility('safety',ref).eligible,false,ref)
 for (const ref of ['JP-AI-ACT53-2025','PH-EO131-2026','PH-NPC-AI-2024-04','0274f244bffd2d04f850685af651315d','1a4c69c7ff82f89e3fc2de27bb844099']) assert(!eligibility('ai',ref).eligible,ref)
 assert(!eligibility('ai','new-unknown-record').eligible)
 assert(!eligibility('safety','new-unknown-record').eligible)
-assert.equal(markets('world','safety').find(x=>x.id==='US')?.review?.ref,'US-TAKEITDOWN-2025')
-assert.equal(markets('world','safety').find(x=>x.id==='US')?.band,'amber')
+assert.equal(markets('world','safety').find(x=>x.id==='US')?.review?.ref,'US-FTC-GENSHIN-2025')
+assert.equal(markets('world','safety').find(x=>x.id==='US')?.band,'red')
 assert.equal(markets('us','safety',['Social media']).find(x=>x.id==='US-TX')?.review?.ref,'US-TX-HB-18')
-assert.equal(markets('us','safety',['Video games']).find(x=>x.id==='US-TX')?.band,'purple')
-assert.equal(markets('world','safety',['Video games']).find(x=>x.id==='KR')?.review?.ref,'KR-GAME-7941-2006')
-assert.equal(markets('world','safety',['Video games']).find(x=>x.id==='ID')?.band,'amber')
+assert.equal(markets('us','safety',['Video games']).find(x=>x.id==='US-TX')?.band,'red')
+assert.equal(markets('world','safety',['Video games']).find(x=>x.id==='KR')?.review?.ref,'KR-KFTC-NEXON-20240103')
+assert.equal(markets('world','safety',['Video games']).find(x=>x.id==='ID')?.band,'red')
 assert.equal(markets('world','safety',['Social media']).find(x=>x.id==='ID')?.band,'red')
 assert.equal(starting('KR'),'red')
 assert.equal(starting('US'),'red')
@@ -190,7 +190,7 @@ assert.equal(markets('world','safety').find(x=>x.id==='LA')?.band,'purple')
 assert.equal(markets('world','ai').find(x=>x.id==='MY')?.band,'purple')
 console.log('Sector-specific heat-map eligibility checks passed')
 
-assert.equal(markets('world','safety').find(x=>x.id==='PH')?.review?.ref,'RA 11930')
+assert.equal(markets('world','safety').find(x=>x.id==='PH')?.review?.ref,'PH-POSITION-20260827-AGUDA')
 assert.equal(markets('world','safety',['Social media']).find(x=>x.id==='PH')?.band,'amber')
 assert.match(eligibility('safety','CA-INTERNET-REPORT-2011').reason,/reporting statute/)
 
@@ -293,3 +293,28 @@ assert.equal(starting('FJ'),'amber')
 assert.equal(starting('LB'),'purple')
 assert.equal(new Set(initial.map(r=>r.id)).size,158)
 for(const [band, target] of Object.entries(targets)) assert.equal(initial.filter(row=>row.band===band).length,target,band)
+
+// Affected sector, rather than title of the legal instrument, controls the
+// specific enforcement assessment. Documented history is not a current ban.
+const gaming = markets('world','safety',['Video games'])
+for (const id of ['TR','AU','RU','EG','IQ','KW','OM','SA','AE','JO','DZ','GB','EU','US','JP','KR','ID','PH','PK']) {
+ const r=gaming.find(x=>x.id===id)!
+ assert.equal(r.band,'red',id)
+ assert(r.url?.startsWith('https://') && r.review?.gap,id)
+ assert(r.sectors.includes('Video games'),id)
+}
+assert.equal(gaming.filter(r=>r.band==='red').length,19)
+assert.equal(gaming.find(r=>r.id==='QA')?.band,'purple')
+assert.match(gaming.find(r=>r.id==='QA')!.review!.gap,/No official order/)
+assert.match(gaming.find(r=>r.id==='KW')!.review!.gap,/lifted/)
+assert.match(gaming.find(r=>r.id==='AU')!.review!.gap,/not an access ban or fine/)
+assert.match(gaming.find(r=>r.id==='TR')!.review!.gap,/not Additional Article 5/)
+assert(gaming.find(r=>r.id==='TR')!.other.some(r=>r.item.ref==='TR-GAME-7578-2026' && r.item.band==='amber'))
+assert.match(gaming.find(r=>r.id==='SG')!.review!.gap,/app stores/)
+assert.match(gaming.find(r=>r.id==='PH')!.review!.gap,/not an imposed fine or actual ban/)
+assert.equal(markets('world','safety',['Social media']).find(r=>r.id==='EG')?.band,'purple')
+assert.equal(markets('world','safety',['Social media']).find(r=>r.id==='PK')?.band,'amber')
+assert.equal(markets('world','safety',['AI companions']).find(r=>r.id==='TR')?.band,'purple')
+assert.equal(markets('us','safety',['Video games']).filter(r=>r.band==='red').length,8)
+for (const ref of ['D-1-GN-26-000981','KR-KFTC-NEXON-20240103','JP-CAA-GUMI-SQUARE-20210628','PK-PECA-2016']) assert(eligibility('safety',ref).eligible,ref)
+console.log('Gaming-specific enforcement, intervention and historical-status checks passed')
