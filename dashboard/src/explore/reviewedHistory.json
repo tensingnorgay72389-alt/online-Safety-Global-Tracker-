@@ -137840,6 +137840,30 @@
       "subject": "Webzen",
       "jurisdiction": "South Korea",
       "reason": "Official KFTC correction order and KRW5m administrative fine concerning deceptive game purchases."
+    },
+    "KR-KFTC-GRAVITY-WEMADE-20250422": {
+      "decision": "include",
+      "subject": "Gravity / Ragnarok Online; Wemade / Night Crows",
+      "jurisdiction": "South Korea",
+      "reason": "Corrective orders and aggregate KRW5m administrative fines; grouped authority announcement, not separate additional cases per company."
+    },
+    "KR-KFTC-KRAFTON-COM2US-20250616": {
+      "decision": "include",
+      "subject": "Krafton / PUBG; Com2uS / Starseed",
+      "jurisdiction": "South Korea",
+      "reason": "Corrective orders and aggregate KRW5m administrative fines; grouped authority announcement, not separate additional cases per company."
+    },
+    "KR-KFTC-COM2USH-COSMOS-ITOXY-20250908": {
+      "decision": "include",
+      "subject": "Com2uS Holdings; Cosmos Entertainment; iToxy",
+      "jurisdiction": "South Korea",
+      "reason": "Corrective orders and aggregate KRW22.5m administrative fines; grouped authority announcement, not separate additional cases per company."
+    },
+    "KR-KFTC-WEBZEN-20251130": {
+      "decision": "include",
+      "subject": "Webzen / MU Archangel",
+      "jurisdiction": "South Korea",
+      "reason": "Administrative surcharge and corrective orders; grouped authority announcement, not separate additional cases per company."
     }
   },
   "annotations": {

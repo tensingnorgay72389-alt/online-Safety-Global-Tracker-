@@ -1,27 +1,27 @@
 {
   "asOf": "2027-01-02",
-  "privateTypedRecords": 6665,
-  "qualityReviews": 266,
-  "legacyOriginalSourceGaps": 38,
-  "publicDevelopmentsAtSnapshot": 7172,
+  "privateTypedRecords": 6738,
+  "qualityReviews": 276,
+  "legacyOriginalSourceGaps": 35,
+  "publicDevelopmentsAtSnapshot": 7263,
   "markets": [
     {
       "market": "AE",
-      "privateTypedRecords": 17,
+      "privateTypedRecords": 24,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 85
+      "publicDevelopmentsAtSnapshot": 92
     },
     {
       "market": "AU",
-      "privateTypedRecords": 152,
+      "privateTypedRecords": 165,
       "legacyOriginalSourceGaps": 22,
-      "publicDevelopmentsAtSnapshot": 392
+      "publicDevelopmentsAtSnapshot": 419
     },
     {
       "market": "BR",
       "privateTypedRecords": 243,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 283
+      "publicDevelopmentsAtSnapshot": 286
     },
     {
       "market": "CA",
@@ -33,7 +33,7 @@
       "market": "EU",
       "privateTypedRecords": 917,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 490
+      "publicDevelopmentsAtSnapshot": 491
     },
     {
       "market": "GB",
@@ -43,9 +43,9 @@
     },
     {
       "market": "ID",
-      "privateTypedRecords": 51,
-      "legacyOriginalSourceGaps": 2,
-      "publicDevelopmentsAtSnapshot": 119
+      "privateTypedRecords": 52,
+      "legacyOriginalSourceGaps": 0,
+      "publicDevelopmentsAtSnapshot": 120
     },
     {
       "market": "IN",
@@ -55,21 +55,21 @@
     },
     {
       "market": "JP",
-      "privateTypedRecords": 392,
+      "privateTypedRecords": 402,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 412
+      "publicDevelopmentsAtSnapshot": 421
     },
     {
       "market": "KH",
-      "privateTypedRecords": 6,
+      "privateTypedRecords": 7,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 62
+      "publicDevelopmentsAtSnapshot": 63
     },
     {
       "market": "KR",
       "privateTypedRecords": 284,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 337
+      "publicDevelopmentsAtSnapshot": 341
     },
     {
       "market": "LA",
@@ -79,9 +79,9 @@
     },
     {
       "market": "MX",
-      "privateTypedRecords": 32,
+      "privateTypedRecords": 54,
       "legacyOriginalSourceGaps": 9,
-      "publicDevelopmentsAtSnapshot": 98
+      "publicDevelopmentsAtSnapshot": 115
     },
     {
       "market": "MY",
@@ -91,21 +91,21 @@
     },
     {
       "market": "NP",
-      "privateTypedRecords": 17,
+      "privateTypedRecords": 21,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 123
+      "publicDevelopmentsAtSnapshot": 127
     },
     {
       "market": "PH",
-      "privateTypedRecords": 87,
+      "privateTypedRecords": 96,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 222
+      "publicDevelopmentsAtSnapshot": 230
     },
     {
       "market": "PK",
-      "privateTypedRecords": 66,
+      "privateTypedRecords": 71,
       "legacyOriginalSourceGaps": 3,
-      "publicDevelopmentsAtSnapshot": 129
+      "publicDevelopmentsAtSnapshot": 135
     },
     {
       "market": "SA",
@@ -121,9 +121,9 @@
     },
     {
       "market": "TH",
-      "privateTypedRecords": 40,
-      "legacyOriginalSourceGaps": 2,
-      "publicDevelopmentsAtSnapshot": 138
+      "privateTypedRecords": 41,
+      "legacyOriginalSourceGaps": 1,
+      "publicDevelopmentsAtSnapshot": 139
     },
     {
       "market": "TR",
@@ -203,5 +203,5 @@
       "note": "These are official sitting summaries, not verbatim minutes or all meetings. Internal rules Articles 19–20 give members access to minutes; Article 26 makes committee meetings nonpublic."
     }
   },
-  "legacyMissingSourceHashes": 26
+  "legacyMissingSourceHashes": 17
 }

@@ -30,7 +30,7 @@ for(const id of ['CA-V8-SUP-CHPC59-DUFRESNE-C36','CA-V8-SUP-CHPC59-DUFRESNE-DEFA
 }
 
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
-assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,177)
+assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,181)
 assert.ok(politics['ece4f904827bfb72e9a0bee8d8e6e8ca'].text.includes('PEGI'))
 console.log('Expanded source-reviewed profiles:',Object.keys(detailedLaws).length,'political records:',Object.keys(politics).length)
 assert.ok(detailedLaws['MX-EDS-2026'].points.some(p=>p.sector==='Video games'&&p.text.includes('expressly')))
@@ -348,7 +348,7 @@ assert.equal(reviewedCases['US-OR-RAYFIELD-20261222'].subject,'Character.AI')
 // Display links must lead to human-readable evidence, not machine XML/JSON.
 const australianMirror=events.filter(x=>x.market==='AU'&&x.citations?.some(u=>u.includes('data.openaustralia.org.au/scrapedxml')))
 assert.ok(australianMirror.length>=127)
-assert.ok(australianMirror.every(x=>(x.url.startsWith('https://www.openaustralia.org.au/')&&x.url.includes('?id='))||(x.url.startsWith('https://live.reps.gov.au/docs/hansard/')&&/#hs-house-[0-9]+$/.test(x.url)&&x.citations?.some(u=>u.includes('openaustralia.org.au')))))
+assert.ok(australianMirror.every(x=>(x.url.startsWith('https://www.openaustralia.org.au/')&&x.url.includes('?id='))||(x.url.startsWith('https://live.reps.gov.au/docs/hansard/')&&/#hs-house-[0-9]+$/.test(x.url)&&x.citations?.some(u=>u.includes('openaustralia.org.au')))||(['AU-DEEP-S-2026-09-16-80-1','AU-DEEP-S-2026-09-16-81-1'].includes(x.id)&&x.url.startsWith('https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/')&&x.origin.includes('written Hansard not retrieved'))))
 for(const e of australianMirror){if(politics[e.id])assert.equal(politics[e.id].source,e.url)}
 const ukDirect=events.filter(x=>x.id.startsWith('UK-V7-')&&x.citations?.some(u=>u.includes('hansard-api.parliament.uk/debates/debate/')))
 assert.equal(ukDirect.length,19)
