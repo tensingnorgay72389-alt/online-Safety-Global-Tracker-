@@ -71,6 +71,7 @@ function Details({
           {seed && <div className="eyebrow current-evidence-label">Current source-supported evidence</div>}
           <h4>{a.scope}</h4>
           <p>{displayPolicyText(a.why)}</p>
+          <p className="sector-note">{displayPolicyText(a.gap)}</p>
 
           <div className="refs">
             <a href={m.url} target="_blank" rel="noreferrer">
@@ -121,6 +122,7 @@ function Details({
           <p>
             {displayPolicyText(item.why)}
           </p>
+          <p className="sector-note">{displayPolicyText(item.gap)}</p>
           <a href={url} target="_blank" rel="noreferrer">
             {title} ↗
           </a>
@@ -313,7 +315,7 @@ export default function Overview() {
           ? '95 markets are assigned to active regulatory categories. The other 63 are N.A. and remain searchable. The source-reviewed assessment provides evidence and context separately.'
           : lens === 'ai'
             ? 'Binding AI obligations and statutory proposals. General privacy, procurement policy, and nonbinding guidance are context only.'
-            : 'Sector-specific access controls, reporting, safety, and design duties for social media, video games, and AI companions.'}
+            : 'Access controls, reporting, safety, and design duties for social media, video games, and AI companions, including documented actions under broader laws.'}
         {lens==='ai' && <> <Link to="/explore/coverage">Coverage &amp; source quality →</Link></>}
       </p>
       <div className="panel">
@@ -460,7 +462,7 @@ export default function Overview() {
           {Object.entries(bands).filter(([key])=>!seed||key!=='none').map(([key, [name, , meaning]]) => (
             <p key={key}><b>{seed && key === 'grey' ? 'N.A.' : name}</b> · {seed && key === 'grey' ? 'Outside active market categorization. This does not establish an absence of relevant laws, enforcement or restrictions.' : displayProse(meaning)}</p>
           ))}
-          <p>{seed ? 'Market categories are a planning view. The source-reviewed assessment separately identifies specific binding duties, statutory proposals and provider-level enforcement. N.A. does not mean unregulated.' : 'Purple can indicate unresolved regulatory status where qualifying evidence is unavailable. Red identifies documented provider-level enforcement; an action under a regime does not establish enforcement in every sector.'} Select a color to filter the map.</p>
+          <p>{seed ? 'Market categories are a planning view. The source-reviewed assessment separately identifies specific binding duties, statutory proposals and provider-level enforcement. N.A. does not mean unregulated.' : 'Purple can indicate unresolved regulatory status where qualifying evidence is unavailable. Red identifies substantive, documented provider enforcement or regulator-secured protective interventions. Historic blocks, negotiated feature restrictions, pending cases and final penalties are distinguished; enforcement in one sector does not establish enforcement in another.'} Select a color to filter the map.</p>
           <Link to="/explore/coverage">Coverage and methodology →</Link>
         </details>
       </div>
