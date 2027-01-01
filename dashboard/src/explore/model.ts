@@ -4,8 +4,13 @@ import roster from '../../data/stakeholders.json' with { type: 'json' }
 import pilot from './preview.json' with { type: 'json' }
 import {verifiedGovernmentLinks,politics} from './reviewedSummaries.ts'
 import reviewedHistory from './reviewedHistory.json' with { type: 'json' }
+import reviewedBackfill46 from './reviewedBackfill46.json' with { type: 'json' }
 import mediaSpectrumEvidence from './mediaSpectrumEvidence.json' with { type: 'json' }
 import { markets, sectors, members } from '../overview/assessments.ts'
+
+// Reviewed historical releases use a separate public-only file; no raw source archive.
+Object.assign(politics, reviewedBackfill46.politics)
+Object.assign(verifiedGovernmentLinks, reviewedBackfill46.links)
 
 export const asOf = archive.as_of
 // A gate report is optional for the legacy retained feed. Never infer completeness from absence.
@@ -718,7 +723,7 @@ for (const p of historical) {
         !historical.some(x => x.id === prior)) instruments.delete(prior)
   }
 }
-for (const { speaker, office, party, ...entry } of [...(overlay?.items ?? []), ...mediaSpectrumEvidence as typeof __HISTORY_PREVIEW__['items']]) {
+for (const { speaker, office, party, ...entry } of [...(overlay?.items ?? []), ...(reviewedBackfill46.items as typeof __HISTORY_PREVIEW__['items']), ...mediaSpectrumEvidence as typeof __HISTORY_PREVIEW__['items']]) {
   if (events.some((e) => e.id === entry.id))
     throw Error('Historical event collision')
   put({

@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict'
+import reviewedBackfill46 from '../src/explore/reviewedBackfill46.json' with {type:'json'}
 import positionEvidence from '../src/explore/mediaSpectrumEvidence.json' with {type:'json'}
 import { readFileSync } from 'node:fs'
 import { detailedLaws, politics, wordCount, verifiedGovernmentLinks } from '../src/explore/reviewedSummaries.ts'
@@ -15,7 +16,7 @@ for(const [id,d] of Object.entries(politics)){
  assert.ok(byID.has(id))
  assert.ok(wordCount(d.text)<=50&&d.source.startsWith('https://'))
 }
-assert.equal(historical.length,462);assert.equal(events.length,4916+positionEvidence.length)
+assert.equal(historical.length,462);assert.equal(events.length,4916+positionEvidence.length+reviewedBackfill46.items.length)
 assert.equal(events.filter(weekly).length,14)
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,158)
@@ -4352,3 +4353,5 @@ for(const [a,qs] of Object.entries({
     "V33-CA-45-1-CHPC-57-13751436-Q"
   ]
 })){assert.deepEqual(verifiedGovernmentLinks[a],qs);assert.ok(qs.every(q=>related(byID.get(q)!).some(e=>e.id===a)))}
+
+for(const i of reviewedBackfill46.items){assert.ok(byID.has(i.id));assert.ok(i.historical_not_new&&!i.alert);assert.ok(politics[i.id]);assert.ok(!weekly(byID.get(i.id)!))}
