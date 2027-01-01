@@ -18,6 +18,14 @@ for(const [id,d] of Object.entries(politics)){
 }
 assert.equal(historical.length,462);assert.equal(events.length,4916+positionEvidence.length+reviewedBackfill46.items.length)
 assert.equal(events.filter(weekly).length,14)
+assert.equal(byID.get('PK-POSITION-20260117-REHMAN')?.date,'2026-01-16')
+assert.ok(politics['PK-V7-20260116-MOTION-WALI'].text.includes('No individual substantive speech'))
+for(const id of ['CA-V8-SUP-CHPC59-DUFRESNE-C36','CA-V8-SUP-CHPC59-DUFRESNE-DEFAULT','P46-CA-bfa3130a7e0e35f0-A','P46-CA-11d2cbf3c47eae60-A','P46-CA-d1a7cb639e95961f-A']){
+ assert.equal(byID.get(id)?.kind,'Statement')
+ assert.equal(byID.get(id)?.role,'Regulator')
+ assert.equal(verifiedGovernmentLinks[id],undefined)
+}
+
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
 assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,158)
 assert.ok(politics['ece4f904827bfb72e9a0bee8d8e6e8ca'].text.includes('PEGI'))
