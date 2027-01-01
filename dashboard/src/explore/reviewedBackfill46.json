@@ -71557,6 +71557,1567 @@
       "alert": false,
       "office": "Telecommunications regulator",
       "instrument": ""
+    },
+    {
+      "id": "P59-IN-LS-18-4-UNSTARRED-3071-Q",
+      "market": "IN",
+      "date": "2025-03-19",
+      "title": "Baijayant Panda · Safe & Trusted AI",
+      "summary": "Panda asked what India had done to advance AI research and innovation, which research areas were priorities and why, and what initiatives or collaborations had achieved results.",
+      "stage": "Parliamentary question",
+      "topic": "Safe & Trusted AI",
+      "issue": "Safe & Trusted AI",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/c54d1b88-002b-47a4-97de-c89cb41ee08a/content",
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/c54d1b88-002b-47a4-97de-c89cb41ee08a/content",
+      "citations": [
+        "https://elibrary.sansad.in/items/09d50f37-f76a-4385-9cda-9265f3802aea",
+        "https://elibrary.sansad.in/server/api/core/bitstreams/c54d1b88-002b-47a4-97de-c89cb41ee08a/content"
+      ],
+      "role": "Legislator",
+      "venue": "Lok Sabha",
+      "span": "Original English parliamentary PDF (question and official answer; annexes preserved).",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Baijayant Panda",
+      "office": "Lok Sabha member",
+      "instrument": ""
+    },
+    {
+      "id": "P59-IN-LS-18-4-UNSTARRED-3071",
+      "market": "IN",
+      "date": "2025-03-19",
+      "title": "India · AI research and innovation enhancement",
+      "summary": "Minister identified eight responsible AI projects covering bias, privacy, explainability, governance testing and auditing, and calls for watermarking, risk assessment, stress testing and deepfake detection tools.",
+      "stage": "Parliamentary government response",
+      "topic": "Safe & Trusted AI",
+      "issue": "Safe & Trusted AI",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/c54d1b88-002b-47a4-97de-c89cb41ee08a/content",
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/c54d1b88-002b-47a4-97de-c89cb41ee08a/content",
+      "citations": [
+        "https://elibrary.sansad.in/items/09d50f37-f76a-4385-9cda-9265f3802aea",
+        "https://elibrary.sansad.in/server/api/core/bitstreams/c54d1b88-002b-47a4-97de-c89cb41ee08a/content"
+      ],
+      "role": "Government respondent",
+      "venue": "Lok Sabha",
+      "span": "Original English parliamentary PDF (question and official answer; annexes preserved).",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Jitin Prasada",
+      "office": "Minister of State for Electronics and Information Technology",
+      "instrument": ""
+    },
+    {
+      "id": "P59-IN-LS-18-8-UNSTARRED-1627-Q",
+      "market": "IN",
+      "date": "2026-07-29",
+      "title": "Dayanidhi Maran · AI governance",
+      "summary": "Maran asked about Union ministry AI roadmaps, consultation and funding for states, and how citizen-facing government AI would meet transparency, accountability, privacy, fairness and independent audit standards.",
+      "stage": "Parliamentary question",
+      "topic": "AI governance",
+      "issue": "AI governance",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/b2b7ac3b-a22a-4b0f-923e-57ff129bb68c/content",
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/b2b7ac3b-a22a-4b0f-923e-57ff129bb68c/content",
+      "citations": [
+        "https://elibrary.sansad.in/items/3bfd26d9-9ddd-4d6d-8bf9-2d0f038c018c",
+        "https://elibrary.sansad.in/server/api/core/bitstreams/b2b7ac3b-a22a-4b0f-923e-57ff129bb68c/content"
+      ],
+      "role": "Legislator",
+      "venue": "Lok Sabha",
+      "span": "Original English parliamentary PDF (question and official answer; annexes preserved).",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dayanidhi Maran",
+      "office": "Lok Sabha member",
+      "instrument": ""
+    },
+    {
+      "id": "P59-IN-LS-18-8-UNSTARRED-1627",
+      "market": "IN",
+      "date": "2026-07-29",
+      "title": "India · AI roadmaps for governance and public service delivery",
+      "summary": "Responding on citizen-facing AI transparency and accountability, the minister described 13 responsible AI projects, model fairness and open-source participatory auditing tools, governance institutions and the AI Safety Institute being established.",
+      "stage": "Parliamentary government response",
+      "topic": "AI governance",
+      "issue": "AI governance",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/b2b7ac3b-a22a-4b0f-923e-57ff129bb68c/content",
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/b2b7ac3b-a22a-4b0f-923e-57ff129bb68c/content",
+      "citations": [
+        "https://elibrary.sansad.in/items/3bfd26d9-9ddd-4d6d-8bf9-2d0f038c018c",
+        "https://elibrary.sansad.in/server/api/core/bitstreams/b2b7ac3b-a22a-4b0f-923e-57ff129bb68c/content"
+      ],
+      "role": "Government respondent",
+      "venue": "Lok Sabha",
+      "span": "Original English parliamentary PDF (question and official answer; annexes preserved).",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Jitin Prasada",
+      "office": "Minister of State for Electronics and Information Technology",
+      "instrument": ""
+    },
+    {
+      "id": "P59-IN-LS-18-8-STARRED-50-Q",
+      "market": "IN",
+      "date": "2026-07-22",
+      "title": "Avimanyu Sethi; Chandra Prakash Joshi · AI risk governance",
+      "summary": "Sethi and Joshi asked about progress under IndiaAI Mission, governance guidelines, indigenous models, compute and datasets, regional access and safeguards for responsible, secure, transparent and ethical deployment.",
+      "stage": "Parliamentary question",
+      "topic": "AI risk governance",
+      "issue": "AI risk governance",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/39818ca7-614d-405d-a12d-cbda09a34e53/content",
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/39818ca7-614d-405d-a12d-cbda09a34e53/content",
+      "citations": [
+        "https://elibrary.sansad.in/items/89e9383a-3ad6-4160-8274-7a5c46e71ac8",
+        "https://elibrary.sansad.in/server/api/core/bitstreams/39818ca7-614d-405d-a12d-cbda09a34e53/content"
+      ],
+      "role": "Legislator",
+      "venue": "Lok Sabha",
+      "span": "Original English parliamentary PDF (question and official answer; annexes preserved).",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Avimanyu Sethi",
+      "office": "Lok Sabha member",
+      "instrument": ""
+    },
+    {
+      "id": "P59-IN-LS-18-8-STARRED-50",
+      "market": "IN",
+      "date": "2026-07-22",
+      "title": "India · India AI Mission: safeguards and risk governance",
+      "summary": "The minister’s tabled statement identified 13 responsible AI projects spanning bias, explainability, auditing, deepfake detection, AI forensics, risk assessment and generative AI security, alongside the proposed governance institutions and risk-based guidelines.",
+      "stage": "Parliamentary government response",
+      "topic": "AI risk governance",
+      "issue": "AI risk governance",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/39818ca7-614d-405d-a12d-cbda09a34e53/content",
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/39818ca7-614d-405d-a12d-cbda09a34e53/content",
+      "citations": [
+        "https://elibrary.sansad.in/items/89e9383a-3ad6-4160-8274-7a5c46e71ac8",
+        "https://elibrary.sansad.in/server/api/core/bitstreams/39818ca7-614d-405d-a12d-cbda09a34e53/content"
+      ],
+      "role": "Government respondent",
+      "venue": "Lok Sabha",
+      "span": "Original English parliamentary PDF (question and official answer; annexes preserved).",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ashwini Vaishnaw",
+      "office": "Minister of Electronics and Information Technology",
+      "instrument": ""
+    },
+    {
+      "id": "P59-IN-LS-18-6-UNSTARRED-2907-Q",
+      "market": "IN",
+      "date": "2025-12-17",
+      "title": "Suresh Kumar Shetkar · AI-generated content",
+      "summary": "Shetkar asked about fake and misleading digital advertisements, enforcement against companies and influencers, platform accountability and changes to consumer protection rules for AI-generated content, doctored testimonials and undisclosed advertising.",
+      "stage": "Parliamentary question",
+      "topic": "AI-generated content",
+      "issue": "AI-generated content",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/dd37e391-3c74-42b3-b98e-9171fb694d2d/content",
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/dd37e391-3c74-42b3-b98e-9171fb694d2d/content",
+      "citations": [
+        "https://elibrary.sansad.in/items/dbe7a243-8e37-4aaf-97b9-322a7f911f8f",
+        "https://elibrary.sansad.in/server/api/core/bitstreams/dd37e391-3c74-42b3-b98e-9171fb694d2d/content"
+      ],
+      "role": "Legislator",
+      "venue": "Lok Sabha",
+      "span": "Original English parliamentary PDF (question and official answer; annexes preserved).",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Suresh Kumar Shetkar",
+      "office": "Lok Sabha member",
+      "instrument": ""
+    },
+    {
+      "id": "P59-IN-LS-18-6-UNSTARRED-2907",
+      "market": "IN",
+      "date": "2025-12-17",
+      "title": "India · Misleading and fake advertisements",
+      "summary": "Asked about platform accountability and AI-generated deceptive advertising, the minister cited advertising and intermediary rules, automated detection, time-bound removal, grievance handling and traceability. The answer recognized deepfake harms but announced no new ad-specific AI rule.",
+      "stage": "Parliamentary government response",
+      "topic": "AI-generated content",
+      "issue": "AI-generated content",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/dd37e391-3c74-42b3-b98e-9171fb694d2d/content",
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/dd37e391-3c74-42b3-b98e-9171fb694d2d/content",
+      "citations": [
+        "https://elibrary.sansad.in/items/dbe7a243-8e37-4aaf-97b9-322a7f911f8f",
+        "https://elibrary.sansad.in/server/api/core/bitstreams/dd37e391-3c74-42b3-b98e-9171fb694d2d/content"
+      ],
+      "role": "Government respondent",
+      "venue": "Lok Sabha",
+      "span": "Original English parliamentary PDF (question and official answer; annexes preserved).",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "B. L. Verma",
+      "office": "Minister of State for Consumer Affairs, Food and Public Distribution",
+      "instrument": ""
+    },
+    {
+      "id": "P59-IN-LS-18-6-UNSTARRED-2740-Q",
+      "market": "IN",
+      "date": "2025-12-16",
+      "title": "Ramprit Mandal; Giridhari Yadav; Dinesh Chandra Yadav · AI-enabled fraud",
+      "summary": "Mandal, Giridhari Yadav and Dinesh Chandra Yadav asked whether the government planned advanced monitoring of rising cyber fraud and whether technological advances were enabling more sophisticated scams.",
+      "stage": "Parliamentary question",
+      "topic": "AI-enabled fraud",
+      "issue": "AI-enabled fraud",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/3aa02ad0-b9bb-43c6-aee1-2f35683c0b50/content",
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/3aa02ad0-b9bb-43c6-aee1-2f35683c0b50/content",
+      "citations": [
+        "https://elibrary.sansad.in/items/5863f7ab-3441-4461-b5f9-5f365295ea58",
+        "https://elibrary.sansad.in/server/api/core/bitstreams/3aa02ad0-b9bb-43c6-aee1-2f35683c0b50/content"
+      ],
+      "role": "Legislator",
+      "venue": "Lok Sabha",
+      "span": "Original English parliamentary PDF (question and official answer; annexes preserved).",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ramprit Mandal",
+      "office": "Lok Sabha member",
+      "instrument": ""
+    },
+    {
+      "id": "P59-IN-LS-18-6-UNSTARRED-2740",
+      "market": "IN",
+      "date": "2025-12-16",
+      "title": "India · Advanced monitoring mechanism for cyber fraud",
+      "summary": "The minister acknowledged criminals’ use of AI and deepfake technology for fraud, describing central awareness and law-enforcement assistance measures. This is a government response on technology-enabled fraud, not a new platform obligation.",
+      "stage": "Parliamentary government response",
+      "topic": "AI-enabled fraud",
+      "issue": "AI-enabled fraud",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/3aa02ad0-b9bb-43c6-aee1-2f35683c0b50/content",
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/3aa02ad0-b9bb-43c6-aee1-2f35683c0b50/content",
+      "citations": [
+        "https://elibrary.sansad.in/items/5863f7ab-3441-4461-b5f9-5f365295ea58",
+        "https://elibrary.sansad.in/server/api/core/bitstreams/3aa02ad0-b9bb-43c6-aee1-2f35683c0b50/content"
+      ],
+      "role": "Government respondent",
+      "venue": "Lok Sabha",
+      "span": "Original English parliamentary PDF (question and official answer; annexes preserved).",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Bandi Sanjay Kumar",
+      "office": "Minister of State for Home Affairs",
+      "instrument": ""
+    },
+    {
+      "id": "P59-IN-LS-18-COMMITTEE-WOMEN-R4-20260323",
+      "market": "IN",
+      "date": "2026-03-23",
+      "title": "India · Parliamentary committee recommends KYC and age verification for gaming and dating platforms",
+      "summary": "The Committee on Empowerment of Women recommended mandatory KYC checks across social media, dating and gaming platforms, periodic reverification, licensing and age verification for dating and gaming apps, rapid takedowns, compliance audits and AI tools to prevent reuploads and detect deepfakes. Recommendations are not binding law.",
+      "stage": "Committee recommendation, not enacted",
+      "topic": "Online safety",
+      "issue": "Age assurance and platform accountability",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/73a92c7e-b86e-43cf-a8b9-3f65c2a12910/content",
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/73a92c7e-b86e-43cf-a8b9-3f65c2a12910/content",
+      "citations": [
+        "https://elibrary.sansad.in/items/95860522-d42c-456f-b640-62748249e576",
+        "https://elibrary.sansad.in/server/api/core/bitstreams/73a92c7e-b86e-43cf-a8b9-3f65c2a12910/content"
+      ],
+      "role": "Parliamentary committee",
+      "venue": "Parliamentary committee",
+      "span": "Fourth Report laid before both Houses March 23 2026, printed pp81–83, Part II §7.",
+      "kind": "Statement",
+      "priority": false,
+      "origin": "Historical review · official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Parliamentary committee, chaired by Dr D. Purandeswari",
+      "instrument": ""
+    },
+    {
+      "market": "SG",
+      "date": "2026-02-12",
+      "topic": "Information silos and misinformation",
+      "issue": "Information silos and misinformation",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-encouraging-exposure-to-credible--diverse-perspectives-in-light-of-survey-indicator-that-fewer-singaporeans-regularly-accessed-diverse-viewpoints/",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-encouraging-exposure-to-credible--diverse-perspectives-in-light-of-survey-indicator-that-fewer-singaporeans-regularly-accessed-diverse-viewpoints/",
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-encouraging-exposure-to-credible--diverse-perspectives-in-light-of-survey-indicator-that-fewer-singaporeans-regularly-accessed-diverse-viewpoints/"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "venue": "Parliament / MDDI",
+      "span": "Parliament Sitting 2026-02-12; question and Answer section",
+      "priority": true,
+      "origin": "Historical review · direct official ministry original Q&A body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "",
+      "id": "SG-P59-MDDI-20260212-Q40-Q",
+      "title": "Mark Lee · Information silos and misinformation",
+      "summary": "Lee asked whether information silos increase vulnerability to misinformation and undermine crisis resilience, and how Singapore encourages exposure to credible and diverse views.",
+      "kind": "Question",
+      "role": "Legislator",
+      "speaker": "Mark Lee",
+      "office": "MP",
+      "stage": "Parliamentary question"
+    },
+    {
+      "market": "SG",
+      "date": "2026-02-12",
+      "topic": "Information silos and misinformation",
+      "issue": "Information silos and misinformation",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-encouraging-exposure-to-credible--diverse-perspectives-in-light-of-survey-indicator-that-fewer-singaporeans-regularly-accessed-diverse-viewpoints/",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-encouraging-exposure-to-credible--diverse-perspectives-in-light-of-survey-indicator-that-fewer-singaporeans-regularly-accessed-diverse-viewpoints/",
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-encouraging-exposure-to-credible--diverse-perspectives-in-light-of-survey-indicator-that-fewer-singaporeans-regularly-accessed-diverse-viewpoints/"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "venue": "Parliament / MDDI",
+      "span": "Parliament Sitting 2026-02-12; question and Answer section",
+      "priority": true,
+      "origin": "Historical review · direct official ministry original Q&A body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "",
+      "id": "SG-P59-MDDI-20260212-Q40-A",
+      "title": "MDDI · Information silos and misinformation",
+      "summary": "MDDI acknowledged algorithms, AI-generated content and fragmented media can deepen polarization and weaken trust. It cited public-service media, information literacy and community cohesion as existing responses, committing to monitor the information environment. No new platform-specific requirement was announced.",
+      "kind": "Response",
+      "role": "Government respondent",
+      "stage": "Official ministry written reply"
+    },
+    {
+      "market": "SG",
+      "date": "2025-02-05",
+      "topic": "Meta fact-checking and moderation changes",
+      "issue": "Meta fact-checking and moderation changes",
+      "source": "https://www.mddi.gov.sg/newsroom/pq-on-meta-rollback-of-fact-checking-and-content-moderation/",
+      "url": "https://www.mddi.gov.sg/newsroom/pq-on-meta-rollback-of-fact-checking-and-content-moderation/",
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/pq-on-meta-rollback-of-fact-checking-and-content-moderation/"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "venue": "Parliament / MDDI",
+      "span": "Parliament Sitting 2025-02-05; question and Answer section",
+      "priority": true,
+      "origin": "Historical review · direct official ministry original Q&A body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "",
+      "id": "SG-P59-MDDI-20250205-Q7160-Q",
+      "title": "Alex Yam Ziming · Meta fact-checking and moderation changes",
+      "summary": "Yam asked about Meta’s announced rollback of fact-checking and content moderation, its impact on misinformation and online harms in Singapore, and possible additional safeguards for information integrity.",
+      "kind": "Question",
+      "role": "Legislator",
+      "speaker": "Alex Yam Ziming",
+      "office": "MP",
+      "stage": "Parliamentary question"
+    },
+    {
+      "market": "SG",
+      "date": "2025-02-05",
+      "topic": "Meta fact-checking and moderation changes",
+      "issue": "Meta fact-checking and moderation changes",
+      "source": "https://www.mddi.gov.sg/newsroom/pq-on-meta-rollback-of-fact-checking-and-content-moderation/",
+      "url": "https://www.mddi.gov.sg/newsroom/pq-on-meta-rollback-of-fact-checking-and-content-moderation/",
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/pq-on-meta-rollback-of-fact-checking-and-content-moderation/"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "venue": "Parliament / MDDI",
+      "span": "Parliament Sitting 2025-02-05; question and Answer section",
+      "priority": true,
+      "origin": "Historical review · direct official ministry original Q&A body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "",
+      "id": "SG-P59-MDDI-20250205-Q7160-A",
+      "title": "MDDI · Meta fact-checking and moderation changes",
+      "summary": "MDDI said it was monitoring Meta’s announced fact-checking and hate-speech policy changes, initially US-limited, and would assess any Singapore impact. It cited POFMA corrections, intermediary codes, Broadcasting Act safety safeguards and CATOS content-authentication research. No new platform rule was announced.",
+      "kind": "Response",
+      "role": "Government respondent",
+      "stage": "Official ministry written reply"
+    },
+    {
+      "id": "P59-GB-1901307-Q",
+      "market": "GB",
+      "date": "2026-04-20",
+      "title": "Kerry McCarthy · Kick Online Entertainment · 128208",
+      "summary": "Kerry McCarthy asked what discussions DSIT had held with Ofcom about its investigation into Kick Online Entertainment and harmful online content.",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "topic": "Online safety; enforcement; age assurance",
+      "issue": "Online safety; enforcement; age assurance",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-04-20/128208",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-04-20/128208",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-04-20/128208"
+      ],
+      "role": "Legislator",
+      "venue": "Commons",
+      "speaker": "Kerry McCarthy",
+      "office": "Commons",
+      "span": "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1901307?expandMember=true",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-GB-1901307",
+      "market": "GB",
+      "date": "2026-04-27",
+      "title": "Kick Online Entertainment · 128208",
+      "summary": "Narayan welcomed Ofcom’s March 31 confirmation decision against Kick Online Entertainment, including an £800,000 sanction for inadequate highly effective age assurance and a further £30,000 for failure to provide requested information.",
+      "kind": "Response",
+      "stage": "Written government response",
+      "topic": "Online safety; enforcement; age assurance",
+      "issue": "Online safety; enforcement; age assurance",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-04-20/128208",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-04-20/128208",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-04-20/128208"
+      ],
+      "role": "Department for Science, Innovation and Technology",
+      "venue": "Commons",
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "span": "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1901307?expandMember=true",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-GB-1962788-Q",
+      "market": "GB",
+      "date": "2026-11-23",
+      "title": "Hannah Spencer · Internet: Hate Crime · 45760",
+      "summary": "Hannah Spencer asked what estimate the department had made of annual UK advertising expenditure reaching creators and websites producing hate content.",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "topic": "Online safety; advertising; hate content",
+      "issue": "Online safety; advertising; hate content",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45760",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45760",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45760"
+      ],
+      "role": "Legislator",
+      "venue": "Commons",
+      "speaker": "Hannah Spencer",
+      "office": "Commons",
+      "span": "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1962788?expandMember=true",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-GB-1962788",
+      "market": "GB",
+      "date": "2026-12-03",
+      "title": "Internet: Hate Crime · 45760",
+      "summary": "Murray said the new industry-led Content Monetisation Working Group would map advertising revenues tied to harmful content, review brand-safety safeguards and recommend transparency principles for platforms within six months. The government does not collect expenditure estimates.",
+      "kind": "Response",
+      "stage": "Written government response",
+      "topic": "Online safety; advertising; hate content",
+      "issue": "Online safety; advertising; hate content",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45760",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45760",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45760"
+      ],
+      "role": "Department for Digital, Culture, Media and Sport",
+      "venue": "Commons",
+      "speaker": "Ian Murray",
+      "office": "Department for Digital, Culture, Media and Sport",
+      "span": "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1962788?expandMember=true",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-GB-1893403-Q",
+      "market": "GB",
+      "date": "2026-03-20",
+      "title": "Mr Angus MacDonald · Internet: Fraud · 122624",
+      "summary": "Angus MacDonald asked what measures DSIT was implementing to ensure major technology companies do not profit from fraudulent activity on their platforms.",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "topic": "Online safety; fraud; advertising",
+      "issue": "Online safety; fraud; advertising",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-20/122624",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-20/122624",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-03-20/122624"
+      ],
+      "role": "Legislator",
+      "venue": "Commons",
+      "speaker": "Mr Angus MacDonald",
+      "office": "Commons",
+      "span": "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1893403?expandMember=true",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-GB-1893403",
+      "market": "GB",
+      "date": "2026-03-30",
+      "title": "Internet: Fraud · 122624",
+      "summary": "Narayan confirmed fraud is priority illegal content under the Online Safety Act and that Category 1 and 2A services would have additional paid-for fraudulent advertising duties. The answer cited Ofcom’s then-July target for the categorisation register.",
+      "kind": "Response",
+      "stage": "Written government response",
+      "topic": "Online safety; fraud; advertising",
+      "issue": "Online safety; fraud; advertising",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-20/122624",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-20/122624",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-03-20/122624"
+      ],
+      "role": "Department for Science, Innovation and Technology",
+      "venue": "Commons",
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "span": "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1893403?expandMember=true",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-GB-1878997-Q",
+      "market": "GB",
+      "date": "2026-02-05",
+      "title": "James McMurdock · Media: Education · 111410",
+      "summary": "James McMurdock asked what steps the government was taking to promote media literacy among child users.",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "topic": "Online safety; media literacy; child safety",
+      "issue": "Online safety; media literacy; child safety",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-05/111410",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-05/111410",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-02-05/111410"
+      ],
+      "role": "Legislator",
+      "venue": "Commons",
+      "speaker": "James McMurdock",
+      "office": "Commons",
+      "span": "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1878997?expandMember=true",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-GB-1878997",
+      "market": "GB",
+      "date": "2026-02-13",
+      "title": "Media: Education · 111410",
+      "summary": "Narayan said DSIT launched a pilot parent-facing media literacy campaign on February 10 and was developing an Online Safety hub with DfE. He noted Ofcom’s strategy prioritises children and families, and curriculum updates would strengthen media literacy.",
+      "kind": "Response",
+      "stage": "Written government response",
+      "topic": "Online safety; media literacy; child safety",
+      "issue": "Online safety; media literacy; child safety",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-05/111410",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-05/111410",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-02-05/111410"
+      ],
+      "role": "Department for Science, Innovation and Technology",
+      "venue": "Commons",
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "span": "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1878997?expandMember=true",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-GB-1877463-Q",
+      "market": "GB",
+      "date": "2026-02-02",
+      "title": "Nick Timothy · Internet: Suicide · 110127",
+      "summary": "Nick Timothy asked what Ofcom was doing to tackle websites providing suicide instructions.",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "topic": "Online safety; self-harm; enforcement",
+      "issue": "Online safety; self-harm; enforcement",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-02/110127",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-02/110127",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-02-02/110127"
+      ],
+      "role": "Legislator",
+      "venue": "Commons",
+      "speaker": "Nick Timothy",
+      "office": "Commons",
+      "span": "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1877463?expandMember=true",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-GB-1877463",
+      "market": "GB",
+      "date": "2026-02-10",
+      "title": "Internet: Suicide · 110127",
+      "summary": "Narayan said Ofcom was working towards issuing a provisional notice of contravention against a pro-suicide forum and had set up a small but risky supervision taskforce focusing on high-risk small services.",
+      "kind": "Response",
+      "stage": "Written government response",
+      "topic": "Online safety; self-harm; enforcement",
+      "issue": "Online safety; self-harm; enforcement",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-02/110127",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-02/110127",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-02-02/110127"
+      ],
+      "role": "Department for Science, Innovation and Technology",
+      "venue": "Commons",
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "span": "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1877463?expandMember=true",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-GB-1902047-Q",
+      "market": "GB",
+      "date": "2026-04-21",
+      "title": "Anneliese Dodds · Internet: Women · 128843",
+      "summary": "Anneliese Dodds asked whether DSIT had commissioned research into the scale and impact of misogynistic online content.",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "topic": "Online safety; violence against women and girls; image abuse",
+      "issue": "Online safety; violence against women and girls; image abuse",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-04-21/128843",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-04-21/128843",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-04-21/128843"
+      ],
+      "role": "Legislator",
+      "venue": "Commons",
+      "speaker": "Anneliese Dodds",
+      "office": "Commons",
+      "span": "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1902047?expandMember=true",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-GB-1902047",
+      "market": "GB",
+      "date": "2026-04-29",
+      "title": "Internet: Women · 128843",
+      "summary": "Narayan described action against misogynistic content through additional intimate-image abuse offences, a 48-hour takedown duty and Ofcom guidance. The answer cited reports of objectifying or demeaning content falling from 20% in June 2025 to 15% in January 2026.",
+      "kind": "Response",
+      "stage": "Written government response · partial",
+      "topic": "Online safety; violence against women and girls; image abuse",
+      "issue": "Online safety; violence against women and girls; image abuse",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-04-21/128843",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-04-21/128843",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-04-21/128843"
+      ],
+      "role": "Department for Science, Innovation and Technology",
+      "venue": "Commons",
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "span": "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1902047?expandMember=true",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-GB-1846907-Q",
+      "market": "GB",
+      "date": "2025-10-30",
+      "title": "Mrs Elsie Blundell · Harassment: Children and Young People · 86840",
+      "summary": "Elsie Blundell asked about accessible, non-police reporting pathways for children and young people experiencing online harassment.",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "topic": "Online safety; child safety; reporting",
+      "issue": "Online safety; child safety; reporting",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-30/86840",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-30/86840",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-10-30/86840"
+      ],
+      "role": "Legislator",
+      "venue": "Commons",
+      "speaker": "Mrs Elsie Blundell",
+      "office": "Commons",
+      "span": "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1846907?expandMember=true",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-GB-1846907",
+      "market": "GB",
+      "date": "2025-11-07",
+      "title": "Harassment: Children and Young People · 86840",
+      "summary": "Narayan said in-scope services must provide accessible reporting mechanisms for illegal or child-harmful content, protect children from bullying and abusive content, and respond quickly and effectively while signposting appropriate support.",
+      "kind": "Response",
+      "stage": "Written government response · partial",
+      "topic": "Online safety; child safety; reporting",
+      "issue": "Online safety; child safety; reporting",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-30/86840",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-30/86840",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-10-30/86840"
+      ],
+      "role": "Department for Science, Innovation and Technology",
+      "venue": "Commons",
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "span": "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1846907?expandMember=true",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-GB-1844667-Q",
+      "market": "GB",
+      "date": "2025-10-23",
+      "title": "Catherine McKinnell · Streaming: Violence · 84623",
+      "summary": "Catherine McKinnell asked about the adequacy of legislation governing livestreaming of violent content.",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "topic": "Online safety; livestreaming; child safety",
+      "issue": "Online safety; livestreaming; child safety",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-23/84623",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-23/84623",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-10-23/84623"
+      ],
+      "role": "Legislator",
+      "venue": "Commons",
+      "speaker": "Catherine McKinnell",
+      "office": "Commons",
+      "span": "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1844667?expandMember=true",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-GB-1844667",
+      "market": "GB",
+      "date": "2025-10-28",
+      "title": "Streaming: Violence · 84623",
+      "summary": "Narayan said Ofcom had recently consulted on additional livestreaming measures and that the Online Safety Act requires a statutory review within two to five years of its regime taking effect.",
+      "kind": "Response",
+      "stage": "Written government response",
+      "topic": "Online safety; livestreaming; child safety",
+      "issue": "Online safety; livestreaming; child safety",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-23/84623",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-23/84623",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-10-23/84623"
+      ],
+      "role": "Department for Science, Innovation and Technology",
+      "venue": "Commons",
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "span": "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1844667?expandMember=true",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-GB-1880230-Q",
+      "market": "GB",
+      "date": "2026-02-10",
+      "title": "Anneliese Dodds · Health: Women · 112303",
+      "summary": "Anneliese Dodds asked about measures to prevent censorship of online information concerning women’s health.",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "topic": "Online safety; freedom of expression; moderation",
+      "issue": "Online safety; freedom of expression; moderation",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-10/112303",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-10/112303",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-02-10/112303"
+      ],
+      "role": "Legislator",
+      "venue": "Commons",
+      "speaker": "Anneliese Dodds",
+      "office": "Commons",
+      "span": "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1880230?expandMember=true",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-GB-1880230",
+      "market": "GB",
+      "date": "2026-02-25",
+      "title": "Health: Women · 112303",
+      "summary": "Narayan said the Online Safety Act does not prevent access to legal women’s health content. Larger regulated services face additional consistent-rules duties and users will have effective complaints procedures to challenge undue removals.",
+      "kind": "Response",
+      "stage": "Written government response",
+      "topic": "Online safety; freedom of expression; moderation",
+      "issue": "Online safety; freedom of expression; moderation",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-10/112303",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-10/112303",
+      "citations": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-02-10/112303"
+      ],
+      "role": "Department for Science, Innovation and Technology",
+      "venue": "Commons",
+      "speaker": "Kanishka Narayan",
+      "office": "Department for Science, Innovation and Technology",
+      "span": "https://questions-statements-api.parliament.uk/api/writtenquestions/questions/1880230?expandMember=true",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-EU-E-000283-2025-Q",
+      "market": "EU",
+      "date": "2025-01-22",
+      "title": "Piotr Müller (ECR) · Controversial activities by the Commission seeking to moderate content on social media platforms",
+      "summary": "Piotr Müller asked about the legal basis for assessing hate speech under member-state laws, whether the Commission intended to impose its own definition, and how access to platform interfaces would affect content moderation.",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "topic": "Online safety; Digital Services Act; platform moderation",
+      "issue": "Online safety; Digital Services Act; platform moderation",
+      "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-000283/E-10-2025-000283_en.pdf",
+      "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-000283/E-10-2025-000283_en.pdf",
+      "citations": [
+        "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-000283-ASW/E-10-2025-000283-ASW_en.pdf",
+        "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-000283/E-10-2025-000283_en.pdf"
+      ],
+      "role": "Legislator",
+      "venue": "European Parliament",
+      "speaker": "Piotr Müller (ECR)",
+      "office": "European Parliament",
+      "span": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-000283/E-10-2025-000283_en.pdf",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-EU-E-000283-2025",
+      "market": "EU",
+      "date": "2025-03-03",
+      "title": "Controversial activities by the Commission seeking to moderate content on social media platforms",
+      "summary": "Virkkunen clarified that the Digital Services Act does not define hate speech or determine illegality. Hosting services must provide notice-and-action systems; Commission access powers under Articles 40 and 72 are limited to data requests and monitoring, not intervention in moderation.",
+      "kind": "Response",
+      "stage": "Written government response",
+      "topic": "Online safety; Digital Services Act; platform moderation",
+      "issue": "Online safety; Digital Services Act; platform moderation",
+      "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-000283-ASW/E-10-2025-000283-ASW_en.pdf",
+      "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-000283-ASW/E-10-2025-000283-ASW_en.pdf",
+      "citations": [
+        "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-000283-ASW/E-10-2025-000283-ASW_en.pdf",
+        "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-000283/E-10-2025-000283_en.pdf"
+      ],
+      "role": "On behalf of European Commission",
+      "venue": "European Parliament",
+      "speaker": "Executive Vice-President Henna Virkkunen",
+      "office": "On behalf of European Commission",
+      "span": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-000283/E-10-2025-000283_en.pdf",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-BR-PL-4249-2025",
+      "market": "BR",
+      "date": "2025-08-27",
+      "title": "Brazil Senate bill proposes immediate response to child-rights violations",
+      "summary": "Senator Alan Rick proposed automated detection and human review, immediate removal and reporting, 180-day identification-record retention and a published implementation plan for UGC providers and hosts. The Senate registry recorded it awaiting rapporteur assignment on December 22, 2026. Not enacted.",
+      "kind": "Legislation",
+      "stage": "proposed; awaiting rapporteur",
+      "topic": "child safety; content moderation; reporting; social media; video games; messaging",
+      "issue": "child safety; content moderation; reporting; social media; video games; messaging",
+      "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b3d83950-ff68-436e-8563-22adbd152d8f",
+      "source": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b3d83950-ff68-436e-8563-22adbd152d8f",
+      "citations": [
+        "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b3d83950-ff68-436e-8563-22adbd152d8f"
+      ],
+      "role": "Senator",
+      "venue": "Federal Senate",
+      "speaker": "Senador Alan Rick (UNIÃO/AC)",
+      "office": "Senator",
+      "span": "Articles 4–6, 8",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-BR-PL-2656-2025",
+      "market": "BR",
+      "date": "2025-05-29",
+      "title": "Brazilian platform digital-awareness campaign proposal subsequently archived",
+      "summary": "Senator Flávio Arns proposed mandatory literacy campaigns for digital platforms exceeding one million active users, 1% of advertising inventory, post-campaign reports and penalties up to 10% of global annual revenue. The registry records archival December 22, 2026; no binding duty resulted.",
+      "kind": "Legislation",
+      "stage": "archived",
+      "topic": "social media; platform accountability; digital literacy; mental health; advertising",
+      "issue": "social media; platform accountability; digital literacy; mental health; advertising",
+      "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2b147252-6124-4215-b0ff-867c3e7c99be",
+      "source": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2b147252-6124-4215-b0ff-867c3e7c99be",
+      "citations": [
+        "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2b147252-6124-4215-b0ff-867c3e7c99be"
+      ],
+      "role": "Senator",
+      "venue": "Federal Senate",
+      "speaker": "Senador Flávio Arns (PSB/PR)",
+      "office": "Senator",
+      "span": "Articles 1–7",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-BR-PL-3034-2025",
+      "market": "BR",
+      "date": "2025-06-24",
+      "title": "Brazil bill proposes children’s digital rights and screen-time safeguards",
+      "summary": "Senator Augusta Brito proposed child digital rights covering screen-time limits consistent with health and education guidance, protection from inappropriate content, targeted ads and improper data collection, and awareness campaigns. Awaiting rapporteur June 23, 2026; not enacted.",
+      "kind": "Legislation",
+      "stage": "proposed; awaiting rapporteur",
+      "topic": "child safety; screen time; privacy; advertising",
+      "issue": "child safety; screen time; privacy; advertising",
+      "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ed3bc191-f568-4695-9c5e-27a8c10805c0",
+      "source": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ed3bc191-f568-4695-9c5e-27a8c10805c0",
+      "citations": [
+        "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ed3bc191-f568-4695-9c5e-27a8c10805c0"
+      ],
+      "role": "Senator",
+      "venue": "Federal Senate",
+      "speaker": "Senadora Augusta Brito (PT/CE)",
+      "office": "Senator",
+      "span": "Proposed ECA Articles 80-A–80-F",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-MX-MX-INE-20260709-HUMPHREY-AI-MONITORING",
+      "market": "MX",
+      "date": "2026-07-09",
+      "title": "INE rejects proposal to include AI use in election monitoring methodology",
+      "summary": "Councillor Carla Humphrey proposed monitoring AI-generated or manipulated electoral content, including discrimination, political violence and false allegations. She argued that evidence would inform future regulation. The proposal received three votes in favor and eight against; the methodology did not adopt that additional variable.",
+      "kind": "Political statement",
+      "stage": "proposal rejected",
+      "topic": "AI safety; election integrity; synthetic content; political violence",
+      "issue": "AI safety; election integrity; synthetic content; political violence",
+      "url": "https://centralelectoral.ine.mx/2026/07/09/version-estenografica-de-la-sesion-extraordinaria-del-consejo-general-del-ine-9-de-julio-de-2026/",
+      "source": "https://centralelectoral.ine.mx/2026/07/09/version-estenografica-de-la-sesion-extraordinaria-del-consejo-general-del-ine-9-de-julio-de-2026/",
+      "citations": [
+        "https://centralelectoral.ine.mx/2026/07/09/version-estenografica-de-la-sesion-extraordinaria-del-consejo-general-del-ine-9-de-julio-de-2026/"
+      ],
+      "role": "Electoral Councillor",
+      "venue": "INE General Council extraordinary session",
+      "speaker": "Carla Humphrey Jordan",
+      "office": "Electoral Councillor",
+      "span": "WP post ID 239145, intervention and recorded vote by Secretaria Ejecutiva Claudia Arlett Espino",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-JP-JP-V59-DIET-121714889X01520250520-18-19-Q",
+      "market": "JP",
+      "date": "2025-05-20",
+      "title": "山谷えり子 · Diet: Cabinet Office encourages AI-dependency safeguards",
+      "summary": "Eriko Yamatani asked the Cabinet Office to explain concretely what human-centred AI means as a basic principle.",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "topic": "AI dependency and safety",
+      "issue": "AI dependency and safety",
+      "url": "https://kokkai.ndl.go.jp/txt/121714889X01520250520/18",
+      "source": "https://kokkai.ndl.go.jp/txt/121714889X01520250520/18",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/121714889X01520250520/19",
+        "https://kokkai.ndl.go.jp/txt/121714889X01520250520/18"
+      ],
+      "role": "Legislator",
+      "venue": "参議院 内閣委員会",
+      "speaker": "山谷えり子",
+      "office": "参議院 内閣委員会",
+      "span": "Speech orders 18 and 19; exact source API https://kokkai.ndl.go.jp/api/meeting?issueID=121714889X01520250520&recordPacking=json",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-JP-JP-V59-DIET-121714889X01520250520-18-19",
+      "market": "JP",
+      "date": "2025-05-20",
+      "title": "Diet: Cabinet Office encourages AI-dependency safeguards",
+      "summary": "The Cabinet Office explained human-centred AI as respecting human rights, extending human ability, human control and avoiding information disadvantage. Watanabe cited bias avoidance and output filtering, and said government should encourage developers’ design measures to prevent AI dependency.",
+      "kind": "Response",
+      "stage": "Oral government response",
+      "topic": "AI dependency and safety",
+      "issue": "AI dependency and safety",
+      "url": "https://kokkai.ndl.go.jp/txt/121714889X01520250520/19",
+      "source": "https://kokkai.ndl.go.jp/txt/121714889X01520250520/19",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/121714889X01520250520/19",
+        "https://kokkai.ndl.go.jp/txt/121714889X01520250520/18"
+      ],
+      "role": "Cabinet Office Director-General for Science, Technology and Innovation",
+      "venue": "参議院 内閣委員会",
+      "speaker": "渡邊昇治",
+      "office": "Cabinet Office Director-General for Science, Technology and Innovation",
+      "span": "Speech orders 18 and 19; exact source API https://kokkai.ndl.go.jp/api/meeting?issueID=121714889X01520250520&recordPacking=json",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-KR-KR-V59-PIPC-11914",
+      "market": "KR",
+      "date": "2026-03-23",
+      "title": "PIPC consults children and educators on privacy reforms",
+      "summary": "PIPC convened students, educators and child-rights groups on improvements to children’s privacy law. Participants proposed a unified rights and counselling channel, stronger protection against profiling and better guardian consent. Chair Song Kyung-hee pledged continued policy development; these were inputs, not enacted requirements.",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "topic": "Children’s online privacy",
+      "issue": "Children’s online privacy",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11914",
+      "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11914",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11914"
+      ],
+      "role": "Regulator",
+      "venue": "Personal Information Protection Commission",
+      "speaker": "",
+      "office": "Regulator",
+      "span": "Official PIPC article title, printed publication date and complete HTML body",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-KR-KR-V59-PIPC-12097",
+      "market": "KR",
+      "date": "2026-05-22",
+      "title": "PIPC–CNIL youth generative AI privacy literacy campaign",
+      "summary": "PIPC and French CNIL launched a joint generative AI privacy education poster in Korean, French and English, with print distribution to around 1,000 schools. It teaches AI selection, account creation, data protection, input disclosure, output trust and post-use actions; no binding new duty.",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "topic": "AI child safety",
+      "issue": "AI child safety",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12097",
+      "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12097",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12097"
+      ],
+      "role": "Regulator",
+      "venue": "Personal Information Protection Commission",
+      "speaker": "",
+      "office": "Regulator",
+      "span": "Official PIPC article title, printed publication date and complete HTML body",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-KR-KR-V59-PIPC-11392",
+      "market": "KR",
+      "date": "2025-07-29",
+      "title": "PIPC APEC child privacy policy workshop",
+      "summary": "PIPC and KISA convened an APEC workshop following a survey of 21 member economies. Participants discussed guardian consent, child-friendly notices, age verification, deletion rights, targeted advertising, exploitation safeguards and age-appropriate privacy design. Recommendations were planned; workshop views were not a new binding rule.",
+      "kind": "Statement",
+      "stage": "Official statement",
+      "topic": "Children’s online privacy",
+      "issue": "Children’s online privacy",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11392",
+      "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11392",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11392"
+      ],
+      "role": "Regulator",
+      "venue": "Personal Information Protection Commission",
+      "speaker": "",
+      "office": "Regulator",
+      "span": "Official PIPC article title, printed publication date and complete HTML body",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-PH-PH-V59-HOUSE-HB9765",
+      "market": "PH",
+      "date": "2026-06-03",
+      "title": "HB 9765 · Social media age assurance proposal",
+      "summary": "Proposes restricted social media access for ages 13–17, reliable age verification, privacy safeguards, an anti-digital addiction program and deactivation of unauthorized minor accounts. DICT is designated lead implementing agency.",
+      "kind": "Legislation",
+      "stage": "Proposed / committee referral",
+      "topic": "Social media age assurance",
+      "issue": "Social media age assurance",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09765.pdf",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09765.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB09765.pdf"
+      ],
+      "role": "Representative",
+      "venue": "House of Representatives",
+      "speaker": "Ricardo S. Cruz Jr.",
+      "office": "Representative",
+      "span": "Sections 4–9; official Congressional Record July 28 2026 in archive PH-HouseRecord-20261028.pdf confirms referral (filename upload date differs from sitting date).",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-PH-PH-V59-HOUSE-HB9926",
+      "market": "PH",
+      "date": "2026-06-23",
+      "title": "HB 9926 · Social media age assurance proposal",
+      "summary": "Proposes limited access for ages 13–17, reliable platform age verification, personal data safeguards, anti-digital-addiction education and automatic detection, removal or deactivation of unauthorized minor accounts. DICT would implement.",
+      "kind": "Legislation",
+      "stage": "Proposed / committee referral",
+      "topic": "Social media age assurance",
+      "issue": "Social media age assurance",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09926.pdf",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09926.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB09926.pdf"
+      ],
+      "role": "Representative",
+      "venue": "House of Representatives",
+      "speaker": "Eric G. Yap",
+      "office": "Representative",
+      "span": "Sections 4–9; official Congressional Record July 28 2026 in archive PH-HouseRecord-20261028.pdf confirms referral (filename upload date differs from sitting date).",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-PH-PH-V59-HOUSE-HB9907",
+      "market": "PH",
+      "date": "2026-06-22",
+      "title": "HB 9907 · AI synthetic media and cybercrime proposal",
+      "summary": "Proposes cybercrime offences involving malicious AI-enabled identity theft, fraud and forgery, specified protected uses, mandatory disclosure for AI-generated or altered identifiable-person audio, video and images, criminal fines of PHP500,000–5 million for designated offenses, and corporate-officer liability.",
+      "kind": "Legislation",
+      "stage": "Proposed / committee referral",
+      "topic": "AI synthetic media and cybercrime",
+      "issue": "AI synthetic media and cybercrime",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09907.pdf",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09907.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB09907.pdf"
+      ],
+      "role": "Representative",
+      "venue": "House of Representatives",
+      "speaker": "Ernesto M. Dionisio Jr.",
+      "office": "Representative",
+      "span": "Sections 3–9; official Congressional Record July 28 2026 in archive PH-HouseRecord-20261028.pdf confirms referral (filename upload date differs from sitting date).",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-PH-PH-V59-HOUSE-HB9959",
+      "market": "PH",
+      "date": "2026-06-29",
+      "title": "HB 9959 · AI governance proposal",
+      "summary": "Proposes a Philippine AI Ethics Advisory Board under the President comprising 21 members, a national ethics framework within one year of effectivity and thematic working groups including AI and human rights, democratic governance and education. Advisory design; no enacted obligations.",
+      "kind": "Legislation",
+      "stage": "Proposed / committee referral",
+      "topic": "AI governance",
+      "issue": "AI governance",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09959.pdf",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09959.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB09959.pdf"
+      ],
+      "role": "Representative",
+      "venue": "House of Representatives",
+      "speaker": "Brian Poe",
+      "office": "Representative",
+      "span": "Sections 4–9; official Congressional Record July 28 2026 in archive PH-HouseRecord-20261028.pdf confirms referral (filename upload date differs from sitting date).",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-PH-PH-V59-HOUSE-HB9967",
+      "market": "PH",
+      "date": "2026-06-29",
+      "title": "HB 9967 · Social media age assurance proposal",
+      "summary": "Proposes prohibiting social media accounts for children below 15, requiring accessible platforms to implement age assurance including privacy-preserving or anonymous methods, and directing DICT to conduct periodic compliance assessments.",
+      "kind": "Legislation",
+      "stage": "Proposed / committee referral",
+      "topic": "Social media age assurance",
+      "issue": "Social media age assurance",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09967.pdf",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09967.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB09967.pdf"
+      ],
+      "role": "Representative",
+      "venue": "House of Representatives",
+      "speaker": "Carmelo G. Lazatin Jr.",
+      "office": "Representative",
+      "span": "Sections 4–6; official Congressional Record July 28 2026 in archive PH-HouseRecord-20261028.pdf confirms referral (filename upload date differs from sitting date).",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-PH-PH-V59-HOUSE-HB9971",
+      "market": "PH",
+      "date": "2026-06-30",
+      "title": "HB 9971 · Social media age assurance proposal",
+      "summary": "Proposes prohibition of independent accounts under 13, privacy-respecting age assurance, suspension or removal of suspected underage accounts and default adolescent safeguards limiting unsolicited stranger contact, profiling, addictive design and livestreaming without parental consent. Schools and shared family devices receive stated exceptions.",
+      "kind": "Legislation",
+      "stage": "Proposed / committee referral",
+      "topic": "Social media age assurance",
+      "issue": "Social media age assurance",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09971.pdf",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09971.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB09971.pdf"
+      ],
+      "role": "Representative",
+      "venue": "House of Representatives",
+      "speaker": "Maria Rachel J. Arenas",
+      "office": "Representative",
+      "span": "Sections 4–9; official Congressional Record July 28 2026 in archive PH-HouseRecord-20261028.pdf confirms referral (filename upload date differs from sitting date).",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-AE-MOI-20260806-ALZAROUNI-GAME-SAFETY",
+      "market": "AE",
+      "date": "2026-08-06",
+      "title": "Ahmed Al Zarouni: player safety and game communications safeguards",
+      "summary": "At a Ministry of Interior–Rabdan Academy hackathon, Al Zarouni highlighted online games as major social spaces for young people and the need for practical safety solutions. Preliminary research from 70 responses identified moderation, reporting and early targeting concerns. Student AI concepts were prototypes, not new requirements.",
+      "kind": "Statement",
+      "stage": "statement",
+      "topic": "Child safety and game moderation",
+      "issue": "Child safety and game moderation",
+      "url": "https://ra.ac.ae/ar/media/news/rabdan-academy-hosts-gaming-for-good-online-safety-hackathon",
+      "source": "https://ra.ac.ae/ar/media/news/rabdan-academy-hosts-gaming-for-good-online-safety-hackathon",
+      "citations": [
+        "https://ra.ac.ae/ar/media/news/rabdan-academy-hosts-gaming-for-good-online-safety-hackathon"
+      ],
+      "role": "Deputy Director-General, MoI Office of International Affairs",
+      "venue": "Ministry of Interior / Rabdan Academy Safe Communities Forum hackathon",
+      "speaker": "Lt. Col. Dr. Ahmed Al Zarouni",
+      "office": "Deputy Director-General, MoI Office of International Affairs",
+      "span": "Paragraph starting وتأكيداً على أهمية تطوير حلول واقعية; preceding preliminary study section and subsequent student concepts. 6 August 2026, 22:00 UAE time.",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Video games"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-LA-LA-MTC-20260508-V59-SOCIAL-MEDIA-BEHAVIOR-RESEARCH",
+      "market": "LA",
+      "date": "2026-05-08",
+      "title": "Laos Cybersecurity Department tenders equipment for social-media-use behavior research",
+      "summary": "A signed May 8 notice, published May 13, sought equipment for research and analysis of online social-media-use behavior in Laos, with bids due June 15. This was a procurement invitation, not a contract award, deployed system or new platform duty.",
+      "kind": "Policy",
+      "stage": "Procurement notice",
+      "topic": "Government capability; social-media behavior research; cyber governance",
+      "issue": "Government capability; social-media behavior research; cyber governance",
+      "url": "https://mtc.gov.la/index.php?id=2137&r=site%2Fdetail",
+      "source": "https://mtc.gov.la/index.php?id=2137&r=site%2Fdetail",
+      "citations": [
+        "https://mtc.gov.la/index.php?id=2137&r=site%2Fdetail"
+      ],
+      "role": "Cybersecurity Department",
+      "venue": "Cybersecurity Department",
+      "speaker": "",
+      "office": "Cybersecurity Department",
+      "span": "Signed tender No.202, scanned notice, points 1, 3 and 5.",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media"
+      ],
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P59-LA-LA-NA-20261210-V59-SONEXAY-YOUTH-ONLINE-SAFETY",
+      "market": "LA",
+      "date": "2026-12-10",
+      "title": "Lao Assembly President discusses safe online environment with Singapore young legislators",
+      "summary": "At a seminar for Lao and Singaporean young legislators, Assembly President Sonexay cited revised cybercrime, science and technology, and electronic-transactions legislation as supporting citizens’ rights and a safe online environment. He discussed youth AI and IT skills; no additional platform-specific obligation was announced.",
+      "kind": "Political statement",
+      "stage": "Parliamentary speech",
+      "topic": "Youth online safety; parliamentary exchange; cybercrime legislation; AI literacy",
+      "issue": "Youth online safety; parliamentary exchange; cybercrime legislation; AI literacy",
+      "url": "https://na.gov.la/%e0%ba%aa%e0%ba%b3%e0%ba%a1%e0%ba%b0%e0%ba%99%e0%ba%b2%e0%ba%aa%e0%ba%b0%e0%ba%a1%e0%ba%b2%e0%ba%8a%e0%ba%b4%e0%ba%81%e0%ba%a5%e0%ba%b1%e0%ba%94%e0%ba%96%e0%ba%b0%e0%ba%aa%e0%ba%b0%e0%ba%9e%e0%ba%b2/",
+      "source": "https://na.gov.la/%e0%ba%aa%e0%ba%b3%e0%ba%a1%e0%ba%b0%e0%ba%99%e0%ba%b2%e0%ba%aa%e0%ba%b0%e0%ba%a1%e0%ba%b2%e0%ba%8a%e0%ba%b4%e0%ba%81%e0%ba%a5%e0%ba%b1%e0%ba%94%e0%ba%96%e0%ba%b0%e0%ba%aa%e0%ba%b0%e0%ba%9e%e0%ba%b2/",
+      "citations": [
+        "https://na.gov.la/%e0%ba%aa%e0%ba%b3%e0%ba%a1%e0%ba%b0%e0%ba%99%e0%ba%b2%e0%ba%aa%e0%ba%b0%e0%ba%a1%e0%ba%b2%e0%ba%8a%e0%ba%b4%e0%ba%81%e0%ba%a5%e0%ba%b1%e0%ba%94%e0%ba%96%e0%ba%b0%e0%ba%aa%e0%ba%b0%e0%ba%9e%e0%ba%b2/"
+      ],
+      "role": "President of National Assembly",
+      "venue": "President of National Assembly",
+      "speaker": "Sonexay Siphandone",
+      "office": "President of National Assembly",
+      "span": "Body paragraph attributed to Sonexay and following paragraph on two seminar themes.",
+      "origin": "Historical review · official original body",
+      "priority": false,
+      "instrument": "",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "politics": {
@@ -83693,6 +85254,271 @@
       "text": "PTA and Meta signed a letter of intent on youth online safety and digital literacy, providing for capacity building, policy dialogue, public awareness, sharing practices, and engagement on content governance and regulatory compliance. No new statutory obligations were imposed.",
       "source": "https://www.app.com.pk/national/pta-meta-sign-loi-on-youth-online-safety/",
       "basis": "Historical review · official state-media indexed body; direct original unavailable"
+    },
+    "P59-IN-LS-18-4-UNSTARRED-3071-Q": {
+      "text": "Panda asked what India had done to advance AI research and innovation, which research areas were priorities and why, and what initiatives or collaborations had achieved results.",
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/c54d1b88-002b-47a4-97de-c89cb41ee08a/content",
+      "basis": "Exact original bilingual Lok Sabha PDF, question body verified"
+    },
+    "P59-IN-LS-18-4-UNSTARRED-3071": {
+      "text": "Minister identified eight responsible AI projects covering bias, privacy, explainability, governance testing and auditing, and calls for watermarking, risk assessment, stress testing and deepfake detection tools.",
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/c54d1b88-002b-47a4-97de-c89cb41ee08a/content",
+      "basis": "Exact official original Lok Sabha PDF, not a new law unless specified"
+    },
+    "P59-IN-LS-18-8-UNSTARRED-1627-Q": {
+      "text": "Maran asked about Union ministry AI roadmaps, consultation and funding for states, and how citizen-facing government AI would meet transparency, accountability, privacy, fairness and independent audit standards.",
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/b2b7ac3b-a22a-4b0f-923e-57ff129bb68c/content",
+      "basis": "Exact original bilingual Lok Sabha PDF, question body verified"
+    },
+    "P59-IN-LS-18-8-UNSTARRED-1627": {
+      "text": "Responding on citizen-facing AI transparency and accountability, the minister described 13 responsible AI projects, model fairness and open-source participatory auditing tools, governance institutions and the AI Safety Institute being established.",
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/b2b7ac3b-a22a-4b0f-923e-57ff129bb68c/content",
+      "basis": "Exact official original Lok Sabha PDF, not a new law unless specified"
+    },
+    "P59-IN-LS-18-8-STARRED-50-Q": {
+      "text": "Sethi and Joshi asked about progress under IndiaAI Mission, governance guidelines, indigenous models, compute and datasets, regional access and safeguards for responsible, secure, transparent and ethical deployment.",
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/39818ca7-614d-405d-a12d-cbda09a34e53/content",
+      "basis": "Exact original bilingual Lok Sabha PDF, question body verified"
+    },
+    "P59-IN-LS-18-8-STARRED-50": {
+      "text": "The minister’s tabled statement identified 13 responsible AI projects spanning bias, explainability, auditing, deepfake detection, AI forensics, risk assessment and generative AI security, alongside the proposed governance institutions and risk-based guidelines.",
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/39818ca7-614d-405d-a12d-cbda09a34e53/content",
+      "basis": "Exact official original Lok Sabha PDF, not a new law unless specified"
+    },
+    "P59-IN-LS-18-6-UNSTARRED-2907-Q": {
+      "text": "Shetkar asked about fake and misleading digital advertisements, enforcement against companies and influencers, platform accountability and changes to consumer protection rules for AI-generated content, doctored testimonials and undisclosed advertising.",
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/dd37e391-3c74-42b3-b98e-9171fb694d2d/content",
+      "basis": "Exact original bilingual Lok Sabha PDF, question body verified"
+    },
+    "P59-IN-LS-18-6-UNSTARRED-2907": {
+      "text": "Asked about platform accountability and AI-generated deceptive advertising, the minister cited advertising and intermediary rules, automated detection, time-bound removal, grievance handling and traceability. The answer recognized deepfake harms but announced no new ad-specific AI rule.",
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/dd37e391-3c74-42b3-b98e-9171fb694d2d/content",
+      "basis": "Exact official original Lok Sabha PDF, not a new law unless specified"
+    },
+    "P59-IN-LS-18-6-UNSTARRED-2740-Q": {
+      "text": "Mandal, Giridhari Yadav and Dinesh Chandra Yadav asked whether the government planned advanced monitoring of rising cyber fraud and whether technological advances were enabling more sophisticated scams.",
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/3aa02ad0-b9bb-43c6-aee1-2f35683c0b50/content",
+      "basis": "Exact original bilingual Lok Sabha PDF, question body verified"
+    },
+    "P59-IN-LS-18-6-UNSTARRED-2740": {
+      "text": "The minister acknowledged criminals’ use of AI and deepfake technology for fraud, describing central awareness and law-enforcement assistance measures. This is a government response on technology-enabled fraud, not a new platform obligation.",
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/3aa02ad0-b9bb-43c6-aee1-2f35683c0b50/content",
+      "basis": "Exact official original Lok Sabha PDF, not a new law unless specified"
+    },
+    "P59-IN-LS-18-COMMITTEE-WOMEN-R4-20260323": {
+      "text": "The Committee on Empowerment of Women recommended mandatory KYC checks across social media, dating and gaming platforms, periodic reverification, licensing and age verification for dating and gaming apps, rapid takedowns, compliance audits and AI tools to prevent reuploads and detect deepfakes. Recommendations are not binding law.",
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/73a92c7e-b86e-43cf-a8b9-3f65c2a12910/content",
+      "basis": "Exact official original Lok Sabha PDF, not a new law unless specified"
+    },
+    "SG-P59-MDDI-20260212-Q40-Q": {
+      "text": "Lee asked whether information silos increase vulnerability to misinformation and undermine crisis resilience, and how Singapore encourages exposure to credible and diverse views.",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-encouraging-exposure-to-credible--diverse-perspectives-in-light-of-survey-indicator-that-fewer-singaporeans-regularly-accessed-diverse-viewpoints/",
+      "basis": "Historical review · direct official ministry original Q&A body"
+    },
+    "SG-P59-MDDI-20260212-Q40-A": {
+      "text": "MDDI acknowledged algorithms, AI-generated content and fragmented media can deepen polarization and weaken trust. It cited public-service media, information literacy and community cohesion as existing responses, committing to monitor the information environment. No new platform-specific requirement was announced.",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-encouraging-exposure-to-credible--diverse-perspectives-in-light-of-survey-indicator-that-fewer-singaporeans-regularly-accessed-diverse-viewpoints/",
+      "basis": "Historical review · direct official ministry original Q&A body"
+    },
+    "SG-P59-MDDI-20250205-Q7160-Q": {
+      "text": "Yam asked about Meta’s announced rollback of fact-checking and content moderation, its impact on misinformation and online harms in Singapore, and possible additional safeguards for information integrity.",
+      "source": "https://www.mddi.gov.sg/newsroom/pq-on-meta-rollback-of-fact-checking-and-content-moderation/",
+      "basis": "Historical review · direct official ministry original Q&A body"
+    },
+    "SG-P59-MDDI-20250205-Q7160-A": {
+      "text": "MDDI said it was monitoring Meta’s announced fact-checking and hate-speech policy changes, initially US-limited, and would assess any Singapore impact. It cited POFMA corrections, intermediary codes, Broadcasting Act safety safeguards and CATOS content-authentication research. No new platform rule was announced.",
+      "source": "https://www.mddi.gov.sg/newsroom/pq-on-meta-rollback-of-fact-checking-and-content-moderation/",
+      "basis": "Historical review · direct official ministry original Q&A body"
+    },
+    "P59-GB-1901307-Q": {
+      "text": "Kerry McCarthy asked what discussions DSIT had held with Ofcom about its investigation into Kick Online Entertainment and harmful online content.",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-04-20/128208",
+      "basis": "Original official question body; independent question event"
+    },
+    "P59-GB-1901307": {
+      "text": "Narayan welcomed Ofcom’s March 31 confirmation decision against Kick Online Entertainment, including an £800,000 sanction for inadequate highly effective age assurance and a further £30,000 for failure to provide requested information.",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-04-20/128208",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-GB-1962788-Q": {
+      "text": "Hannah Spencer asked what estimate the department had made of annual UK advertising expenditure reaching creators and websites producing hate content.",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45760",
+      "basis": "Original official question body; independent question event"
+    },
+    "P59-GB-1962788": {
+      "text": "Murray said the new industry-led Content Monetisation Working Group would map advertising revenues tied to harmful content, review brand-safety safeguards and recommend transparency principles for platforms within six months. The government does not collect expenditure estimates.",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45760",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-GB-1893403-Q": {
+      "text": "Angus MacDonald asked what measures DSIT was implementing to ensure major technology companies do not profit from fraudulent activity on their platforms.",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-20/122624",
+      "basis": "Original official question body; independent question event"
+    },
+    "P59-GB-1893403": {
+      "text": "Narayan confirmed fraud is priority illegal content under the Online Safety Act and that Category 1 and 2A services would have additional paid-for fraudulent advertising duties. The answer cited Ofcom’s then-July target for the categorisation register.",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-20/122624",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-GB-1878997-Q": {
+      "text": "James McMurdock asked what steps the government was taking to promote media literacy among child users.",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-05/111410",
+      "basis": "Original official question body; independent question event"
+    },
+    "P59-GB-1878997": {
+      "text": "Narayan said DSIT launched a pilot parent-facing media literacy campaign on February 10 and was developing an Online Safety hub with DfE. He noted Ofcom’s strategy prioritises children and families, and curriculum updates would strengthen media literacy.",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-05/111410",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-GB-1877463-Q": {
+      "text": "Nick Timothy asked what Ofcom was doing to tackle websites providing suicide instructions.",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-02/110127",
+      "basis": "Original official question body; independent question event"
+    },
+    "P59-GB-1877463": {
+      "text": "Narayan said Ofcom was working towards issuing a provisional notice of contravention against a pro-suicide forum and had set up a small but risky supervision taskforce focusing on high-risk small services.",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-02/110127",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-GB-1902047-Q": {
+      "text": "Anneliese Dodds asked whether DSIT had commissioned research into the scale and impact of misogynistic online content.",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-04-21/128843",
+      "basis": "Original official question body; independent question event"
+    },
+    "P59-GB-1902047": {
+      "text": "Narayan described action against misogynistic content through additional intimate-image abuse offences, a 48-hour takedown duty and Ofcom guidance. The answer cited reports of objectifying or demeaning content falling from 20% in June 2025 to 15% in January 2026.",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-04-21/128843",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-GB-1846907-Q": {
+      "text": "Elsie Blundell asked about accessible, non-police reporting pathways for children and young people experiencing online harassment.",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-30/86840",
+      "basis": "Original official question body; independent question event"
+    },
+    "P59-GB-1846907": {
+      "text": "Narayan said in-scope services must provide accessible reporting mechanisms for illegal or child-harmful content, protect children from bullying and abusive content, and respond quickly and effectively while signposting appropriate support.",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-30/86840",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-GB-1844667-Q": {
+      "text": "Catherine McKinnell asked about the adequacy of legislation governing livestreaming of violent content.",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-23/84623",
+      "basis": "Original official question body; independent question event"
+    },
+    "P59-GB-1844667": {
+      "text": "Narayan said Ofcom had recently consulted on additional livestreaming measures and that the Online Safety Act requires a statutory review within two to five years of its regime taking effect.",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-23/84623",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-GB-1880230-Q": {
+      "text": "Anneliese Dodds asked about measures to prevent censorship of online information concerning women’s health.",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-10/112303",
+      "basis": "Original official question body; independent question event"
+    },
+    "P59-GB-1880230": {
+      "text": "Narayan said the Online Safety Act does not prevent access to legal women’s health content. Larger regulated services face additional consistent-rules duties and users will have effective complaints procedures to challenge undue removals.",
+      "source": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-10/112303",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-EU-E-000283-2025-Q": {
+      "text": "Piotr Müller asked about the legal basis for assessing hate speech under member-state laws, whether the Commission intended to impose its own definition, and how access to platform interfaces would affect content moderation.",
+      "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp/E-10-2025-000283/E-10-2025-000283_en.pdf",
+      "basis": "Original official question body; independent question event"
+    },
+    "P59-EU-E-000283-2025": {
+      "text": "Virkkunen clarified that the Digital Services Act does not define hate speech or determine illegality. Hosting services must provide notice-and-action systems; Commission access powers under Articles 40 and 72 are limited to data requests and monitoring, not intervention in moderation.",
+      "source": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2025-000283-ASW/E-10-2025-000283-ASW_en.pdf",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-BR-PL-4249-2025": {
+      "text": "Senator Alan Rick proposed automated detection and human review, immediate removal and reporting, 180-day identification-record retention and a published implementation plan for UGC providers and hosts. The Senate registry recorded it awaiting rapporteur assignment on December 22, 2026. Not enacted.",
+      "source": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b3d83950-ff68-436e-8563-22adbd152d8f",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-BR-PL-2656-2025": {
+      "text": "Senator Flávio Arns proposed mandatory literacy campaigns for digital platforms exceeding one million active users, 1% of advertising inventory, post-campaign reports and penalties up to 10% of global annual revenue. The registry records archival December 22, 2026; no binding duty resulted.",
+      "source": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2b147252-6124-4215-b0ff-867c3e7c99be",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-BR-PL-3034-2025": {
+      "text": "Senator Augusta Brito proposed child digital rights covering screen-time limits consistent with health and education guidance, protection from inappropriate content, targeted ads and improper data collection, and awareness campaigns. Awaiting rapporteur June 23, 2026; not enacted.",
+      "source": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ed3bc191-f568-4695-9c5e-27a8c10805c0",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-MX-MX-INE-20260709-HUMPHREY-AI-MONITORING": {
+      "text": "Councillor Carla Humphrey proposed monitoring AI-generated or manipulated electoral content, including discrimination, political violence and false allegations. She argued that evidence would inform future regulation. The proposal received three votes in favor and eight against; the methodology did not adopt that additional variable.",
+      "source": "https://centralelectoral.ine.mx/2026/07/09/version-estenografica-de-la-sesion-extraordinaria-del-consejo-general-del-ine-9-de-julio-de-2026/",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-JP-JP-V59-DIET-121714889X01520250520-18-19-Q": {
+      "text": "Eriko Yamatani asked the Cabinet Office to explain concretely what human-centred AI means as a basic principle.",
+      "source": "https://kokkai.ndl.go.jp/txt/121714889X01520250520/18",
+      "basis": "Original official question body; independent question event"
+    },
+    "P59-JP-JP-V59-DIET-121714889X01520250520-18-19": {
+      "text": "The Cabinet Office explained human-centred AI as respecting human rights, extending human ability, human control and avoiding information disadvantage. Watanabe cited bias avoidance and output filtering, and said government should encourage developers’ design measures to prevent AI dependency.",
+      "source": "https://kokkai.ndl.go.jp/txt/121714889X01520250520/19",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-KR-KR-V59-PIPC-11914": {
+      "text": "PIPC convened students, educators and child-rights groups on improvements to children’s privacy law. Participants proposed a unified rights and counselling channel, stronger protection against profiling and better guardian consent. Chair Song Kyung-hee pledged continued policy development; these were inputs, not enacted requirements.",
+      "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11914",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-KR-KR-V59-PIPC-12097": {
+      "text": "PIPC and French CNIL launched a joint generative AI privacy education poster in Korean, French and English, with print distribution to around 1,000 schools. It teaches AI selection, account creation, data protection, input disclosure, output trust and post-use actions; no binding new duty.",
+      "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12097",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-KR-KR-V59-PIPC-11392": {
+      "text": "PIPC and KISA convened an APEC workshop following a survey of 21 member economies. Participants discussed guardian consent, child-friendly notices, age verification, deletion rights, targeted advertising, exploitation safeguards and age-appropriate privacy design. Recommendations were planned; workshop views were not a new binding rule.",
+      "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11392",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-PH-PH-V59-HOUSE-HB9765": {
+      "text": "Proposes restricted social media access for ages 13–17, reliable age verification, privacy safeguards, an anti-digital addiction program and deactivation of unauthorized minor accounts. DICT is designated lead implementing agency.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09765.pdf",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-PH-PH-V59-HOUSE-HB9926": {
+      "text": "Proposes limited access for ages 13–17, reliable platform age verification, personal data safeguards, anti-digital-addiction education and automatic detection, removal or deactivation of unauthorized minor accounts. DICT would implement.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09926.pdf",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-PH-PH-V59-HOUSE-HB9907": {
+      "text": "Proposes cybercrime offences involving malicious AI-enabled identity theft, fraud and forgery, specified protected uses, mandatory disclosure for AI-generated or altered identifiable-person audio, video and images, criminal fines of PHP500,000–5 million for designated offenses, and corporate-officer liability.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09907.pdf",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-PH-PH-V59-HOUSE-HB9959": {
+      "text": "Proposes a Philippine AI Ethics Advisory Board under the President comprising 21 members, a national ethics framework within one year of effectivity and thematic working groups including AI and human rights, democratic governance and education. Advisory design; no enacted obligations.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09959.pdf",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-PH-PH-V59-HOUSE-HB9967": {
+      "text": "Proposes prohibiting social media accounts for children below 15, requiring accessible platforms to implement age assurance including privacy-preserving or anonymous methods, and directing DICT to conduct periodic compliance assessments.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09967.pdf",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-PH-PH-V59-HOUSE-HB9971": {
+      "text": "Proposes prohibition of independent accounts under 13, privacy-respecting age assurance, suspension or removal of suspected underage accounts and default adolescent safeguards limiting unsolicited stranger contact, profiling, addictive design and livestreaming without parental consent. Schools and shared family devices receive stated exceptions.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09971.pdf",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-AE-MOI-20260806-ALZAROUNI-GAME-SAFETY": {
+      "text": "At a Ministry of Interior–Rabdan Academy hackathon, Al Zarouni highlighted online games as major social spaces for young people and the need for practical safety solutions. Preliminary research from 70 responses identified moderation, reporting and early targeting concerns. Student AI concepts were prototypes, not new requirements.",
+      "source": "https://ra.ac.ae/ar/media/news/rabdan-academy-hosts-gaming-for-good-online-safety-hackathon",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-LA-LA-MTC-20260508-V59-SOCIAL-MEDIA-BEHAVIOR-RESEARCH": {
+      "text": "A signed May 8 notice, published May 13, sought equipment for research and analysis of online social-media-use behavior in Laos, with bids due June 15. This was a procurement invitation, not a contract award, deployed system or new platform duty.",
+      "source": "https://mtc.gov.la/index.php?id=2137&r=site%2Fdetail",
+      "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P59-LA-LA-NA-20261210-V59-SONEXAY-YOUTH-ONLINE-SAFETY": {
+      "text": "At a seminar for Lao and Singaporean young legislators, Assembly President Sonexay cited revised cybercrime, science and technology, and electronic-transactions legislation as supporting citizens’ rights and a safe online environment. He discussed youth AI and IT skills; no additional platform-specific obligation was announced.",
+      "source": "https://na.gov.la/%e0%ba%aa%e0%ba%b3%e0%ba%a1%e0%ba%b0%e0%ba%99%e0%ba%b2%e0%ba%aa%e0%ba%b0%e0%ba%a1%e0%ba%b2%e0%ba%8a%e0%ba%b4%e0%ba%81%e0%ba%a5%e0%ba%b1%e0%ba%94%e0%ba%96%e0%ba%b0%e0%ba%aa%e0%ba%b0%e0%ba%9e%e0%ba%b2/",
+      "basis": "Original official body reviewed; historical event, not a new alert"
     }
   },
   "links": {
@@ -85729,6 +87555,60 @@
     ],
     "PL-SEJM-15447-A": [
       "PL-SEJM-15447-Q"
+    ],
+    "P59-IN-LS-18-4-UNSTARRED-3071": [
+      "P59-IN-LS-18-4-UNSTARRED-3071-Q"
+    ],
+    "P59-IN-LS-18-8-UNSTARRED-1627": [
+      "P59-IN-LS-18-8-UNSTARRED-1627-Q"
+    ],
+    "P59-IN-LS-18-8-STARRED-50": [
+      "P59-IN-LS-18-8-STARRED-50-Q"
+    ],
+    "P59-IN-LS-18-6-UNSTARRED-2907": [
+      "P59-IN-LS-18-6-UNSTARRED-2907-Q"
+    ],
+    "P59-IN-LS-18-6-UNSTARRED-2740": [
+      "P59-IN-LS-18-6-UNSTARRED-2740-Q"
+    ],
+    "SG-P59-MDDI-20260212-Q40-A": [
+      "SG-P59-MDDI-20260212-Q40-Q"
+    ],
+    "SG-P59-MDDI-20250205-Q7160-A": [
+      "SG-P59-MDDI-20250205-Q7160-Q"
+    ],
+    "P59-GB-1901307": [
+      "P59-GB-1901307-Q"
+    ],
+    "P59-GB-1962788": [
+      "P59-GB-1962788-Q"
+    ],
+    "P59-GB-1893403": [
+      "P59-GB-1893403-Q"
+    ],
+    "P59-GB-1878997": [
+      "P59-GB-1878997-Q"
+    ],
+    "P59-GB-1877463": [
+      "P59-GB-1877463-Q"
+    ],
+    "P59-GB-1902047": [
+      "P59-GB-1902047-Q"
+    ],
+    "P59-GB-1846907": [
+      "P59-GB-1846907-Q"
+    ],
+    "P59-GB-1844667": [
+      "P59-GB-1844667-Q"
+    ],
+    "P59-GB-1880230": [
+      "P59-GB-1880230-Q"
+    ],
+    "P59-EU-E-000283-2025": [
+      "P59-EU-E-000283-2025-Q"
+    ],
+    "P59-JP-JP-V59-DIET-121714889X01520250520-18-19": [
+      "P59-JP-JP-V59-DIET-121714889X01520250520-18-19-Q"
     ]
   }
 }
