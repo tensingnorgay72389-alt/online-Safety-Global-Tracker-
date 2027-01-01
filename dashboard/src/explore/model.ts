@@ -21,6 +21,10 @@ const independentRegulatorTestimony = new Set([
   'P46-CA-bfa3130a7e0e35f0-A',
   'P46-CA-11d2cbf3c47eae60-A',
   'P46-CA-d1a7cb639e95961f-A',
+  'P46-BR-3cd8a78089966f23-A',
+  'P46-BR-72193b5c42fe0424-A',
+  'P46-BR-96752a9c85394249-A',
+  'P46-BR-6da76eee22b45724-A',
 ])
 for (const id of independentRegulatorTestimony) delete verifiedGovernmentLinks[id]
 
