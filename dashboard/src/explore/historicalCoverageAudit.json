@@ -1,9 +1,9 @@
 {
   "asOf": "2027-01-02",
-  "privateTypedRecords": 6474,
-  "qualityReviews": 244,
+  "privateTypedRecords": 6482,
+  "qualityReviews": 257,
   "legacyOriginalSourceGaps": 43,
-  "publicDevelopmentsAtSnapshot": 6912,
+  "publicDevelopmentsAtSnapshot": 6945,
   "markets": [
     {
       "market": "AE",
@@ -15,7 +15,7 @@
       "market": "AU",
       "privateTypedRecords": 59,
       "legacyOriginalSourceGaps": 22,
-      "publicDevelopmentsAtSnapshot": 279
+      "publicDevelopmentsAtSnapshot": 293
     },
     {
       "market": "BR",
@@ -87,7 +87,7 @@
       "market": "MY",
       "privateTypedRecords": 521,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 564
+      "publicDevelopmentsAtSnapshot": 567
     },
     {
       "market": "NP",
@@ -97,9 +97,9 @@
     },
     {
       "market": "PH",
-      "privateTypedRecords": 63,
+      "privateTypedRecords": 67,
       "legacyOriginalSourceGaps": 4,
-      "publicDevelopmentsAtSnapshot": 195
+      "publicDevelopmentsAtSnapshot": 199
     },
     {
       "market": "PK",
@@ -109,9 +109,9 @@
     },
     {
       "market": "SA",
-      "privateTypedRecords": 7,
+      "privateTypedRecords": 11,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 44
+      "publicDevelopmentsAtSnapshot": 45
     },
     {
       "market": "SG",
@@ -129,7 +129,7 @@
       "market": "TR",
       "privateTypedRecords": 216,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 153
+      "publicDevelopmentsAtSnapshot": 164
     },
     {
       "market": "US",
@@ -171,6 +171,27 @@
       "selectedVerbatimBodies": 0,
       "exampleSource": "https://digital.parliament.gov.np/baithak",
       "note": "2026 monthly native catalogue; one April committee route unavailable. 2025 year filters surfaced zero records, not proof of no sittings. Selected meeting pages supply attendance, video or agenda metadata, not verbatim transcripts."
+    },
+    "australia": {
+      "flaggedHousePairsMatched": 12,
+      "flaggedHousePairs": 12,
+      "finalRenderings": 3,
+      "proofRenderings": 9,
+      "senateOriginalGaps": 6,
+      "foiOriginalGaps": 4,
+      "houseCanonicalOriginalGaps": 12,
+      "exampleSource": "https://live.reps.gov.au/docs/sources",
+      "note": "HouseDocs is an official Department of the House of Representatives service reformatting Parliament’s ParlInfo material. The authoritative canonical originals remain unavailable; 12 rendered-source hashes added, without clearing original-body flags."
+    },
+    "saudiArabia": {
+      "nativeCataloguePages": 20,
+      "nativeCataloguePagesRetrieved": 20,
+      "uniqueCatalogueReferences": 240,
+      "identifiedSittingReports": 52,
+      "sittingReportsRetrieved": 52,
+      "exampleSource": "https://www.shura.gov.sa/wps/wcm/connect/shuraarabic/internet/News/",
+      "note": "These are official sitting summaries, not verbatim minutes or all meetings. Internal rules Articles 19–20 give members access to minutes; Article 26 makes committee meetings nonpublic."
     }
-  }
+  },
+  "legacyMissingSourceHashes": 31
 }
