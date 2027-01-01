@@ -788,6 +788,13 @@ export function acceptsActor(a: Actor, f: Filters) {
         .includes(f.person.toLowerCase()))
   )
 }
+// Exact source corrections to existing base/archive events, after profile linking.
+for (const e of events) {
+  if (["21fe12ee58dd70a99f20858837a89333"].includes(e.id)) {
+    const correction = (reviewedCorrections50 as Record<string, {event_fields: Record<string, unknown>}>)[e.id]
+    if (correction) Object.assign(e, correction.event_fields)
+  }
+}
 export const byID = new Map(events.map((e) => [e.id, e]))
 export function related(e: Item) {
   return events.filter((x) => x.target === e.id || x.id === e.target || verifiedGovernmentLinks[x.id]?.includes(e.id) || verifiedGovernmentLinks[e.id]?.includes(x.id))

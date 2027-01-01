@@ -832,5 +832,273 @@
       "source": "https://live.reps.gov.au/docs/hansard/2026-07-01?from=list#hs-house-32",
       "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard proof; canonical original not retrieved"
     }
+  },
+  "21fe12ee58dd70a99f20858837a89333": {
+    "event_fields": {
+      "summary": "Consultation CP1706 proposes extending Online Safety Act illegal-content risk duties to currently uncovered chatbots and public-facing agentic tools under section 216A, with proposed exemptions. It seeks views on service scope and safeguards, including suicide and self-harm and sexual abuse material. Proposed, not binding.",
+      "source": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
+      "url": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
+      "citations": [
+        "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
+        "https://www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content"
+      ],
+      "span": "CP1706 consultation document, sections 3–4, ministerial foreword",
+      "sectors": [
+        "AI companions",
+        "General / other"
+      ],
+      "origin": "Historical review · official consultation document",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Consultation CP1706 proposes extending Online Safety Act illegal-content risk duties to currently uncovered chatbots and public-facing agentic tools under section 216A, with proposed exemptions. It seeks views on service scope and safeguards, including suicide and self-harm and sexual abuse material. Proposed, not binding.",
+      "source": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
+      "basis": "Actual official consultation original HTML; enrich existing consultation ID"
+    }
+  },
+  "V24-PH-PH-House-2026-02-10-OSAEC-SUAN-Q": {
+    "event_fields": {
+      "source": "https://www.youtube.com/watch?v=yv6LIwym_z4&t=725s",
+      "url": "https://www.youtube.com/watch?v=yv6LIwym_z4&t=725s",
+      "citations": [
+        "https://www.youtube.com/watch?v=yv6LIwym_z4&t=725s",
+        "https://congress.gov.ph/media/press-releases/9617"
+      ],
+      "origin": "Historical review · official publisher audiovisual source, timestamped auto-captions; not certified written transcript",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Urged stronger penalties against perpetrators, accountability of online platforms, and preventive measures against OSAEC/CSAEM in the hearing considering HBs809, 2319, 5494.",
+      "source": "https://www.youtube.com/watch?v=yv6LIwym_z4&t=725s",
+      "basis": "Source-reviewed historical correction"
+    }
+  },
+  "V24-PH-PH-House-2026-02-10-OSAEC-SUANSING-Q": {
+    "event_fields": {
+      "source": "https://www.youtube.com/watch?v=yv6LIwym_z4&t=876s",
+      "url": "https://www.youtube.com/watch?v=yv6LIwym_z4&t=876s",
+      "citations": [
+        "https://www.youtube.com/watch?v=yv6LIwym_z4&t=876s",
+        "https://congress.gov.ph/media/press-releases/9617"
+      ],
+      "origin": "Historical review · official publisher audiovisual source, timestamped auto-captions; not certified written transcript",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Explained HB2319 would require prompt removal, disabling or blocking of social platform accounts distributing child sexual abuse/exploitation materials.",
+      "source": "https://www.youtube.com/watch?v=yv6LIwym_z4&t=876s",
+      "basis": "Source-reviewed historical correction"
+    }
+  },
+  "V24-PH-PH-Senate-2026-04-14-ROBLOX-DESIDERIO-A": {
+    "event_fields": {
+      "source": "https://www.youtube.com/watch?v=tTHSLy0DvQo&t=410s",
+      "url": "https://www.youtube.com/watch?v=tTHSLy0DvQo&t=410s",
+      "citations": [
+        "https://www.youtube.com/watch?v=tTHSLy0DvQo&t=410s",
+        "https://mb.com.ph/2026/04/14/senators-told-roblox-being-used-to-groom-exploit-pinoy-kids"
+      ],
+      "origin": "Historical review · official publisher audiovisual source, timestamped auto-captions; not certified written transcript",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Reported to the inquiry that minors faced online grooming and harmful extremist content and that cross-border actors complicated enforcement. Described ongoing police monitoring of gaming apps.",
+      "source": "https://www.youtube.com/watch?v=tTHSLy0DvQo&t=410s",
+      "basis": "Source-reviewed historical correction"
+    }
+  },
+  "V24-PH-PH-Senate-2026-09-10-FINANCE-REMULLA-A": {
+    "event_fields": {
+      "source": "https://www.youtube.com/watch?v=cqBHdRknjtE&t=2380s",
+      "url": "https://www.youtube.com/watch?v=cqBHdRknjtE&t=2380s",
+      "citations": [
+        "https://www.youtube.com/watch?v=cqBHdRknjtE&t=2380s",
+        "https://www.pna.gov.ph/articles/1283771"
+      ],
+      "origin": "Historical review · official publisher audiovisual source, timestamped auto-captions; not certified written transcript",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Reported that DILG had held talks with Roblox developers and asked the NTC to help restrict children's access to online games with chat functions presenting harmful exposure risks.",
+      "source": "https://www.youtube.com/watch?v=cqBHdRknjtE&t=2380s",
+      "basis": "Source-reviewed historical correction"
+    }
+  },
+  "V24-PH-PH-Senate-2026-04-14-ROBLOX-HONTIVEROS-Q": {
+    "event_fields": {
+      "source": "https://www.youtube.com/watch?v=tTHSLy0DvQo&t=74s",
+      "url": "https://www.youtube.com/watch?v=tTHSLy0DvQo&t=74s",
+      "citations": [
+        "https://www.youtube.com/watch?v=tTHSLy0DvQo&t=74s",
+        "https://www.linkedin.com/posts/dictgovph_dict-cicc-ntc-activity-7450718215598448640-GxE0"
+      ],
+      "origin": "Historical review · official publisher audiovisual source, timestamped auto-captions; not certified written transcript",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Highlighted the evolution of gaming platforms into social environments and children's vulnerability in them; chaired inquiry into stronger digital child safeguards.",
+      "source": "https://www.youtube.com/watch?v=tTHSLy0DvQo&t=74s",
+      "basis": "Source-reviewed historical correction"
+    }
+  },
+  "V24-PH-PH-Senate-2026-04-14-ROBLOX-IMEE-Q": {
+    "event_fields": {
+      "source": "https://www.youtube.com/watch?v=tTHSLy0DvQo&t=1459s",
+      "url": "https://www.youtube.com/watch?v=tTHSLy0DvQo&t=1459s",
+      "citations": [
+        "https://www.youtube.com/watch?v=tTHSLy0DvQo&t=1459s",
+        "https://www.linkedin.com/posts/dictgovph_dict-cicc-ntc-activity-7450718215598448640-GxE0"
+      ],
+      "origin": "Historical review · official publisher audiovisual source, timestamped auto-captions; not certified written transcript",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Focused on developing key performance indicators to improve regulatory compliance and public-sector partnership for safer digital services.",
+      "source": "https://www.youtube.com/watch?v=tTHSLy0DvQo&t=1459s",
+      "basis": "Source-reviewed historical correction"
+    }
+  },
+  "V24-PH-PH-Senate-2026-04-14-ROBLOX-PARAISO-A": {
+    "event_fields": {
+      "source": "https://www.youtube.com/watch?v=tTHSLy0DvQo&t=2829s",
+      "url": "https://www.youtube.com/watch?v=tTHSLy0DvQo&t=2829s",
+      "citations": [
+        "https://www.youtube.com/watch?v=tTHSLy0DvQo&t=2829s",
+        "https://www.untvnews.com/news/roblox-faces-potential-ban-in-ph-over-its-commitment-to-child-safety-concerns"
+      ],
+      "summary": "Paraiso said a proposed Roblox ban was suspended conditionally on fulfillment of safety commitments. He described designated 24/7 reporting contacts and potential warning or blocking measures; agency officials identified local representation and national-ID integration as possible KPIs. Roblox had not confirmed a local office in the hearing.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · official publisher audiovisual source, timestamped auto-captions; not certified written transcript"
+    },
+    "politics": {
+      "text": "Paraiso said a proposed Roblox ban was suspended conditionally on fulfillment of safety commitments. He described designated 24/7 reporting contacts and potential warning or blocking measures; agency officials identified local representation and national-ID integration as possible KPIs. Roblox had not confirmed a local office in the hearing.",
+      "source": "https://www.youtube.com/watch?v=tTHSLy0DvQo&t=2829s",
+      "basis": "Source-reviewed historical correction"
+    }
+  },
+  "AU-CHAN-20250728-CHANEY": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2025-07-28?from=list#hs-house-7",
+      "url": "https://live.reps.gov.au/docs/hansard/2025-07-28?from=list#hs-house-7",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2025-07-28?from=list#hs-house-7",
+        "https://www.openaustralia.org.au/debates?id=2025-07-28.7.1",
+        "https://www.openaustralia.org.au/debates/?id=2025-07-28.7.1",
+        "https://assets.nationbuilder.com/katechaney/pages/5532/attachments/original/1754447023/AI_Bill.pdf?1754447023",
+        "https://assets.nationbuilder.com/katechaney/pages/6176/attachments/original/1785823744/250728-Kate-Chaney-MP-AI-tools-Criminal-Code-Media-Statement.pdf?1785823744"
+      ],
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved",
+      "span": "hs-house-7; exact same speech; previous mirror retained",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Chaney introduced targeted criminal restrictions on AI tools designed to generate child abuse material. She called for wider prevention and education, greater technology-company responsibility for detection, and safety by design supported by a digital duty of care.",
+      "source": "https://live.reps.gov.au/docs/hansard/2025-07-28?from=list#hs-house-7",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved"
+    }
+  },
+  "AU-CHAN-20250728-STEGGALL": {
+    "event_fields": {
+      "source": "https://live.reps.gov.au/docs/hansard/2025-07-28?from=list#hs-house-8",
+      "url": "https://live.reps.gov.au/docs/hansard/2025-07-28?from=list#hs-house-8",
+      "citations": [
+        "https://live.reps.gov.au/docs/hansard/2025-07-28?from=list#hs-house-8",
+        "https://www.openaustralia.org.au/debates?id=2025-07-28.8.1",
+        "https://www.openaustralia.org.au/debates/?id=2025-07-28.8.1",
+        "https://assets.nationbuilder.com/katechaney/pages/5532/attachments/original/1754447023/AI_Bill.pdf?1754447023",
+        "https://assets.nationbuilder.com/katechaney/pages/6176/attachments/original/1785823744/250728-Kate-Chaney-MP-AI-tools-Criminal-Code-Media-Statement.pdf?1785823744"
+      ],
+      "origin": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved",
+      "span": "hs-house-8; exact same speech; previous mirror retained",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Steggall seconded Chaney’s bill and urged prompt government action. She backed specific criminal restrictions on abusive AI tools and purposeful development data, arguing that the existing child exploitation framework needed to keep pace with emerging technologies.",
+      "source": "https://live.reps.gov.au/docs/hansard/2025-07-28?from=list#hs-house-8",
+      "basis": "Historical review · official HouseDocs Department of House of Representatives rendering of ParlInfo Hansard final; canonical original not retrieved"
+    }
+  },
+  "ID-TUNAS-20260914-EVALUATION": {
+    "event_fields": {
+      "summary": "Komdigi reported 42 formal classifications: 14 high-risk (including Sola Mahjong, NIKKE, Age of Empires Mobile, Valorant and TFT Mobile) and 28 low-risk. Eight verified high-risk assessments, including Ludo World and Crossfire: Legends, awaited decisions. Roblox strengthened safeguards for approximately 23 million under-16 accounts.",
+      "citations": [
+        "https://infopublik.id/kategori/siaran-pers/989065/index.html",
+        "https://sumbarprov.go.id/home/news/24141-evaluasi-6-bulan-pp-tunas-28-juta-anak-terlindungi-kepatuhan-platform-meningkat",
+        "https://diskominfos.baliprov.go.id/evaluasi-6-bulan-pp-tunas-28-juta-anak-terlindungi-kepatuhan-platform-meningkat",
+        "https://balmonsemarang.postel.go.id/index.php/blog/artikel/komdigi-tetapkan-22-platform-digital-berisiko-tinggi-bagi-anak"
+      ],
+      "origin": "Historical review · official provincial government republication of ministry release; classification status, not additional enforcement",
+      "historical_not_new": true,
+      "alert": false,
+      "span": "252 self-assessments from 94 operators, 60 verified, 42 formal and 18 pending (8 high-risk, 10 low-risk); December 31 self-assessment deadline remained. Official provincial republication preserves precise classification distinction.",
+      "source": "https://sumbarprov.go.id/home/news/24141-evaluasi-6-bulan-pp-tunas-28-juta-anak-terlindungi-kepatuhan-platform-meningkat",
+      "url": "https://sumbarprov.go.id/home/news/24141-evaluasi-6-bulan-pp-tunas-28-juta-anak-terlindungi-kepatuhan-platform-meningkat"
+    },
+    "politics": {
+      "text": "Komdigi reported 42 formal classifications: 14 high-risk (including Sola Mahjong, NIKKE, Age of Empires Mobile, Valorant and TFT Mobile) and 28 low-risk. Eight verified high-risk assessments, including Ludo World and Crossfire: Legends, awaited decisions. Roblox strengthened safeguards for approximately 23 million under-16 accounts.",
+      "source": "https://sumbarprov.go.id/home/news/24141-evaluasi-6-bulan-pp-tunas-28-juta-anak-terlindungi-kepatuhan-platform-meningkat",
+      "basis": "Official ministry release republication; 14 formal high-risk, 8 pending as of September 14"
+    }
+  },
+  "P54-MX-f84d7b72a0875c0b-S": {
+    "event_fields": {
+      "date": "2026-10-20",
+      "citations": [
+        "https://canaldelcongreso.gob.mx/noticias/10328",
+        "https://www.gob.mx/sipinna/articulos/posicionamiento-institucional-sobre-la-reforma-en-materia-de-reclutamiento-aprobada-por-la-camara-de-diputados?idiom=es"
+      ],
+      "span": "Underlying parliamentary vote 2026-10-20 per official SIPINNA statement; broadcaster narrative published 2026-10-21. Historical correction.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Approved by 419 votes a proposed anti-trafficking law amendment criminalizing recruitment into criminal organizations through electronic or other means. All child recruitment would be treated as forced recruitment. The proposal targets recruiters rather than establishing new direct platform obligations.",
+      "source": "https://canaldelcongreso.gob.mx/noticias/10328",
+      "basis": "Original parliamentary broadcaster narrative; occurrence date corroborated by official SIPINNA statement"
+    }
+  },
+  "P54-MX-2ff263571527eaff-S": {
+    "event_fields": {
+      "date": "2026-10-20",
+      "citations": [
+        "https://canaldelcongreso.gob.mx/noticias/10328",
+        "https://www.gob.mx/sipinna/articulos/posicionamiento-institucional-sobre-la-reforma-en-materia-de-reclutamiento-aprobada-por-la-camara-de-diputados?idiom=es"
+      ],
+      "span": "Underlying parliamentary vote 2026-10-20 per official SIPINNA statement; broadcaster narrative published 2026-10-21. Historical correction.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Supported the anti-trafficking amendment’s ex officio prosecution and victim assistance provisions, warning that criminal groups use deceptive job offers and social networks to recruit young people.",
+      "source": "https://canaldelcongreso.gob.mx/noticias/10328",
+      "basis": "Original parliamentary broadcaster narrative; occurrence date corroborated by official SIPINNA statement"
+    }
+  },
+  "P54-MX-3824f349f62cd84c-S": {
+    "event_fields": {
+      "date": "2026-03-04",
+      "citations": [
+        "https://canaldelcongreso.gob.mx/noticias/10028",
+        "https://www.gob.mx/sipinna/articulos/posicionamiento-institucional-sobre-la-reforma-en-materia-de-reclutamiento-aprobada-por-la-camara-de-diputados?idiom=es"
+      ],
+      "span": "Underlying parliamentary vote 2026-03-04 per official SIPINNA statement; broadcaster narrative published 2026-03-05. Historical correction.",
+      "historical_not_new": true,
+      "alert": false
+    },
+    "politics": {
+      "text": "Supported stronger sanctions against child corruption and criminal recruitment, highlighting the mismatch between criminal use of social networks and digital platforms and outdated legislation. Said reform should address wider structural factors.",
+      "source": "https://canaldelcongreso.gob.mx/noticias/10028",
+      "basis": "Original parliamentary broadcaster narrative; occurrence date corroborated by official SIPINNA statement"
+    }
   }
 }
