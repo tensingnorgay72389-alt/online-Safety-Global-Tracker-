@@ -2,7 +2,7 @@
   "asOf": "2027-01-02",
   "jurisdictions": 74,
   "withClassified": 74,
-  "named": 2474,
+  "named": 2524,
   "classified": 689,
   "multiActorPropositions": 167,
   "rows": [
@@ -15,21 +15,21 @@
     },
     {
       "market": "AU",
-      "named": 108,
+      "named": 119,
       "classified": 66,
       "propositions": 79,
       "multiActorPropositions": 7
     },
     {
       "market": "BR",
-      "named": 134,
+      "named": 137,
       "classified": 36,
       "propositions": 30,
       "multiActorPropositions": 11
     },
     {
       "market": "CA",
-      "named": 150,
+      "named": 152,
       "classified": 22,
       "propositions": 23,
       "multiActorPropositions": 6
@@ -57,28 +57,28 @@
     },
     {
       "market": "IN",
-      "named": 197,
+      "named": 199,
       "classified": 13,
       "propositions": 12,
       "multiActorPropositions": 5
     },
     {
       "market": "JP",
-      "named": 146,
+      "named": 151,
       "classified": 28,
       "propositions": 28,
       "multiActorPropositions": 7
     },
     {
       "market": "KH",
-      "named": 25,
+      "named": 26,
       "classified": 21,
       "propositions": 31,
       "multiActorPropositions": 2
     },
     {
       "market": "KR",
-      "named": 124,
+      "named": 126,
       "classified": 23,
       "propositions": 26,
       "multiActorPropositions": 6
@@ -92,7 +92,7 @@
     },
     {
       "market": "MX",
-      "named": 41,
+      "named": 49,
       "classified": 26,
       "propositions": 26,
       "multiActorPropositions": 3
@@ -106,14 +106,14 @@
     },
     {
       "market": "NP",
-      "named": 58,
+      "named": 60,
       "classified": 46,
       "propositions": 31,
       "multiActorPropositions": 15
     },
     {
       "market": "PH",
-      "named": 100,
+      "named": 105,
       "classified": 39,
       "propositions": 55,
       "multiActorPropositions": 11
@@ -400,7 +400,7 @@
     },
     {
       "market": "US-NY",
-      "named": 8,
+      "named": 9,
       "classified": 6,
       "propositions": 6,
       "multiActorPropositions": 2
@@ -519,7 +519,7 @@
     },
     {
       "market": "VN",
-      "named": 62,
+      "named": 70,
       "classified": 30,
       "propositions": 24,
       "multiActorPropositions": 4

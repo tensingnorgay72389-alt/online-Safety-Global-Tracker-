@@ -1,33 +1,33 @@
 {
   "asOf": "2027-01-02",
-  "privateTypedRecords": 6482,
-  "qualityReviews": 257,
+  "privateTypedRecords": 6576,
+  "qualityReviews": 258,
   "legacyOriginalSourceGaps": 43,
-  "publicDevelopmentsAtSnapshot": 6945,
+  "publicDevelopmentsAtSnapshot": 7079,
   "markets": [
     {
       "market": "AE",
       "privateTypedRecords": 17,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 84
+      "publicDevelopmentsAtSnapshot": 85
     },
     {
       "market": "AU",
-      "privateTypedRecords": 59,
+      "privateTypedRecords": 95,
       "legacyOriginalSourceGaps": 22,
-      "publicDevelopmentsAtSnapshot": 293
+      "publicDevelopmentsAtSnapshot": 340
     },
     {
       "market": "BR",
-      "privateTypedRecords": 237,
+      "privateTypedRecords": 243,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 272
+      "publicDevelopmentsAtSnapshot": 278
     },
     {
       "market": "CA",
-      "privateTypedRecords": 232,
+      "privateTypedRecords": 236,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 404
+      "publicDevelopmentsAtSnapshot": 408
     },
     {
       "market": "EU",
@@ -39,7 +39,7 @@
       "market": "GB",
       "privateTypedRecords": 2561,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 1200
+      "publicDevelopmentsAtSnapshot": 1201
     },
     {
       "market": "ID",
@@ -49,27 +49,27 @@
     },
     {
       "market": "IN",
-      "privateTypedRecords": 520,
+      "privateTypedRecords": 523,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 432
+      "publicDevelopmentsAtSnapshot": 438
     },
     {
       "market": "JP",
-      "privateTypedRecords": 387,
+      "privateTypedRecords": 392,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 403
+      "publicDevelopmentsAtSnapshot": 412
     },
     {
       "market": "KH",
-      "privateTypedRecords": 5,
+      "privateTypedRecords": 6,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 61
+      "publicDevelopmentsAtSnapshot": 62
     },
     {
       "market": "KR",
-      "privateTypedRecords": 283,
+      "privateTypedRecords": 284,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 334
+      "publicDevelopmentsAtSnapshot": 336
     },
     {
       "market": "LA",
@@ -79,9 +79,9 @@
     },
     {
       "market": "MX",
-      "privateTypedRecords": 12,
+      "privateTypedRecords": 26,
       "legacyOriginalSourceGaps": 9,
-      "publicDevelopmentsAtSnapshot": 78
+      "publicDevelopmentsAtSnapshot": 92
     },
     {
       "market": "MY",
@@ -91,21 +91,21 @@
     },
     {
       "market": "NP",
-      "privateTypedRecords": 9,
+      "privateTypedRecords": 14,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 115
+      "publicDevelopmentsAtSnapshot": 120
     },
     {
       "market": "PH",
-      "privateTypedRecords": 67,
+      "privateTypedRecords": 72,
       "legacyOriginalSourceGaps": 4,
-      "publicDevelopmentsAtSnapshot": 199
+      "publicDevelopmentsAtSnapshot": 204
     },
     {
       "market": "PK",
-      "privateTypedRecords": 65,
+      "privateTypedRecords": 66,
       "legacyOriginalSourceGaps": 3,
-      "publicDevelopmentsAtSnapshot": 128
+      "publicDevelopmentsAtSnapshot": 129
     },
     {
       "market": "SA",
@@ -135,13 +135,13 @@
       "market": "US",
       "privateTypedRecords": 14,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 165
+      "publicDevelopmentsAtSnapshot": 166
     },
     {
       "market": "VN",
-      "privateTypedRecords": 79,
+      "privateTypedRecords": 92,
       "legacyOriginalSourceGaps": 0,
-      "publicDevelopmentsAtSnapshot": 176
+      "publicDevelopmentsAtSnapshot": 189
     }
   ],
   "boundedSources": {
@@ -181,7 +181,17 @@
       "foiOriginalGaps": 4,
       "houseCanonicalOriginalGaps": 12,
       "exampleSource": "https://live.reps.gov.au/docs/sources",
-      "note": "HouseDocs is an official Department of the House of Representatives service reformatting Parliament’s ParlInfo material. The authoritative canonical originals remain unavailable; 12 rendered-source hashes added, without clearing original-body flags."
+      "note": "HouseDocs is an official Department of the House of Representatives service reformatting Parliament’s ParlInfo material. The authoritative canonical originals remain unavailable; 12 rendered-source hashes added, without clearing original-body flags.",
+      "catalog48Retrieved": 98,
+      "catalog48Total": 98,
+      "catalog47Early2025Retrieved": 10,
+      "catalog47Early2025Total": 10,
+      "allDailyBodies": 108,
+      "allFinalDays": 64,
+      "allProofDays": 44,
+      "parsedSpeechUnits": 23061,
+      "catalogSource": "https://live.reps.gov.au/docs/hansard",
+      "catalogNote": "All 108 identified 2025–2026 House sitting-date renderings in these two catalogs retrieved and searchable. The 23,061 speech units include the House and Federation Chamber. This is not certification of complete relevant semantic recall, Senate, committee or written-answer coverage."
     },
     "saudiArabia": {
       "nativeCataloguePages": 20,
