@@ -79313,6 +79313,2013 @@
       "origin": "Historical review · exact official original body",
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "LA-NIC-20250123-CHAIR-ONLINE-SAFETY",
+      "market": "LA",
+      "date": "2025-01-23",
+      "title": "Laos internet committee chair directs online safety coordination",
+      "summary": "Deputy Prime Minister Vilay Lakhamfong directed stronger provider coordination, online monitoring, review of legal instruments and action on online fraud, misinformation, personal data leaks, pornographic websites and games or gambling. This was a committee direction, not a new law or platform ban.",
+      "kind": "Statement",
+      "stage": "Government direction",
+      "topic": "Online safety",
+      "issue": "Online safety",
+      "sectors": [
+        "Video games",
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://mtc.gov.la/index.php?id=1743&r=site%2Fdetail",
+      "source": "https://mtc.gov.la/index.php?id=1743&r=site%2Fdetail",
+      "speaker": "Vilay Lakhamfong (ວິໄລ ຫຼ້າຄຳຟອງ)",
+      "role": "Deputy Prime Minister and Minister of Public Security, National Internet Committee Chair",
+      "venue": "National Internet Committee annual meeting",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://mtc.gov.la/index.php?id=1743&r=site%2Fdetail"
+      ],
+      "office": "National Internet Committee annual meeting",
+      "instrument": "",
+      "priority": false,
+      "origin": "Historical review · exact official original body"
+    },
+    {
+      "id": "VN-DECISION-2422-2026-AI-LITERACY@2026-08-18",
+      "market": "VN",
+      "date": "2026-08-18",
+      "title": "Vietnam issues AI education framework for school pupils",
+      "summary": "Decision 2422 establishes school AI learning competencies, including human-centered thinking, ethics, information verification and privacy. Primary pupils should use simple, age-appropriate tools under guidance and supervision as needed. It does not impose direct provider obligations.",
+      "kind": "Guidance",
+      "stage": "Signed ministerial education framework",
+      "topic": "AI education and child safety",
+      "issue": "AI education and child safety",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://xaydungchinhsach.chinhphu.vn/quyet-dinh-so-2422-qd-bgddt-ve-khung-noi-dung-giao-duc-tri-tue-nhan-tao-ai-cho-hoc-sinh-pho-thong-119260820163256297.htm",
+      "source": "https://xaydungchinhsach.chinhphu.vn/quyet-dinh-so-2422-qd-bgddt-ve-khung-noi-dung-giao-duc-tri-tue-nhan-tao-ai-cho-hoc-sinh-pho-thong-119260820163256297.htm",
+      "speaker": "Phạm Ngọc Thưởng",
+      "role": "Permanent Deputy Minister of Education and Training",
+      "venue": "Ministry of Education and Training",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://xaydungchinhsach.chinhphu.vn/quyet-dinh-so-2422-qd-bgddt-ve-khung-noi-dung-giao-duc-tri-tue-nhan-tao-ai-cho-hoc-sinh-pho-thong-119260820163256297.htm",
+        "https://thphuocvinhan.hcm.edu.vn/tai/tPmFZxDdBh7Rb16iK-7p61zuF-vOugFYkzKONnBhIk5B3tSBnCjfeEvEa4vXWngXhpozoCU4Bk6QXQNXlZX6-cgNlgNj5J2cKpjKmCeIk_cxFOF5XhF6AZGvLZguMu1scOxpnK-zZW1_HWRJUkBSIP1eIbO0BE7X4BN8ov1a2K34KCVz4o_VQzQzDh1NGKNLTDifBs8M/cIYhYL4a80gJiND_Pey02FFCYoY/2422qdbgddtsigned26ab6.pdf",
+        "https://xaydungchinhsach.chinhphu.vn/quyet-dinh-so-2422-qd-bgddt-ve-khung-noi-dung-giao-duc-tri-tue-nhan-tao-ai-cho-hoc-sinh-pho-thong-119260820163256297.htm"
+      ],
+      "office": "Ministry of Education and Training",
+      "instrument": "",
+      "priority": false,
+      "origin": "Historical review · exact official original body"
+    },
+    {
+      "id": "VN-GUIDANCE-5588-2026-SCHOOLS-AI-SAFETY@2026-08-19",
+      "market": "VN",
+      "date": "2026-08-19",
+      "title": "Vietnam directs schools to screen AI tools and report incidents",
+      "summary": "Ministry guidance 5588 calls for schools to screen AI tools for pupil age, educational objectives and terms, supervise use and establish incident receipt, handling and reporting. Schools should not require pupils to use personal accounts or unreviewed tools. These are school-directed measures.",
+      "kind": "Guidance",
+      "stage": "Official government report on Ministry instruction",
+      "topic": "AI education and child safety",
+      "issue": "AI education and child safety",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://xaydungchinhsach.chinhphu.vn/quyet-dinh-so-2422-qd-bgddt-ve-khung-noi-dung-giao-duc-tri-tue-nhan-tao-ai-cho-hoc-sinh-pho-thong-119260820163256297.htm",
+      "source": "https://xaydungchinhsach.chinhphu.vn/quyet-dinh-so-2422-qd-bgddt-ve-khung-noi-dung-giao-duc-tri-tue-nhan-tao-ai-cho-hoc-sinh-pho-thong-119260820163256297.htm",
+      "speaker": "Ministry of Education and Training",
+      "role": "Ministry of Education and Training",
+      "venue": "Government policy portal",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://xaydungchinhsach.chinhphu.vn/quyet-dinh-so-2422-qd-bgddt-ve-khung-noi-dung-giao-duc-tri-tue-nhan-tao-ai-cho-hoc-sinh-pho-thong-119260820163256297.htm",
+        "https://thphuocvinhan.hcm.edu.vn/tai/W-dp_RLILHMTgusF6wz-vUonBJUHb2vSD-Z9Pm1WXRmfMlYm8GhnZ5AYxR2HPl5q7QoKYOKKJtsX7DLKaatKvWExQO1Y4xPD8U9TdiNRO8LZ04DbPLBlzjt6_yyU8PLzYft1zUa6tOW3Xn-B804OehmYGDqYwTG14gK1Tm92yAbOD4wegA5cE_uol5m9xSohFIRMzNlL/ATlnJLcdc5R85daPzzDb0YcwMOvMexTN7WxMrB163YPqEDAZ69UMNmjrhIx6QPnKFMM8XGf8kaPj/2422qdbgddtplkemtheoqd-kh.pdf"
+      ],
+      "office": "Government policy portal",
+      "instrument": "",
+      "priority": false,
+      "origin": "Historical review · official government report, not underlying instrument"
+    },
+    {
+      "id": "VN-HANOI-DECISION-102-2026-AI-AGENTS@2026-07-21",
+      "market": "VN",
+      "date": "2026-07-21",
+      "title": "Hanoi regulates public-sector AI agents and chatbot safeguards",
+      "summary": "Hanoi’s government portal reports Decision 102 requires public-sector AI logs retained for at least 24 months, limited agent permissions, referral to human assistance after two unsuccessful chatbot interactions and restrictions on autonomous administrative decisions. It covers municipal agencies and relevant suppliers, not nationwide consumer services.",
+      "kind": "Policy",
+      "stage": "Municipal decision reported by official government portal",
+      "topic": "AI governance",
+      "issue": "AI governance",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://thanglong.chinhphu.vn/ha-noi-thiet-lap-hanh-lang-phap-ly-cho-ung-dung-ai-trong-quan-ly-103260721184957995.htm",
+      "source": "https://thanglong.chinhphu.vn/ha-noi-thiet-lap-hanh-lang-phap-ly-cho-ung-dung-ai-trong-quan-ly-103260721184957995.htm",
+      "speaker": "Hanoi People’s Committee",
+      "role": "Hanoi People’s Committee",
+      "venue": "Hanoi government portal",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://thanglong.chinhphu.vn/ha-noi-thiet-lap-hanh-lang-phap-ly-cho-ung-dung-ai-trong-quan-ly-103260721184957995.htm",
+        "https://thanglong.chinhphu.vn/ha-noi-khong-de-ai-tu-quyet-dinh-viec-tu-choi-dich-vu-cong-103261031052743051.htm"
+      ],
+      "office": "Hanoi government portal",
+      "instrument": "",
+      "priority": false,
+      "origin": "Historical review · official government report, not underlying instrument"
+    },
+    {
+      "id": "P63-MY-PDP-PCP-3-2025-ADMP",
+      "market": "MY",
+      "date": "2025-03-20",
+      "title": "Malaysia consults on automated decision-making and profiling safeguards",
+      "summary": "The Personal Data Protection Commissioner proposed safeguards for significant solely automated decisions, including information, refusal and human review rights, subject to exceptions. The paper also consults on personal data in AI training and output, risk mitigation and biometric data. Consultation closed May 19, 2025.",
+      "kind": "Consultation",
+      "stage": "Historical consultation closed May 19, 2025",
+      "topic": "Automated decision-making and AI data safeguards",
+      "issue": "AI safety and accountability",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/JPDP-FSB-200325-ADMP-PCP-ENG-TC.pdf",
+      "source": "https://www.pdp.gov.my/wp-content/uploads/2025/08/JPDP-FSB-200325-ADMP-PCP-ENG-TC.pdf",
+      "office": "Personal Data Protection Commissioner",
+      "venue": "Personal Data Protection Commissioner",
+      "role": "Institution",
+      "deadline": "2025-05-19",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://www.pdp.gov.my/wp-content/uploads/2025/08/JPDP-FSB-200325-ADMP-PCP-ENG-TC.pdf"
+      ],
+      "instrument": "",
+      "origin": "Historical review · exact official original body"
+    },
+    {
+      "id": "P63-BR-MJSP-20250416-RATING-CONSULTATION",
+      "market": "BR",
+      "date": "2025-04-16",
+      "title": "Brazil opens consultation to modernize digital age classification",
+      "summary": "MJSP opened consultation until June 15, 2025, to update age-classification procedures and extend coverage to social-network apps and content/video-hosting apps distributed through digital stores. This was the consultation preceding the subsequently adopted ordinance, not an access ban.",
+      "kind": "Consultation",
+      "stage": "Historical consultation opened; closed June 15, 2025",
+      "topic": "Age classification and child safety",
+      "issue": "Age classification and child safety",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-abre-consulta-publica-para-modernizacao-da-classificacao-indicativa",
+      "source": "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-abre-consulta-publica-para-modernizacao-da-classificacao-indicativa",
+      "venue": "MJSP / SEDIGI",
+      "role": "Government institution",
+      "office": "Ministério da Justiça e Segurança Pública (MJSP)",
+      "priority": false,
+      "citations": [
+        "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-abre-consulta-publica-para-modernizacao-da-classificacao-indicativa"
+      ],
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P63-BR-MJSP-20250611-INSTAGRAM-NR16",
+      "market": "BR",
+      "date": "2025-06-11",
+      "title": "Instagram age classification revised from NR14 to NR16 in Brazil",
+      "summary": "MJSP said Despacho 129 revised Instagram’s recommendation from not suitable for under-14s to not suitable for under-16s after review of higher-rated content and algorithmic exposure. The ministry explicitly described the classification as advisory, not an access restriction or censorship.",
+      "kind": "Implementation",
+      "stage": "Advisory age classification revised, ministry report",
+      "topic": "Age classification; recommendation algorithms",
+      "issue": "Age classification; recommendation algorithms",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/classificacao-indicativa-do-instagram-e-revisada-para-nao-recomendada-a-menores-de-16-anos",
+      "source": "https://www.gov.br/mj/pt-br/assuntos/noticias/classificacao-indicativa-do-instagram-e-revisada-para-nao-recomendada-a-menores-de-16-anos",
+      "venue": "MJSP / SEDIGI",
+      "role": "Government institution",
+      "office": "Lílian Cintra de Melo / MJSP",
+      "priority": false,
+      "citations": [
+        "https://www.gov.br/mj/pt-br/assuntos/noticias/classificacao-indicativa-do-instagram-e-revisada-para-nao-recomendada-a-menores-de-16-anos"
+      ],
+      "origin": "Historical review · official government report, not underlying instrument",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P63-BR-MJSP-20251117-PRACTICAL-RATING-GUIDE",
+      "market": "BR",
+      "date": "2025-11-17",
+      "title": "Brazil launches functional age-classification guide for applications and AI",
+      "summary": "The fifth practical classification guide describes age bands for interactive apps and responsive AI, including limited supervised AI at six, controlled educational AI at ten, game challenges at twelve, unverified chat or purchases at fourteen, algorithmic feeds and generative AI at sixteen, and loot boxes at eighteen.",
+      "kind": "Guidance",
+      "stage": "Classification criteria guide launched",
+      "topic": "Functional age rating and game design",
+      "issue": "Functional age rating and game design",
+      "sectors": [
+        "Video games",
+        "Social media",
+        "General / other",
+        "General / other"
+      ],
+      "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-lanca-nova-edicao-do-guia-pratico-de-classificacao-indicativa",
+      "source": "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-lanca-nova-edicao-do-guia-pratico-de-classificacao-indicativa",
+      "venue": "MJSP / SEDIGI",
+      "role": "Government institution",
+      "office": "MJSP / Sedigi",
+      "priority": false,
+      "citations": [
+        "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-lanca-nova-edicao-do-guia-pratico-de-classificacao-indicativa"
+      ],
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P63-BR-MJSP-20260702-AI-TOYS-NT24",
+      "market": "BR",
+      "date": "2026-07-02",
+      "title": "Brazil refers six AI-enabled child products for formal scrutiny",
+      "summary": "Technical Note 24/2026 examines six smart toys or AI-enabled devices, raising potential privacy-by-design, biometric data, advertising profiling and local representation concerns. SEDIGI referred its technical assessment to Senacon and ANPD, not a final finding or sanction.",
+      "kind": "Statement",
+      "stage": "Technical referral for government assessment, no sanction",
+      "topic": "Child-facing AI, privacy and safety by design",
+      "issue": "Child-facing AI, privacy and safety by design",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/sedigi-aponta-riscos-em-brinquedos-com-ia-e-recomenda-a-senacon-e-a-anpd-apuracao-com-base-no-eca-digital/nota-tecnica-no-242026-1.pdf",
+      "source": "https://www.gov.br/mj/pt-br/assuntos/noticias/sedigi-aponta-riscos-em-brinquedos-com-ia-e-recomenda-a-senacon-e-a-anpd-apuracao-com-base-no-eca-digital/nota-tecnica-no-242026-1.pdf",
+      "venue": "MJSP / SEDIGI",
+      "role": "Government institution",
+      "office": "Victor Oliveira Fernandes / SEDIGI",
+      "priority": false,
+      "citations": [
+        "https://www.gov.br/mj/pt-br/assuntos/noticias/sedigi-aponta-riscos-em-brinquedos-com-ia-e-recomenda-a-senacon-e-a-anpd-apuracao-com-base-no-eca-digital/nota-tecnica-no-242026-1.pdf",
+        "https://www.gov.br/mj/pt-br/assuntos/noticias/sedigi-aponta-riscos-em-brinquedos-com-ia-e-recomenda-a-senacon-e-a-anpd-apuracao-com-base-no-eca-digital"
+      ],
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P63-BR-PF-20261020-NIDUS-REGISTRATION",
+      "market": "BR",
+      "date": "2026-10-20",
+      "title": "Brazil opens provider registration stage for Nidus child-safety reporting system",
+      "summary": "MJSP reports Federal Police Ordinance 19.107/2026 requires eligible providers to register in the Nidus child-safety reporting system within 60 days. Providers submit legal, technical and law-enforcement contacts. Reporting procedures await another ordinance. The original gazetted registration ordinance could not be independently retrieved.",
+      "kind": "Implementation",
+      "stage": "Official ministry report on registration ordinance",
+      "topic": "Child exploitation reporting and preservation",
+      "issue": "Child exploitation reporting and preservation",
+      "sectors": [
+        "Video games",
+        "Social media",
+        "General / other",
+        "General / other"
+      ],
+      "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/eca-digital-empresas-tem-60-dias-para-fazer-cadastro-no-sistema-nidus-da-policia-federal",
+      "source": "https://www.gov.br/mj/pt-br/assuntos/noticias/eca-digital-empresas-tem-60-dias-para-fazer-cadastro-no-sistema-nidus-da-policia-federal",
+      "venue": "MJSP / SEDIGI",
+      "role": "Government institution",
+      "office": "Polícia Federal / MJSP",
+      "priority": false,
+      "citations": [
+        "https://www.gov.br/mj/pt-br/assuntos/noticias/eca-digital-empresas-tem-60-dias-para-fazer-cadastro-no-sistema-nidus-da-policia-federal"
+      ],
+      "origin": "Historical review · official government report, not underlying instrument",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P63-BR-MJSP-20261123-CHILD-AGE-ASSURANCE-RESEARCH",
+      "market": "BR",
+      "date": "2026-11-23",
+      "title": "Ministry presents preliminary child and teen age-assurance research",
+      "summary": "MJSP commissioned research hearing 173 participants aged 9 to 17 across seven states. Preliminary results presented November 23 found support for age checks alongside concerns about unreliable mechanisms, unsuitable material and the need for safer design and progressive autonomy. This is qualitative research, not a binding rule.",
+      "kind": "Statement",
+      "stage": "Preliminary commissioned qualitative research",
+      "topic": "Age assurance consultation",
+      "issue": "Age assurance consultation",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/primeira-escuta-nacional-apos-o-eca-digital-ouve-criancas-e-adolescentes-sobre-verificacao-de-idade-na-internet",
+      "source": "https://www.gov.br/mj/pt-br/assuntos/noticias/primeira-escuta-nacional-apos-o-eca-digital-ouve-criancas-e-adolescentes-sobre-verificacao-de-idade-na-internet",
+      "venue": "MJSP / SEDIGI",
+      "role": "Government institution",
+      "office": "Georgia da Cruz Pereira / MJSP-commissioned LabGRIM",
+      "priority": false,
+      "citations": [
+        "https://www.gov.br/mj/pt-br/assuntos/noticias/primeira-escuta-nacional-apos-o-eca-digital-ouve-criancas-e-adolescentes-sobre-verificacao-de-idade-na-internet"
+      ],
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P63-BR-MJSP-20261202-SAFETY-DESIGN-GUIDE",
+      "market": "BR",
+      "date": "2026-12-02",
+      "title": "Brazil publishes safety-by-design guide covering dark patterns in games and platforms",
+      "summary": "SEDIGI’s safety-by-design guide covers coercion, hidden actions, interface interference and social engineering. It discusses gaming dark patterns, virtual currencies obscuring actual costs, default restrictions on stranger contact and parental supervision. The guide informs ECA Digital implementation and does not replace binding ANPD regulations.",
+      "kind": "Guidance",
+      "stage": "Safety-by-design guide launched",
+      "topic": "Manipulative design, virtual currency and child safety",
+      "issue": "Manipulative design, virtual currency and child safety",
+      "sectors": [
+        "Video games",
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://www.gov.br/mj/pt-br/assuntos/sua-protecao/sedigi/publicacoes/guia-de-seguranca-por-design.pdf",
+      "source": "https://www.gov.br/mj/pt-br/assuntos/sua-protecao/sedigi/publicacoes/guia-de-seguranca-por-design.pdf",
+      "venue": "MJSP / SEDIGI",
+      "role": "Government institution",
+      "office": "Victor Oliveira Fernandes / Ricardo Lins Horta / SEDIGI",
+      "priority": false,
+      "citations": [
+        "https://www.gov.br/mj/pt-br/assuntos/sua-protecao/sedigi/publicacoes/guia-de-seguranca-por-design.pdf",
+        "https://www.gov.br/mj/pt-br/assuntos/noticias/eca-digital-ganha-guia-de-seguranca-por-design-referencia-inedita-sobre-padroes-obscuros-da-arquitetura-de-redes-sociais-jogos-e-plataformas"
+      ],
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P63-PH-HB08671",
+      "market": "PH",
+      "date": "2026-03-18",
+      "title": "HB8671 proposes age-banded social media safeguards",
+      "summary": "Soriano proposed prohibiting under-13 accounts except authorized supervised educational use, allowing ages 13 to 17 with verified parental consent and safer service versions. DICT could order unauthorized accounts disabled within 72 hours and impose platform penalties of PHP1 million to PHP20 million per violation.",
+      "kind": "Legislation",
+      "stage": "Proposed bill filed, later status not verified",
+      "topic": "Child online safety and age assurance",
+      "issue": "Child online safety and age assurance",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB08671.pdf",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB08671.pdf",
+      "speaker": "Jeffrey Soriano",
+      "role": "Legislator",
+      "office": "House of Representatives",
+      "venue": "House of Representatives",
+      "instrument": "",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB08671.pdf"
+      ],
+      "origin": "Historical review · exact official original body"
+    },
+    {
+      "id": "P63-PH-HB11397",
+      "market": "PH",
+      "date": "2026-09-21",
+      "title": "HB11397 proposes safeguards against violent livestreams and algorithmic amplification",
+      "summary": "Uy proposed requiring covered online platforms to interrupt dangerous extreme-violence livestreams, restrict repeated circulation and recommendation to children, and prevent knowing commercial exploitation. The bill includes a 24-hour emergency channel, aggregate reporting and risk-based enforcement, with protections for journalism and public-interest content.",
+      "kind": "Legislation",
+      "stage": "Proposed bill filed, later status not verified",
+      "topic": "Harmful content and recommender safeguards",
+      "issue": "Harmful content and recommender safeguards",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB11397.pdf",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB11397.pdf",
+      "speaker": "De Carlo “Oyo” L. Uy",
+      "role": "Legislator",
+      "office": "House of Representatives",
+      "venue": "House of Representatives",
+      "instrument": "",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB11397.pdf"
+      ],
+      "origin": "Historical review · exact official original body"
+    },
+    {
+      "id": "P63-PH-HB05183",
+      "market": "PH",
+      "date": "2025-10-06",
+      "title": "HB5183 proposes gaming ratings and expanded MTRCB banning powers",
+      "summary": "Lagbas proposed extending the MTRCB’s classification, permitting and banning powers to online and video games. Digital copies would carry rating labels on menu screens, unauthorized distribution to children would be penalized, and repeat violations could lead to license revocation or closure.",
+      "kind": "Legislation",
+      "stage": "Proposed bill filed, later status not verified",
+      "topic": "Gaming classification and enforcement",
+      "issue": "Gaming classification and enforcement",
+      "sectors": [
+        "Video games"
+      ],
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB05183.pdf",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB05183.pdf",
+      "speaker": "Jennifer A. Lagbas",
+      "role": "Legislator",
+      "office": "House of Representatives",
+      "venue": "House of Representatives",
+      "instrument": "",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB05183.pdf"
+      ],
+      "origin": "Historical review · exact official original body"
+    },
+    {
+      "id": "P63-FR-SEQ250102933-Q",
+      "market": "FR",
+      "date": "2025-01-23",
+      "title": "MAUREY Hervé · Game monetization and virtual currency",
+      "summary": "Asked how consumers could be clearly informed of the true cost of purchases made using virtual currencies within video games.",
+      "stage": "Parliamentary written question",
+      "topic": "Game monetization and virtual currency",
+      "issue": "Game monetization and virtual currency",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250102933.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250102933.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250102933.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "MAUREY Hervé",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ250102933",
+      "market": "FR",
+      "date": "2025-04-03",
+      "title": "Ministère de l'économie, des finances et de la souveraineté industrielle et numérique · Game monetization and virtual currency",
+      "summary": "The finance ministry said the JONUM trial placed monetizable digital-object games under ANJ supervision with consumer-protection cooperation. It identified potential gaps in EU precontractual pricing disclosure for purchases with in-app currency and pointed to the future Digital Fairness Act.",
+      "stage": "Ministerial written answer",
+      "topic": "Game monetization and virtual currency",
+      "issue": "Game monetization and virtual currency",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250102933.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250102933.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250102933.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère de l'économie, des finances et de la souveraineté industrielle et numérique",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ250303609-Q",
+      "market": "FR",
+      "date": "2025-03-06",
+      "title": "COURTIAL Édouard · AI-generated child sexual abuse material",
+      "summary": "Asked how France would respond to AI-generated child sexual abuse material and whether the existing criminal framework was adequate.",
+      "stage": "Parliamentary written question",
+      "topic": "AI-generated child sexual abuse material",
+      "issue": "AI-generated child sexual abuse material",
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250303609.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250303609.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250303609.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "COURTIAL Édouard",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ250303609",
+      "market": "FR",
+      "date": "2025-08-21",
+      "title": "Ministère de la justice · AI-generated child sexual abuse material",
+      "summary": "The justice ministry said Penal Code Article 227-23 already applies to AI-generated representations of minors, including possession and dissemination. It cited SREN criminal provisions covering nonconsensual sexual synthetic content and DSA platform obligations.",
+      "stage": "Ministerial written answer",
+      "topic": "AI-generated child sexual abuse material",
+      "issue": "AI-generated child sexual abuse material",
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250303609.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250303609.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250303609.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère de la justice",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ250303759-Q",
+      "market": "FR",
+      "date": "2025-03-13",
+      "title": "CHAIZE Patrick · Child safety online and gaming devices",
+      "summary": "Asked for measures protecting children against excessive screen exposure and harmful social media.",
+      "stage": "Parliamentary written question",
+      "topic": "Child safety online and gaming devices",
+      "issue": "Child safety online and gaming devices",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250303759.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250303759.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250303759.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "CHAIZE Patrick",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ250303759",
+      "market": "FR",
+      "date": "2025-04-24",
+      "title": "Ministère de la culture · Child safety online and gaming devices",
+      "summary": "The culture ministry described DSA protections including age-appropriate terms, targeted-ad restrictions and risk mitigation. It cited default availability of free parental-control software on covered connected devices including game consoles under Law 2022-300.",
+      "stage": "Ministerial written answer",
+      "topic": "Child safety online and gaming devices",
+      "issue": "Child safety online and gaming devices",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250303759.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250303759.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250303759.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère de la culture",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ250504496-Q",
+      "market": "FR",
+      "date": "2025-05-01",
+      "title": "HAVET Nadège · Platform safety design and public digital space",
+      "summary": "Asked about the viability of a public digital social space and how government would protect online civic discourse.",
+      "stage": "Parliamentary written question",
+      "topic": "Platform safety design and public digital space",
+      "issue": "Platform safety design and public digital space",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250504496.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250504496.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250504496.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "HAVET Nadège",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ250504496",
+      "market": "FR",
+      "date": "2025-09-04",
+      "title": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle et numérique, chargé de l'intelligence artificielle et du numérique · Platform safety design and public digital space",
+      "summary": "The digital ministry backed effective age verification, protective defaults, parental controls, limits on addictive features and a right to configure services. It also described Arcom’s existing age-verification enforcement for pornography. no named new sanction was announced.",
+      "stage": "Ministerial written answer",
+      "topic": "Platform safety design and public digital space",
+      "issue": "Platform safety design and public digital space",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250504496.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250504496.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250504496.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle et numérique, chargé de l'intelligence artificielle et du numérique",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ25060433G-Q",
+      "market": "FR",
+      "date": "2025-06-18",
+      "title": "CHAUVET Patrick · Platform pseudonymity and online abuse",
+      "summary": "Asked whether the government would end online anonymity in response to harassment and hate.",
+      "stage": "Parliamentary oral question",
+      "topic": "Platform pseudonymity and online abuse",
+      "issue": "Platform pseudonymity and online abuse",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ25060433G.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ25060433G.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ25060433G.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "CHAUVET Patrick",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ25060433G",
+      "market": "FR",
+      "date": "2025-06-18",
+      "title": "Clara Chappaz · Platform pseudonymity and online abuse",
+      "summary": "Clara Chappaz distinguished the value of pseudonymity for vulnerable speakers from platform accountability, noting connection data and existing PHAROS, SREN and DSA measures. She supported examining options including a social media minimum age of 15.",
+      "stage": "Ministerial oral answer",
+      "topic": "Platform pseudonymity and online abuse",
+      "issue": "Platform pseudonymity and online abuse",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ25060433G.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ25060433G.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ25060433G.html"
+      ],
+      "role": "Government minister",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Clara Chappaz",
+      "office": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle et numérique, chargé de l'intelligence artificielle et du numérique",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ250605141-Q",
+      "market": "FR",
+      "date": "2025-06-19",
+      "title": "HINGRAY Jean · EU social media minimum age and age assurance",
+      "summary": "Asked how France would implement a ban on social media for children under 15.",
+      "stage": "Parliamentary written question",
+      "topic": "EU social media minimum age and age assurance",
+      "issue": "EU social media minimum age and age assurance",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250605141.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250605141.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250605141.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "HINGRAY Jean",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ250605141",
+      "market": "FR",
+      "date": "2025-09-04",
+      "title": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle et numérique, chargé de l'intelligence artificielle et du numérique · EU social media minimum age and age assurance",
+      "summary": "The digital ministry described France’s advocacy for EU recognition of national minimum ages and mandatory effective age verification. It identified protective defaults, limits on addictive design, harmonized moderation and France’s involvement in EU digital-wallet age-verification work.",
+      "stage": "Ministerial written answer",
+      "topic": "EU social media minimum age and age assurance",
+      "issue": "EU social media minimum age and age assurance",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250605141.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250605141.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250605141.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle et numérique, chargé de l'intelligence artificielle et du numérique",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ251006478-Q",
+      "market": "FR",
+      "date": "2025-10-30",
+      "title": "SAURY Hugues · Election deepfakes and synthetic content labeling",
+      "summary": "Requested faster judicial remedies and stronger safeguards against deepfake identity misuse during elections.",
+      "stage": "Parliamentary written question",
+      "topic": "Election deepfakes and synthetic content labeling",
+      "issue": "Election deepfakes and synthetic content labeling",
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ251006478.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ251006478.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ251006478.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "SAURY Hugues",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ251006478",
+      "market": "FR",
+      "date": "2026-02-05",
+      "title": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, chargé de l'intelligence artificielle et du numérique · Election deepfakes and synthetic content labeling",
+      "summary": "The digital ministry pointed to existing DSA and SREN provisions, plus AI Act transparency requirements from August 2026 and France’s involvement in their implementation. It distinguished prospective disclosure duties from after-the-fact liability.",
+      "stage": "Ministerial written answer",
+      "topic": "Election deepfakes and synthetic content labeling",
+      "issue": "Election deepfakes and synthetic content labeling",
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ251006478.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ251006478.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ251006478.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, chargé de l'intelligence artificielle et du numérique",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ26010622G-Q",
+      "market": "FR",
+      "date": "2026-01-07",
+      "title": "HAVET Nadège · Social media minimum age proposal",
+      "summary": "Asked for the scope and timeline of the planned child-protection legislation, including platform algorithms and practical implementation.",
+      "stage": "Parliamentary oral question",
+      "topic": "Social media minimum age proposal",
+      "issue": "Social media minimum age proposal",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26010622G.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ26010622G.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ26010622G.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "HAVET Nadège",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ26010622G",
+      "market": "FR",
+      "date": "2026-01-07",
+      "title": "Roland Lescure · Social media minimum age proposal",
+      "summary": "Roland Lescure confirmed the government’s objective to restrict social media access for under-15s and address mobile phones in high schools. This was a policy commitment before parliamentary passage, not a ban in force.",
+      "stage": "Ministerial oral answer",
+      "topic": "Social media minimum age proposal",
+      "issue": "Social media minimum age proposal",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26010622G.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ26010622G.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ26010622G.html"
+      ],
+      "role": "Government minister",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Roland Lescure",
+      "office": "Ministère de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ26010672G-Q",
+      "market": "FR",
+      "date": "2026-01-28",
+      "title": "EVREN Agnès · Social media and digital safety in schools",
+      "summary": "Asked how the government would implement age restrictions and protect pupils from harmful screen use following Assembly passage of the bill.",
+      "stage": "Parliamentary oral question",
+      "topic": "Social media and digital safety in schools",
+      "issue": "Social media and digital safety in schools",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26010672G.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ26010672G.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ26010672G.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "EVREN Agnès",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ26010672G",
+      "market": "FR",
+      "date": "2026-01-28",
+      "title": "Edouard Geffray · Social media and digital safety in schools",
+      "summary": "Education Minister Edouard Geffray supported an EU-law-compatible approach to social media age restrictions and coordinated efforts to protect young people, citing the Miller and Morin-Desailly bills. This was a legislative proposal at the time.",
+      "stage": "Ministerial oral answer",
+      "topic": "Social media and digital safety in schools",
+      "issue": "Social media and digital safety in schools",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26010672G.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ26010672G.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ26010672G.html"
+      ],
+      "role": "Government minister",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Edouard Geffray",
+      "office": "Ministère de l'éducation nationale",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260107215-Q",
+      "market": "FR",
+      "date": "2026-01-08",
+      "title": "DUMAS Catherine · Screen health and AI/gaming expert assessment",
+      "summary": "A reminder requesting the government’s response to a previous question on the effect of digital platforms on young people’s mental health.",
+      "stage": "Parliamentary written question",
+      "topic": "Screen health and AI/gaming expert assessment",
+      "issue": "Screen health and AI/gaming expert assessment",
+      "sectors": [
+        "Video games",
+        "AI companions",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260107215.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260107215.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260107215.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "DUMAS Catherine",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260107215",
+      "market": "FR",
+      "date": "2026-04-23",
+      "title": "Ministère de la santé, des familles, de l'autonomie et des personnes handicapées · Screen health and AI/gaming expert assessment",
+      "summary": "The health ministry cited DSA child-protection rules, national age assurance and a coordinated screen-health strategy. It confirmed a February 2026 announced expert mission examining the mental-health effects of video games and AI agents on young people.",
+      "stage": "Ministerial written answer",
+      "topic": "Screen health and AI/gaming expert assessment",
+      "issue": "Screen health and AI/gaming expert assessment",
+      "sectors": [
+        "Video games",
+        "AI companions",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260107215.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260107215.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260107215.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère de la santé, des familles, de l'autonomie et des personnes handicapées",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260107385-Q",
+      "market": "FR",
+      "date": "2026-01-22",
+      "title": "MAUREY Hervé · Adolescent mental health and social media law",
+      "summary": "Asked what practical and regulatory steps would follow ANSES findings on adolescent mental health and social media.",
+      "stage": "Parliamentary written question",
+      "topic": "Adolescent mental health and social media law",
+      "issue": "Adolescent mental health and social media law",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260107385.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260107385.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260107385.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "MAUREY Hervé",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260107385",
+      "market": "FR",
+      "date": "2026-12-17",
+      "title": "Ministère de la santé, des familles, de l'autonomie et des personnes handicapées · Adolescent mental health and social media law",
+      "summary": "The health ministry confirmed the 2026 social media law had been partially censured and the government was preparing a new version. It described a broader strategy covering product safety, children’s environments and their ability to act.",
+      "stage": "Ministerial written answer",
+      "topic": "Adolescent mental health and social media law",
+      "issue": "Adolescent mental health and social media law",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260107385.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260107385.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260107385.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère de la santé, des familles, de l'autonomie et des personnes handicapées",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ26010895S-Q",
+      "market": "FR",
+      "date": "2026-01-22",
+      "title": "BASQUIN Alexandre · Generative AI regulation versus prohibition",
+      "summary": "Asked the government to consider prohibiting generative AI, citing broad safety, social and environmental risks.",
+      "stage": "Parliamentary oral question",
+      "topic": "Generative AI regulation versus prohibition",
+      "issue": "Generative AI regulation versus prohibition",
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26010895S.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ26010895S.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ26010895S.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "BASQUIN Alexandre",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ26010895S",
+      "market": "FR",
+      "date": "2026-04-14",
+      "title": "Maud Bregeon · Generative AI regulation versus prohibition",
+      "summary": "The government rejected an outright generative AI ban, favoring regulation. It identified Grok and risks to vulnerable groups, a commission examining generative AI vulnerabilities, and a mission on alignment with European values.",
+      "stage": "Ministerial oral answer",
+      "topic": "Generative AI regulation versus prohibition",
+      "issue": "Generative AI regulation versus prohibition",
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26010895S.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ26010895S.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ26010895S.html"
+      ],
+      "role": "Government minister",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Maud Bregeon",
+      "office": "Ministère délégué, porte-parole du Gouvernement auprès du Premier ministre, et ministère délégué, chargé de l'énergie auprès du ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260207718-Q",
+      "market": "FR",
+      "date": "2026-02-19",
+      "title": "MAUREY Hervé · Platform responsibility for online payment fraud",
+      "summary": "Asked how to increase responsibility of online platforms and email hosts in preventing payment fraud and scams.",
+      "stage": "Parliamentary written question",
+      "topic": "Platform responsibility for online payment fraud",
+      "issue": "Platform responsibility for online payment fraud",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260207718.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260207718.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260207718.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "MAUREY Hervé",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260207718",
+      "market": "FR",
+      "date": "2026-07-23",
+      "title": "Ministère de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique · Platform responsibility for online payment fraud",
+      "summary": "The finance ministry described prospective EU payment-services obligations concerning cooperation and information exchange, platform removal of reported illegal content, advertiser authorization checks and possible financial responsibility. It expressly referred to a future regulation rather than enacted national duties.",
+      "stage": "Ministerial written answer",
+      "topic": "Platform responsibility for online payment fraud",
+      "issue": "Platform responsibility for online payment fraud",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260207718.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260207718.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260207718.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260308026-Q",
+      "market": "FR",
+      "date": "2026-03-12",
+      "title": "SAURY Hugues · Online abuse of elected representatives",
+      "summary": "Asked how the government would respond to rising abuse and attacks against mayors on social networks.",
+      "stage": "Parliamentary written question",
+      "topic": "Online abuse of elected representatives",
+      "issue": "Online abuse of elected representatives",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260308026.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260308026.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260308026.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "SAURY Hugues",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260308036-Q",
+      "market": "FR",
+      "date": "2026-03-12",
+      "title": "APOURCEAU-POLY Cathy · AI model auditability and data protection",
+      "summary": "Asked how France would safeguard citizens’ data, technological sovereignty and the auditability of AI systems.",
+      "stage": "Parliamentary written question",
+      "topic": "AI model auditability and data protection",
+      "issue": "AI model auditability and data protection",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260308036.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260308036.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260308036.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "APOURCEAU-POLY Cathy",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260308036",
+      "market": "FR",
+      "date": "2026-05-28",
+      "title": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, chargé de l'intelligence artificielle et du numérique · AI model auditability and data protection",
+      "summary": "The digital ministry pointed to EU GPAI transparency, documentation and safety obligations, Commission oversight and potential code access under an implementing act then under consultation. It also described France’s approach to trusted cloud and sensitive data.",
+      "stage": "Ministerial written answer",
+      "topic": "AI model auditability and data protection",
+      "issue": "AI model auditability and data protection",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260308036.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260308036.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260308036.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, chargé de l'intelligence artificielle et du numérique",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260308078-Q",
+      "market": "FR",
+      "date": "2026-03-19",
+      "title": "BASQUIN Alexandre · AI-generated electoral content",
+      "summary": "Asked how generative AI use in national and local election campaigns should be regulated.",
+      "stage": "Parliamentary written question",
+      "topic": "AI-generated electoral content",
+      "issue": "AI-generated electoral content",
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260308078.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260308078.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260308078.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "BASQUIN Alexandre",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260308078",
+      "market": "FR",
+      "date": "2026-09-17",
+      "title": "Ministère de l'intérieur · AI-generated electoral content",
+      "summary": "The interior ministry cited EU AI transparency requirements and French restrictions on political advertising during elections. The response described the existing framework rather than announcing a new AI-specific electoral law.",
+      "stage": "Ministerial written answer",
+      "topic": "AI-generated electoral content",
+      "issue": "AI-generated electoral content",
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260308078.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260308078.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260308078.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère de l'intérieur",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260408357-Q",
+      "market": "FR",
+      "date": "2026-04-16",
+      "title": "MAUREY Hervé · Disinformation and platform advertising revenue",
+      "summary": "Asked how to address platform advertising revenue from disinformation and whether online services should bear responsibility.",
+      "stage": "Parliamentary written question",
+      "topic": "Disinformation and platform advertising revenue",
+      "issue": "Disinformation and platform advertising revenue",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260408357.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260408357.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260408357.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "MAUREY Hervé",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260408357",
+      "market": "FR",
+      "date": "2026-06-25",
+      "title": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, chargé de l'intelligence artificielle et du numérique · Disinformation and platform advertising revenue",
+      "summary": "The digital ministry backed stronger action on disinformation financing, cited DSA due diligence and a national foreign-manipulation strategy, and rejected a blanket monitoring obligation incompatible with the DSA.",
+      "stage": "Ministerial written answer",
+      "topic": "Disinformation and platform advertising revenue",
+      "issue": "Disinformation and platform advertising revenue",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260408357.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260408357.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260408357.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, chargé de l'intelligence artificielle et du numérique",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260408413-Q",
+      "market": "FR",
+      "date": "2026-04-16",
+      "title": "APOURCEAU-POLY Cathy · Social media harms and mental health",
+      "summary": "Asked what the government would do about harms to young people’s mental health associated with social networks, including suicide risk.",
+      "stage": "Parliamentary written question",
+      "topic": "Social media harms and mental health",
+      "issue": "Social media harms and mental health",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260408413.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260408413.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260408413.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "APOURCEAU-POLY Cathy",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260408591-Q",
+      "market": "FR",
+      "date": "2026-04-30",
+      "title": "HINGRAY Jean · TikTok live content moderation",
+      "summary": "Raised alleged moderation and commercial-practice shortcomings on TikTok live streams and asked about measures to protect users.",
+      "stage": "Parliamentary written question",
+      "topic": "TikTok live content moderation",
+      "issue": "TikTok live content moderation",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260408591.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260408591.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260408591.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "HINGRAY Jean",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ26041070S-Q",
+      "market": "FR",
+      "date": "2026-04-16",
+      "title": "WATTEBLED Dany · AI-generated advertising transparency",
+      "summary": "Asked what transparency requirements should apply to synthetic or manipulated images in commercial advertising.",
+      "stage": "Parliamentary oral question",
+      "topic": "AI-generated advertising transparency",
+      "issue": "AI-generated advertising transparency",
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26041070S.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ26041070S.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ26041070S.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "WATTEBLED Dany",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ26041070S",
+      "market": "FR",
+      "date": "2026-04-30",
+      "title": "Anne Le Hénanff · AI-generated advertising transparency",
+      "summary": "The digital minister identified AI Act Article 50 transparency obligations, forthcoming guidance, and France’s commercial-influencer law, emphasizing clear identification of AI-generated marketing imagery. She favored EU-level implementation.",
+      "stage": "Ministerial oral answer",
+      "topic": "AI-generated advertising transparency",
+      "issue": "AI-generated advertising transparency",
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26041070S.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ26041070S.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ26041070S.html"
+      ],
+      "role": "Government minister",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Anne Le Hénanff",
+      "office": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, chargé de l'intelligence artificielle et du numérique",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260508778-Q",
+      "market": "FR",
+      "date": "2026-05-14",
+      "title": "MAUREY Hervé · Frontier AI cyber risk and security evaluation",
+      "summary": "Asked what safeguards France would implement against cybersecurity and financial stability risks arising from frontier AI models including Claude Mythos.",
+      "stage": "Parliamentary written question",
+      "topic": "Frontier AI cyber risk and security evaluation",
+      "issue": "Frontier AI cyber risk and security evaluation",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260508778.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260508778.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260508778.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "MAUREY Hervé",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260508778",
+      "market": "FR",
+      "date": "2026-12-03",
+      "title": "Ministère de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique · Frontier AI cyber risk and security evaluation",
+      "summary": "The finance ministry cited the AI Act’s existing systemic-risk model evaluations, testing and serious-incident notifications, and described national frontier-model evaluation through INESIA. It acknowledged material emerging cyber risks but said decryption capability was not documented.",
+      "stage": "Ministerial written answer",
+      "topic": "Frontier AI cyber risk and security evaluation",
+      "issue": "Frontier AI cyber risk and security evaluation",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260508778.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260508778.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260508778.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260709551-Q",
+      "market": "FR",
+      "date": "2026-07-16",
+      "title": "BASQUIN Alexandre · Synthetic identity misuse",
+      "summary": "Asked how to address generative AI-enabled identity misuse and protect individuals from impersonation.",
+      "stage": "Parliamentary written question",
+      "topic": "Synthetic identity misuse",
+      "issue": "Synthetic identity misuse",
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260709551.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260709551.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260709551.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "BASQUIN Alexandre",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260709551",
+      "market": "FR",
+      "date": "2026-10-22",
+      "title": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, chargé de l'intelligence artificielle et du numérique · Synthetic identity misuse",
+      "summary": "The digital ministry cited AI Act Article 50 machine-readable marking, existing criminal identity-misuse law and misleading commercial practice rules. It distinguished existing legal remedies from the tool used to commit the offense.",
+      "stage": "Ministerial written answer",
+      "topic": "Synthetic identity misuse",
+      "issue": "Synthetic identity misuse",
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260709551.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260709551.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260709551.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, chargé de l'intelligence artificielle et du numérique",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260909921-Q",
+      "market": "FR",
+      "date": "2026-09-03",
+      "title": "BASQUIN Alexandre · Teen chatbot safety and OpenAI",
+      "summary": "Asked about possible risks of ChatGPT for teens and whether protections akin to social media regulation should apply to adolescent chatbots.",
+      "stage": "Parliamentary written question",
+      "topic": "Teen chatbot safety and OpenAI",
+      "issue": "Teen chatbot safety and OpenAI",
+      "sectors": [
+        "AI companions",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260909921.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260909921.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260909921.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "BASQUIN Alexandre",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260909921",
+      "market": "FR",
+      "date": "2026-10-22",
+      "title": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, chargé de l'intelligence artificielle et du numérique · Teen chatbot safety and OpenAI",
+      "summary": "The digital ministry confirmed its February 2026 expert commission on generative AI vulnerabilities, endorsed child-centered safety by design and privacy-preserving parental controls, and said EU Kids Act debate should examine minimum ages and related safeguards for conversational agents.",
+      "stage": "Ministerial written answer",
+      "topic": "Teen chatbot safety and OpenAI",
+      "issue": "Teen chatbot safety and OpenAI",
+      "sectors": [
+        "AI companions",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260909921.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260909921.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260909921.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, chargé de l'intelligence artificielle et du numérique",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ260910119-Q",
+      "market": "FR",
+      "date": "2026-09-24",
+      "title": "SAURY Hugues · National AI safety institute and systemic risk evaluation",
+      "summary": "Asked when INESIA would publish its work on systemic AI risks and for the timeline of evaluations.",
+      "stage": "Parliamentary written question",
+      "topic": "National AI safety institute and systemic risk evaluation",
+      "issue": "National AI safety institute and systemic risk evaluation",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260910119.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260910119.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260910119.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "SAURY Hugues",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ26101015G-Q",
+      "market": "FR",
+      "date": "2026-10-21",
+      "title": "FLORENNES Isabelle · Exceptional platform access restrictions",
+      "summary": "Asked how France could address social media use during riots and whether controls or suspensions should be envisaged.",
+      "stage": "Parliamentary oral question",
+      "topic": "Exceptional platform access restrictions",
+      "issue": "Exceptional platform access restrictions",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26101015G.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ26101015G.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ26101015G.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "FLORENNES Isabelle",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ26101015G",
+      "market": "FR",
+      "date": "2026-10-21",
+      "title": "Laurent Nunez · Exceptional platform access restrictions",
+      "summary": "Interior Minister Laurent Nunez said general platform controls had not been proposed because of legal and technical difficulties, and emergency suspension could only be considered under strict exceptional-circumstances conditions. No suspension order was announced.",
+      "stage": "Ministerial oral answer",
+      "topic": "Exceptional platform access restrictions",
+      "issue": "Exceptional platform access restrictions",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26101015G.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ26101015G.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ26101015G.html"
+      ],
+      "role": "Government minister",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Laurent Nunez",
+      "office": "Ministère de l'intérieur",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ26101022G-Q",
+      "market": "FR",
+      "date": "2026-10-28",
+      "title": "PAOLI-GAGIN Vanina · Platform liability for violent content",
+      "summary": "Asked about the misuse of social networks to normalize or facilitate violence and how government could respond.",
+      "stage": "Parliamentary oral question",
+      "topic": "Platform liability for violent content",
+      "issue": "Platform liability for violent content",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26101022G.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ26101022G.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ26101022G.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "PAOLI-GAGIN Vanina",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ26101022G",
+      "market": "FR",
+      "date": "2026-10-28",
+      "title": "Laurent Nunez · Platform liability for violent content",
+      "summary": "The interior minister discussed expanding PHAROS, a proposed 24-hour removal provision for specified incitement content, and possible exceptional suspension. He urged balancing security with freedom of expression and treated the Senate amendment as legislative work, not law.",
+      "stage": "Ministerial oral answer",
+      "topic": "Platform liability for violent content",
+      "issue": "Platform liability for violent content",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26101022G.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ26101022G.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ26101022G.html"
+      ],
+      "role": "Government minister",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Laurent Nunez",
+      "office": "Ministère de l'intérieur",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ261010256-Q",
+      "market": "FR",
+      "date": "2026-10-08",
+      "title": "BASQUIN Alexandre · Strengthening frontier AI control",
+      "summary": "Asked France’s position on calls to strengthen control over advanced AI.",
+      "stage": "Parliamentary written question",
+      "topic": "Strengthening frontier AI control",
+      "issue": "Strengthening frontier AI control",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ261010256.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ261010256.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ261010256.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "BASQUIN Alexandre",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ26101317S-Q",
+      "market": "FR",
+      "date": "2026-10-29",
+      "title": "CHAIN-LARCHÉ Anne · Roblox and child safety regulation",
+      "summary": "Asked whether Roblox protections were sufficient and what measures the government would adopt to verify ages, safeguard children and inform parents.",
+      "stage": "Parliamentary oral question",
+      "topic": "Roblox and child safety regulation",
+      "issue": "Roblox and child safety regulation",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26101317S.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ26101317S.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ26101317S.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "CHAIN-LARCHÉ Anne",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ26101317S",
+      "market": "FR",
+      "date": "2026-11-10",
+      "title": "Anne Le Hénanff · Roblox and child safety regulation",
+      "summary": "Anne Le Hénanff highlighted Roblox’s social functionality and risks. She confirmed France’s domestic minimum-age text had been censured and backed proposed EU Kids Act restrictions including Roblox under 15. No Roblox access restriction or sanction was ordered.",
+      "stage": "Ministerial oral answer",
+      "topic": "Roblox and child safety regulation",
+      "issue": "Roblox and child safety regulation",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26101317S.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ26101317S.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ26101317S.html"
+      ],
+      "role": "Government minister",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Anne Le Hénanff",
+      "office": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, chargé de l'intelligence artificielle et du numérique",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ261110561-Q",
+      "market": "FR",
+      "date": "2026-11-05",
+      "title": "GRÉAUME Michelle · Human control and AI oversight",
+      "summary": "Asked what guarantees would ensure effective human control over AI systems.",
+      "stage": "Parliamentary written question",
+      "topic": "Human control and AI oversight",
+      "issue": "Human control and AI oversight",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ261110561.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ261110561.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ261110561.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "GRÉAUME Michelle",
+      "office": "French Senate",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-SEQ261110561",
+      "market": "FR",
+      "date": "2026-12-17",
+      "title": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, chargé de l'intelligence artificielle et du numérique · Human control and AI oversight",
+      "summary": "The digital ministry said public-sector AI must assist rather than replace human decision makers, citing algorithmic transparency, existing data-protection safeguards and AI Act human-oversight duties for high-risk systems. It described a state compliance unit.",
+      "stage": "Ministerial written answer",
+      "topic": "Human control and AI oversight",
+      "issue": "Human control and AI oversight",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ261110561.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ261110561.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ261110561.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, chargé de l'intelligence artificielle et du numérique",
+      "instrument": ""
+    },
+    {
+      "id": "P63-FR-PPRE230-20261203",
+      "market": "FR",
+      "date": "2026-12-03",
+      "title": "French Senate proposes stronger EU child-safety safeguards",
+      "summary": "Proposal 230 calls for online games’ full inclusion, excluding download-only games without player communication from proposed Article 15, individual game labeling including user-generated games, gaming-specific safety-by-design, careful treatment of AI-driven character narratives and privacy-preserving age assurance. It is a proposed Senate resolution, not binding law.",
+      "stage": "Parliamentary resolution proposal",
+      "topic": "EU Kids Act: gaming, age assurance and AI chatbot safety",
+      "issue": "EU Kids Act: gaming, age assurance and AI chatbot safety",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "source": "https://www.senat.fr/leg/ppr26-230.html",
+      "url": "https://www.senat.fr/leg/ppr26-230.html",
+      "citations": [
+        "https://www.senat.fr/leg/ppr26-230.html",
+        "https://www.senat.fr/rap/r26-231/r26-231_mono.html"
+      ],
+      "role": "Institution",
+      "venue": "Sénat",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Legislation",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Senate European affairs committee",
+      "instrument": ""
     }
   ],
   "politics": {
@@ -92769,6 +94776,351 @@
       "text": "Dutch consumer and data protection regulators opened consultation on draft chatbot guidance: disclosure of automation, accessibility, accurate information, effective human assistance and recurring risk monitoring. Responses due January 11, 2027. Draft guidance, not a chatbot-specific law.",
       "source": "https://www.acm.nl/system/files/documents/acm-ap-leidraad-chatbots-voor-burger-klantcontact.pdf",
       "basis": "Historical review · exact official original body"
+    },
+    "LA-NIC-20250123-CHAIR-ONLINE-SAFETY": {
+      "text": "Deputy Prime Minister Vilay Lakhamfong directed stronger provider coordination, online monitoring, review of legal instruments and action on online fraud, misinformation, personal data leaks, pornographic websites and games or gambling. This was a committee direction, not a new law or platform ban.",
+      "source": "https://mtc.gov.la/index.php?id=1743&r=site%2Fdetail",
+      "basis": "Historical review · exact official original body"
+    },
+    "VN-DECISION-2422-2026-AI-LITERACY@2026-08-18": {
+      "text": "Decision 2422 establishes school AI learning competencies, including human-centered thinking, ethics, information verification and privacy. Primary pupils should use simple, age-appropriate tools under guidance and supervision as needed. It does not impose direct provider obligations.",
+      "source": "https://xaydungchinhsach.chinhphu.vn/quyet-dinh-so-2422-qd-bgddt-ve-khung-noi-dung-giao-duc-tri-tue-nhan-tao-ai-cho-hoc-sinh-pho-thong-119260820163256297.htm",
+      "basis": "Historical review · exact official original body"
+    },
+    "VN-GUIDANCE-5588-2026-SCHOOLS-AI-SAFETY@2026-08-19": {
+      "text": "Ministry guidance 5588 calls for schools to screen AI tools for pupil age, educational objectives and terms, supervise use and establish incident receipt, handling and reporting. Schools should not require pupils to use personal accounts or unreviewed tools. These are school-directed measures.",
+      "source": "https://xaydungchinhsach.chinhphu.vn/quyet-dinh-so-2422-qd-bgddt-ve-khung-noi-dung-giao-duc-tri-tue-nhan-tao-ai-cho-hoc-sinh-pho-thong-119260820163256297.htm",
+      "basis": "Historical review · official government report, not underlying instrument"
+    },
+    "VN-HANOI-DECISION-102-2026-AI-AGENTS@2026-07-21": {
+      "text": "Hanoi’s government portal reports Decision 102 requires public-sector AI logs retained for at least 24 months, limited agent permissions, referral to human assistance after two unsuccessful chatbot interactions and restrictions on autonomous administrative decisions. It covers municipal agencies and relevant suppliers, not nationwide consumer services.",
+      "source": "https://thanglong.chinhphu.vn/ha-noi-thiet-lap-hanh-lang-phap-ly-cho-ung-dung-ai-trong-quan-ly-103260721184957995.htm",
+      "basis": "Historical review · official government report, not underlying instrument"
+    },
+    "P63-MY-PDP-PCP-3-2025-ADMP": {
+      "text": "The Personal Data Protection Commissioner proposed safeguards for significant solely automated decisions, including information, refusal and human review rights, subject to exceptions. The paper also consults on personal data in AI training and output, risk mitigation and biometric data. Consultation closed May 19, 2025.",
+      "source": "https://www.pdp.gov.my/wp-content/uploads/2025/08/JPDP-FSB-200325-ADMP-PCP-ENG-TC.pdf",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-BR-MJSP-20250416-RATING-CONSULTATION": {
+      "text": "MJSP opened consultation until June 15, 2025, to update age-classification procedures and extend coverage to social-network apps and content/video-hosting apps distributed through digital stores. This was the consultation preceding the subsequently adopted ordinance, not an access ban.",
+      "source": "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-abre-consulta-publica-para-modernizacao-da-classificacao-indicativa",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-BR-MJSP-20250611-INSTAGRAM-NR16": {
+      "text": "MJSP said Despacho 129 revised Instagram’s recommendation from not suitable for under-14s to not suitable for under-16s after review of higher-rated content and algorithmic exposure. The ministry explicitly described the classification as advisory, not an access restriction or censorship.",
+      "source": "https://www.gov.br/mj/pt-br/assuntos/noticias/classificacao-indicativa-do-instagram-e-revisada-para-nao-recomendada-a-menores-de-16-anos",
+      "basis": "Historical review · official government report, not underlying instrument"
+    },
+    "P63-BR-MJSP-20251117-PRACTICAL-RATING-GUIDE": {
+      "text": "The fifth practical classification guide describes age bands for interactive apps and responsive AI, including limited supervised AI at six, controlled educational AI at ten, game challenges at twelve, unverified chat or purchases at fourteen, algorithmic feeds and generative AI at sixteen, and loot boxes at eighteen.",
+      "source": "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-lanca-nova-edicao-do-guia-pratico-de-classificacao-indicativa",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-BR-MJSP-20260702-AI-TOYS-NT24": {
+      "text": "Technical Note 24/2026 examines six smart toys or AI-enabled devices, raising potential privacy-by-design, biometric data, advertising profiling and local representation concerns. SEDIGI referred its technical assessment to Senacon and ANPD, not a final finding or sanction.",
+      "source": "https://www.gov.br/mj/pt-br/assuntos/noticias/sedigi-aponta-riscos-em-brinquedos-com-ia-e-recomenda-a-senacon-e-a-anpd-apuracao-com-base-no-eca-digital/nota-tecnica-no-242026-1.pdf",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-BR-PF-20261020-NIDUS-REGISTRATION": {
+      "text": "MJSP reports Federal Police Ordinance 19.107/2026 requires eligible providers to register in the Nidus child-safety reporting system within 60 days. Providers submit legal, technical and law-enforcement contacts. Reporting procedures await another ordinance. The original gazetted registration ordinance could not be independently retrieved.",
+      "source": "https://www.gov.br/mj/pt-br/assuntos/noticias/eca-digital-empresas-tem-60-dias-para-fazer-cadastro-no-sistema-nidus-da-policia-federal",
+      "basis": "Historical review · official government report, not underlying instrument"
+    },
+    "P63-BR-MJSP-20261123-CHILD-AGE-ASSURANCE-RESEARCH": {
+      "text": "MJSP commissioned research hearing 173 participants aged 9 to 17 across seven states. Preliminary results presented November 23 found support for age checks alongside concerns about unreliable mechanisms, unsuitable material and the need for safer design and progressive autonomy. This is qualitative research, not a binding rule.",
+      "source": "https://www.gov.br/mj/pt-br/assuntos/noticias/primeira-escuta-nacional-apos-o-eca-digital-ouve-criancas-e-adolescentes-sobre-verificacao-de-idade-na-internet",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-BR-MJSP-20261202-SAFETY-DESIGN-GUIDE": {
+      "text": "SEDIGI’s safety-by-design guide covers coercion, hidden actions, interface interference and social engineering. It discusses gaming dark patterns, virtual currencies obscuring actual costs, default restrictions on stranger contact and parental supervision. The guide informs ECA Digital implementation and does not replace binding ANPD regulations.",
+      "source": "https://www.gov.br/mj/pt-br/assuntos/sua-protecao/sedigi/publicacoes/guia-de-seguranca-por-design.pdf",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-PH-HB08671": {
+      "text": "Soriano proposed prohibiting under-13 accounts except authorized supervised educational use, allowing ages 13 to 17 with verified parental consent and safer service versions. DICT could order unauthorized accounts disabled within 72 hours and impose platform penalties of PHP1 million to PHP20 million per violation.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB08671.pdf",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-PH-HB11397": {
+      "text": "Uy proposed requiring covered online platforms to interrupt dangerous extreme-violence livestreams, restrict repeated circulation and recommendation to children, and prevent knowing commercial exploitation. The bill includes a 24-hour emergency channel, aggregate reporting and risk-based enforcement, with protections for journalism and public-interest content.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB11397.pdf",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-PH-HB05183": {
+      "text": "Lagbas proposed extending the MTRCB’s classification, permitting and banning powers to online and video games. Digital copies would carry rating labels on menu screens, unauthorized distribution to children would be penalized, and repeat violations could lead to license revocation or closure.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB05183.pdf",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ250102933-Q": {
+      "text": "Asked how consumers could be clearly informed of the true cost of purchases made using virtual currencies within video games.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250102933.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ250102933": {
+      "text": "The finance ministry said the JONUM trial placed monetizable digital-object games under ANJ supervision with consumer-protection cooperation. It identified potential gaps in EU precontractual pricing disclosure for purchases with in-app currency and pointed to the future Digital Fairness Act.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250102933.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ250303609-Q": {
+      "text": "Asked how France would respond to AI-generated child sexual abuse material and whether the existing criminal framework was adequate.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250303609.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ250303609": {
+      "text": "The justice ministry said Penal Code Article 227-23 already applies to AI-generated representations of minors, including possession and dissemination. It cited SREN criminal provisions covering nonconsensual sexual synthetic content and DSA platform obligations.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250303609.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ250303759-Q": {
+      "text": "Asked for measures protecting children against excessive screen exposure and harmful social media.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250303759.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ250303759": {
+      "text": "The culture ministry described DSA protections including age-appropriate terms, targeted-ad restrictions and risk mitigation. It cited default availability of free parental-control software on covered connected devices including game consoles under Law 2022-300.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250303759.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ250504496-Q": {
+      "text": "Asked about the viability of a public digital social space and how government would protect online civic discourse.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250504496.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ250504496": {
+      "text": "The digital ministry backed effective age verification, protective defaults, parental controls, limits on addictive features and a right to configure services. It also described Arcom’s existing age-verification enforcement for pornography. no named new sanction was announced.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250504496.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ25060433G-Q": {
+      "text": "Asked whether the government would end online anonymity in response to harassment and hate.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ25060433G.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ25060433G": {
+      "text": "Clara Chappaz distinguished the value of pseudonymity for vulnerable speakers from platform accountability, noting connection data and existing PHAROS, SREN and DSA measures. She supported examining options including a social media minimum age of 15.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ25060433G.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ250605141-Q": {
+      "text": "Asked how France would implement a ban on social media for children under 15.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250605141.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ250605141": {
+      "text": "The digital ministry described France’s advocacy for EU recognition of national minimum ages and mandatory effective age verification. It identified protective defaults, limits on addictive design, harmonized moderation and France’s involvement in EU digital-wallet age-verification work.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250605141.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ251006478-Q": {
+      "text": "Requested faster judicial remedies and stronger safeguards against deepfake identity misuse during elections.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ251006478.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ251006478": {
+      "text": "The digital ministry pointed to existing DSA and SREN provisions, plus AI Act transparency requirements from August 2026 and France’s involvement in their implementation. It distinguished prospective disclosure duties from after-the-fact liability.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ251006478.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ26010622G-Q": {
+      "text": "Asked for the scope and timeline of the planned child-protection legislation, including platform algorithms and practical implementation.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26010622G.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ26010622G": {
+      "text": "Roland Lescure confirmed the government’s objective to restrict social media access for under-15s and address mobile phones in high schools. This was a policy commitment before parliamentary passage, not a ban in force.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26010622G.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ26010672G-Q": {
+      "text": "Asked how the government would implement age restrictions and protect pupils from harmful screen use following Assembly passage of the bill.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26010672G.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ26010672G": {
+      "text": "Education Minister Edouard Geffray supported an EU-law-compatible approach to social media age restrictions and coordinated efforts to protect young people, citing the Miller and Morin-Desailly bills. This was a legislative proposal at the time.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26010672G.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260107215-Q": {
+      "text": "A reminder requesting the government’s response to a previous question on the effect of digital platforms on young people’s mental health.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260107215.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260107215": {
+      "text": "The health ministry cited DSA child-protection rules, national age assurance and a coordinated screen-health strategy. It confirmed a February 2026 announced expert mission examining the mental-health effects of video games and AI agents on young people.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260107215.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260107385-Q": {
+      "text": "Asked what practical and regulatory steps would follow ANSES findings on adolescent mental health and social media.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260107385.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260107385": {
+      "text": "The health ministry confirmed the 2026 social media law had been partially censured and the government was preparing a new version. It described a broader strategy covering product safety, children’s environments and their ability to act.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260107385.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ26010895S-Q": {
+      "text": "Asked the government to consider prohibiting generative AI, citing broad safety, social and environmental risks.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26010895S.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ26010895S": {
+      "text": "The government rejected an outright generative AI ban, favoring regulation. It identified Grok and risks to vulnerable groups, a commission examining generative AI vulnerabilities, and a mission on alignment with European values.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26010895S.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260207718-Q": {
+      "text": "Asked how to increase responsibility of online platforms and email hosts in preventing payment fraud and scams.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260207718.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260207718": {
+      "text": "The finance ministry described prospective EU payment-services obligations concerning cooperation and information exchange, platform removal of reported illegal content, advertiser authorization checks and possible financial responsibility. It expressly referred to a future regulation rather than enacted national duties.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260207718.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260308026-Q": {
+      "text": "Asked how the government would respond to rising abuse and attacks against mayors on social networks.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260308026.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260308036-Q": {
+      "text": "Asked how France would safeguard citizens’ data, technological sovereignty and the auditability of AI systems.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260308036.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260308036": {
+      "text": "The digital ministry pointed to EU GPAI transparency, documentation and safety obligations, Commission oversight and potential code access under an implementing act then under consultation. It also described France’s approach to trusted cloud and sensitive data.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260308036.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260308078-Q": {
+      "text": "Asked how generative AI use in national and local election campaigns should be regulated.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260308078.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260308078": {
+      "text": "The interior ministry cited EU AI transparency requirements and French restrictions on political advertising during elections. The response described the existing framework rather than announcing a new AI-specific electoral law.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260308078.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260408357-Q": {
+      "text": "Asked how to address platform advertising revenue from disinformation and whether online services should bear responsibility.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260408357.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260408357": {
+      "text": "The digital ministry backed stronger action on disinformation financing, cited DSA due diligence and a national foreign-manipulation strategy, and rejected a blanket monitoring obligation incompatible with the DSA.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260408357.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260408413-Q": {
+      "text": "Asked what the government would do about harms to young people’s mental health associated with social networks, including suicide risk.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260408413.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260408591-Q": {
+      "text": "Raised alleged moderation and commercial-practice shortcomings on TikTok live streams and asked about measures to protect users.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260408591.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ26041070S-Q": {
+      "text": "Asked what transparency requirements should apply to synthetic or manipulated images in commercial advertising.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26041070S.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ26041070S": {
+      "text": "The digital minister identified AI Act Article 50 transparency obligations, forthcoming guidance, and France’s commercial-influencer law, emphasizing clear identification of AI-generated marketing imagery. She favored EU-level implementation.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26041070S.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260508778-Q": {
+      "text": "Asked what safeguards France would implement against cybersecurity and financial stability risks arising from frontier AI models including Claude Mythos.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260508778.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260508778": {
+      "text": "The finance ministry cited the AI Act’s existing systemic-risk model evaluations, testing and serious-incident notifications, and described national frontier-model evaluation through INESIA. It acknowledged material emerging cyber risks but said decryption capability was not documented.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260508778.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260709551-Q": {
+      "text": "Asked how to address generative AI-enabled identity misuse and protect individuals from impersonation.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260709551.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260709551": {
+      "text": "The digital ministry cited AI Act Article 50 machine-readable marking, existing criminal identity-misuse law and misleading commercial practice rules. It distinguished existing legal remedies from the tool used to commit the offense.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260709551.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260909921-Q": {
+      "text": "Asked about possible risks of ChatGPT for teens and whether protections akin to social media regulation should apply to adolescent chatbots.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260909921.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260909921": {
+      "text": "The digital ministry confirmed its February 2026 expert commission on generative AI vulnerabilities, endorsed child-centered safety by design and privacy-preserving parental controls, and said EU Kids Act debate should examine minimum ages and related safeguards for conversational agents.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260909921.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ260910119-Q": {
+      "text": "Asked when INESIA would publish its work on systemic AI risks and for the timeline of evaluations.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260910119.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ26101015G-Q": {
+      "text": "Asked how France could address social media use during riots and whether controls or suspensions should be envisaged.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26101015G.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ26101015G": {
+      "text": "Interior Minister Laurent Nunez said general platform controls had not been proposed because of legal and technical difficulties, and emergency suspension could only be considered under strict exceptional-circumstances conditions. No suspension order was announced.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26101015G.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ26101022G-Q": {
+      "text": "Asked about the misuse of social networks to normalize or facilitate violence and how government could respond.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26101022G.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ26101022G": {
+      "text": "The interior minister discussed expanding PHAROS, a proposed 24-hour removal provision for specified incitement content, and possible exceptional suspension. He urged balancing security with freedom of expression and treated the Senate amendment as legislative work, not law.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26101022G.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ261010256-Q": {
+      "text": "Asked France’s position on calls to strengthen control over advanced AI.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ261010256.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ26101317S-Q": {
+      "text": "Asked whether Roblox protections were sufficient and what measures the government would adopt to verify ages, safeguard children and inform parents.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26101317S.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ26101317S": {
+      "text": "Anne Le Hénanff highlighted Roblox’s social functionality and risks. She confirmed France’s domestic minimum-age text had been censured and backed proposed EU Kids Act restrictions including Roblox under 15. No Roblox access restriction or sanction was ordered.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26101317S.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ261110561-Q": {
+      "text": "Asked what guarantees would ensure effective human control over AI systems.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ261110561.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-SEQ261110561": {
+      "text": "The digital ministry said public-sector AI must assist rather than replace human decision makers, citing algorithmic transparency, existing data-protection safeguards and AI Act human-oversight duties for high-risk systems. It described a state compliance unit.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ261110561.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P63-FR-PPRE230-20261203": {
+      "text": "Proposal 230 calls for online games’ full inclusion, excluding download-only games without player communication from proposed Article 15, individual game labeling including user-generated games, gaming-specific safety-by-design, careful treatment of AI-driven character narratives and privacy-preserving age assurance. It is a proposed Senate resolution, not binding law.",
+      "source": "https://www.senat.fr/leg/ppr26-230.html",
+      "basis": "Historical review · exact official original body"
     }
   },
   "links": {
@@ -94971,6 +97323,78 @@
     ],
     "P62-NL-ROBLOX-20251216-WENDEL": [
       "P62-NL-ROBLOX-20251216-WENDEL-Q"
+    ],
+    "P63-FR-SEQ250102933": [
+      "P63-FR-SEQ250102933-Q"
+    ],
+    "P63-FR-SEQ250303609": [
+      "P63-FR-SEQ250303609-Q"
+    ],
+    "P63-FR-SEQ250303759": [
+      "P63-FR-SEQ250303759-Q"
+    ],
+    "P63-FR-SEQ250504496": [
+      "P63-FR-SEQ250504496-Q"
+    ],
+    "P63-FR-SEQ25060433G": [
+      "P63-FR-SEQ25060433G-Q"
+    ],
+    "P63-FR-SEQ250605141": [
+      "P63-FR-SEQ250605141-Q"
+    ],
+    "P63-FR-SEQ251006478": [
+      "P63-FR-SEQ251006478-Q"
+    ],
+    "P63-FR-SEQ26010622G": [
+      "P63-FR-SEQ26010622G-Q"
+    ],
+    "P63-FR-SEQ26010672G": [
+      "P63-FR-SEQ26010672G-Q"
+    ],
+    "P63-FR-SEQ260107215": [
+      "P63-FR-SEQ260107215-Q"
+    ],
+    "P63-FR-SEQ260107385": [
+      "P63-FR-SEQ260107385-Q"
+    ],
+    "P63-FR-SEQ26010895S": [
+      "P63-FR-SEQ26010895S-Q"
+    ],
+    "P63-FR-SEQ260207718": [
+      "P63-FR-SEQ260207718-Q"
+    ],
+    "P63-FR-SEQ260308036": [
+      "P63-FR-SEQ260308036-Q"
+    ],
+    "P63-FR-SEQ260308078": [
+      "P63-FR-SEQ260308078-Q"
+    ],
+    "P63-FR-SEQ260408357": [
+      "P63-FR-SEQ260408357-Q"
+    ],
+    "P63-FR-SEQ26041070S": [
+      "P63-FR-SEQ26041070S-Q"
+    ],
+    "P63-FR-SEQ260508778": [
+      "P63-FR-SEQ260508778-Q"
+    ],
+    "P63-FR-SEQ260709551": [
+      "P63-FR-SEQ260709551-Q"
+    ],
+    "P63-FR-SEQ260909921": [
+      "P63-FR-SEQ260909921-Q"
+    ],
+    "P63-FR-SEQ26101015G": [
+      "P63-FR-SEQ26101015G-Q"
+    ],
+    "P63-FR-SEQ26101022G": [
+      "P63-FR-SEQ26101022G-Q"
+    ],
+    "P63-FR-SEQ26101317S": [
+      "P63-FR-SEQ26101317S-Q"
+    ],
+    "P63-FR-SEQ261110561": [
+      "P63-FR-SEQ261110561-Q"
     ]
   }
 }
