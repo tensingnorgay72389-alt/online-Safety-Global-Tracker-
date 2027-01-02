@@ -94923,6 +94923,1868 @@
       "instrument": "",
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "P71-NL-KST-22112-4469",
+      "market": "NL",
+      "date": "2026-10-30",
+      "title": "T.B.W. Berendsen · Dutch negotiating position on EU KIDS Act",
+      "summary": "Supports a risk-based age 15 threshold and stronger design duties, questions proportionality if platforms are demonstrably safe, risks of parent-managed 13 to 15 mini-accounts and app-store classifications. Seeks certified privacy-preserving age checks and consideration of extending VLOP-style duties to major AI chatbots.",
+      "kind": "Policy",
+      "stage": "Government assessment of proposed EU regulation",
+      "role": "Government minister",
+      "speaker": "T.B.W. Berendsen",
+      "topic": "Dutch negotiating position on EU KIDS Act",
+      "issue": "Dutch negotiating position on EU KIDS Act",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "url": "https://www.tweedekamer.nl/downloads/document?id=2026D54560",
+      "source": "https://www.tweedekamer.nl/downloads/document?id=2026D54560",
+      "citations": [
+        "https://www.tweedekamer.nl/downloads/document?id=2026D54560"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "id": "P71-NL-2026D65620-AISI",
+      "market": "NL",
+      "date": "2026-12-11",
+      "title": "W.J.M. Aerdts · Dutch AI safety institute feasibility",
+      "summary": "Acknowledged misuse, models diverging from intended goals and concentration of power. Will assess a possible institute to complement existing regulators, strengthen frontier-model evaluations and international cooperation. Interministerial exploration results promised in spring 2027. No institute established by this letter.",
+      "kind": "Policy",
+      "stage": "Government letter on institutional proposal",
+      "role": "Government minister",
+      "speaker": "W.J.M. Aerdts",
+      "topic": "Dutch AI safety institute feasibility",
+      "issue": "Dutch AI safety institute feasibility",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://www.tweedekamer.nl/downloads/document?id=2026D65620",
+      "source": "https://www.tweedekamer.nl/downloads/document?id=2026D65620",
+      "citations": [
+        "https://www.tweedekamer.nl/downloads/document?id=2026D65620"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "id": "P71-NL-2026D51850",
+      "market": "NL",
+      "date": "2026-10-16",
+      "title": "D.M. van Weel · Synthetic sexual abuse enforcement strategy",
+      "summary": "Set out victim support, removal and prevention measures. Described coordination among Dutch child-abuse, privacy, consumer and media regulators, police and prosecutors to deploy complementary powers. Supports effective enforcement of the EU AI Act nudify prohibition and revised EU child sexual abuse directive.",
+      "kind": "Policy",
+      "stage": "Government letter on enforcement strategy",
+      "role": "Government minister",
+      "speaker": "D.M. van Weel",
+      "topic": "Synthetic sexual abuse enforcement strategy",
+      "issue": "Synthetic sexual abuse enforcement strategy",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(4f53e9ed-db88-4c8e-9c39-6ad54d408f0a)/resource",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(4f53e9ed-db88-4c8e-9c39-6ad54d408f0a)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(4f53e9ed-db88-4c8e-9c39-6ad54d408f0a)/resource"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "id": "P71-NL-2026D61229",
+      "market": "NL",
+      "date": "2026-11-25",
+      "title": "Meta · EU-wide child safety and device age assurance",
+      "summary": "Supports rapid adoption of a clearer EU KIDS Act covering functionally comparable services. Advocates privacy-friendly device-level age signals via API and app-store or operating-system parental approval, supplementing each service’s own age assurance and protection responsibilities.",
+      "kind": "Statement",
+      "stage": "Written stakeholder submission",
+      "role": "Industry witness",
+      "speaker": "Meta",
+      "topic": "EU-wide child safety and device age assurance",
+      "issue": "EU-wide child safety and device age assurance",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(04273bc3-dc06-42bb-83c6-16041a961479)/resource",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(04273bc3-dc06-42bb-83c6-16041a961479)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(04273bc3-dc06-42bb-83c6-16041a961479)/resource"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "id": "P71-NL-2026D61906",
+      "market": "NL",
+      "date": "2026-11-30",
+      "title": "Snap · Proportional teen protections and platform bans",
+      "summary": "Argues blanket platform bans may sever private friendships and displace teens to less regulated services. Calls for proportionate restrictions, careful scope and stronger safeguards, citing its Family Center and private friend communications. Company position submitted to the Dutch Parliament.",
+      "kind": "Statement",
+      "stage": "Written stakeholder submission",
+      "role": "Industry witness",
+      "speaker": "Snap",
+      "topic": "Proportional teen protections and platform bans",
+      "issue": "Proportional teen protections and platform bans",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(ed02e6dd-4797-492e-9314-2fabf7c7a764)/resource",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(ed02e6dd-4797-492e-9314-2fabf7c7a764)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(ed02e6dd-4797-492e-9314-2fabf7c7a764)/resource"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "id": "P71-NL-2026D61236",
+      "market": "NL",
+      "date": "2026-11-25",
+      "title": "Video Games Federatie Nederland · Gaming differentiated from social media",
+      "summary": "Calls for game-, feature- and age-specific regulation rather than social media bans. Supports parental choice, PEGI and default-disabled purchases and communication for children, a proportionate child-rights assessment and privacy-preserving European age checks where necessary. Opposes overlapping broad pay-to-progress definitions.",
+      "kind": "Statement",
+      "stage": "Written stakeholder submission",
+      "role": "Industry witness",
+      "speaker": "Video Games Federatie Nederland",
+      "topic": "Gaming differentiated from social media",
+      "issue": "Gaming differentiated from social media",
+      "sectors": [
+        "Video games"
+      ],
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(e7d29732-7d8e-4a08-805b-5ef0a29b3cdb)/resource",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(e7d29732-7d8e-4a08-805b-5ef0a29b3cdb)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(e7d29732-7d8e-4a08-805b-5ef0a29b3cdb)/resource"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "id": "P71-NL-2026D60950",
+      "market": "NL",
+      "date": "2026-11-25",
+      "title": "UNICEF Nederland · Child-rights assessments across digital services",
+      "summary": "Urges child impact assessments when developing or updating social media, AI chatbots and games. Calls for child participation, an interministerial implementation plan, annual evaluation with young people, platform transparency and combined regulatory, literacy and victim-support measures. Sees age limits as only one measure.",
+      "kind": "Statement",
+      "stage": "Written stakeholder submission",
+      "role": "Civil society witness",
+      "speaker": "UNICEF Nederland",
+      "topic": "Child-rights assessments across digital services",
+      "issue": "Child-rights assessments across digital services",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(8551037c-6fc7-4426-ae87-b3b484153e57)/resource",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(8551037c-6fc7-4426-ae87-b3b484153e57)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(8551037c-6fc7-4426-ae87-b3b484153e57)/resource"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "id": "P71-NL-2026D61012",
+      "market": "NL",
+      "date": "2026-11-25",
+      "title": "NICAM · Independent content classification and transparency",
+      "summary": "Proposes extending transparent age-appropriate content and feature labels to social media, including addictive design and commercial influence. Favors independent, uniform classification and user reporting rather than one uniform age threshold. Describes work on a digital Kijkwijzer.",
+      "kind": "Statement",
+      "stage": "Written stakeholder submission",
+      "role": "Industry standards body",
+      "speaker": "NICAM",
+      "topic": "Independent content classification and transparency",
+      "issue": "Independent content classification and transparency",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(76f739af-5d98-42ca-90bb-192ff3e16780)/resource",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(76f739af-5d98-42ca-90bb-192ff3e16780)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(76f739af-5d98-42ca-90bb-192ff3e16780)/resource"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "id": "P71-NL-2026D60390",
+      "market": "NL",
+      "date": "2026-11-24",
+      "title": "Offlimits · Trusted flagger and child online safety",
+      "summary": "Calls for safe defaults, limits on manipulative design and transparency about recommendations for all users. Warns uniform age limits and parental consent may cause unequal access, urging proportionate evidence-based measures, victim assistance and child participation. Trusted flagger submission.",
+      "kind": "Statement",
+      "stage": "Written stakeholder submission",
+      "role": "Civil society witness",
+      "speaker": "Offlimits",
+      "topic": "Trusted flagger and child online safety",
+      "issue": "Trusted flagger and child online safety",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(ed93bf3b-94ff-4c98-b234-b9a8da3987a6)/resource",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(ed93bf3b-94ff-4c98-b234-b9a8da3987a6)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(ed93bf3b-94ff-4c98-b234-b9a8da3987a6)/resource"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "id": "P71-NL-2026Z21771-Q",
+      "market": "NL",
+      "date": "2026-10-09",
+      "title": "Kröger · Nonconsensual synthetic images and platform safeguards",
+      "summary": "Cross-party legislators asked about nonconsensual deepfakes targeting female politicians, consent-based safeguards at model level, platform responsibility, removal, enforcement capacity and intervention before harm occurs.",
+      "kind": "Question",
+      "stage": "Parliamentary written question",
+      "role": "Legislator",
+      "speaker": "Kröger",
+      "topic": "Nonconsensual synthetic images and platform safeguards",
+      "issue": "Nonconsensual synthetic images and platform safeguards",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(9c845f48-24a4-40c8-8eb6-ea012741b565)/resource",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(9c845f48-24a4-40c8-8eb6-ea012741b565)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(9c845f48-24a4-40c8-8eb6-ea012741b565)/resource"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "id": "P71-NL-2026Z21771",
+      "market": "NL",
+      "date": "2026-11-23",
+      "title": "D.M. van Weel · Nonconsensual synthetic images and platform safeguards",
+      "summary": "Said government should first enforce the AI Act prohibition instead of immediately adding rules on model-level consent. Existing DSA notice/removal and systemic duties apply. Draft AI Act implementing law consultation responses were being processed before Council of State advice.",
+      "kind": "Response",
+      "stage": "Actual written government response",
+      "role": "Government minister",
+      "speaker": "D.M. van Weel",
+      "topic": "Nonconsensual synthetic images and platform safeguards",
+      "issue": "Nonconsensual synthetic images and platform safeguards",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(7447b749-8455-4f52-a0bb-4ac998165c7b)/resource",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(7447b749-8455-4f52-a0bb-4ac998165c7b)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(7447b749-8455-4f52-a0bb-4ac998165c7b)/resource"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "id": "P71-NL-2026Z00233-Q",
+      "market": "NL",
+      "date": "2026-01-12",
+      "title": "J.M. Zwinkels · Grok deepfakes and Dutch enforcement jurisdiction",
+      "summary": "Asked jointly with Van den Brink about investigation of X, removal of AI-generated sexual images, Dutch criminal law protections and a potential ban on AI-generated sexual content.",
+      "kind": "Question",
+      "stage": "Parliamentary written question",
+      "role": "Legislator",
+      "speaker": "J.M. Zwinkels",
+      "topic": "Grok deepfakes and Dutch enforcement jurisdiction",
+      "issue": "Grok deepfakes and Dutch enforcement jurisdiction",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(8d23c662-9b49-4e64-9df1-4545598f9589)/resource",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(8d23c662-9b49-4e64-9df1-4545598f9589)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(8d23c662-9b49-4e64-9df1-4545598f9589)/resource"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "id": "P71-NL-2026Z00233",
+      "market": "NL",
+      "date": "2026-03-17",
+      "title": "D.M. van Weel · Grok deepfakes and Dutch enforcement jurisdiction",
+      "summary": "Jointly with Aerdts, explained the Commission primarily supervises X/Grok under the DSA. Dutch privacy authority can investigate unlawful processing and impose processing bans where competent, though administrative investigation generally cannot rapidly remove individual images.",
+      "kind": "Response",
+      "stage": "Actual written government response",
+      "role": "Government minister",
+      "speaker": "D.M. van Weel",
+      "topic": "Grok deepfakes and Dutch enforcement jurisdiction",
+      "issue": "Grok deepfakes and Dutch enforcement jurisdiction",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(5441182d-e040-4015-8fe5-bb62371a692d)/resource",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(5441182d-e040-4015-8fe5-bb62371a692d)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(5441182d-e040-4015-8fe5-bb62371a692d)/resource"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "id": "P71-NL-KST-26643-1305-Q",
+      "market": "NL",
+      "date": "2025-01-30",
+      "title": "H.C. Krul · Deepfake removal authority",
+      "summary": "Asked whether the new online terrorist and child-abuse material authority could handle nonconsensual deepfakes and whether Helpwanted’s removal assistance was effective. Questions reproduced in the March 4 written government follow-up.",
+      "kind": "Question",
+      "stage": "Oral question reproduced in written follow-up",
+      "role": "Legislator",
+      "speaker": "H.C. Krul",
+      "topic": "Deepfake removal authority",
+      "issue": "Deepfake removal authority",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(8da2e477-3ca1-4ecc-81b3-fe995c217b68)/resource",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(8da2e477-3ca1-4ecc-81b3-fe995c217b68)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(8da2e477-3ca1-4ecc-81b3-fe995c217b68)/resource"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "id": "P71-NL-KST-26643-1305",
+      "market": "NL",
+      "date": "2025-03-04",
+      "title": "D.M. van Weel · Deepfake removal authority",
+      "summary": "Jointly with Coenradie, declined expansion of ATKM’s then-new removal powers beyond terrorist and child sexual abuse material, citing implementation of its existing responsibilities. Explained Helpwanted’s victim assistance. Actual written follow-up to January 30 committee questions.",
+      "kind": "Response",
+      "stage": "Actual written government follow-up",
+      "role": "Government minister",
+      "speaker": "D.M. van Weel",
+      "topic": "Deepfake removal authority",
+      "issue": "Deepfake removal authority",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(8da2e477-3ca1-4ecc-81b3-fe995c217b68)/resource",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(8da2e477-3ca1-4ecc-81b3-fe995c217b68)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(8da2e477-3ca1-4ecc-81b3-fe995c217b68)/resource"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "id": "P71-NL-DEC16-ZWINKELS-Q",
+      "market": "NL",
+      "date": "2026-12-16",
+      "title": "J.M. Zwinkels · Public age-verification mechanism",
+      "summary": "Asked how effective age checks would be implemented and how underage access would be prevented.",
+      "kind": "Question",
+      "stage": "Committee question in provisional transcript",
+      "role": "Legislator",
+      "speaker": "J.M. Zwinkels",
+      "topic": "Public age-verification mechanism",
+      "issue": "Public age-verification mechanism",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dbde9fc5-7f50-478f-a1cd-f69811068c0e)/resource",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dbde9fc5-7f50-478f-a1cd-f69811068c0e)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dbde9fc5-7f50-478f-a1cd-f69811068c0e)/resource"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "id": "P71-NL-DEC16-ZWINKELS",
+      "market": "NL",
+      "date": "2026-12-16",
+      "title": "W.J.M. Aerdts · Public age-verification mechanism",
+      "summary": "Described a publicly managed mechanism with recognized trusted third parties. Dutch Digital Service is examining EU blueprint implementation and timing. Acknowledged no age-check system can eliminate circumvention. Draft committee transcript, first-round response.",
+      "kind": "Response",
+      "stage": "First-round response, provisional transcript",
+      "role": "Government minister",
+      "speaker": "W.J.M. Aerdts",
+      "topic": "Public age-verification mechanism",
+      "issue": "Public age-verification mechanism",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dbde9fc5-7f50-478f-a1cd-f69811068c0e)/resource",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dbde9fc5-7f50-478f-a1cd-f69811068c0e)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dbde9fc5-7f50-478f-a1cd-f69811068c0e)/resource"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "id": "P71-NL-DEC16-VDWERF-Q",
+      "market": "NL",
+      "date": "2026-12-16",
+      "title": "J.J. van der Werf · AI-enabled toy safety",
+      "summary": "Asked whether consumer regulator ACM could strictly supervise AI-powered toys and whether stronger measures, including a ban, should be explored.",
+      "kind": "Question",
+      "stage": "Committee question in provisional transcript",
+      "role": "Legislator",
+      "speaker": "J.J. van der Werf",
+      "topic": "AI-enabled toy safety",
+      "issue": "AI-enabled toy safety",
+      "sectors": [
+        "AI companions",
+        "General / other"
+      ],
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dbde9fc5-7f50-478f-a1cd-f69811068c0e)/resource",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dbde9fc5-7f50-478f-a1cd-f69811068c0e)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dbde9fc5-7f50-478f-a1cd-f69811068c0e)/resource"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "id": "P71-NL-DEC16-VDWERF",
+      "market": "NL",
+      "date": "2026-12-16",
+      "title": "W.J.M. Aerdts · AI-enabled toy safety",
+      "summary": "Said a child-rights impact assessment of AI toys would examine enforceability. NVWA presently supervises toys, and government would discuss concerns with ACM and NVWA. No new ban announced. Draft committee transcript, first-round response.",
+      "kind": "Response",
+      "stage": "First-round response, provisional transcript",
+      "role": "Government minister",
+      "speaker": "W.J.M. Aerdts",
+      "topic": "AI-enabled toy safety",
+      "issue": "AI-enabled toy safety",
+      "sectors": [
+        "AI companions",
+        "General / other"
+      ],
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dbde9fc5-7f50-478f-a1cd-f69811068c0e)/resource",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dbde9fc5-7f50-478f-a1cd-f69811068c0e)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dbde9fc5-7f50-478f-a1cd-f69811068c0e)/resource"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "id": "P71-NL-MOTION-37020-49",
+      "market": "NL",
+      "date": "2026-09-17",
+      "title": "L.A.J.M. Dassen · AI safety institute",
+      "summary": "The House adopted Dassen’s motion requesting a Dutch AI safety institute working closely with counterparts in Germany, France and England. Parliamentary request, not establishment of the institute.",
+      "kind": "Political statement",
+      "stage": "Adopted nonbinding parliamentary motion",
+      "role": "Legislator",
+      "speaker": "L.A.J.M. Dassen",
+      "topic": "AI safety institute",
+      "issue": "AI safety institute",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dfdc7905-77f0-4881-81f9-d3f15e8d7e59)/resource",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dfdc7905-77f0-4881-81f9-d3f15e8d7e59)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dfdc7905-77f0-4881-81f9-d3f15e8d7e59)/resource",
+        "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2026P14830&id=2026P14830"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "id": "P71-NL-MOTION-36800-VII-86",
+      "market": "NL",
+      "date": "2026-03-10",
+      "title": "S.M. Beckerman · Authority to remove illegal synthetic intimate images",
+      "summary": "The House adopted Beckerman’s request to designate a competent authority for rapid removal of unlawful adult intimate images, including deepfakes. This is a parliamentary request, not a newly conferred removal power.",
+      "kind": "Political statement",
+      "stage": "Adopted nonbinding parliamentary motion",
+      "role": "Legislator",
+      "speaker": "S.M. Beckerman",
+      "topic": "Authority to remove illegal synthetic intimate images",
+      "issue": "Authority to remove illegal synthetic intimate images",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(97dc05a9-69f3-4d03-ad73-4021e9e23ff9)/resource",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(97dc05a9-69f3-4d03-ad73-4021e9e23ff9)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(97dc05a9-69f3-4d03-ad73-4021e9e23ff9)/resource",
+        "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2026P03559&id=2026P03559"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "id": "P71-NL-MOTION-26643-1298",
+      "market": "NL",
+      "date": "2025-03-04",
+      "title": "R.M. Dral · EU age 13 and one-time age verification",
+      "summary": "The House rejected Dral, Kathmann and Ceder’s motion seeking European exploration of an age 13 threshold, one-time privacy-protective age verification and enforcement. No rule was adopted.",
+      "kind": "Political statement",
+      "stage": "Rejected parliamentary motion",
+      "role": "Legislator",
+      "speaker": "R.M. Dral",
+      "topic": "EU age 13 and one-time age verification",
+      "issue": "EU age 13 and one-time age verification",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(308f625f-6f78-4a1a-8bcd-1042af7516df)/resource",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(308f625f-6f78-4a1a-8bcd-1042af7516df)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(308f625f-6f78-4a1a-8bcd-1042af7516df)/resource",
+        "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P03131&id=2025P03131"
+      ],
+      "venue": "Tweede Kamer",
+      "span": "Official original body reviewed. Historical recovery.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false
+    },
+    {
+      "market": "FR",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250504537.html",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250504537.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250504537.html"
+      ],
+      "topic": "Digital Fairness Act and authenticity of online reviews",
+      "issue": "Digital Fairness Act and authenticity of online reviews",
+      "sectors": [
+        "General / other"
+      ],
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false,
+      "id": "P71-FR-SEQ250504537-Q",
+      "date": "2025-05-08",
+      "title": "Fabien Genet · Digital Fairness Act and authenticity of online reviews",
+      "summary": "Asked what measures government would take against fake online reviews, including falsely favorable or negative ratings, to protect businesses and consumers.",
+      "kind": "Question",
+      "stage": "Parliamentary written question",
+      "speaker": "Fabien Genet",
+      "role": "Legislator"
+    },
+    {
+      "market": "FR",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250504537.html",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250504537.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250504537.html"
+      ],
+      "topic": "Digital Fairness Act and authenticity of online reviews",
+      "issue": "Digital Fairness Act and authenticity of online reviews",
+      "sectors": [
+        "General / other"
+      ],
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false,
+      "id": "P71-FR-SEQ250504537",
+      "date": "2025-06-26",
+      "title": "French commerce ministry · Digital Fairness Act and authenticity of reviews",
+      "summary": "The ministry reported more than 1,200 establishments checked since July 2023 and use of Polygraphe to detect suspicious reviews. France wants the future EU Digital Fairness Act to incorporate existing French disclosure requirements for online-review operators to guarantee authenticity.",
+      "kind": "Response",
+      "stage": "Ministerial written answer",
+      "role": "Government ministry"
+    },
+    {
+      "market": "FR",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ261110557.html",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ261110557.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ261110557.html"
+      ],
+      "topic": "AI voice-assistant abuse and consumer safety",
+      "issue": "AI voice-assistant abuse and consumer safety",
+      "sectors": [
+        "General / other"
+      ],
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "historical_not_new": true,
+      "alert": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "priority": false,
+      "id": "P71-FR-SEQ261110557-Q",
+      "date": "2026-11-05",
+      "title": "Hervé Maurey · AI voice-assistant abuse and consumer safety",
+      "summary": "Asked how government would address unsolicited calls using AI and voice assistants despite the August 2026 opt-in direct-marketing restrictions. No answer was published on the official record as checked.",
+      "kind": "Question",
+      "stage": "Parliamentary written question · awaiting answer",
+      "speaker": "Hervé Maurey",
+      "role": "Legislator"
+    },
+    {
+      "id": "de-bt-20-14810-q86-q",
+      "market": "DE",
+      "date": "2025-01-31",
+      "kind": "Question",
+      "title": "Questions on temporary online platform blocking under the DSA",
+      "summary": "Reinhard Brandl asks whether Germany can temporarily restrict platforms on public safety grounds under DSA Articles 34, 36 and 51, or must request Commission action.",
+      "topic": "DSA platform access restrictions",
+      "issue": "DSA platform access restrictions",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://dserver.bundestag.de/btd/20/148/2014810.pdf",
+      "source": "https://dserver.bundestag.de/btd/20/148/2014810.pdf",
+      "role": "Legislator",
+      "venue": "German Bundestag",
+      "stage": "Question published in weekly written-answer compilation",
+      "origin": "Historical review · original official German parliamentary document",
+      "priority": false,
+      "citations": [
+        "https://dserver.bundestag.de/btd/20/148/2014810.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dr. Reinhard Brandl",
+      "span": "Bundestag compilation date; individual question filing date not separately stated.",
+      "instrument": ""
+    },
+    {
+      "id": "de-bt-20-14810-q86-a",
+      "market": "DE",
+      "date": "2025-01-31",
+      "kind": "Response",
+      "title": "Germany distinguishes judicial DSA restrictions from crisis powers",
+      "summary": "Sören Bartol says neither federal government nor DSC can directly block platforms. Last-resort temporary access restrictions require judicial orders under Article 51(3)(b), with strict conditions. For VLOPs, the Commission may request DSC action under Article 82. Article 36 crisis measures do not include Article 51-style access restrictions.",
+      "topic": "DSA platform access restrictions",
+      "issue": "DSA platform access restrictions",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://dserver.bundestag.de/btd/20/148/2014810.pdf",
+      "source": "https://dserver.bundestag.de/btd/20/148/2014810.pdf",
+      "role": "Federal government",
+      "venue": "German Bundestag",
+      "stage": "Official response",
+      "origin": "Historical review · original official German parliamentary document",
+      "priority": false,
+      "citations": [
+        "https://dserver.bundestag.de/btd/20/148/2014810.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Sören Bartol",
+      "instrument": ""
+    },
+    {
+      "id": "de-bt-21-982-q87-q",
+      "market": "DE",
+      "date": "2025-07-25",
+      "kind": "Question",
+      "title": "Questions on stricter liability for user content",
+      "summary": "Donata Vogtschmidt asks how the coalition agreement’s stricter platform liability commitment could work, its legal scope and timing, and whether nonprofit platforms remain exempt.",
+      "topic": "Platform liability",
+      "issue": "Platform liability",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://dserver.bundestag.de/btd/21/009/2100982.pdf",
+      "source": "https://dserver.bundestag.de/btd/21/009/2100982.pdf",
+      "role": "Legislator",
+      "venue": "German Bundestag",
+      "stage": "Question published in weekly written-answer compilation",
+      "origin": "Historical review · original official German parliamentary document",
+      "priority": false,
+      "citations": [
+        "https://dserver.bundestag.de/btd/21/009/2100982.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Donata Vogtschmidt",
+      "span": "Bundestag compilation date; individual question filing date not separately stated.",
+      "instrument": ""
+    },
+    {
+      "id": "de-bt-21-982-q87-a",
+      "market": "DE",
+      "date": "2025-07-25",
+      "kind": "Response",
+      "title": "Germany rules out national divergence from DSA liability exemptions",
+      "summary": "Thomas Jarzombek says the DSA fully harmonizes commercial platform liability exemptions, preventing national departures. Germany will participate in the Commission’s 2027 DSA evaluation. Noncommercial online platforms remain partly exempt under sections 7 and 8 of Germany’s Digital Services Act implementation law.",
+      "topic": "Platform liability",
+      "issue": "Platform liability",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://dserver.bundestag.de/btd/21/009/2100982.pdf",
+      "source": "https://dserver.bundestag.de/btd/21/009/2100982.pdf",
+      "role": "Federal government",
+      "venue": "German Bundestag",
+      "stage": "Official response",
+      "origin": "Historical review · original official German parliamentary document",
+      "priority": false,
+      "citations": [
+        "https://dserver.bundestag.de/btd/21/009/2100982.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Thomas Jarzombek",
+      "instrument": ""
+    },
+    {
+      "id": "de-bt-21-2979-q32-q",
+      "market": "DE",
+      "date": "2025-11-28",
+      "kind": "Question",
+      "title": "Questions on illegal extremist products offered through TikTok",
+      "summary": "Cansu Özdemir asks what measures the government is taking concerning illegal extremist-symbol merchandise on TikTok in Germany and seller liability.",
+      "topic": "Illegal content reporting",
+      "issue": "Illegal content reporting",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://dserver.bundestag.de/btd/21/029/2102979.pdf",
+      "source": "https://dserver.bundestag.de/btd/21/029/2102979.pdf",
+      "role": "Legislator",
+      "venue": "German Bundestag",
+      "stage": "Question published in weekly written-answer compilation",
+      "origin": "Historical review · original official German parliamentary document",
+      "priority": false,
+      "citations": [
+        "https://dserver.bundestag.de/btd/21/029/2102979.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Cansu Özdemir",
+      "span": "Bundestag compilation date; individual question filing date not separately stated.",
+      "instrument": ""
+    },
+    {
+      "id": "de-bt-21-2979-q32-a",
+      "market": "DE",
+      "date": "2025-11-25",
+      "kind": "Response",
+      "title": "Germany describes BKA referrals and removals of illegal TikTok content",
+      "summary": "Christoph de Vries says reports of criminal TikTok content undergo BKA review and referral to state prosecutors. The central reporting unit also initiates removal of relevant publications through state media authorities. The reply cites DSA notice-and-action obligations and existing criminal law.",
+      "topic": "Illegal content reporting",
+      "issue": "Illegal content reporting",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://dserver.bundestag.de/btd/21/029/2102979.pdf",
+      "source": "https://dserver.bundestag.de/btd/21/029/2102979.pdf",
+      "role": "Federal government",
+      "venue": "German Bundestag",
+      "stage": "Official response",
+      "origin": "Historical review · original official German parliamentary document",
+      "priority": false,
+      "citations": [
+        "https://dserver.bundestag.de/btd/21/029/2102979.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Christoph de Vries",
+      "instrument": ""
+    },
+    {
+      "id": "de-bt-21-512-q45-q",
+      "market": "DE",
+      "date": "2025-06-20",
+      "kind": "Question",
+      "title": "Questions on German initiatives for DSA systemic risks",
+      "summary": "Anna Lührmann asks what Germany plans nationally and at EU level to apply DSA Articles 34 and 35.",
+      "topic": "DSA systemic risk",
+      "issue": "DSA systemic risk",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://dserver.bundestag.de/btd/21/005/2100512.pdf",
+      "source": "https://dserver.bundestag.de/btd/21/005/2100512.pdf",
+      "role": "Legislator",
+      "venue": "German Bundestag",
+      "stage": "Question published in weekly written-answer compilation",
+      "origin": "Historical review · original official German parliamentary document",
+      "priority": false,
+      "citations": [
+        "https://dserver.bundestag.de/btd/21/005/2100512.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dr. Anna Lührmann",
+      "span": "Bundestag compilation date; individual question filing date not separately stated.",
+      "instrument": ""
+    },
+    {
+      "id": "de-bt-21-512-q45-a",
+      "market": "DE",
+      "date": "2025-06-17",
+      "kind": "Response",
+      "title": "Germany says it planned no independent DSA systemic-risk initiative",
+      "summary": "Philipp Amthor says DSA Articles 34 and 35 require the largest online platforms and search engines to assess and mitigate systemic risks including algorithmic systems. The European Commission supervises enforcement, and Germany had no independent initiatives planned at that date.",
+      "topic": "DSA systemic risk",
+      "issue": "DSA systemic risk",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://dserver.bundestag.de/btd/21/005/2100512.pdf",
+      "source": "https://dserver.bundestag.de/btd/21/005/2100512.pdf",
+      "role": "Federal government",
+      "venue": "German Bundestag",
+      "stage": "Official response",
+      "origin": "Historical review · original official German parliamentary document",
+      "priority": false,
+      "citations": [
+        "https://dserver.bundestag.de/btd/21/005/2100512.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Philipp Amthor",
+      "instrument": ""
+    },
+    {
+      "id": "de-bt-21-512-q46-q",
+      "market": "DE",
+      "date": "2025-06-20",
+      "kind": "Question",
+      "title": "Questions on researcher access to social network data",
+      "summary": "Anna Lührmann asks how Germany will ensure practical and comprehensive researcher access to social network data under the prospective DSA Article 40 delegated act, particularly around elections.",
+      "topic": "Independent research access",
+      "issue": "Independent research access",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://dserver.bundestag.de/btd/21/005/2100512.pdf",
+      "source": "https://dserver.bundestag.de/btd/21/005/2100512.pdf",
+      "role": "Legislator",
+      "venue": "German Bundestag",
+      "stage": "Question published in weekly written-answer compilation",
+      "origin": "Historical review · original official German parliamentary document",
+      "priority": false,
+      "citations": [
+        "https://dserver.bundestag.de/btd/21/005/2100512.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dr. Anna Lührmann",
+      "span": "Bundestag compilation date; individual question filing date not separately stated.",
+      "instrument": ""
+    },
+    {
+      "id": "de-bt-21-512-q46-a",
+      "market": "DE",
+      "date": "2025-06-17",
+      "kind": "Response",
+      "title": "Germany confirms DSC participation in Article 40 data access process",
+      "summary": "Philipp Amthor says the Commission sets technical conditions for researcher data access through delegated acts after consulting the European Board for Digital Services. Germany’s Digital Services Coordinator participated through its representation on the Board. No new national data-access obligation was announced.",
+      "topic": "Independent research access",
+      "issue": "Independent research access",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://dserver.bundestag.de/btd/21/005/2100512.pdf",
+      "source": "https://dserver.bundestag.de/btd/21/005/2100512.pdf",
+      "role": "Federal government",
+      "venue": "German Bundestag",
+      "stage": "Official response",
+      "origin": "Historical review · original official German parliamentary document",
+      "priority": false,
+      "citations": [
+        "https://dserver.bundestag.de/btd/21/005/2100512.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Philipp Amthor",
+      "instrument": ""
+    },
+    {
+      "id": "de-bt-21-5846-q126-q",
+      "market": "DE",
+      "date": "2026-05-08",
+      "kind": "Question",
+      "title": "Questions on transparency of X’s DSA fine payment",
+      "summary": "Anna Lührmann asks whether Germany knows how X paid the Commission’s December 2025 fine and will seek transparency on payment.",
+      "topic": "DSA enforcement transparency",
+      "issue": "DSA enforcement transparency",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://dserver.bundestag.de/btd/21/058/2105846.pdf",
+      "source": "https://dserver.bundestag.de/btd/21/058/2105846.pdf",
+      "role": "Legislator",
+      "venue": "German Bundestag",
+      "stage": "Question published in weekly written-answer compilation",
+      "origin": "Historical review · original official German parliamentary document",
+      "priority": false,
+      "citations": [
+        "https://dserver.bundestag.de/btd/21/058/2105846.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dr. Anna Lührmann",
+      "span": "Bundestag compilation date; individual question filing date not separately stated.",
+      "instrument": ""
+    },
+    {
+      "id": "de-bt-21-5846-q126-a",
+      "market": "DE",
+      "date": "2026-05-04",
+      "kind": "Response",
+      "title": "Germany says X fine payment status was unknown",
+      "summary": "Thomas Jarzombek says government does not know whether or how X paid the December 2025 EU penalty and notes X said it appealed. Article 80 requires Commission publication of decisions and sanctions while protecting confidential information. No new fine or payment confirmation is reported.",
+      "topic": "DSA enforcement transparency",
+      "issue": "DSA enforcement transparency",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://dserver.bundestag.de/btd/21/058/2105846.pdf",
+      "source": "https://dserver.bundestag.de/btd/21/058/2105846.pdf",
+      "role": "Federal government",
+      "venue": "German Bundestag",
+      "stage": "Official response",
+      "origin": "Historical review · original official German parliamentary document",
+      "priority": false,
+      "citations": [
+        "https://dserver.bundestag.de/btd/21/058/2105846.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Thomas Jarzombek",
+      "instrument": ""
+    },
+    {
+      "id": "de-bt-21-6164-q106-q",
+      "market": "DE",
+      "date": "2026-05-29",
+      "kind": "Question",
+      "title": "Questions on DSA cooperation against fraudulent advertising",
+      "summary": "Mirze Edis asks how Germany documents and forwards alleged very large platform DSA violations involving fraudulent crypto-investment advertising, and the number of complaints or cooperation proceedings.",
+      "topic": "Fraudulent advertising and platform obligations",
+      "issue": "Fraudulent advertising and platform obligations",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://dserver.bundestag.de/btd/21/061/2106164.pdf",
+      "source": "https://dserver.bundestag.de/btd/21/061/2106164.pdf",
+      "role": "Legislator",
+      "venue": "German Bundestag",
+      "stage": "Question published in weekly written-answer compilation",
+      "origin": "Historical review · original official German parliamentary document",
+      "priority": false,
+      "citations": [
+        "https://dserver.bundestag.de/btd/21/061/2106164.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Mirze Edis",
+      "span": "Bundestag compilation date; individual question filing date not separately stated.",
+      "instrument": ""
+    },
+    {
+      "id": "de-bt-21-6164-q106-a",
+      "market": "DE",
+      "date": "2026-05-29",
+      "kind": "Response",
+      "title": "Germany confirms DSC cooperation on scam-ad investigations",
+      "summary": "Thomas Jarzombek says DSC sends relevant evidence and research to the Commission concerning suspected DSA violations, including crypto-scam advertisements. More than 1,900 DSA portal complaints in 2025 were not a direct financial-fraud count. No separate fraud complaint breakdown was available.",
+      "topic": "Fraudulent advertising and platform obligations",
+      "issue": "Fraudulent advertising and platform obligations",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://dserver.bundestag.de/btd/21/061/2106164.pdf",
+      "source": "https://dserver.bundestag.de/btd/21/061/2106164.pdf",
+      "role": "Federal government",
+      "venue": "German Bundestag",
+      "stage": "Official response",
+      "origin": "Historical review · original official German parliamentary document",
+      "priority": false,
+      "citations": [
+        "https://dserver.bundestag.de/btd/21/061/2106164.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Thomas Jarzombek",
+      "instrument": ""
+    },
+    {
+      "id": "de-bt-21-6164-q107-q",
+      "market": "DE",
+      "date": "2026-05-29",
+      "kind": "Question",
+      "title": "Questions on alleged Meta account removals",
+      "summary": "Anna Lührmann asks whether Germany knows about reported Meta removals of accounts covering women’s rights, women’s health and queer issues, and will pursue enforcement.",
+      "topic": "Account moderation and redress",
+      "issue": "Account moderation and redress",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://dserver.bundestag.de/btd/21/061/2106164.pdf",
+      "source": "https://dserver.bundestag.de/btd/21/061/2106164.pdf",
+      "role": "Legislator",
+      "venue": "German Bundestag",
+      "stage": "Question published in weekly written-answer compilation",
+      "origin": "Historical review · original official German parliamentary document",
+      "priority": false,
+      "citations": [
+        "https://dserver.bundestag.de/btd/21/061/2106164.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dr. Anna Lührmann",
+      "span": "Bundestag compilation date; individual question filing date not separately stated.",
+      "instrument": ""
+    },
+    {
+      "id": "de-bt-21-6164-q107-a",
+      "market": "DE",
+      "date": "2026-05-28",
+      "kind": "Response",
+      "title": "Germany directs Meta account moderation concerns to EU DSA enforcement",
+      "summary": "Thomas Jarzombek acknowledges press reporting and calls for consistent Commission enforcement against very large platforms such as Meta. Germany has no direct federal powers against VLOPs under the DSA. Users have DSA rights to challenge unjustified account suspension or deletion. No new violation finding is reported.",
+      "topic": "Account moderation and redress",
+      "issue": "Account moderation and redress",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://dserver.bundestag.de/btd/21/061/2106164.pdf",
+      "source": "https://dserver.bundestag.de/btd/21/061/2106164.pdf",
+      "role": "Federal government",
+      "venue": "German Bundestag",
+      "stage": "Official response",
+      "origin": "Historical review · original official German parliamentary document",
+      "priority": false,
+      "citations": [
+        "https://dserver.bundestag.de/btd/21/061/2106164.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Thomas Jarzombek",
+      "instrument": ""
+    },
+    {
+      "id": "de-bt-20-15110-q11-q",
+      "market": "DE",
+      "date": "2025-03-14",
+      "kind": "Question",
+      "title": "Questions on government response to inauthentic election accounts",
+      "summary": "Anke Domscheit-Berg asks whether government sought a private research list of alleged inauthentic accounts and how it responded to online influence attempts ahead of federal elections.",
+      "topic": "Platform integrity and inauthentic accounts",
+      "issue": "Platform integrity and inauthentic accounts",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://dserver.bundestag.de/btd/20/151/2015110.pdf",
+      "source": "https://dserver.bundestag.de/btd/20/151/2015110.pdf",
+      "role": "Legislator",
+      "venue": "German Bundestag",
+      "stage": "Question published in weekly written-answer compilation",
+      "origin": "Historical review · original official German parliamentary document",
+      "priority": false,
+      "citations": [
+        "https://dserver.bundestag.de/btd/20/151/2015110.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Anke Domscheit-Berg",
+      "span": "Bundestag compilation date; individual question filing date not separately stated.",
+      "instrument": ""
+    },
+    {
+      "id": "de-bt-20-15110-q11-a",
+      "market": "DE",
+      "date": "2025-03-12",
+      "kind": "Response",
+      "title": "Germany describes reporting of inauthentic accounts to platforms",
+      "summary": "Rita Schwarzelühr-Sutter says government did not request the referenced account list. It supports EU Commission DSA enforcement and reports known accounts violating platform community standards for operator review, alongside broader measures against unlawful influence. The reply does not establish a platform violation.",
+      "topic": "Platform integrity and inauthentic accounts",
+      "issue": "Platform integrity and inauthentic accounts",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://dserver.bundestag.de/btd/20/151/2015110.pdf",
+      "source": "https://dserver.bundestag.de/btd/20/151/2015110.pdf",
+      "role": "Federal government",
+      "venue": "German Bundestag",
+      "stage": "Official response",
+      "origin": "Historical review · original official German parliamentary document",
+      "priority": false,
+      "citations": [
+        "https://dserver.bundestag.de/btd/20/151/2015110.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Rita Schwarzelühr-Sutter",
+      "instrument": ""
+    },
+    {
+      "id": "de-bt-21-8013-q",
+      "market": "DE",
+      "date": "2026-09-15",
+      "kind": "Question",
+      "title": "Questions on identity verification and safety on dating apps",
+      "summary": "Maik Brückner and Die Linke colleagues ask about user authentication, privacy, operator safeguards and DSA Article 34 and 35 applicability to discrimination-related attacks on dating app users.",
+      "topic": "Dating app platform safety",
+      "issue": "Dating app platform safety",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://dserver.bundestag.de/btd/21/080/2108013.pdf",
+      "source": "https://dserver.bundestag.de/btd/21/080/2108013.pdf",
+      "role": "Legislator",
+      "venue": "German Bundestag",
+      "stage": "Question filed",
+      "origin": "Historical review · original official German parliamentary document",
+      "priority": false,
+      "citations": [
+        "https://dserver.bundestag.de/btd/21/080/2108013.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Maik Brückner",
+      "instrument": ""
+    },
+    {
+      "id": "de-bt-21-8511-a",
+      "market": "DE",
+      "date": "2026-10-09",
+      "kind": "Response",
+      "title": "Germany clarifies DSA systemic risk scope for dating apps",
+      "summary": "Government says DSA fully harmonizes platform obligations and provides reporting and redress. Article 34 and 35 systemic risk duties apply to designated very large services, but no dating app had been designated. Existing German law requires allowing anonymous or pseudonymous use where feasible and reasonable.",
+      "topic": "Dating app platform safety",
+      "issue": "Dating app platform safety",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://dserver.bundestag.de/btd/21/085/2108511.pdf",
+      "source": "https://dserver.bundestag.de/btd/21/085/2108511.pdf",
+      "role": "Federal government",
+      "venue": "German Bundestag",
+      "stage": "Official response",
+      "origin": "Historical review · original official German parliamentary document",
+      "priority": false,
+      "citations": [
+        "https://dserver.bundestag.de/btd/21/085/2108511.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "de-bt-21-4949",
+      "market": "DE",
+      "date": "2026-03-24",
+      "kind": "Legislation",
+      "title": "German Greens propose criminalizing nonconsensual synthetic sexual images",
+      "summary": "Lena Gumnior and Greens MPs propose revising Criminal Code section 184k. Unauthorized alteration of another person’s image into sexualized imagery and disclosure to a third party would carry up to two years’ imprisonment or a fine, with exceptions for overriding legitimate interests. This is a bill, not enacted.",
+      "topic": "Synthetic sexual content",
+      "issue": "Synthetic sexual content",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://dserver.bundestag.de/btd/21/049/2104949.pdf",
+      "source": "https://dserver.bundestag.de/btd/21/049/2104949.pdf",
+      "role": "Legislator",
+      "venue": "German Bundestag",
+      "stage": "Bill filed",
+      "origin": "Historical review · original official German parliamentary document",
+      "priority": false,
+      "citations": [
+        "https://dserver.bundestag.de/btd/21/049/2104949.pdf"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Dr. Lena Gumnior",
+      "instrument": ""
+    },
+    {
+      "id": "P71-MX-CDMX-PROP-5803",
+      "market": "MX",
+      "date": "2025-03-20",
+      "title": "Mexico City motion seeks gaming and AI child safety measures",
+      "summary": "A Mexico City legislative motion urged the security secretariat to strengthen child and teen safety on internet and games, report risks from new technologies including AI and prepare a child protection protocol. No adoption or implementation established.",
+      "kind": "Political statement",
+      "stage": "Local nonbinding motion (registry date March 20; signed March 13)",
+      "topic": "Child safety",
+      "issue": "Child safety",
+      "sectors": [
+        "Video games",
+        "General / other"
+      ],
+      "url": "https://ciudadana.congresocdmx.gob.mx/files/Proposicion/archivo_consulta/PPA_192_31_20_03_2025.pdf",
+      "source": "https://ciudadana.congresocdmx.gob.mx/files/Proposicion/archivo_consulta/PPA_192_31_20_03_2025.pdf",
+      "role": "Legislator",
+      "venue": "Congreso de la Ciudad de México",
+      "priority": false,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://ciudadana.congresocdmx.gob.mx/files/Proposicion/archivo_consulta/PPA_192_31_20_03_2025.pdf"
+      ],
+      "speaker": "Diego Orlando Garrido López",
+      "instrument": "",
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "P71-MX-CDMX-INIT-7353",
+      "market": "MX",
+      "date": "2025-11-13",
+      "title": "Mexico City proposal seeks federal commercial-platform content safeguards",
+      "summary": "A Mexico City legislator proposed federal content-services duties for covered foreign platforms: local representative, protective child defaults, data-use limits, notice-and-action, moderation reporting and appeals. Article 19 limits scope to commercial, promotional or advertising activity. No federal filing verified.",
+      "kind": "Legislation",
+      "stage": "Local legislature proposed federal referral; no federal filing verified",
+      "topic": "Platform accountability",
+      "issue": "Platform accountability",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://ciudadana.congresocdmx.gob.mx/files/Iniciativa/archivo_consulta/IN_377_28_13_11_2025.pdf",
+      "source": "https://ciudadana.congresocdmx.gob.mx/files/Iniciativa/archivo_consulta/IN_377_28_13_11_2025.pdf",
+      "role": "Legislator",
+      "venue": "Congreso de la Ciudad de México",
+      "priority": false,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://ciudadana.congresocdmx.gob.mx/files/Iniciativa/archivo_consulta/IN_377_28_13_11_2025.pdf"
+      ],
+      "speaker": "Leonor Gómez Otegui",
+      "instrument": "",
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "P71-MX-CDMX-INIT-7473",
+      "market": "MX",
+      "date": "2026-02-05",
+      "title": "Mexico City federal referral proposal on child creators and game access hours",
+      "summary": "A Mexico City legislator proposed federal child digital-rights measures including age 16 for content creators, 9 a.m. To 8 p.m. Game and social interaction in the child-creator chapter, livestream limits and age verification coordination. No federal filing verified.",
+      "kind": "Legislation",
+      "stage": "Local legislature proposed federal referral; no federal filing verified",
+      "topic": "Child safety",
+      "issue": "Child safety",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "url": "https://ciudadana.congresocdmx.gob.mx/files/Iniciativa/archivo_consulta/IN_428_36_05_02_2026.pdf",
+      "source": "https://ciudadana.congresocdmx.gob.mx/files/Iniciativa/archivo_consulta/IN_428_36_05_02_2026.pdf",
+      "role": "Legislator",
+      "venue": "Congreso de la Ciudad de México",
+      "priority": false,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://ciudadana.congresocdmx.gob.mx/files/Iniciativa/archivo_consulta/IN_428_36_05_02_2026.pdf"
+      ],
+      "speaker": "Leonor Gómez Otegui",
+      "instrument": "",
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "P71-BR-V71-MPF-META-RECOMMENDATION-2-2026",
+      "market": "BR",
+      "date": "2026-10-21",
+      "title": "MPF recommends human appeals and algorithm audit to Meta",
+      "summary": "MPF recommended Meta provide individualized Portuguese moderation notices, free human appeals, contextual review, restoration after confirmed errors, independent algorithm auditing and electoral-integrity metrics. Recommendation requested acceptance response within 48 hours and a report within 30 days. It was not a court order or fine.",
+      "kind": "Enforcement",
+      "stage": "Formal prosecutorial recommendation, not binding court order",
+      "topic": "Content moderation",
+      "issue": "Content moderation",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://www.mpf.mp.br/o-mpf/unidades/procuradoria-geral-da-republica-pgr/noticias/mpf-recomenda-a-meta-medidas-para-garantir-a-liberdade-de-expressao-e-transparencia-na-moderacao-de-conteudo-durante-as-eleicoes/recomendacao-2_2026-pfdc-pgr-00488245_2026.pdf/%40%40display-file/file/recomendacao-2_2026-pfdc-pgr-00488245_2026.pdf",
+      "source": "https://www.mpf.mp.br/o-mpf/unidades/procuradoria-geral-da-republica-pgr/noticias/mpf-recomenda-a-meta-medidas-para-garantir-a-liberdade-de-expressao-e-transparencia-na-moderacao-de-conteudo-durante-as-eleicoes/recomendacao-2_2026-pfdc-pgr-00488245_2026.pdf/%40%40display-file/file/recomendacao-2_2026-pfdc-pgr-00488245_2026.pdf",
+      "role": "Prosecutor",
+      "venue": "Ministério Público Federal",
+      "priority": false,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://www.mpf.mp.br/o-mpf/unidades/procuradoria-geral-da-republica-pgr/noticias/mpf-recomenda-a-meta-medidas-para-garantir-a-liberdade-de-expressao-e-transparencia-na-moderacao-de-conteudo-durante-as-eleicoes/recomendacao-2_2026-pfdc-pgr-00488245_2026.pdf/%40%40display-file/file/recomendacao-2_2026-pfdc-pgr-00488245_2026.pdf"
+      ],
+      "speaker": "Procuradoria Federal dos Direitos do Cidadão (MPF)",
+      "instrument": "",
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "P71-BR-V71-MPF-META-ACP-20261021",
+      "market": "BR",
+      "date": "2026-10-21",
+      "title": "Brazil prosecutor files nationwide Meta moderation lawsuit",
+      "summary": "MPF sued Meta seeking urgent restoration of affected lawful accounts within 24 hours, individualized human review and reasoned notices, preservation of moderation records and BRL 500,000 daily per-account penalties for noncompliance with the requested injunction. These were requested remedies, not an imposed fine.",
+      "kind": "Litigation",
+      "stage": "Civil lawsuit filed; injunction requested, not granted",
+      "topic": "Content moderation",
+      "issue": "Content moderation",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-rs/noticias/mpf-aciona-a-justica-para-barrar-bloqueios-e-restricoes-arbitrarias-praticados-pela-meta-em-redes-sociais/peticao-inicial-assinada.pdf/%40%40display-file/file/peticao-inicial-assinada.pdf",
+      "source": "https://www.mpf.mp.br/o-mpf/unidades/pr-rs/noticias/mpf-aciona-a-justica-para-barrar-bloqueios-e-restricoes-arbitrarias-praticados-pela-meta-em-redes-sociais/peticao-inicial-assinada.pdf/%40%40display-file/file/peticao-inicial-assinada.pdf",
+      "role": "Prosecutor",
+      "venue": "Ministério Público Federal",
+      "priority": false,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://www.mpf.mp.br/o-mpf/unidades/pr-rs/noticias/mpf-aciona-a-justica-para-barrar-bloqueios-e-restricoes-arbitrarias-praticados-pela-meta-em-redes-sociais/peticao-inicial-assinada.pdf/%40%40display-file/file/peticao-inicial-assinada.pdf"
+      ],
+      "speaker": "Enrico Rodrigues de Freitas (MPF)",
+      "instrument": "",
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "P71-BR-V71-MPF-META-ACP5070367-ORDER",
+      "market": "BR",
+      "date": "2026-10-19",
+      "title": "Brazil court orders Meta student-account restoration, MPF reports",
+      "summary": "MPF reported a federal court ordered Meta to restore several student organizations’ Instagram accounts within two days, avoid unjustified restrictions and preserve moderation records for at least six months. The court set BRL 10,000 daily per-profile conditional penalties for noncompliance, not a collected fine.",
+      "kind": "Litigation",
+      "stage": "Interim judicial order reported by prosecutor",
+      "topic": "Content moderation",
+      "issue": "Content moderation",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-rs/noticias/mpf-garante-na-justica-a-reativacao-de-contas-de-entidades-estudantis-bloqueadas-pela-meta-no-rs",
+      "source": "https://www.mpf.mp.br/o-mpf/unidades/pr-rs/noticias/mpf-garante-na-justica-a-reativacao-de-contas-de-entidades-estudantis-bloqueadas-pela-meta-no-rs",
+      "role": "Prosecutor reporting court order",
+      "venue": "Ministério Público Federal",
+      "priority": false,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://www.mpf.mp.br/o-mpf/unidades/pr-rs/noticias/mpf-garante-na-justica-a-reativacao-de-contas-de-entidades-estudantis-bloqueadas-pela-meta-no-rs"
+      ],
+      "speaker": "Ministério Público Federal (Rio Grande do Sul)",
+      "span": "October 19 MPF announcement, operative order quoted in later signed petition. Exact issuance date not confirmed.",
+      "instrument": "",
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "LA-V71-NA-20250516-DAMLATH",
+      "market": "LA",
+      "date": "2025-05-16",
+      "title": "Lao Assembly Vice President cites gaps in social-media oversight",
+      "summary": "At a May 16 legislative oversight meeting, National Assembly Vice President Khambay Damlath identified challenges addressing inappropriate online content and false information. He said governance mechanisms, cooperation with service providers and public media literacy were insufficiently coordinated. No new binding obligation or formal government answer was announced.",
+      "source": "https://na.gov.la/%E0%BA%AB%E0%BA%B2%E0%BA%A5%E0%BA%B7%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BB%81%E0%BA%81%E0%BB%89%E0%BB%84%E0%BA%82%E0%BA%9B%E0%BA%B2%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%AB%E0%BA%8D/",
+      "url": "https://na.gov.la/%E0%BA%AB%E0%BA%B2%E0%BA%A5%E0%BA%B7%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BB%81%E0%BA%81%E0%BB%89%E0%BB%84%E0%BA%82%E0%BA%9B%E0%BA%B2%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%AB%E0%BA%8D/",
+      "kind": "Statement",
+      "origin": "Historical review · exact official body",
+      "topic": "Online content governance",
+      "issue": "Online content governance",
+      "sectors": [
+        "Social media"
+      ],
+      "stage": "Parliamentary oversight statement",
+      "priority": true,
+      "speaker": "Khambay Damlath (ຄໍາໃບ ດໍາລັດ)",
+      "role": "National Assembly Vice President",
+      "venue": "National Assembly Vice President",
+      "citations": [
+        "https://na.gov.la/%E0%BA%AB%E0%BA%B2%E0%BA%A5%E0%BA%B7%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BB%81%E0%BA%81%E0%BB%89%E0%BB%84%E0%BA%82%E0%BA%9B%E0%BA%B2%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%AB%E0%BA%8D/"
+      ],
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "KH-V71-MPTC-20260306-DIGITAL-LITERACY",
+      "market": "KH",
+      "date": "2026-03-06",
+      "title": "Cambodia extends digital literacy and online safety curriculum to 60 primary schools",
+      "summary": "The Post and Telecommunications Ministry reports Phase II’s March 6 expansion to 18 additional primary schools, reaching 60 targeted schools across 19 city-provinces and 17,988 students. Grades 4 to 6 curriculum includes digital citizenship, online safety and AI. Education initiative, not a new platform obligation.",
+      "source": "https://new.mptc.cloud/en/2026/03/official-launch-of-the-basic-digital-literacy-curriculum-in-18-additional-new-target-primary-schools-under-the-mechanism-of-the-national-committee-to-promote-the-implementation-of-key-measures-in-the/",
+      "url": "https://new.mptc.cloud/en/2026/03/official-launch-of-the-basic-digital-literacy-curriculum-in-18-additional-new-target-primary-schools-under-the-mechanism-of-the-national-committee-to-promote-the-implementation-of-key-measures-in-the/",
+      "kind": "Implementation",
+      "origin": "Historical review · exact official body",
+      "topic": "Child online safety education",
+      "issue": "Child online safety education",
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "stage": "Official education initiative launched",
+      "priority": true,
+      "speaker": "So Visothy and Hay Hunleng",
+      "role": "MPTC Secretary of State and NCPE Secretariat member",
+      "venue": "MPTC Secretary of State and NCPE Secretariat member",
+      "citations": [
+        "https://new.mptc.cloud/en/2026/03/official-launch-of-the-basic-digital-literacy-curriculum-in-18-additional-new-target-primary-schools-under-the-mechanism-of-the-national-committee-to-promote-the-implementation-of-key-measures-in-the/"
+      ],
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "VN-V71-20260209-HIGH-RISK-AI-DRAFT",
+      "market": "VN",
+      "date": "2026-02-09",
+      "title": "Vietnam’s February draft proposed numerical high-risk AI thresholds",
+      "summary": "February 9 consultation draft proposed use-based high-risk thresholds: 1,000 affected people monthly for specified individual decisions, 500 learners annually for specified education uses, and 50,000 affected people for certain cascading-risk systems. Considered human intervention and conformity certification. Superseded by Decision 33.",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/duthaovbpl/2026/Thang2/2-du_thao_qd_ttg_danhmuchethongairuirocao.docx",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/duthaovbpl/2026/Thang2/2-du_thao_qd_ttg_danhmuchethongairuirocao.docx",
+      "kind": "Consultation",
+      "origin": "Historical review · exact official body",
+      "topic": "AI risk classification and conformity assessment",
+      "issue": "AI risk classification and conformity assessment",
+      "sectors": [
+        "General / other"
+      ],
+      "stage": "Draft consultation (historical; superseded)",
+      "priority": true,
+      "role": "Government draft consultation",
+      "venue": "Government draft consultation",
+      "citations": [
+        "https://datafiles.chinhphu.vn/cpp/files/duthaovbpl/2026/Thang2/2-du_thao_qd_ttg_danhmuchethongairuirocao.docx"
+      ],
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P71-KR-MCST-20260227-CHANCE-ITEM-REDRESS",
+      "market": "KR",
+      "date": "2026-02-27",
+      "title": "Loot-box redress center begins operation",
+      "summary": "MCST and GRAC opened a 20-person center to receive, investigate and help remedy probability-disclosure violations, provide legal support and coordinate dispute mediation. This implements previously adopted legislation, rather than a new penalty or a finding against any company.",
+      "kind": "Implementation",
+      "source": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22268",
+      "url": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22268",
+      "citations": [
+        "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22268"
+      ],
+      "role": "Government and regulator",
+      "venue": "Official government source",
+      "topic": "Loot boxes, consumer redress",
+      "issue": "Loot boxes, consumer redress",
+      "stage": "Redress center operational under existing law",
+      "sectors": [
+        "Video games"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "origin": "Historical review · exact official source body",
+      "instrument": ""
+    },
+    {
+      "id": "P71-KR-KMCC-20260326-JOINT-AI-YOUTH-MOU",
+      "market": "KR",
+      "date": "2026-03-26",
+      "title": "Four ministries sign AI and child safety cooperation pact",
+      "summary": "KMCC, gender equality, science and education ministries signed a cooperation pact covering AI safety and ethics frameworks, online youth protection and overdependence prevention, crisis support, AI bias and digital sexual-abuse response. An interagency commitment, not an adopted provider duty.",
+      "kind": "Position",
+      "source": "https://www.kmcc.go.kr/download.do?fileSeq=63050",
+      "url": "https://www.kmcc.go.kr/download.do?fileSeq=63050",
+      "citations": [
+        "https://www.kmcc.go.kr/download.do?fileSeq=63050"
+      ],
+      "speaker": "KMCC, Gender Equality and Family, Science and ICT, and Education ministries",
+      "role": "Joint government statement",
+      "venue": "Official government source",
+      "topic": "AI and child safety cooperation",
+      "issue": "AI and child safety cooperation",
+      "stage": "Interagency memorandum signed",
+      "sectors": [
+        "Social media",
+        "AI companions",
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "origin": "Historical review · exact official source body",
+      "instrument": ""
+    },
+    {
+      "id": "P71-KR-KMCC-20260512-AI-CHILD-COUNCIL",
+      "market": "KR",
+      "date": "2026-05-12",
+      "title": "KMCC launches AI child-protection advisory council",
+      "summary": "KMCC and KISDI launched a 35-member advisory council to consider AI-service child protection, harmful content and practical safeguards. Chair Kim Jong-cheol called for minimum safety protections without unnecessary innovation burdens. No specific new legal requirement was adopted.",
+      "kind": "Position",
+      "source": "https://www.kmcc.go.kr/download.do?fileSeq=63739",
+      "url": "https://www.kmcc.go.kr/download.do?fileSeq=63739",
+      "citations": [
+        "https://www.kmcc.go.kr/download.do?fileSeq=63739"
+      ],
+      "speaker": "김종철",
+      "role": "KMCC Chair",
+      "venue": "Official government source",
+      "topic": "AI service child protection",
+      "issue": "AI service child protection",
+      "stage": "Advisory council launch",
+      "sectors": [
+        "Social media",
+        "AI companions",
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "origin": "Historical review · exact official source body",
+      "instrument": ""
+    },
+    {
+      "id": "P71-KR-MSIT-20260723-AGENTIC-INITIATIVE",
+      "market": "KR",
+      "date": "2026-07-23",
+      "title": "Government approves agentic AI initiative",
+      "summary": "Ministers approved an agentic AI initiative to develop safety and trust guidance, build performance and safety evaluation capacity, and review agent identity verification and accountability through a public-private alliance. The initiative is a policy commitment, not a statutory agent registry.",
+      "kind": "Position",
+      "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12308",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12308",
+      "citations": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12308"
+      ],
+      "role": "Government",
+      "venue": "Official government source",
+      "topic": "AI agent identity, authorization, safety evaluation",
+      "issue": "AI agent identity, authorization, safety evaluation",
+      "stage": "Policy initiative approved",
+      "sectors": [
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "origin": "Historical review · exact official source body",
+      "instrument": ""
+    },
+    {
+      "id": "P71-KR-N054393-140-Q",
+      "market": "KR",
+      "date": "2026-08-24",
+      "title": "AI-agent privacy safeguards",
+      "summary": "Shin Dong-wook asked how the government would address personal information entering AI providers, accumulation and possible disclosures, and whether legislation was being prepared.",
+      "kind": "Question",
+      "source": "https://dataset.nanet.go.kr/meeting/detail?conferNum=N054393&totalCount=0&seq=140",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?conferNum=N054393&totalCount=0&seq=140",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?conferNum=N054393&totalCount=0&seq=140"
+      ],
+      "speaker": "신동욱",
+      "role": "Legislator",
+      "venue": "National Assembly Political Affairs Committee",
+      "topic": "AI agent privacy and regulation",
+      "issue": "AI agent privacy and regulation",
+      "stage": "Committee question",
+      "sectors": [
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "origin": "Historical review · exact official source body",
+      "instrument": ""
+    },
+    {
+      "id": "P71-KR-N054393-145-A",
+      "market": "KR",
+      "date": "2026-08-24",
+      "title": "AI-agent privacy safeguards",
+      "summary": "PIPC Chair Song Kyung-hee said agentic AI intensified privacy concerns. She confirmed continuing guidance updates, an agentic AI guideline planned for the second half of 2026, and preparation of legislation where needed to strengthen privacy protection. No bill text was identified.",
+      "kind": "Response",
+      "source": "https://dataset.nanet.go.kr/meeting/detail?conferNum=N054393&totalCount=0&seq=145",
+      "url": "https://dataset.nanet.go.kr/meeting/detail?conferNum=N054393&totalCount=0&seq=145",
+      "citations": [
+        "https://dataset.nanet.go.kr/meeting/detail?conferNum=N054393&totalCount=0&seq=145"
+      ],
+      "speaker": "송경희",
+      "role": "PIPC Chair",
+      "venue": "National Assembly Political Affairs Committee",
+      "topic": "AI agent privacy and regulation",
+      "issue": "AI agent privacy and regulation",
+      "stage": "Actual government reply",
+      "sectors": [
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "origin": "Historical review · exact official source body",
+      "instrument": ""
+    },
+    {
+      "id": "P71-KR-MSIT-KISA-20261106-ZERO-TRUST",
+      "market": "KR",
+      "date": "2026-11-06",
+      "title": "MSIT and KISA agentic AI zero-trust guide",
+      "summary": "MSIT and KISA recommend organizations register AI agents as distinct nonhuman identities, limit delegated permissions and autonomy, define per-agent actions, verify external interactions, maintain audit logs, and require approval for higher-risk actions. Internal organizational identity governance, not a mandatory government registry.",
+      "kind": "Guidance",
+      "source": "https://www.korea.kr/archive/expDocView.do?docId=41939",
+      "url": "https://www.korea.kr/archive/expDocView.do?docId=41939",
+      "citations": [
+        "https://www.korea.kr/archive/expDocView.do?docId=41939"
+      ],
+      "role": "Government and cybersecurity agency",
+      "venue": "Official government source",
+      "topic": "AI agent identities, least agency, approval and audit",
+      "issue": "AI agent identities, least agency, approval and audit",
+      "stage": "Voluntary technical guidance",
+      "sectors": [
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "origin": "Historical review · exact official source body",
+      "instrument": ""
+    },
+    {
+      "id": "P71-KR-KMCC-20261210-AI-USER-REDRESS",
+      "market": "KR",
+      "date": "2026-12-10",
+      "title": "KMCC examines AI user redress and consent orders",
+      "summary": "KMCC Commissioner Ryu Shin-hwan argued existing regulatory tools were inadequate for widespread AI-related harms and supported introducing consent orders for prompt user redress. A regulator-hosted forum also examined Telecommunications Business Act reform. No amendment or new enforcement was adopted at the forum.",
+      "kind": "Position",
+      "source": "https://www.kmcc.go.kr/download.do?fileSeq=72958",
+      "url": "https://www.kmcc.go.kr/download.do?fileSeq=72958",
+      "citations": [
+        "https://www.kmcc.go.kr/download.do?fileSeq=72958"
+      ],
+      "speaker": "류신환",
+      "role": "KMCC Commissioner",
+      "venue": "Official government source",
+      "topic": "AI service user protection and redress",
+      "issue": "AI service user protection and redress",
+      "stage": "Regulatory policy discussion",
+      "sectors": [
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "origin": "Historical review · exact official source body",
+      "instrument": ""
+    },
+    {
+      "id": "P71-AE-ADGM-20261209-DP2-AI-COMPANIES",
+      "market": "AE",
+      "date": "2026-12-09",
+      "title": "ADGM seeks feedback on AI developer governance and agentic liability",
+      "summary": "ADGM seeks views on transparency, testing, incident reporting and agent authority, records and liability, including open-source model suppliers. It considers voluntary or binding principles and targeted legal clarification with existing licensing powers. No preferred approach or new rule. Feedback closes February 3, 2027.",
+      "kind": "Consultation",
+      "source": "https://assets.adgm.com/download/assets/ADGM%2BRA%2B-%2BDiscussion%2BPaper%2BNo.%2B2%2Bof%2B2026%2B-%2BRegulatory%2BGovernance%2Bof%2BAI%2BCompanies.pdf/c41ed39cf23f11f1a26e8e746abcaa88",
+      "url": "https://assets.adgm.com/download/assets/ADGM%2BRA%2B-%2BDiscussion%2BPaper%2BNo.%2B2%2Bof%2B2026%2B-%2BRegulatory%2BGovernance%2Bof%2BAI%2BCompanies.pdf/c41ed39cf23f11f1a26e8e746abcaa88",
+      "citations": [
+        "https://assets.adgm.com/download/assets/ADGM%2BRA%2B-%2BDiscussion%2BPaper%2BNo.%2B2%2Bof%2B2026%2B-%2BRegulatory%2BGovernance%2Bof%2BAI%2BCompanies.pdf/c41ed39cf23f11f1a26e8e746abcaa88"
+      ],
+      "role": "ADGM Registration Authority, commercial regulator",
+      "venue": "ADGM Registration Authority, commercial regulator",
+      "topic": "AI developers and agentic AI commercial governance",
+      "issue": "AI developers and agentic AI commercial governance",
+      "stage": "Discussion paper, not operative rules",
+      "sectors": [
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "origin": "Historical review · exact official source body",
+      "deadline": "2027-02-03",
+      "instrument": ""
+    },
+    {
+      "id": "P71-AE-20261208-FEDERAL-AI-USE-DECREE-ANNOUNCEMENT",
+      "market": "AE",
+      "date": "2026-12-08",
+      "title": "UAE announces law regulating autonomous AI use in federal entities",
+      "summary": "Official announcement describes risk classification, proportionate human oversight, retention of discretionary authority and disclosure of material AI involvement in individual legal decisions for federal governmental uses. Ordinary private-sector, free-zone and purely assistive uses are excluded. Decree number and commencement unverified.",
+      "kind": "Legislation",
+      "source": "https://www.wam.ae/a/c3ncq3x",
+      "url": "https://www.wam.ae/a/c3ncq3x",
+      "citations": [
+        "https://www.wam.ae/a/c3ncq3x"
+      ],
+      "role": "UAE Government, official state news announcement",
+      "venue": "UAE Government, official state news announcement",
+      "topic": "Public-sector autonomous AI and oversight",
+      "issue": "Public-sector autonomous AI and oversight",
+      "stage": "Official government announcement of decree-law; original gazette and commencement unverified",
+      "sectors": [
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "origin": "Historical review · exact official source body",
+      "instrument": ""
+    },
+    {
+      "id": "P71-AE-CSC-20261207-AL-KUWAITI-AGENTIC-SOC",
+      "market": "AE",
+      "date": "2026-12-07",
+      "title": "UAE Cyber Security Council supports accountable AI agents in cyber operations",
+      "summary": "Al Kuwaiti said the Council would help develop a reference architecture for cyber operations that keeps AI agents under national sovereignty, accountable governance and human oversight. The Council joined the Agentic SOC Alliance as a founding regional member. The initiative is not a binding domestic AI regulation.",
+      "kind": "Statement",
+      "source": "https://www.wam.ae/a/3d0bl0oz",
+      "url": "https://www.wam.ae/a/3d0bl0oz",
+      "citations": [
+        "https://www.wam.ae/a/3d0bl0oz"
+      ],
+      "speaker": "Mohammed Hamad Al Kuwaiti",
+      "role": "Chair, UAE Cyber Security Council",
+      "venue": "Chair, UAE Cyber Security Council",
+      "topic": "AI agent governance in cybersecurity",
+      "issue": "AI agent governance in cybersecurity",
+      "stage": "International governance collaboration announced",
+      "sectors": [
+        "General / other"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "origin": "Historical review · exact official source body",
+      "instrument": ""
+    },
+    {
+      "id": "P71-IN-TN-SRO-A7-2026-20260304",
+      "market": "IN",
+      "date": "2026-03-04",
+      "title": "Tamil Nadu amends online gaming registration fee and review clock",
+      "summary": "Tamil Nadu Gazette SRO A-7/2026 amends Rule 3 of the state’s gaming rules. Registration applications require a fee of INR 10,000. Where authorities request clarification, the fifteen-day registration-grant period starts when the response is received. This is a state-level amendment, not a nationwide obligation.",
+      "kind": "Legislation",
+      "source": "https://tnonlinegamingauthority.tn.gov.in/Admin/pdf/Activities/Activities_ACTI100049.pdf",
+      "url": "https://tnonlinegamingauthority.tn.gov.in/Admin/pdf/Activities/Activities_ACTI100049.pdf",
+      "citations": [
+        "https://tnonlinegamingauthority.tn.gov.in/Admin/pdf/Activities/Activities_ACTI100049.pdf"
+      ],
+      "role": "Tamil Nadu Government, Home Department",
+      "venue": "Tamil Nadu Government, Home Department",
+      "topic": "Gaming registration and authorization",
+      "issue": "Gaming registration and authorization",
+      "stage": "Gazetted state rule amendment",
+      "sectors": [
+        "Video games"
+      ],
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "origin": "Historical review · exact official source body",
+      "instrument": ""
     }
   ],
   "politics": {
@@ -111174,6 +113036,341 @@
       "text": "The Culture Ministry reports Huế’s 2026 to 2030 child online safety implementation plan requires public gaming venues to post rules, follow time limits and operating hours, and publish current licensed game lists with age classifications. Report also describes content and child privacy safeguards. Local implementation report, not new national requirements.",
       "source": "https://bvhttdl.gov.vn/hue-thuc-day-san-xuat-lan-toa-cac-san-pham-van-hoa-nghe-thuat-dai-chung-thuc-day-tu-duy-sang-tao-cho-tre-em.htm",
       "basis": "Historical review · exact official body"
+    },
+    "P71-NL-KST-22112-4469": {
+      "text": "Supports a risk-based age 15 threshold and stronger design duties, questions proportionality if platforms are demonstrably safe, risks of parent-managed 13 to 15 mini-accounts and app-store classifications. Seeks certified privacy-preserving age checks and consideration of extending VLOP-style duties to major AI chatbots.",
+      "source": "https://www.tweedekamer.nl/downloads/document?id=2026D54560",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-NL-2026D65620-AISI": {
+      "text": "Acknowledged misuse, models diverging from intended goals and concentration of power. Will assess a possible institute to complement existing regulators, strengthen frontier-model evaluations and international cooperation. Interministerial exploration results promised in spring 2027. No institute established by this letter.",
+      "source": "https://www.tweedekamer.nl/downloads/document?id=2026D65620",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-NL-2026D51850": {
+      "text": "Set out victim support, removal and prevention measures. Described coordination among Dutch child-abuse, privacy, consumer and media regulators, police and prosecutors to deploy complementary powers. Supports effective enforcement of the EU AI Act nudify prohibition and revised EU child sexual abuse directive.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(4f53e9ed-db88-4c8e-9c39-6ad54d408f0a)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-NL-2026D61229": {
+      "text": "Supports rapid adoption of a clearer EU KIDS Act covering functionally comparable services. Advocates privacy-friendly device-level age signals via API and app-store or operating-system parental approval, supplementing each service’s own age assurance and protection responsibilities.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(04273bc3-dc06-42bb-83c6-16041a961479)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-NL-2026D61906": {
+      "text": "Argues blanket platform bans may sever private friendships and displace teens to less regulated services. Calls for proportionate restrictions, careful scope and stronger safeguards, citing its Family Center and private friend communications. Company position submitted to the Dutch Parliament.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(ed02e6dd-4797-492e-9314-2fabf7c7a764)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-NL-2026D61236": {
+      "text": "Calls for game-, feature- and age-specific regulation rather than social media bans. Supports parental choice, PEGI and default-disabled purchases and communication for children, a proportionate child-rights assessment and privacy-preserving European age checks where necessary. Opposes overlapping broad pay-to-progress definitions.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(e7d29732-7d8e-4a08-805b-5ef0a29b3cdb)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-NL-2026D60950": {
+      "text": "Urges child impact assessments when developing or updating social media, AI chatbots and games. Calls for child participation, an interministerial implementation plan, annual evaluation with young people, platform transparency and combined regulatory, literacy and victim-support measures. Sees age limits as only one measure.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(8551037c-6fc7-4426-ae87-b3b484153e57)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-NL-2026D61012": {
+      "text": "Proposes extending transparent age-appropriate content and feature labels to social media, including addictive design and commercial influence. Favors independent, uniform classification and user reporting rather than one uniform age threshold. Describes work on a digital Kijkwijzer.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(76f739af-5d98-42ca-90bb-192ff3e16780)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-NL-2026D60390": {
+      "text": "Calls for safe defaults, limits on manipulative design and transparency about recommendations for all users. Warns uniform age limits and parental consent may cause unequal access, urging proportionate evidence-based measures, victim assistance and child participation. Trusted flagger submission.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(ed93bf3b-94ff-4c98-b234-b9a8da3987a6)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-NL-2026Z21771-Q": {
+      "text": "Cross-party legislators asked about nonconsensual deepfakes targeting female politicians, consent-based safeguards at model level, platform responsibility, removal, enforcement capacity and intervention before harm occurs.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(9c845f48-24a4-40c8-8eb6-ea012741b565)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-NL-2026Z21771": {
+      "text": "Said government should first enforce the AI Act prohibition instead of immediately adding rules on model-level consent. Existing DSA notice/removal and systemic duties apply. Draft AI Act implementing law consultation responses were being processed before Council of State advice.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(7447b749-8455-4f52-a0bb-4ac998165c7b)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-NL-2026Z00233-Q": {
+      "text": "Asked jointly with Van den Brink about investigation of X, removal of AI-generated sexual images, Dutch criminal law protections and a potential ban on AI-generated sexual content.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(8d23c662-9b49-4e64-9df1-4545598f9589)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-NL-2026Z00233": {
+      "text": "Jointly with Aerdts, explained the Commission primarily supervises X/Grok under the DSA. Dutch privacy authority can investigate unlawful processing and impose processing bans where competent, though administrative investigation generally cannot rapidly remove individual images.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(5441182d-e040-4015-8fe5-bb62371a692d)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-NL-KST-26643-1305-Q": {
+      "text": "Asked whether the new online terrorist and child-abuse material authority could handle nonconsensual deepfakes and whether Helpwanted’s removal assistance was effective. Questions reproduced in the March 4 written government follow-up.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(8da2e477-3ca1-4ecc-81b3-fe995c217b68)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-NL-KST-26643-1305": {
+      "text": "Jointly with Coenradie, declined expansion of ATKM’s then-new removal powers beyond terrorist and child sexual abuse material, citing implementation of its existing responsibilities. Explained Helpwanted’s victim assistance. Actual written follow-up to January 30 committee questions.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(8da2e477-3ca1-4ecc-81b3-fe995c217b68)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-NL-DEC16-ZWINKELS-Q": {
+      "text": "Asked how effective age checks would be implemented and how underage access would be prevented.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dbde9fc5-7f50-478f-a1cd-f69811068c0e)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-NL-DEC16-ZWINKELS": {
+      "text": "Described a publicly managed mechanism with recognized trusted third parties. Dutch Digital Service is examining EU blueprint implementation and timing. Acknowledged no age-check system can eliminate circumvention. Draft committee transcript, first-round response.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dbde9fc5-7f50-478f-a1cd-f69811068c0e)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-NL-DEC16-VDWERF-Q": {
+      "text": "Asked whether consumer regulator ACM could strictly supervise AI-powered toys and whether stronger measures, including a ban, should be explored.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dbde9fc5-7f50-478f-a1cd-f69811068c0e)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-NL-DEC16-VDWERF": {
+      "text": "Said a child-rights impact assessment of AI toys would examine enforceability. NVWA presently supervises toys, and government would discuss concerns with ACM and NVWA. No new ban announced. Draft committee transcript, first-round response.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dbde9fc5-7f50-478f-a1cd-f69811068c0e)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-NL-MOTION-37020-49": {
+      "text": "The House adopted Dassen’s motion requesting a Dutch AI safety institute working closely with counterparts in Germany, France and England. Parliamentary request, not establishment of the institute.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dfdc7905-77f0-4881-81f9-d3f15e8d7e59)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-NL-MOTION-36800-VII-86": {
+      "text": "The House adopted Beckerman’s request to designate a competent authority for rapid removal of unlawful adult intimate images, including deepfakes. This is a parliamentary request, not a newly conferred removal power.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(97dc05a9-69f3-4d03-ad73-4021e9e23ff9)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-NL-MOTION-26643-1298": {
+      "text": "The House rejected Dral, Kathmann and Ceder’s motion seeking European exploration of an age 13 threshold, one-time privacy-protective age verification and enforcement. No rule was adopted.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(308f625f-6f78-4a1a-8bcd-1042af7516df)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-FR-SEQ250504537-Q": {
+      "text": "Asked what measures government would take against fake online reviews, including falsely favorable or negative ratings, to protect businesses and consumers.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250504537.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-FR-SEQ250504537": {
+      "text": "The ministry reported more than 1,200 establishments checked since July 2023 and use of Polygraphe to detect suspicious reviews. France wants the future EU Digital Fairness Act to incorporate existing French disclosure requirements for online-review operators to guarantee authenticity.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250504537.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P71-FR-SEQ261110557-Q": {
+      "text": "Asked how government would address unsolicited calls using AI and voice assistants despite the August 2026 opt-in direct-marketing restrictions. No answer was published on the official record as checked.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ261110557.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "de-bt-20-14810-q86-q": {
+      "text": "Reinhard Brandl asks whether Germany can temporarily restrict platforms on public safety grounds under DSA Articles 34, 36 and 51, or must request Commission action.",
+      "source": "https://dserver.bundestag.de/btd/20/148/2014810.pdf",
+      "basis": "Historical review · original official German parliamentary document"
+    },
+    "de-bt-20-14810-q86-a": {
+      "text": "Sören Bartol says neither federal government nor DSC can directly block platforms. Last-resort temporary access restrictions require judicial orders under Article 51(3)(b), with strict conditions. For VLOPs, the Commission may request DSC action under Article 82. Article 36 crisis measures do not include Article 51-style access restrictions.",
+      "source": "https://dserver.bundestag.de/btd/20/148/2014810.pdf",
+      "basis": "Historical review · original official German parliamentary document"
+    },
+    "de-bt-21-982-q87-q": {
+      "text": "Donata Vogtschmidt asks how the coalition agreement’s stricter platform liability commitment could work, its legal scope and timing, and whether nonprofit platforms remain exempt.",
+      "source": "https://dserver.bundestag.de/btd/21/009/2100982.pdf",
+      "basis": "Historical review · original official German parliamentary document"
+    },
+    "de-bt-21-982-q87-a": {
+      "text": "Thomas Jarzombek says the DSA fully harmonizes commercial platform liability exemptions, preventing national departures. Germany will participate in the Commission’s 2027 DSA evaluation. Noncommercial online platforms remain partly exempt under sections 7 and 8 of Germany’s Digital Services Act implementation law.",
+      "source": "https://dserver.bundestag.de/btd/21/009/2100982.pdf",
+      "basis": "Historical review · original official German parliamentary document"
+    },
+    "de-bt-21-2979-q32-q": {
+      "text": "Cansu Özdemir asks what measures the government is taking concerning illegal extremist-symbol merchandise on TikTok in Germany and seller liability.",
+      "source": "https://dserver.bundestag.de/btd/21/029/2102979.pdf",
+      "basis": "Historical review · original official German parliamentary document"
+    },
+    "de-bt-21-2979-q32-a": {
+      "text": "Christoph de Vries says reports of criminal TikTok content undergo BKA review and referral to state prosecutors. The central reporting unit also initiates removal of relevant publications through state media authorities. The reply cites DSA notice-and-action obligations and existing criminal law.",
+      "source": "https://dserver.bundestag.de/btd/21/029/2102979.pdf",
+      "basis": "Historical review · original official German parliamentary document"
+    },
+    "de-bt-21-512-q45-q": {
+      "text": "Anna Lührmann asks what Germany plans nationally and at EU level to apply DSA Articles 34 and 35.",
+      "source": "https://dserver.bundestag.de/btd/21/005/2100512.pdf",
+      "basis": "Historical review · original official German parliamentary document"
+    },
+    "de-bt-21-512-q45-a": {
+      "text": "Philipp Amthor says DSA Articles 34 and 35 require the largest online platforms and search engines to assess and mitigate systemic risks including algorithmic systems. The European Commission supervises enforcement, and Germany had no independent initiatives planned at that date.",
+      "source": "https://dserver.bundestag.de/btd/21/005/2100512.pdf",
+      "basis": "Historical review · original official German parliamentary document"
+    },
+    "de-bt-21-512-q46-q": {
+      "text": "Anna Lührmann asks how Germany will ensure practical and comprehensive researcher access to social network data under the prospective DSA Article 40 delegated act, particularly around elections.",
+      "source": "https://dserver.bundestag.de/btd/21/005/2100512.pdf",
+      "basis": "Historical review · original official German parliamentary document"
+    },
+    "de-bt-21-512-q46-a": {
+      "text": "Philipp Amthor says the Commission sets technical conditions for researcher data access through delegated acts after consulting the European Board for Digital Services. Germany’s Digital Services Coordinator participated through its representation on the Board. No new national data-access obligation was announced.",
+      "source": "https://dserver.bundestag.de/btd/21/005/2100512.pdf",
+      "basis": "Historical review · original official German parliamentary document"
+    },
+    "de-bt-21-5846-q126-q": {
+      "text": "Anna Lührmann asks whether Germany knows how X paid the Commission’s December 2025 fine and will seek transparency on payment.",
+      "source": "https://dserver.bundestag.de/btd/21/058/2105846.pdf",
+      "basis": "Historical review · original official German parliamentary document"
+    },
+    "de-bt-21-5846-q126-a": {
+      "text": "Thomas Jarzombek says government does not know whether or how X paid the December 2025 EU penalty and notes X said it appealed. Article 80 requires Commission publication of decisions and sanctions while protecting confidential information. No new fine or payment confirmation is reported.",
+      "source": "https://dserver.bundestag.de/btd/21/058/2105846.pdf",
+      "basis": "Historical review · original official German parliamentary document"
+    },
+    "de-bt-21-6164-q106-q": {
+      "text": "Mirze Edis asks how Germany documents and forwards alleged very large platform DSA violations involving fraudulent crypto-investment advertising, and the number of complaints or cooperation proceedings.",
+      "source": "https://dserver.bundestag.de/btd/21/061/2106164.pdf",
+      "basis": "Historical review · original official German parliamentary document"
+    },
+    "de-bt-21-6164-q106-a": {
+      "text": "Thomas Jarzombek says DSC sends relevant evidence and research to the Commission concerning suspected DSA violations, including crypto-scam advertisements. More than 1,900 DSA portal complaints in 2025 were not a direct financial-fraud count. No separate fraud complaint breakdown was available.",
+      "source": "https://dserver.bundestag.de/btd/21/061/2106164.pdf",
+      "basis": "Historical review · original official German parliamentary document"
+    },
+    "de-bt-21-6164-q107-q": {
+      "text": "Anna Lührmann asks whether Germany knows about reported Meta removals of accounts covering women’s rights, women’s health and queer issues, and will pursue enforcement.",
+      "source": "https://dserver.bundestag.de/btd/21/061/2106164.pdf",
+      "basis": "Historical review · original official German parliamentary document"
+    },
+    "de-bt-21-6164-q107-a": {
+      "text": "Thomas Jarzombek acknowledges press reporting and calls for consistent Commission enforcement against very large platforms such as Meta. Germany has no direct federal powers against VLOPs under the DSA. Users have DSA rights to challenge unjustified account suspension or deletion. No new violation finding is reported.",
+      "source": "https://dserver.bundestag.de/btd/21/061/2106164.pdf",
+      "basis": "Historical review · original official German parliamentary document"
+    },
+    "de-bt-20-15110-q11-q": {
+      "text": "Anke Domscheit-Berg asks whether government sought a private research list of alleged inauthentic accounts and how it responded to online influence attempts ahead of federal elections.",
+      "source": "https://dserver.bundestag.de/btd/20/151/2015110.pdf",
+      "basis": "Historical review · original official German parliamentary document"
+    },
+    "de-bt-20-15110-q11-a": {
+      "text": "Rita Schwarzelühr-Sutter says government did not request the referenced account list. It supports EU Commission DSA enforcement and reports known accounts violating platform community standards for operator review, alongside broader measures against unlawful influence. The reply does not establish a platform violation.",
+      "source": "https://dserver.bundestag.de/btd/20/151/2015110.pdf",
+      "basis": "Historical review · original official German parliamentary document"
+    },
+    "de-bt-21-8013-q": {
+      "text": "Maik Brückner and Die Linke colleagues ask about user authentication, privacy, operator safeguards and DSA Article 34 and 35 applicability to discrimination-related attacks on dating app users.",
+      "source": "https://dserver.bundestag.de/btd/21/080/2108013.pdf",
+      "basis": "Historical review · original official German parliamentary document"
+    },
+    "de-bt-21-8511-a": {
+      "text": "Government says DSA fully harmonizes platform obligations and provides reporting and redress. Article 34 and 35 systemic risk duties apply to designated very large services, but no dating app had been designated. Existing German law requires allowing anonymous or pseudonymous use where feasible and reasonable.",
+      "source": "https://dserver.bundestag.de/btd/21/085/2108511.pdf",
+      "basis": "Historical review · original official German parliamentary document"
+    },
+    "de-bt-21-4949": {
+      "text": "Lena Gumnior and Greens MPs propose revising Criminal Code section 184k. Unauthorized alteration of another person’s image into sexualized imagery and disclosure to a third party would carry up to two years’ imprisonment or a fine, with exceptions for overriding legitimate interests. This is a bill, not enacted.",
+      "source": "https://dserver.bundestag.de/btd/21/049/2104949.pdf",
+      "basis": "Historical review · original official German parliamentary document"
+    },
+    "P71-MX-CDMX-PROP-5803": {
+      "text": "A Mexico City legislative motion urged the security secretariat to strengthen child and teen safety on internet and games, report risks from new technologies including AI and prepare a child protection protocol. No adoption or implementation established.",
+      "source": "https://ciudadana.congresocdmx.gob.mx/files/Proposicion/archivo_consulta/PPA_192_31_20_03_2025.pdf",
+      "basis": "Historical review · exact official source body"
+    },
+    "P71-MX-CDMX-INIT-7353": {
+      "text": "A Mexico City legislator proposed federal content-services duties for covered foreign platforms: local representative, protective child defaults, data-use limits, notice-and-action, moderation reporting and appeals. Article 19 limits scope to commercial, promotional or advertising activity. No federal filing verified.",
+      "source": "https://ciudadana.congresocdmx.gob.mx/files/Iniciativa/archivo_consulta/IN_377_28_13_11_2025.pdf",
+      "basis": "Historical review · exact official source body"
+    },
+    "P71-MX-CDMX-INIT-7473": {
+      "text": "A Mexico City legislator proposed federal child digital-rights measures including age 16 for content creators, 9 a.m. To 8 p.m. Game and social interaction in the child-creator chapter, livestream limits and age verification coordination. No federal filing verified.",
+      "source": "https://ciudadana.congresocdmx.gob.mx/files/Iniciativa/archivo_consulta/IN_428_36_05_02_2026.pdf",
+      "basis": "Historical review · exact official source body"
+    },
+    "P71-BR-V71-MPF-META-RECOMMENDATION-2-2026": {
+      "text": "MPF recommended Meta provide individualized Portuguese moderation notices, free human appeals, contextual review, restoration after confirmed errors, independent algorithm auditing and electoral-integrity metrics. Recommendation requested acceptance response within 48 hours and a report within 30 days. It was not a court order or fine.",
+      "source": "https://www.mpf.mp.br/o-mpf/unidades/procuradoria-geral-da-republica-pgr/noticias/mpf-recomenda-a-meta-medidas-para-garantir-a-liberdade-de-expressao-e-transparencia-na-moderacao-de-conteudo-durante-as-eleicoes/recomendacao-2_2026-pfdc-pgr-00488245_2026.pdf/%40%40display-file/file/recomendacao-2_2026-pfdc-pgr-00488245_2026.pdf",
+      "basis": "Historical review · exact official source body"
+    },
+    "P71-BR-V71-MPF-META-ACP-20261021": {
+      "text": "MPF sued Meta seeking urgent restoration of affected lawful accounts within 24 hours, individualized human review and reasoned notices, preservation of moderation records and BRL 500,000 daily per-account penalties for noncompliance with the requested injunction. These were requested remedies, not an imposed fine.",
+      "source": "https://www.mpf.mp.br/o-mpf/unidades/pr-rs/noticias/mpf-aciona-a-justica-para-barrar-bloqueios-e-restricoes-arbitrarias-praticados-pela-meta-em-redes-sociais/peticao-inicial-assinada.pdf/%40%40display-file/file/peticao-inicial-assinada.pdf",
+      "basis": "Historical review · exact official source body"
+    },
+    "P71-BR-V71-MPF-META-ACP5070367-ORDER": {
+      "text": "MPF reported a federal court ordered Meta to restore several student organizations’ Instagram accounts within two days, avoid unjustified restrictions and preserve moderation records for at least six months. The court set BRL 10,000 daily per-profile conditional penalties for noncompliance, not a collected fine.",
+      "source": "https://www.mpf.mp.br/o-mpf/unidades/pr-rs/noticias/mpf-garante-na-justica-a-reativacao-de-contas-de-entidades-estudantis-bloqueadas-pela-meta-no-rs",
+      "basis": "Historical review · exact official source body"
+    },
+    "LA-V71-NA-20250516-DAMLATH": {
+      "text": "At a May 16 legislative oversight meeting, National Assembly Vice President Khambay Damlath identified challenges addressing inappropriate online content and false information. He said governance mechanisms, cooperation with service providers and public media literacy were insufficiently coordinated. No new binding obligation or formal government answer was announced.",
+      "source": "https://na.gov.la/%E0%BA%AB%E0%BA%B2%E0%BA%A5%E0%BA%B7%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BB%81%E0%BA%81%E0%BB%89%E0%BB%84%E0%BA%82%E0%BA%9B%E0%BA%B2%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%AB%E0%BA%8D/",
+      "basis": "Historical review · exact official body"
+    },
+    "KH-V71-MPTC-20260306-DIGITAL-LITERACY": {
+      "text": "The Post and Telecommunications Ministry reports Phase II’s March 6 expansion to 18 additional primary schools, reaching 60 targeted schools across 19 city-provinces and 17,988 students. Grades 4 to 6 curriculum includes digital citizenship, online safety and AI. Education initiative, not a new platform obligation.",
+      "source": "https://new.mptc.cloud/en/2026/03/official-launch-of-the-basic-digital-literacy-curriculum-in-18-additional-new-target-primary-schools-under-the-mechanism-of-the-national-committee-to-promote-the-implementation-of-key-measures-in-the/",
+      "basis": "Historical review · exact official body"
+    },
+    "VN-V71-20260209-HIGH-RISK-AI-DRAFT": {
+      "text": "February 9 consultation draft proposed use-based high-risk thresholds: 1,000 affected people monthly for specified individual decisions, 500 learners annually for specified education uses, and 50,000 affected people for certain cascading-risk systems. Considered human intervention and conformity certification. Superseded by Decision 33.",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/duthaovbpl/2026/Thang2/2-du_thao_qd_ttg_danhmuchethongairuirocao.docx",
+      "basis": "Historical review · exact official body"
+    },
+    "P71-KR-MCST-20260227-CHANCE-ITEM-REDRESS": {
+      "text": "MCST and GRAC opened a 20-person center to receive, investigate and help remedy probability-disclosure violations, provide legal support and coordinate dispute mediation. This implements previously adopted legislation, rather than a new penalty or a finding against any company.",
+      "source": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22268",
+      "basis": "Historical review · exact official source body"
+    },
+    "P71-KR-KMCC-20260326-JOINT-AI-YOUTH-MOU": {
+      "text": "KMCC, gender equality, science and education ministries signed a cooperation pact covering AI safety and ethics frameworks, online youth protection and overdependence prevention, crisis support, AI bias and digital sexual-abuse response. An interagency commitment, not an adopted provider duty.",
+      "source": "https://www.kmcc.go.kr/download.do?fileSeq=63050",
+      "basis": "Historical review · exact official source body"
+    },
+    "P71-KR-KMCC-20260512-AI-CHILD-COUNCIL": {
+      "text": "KMCC and KISDI launched a 35-member advisory council to consider AI-service child protection, harmful content and practical safeguards. Chair Kim Jong-cheol called for minimum safety protections without unnecessary innovation burdens. No specific new legal requirement was adopted.",
+      "source": "https://www.kmcc.go.kr/download.do?fileSeq=63739",
+      "basis": "Historical review · exact official source body"
+    },
+    "P71-KR-MSIT-20260723-AGENTIC-INITIATIVE": {
+      "text": "Ministers approved an agentic AI initiative to develop safety and trust guidance, build performance and safety evaluation capacity, and review agent identity verification and accountability through a public-private alliance. The initiative is a policy commitment, not a statutory agent registry.",
+      "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12308",
+      "basis": "Historical review · exact official source body"
+    },
+    "P71-KR-N054393-140-Q": {
+      "text": "Shin Dong-wook asked how the government would address personal information entering AI providers, accumulation and possible disclosures, and whether legislation was being prepared.",
+      "source": "https://dataset.nanet.go.kr/meeting/detail?conferNum=N054393&totalCount=0&seq=140",
+      "basis": "Historical review · exact official source body"
+    },
+    "P71-KR-N054393-145-A": {
+      "text": "PIPC Chair Song Kyung-hee said agentic AI intensified privacy concerns. She confirmed continuing guidance updates, an agentic AI guideline planned for the second half of 2026, and preparation of legislation where needed to strengthen privacy protection. No bill text was identified.",
+      "source": "https://dataset.nanet.go.kr/meeting/detail?conferNum=N054393&totalCount=0&seq=145",
+      "basis": "Historical review · exact official source body"
+    },
+    "P71-KR-MSIT-KISA-20261106-ZERO-TRUST": {
+      "text": "MSIT and KISA recommend organizations register AI agents as distinct nonhuman identities, limit delegated permissions and autonomy, define per-agent actions, verify external interactions, maintain audit logs, and require approval for higher-risk actions. Internal organizational identity governance, not a mandatory government registry.",
+      "source": "https://www.korea.kr/archive/expDocView.do?docId=41939",
+      "basis": "Historical review · exact official source body"
+    },
+    "P71-KR-KMCC-20261210-AI-USER-REDRESS": {
+      "text": "KMCC Commissioner Ryu Shin-hwan argued existing regulatory tools were inadequate for widespread AI-related harms and supported introducing consent orders for prompt user redress. A regulator-hosted forum also examined Telecommunications Business Act reform. No amendment or new enforcement was adopted at the forum.",
+      "source": "https://www.kmcc.go.kr/download.do?fileSeq=72958",
+      "basis": "Historical review · exact official source body"
+    },
+    "P71-AE-ADGM-20261209-DP2-AI-COMPANIES": {
+      "text": "ADGM seeks views on transparency, testing, incident reporting and agent authority, records and liability, including open-source model suppliers. It considers voluntary or binding principles and targeted legal clarification with existing licensing powers. No preferred approach or new rule. Feedback closes February 3, 2027.",
+      "source": "https://assets.adgm.com/download/assets/ADGM%2BRA%2B-%2BDiscussion%2BPaper%2BNo.%2B2%2Bof%2B2026%2B-%2BRegulatory%2BGovernance%2Bof%2BAI%2BCompanies.pdf/c41ed39cf23f11f1a26e8e746abcaa88",
+      "basis": "Historical review · exact official source body"
+    },
+    "P71-AE-20261208-FEDERAL-AI-USE-DECREE-ANNOUNCEMENT": {
+      "text": "Official announcement describes risk classification, proportionate human oversight, retention of discretionary authority and disclosure of material AI involvement in individual legal decisions for federal governmental uses. Ordinary private-sector, free-zone and purely assistive uses are excluded. Decree number and commencement unverified.",
+      "source": "https://www.wam.ae/a/c3ncq3x",
+      "basis": "Historical review · exact official source body"
+    },
+    "P71-AE-CSC-20261207-AL-KUWAITI-AGENTIC-SOC": {
+      "text": "Al Kuwaiti said the Council would help develop a reference architecture for cyber operations that keeps AI agents under national sovereignty, accountable governance and human oversight. The Council joined the Agentic SOC Alliance as a founding regional member. The initiative is not a binding domestic AI regulation.",
+      "source": "https://www.wam.ae/a/3d0bl0oz",
+      "basis": "Historical review · exact official source body"
+    },
+    "P71-IN-TN-SRO-A7-2026-20260304": {
+      "text": "Tamil Nadu Gazette SRO A-7/2026 amends Rule 3 of the state’s gaming rules. Registration applications require a fee of INR 10,000. Where authorities request clarification, the fifteen-day registration-grant period starts when the response is received. This is a state-level amendment, not a nationwide obligation.",
+      "source": "https://tnonlinegamingauthority.tn.gov.in/Admin/pdf/Activities/Activities_ACTI100049.pdf",
+      "basis": "Historical review · exact official source body"
     }
   },
   "links": {
@@ -113802,6 +115999,57 @@
     ],
     "P70-JP-121705266X00120250227-247": [
       "P70-JP-121705266X00120250227-246"
+    ],
+    "P71-NL-2026Z21771": [
+      "P71-NL-2026Z21771-Q"
+    ],
+    "P71-NL-2026Z00233": [
+      "P71-NL-2026Z00233-Q"
+    ],
+    "P71-NL-KST-26643-1305": [
+      "P71-NL-KST-26643-1305-Q"
+    ],
+    "P71-NL-DEC16-ZWINKELS": [
+      "P71-NL-DEC16-ZWINKELS-Q"
+    ],
+    "P71-NL-DEC16-VDWERF": [
+      "P71-NL-DEC16-VDWERF-Q"
+    ],
+    "P71-FR-SEQ250504537": [
+      "P71-FR-SEQ250504537-Q"
+    ],
+    "de-bt-20-14810-q86-a": [
+      "de-bt-20-14810-q86-q"
+    ],
+    "de-bt-21-982-q87-a": [
+      "de-bt-21-982-q87-q"
+    ],
+    "de-bt-21-2979-q32-a": [
+      "de-bt-21-2979-q32-q"
+    ],
+    "de-bt-21-512-q45-a": [
+      "de-bt-21-512-q45-q"
+    ],
+    "de-bt-21-512-q46-a": [
+      "de-bt-21-512-q46-q"
+    ],
+    "de-bt-21-5846-q126-a": [
+      "de-bt-21-5846-q126-q"
+    ],
+    "de-bt-21-6164-q106-a": [
+      "de-bt-21-6164-q106-q"
+    ],
+    "de-bt-21-6164-q107-a": [
+      "de-bt-21-6164-q107-q"
+    ],
+    "de-bt-20-15110-q11-a": [
+      "de-bt-20-15110-q11-q"
+    ],
+    "de-bt-21-8511-a": [
+      "de-bt-21-8013-q"
+    ],
+    "P71-KR-N054393-145-A": [
+      "P71-KR-N054393-140-Q"
     ]
   }
 }
