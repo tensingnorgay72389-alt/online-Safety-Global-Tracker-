@@ -58,3 +58,142 @@ main .developments .development-fields{grid-template-columns:repeat(4,minmax(120
 @media(max-width:1050px){main .developments .development-fields{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:850px){.mast>div{padding:10px 16px 0}.mast .brand{font-size:16px}.mast-caption{display:none}.mast nav a{padding:10px 12px}.region-control{width:100%;justify-content:space-between}.region-control select{flex:1;max-width:none}main .overview .canvas{grid-template-columns:minmax(0,1fr)}main .overview .atlas{min-height:clamp(245px,54vw,400px)}}
 @media(max-width:550px){main .overview .legend button{padding:10px 12px;min-height:90px}main .overview .legend b{font-size:25px}.key-feed-list li{grid-template-columns:1fr;gap:3px}.feed-heading{padding:14px 16px}.key-feed-list{padding:0 16px}.feed-note{padding:12px 16px}.feed-meta{gap:8px}.feed-meta span{padding-left:8px}.mast .brand{max-width:none}.region-control select{font-size:16px}}
+
+/* Corporate editorial refinement, informed by the public Tencent home page
+   inspected 2027-01-03 HKT: white canvas, restrained saturated blue, near-black
+   headings, unboxed editorial lists, moderate corners and clear alignment.
+   Tencent uses licensed Haas Grot Disp Web and Tencent W7. Inter (OFL) is a
+   locally hosted, non-proprietary alternative. No Tencent marks or assets.
+   All assessment bands, swatches and map fills are deliberately untouched. */
+@font-face {
+  font-family: Dashboard Inter;
+  src: url('../assets/inter-latin-wght.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  font-family: "Dashboard Inter", "Helvetica Neue", Arial, "PingFang HK", system-ui, sans-serif;
+  --policy-canvas: #ffffff;
+  --policy-surface: #ffffff;
+  --policy-raised: #f6f7f8;
+  --policy-ink: #161616;
+  --policy-text: #3a3a3a;
+  --policy-muted: #61656b;
+  --policy-line: #dedfe2;
+  --policy-accent: #0052d9;
+  --policy-active: #edf4ff;
+  --policy-control: #a6adb6;
+  --policy-card-radius: 10px;
+  --policy-control-radius: 6px;
+  --color-bg: #ffffff;
+  --color-text: #161616;
+  --color-text-muted: #61656b;
+  --color-border: #dedfe2;
+  --color-primary: #0052d9;
+  letter-spacing: .15px;
+}
+body { background: #fff; color: #161616; line-height: 1.5; }
+button, input, select, textarea { font-family: inherit; }
+.mast { border-top: 0; border-bottom: 1px solid #e5e5e5; background: white; }
+.mast>div { max-width: 1440px; padding: 18px 36px 0; gap: 8px 24px; }
+.mast .brand { color:#0052d9; font-size: 24px; font-weight: 700; letter-spacing: -.65px; line-height: 1.25; }
+.mast .brand img { width: 34px; height: 34px; flex: 0 0 34px; }
+.mast-caption { color:#6a6a6a; font-size: 13px; letter-spacing: .25px; font-weight: 500; }
+.mast nav { padding: 2px 0 0; column-gap: 20px; }
+.mast nav a { color:#161616; padding: 12px 0 11px; min-height: 44px; font-size: 14px; font-weight: 550; letter-spacing: .15px; border-bottom: 2px solid transparent; background: transparent; }
+.mast nav a.active { font-weight: 650; border-bottom-color:#0052d9; }
+.mast nav a:not(.active):hover { background:transparent; text-decoration:none; color:#0052d9; border-bottom-color:#b6d2ff; }
+#dashboard-main { max-width:1440px; padding-top:36px; padding-bottom:48px; }
+main :is(.overview,.explore,.developments) { color:#161616; line-height:1.5; }
+main :is(.overview,.explore,.developments) h1 { font-size:clamp(30px,3.7vw,46px); line-height:1.17; letter-spacing:-1.15px; font-weight:650; color:#161616; }
+main :is(.overview,.explore,.developments) h2 { font-size:24px; font-weight:650; letter-spacing:-.45px; line-height:1.25; color:#161616; }
+main :is(.overview,.explore,.developments) h3 { font-weight:620; letter-spacing:-.25px; color:#161616; }
+main :is(.overview,.explore,.developments) :is(.eyebrow,.kicker,.development-kicker) { color:#0052d9; font-size:13px; font-weight:550; letter-spacing:.25px; }
+main .overview .intro { margin:0 0 23px; padding-bottom:22px; border-bottom:1px solid #e6e6e6; }
+main .overview .intro h1 { margin-top:8px; }
+main .overview .asof { font-size:12px; color:#666; }
+main .overview .scope { margin:16px 0 21px; color:#3a3a3a; font-size:14px; line-height:1.6; }
+main .overview :is(.lenses,.regions) { border:1px solid #dadde2; background:#fff; border-radius:6px; overflow:hidden; gap:0; }
+main .overview .lenses button { min-height:44px; padding:10px 19px; font-size:14px; font-weight:600; }
+main .overview .lenses button[aria-pressed=true] { background:#0052d9; color:#fff; }
+main .overview .regions button { min-height:40px; padding:9px 14px; color:#414141; }
+main .overview .regions button[aria-pressed=true] { background:#edf4ff; color:#0052d9; border-bottom-color:#0052d9; }
+main .overview .baseline-switch { gap:12px 18px; margin:14px 0 0; }
+main .overview .panel { border:1px solid #dedfe2; border-radius:12px; box-shadow:none; }
+main .overview .toolbar { padding:22px 24px; gap:12px; }
+main .overview .region-control select, main .overview .search { border:1px solid #bcbfc4; border-radius:6px; }
+main .overview .sectors { gap:8px; padding:0 24px 20px; }
+main .overview .sectors button { border:1px solid #c8cbd0; border-radius:6px; background:#fff; color:#363636; font-size:13px; }
+main .overview .sectors button[aria-pressed=true] { background:#edf4ff; color:#0052d9; border-color:#7dacf5; }
+main .overview .legend-caption { padding:2px 24px 12px; font-size:13px; font-weight:600; color:#3a3a3a; }
+main .overview .legend { background:white; border-color:#dedfe2; }
+main .overview .legend button { padding:17px 20px; min-height:100px; font-size:13px; font-weight:500; line-height:1.4; color:#3a3a3a; }
+main .overview .legend b { color:#161616; font-size:clamp(24px,2.4vw,34px); font-weight:600; letter-spacing:-.8px; }
+main .overview .legend button[aria-pressed=true] { background:#edf4ff; }
+main .overview .summary { padding:13px 24px; }
+main .overview .canvas { padding:0 20px 20px; gap:18px; }
+main .overview .atlas { border-radius:8px; }
+main .overview .evidence { border:1px solid #dedfe2; border-radius:8px; padding:20px; background:#fff; }
+main .overview .evidence h3 { font-size:26px; letter-spacing:-.5px; margin:6px 0; }
+main .overview .evidence h4 { font-size:16px; font-weight:600; }
+main .overview .evidence p { font-size:14px; line-height:1.55; color:#3a3a3a; }
+main .overview .directory { margin:40px 0 24px; padding:24px; border-radius:10px; border-color:#dedfe2; }
+main .overview .directory th { background:#f6f7f8; color:#262626; font-weight:600; }
+main .overview .directory td { color:#3a3a3a; }
+main .overview .directory tr.current { background:#edf4ff; }
+/* Newsroom-like development feed: content itself is the visual hierarchy. */
+.key-feed { margin:42px 0 24px; border:0; border-radius:0; background:#fff; }
+.feed-heading { padding:0 0 16px; border-bottom:1px solid #d9dce1; }
+.feed-heading h2 { font-size:26px!important; letter-spacing:-.5px; line-height:1.22; }
+.feed-heading p { margin-top:5px; color:#666; }
+.feed-heading>a { font-size:14px; font-weight:600; }
+.key-feed-list { padding:0; }
+.key-feed-list li { padding:21px 0; grid-template-columns:140px minmax(0,1fr); gap:24px; border-bottom:1px solid #e5e5e5; }
+.key-feed-list time { color:#6a6a6a; font-size:13px; font-weight:450; }
+.feed-meta { font-size:12px; line-height:1.4; color:#666; }
+.feed-meta>a { color:#0052d9; font-size:13px; font-weight:600; }
+.feed-story h3 { color:#161616; font-size:19px!important; font-weight:620; line-height:1.35; margin:6px 0; letter-spacing:-.25px; }
+.feed-story p { color:#444; font-size:14px; line-height:1.55; }
+.feed-links { margin-top:9px; font-size:13px; }
+.feed-more { margin:17px 0; padding:9px 14px; border-color:#b8cbea; border-radius:5px; }
+.feed-note,.feed-empty { padding:16px 0 0; color:#666; font-size:12px; line-height:1.5; }
+main .explore :is(.box,.entry,.cards>a),main .developments :is(.development-card,.development-window,.development-filters) { border-radius:8px; border-color:#dedfe2; box-shadow:none; }
+main .explore .pair section,main .developments .development-card>header { background:#f6f7f8; }
+main .developments .development-summary { line-height:1.62; font-size:14px; color:#3a3a3a; }
+main .explore .entry h3,main .developments .development-row h3 { font-size:18px; line-height:1.4; }
+@media(max-width:1050px) {
+ .mast>div { padding:14px 20px 0; }
+ .mast nav { column-gap:18px; }
+ .mast .brand { font-size:20px; }
+ main .overview .legend button { padding:13px 16px; min-height:88px; }
+}
+@media(max-width:850px) {
+ #dashboard-main { padding-top:24px; }
+ .mast>div { padding:11px 16px 0; gap:6px; }
+ .mast .brand { font-size:18px; }
+ .mast nav { column-gap:16px; }
+ .mast nav a { font-size:13px; padding:10px 0; }
+ main .overview .intro { margin-bottom:16px; padding-bottom:18px; gap:6px; }
+ main .overview .intro h1 { margin-top:5px; }
+ main .overview .toolbar { padding:14px; }
+ main .overview .sectors { padding:0 14px 14px; }
+ main .overview .legend-caption { padding:2px 14px 10px; }
+ main .overview .summary { padding:10px 14px; }
+ main .overview .canvas { padding:0 12px 12px; gap:12px; }
+ main .overview .evidence { padding:16px; }
+ main .overview .directory { margin-top:28px; padding:16px; }
+ .key-feed { margin-top:30px; }
+}
+@media(max-width:550px) {
+ .mast .brand { font-size:16px; letter-spacing:-.25px; }
+ .mast .brand img { width:28px; height:28px; flex-basis:28px; }
+ main .overview :is(.lenses,.regions) button { padding:8px 9px; min-height:44px; font-size:13px; }
+ main .overview .legend button { min-height:82px; padding:10px 12px; font-size:12px; }
+ main .overview .legend b { font-size:25px; }
+ .feed-heading h2 { font-size:23px!important; }
+ .key-feed-list li { grid-template-columns:1fr; gap:4px; padding:16px 0; }
+ .feed-story h3 { font-size:17px!important; }
+ .feed-story p { font-size:13px; }
+ .feed-more { min-height:44px; }
+}

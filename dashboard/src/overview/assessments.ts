@@ -8,7 +8,7 @@ import { eligibility } from './heatEligibility.ts'
 import { globalCandidates, uncertainBaseline } from './globalHeatmapAssessment.ts'
 import { gamingCandidates } from './gamingAssessments.ts'
 
-export const lenses = {safety:'Online Safety + AI Companion Regulation', ai:'AI Regulation'}
+export const lenses = {safety:'Online Safety Dashboard', ai:'AI Regulation'}
 export const areas = {world:'World', eu:'EU members', us:'US states + DC'}
 export type Lens = keyof typeof lenses
 export type Area = keyof typeof areas
