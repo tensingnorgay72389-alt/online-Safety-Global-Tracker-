@@ -1288,5 +1288,39 @@
       "source": "https://radionepalonline.com/en/2026/04/23/428634.html",
       "basis": "Direct original publisher HTML HTTP200 recovered, supporting the extra legislative position. Preserve existing event identity and not-new/alert fields.; not parliamentary transcript"
     }
+  },
+  "70ca35735f414946d4358352ebffe554": {
+    "event_fields": {
+      "summary": "Decision 219 amends the risk-assessment worksheet and reverses the GF01 weight: ongoing child access without clear time limits now scores 23.53% rather than zero. A product, service or feature remains high-risk if any of seven aspects scores above 50%.",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ]
+    },
+    "politics": {
+      "text": "Decision 219 corrects continuous child access without clear time limits to a positive 23.53% risk weight, and clarifies assessment fields. High-risk classification still follows if any of seven risk aspects scores above 50%.",
+      "source": "https://jdih-ujicoba.komdigi.go.id/produk_hukum/unduh/id/1011/t/keputusan+menteri+komunikasi+dan+digital+nomor+219+tahun+2026",
+      "basis": "Original signed Decision 219, Annex II pp68,75–76; verified compared with original Decision 142 GF01."
+    }
+  },
+  "ID-DECREE-140-2026@2026-03-17": {
+    "event_fields": {
+      "summary": "Ministerial Decision 140 names eight high-risk services including Roblox, requires public minimum-age adjustments, phased underage account deactivation from March 28, guidance and appeal procedures, periodic reports and self-assessment. A service may adjust its risk profile through assessment. Not a full service ban.",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "citations": [
+        "https://jdih.komdigi.go.id/index.php/produk_hukum/unduh/id/1008/t/keputusan%2Bmenteri%2Bkomunikasi%2Bdan%2Bdigital%2Bnomor%2B140%2Btahun%2B2026",
+        "https://jdih.komdigi.go.id/produk_hukum/view/id/1008/t/keputusan-menteri-komunikasi-dan-digital-nomor-140-tahun-2026",
+        "https://jdih-ujicoba.komdigi.go.id/produk_hukum/unduh/id/1008/t/keputusan+menteri+komunikasi+dan+digital+nomor+140+tahun+2026"
+      ]
+    },
+    "politics": {
+      "text": "Ministerial Decision 140 names eight high-risk services including Roblox, requires public minimum-age adjustments, phased underage account deactivation from March 28, guidance and appeal procedures, periodic reports and self-assessment. A service may adjust its risk profile through assessment. Not a full service ban.",
+      "source": "https://jdih-ujicoba.komdigi.go.id/produk_hukum/unduh/id/1008/t/keputusan+menteri+komunikasi+dan+digital+nomor+140+tahun+2026",
+      "basis": "Original signed Decision 140, operative provisions and Annex PDF pp3–5; exact original source enrichment of existing designation"
+    }
   }
 }
