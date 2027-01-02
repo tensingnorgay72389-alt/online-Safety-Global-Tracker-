@@ -81320,6 +81320,1849 @@
       "alert": false,
       "office": "Senate European affairs committee",
       "instrument": ""
+    },
+    {
+      "id": "P64-FR-SEQ250102723-Q",
+      "market": "FR",
+      "date": "2025-01-09",
+      "title": "CHAIZE Patrick · Virtual currency and in-game microtransaction oversight",
+      "summary": "Asked about the transparency of in-game currency prices and consumer protection, citing complaints against seven game companies.",
+      "stage": "Parliamentary written question",
+      "topic": "Virtual currency and in-game microtransaction oversight",
+      "issue": "Virtual currency and in-game microtransaction oversight",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250102723.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250102723.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250102723.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "French Senate",
+      "instrument": "",
+      "speaker": "CHAIZE Patrick"
+    },
+    {
+      "id": "P64-FR-SEQ250102723",
+      "market": "FR",
+      "date": "2025-05-29",
+      "title": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle et numérique, chargé de l'intelligence artificielle et du numérique · Virtual currency and in-game microtransaction oversight",
+      "summary": "The digital ministry said the JONUM trial would scrutinize transaction-price transparency. The government was examining microtransaction risks and strict controls on access to disguised gambling, and identified the future EU Digital Fairness Act as a possible route for broader in-app currency rules.",
+      "stage": "Ministerial written answer",
+      "topic": "Virtual currency and in-game microtransaction oversight",
+      "issue": "Virtual currency and in-game microtransaction oversight",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250102723.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250102723.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250102723.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle et numérique, chargé de l'intelligence artificielle et du numérique",
+      "instrument": ""
+    },
+    {
+      "id": "P64-FR-SEQ250102868-Q",
+      "market": "FR",
+      "date": "2025-01-16",
+      "title": "MAUREY Hervé · AI-enabled financial fraud prevention",
+      "summary": "Reminded the government of an October 2024 question about the growth of financial fraud using generative AI.",
+      "stage": "Parliamentary written question",
+      "topic": "AI-enabled financial fraud prevention",
+      "issue": "AI-enabled financial fraud prevention",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250102868.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250102868.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250102868.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "French Senate",
+      "instrument": "",
+      "speaker": "MAUREY Hervé"
+    },
+    {
+      "id": "P64-FR-SEQ250102868",
+      "market": "FR",
+      "date": "2025-05-22",
+      "title": "Ministère de l'intérieur · AI-enabled financial fraud prevention",
+      "summary": "The interior ministry described prevention, European information sharing, investment in deepfake detection and research collaboration. It acknowledged difficulty measuring the prevalence of AI-assisted crime and noted that existing compliance timelines could complicate a timely police response.",
+      "stage": "Ministerial written answer",
+      "topic": "AI-enabled financial fraud prevention",
+      "issue": "AI-enabled financial fraud prevention",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250102868.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250102868.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250102868.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère de l'intérieur",
+      "instrument": ""
+    },
+    {
+      "id": "P64-FR-SEQ250103032-Q",
+      "market": "FR",
+      "date": "2025-01-30",
+      "title": "CANÉVET Michel · Youth mental health and platform safety design",
+      "summary": "Asked how France would respond to excessive screen exposure and harmful social networks, including TikTok, and whether access limits should be pursued.",
+      "stage": "Parliamentary written question",
+      "topic": "Youth mental health and platform safety design",
+      "issue": "Youth mental health and platform safety design",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250103032.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250103032.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250103032.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "French Senate",
+      "instrument": "",
+      "speaker": "CANÉVET Michel"
+    },
+    {
+      "id": "P64-FR-SEQ250103032",
+      "market": "FR",
+      "date": "2025-09-11",
+      "title": "Ministère auprès de la ministre du travail, de la santé, de la solidarité et des familles, chargé de la santé et de l'accès aux soins · Youth mental health and platform safety design",
+      "summary": "The health ministry called for platform accountability, ethical digital-service and AI design, and Arcom age-verification compliance for pornography. It described three policy pillars covering product safety, children’s environments and individuals’ capacity to protect themselves.",
+      "stage": "Ministerial written answer",
+      "topic": "Youth mental health and platform safety design",
+      "issue": "Youth mental health and platform safety design",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250103032.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250103032.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250103032.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère auprès de la ministre du travail, de la santé, de la solidarité et des familles, chargé de la santé et de l'accès aux soins",
+      "instrument": ""
+    },
+    {
+      "id": "P64-FR-SEQ250203358-Q",
+      "market": "FR",
+      "date": "2025-02-20",
+      "title": "MAUREY Hervé · Sponsored pornography and synthetic advertising moderation",
+      "summary": "Raised an NGO report alleging unmoderated sponsored pornographic advertisements and synthetic celebrity endorsements on social platforms, and asked how content-policing rules would be enforced.",
+      "stage": "Parliamentary written question",
+      "topic": "Sponsored pornography and synthetic advertising moderation",
+      "issue": "Sponsored pornography and synthetic advertising moderation",
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250203358.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250203358.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250203358.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "French Senate",
+      "instrument": "",
+      "speaker": "MAUREY Hervé"
+    },
+    {
+      "id": "P64-FR-SEQ250203358",
+      "market": "FR",
+      "date": "2025-05-01",
+      "title": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle et numérique, chargé de l'intelligence artificielle et du numérique · Sponsored pornography and synthetic advertising moderation",
+      "summary": "The digital ministry said it referred the flagged advertisements to Arcom as apparently breaching the DSA. It outlined advertising transparency, minors’ safeguards, VLOP risk mitigation and existing French criminal provisions for synthetic sexual content. No formal sanction was announced.",
+      "stage": "Ministerial written answer",
+      "topic": "Sponsored pornography and synthetic advertising moderation",
+      "issue": "Sponsored pornography and synthetic advertising moderation",
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250203358.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250203358.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250203358.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle et numérique, chargé de l'intelligence artificielle et du numérique",
+      "instrument": ""
+    },
+    {
+      "id": "P64-FR-SEQ250203314-Q",
+      "market": "FR",
+      "date": "2025-02-13",
+      "title": "SILVANI Silvana · AI recruitment discrimination safeguards",
+      "summary": "Asked how AI-assisted recruitment would be regulated to prevent algorithmic discrimination and protect applicants’ personal data.",
+      "stage": "Parliamentary written question",
+      "topic": "AI recruitment discrimination safeguards",
+      "issue": "AI recruitment discrimination safeguards",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250203314.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250203314.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250203314.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "French Senate",
+      "instrument": "",
+      "speaker": "SILVANI Silvana"
+    },
+    {
+      "id": "P64-FR-SEQ250203314",
+      "market": "FR",
+      "date": "2025-04-17",
+      "title": "Ministère auprès de la ministre du travail, de la santé, de la solidarité et des familles, chargé du travail et de l'emploi · AI recruitment discrimination safeguards",
+      "summary": "The employment ministry pointed to existing employment anti-discrimination law, AI Act Annex III high-risk recruitment classification, and the February 2025 commencement of the workplace emotion-recognition prohibition. It committed to monitoring AI-driven discrimination.",
+      "stage": "Ministerial written answer",
+      "topic": "AI recruitment discrimination safeguards",
+      "issue": "AI recruitment discrimination safeguards",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250203314.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250203314.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250203314.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère auprès de la ministre du travail, de la santé, de la solidarité et des familles, chargé du travail et de l'emploi",
+      "instrument": ""
+    },
+    {
+      "id": "P64-FR-SEQ250404250-Q",
+      "market": "FR",
+      "date": "2025-04-17",
+      "title": "COURTIAL Édouard · Adolescent screen addiction and protective measures",
+      "summary": "Asked the government about increased screen-addiction cases among adolescents and protective action.",
+      "stage": "Official question awaiting answer as of January 2, 2027",
+      "topic": "Adolescent screen addiction and protective measures",
+      "issue": "Adolescent screen addiction and protective measures",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250404250.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250404250.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250404250.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "French Senate",
+      "instrument": "",
+      "speaker": "COURTIAL Édouard"
+    },
+    {
+      "id": "P64-FR-SEQ250504756-Q",
+      "market": "FR",
+      "date": "2025-05-22",
+      "title": "ROJOUAN Bruno · E-sport industry governance and protection of young players",
+      "summary": "Asked for measures to structure the e-sports sector, protect young participants and address risks of excessive play.",
+      "stage": "Parliamentary written question",
+      "topic": "E-sport industry governance and protection of young players",
+      "issue": "E-sport industry governance and protection of young players",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250504756.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250504756.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250504756.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "French Senate",
+      "instrument": "",
+      "speaker": "ROJOUAN Bruno"
+    },
+    {
+      "id": "P64-FR-SEQ250504756",
+      "market": "FR",
+      "date": "2025-11-13",
+      "title": "Ministère des sports, de la jeunesse et de la vie associative · E-sport industry governance and protection of young players",
+      "summary": "The sports ministry described existing educational and sector development projects and announced work on a new strategy for 2025 to 2030 intended to structure e-sport practice, protect different participant groups and strengthen competitiveness. No specific mandatory age or playtime limit was announced.",
+      "stage": "Ministerial written answer",
+      "topic": "E-sport industry governance and protection of young players",
+      "issue": "E-sport industry governance and protection of young players",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250504756.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250504756.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250504756.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère des sports, de la jeunesse et de la vie associative",
+      "instrument": ""
+    },
+    {
+      "id": "P64-FR-SEQ250605042-Q",
+      "market": "FR",
+      "date": "2025-06-12",
+      "title": "DUMONT Françoise · TikTok recommendations and youth safety",
+      "summary": "Asked how children could be protected from underage social network access and harmful recommendations, citing research on TikTok and adolescent mental health.",
+      "stage": "Parliamentary written question",
+      "topic": "TikTok recommendations and youth safety",
+      "issue": "TikTok recommendations and youth safety",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250605042.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250605042.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250605042.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "French Senate",
+      "instrument": "",
+      "speaker": "DUMONT Françoise"
+    },
+    {
+      "id": "P64-FR-SEQ250605042",
+      "market": "FR",
+      "date": "2026-04-02",
+      "title": "Ministère de la santé, des familles, de l'autonomie et des personnes handicapées · TikTok recommendations and youth safety",
+      "summary": "The health ministry confirmed parliamentary work on an under-15 social network restriction, continued advocacy for stronger platform assessments of risks to minors’ health, and monitoring of TikTok-related judicial and EU DSA proceedings. The restriction was not yet in force.",
+      "stage": "Ministerial written answer",
+      "topic": "TikTok recommendations and youth safety",
+      "issue": "TikTok recommendations and youth safety",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250605042.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250605042.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250605042.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère de la santé, des familles, de l'autonomie et des personnes handicapées",
+      "instrument": ""
+    },
+    {
+      "id": "P64-FR-SEQ250605271-Q",
+      "market": "FR",
+      "date": "2025-06-26",
+      "title": "SENÉE Ghislaine · Frontier AI cyber risk and national preparedness",
+      "summary": "Asked how the government would prepare for risks from advanced AI, including autonomous cyberattacks.",
+      "stage": "Parliamentary written question",
+      "topic": "Frontier AI cyber risk and national preparedness",
+      "issue": "Frontier AI cyber risk and national preparedness",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250605271.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250605271.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250605271.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "French Senate",
+      "instrument": "",
+      "speaker": "SENÉE Ghislaine"
+    },
+    {
+      "id": "P64-FR-SEQ250605271",
+      "market": "FR",
+      "date": "2025-12-11",
+      "title": "Premier ministre · Frontier AI cyber risk and national preparedness",
+      "summary": "The prime minister said ANSSI had observed AI-assisted malicious activity but had not identified autonomous cyberattack tools in 2025. It advocated lifecycle risk assessment, prospective technical support for high-risk market surveillance, and INESIA evaluation and certification work.",
+      "stage": "Ministerial written answer",
+      "topic": "Frontier AI cyber risk and national preparedness",
+      "issue": "Frontier AI cyber risk and national preparedness",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250605271.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250605271.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250605271.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Premier ministre",
+      "instrument": ""
+    },
+    {
+      "id": "P64-FR-SEQ25070465G-Q",
+      "market": "FR",
+      "date": "2025-07-02",
+      "title": "MORIN-DESAILLY Catherine · EU social media age limits and coordinated child protection",
+      "summary": "Asked for coordinated national measures and highlighted a proposed EU resolution on age verification, minimum age and algorithmic safety.",
+      "stage": "Parliamentary oral question",
+      "topic": "EU social media age limits and coordinated child protection",
+      "issue": "EU social media age limits and coordinated child protection",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ25070465G.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ25070465G.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ25070465G.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "French Senate",
+      "instrument": "",
+      "speaker": "MORIN-DESAILLY Catherine"
+    },
+    {
+      "id": "P64-FR-SEQ25070465G",
+      "market": "FR",
+      "date": "2025-07-02",
+      "title": "Clara Chappaz · EU social media age limits and coordinated child protection",
+      "summary": "Clara Chappaz endorsed EU-wide under-15 social network restrictions and described coordinated health, education and digital minister action. She distinguished protecting children from a general prohibition and treated the EU age limit as a policy objective.",
+      "stage": "Ministerial oral answer",
+      "topic": "EU social media age limits and coordinated child protection",
+      "issue": "EU social media age limits and coordinated child protection",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ25070465G.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ25070465G.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ25070465G.html"
+      ],
+      "role": "Government minister",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle et numérique, chargé de l'intelligence artificielle et du numérique",
+      "instrument": "",
+      "speaker": "Clara Chappaz"
+    },
+    {
+      "id": "P64-FR-SEQ250705495-Q",
+      "market": "FR",
+      "date": "2025-07-10",
+      "title": "BAZIN Arnaud · Influencer marketing and organized disinformation",
+      "summary": "Asked how France would address allegedly covert influence campaigns, including the role of influencer-marketing platforms and user education.",
+      "stage": "Parliamentary written question",
+      "topic": "Influencer marketing and organized disinformation",
+      "issue": "Influencer marketing and organized disinformation",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250705495.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250705495.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250705495.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "French Senate",
+      "instrument": "",
+      "speaker": "BAZIN Arnaud"
+    },
+    {
+      "id": "P64-FR-SEQ250705495",
+      "market": "FR",
+      "date": "2025-12-11",
+      "title": "Premier ministre · Influencer marketing and organized disinformation",
+      "summary": "The prime minister said VIGINUM does not regulate online commercial transactions, but planned education and accountability work for creators on manipulation risks, particularly around elections, and expanded public awareness materials.",
+      "stage": "Ministerial written answer",
+      "topic": "Influencer marketing and organized disinformation",
+      "issue": "Influencer marketing and organized disinformation",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250705495.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250705495.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250705495.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Premier ministre",
+      "instrument": ""
+    },
+    {
+      "id": "P64-FR-SEQ250705561-Q",
+      "market": "FR",
+      "date": "2025-07-10",
+      "title": "ROJOUAN Bruno · Child influencers and online exploitation",
+      "summary": "Asked how parents and platforms could be held accountable for potentially exploitative monetized content featuring children on TikTok and other social networks.",
+      "stage": "Parliamentary written question",
+      "topic": "Child influencers and online exploitation",
+      "issue": "Child influencers and online exploitation",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250705561.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250705561.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250705561.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "French Senate",
+      "instrument": "",
+      "speaker": "ROJOUAN Bruno"
+    },
+    {
+      "id": "P64-FR-SEQ250705561",
+      "market": "FR",
+      "date": "2025-09-11",
+      "title": "Ministère auprès de la ministre du travail, de la santé, de la solidarité et des familles, chargé du travail et de l'emploi · Child influencers and online exploitation",
+      "summary": "The employment ministry cited the under-16 prior authorization regime for paid child-influencer activity, worktime and rest protections, prefectural referral to courts for violations, restrictions on promoted products, and strengthened parental duties to respect children’s privacy and image rights.",
+      "stage": "Ministerial written answer",
+      "topic": "Child influencers and online exploitation",
+      "issue": "Child influencers and online exploitation",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250705561.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ250705561.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ250705561.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère auprès de la ministre du travail, de la santé, de la solidarité et des familles, chargé du travail et de l'emploi",
+      "instrument": ""
+    },
+    {
+      "id": "P64-FR-SEQ251006427-Q",
+      "market": "FR",
+      "date": "2025-10-23",
+      "title": "HERZOG Christine · Deepfake impersonation fraud and legal remedies",
+      "summary": "Asked whether new legislative tools would protect municipalities against AI-generated voice or image impersonation used for fraud.",
+      "stage": "Parliamentary written question",
+      "topic": "Deepfake impersonation fraud and legal remedies",
+      "issue": "Deepfake impersonation fraud and legal remedies",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ251006427.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ251006427.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ251006427.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "French Senate",
+      "instrument": "",
+      "speaker": "HERZOG Christine"
+    },
+    {
+      "id": "P64-FR-SEQ251006427",
+      "market": "FR",
+      "date": "2025-12-18",
+      "title": "Ministère de la justice · Deepfake impersonation fraud and legal remedies",
+      "summary": "The justice ministry cited revised Penal Code Article 226-8, including undisclosed nonconsensual algorithmic audio or imagery, with aggravated penalties for online communication. Existing fraud provisions may also be used. It did not propose a separate offense for municipal impersonation.",
+      "stage": "Ministerial written answer",
+      "topic": "Deepfake impersonation fraud and legal remedies",
+      "issue": "Deepfake impersonation fraud and legal remedies",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ251006427.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ251006427.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ251006427.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère de la justice",
+      "instrument": ""
+    },
+    {
+      "id": "P64-FR-SEQ251106608-Q",
+      "market": "FR",
+      "date": "2025-11-06",
+      "title": "HAVET Nadège · Platform moderation transparency and appeal rights",
+      "summary": "Asked how French law applied to social networks following alleged arbitrary account removals involving lawful reproductive-health information.",
+      "stage": "Parliamentary written question",
+      "topic": "Platform moderation transparency and appeal rights",
+      "issue": "Platform moderation transparency and appeal rights",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ251106608.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ251106608.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ251106608.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "French Senate",
+      "instrument": "",
+      "speaker": "HAVET Nadège"
+    },
+    {
+      "id": "P64-FR-SEQ251106608",
+      "market": "FR",
+      "date": "2026-02-05",
+      "title": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, chargé de l'intelligence artificielle et du numérique · Platform moderation transparency and appeal rights",
+      "summary": "The digital ministry confirmed a referral to Arcom and reopening of the affected accounts by the unidentified platform. It outlined DSA moderation explanations, internal appeals, extrajudicial dispute resolution, transparency reports and systemic-risk duties. No formal sanction was reported.",
+      "stage": "Ministerial written answer",
+      "topic": "Platform moderation transparency and appeal rights",
+      "issue": "Platform moderation transparency and appeal rights",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ251106608.html",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ251106608.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2025/qSEQ251106608.html"
+      ],
+      "role": "Government ministry",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, chargé de l'intelligence artificielle et du numérique",
+      "instrument": ""
+    },
+    {
+      "id": "P64-FR-SEQ26020681G-Q",
+      "market": "FR",
+      "date": "2026-02-04",
+      "title": "DOSSUS Thomas · Platform enforcement and minimum-age safeguards",
+      "summary": "Criticized the government’s proposed under-15 restriction, potential age and identity disclosure and approaches to encrypted services, following an investigation involving X.",
+      "stage": "Parliamentary oral question",
+      "topic": "Platform enforcement and minimum-age safeguards",
+      "issue": "Platform enforcement and minimum-age safeguards",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26020681G.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ26020681G.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ26020681G.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "French Senate",
+      "instrument": "",
+      "speaker": "DOSSUS Thomas"
+    },
+    {
+      "id": "P64-FR-SEQ26020681G",
+      "market": "FR",
+      "date": "2026-02-04",
+      "title": "Roland Lescure · Platform enforcement and minimum-age safeguards",
+      "summary": "Roland Lescure defended the proposed under-15 restriction in an EU regulatory framework, called for a balance between individual freedoms and child safety, and highlighted judicial investigations and platform compliance as complementary tools. This statement announced no new sanction.",
+      "stage": "Ministerial oral answer",
+      "topic": "Platform enforcement and minimum-age safeguards",
+      "issue": "Platform enforcement and minimum-age safeguards",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26020681G.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ26020681G.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ26020681G.html"
+      ],
+      "role": "Government minister",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "Ministère de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique",
+      "instrument": "",
+      "speaker": "Roland Lescure"
+    },
+    {
+      "id": "P64-FR-SEQ260508844-Q",
+      "market": "FR",
+      "date": "2026-05-21",
+      "title": "JOSEPH Else · E-sport strategy and youth screen-addiction policy",
+      "summary": "Asked whether the announced 2026 to 2030 e-sport strategy to promote competitive gaming in schools was consistent with government efforts to prevent addictive screen use.",
+      "stage": "Official question awaiting answer as of January 2, 2027",
+      "topic": "E-sport strategy and youth screen-addiction policy",
+      "issue": "E-sport strategy and youth screen-addiction policy",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260508844.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ260508844.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ260508844.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "French Senate",
+      "instrument": "",
+      "speaker": "JOSEPH Else"
+    },
+    {
+      "id": "P64-FR-SEQ261211068-Q",
+      "market": "FR",
+      "date": "2026-12-10",
+      "title": "MAUREY Hervé · Online harassment and adolescent girls’ mental health",
+      "summary": "Asked what measures France would take to address online harassment and appearance-related pressure experienced by teenage girls and young women.",
+      "stage": "Official question awaiting answer as of January 2, 2027",
+      "topic": "Online harassment and adolescent girls’ mental health",
+      "issue": "Online harassment and adolescent girls’ mental health",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ261211068.html",
+      "url": "https://www.senat.fr/questions/base/2026/qSEQ261211068.html",
+      "citations": [
+        "https://www.senat.fr/questions/base/2026/qSEQ261211068.html"
+      ],
+      "role": "Legislator",
+      "venue": "Sénat",
+      "span": "Original source reviewed. Historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "office": "French Senate",
+      "instrument": "",
+      "speaker": "MAUREY Hervé"
+    },
+    {
+      "id": "P64-MY-CMCF-20260226-ESPORTS-GUIDELINES",
+      "market": "MY",
+      "date": "2026-02-26",
+      "title": "CMCF backs planned esports safety guidelines",
+      "summary": "The designated industry forum welcomed proposed youth ministry esports safety guidelines and announced public feedback for its developing gaming sub-code on child protection, responsible design and community conduct. Feedback was due April 1, 2026.",
+      "kind": "Statement",
+      "stage": "Industry forum policy statement, not enacted",
+      "topic": "Game platform safety and monetization",
+      "issue": "Gaming safety",
+      "sectors": [
+        "Video games"
+      ],
+      "url": "https://contentforum.my/wp-content/uploads/2026/02/CMCF-Affirms-Support-for-KBS-Esports-Guidelines.pdf",
+      "source": "https://contentforum.my/wp-content/uploads/2026/02/CMCF-Affirms-Support-for-KBS-Esports-Guidelines.pdf",
+      "office": "Mediha Mahmood",
+      "venue": "Communications and Multimedia Content Forum of Malaysia (CMCF)",
+      "role": "Chief Executive Officer, CMCF",
+      "deadline": "",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://contentforum.my/wp-content/uploads/2026/02/CMCF-Affirms-Support-for-KBS-Esports-Guidelines.pdf"
+      ],
+      "origin": "Historical review · exact official co-regulatory forum publication",
+      "instrument": ""
+    },
+    {
+      "id": "P64-MY-CMCF-20260312-GAMING-STAKEHOLDER-REPORT",
+      "market": "MY",
+      "date": "2026-03-12",
+      "title": "Malaysia gaming stakeholder report identifies default child protections and governance gaps",
+      "summary": "CMCF’s published report of 51 stakeholder participants identifies default child safety, age-check effectiveness and privacy, exploitative monetization, divided platform responsibilities and cross-border enforcement as priority issues. It describes risk-proportionate guidance through the future gaming sub-code rather than a new statutory regime.",
+      "kind": "Statement",
+      "stage": "Stakeholder report released; proposed approach only",
+      "topic": "Game platform safety and monetization",
+      "issue": "Gaming safety",
+      "sectors": [
+        "Video games"
+      ],
+      "url": "https://contentforum.my/wp-content/uploads/2026/03/Post-Session-Report-Gaming-Governance-Engagement-Session.pdf",
+      "source": "https://contentforum.my/wp-content/uploads/2026/03/Post-Session-Report-Gaming-Governance-Engagement-Session.pdf",
+      "office": "Communications and Multimedia Content Forum (CMCF)",
+      "venue": "Communications and Multimedia Content Forum of Malaysia (CMCF)",
+      "role": "Designated self-regulatory body",
+      "deadline": "",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://contentforum.my/wp-content/uploads/2026/03/Post-Session-Report-Gaming-Governance-Engagement-Session.pdf"
+      ],
+      "origin": "Historical review · exact official co-regulatory forum publication",
+      "instrument": ""
+    },
+    {
+      "id": "P64-MY-CMCF-20261117-GAMING-CONSULTATION-REPORT",
+      "market": "MY",
+      "date": "2026-11-17",
+      "title": "Gaming sub-code feedback report identifies six issues ahead of finalization",
+      "summary": "CMCF received 317 valid questionnaires and eight submissions. 86.8% supported the objective, and 65.3% supported the draft as written or with changes. Outstanding issues include age assurance, teen settings, paid randomized rewards, proportional duties and complaint triage. Working group decisions and MCMC registration remain necessary.",
+      "kind": "Statement",
+      "stage": "Consultation findings published; registration pending in report",
+      "topic": "Game platform safety and monetization",
+      "issue": "Gaming safety",
+      "sectors": [
+        "Video games"
+      ],
+      "url": "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf",
+      "source": "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf",
+      "office": "Communications and Multimedia Content Forum (CMCF)",
+      "venue": "Communications and Multimedia Content Forum of Malaysia (CMCF)",
+      "role": "Designated self-regulatory body",
+      "deadline": "",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf"
+      ],
+      "origin": "Historical review · exact official co-regulatory forum publication",
+      "instrument": ""
+    },
+    {
+      "id": "P64-MY-CMCF-20261117-GAMING-SUBMISSION-UNICEF",
+      "market": "MY",
+      "date": "2026-11-17",
+      "title": "UNICEF Malaysia calls for stronger child account defaults and prohibition of paid randomized rewards",
+      "summary": "As summarized by CMCF, UNICEF supported the draft’s age assurance and protective defaults, but sought alternative ID routes, age-check appeals, restrictions on unknown adult contacts, a prohibition on paid randomized rewards on child accounts, generative AI safeguards and child-rights impact assessments.",
+      "kind": "Statement",
+      "stage": "Reported stakeholder submission; not enacted",
+      "topic": "Game platform safety and monetization",
+      "issue": "Gaming safety",
+      "sectors": [
+        "Video games"
+      ],
+      "url": "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf",
+      "source": "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf",
+      "office": "UNICEF Malaysia",
+      "venue": "Communications and Multimedia Content Forum of Malaysia (CMCF)",
+      "role": "Child rights organization",
+      "deadline": "",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf"
+      ],
+      "origin": "Historical review · official co-regulatory forum report summarizing stakeholder submissions",
+      "instrument": ""
+    },
+    {
+      "id": "P64-MY-CMCF-20261117-GAMING-SUBMISSION-ECPAT-CRCM",
+      "market": "MY",
+      "date": "2026-11-17",
+      "title": "Child protection coalition asks for loot-box prohibition, privacy defaults and safer reporting",
+      "summary": "CMCF’s report summarizes the coalition’s request to prohibit paid randomized rewards and manipulative design for child accounts, apply strong privacy defaults, show real-currency prices throughout purchasing, enable immediate self-protection while complaints are reviewed and conduct public child-rights impact assessments.",
+      "kind": "Statement",
+      "stage": "Reported stakeholder submission; not enacted",
+      "topic": "Game platform safety and monetization",
+      "issue": "Gaming safety",
+      "sectors": [
+        "Video games"
+      ],
+      "url": "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf",
+      "source": "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf",
+      "office": "ECPAT Malaysia, Child Rights Coalition Malaysia and OCSEA Working Group",
+      "venue": "Communications and Multimedia Content Forum of Malaysia (CMCF)",
+      "role": "Civil society coalition",
+      "deadline": "",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf"
+      ],
+      "origin": "Historical review · official co-regulatory forum report summarizing stakeholder submissions",
+      "instrument": ""
+    },
+    {
+      "id": "P64-MY-CMCF-20261117-GAMING-SUBMISSION-UM-UKM",
+      "market": "MY",
+      "date": "2026-11-17",
+      "title": "Universities propose four gaming feature risk tiers and privacy-preserving age checks",
+      "summary": "CMCF reports that the universities proposed four feature-based risk tiers with equivalent protection regardless of operator size, minimal age-band data, age-check appeals and demographic testing, an age-token sandbox, default spending controls, stronger complaint handling and role-based accountability.",
+      "kind": "Statement",
+      "stage": "Reported stakeholder submission; not enacted",
+      "topic": "Game platform safety and monetization",
+      "issue": "Gaming safety",
+      "sectors": [
+        "Video games"
+      ],
+      "url": "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf",
+      "source": "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf",
+      "office": "Universiti Malaya and Universiti Kebangsaan Malaysia",
+      "venue": "Communications and Multimedia Content Forum of Malaysia (CMCF)",
+      "role": "Academic institutions",
+      "deadline": "",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf"
+      ],
+      "origin": "Historical review · official co-regulatory forum report summarizing stakeholder submissions",
+      "instrument": ""
+    },
+    {
+      "id": "P64-MY-CMCF-20261117-GAMING-SUBMISSION-IDEAS",
+      "market": "MY",
+      "date": "2026-11-17",
+      "title": "IDEAS recommends age rechecks at sensitive transactions and local-language moderation",
+      "summary": "CMCF reports that IDEAS proposed age rechecks at sensitive transactions, privacy-preserving operating-system signals and ID alternatives, multilingual moderation attentive to local slang, proactive detection, severity-based complaint resolution and publication of serious incident statistics.",
+      "kind": "Statement",
+      "stage": "Reported stakeholder submission; not enacted",
+      "topic": "Game platform safety and monetization",
+      "issue": "Gaming safety",
+      "sectors": [
+        "Video games"
+      ],
+      "url": "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf",
+      "source": "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf",
+      "office": "Institute for Democracy and Economic Affairs (IDEAS)",
+      "venue": "Communications and Multimedia Content Forum of Malaysia (CMCF)",
+      "role": "Think tank",
+      "deadline": "",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf"
+      ],
+      "origin": "Historical review · official co-regulatory forum report summarizing stakeholder submissions",
+      "instrument": ""
+    },
+    {
+      "id": "P64-MY-CMCF-20261117-GAMING-SUBMISSION-INDUSTRY-GROUP",
+      "market": "MY",
+      "date": "2026-11-17",
+      "title": "Four unnamed game companies advocate equivalent safeguards and role-based duties",
+      "summary": "CMCF summarizes a joint submission seeking risk assessment after existing safeguards, effective age assurance only for significant remaining risk and feature-specific application. The unnamed companies requested equivalent safeguards, shared responsibility reflecting functional control, equal expectations for comparable services and clearer 24-hour reporting requirements.",
+      "kind": "Statement",
+      "stage": "Reported stakeholder submission; not enacted",
+      "topic": "Game platform safety and monetization",
+      "issue": "Gaming safety",
+      "sectors": [
+        "Video games"
+      ],
+      "url": "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf",
+      "source": "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf",
+      "office": "Joint submission on behalf of four game companies (unnamed)",
+      "venue": "Communications and Multimedia Content Forum of Malaysia (CMCF)",
+      "role": "Industry coalition (unnamed companies)",
+      "deadline": "",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf"
+      ],
+      "origin": "Historical review · official co-regulatory forum report summarizing stakeholder submissions",
+      "instrument": ""
+    },
+    {
+      "id": "P64-BR-RIC6243-20250919-Q",
+      "market": "BR",
+      "date": "2025-09-19",
+      "title": "Amom Mandel asks about online child exploitation and platform cooperation",
+      "summary": "Deputy Amom Mandel requested details of online child exploitation prevention, complaint handling, removals and investigations, platform cooperation, education, resources and effectiveness measures. The request was transmitted to the Justice Ministry.",
+      "kind": "Question",
+      "stage": "Official filed RIC 6243/2025",
+      "topic": "Online child safety",
+      "issue": "Online child safety",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3003309",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3003309",
+      "office": "Câmara dos Deputados",
+      "venue": "Câmara dos Deputados",
+      "role": "Legislator",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3003309"
+      ],
+      "speaker": "Amom Mandel",
+      "instrument": "",
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "P64-BR-RIC6243-20251124-A",
+      "market": "BR",
+      "date": "2025-11-24",
+      "title": "Brazil Justice Ministry responds on online child exploitation",
+      "summary": "The acting justice minister transmitted agency replies on prevention, age assurance and investigations. Federal Police said it receives international-platform reports through NCMEC, prioritizes victim risk and gravity, and lacks complaint and content-removal totals. SEDIGI outlined family guidance and classification work.",
+      "kind": "Response",
+      "stage": "Partial written ministerial response",
+      "topic": "Online child safety",
+      "issue": "Online child safety",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3051684",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3051684",
+      "office": "Ministry of Justice and Public Security",
+      "venue": "Ministry of Justice and Public Security",
+      "role": "Government",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3003309",
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3051684"
+      ],
+      "speaker": "Manoel Carlos de Almeida Neto",
+      "instrument": "",
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "P64-BR-REQ24-FRONTIER-AI-20260521",
+      "market": "BR",
+      "date": "2026-05-21",
+      "title": "Brazil deputy requests frontier AI risk hearing",
+      "summary": "Deputy Jadyel Alencar requested a hearing on frontier AI models, financial stability, digital security, critical infrastructure and AI regulation. Proposed participants include model developer safety teams and technical evaluation specialists. The Economic Development Committee approved the request June 10.",
+      "kind": "Statement",
+      "stage": "Hearing request filed; approved June 10, 2026, hearing not independently verified",
+      "topic": "Frontier AI safety",
+      "issue": "Frontier AI safety",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3134915",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3134915",
+      "office": "Câmara dos Deputados",
+      "venue": "Câmara dos Deputados",
+      "role": "Legislator",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3134915",
+        "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2627104/tramitacoes"
+      ],
+      "speaker": "Jadyel Alencar",
+      "instrument": "",
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "P64-BR-ROBLOX-REQ367-20250924",
+      "market": "BR",
+      "date": "2025-09-24",
+      "title": "Brazil deputy seeks Roblox child-safety hearing",
+      "summary": "Deputy Rafael Fera proposed a hearing on alleged child safety harms linked to a Roblox game, with platform and law enforcement representatives. The committee approved the request September 30. The docket records it was archived February 13, 2026. No sanction was imposed.",
+      "kind": "Statement",
+      "stage": "Hearing request filed; approved September 30, archived February 13, 2026",
+      "topic": "Gaming child safety",
+      "issue": "Gaming child safety",
+      "sectors": [
+        "Video games"
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3006994",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3006994",
+      "office": "Câmara dos Deputados",
+      "venue": "Câmara dos Deputados",
+      "role": "Legislator",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3006994",
+        "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2564184/tramitacoes"
+      ],
+      "speaker": "Rafael Fera",
+      "instrument": "",
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "P64-MX-JALISCO-CHILD-DIGITAL-LAW-20260602",
+      "market": "MX",
+      "date": "2026-06-02",
+      "title": "Jalisco publishes state child digital safety law",
+      "summary": "Jalisco published Decree 30168. Articles 33 and 37 require competent authorities to include an under-14 social-network prohibition in their child digital-safety protocols. Articles 42 and 43 provide sanctions for educational, commercial and service establishments. It is a state law, not a nationwide platform account ban.",
+      "kind": "Legislation",
+      "stage": "State law published; conflicting commencement metadata",
+      "topic": "Child digital safety",
+      "issue": "Child digital safety",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20para%20Garantizar%20los%20Derechos%20de%20Ni%C3%B1as%2C%20Ni%C3%B1os%20y%20Adolescentes%20en%20Entornos%20Digitales%20del%20Estado%20de%20Jalisco%20y%20sus%20Municipios-050626.pdf",
+      "source": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20para%20Garantizar%20los%20Derechos%20de%20Ni%C3%B1as%2C%20Ni%C3%B1os%20y%20Adolescentes%20en%20Entornos%20Digitales%20del%20Estado%20de%20Jalisco%20y%20sus%20Municipios-050626.pdf",
+      "office": "Jalisco State Congress",
+      "venue": "Jalisco State Congress",
+      "role": "Institution",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20para%20Garantizar%20los%20Derechos%20de%20Ni%C3%B1as%2C%20Ni%C3%B1os%20y%20Adolescentes%20en%20Entornos%20Digitales%20del%20Estado%20de%20Jalisco%20y%20sus%20Municipios-050626.pdf"
+      ],
+      "instrument": "",
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "P64-MX-CDMX-HACES-UNDER16-20260429",
+      "market": "MX",
+      "date": "2026-04-29",
+      "title": "Mexico City deputy proposes national under-16 parental consent rules",
+      "summary": "Deputy Pedro Haces Lago proposed federal amendments requiring parental authorization for under-16 social media use. National providers would adopt proportionate age checks, consent mechanisms, parental supervision tools and child-data safeguards. This was a local legislative proposal for referral to the federal Chamber, not enacted law.",
+      "kind": "Legislation",
+      "stage": "Local legislative proposal for federal referral; not enacted",
+      "topic": "Social media age assurance",
+      "issue": "Social media age assurance",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://ciudadana.congresocdmx.gob.mx/files/Iniciativa/archivo_consulta/IN_508_19_29_04_2026.pdf",
+      "source": "https://ciudadana.congresocdmx.gob.mx/files/Iniciativa/archivo_consulta/IN_508_19_29_04_2026.pdf",
+      "office": "Congreso de la Ciudad de México",
+      "venue": "Congreso de la Ciudad de México",
+      "role": "Legislator",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://ciudadana.congresocdmx.gob.mx/files/Iniciativa/archivo_consulta/IN_508_19_29_04_2026.pdf",
+        "https://ciudadana.congresocdmx.gob.mx/Iniciativa/iniciativa/7850"
+      ],
+      "speaker": "Pedro Enrique Haces Lago",
+      "instrument": "",
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "P64-MX-CDMX-URINCHO-CONSTITUTION-20260910",
+      "market": "MX",
+      "date": "2026-09-10",
+      "title": "Mexico City deputy proposes platform liability and AI safety constitutional rights",
+      "summary": "Deputy Alberto Martínez Urincho proposed constitutional amendments covering addictive-design liability, children’s rights audits, default usage limits and recommendation-free browsing. AI provisions include interaction disclosure, human review for consequential decisions, and impact assessments and independent audits for high-risk systems. The local proposal is not law.",
+      "kind": "Legislation",
+      "stage": "Local constitutional amendment proposal; not enacted",
+      "topic": "Platform and AI accountability",
+      "issue": "Platform and AI accountability",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://ciudadana.congresocdmx.gob.mx/files/Iniciativa/archivo_consulta/IN_581_23_10_09_2026.pdf",
+      "source": "https://ciudadana.congresocdmx.gob.mx/files/Iniciativa/archivo_consulta/IN_581_23_10_09_2026.pdf",
+      "office": "Congreso de la Ciudad de México",
+      "venue": "Congreso de la Ciudad de México",
+      "role": "Legislator",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://ciudadana.congresocdmx.gob.mx/files/Iniciativa/archivo_consulta/IN_581_23_10_09_2026.pdf",
+        "https://ciudadana.congresocdmx.gob.mx/Iniciativa/iniciativa/8188"
+      ],
+      "speaker": "Alberto Martínez Urincho",
+      "instrument": "",
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "VN:SBV:20260930:CIRCULAR53-AI-SAFETY",
+      "market": "VN",
+      "date": "2026-09-30",
+      "title": "Vietnam State Bank issues AI safety requirements for banking",
+      "summary": "Circular 53 mandates risk classification, human intervention and emergency shutdown, tests, incident reporting, customer AI disclosure and human complaint review for covered banking AI. Automated payments require verified authorization, revocation tools and daily caps of VND100m for individuals and VND500m for organizations.",
+      "kind": "Legislation",
+      "stage": "Signed banking-sector circular",
+      "topic": "Sector-specific AI safety",
+      "issue": "Sector-specific AI safety",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2026-tt-nhnn-470694.htm",
+      "source": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2026-tt-nhnn-470694.htm",
+      "role": "Central bank",
+      "venue": "State Bank of Vietnam",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2026-tt-nhnn-470694.htm",
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/53-nhnn.signed.pdf",
+        "https://vanban.chinhphu.vn/?docid=219813&pageid=27160",
+        "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2026-tt-nhnn-470694.htm"
+      ],
+      "instrument": "",
+      "priority": false,
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "VN:SBV:CIRCULAR53-EFFECT-20261115",
+      "market": "VN",
+      "date": "2026-11-15",
+      "title": "Vietnam banking AI safety circular generally takes effect",
+      "summary": "Circular 53 generally took effect November 15, 2026. Existing systems must comply with Chapters II to IV from March 1, 2027. Article 14 takes effect January 1, 2027. Specified cybersecurity standards and skills requirements take effect September 1, 2027, with an exception for high-risk systems.",
+      "kind": "Implementation",
+      "stage": "Statutory commencement milestone, banking sector only",
+      "topic": "Sector-specific AI safety",
+      "issue": "Sector-specific AI safety",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2026-tt-nhnn-470694.htm",
+      "source": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2026-tt-nhnn-470694.htm",
+      "role": "Central bank",
+      "venue": "State Bank of Vietnam",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2026-tt-nhnn-470694.htm",
+        "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2026-tt-nhnn-470694.htm"
+      ],
+      "instrument": "",
+      "priority": false,
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "VN:SBV:CIRCULAR53-ART14-20270101",
+      "market": "VN",
+      "date": "2027-01-01",
+      "title": "Vietnam banking AI risk management framework takes effect",
+      "summary": "Article 14 requires covered institutions to integrate AI risk management with overall internal controls, establish three independent lines of defense for operations, monitoring and risk policy, and audit, and set risk metrics, thresholds and controls covering model, data, cybersecurity, ethics, compliance, suppliers and third parties.",
+      "kind": "Implementation",
+      "stage": "Statutory commencement milestone, banking sector only",
+      "topic": "Sector-specific AI safety",
+      "issue": "Sector-specific AI safety",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2026-tt-nhnn-470694.htm",
+      "source": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2026-tt-nhnn-470694.htm",
+      "role": "Central bank",
+      "venue": "State Bank of Vietnam",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2026-tt-nhnn-470694.htm",
+        "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2026-tt-nhnn-470694.htm"
+      ],
+      "instrument": "",
+      "priority": false,
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "LA:PM:20251212:ORDER32-GAMBLING-GAMES",
+      "market": "LA",
+      "date": "2025-12-12",
+      "title": "Laos orders suspension of online games disguising unlawful gambling",
+      "summary": "Order 32/PM directs internet cafés, game providers and other operators to cease unlawful online games disguising gambling. Ministries may not authorize online gambling or games gambling in nature. It directs public security and MTC to strengthen coordination and close illegal telecom and internet connections.",
+      "kind": "Legislation",
+      "stage": "Signed prime ministerial order; unlawful gambling games only",
+      "topic": "Gaming monetization and online gambling",
+      "issue": "Gaming monetization and online gambling",
+      "sectors": [
+        "Video games",
+        "General / other"
+      ],
+      "url": "https://www.mtc.gov.la/index.php?r=site/downloadfile&file=nCrSU5a5C4JQ1sUHA_dp12/7c673b60b92bbd53cd0bf665f8d682f2.pdf",
+      "source": "https://www.mtc.gov.la/index.php?r=site/downloadfile&file=nCrSU5a5C4JQ1sUHA_dp12/7c673b60b92bbd53cd0bf665f8d682f2.pdf",
+      "speaker": "Sonexay Siphandone",
+      "role": "Prime Minister",
+      "venue": "Prime Minister of Laos",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://www.mtc.gov.la/index.php?r=site/downloadfile&file=nCrSU5a5C4JQ1sUHA_dp12/7c673b60b92bbd53cd0bf665f8d682f2.pdf",
+        "https://www.mtc.gov.la/index.php?id=18&r=site%2Fcontents"
+      ],
+      "instrument": "",
+      "priority": false,
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "LA:MTC:20260430:DECISION1158-ISP",
+      "market": "LA",
+      "date": "2026-04-30",
+      "title": "Laos adopts revised ISP rules for filtering, blocking and logs",
+      "summary": "Decision 1158/MTC requires internet providers to monitor, filter and block sources harmful to national defense, security and society, retain internet usage histories for at least one year and prevent their networks being used for crime and online gambling. It does not impose a named platform ban.",
+      "kind": "Legislation",
+      "stage": "Signed internet-provider decision; not a platform ban",
+      "topic": "ISP content blocking",
+      "issue": "ISP content blocking",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://www.laoofficialgazette.gov.la/kcfinder/upload/files/1158-30-4-2026_0001.pdf",
+      "source": "https://www.laoofficialgazette.gov.la/kcfinder/upload/files/1158-30-4-2026_0001.pdf",
+      "role": "Government ministry",
+      "venue": "Ministry of Technology and Communications",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://www.laoofficialgazette.gov.la/kcfinder/upload/files/1158-30-4-2026_0001.pdf",
+        "https://www.laoofficialgazette.gov.la/index.php?r=site/listlegistioncp&agencies_id=9&old=0&sort=title&Document_page=4"
+      ],
+      "instrument": "",
+      "priority": false,
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "KH:MOINFO:20261216:SLES-ALFIN-DEEPFAKE-CYBERBULLYING",
+      "market": "KH",
+      "date": "2026-12-16",
+      "title": "Cambodia information official flags deepfake and cyberbullying harms",
+      "summary": "Undersecretary Sles Alfin warned of deepfakes, synthetic media, hate speech and cyberbullying harming women, highlighting unverified social-media livestreams. He cited existing professional codes, a complaints hotline, draft vulnerable-person reporting guidelines and a youth media and AI-literacy campaign.",
+      "kind": "Statement",
+      "stage": "Official government media report of attributed remarks; draft reporting guidelines",
+      "topic": "Deepfake and harmful content",
+      "issue": "Deepfake and harmful content",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://www.akp.gov.kh/kh/post/detail/389827",
+      "source": "https://www.akp.gov.kh/kh/post/detail/389827",
+      "speaker": "Sles Alfin",
+      "role": "Undersecretary of State, Ministry of Information",
+      "venue": "Ministry of Information annual workshop",
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://www.akp.gov.kh/kh/post/detail/389827"
+      ],
+      "instrument": "",
+      "priority": false,
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "P64-IN-NCPCR-20260522-PLATFORM-CONSULTATION",
+      "market": "IN",
+      "date": "2026-05-22",
+      "title": "NCPCR opens stakeholder meetings on child online safety",
+      "summary": "NCPCR convened its first meeting with social media platforms and technology companies to examine child safety mechanisms, content moderation, reporting and grievance redressal, prevention of online exploitation and awareness. The November 12 official release confirms the date.",
+      "kind": "Statement",
+      "stage": "Regulator consultation milestone reported November 12, 2026, not adoption",
+      "topic": "Child online safety",
+      "issue": "Child online safety",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://ncpcr.gov.in/public/viewPdf/17944977036af5dca780c92_press-release-12112026.pdf",
+      "source": "https://ncpcr.gov.in/public/viewPdf/17944977036af5dca780c92_press-release-12112026.pdf",
+      "role": "Regulator",
+      "venue": "NCPCR stakeholder consultation",
+      "origin": "Historical review · official regulator release documenting consultation dates",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://ncpcr.gov.in/public/viewPdf/17944977036af5dca780c92_press-release-12112026.pdf"
+      ],
+      "instrument": ""
+    },
+    {
+      "id": "P64-IN-NCPCR-20260724-CSO-CONSULTATION",
+      "market": "IN",
+      "date": "2026-07-24",
+      "title": "NCPCR consults civil society on child-safety safeguards",
+      "summary": "NCPCR consulted civil society on online child protection. It reported that inputs were consolidated into a Child Safety Implementation Matrix covering safety by design, age assurance, child data, CSEAM detection, addictive design, time-bound reporting and parental empowerment.",
+      "kind": "Statement",
+      "stage": "Regulator consultation milestone reported November 12, 2026, not adoption",
+      "topic": "Child online safety",
+      "issue": "Child online safety",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "url": "https://ncpcr.gov.in/public/viewPdf/17944977036af5dca780c92_press-release-12112026.pdf",
+      "source": "https://ncpcr.gov.in/public/viewPdf/17944977036af5dca780c92_press-release-12112026.pdf",
+      "role": "Regulator",
+      "venue": "NCPCR stakeholder consultation",
+      "origin": "Historical review · official regulator release documenting consultation dates",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://ncpcr.gov.in/public/viewPdf/17944977036af5dca780c92_press-release-12112026.pdf"
+      ],
+      "instrument": ""
+    },
+    {
+      "id": "P64-IN-NCPCR-20261019-GAMING-CONSULTATION",
+      "market": "IN",
+      "date": "2026-10-19",
+      "title": "NCPCR holds dedicated gaming child-safety consultation",
+      "summary": "NCPCR extended the proposed child online safety advisory consultation to online gaming platforms at a separate October 19 meeting to discuss child safety risks in gaming. Its November 12 official release confirms the milestone.",
+      "kind": "Statement",
+      "stage": "Regulator consultation milestone reported November 12, 2026, not adoption",
+      "topic": "Child online safety",
+      "issue": "Child online safety",
+      "sectors": [
+        "Video games"
+      ],
+      "url": "https://ncpcr.gov.in/public/viewPdf/17944977036af5dca780c92_press-release-12112026.pdf",
+      "source": "https://ncpcr.gov.in/public/viewPdf/17944977036af5dca780c92_press-release-12112026.pdf",
+      "role": "Regulator",
+      "venue": "NCPCR stakeholder consultation",
+      "origin": "Historical review · official regulator release documenting consultation dates",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://ncpcr.gov.in/public/viewPdf/17944977036af5dca780c92_press-release-12112026.pdf"
+      ],
+      "instrument": ""
+    },
+    {
+      "id": "P64-IN-NCPCR-20261112-FINAL-STAKEHOLDER-CONSULTATION",
+      "market": "IN",
+      "date": "2026-11-12",
+      "title": "NCPCR reviews platform safeguards ahead of child-safety draft",
+      "summary": "NCPCR held its final stakeholder meeting with social media and gaming platforms, seeking input on each proposed safeguard, measures already implemented and future plans. The commission said the consultations would inform refinement of the proposed advisory. This was not adoption of the guidelines.",
+      "kind": "Statement",
+      "stage": "Regulator consultation milestone reported November 12, 2026, not adoption",
+      "topic": "Child online safety",
+      "issue": "Child online safety",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "url": "https://ncpcr.gov.in/public/viewPdf/17944977036af5dca780c92_press-release-12112026.pdf",
+      "source": "https://ncpcr.gov.in/public/viewPdf/17944977036af5dca780c92_press-release-12112026.pdf",
+      "role": "Regulator",
+      "venue": "NCPCR stakeholder consultation",
+      "origin": "Historical review · official regulator release documenting consultation dates",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://ncpcr.gov.in/public/viewPdf/17944977036af5dca780c92_press-release-12112026.pdf"
+      ],
+      "instrument": ""
+    },
+    {
+      "id": "P64-IN-LS-18-CCIT17-REC12-SAFE-AI-Q",
+      "market": "IN",
+      "date": "2025-03-21",
+      "title": "Standing Committee · AI Safety Institute projects",
+      "summary": "The committee urged swift adoption of AI Safety Institute projects on deepfake detection, watermarking, ethical AI and model red teaming, plus development of machine unlearning, bias mitigation and AI auditing tools. It requested progress updates.",
+      "kind": "Question",
+      "stage": "Parliamentary committee recommendation in original Ninth Report",
+      "topic": "AI safety and evaluation",
+      "issue": "AI safety and evaluation",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/cd7979ec-2f16-4ac5-96f7-bb20ea2a82af/content",
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/cd7979ec-2f16-4ac5-96f7-bb20ea2a82af/content",
+      "role": "Parliamentary committee",
+      "venue": "Lok Sabha standing committee",
+      "origin": "Historical review · exact original official source",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://elibrary.sansad.in/server/api/core/bitstreams/cd7979ec-2f16-4ac5-96f7-bb20ea2a82af/content"
+      ],
+      "instrument": ""
+    },
+    {
+      "id": "P64-IN-LS-18-CCIT17-REC12-SAFE-AI-A",
+      "market": "IN",
+      "date": "2025-06-16",
+      "title": "MeitY · Safe & Trusted AI projects progress",
+      "summary": "MeitY reported first-quarter funds disbursed for eight safety projects and a review group convened May 1 to 2. Projects included bias mitigation, privacy-preserving AI, fairness assessments, machine unlearning, Track-LLM risk testing and AI auditing. The reply is recorded in the August 19 action-taken report.",
+      "kind": "Response",
+      "stage": "Collective government response to committee recommendation in action-taken report",
+      "topic": "AI safety and evaluation",
+      "issue": "AI safety and evaluation",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/73e143dd-d344-44f4-8d68-87d2047cff5e/content",
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/73e143dd-d344-44f4-8d68-87d2047cff5e/content",
+      "role": "Government respondent",
+      "venue": "Lok Sabha standing committee",
+      "origin": "Historical review · exact original official source",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "citations": [
+        "https://elibrary.sansad.in/server/api/core/bitstreams/73e143dd-d344-44f4-8d68-87d2047cff5e/content"
+      ],
+      "instrument": ""
+    },
+    {
+      "id": "P64-PH-HB11014",
+      "market": "PH",
+      "date": "2026-08-27",
+      "title": "HB11014 proposes AI agent identity credentials and high-risk transaction safeguards",
+      "summary": "Four Philippine representatives propose voluntary DICT registration of agents or agent classes and verifiable authority credentials. Mandatory registration would be limited to designated autonomous high-risk or high-value transactions lacking adequate sector safeguards. The proposal addresses principal attribution, transaction records, oversight and conditional open-source protections.",
+      "kind": "Legislation",
+      "stage": "Filed House bill; proposal only, not enacted or adopted",
+      "topic": "AI agent autonomy and accountability",
+      "issue": "AI agent autonomy and accountability",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB11014.pdf",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB11014.pdf",
+      "speaker": "Miguel Luis R. Villafuerte",
+      "role": "Legislator",
+      "office": "House of Representatives",
+      "venue": "House of Representatives",
+      "instrument": "",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB11014.pdf"
+      ],
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "P64-PH-HB11137",
+      "market": "PH",
+      "date": "2026-09-07",
+      "title": "HB11137 proposes four-tier AI regulation and temporary emerging-risk restrictions",
+      "summary": "Pimentel proposed four AI risk tiers and a DICT-attached regulator. High-risk deployers would register, assess bias and risks, maintain human oversight and establish incident reporting. The regulator could issue temporary restrictions on emerging risks. Prohibited practices include exploitative AI targeting children and harmful deceptive synthetic media.",
+      "kind": "Legislation",
+      "stage": "Filed House bill; proposal only, not enacted or adopted",
+      "topic": "AI risk classification and safety",
+      "issue": "AI risk classification and safety",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB11137.pdf",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB11137.pdf",
+      "speaker": "Alexander T. Pimentel",
+      "role": "Legislator",
+      "office": "House of Representatives",
+      "venue": "House of Representatives",
+      "instrument": "",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB11137.pdf"
+      ],
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "P64-PH-HB09304",
+      "market": "PH",
+      "date": "2026-05-18",
+      "title": "HB9304 proposes immediate emergent AI behavior reporting and emergency response safeguards",
+      "summary": "Corvera proposed internal AI compliance units, high-risk registration and predeployment certification. Deployers would immediately report unexpected or emergent AI behavior, contain risks and provide logs. A proposed regulator could suspend, modify or withdraw systems and issue temporary restrictions, with emergency planning for systemic failures.",
+      "kind": "Legislation",
+      "stage": "Filed House bill; proposal only, not enacted or adopted",
+      "topic": "AI safety evaluations and incident reporting",
+      "issue": "AI safety evaluations and incident reporting",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09304.pdf",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09304.pdf",
+      "speaker": "Dale B. Corvera",
+      "role": "Legislator",
+      "office": "House of Representatives",
+      "venue": "House of Representatives",
+      "instrument": "",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB09304.pdf"
+      ],
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "P64-PH-HR01460",
+      "market": "PH",
+      "date": "2026-09-17",
+      "title": "HR1460 requests inquiry into possible restrictions on Meta services",
+      "summary": "De Jesus filed a resolution seeking an inquiry into Meta’s continued market access, asking whether stricter regulation, service restrictions, suspension or prohibition should be considered. It highlights child exploitation, scam advertisements and harmful synthetic media. The proposed inquiry itself does not restrict Meta’s services.",
+      "kind": "Legislation",
+      "stage": "Filed resolution seeking inquiry; no restriction imposed",
+      "topic": "Platform accountability and potential restrictions",
+      "issue": "Platform accountability and potential restrictions",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HR01460.pdf",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HR01460.pdf",
+      "speaker": "Presley C. De Jesus",
+      "role": "Legislator",
+      "office": "House of Representatives",
+      "venue": "House of Representatives",
+      "instrument": "",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HR01460.pdf"
+      ],
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "P64-PH-HB07903",
+      "market": "PH",
+      "date": "2026-02-19",
+      "title": "HB7903 proposes deepfake disclosure and penalties for malicious use",
+      "summary": "Gonzales proposed media-specific disclosure of deepfake alterations and prohibited disclosure tampering, deceptive use and coercive consent. Disclosed satire, artistic or educational content and expressly consented content would be exempt. Proposed penalties range from PHP2 million to PHP10 million and possible imprisonment.",
+      "kind": "Legislation",
+      "stage": "Filed House bill; proposal only, not enacted or adopted",
+      "topic": "Synthetic media transparency and deepfakes",
+      "issue": "Synthetic media transparency and deepfakes",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB07903.pdf",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB07903.pdf",
+      "speaker": "Alyssa Michaela M. Gonzales",
+      "role": "Legislator",
+      "office": "House of Representatives",
+      "venue": "House of Representatives",
+      "instrument": "",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB07903.pdf"
+      ],
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "P64-ID-Setneg-20260430",
+      "market": "ID",
+      "date": "2026-04-30",
+      "title": "Indonesia reports TikTok under-16 account deactivation and compliance self-assessment deadline",
+      "summary": "The State Secretariat reported that TikTok had deactivated about 1.7 million under-16 accounts by April 28. Communications Minister Meutya Hafid urged platforms to report concrete implementation and submit compliance self-assessments by June 6. This is reported platform compliance, not a regulatory fine or nationwide block.",
+      "kind": "Implementation",
+      "stage": "Official government report of platform compliance, not formal sanction or block",
+      "topic": "Child safety and platform compliance",
+      "issue": "Child safety and platform compliance",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://www.setneg.go.id/baca/index/perlindungan_anak_di_ruang_digital_kepatuhan_platform_terhadap_pp_tunas_meningkat_signifikan",
+      "source": "https://www.setneg.go.id/baca/index/perlindungan_anak_di_ruang_digital_kepatuhan_platform_terhadap_pp_tunas_meningkat_signifikan",
+      "speaker": "Meutya Hafid",
+      "role": "Minister",
+      "office": "Ministry of Communication and Digital Affairs",
+      "venue": "Official state secretariat",
+      "instrument": "",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://www.setneg.go.id/baca/index/perlindungan_anak_di_ruang_digital_kepatuhan_platform_terhadap_pp_tunas_meningkat_signifikan"
+      ],
+      "origin": "Historical review · exact official source body"
+    },
+    {
+      "id": "P64-ID-Komnas-20261127",
+      "market": "ID",
+      "date": "2026-11-27",
+      "title": "Indonesian coordinating ministry proposes expedited takedown pathway for online gender violence",
+      "summary": "At Komnas Perempuan’s monitoring report launch, Deputy Woro Srihastuti Sulistyaningrum proposed an expedited content takedown pathway for online gender-based violence. The report identifies AI-manipulated images among harms and says local authorities must escalate takedowns to Komdigi. No new binding rule was announced.",
+      "kind": "Statement",
+      "stage": "Government official remarks about a proposed expedited pathway; not binding",
+      "topic": "Online gender-based violence and synthetic media",
+      "issue": "Online gender-based violence and synthetic media",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://komnasperempuan.go.id/kabar-perempuan-detail/peluncuran-kajian-situasi-penanganan-kbgo-di-wilayah-kepulauan",
+      "source": "https://komnasperempuan.go.id/kabar-perempuan-detail/peluncuran-kajian-situasi-penanganan-kbgo-di-wilayah-kepulauan",
+      "speaker": "Woro Srihastuti Sulistyaningrum",
+      "role": "Government official",
+      "office": "Coordinating Ministry for Human Development and Cultural Affairs",
+      "venue": "Komnas Perempuan monitoring report launch",
+      "instrument": "",
+      "priority": true,
+      "historical_not_new": true,
+      "alert": false,
+      "citations": [
+        "https://komnasperempuan.go.id/kabar-perempuan-detail/peluncuran-kajian-situasi-penanganan-kbgo-di-wilayah-kepulauan"
+      ],
+      "origin": "Historical review · exact official source body"
     }
   ],
   "politics": {
@@ -95121,6 +96964,331 @@
       "text": "Proposal 230 calls for online games’ full inclusion, excluding download-only games without player communication from proposed Article 15, individual game labeling including user-generated games, gaming-specific safety-by-design, careful treatment of AI-driven character narratives and privacy-preserving age assurance. It is a proposed Senate resolution, not binding law.",
       "source": "https://www.senat.fr/leg/ppr26-230.html",
       "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ250102723-Q": {
+      "text": "Asked about the transparency of in-game currency prices and consumer protection, citing complaints against seven game companies.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250102723.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ250102723": {
+      "text": "The digital ministry said the JONUM trial would scrutinize transaction-price transparency. The government was examining microtransaction risks and strict controls on access to disguised gambling, and identified the future EU Digital Fairness Act as a possible route for broader in-app currency rules.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250102723.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ250102868-Q": {
+      "text": "Reminded the government of an October 2024 question about the growth of financial fraud using generative AI.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250102868.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ250102868": {
+      "text": "The interior ministry described prevention, European information sharing, investment in deepfake detection and research collaboration. It acknowledged difficulty measuring the prevalence of AI-assisted crime and noted that existing compliance timelines could complicate a timely police response.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250102868.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ250103032-Q": {
+      "text": "Asked how France would respond to excessive screen exposure and harmful social networks, including TikTok, and whether access limits should be pursued.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250103032.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ250103032": {
+      "text": "The health ministry called for platform accountability, ethical digital-service and AI design, and Arcom age-verification compliance for pornography. It described three policy pillars covering product safety, children’s environments and individuals’ capacity to protect themselves.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250103032.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ250203358-Q": {
+      "text": "Raised an NGO report alleging unmoderated sponsored pornographic advertisements and synthetic celebrity endorsements on social platforms, and asked how content-policing rules would be enforced.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250203358.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ250203358": {
+      "text": "The digital ministry said it referred the flagged advertisements to Arcom as apparently breaching the DSA. It outlined advertising transparency, minors’ safeguards, VLOP risk mitigation and existing French criminal provisions for synthetic sexual content. No formal sanction was announced.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250203358.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ250203314-Q": {
+      "text": "Asked how AI-assisted recruitment would be regulated to prevent algorithmic discrimination and protect applicants’ personal data.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250203314.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ250203314": {
+      "text": "The employment ministry pointed to existing employment anti-discrimination law, AI Act Annex III high-risk recruitment classification, and the February 2025 commencement of the workplace emotion-recognition prohibition. It committed to monitoring AI-driven discrimination.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250203314.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ250404250-Q": {
+      "text": "Asked the government about increased screen-addiction cases among adolescents and protective action.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250404250.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ250504756-Q": {
+      "text": "Asked for measures to structure the e-sports sector, protect young participants and address risks of excessive play.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250504756.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ250504756": {
+      "text": "The sports ministry described existing educational and sector development projects and announced work on a new strategy for 2025 to 2030 intended to structure e-sport practice, protect different participant groups and strengthen competitiveness. No specific mandatory age or playtime limit was announced.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250504756.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ250605042-Q": {
+      "text": "Asked how children could be protected from underage social network access and harmful recommendations, citing research on TikTok and adolescent mental health.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250605042.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ250605042": {
+      "text": "The health ministry confirmed parliamentary work on an under-15 social network restriction, continued advocacy for stronger platform assessments of risks to minors’ health, and monitoring of TikTok-related judicial and EU DSA proceedings. The restriction was not yet in force.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250605042.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ250605271-Q": {
+      "text": "Asked how the government would prepare for risks from advanced AI, including autonomous cyberattacks.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250605271.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ250605271": {
+      "text": "The prime minister said ANSSI had observed AI-assisted malicious activity but had not identified autonomous cyberattack tools in 2025. It advocated lifecycle risk assessment, prospective technical support for high-risk market surveillance, and INESIA evaluation and certification work.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250605271.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ25070465G-Q": {
+      "text": "Asked for coordinated national measures and highlighted a proposed EU resolution on age verification, minimum age and algorithmic safety.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ25070465G.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ25070465G": {
+      "text": "Clara Chappaz endorsed EU-wide under-15 social network restrictions and described coordinated health, education and digital minister action. She distinguished protecting children from a general prohibition and treated the EU age limit as a policy objective.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ25070465G.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ250705495-Q": {
+      "text": "Asked how France would address allegedly covert influence campaigns, including the role of influencer-marketing platforms and user education.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250705495.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ250705495": {
+      "text": "The prime minister said VIGINUM does not regulate online commercial transactions, but planned education and accountability work for creators on manipulation risks, particularly around elections, and expanded public awareness materials.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250705495.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ250705561-Q": {
+      "text": "Asked how parents and platforms could be held accountable for potentially exploitative monetized content featuring children on TikTok and other social networks.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250705561.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ250705561": {
+      "text": "The employment ministry cited the under-16 prior authorization regime for paid child-influencer activity, worktime and rest protections, prefectural referral to courts for violations, restrictions on promoted products, and strengthened parental duties to respect children’s privacy and image rights.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ250705561.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ251006427-Q": {
+      "text": "Asked whether new legislative tools would protect municipalities against AI-generated voice or image impersonation used for fraud.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ251006427.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ251006427": {
+      "text": "The justice ministry cited revised Penal Code Article 226-8, including undisclosed nonconsensual algorithmic audio or imagery, with aggravated penalties for online communication. Existing fraud provisions may also be used. It did not propose a separate offense for municipal impersonation.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ251006427.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ251106608-Q": {
+      "text": "Asked how French law applied to social networks following alleged arbitrary account removals involving lawful reproductive-health information.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ251106608.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ251106608": {
+      "text": "The digital ministry confirmed a referral to Arcom and reopening of the affected accounts by the unidentified platform. It outlined DSA moderation explanations, internal appeals, extrajudicial dispute resolution, transparency reports and systemic-risk duties. No formal sanction was reported.",
+      "source": "https://www.senat.fr/questions/base/2025/qSEQ251106608.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ26020681G-Q": {
+      "text": "Criticized the government’s proposed under-15 restriction, potential age and identity disclosure and approaches to encrypted services, following an investigation involving X.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26020681G.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ26020681G": {
+      "text": "Roland Lescure defended the proposed under-15 restriction in an EU regulatory framework, called for a balance between individual freedoms and child safety, and highlighted judicial investigations and platform compliance as complementary tools. This statement announced no new sanction.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ26020681G.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ260508844-Q": {
+      "text": "Asked whether the announced 2026 to 2030 e-sport strategy to promote competitive gaming in schools was consistent with government efforts to prevent addictive screen use.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ260508844.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-FR-SEQ261211068-Q": {
+      "text": "Asked what measures France would take to address online harassment and appearance-related pressure experienced by teenage girls and young women.",
+      "source": "https://www.senat.fr/questions/base/2026/qSEQ261211068.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P64-MY-CMCF-20260226-ESPORTS-GUIDELINES": {
+      "text": "The designated industry forum welcomed proposed youth ministry esports safety guidelines and announced public feedback for its developing gaming sub-code on child protection, responsible design and community conduct. Feedback was due April 1, 2026.",
+      "source": "https://contentforum.my/wp-content/uploads/2026/02/CMCF-Affirms-Support-for-KBS-Esports-Guidelines.pdf",
+      "basis": "Historical review · exact official co-regulatory forum publication"
+    },
+    "P64-MY-CMCF-20260312-GAMING-STAKEHOLDER-REPORT": {
+      "text": "CMCF’s published report of 51 stakeholder participants identifies default child safety, age-check effectiveness and privacy, exploitative monetization, divided platform responsibilities and cross-border enforcement as priority issues. It describes risk-proportionate guidance through the future gaming sub-code rather than a new statutory regime.",
+      "source": "https://contentforum.my/wp-content/uploads/2026/03/Post-Session-Report-Gaming-Governance-Engagement-Session.pdf",
+      "basis": "Historical review · exact official co-regulatory forum publication"
+    },
+    "P64-MY-CMCF-20261117-GAMING-CONSULTATION-REPORT": {
+      "text": "CMCF received 317 valid questionnaires and eight submissions. 86.8% supported the objective, and 65.3% supported the draft as written or with changes. Outstanding issues include age assurance, teen settings, paid randomized rewards, proportional duties and complaint triage. Working group decisions and MCMC registration remain necessary.",
+      "source": "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf",
+      "basis": "Historical review · exact official co-regulatory forum publication"
+    },
+    "P64-MY-CMCF-20261117-GAMING-SUBMISSION-UNICEF": {
+      "text": "As summarized by CMCF, UNICEF supported the draft’s age assurance and protective defaults, but sought alternative ID routes, age-check appeals, restrictions on unknown adult contacts, a prohibition on paid randomized rewards on child accounts, generative AI safeguards and child-rights impact assessments.",
+      "source": "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf",
+      "basis": "Historical review · official co-regulatory forum report summarizing stakeholder submissions"
+    },
+    "P64-MY-CMCF-20261117-GAMING-SUBMISSION-ECPAT-CRCM": {
+      "text": "CMCF’s report summarizes the coalition’s request to prohibit paid randomized rewards and manipulative design for child accounts, apply strong privacy defaults, show real-currency prices throughout purchasing, enable immediate self-protection while complaints are reviewed and conduct public child-rights impact assessments.",
+      "source": "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf",
+      "basis": "Historical review · official co-regulatory forum report summarizing stakeholder submissions"
+    },
+    "P64-MY-CMCF-20261117-GAMING-SUBMISSION-UM-UKM": {
+      "text": "CMCF reports that the universities proposed four feature-based risk tiers with equivalent protection regardless of operator size, minimal age-band data, age-check appeals and demographic testing, an age-token sandbox, default spending controls, stronger complaint handling and role-based accountability.",
+      "source": "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf",
+      "basis": "Historical review · official co-regulatory forum report summarizing stakeholder submissions"
+    },
+    "P64-MY-CMCF-20261117-GAMING-SUBMISSION-IDEAS": {
+      "text": "CMCF reports that IDEAS proposed age rechecks at sensitive transactions, privacy-preserving operating-system signals and ID alternatives, multilingual moderation attentive to local slang, proactive detection, severity-based complaint resolution and publication of serious incident statistics.",
+      "source": "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf",
+      "basis": "Historical review · official co-regulatory forum report summarizing stakeholder submissions"
+    },
+    "P64-MY-CMCF-20261117-GAMING-SUBMISSION-INDUSTRY-GROUP": {
+      "text": "CMCF summarizes a joint submission seeking risk assessment after existing safeguards, effective age assurance only for significant remaining risk and feature-specific application. The unnamed companies requested equivalent safeguards, shared responsibility reflecting functional control, equal expectations for comparable services and clearer 24-hour reporting requirements.",
+      "source": "https://contentforum.my/wp-content/uploads/2026/11/Public-Consultation-Report-for-Proposed-Gaming-Subcode.pdf",
+      "basis": "Historical review · official co-regulatory forum report summarizing stakeholder submissions"
+    },
+    "P64-BR-RIC6243-20250919-Q": {
+      "text": "Deputy Amom Mandel requested details of online child exploitation prevention, complaint handling, removals and investigations, platform cooperation, education, resources and effectiveness measures. The request was transmitted to the Justice Ministry.",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3003309",
+      "basis": "Historical review · exact official source body"
+    },
+    "P64-BR-RIC6243-20251124-A": {
+      "text": "The acting justice minister transmitted agency replies on prevention, age assurance and investigations. Federal Police said it receives international-platform reports through NCMEC, prioritizes victim risk and gravity, and lacks complaint and content-removal totals. SEDIGI outlined family guidance and classification work.",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3051684",
+      "basis": "Historical review · exact official source body"
+    },
+    "P64-BR-REQ24-FRONTIER-AI-20260521": {
+      "text": "Deputy Jadyel Alencar requested a hearing on frontier AI models, financial stability, digital security, critical infrastructure and AI regulation. Proposed participants include model developer safety teams and technical evaluation specialists. The Economic Development Committee approved the request June 10.",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3134915",
+      "basis": "Historical review · exact official source body"
+    },
+    "P64-BR-ROBLOX-REQ367-20250924": {
+      "text": "Deputy Rafael Fera proposed a hearing on alleged child safety harms linked to a Roblox game, with platform and law enforcement representatives. The committee approved the request September 30. The docket records it was archived February 13, 2026. No sanction was imposed.",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3006994",
+      "basis": "Historical review · exact official source body"
+    },
+    "P64-MX-JALISCO-CHILD-DIGITAL-LAW-20260602": {
+      "text": "Jalisco published Decree 30168. Articles 33 and 37 require competent authorities to include an under-14 social-network prohibition in their child digital-safety protocols. Articles 42 and 43 provide sanctions for educational, commercial and service establishments. It is a state law, not a nationwide platform account ban.",
+      "source": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20para%20Garantizar%20los%20Derechos%20de%20Ni%C3%B1as%2C%20Ni%C3%B1os%20y%20Adolescentes%20en%20Entornos%20Digitales%20del%20Estado%20de%20Jalisco%20y%20sus%20Municipios-050626.pdf",
+      "basis": "Historical review · exact official source body"
+    },
+    "P64-MX-CDMX-HACES-UNDER16-20260429": {
+      "text": "Deputy Pedro Haces Lago proposed federal amendments requiring parental authorization for under-16 social media use. National providers would adopt proportionate age checks, consent mechanisms, parental supervision tools and child-data safeguards. This was a local legislative proposal for referral to the federal Chamber, not enacted law.",
+      "source": "https://ciudadana.congresocdmx.gob.mx/files/Iniciativa/archivo_consulta/IN_508_19_29_04_2026.pdf",
+      "basis": "Historical review · exact official source body"
+    },
+    "P64-MX-CDMX-URINCHO-CONSTITUTION-20260910": {
+      "text": "Deputy Alberto Martínez Urincho proposed constitutional amendments covering addictive-design liability, children’s rights audits, default usage limits and recommendation-free browsing. AI provisions include interaction disclosure, human review for consequential decisions, and impact assessments and independent audits for high-risk systems. The local proposal is not law.",
+      "source": "https://ciudadana.congresocdmx.gob.mx/files/Iniciativa/archivo_consulta/IN_581_23_10_09_2026.pdf",
+      "basis": "Historical review · exact official source body"
+    },
+    "VN:SBV:20260930:CIRCULAR53-AI-SAFETY": {
+      "text": "Circular 53 mandates risk classification, human intervention and emergency shutdown, tests, incident reporting, customer AI disclosure and human complaint review for covered banking AI. Automated payments require verified authorization, revocation tools and daily caps of VND100m for individuals and VND500m for organizations.",
+      "source": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2026-tt-nhnn-470694.htm",
+      "basis": "Historical review · exact official source body"
+    },
+    "VN:SBV:CIRCULAR53-EFFECT-20261115": {
+      "text": "Circular 53 generally took effect November 15, 2026. Existing systems must comply with Chapters II to IV from March 1, 2027. Article 14 takes effect January 1, 2027. Specified cybersecurity standards and skills requirements take effect September 1, 2027, with an exception for high-risk systems.",
+      "source": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2026-tt-nhnn-470694.htm",
+      "basis": "Historical review · exact official source body"
+    },
+    "VN:SBV:CIRCULAR53-ART14-20270101": {
+      "text": "Article 14 requires covered institutions to integrate AI risk management with overall internal controls, establish three independent lines of defense for operations, monitoring and risk policy, and audit, and set risk metrics, thresholds and controls covering model, data, cybersecurity, ethics, compliance, suppliers and third parties.",
+      "source": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2026-tt-nhnn-470694.htm",
+      "basis": "Historical review · exact official source body"
+    },
+    "LA:PM:20251212:ORDER32-GAMBLING-GAMES": {
+      "text": "Order 32/PM directs internet cafés, game providers and other operators to cease unlawful online games disguising gambling. Ministries may not authorize online gambling or games gambling in nature. It directs public security and MTC to strengthen coordination and close illegal telecom and internet connections.",
+      "source": "https://www.mtc.gov.la/index.php?r=site/downloadfile&file=nCrSU5a5C4JQ1sUHA_dp12/7c673b60b92bbd53cd0bf665f8d682f2.pdf",
+      "basis": "Historical review · exact official source body"
+    },
+    "LA:MTC:20260430:DECISION1158-ISP": {
+      "text": "Decision 1158/MTC requires internet providers to monitor, filter and block sources harmful to national defense, security and society, retain internet usage histories for at least one year and prevent their networks being used for crime and online gambling. It does not impose a named platform ban.",
+      "source": "https://www.laoofficialgazette.gov.la/kcfinder/upload/files/1158-30-4-2026_0001.pdf",
+      "basis": "Historical review · exact official source body"
+    },
+    "KH:MOINFO:20261216:SLES-ALFIN-DEEPFAKE-CYBERBULLYING": {
+      "text": "Undersecretary Sles Alfin warned of deepfakes, synthetic media, hate speech and cyberbullying harming women, highlighting unverified social-media livestreams. He cited existing professional codes, a complaints hotline, draft vulnerable-person reporting guidelines and a youth media and AI-literacy campaign.",
+      "source": "https://www.akp.gov.kh/kh/post/detail/389827",
+      "basis": "Historical review · exact official source body"
+    },
+    "P64-IN-NCPCR-20260522-PLATFORM-CONSULTATION": {
+      "text": "NCPCR convened its first meeting with social media platforms and technology companies to examine child safety mechanisms, content moderation, reporting and grievance redressal, prevention of online exploitation and awareness. The November 12 official release confirms the date.",
+      "source": "https://ncpcr.gov.in/public/viewPdf/17944977036af5dca780c92_press-release-12112026.pdf",
+      "basis": "Historical review · official regulator release documenting consultation dates"
+    },
+    "P64-IN-NCPCR-20260724-CSO-CONSULTATION": {
+      "text": "NCPCR consulted civil society on online child protection. It reported that inputs were consolidated into a Child Safety Implementation Matrix covering safety by design, age assurance, child data, CSEAM detection, addictive design, time-bound reporting and parental empowerment.",
+      "source": "https://ncpcr.gov.in/public/viewPdf/17944977036af5dca780c92_press-release-12112026.pdf",
+      "basis": "Historical review · official regulator release documenting consultation dates"
+    },
+    "P64-IN-NCPCR-20261019-GAMING-CONSULTATION": {
+      "text": "NCPCR extended the proposed child online safety advisory consultation to online gaming platforms at a separate October 19 meeting to discuss child safety risks in gaming. Its November 12 official release confirms the milestone.",
+      "source": "https://ncpcr.gov.in/public/viewPdf/17944977036af5dca780c92_press-release-12112026.pdf",
+      "basis": "Historical review · official regulator release documenting consultation dates"
+    },
+    "P64-IN-NCPCR-20261112-FINAL-STAKEHOLDER-CONSULTATION": {
+      "text": "NCPCR held its final stakeholder meeting with social media and gaming platforms, seeking input on each proposed safeguard, measures already implemented and future plans. The commission said the consultations would inform refinement of the proposed advisory. This was not adoption of the guidelines.",
+      "source": "https://ncpcr.gov.in/public/viewPdf/17944977036af5dca780c92_press-release-12112026.pdf",
+      "basis": "Historical review · official regulator release documenting consultation dates"
+    },
+    "P64-IN-LS-18-CCIT17-REC12-SAFE-AI-Q": {
+      "text": "The committee urged swift adoption of AI Safety Institute projects on deepfake detection, watermarking, ethical AI and model red teaming, plus development of machine unlearning, bias mitigation and AI auditing tools. It requested progress updates.",
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/cd7979ec-2f16-4ac5-96f7-bb20ea2a82af/content",
+      "basis": "Historical review · exact original official source"
+    },
+    "P64-IN-LS-18-CCIT17-REC12-SAFE-AI-A": {
+      "text": "MeitY reported first-quarter funds disbursed for eight safety projects and a review group convened May 1 to 2. Projects included bias mitigation, privacy-preserving AI, fairness assessments, machine unlearning, Track-LLM risk testing and AI auditing. The reply is recorded in the August 19 action-taken report.",
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/73e143dd-d344-44f4-8d68-87d2047cff5e/content",
+      "basis": "Historical review · exact original official source"
+    },
+    "P64-PH-HB11014": {
+      "text": "Four Philippine representatives propose voluntary DICT registration of agents or agent classes and verifiable authority credentials. Mandatory registration would be limited to designated autonomous high-risk or high-value transactions lacking adequate sector safeguards. The proposal addresses principal attribution, transaction records, oversight and conditional open-source protections.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB11014.pdf",
+      "basis": "Historical review · exact official source body"
+    },
+    "P64-PH-HB11137": {
+      "text": "Pimentel proposed four AI risk tiers and a DICT-attached regulator. High-risk deployers would register, assess bias and risks, maintain human oversight and establish incident reporting. The regulator could issue temporary restrictions on emerging risks. Prohibited practices include exploitative AI targeting children and harmful deceptive synthetic media.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB11137.pdf",
+      "basis": "Historical review · exact official source body"
+    },
+    "P64-PH-HB09304": {
+      "text": "Corvera proposed internal AI compliance units, high-risk registration and predeployment certification. Deployers would immediately report unexpected or emergent AI behavior, contain risks and provide logs. A proposed regulator could suspend, modify or withdraw systems and issue temporary restrictions, with emergency planning for systemic failures.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09304.pdf",
+      "basis": "Historical review · exact official source body"
+    },
+    "P64-PH-HR01460": {
+      "text": "De Jesus filed a resolution seeking an inquiry into Meta’s continued market access, asking whether stricter regulation, service restrictions, suspension or prohibition should be considered. It highlights child exploitation, scam advertisements and harmful synthetic media. The proposed inquiry itself does not restrict Meta’s services.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HR01460.pdf",
+      "basis": "Historical review · exact official source body"
+    },
+    "P64-PH-HB07903": {
+      "text": "Gonzales proposed media-specific disclosure of deepfake alterations and prohibited disclosure tampering, deceptive use and coercive consent. Disclosed satire, artistic or educational content and expressly consented content would be exempt. Proposed penalties range from PHP2 million to PHP10 million and possible imprisonment.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB07903.pdf",
+      "basis": "Historical review · exact official source body"
+    },
+    "P64-ID-Setneg-20260430": {
+      "text": "The State Secretariat reported that TikTok had deactivated about 1.7 million under-16 accounts by April 28. Communications Minister Meutya Hafid urged platforms to report concrete implementation and submit compliance self-assessments by June 6. This is reported platform compliance, not a regulatory fine or nationwide block.",
+      "source": "https://www.setneg.go.id/baca/index/perlindungan_anak_di_ruang_digital_kepatuhan_platform_terhadap_pp_tunas_meningkat_signifikan",
+      "basis": "Historical review · exact official source body"
+    },
+    "P64-ID-Komnas-20261127": {
+      "text": "At Komnas Perempuan’s monitoring report launch, Deputy Woro Srihastuti Sulistyaningrum proposed an expedited content takedown pathway for online gender-based violence. The report identifies AI-manipulated images among harms and says local authorities must escalate takedowns to Komdigi. No new binding rule was announced.",
+      "source": "https://komnasperempuan.go.id/kabar-perempuan-detail/peluncuran-kajian-situasi-penanganan-kbgo-di-wilayah-kepulauan",
+      "basis": "Historical review · exact official source body"
     }
   },
   "links": {
@@ -97395,6 +99563,54 @@
     ],
     "P63-FR-SEQ261110561": [
       "P63-FR-SEQ261110561-Q"
+    ],
+    "P64-FR-SEQ250102723": [
+      "P64-FR-SEQ250102723-Q"
+    ],
+    "P64-FR-SEQ250102868": [
+      "P64-FR-SEQ250102868-Q"
+    ],
+    "P64-FR-SEQ250103032": [
+      "P64-FR-SEQ250103032-Q"
+    ],
+    "P64-FR-SEQ250203358": [
+      "P64-FR-SEQ250203358-Q"
+    ],
+    "P64-FR-SEQ250203314": [
+      "P64-FR-SEQ250203314-Q"
+    ],
+    "P64-FR-SEQ250504756": [
+      "P64-FR-SEQ250504756-Q"
+    ],
+    "P64-FR-SEQ250605042": [
+      "P64-FR-SEQ250605042-Q"
+    ],
+    "P64-FR-SEQ250605271": [
+      "P64-FR-SEQ250605271-Q"
+    ],
+    "P64-FR-SEQ25070465G": [
+      "P64-FR-SEQ25070465G-Q"
+    ],
+    "P64-FR-SEQ250705495": [
+      "P64-FR-SEQ250705495-Q"
+    ],
+    "P64-FR-SEQ250705561": [
+      "P64-FR-SEQ250705561-Q"
+    ],
+    "P64-FR-SEQ251006427": [
+      "P64-FR-SEQ251006427-Q"
+    ],
+    "P64-FR-SEQ251106608": [
+      "P64-FR-SEQ251106608-Q"
+    ],
+    "P64-FR-SEQ26020681G": [
+      "P64-FR-SEQ26020681G-Q"
+    ],
+    "P64-BR-RIC6243-20251124-A": [
+      "P64-BR-RIC6243-20250919-Q"
+    ],
+    "P64-IN-LS-18-CCIT17-REC12-SAFE-AI-A": [
+      "P64-IN-LS-18-CCIT17-REC12-SAFE-AI-Q"
     ]
   }
 }
