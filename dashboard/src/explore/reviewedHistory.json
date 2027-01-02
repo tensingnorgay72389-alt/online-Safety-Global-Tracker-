@@ -138001,6 +138001,42 @@
       "subject": "Komdigi grouped warnings: TikTok and Roblox; examination summons Google/Meta",
       "jurisdiction": "Indonesia",
       "reason": "One grouped report of distinct formal warnings and summons; no monetary penalty, no game ban."
+    },
+    "P60-VN-MIC-20231011-V60-DECISION-1934-G1-LICENSES": {
+      "decision": "include",
+      "subject": "52 G1 licenses (aggregate decision)",
+      "jurisdiction": "VN",
+      "reason": "Official retrospective of formal decision 1934: three-month licensing suspension; no child-specific finding; overlapping cohort with 2024 action. Signed decision not retrieved."
+    },
+    "P60-VN-MIC-20240412-V60-DECISION-543-G1-LICENSES": {
+      "decision": "include",
+      "subject": "49 G1 licenses (overlapping cohort)",
+      "jurisdiction": "VN",
+      "reason": "Official retrospective of distinct repeat decision 543: three-month licensing suspension of 49 of the 52 prior firms; not additional unique targets or a permanent block. Signed decision not retrieved."
+    },
+    "SG-P60-MHA-OCHA-ARD-20251126": {
+      "decision": "include",
+      "subject": "TikTok and Meta",
+      "jurisdiction": "SG",
+      "reason": "Original police release: targeted account restriction and disabling directions; one grouped event, not service ban or fine."
+    },
+    "SG-P60-MHA-OCHA-DD-20260308": {
+      "decision": "include",
+      "subject": "Meta",
+      "jurisdiction": "SG",
+      "reason": "Original police release: five targeted disabling directions grouped as one event, not full platform block or fine."
+    },
+    "SG-P60-MHA-OCHA-14POST-20260606": {
+      "decision": "include",
+      "subject": "YouTube, Facebook and X",
+      "jurisdiction": "SG",
+      "reason": "Original police release: targeted directions to restrict access to 14 posts, grouped event, no full platform block."
+    },
+    "SG-P60-MHA-POFMA-ABO-20251117": {
+      "decision": "include",
+      "subject": "MalaysiaNow, Meta, LinkedIn and X",
+      "jurisdiction": "SG",
+      "reason": "Original ministry release: website blocking ordered for MalaysiaNow plus targeted correction directions for three social media services, no ban of those services."
     }
   },
   "annotations": {
