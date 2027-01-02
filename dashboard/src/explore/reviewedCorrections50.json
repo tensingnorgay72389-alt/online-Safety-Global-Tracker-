@@ -1322,5 +1322,25 @@
       "source": "https://jdih-ujicoba.komdigi.go.id/produk_hukum/unduh/id/1008/t/keputusan+menteri+komunikasi+dan+digital+nomor+140+tahun+2026",
       "basis": "Original signed Decision 140, operative provisions and Annex PDF pp3–5; exact original source enrichment of existing designation"
     }
+  },
+  "MY-GAMING-SUBCODE-2026-MS-1": {
+    "event_fields": {
+      "summary": "CMCF’s draft gaming sub-code proposed protective child-account defaults, pre-purchase odds disclosure and parental restrictions where child accounts access paid randomized rewards, plus annual risk assessments and reassessment within 30 days of material changes for child-accessible services. Consultation scheduled to close October 24. Not enacted.",
+      "source": "https://contentforum.my/wp-content/uploads/2026/09/PC-Paper-Draft-Gaming-Subcode.pdf",
+      "url": "https://contentforum.my/wp-content/uploads/2026/09/PC-Paper-Draft-Gaming-Subcode.pdf",
+      "citations": [
+        "https://contentforum.my/wp-content/uploads/2026/09/PC-Paper-Draft-Gaming-Subcode.pdf"
+      ],
+      "deadline": "2026-10-24",
+      "span": "Consultation cover and draft Parts 3, 5 and 9, clauses 3.8 to 3.10, 2.3 and 2.3 respectively",
+      "historical_not_new": true,
+      "alert": false,
+      "venue": "Communications and Multimedia Content Forum of Malaysia"
+    },
+    "politics": {
+      "text": "CMCF’s draft gaming sub-code proposed protective child-account defaults, pre-purchase odds disclosure and parental restrictions where child accounts access paid randomized rewards, plus annual risk assessments and reassessment within 30 days of material changes for child-accessible services. Consultation scheduled to close October 24. Not enacted.",
+      "source": "https://contentforum.my/wp-content/uploads/2026/09/PC-Paper-Draft-Gaming-Subcode.pdf",
+      "basis": "Original 69-page CMCF consultation and operative draft, historical source correction"
+    }
   }
 }
