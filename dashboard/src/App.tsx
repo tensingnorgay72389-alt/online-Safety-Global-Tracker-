@@ -5,6 +5,7 @@ import { ReviewProvider } from './context/ReviewContext'
 import { FilterProvider } from './context/FilterContext'
 import './styles/index.css'
 import './styles/policyPolish.css'
+import './styles/tencentEnterprise.css'
 
 const Explorer = lazy(() => import('./explore/Explorer'))
 const Developments = lazy(() => import('./explore/Developments'))
@@ -77,6 +78,7 @@ function Header() {
           />
           Global Trust &amp; Safety Dashboard
         </div>
+        <span className="mast-caption">Global policy intelligence</span>
         <nav aria-label="Main">
           {links.map(({ to, label }) => (
             <NavLink key={to} to={to} end={to === '/'}>
