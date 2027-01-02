@@ -73118,6 +73118,1890 @@
       ],
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "P60-PH-V60-HOUSE-HB9825",
+      "market": "PH",
+      "date": "2026-06-08",
+      "title": "HB9825 · Digital Safety of Minors Act",
+      "summary": "Suarez proposed restricting under-16 accounts except with verified parental consent, default privacy for ages 16–17, periodic privacy-preserving age assurance and account appeal rights. Fines could reach PHP100 million, with temporary suspension or permanent revocation for specified violations. Filed proposal, not law.",
+      "kind": "Legislation",
+      "stage": "Filed proposal",
+      "topic": "Social media age assurance",
+      "issue": "Social media age assurance",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09825.pdf",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09825.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB09825.pdf"
+      ],
+      "role": "Representative",
+      "venue": "House of Representatives",
+      "speaker": "David C. Suarez",
+      "office": "Representative",
+      "span": "Sections 4–8 and 13; received stamp June 8, 2026; referral in July 28 Congressional Record p.14.",
+      "priority": true,
+      "origin": "Historical review · official filed bill original PDF and OCR",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-PH-V60-HOUSE-HB9963",
+      "market": "PH",
+      "date": "2026-07-28",
+      "title": "HB9963 · Ligtas na Social Media para sa mga Bata Act",
+      "summary": "Adiong proposed prohibiting accounts for children aged 15 and younger, privacy-protective age checks, regular audits and obligations on third-party verification providers. DICT disabling orders would usually allow five days, with network-level enforcement for noncompliance and PHP1–10 million fines per violation. Referred proposal, not law.",
+      "kind": "Legislation",
+      "stage": "Committee referral of proposed bill",
+      "topic": "Social media age assurance",
+      "issue": "Social media age assurance",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09963.pdf",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09963.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB09963.pdf"
+      ],
+      "role": "Representative",
+      "venue": "House of Representatives",
+      "speaker": "Ziaur-Rahman Alonto Adiong",
+      "office": "Representative",
+      "span": "Sections 4–11; July 28 Congressional Record p.27 confirms referral; original scanned cover has no readable filing date, so event dated to referral.",
+      "priority": true,
+      "origin": "Historical review · official filed bill original PDF and OCR",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-PH-V60-HOUSE-HB9965",
+      "market": "PH",
+      "date": "2026-07-28",
+      "title": "HB9965 · Children’s Social Media Safety Act",
+      "summary": "Dy, Hernandez and Marcos proposed an under-13 account ban, consent and supervision for ages 13–17, default privacy and restrictions on location and purchases. Requires meaningful human oversight of algorithms, transparency reports and removal of misleading AI-altered content. The July 28 referral was not enactment.",
+      "kind": "Legislation",
+      "stage": "Committee referral of proposed bill",
+      "topic": "Social media age assurance and recommender transparency",
+      "issue": "Social media age assurance and recommender transparency",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09965.pdf",
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09965.pdf",
+      "citations": [
+        "https://docs.congress.hrep.online/legisdocs/basic_20/HB09965.pdf"
+      ],
+      "role": "Representative",
+      "venue": "House of Representatives",
+      "speaker": "Faustino G. Dy III; Ferdinand L. Hernandez; Ferdinand Alexander A. Marcos",
+      "office": "Representative",
+      "span": "Sections 4–13; July 28 Congressional Record pp.27–28 confirms referral; June stamp partly illegible so date anchored to referral, not filing.",
+      "priority": true,
+      "origin": "Historical review · official filed bill original PDF and OCR",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "market": "SG",
+      "date": "2026-09-10",
+      "topic": "AI software supply-chain security",
+      "issue": "AI software supply-chain security",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-government-and-commercial-data-compromised-in-litellm-supply-chain-attack-and-measures-to-prevent-recurrence/",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-government-and-commercial-data-compromised-in-litellm-supply-chain-attack-and-measures-to-prevent-recurrence/",
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-government-and-commercial-data-compromised-in-litellm-supply-chain-attack-and-measures-to-prevent-recurrence/"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "venue": "Parliament / MDDI",
+      "span": "Parliament Sitting 2026-09-10; Q31",
+      "priority": true,
+      "origin": "Historical review · direct official ministry original Q&A body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "",
+      "id": "SG-P60-MDDI-20260910-Q31-Q",
+      "title": "Gerald Giam Yean Song · AI software supply-chain security",
+      "summary": "Giam asked what government or commercial data the LiteLLM AI supply-chain incident compromised, what remedial measures followed and how recurrence would be prevented.",
+      "kind": "Question",
+      "role": "Legislator",
+      "speaker": "Gerald Giam Yean Song",
+      "office": "MP",
+      "stage": "Parliamentary question"
+    },
+    {
+      "market": "SG",
+      "date": "2026-09-10",
+      "topic": "AI software supply-chain security",
+      "issue": "AI software supply-chain security",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-government-and-commercial-data-compromised-in-litellm-supply-chain-attack-and-measures-to-prevent-recurrence/",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-government-and-commercial-data-compromised-in-litellm-supply-chain-attack-and-measures-to-prevent-recurrence/",
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-government-and-commercial-data-compromised-in-litellm-supply-chain-attack-and-measures-to-prevent-recurrence/"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "venue": "Parliament / MDDI",
+      "span": "Parliament Sitting 2026-09-10; Q31",
+      "priority": true,
+      "origin": "Historical review · direct official ministry original Q&A body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "",
+      "id": "SG-P60-MDDI-20260910-Q31-A",
+      "title": "Ministry of Digital Development and Information · AI software supply-chain security",
+      "summary": "MDDI said one government-supporting user account was compromised, with no evidence of government data theft; commercial impact was not fully known. Affected agencies changed exposed credentials and reviewed logs. Companies should check systems, remediate and make required reports. No new AI-specific reporting obligation was announced.",
+      "kind": "Response",
+      "role": "Government",
+      "speaker": "",
+      "office": "Ministry of Digital Development and Information",
+      "stage": "Actual written government response"
+    },
+    {
+      "market": "SG",
+      "date": "2026-04-08",
+      "topic": "POFMA print correction directions",
+      "issue": "POFMA print correction directions",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-rationale-for-correction-direction-issued-on-23-march-2026-for-correction-notice-to-be-published-in-the-straits-times/",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-rationale-for-correction-direction-issued-on-23-march-2026-for-correction-notice-to-be-published-in-the-straits-times/",
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-rationale-for-correction-direction-issued-on-23-march-2026-for-correction-notice-to-be-published-in-the-straits-times/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "venue": "Parliament / MDDI",
+      "span": "Parliament Sitting 2026-04-08; Q28",
+      "priority": true,
+      "origin": "Historical review · direct official ministry original Q&A body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "",
+      "id": "SG-P60-MDDI-20260408-Q28-Q",
+      "title": "Fadli Fawzi · POFMA print correction directions",
+      "summary": "Fawzi asked why the March 23 POFMA correction direction required publication in The Straits Times instead of correction only on the original pages and posts.",
+      "kind": "Question",
+      "role": "Legislator",
+      "speaker": "Fadli Fawzi",
+      "office": "MP",
+      "stage": "Parliamentary question"
+    },
+    {
+      "market": "SG",
+      "date": "2026-04-08",
+      "topic": "POFMA print correction directions",
+      "issue": "POFMA print correction directions",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-rationale-for-correction-direction-issued-on-23-march-2026-for-correction-notice-to-be-published-in-the-straits-times/",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-rationale-for-correction-direction-issued-on-23-march-2026-for-correction-notice-to-be-published-in-the-straits-times/",
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-rationale-for-correction-direction-issued-on-23-march-2026-for-correction-notice-to-be-published-in-the-straits-times/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "venue": "Parliament / MDDI",
+      "span": "Parliament Sitting 2026-04-08; Q28",
+      "priority": true,
+      "origin": "Historical review · direct official ministry original Q&A body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "",
+      "id": "SG-P60-MDDI-20260408-Q28-A",
+      "title": "Ministry of Digital Development and Information · POFMA print correction directions",
+      "summary": "MDDI said The Online Citizen and its affiliated pages had received 25 correction directions over six years. Given repeated falsehoods and declared-online-location designations in 2023 and 2025, print correction supplemented online notices to reach wider audiences. Print notices are assessed case by case.",
+      "kind": "Response",
+      "role": "Government",
+      "speaker": "",
+      "office": "Ministry of Digital Development and Information",
+      "stage": "Actual written government response"
+    },
+    {
+      "market": "SG",
+      "date": "2026-10-07",
+      "topic": "Screen-use survey and support for seniors",
+      "issue": "Screen-use survey and support for seniors",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-tracking-and-limiting-excessive-screen-use-among-seniors/",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-tracking-and-limiting-excessive-screen-use-among-seniors/",
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-tracking-and-limiting-excessive-screen-use-among-seniors/"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "venue": "Parliament / MDDI",
+      "span": "Parliament Sitting 2026-10-07; Q51",
+      "priority": false,
+      "origin": "Historical review · direct official ministry original Q&A body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "",
+      "id": "SG-P60-MDDI-20261007-Q51-Q",
+      "title": "Lee Hui Ying · Screen-use survey and support for seniors",
+      "summary": "Lee asked whether Singapore collects average daily screen-use data for seniors and whether patterns differ by age group.",
+      "kind": "Question",
+      "role": "Legislator",
+      "speaker": "Lee Hui Ying",
+      "office": "MP",
+      "stage": "Parliamentary question"
+    },
+    {
+      "market": "SG",
+      "date": "2026-10-07",
+      "topic": "Screen-use survey and support for seniors",
+      "issue": "Screen-use survey and support for seniors",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-tracking-and-limiting-excessive-screen-use-among-seniors/",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-tracking-and-limiting-excessive-screen-use-among-seniors/",
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-tracking-and-limiting-excessive-screen-use-among-seniors/"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "venue": "Parliament / MDDI",
+      "span": "Parliament Sitting 2026-10-07; Q51",
+      "priority": false,
+      "origin": "Historical review · direct official ministry original Q&A body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "",
+      "id": "SG-P60-MDDI-20261007-Q51-52-A",
+      "title": "Ministry of Digital Development and Information · Screen-use survey and support for seniors",
+      "summary": "MDDI reported among people aged 60+, 49% spent one to two leisure hours daily on devices, 38% three to five hours, and 45% reported negative well-being effects. It cited IMDA lessons on monitoring screen use and setting daily limits. No platform duty was announced.",
+      "kind": "Response",
+      "role": "Government",
+      "speaker": "",
+      "office": "Ministry of Digital Development and Information",
+      "stage": "Collective written government response Q51–52"
+    },
+    {
+      "market": "SG",
+      "date": "2026-10-07",
+      "topic": "Screen-use survey and support for seniors",
+      "issue": "Screen-use survey and support for seniors",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-tracking-and-limiting-excessive-screen-use-among-seniors/",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-tracking-and-limiting-excessive-screen-use-among-seniors/",
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-tracking-and-limiting-excessive-screen-use-among-seniors/"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "venue": "Parliament / MDDI",
+      "span": "Parliament Sitting 2026-10-07; Q52",
+      "priority": false,
+      "origin": "Historical review · direct official ministry original Q&A body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "",
+      "id": "SG-P60-MDDI-20261007-Q52-Q",
+      "title": "Melvin Yong Yik Chye · Screen-use survey and support for seniors",
+      "summary": "Yong asked whether the Government tracks seniors’ screen time and online activities, findings across age groups, and whether it intends to gather such data.",
+      "kind": "Question",
+      "role": "Legislator",
+      "speaker": "Melvin Yong Yik Chye",
+      "office": "MP",
+      "stage": "Parliamentary question"
+    },
+    {
+      "market": "SG",
+      "date": "2026-01-12",
+      "topic": "Content standards for licensed digital news",
+      "issue": "Content standards for licensed digital news",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-public-trust-and-content-standards-for-state-supported-digital-platforms/",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-public-trust-and-content-standards-for-state-supported-digital-platforms/",
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-public-trust-and-content-standards-for-state-supported-digital-platforms/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "venue": "Parliament / MDDI",
+      "span": "Parliament Sitting 2026-01-12; Q40",
+      "priority": true,
+      "origin": "Historical review · direct official ministry original Q&A body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "",
+      "id": "SG-P60-MDDI-20260112-Q40-Q",
+      "title": "Valerie Lee · Content standards for licensed digital news",
+      "summary": "Lee asked whether Stomp’s tabloid-like content could undermine public trust and the standards expected of state-supported digital platforms.",
+      "kind": "Question",
+      "role": "Legislator",
+      "speaker": "Valerie Lee",
+      "office": "MP",
+      "stage": "Parliamentary question"
+    },
+    {
+      "market": "SG",
+      "date": "2026-01-12",
+      "topic": "Content standards for licensed digital news",
+      "issue": "Content standards for licensed digital news",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-public-trust-and-content-standards-for-state-supported-digital-platforms/",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-public-trust-and-content-standards-for-state-supported-digital-platforms/",
+      "citations": [
+        "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-public-trust-and-content-standards-for-state-supported-digital-platforms/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "venue": "Parliament / MDDI",
+      "span": "Parliament Sitting 2026-01-12; Q40",
+      "priority": true,
+      "origin": "Historical review · direct official ministry original Q&A body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": "",
+      "id": "SG-P60-MDDI-20260112-Q40-A",
+      "title": "Ministry of Digital Development and Information · Content standards for licensed digital news",
+      "summary": "MDDI said it does not intervene in editorial positioning, but expects accurate, fair and lawful reporting. Stomp is individually licensed under the Online News Licensing Scheme, whose licensees must observe content standards protecting racial and religious harmony, public order, good taste and decency.",
+      "kind": "Response",
+      "role": "Government",
+      "speaker": "",
+      "office": "Ministry of Digital Development and Information",
+      "stage": "Actual written government response"
+    },
+    {
+      "id": "P60-BR-CD-864-2026",
+      "market": "BR",
+      "date": "2026-03-03",
+      "title": "PL 864/2026 · Proposed under-18 classification for entertainment games with user interaction",
+      "summary": "Pastor Gil proposed prohibiting entertainment video games with user messaging or content exchange from being directed at minors, with an 18+ rating. Non-entertainment interactive games directed at minors would retain statutory safeguards. This is a proposed amendment, not law.",
+      "kind": "Legislation",
+      "stage": "Bill introduced",
+      "topic": "Art. 1, amendment to Art. 16, Law 14.852/2024",
+      "issue": "Art. 1, amendment to Art. 16, Law 14.852/2024",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3090528",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3090528",
+      "citations": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3090528"
+      ],
+      "role": "Legislator",
+      "venue": "Câmara dos Deputados",
+      "speaker": "Pastor Gil",
+      "office": "Legislator",
+      "span": "Art. 1, amendment to Art. 16, Law 14.852/2024",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-BR-CD-5349-2026",
+      "market": "BR",
+      "date": "2026-09-11",
+      "title": "PL 5349/2026 · Proposed emotional-dependency safeguards for AI companions",
+      "summary": "Bacelar proposed adding simulated affective relationships to children’s digital risk safeguards, requiring prevention education and clear disclosures at the start and periodically during interactions that users are not talking to humans, that AI does not replace professional care, and that dependency risks exist.",
+      "kind": "Legislation",
+      "stage": "Bill introduced",
+      "topic": "Arts. 2–3, amendments to Laws 15.211/2025 and 12.965/2014",
+      "issue": "Arts. 2–3, amendments to Laws 15.211/2025 and 12.965/2014",
+      "sectors": [
+        "AI companions"
+      ],
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179866",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179866",
+      "citations": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179866"
+      ],
+      "role": "Legislator",
+      "venue": "Câmara dos Deputados",
+      "speaker": "Bacelar",
+      "office": "Legislator",
+      "span": "Arts. 2–3, amendments to Laws 15.211/2025 and 12.965/2014",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-BR-CD-4348-2025",
+      "market": "BR",
+      "date": "2025-09-01",
+      "title": "PL 4348/2025 · Proposed automatic chatbot mental-health alerts",
+      "summary": "Pedro Campos proposed automatic preventive alerts whenever interactive chatbot or AI services detect mental-health, self-harm or suicide-related interactions. Alerts would provide support and referral information, with privacy protection and sanctions under the Internet Civil Framework. The bill also calls for avoiding harmful responses where possible.",
+      "kind": "Legislation",
+      "stage": "Bill introduced",
+      "topic": "Art. 1, proposed Art. 5-A of Law 13.819/2019",
+      "issue": "Art. 1, proposed Art. 5-A of Law 13.819/2019",
+      "sectors": [
+        "AI companions"
+      ],
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2989901",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2989901",
+      "citations": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2989901"
+      ],
+      "role": "Legislator",
+      "venue": "Câmara dos Deputados",
+      "speaker": "Pedro Campos",
+      "office": "Legislator",
+      "span": "Art. 1, proposed Art. 5-A of Law 13.819/2019",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-BR-CD-4416-2025",
+      "market": "BR",
+      "date": "2025-09-03",
+      "title": "PL 4416/2025 · Proposed mandatory AI-companion crisis mode and incident reporting",
+      "summary": "Aureo Ribeiro proposed persistent AI identity warnings, risk detection, crisis mode, human-help referral, event logging, annual incident metrics and pre-update safety tests for conversational AI. The bill would permit temporary suspension of conversational functionality for grave and immediate public-health risk.",
+      "kind": "Legislation",
+      "stage": "Bill introduced",
+      "topic": "Art. 2, proposed Arts. 6 and 9-A–9-F, Law 13.819/2019",
+      "issue": "Art. 2, proposed Arts. 6 and 9-A–9-F, Law 13.819/2019",
+      "sectors": [
+        "AI companions"
+      ],
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2992652",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2992652",
+      "citations": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2992652"
+      ],
+      "role": "Legislator",
+      "venue": "Câmara dos Deputados",
+      "speaker": "Aureo Ribeiro",
+      "office": "Legislator",
+      "span": "Art. 2, proposed Arts. 6 and 9-A–9-F, Law 13.819/2019",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-BR-CD-4522-2025",
+      "market": "BR",
+      "date": "2025-09-10",
+      "title": "PL 4522/2025 · Proposed conversational AI mental-health safeguards and anonymized reports",
+      "summary": "Camila Jara and four co-sponsors proposed mandatory conversational AI mental-health risk mitigation, confidential handling, non-human service disclosures, periodic anonymized reports, preventive alerts and support referrals. A simplified regulatory regime would cover low-risk, objective or technical conversational systems.",
+      "kind": "Legislation",
+      "stage": "Bill introduced",
+      "topic": "Arts. 1–3",
+      "issue": "Arts. 1–3",
+      "sectors": [
+        "AI companions"
+      ],
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2998075",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2998075",
+      "citations": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2998075"
+      ],
+      "role": "Legislator",
+      "venue": "Câmara dos Deputados",
+      "speaker": "Camila Jara, Dorinaldo Malafaia, Duarte Jr., Pedro Campos, Tabata Amaral",
+      "office": "Legislator",
+      "span": "Arts. 1–3",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-BR-CD-3783-2025",
+      "market": "BR",
+      "date": "2025-08-06",
+      "title": "PL 3783/2025 · Proposed age recommendations and session controls for interactive AI",
+      "summary": "Prof. Reginaldo Veras proposed age recommendations, prominent professional-care disclaimers, mental-health alerts, and time controls such as breaks or session limits for users under 14. Interactive AI providers would inform users of psychological risks and cooperate with public education campaigns.",
+      "kind": "Legislation",
+      "stage": "Bill introduced",
+      "topic": "Arts. 2–5",
+      "issue": "Arts. 2–5",
+      "sectors": [
+        "AI companions",
+        "General / other"
+      ],
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2967927",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2967927",
+      "citations": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2967927"
+      ],
+      "role": "Legislator",
+      "venue": "Câmara dos Deputados",
+      "speaker": "Prof. Reginaldo Veras",
+      "office": "Legislator",
+      "span": "Arts. 2–5",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-BR-CD-5338-2026",
+      "market": "BR",
+      "date": "2026-09-10",
+      "title": "PL 5338/2026 · Proposed digital and AI service emergency reporting law",
+      "summary": "Jadyel Alencar proposed requiring digital and AI service providers to report concrete, grave threats to life or physical integrity when discovered legitimately. Qualified human review and data minimization would be mandatory, without a general monitoring obligation or weakening encryption.",
+      "kind": "Legislation",
+      "stage": "Bill introduced",
+      "topic": "Arts. 4–9",
+      "issue": "Arts. 4–9",
+      "sectors": [
+        "General / other",
+        "AI companions"
+      ],
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179583",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179583",
+      "citations": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179583"
+      ],
+      "role": "Legislator",
+      "venue": "Câmara dos Deputados",
+      "speaker": "Jadyel Alencar",
+      "office": "Legislator",
+      "span": "Arts. 4–9",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-BR-CD-6381-2026",
+      "market": "BR",
+      "date": "2026-12-17",
+      "title": "PL 6381/2026 · Proposed AI synthetic child sexual abuse material prevention safeguards",
+      "summary": "Marcelo Crivella proposed proportionate safety-by-design and operational safeguards for automated image, video and audio generation tools, regardless of intended child access. Risk assessments, default safeguards, training-data controls, vulnerability remediation and reporting channels are contemplated; tools principally intended for child sexual abuse material would be prohibited.",
+      "kind": "Legislation",
+      "stage": "Bill introduced",
+      "topic": "Art. 2, proposed Art. 27-A of Law 15.211/2025",
+      "issue": "Art. 2, proposed Art. 27-A of Law 15.211/2025",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218870",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218870",
+      "citations": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218870"
+      ],
+      "role": "Legislator",
+      "venue": "Câmara dos Deputados",
+      "speaker": "Marcelo Crivella",
+      "office": "Legislator",
+      "span": "Art. 2, proposed Art. 27-A of Law 15.211/2025",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-BR-CD-3064-2026",
+      "market": "BR",
+      "date": "2026-06-11",
+      "title": "PL 3064/2026 · Proposed online child sexual exploitation detection and reporting duties",
+      "summary": "Jeferson Rodrigues proposed that UGC, messaging and other digital providers prevent, detect and immediately remove child sexual exploitation content, report detections within 24 hours, preserve evidence, prevent reuploads and audit risks. The proposal excludes indiscriminate monitoring of private or encrypted communications.",
+      "kind": "Legislation",
+      "stage": "Bill introduced",
+      "topic": "Arts. 1–4",
+      "issue": "Arts. 1–4",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3145294",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3145294",
+      "citations": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3145294"
+      ],
+      "role": "Legislator",
+      "venue": "Câmara dos Deputados",
+      "speaker": "Jeferson Rodrigues",
+      "office": "Legislator",
+      "span": "Arts. 1–4",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-BR-CD-4695-2026",
+      "market": "BR",
+      "date": "2026-07-17",
+      "title": "PL 4695/2026 · Proposed synthetic intimate-image takedown and AI tool safeguards",
+      "summary": "Duda Ramos proposed mandatory priority reporting and synthetic intimate-image removals within 24 hours of qualified victim notice, or 12 hours for minors. Providers would block reuploads, preserve evidence for 180 days, publish metrics and prevent or substantially reduce nonconsensual synthetic sexual imagery generation.",
+      "kind": "Legislation",
+      "stage": "Bill introduced",
+      "topic": "Arts. 9–12",
+      "issue": "Arts. 9–12",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3165315",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3165315",
+      "citations": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3165315"
+      ],
+      "role": "Legislator",
+      "venue": "Câmara dos Deputados",
+      "speaker": "Duda Ramos",
+      "office": "Legislator",
+      "span": "Arts. 9–12",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-BR-CD-3930-2025",
+      "market": "BR",
+      "date": "2025-08-12",
+      "title": "PL 3930/2025 · Proposed platform child sexualization removal and transparency duties",
+      "summary": "Renilce Nicodemos proposed automatic and human detection, removal within 24 hours, restrictions on recommendation or monetization, anonymous reporting and semiannual transparency reports for prohibited child sexualization materials. The bill proposes up to BRL5 million per incident and possible temporary suspension or revocation.",
+      "kind": "Legislation",
+      "stage": "Bill introduced",
+      "topic": "Arts. 6–7",
+      "issue": "Arts. 6–7",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2971433",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2971433",
+      "citations": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2971433"
+      ],
+      "role": "Legislator",
+      "venue": "Câmara dos Deputados",
+      "speaker": "Renilce Nicodemos",
+      "office": "Legislator",
+      "span": "Arts. 6–7",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-BR-CD-3286-2025",
+      "market": "BR",
+      "date": "2025-07-08",
+      "title": "PL 3286/2025 · Proposed regulated platform self-control and content integrity system",
+      "summary": "Domingos Sávio proposed a regulated self-control framework applying to platforms with at least two million monthly Brazilian users, including integrity plans, compliance units, illegal-content detection, appeals, synthetic-content labeling and semiannual transparency reports. Moderation decisions would require reasons and human review when automated.",
+      "kind": "Legislation",
+      "stage": "Bill introduced",
+      "topic": "Arts. 1–9",
+      "issue": "Arts. 1–9",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2950995",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2950995",
+      "citations": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2950995"
+      ],
+      "role": "Legislator",
+      "venue": "Câmara dos Deputados",
+      "speaker": "Domingos Sávio",
+      "office": "Legislator",
+      "span": "Arts. 1–9",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-BR-CD-3901-2025",
+      "market": "BR",
+      "date": "2025-08-12",
+      "title": "PL 3901/2025 · Proposed platform social responsibility and child duty of care",
+      "summary": "Júnior Mano proposed duty of care toward children and vulnerable people for platforms exceeding one million Brazilian users, effective reporting, quarterly moderation and advertising reports, recommendation transparency, protective interface design and advertising disclosures, with proposed fines up to 2% of annual revenue capped at BRL50 million.",
+      "kind": "Legislation",
+      "stage": "Bill introduced",
+      "topic": "Arts. 2–7",
+      "issue": "Arts. 2–7",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2970530",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2970530",
+      "citations": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2970530"
+      ],
+      "role": "Legislator",
+      "venue": "Câmara dos Deputados",
+      "speaker": "Júnior Mano",
+      "office": "Legislator",
+      "span": "Arts. 2–7",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-BR-CD-762-2026",
+      "market": "BR",
+      "date": "2026-02-25",
+      "title": "PL 762/2026 · Proposed high-consequence AI safety testing and registration framework",
+      "summary": "Rubens Pereira Júnior proposed mandatory human oversight, auditable documentation, pre-deployment and periodic security, robustness and bias testing for high- or critical-consequence AI systems. The proposal requires certification and public registration and would classify systems by risks including harm, rights and degree of autonomy.",
+      "kind": "Legislation",
+      "stage": "Bill introduced",
+      "topic": "Arts. 2–5",
+      "issue": "Arts. 2–5",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3088155",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3088155",
+      "citations": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3088155"
+      ],
+      "role": "Legislator",
+      "venue": "Câmara dos Deputados",
+      "speaker": "Rubens Pereira Júnior",
+      "office": "Legislator",
+      "span": "Arts. 2–5",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-BR-CD-904-2026",
+      "market": "BR",
+      "date": "2026-03-03",
+      "title": "PL 904/2026 · Proposed high-impact AI registration and risk-audit requirements",
+      "summary": "Rubens Pereira Júnior proposed public registration before high-impact AI use, including risk classifications, training-data metadata, impact assessments, ongoing monitoring, incident-response procedures and audit evidence. ANPD or a designated sector regulator would maintain the register and material changes would require updates within 30 days.",
+      "kind": "Legislation",
+      "stage": "Bill introduced",
+      "topic": "Arts. 4–6",
+      "issue": "Arts. 4–6",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3091458",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3091458",
+      "citations": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3091458"
+      ],
+      "role": "Legislator",
+      "venue": "Câmara dos Deputados",
+      "speaker": "Rubens Pereira Júnior",
+      "office": "Legislator",
+      "span": "Arts. 4–6",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-BR-CD-4881-2026",
+      "market": "BR",
+      "date": "2026-08-04",
+      "title": "PL 4881/2026 · Proposed consumer AI safety, integrity and human oversight duties",
+      "summary": "This proposal would establish consumer rights to know when interacting with AI, request human assistance, challenge automated decisions and protection from psychological manipulation. Providers would implement risk assessments, periodic audits, continuous monitoring, human oversight, emergency containment and incident-response plans.",
+      "kind": "Legislation",
+      "stage": "Bill introduced",
+      "topic": "Arts. 4–7",
+      "issue": "Arts. 4–7",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3168443",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3168443",
+      "citations": [
+        "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3168443"
+      ],
+      "role": "Legislator",
+      "venue": "Câmara dos Deputados",
+      "speaker": "Lincoln Portela",
+      "office": "Legislator",
+      "span": "Arts. 4–7",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-JP-V60-DIET-122115254X02120260612-29-30-Q",
+      "market": "JP",
+      "date": "2026-06-12",
+      "title": "安達悠司 · AI training data and model re-identification",
+      "summary": "Adachi questioned the proposed personal-data consent exception for AI development, citing risks of leakage, marketing misuse, re-identification from model outputs, paid transfers, onward transfers and overseas misuse. He asked about safeguards and enforcement.",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "topic": "AI training data and model re-identification",
+      "issue": "AI training data and model re-identification",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://kokkai.ndl.go.jp/txt/122115254X02120260612/29",
+      "url": "https://kokkai.ndl.go.jp/txt/122115254X02120260612/29",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122115254X02120260612/29",
+        "https://kokkai.ndl.go.jp/txt/122115254X02120260612/30"
+      ],
+      "role": "Legislator",
+      "venue": "参議院 本会議",
+      "speaker": "安達悠司",
+      "office": "Legislator",
+      "span": "Speech orders [29] question and [30] actual government answer; source JSON original full meeting",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-JP-V60-DIET-122115254X02120260612-29-30-A",
+      "market": "JP",
+      "date": "2026-06-12",
+      "title": "松本尚 · AI training data and model re-identification",
+      "summary": "Digital Minister Matsumoto said statistical-purpose processing must remove links to identifiable individuals. Developers still require security safeguards, and the proposed exception bars unrelated uses; improper exploitation could attract surcharges. PIPC rules would require reconstruction-prevention measures and public disclosures to monitor providers, including foreign firms.",
+      "kind": "Response",
+      "stage": "Actual oral government response",
+      "topic": "AI training data and model re-identification",
+      "issue": "AI training data and model re-identification",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://kokkai.ndl.go.jp/txt/122115254X02120260612/30",
+      "url": "https://kokkai.ndl.go.jp/txt/122115254X02120260612/30",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/122115254X02120260612/30",
+        "https://kokkai.ndl.go.jp/txt/122115254X02120260612/29"
+      ],
+      "role": "Government respondent",
+      "venue": "参議院 本会議",
+      "speaker": "松本尚",
+      "office": "Government respondent",
+      "span": "Speech orders [29] question and [30] actual government answer; source JSON original full meeting",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-JP-V60-DIET-121714889X01520250520-47-50-Q",
+      "market": "JP",
+      "date": "2025-05-20",
+      "title": "石川大我 · Sexual deepfake coverage under child sexual abuse material statute",
+      "summary": "Ishikawa asked whether current law covers manipulated sexual images of identifiable children where part of the image is artificially generated. He sought clarity on applying the Supreme Court interpretation to such images.",
+      "kind": "Question",
+      "stage": "Parliamentary question",
+      "topic": "Sexual deepfake coverage under child sexual abuse material statute",
+      "issue": "Sexual deepfake coverage under child sexual abuse material statute",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://kokkai.ndl.go.jp/txt/121714889X01520250520/47",
+      "url": "https://kokkai.ndl.go.jp/txt/121714889X01520250520/47",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/121714889X01520250520/47",
+        "https://kokkai.ndl.go.jp/txt/121714889X01520250520/48"
+      ],
+      "role": "Legislator",
+      "venue": "参議院 内閣委員会",
+      "speaker": "石川大我",
+      "office": "Legislator",
+      "span": "Speech orders [47, 49] question and [48, 50] actual government answer; source JSON original full meeting",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-JP-V60-DIET-121714889X01520250520-47-50-A",
+      "market": "JP",
+      "date": "2025-05-20",
+      "title": "吉田雅之 · Sexual deepfake coverage under child sexual abuse material statute",
+      "summary": "Justice Ministry official Yoshida cited the Supreme Court interpretation requiring a visually identifiable depiction of an actual child. He declined to classify individual manipulated-image hypotheticals and said statutory coverage depends on case-specific evidence.",
+      "kind": "Response",
+      "stage": "Actual oral government response",
+      "topic": "Sexual deepfake coverage under child sexual abuse material statute",
+      "issue": "Sexual deepfake coverage under child sexual abuse material statute",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://kokkai.ndl.go.jp/txt/121714889X01520250520/48",
+      "url": "https://kokkai.ndl.go.jp/txt/121714889X01520250520/48",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/121714889X01520250520/48",
+        "https://kokkai.ndl.go.jp/txt/121714889X01520250520/47"
+      ],
+      "role": "Government respondent",
+      "venue": "参議院 内閣委員会",
+      "speaker": "吉田雅之",
+      "office": "Government respondent",
+      "span": "Speech orders [47, 49] question and [48, 50] actual government answer; source JSON original full meeting",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-JP-V60-DIET-121714889X01720250527-220-222-RESOLUTION",
+      "market": "JP",
+      "date": "2025-05-27",
+      "title": "House of Councillors committee adopts AI safety supplementary resolution",
+      "summary": "The committee adopted a supplementary resolution urging human-centred AI alignment research, stronger deepfake takedown requests and victim protection, transparency and improper-output safeguards, incident detection and information sharing. It called for considering risk-based regulatory measures if emerging risks exceed existing laws and guidelines. Resolution, not statutory duties.",
+      "kind": "Statement",
+      "stage": "Adopted supplementary committee resolution, not law",
+      "topic": "AI bill supplementary resolution and safety safeguards",
+      "issue": "AI bill supplementary resolution and safety safeguards",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://kokkai.ndl.go.jp/txt/121714889X01720250527/220",
+      "url": "https://kokkai.ndl.go.jp/txt/121714889X01720250527/220",
+      "citations": [
+        "https://kokkai.ndl.go.jp/txt/121714889X01720250527/220"
+      ],
+      "role": "Legislator",
+      "venue": "参議院 内閣委員会",
+      "speaker": "石垣のりこ",
+      "office": "Legislator",
+      "span": "Speech 220 resolutions clauses 1, 5, 12–16, 19; vote recorded speech 222, minister acknowledgement 223.",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-IN-LS-18-8-UNSTARRED-674-Q",
+      "market": "IN",
+      "date": "2026-07-22",
+      "title": "D Ravi Kumar · Intermediary obligations on digital fraud",
+      "summary": "Asked about cyberfraud and online financial scams over three years, complaint resolution for 2025–26 and government prevention and awareness measures.",
+      "stage": "Parliamentary question",
+      "topic": "Intermediary obligations on digital fraud",
+      "issue": "Intermediary obligations on digital fraud",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/155e4081-8fb8-4401-9bd0-a79c5bcd8fae/content",
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/155e4081-8fb8-4401-9bd0-a79c5bcd8fae/content",
+      "citations": [
+        "https://elibrary.sansad.in/server/api/core/bitstreams/155e4081-8fb8-4401-9bd0-a79c5bcd8fae/content",
+        "https://elibrary.sansad.in/items/24f18d4b-c5c6-4324-a9d7-18b69a844825"
+      ],
+      "role": "Legislator",
+      "venue": "Lok Sabha",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "D Ravi Kumar",
+      "office": "Lok Sabha member",
+      "instrument": ""
+    },
+    {
+      "id": "P60-IN-LS-18-8-UNSTARRED-674",
+      "market": "IN",
+      "date": "2026-07-22",
+      "title": "Jitin Prasada · Intermediary obligations on digital fraud",
+      "summary": "In a cyberfraud answer, the minister reiterated intermediary due diligence against deception and unlawful impersonation and the three-hour removal requirement upon a competent court order or reasoned government intimation. He cited cybercrime reporting, awareness and coordinated action, not new legislation.",
+      "stage": "Parliamentary government response",
+      "topic": "Intermediary obligations on digital fraud",
+      "issue": "Intermediary obligations on digital fraud",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/155e4081-8fb8-4401-9bd0-a79c5bcd8fae/content",
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/155e4081-8fb8-4401-9bd0-a79c5bcd8fae/content",
+      "citations": [
+        "https://elibrary.sansad.in/server/api/core/bitstreams/155e4081-8fb8-4401-9bd0-a79c5bcd8fae/content",
+        "https://elibrary.sansad.in/items/24f18d4b-c5c6-4324-a9d7-18b69a844825"
+      ],
+      "role": "Government respondent",
+      "venue": "Lok Sabha",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Jitin Prasada",
+      "office": "Minister of State, Electronics and Information Technology",
+      "instrument": ""
+    },
+    {
+      "id": "P60-IN-LS-18-8-UNSTARRED-3943-Q",
+      "market": "IN",
+      "date": "2026-08-12",
+      "title": "June Maliah · Digital privacy safeguards and breach notification",
+      "summary": "Asked whether DPDP Act implementation rules were finalized, the enforcement and rollout timetable, and safeguards against data misuse and cyberattacks.",
+      "stage": "Parliamentary question",
+      "topic": "Digital privacy safeguards and breach notification",
+      "issue": "Digital privacy safeguards and breach notification",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/654f08d2-2705-4923-8c91-358876847394/content",
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/654f08d2-2705-4923-8c91-358876847394/content",
+      "citations": [
+        "https://elibrary.sansad.in/server/api/core/bitstreams/654f08d2-2705-4923-8c91-358876847394/content",
+        "https://elibrary.sansad.in/items/ae03fa2c-5645-4bc3-9d5e-295f02c37c22"
+      ],
+      "role": "Legislator",
+      "venue": "Lok Sabha",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "June Maliah",
+      "office": "Lok Sabha member",
+      "instrument": ""
+    },
+    {
+      "id": "P60-IN-LS-18-8-UNSTARRED-3943",
+      "market": "IN",
+      "date": "2026-08-12",
+      "title": "Jitin Prasada · Digital privacy safeguards and breach notification",
+      "summary": "The minister confirmed phased implementation of DPDP Rules notified November 13, 2025, including consent-manager registration within one year and fiduciary obligations within eighteen months. He described data security and breach notification to affected individuals and the Board, which may investigate, direct corrections and impose penalties up to ₹250 crore.",
+      "stage": "Parliamentary government response",
+      "topic": "Digital privacy safeguards and breach notification",
+      "issue": "Digital privacy safeguards and breach notification",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/654f08d2-2705-4923-8c91-358876847394/content",
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/654f08d2-2705-4923-8c91-358876847394/content",
+      "citations": [
+        "https://elibrary.sansad.in/server/api/core/bitstreams/654f08d2-2705-4923-8c91-358876847394/content",
+        "https://elibrary.sansad.in/items/ae03fa2c-5645-4bc3-9d5e-295f02c37c22"
+      ],
+      "role": "Government respondent",
+      "venue": "Lok Sabha",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Jitin Prasada",
+      "office": "Minister of State, Electronics and Information Technology",
+      "instrument": ""
+    },
+    {
+      "id": "P60-IN-LS-18-7-UNSTARRED-3679-Q",
+      "market": "IN",
+      "date": "2026-03-13",
+      "title": "Omprakash Bhupalsinh alias Pavan Rajenimbalkar · Youth screen time and health",
+      "summary": "Asked about evidence on rising screen time among children and adolescents, health and vision effects, and government guidance or school-based interventions for balanced digital use.",
+      "stage": "Parliamentary question",
+      "topic": "Youth screen time and health",
+      "issue": "Youth screen time and health",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/cc3d34e0-53bf-4787-bc9e-25d596b6d26c/content",
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/cc3d34e0-53bf-4787-bc9e-25d596b6d26c/content",
+      "citations": [
+        "https://elibrary.sansad.in/server/api/core/bitstreams/cc3d34e0-53bf-4787-bc9e-25d596b6d26c/content",
+        "https://elibrary.sansad.in/items/b64b0b31-952e-4adb-b653-11dbf309fedc"
+      ],
+      "role": "Legislator",
+      "venue": "Lok Sabha",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "origin": "Historical review · official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Omprakash Bhupalsinh alias Pavan Rajenimbalkar",
+      "office": "Lok Sabha member",
+      "instrument": ""
+    },
+    {
+      "id": "P60-IN-LS-18-7-UNSTARRED-3679",
+      "market": "IN",
+      "date": "2026-03-13",
+      "title": "Prataprao Jadhav · Youth screen time and health",
+      "summary": "The minister cited ICMR-reviewed links between excessive screen time and physical, mental and social well-being risks. He described child-health screening and trained school health ambassadors covering mental health and safe internet and digital media use. No new statutory restriction was announced.",
+      "stage": "Parliamentary government response",
+      "topic": "Youth screen time and health",
+      "issue": "Youth screen time and health",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/cc3d34e0-53bf-4787-bc9e-25d596b6d26c/content",
+      "url": "https://elibrary.sansad.in/server/api/core/bitstreams/cc3d34e0-53bf-4787-bc9e-25d596b6d26c/content",
+      "citations": [
+        "https://elibrary.sansad.in/server/api/core/bitstreams/cc3d34e0-53bf-4787-bc9e-25d596b6d26c/content",
+        "https://elibrary.sansad.in/items/b64b0b31-952e-4adb-b653-11dbf309fedc"
+      ],
+      "role": "Government respondent",
+      "venue": "Lok Sabha",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "origin": "Historical review · official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Prataprao Jadhav",
+      "office": "Minister of State, Health and Family Welfare",
+      "instrument": ""
+    },
+    {
+      "id": "P60-NP-NTA-2083-04-30-ISP-ILLEGAL-CONTENT-DIRECTION",
+      "market": "NP",
+      "date": "2026-08-15",
+      "title": "NTA · ISP direction on unlawful online content",
+      "summary": "Nepal’s telecommunications regulator directed internet and mobile service providers to block access to unlawful online services, including gambling sites and child sexual material. It warned noncompliant providers may face action under existing telecommunications law. The notice did not ban ordinary video games or announce a particular fine.",
+      "stage": "Regulatory direction under existing law",
+      "topic": "Access restrictions for unlawful online content",
+      "issue": "Access restrictions for unlawful online content",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://nta.gov.np/content/l-b-e-a",
+      "url": "https://nta.gov.np/content/l-b-e-a",
+      "citations": [
+        "https://nta.gov.np/content/l-b-e-a"
+      ],
+      "role": "Regulator",
+      "venue": "Nepal Telecommunications Authority",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Implementation",
+      "priority": false,
+      "origin": "Historical review · original regulator direction",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "",
+      "office": "Nepal Telecommunications Authority, Monitoring Division",
+      "instrument": ""
+    },
+    {
+      "id": "P60-PK-NCRC-WP-1175",
+      "market": "PK",
+      "date": "2025-01-20",
+      "title": "Ayesha Raza Farooq · Digital violence policy framework",
+      "summary": "At Pakistan’s first national consultation on technology-facilitated gender-based violence, the child-rights commission chair called for a robust digital safety framework and a national response to protect vulnerable groups online. The discussion addressed legislative and institutional gaps, not adoption of new duties.",
+      "stage": "Attributed official statement",
+      "topic": "Digital violence policy framework",
+      "issue": "Digital violence policy framework",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://ncrc.gov.pk/ncrc-participates-in-national-consultation-on-combating-tech-facilitated-gender-based-violence-in-pakistan/",
+      "url": "https://ncrc.gov.pk/ncrc-participates-in-national-consultation-on-combating-tech-facilitated-gender-based-violence-in-pakistan/",
+      "citations": [
+        "https://ncrc.gov.pk/ncrc-participates-in-national-consultation-on-combating-tech-facilitated-gender-based-violence-in-pakistan/",
+        "https://ncrc.gov.pk/wp-json/wp/v2/posts/1175"
+      ],
+      "role": "Regulator",
+      "venue": "National Commission on the Rights of Child",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Statement",
+      "priority": false,
+      "origin": "Historical review · original official regulator body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Ayesha Raza Farooq",
+      "office": "Chairperson, National Commission on the Rights of Child",
+      "instrument": ""
+    },
+    {
+      "id": "P60-PK-NCRC-WP-1460",
+      "market": "PK",
+      "date": "2026-01-15",
+      "title": "Abdul Khaliq Sheikh · Child online protection and reporting",
+      "summary": "In reporting to the UN Committee on the Rights of the Child, Sheikh highlighted the Take It Down portal, developed with Meta and the child-rights commission, to support removal of nonconsensual intimate imagery. The statement concerned reporting and response support, not a new platform mandate.",
+      "stage": "Attributed official statement",
+      "topic": "Child online protection and reporting",
+      "issue": "Child online protection and reporting",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://ncrc.gov.pk/during-ongoing-engagement-with-the-un-committee-on-the-rights-of-the-child-in-geneva-mr-abdul-khaliq-sheikh-highlighted-strong-measures-being-taken-by-the-government-of-pakistan-in-close-collaborat/",
+      "url": "https://ncrc.gov.pk/during-ongoing-engagement-with-the-un-committee-on-the-rights-of-the-child-in-geneva-mr-abdul-khaliq-sheikh-highlighted-strong-measures-being-taken-by-the-government-of-pakistan-in-close-collaborat/",
+      "citations": [
+        "https://ncrc.gov.pk/during-ongoing-engagement-with-the-un-committee-on-the-rights-of-the-child-in-geneva-mr-abdul-khaliq-sheikh-highlighted-strong-measures-being-taken-by-the-government-of-pakistan-in-close-collaborat/",
+        "https://ncrc.gov.pk/wp-json/wp/v2/posts/1460"
+      ],
+      "role": "Government official",
+      "venue": "National Commission on the Rights of Child",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Statement",
+      "priority": false,
+      "origin": "Historical review · original official regulator body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Abdul Khaliq Sheikh",
+      "office": "Federal Secretary, Ministry of Human Rights",
+      "instrument": ""
+    },
+    {
+      "id": "P60-PK-NCRC-WP-1316",
+      "market": "PK",
+      "date": "2025-11-04",
+      "title": "Mehek Naeem · Meta Teen Accounts launch in Pakistan",
+      "summary": "The child-rights commission reported PTA and Meta’s launch of Teen Accounts. Punjab representative Dr. Mehek Naeem emphasized growing child exposure to digital risks and called for collaborative online protection. This was a local platform safety initiative, not a statutory age ban.",
+      "stage": "Local safety initiative · regulator-reported launch",
+      "topic": "Meta Teen Accounts launch in Pakistan",
+      "issue": "Meta Teen Accounts launch in Pakistan",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "source": "https://ncrc.gov.pk/pta-in-collaboration-meta-launched-teen-accounts/",
+      "url": "https://ncrc.gov.pk/pta-in-collaboration-meta-launched-teen-accounts/",
+      "citations": [
+        "https://ncrc.gov.pk/pta-in-collaboration-meta-launched-teen-accounts/",
+        "https://ncrc.gov.pk/wp-json/wp/v2/posts/1316"
+      ],
+      "role": "Regulator",
+      "venue": "National Commission on the Rights of Child",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Statement",
+      "priority": false,
+      "origin": "Historical review · original official regulator body",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Mehek Naeem",
+      "office": "Punjab Member, National Commission on the Rights of Child",
+      "instrument": ""
+    },
+    {
+      "id": "P60-KH-MPTC-20250512-V60-CHUN-VAT-COP-MANDATORY-CODE",
+      "market": "KH",
+      "date": "2025-05-12",
+      "title": "Cambodia MPTC considers mandatory child online protection standards",
+      "summary": "At the May 12–13 workshop, MPTC Secretary of State Chun Vat opened technical discussions on online harms and generative AI. The ministry listed assessment of internal child protection code compliance, intended for adoption as mandatory standards for registered digital technology companies. No binding rule was announced.",
+      "kind": "Statement",
+      "stage": "Technical workshop; proposed direction, not law",
+      "topic": "Child online protection, platform compliance",
+      "issue": "Child online protection, platform compliance",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://new.mptc.cloud/en/2025/05/child-online-protection-is-the-protection-of-our-shared-future/",
+      "url": "https://new.mptc.cloud/en/2025/05/child-online-protection-is-the-protection-of-our-shared-future/",
+      "citations": [
+        "https://new.mptc.cloud/en/2025/05/child-online-protection-is-the-protection-of-our-shared-future/"
+      ],
+      "role": "Secretary of State and Head of the Implementation of the Online Safety Project, Ministry of Post and Telecommunications",
+      "venue": "Secretary of State and Head of the Implementation of the Online Safety Project, Ministry of Post and Telecommunications",
+      "speaker": "Chun Vat",
+      "office": "Secretary of State and Head of the Implementation of the Online Safety Project, Ministry of Post and Telecommunications",
+      "span": "Cambodia MPTC considers mandatory child online protection standards",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-VN-BVHTTDL-20261120-V60-HUYEN-GAME-LICENSING-REFORM",
+      "market": "VN",
+      "date": "2026-11-20",
+      "title": "Vietnam gaming regulator outlines draft licensing reform",
+      "summary": "At G-Star 2026, Nguyễn Thị Thanh Huyền said draft Decree 147 amendments aim to cut the number of licenses by 50%, allow trial releases before licensing, shorten processing and simplify dossiers. The ministry reported the presentation November 20. These are proposals, not enacted reforms.",
+      "kind": "Statement",
+      "stage": "Proposed regulatory reform",
+      "topic": "Game licensing reform",
+      "issue": "Game licensing reform",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://bvhttdl.gov.vn/viet-nam-gioi-thieu-tiem-nang-co-hoi-hop-tac-phat-trien-nganh-game-tai-g-star-2026-20260228171221500.htm",
+      "url": "https://bvhttdl.gov.vn/viet-nam-gioi-thieu-tiem-nang-co-hoi-hop-tac-phat-trien-nganh-game-tai-g-star-2026-20260228171221500.htm",
+      "citations": [
+        "https://bvhttdl.gov.vn/viet-nam-gioi-thieu-tiem-nang-co-hoi-hop-tac-phat-trien-nganh-game-tai-g-star-2026-20260228171221500.htm"
+      ],
+      "role": "Deputy Director, Department of Electronic Information and Digital Transformation, Ministry of Culture, Sports and Tourism",
+      "venue": "Deputy Director, Department of Electronic Information and Digital Transformation, Ministry of Culture, Sports and Tourism",
+      "speaker": "Nguyễn Thị Thanh Huyền",
+      "office": "Deputy Director, Department of Electronic Information and Digital Transformation, Ministry of Culture, Sports and Tourism",
+      "span": "Vietnam gaming regulator outlines draft licensing reform",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-VN-MIC-20231011-V60-DECISION-1934-G1-LICENSES",
+      "market": "VN",
+      "date": "2023-10-11",
+      "title": "Vietnam suspended 52 G1 gaming licenses in 2023",
+      "summary": "Decision 1934/QĐ-BTTTT suspended 52 G1 online-game service licenses for three months on October 11, 2023, over unmet operating conditions. The regulator’s official gaming portal reported the historical action in 2026. This was licensing enforcement, not a permanent platform block or child-specific finding.",
+      "kind": "Enforcement",
+      "stage": "Three-month license suspension; historical",
+      "topic": "G1 gaming license compliance",
+      "issue": "G1 gaming license compliance",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://game.gov.vn/tin-tuc/bo-thong-tin-va-truyen-thong-ra-quyet-dinh-dinh-chi-giay-phep-cung-cap-dich-vu-tro-choi-dien-tu-g1-tren-mang-cua-52-don-vi-lgb6",
+      "url": "https://game.gov.vn/tin-tuc/bo-thong-tin-va-truyen-thong-ra-quyet-dinh-dinh-chi-giay-phep-cung-cap-dich-vu-tro-choi-dien-tu-g1-tren-mang-cua-52-don-vi-lgb6",
+      "citations": [
+        "https://game.gov.vn/tin-tuc/bo-thong-tin-va-truyen-thong-ra-quyet-dinh-dinh-chi-giay-phep-cung-cap-dich-vu-tro-choi-dien-tu-g1-tren-mang-cua-52-don-vi-lgb6"
+      ],
+      "role": "Ministry of Information and Communications",
+      "venue": "Ministry of Information and Communications",
+      "speaker": "",
+      "office": "Ministry of Information and Communications",
+      "span": "Vietnam suspended 52 G1 gaming licenses in 2023",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-VN-MIC-20240412-V60-DECISION-543-G1-LICENSES",
+      "market": "VN",
+      "date": "2024-04-12",
+      "title": "Vietnam repeated G1 license suspensions for 49 firms in 2024",
+      "summary": "On April 12, 2024 Decision 543/QĐ-BTTTT suspended 49 G1 licenses a second time for three months over unresolved operating and reporting breaches. These were 49 of 52 firms suspended in 2023, not additional unique targets. The 2026 regulator retrospective did not establish revocation.",
+      "kind": "Enforcement",
+      "stage": "Second three-month license suspension; historical",
+      "topic": "G1 gaming license compliance",
+      "issue": "G1 gaming license compliance",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://game.gov.vn/tin-tuc/49-doanh-nghiep-bi-dinh-chi-giay-phep-cung-cap-dich-vu-tro-choi-dien-tu-g1-tren-mang-lan-2-noc9",
+      "url": "https://game.gov.vn/tin-tuc/49-doanh-nghiep-bi-dinh-chi-giay-phep-cung-cap-dich-vu-tro-choi-dien-tu-g1-tren-mang-lan-2-noc9",
+      "citations": [
+        "https://game.gov.vn/tin-tuc/49-doanh-nghiep-bi-dinh-chi-giay-phep-cung-cap-dich-vu-tro-choi-dien-tu-g1-tren-mang-lan-2-noc9"
+      ],
+      "role": "Ministry of Information and Communications",
+      "venue": "Ministry of Information and Communications",
+      "speaker": "",
+      "office": "Ministry of Information and Communications",
+      "span": "Vietnam repeated G1 license suspensions for 49 firms in 2024",
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "SG-P60-IMDA-MS-AI-20260612",
+      "market": "SG",
+      "date": "2026-06-12",
+      "title": "IMDA and Microsoft sign AI safety and security MOU",
+      "summary": "IMDA and Microsoft signed an MOU for research into agentic AI and multilingual safety evaluations, information sharing, and exploration of a framework with Singapore’s AI Safety Institute for trusted frontier-model access by governments and infrastructure operators for safety testing. This is cooperation, not binding obligations.",
+      "kind": "Policy",
+      "role": "Regulator",
+      "speaker": "",
+      "office": "Infocomm Media Development Authority",
+      "stage": "MOU signed",
+      "topic": "Frontier model access and safety testing",
+      "issue": "Frontier model access and safety testing",
+      "source": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/imda-and-microsoft-commit-to-advancing-ai-safety-and-security",
+      "url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/imda-and-microsoft-commit-to-advancing-ai-safety-and-security",
+      "citations": [
+        "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/imda-and-microsoft-commit-to-advancing-ai-safety-and-security"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "venue": "Infocomm Media Development Authority",
+      "span": "Original agency publication",
+      "priority": true,
+      "origin": "Historical review · official regulator or government publication, original HTML",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "SG-P60-IMDA-AGENTIC-20261014",
+      "market": "SG",
+      "date": "2026-10-14",
+      "title": "IMDA launches agentic testing kit, AI tester accreditation and frontier resilience taskforce",
+      "summary": "IMDA launched an agentic systems testing kit covering risk identification, tests, logs, monitoring and retesting; AI tester accreditation with five firms; and FAIRS, a taskforce of over 20 experts addressing AI-driven cyber threats in infocomm media. FAIRS plans a report in H1 2027.",
+      "kind": "Guidance",
+      "role": "Regulator",
+      "speaker": "",
+      "office": "Infocomm Media Development Authority",
+      "stage": "Nonbinding testing resources and initiative announced",
+      "topic": "Agentic and frontier AI safety testing",
+      "issue": "Agentic and frontier AI safety testing",
+      "source": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/new-initiatives-to-strengthen-ai-safety-and-resilience",
+      "url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/new-initiatives-to-strengthen-ai-safety-and-resilience",
+      "citations": [
+        "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/new-initiatives-to-strengthen-ai-safety-and-resilience"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "venue": "Infocomm Media Development Authority",
+      "span": "Original agency publication",
+      "priority": true,
+      "origin": "Historical review · official regulator or government publication, original HTML",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "SG-P60-IMDA-PARIS-20250210",
+      "market": "SG",
+      "date": "2025-02-10",
+      "title": "Singapore announces three international AI safety initiatives",
+      "summary": "At the Paris AI Action Summit, Josephine Teo announced the Global AI Assurance Pilot to test GenAI applications, a joint testing report with Japan under the AI Safety Institute Network, and release of the Singapore AI Safety Red Teaming Challenge evaluation report. No binding new requirement.",
+      "kind": "Statement",
+      "role": "Government ministry",
+      "speaker": "",
+      "office": "Ministry of Digital Development and Information / IMDA",
+      "stage": "Government announcement February 10; official release February 11",
+      "topic": "Frontier AI testing and assurance",
+      "issue": "Frontier AI testing and assurance",
+      "source": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/singapore-ai-safety-initiatives-global-ai-summit-france",
+      "url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/singapore-ai-safety-initiatives-global-ai-summit-france",
+      "citations": [
+        "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/singapore-ai-safety-initiatives-global-ai-summit-france"
+      ],
+      "sectors": [
+        "General / other"
+      ],
+      "venue": "Ministry of Digital Development and Information / IMDA",
+      "span": "Original agency publication",
+      "priority": true,
+      "origin": "Historical review · official regulator or government publication, original HTML",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "SG-P60-IMDA-CHATBOT-20260721",
+      "market": "SG",
+      "date": "2026-07-21",
+      "title": "IMDA publishes voluntary GenAI chatbot transparency guidelines",
+      "summary": "IMDA’s voluntary guidance encourages chatbot deployers to provide an accessible, timely info card on capabilities, limitations, reliability, safety, data handling and reporting concerns. Google, Meta and local deployers expressed support. It addresses concerns including minors and mentally vulnerable users, but creates no mandatory duty.",
+      "kind": "Guidance",
+      "role": "Regulator",
+      "speaker": "",
+      "office": "Infocomm Media Development Authority",
+      "stage": "Voluntary guidelines published",
+      "topic": "Consumer chatbot transparency and safety",
+      "issue": "Consumer chatbot transparency and safety",
+      "source": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/new-transparency-guidelines-to-help-consumers-use-generative-ai-chatbots-safely-and-responsibly",
+      "url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/new-transparency-guidelines-to-help-consumers-use-generative-ai-chatbots-safely-and-responsibly",
+      "citations": [
+        "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/new-transparency-guidelines-to-help-consumers-use-generative-ai-chatbots-safely-and-responsibly"
+      ],
+      "sectors": [
+        "AI companions",
+        "General / other"
+      ],
+      "venue": "Infocomm Media Development Authority",
+      "span": "Original agency publication",
+      "priority": true,
+      "origin": "Historical review · official regulator or government publication, original HTML",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "SG-P60-MOE-SCREEN-20251130",
+      "market": "SG",
+      "date": "2025-11-30",
+      "title": "MOE announces expanded secondary school device restrictions",
+      "summary": "MOE announced that from January 2026 secondary students cannot use smartphones or smartwatches during school hours, including breaks and activities, subject to school exceptions. Default sleep hours on school personal learning devices move from 11 pm to 10:30 pm. These are school measures, not platform duties.",
+      "kind": "Policy",
+      "role": "Government ministry",
+      "speaker": "",
+      "office": "Ministry of Education",
+      "stage": "School guidelines announced; January 2026 effective",
+      "topic": "Child screen use and cyber wellness",
+      "issue": "Child screen use and cyber wellness",
+      "source": "https://www.moe.gov.sg/news/press-releases/20251130-moe-to-introduce-enhanced-measures-to-promote-healthier-screen-use-in-students",
+      "url": "https://www.moe.gov.sg/news/press-releases/20251130-moe-to-introduce-enhanced-measures-to-promote-healthier-screen-use-in-students",
+      "citations": [
+        "https://www.moe.gov.sg/news/press-releases/20251130-moe-to-introduce-enhanced-measures-to-promote-healthier-screen-use-in-students"
+      ],
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "venue": "Ministry of Education",
+      "span": "Original agency publication",
+      "priority": true,
+      "origin": "Historical review · official regulator or government publication, original HTML",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "SG-P60-MHA-OCHA-ARD-20251126",
+      "market": "SG",
+      "date": "2025-11-26",
+      "title": "Singapore police issue account-restriction and disabling directions to TikTok and Meta",
+      "summary": "Police issued an account restriction direction to TikTok and disabling direction to Meta under OCHA over posts assessed to breach section 17F(3) of the Maintenance of Religious Harmony Act. The directions sought to stop access in Singapore; police investigation also initiated. No platform-wide ban or fine.",
+      "kind": "Enforcement",
+      "role": "Government agency",
+      "speaker": "",
+      "office": "Ministry of Home Affairs / Singapore Police Force",
+      "stage": "Formal account and page restrictions issued",
+      "topic": "OCHA account restrictions and harmful content",
+      "issue": "OCHA account restrictions and harmful content",
+      "source": "https://www.mha.gov.sg/media-room/newsroom/issuance-of-account-restriction-direction-and-disabling-direction-under-the-online-criminal-harms-act-to-deal-with-social-media-posts-by-zulfikar-bin-mohamad-shariff/",
+      "url": "https://www.mha.gov.sg/media-room/newsroom/issuance-of-account-restriction-direction-and-disabling-direction-under-the-online-criminal-harms-act-to-deal-with-social-media-posts-by-zulfikar-bin-mohamad-shariff/",
+      "citations": [
+        "https://www.mha.gov.sg/media-room/newsroom/issuance-of-account-restriction-direction-and-disabling-direction-under-the-online-criminal-harms-act-to-deal-with-social-media-posts-by-zulfikar-bin-mohamad-shariff/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "venue": "Ministry of Home Affairs / Singapore Police Force",
+      "span": "Original agency publication",
+      "priority": true,
+      "origin": "Historical review · official regulator or government publication, original HTML",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "SG-P60-MHA-OCHA-DD-20260308",
+      "market": "SG",
+      "date": "2026-03-08",
+      "title": "Singapore police direct Meta to disable religiously offensive posts",
+      "summary": "Police issued five disabling directions under OCHA to Meta over reposts assessed as breaching section 17F(4) of the Maintenance of Religious Harmony Act. The posts were no longer accessible in Singapore when announced. Police investigations were ongoing; there was no platform-wide block or fine.",
+      "kind": "Enforcement",
+      "role": "Government agency",
+      "speaker": "",
+      "office": "Ministry of Home Affairs / Singapore Police Force",
+      "stage": "Five formal disabling directions issued; access disabled",
+      "topic": "OCHA content restrictions",
+      "issue": "OCHA content restrictions",
+      "source": "https://www.mha.gov.sg/media-room/newsroom/issuance-of-disabling-directions-under-the-online-criminal-harms-act-to-deal-with-religiously-offensive-social-media-posts/",
+      "url": "https://www.mha.gov.sg/media-room/newsroom/issuance-of-disabling-directions-under-the-online-criminal-harms-act-to-deal-with-religiously-offensive-social-media-posts/",
+      "citations": [
+        "https://www.mha.gov.sg/media-room/newsroom/issuance-of-disabling-directions-under-the-online-criminal-harms-act-to-deal-with-religiously-offensive-social-media-posts/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "venue": "Ministry of Home Affairs / Singapore Police Force",
+      "span": "Original agency publication",
+      "priority": true,
+      "origin": "Historical review · official regulator or government publication, original HTML",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "SG-P60-MHA-OCHA-14POST-20260606",
+      "market": "SG",
+      "date": "2026-06-06",
+      "title": "Singapore police issue disabling directions for 14 posts across YouTube, Facebook and X",
+      "summary": "Police issued OCHA disabling directions requiring YouTube, Facebook and X to take reasonable steps to restrict Singapore access to 14 posts assessed as likely breaching Penal Code section 298A on racial hostility. This was content-specific regulatory action, not a full service block or fine.",
+      "kind": "Enforcement",
+      "role": "Government agency",
+      "speaker": "",
+      "office": "Ministry of Home Affairs / Singapore Police Force",
+      "stage": "Formal disabling directions issued",
+      "topic": "OCHA content restrictions",
+      "issue": "OCHA content restrictions",
+      "source": "https://www.mha.gov.sg/media-room/newsroom/issuance-of-disabling-directions-under-the-online-criminal-harms-act-to-deal-with-social-media-content-containing-problematic-narratives-about-the-indian-community-in-singapore/",
+      "url": "https://www.mha.gov.sg/media-room/newsroom/issuance-of-disabling-directions-under-the-online-criminal-harms-act-to-deal-with-social-media-content-containing-problematic-narratives-about-the-indian-community-in-singapore/",
+      "citations": [
+        "https://www.mha.gov.sg/media-room/newsroom/issuance-of-disabling-directions-under-the-online-criminal-harms-act-to-deal-with-social-media-content-containing-problematic-narratives-about-the-indian-community-in-singapore/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "venue": "Ministry of Home Affairs / Singapore Police Force",
+      "span": "Original agency publication",
+      "priority": true,
+      "origin": "Historical review · official regulator or government publication, original HTML",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "SG-P60-MHA-POFMA-ABO-20251117",
+      "market": "SG",
+      "date": "2025-11-17",
+      "title": "Singapore directs MalaysiaNow website blocking and targeted corrections on Meta, LinkedIn and X",
+      "summary": "After MalaysiaNow failed to comply with a November 15 correction direction, MDDI instructed IMDA to issue website access-blocking orders. Minister Edwin Tong separately instructed POFMA Office to issue targeted correction directions to Meta, LinkedIn and X for linked posts. No block of those three platforms.",
+      "kind": "Enforcement",
+      "role": "Government ministry",
+      "speaker": "",
+      "office": "Ministry of Digital Development and Information / Ministry of Home Affairs",
+      "stage": "Blocking order instructed; targeted correction directions instructed",
+      "topic": "POFMA website and targeted content corrections",
+      "issue": "POFMA website and targeted content corrections",
+      "source": "https://www.mha.gov.sg/media-room/newsroom/mddi-directs-imda-to-block-access-to-malaysianow-for-non-compliance-with-correction-direction-under-the-protection-from-online-falsehoods-and-manipulation-act-2019-pofma/",
+      "url": "https://www.mha.gov.sg/media-room/newsroom/mddi-directs-imda-to-block-access-to-malaysianow-for-non-compliance-with-correction-direction-under-the-protection-from-online-falsehoods-and-manipulation-act-2019-pofma/",
+      "citations": [
+        "https://www.mha.gov.sg/media-room/newsroom/mddi-directs-imda-to-block-access-to-malaysianow-for-non-compliance-with-correction-direction-under-the-protection-from-online-falsehoods-and-manipulation-act-2019-pofma/"
+      ],
+      "sectors": [
+        "Social media"
+      ],
+      "venue": "Ministry of Digital Development and Information / Ministry of Home Affairs",
+      "span": "Original agency publication",
+      "priority": true,
+      "origin": "Historical review · official regulator or government publication, original HTML",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P60-AE-MOF-20260619-SOCIAL-AGE-FAQ",
+      "market": "AE",
+      "date": "2026-06-19",
+      "title": "Family Ministry clarifies acceptable social media age verification",
+      "summary": "The Family Ministry explained that approved digital ID, official identity checks, biometric or AI age estimation and licensed verification providers may establish age, but self-declaration alone is insufficient. It highlighted periodic child-safety risk assessments, anti-circumvention, reporting and additional guidance. This was explanatory material, not a new regulation.",
+      "url": "https://family.gov.ae/ar/news/cabinet-children-social-media-access/",
+      "source": "https://family.gov.ae/ar/news/cabinet-children-social-media-access/",
+      "citations": [
+        "https://family.gov.ae/ar/news/cabinet-children-social-media-access/"
+      ],
+      "kind": "Statement",
+      "stage": "Ministerial explanatory FAQ (not new legal requirement)",
+      "topic": "Social media age assurance and platform accountability",
+      "issue": "Child safety",
+      "sectors": [
+        "Social media"
+      ],
+      "role": "Executive ministry",
+      "origin": "Official original source",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "",
+      "instrument": "",
+      "venue": "Ministry of Family",
+      "office": "Executive ministry"
+    },
+    {
+      "id": "P60-TR-7-54707-Q",
+      "market": "TR",
+      "date": "2026-12-02",
+      "title": "Turan Taşkın Özer: Five-year X blocking statistics",
+      "summary": "Asked for annual five-year counts of X accounts and posts blocked and annual distribution of legal grounds, including personality rights, national security and privacy. Official docket records question formally unanswered.",
+      "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/4f821fec-fd14-43b9-8090-9f60e7f0916d.pdf",
+      "source": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/4f821fec-fd14-43b9-8090-9f60e7f0916d.pdf",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/4f821fec-fd14-43b9-8090-9f60e7f0916d.pdf",
+        "https://www.tbmm.gov.tr/Denetim/Yazili-Soru-Onergesi-Detay/7bc9bf35-aa41-4835-b8b2-01a238868845"
+      ],
+      "kind": "Question",
+      "stage": "Written parliamentary question; formally unanswered",
+      "topic": "Five-year X blocking statistics",
+      "issue": "Online safety and regulatory accountability",
+      "sectors": [
+        "Social media"
+      ],
+      "role": "Member of Parliament",
+      "origin": "Official original and docket independently reverified",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Turan Taşkın Özer",
+      "instrument": "",
+      "venue": "TBMM",
+      "office": "Member of Parliament"
+    },
+    {
+      "id": "P60-TR-7-54712-Q",
+      "market": "TR",
+      "date": "2026-12-02",
+      "title": "Rıdvan Uz: Privacy safeguards for government age tokens",
+      "summary": "Asked which data the social media age-verification token processes and shares, safeguards against identity linkage and profiling, retention, independent security and privacy assessments, appeals and publication of audit results. Official docket records question formally unanswered.",
+      "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/be18e175-fb93-4978-a19b-e384ad82da1d.pdf",
+      "source": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/be18e175-fb93-4978-a19b-e384ad82da1d.pdf",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/be18e175-fb93-4978-a19b-e384ad82da1d.pdf",
+        "https://www.tbmm.gov.tr/Denetim/Yazili-Soru-Onergesi-Detay/d8569926-715f-474d-8180-01a23bcd81c3"
+      ],
+      "kind": "Question",
+      "stage": "Written parliamentary question; formally unanswered",
+      "topic": "Privacy safeguards for government age tokens",
+      "issue": "Online safety and regulatory accountability",
+      "sectors": [
+        "Social media"
+      ],
+      "role": "Member of Parliament",
+      "origin": "Official original and docket independently reverified",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Rıdvan Uz",
+      "instrument": "",
+      "venue": "TBMM",
+      "office": "Member of Parliament"
+    },
+    {
+      "id": "P60-TR-7-54749-Q",
+      "market": "TR",
+      "date": "2026-12-02",
+      "title": "Rıdvan Uz: Evidence and impact of age-15 social media restriction",
+      "summary": "Asked whether the age-15 restriction had a child-rights impact assessment and scientific evidence, consultation with children and experts, tracking of education and health access, displacement to less regulated platforms, measurable safety indicators and independent evaluation. Official docket records question formally unanswered.",
+      "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/84ff0a11-efa1-4baf-993e-d770660ce875.pdf",
+      "source": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/84ff0a11-efa1-4baf-993e-d770660ce875.pdf",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/84ff0a11-efa1-4baf-993e-d770660ce875.pdf",
+        "https://www.tbmm.gov.tr/Denetim/Yazili-Soru-Onergesi-Detay/40b28006-416c-4c92-9e0c-01a23bc7640c"
+      ],
+      "kind": "Question",
+      "stage": "Written parliamentary question; formally unanswered",
+      "topic": "Evidence and impact of age-15 social media restriction",
+      "issue": "Online safety and regulatory accountability",
+      "sectors": [
+        "Social media"
+      ],
+      "role": "Member of Parliament",
+      "origin": "Official original and docket independently reverified",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Rıdvan Uz",
+      "instrument": "",
+      "venue": "TBMM",
+      "office": "Member of Parliament"
+    },
+    {
+      "id": "P60-TR-7-56074-Q",
+      "market": "TR",
+      "date": "2026-12-14",
+      "title": "Mahmut Tanal: Platform blocking and accountability after regulator transfer",
+      "summary": "Asked for five-year social media blocking counts and legal grounds, recent X account blocks, administrative versus judicial orders, judicial review, proportionality, notice, appeals, and transfer of Law 5651 records to the Cybersecurity Presidency. Docket remains pending.",
+      "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/9a80755f-75b1-4c7d-aa05-fd5deee831fb.pdf",
+      "source": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/9a80755f-75b1-4c7d-aa05-fd5deee831fb.pdf",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/9a80755f-75b1-4c7d-aa05-fd5deee831fb.pdf",
+        "https://www.tbmm.gov.tr/Denetim/Yazili-Soru-Onergesi-Detay/f51c61bf-5523-43c1-a8e5-01a278cc867b"
+      ],
+      "kind": "Question",
+      "stage": "Written parliamentary question; pending according to docket",
+      "topic": "Platform blocking and accountability after regulator transfer",
+      "issue": "Online safety and regulatory accountability",
+      "sectors": [
+        "Social media"
+      ],
+      "role": "Member of Parliament",
+      "origin": "Official original and docket independently reverified",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Mahmut Tanal",
+      "instrument": "",
+      "venue": "TBMM",
+      "office": "Member of Parliament"
+    },
+    {
+      "id": "P60-TR-7-56505-Q",
+      "market": "TR",
+      "date": "2026-12-14",
+      "title": "Mahmut Tanal: BTK social media blocking before and after transferred powers",
+      "summary": "Asked for platform blocking statistics from January 2022 to transfer of Law 5651 powers, monthly 2026 X account blocks, whole-account justification, judicial approval, notice, appeals, date of transfer of records and any subsequent BTK blocking activity. Docket remains pending.",
+      "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/9da89e98-7b81-4453-ad9d-71cfc80e1697.pdf",
+      "source": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/9da89e98-7b81-4453-ad9d-71cfc80e1697.pdf",
+      "citations": [
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/9da89e98-7b81-4453-ad9d-71cfc80e1697.pdf",
+        "https://www.tbmm.gov.tr/Denetim/Yazili-Soru-Onergesi-Detay/55028cdf-7821-415f-a57b-01a27a34d42c"
+      ],
+      "kind": "Question",
+      "stage": "Written parliamentary question; pending according to docket",
+      "topic": "BTK social media blocking before and after transferred powers",
+      "issue": "Online safety and regulatory accountability",
+      "sectors": [
+        "Social media"
+      ],
+      "role": "Member of Parliament",
+      "origin": "Official original and docket independently reverified",
+      "historical_not_new": true,
+      "alert": false,
+      "speaker": "Mahmut Tanal",
+      "instrument": "",
+      "venue": "TBMM",
+      "office": "Member of Parliament"
+    },
+    {
+      "id": "P60-AU-SENATE-20261126-WHITEAKER-Q",
+      "market": "AU",
+      "date": "2026-11-26",
+      "title": "Ellie Whiteaker · Digital duty of care and recommender choice",
+      "summary": "Senator Ellie Whiteaker asked why minimum safety standards for features digital services use, and user choice over social media feeds, were important.",
+      "kind": "Question",
+      "stage": "Supplementary oral parliamentary question",
+      "topic": "Digital duty of care and recommender choice",
+      "issue": "Digital duty of care and recommender choice",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "source": "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5125915?startTime=14:16:50",
+      "url": "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5125915?startTime=14:16:50",
+      "citations": [
+        "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5125915?startTime=14:16:50"
+      ],
+      "speaker": "Ellie Whiteaker",
+      "role": "Legislator",
+      "office": "Legislator",
+      "venue": "Senate",
+      "span": "Senate Question Time 14:16:50–14:19:25 AEDT per official timecode; 26 November 2026",
+      "origin": "Historical review · official native oral caption evidence, not certified Hansard",
+      "priority": true,
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P60-AU-SENATE-20261126-WONG-A",
+      "market": "AU",
+      "date": "2026-11-26",
+      "title": "Penny Wong · Digital duty of care and recommender choice",
+      "summary": "Minister Penny Wong said Parliament had passed the digital duty of care that week, providing basic online safety, more choice for adults and greater protection for children. She supported allowing users to opt out of algorithm-driven recommendations, referring to Senator Sarah Henderson’s earlier advocacy.",
+      "kind": "Response",
+      "stage": "Actual oral ministerial response",
+      "topic": "Digital duty of care and recommender choice",
+      "issue": "Digital duty of care and recommender choice",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "source": "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5125915?startTime=14:16:50",
+      "url": "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5125915?startTime=14:16:50",
+      "citations": [
+        "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5125915?startTime=14:16:50"
+      ],
+      "speaker": "Penny Wong",
+      "role": "Government respondent",
+      "office": "Government respondent",
+      "venue": "Senate",
+      "span": "Senate Question Time 14:16:50–14:19:25 AEDT per official timecode; 26 November 2026",
+      "origin": "Historical review · official native oral caption evidence, not certified Hansard",
+      "priority": true,
+      "instrument": "",
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "politics": {
@@ -85519,6 +87403,326 @@
       "text": "At a seminar for Lao and Singaporean young legislators, Assembly President Sonexay cited revised cybercrime, science and technology, and electronic-transactions legislation as supporting citizens’ rights and a safe online environment. He discussed youth AI and IT skills; no additional platform-specific obligation was announced.",
       "source": "https://na.gov.la/%e0%ba%aa%e0%ba%b3%e0%ba%a1%e0%ba%b0%e0%ba%99%e0%ba%b2%e0%ba%aa%e0%ba%b0%e0%ba%a1%e0%ba%b2%e0%ba%8a%e0%ba%b4%e0%ba%81%e0%ba%a5%e0%ba%b1%e0%ba%94%e0%ba%96%e0%ba%b0%e0%ba%aa%e0%ba%b0%e0%ba%9e%e0%ba%b2/",
       "basis": "Original official body reviewed; historical event, not a new alert"
+    },
+    "P60-PH-V60-HOUSE-HB9825": {
+      "text": "Suarez proposed restricting under-16 accounts except with verified parental consent, default privacy for ages 16–17, periodic privacy-preserving age assurance and account appeal rights. Fines could reach PHP100 million, with temporary suspension or permanent revocation for specified violations. Filed proposal, not law.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09825.pdf",
+      "basis": "Historical review · official filed bill original PDF and OCR"
+    },
+    "P60-PH-V60-HOUSE-HB9963": {
+      "text": "Adiong proposed prohibiting accounts for children aged 15 and younger, privacy-protective age checks, regular audits and obligations on third-party verification providers. DICT disabling orders would usually allow five days, with network-level enforcement for noncompliance and PHP1–10 million fines per violation. Referred proposal, not law.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09963.pdf",
+      "basis": "Historical review · official filed bill original PDF and OCR"
+    },
+    "P60-PH-V60-HOUSE-HB9965": {
+      "text": "Dy, Hernandez and Marcos proposed an under-13 account ban, consent and supervision for ages 13–17, default privacy and restrictions on location and purchases. Requires meaningful human oversight of algorithms, transparency reports and removal of misleading AI-altered content. The July 28 referral was not enactment.",
+      "source": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09965.pdf",
+      "basis": "Historical review · official filed bill original PDF and OCR"
+    },
+    "SG-P60-MDDI-20260910-Q31-Q": {
+      "text": "Giam asked what government or commercial data the LiteLLM AI supply-chain incident compromised, what remedial measures followed and how recurrence would be prevented.",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-government-and-commercial-data-compromised-in-litellm-supply-chain-attack-and-measures-to-prevent-recurrence/",
+      "basis": "Historical review · direct official ministry original Q&A body"
+    },
+    "SG-P60-MDDI-20260910-Q31-A": {
+      "text": "MDDI said one government-supporting user account was compromised, with no evidence of government data theft; commercial impact was not fully known. Affected agencies changed exposed credentials and reviewed logs. Companies should check systems, remediate and make required reports. No new AI-specific reporting obligation was announced.",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-government-and-commercial-data-compromised-in-litellm-supply-chain-attack-and-measures-to-prevent-recurrence/",
+      "basis": "Historical review · direct official ministry original Q&A body"
+    },
+    "SG-P60-MDDI-20260408-Q28-Q": {
+      "text": "Fawzi asked why the March 23 POFMA correction direction required publication in The Straits Times instead of correction only on the original pages and posts.",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-rationale-for-correction-direction-issued-on-23-march-2026-for-correction-notice-to-be-published-in-the-straits-times/",
+      "basis": "Historical review · direct official ministry original Q&A body"
+    },
+    "SG-P60-MDDI-20260408-Q28-A": {
+      "text": "MDDI said The Online Citizen and its affiliated pages had received 25 correction directions over six years. Given repeated falsehoods and declared-online-location designations in 2023 and 2025, print correction supplemented online notices to reach wider audiences. Print notices are assessed case by case.",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-rationale-for-correction-direction-issued-on-23-march-2026-for-correction-notice-to-be-published-in-the-straits-times/",
+      "basis": "Historical review · direct official ministry original Q&A body"
+    },
+    "SG-P60-MDDI-20261007-Q51-Q": {
+      "text": "Lee asked whether Singapore collects average daily screen-use data for seniors and whether patterns differ by age group.",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-tracking-and-limiting-excessive-screen-use-among-seniors/",
+      "basis": "Historical review · direct official ministry original Q&A body"
+    },
+    "SG-P60-MDDI-20261007-Q51-52-A": {
+      "text": "MDDI reported among people aged 60+, 49% spent one to two leisure hours daily on devices, 38% three to five hours, and 45% reported negative well-being effects. It cited IMDA lessons on monitoring screen use and setting daily limits. No platform duty was announced.",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-tracking-and-limiting-excessive-screen-use-among-seniors/",
+      "basis": "Historical review · direct official ministry original Q&A body"
+    },
+    "SG-P60-MDDI-20261007-Q52-Q": {
+      "text": "Yong asked whether the Government tracks seniors’ screen time and online activities, findings across age groups, and whether it intends to gather such data.",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-response-to-pq-on-tracking-and-limiting-excessive-screen-use-among-seniors/",
+      "basis": "Historical review · direct official ministry original Q&A body"
+    },
+    "SG-P60-MDDI-20260112-Q40-Q": {
+      "text": "Lee asked whether Stomp’s tabloid-like content could undermine public trust and the standards expected of state-supported digital platforms.",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-public-trust-and-content-standards-for-state-supported-digital-platforms/",
+      "basis": "Historical review · direct official ministry original Q&A body"
+    },
+    "SG-P60-MDDI-20260112-Q40-A": {
+      "text": "MDDI said it does not intervene in editorial positioning, but expects accurate, fair and lawful reporting. Stomp is individually licensed under the Online News Licensing Scheme, whose licensees must observe content standards protecting racial and religious harmony, public order, good taste and decency.",
+      "source": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-public-trust-and-content-standards-for-state-supported-digital-platforms/",
+      "basis": "Historical review · direct official ministry original Q&A body"
+    },
+    "P60-BR-CD-864-2026": {
+      "text": "Pastor Gil proposed prohibiting entertainment video games with user messaging or content exchange from being directed at minors, with an 18+ rating. Non-entertainment interactive games directed at minors would retain statutory safeguards. This is a proposed amendment, not law.",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3090528",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-BR-CD-5349-2026": {
+      "text": "Bacelar proposed adding simulated affective relationships to children’s digital risk safeguards, requiring prevention education and clear disclosures at the start and periodically during interactions that users are not talking to humans, that AI does not replace professional care, and that dependency risks exist.",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179866",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-BR-CD-4348-2025": {
+      "text": "Pedro Campos proposed automatic preventive alerts whenever interactive chatbot or AI services detect mental-health, self-harm or suicide-related interactions. Alerts would provide support and referral information, with privacy protection and sanctions under the Internet Civil Framework. The bill also calls for avoiding harmful responses where possible.",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2989901",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-BR-CD-4416-2025": {
+      "text": "Aureo Ribeiro proposed persistent AI identity warnings, risk detection, crisis mode, human-help referral, event logging, annual incident metrics and pre-update safety tests for conversational AI. The bill would permit temporary suspension of conversational functionality for grave and immediate public-health risk.",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2992652",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-BR-CD-4522-2025": {
+      "text": "Camila Jara and four co-sponsors proposed mandatory conversational AI mental-health risk mitigation, confidential handling, non-human service disclosures, periodic anonymized reports, preventive alerts and support referrals. A simplified regulatory regime would cover low-risk, objective or technical conversational systems.",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2998075",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-BR-CD-3783-2025": {
+      "text": "Prof. Reginaldo Veras proposed age recommendations, prominent professional-care disclaimers, mental-health alerts, and time controls such as breaks or session limits for users under 14. Interactive AI providers would inform users of psychological risks and cooperate with public education campaigns.",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2967927",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-BR-CD-5338-2026": {
+      "text": "Jadyel Alencar proposed requiring digital and AI service providers to report concrete, grave threats to life or physical integrity when discovered legitimately. Qualified human review and data minimization would be mandatory, without a general monitoring obligation or weakening encryption.",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179583",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-BR-CD-6381-2026": {
+      "text": "Marcelo Crivella proposed proportionate safety-by-design and operational safeguards for automated image, video and audio generation tools, regardless of intended child access. Risk assessments, default safeguards, training-data controls, vulnerability remediation and reporting channels are contemplated; tools principally intended for child sexual abuse material would be prohibited.",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218870",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-BR-CD-3064-2026": {
+      "text": "Jeferson Rodrigues proposed that UGC, messaging and other digital providers prevent, detect and immediately remove child sexual exploitation content, report detections within 24 hours, preserve evidence, prevent reuploads and audit risks. The proposal excludes indiscriminate monitoring of private or encrypted communications.",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3145294",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-BR-CD-4695-2026": {
+      "text": "Duda Ramos proposed mandatory priority reporting and synthetic intimate-image removals within 24 hours of qualified victim notice, or 12 hours for minors. Providers would block reuploads, preserve evidence for 180 days, publish metrics and prevent or substantially reduce nonconsensual synthetic sexual imagery generation.",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3165315",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-BR-CD-3930-2025": {
+      "text": "Renilce Nicodemos proposed automatic and human detection, removal within 24 hours, restrictions on recommendation or monetization, anonymous reporting and semiannual transparency reports for prohibited child sexualization materials. The bill proposes up to BRL5 million per incident and possible temporary suspension or revocation.",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2971433",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-BR-CD-3286-2025": {
+      "text": "Domingos Sávio proposed a regulated self-control framework applying to platforms with at least two million monthly Brazilian users, including integrity plans, compliance units, illegal-content detection, appeals, synthetic-content labeling and semiannual transparency reports. Moderation decisions would require reasons and human review when automated.",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2950995",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-BR-CD-3901-2025": {
+      "text": "Júnior Mano proposed duty of care toward children and vulnerable people for platforms exceeding one million Brazilian users, effective reporting, quarterly moderation and advertising reports, recommendation transparency, protective interface design and advertising disclosures, with proposed fines up to 2% of annual revenue capped at BRL50 million.",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2970530",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-BR-CD-762-2026": {
+      "text": "Rubens Pereira Júnior proposed mandatory human oversight, auditable documentation, pre-deployment and periodic security, robustness and bias testing for high- or critical-consequence AI systems. The proposal requires certification and public registration and would classify systems by risks including harm, rights and degree of autonomy.",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3088155",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-BR-CD-904-2026": {
+      "text": "Rubens Pereira Júnior proposed public registration before high-impact AI use, including risk classifications, training-data metadata, impact assessments, ongoing monitoring, incident-response procedures and audit evidence. ANPD or a designated sector regulator would maintain the register and material changes would require updates within 30 days.",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3091458",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-BR-CD-4881-2026": {
+      "text": "This proposal would establish consumer rights to know when interacting with AI, request human assistance, challenge automated decisions and protection from psychological manipulation. Providers would implement risk assessments, periodic audits, continuous monitoring, human oversight, emergency containment and incident-response plans.",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3168443",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-JP-V60-DIET-122115254X02120260612-29-30-Q": {
+      "text": "Adachi questioned the proposed personal-data consent exception for AI development, citing risks of leakage, marketing misuse, re-identification from model outputs, paid transfers, onward transfers and overseas misuse. He asked about safeguards and enforcement.",
+      "source": "https://kokkai.ndl.go.jp/txt/122115254X02120260612/29",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-JP-V60-DIET-122115254X02120260612-29-30-A": {
+      "text": "Digital Minister Matsumoto said statistical-purpose processing must remove links to identifiable individuals. Developers still require security safeguards, and the proposed exception bars unrelated uses; improper exploitation could attract surcharges. PIPC rules would require reconstruction-prevention measures and public disclosures to monitor providers, including foreign firms.",
+      "source": "https://kokkai.ndl.go.jp/txt/122115254X02120260612/30",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-JP-V60-DIET-121714889X01520250520-47-50-Q": {
+      "text": "Ishikawa asked whether current law covers manipulated sexual images of identifiable children where part of the image is artificially generated. He sought clarity on applying the Supreme Court interpretation to such images.",
+      "source": "https://kokkai.ndl.go.jp/txt/121714889X01520250520/47",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-JP-V60-DIET-121714889X01520250520-47-50-A": {
+      "text": "Justice Ministry official Yoshida cited the Supreme Court interpretation requiring a visually identifiable depiction of an actual child. He declined to classify individual manipulated-image hypotheticals and said statutory coverage depends on case-specific evidence.",
+      "source": "https://kokkai.ndl.go.jp/txt/121714889X01520250520/48",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-JP-V60-DIET-121714889X01720250527-220-222-RESOLUTION": {
+      "text": "The committee adopted a supplementary resolution urging human-centred AI alignment research, stronger deepfake takedown requests and victim protection, transparency and improper-output safeguards, incident detection and information sharing. It called for considering risk-based regulatory measures if emerging risks exceed existing laws and guidelines. Resolution, not statutory duties.",
+      "source": "https://kokkai.ndl.go.jp/txt/121714889X01720250527/220",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-IN-LS-18-8-UNSTARRED-674-Q": {
+      "text": "Asked about cyberfraud and online financial scams over three years, complaint resolution for 2025–26 and government prevention and awareness measures.",
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/155e4081-8fb8-4401-9bd0-a79c5bcd8fae/content",
+      "basis": "Historical review · official original body"
+    },
+    "P60-IN-LS-18-8-UNSTARRED-674": {
+      "text": "In a cyberfraud answer, the minister reiterated intermediary due diligence against deception and unlawful impersonation and the three-hour removal requirement upon a competent court order or reasoned government intimation. He cited cybercrime reporting, awareness and coordinated action, not new legislation.",
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/155e4081-8fb8-4401-9bd0-a79c5bcd8fae/content",
+      "basis": "Historical review · official original body"
+    },
+    "P60-IN-LS-18-8-UNSTARRED-3943-Q": {
+      "text": "Asked whether DPDP Act implementation rules were finalized, the enforcement and rollout timetable, and safeguards against data misuse and cyberattacks.",
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/654f08d2-2705-4923-8c91-358876847394/content",
+      "basis": "Historical review · official original body"
+    },
+    "P60-IN-LS-18-8-UNSTARRED-3943": {
+      "text": "The minister confirmed phased implementation of DPDP Rules notified November 13, 2025, including consent-manager registration within one year and fiduciary obligations within eighteen months. He described data security and breach notification to affected individuals and the Board, which may investigate, direct corrections and impose penalties up to ₹250 crore.",
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/654f08d2-2705-4923-8c91-358876847394/content",
+      "basis": "Historical review · official original body"
+    },
+    "P60-IN-LS-18-7-UNSTARRED-3679-Q": {
+      "text": "Asked about evidence on rising screen time among children and adolescents, health and vision effects, and government guidance or school-based interventions for balanced digital use.",
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/cc3d34e0-53bf-4787-bc9e-25d596b6d26c/content",
+      "basis": "Historical review · official original body"
+    },
+    "P60-IN-LS-18-7-UNSTARRED-3679": {
+      "text": "The minister cited ICMR-reviewed links between excessive screen time and physical, mental and social well-being risks. He described child-health screening and trained school health ambassadors covering mental health and safe internet and digital media use. No new statutory restriction was announced.",
+      "source": "https://elibrary.sansad.in/server/api/core/bitstreams/cc3d34e0-53bf-4787-bc9e-25d596b6d26c/content",
+      "basis": "Historical review · official original body"
+    },
+    "P60-NP-NTA-2083-04-30-ISP-ILLEGAL-CONTENT-DIRECTION": {
+      "text": "Nepal’s telecommunications regulator directed internet and mobile service providers to block access to unlawful online services, including gambling sites and child sexual material. It warned noncompliant providers may face action under existing telecommunications law. The notice did not ban ordinary video games or announce a particular fine.",
+      "source": "https://nta.gov.np/content/l-b-e-a",
+      "basis": "Historical review · original regulator direction"
+    },
+    "P60-PK-NCRC-WP-1175": {
+      "text": "At Pakistan’s first national consultation on technology-facilitated gender-based violence, the child-rights commission chair called for a robust digital safety framework and a national response to protect vulnerable groups online. The discussion addressed legislative and institutional gaps, not adoption of new duties.",
+      "source": "https://ncrc.gov.pk/ncrc-participates-in-national-consultation-on-combating-tech-facilitated-gender-based-violence-in-pakistan/",
+      "basis": "Historical review · original official regulator body"
+    },
+    "P60-PK-NCRC-WP-1460": {
+      "text": "In reporting to the UN Committee on the Rights of the Child, Sheikh highlighted the Take It Down portal, developed with Meta and the child-rights commission, to support removal of nonconsensual intimate imagery. The statement concerned reporting and response support, not a new platform mandate.",
+      "source": "https://ncrc.gov.pk/during-ongoing-engagement-with-the-un-committee-on-the-rights-of-the-child-in-geneva-mr-abdul-khaliq-sheikh-highlighted-strong-measures-being-taken-by-the-government-of-pakistan-in-close-collaborat/",
+      "basis": "Historical review · original official regulator body"
+    },
+    "P60-PK-NCRC-WP-1316": {
+      "text": "The child-rights commission reported PTA and Meta’s launch of Teen Accounts. Punjab representative Dr. Mehek Naeem emphasized growing child exposure to digital risks and called for collaborative online protection. This was a local platform safety initiative, not a statutory age ban.",
+      "source": "https://ncrc.gov.pk/pta-in-collaboration-meta-launched-teen-accounts/",
+      "basis": "Historical review · original official regulator body"
+    },
+    "P60-KH-MPTC-20250512-V60-CHUN-VAT-COP-MANDATORY-CODE": {
+      "text": "At the May 12–13 workshop, MPTC Secretary of State Chun Vat opened technical discussions on online harms and generative AI. The ministry listed assessment of internal child protection code compliance, intended for adoption as mandatory standards for registered digital technology companies. No binding rule was announced.",
+      "source": "https://new.mptc.cloud/en/2025/05/child-online-protection-is-the-protection-of-our-shared-future/",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-VN-BVHTTDL-20261120-V60-HUYEN-GAME-LICENSING-REFORM": {
+      "text": "At G-Star 2026, Nguyễn Thị Thanh Huyền said draft Decree 147 amendments aim to cut the number of licenses by 50%, allow trial releases before licensing, shorten processing and simplify dossiers. The ministry reported the presentation November 20. These are proposals, not enacted reforms.",
+      "source": "https://bvhttdl.gov.vn/viet-nam-gioi-thieu-tiem-nang-co-hoi-hop-tac-phat-trien-nganh-game-tai-g-star-2026-20260228171221500.htm",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-VN-MIC-20231011-V60-DECISION-1934-G1-LICENSES": {
+      "text": "Decision 1934/QĐ-BTTTT suspended 52 G1 online-game service licenses for three months on October 11, 2023, over unmet operating conditions. The regulator’s official gaming portal reported the historical action in 2026. This was licensing enforcement, not a permanent platform block or child-specific finding.",
+      "source": "https://game.gov.vn/tin-tuc/bo-thong-tin-va-truyen-thong-ra-quyet-dinh-dinh-chi-giay-phep-cung-cap-dich-vu-tro-choi-dien-tu-g1-tren-mang-cua-52-don-vi-lgb6",
+      "basis": "Historical review · exact official original body"
+    },
+    "P60-VN-MIC-20240412-V60-DECISION-543-G1-LICENSES": {
+      "text": "On April 12, 2024 Decision 543/QĐ-BTTTT suspended 49 G1 licenses a second time for three months over unresolved operating and reporting breaches. These were 49 of 52 firms suspended in 2023, not additional unique targets. The 2026 regulator retrospective did not establish revocation.",
+      "source": "https://game.gov.vn/tin-tuc/49-doanh-nghiep-bi-dinh-chi-giay-phep-cung-cap-dich-vu-tro-choi-dien-tu-g1-tren-mang-lan-2-noc9",
+      "basis": "Historical review · exact official original body"
+    },
+    "SG-P60-IMDA-MS-AI-20260612": {
+      "text": "IMDA and Microsoft signed an MOU for research into agentic AI and multilingual safety evaluations, information sharing, and exploration of a framework with Singapore’s AI Safety Institute for trusted frontier-model access by governments and infrastructure operators for safety testing. This is cooperation, not binding obligations.",
+      "source": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/imda-and-microsoft-commit-to-advancing-ai-safety-and-security",
+      "basis": "Historical review · official regulator or government publication, original HTML"
+    },
+    "SG-P60-IMDA-AGENTIC-20261014": {
+      "text": "IMDA launched an agentic systems testing kit covering risk identification, tests, logs, monitoring and retesting; AI tester accreditation with five firms; and FAIRS, a taskforce of over 20 experts addressing AI-driven cyber threats in infocomm media. FAIRS plans a report in H1 2027.",
+      "source": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/new-initiatives-to-strengthen-ai-safety-and-resilience",
+      "basis": "Historical review · official regulator or government publication, original HTML"
+    },
+    "SG-P60-IMDA-PARIS-20250210": {
+      "text": "At the Paris AI Action Summit, Josephine Teo announced the Global AI Assurance Pilot to test GenAI applications, a joint testing report with Japan under the AI Safety Institute Network, and release of the Singapore AI Safety Red Teaming Challenge evaluation report. No binding new requirement.",
+      "source": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/singapore-ai-safety-initiatives-global-ai-summit-france",
+      "basis": "Historical review · official regulator or government publication, original HTML"
+    },
+    "SG-P60-IMDA-CHATBOT-20260721": {
+      "text": "IMDA’s voluntary guidance encourages chatbot deployers to provide an accessible, timely info card on capabilities, limitations, reliability, safety, data handling and reporting concerns. Google, Meta and local deployers expressed support. It addresses concerns including minors and mentally vulnerable users, but creates no mandatory duty.",
+      "source": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/new-transparency-guidelines-to-help-consumers-use-generative-ai-chatbots-safely-and-responsibly",
+      "basis": "Historical review · official regulator or government publication, original HTML"
+    },
+    "SG-P60-MOE-SCREEN-20251130": {
+      "text": "MOE announced that from January 2026 secondary students cannot use smartphones or smartwatches during school hours, including breaks and activities, subject to school exceptions. Default sleep hours on school personal learning devices move from 11 pm to 10:30 pm. These are school measures, not platform duties.",
+      "source": "https://www.moe.gov.sg/news/press-releases/20251130-moe-to-introduce-enhanced-measures-to-promote-healthier-screen-use-in-students",
+      "basis": "Historical review · official regulator or government publication, original HTML"
+    },
+    "SG-P60-MHA-OCHA-ARD-20251126": {
+      "text": "Police issued an account restriction direction to TikTok and disabling direction to Meta under OCHA over posts assessed to breach section 17F(3) of the Maintenance of Religious Harmony Act. The directions sought to stop access in Singapore; police investigation also initiated. No platform-wide ban or fine.",
+      "source": "https://www.mha.gov.sg/media-room/newsroom/issuance-of-account-restriction-direction-and-disabling-direction-under-the-online-criminal-harms-act-to-deal-with-social-media-posts-by-zulfikar-bin-mohamad-shariff/",
+      "basis": "Historical review · official regulator or government publication, original HTML"
+    },
+    "SG-P60-MHA-OCHA-DD-20260308": {
+      "text": "Police issued five disabling directions under OCHA to Meta over reposts assessed as breaching section 17F(4) of the Maintenance of Religious Harmony Act. The posts were no longer accessible in Singapore when announced. Police investigations were ongoing; there was no platform-wide block or fine.",
+      "source": "https://www.mha.gov.sg/media-room/newsroom/issuance-of-disabling-directions-under-the-online-criminal-harms-act-to-deal-with-religiously-offensive-social-media-posts/",
+      "basis": "Historical review · official regulator or government publication, original HTML"
+    },
+    "SG-P60-MHA-OCHA-14POST-20260606": {
+      "text": "Police issued OCHA disabling directions requiring YouTube, Facebook and X to take reasonable steps to restrict Singapore access to 14 posts assessed as likely breaching Penal Code section 298A on racial hostility. This was content-specific regulatory action, not a full service block or fine.",
+      "source": "https://www.mha.gov.sg/media-room/newsroom/issuance-of-disabling-directions-under-the-online-criminal-harms-act-to-deal-with-social-media-content-containing-problematic-narratives-about-the-indian-community-in-singapore/",
+      "basis": "Historical review · official regulator or government publication, original HTML"
+    },
+    "SG-P60-MHA-POFMA-ABO-20251117": {
+      "text": "After MalaysiaNow failed to comply with a November 15 correction direction, MDDI instructed IMDA to issue website access-blocking orders. Minister Edwin Tong separately instructed POFMA Office to issue targeted correction directions to Meta, LinkedIn and X for linked posts. No block of those three platforms.",
+      "source": "https://www.mha.gov.sg/media-room/newsroom/mddi-directs-imda-to-block-access-to-malaysianow-for-non-compliance-with-correction-direction-under-the-protection-from-online-falsehoods-and-manipulation-act-2019-pofma/",
+      "basis": "Historical review · official regulator or government publication, original HTML"
+    },
+    "P60-AE-MOF-20260619-SOCIAL-AGE-FAQ": {
+      "text": "The Family Ministry explained that approved digital ID, official identity checks, biometric or AI age estimation and licensed verification providers may establish age, but self-declaration alone is insufficient. It highlighted periodic child-safety risk assessments, anti-circumvention, reporting and additional guidance. This was explanatory material, not a new regulation.",
+      "source": "https://family.gov.ae/ar/news/cabinet-children-social-media-access/",
+      "basis": "Official original source"
+    },
+    "P60-TR-7-54707-Q": {
+      "text": "Asked for annual five-year counts of X accounts and posts blocked and annual distribution of legal grounds, including personality rights, national security and privacy. Official docket records question formally unanswered.",
+      "source": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/4f821fec-fd14-43b9-8090-9f60e7f0916d.pdf",
+      "basis": "Official original and docket independently reverified"
+    },
+    "P60-TR-7-54712-Q": {
+      "text": "Asked which data the social media age-verification token processes and shares, safeguards against identity linkage and profiling, retention, independent security and privacy assessments, appeals and publication of audit results. Official docket records question formally unanswered.",
+      "source": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/be18e175-fb93-4978-a19b-e384ad82da1d.pdf",
+      "basis": "Official original and docket independently reverified"
+    },
+    "P60-TR-7-54749-Q": {
+      "text": "Asked whether the age-15 restriction had a child-rights impact assessment and scientific evidence, consultation with children and experts, tracking of education and health access, displacement to less regulated platforms, measurable safety indicators and independent evaluation. Official docket records question formally unanswered.",
+      "source": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/84ff0a11-efa1-4baf-993e-d770660ce875.pdf",
+      "basis": "Official original and docket independently reverified"
+    },
+    "P60-TR-7-56074-Q": {
+      "text": "Asked for five-year social media blocking counts and legal grounds, recent X account blocks, administrative versus judicial orders, judicial review, proportionality, notice, appeals, and transfer of Law 5651 records to the Cybersecurity Presidency. Docket remains pending.",
+      "source": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/9a80755f-75b1-4c7d-aa05-fd5deee831fb.pdf",
+      "basis": "Official original and docket independently reverified"
+    },
+    "P60-TR-7-56505-Q": {
+      "text": "Asked for platform blocking statistics from January 2022 to transfer of Law 5651 powers, monthly 2026 X account blocks, whole-account justification, judicial approval, notice, appeals, date of transfer of records and any subsequent BTK blocking activity. Docket remains pending.",
+      "source": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/9da89e98-7b81-4453-ad9d-71cfc80e1697.pdf",
+      "basis": "Official original and docket independently reverified"
+    },
+    "P60-AU-SENATE-20261126-WHITEAKER-Q": {
+      "text": "Senator Ellie Whiteaker asked why minimum safety standards for features digital services use, and user choice over social media feeds, were important.",
+      "source": "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5125915?startTime=14:16:50",
+      "basis": "Official exact ParlView caption packet reviewed"
+    },
+    "P60-AU-SENATE-20261126-WONG-A": {
+      "text": "Minister Penny Wong said Parliament had passed the digital duty of care that week, providing basic online safety, more choice for adults and greater protection for children. She supported allowing users to opt out of algorithm-driven recommendations, referring to Senator Sarah Henderson’s earlier advocacy.",
+      "source": "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5125915?startTime=14:16:50",
+      "basis": "Official exact ParlView caption packet reviewed"
     }
   },
   "links": {
@@ -87609,6 +89813,37 @@
     ],
     "P59-JP-JP-V59-DIET-121714889X01520250520-18-19": [
       "P59-JP-JP-V59-DIET-121714889X01520250520-18-19-Q"
+    ],
+    "SG-P60-MDDI-20260910-Q31-A": [
+      "SG-P60-MDDI-20260910-Q31-Q"
+    ],
+    "SG-P60-MDDI-20260408-Q28-A": [
+      "SG-P60-MDDI-20260408-Q28-Q"
+    ],
+    "SG-P60-MDDI-20261007-Q51-52-A": [
+      "SG-P60-MDDI-20261007-Q51-Q",
+      "SG-P60-MDDI-20261007-Q52-Q"
+    ],
+    "SG-P60-MDDI-20260112-Q40-A": [
+      "SG-P60-MDDI-20260112-Q40-Q"
+    ],
+    "P60-JP-V60-DIET-122115254X02120260612-29-30-A": [
+      "P60-JP-V60-DIET-122115254X02120260612-29-30-Q"
+    ],
+    "P60-JP-V60-DIET-121714889X01520250520-47-50-A": [
+      "P60-JP-V60-DIET-121714889X01520250520-47-50-Q"
+    ],
+    "P60-IN-LS-18-8-UNSTARRED-674": [
+      "P60-IN-LS-18-8-UNSTARRED-674-Q"
+    ],
+    "P60-IN-LS-18-8-UNSTARRED-3943": [
+      "P60-IN-LS-18-8-UNSTARRED-3943-Q"
+    ],
+    "P60-IN-LS-18-7-UNSTARRED-3679": [
+      "P60-IN-LS-18-7-UNSTARRED-3679-Q"
+    ],
+    "P60-AU-SENATE-20261126-WONG-A": [
+      "P60-AU-SENATE-20261126-WHITEAKER-Q"
     ]
   }
 }
