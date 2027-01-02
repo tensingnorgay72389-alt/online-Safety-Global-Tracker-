@@ -2,13 +2,13 @@
   "asOf": "2027-01-02",
   "jurisdictions": 74,
   "withClassified": 74,
-  "named": 2759,
+  "named": 2771,
   "classified": 689,
   "multiActorPropositions": 167,
   "rows": [
     {
       "market": "AE",
-      "named": 47,
+      "named": 48,
       "classified": 15,
       "propositions": 20,
       "multiActorPropositions": 6
@@ -22,7 +22,7 @@
     },
     {
       "market": "BR",
-      "named": 193,
+      "named": 196,
       "classified": 36,
       "propositions": 30,
       "multiActorPropositions": 11
@@ -71,28 +71,28 @@
     },
     {
       "market": "KH",
-      "named": 27,
+      "named": 28,
       "classified": 21,
       "propositions": 31,
       "multiActorPropositions": 2
     },
     {
       "market": "KR",
-      "named": 128,
+      "named": 132,
       "classified": 23,
       "propositions": 26,
       "multiActorPropositions": 6
     },
     {
       "market": "LA",
-      "named": 22,
+      "named": 23,
       "classified": 12,
       "propositions": 13,
       "multiActorPropositions": 3
     },
     {
       "market": "MX",
-      "named": 80,
+      "named": 82,
       "classified": 26,
       "propositions": 26,
       "multiActorPropositions": 3

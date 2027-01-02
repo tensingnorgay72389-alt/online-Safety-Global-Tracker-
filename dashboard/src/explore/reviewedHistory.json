@@ -138043,6 +138043,24 @@
       "subject": "Snap Inc. (Snapchat)",
       "jurisdiction": "NL",
       "reason": "Formal DSA investigation opened by Dutch ACM on September 9, 2025 concerning vape sales to minors; joined Commission-led investigation March 26, 2026. No final liability, sanction or block; count once."
+    },
+    "P71-BR-V71-MPF-META-RECOMMENDATION-2-2026": {
+      "decision": "include",
+      "subject": "Meta",
+      "jurisdiction": "BR",
+      "reason": "Distinct signed platform-specific formal prosecutor recommendation; no fine, order or compliance established."
+    },
+    "P71-BR-V71-MPF-META-ACP-20261021": {
+      "decision": "include",
+      "subject": "Meta",
+      "jurisdiction": "BR",
+      "reason": "Distinct signed civil enforcement filing; BRL500,000 requested conditional daily penalty, not imposed."
+    },
+    "P71-BR-V71-MPF-META-ACP5070367-ORDER": {
+      "decision": "include",
+      "subject": "Meta / Instagram",
+      "jurisdiction": "BR",
+      "reason": "Separate limited student-account case, prosecutor official announcement corroborated by signed civil petition quoting operative order; conditional penalty not collected."
     }
   },
   "annotations": {
