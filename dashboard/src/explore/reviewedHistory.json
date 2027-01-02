@@ -138037,6 +138037,12 @@
       "subject": "MalaysiaNow, Meta, LinkedIn and X",
       "jurisdiction": "SG",
       "reason": "Original ministry release: website blocking ordered for MalaysiaNow plus targeted correction directions for three social media services, no ban of those services."
+    },
+    "P62-NL-ACM-SNAPCHAT-20250909": {
+      "decision": "include",
+      "subject": "Snap Inc. (Snapchat)",
+      "jurisdiction": "NL",
+      "reason": "Formal DSA investigation opened by Dutch ACM on September 9, 2025 concerning vape sales to minors; joined Commission-led investigation March 26, 2026. No final liability, sanction or block; count once."
     }
   },
   "annotations": {

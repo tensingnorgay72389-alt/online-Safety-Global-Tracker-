@@ -30,7 +30,7 @@ for(const id of ['CA-V8-SUP-CHPC59-DUFRESNE-C36','CA-V8-SUP-CHPC59-DUFRESNE-DEFA
 }
 
 for(const [a,qs] of Object.entries(verifiedGovernmentLinks)){assert.ok(byID.has(a));for(const q of qs){assert.ok(related(byID.get(q)!).some(x=>x.id===a));assert.equal(byID.get(a)?.market,byID.get(q)?.market)}}
-assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,196)
+assert.equal(Object.values(reviewedCases).filter(c=>c.decision==='include').length,197)
 for (const id of ['P60-VN-MIC-20231011-V60-DECISION-1934-G1-LICENSES','P60-VN-MIC-20240412-V60-DECISION-543-G1-LICENSES','SG-P60-MHA-OCHA-ARD-20251126','SG-P60-MHA-OCHA-DD-20260308','SG-P60-MHA-OCHA-14POST-20260606','SG-P60-MHA-POFMA-ABO-20251117']) { assert.equal(reviewedCases[id]?.decision,'include',id); assert.equal(byID.get(id)?.kind,'Enforcement',id) }
 assert.match(reviewedCases['P60-VN-MIC-20240412-V60-DECISION-543-G1-LICENSES'].reason || '', /not additional unique targets/)
 for (const id of ['SG-IMDA-X-CAUTION-20260331','SG-IMDA-TIKTOK-CAUTION-20260331','KR-KFTC-KOG-20250414','ID:KOMDIGI:20260330:V58:TUNAS-SUMMONS-WARNINGS']) assert.equal(reviewedCases[id]?.decision,'include')
